@@ -572,12 +572,36 @@ people:
     - role: "marketing"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "dance captain"
+      name: "Angela Pupello"
+      person_id: "4983"
     - role: "casting"
       name: "Inc. Bernard Telsey Casting"
       person_id: "9698"
     - role: "press representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
+    - role: "production supervisor"
+      name: "Brian Lynch"
+      person_id: "12898"
+    - role: "moving light programmer"
+      name: "Hillary Knox"
+      person_id: "47065"
+    - role: "music preparation"
+      name: "Ltd. Hotstave"
+      person_id: "47336"
+    - role: "assistant dance captain"
+      name: "Jay Douglas"
+      person_id: "53265"
+    - role: "synthesizer programmer"
+      name: "Jim Abbott"
+      person_id: "55429"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
+    - role: "musical coordinator"
+      name: "John Miller"
+      person_id: "58164"
     - role: "production stage manager"
       name: "Karen Moore"
       person_id: "61815"
@@ -596,6 +620,21 @@ people:
     - role: "company manager"
       name: "Seth Marquette"
       person_id: "99343"
+    - role: "Musical Coordinator"
+      name: "John Miller"
+      person_id: "58164"
+    - role: "Synthesizer Programmer"
+      name: "Jim Abbott"
+      person_id: "55429"
+    - role: "Music Preparation"
+      name: "Hotstave, Ltd."
+      person_id: "pbp-hotstaveltd"
+    - role: "Production Supervisor"
+      name: "Brian Lynch"
+      person_id: "12898"
+    - role: "Production Supervisor"
+      name: "Chris Kluth"
+      person_id: "pbp-chriskluth"
     - role: "Production Stage Manager"
       name: "Karen Moore"
       person_id: "61815"
@@ -608,6 +647,9 @@ people:
     - role: "Casting"
       name: "Telsey + Company"
       person_id: "103384"
+    - role: "Dance Captain"
+      name: "Angela Pupello"
+      person_id: "4983"
     - role: "General Manager"
       name: "The Charlotte Wilcox Company"
       person_id: "pbp-thecharlottewilcoxcompany"
@@ -635,6 +677,15 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Dance Captain"
+      name: "Linda Romoff"
+      person_id: "67816"
+    - role: "Dance Captain"
+      name: "Jay Douglas"
+      person_id: "53265"
+    - role: "Assistant Dance Captain"
+      name: "Jay Douglas"
+      person_id: "53265"
     - role: "Company Manager"
       name: "Bruce Kagel"
       person_id: "13194"
@@ -2131,25 +2182,39 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | SpotCo |
 | Assistant Company Manager | Elizabeth M Talmadge, Robert Jones |
+| Assistant Dance Captain | Jay Douglas |
 | Assistant Stage Manager | Rachel S McCutchen |
 | Casting | Telsey + Company |
 | Company Manager | Bruce Kagel, Seth Marquette |
+| Dance Captain | Angela Pupello, Jay Douglas, Linda Romoff |
 | General Manager | The Charlotte Wilcox Company |
 | General Press Representation | Aperture Public Relations |
 | Marketing | TMG - The Marketing Group |
+| Music Preparation | Hotstave, Ltd. |
+| Musical Coordinator | John Miller |
 | Press Representative | Chris Boneau, Heath Schwartz, Joe Perrotta |
 | Production Stage Manager | Karen Moore |
+| Production Supervisor | Brian Lynch, Chris Kluth |
 | Stage Manager | Joshua Halperin |
+| Synthesizer Programmer | Jim Abbott |
 | advertising | Inc. Spotco |
 | assistant company manager | Robert E Jones |
+| assistant dance captain | Jay Douglas |
 | assistant stage manager | Rachel S McCutchen |
 | casting | Inc. Bernard Telsey Casting |
 | company manager | Seth Marquette |
+| dance captain | Angela Pupello |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| moving light programmer | Hillary Knox |
+| music preparation | Ltd. Hotstave |
+| musical coordinator | John Miller |
 | press representative | Boneau  Bryan Brown |
+| production photographer | Joan Marcus |
 | production stage manager | Karen Moore |
+| production supervisor | Brian Lynch |
 | stage manager | Peter Wolf |
+| synthesizer programmer | Jim Abbott |
 
 ## Orchestra
 
@@ -2177,26 +2242,12 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | American Premiere Produced at | Center Theatre Group |
-| Assistant Dance Captain | Jay Douglas |
 | Book | Bob Martin, Don McKellar |
 | By Special Arrangement with | Paul Mack |
-| Dance Captain | Angela Pupello, Jay Douglas, Linda Romoff |
 | Lyrics | Greg Morrison, Lisa Lambert |
 | Music | Greg Morrison, Lisa Lambert |
 | Music Copying | Anixter Rice Music Services |
-| Music Preparation | Hotstave, Ltd. |
-| Musical Coordinator | John Miller |
 | Photographer | Joan Marcus |
-| Production Supervisor | Brian Lynch, Chris Kluth |
-| Synthesizer Programmer | Jim Abbott |
-| assistant dance captain | Jay Douglas |
-| dance captain | Angela Pupello |
-| moving light programmer | Hillary Knox |
-| music preparation | Ltd. Hotstave |
-| musical coordinator | John Miller |
-| production photographer | Joan Marcus |
-| production supervisor | Brian Lynch |
-| synthesizer programmer | Jim Abbott |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

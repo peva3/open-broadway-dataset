@@ -528,15 +528,27 @@ people:
     - role: "press representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
+    - role: "dialect coach"
+      name: "Elizabeth Smith"
+      person_id: "29754"
+    - role: "fight captain"
+      name: "Erik Steele"
+      person_id: "31351"
     - role: "production stage manager"
       name: "Jane Pole"
       person_id: "52720"
     - role: "company manager"
       name: "Jean Haring"
       person_id: "53582"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "stage manager"
       name: "Kevin Bertolacci"
       person_id: "63593"
+    - role: "technical supervisor"
+      name: "Steve Beers"
+      person_id: "101481"
     - role: "roundabout general manager"
       name: "Sydney Davolos"
       person_id: "102532"
@@ -546,6 +558,15 @@ people:
     - role: "Stage Manager"
       name: "Kevin Bertolacci"
       person_id: "63593"
+    - role: "Fight Captain"
+      name: "Erik Steele"
+      person_id: "31351"
+    - role: "Technical Supervisor"
+      name: "Steve Beers"
+      person_id: "101481"
+    - role: "Dialect Coach"
+      name: "Elizabeth Smith"
+      person_id: "29754"
     - role: "Roundabout General Manager"
       name: "Sydney Beers"
       person_id: "102516"
@@ -969,17 +990,24 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Eliran Murphy Group, The Eliran Murphy Group, Ltd. |
 | Company Manager | Jean Haring |
+| Dialect Coach | Elizabeth Smith |
+| Fight Captain | Erik Steele |
 | General Press Representative | Aperture Public Relations |
 | Press Representative | Adrian Bryan Brown, Amy Dinnerman, Boneau  Bryan Brown, Matt Polk |
 | Production Stage Manager | Jane Pole |
 | Roundabout General Manager | Sydney Beers, Sydney Davolos |
 | Stage Manager | Kevin Bertolacci |
+| Technical Supervisor | Steve Beers |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Jean Haring |
+| dialect coach | Elizabeth Smith |
+| fight captain | Erik Steele |
 | press representative | Boneau  Bryan Brown |
+| production photographer | Joan Marcus |
 | production stage manager | Jane Pole |
 | roundabout general manager | Sydney Davolos |
 | stage manager | Kevin Bertolacci |
+| technical supervisor | Steve Beers |
 
 ## Orchestra
 
@@ -989,16 +1017,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Dialect Coach | Elizabeth Smith |
-| Fight Captain | Erik Steele |
 | Original Music | Mark Bennett |
 | Photographer | Joan Marcus |
-| Technical Supervisor | Steve Beers |
 | Translator | Richard Wilbur |
-| dialect coach | Elizabeth Smith |
-| fight captain | Erik Steele |
-| production photographer | Joan Marcus |
-| technical supervisor | Steve Beers |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

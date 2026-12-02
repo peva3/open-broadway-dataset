@@ -72,9 +72,18 @@ people:
     - role: "general press representative"
       name: "David P Rothenberg"
       person_id: "22119"
+    - role: "music contractor"
+      name: "Morris Stonzek"
+      person_id: "81885"
     - role: "general manager"
       name: "Roy A Somlyo"
       person_id: "96474"
+    - role: "Music Contractor"
+      name: "Morris Stonzek"
+      person_id: "81885"
+    - role: "Production Supervisor"
+      name: "Maurice Chevalier"
+      person_id: "77118"
     - role: "General Manager"
       name: "Roy A Somlyo"
       person_id: "96474"
@@ -213,8 +222,11 @@ No music credits recorded.
 | --- | --- |
 | General Manager | Roy A Somlyo |
 | General Press Representative | David P Rothenberg |
+| Music Contractor | Morris Stonzek |
+| Production Supervisor | Maurice Chevalier |
 | general manager | Roy A Somlyo |
 | general press representative | David P Rothenberg |
+| music contractor | Morris Stonzek |
 
 ## Orchestra
 
@@ -225,11 +237,8 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Mr. Chevalier's Clothes | Larsen |
-| Music Contractor | Morris Stonzek |
 | Pianist | Fred Stamer |
-| Production Supervisor | Maurice Chevalier |
 | Set Decoration | Raoul Pène+Du+Bois |
-| music contractor | Morris Stonzek |
 | pianist | Fred Stamer |
 
 ## Box Office

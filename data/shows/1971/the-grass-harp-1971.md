@@ -285,6 +285,14 @@ people:
       name: "Robert Russell Bennett"
       person_id: "94763"
     - department: "music"
+      role: "music arrangements"
+      name: "j Ver Planck"
+      person_id: "112667"
+    - department: "music"
+      role: "Music arrangements"
+      name: "Claibe Richardson"
+      person_id: "18307"
+    - department: "music"
       role: "Additional Orchestrations"
       name: "Jonathan Tunick"
       person_id: "59210"
@@ -296,6 +304,10 @@ people:
       role: "Dance & incidental music"
       name: "John Berkman"
       person_id: "56897"
+    - department: "music"
+      role: "Music Arrangements"
+      name: "J."
+      person_id: "pbp-j"
     - department: "music"
       role: "Composer"
       name: "Claibe Richardson"
@@ -563,9 +575,12 @@ No guest appearances recorded.
 | Dance & incidental music | John Berkman |
 | Dance & incidental music by | John Berkman |
 | Lyricist | Kenward Elmslie |
+| Music Arrangements | J. |
+| Music arrangements | Claibe Richardson |
 | bookwriter/lyricist | Kenward Elmslie |
 | composer | Claibe Richardson |
 | dance/incidental music | John Berkman |
+| music arrangements | j Ver Planck |
 | music arranger | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | orchestrator (additional orchestrations) | Robert Russell Bennett |
 
@@ -620,9 +635,6 @@ No orchestra credits recorded.
 | Based on the novel by | Truman Capote |
 | Book | Kenward Elmslie |
 | Lyrics | Kenward Elmslie |
-| Music Arrangements | J. |
-| Music arrangements | Claibe Richardson |
-| music arrangements | j Ver Planck |
 
 ## Box Office
 

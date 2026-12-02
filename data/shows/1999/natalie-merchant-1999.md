@@ -56,7 +56,10 @@ people:
       role: "Assistant Lighting Director"
       name: "Megan Ingalls"
       person_id: "pbp-meganingalls"
-  producers: []
+  producers:
+    - role: "Presenter"
+      name: "The Nederlander Organization"
+      person_id: "103852"
   crew:
     - role: "production manager"
       name: "Stephen Nimmer"
@@ -257,7 +260,9 @@ No design credits recorded.
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Presenter | The Nederlander Organization |
 
 ## Stage Crew
 
@@ -299,7 +304,6 @@ No producing and management credits recorded.
 | Lighting Tech | Tiffany McLane |
 | Manager | Gary Smith |
 | Monitor Engineer | Scott Scherban |
-| Presenter | The Nederlander Organization |
 | Saxophonist/Trombonist | David Ralicke |
 | Sound Engineer | George Cowan |
 | Sound Tech | Meegan Holmes |

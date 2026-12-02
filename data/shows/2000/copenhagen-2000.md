@@ -227,6 +227,9 @@ people:
     - role: "press representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
+    - role: "costume supervisor"
+      name: "Charlotte Bird"
+      person_id: "17267"
     - role: "stage manager"
       name: "Deirdre McCrane"
       person_id: "22803"
@@ -816,6 +819,7 @@ No music credits recorded.
 | Production Stage Manager | R Wade Jackson |
 | Stage Manager | Deirdre McCrane |
 | company manager | Elizabeth M Blitzer |
+| costume supervisor | Charlotte Bird |
 | general manager | Joey Parnes |
 | press representative | Boneau  Bryan Brown |
 | production stage manager | R Wade Jackson |
@@ -832,7 +836,6 @@ No orchestra credits recorded.
 | Management Associate | Gretchen Wagner |
 | Photographer | Joan Marcus |
 | Produced By Arrangement with | Lee Dean, Michael Codron, National Theatre |
-| costume supervisor | Charlotte Bird |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

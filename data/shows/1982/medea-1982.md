@@ -293,6 +293,9 @@ people:
     - role: "general press representative"
       name: "David Powers"
       person_id: "22154"
+    - role: "production photographer"
+      name: "Jack Buxbaum"
+      person_id: "50112"
     - role: "general manager"
       name: "Max Allentuck"
       person_id: "77291"
@@ -650,6 +653,7 @@ No guest appearances recorded.
 | general manager | Max Allentuck |
 | general press representative | David Powers |
 | press representative | Tom Trenkle |
+| production photographer | Jack Buxbaum |
 | production stage manager | Mitchell Erickson |
 | stage manager | Stephen Nasuta |
 
@@ -664,7 +668,6 @@ No orchestra credits recorded.
 | Freely Adapted | Robinson Jeffers |
 | Photographer | Jack Buxbaum |
 | Produced by Arrangement with | Bunny Austin, The John F. Kennedy Center for the Performing Arts, Warren Austin |
-| production photographer | Jack Buxbaum |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

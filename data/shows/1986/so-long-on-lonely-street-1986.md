@@ -171,6 +171,9 @@ people:
     - role: "Producer"
       name: "Robert Franz"
       person_id: "94124"
+    - role: "Original Presenter"
+      name: "Alliance Theatre"
+      person_id: "pbp-alliancetheatre"
   crew:
     - role: "press associate"
       name: "C George Willard"
@@ -187,12 +190,21 @@ people:
     - role: "assistant stage manager"
       name: "Michael Hartman"
       person_id: "78752"
+    - role: "production photographer"
+      name: "Michael Romanos"
+      person_id: "79121"
     - role: "advertising"
       name: "Mike Mones"
       person_id: "79621"
     - role: "company manager"
       name: "Richard Seader"
       person_id: "93132"
+    - role: "production supervisor"
+      name: "Roger Shea"
+      person_id: "95461"
+    - role: "Production Supervisor"
+      name: "Roger Shea"
+      person_id: "95461"
     - role: "Assistant Stage Manager"
       name: "Michael Hartman"
       person_id: "78752"
@@ -413,6 +425,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Original Presenter | Alliance Theatre |
 | Producer | Cheryl Crawford, Paul B Berkowsky, Robert Franz |
 | producer | Robert Franz |
 | producer (by arrangement with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -430,6 +443,7 @@ No guest appearances recorded.
 | General Press Representative | Jeffrey Richards Associates |
 | Press Assistant | Ken Mandlebaum, L Glenn Poppleton |
 | Press Associate | Ben Morse, C George Willard, Marie-Louise Silva |
+| Production Supervisor | Roger Shea |
 | advertising | Mike Mones |
 | assistant stage manager | Michael Hartman |
 | casting | Jay Binder |
@@ -437,6 +451,8 @@ No guest appearances recorded.
 | general press representative | Jeffrey Richards Associates |
 | press assistant | L Glenn Poppleton |
 | press associate | C George Willard |
+| production photographer | Michael Romanos |
+| production supervisor | Roger Shea |
 
 ## Orchestra
 
@@ -446,14 +462,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Original Presenter | Alliance Theatre |
 | Photographer | Michael Romanos |
 | Pre-Broadway engagement presented at | The Nickerson Theatre |
 | Produced in Arrangement with | Alliance Theatre |
 | Produced in association with | J Arnold Nickerson, Maxine Makover, Stanford Makover |
-| Production Supervisor | Roger Shea |
-| production photographer | Michael Romanos |
-| production supervisor | Roger Shea |
 | technical advisor | Stephen Reardon |
 | theatre owner / operator | Richard Lawrence |
 

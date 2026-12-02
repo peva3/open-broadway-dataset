@@ -873,7 +873,79 @@ people:
     - role: "General Press Representative"
       name: "Milton Raison"
       person_id: "80124"
-  orchestra: []
+  orchestra:
+    - instrument: "Musician"
+      performer: "Billy Artzt"
+      person_id: "pbp-billyartzt"
+      chair: null
+    - instrument: "Musician"
+      performer: "Perry Billitzer"
+      person_id: "pbp-perrybillitzer"
+      chair: null
+    - instrument: "Musician"
+      performer: "Sol Deutsch"
+      person_id: "100460"
+      chair: null
+    - instrument: "Musician"
+      performer: "Bobby Dolan"
+      person_id: "pbp-bobbydolan"
+      chair: null
+    - instrument: "Musician"
+      performer: "Mel Franza"
+      person_id: "pbp-melfranza"
+      chair: null
+    - instrument: "Musician"
+      performer: "Harry Gompers"
+      person_id: "pbp-harrygompers"
+      chair: null
+    - instrument: "Musician"
+      performer: "Tom Gott"
+      person_id: "105411"
+      chair: null
+    - instrument: "Musician"
+      performer: "Sam Gurski"
+      person_id: "pbp-samgurski"
+      chair: null
+    - instrument: "Musician"
+      performer: "Nat Kass"
+      person_id: "pbp-natkass"
+      chair: null
+    - instrument: "Musician"
+      performer: "Manny Klein"
+      person_id: "pbp-mannyklein"
+      chair: null
+    - instrument: "Musician"
+      performer: "Carl Loeffler"
+      person_id: "pbp-carlloeffler"
+      chair: null
+    - instrument: "Musician"
+      performer: "Irving Prager"
+      person_id: "pbp-irvingprager"
+      chair: null
+    - instrument: "Musician"
+      performer: "David Rose"
+      person_id: "69708"
+      chair: null
+    - instrument: "Musician"
+      performer: "Jack Scherr"
+      person_id: "pbp-jackscherr"
+      chair: null
+    - instrument: "Musician"
+      performer: "Hayden Sheppard"
+      person_id: "pbp-haydensheppard"
+      chair: null
+    - instrument: "Musician"
+      performer: "Rudy Sims"
+      person_id: "pbp-rudysims"
+      chair: null
+    - instrument: "Musician"
+      performer: "Charles Springer"
+      person_id: "16998"
+      chair: null
+    - instrument: "Musician"
+      performer: "Max Weiser"
+      person_id: "77434"
+      chair: null
   replacements: []
   guest_appearances: []
 box_office:
@@ -914,7 +986,6 @@ flags:
 gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -1137,7 +1208,9 @@ No guest appearances recorded.
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Musician | Billy Artzt, Bobby Dolan, Carl Loeffler, Charles Springer, David Rose, Harry Gompers, Hayden Sheppard, Irving Prager, Jack Scherr, Manny Klein, Max Weiser, Mel Franza, Nat Kass, Perry Billitzer, Rudy Sims, Sam Gurski, Sol Deutsch, Tom Gott |
 
 ## Other Credits
 
@@ -1147,7 +1220,6 @@ No orchestra credits recorded.
 | Book Directed | Edgar MacGregor |
 | Lyrics | Buddy DeSylva, Lew Brown |
 | Music | Ray Henderson |
-| Musician | Billy Artzt, Bobby Dolan, Carl Loeffler, Charles Springer, David Rose, Harry Gompers, Hayden Sheppard, Irving Prager, Jack Scherr, Manny Klein, Max Weiser, Mel Franza, Nat Kass, Perry Billitzer, Rudy Sims, Sam Gurski, Sol Deutsch, Tom Gott |
 | Technical Staff | George Dunlap |
 | alfred goodman's musical ensemble | Max Weiser |
 
@@ -1171,7 +1243,6 @@ No plot summary recorded.
 
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.

@@ -687,6 +687,9 @@ people:
     - role: "press representative"
       name: "Ben Washer"
       person_id: "9332"
+    - role: "music copyist supervisor"
+      name: "Bert Clayton Williams"
+      person_id: "9832"
     - role: "general manager"
       name: "C Edwin Knill"
       person_id: "13730"
@@ -696,9 +699,30 @@ people:
     - role: "press assistant"
       name: "Fred Weterick"
       person_id: "36711"
+    - role: "music contractor"
+      name: "Hal Hastings"
+      person_id: "42898"
     - role: "production stage manager"
       name: "James E Wall"
       person_id: "51458"
+    - role: "assistant to will steven armstrong"
+      name: "Lloyd Burlingame"
+      person_id: "68218"
+    - role: "assistant to motley"
+      name: "Thea Neu"
+      person_id: "103970"
+    - role: "Music Contractor"
+      name: "Harold Hastings"
+      person_id: "43306"
+    - role: "Music Copyist Supervisor"
+      name: "Bert Clayton Williams"
+      person_id: "9832"
+    - role: "Assistant to Will Steven Armstrong"
+      name: "Lloyd Burlingame"
+      person_id: "68218"
+    - role: "Assistant to Motley"
+      name: "Thea Neu"
+      person_id: "103970"
     - role: "Production Stage Manager"
       name: "James E Wall"
       person_id: "51458"
@@ -1005,14 +1029,22 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Motley | Thea Neu |
+| Assistant to Will Steven Armstrong | Lloyd Burlingame |
 | Company Manager | Charles Gnys |
 | General Manager | C Edwin Knill |
+| Music Contractor | Harold Hastings |
+| Music Copyist Supervisor | Bert Clayton Williams |
 | Press Assistant | Fred Weterick |
 | Press Representative | Ben Washer, Frank Goodman |
 | Production Stage Manager | James E Wall |
 | Stage Manager | Arthur Marlowe, William Weaver |
+| assistant to motley | Thea Neu |
+| assistant to will steven armstrong | Lloyd Burlingame |
 | company manager | Charles Gnys |
 | general manager | C Edwin Knill |
+| music contractor | Hal Hastings |
+| music copyist supervisor | Bert Clayton Williams |
 | press assistant | Fred Weterick |
 | press representative | Ben Washer |
 | production stage manager | James E Wall |
@@ -1025,21 +1057,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant to Motley | Thea Neu |
-| Assistant to Will Steven Armstrong | Lloyd Burlingame |
 | Book | Robert Alan Aurthur |
 | Dance Arrangements | John Morris |
 | Drummer | Montego Joe, Robert Crowder |
 | Lyrics | Richard Adler |
 | Music | Richard Adler |
-| Music Contractor | Harold Hastings |
-| Music Copyist Supervisor | Bert Clayton Williams |
 | Technical Consultant | Albert Opoku |
-| assistant to motley | Thea Neu |
-| assistant to will steven armstrong | Lloyd Burlingame |
 | drummer | Montego Joe |
-| music contractor | Hal Hastings |
-| music copyist supervisor | Bert Clayton Williams |
 | technical consultant (courtesy of the government of ghana) | Albert Opoku |
 | theatre owner / operator | The Shubert Organization |
 

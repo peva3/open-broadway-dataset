@@ -193,6 +193,9 @@ people:
     - role: "general manager"
       name: "Elias Goldin"
       person_id: "29311"
+    - role: "production assistant"
+      name: "Jonathan Galente"
+      person_id: "59135"
     - role: "associate press representative"
       name: "Marcia Katz"
       person_id: "72164"
@@ -383,6 +386,7 @@ No music credits recorded.
 | associate press representative | Marcia Katz |
 | general manager | Elias Goldin |
 | general press representative | Nat Dorfman |
+| production assistant | Jonathan Galente |
 | production stage manager | D W Koehler |
 | stage manager | William C Poore |
 
@@ -394,7 +398,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| production assistant | Jonathan Galente |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

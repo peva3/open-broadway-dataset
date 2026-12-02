@@ -358,6 +358,10 @@ people:
       name: "John McDaniel"
       person_id: "58107"
     - department: "writing"
+      role: "conceiver"
+      name: "Christopher Renshaw"
+      person_id: "18141"
+    - department: "writing"
       role: "bookwriter"
       name: "Mark Davies"
       person_id: "74609"
@@ -532,6 +536,12 @@ people:
     - role: "assistant stage manager"
       name: "Andrea O Saraffian"
       person_id: "4598"
+    - role: "production supervisor"
+      name: "Arthur Siccardi"
+      person_id: "7303"
+    - role: "fight captain"
+      name: "Asa Somers"
+      person_id: "7449"
     - role: "press representative"
       name: "Barlow Hartman Public Relations"
       person_id: "8447"
@@ -541,9 +551,21 @@ people:
     - role: "assistant company manager"
       name: "Dina Steinberg"
       person_id: "23597"
+    - role: "music preparation"
+      name: "Emily Grishman Music Preparation"
+      person_id: "30709"
+    - role: "dance captain"
+      name: "James Tabeek"
+      person_id: "52210"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "stage manager"
       name: "Karen Moore"
       person_id: "61815"
+    - role: "musical coordinator"
+      name: "Michael Keller"
+      person_id: "78841"
     - role: "production stage manager"
       name: "Peter Wolf"
       person_id: "89484"
@@ -553,6 +575,21 @@ people:
     - role: "advertising"
       name: "Inc. Serino Coyne"
       person_id: "99323"
+    - role: "dialect coach"
+      name: "Stephen Gabis"
+      person_id: "101270"
+    - role: "Musical Coordinator"
+      name: "Michael Keller"
+      person_id: "78841"
+    - role: "Synthesizer Programmer"
+      name: "Peter Fish"
+      person_id: "pbp-peterfish"
+    - role: "Music Preparation"
+      name: "Emily Grishman Music Preparation"
+      person_id: "30709"
+    - role: "Production Supervisor"
+      name: "Arthur P Siccardi"
+      person_id: "7224"
     - role: "Production Stage Manager"
       name: "Peter Wolf"
       person_id: "89484"
@@ -562,9 +599,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "Andrea Saraffian"
       person_id: "4600"
+    - role: "Fight Captain"
+      name: "Asa Somers"
+      person_id: "7449"
     - role: "Casting"
       name: "Bernard Telsey"
       person_id: "9697"
+    - role: "Dance Captain"
+      name: "James Tabeek"
+      person_id: "52210"
+    - role: "Dialect Coach"
+      name: "Stephen Gabis"
+      person_id: "101270"
+    - role: "Acting Coach"
+      name: "Candy Trabucco"
+      person_id: "pbp-candytrabucco"
     - role: "Company Manager"
       name: "Rob Wallner"
       person_id: "93631"
@@ -1187,25 +1236,40 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Acting Coach | Candy Trabucco |
 | Advertising | Serino Coyne |
 | Assistant Company Manager | Dina Steinberg |
 | Assistant Stage Manager | Andrea Saraffian |
 | Casting | Bernard Telsey |
 | Company Manager | Rob Wallner |
+| Dance Captain | James Tabeek |
+| Dialect Coach | Stephen Gabis |
+| Fight Captain | Asa Somers |
 | General Press Representative | Barlow Hartman |
 | Marketing | TMG - The Marketing Group |
+| Music Preparation | Emily Grishman Music Preparation |
+| Musical Coordinator | Michael Keller |
 | Press Representative | Bill Coyle, John Barlow, Michael Hartman, Rob Finn |
 | Production Stage Manager | Peter Wolf |
+| Production Supervisor | Arthur P Siccardi |
 | Stage Manager | Karen Moore |
+| Synthesizer Programmer | Peter Fish |
 | advertising | Inc. Serino Coyne |
 | assistant company manager | Dina Steinberg |
 | assistant stage manager | Andrea O Saraffian |
 | casting | Inc. Bernard Telsey Casting |
 | company manager | Rob Wallner |
+| dance captain | James Tabeek |
+| dialect coach | Stephen Gabis |
+| fight captain | Asa Somers |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| music preparation | Emily Grishman Music Preparation |
+| musical coordinator | Michael Keller |
 | press representative | Barlow Hartman Public Relations |
+| production photographer | Joan Marcus |
 | production stage manager | Peter Wolf |
+| production supervisor | Arthur Siccardi |
 | stage manager | Karen Moore |
 
 ## Orchestra
@@ -1234,35 +1298,19 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Acting Coach | Candy Trabucco |
 | Adapted from the Original Book | Mark Davies |
 | Book | Charles Busch |
 | Dance Arrangement | John McDaniel |
-| Dance Captain | James Tabeek |
-| Dialect Coach | Stephen Gabis |
-| Fight Captain | Asa Somers |
 | Fight Direction | Rick Sordelet |
 | General Management | The Charlotte Wilcox Company |
 | General Management Associate | Susan Bell |
 | Lyrics | Boy George |
 | Music | Boy George |
-| Music Preparation | Emily Grishman Music Preparation |
-| Musical Coordinator | Michael Keller |
 | Original Concept | Boy George, Christopher Renshaw |
 | Photographer | Joan Marcus |
 | Production Staff | Actors' Equity Association |
-| Production Supervisor | Arthur P Siccardi |
 | Set Design | Tim Goodchild |
-| Synthesizer Programmer | Peter Fish |
 | book revisions | Charles Busch |
-| conceiver | Christopher Renshaw |
-| dance captain | James Tabeek |
-| dialect coach | Stephen Gabis |
-| fight captain | Asa Somers |
-| music preparation | Emily Grishman Music Preparation |
-| musical coordinator | Michael Keller |
-| production photographer | Joan Marcus |
-| production supervisor | Arthur Siccardi |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

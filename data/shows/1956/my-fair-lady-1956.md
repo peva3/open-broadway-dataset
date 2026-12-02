@@ -921,6 +921,10 @@ people:
       name: "Arthur Norris"
       person_id: "7206"
     - department: "music"
+      role: "Music Arrangements"
+      name: "Robert Russell Bennett"
+      person_id: "94763"
+    - department: "music"
       role: "Choral Arrangements"
       name: "Gino Smart"
       person_id: "pbp-ginosmart"
@@ -1038,6 +1042,12 @@ people:
     - role: "company manager"
       name: "Al Jones"
       person_id: "1610"
+    - role: "dance captain"
+      name: "Crandall Diehl"
+      person_id: "20013"
+    - role: "assistant to mr. lerner"
+      name: "Jeanette Kamins"
+      person_id: "53885"
     - role: "advertising"
       name: "Lawrence Weiner"
       person_id: "65400"
@@ -1047,6 +1057,9 @@ people:
     - role: "press representative"
       name: "Martin Shwartz"
       person_id: "75364"
+    - role: "assistant to mr. allers"
+      name: "Peter Howard"
+      person_id: "89231"
     - role: "general manager"
       name: "Philip Adler"
       person_id: "89649"
@@ -1056,6 +1069,12 @@ people:
     - role: "production stage manager"
       name: "Samuel Liff"
       person_id: "98381"
+    - role: "music contractor"
+      name: "Sol Gusikoff"
+      person_id: "100468"
+    - role: "Music Contractor"
+      name: "Sol Gusikoff"
+      person_id: "100468"
     - role: "Production Stage Manager"
       name: "Samuel Liff"
       person_id: "98381"
@@ -1065,6 +1084,9 @@ people:
     - role: "Stage Manager"
       name: "Bernard Hart"
       person_id: "9612"
+    - role: "Dance Captain"
+      name: "Crandall Diehl"
+      person_id: "20013"
     - role: "General Manager"
       name: "Philip Adler"
       person_id: "89649"
@@ -1967,6 +1989,7 @@ No guest appearances recorded.
 | Choral arrangements by | Gino Smart |
 | Composer | Frederick Loewe |
 | Lyricist | Alan Jay Lerner |
+| Music Arrangements | Robert Russell Bennett |
 | Musical Director | Arthur Norris, Charles Jaffe, Franz Allers |
 | assistant conductor | Harris Danziger |
 | composer | Frederick Loewe |
@@ -2019,14 +2042,20 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Lawrence Weiner |
 | Company Manager | Al Jones |
+| Dance Captain | Crandall Diehl |
 | General Manager | Philip Adler |
+| Music Contractor | Sol Gusikoff |
 | Press Assistant | Lila Glaser |
 | Press Representative | Martin Shwartz, Peggy Phillips, Richard Maney, Robert Hector |
 | Production Stage Manager | Jerry Adler, Samuel Liff |
 | Stage Manager | Bernard Hart, Jerry Adler, Rex Partington |
 | advertising | Lawrence Weiner |
+| assistant to mr. allers | Peter Howard |
+| assistant to mr. lerner | Jeanette Kamins |
 | company manager | Al Jones |
+| dance captain | Crandall Diehl |
 | general manager | Philip Adler |
+| music contractor | Sol Gusikoff |
 | press assistant | Lila Glaser |
 | press representative | Martin Shwartz |
 | production stage manager | Samuel Liff |
@@ -2043,18 +2072,11 @@ No orchestra credits recorded.
 | Adapted from "Pygmalion" by | George Bernard Shaw |
 | Book | Alan Jay Lerner |
 | Dance Arrangements | Trude Rittman |
-| Dance Captain | Crandall Diehl |
 | Dance Pianist | Freda Miller |
 | Lyrics | Alan Jay Lerner |
 | Music | Frederick Loewe |
-| Music Arrangements | Robert Russell Bennett |
-| Music Contractor | Sol Gusikoff |
 | Production Design | Oliver Smith |
 | Pygmalion Produced on the Screen | Gabriel Pascal |
-| assistant to mr. allers | Peter Howard |
-| assistant to mr. lerner | Jeanette Kamins |
-| dance captain | Crandall Diehl |
-| music contractor | Sol Gusikoff |
 | theatre owner / operator | Anthony Brady Farrell |
 
 ## Box Office

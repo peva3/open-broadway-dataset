@@ -152,9 +152,17 @@ people:
       name: "Bill Cain"
       person_id: "11065"
     - department: "writing"
+      role: "dramaturg"
+      name: "Corey Beth Madden"
+      person_id: "19740"
+    - department: "writing"
       role: "Writer"
       name: "Bill Cain"
       person_id: "11065"
+    - department: "writing"
+      role: "Dramaturg"
+      name: "Corey Beth Madden"
+      person_id: "19740"
     - department: "direction"
       role: "director"
       name: "Ron Link"
@@ -233,12 +241,18 @@ people:
       name: "Donald Taffner"
       person_id: "24386"
   crew:
+    - role: "dance captain"
+      name: "Anthony Barrile"
+      person_id: "6125"
     - role: "general press representative"
       name: "Bill Evans +Associates"
       person_id: "11121"
     - role: "general manager"
       name: "Brent Peek Productions"
       person_id: "12762"
+    - role: "production supervisor"
+      name: "Frank Bayer"
+      person_id: "35210"
     - role: "production stage manager"
       name: "Franklin Keysar"
       person_id: "36179"
@@ -248,12 +262,21 @@ people:
     - role: "company manager"
       name: "Marshall B Purdy"
       person_id: "74969"
+    - role: "production coordinator"
+      name: "Robert Routolo"
+      person_id: "94759"
     - role: "stage manager"
       name: "Ruth E Sternberg"
       person_id: "97134"
     - role: "advertising"
       name: "Inc. Serino Coyne"
       person_id: "99323"
+    - role: "Production Supervisor"
+      name: "Frank Bayer"
+      person_id: "35210"
+    - role: "Production Coordinator"
+      name: "Robert Routolo"
+      person_id: "94759"
     - role: "Production Stage Manager"
       name: "Franklin Keysar"
       person_id: "36179"
@@ -263,6 +286,9 @@ people:
     - role: "Casting"
       name: "Johnson Liff Associates"
       person_id: "58990"
+    - role: "Dance Captain"
+      name: "Anthony Barrile"
+      person_id: "6125"
     - role: "General Manager"
       name: "Brent Peek Productions"
       person_id: "12762"
@@ -497,16 +523,22 @@ No guest appearances recorded.
 | Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Casting | Johnson Liff  Zerman, Johnson Liff Associates |
 | Company Manager | Marshall B Purdy |
+| Dance Captain | Anthony Barrile |
 | General Manager | Brent Peek Productions |
 | General Press Representative | Bill Evans &amp; Associates, Bill Evans +Associates |
+| Production Coordinator | Robert Routolo |
 | Production Stage Manager | Franklin Keysar |
+| Production Supervisor | Frank Bayer |
 | Stage Manager | Ruth E Sternberg |
 | advertising | Inc. Serino Coyne |
 | casting | Johnson Liff  Zerman |
 | company manager | Marshall B Purdy |
+| dance captain | Anthony Barrile |
 | general manager | Brent Peek Productions |
 | general press representative | Bill Evans +Associates |
+| production coordinator | Robert Routolo |
 | production stage manager | Franklin Keysar |
+| production supervisor | Frank Bayer |
 | stage manager | Ruth E Sternberg |
 
 ## Orchestra
@@ -517,16 +549,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Dance Captain | Anthony Barrile |
-| Dramaturg | Corey Beth Madden |
 | Further Developed and Produced at | Hartford Stage |
 | Originally Developed and Produced at | Center Theatre Group |
-| Production Coordinator | Robert Routolo |
-| Production Supervisor | Frank Bayer |
-| dance captain | Anthony Barrile |
-| dramaturg | Corey Beth Madden |
-| production coordinator | Robert Routolo |
-| production supervisor | Frank Bayer |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

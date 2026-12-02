@@ -438,6 +438,10 @@ people:
       name: "Michael Gordon"
       person_id: "78712"
     - department: "design"
+      role: "settings/costumes"
+      name: "Raoul Pène+Du+Bois"
+      person_id: "91409"
+    - department: "design"
       role: "Scenic Design"
       name: "Raoul Pène+Du+Bois"
       person_id: "91409"
@@ -461,9 +465,15 @@ people:
       name: "Franklin Gilbert"
       person_id: "pbp-franklingilbert"
   crew:
+    - role: "production associate"
+      name: "Harry Zevin"
+      person_id: "44531"
     - role: "stage manager"
       name: "James Hammerstein"
       person_id: "51616"
+    - role: "Production Associate"
+      name: "Harry Zevin"
+      person_id: "44531"
     - role: "Stage Manager"
       name: "James Hammerstein"
       person_id: "51616"
@@ -660,6 +670,7 @@ No guest appearances recorded.
 | Lighting Design | Peggy Clark |
 | Lighting Designer | Peggy Clark |
 | Scenic Design | Raoul Pène+Du+Bois |
+| settings/costumes | Raoul Pène+Du+Bois |
 
 ## Producing and Management
 
@@ -673,7 +684,9 @@ No guest appearances recorded.
 | --- | --- |
 | Company Manager | Joe Moss |
 | Press Representative | Michel Mok, Sol Jacobson |
+| Production Associate | Harry Zevin |
 | Stage Manager | Bruce Laffey, J. Myles Putnam, James Hammerstein |
+| production associate | Harry Zevin |
 | stage manager | James Hammerstein |
 
 ## Orchestra
@@ -688,9 +701,6 @@ No orchestra credits recorded.
 | Dance Arrangements | Dean Fuller |
 | Lyrics | William Roy |
 | Music | William Roy |
-| Production Associate | Harry Zevin |
-| production associate | Harry Zevin |
-| settings/costumes | Raoul Pène+Du+Bois |
 
 ## Box Office
 

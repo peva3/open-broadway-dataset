@@ -913,6 +913,9 @@ people:
     - role: "press representative"
       name: "Barlow Hartman Public Relations"
       person_id: "8447"
+    - role: "music contractor"
+      name: "Charles Gordon"
+      person_id: "16364"
     - role: "stage manager"
       name: "Kimberly Russell"
       person_id: "63860"
@@ -922,6 +925,18 @@ people:
     - role: "advertising"
       name: "Inc. Serino Coyne"
       person_id: "99323"
+    - role: "Music Contractor"
+      name: "Charles Gordon"
+      person_id: "16364"
+    - role: "Music Preparation"
+      name: "David Gursky"
+      person_id: "21803"
+    - role: "Music Preparation"
+      name: "Jesse C Vargas"
+      person_id: "55097"
+    - role: "Original New York Production Supervisor"
+      name: "Jerome Robbins"
+      person_id: "54836"
     - role: "Production Stage Manager"
       name: "Lisa Iacucci"
       person_id: "67999"
@@ -1034,6 +1049,10 @@ people:
       person_id: "59053"
       chair: null
     - instrument: "Violin"
+      performer: "Ella Rutkovsky"
+      person_id: "29871"
+      chair: null
+    - instrument: "Concert Master"
       performer: "Ella Rutkovsky"
       person_id: "29871"
       chair: null
@@ -1348,10 +1367,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Serino Coyne, Serino Coyne, Inc. |
+| Music Contractor | Charles Gordon |
+| Music Preparation | David Gursky, Jesse C Vargas |
+| Original New York Production Supervisor | Jerome Robbins |
 | Press Representative | Barlow Hartman, Barlow Hartman Public Relations, John Barlow, Michael Hartman |
 | Production Stage Manager | Lisa Iacucci |
 | Stage Manager | Karen Munkel, Kenneth J McGee, Kenneth McGee, Kimberly Russell, Kristin Newhouse, Larry Baker, Marci Glotzer, Maribeth Hunter, Narda Alcorn, Nevin Hedley, Thomas Borchard |
 | advertising | Inc. Serino Coyne |
+| music contractor | Charles Gordon |
 | press representative | Barlow Hartman Public Relations |
 | production stage manager | Lisa Iacucci |
 | stage manager | Kimberly Russell |
@@ -1362,6 +1385,7 @@ No guest appearances recorded.
 | --- | --- |
 | Bass | Brian Cassier |
 | Cello | Anik Oulianine, Laura Bontrager, Stephanie Cummins |
+| Concert Master | Ella Rutkovsky |
 | Drums | James Saporito |
 | French Horn | RJ Kelley |
 | Guitar/Banjo | Kevin Kuhn |
@@ -1377,16 +1401,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Book | Isobel Lennart |
-| Concert Master | Ella Rutkovsky |
 | Lyrics | Bob Merrill |
 | Music | Jule Styne |
-| Music Contractor | Charles Gordon |
-| Music Preparation | David Gursky, Jesse C Vargas |
-| Original New York Production Supervisor | Jerome Robbins |
 | Presented by arrangement with | Tams-Witmark Music Library, Inc. |
 | Produced for the Broadway stage | Ray Stark |
 | Rehearsal Pianist | Steve Marzullo |
-| music contractor | Charles Gordon |
 | rehearsal pianist | Steve Marzullo |
 
 ## Box Office

@@ -533,6 +533,10 @@ people:
       role: "composer (additional music)"
       name: "Philippe Gerard"
       person_id: "89889"
+    - department: "writing"
+      role: "conceiver"
+      name: "Michel Gyarmathy"
+      person_id: "79347"
     - department: "direction"
       role: "assistant to the choreographer"
       name: "Francoise Gres"
@@ -602,6 +606,12 @@ people:
     - role: "company manager"
       name: "Bill Levine"
       person_id: "11188"
+    - role: "assistant to mr. lesser"
+      name: "Jean Souchal"
+      person_id: "53755"
+    - role: "assistant to mr. sharmat"
+      name: "Mary Sharmat"
+      person_id: "76250"
     - role: "stage manager"
       name: "Peter Stern"
       person_id: "89438"
@@ -851,6 +861,8 @@ No guest appearances recorded.
 | Production Stage Manager | Terence J. Little |
 | Stage Manager | Peter Stern |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| assistant to mr. lesser | Jean Souchal |
+| assistant to mr. sharmat | Mary Sharmat |
 | company manager | Bill Levine |
 | general manager | Arthur Rubin |
 | general press representative | Arthur Cantor |
@@ -872,9 +884,6 @@ No orchestra credits recorded.
 | Music | Georges Ulmer, Henri Betti |
 | Produced by arrangement with | J Robert Purdom |
 | Special evening gowns | Cyreld |
-| assistant to mr. lesser | Jean Souchal |
-| assistant to mr. sharmat | Mary Sharmat |
-| conceiver | Michel Gyarmathy |
 
 ## Box Office
 

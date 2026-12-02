@@ -870,7 +870,10 @@ people:
     - role: "Producer"
       name: "E Ray Goetz"
       person_id: "26210"
-  crew: []
+  crew:
+    - role: "Production Supervisor"
+      name: "E Ray Goetz"
+      person_id: "26210"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -913,7 +916,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -1124,7 +1126,9 @@ No guest appearances recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Supervisor | E Ray Goetz |
 
 ## Orchestra
 
@@ -1137,7 +1141,6 @@ No orchestra credits recorded.
 | Book | Herbert Fields |
 | Lyrics | Cole Porter |
 | Music | Cole Porter |
-| Production Supervisor | E Ray Goetz |
 
 ## Box Office
 
@@ -1163,7 +1166,6 @@ On July 4, Peter is a dance-host at the Chateau Madrid. As all arrive, Billy and
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.

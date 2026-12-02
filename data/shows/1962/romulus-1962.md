@@ -343,6 +343,9 @@ people:
     - role: "production stage manager"
       name: "Leonard Patrick"
       person_id: "66432"
+    - role: "production assistant"
+      name: "Michael Mabry"
+      person_id: "78922"
     - role: "stage manager"
       name: "Michael Sinclair"
       person_id: "79182"
@@ -568,6 +571,7 @@ No music credits recorded.
 | company manager | Morton Gottlieb |
 | general press representative | Samuel Lurie |
 | press representative | Shirley Herz |
+| production assistant | Michael Mabry |
 | production stage manager | Leonard Patrick |
 | stage manager | Michael Sinclair |
 
@@ -580,7 +584,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced in Association with | Henry Guettel |
-| production assistant | Michael Mabry |
 | theatre owner / operator | J J Shubert |
 
 ## Box Office

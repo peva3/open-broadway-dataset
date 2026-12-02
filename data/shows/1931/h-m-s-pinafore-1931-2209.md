@@ -409,6 +409,10 @@ people:
       role: "Staging"
       name: "Milton Aborn"
       person_id: "80047"
+    - department: "design"
+      role: "settings"
+      name: "John C Baatz"
+      person_id: "57012"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -592,7 +596,9 @@ No guest appearances recorded.
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| settings | John C Baatz |
 
 ## Producing and Management
 
@@ -614,7 +620,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Music | Sir Arthur Sullivan |
-| settings | John C Baatz |
 
 ## Box Office
 

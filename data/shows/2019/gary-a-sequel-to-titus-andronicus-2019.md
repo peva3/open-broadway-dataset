@@ -389,6 +389,9 @@ people:
     - role: "Production Props Supervisor"
       name: "Ray Wetmore"
       person_id: "pbp-raywetmore"
+    - role: "Vocal Coach"
+      name: "Kate Wilson"
+      person_id: "62142"
     - role: "General Manager"
       name: "Joey+Parnes+Productions"
       person_id: "56666"
@@ -413,6 +416,9 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Production Photographer"
+      name: "Julieta Cervantes"
+      person_id: "pbp-julietacervantes"
     - role: "Press Representative"
       name: "DKC/O&M"
       person_id: "ibdbp-dkcom"
@@ -834,9 +840,11 @@ No music credits recorded.
 | General Press Representative | DKC/O&amp;M |
 | Press Representative | DKC/O&M, Marie Bshara, Rick Miramontez |
 | Production Manager | Aurora Productions |
+| Production Photographer | Julieta Cervantes |
 | Production Props Supervisor | Ray Wetmore |
 | Production Stage Manager | William Joseph Barnes |
 | Stage Manager | Kathryn L McKee |
+| Vocal Coach | Kate Wilson |
 
 ## Orchestra
 
@@ -848,8 +856,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Movement | Bill Irwin |
 | Original Music | Danny Elfman |
-| Production Photographer | Julieta Cervantes |
-| Vocal Coach | Kate Wilson |
 | original music | Danny Elfman |
 
 ## Box Office

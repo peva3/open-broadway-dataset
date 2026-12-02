@@ -232,9 +232,18 @@ people:
       name: "Sherman S Krellberg"
       person_id: "99798"
   crew:
+    - role: "production coordinator"
+      name: "Arlyn Roberts"
+      person_id: "6624"
     - role: "press representative"
       name: "Bernard Simon"
       person_id: "9686"
+    - role: "production assistant"
+      name: "Berrilla Kerr"
+      person_id: "9806"
+    - role: "costume supervisor"
+      name: "Edythe Gilfond"
+      person_id: "28651"
     - role: "business manager"
       name: "Jesse Long"
       person_id: "55119"
@@ -244,6 +253,15 @@ people:
     - role: "stage manager"
       name: "Nicholas Saunders"
       person_id: "84612"
+    - role: "Costume Supervisor"
+      name: "Edythe Gilfond"
+      person_id: "28651"
+    - role: "Production Coordinator"
+      name: "Arlyn Roberts"
+      person_id: "6624"
+    - role: "Production Assistant"
+      name: "Berrilla Kerr"
+      person_id: "9806"
     - role: "Stage Manager"
       name: "Nicholas Saunders"
       person_id: "84612"
@@ -463,11 +481,17 @@ No music credits recorded.
 | --- | --- |
 | Assistant Stage Manager | John Cassavetes |
 | Business Manager | Jesse Long |
+| Costume Supervisor | Edythe Gilfond |
 | Press Representative | Bernard Simon |
+| Production Assistant | Berrilla Kerr |
+| Production Coordinator | Arlyn Roberts |
 | Stage Manager | Nicholas Saunders |
 | assistant stage manager | John Cassavetes |
 | business manager | Jesse Long |
+| costume supervisor | Edythe Gilfond |
 | press representative | Bernard Simon |
+| production assistant | Berrilla Kerr |
+| production coordinator | Arlyn Roberts |
 | stage manager | Nicholas Saunders |
 
 ## Orchestra
@@ -478,12 +502,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Costume Supervisor | Edythe Gilfond |
-| Production Assistant | Berrilla Kerr |
-| Production Coordinator | Arlyn Roberts |
-| costume supervisor | Edythe Gilfond |
-| production assistant | Berrilla Kerr |
-| production coordinator | Arlyn Roberts |
 | theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner | The Shubert Organization |
 

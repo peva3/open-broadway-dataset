@@ -96,12 +96,18 @@ people:
     - role: "production stage manager"
       name: "Gary Lanvy"
       person_id: "37730"
+    - role: "production supervisor"
+      name: "Marty Hom"
+      person_id: "75414"
     - role: "advertising"
       name: "Inc. Serino Coyne"
       person_id: "99323"
     - role: "press representative"
       name: "Inc. Susan Blond"
       person_id: "102041"
+    - role: "Production Supervisor"
+      name: "Marty Hom"
+      person_id: "75414"
     - role: "General Manager"
       name: "Marty Hom"
       person_id: "75414"
@@ -260,9 +266,11 @@ No direction and choreography credits recorded.
 | General Manager | Marty Hom |
 | Press Representative | Susan Blond, Inc. |
 | Production Stage Manager | Gary Lanvy |
+| Production Supervisor | Marty Hom |
 | advertising | Inc. Serino Coyne |
 | press representative | Inc. Susan Blond |
 | production stage manager | Gary Lanvy |
+| production supervisor | Marty Hom |
 
 ## Orchestra
 
@@ -272,8 +280,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Production Supervisor | Marty Hom |
-| production supervisor | Marty Hom |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

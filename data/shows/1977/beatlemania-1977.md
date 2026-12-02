@@ -158,6 +158,18 @@ people:
       role: "Musical Supervisor"
       name: "Sandy Yaguda"
       person_id: "98566"
+    - department: "music"
+      role: "Music Arrangements"
+      name: "Andrew Dorfman"
+      person_id: "4689"
+    - department: "music"
+      role: "Music Arrangements"
+      name: "Elliot Rossoff"
+      person_id: "30063"
+    - department: "writing"
+      role: "conceiver"
+      name: "Steven Leber"
+      person_id: "101674"
     - department: "design"
       role: "sound designer"
       name: "Abe Jacob"
@@ -248,6 +260,9 @@ people:
     - role: "advertising"
       name: "Inc. William Hofstetter"
       person_id: "110861"
+    - role: "Production Supervisor"
+      name: "Jules Fisher"
+      person_id: "60857"
     - role: "Production Stage Manager"
       name: "Robert V Straus"
       person_id: "94920"
@@ -463,6 +478,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Music Arrangements | Andrew Dorfman, Elliot Rossoff |
 | Musical Supervisor | Sandy Yaguda |
 | composer/lyricist | John Lennon |
 | music arranger | Elliot Rossoff |
@@ -508,6 +524,7 @@ No direction and choreography credits recorded.
 | General Press Representative | The Merlin Group, Ltd. |
 | Press Representative | Elizabeth Rodman |
 | Production Stage Manager | Robert V Straus |
+| Production Supervisor | Jules Fisher |
 | Stage Manager | John Actman |
 | advertising | Inc. William Hofstetter |
 | assistant stage manager | Gary Schnell |
@@ -545,12 +562,9 @@ No direction and choreography credits recorded.
 | Media Technical Advisor | Bob Westerfield |
 | Multi-Media Consultant | John Hoover |
 | Multi-Media Images | Bob Gill, Kathleen Rabinowitz, Robert Rabinowitz, Sheppard Kerman |
-| Music Arrangements | Andrew Dorfman, Elliot Rossoff |
-| Production Supervisor | Jules Fisher |
 | Special Consultant | Murray The K |
 | Speech Consultant | Carla Meyer |
 | Visuals Directed | Charles E Hoefler |
-| conceiver | Steven Leber |
 | content | Robert Rabinowitz |
 | speech consultant | Carla Meyer |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

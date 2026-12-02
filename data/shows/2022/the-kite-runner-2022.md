@@ -382,6 +382,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Ana M Garcia"
       person_id: "4466"
+    - role: "Dialect Coach"
+      name: "Mustafa Haidari"
+      person_id: "pbp-mustafahaidari"
     - role: "Associate General Manager"
       name: "Megan Dettmer"
       person_id: "pbp-megandettmer"
@@ -409,6 +412,9 @@ people:
     - role: "Social Media & Influencer Marketing"
       name: "YesBroadway Productions"
       person_id: "pbp-yesbroadwayproductions"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "Assistant Company Manager"
       name: "Kevin Gallagher"
       person_id: "pbp-kevingallagher"
@@ -696,9 +702,11 @@ No guest appearances recorded.
 | Assistant Stage Manager | Ana M Garcia |
 | Associate General Manager | Megan Dettmer |
 | Company Manager | Deirdre Murphy |
+| Dialect Coach | Mustafa Haidari |
 | General Press Representative | Aperture Public Relations |
 | Poduction Stage Manager | James Latus |
 | Press Representative | Chris Boneau, Faith Maciolek, Jackie Green |
+| Production Photographer | Joan Marcus |
 | Social Media & Influencer Marketing | YesBroadway Productions |
 
 ## Orchestra
@@ -711,13 +719,11 @@ No orchestra credits recorded.
 | --- | --- |
 | Additional Arrangements | Salar Nader |
 | Cultural Advisor & Script Consultant | Humaira Ghilzai |
-| Dialect Coach | Mustafa Haidari |
 | Fight Consultant | Thomas Schall |
 | General Management | Adam Hess, DR Theatrical Management, Grant A Rice |
 | Language Consultant | Yass Alizadeh |
 | Original Book Author | Khaled Hosseini |
 | Production Management | Aurora Productions |
-| Production Photographer | Joan Marcus |
 | Tabla | Salar Nader |
 
 ## Box Office

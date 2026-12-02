@@ -223,6 +223,9 @@ people:
     - role: "stage manager"
       name: "Charles Kindl"
       person_id: "16567"
+    - role: "production assistant"
+      name: "Drew Kalter"
+      person_id: "25822"
     - role: "press representative"
       name: "Harriett Trachtenberg"
       person_id: "43623"
@@ -461,6 +464,7 @@ No music credits recorded.
 | company manager | Oscar Abraham |
 | general manager | Michael Kasdan |
 | press representative | Harriett Trachtenberg |
+| production assistant | Drew Kalter |
 | production stage manager | Bruce A Hoover |
 | stage manager | Charles Kindl |
 
@@ -470,9 +474,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| production assistant | Drew Kalter |
+No other credits credits recorded.
 
 ## Box Office
 

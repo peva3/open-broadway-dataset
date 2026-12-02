@@ -347,15 +347,24 @@ people:
     - role: "company manager"
       name: "Jean Haring"
       person_id: "53582"
+    - role: "technical supervisor"
+      name: "Steve Beers"
+      person_id: "101481"
     - role: "roundabout general manager"
       name: "Sydney Davolos"
       person_id: "102532"
+    - role: "Production Coordinator"
+      name: "Kelly A Saxon"
+      person_id: "63069"
     - role: "Production Stage Manager"
       name: "Andrea J Testani"
       person_id: "4585"
     - role: "Stage Manager"
       name: "Bradley McCormick"
       person_id: "12618"
+    - role: "Technical Supervisor"
+      name: "Steve Beers"
+      person_id: "101481"
     - role: "Roundabout General Manager"
       name: "Sydney Beers"
       person_id: "102516"
@@ -647,15 +656,18 @@ No guest appearances recorded.
 | Company Manager | Jean Haring |
 | General Press Representative | Aperture Public Relations |
 | Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Kel Christofferson, Matt Polk |
+| Production Coordinator | Kelly A Saxon |
 | Production Stage Manager | Andrea J Testani |
 | Roundabout General Manager | Sydney Beers, Sydney Davolos |
 | Stage Manager | Bradley McCormick |
+| Technical Supervisor | Steve Beers |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Jean Haring |
 | press representative | Boneau  Bryan Brown |
 | production stage manager | Andrea J Testani |
 | roundabout general manager | Sydney Davolos |
 | stage manager | Bradley McCormick |
+| technical supervisor | Steve Beers |
 
 ## Orchestra
 
@@ -666,10 +678,7 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Original Music | Douglas J Cuomo |
-| Production Coordinator | Kelly A Saxon |
 | Production Photography | Joan Marcus |
-| Technical Supervisor | Steve Beers |
-| technical supervisor | Steve Beers |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

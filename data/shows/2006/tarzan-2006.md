@@ -841,27 +841,69 @@ people:
       name: "Disney Theatrical Productions (under the direction of Thomas Schumacher)"
       person_id: "ibdbp-disneytheatricalproductionsunderthedirectionofthomasschumach"
   crew:
+    - role: "automated lighting programmer"
+      name: "Aland Henderson"
+      person_id: "1974"
     - role: "assistant stage manager"
       name: "Allison A Lee"
       person_id: "3856"
+    - role: "synthesizer programmer"
+      name: "Andrew Barrett"
+      person_id: "4643"
+    - role: "music preparation"
+      name: "Anixter+Rice+Music+Service"
+      person_id: "5172"
     - role: "casting"
       name: "Inc. Bernard Telsey Casting"
       person_id: "9698"
     - role: "press representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
+    - role: "production supervisor"
+      name: "Clifford Schwartz"
+      person_id: "19112"
+    - role: "dialogue and vocal coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
     - role: "associate company manager"
       name: "Eduardo Castro"
       person_id: "27618"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "stage manager"
       name: "Kenneth J McGee"
       person_id: "63364"
+    - role: "dance captain"
+      name: "Marlyn Ortiz"
+      person_id: "74897"
+    - role: "musical coordinator"
+      name: "Michael Keller"
+      person_id: "78841"
     - role: "company manager"
       name: "Randy Meyer"
       person_id: "91383"
+    - role: "production assistant"
+      name: "Sarah Bierenbaum"
+      person_id: "98690"
     - role: "advertising"
       name: "Inc. Serino Coyne"
       person_id: "99323"
+    - role: "assistant dance captain"
+      name: "Stefan Raulston"
+      person_id: "101017"
+    - role: "technical supervisor"
+      name: "Tom Shane Bussey"
+      person_id: "105611"
+    - role: "Synthesizer Programmer"
+      name: "Andrew Barrett"
+      person_id: "4643"
+    - role: "Music Copyist"
+      name: "Anixter Rice Music Services"
+      person_id: "pbp-anixterricemusicservices"
+    - role: "Production Supervisor"
+      name: "Clifford Schwartz"
+      person_id: "19112"
     - role: "Production Stage Manager"
       name: "Clifford Schwartz"
       person_id: "19112"
@@ -877,9 +919,24 @@ people:
     - role: "Assistant Stage Manager"
       name: "Robert M Armitage"
       person_id: "94464"
+    - role: "Fight Captain"
+      name: "Stefan Raulston"
+      person_id: "101017"
+    - role: "Assistant Dance Captain"
+      name: "Stefan Raulston"
+      person_id: "101017"
+    - role: "Dialogue & Vocal Coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
+    - role: "Technical Supervisor"
+      name: "Tom Shane Bussey"
+      person_id: "105611"
     - role: "Casting"
       name: "Bernard Telsey"
       person_id: "9697"
+    - role: "Dance Captain"
+      name: "Marlyn Ortiz"
+      person_id: "74897"
     - role: "Company Manager"
       name: "Randy Meyer"
       person_id: "91383"
@@ -1792,23 +1849,42 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Serino Coyne, Serino Coyne, Inc. |
+| Assistant Dance Captain | Stefan Raulston |
 | Assistant Stage Manager | Allison A Lee, Julia P Jones, Robert M Armitage, Tanya Gillette |
 | Associate Company Manager | Eduardo Castro |
 | Automation by | Foy Inventerprise, Inc |
 | Casting | Bernard Telsey, Bernard Telsey Casting, Inc. |
 | Company Manager | Randy Meyer |
+| Dance Captain | Marlyn Ortiz |
+| Dialogue & Vocal Coach | Deborah Hecht |
+| Fight Captain | Stefan Raulston |
 | General Press Representative | Aperture Public Relations |
+| Music Copyist | Anixter Rice Music Services |
 | Press Assistant | Matt Ross |
 | Press Representative | Boneau  Bryan Brown, Chris Boneau, Jim Byk, Juliana Hannett, Matt Polk |
 | Production Stage Manager | Clifford Schwartz, Frank Lombardi |
+| Production Supervisor | Clifford Schwartz |
 | Stage Manager | Frank Lombardi, Kenneth J McGee |
+| Synthesizer Programmer | Andrew Barrett |
+| Technical Supervisor | Tom Shane Bussey |
 | advertising | Inc. Serino Coyne |
+| assistant dance captain | Stefan Raulston |
 | assistant stage manager | Allison A Lee |
 | associate company manager | Eduardo Castro |
+| automated lighting programmer | Aland Henderson |
 | casting | Inc. Bernard Telsey Casting |
 | company manager | Randy Meyer |
+| dance captain | Marlyn Ortiz |
+| dialogue and vocal coach | Deborah Hecht |
+| music preparation | Anixter+Rice+Music+Service |
+| musical coordinator | Michael Keller |
 | press representative | Boneau  Bryan Brown |
+| production assistant | Sarah Bierenbaum |
+| production photographer | Joan Marcus |
+| production supervisor | Clifford Schwartz |
 | stage manager | Kenneth J McGee |
+| synthesizer programmer | Andrew Barrett |
+| technical supervisor | Tom Shane Bussey |
 
 ## Orchestra
 
@@ -1846,42 +1922,23 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Aerial Design | Pichón Baldinu |
-| Assistant Dance Captain | Stefan Raulston |
 | Atmospheric Effects | Chic Silber |
 | Based on the Disney film <i>Tarzan</i> Directed by | Chris Buck, Kevin Lima |
 | Based on the Disney film <i>Tarzan</i> Screenplay by | Bob Tzudiker, Noni White, Tab Murphy |
 | Based on the Novel by | Edgar Rice Burroughs |
 | Book | David Henry Hwang |
 | Dance Arrangements | Jim Abbott |
-| Dance Captain | Marlyn Ortiz |
-| Dialogue & Vocal Coach | Deborah Hecht |
 | Disney Theatrical Productions President | Thomas Schumacher |
-| Fight Captain | Stefan Raulston |
 | Lyrics | Phil Collins |
 | Music | Phil Collins |
 | Music Coordinator | Michael Keller |
-| Music Copyist | Anixter Rice Music Services |
 | Production Photography | Joan Marcus |
-| Production Supervisor | Clifford Schwartz |
 | Project Manager | Lizbeth Cone |
 | Soundscape | Lon Bender |
 | Special Creatures | Ivo Coveney |
-| Synthesizer Programmer | Andrew Barrett |
-| Technical Supervisor | Tom Shane Bussey |
-| assistant dance captain | Stefan Raulston |
-| automated lighting programmer | Aland Henderson |
-| dance captain | Marlyn Ortiz |
-| dialogue and vocal coach | Deborah Hecht |
-| music preparation | Anixter+Rice+Music+Service |
-| musical coordinator | Michael Keller |
-| production assistant | Sarah Bierenbaum |
-| production photographer | Joan Marcus |
-| production supervisor | Clifford Schwartz |
 | project manager | Lizbeth Cone |
 | soundscape | Lou Bender |
 | special creatures | Ivo Coveney |
-| synthesizer programmer | Andrew Barrett |
-| technical supervisor | Tom Shane Bussey |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

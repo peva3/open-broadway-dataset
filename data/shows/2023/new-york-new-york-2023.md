@@ -630,12 +630,33 @@ people:
       name: "Cynthia J. Tong"
       person_id: "pbp-cynthiajtong"
   crew:
+    - role: "Music Preparation"
+      name: "Emily Grishman Music Preparation"
+      person_id: "30709"
+    - role: "Music Preparation"
+      name: "Emily Grishman"
+      person_id: "30708"
+    - role: "Music Preparation"
+      name: "Adriana Grace"
+      person_id: "pbp-adrianagrace"
+    - role: "Music Preparation"
+      name: "Alden Terry"
+      person_id: "pbp-aldenterry"
     - role: "Casting"
       name: "Jim Carnahan"
       person_id: "55454"
     - role: "Casting"
       name: "Jason Thinger"
       person_id: "pbp-jasonthinger"
+    - role: "Dance Captain"
+      name: "Richard Gatta"
+      person_id: "92755"
+    - role: "Fight Captain"
+      name: "Richard Gatta"
+      person_id: "92755"
+    - role: "Dance Captain"
+      name: "Akina Kitazawa"
+      person_id: "pbp-akinakitazawa"
     - role: "Production Stage Manager"
       name: "Johnny Milani"
       person_id: "58959"
@@ -648,6 +669,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Veronica Lee"
       person_id: "pbp-veronicalee"
+    - role: "Dialect Coach"
+      name: "Kate Wilson"
+      person_id: "62142"
     - role: "Company Manager"
       name: "Marc Borsak"
       person_id: "71983"
@@ -684,6 +708,9 @@ people:
     - role: "Marketing Direction"
       name: "Michele Groner"
       person_id: "pbp-michelegroner"
+    - role: "Production Photographer"
+      name: "Paul Kolnik"
+      person_id: "87759"
     - role: "Assistant General Manager"
       name: "Jose Rodriguez Marmol"
       person_id: "pbp-joserodriguezmarmol"
@@ -1736,10 +1763,15 @@ No guest appearances recorded.
 | Associate Company Manager | Eric Armstrong |
 | Casting | Jason Thinger, Jim Carnahan |
 | Company Manager | Marc Borsak |
+| Dance Captain | Akina Kitazawa, Richard Gatta |
+| Dialect Coach | Kate Wilson |
+| Fight Captain | Richard Gatta |
 | General Press Representative | Polk &amp; Co. |
 | Marketing | AKA |
 | Marketing Direction | Brand Nexus, Michele Groner |
+| Music Preparation | Adriana Grace, Alden Terry, Emily Grishman, Emily Grishman Music Preparation |
 | Press Representative | Alex Seeley, Colgan McNeil, Matt Polk, Nicolette Carcaldi, Wayne Wolfe |
+| Production Photographer | Paul Kolnik |
 | Production Stage Manager | Johnny Milani |
 | Stage Manager | Libby Unsworth |
 
@@ -1770,20 +1802,15 @@ No guest appearances recorded.
 | Additional Text | Michael León |
 | Arrangements | Sam Davis |
 | Book | David Thompson |
-| Dance Captain | Akina Kitazawa, Richard Gatta |
-| Dialect Coach | Kate Wilson |
 | Digital Content & Community | Super Awesome Friends |
 | Direction | Susan Stroman |
-| Fight Captain | Richard Gatta |
 | General Management | Foresight Theatrical, Jalaina Ross, Mark Shacket |
 | Inspired by the Metro-Goldwyn-Mayer Motion Picture “New York, New York” Written by | Earl M. Rauch |
 | Lyrics | Fred Ebb, John Kander |
 | Music | Fred Ebb, John Kander |
 | Music Coordinator | Kristy Norter |
-| Music Preparation | Adriana Grace, Alden Terry, Emily Grishman, Emily Grishman Music Preparation |
 | Music Supervision | Sam Davis |
 | Produced in association with | Chartoff-Winkler Productions, MGM On Stage |
-| Production Photographer | Paul Kolnik |
 | Production Property Maestro | Christopher M. Pantuso |
 | Spanish Translations | Michael León |
 | Technical Supervision | Hudson Theatrical Associates |

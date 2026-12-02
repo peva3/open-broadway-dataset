@@ -147,6 +147,10 @@ people:
       role: "Incidental Music"
       name: "Lillian Wood Krob"
       person_id: "67594"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Lillian Wood Krob"
+      person_id: "67594"
     - department: "writing"
       role: "playwright"
       name: "Andrew Rosenthal"
@@ -163,12 +167,20 @@ people:
       role: "Staging"
       name: "Robert Milton"
       person_id: "94552"
+    - department: "direction"
+      role: "Director"
+      name: "Robert Milton"
+      person_id: "94552"
     - department: "design"
       role: "scenic designer"
       name: "Harry Horner"
       person_id: "44060"
     - department: "design"
       role: "Scenic Design"
+      name: "Harry Horner"
+      person_id: "99427"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Harry Horner"
       person_id: "99427"
   producers:
@@ -299,12 +311,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Lillian Wood Krob |
+| Incidental music by | Lillian Wood Krob |
 | composer (incidental music) | Lillian Wood Krob |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Robert Milton |
 | Staging | Robert Milton |
 | director (staging) | Robert Milton |
 
@@ -313,6 +327,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Harry Horner |
+| Scenic Designer | Harry Horner |
 | scenic designer | Harry Horner |
 
 ## Producing and Management
@@ -367,3 +382,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-burning-deck-13236): opening-night credits, orchestra and understudies.

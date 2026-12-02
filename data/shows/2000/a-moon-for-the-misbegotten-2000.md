@@ -216,6 +216,9 @@ people:
     - role: "stage manager"
       name: "Denise Yaney"
       person_id: "22988"
+    - role: "technical supervisor"
+      name: "Gene O'Donovan"
+      person_id: "38003"
     - role: "company manager"
       name: "Lisa M Poyer"
       person_id: "68022"
@@ -231,9 +234,15 @@ people:
     - role: "Stage Manager"
       name: "Denise Yaney"
       person_id: "22988"
+    - role: "Technical Supervisor"
+      name: "Gene O'Donovan"
+      person_id: "38003"
     - role: "Casting"
       name: "Telsey + Company"
       person_id: "103384"
+    - role: "Dialect Coach"
+      name: "Elizabeth Smith"
+      person_id: "29754"
     - role: "General Manager"
       name: "Robert Cole Productions, Inc."
       person_id: "pbp-robertcoleproductionsinc"
@@ -706,15 +715,18 @@ No guest appearances recorded.
 | Associate Company Manager | Brannon Wiles |
 | Casting | Bernard Telsey Casting, Inc., Telsey + Company |
 | Company Manager | Lisa M Poyer |
+| Dialect Coach | Elizabeth Smith |
 | General Manager | Robert Cole Productions, Inc. |
 | Press Representative | Don Summa, Jim Byk, John Wimbs, Richard Kornberg, Richard Kornberg &amp; Associates, Richard Kornberg +Associates, Tom D'Ambrosio |
 | Production Stage Manager | Roy Harris |
 | Stage Manager | Denise Yaney |
+| Technical Supervisor | Gene O'Donovan |
 | casting | Inc. Bernard Telsey Casting |
 | company manager | Lisa M Poyer |
 | general manager | Robert Cole Productions |
 | production stage manager | Roy Harris |
 | stage manager | Denise Yaney |
+| technical supervisor | Gene O'Donovan |
 
 ## Orchestra
 
@@ -724,11 +736,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Dialect Coach | Elizabeth Smith |
 | Photographer | Eric Y. Exit |
 | Produced in Association with | Anita Waxman, Elizabeth Williams, The Goodman Theatre |
-| Technical Supervisor | Gene O'Donovan |
-| technical supervisor | Gene O'Donovan |
 
 ## Box Office
 

@@ -41,12 +41,24 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Musical Director"
+      name: "Aldo Frank"
+      person_id: "2369"
+    - department: "direction"
+      role: "Technical Director"
+      name: "Michael Cadieux"
+      person_id: "ibdbp-michaelcadieux"
     - department: "design"
       role: "lighting designer"
       name: "Marc B Weiss"
       person_id: "71979"
     - department: "design"
       role: "Lighting Design"
+      name: "Marc B Weiss"
+      person_id: "71979"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Marc B Weiss"
       person_id: "71979"
   producers:
@@ -62,8 +74,35 @@ people:
     - role: "Producer"
       name: "Joseph Harris"
       person_id: "59656"
-  crew: []
-  orchestra: []
+  crew:
+    - role: "Company Manager"
+      name: "James O'Neill"
+      person_id: "51990"
+    - role: "Press Representative"
+      name: "Milly Schoenbaum"
+      person_id: "80027"
+    - role: "Press Representative"
+      name: "Solters & Roskin, Inc."
+      person_id: "ibdbp-soltersroskininc"
+    - role: "Advertising"
+      name: "Bill Lennon"
+      person_id: "ibdbp-billlennon"
+    - role: "Advertising"
+      name: "Tract Advertising"
+      person_id: "106059"
+  orchestra:
+    - instrument: "Piano"
+      performer: "Roger Lesourd"
+      person_id: "ibdbp-rogerlesourd"
+      chair: null
+    - instrument: "Bass"
+      performer: "Florian Richard"
+      person_id: "ibdbp-florianrichard"
+      chair: null
+    - instrument: "Drums"
+      performer: "Rejean Emond"
+      person_id: "ibdbp-rejeanemond"
+      chair: null
   replacements: []
   guest_appearances: []
 box_office:
@@ -105,8 +144,6 @@ flags:
 gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -166,17 +203,22 @@ No guest appearances recorded.
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Musical Director | Aldo Frank |
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Technical Director | Michael Cadieux |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
 | Lighting Design | Marc B Weiss |
+| Lighting Designer | Marc B Weiss |
 | lighting designer | Marc B Weiss |
 
 ## Producing and Management
@@ -188,11 +230,19 @@ No direction and choreography credits recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Advertising | Bill Lennon, Tract Advertising |
+| Company Manager | James O'Neill |
+| Press Representative | Milly Schoenbaum, Solters & Roskin, Inc. |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Bass | Florian Richard |
+| Drums | Rejean Emond |
+| Piano | Roger Lesourd |
 
 ## Other Credits
 
@@ -218,8 +268,6 @@ No plot summary recorded.
 
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
@@ -231,3 +279,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/charles-aznavour-on-broadway-3479): opening-night credits, orchestra and understudies.

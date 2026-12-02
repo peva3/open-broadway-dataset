@@ -584,9 +584,18 @@ people:
     - role: "company manager"
       name: "Charles Willard"
       person_id: "17160"
+    - role: "dance captain"
+      name: "Dean Badolato"
+      person_id: "22557"
     - role: "stage manager"
       name: "Frank di Filia"
       person_id: "36119"
+    - role: "nysf production supervisor"
+      name: "Jason Steven Cohen"
+      person_id: "53192"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
     - role: "nysf general press representative"
       name: "Merle Debuskey"
       person_id: "78261"
@@ -608,6 +617,9 @@ people:
     - role: "production stage manager"
       name: "Zane Weiner"
       person_id: "112519"
+    - role: "NYSF Production Supervisor"
+      name: "Jason Steven Cohen"
+      person_id: "53192"
     - role: "NYSF Production Manager"
       name: "Andrew Mihok"
       person_id: "4766"
@@ -620,9 +632,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "Roy Alan"
       person_id: "96477"
+    - role: "Vocal Coach"
+      name: "Marjorie Rivingston"
+      person_id: "pbp-marjorierivingston"
     - role: "NYSF Casting"
       name: "Rosemarie Tichler"
       person_id: "96268"
+    - role: "Dance Captain"
+      name: "Dean Badolato"
+      person_id: "22557"
     - role: "NYSF General Manager"
       name: "Robert Kamlot"
       person_id: "94327"
@@ -1350,22 +1368,28 @@ No guest appearances recorded.
 | Assistant Company Manager | Rheba Flegelman |
 | Assistant Stage Manager | Roy Alan |
 | Company Manager | Charles Willard, Mitzi C Harder |
+| Dance Captain | Dean Badolato |
 | NYSF Casting | Rosemarie Tichler |
 | NYSF General Manager | Robert Kamlot |
 | NYSF General Press Representative | Merle Debuskey |
 | NYSF Production Manager | Andrew Mihok |
+| NYSF Production Supervisor | Jason Steven Cohen |
 | Press Representative | Richard Kornberg |
 | Production Stage Manager | Zane Weiner |
 | Stage Manager | Frank di Filia |
+| Vocal Coach | Marjorie Rivingston |
 | advertising | Case  McGrath |
 | assistant company manager | Rheba Flegelman |
 | assistant stage manager | Roy Alan |
 | company manager | Charles Willard |
+| dance captain | Dean Badolato |
 | nysf casting | Rosemarie Tichler |
 | nysf general manager | Robert Kamlot |
 | nysf general press representative | Merle Debuskey |
 | nysf production manager | Andrew Mihok |
+| nysf production supervisor | Jason Steven Cohen |
 | press representative | Richard Kornberg |
+| production photographer | Martha Swope |
 | production stage manager | Zane Weiner |
 | stage manager | Frank di Filia |
 
@@ -1395,21 +1419,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Cover Design | Paul Davis |
-| Dance Captain | Dean Badolato |
 | Mallets | Bill Moersch |
 | Music | Sir Arthur Sullivan |
-| NYSF Production Supervisor | Jason Steven Cohen |
 | Photographer | Martha Swope |
 | Pirate Boat Designed | Jack Chandler |
 | Restoration of part of the original New York finale (1879) | Richard Traubner |
 | Scenery Supervisor | Paul Eads |
 | Tympani | Bill Ruyle |
-| Vocal Coach | Marjorie Rivingston |
 | Words | W S Gilbert |
-| dance captain | Dean Badolato |
 | mallets | Bill Moersch |
-| nysf production supervisor | Jason Steven Cohen |
-| production photographer | Martha Swope |
 | theatre owner / operator | The Messrs Nederlander |
 | tympani | Bill Ruyle |
 

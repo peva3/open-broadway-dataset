@@ -117,9 +117,15 @@ people:
     - role: "stage manager"
       name: "John Effrat"
       person_id: "57372"
+    - role: "assistant to mr. preminger"
+      name: "Maximilian Schulz"
+      person_id: "77460"
     - role: "press representative"
       name: "Richard Maney"
       person_id: "92951"
+    - role: "assistant to mr. chaney"
+      name: "Robert Davidson"
+      person_id: "93963"
     - role: "Stage Manager"
       name: "John Effrat"
       person_id: "57372"
@@ -669,6 +675,8 @@ No music credits recorded.
 | General Manager | Chandos Sweet |
 | Press Representative | Frank Goodman, Richard Maney |
 | Stage Manager | John Effrat |
+| assistant to mr. chaney | Robert Davidson |
+| assistant to mr. preminger | Maximilian Schulz |
 | general manager | Chandos Sweet |
 | press representative | Richard Maney |
 | stage manager | John Effrat |
@@ -682,8 +690,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced in association with | Julius Fleischmann |
-| assistant to mr. chaney | Robert Davidson |
-| assistant to mr. preminger | Maximilian Schulz |
 | theatre owner / operator | Gilbert Miller |
 
 ## Box Office

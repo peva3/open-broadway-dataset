@@ -258,6 +258,9 @@ people:
     - role: "general manager"
       name: "James Triner"
       person_id: "52228"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "advertising"
       name: "Inc. Serino Coyne"
       person_id: "99323"
@@ -612,6 +615,7 @@ No guest appearances recorded.
 | general manager | James Triner |
 | press representative | The Publicity Office |
 | production manager | Aurora Productions |
+| production photographer | Joan Marcus |
 | production stage manager | William Joseph Barnes |
 | stage manager | Timothy Semon |
 
@@ -631,7 +635,6 @@ No orchestra credits recorded.
 | Rain | J&amp;M Special Effects |
 | Set Design | Santo Loquasto |
 | general managment associate | Caroline Prugh |
-| production photographer | Joan Marcus |
 | special effects (rain) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

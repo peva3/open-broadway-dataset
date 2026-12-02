@@ -617,9 +617,17 @@ people:
       name: "Seuss"
       person_id: "25795"
     - department: "writing"
+      role: "conceiver (original)"
+      name: "Jack O'Brien"
+      person_id: "50540"
+    - department: "writing"
       role: "Writer"
       name: "Theodor Seuss Geisel"
       person_id: "104095"
+    - department: "writing"
+      role: "Original Conceiver"
+      name: "Jack O'Brien"
+      person_id: "50540"
     - department: "writing"
       role: "Book Writer"
       name: "Timothy Mason"
@@ -906,6 +914,9 @@ people:
     - role: "Original Producer"
       name: "The Children's Theatre Company"
       person_id: "pbp-thechildrenstheatrecompany"
+    - role: "Presenter"
+      name: "Citi"
+      person_id: "pbp-citi"
     - role: "Producer"
       name: "Maximum Entertainment"
       person_id: "ibdbp-maximumentertainment"
@@ -922,12 +933,24 @@ people:
     - role: "assistant company manager"
       name: "Bruce Perry"
       person_id: "13232"
+    - role: "synthesizer programmer"
+      name: "Bruce Samuels"
+      person_id: "13243"
     - role: "production stage manager"
       name: "Daniel S Rosokoff"
       person_id: "21055"
+    - role: "moving light programmer"
+      name: "David Arch"
+      person_id: "21499"
     - role: "general manager"
       name: "David Waggett"
       person_id: "22394"
+    - role: "technical supervisor"
+      name: "Don S Gilmore"
+      person_id: "24097"
+    - role: "music copyist"
+      name: "Emily Grishman Music Preparation"
+      person_id: "30709"
     - role: "company manager"
       name: "Heidi Neven"
       person_id: "44931"
@@ -937,12 +960,24 @@ people:
     - role: "assistant general manager"
       name: "Kathryn Schwarz"
       person_id: "62688"
+    - role: "dance captain"
+      name: "Kurt Kelly"
+      person_id: "64225"
     - role: "2nd assistant stage manager"
       name: "Nancy Elizabeth West"
       person_id: "83472"
+    - role: "musical coordinator"
+      name: "\"Red\" Seymour Press"
+      person_id: "99366"
     - role: "vp marketing"
       name: "Tomm Miller"
       person_id: "105699"
+    - role: "Musical Coordinator"
+      name: "Seymour Red Press"
+      person_id: "99389"
+    - role: "Synthesizer Programmer"
+      name: "Bruce Samuels"
+      person_id: "13243"
     - role: "Production Stage Manager"
       name: "Daniel S Rosokoff"
       person_id: "21055"
@@ -955,9 +990,15 @@ people:
     - role: "2nd Assistant Stage Manager"
       name: "Nancy Elizabeth Vest"
       person_id: "83471"
+    - role: "Technical Supervisor"
+      name: "Don S Gilmore"
+      person_id: "24097"
     - role: "Casting"
       name: "Telsey + Company"
       person_id: "103384"
+    - role: "Dance Captain"
+      name: "Kurt Kelly"
+      person_id: "64225"
     - role: "General Manager"
       name: "Running Subway"
       person_id: "96866"
@@ -1433,6 +1474,7 @@ No guest appearances recorded.
 | Associate Producer | Audrey Geisel, Joshua Rosenblum |
 | Executive Producer | James Sanna |
 | Original Producer | The Children's Theatre Company, The Old Globe Theatre |
+| Presenter | Citi |
 | Producer | Allen Spivak, Amy Jen Sharyn, Aubrey Dan, Bernard Abrams, EMI Music Publishing, Janet Pailet, Joshua Rosenblum, MEP, Maximum Entertainment, Michael Speyer, P2 Creations, Running Subway, Spark Productions |
 | executive producer | James Sanna |
 | original producer | The Children's Theatre |
@@ -1450,20 +1492,30 @@ No guest appearances recorded.
 | Assistant Company Manager | Bruce Perry, Erica Ezold |
 | Casting | Telsey + Company |
 | Company Manager | Heidi Neven |
+| Dance Captain | Kurt Kelly |
 | General Manager | David Waggett, Running Subway |
 | General Press Representative | Alison Brod Public Relations |
 | Marketing | Running Subway |
 | Marketing & Advertising | Running Subway |
+| Musical Coordinator | Seymour Red Press |
 | Press Representative | Alison Brod, Alison Brod Public Relations, Annabelle Abouab, Jen Roche, Jodi Hassan |
 | Production Stage Manager | Daniel S Rosokoff |
+| Synthesizer Programmer | Bruce Samuels |
+| Technical Supervisor | Don S Gilmore |
 | VP Marketing | Tomm Miller |
 | assistant company manager | Bruce Perry |
 | assistant general manager | Kathryn Schwarz |
 | casting | Bernard Telsey |
 | company manager | Heidi Neven |
+| dance captain | Kurt Kelly |
 | general manager | David Waggett |
+| moving light programmer | David Arch |
+| music copyist | Emily Grishman Music Preparation |
+| musical coordinator | "Red" Seymour Press |
 | press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Daniel S Rosokoff |
+| synthesizer programmer | Bruce Samuels |
+| technical supervisor | Don S Gilmore |
 | vp marketing | Tomm Miller |
 
 ## Orchestra
@@ -1493,23 +1545,10 @@ No guest appearances recorded.
 | --- | --- |
 | Additional Music and Lyrics | Albert Hague, Theodor Seuss Geisel |
 | Book | Timothy Mason |
-| Dance Captain | Kurt Kelly |
 | Lyrics | Timothy Mason |
 | Music | Mel Marvin |
 | Music Copying | Emily Grishman Music Preparation |
-| Musical Coordinator | Seymour Red Press |
-| Original Conceiver | Jack O'Brien |
-| Presenter | Citi |
 | Puppet Design | Michael Curry |
-| Synthesizer Programmer | Bruce Samuels |
-| Technical Supervisor | Don S Gilmore |
-| conceiver (original) | Jack O'Brien |
-| dance captain | Kurt Kelly |
-| moving light programmer | David Arch |
-| music copyist | Emily Grishman Music Preparation |
-| musical coordinator | "Red" Seymour Press |
-| synthesizer programmer | Bruce Samuels |
-| technical supervisor | Don S Gilmore |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

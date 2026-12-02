@@ -78,6 +78,10 @@ people:
       role: "Music Orchestrations"
       name: "Eva C Brooks"
       person_id: "32580"
+    - department: "music"
+      role: "Music Arrangements"
+      name: "Eva C Brooks"
+      person_id: "32580"
     - department: "writing"
       role: "playwright"
       name: "Philip Hayes Dean"
@@ -314,6 +318,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Music Arrangements | Eva C Brooks |
 | Music Orchestrations | Eva C Brooks |
 | Musical Director | Ernie Scott |
 | musical director | Ernie Scott |
@@ -374,7 +379,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Based on the life of | Paul Robeson |
-| Music Arrangements | Eva C Brooks |
 | Produced in Association with | South Street Theater |
 | Production Conception | Crossroads Theatre Company |
 | This production was further nourished at | Peterborough Players |

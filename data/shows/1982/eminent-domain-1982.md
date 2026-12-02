@@ -175,6 +175,9 @@ people:
     - role: "press representative"
       name: "David Roggensack"
       person_id: "22206"
+    - role: "production coordinator"
+      name: "Lee Blattau"
+      person_id: "65568"
     - role: "casting"
       name: "Lynn Kressel"
       person_id: "70446"
@@ -184,6 +187,9 @@ people:
     - role: "company manager"
       name: "William Conn"
       person_id: "110412"
+    - role: "Production Coordinator"
+      name: "Lee Blattau"
+      person_id: "65568"
     - role: "Production Stage Manager"
       name: "Michael Ritchie"
       person_id: "79112"
@@ -349,11 +355,13 @@ No music credits recorded.
 | Casting | Lynn Kressel |
 | Company Manager | William Conn |
 | Press Representative | David Roggensack |
+| Production Coordinator | Lee Blattau |
 | Production Stage Manager | Michael Ritchie |
 | advertising | Ash  LeDonne |
 | casting | Lynn Kressel |
 | company manager | William Conn |
 | press representative | David Roggensack |
+| production coordinator | Lee Blattau |
 | production stage manager | Michael Ritchie |
 
 ## Orchestra
@@ -365,8 +373,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Previously Produced at | McCarter Theatre, The Eugene O'Neill Memorial Theatre Center |
-| Production Coordinator | Lee Blattau |
-| production coordinator | Lee Blattau |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

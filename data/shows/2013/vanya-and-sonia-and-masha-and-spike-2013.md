@@ -460,6 +460,9 @@ people:
     - role: "Advertising & Marketing"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Production Photographer"
+      name: "Carol Rosegg"
+      person_id: "14815"
     - role: "General Manager"
       name: "Joey+Parnes+Productions"
       person_id: "56666"
@@ -1029,6 +1032,7 @@ No guest appearances recorded.
 | Interactive Marketing | SPOTCo, Inc. |
 | Marketing | SPOTCo, Inc. |
 | Press Representative | Andy Snyder, Marie Pace, O+M Co, Rick Miramontez |
+| Production Photographer | Carol Rosegg |
 | Production Stage Manager | Denise Yaney |
 | Stage Manager | M A Howard |
 
@@ -1044,7 +1048,6 @@ No orchestra credits recorded.
 | Originally Commissioned and Produced by | McCarter Theatre |
 | Produced in Association with | Lincoln Center Theater, McCarter Theatre |
 | Produced in New York City in 2012 by | Lincoln Center Theater |
-| Production Photographer | Carol Rosegg |
 
 ## Box Office
 

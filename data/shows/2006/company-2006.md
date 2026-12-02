@@ -615,6 +615,12 @@ people:
     - role: "stage manager"
       name: "Newton Cole"
       person_id: "84499"
+    - role: "production photographer"
+      name: "Paul Kolnik"
+      person_id: "87759"
+    - role: "synthesizer programmer"
+      name: "Randy Cohen"
+      person_id: "91355"
     - role: "general manager"
       name: "Richard Frankel Productions"
       person_id: "92732"
@@ -631,6 +637,9 @@ people:
       name: "Gary Mickelson"
       person_id: "37743"
     - role: "Stage Manager"
+      name: "Newton Cole"
+      person_id: "84499"
+    - role: "Dance Captain"
       name: "Newton Cole"
       person_id: "84499"
     - role: "Assistant Stage Manager"
@@ -666,6 +675,9 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Production Photographer"
+      name: "Paul Kolnik"
+      person_id: "87759"
     - role: "Production Manager"
       name: "Hillary Blanken"
       person_id: "47063"
@@ -1275,10 +1287,12 @@ No guest appearances recorded.
 | Associate Company Manager | Jason Pelusio |
 | Casting | Telsey + Company |
 | Company Manager | Sammy Ledbetter |
+| Dance Captain | Newton Cole |
 | General Manager | Jo Porter, Richard Frankel Productions |
 | General Press Representative | Barlow Hartman |
 | Press Representative | Barlow Hartman Public Relations, John Barlow, Leslie Papa, Michael Hartman |
 | Production Manager | Hillary Blanken, Juniper Street Productions |
+| Production Photographer | Paul Kolnik |
 | Production Stage Manager | Gary Mickelson |
 | Stage Manager | Newton Cole |
 | advertising | Inc. Serino Coyne |
@@ -1289,8 +1303,10 @@ No guest appearances recorded.
 | general manager | Richard Frankel Productions |
 | press representative | Barlow Hartman Public Relations |
 | production manager | Juniper Street Productions |
+| production photographer | Paul Kolnik |
 | production stage manager | Gary Mickelson |
 | stage manager | Newton Cole |
+| synthesizer programmer | Randy Cohen |
 
 ## Orchestra
 
@@ -1301,14 +1317,10 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Book | George Furth |
-| Dance Captain | Newton Cole |
 | Lyrics | Stephen Sondheim |
 | Music | Stephen Sondheim |
 | Music Copying | Kaye Houston Music |
-| Production Photographer | Paul Kolnik |
 | Synthesizer Programming | Randy Cohen |
-| production photographer | Paul Kolnik |
-| synthesizer programmer | Randy Cohen |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

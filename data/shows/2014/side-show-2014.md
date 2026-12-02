@@ -713,6 +713,9 @@ people:
     - role: "general manager"
       name: "Foresight Theatrical"
       person_id: "34423"
+    - role: "Dance Captain"
+      name: "Brandon Bieber"
+      person_id: "12645"
     - role: "Production Stage Manager"
       name: "Linda Marvel"
       person_id: "67791"
@@ -725,6 +728,9 @@ people:
     - role: "Casting"
       name: "Laura Stanczyk"
       person_id: "65013"
+    - role: "Dialect Coach"
+      name: "Ben Furey"
+      person_id: "9184"
     - role: "General Manager"
       name: "Foresight Theatrical"
       person_id: "34423"
@@ -761,6 +767,9 @@ people:
     - role: "Marketing"
       name: "Type A Marketing"
       person_id: "106356"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "Casting"
       name: "Laura Stanczyk Casting, CSA"
       person_id: "ibdbp-laurastanczykcastingcsa"
@@ -1265,11 +1274,14 @@ No guest appearances recorded.
 | Assistant Stage Manager | CJ LaRoche |
 | Casting | Laura Stanczyk, Laura Stanczyk Casting, CSA |
 | Company Manager | Thom Clay |
+| Dance Captain | Brandon Bieber |
+| Dialect Coach | Ben Furey |
 | General Manager | Foresight Theatrical |
 | General Press Representative | DKC/O&amp;M |
 | Marketing | Type A Marketing |
 | Press Representative | Andrew Esposito, Andy Snyder, Jaron Caldwell, O+M Co, Philip Carrubba, Rick Miramontez |
 | Production Manager | Juniper Street Productions |
+| Production Photographer | Joan Marcus |
 | Production Stage Manager | Linda Marvel |
 | Stage Manager | Matthew Aaron Stern |
 | Website and Interactive Marketing | 87AM |
@@ -1305,8 +1317,6 @@ No guest appearances recorded.
 | Arrangements | Sam Davis |
 | Book | Bill Russell |
 | Creative Supervisor | Jack Tantleff |
-| Dance Captain | Brandon Bieber |
-| Dialect Coach | Ben Furey |
 | Illusion Consultant | Paul Kieve |
 | Lyrics | Bill Russell |
 | Music | Henry Krieger |
@@ -1314,7 +1324,6 @@ No guest appearances recorded.
 | Music Copying | Emily Grishman, Emily Grishman Music Preparation, Katharine Edmonds |
 | Original Arrangements | David Chase |
 | Produced in Association with | LaJolla Playhouse, The John F. Kennedy Center for the Performing Arts |
-| Production Photographer | Joan Marcus |
 | Vocal Supervisor | Liz Caplan |
 | creative supervisor | Jack Tantleff |
 | musical direction and arrangements | Sam Davis |

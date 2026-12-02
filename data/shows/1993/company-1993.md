@@ -235,6 +235,18 @@ people:
     - role: "producer (in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "presenter"
+      name: "New York Magazine"
+      person_id: "84487"
+    - role: "Presenter"
+      name: "Barry M Brown"
+      person_id: "8562"
+    - role: "Presenter"
+      name: "Broadway Cares / Equity Fights AIDS"
+      person_id: "pbp-broadwaycaresequityfightsaids"
+    - role: "Presenter"
+      name: "New York Magazine"
+      person_id: "84487"
     - role: "LCT Executive Producer"
       name: "Bernard Gersten"
       person_id: "9601"
@@ -401,6 +413,8 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | LCT Executive Producer | Bernard Gersten |
+| Presenter | Barry M Brown, Broadway Cares / Equity Fights AIDS, New York Magazine |
+| presenter | New York Magazine |
 | producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -419,9 +433,7 @@ No orchestra credits recorded.
 | Book | George Furth |
 | Lyrics | Stephen Sondheim |
 | Music | Stephen Sondheim |
-| Presenter | Barry M Brown, Broadway Cares / Equity Fights AIDS, New York Magazine |
 | Produced in Association with | Lincoln Center Theater |
-| presenter | New York Magazine |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

@@ -244,21 +244,36 @@ people:
       name: "SD Wagner"
       person_id: "97695"
   crew:
+    - role: "moving light programmer"
+      name: "Alex Fogel"
+      person_id: "2486"
     - role: "stage manager"
       name: "Brian Rardin"
       person_id: "12934"
     - role: "company manager"
       name: "Cathy Kwon"
       person_id: "15521"
+    - role: "music preparation"
+      name: "Emily Grishman Emily Grishman Music Preparation/kathari"
+      person_id: "30712"
+    - role: "dialect coach"
+      name: "Gillian Lane Plescia"
+      person_id: "40559"
     - role: "casting"
       name: "Jason Styres"
       person_id: "53197"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "general manager"
       name: "Joey+Parnes+Productions"
       person_id: "56666"
     - role: "associate company manager"
       name: "Kim Sellon"
       person_id: "63820"
+    - role: "fight captain"
+      name: "Mark Ledbetter"
+      person_id: "74704"
     - role: "press representative"
       name: "OM Co"
       person_id: "85590"
@@ -268,6 +283,9 @@ people:
     - role: "interactive marketing"
       name: "Inc. Spotco"
       person_id: "97728"
+    - role: "musical coordinator"
+      name: "\"Red\" Seymour Press"
+      person_id: "99366"
     - role: "production stage manager"
       name: "Susie Cordon"
       person_id: "102263"
@@ -630,9 +648,15 @@ No guest appearances recorded.
 | associate company manager | Kim Sellon |
 | casting | Jason Styres |
 | company manager | Cathy Kwon |
+| dialect coach | Gillian Lane Plescia |
+| fight captain | Mark Ledbetter |
 | general manager | Joey+Parnes+Productions |
 | interactive marketing | Inc. Spotco |
+| moving light programmer | Alex Fogel |
+| music preparation | Emily Grishman Emily Grishman Music Preparation/kathari |
+| musical coordinator | "Red" Seymour Press |
 | press representative | OM Co |
+| production photographer | Joan Marcus |
 | production stage manager | Susie Cordon |
 | stage manager | Brian Rardin |
 
@@ -656,12 +680,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | concert mistress | Suzanne Ornstein |
-| dialect coach | Gillian Lane Plescia |
-| fight captain | Mark Ledbetter |
-| moving light programmer | Alex Fogel |
-| music preparation | Emily Grishman Emily Grishman Music Preparation/kathari |
-| musical coordinator | "Red" Seymour Press |
-| production photographer | Joan Marcus |
 | theatre owner / operator | Jujamcyn Theaters (jordan Roth President; Rocco L Emeri |
 
 ## Box Office

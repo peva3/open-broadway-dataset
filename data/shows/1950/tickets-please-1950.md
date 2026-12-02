@@ -376,6 +376,9 @@ people:
     - role: "general manager"
       name: "Charles Harris"
       person_id: "16448"
+    - role: "orchestra personnel manager"
+      name: "Hal Hastings"
+      person_id: "42898"
     - role: "assistant stage manager"
       name: "Harold Smith Prince"
       person_id: "43434"
@@ -388,6 +391,9 @@ people:
     - role: "stage manager"
       name: "Ted Luce"
       person_id: "103241"
+    - role: "Orchestra Personnel Manager"
+      name: "Harold Hastings"
+      person_id: "43306"
     - role: "Stage Manager"
       name: "Ted Luce"
       person_id: "103241"
@@ -704,11 +710,13 @@ No guest appearances recorded.
 | Assistant Stage Manager | Harold Prince |
 | General Manager | Charles Harris |
 | General Press Representative | Karl N Bernstein |
+| Orchestra Personnel Manager | Harold Hastings |
 | Press Representative | Harvey B Sabinson |
 | Stage Manager | Ted Luce |
 | assistant stage manager | Harold Smith Prince |
 | general manager | Charles Harris |
 | general press representative | Karl Bernstein |
+| orchestra personnel manager | Hal Hastings |
 | press representative | Harvey B Sabinson |
 | stage manager | Ted Luce |
 
@@ -722,8 +730,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Lyrics | H Clay Warnick, Joan Edwards, Lucille Kallen, Lyn Duddy, Mel Tolkin |
 | Music | H Clay Warnick, Joan Edwards, Lucille Kallen, Lyn Duddy, Mel Tolkin |
-| Orchestra Personnel Manager | Harold Hastings |
-| orchestra personnel manager | Hal Hastings |
 | theatre owner / operator | Anthony Brady Farrell |
 
 ## Box Office

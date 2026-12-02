@@ -348,9 +348,21 @@ people:
       name: "Alex Timbers"
       person_id: "2555"
     - department: "writing"
+      role: "dramaturg"
+      name: "Mike Sablone"
+      person_id: "79639"
+    - department: "writing"
       role: "Writer"
       name: "Alex Timbers"
       person_id: "2555"
+    - department: "writing"
+      role: "Dramaturg"
+      name: "Anne Davison"
+      person_id: "pbp-annedavison"
+    - department: "writing"
+      role: "Dramaturg"
+      name: "Mike Sablone"
+      person_id: "79639"
     - department: "writing"
       role: "Book Writer"
       name: "Alex Timbers"
@@ -603,24 +615,36 @@ people:
     - role: "production stage manager"
       name: "Arthur Gaffin"
       person_id: "7008"
+    - role: "fight captain"
+      name: "Ben Steinfeld"
+      person_id: "9309"
     - role: "casting"
       name: "Carrie Gardner"
       person_id: "15107"
     - role: "company manager"
       name: "David Van+Zyll+de+Jong"
       person_id: "22376"
+    - role: "dance captain"
+      name: "Greg Hildreth"
+      person_id: "41885"
     - role: "press representative"
       name: "Irene Gandy"
       person_id: "48451"
     - role: "stage manager"
       name: "Jamie Greathouse"
       person_id: "52342"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "assistant company manager"
       name: "Madeline Felix"
       person_id: "71310"
     - role: "advertising"
       name: "Inc. Spotco"
       person_id: "97728"
+    - role: "musical coordinator"
+      name: "\"Red\" Seymour Press"
+      person_id: "99366"
     - role: "Production Stage Manager"
       name: "Arthur Gaffin"
       person_id: "7008"
@@ -630,9 +654,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "Alaina Taylor"
       person_id: "1735"
+    - role: "Fight Captain"
+      name: "Ben Steinfeld"
+      person_id: "9309"
     - role: "Casting"
       name: "Carrie Gardner"
       person_id: "15107"
+    - role: "Dance Captain"
+      name: "Greg Hildreth"
+      person_id: "41885"
     - role: "General Manager"
       name: "Joey Parnes"
       person_id: "56665"
@@ -1046,6 +1076,8 @@ No guest appearances recorded.
 | Assistant Stage Manager | Alaina Taylor |
 | Casting | Carrie Gardner |
 | Company Manager | David Van+Zyll+de+Jong |
+| Dance Captain | Greg Hildreth |
+| Fight Captain | Ben Steinfeld |
 | General Manager | Joey Parnes |
 | General Press Representative | Jeffrey Richards Associates |
 | Interactive Marketing and Web Design | SPOTCo, Inc. |
@@ -1059,7 +1091,11 @@ No guest appearances recorded.
 | assistant stage manager | Alaina Taylor |
 | casting | Carrie Gardner |
 | company manager | David Van+Zyll+de+Jong |
+| dance captain | Greg Hildreth |
+| fight captain | Ben Steinfeld |
+| musical coordinator | "Red" Seymour Press |
 | press representative | Irene Gandy |
+| production photographer | Joan Marcus |
 | production stage manager | Arthur Gaffin |
 | stage manager | Jamie Greathouse |
 
@@ -1077,22 +1113,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Dance Captain | Greg Hildreth |
 | Developed in Association with | Les Freres Corbusier |
-| Dramaturg | Anne Davison, Mike Sablone |
-| Fight Captain | Ben Steinfeld |
 | Lyrics | Michael Friedman |
 | Music | Michael Friedman |
 | Music Coordinator | Seymour Red Press |
 | Photographer | Joan Marcus |
 | Subsequently Presented in April 2010 at | The Public Theater |
 | World Premiere Presented in January 2008 by | Center Theatre Group, The Public Theater |
-| dance captain | Greg Hildreth |
 | development (developed in association with) | Les Freres Corbusier |
-| dramaturg | Mike Sablone |
-| fight captain | Ben Steinfeld |
-| musical coordinator | "Red" Seymour Press |
-| production photographer | Joan Marcus |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

@@ -806,6 +806,10 @@ people:
       name: "\"i\" John Mcgowan"
       person_id: "58119"
     - department: "writing"
+      role: "conceiver"
+      name: "Mike Ockrent"
+      person_id: "79629"
+    - department: "writing"
       role: "Book Writer"
       name: "Ken Ludwig"
       person_id: "63187"
@@ -1036,9 +1040,21 @@ people:
     - role: "stage manager"
       name: "Brian Meister"
       person_id: "12913"
+    - role: "assistant to mr. gallo"
+      name: "David Weiner"
+      person_id: "22412"
+    - role: "production associate"
+      name: "Diana L Fairbanks"
+      person_id: "23290"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "production manager"
       name: "Peter Fulbright"
       person_id: "89162"
+    - role: "fight captain"
+      name: "Ray Roderick"
+      person_id: "91607"
     - role: "advertising"
       name: "Inc. Serino Coyne"
       person_id: "99323"
@@ -1051,6 +1067,12 @@ people:
     - role: "Production Stage Manager"
       name: "Steven Zweigbaum"
       person_id: "101734"
+    - role: "Dance Captain"
+      name: "Chris Peterson"
+      person_id: "17758"
+    - role: "Assistant to Mr. Gallo"
+      name: "David Weiner"
+      person_id: "22412"
     - role: "Production Manager"
       name: "Peter Fulbright"
       person_id: "89162"
@@ -1060,6 +1082,9 @@ people:
     - role: "Stage Manager"
       name: "Mindy Farbrother"
       person_id: "pbp-mindyfarbrother"
+    - role: "Fight Captain"
+      name: "Ray Roderick"
+      person_id: "91607"
     - role: "Casting"
       name: "Hughes / Moss Casting"
       person_id: "pbp-hughesmosscasting"
@@ -1105,6 +1130,9 @@ people:
     - role: "Stage Manager"
       name: "Brian Meister"
       person_id: "12913"
+    - role: "Dance Captain"
+      name: "Scott Taylor"
+      person_id: "99071"
     - role: "Company Manager"
       name: "David Auster"
       person_id: "21510"
@@ -1136,9 +1164,17 @@ people:
       name: "Serino Coyne, Inc."
       person_id: "ibdbp-serinocoyneinc"
   orchestra:
+    - instrument: "concert master"
+      performer: "Suzanne Ornstein"
+      person_id: "102367"
+      chair: null
     - instrument: "Keyboards"
       performer: "Pam Drews Phillips"
       person_id: "86594"
+      chair: null
+    - instrument: "Concert Master"
+      performer: "Suzanne Ornstein"
+      person_id: "102367"
       chair: null
     - instrument: "Violin"
       performer: "Suzanne Ornstein"
@@ -3101,10 +3137,13 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Company Manager | Diana L Fairbanks, Percy Gibson, Sean Free |
+| Assistant to Mr. Gallo | David Weiner |
 | Assistant to the General Manager | Wendy Orshan |
 | Associate General Manager | Nina Lannan |
 | Casting | Hughes / Moss Casting |
 | Company Manager | Abbie M Strassler, David Auster, Frank Lott, Richard Biederman, Susan Bristow |
+| Dance Captain | Chris Peterson, Scott Taylor |
+| Fight Captain | Ray Roderick |
 | General Manager | Gatchell & Neufeld, Ltd., Gatchell &amp; Neufeld, Ltd., Peter Neufeld, R. Tyler Gatchell, Jr. |
 | General Press Representative | Bill Evans &amp; Associates, Bill Evans +Associates |
 | Press Representative | Erin Dunn, Jim Randolph, Susan L Schulman |
@@ -3112,12 +3151,16 @@ No guest appearances recorded.
 | Production Stage Manager | John J Bonanni, Steven Zweigbaum |
 | Stage Manager | Brian Meister, John Bonanni, John J Bonanni, Mindy Farbrother |
 | advertising | Inc. Serino Coyne |
+| assistant to mr. gallo | David Weiner |
 | casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Abbie M Strassler |
+| fight captain | Ray Roderick |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Bill Evans +Associates |
 | press representative | Susan L Schulman |
+| production associate | Diana L Fairbanks |
 | production manager | Peter Fulbright |
+| production photographer | Joan Marcus |
 | production stage manager | Steven Zweigbaum |
 | stage manager | Brian Meister |
 
@@ -3127,6 +3170,7 @@ No guest appearances recorded.
 | --- | --- |
 | Bass | Charles Bageron |
 | Cello | Deborah Assael, Deborah Assael Migliore, Scott Ballantyne |
+| Concert Master | Suzanne Ornstein |
 | Drums | Paul Pizutti, Paul Pizzuti |
 | Guitar/Banjo | Andrew Schwartz |
 | Horns | Michael Ishii, Ronald Sell |
@@ -3138,19 +3182,16 @@ No guest appearances recorded.
 | Trumpets | David Brown, Wilmer Wise |
 | Violin | Aloysia Friedmann, Ann Leathers, John Connelly, Laura Corcos, Martin Agee, Suzanne Ornstein |
 | Woodwinds | Andrew Drelles, Charles Millard, John Campo, John J Moses, John Moses, Les Scott |
+| concert master | Suzanne Ornstein |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | Additional lyrics | Desmond Carter, Gus Kahn |
-| Assistant to Mr. Gallo | David Weiner |
 | Book | Ken Ludwig |
 | Conception | Ken Ludwig, Mike Ockrent |
-| Concert Master | Suzanne Ornstein |
 | Dance Arrangements | Peter Howard |
-| Dance Captain | Chris Peterson, Scott Taylor |
-| Fight Captain | Ray Roderick |
 | Illustration | Kim Whitesides |
 | Inspired by material | Guy Bolton, John McGowan |
 | Lyrics | Ira Gershwin |
@@ -3158,13 +3199,7 @@ No guest appearances recorded.
 | Musical Consultant | Tommy Krasker |
 | Orchestra Contractor | John J Moses, Ronald Sell |
 | Photographer | Joan Marcus |
-| assistant to mr. gallo | David Weiner |
-| conceiver | Mike Ockrent |
-| concert master | Suzanne Ornstein |
-| fight captain | Ray Roderick |
 | orchestra contractor | Ronald Sell |
-| production associate | Diana L Fairbanks |
-| production photographer | Joan Marcus |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

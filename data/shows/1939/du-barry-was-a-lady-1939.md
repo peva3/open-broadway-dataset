@@ -893,6 +893,9 @@ people:
       name: "BG DeSylva"
       person_id: "7993"
   crew:
+    - role: "assistant to robert alton"
+      name: "Charles Millang"
+      person_id: "16751"
     - role: "stage manager"
       name: "Dan Brennan"
       person_id: "20602"
@@ -902,12 +905,21 @@ people:
     - role: "general press representative"
       name: "Nat N Dorfman"
       person_id: "83740"
+    - role: "assistant to hugh martin"
+      name: "Ralph Blanc"
+      person_id: "91007"
     - role: "general stage manager"
       name: "Sam Ledner"
       person_id: "98134"
+    - role: "music contractor"
+      name: "Sol Gusikoff"
+      person_id: "100468"
     - role: "assistant stage manager"
       name: "William Torpey"
       person_id: "111612"
+    - role: "Music Contractor"
+      name: "Sol Gusikoff"
+      person_id: "100468"
     - role: "General Stage Manager"
       name: "Sam Ledner"
       person_id: "98134"
@@ -1213,11 +1225,15 @@ No guest appearances recorded.
 | Company Manager | John Leffler |
 | General Press Representative | Nat N Dorfman |
 | General Stage Manager | Sam Ledner |
+| Music Contractor | Sol Gusikoff |
 | Stage Manager | Dan Brennan |
 | assistant stage manager | William Torpey |
+| assistant to hugh martin | Ralph Blanc |
+| assistant to robert alton | Charles Millang |
 | company manager | John Leffler |
 | general press representative | Nat N Dorfman |
 | general stage manager | Sam Ledner |
+| music contractor | Sol Gusikoff |
 | stage manager | Dan Brennan |
 
 ## Orchestra
@@ -1232,11 +1248,7 @@ No orchestra credits recorded.
 | Book | Buddy DeSylva, Herbert Fields |
 | Lyrics | Cole Porter |
 | Music | Cole Porter |
-| Music Contractor | Sol Gusikoff |
 | Orchestra Arrangements | Hans Spialek |
-| assistant to hugh martin | Ralph Blanc |
-| assistant to robert alton | Charles Millang |
-| music contractor | Sol Gusikoff |
 
 ## Box Office
 

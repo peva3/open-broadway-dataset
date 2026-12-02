@@ -330,6 +330,10 @@ people:
       name: "Serge Walter"
       person_id: "99295"
     - department: "music"
+      role: "Music Arrangements"
+      name: "Bernabe Roxas Solis"
+      person_id: "9557"
+    - department: "music"
       role: "Composer"
       name: "Serge Walter"
       person_id: "99295"
@@ -567,6 +571,7 @@ No guest appearances recorded.
 | --- | --- |
 | Composer | Alvin Kaufman, Charles Kenny, Henry Lloyd, Mildred Kaufman, Robert Burke, Serge Walter |
 | Lyricist | Alvin Kaufman, Charles Kenny, Henry Lloyd, Mildred Kaufman, Robert Burke, Sam Bernard II, Serge Walter |
+| Music Arrangements | Bernabe Roxas Solis |
 | composer | Serge Walter |
 | music arranger | Bernabe Roxas Solis |
 
@@ -605,7 +610,6 @@ No orchestra credits recorded.
 | Featured Songs with Lyrics | Lucien La Riviere |
 | Lyrics | Alvin Kaufman, Charles Kenny, Henry Lloyd, Mildred Kaufman, Robert Burke, Sam Bernard II, Serge Walter |
 | Music | Alvin Kaufman, Charles Kenny, Henry Lloyd, Mildred Kaufman, Robert Burke, Serge Walter |
-| Music Arrangements | Bernabe Roxas Solis |
 
 ## Box Office
 

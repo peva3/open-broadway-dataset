@@ -554,6 +554,9 @@ people:
     - role: "general manager richards / climan, inc."
       name: "Tamar Climan"
       person_id: "102973"
+    - role: "Dance Captain"
+      name: "Michelle Veintimilla"
+      person_id: "79453"
     - role: "Production Properties Supervisor"
       name: "Buist Bickley"
       person_id: "13458"
@@ -596,6 +599,9 @@ people:
     - role: "Digital Advertising"
       name: "Situation Interactive"
       person_id: "100362"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "General Manager"
       name: "RichardsCliman Inc"
       person_id: "93289"
@@ -1250,10 +1256,12 @@ No guest appearances recorded.
 | Assistant Stage Manager | Libby Unsworth |
 | Casting | Calleri Casting |
 | Company Manager | Bruce Klinger |
+| Dance Captain | Michelle Veintimilla |
 | Digital Advertising | Situation Interactive |
 | General Manager | RichardsCliman Inc |
 | General Press Representative | DKC/O&amp;M |
 | Press Representative | Andrew Esposito, Jaron Caldwell, O+M Co, Pete Sanders, Rick Miramontez |
+| Production Photographer | Joan Marcus |
 | Production Properties Supervisor | Buist Bickley |
 | Production Stage Manager | Lori M Doyle |
 | Stage Manager | Thomas J Gates |
@@ -1284,7 +1292,6 @@ No guest appearances recorded.
 | --- | --- |
 | Based on the play by | Friedrich Duerrenmatt |
 | Book | Terrence McNally |
-| Dance Captain | Michelle Veintimilla |
 | General Management | RichardsCliman Inc |
 | Lyrics | Fred Ebb |
 | Music | John Kander |
@@ -1292,7 +1299,6 @@ No guest appearances recorded.
 | Music Copying | Anne Kaye, Doug Houston, Kaye Houston Music |
 | Music Direction | David Loud |
 | Produced in Association with | The Williamstown Theatre Festival |
-| Production Photographer | Joan Marcus |
 | Technical Supervision | Hudson Theatrical Associates |
 | Translations | Maurice Valency |
 | Vocal and Dance Arrangements | David Loud |

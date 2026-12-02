@@ -286,18 +286,30 @@ people:
     - role: "general press representative"
       name: "Jeffrey Richards Associates"
       person_id: "54339"
+    - role: "production supervisor"
+      name: "John Tillinger"
+      person_id: "58682"
     - role: "casting"
       name: "Michael Doyle Fender"
       person_id: "78609"
     - role: "stage manager"
       name: "Peggy Peterson"
       person_id: "88659"
+    - role: "technical supervisor"
+      name: "Inc. Theatrical Services"
+      person_id: "104001"
+    - role: "Production Supervisor"
+      name: "John Tillinger"
+      person_id: "58682"
     - role: "Production Stage Manager"
       name: "Donald Walters"
       person_id: "24397"
     - role: "Stage Manager"
       name: "Peggy Peterson"
       person_id: "88659"
+    - role: "Technical Supervisor"
+      name: "Theatrical Services, Inc."
+      person_id: "pbp-theatricalservicesinc"
     - role: "Casting"
       name: "Michael Doyle Fender"
       person_id: "78609"
@@ -611,14 +623,18 @@ No music credits recorded.
 | General Manager | Gatchell &amp; Neufeld, Ltd. |
 | General Press Representative | Jeffrey Richards Associates |
 | Production Stage Manager | Donald Walters |
+| Production Supervisor | John Tillinger |
 | Stage Manager | Peggy Peterson |
+| Technical Supervisor | Theatrical Services, Inc. |
 | advertising | Inc. Attisano Levine |
 | casting | Michael Doyle Fender |
 | company manager | Douglas C Baker |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Jeffrey Richards Associates |
 | production stage manager | Don Walters |
+| production supervisor | John Tillinger |
 | stage manager | Peggy Peterson |
+| technical supervisor | Inc. Theatrical Services |
 
 ## Orchestra
 
@@ -629,10 +645,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | In Association with | Little Prince Productions, Ltd. |
-| Production Supervisor | John Tillinger |
-| Technical Supervisor | Theatrical Services, Inc. |
-| production supervisor | John Tillinger |
-| technical supervisor | Inc. Theatrical Services |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

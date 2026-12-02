@@ -271,6 +271,12 @@ people:
     - role: "assistant stage manager"
       name: "E W Swackhamer"
       person_id: "26248"
+    - role: "assistant to lucinda ballard"
+      name: "Florence Klotz"
+      person_id: "34110"
+    - role: "production assistant"
+      name: "Malcolm Wells"
+      person_id: "71793"
     - role: "associate press representative"
       name: "Reginald Denenholz"
       person_id: "92034"
@@ -280,6 +286,9 @@ people:
     - role: "business manager"
       name: "Victor Samrock"
       person_id: "107230"
+    - role: "Assistant to Lucinda Ballard"
+      name: "Florence Klotz"
+      person_id: "34110"
     - role: "Production Stage Manager"
       name: "Robert Downing"
       person_id: "93998"
@@ -590,6 +599,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Richard Durham |
+| Assistant to Lucinda Ballard | Florence Klotz |
 | Associate Press Representative | Reginald Denenholz, Walter Alford |
 | Business Manager | Victor Samrock |
 | Company Manager | Ben Rosenberg |
@@ -597,9 +607,11 @@ No music credits recorded.
 | Production Stage Manager | Robert Downing |
 | Stage Manager | Daniel Broun |
 | assistant stage manager | E W Swackhamer |
+| assistant to lucinda ballard | Florence Klotz |
 | associate press representative | Reginald Denenholz |
 | business manager | Victor Samrock |
 | company manager | Ben Rosenberg |
+| production assistant | Malcolm Wells |
 | production stage manager | Robert Downing |
 | stage manager | Daniel Broun |
 
@@ -611,10 +623,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant to Lucinda Ballard | Florence Klotz |
 | assistant (to mr. kazan) | Jean Stein |
-| assistant to lucinda ballard | Florence Klotz |
-| production assistant | Malcolm Wells |
 | theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner | The Shubert Organization |
 

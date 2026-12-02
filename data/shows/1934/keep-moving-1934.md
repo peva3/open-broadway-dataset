@@ -655,7 +655,10 @@ people:
     - role: "Producer"
       name: "White Horse Productions, Inc."
       person_id: "ibdbp-whitehorseproductionsinc"
-  crew: []
+  crew:
+    - role: "Entire Production Supervisor"
+      name: "Theodore H. Wing, Jr."
+      person_id: "pbp-theodorehwingjr"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -699,7 +702,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -868,7 +870,9 @@ No guest appearances recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Entire Production Supervisor | Theodore H. Wing, Jr. |
 
 ## Orchestra
 
@@ -878,7 +882,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Entire Production Supervisor | Theodore H. Wing, Jr. |
 | Lyrics | Jack Scholl |
 | Music | Max Rich |
 | Music for "A Page from Jonathan Swift" and "Command to Love" | Henry Sullivan |
@@ -905,7 +908,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.

@@ -734,15 +734,27 @@ people:
     - role: "stage manager"
       name: "Brenna Krupa"
       person_id: "12747"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
     - role: "company manager"
       name: "Michael Lonergan"
       person_id: "78910"
     - role: "production stage manager"
       name: "Patrick Horrigan"
       person_id: "87201"
+    - role: "music contractor"
+      name: "Paul Gemignani"
+      person_id: "87628"
+    - role: "dance captain"
+      name: "Richard Caceres"
+      person_id: "92570"
     - role: "general manager"
       name: "Inc. Theatre Now"
       person_id: "103987"
+    - role: "Music Contractor"
+      name: "Paul Gemignani"
+      person_id: "87628"
     - role: "Production Stage Manager"
       name: "Patrick Horrigan"
       person_id: "87201"
@@ -761,6 +773,9 @@ people:
     - role: "Casting"
       name: "Barry Moss"
       person_id: "8577"
+    - role: "Dance Captain"
+      name: "Richard Caceres"
+      person_id: "92570"
     - role: "General Manager"
       name: "Theatre Now, Inc."
       person_id: "pbp-theatrenowinc"
@@ -1126,8 +1141,10 @@ No guest appearances recorded.
 | Assistant Stage Manager | Arlene Grayson |
 | Casting | Barry Moss, Julie Hughes, TNI Casting |
 | Company Manager | Michael Lonergan |
+| Dance Captain | Richard Caceres |
 | General Manager | Theatre Now, Inc. |
 | General Press Representative | Hunt / Pucci Associates |
+| Music Contractor | Paul Gemignani |
 | Press Assistant | James Sapp |
 | Press Associate | Clarence Allsopp |
 | Press Representative | Clarence Alsopp, Jim Sapp |
@@ -1137,8 +1154,11 @@ No guest appearances recorded.
 | assistant stage manager | Arlene Grayson |
 | casting | Barry Moss |
 | company manager | Michael Lonergan |
+| dance captain | Richard Caceres |
 | general manager | Inc. Theatre Now |
 | general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| music contractor | Paul Gemignani |
+| production photographer | Martha Swope |
 | production stage manager | Patrick Horrigan |
 | stage manager | Brenna Krupa |
 
@@ -1158,19 +1178,14 @@ No guest appearances recorded.
 | Book | Arthur Laurents |
 | Conception | Jerome Robbins |
 | Costumes Executed | Barbara Matera |
-| Dance Captain | Richard Caceres |
 | Lighting Executed | Nananne Porcher |
 | Lyrics | Stephen Sondheim |
 | Music | Leonard Bernstein |
-| Music Contractor | Paul Gemignani |
 | NOI Directing Intern | Stephen Helper |
 | Photographer | Martha Swope, Roger Greenawalt |
 | Produced in Association With | Zev Buffman |
 | Scenery Executed | Theatre Techniques, Inc. |
-| dance captain | Richard Caceres |
 | lighting (execution) | Nananne Porcher |
-| music contractor | Paul Gemignani |
-| production photographer | Martha Swope |
 | theatre owner / operator | Minskoff Organization |
 
 ## Box Office

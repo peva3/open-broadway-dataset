@@ -479,12 +479,21 @@ people:
     - role: "general manager"
       name: "Jack Schlissel"
       person_id: "50635"
+    - role: "dance captain"
+      name: "Kelly Brown"
+      person_id: "63074"
     - role: "general press representative"
       name: "Lee Solters"
       person_id: "65735"
     - role: "stage manager"
       name: "May Muth"
       person_id: "77741"
+    - role: "music contractor"
+      name: "Morris Stonzek"
+      person_id: "81885"
+    - role: "production supervisor"
+      name: "Neil Hartley"
+      person_id: "84128"
     - role: "production stage manager"
       name: "Richard Blofson"
       person_id: "92533"
@@ -494,6 +503,12 @@ people:
     - role: "company manager"
       name: "Vince McKnight"
       person_id: "107382"
+    - role: "Music Contractor"
+      name: "Morris Stonzek"
+      person_id: "81885"
+    - role: "Production Supervisor"
+      name: "Neil C Hartley"
+      person_id: "84107"
     - role: "Production Stage Manager"
       name: "Richard Blofson"
       person_id: "92533"
@@ -509,6 +524,9 @@ people:
     - role: "Casting"
       name: "Alan Shayne"
       person_id: "1930"
+    - role: "Dance Captain"
+      name: "Kelly Brown"
+      person_id: "63074"
     - role: "General Manager"
       name: "Jack Schlissel"
       person_id: "50635"
@@ -804,20 +822,26 @@ No guest appearances recorded.
 | Assistant Stage Manager | Robert Schear |
 | Casting | Alan Shayne |
 | Company Manager | Gino Giglio, Vince McKnight |
+| Dance Captain | Kelly Brown |
 | General Manager | Jack Schlissel |
 | General Press Representative | Harvey B Sabinson, Lee Solters |
+| Music Contractor | Morris Stonzek |
 | Plays and Casting for David Merrick | Michael Shurtleff |
 | Press Representative | David Powers |
 | Production Stage Manager | Richard Blofson |
+| Production Supervisor | Neil C Hartley |
 | Stage Manager | May Muth |
 | advertising | Fred Golden |
 | assistant stage manager | Robert Schear |
 | casting | Alan Shayne |
 | company manager | Vince McKnight |
+| dance captain | Kelly Brown |
 | general manager | Jack Schlissel |
 | general press representative | Lee Solters |
+| music contractor | Morris Stonzek |
 | press representative | David Powers |
 | production stage manager | Richard Blofson |
+| production supervisor | Neil Hartley |
 | stage manager | May Muth |
 
 ## Orchestra
@@ -830,15 +854,9 @@ No orchestra credits recorded.
 | --- | --- |
 | Based on the novel by | Jerome Weidman |
 | Book | Jerome Weidman |
-| Dance Captain | Kelly Brown |
 | Lyrics | Harold J Rome |
 | Music | Harold J Rome |
-| Music Contractor | Morris Stonzek |
-| Production Supervisor | Neil C Hartley |
-| dance captain | Kelly Brown |
 | dance/incidental arrangements | Peter Howard |
-| music contractor | Morris Stonzek |
-| production supervisor | Neil Hartley |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

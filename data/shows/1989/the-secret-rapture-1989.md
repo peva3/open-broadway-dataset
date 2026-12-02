@@ -245,6 +245,9 @@ people:
     - role: "stage manager"
       name: "Buzz Cohen"
       person_id: "13614"
+    - role: "dialect coach"
+      name: "Elizabeth Himelstein"
+      person_id: "29605"
     - role: "production stage manager"
       name: "Karen Armstrong"
       person_id: "61756"
@@ -275,6 +278,9 @@ people:
     - role: "Casting"
       name: "Nancy Piccione"
       person_id: "83565"
+    - role: "Dialect Coach"
+      name: "Elizabeth Himelstein"
+      person_id: "29605"
     - role: "General Manager"
       name: "Bob MacDonald"
       person_id: "12076"
@@ -530,6 +536,7 @@ No guest appearances recorded.
 | Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Casting | Nancy Piccione, Rosemarie Tichler |
 | Company Manager | Steven H David |
+| Dialect Coach | Elizabeth Himelstein |
 | General Manager | Bob MacDonald |
 | General Press Representative | Richard Kornberg |
 | NYSF Casting | Rosemarie Tichler |
@@ -540,6 +547,7 @@ No guest appearances recorded.
 | advertising | Inc. Serino Coyne |
 | casting | Nancy Piccione |
 | company manager | Steven H David |
+| dialect coach | Elizabeth Himelstein |
 | general press representative | Richard Kornberg |
 | nysf casting | Rosemarie Tichler |
 | nysf general manager | Bob MacDonald |
@@ -554,9 +562,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Dialect Coach | Elizabeth Himelstein |
 | First Performed at | National Theatre |
-| dialect coach | Elizabeth Himelstein |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

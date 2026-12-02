@@ -272,15 +272,30 @@ people:
     - role: "production stage manager"
       name: "Jane Grey"
       person_id: "52593"
+    - role: "voice coach"
+      name: "Kate Wilson"
+      person_id: "62142"
+    - role: "creative consultant"
+      name: "Sarah Stern"
+      person_id: "98810"
     - role: "casting"
       name: "Telsey + Company"
       person_id: "103384"
+    - role: "Technical Supervisor"
+      name: "David Benken"
+      person_id: "21536"
     - role: "Production Stage Manager"
       name: "Jane Grey-Jones"
       person_id: "pbp-janegreyjones"
     - role: "Stage Manager"
       name: "Chris De+Camillis"
       person_id: "17695"
+    - role: "Creative Consultant"
+      name: "Sarah Stern"
+      person_id: "98810"
+    - role: "Voice Coach"
+      name: "Kate Wilson"
+      person_id: "62142"
     - role: "Casting"
       name: "Telsey + Company"
       person_id: "103384"
@@ -314,6 +329,9 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "Production Stage Manager"
       name: "Jane Grey"
       person_id: "52593"
@@ -655,17 +673,23 @@ No music credits recorded.
 | Associate General Manager | Nina Greene |
 | Casting | Telsey + Company, William Cantler, William Cantler CSA |
 | Company Manager | Thom Clay |
+| Creative Consultant | Sarah Stern |
 | Digital Marketing | Alex Diaz, Danielle White, Eden White, Erin Daigle, Jim Glaub, Patrick Mediate, Ryun Hobbs, Serino Coyne, Whitney Creighton |
 | General Manager | Foresight Theatrical, Mark Shacket |
 | General Press Representative | Polk &amp; Co. |
 | Marketing | Serino Coyne |
 | Press Representative | Colgan McNeil, Matt Polk, Polk  Co, Wayne Wolfe |
 | Production Manager | David Benken, Rose Palombo |
+| Production Photographer | Joan Marcus |
 | Production Stage Manager | Jane Grey, Jane Grey-Jones |
 | Stage Manager | Chris De+Camillis |
+| Technical Supervisor | David Benken |
+| Voice Coach | Kate Wilson |
 | casting | Telsey + Company |
+| creative consultant | Sarah Stern |
 | production stage manager | Jane Grey |
 | stage manager | Chris De+Camillis |
+| voice coach | Kate Wilson |
 
 ## Orchestra
 
@@ -676,20 +700,14 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Based on the novel by | Stephen King |
-| Creative Consultant | Sarah Stern |
 | Dialogue Consultant | Bethany Caputo |
 | Original Music | Michael Friedman |
 | Produced in association with | Castle Rock Entertainment |
 | Production Management | David Benken, Rose Palombo |
-| Production Photographer | Joan Marcus |
 | Special Effects | Gregory Meeh |
 | Special Prosthetic Effects | Alan Scott |
-| Technical Supervisor | David Benken |
-| Voice Coach | Kate Wilson |
-| creative consultant | Sarah Stern |
 | original music | Michael Friedman |
 | production management | Devid Benken |
-| voice coach | Kate Wilson |
 
 ## Box Office
 

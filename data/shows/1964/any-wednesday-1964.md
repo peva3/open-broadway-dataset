@@ -241,9 +241,24 @@ people:
     - role: "casting consultant"
       name: "Michael Shurtleff"
       person_id: "79177"
+    - role: "production assistant"
+      name: "Nelle Nugent"
+      person_id: "84247"
     - role: "production stage manager"
       name: "Porter Van Zandt"
       person_id: "90351"
+    - role: "assistant to mr. randolph"
+      name: "Richard Burns"
+      person_id: "92565"
+    - role: "production photographer"
+      name: "Wallace Litwin"
+      person_id: "108837"
+    - role: "Assistant to Mr. Randolph"
+      name: "Richard Burns"
+      person_id: "92565"
+    - role: "Special Assistant to Miss Aldredge"
+      name: "Lohr Wilson"
+      person_id: "pbp-lohrwilson"
     - role: "Production Stage Manager"
       name: "Porter Van Zandt"
       person_id: "90351"
@@ -493,16 +508,21 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Ingram Ash |
+| Assistant to Mr. Randolph | Richard Burns |
 | Casting Consultant | Alan Shayne, Michael Shurtleff |
 | General Manager | Edward H Davis |
 | General Press Representative | Harvey B Sabinson, Lee Solters |
 | Press Representative | Mel Kopp |
 | Production Stage Manager | Porter Van Zandt |
+| Special Assistant to Miss Aldredge | Lohr Wilson |
 | advertising | Ingram Ash |
+| assistant to mr. randolph | Richard Burns |
 | casting consultant | Michael Shurtleff |
 | general manager | Edward H Davis |
 | general press representative | Lee Solters |
 | press representative | Mel Kopp |
+| production assistant | Nelle Nugent |
+| production photographer | Wallace Litwin |
 | production stage manager | Porter Van Zandt |
 
 ## Orchestra
@@ -513,12 +533,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant to Mr. Randolph | Richard Burns |
 | Photographer | Wallace Litwin |
-| Special Assistant to Miss Aldredge | Lohr Wilson |
-| assistant to mr. randolph | Richard Burns |
-| production assistant | Nelle Nugent |
-| production photographer | Wallace Litwin |
 | theatre owner / operator | J J Shubert |
 
 ## Box Office

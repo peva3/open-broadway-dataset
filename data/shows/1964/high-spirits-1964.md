@@ -636,6 +636,12 @@ people:
       name: "Lester Osterman"
       person_id: "66856"
   crew:
+    - role: "dance captain"
+      name: "Anne Wallace"
+      person_id: "5939"
+    - role: "music copyist supervisor"
+      name: "Bert Clayton Williams"
+      person_id: "9832"
     - role: "stage manager"
       name: "Bruce Laffey"
       person_id: "13201"
@@ -645,6 +651,12 @@ people:
     - role: "assistant stage manager"
       name: "George Spelvin"
       person_id: "39424"
+    - role: "vocal coach"
+      name: "Hugh Martin"
+      person_id: "47705"
+    - role: "assistant to mr. fletcher"
+      name: "Irving Miller"
+      person_id: "48784"
     - role: "production manager"
       name: "Jose Véga"
       person_id: "59334"
@@ -660,6 +672,21 @@ people:
     - role: "casting"
       name: "Nicholas Gray"
       person_id: "84568"
+    - role: "orchestra personnel manager"
+      name: "Sol Gusikoff"
+      person_id: "100468"
+    - role: "Orchestra Personnel Manager"
+      name: "Sol Gusikoff"
+      person_id: "100468"
+    - role: "Music Copyist Supervisor"
+      name: "Bert Clayton Williams"
+      person_id: "9832"
+    - role: "Vocal Coach"
+      name: "Hugh Martin"
+      person_id: "47705"
+    - role: "Vocal Coach"
+      name: "Timothy Gray"
+      person_id: "105059"
     - role: "Production Manager"
       name: "Jose Véga"
       person_id: "59334"
@@ -672,6 +699,9 @@ people:
     - role: "Casting"
       name: "Nicholas Gray"
       person_id: "84568"
+    - role: "Dance Captain"
+      name: "Anne Wallace"
+      person_id: "5939"
     - role: "General Press Representative"
       name: "Harvey B Sabinson"
       person_id: "44551"
@@ -1083,21 +1113,30 @@ No guest appearances recorded.
 | Assistant Stage Manager | George Spelvin |
 | Associate Stage Manager | Bruce Laffey |
 | Casting | Nicholas Gray |
+| Dance Captain | Anne Wallace |
 | General Manager | Richard Horner |
 | General Manager of Alvin Theatre | Richard Horner |
 | General Press Representative | Harvey B Sabinson, Lee Solters |
+| Music Copyist Supervisor | Bert Clayton Williams |
+| Orchestra Personnel Manager | Sol Gusikoff |
 | Press Representative | Leo Stern |
 | Production Manager | Jose Véga |
 | Production Stage Manager | Frank Gero |
 | Stage Manager | Bruce Laffey, Frank Gero |
+| Vocal Coach | Hugh Martin, Timothy Gray |
 | advertising | Lawrence Weiner And Associates |
 | assistant stage manager | George Spelvin |
+| assistant to mr. fletcher | Irving Miller |
 | casting | Nicholas Gray |
+| dance captain | Anne Wallace |
 | general press representative | Lee Solters |
+| music copyist supervisor | Bert Clayton Williams |
+| orchestra personnel manager | Sol Gusikoff |
 | press representative | Leo Stern |
 | production manager | Jose Véga |
 | production stage manager | Frank Gero |
 | stage manager | Bruce Laffey |
+| vocal coach | Hugh Martin |
 
 ## Orchestra
 
@@ -1110,20 +1149,11 @@ No orchestra credits recorded.
 | Additional Direction | Gower Champion |
 | Based upon <i>Blithe Spirit</i> by | Noel Coward |
 | Book | Hugh Martin, Timothy Gray |
-| Dance Captain | Anne Wallace |
 | Flying Supervisor | Fred Gallo |
 | Lyrics | Hugh Martin, Timothy Gray |
 | Miss Grimes' Costume | Valentina |
 | Music | Hugh Martin, Timothy Gray |
-| Music Copyist Supervisor | Bert Clayton Williams |
-| Orchestra Personnel Manager | Sol Gusikoff |
-| Vocal Coach | Hugh Martin, Timothy Gray |
 | Vocal Direction and Arrangements | Hugh Martin, Timothy Gray |
-| assistant to mr. fletcher | Irving Miller |
-| dance captain | Anne Wallace |
-| music copyist supervisor | Bert Clayton Williams |
-| orchestra personnel manager | Sol Gusikoff |
-| vocal coach | Hugh Martin |
 
 ## Box Office
 

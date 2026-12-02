@@ -587,6 +587,10 @@ people:
       name: "Jeff Richmond"
       person_id: "54217"
     - department: "music"
+      role: "additional music arrangements"
+      name: "Jeff Richmond"
+      person_id: "54217"
+    - department: "music"
       role: "orchestrations"
       name: "John Clancy"
       person_id: "57126"
@@ -945,12 +949,21 @@ people:
     - role: "general manager"
       name: "Thompson Turner Productions"
       person_id: "104838"
+    - role: "Abelton Live/Max Systems Programmer"
+      name: "Christopher D. Petti"
+      person_id: "pbp-christopherdpetti"
     - role: "Casting"
       name: "Telsey + Company"
       person_id: "103384"
     - role: "Casting"
       name: "Bethany Knox"
       person_id: "10359"
+    - role: "Dance Captain"
+      name: "Brendon Stimson"
+      person_id: "12746"
+    - role: "Assistant Dance Captain"
+      name: "Becca Petersen"
+      person_id: "8965"
     - role: "Production Stage Manager"
       name: "Holly R. Coombs"
       person_id: "pbp-hollyrcoombs"
@@ -960,6 +973,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Lauren Juengel"
       person_id: "pbp-laurenjuengel"
+    - role: "Fight Captain"
+      name: "Chris Medlin"
+      person_id: "17739"
     - role: "Company Manager"
       name: "Adam Jackson"
       person_id: "789"
@@ -984,6 +1000,21 @@ people:
     - role: "Digital Marketing"
       name: "Situation Interactive"
       person_id: "100362"
+    - role: "Production Photographer"
+      name: "Mary Ellen Matthews"
+      person_id: "pbp-maryellenmatthews"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
+    - role: "Dance Captain"
+      name: "Becca Petersen"
+      person_id: "8965"
+    - role: "Assistant Dance Captain"
+      name: "Iain Young"
+      person_id: "47890"
+    - role: "Fight Captain"
+      name: "Iain Young"
+      person_id: "47890"
     - role: "Stage Manager"
       name: "Lauren Juengel"
       person_id: "pbp-laurenjuengel"
@@ -2564,6 +2595,7 @@ No guest appearances recorded.
 | Orchestrations | John Clancy |
 | Vocal Arrangements | Jeff Richmond, Mary Mitchell Campbell, Natalie Tenenbaum |
 | Vocal arrangements by | Jeff Richmond, Mary Mitchell Campbell, Natalie Tenenbaum |
+| additional music arrangements | Jeff Richmond |
 | composer | Jeff Richmond |
 | lyricist | Nell Benjamin |
 | music director | Mary Mitchell Campbell |
@@ -2637,18 +2669,23 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Abelton Live/Max Systems Programmer | Christopher D. Petti |
 | Advertising | SPOTCo, Inc. |
 | Advertising & Marketing | SpotCo |
+| Assistant Dance Captain | Becca Petersen, Iain Young |
 | Assistant Stage Manager | Lauren Juengel, Samantha Preiss |
 | Associate Company Manager | Alexa Bishop, Brittany Weber |
 | Casting | Bethany Knox, Bethany Knox C.S.A., Telsey + Company |
 | Company Manager | Adam Jackson, Brittany Weber, Daniel Hoyos |
+| Dance Captain | Becca Petersen, Brendon Stimson |
 | Digital Marketing | Situation Interactive |
+| Fight Captain | Chris Medlin, Iain Young |
 | General Manager | Adam J Miller, Rebecca Habel, Thompson Turner Productions |
 | General Press Representative | Aperture Public Relations |
 | Marketing | SPOTCo, Inc. |
 | Press Representative | Boneau  Bryan Brown, Chris Boneau, Heath Schwartz, Michelle Farabaugh |
 | Production Manager | Aurora Productions |
+| Production Photographer | Joan Marcus, Mary Ellen Matthews |
 | Production Stage Manager | Holly Coombs, Holly R. Coombs |
 | Stage Manager | Lauren Juengel, McKenzie Murphy |
 | casting | Bethany Knox C.S.A. |
@@ -2673,14 +2710,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Abelton Live/Max Systems Programmer | Christopher D. Petti |
-| Assistant Dance Captain | Becca Petersen, Iain Young |
 | Based on the film Mean Girls | Paramount Pictures Corporation |
 | Book | Tina Fey |
 | Co-Video Design | Adam Young, Finn Ross |
-| Dance Captain | Becca Petersen, Brendon Stimson |
 | Electronic Music Design | Billy Jay Stein, Hiro Iida, Strange Cranium |
-| Fight Captain | Chris Medlin, Iain Young |
 | General Management | Adam J Miller, Rebecca Habel, Thompson Turner Productions |
 | Key 1 | Natalie Tenenbaum |
 | Key 2 | Elizabeth Doran, Meg Zervoulis |
@@ -2691,10 +2724,8 @@ No guest appearances recorded.
 | Music Copying | Alden Terry, Emily Grishman, Emily Grishman Music Preparation |
 | Music Direction | Mary Mitchell Campbell |
 | Production Management | Aurora Productions |
-| Production Photographer | Joan Marcus, Mary Ellen Matthews |
 | Reed 1 | Steven Kenyon |
 | Reed 2 | Jack Bashkow, Neil Johnson |
-| additional music arrangements | Jeff Richmond |
 | music coordinator | Howard Joines |
 
 ## Box Office

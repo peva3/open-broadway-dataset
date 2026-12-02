@@ -795,6 +795,9 @@ people:
       name: "Harold Prince"
       person_id: "43400"
   crew:
+    - role: "dance captain"
+      name: "Bonnie Walker"
+      person_id: "12453"
     - role: "general manager"
       name: "Carl Fisher"
       person_id: "14270"
@@ -819,6 +822,9 @@ people:
     - role: "company manager"
       name: "Warren O'Hara"
       person_id: "109539"
+    - role: "assistant to miss. rosenthal"
+      name: "William H Batchelder"
+      person_id: "110724"
     - role: "Production Stage Manager"
       name: "Ruth Mitchell"
       person_id: "97326"
@@ -837,6 +843,9 @@ people:
     - role: "Casting"
       name: "Shirley Rich"
       person_id: "99948"
+    - role: "Dance Captain"
+      name: "Bruce Becker"
+      person_id: "13125"
     - role: "General Manager"
       name: "Carl Fisher"
       person_id: "14270"
@@ -855,6 +864,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "Edwin Aldridge"
       person_id: "28422"
+    - role: "Dance Captain"
+      name: "Steven Boockvor"
+      person_id: "101628"
+    - role: "Dance Captain"
+      name: "Bonnie Walker"
+      person_id: "12453"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1371,6 +1386,7 @@ No guest appearances recorded.
 | Assistant Stage Manager | Edwin Aldridge, Nicholas Rinaldi, Tom Stone |
 | Casting | Shirley Rich |
 | Company Manager | Warren O'Hara |
+| Dance Captain | Bonnie Walker, Bruce Becker, Steven Boockvor |
 | General Manager | Carl Fisher |
 | Press Representative | Ellen Levene, Mary Bryant |
 | Production Stage Manager | Ruth Mitchell |
@@ -1378,8 +1394,10 @@ No guest appearances recorded.
 | advertising | Ingram Ash |
 | assistant press representative | Leslie Coven |
 | assistant stage manager | Tom Stone |
+| assistant to miss. rosenthal | William H Batchelder |
 | casting | Shirley Rich |
 | company manager | Warren O'Hara |
+| dance captain | Bonnie Walker |
 | general manager | Carl Fisher |
 | press representative | David Rothenberg |
 | stage manager | James Bronson |
@@ -1396,13 +1414,10 @@ No orchestra credits recorded.
 | Based on the play "I Am a Camera" by | John Van+Druten |
 | Book | Joe Masteroff |
 | Dance Arrangements | David Baker |
-| Dance Captain | Bonnie Walker, Bruce Becker, Steven Boockvor |
 | Kit Kat Band | Janice Mink, Maryann Burns, Nancy Powers, Viola Smith |
 | Lyrics | Fred Ebb |
 | Music | John Kander |
 | Produced in association with | Ruth Mitchell |
-| assistant to miss. rosenthal | William H Batchelder |
-| dance captain | Bonnie Walker |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

@@ -303,6 +303,12 @@ people:
     - role: "U.S. Casting"
       name: "Alexandre Bleau"
       person_id: "pbp-alexandrebleau"
+    - role: "Dance Captain"
+      name: "Ed White"
+      person_id: "pbp-edwhite"
+    - role: "Fight Captain"
+      name: "Ed White"
+      person_id: "pbp-edwhite"
     - role: "U.K. Production Manager"
       name: "Lloyd Thomas"
       person_id: "pbp-lloydthomas"
@@ -327,6 +333,9 @@ people:
     - role: "Advertising/Marketing/Digital"
       name: "AKA"
       person_id: "pbp-aka"
+    - role: "Production Photographer"
+      name: "Andy Henderson"
+      person_id: "pbp-andyhenderson"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -513,7 +522,10 @@ No guest appearances recorded.
 | Assistant Company Manager | Danielle Kaigler |
 | Casting | Stuart Burt |
 | Company Manager | Tyler Siems |
+| Dance Captain | Ed White |
+| Fight Captain | Ed White |
 | General Manager | Jeff Klein |
+| Production Photographer | Andy Henderson |
 | Production Props | Matthew Frew |
 | Production Stage Manager | Johnny Milani |
 | Stage Manager | Veronica Lee |
@@ -528,11 +540,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Dance Captain | Ed White |
-| Fight Captain | Ed White |
 | General Management | 101 Productions, Ltd. |
 | Production Management | Hudson Theatrical Associates |
-| Production Photographer | Andy Henderson |
 | Public Relations | Aaron Meier, Briana Sanchez, DKC/O&amp;M, Elda Kahssay, Rick Miramontez |
 | Public Relations for The Jamie Lloyd Company | Freya Cowdry |
 | U.K. Intimacy Coordinator | Ingrid Mackinnon |

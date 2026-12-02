@@ -277,6 +277,9 @@ people:
     - role: "stage manager"
       name: "James Gelb"
       person_id: "51555"
+    - role: "assistant to mr. clurman"
+      name: "Lewis Allen"
+      person_id: "66985"
     - role: "associate press representative"
       name: "Martin Shwartz"
       person_id: "75364"
@@ -289,6 +292,12 @@ people:
     - role: "company manager"
       name: "Thomas Bodkin"
       person_id: "104362"
+    - role: "production associate"
+      name: "Virginia Bolen"
+      person_id: "107802"
+    - role: "Production Associate"
+      name: "Virginia Bolen"
+      person_id: "107802"
     - role: "Stage Manager"
       name: "James S Gelb"
       person_id: "52116"
@@ -542,13 +551,16 @@ No music credits recorded.
 | Company Manager | Thomas Bodkin, Thomas V Bodkin |
 | General Manager | Oscar E Olesen |
 | Press Representative | Barry Hyams |
+| Production Associate | Virginia Bolen |
 | Stage Manager | James Gelb, James S Gelb |
 | assistant stage manager | Howard H Fischer |
+| assistant to mr. clurman | Lewis Allen |
 | associate press representative | Martin Shwartz |
 | casting | Terry Fay |
 | company manager | Thomas Bodkin |
 | general manager | Oscar E Olesen |
 | press representative | Barry Hyams |
+| production associate | Virginia Bolen |
 | stage manager | James Gelb |
 
 ## Orchestra
@@ -559,10 +571,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Production Associate | Virginia Bolen |
 | Speech Consultant | Dr. Simon R. Mitchneck |
-| assistant to mr. clurman | Lewis Allen |
-| production associate | Virginia Bolen |
 | speech consultant | Simon Mitchneck |
 | theatre owner / operator | Al Hayman |
 

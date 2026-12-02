@@ -458,6 +458,14 @@ people:
       role: "Costume Design"
       name: "Augustin Lazo"
       person_id: "7715"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Julio Castellanos"
+      person_id: "61316"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Augustin Lazo"
+      person_id: "7715"
   producers:
     - role: "Producer"
       name: "Republic of Mexico"
@@ -637,7 +645,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Augustin Lazo |
+| Costume Designer | Augustin Lazo |
 | Scenic Design | Julio Castellanos |
+| Scenic Designer | Julio Castellanos |
 | costume designer | Augustin Lazo |
 | scenic designer | Julio Castellanos |
 
@@ -692,3 +702,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/mexicana-12447): opening-night credits, orchestra and understudies.

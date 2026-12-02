@@ -339,8 +339,20 @@ people:
       role: "composer"
       name: "Paul Bowles"
       person_id: "87470"
+    - department: "music"
+      role: "Composer"
+      name: "Paul Bowles"
+      person_id: "87470"
+    - department: "music"
+      role: "Lyricist"
+      name: "Paul Bowles"
+      person_id: "87470"
     - department: "writing"
       role: "bookwriter"
+      name: "Philip Barry"
+      person_id: "89661"
+    - department: "writing"
+      role: "Book Writer"
       name: "Philip Barry"
       person_id: "89661"
     - department: "direction"
@@ -386,7 +398,16 @@ people:
     - role: "Producer"
       name: "The Theatre Guild"
       person_id: "pbp-thetheatreguild"
-  crew: []
+  crew:
+    - role: "production supervisor"
+      name: "Lawrence Langner"
+      person_id: "65337"
+    - role: "Production Supervisor"
+      name: "Lawrence Langner"
+      person_id: "65337"
+    - role: "Production Supervisor"
+      name: "Theresa Helburn"
+      person_id: "104241"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -430,7 +451,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -534,6 +554,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Paul Bowles |
+| Lyricist | Paul Bowles |
 | composer | Paul Bowles |
 
 ## Direction and Choreography
@@ -564,7 +586,10 @@ No guest appearances recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Supervisor | Lawrence Langner, Theresa Helburn |
+| production supervisor | Lawrence Langner |
 
 ## Orchestra
 
@@ -577,8 +602,6 @@ No orchestra credits recorded.
 | Book | Philip Barry |
 | Lyrics | Paul Bowles |
 | Music | Paul Bowles |
-| Production Supervisor | Lawrence Langner, Theresa Helburn |
-| production supervisor | Lawrence Langner |
 
 ## Box Office
 
@@ -601,7 +624,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
@@ -613,3 +635,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/liberty-jones-1075): opening-night credits, orchestra and understudies.

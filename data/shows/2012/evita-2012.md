@@ -834,6 +834,12 @@ people:
     - role: "general manager"
       name: "Joe Christopher"
       person_id: "56272"
+    - role: "Synthesizer Programmer"
+      name: "Stuart Andrews"
+      person_id: "101804"
+    - role: "Music Copyist"
+      name: "Rob Meffe"
+      person_id: "pbp-robmeffe"
     - role: "Production Stage Manager"
       name: "Michael J Passaro"
       person_id: "78797"
@@ -843,9 +849,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Jim Athens"
       person_id: "pbp-jimathens"
+    - role: "Technical Supervisor"
+      name: "Christopher C Smith"
+      person_id: "18031"
     - role: "Casting"
       name: "Telsey + Company"
       person_id: "103384"
+    - role: "Dance Captain"
+      name: "Jennie Ford"
+      person_id: "54457"
+    - role: "Assistant Dance Captain"
+      name: "Matt Wall"
+      person_id: "76639"
     - role: "Company Manager"
       name: "Nathan Gehan"
       person_id: "83920"
@@ -876,6 +891,9 @@ people:
     - role: "Website & Online Marketing"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Production Photographer"
+      name: "Richard Termine"
+      person_id: "93191"
     - role: "Company Manager"
       name: "Kate Egan"
       person_id: "pbp-kateegan"
@@ -1817,17 +1835,23 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | SPOTCo, Inc., SpotCo |
 | Assistant Company Manager | Lee Poulin |
+| Assistant Dance Captain | Matt Wall |
 | Assistant Stage Manager | Jim Athens |
 | Associate Company Manager | Kate Egan |
 | Casting | Telsey + Company |
 | Company Manager | Kate Egan, Nathan Gehan |
+| Dance Captain | Jennie Ford |
 | General Manager | Bespoke Theatricals |
 | General Press Representative | The Hartman Group |
 | Marketing | Anne Rippey, Type A Marketing |
 | Marketing Services | Anne Rippey, Type A Marketing |
+| Music Copyist | Rob Meffe |
 | Press Representative | Leslie Papa, Michael Hartman, The Hartman Group, Whitney Holden Gore |
+| Production Photographer | Richard Termine |
 | Production Stage Manager | Michael J Passaro |
 | Stage Manager | Pat Sosnow |
+| Synthesizer Programmer | Stuart Andrews |
+| Technical Supervisor | Christopher C Smith |
 | Website & Online Marketing | SPOTCo, Inc., SpotCo |
 | general manager | Joe Christopher |
 
@@ -1854,21 +1878,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Dance Captain | Matt Wall |
 | Book | Tim Rice |
 | Dance Arrangements | David Chase |
-| Dance Captain | Jennie Ford |
 | General Management | Bespoke Theatricals |
 | Licensor | LW Entertainment |
 | Lyrics | Tim Rice |
 | Music | Andrew Lloyd+Webber |
 | Music Coordinator | David Lai |
-| Music Copyist | Rob Meffe |
 | Originally Produced by | André Ptaszynski |
 | Originally Produced by André Ptaszynski for | LW Entertainment |
-| Production Photographer | Richard Termine |
-| Synthesizer Programmer | Stuart Andrews |
-| Technical Supervisor | Christopher C Smith |
 
 ## Box Office
 

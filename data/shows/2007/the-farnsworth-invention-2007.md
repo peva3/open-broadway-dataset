@@ -348,9 +348,17 @@ people:
       name: "Andrew Lippa"
       person_id: "4749"
     - department: "writing"
+      role: "production dramaturg"
+      name: "Adam Greenfield"
+      person_id: "781"
+    - department: "writing"
       role: "Playwright"
       name: "Aaron Sorkin"
       person_id: "503"
+    - department: "writing"
+      role: "Production Dramaturg"
+      name: "Adam Greenfield"
+      person_id: "781"
     - department: "direction"
       role: "assistant director"
       name: "Daisy Walker"
@@ -529,6 +537,9 @@ people:
       name: "The Pelican Group"
       person_id: "pbp-thepelicangroup"
   crew:
+    - role: "production assistant"
+      name: "Alissa Zulvergold"
+      person_id: "3618"
     - role: "press representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
@@ -550,9 +561,15 @@ people:
     - role: "company manager"
       name: "Jennifer Hindman Kemp"
       person_id: "54541"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "stage manager"
       name: "Kelly Martindale"
       person_id: "63094"
+    - role: "technical supervisor"
+      name: "Peter Fulbright"
+      person_id: "89162"
     - role: "advertising"
       name: "Inc. Serino Coyne"
       person_id: "99323"
@@ -562,6 +579,9 @@ people:
     - role: "assistant stage manager"
       name: "Stephanie Atlan"
       person_id: "101116"
+    - role: "dialect coach"
+      name: "Stephen Gabis"
+      person_id: "101270"
     - role: "casting (east coast)"
       name: "Tara Rubin Casting"
       person_id: "103089"
@@ -574,6 +594,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "Stephanie Atlan"
       person_id: "101116"
+    - role: "Technical Supervisor"
+      name: "Peter Fulbright"
+      person_id: "89162"
+    - role: "Technical Supervisor"
+      name: "Tech Production Services, Inc."
+      person_id: "pbp-techproductionservicesinc"
     - role: "East Coast Casting"
       name: "The TRC Company"
       person_id: "pbp-thetrccompany"
@@ -583,6 +609,9 @@ people:
     - role: "West Coast Casting"
       name: "Sherry Thomas"
       person_id: "99837"
+    - role: "Dialect Coach"
+      name: "Stephen Gabis"
+      person_id: "101270"
     - role: "General Manager"
       name: "Dodger Management Group"
       person_id: "23691"
@@ -613,6 +642,9 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Promotions"
+      name: "HHC Marketing"
+      person_id: "pbp-hhcmarketing"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -965,13 +997,16 @@ No guest appearances recorded.
 | Assistant Stage Manager | Stephanie Atlan |
 | Associate General Manager | Jennifer F Vaughan |
 | Company Manager | Jennifer Hindman Kemp |
+| Dialect Coach | Stephen Gabis |
 | East Coast Casting | The TRC Company |
 | General Manager | Dodger Management Group |
 | General Press Representative | Aperture Public Relations |
 | Marketing | Dodger Marketing |
 | Press Representative | Adrian Bryan Brown, Heath Schwartz, Susanne Tighe |
 | Production Stage Manager | Frank Hartenstein |
+| Promotions | HHC Marketing |
 | Stage Manager | Kelly A Martindale |
+| Technical Supervisor | Peter Fulbright, Tech Production Services, Inc. |
 | West Coast Casting | Sharon Bialy, Sherry Thomas |
 | advertising | Inc. Serino Coyne |
 | assistant general manager | Dean A Carpenter |
@@ -980,11 +1015,15 @@ No guest appearances recorded.
 | casting (east coast) | Tara Rubin Casting |
 | casting (west coast) | Sherry Thomas |
 | company manager | Jennifer Hindman Kemp |
+| dialect coach | Stephen Gabis |
 | general manager | Dodger Management Group |
 | marketing | Dodger Marketing |
 | press representative | Boneau  Bryan Brown |
+| production assistant | Alissa Zulvergold |
+| production photographer | Joan Marcus |
 | production stage manager | Frank Hartenstein |
 | stage manager | Kelly Martindale |
+| technical supervisor | Peter Fulbright |
 
 ## Orchestra
 
@@ -994,21 +1033,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Dialect Coach | Stephen Gabis |
 | Fight Direction | Steve Rankin |
 | Movement | Lisa Shriver |
 | Music | Andrew Lippa |
 | Originally presented in the "Page to Stage" Program | LaJolla Playhouse |
 | Photographer | Joan Marcus |
-| Production Dramaturg | Adam Greenfield |
-| Promotions | HHC Marketing |
-| Technical Supervisor | Peter Fulbright, Tech Production Services, Inc. |
-| dialect coach | Stephen Gabis |
 | movement and protocol | Lisa Shriver |
-| production assistant | Alissa Zulvergold |
-| production dramaturg | Adam Greenfield |
-| production photographer | Joan Marcus |
-| technical supervisor | Peter Fulbright |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

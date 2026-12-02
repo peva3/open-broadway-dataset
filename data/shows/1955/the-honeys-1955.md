@@ -101,6 +101,14 @@ people:
       role: "Costume Design"
       name: "Motley"
       person_id: "pbp-motley"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Motley"
+      person_id: "pbp-motley"
   producers:
     - role: "producer"
       name: "Cheryl Crawford"
@@ -118,6 +126,9 @@ people:
     - role: "assistant stage manager"
       name: "Douglas McLean"
       person_id: "25713"
+    - role: "production assistant"
+      name: "Geoffrey Barr"
+      person_id: "38179"
     - role: "stage manager"
       name: "Paul A Foley"
       person_id: "87405"
@@ -133,6 +144,15 @@ people:
     - role: "Press Representative"
       name: "Ben Washer"
       person_id: "9332"
+    - role: "Company Manager"
+      name: "Ben Boyar"
+      person_id: "9147"
+    - role: "Stage Manager"
+      name: "Paul A Foley"
+      person_id: "87405"
+    - role: "Assistant Stage Manager"
+      name: "Douglas McLean"
+      person_id: "25713"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -282,7 +302,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Motley |
+| Costume Designer | Motley |
 | Scenic Design | Ben Edwards |
+| Scenic Designer | Ben Edwards |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Ben Edwards |
 
@@ -297,13 +319,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Ben A Boyer |
+| Assistant Stage Manager | Douglas McLean |
+| Company Manager | Ben A Boyer, Ben Boyar |
 | General Manager | Samuel H Schwartz |
 | Press Representative | Ben Washer |
+| Stage Manager | Paul A Foley |
 | assistant stage manager | Douglas McLean |
 | company manager | Ben A Boyer |
 | general manager | Samuel H Schwartz |
 | press representative | Ben Washer |
+| production assistant | Geoffrey Barr |
 | stage manager | Paul A Foley |
 
 ## Orchestra
@@ -314,7 +339,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| production assistant | Geoffrey Barr |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office
@@ -355,4 +379,5 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Honeys (play)](https://en.wikipedia.org/wiki/The_Honeys_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-honeys-2516): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

@@ -572,6 +572,9 @@ people:
     - role: "company manager"
       name: "Cathy Kwon"
       person_id: "15521"
+    - role: "Synth Programmer"
+      name: "James Harp"
+      person_id: "pbp-jamesharp"
     - role: "Casting"
       name: "Jim Carnahan"
       person_id: "55454"
@@ -581,6 +584,12 @@ people:
     - role: "Casting"
       name: "Stephen Kopel"
       person_id: "101315"
+    - role: "Dance Captain"
+      name: "Barry Busby"
+      person_id: "8515"
+    - role: "Assistant Dance Captain"
+      name: "Amy Van Norstrand"
+      person_id: "4446"
     - role: "Production Stage Manager"
       name: "Michael J Passaro"
       person_id: "78797"
@@ -593,6 +602,9 @@ people:
     - role: "Production Props"
       name: "Julie Sandy"
       person_id: "pbp-juliesandy"
+    - role: "Fight Captain"
+      name: "Victor J. Wisehart"
+      person_id: "pbp-victorjwisehart"
     - role: "Company Manager"
       name: "Cathy Kwon"
       person_id: "15521"
@@ -636,6 +648,10 @@ people:
       name: "Situation Interactive"
       person_id: "100362"
   orchestra:
+    - instrument: "Musician"
+      performer: "Danny Rutigliano"
+      person_id: "21201"
+      chair: null
     - instrument: "Keyboards"
       performer: "Justin Hornback"
       person_id: "pbp-justinhornback"
@@ -1240,9 +1256,12 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | SPOTCo, Inc. |
+| Assistant Dance Captain | Amy Van Norstrand |
 | Assistant Stage Manager | Kate Dial |
 | Casting | Carrie Gardner, Carrie Gardner C.S.A., Jim Carnahan, Jim Carnahan C.S.A., Stephen Kopel, Stephen Kopel C.S.A. |
 | Company Manager | Cathy Kwon |
+| Dance Captain | Barry Busby |
+| Fight Captain | Victor J. Wisehart |
 | General Manager, Roundabout Theatre Company | Sydney Beers |
 | General Press Representative | Polk &amp; Co. |
 | Interactive Marketing | Situation Interactive |
@@ -1251,6 +1270,7 @@ No guest appearances recorded.
 | Production Props | Julie Sandy |
 | Production Stage Manager | Michael J Passaro |
 | Stage Manager | Pat Sosnow |
+| Synth Programmer | James Harp |
 | company manager | Cathy Kwon |
 
 ## Orchestra
@@ -1260,6 +1280,7 @@ No guest appearances recorded.
 | Acoustic Bass | Ray Kilday, Raymond Kilday |
 | Drums | Rich Rosenzweig |
 | Keyboards | Brett Rowe, Justin Hornback |
+| Musician | Danny Rutigliano |
 | Percussion | Ed Shea |
 | Reeds | Dave Noland, David Noland, Jonathan Levine, Ron Janelli, Ronald Jannelli, Tom Murray |
 | Trombones | Dan Levine, Joe Barati |
@@ -1269,14 +1290,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Dance Captain | Amy Van Norstrand |
 | Book | Chad Hodge, Gordon Greenberg |
 | Charlie Winslow | Morgan Gao |
 | Chief Administrative Officer, Roundabout Theatre Company | Steve Dow |
-| Dance Captain | Barry Busby |
 | Danny | Lee Wilkof |
 | Ensemble | Amanda Rose, Amy Van Norstrand, Borris York, Catherine Ricafort, Darien Crago, Drew Redington, Jonalyn Saxer, Kevin Worley, Malik Akil, Matt Meigs, Paige Williams, Samantha Sturm, Shina Ann Morris, Travis Ward Osborne, Victor J. Wisehart, Will Burton |
-| Fight Captain | Victor J. Wisehart |
 | Fight Consultant | Christian Kelly Sordelet |
 | Jim Hardy | Bryce Pinkham |
 | Lila Dixon | Megan Sikora |
@@ -1288,12 +1306,10 @@ No guest appearances recorded.
 | Music Copying | JoAnn Kane Music Service, Mark Graham, Russell Bartmus |
 | Music Direction | Andy Einhorn |
 | Music Supervision | Andy Einhorn |
-| Musician | Danny Rutigliano |
 | Produced in association with | Universal Theatrical Group |
 | Production Management | Aurora Productions |
 | Set Design | Anna Louizos |
 | Sound | Keith Caggiano |
-| Synth Programmer | James Harp |
 | Ted Hanover | Corbin Bleu |
 | Vocal & Dance Arrangements | Sam Davis |
 | book | Chad Hodge |

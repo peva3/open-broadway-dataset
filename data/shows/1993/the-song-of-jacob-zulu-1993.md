@@ -511,9 +511,15 @@ people:
     - role: "stage manager"
       name: "Alden Vasquez"
       person_id: "2363"
+    - role: "production supervisor"
+      name: "Aurora Productions"
+      person_id: "7773"
     - role: "general press representative"
       name: "David Rothenberg Associates"
       person_id: "22221"
+    - role: "dialect coach"
+      name: "Gillian Lane Plescia"
+      person_id: "40559"
     - role: "production stage manager"
       name: "Malcolm Ewen"
       person_id: "71758"
@@ -526,6 +532,9 @@ people:
     - role: "advertising"
       name: "Inc. Serino Coyne"
       person_id: "99323"
+    - role: "Production Supervisor"
+      name: "Aurora Productions"
+      person_id: "7773"
     - role: "Production Stage Manager"
       name: "Malcolm Ewen"
       person_id: "71758"
@@ -535,6 +544,9 @@ people:
     - role: "Stage Manager"
       name: "Femi Sarah Heggie"
       person_id: "pbp-femisarahheggie"
+    - role: "Dialect Coach"
+      name: "Gillian Lane Plescia"
+      person_id: "40559"
     - role: "General Manager"
       name: "Albert Poland"
       person_id: "2197"
@@ -944,16 +956,20 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Company Manager | Mitchell Weiss |
+| Dialect Coach | Gillian Lane Plescia |
 | General Manager | Albert Poland |
 | General Press Representative | David P Rothenberg, David Rothenberg Associates |
 | Marketing Consultant | Margery Singer |
 | Production Stage Manager | Malcolm Ewen |
+| Production Supervisor | Aurora Productions |
 | Stage Manager | Alden Vasquez, Femi Sarah Heggie |
 | advertising | Inc. Serino Coyne |
 | company manager | Mitchell Weiss |
+| dialect coach | Gillian Lane Plescia |
 | general press representative | David Rothenberg Associates |
 | marketing consultant | Margery Singer |
 | production stage manager | Malcolm Ewen |
+| production supervisor | Aurora Productions |
 | stage manager | Alden Vasquez |
 
 ## Orchestra
@@ -964,14 +980,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Dialect Coach | Gillian Lane Plescia |
 | Lyrics | Ladysmith Black Mambazo, Tug Yourgrau |
 | Music | Ladysmith Black Mambazo |
 | Produced in Association with | Maurice Rosenfield |
-| Production Supervisor | Aurora Productions |
-| dialect coach | Gillian Lane Plescia |
 | play | Tug Yourgrau |
-| production supervisor | Aurora Productions |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

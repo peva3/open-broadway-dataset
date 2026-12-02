@@ -253,12 +253,18 @@ people:
     - role: "casting"
       name: "McCorkleCole Casting"
       person_id: "77910"
+    - role: "technical supervisor"
+      name: "Sam Gossard"
+      person_id: "98090"
     - role: "Production Stage Manager"
       name: "Kathy J Faul"
       person_id: "62721"
     - role: "Assistant Stage Manager"
       name: "Bill McComb"
       person_id: "11202"
+    - role: "Technical Supervisor"
+      name: "Sam Gossard"
+      person_id: "98090"
     - role: "Casting"
       name: "McCorkleCole Casting"
       person_id: "77910"
@@ -668,12 +674,14 @@ No guest appearances recorded.
 | General Press Representative | Aperture Public Relations, Boneau  Bryan Brown |
 | Production Stage Manager | Kathy J Faul |
 | Roundabout General Manager | Ellen Richard |
+| Technical Supervisor | Sam Gossard |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Bill McComb |
 | casting | McCorkleCole Casting |
 | general press representative | Boneau  Bryan Brown |
 | production stage manager | Kathy J Faul |
 | roundabout general manager | Ellen Richard |
+| technical supervisor | Sam Gossard |
 
 ## Orchestra
 
@@ -685,9 +693,7 @@ No orchestra credits recorded.
 | --- | --- |
 | Fight Direction | Steve Rankin |
 | Roundabout Artistic Associate | Gloria Muzio |
-| Technical Supervisor | Sam Gossard |
 | roundabout artistic associate | Gloria Muzio |
-| technical supervisor | Sam Gossard |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

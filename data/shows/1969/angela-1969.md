@@ -194,12 +194,18 @@ people:
     - role: "stage manager"
       name: "Howard Fischer"
       person_id: "47406"
+    - role: "assistant to miss greenwood"
+      name: "Hugh Sherrer"
+      person_id: "47731"
     - role: "advertising"
       name: "Ingram Ash"
       person_id: "48294"
     - role: "press representative"
       name: "Mary Bryant"
       person_id: "75633"
+    - role: "assistant to mr. randolph"
+      name: "Tom Scott"
+      person_id: "105604"
     - role: "Production Stage Manager"
       name: "Harry Young"
       person_id: "44530"
@@ -379,6 +385,8 @@ No music credits recorded.
 | Production Stage Manager | Harry Young |
 | Stage Manager | Howard Fischer |
 | advertising | Ingram Ash |
+| assistant to miss greenwood | Hugh Sherrer |
+| assistant to mr. randolph | Tom Scott |
 | company manager | Helen Richards |
 | general manager | Al Goldin |
 | press associate | David Rothenberg |
@@ -392,10 +400,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| assistant to miss greenwood | Hugh Sherrer |
-| assistant to mr. randolph | Tom Scott |
+No other credits credits recorded.
 
 ## Box Office
 

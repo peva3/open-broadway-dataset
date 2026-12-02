@@ -517,6 +517,9 @@ people:
       name: "Nine Stories"
       person_id: "pbp-ninestories"
   crew:
+    - role: "Music Contractor"
+      name: "Antoine Silverman"
+      person_id: "6293"
     - role: "Casting"
       name: "Jim Carnahan"
       person_id: "55454"
@@ -529,10 +532,19 @@ people:
     - role: "Casting"
       name: "Stephen Kopel"
       person_id: "101315"
+    - role: "Dance Captain"
+      name: "Nasia Thomas"
+      person_id: "83702"
+    - role: "Technical Supervisor"
+      name: "Hudson Theatrical Associates"
+      person_id: "47629"
     - role: "Production Stage Manager"
       name: "Pat Sosnow"
       person_id: "86869"
     - role: "Stage Manager"
+      name: "Jereme Kyle Lewis"
+      person_id: "pbp-jeremekylelewis"
+    - role: "Fight Captain"
       name: "Jereme Kyle Lewis"
       person_id: "pbp-jeremekylelewis"
     - role: "Assistant Stage Manager"
@@ -559,6 +571,9 @@ people:
     - role: "Press Representative"
       name: "Chaliece Dillon"
       person_id: "pbp-chaliecedillon"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "General Manager, Roundabout Theatre Company"
       name: "Sydney Beers"
       person_id: "102516"
@@ -1037,11 +1052,16 @@ No guest appearances recorded.
 | Assistant Stage Manager | Jhanaë K-C Bonnick |
 | Casting | Carrie Gardner, Jillian Cimini, Jim Carnahan, Stephen Kopel |
 | Company Manager | Penelope Daulton |
+| Dance Captain | Nasia Thomas |
+| Fight Captain | Jereme Kyle Lewis |
 | General Manager, Roundabout Theatre Company | Sydney Beers |
 | General Press Representative | Polk &amp; Co. |
+| Music Contractor | Antoine Silverman |
 | Press Representative | Alana Karpoff, Chaliece Dillon, Jeffrey Fauver, Jessica Johnson, Matt Polk |
+| Production Photographer | Joan Marcus |
 | Production Stage Manager | Pat Sosnow |
 | Stage Manager | Jereme Kyle Lewis |
+| Technical Supervisor | Hudson Theatrical Associates |
 
 ## Orchestra
 
@@ -1064,17 +1084,12 @@ No guest appearances recorded.
 | --- | --- |
 | Book | Tony Kushner |
 | Chief Administrative Officer, Roundabout Theatre Company | Steve Dow |
-| Dance Captain | Nasia Thomas |
 | Electronic Music Design | Billy Jay Stein, Hiro Iida |
-| Fight Captain | Jereme Kyle Lewis |
 | Lyrics | Tony Kushner |
 | Music | Jeanine Tesori |
-| Music Contractor | Antoine Silverman |
 | Music Copying | Emily Grishman Music Preparation, Katharine Edmonds |
-| Production Photographer | Joan Marcus |
 | Reed 1 | Ansy Francois |
 | Reed 2 | John DiSanto |
-| Technical Supervisor | Hudson Theatrical Associates |
 | Vocal Associate | J. Oconer Navarro |
 | music direction | Chris Fenwick |
 | music supervision | Nigel Lilley |

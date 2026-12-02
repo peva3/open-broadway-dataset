@@ -358,9 +358,15 @@ people:
     - role: "Stage Manager"
       name: "Gregory T. Livoti"
       person_id: "pbp-gregorytlivoti"
+    - role: "Technical Supervisor"
+      name: "David Benken"
+      person_id: "21536"
     - role: "Casting"
       name: "Telsey + Company"
       person_id: "103384"
+    - role: "Dialect Coach"
+      name: "Stephen Gabis"
+      person_id: "101270"
     - role: "Company Manager"
       name: "Doug Gaeta"
       person_id: "25579"
@@ -376,6 +382,9 @@ people:
     - role: "Marketing Outreach"
       name: "Walk Tall Girl Productions"
       person_id: "108793"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "General Manager"
       name: "Bespoke Theatricals"
       person_id: "10137"
@@ -625,6 +634,7 @@ No music credits recorded.
 | Advertising | SPOTCo, Inc., SpotCo |
 | Casting | Telsey + Company |
 | Company Manager | Doug Gaeta |
+| Dialect Coach | Stephen Gabis |
 | General Manager | Bespoke Theatricals |
 | General Press Representative | Kirmser Ponturo Group |
 | Marketing | Kirmser Ponturo Group |
@@ -632,8 +642,10 @@ No music credits recorded.
 | Press Representative | Fran Kirmser |
 | Press and Marketing | Kirmser Ponturo Group |
 | Production Manager | David Benken, Martin Pavloff, Rose Palombo |
+| Production Photographer | Joan Marcus |
 | Production Stage Manager | J Philip Bassett |
 | Stage Manager | Gregory T. Livoti |
+| Technical Supervisor | David Benken |
 
 ## Orchestra
 
@@ -643,14 +655,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Dialect Coach | Stephen Gabis |
 | General Management | Bespoke Theatricals |
 | Media Design | Jeff Sugg |
 | Original Music | Nevin Steinberg |
 | Produced in Association with | National Basketball Association |
 | Production Management | Martin Pavloff, Rose Palombo |
-| Production Photographer | Joan Marcus |
-| Technical Supervisor | David Benken |
 
 ## Box Office
 

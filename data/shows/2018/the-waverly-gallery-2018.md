@@ -361,6 +361,9 @@ people:
     - role: "Production Properties Supervisor"
       name: "Ray Wetmore"
       person_id: "pbp-raywetmore"
+    - role: "Dialect Coach"
+      name: "Kate Wilson"
+      person_id: "62142"
     - role: "General Manager"
       name: "Joey+Parnes+Productions"
       person_id: "56666"
@@ -385,6 +388,9 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Production Photographer"
+      name: "Brigitte Lacombe"
+      person_id: "13003"
     - role: "Stage Manager"
       name: "Brian Bogin"
       person_id: "12805"
@@ -821,10 +827,12 @@ No guest appearances recorded.
 | Assistant Company Manager | Celina Lam |
 | Casting | Caparelliotis Casting |
 | Company Manager | Lizbeth Cone |
+| Dialect Coach | Kate Wilson |
 | General Manager | Joey+Parnes+Productions |
 | General Press Representative | The Press Room |
 | Press Representative | Jim Byk, Kelly Guiod, The Press Room |
 | Production Manager | Aurora Productions |
+| Production Photographer | Brigitte Lacombe |
 | Production Properties Supervisor | Ray Wetmore |
 | Production Stage Manager | Charles Means |
 | Stage Manager | Brian Bogin, Lisa Buxbaum |
@@ -838,9 +846,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Dialect Coach | Kate Wilson |
 | Original Score Composed by | Gabriel Kahane |
-| Production Photographer | Brigitte Lacombe |
 
 ## Box Office
 

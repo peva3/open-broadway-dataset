@@ -452,6 +452,26 @@ people:
       role: "Conductor"
       name: "Boris Ogurtsov"
       person_id: "12499"
+    - department: "music"
+      role: "Music Arrangements"
+      name: "Boris Ogurtsov"
+      person_id: "12499"
+    - department: "music"
+      role: "Music Arrangements"
+      name: "Anatoly Kvasov"
+      person_id: "4495"
+    - department: "music"
+      role: "Music Arrangements"
+      name: "Aleksandr Mischenko"
+      person_id: "pbp-aleksandrmischenko"
+    - department: "music"
+      role: "Music Arrangements"
+      name: "Raisa Kvasova"
+      person_id: "90977"
+    - department: "music"
+      role: "Music Arrangements"
+      name: "Andrei Golsky"
+      person_id: "pbp-andreigolsky"
     - department: "direction"
       role: "artistic director"
       name: "Anatoly Kvasov"
@@ -519,6 +539,66 @@ people:
       person_id: "ibdbp-icmartistsltdleelamontpresident"
   crew: []
   orchestra:
+    - instrument: "musician"
+      performer: "Boris Udalikh"
+      person_id: "12507"
+      chair: null
+    - instrument: "Musician"
+      performer: "Gennady Kayevsky"
+      person_id: "pbp-gennadykayevsky"
+      chair: null
+    - instrument: "Musician"
+      performer: "Igor Chernitsin"
+      person_id: "pbp-igorchernitsin"
+      chair: null
+    - instrument: "Musician"
+      performer: "Igor Pertsov"
+      person_id: "pbp-igorpertsov"
+      chair: null
+    - instrument: "Musician"
+      performer: "Evgeny Krimsky"
+      person_id: "pbp-evgenykrimsky"
+      chair: null
+    - instrument: "Musician"
+      performer: "Anatoly Luzhnitsky"
+      person_id: "pbp-anatolyluzhnitsky"
+      chair: null
+    - instrument: "Musician"
+      performer: "Andrei Golsky"
+      person_id: "pbp-andreigolsky"
+      chair: null
+    - instrument: "Musician"
+      performer: "Sergei Abrosimov"
+      person_id: "pbp-sergeiabrosimov"
+      chair: null
+    - instrument: "Musician"
+      performer: "Viktor Abramenko"
+      person_id: "pbp-viktorabramenko"
+      chair: null
+    - instrument: "Musician"
+      performer: "Vasily Barsukov"
+      person_id: "pbp-vasilybarsukov"
+      chair: null
+    - instrument: "Musician"
+      performer: "Sergei Perlik"
+      person_id: "pbp-sergeiperlik"
+      chair: null
+    - instrument: "Musician"
+      performer: "Viktor Kozhemiakin"
+      person_id: "pbp-viktorkozhemiakin"
+      chair: null
+    - instrument: "Musician"
+      performer: "Georghi Boldyriev"
+      person_id: "pbp-georghiboldyriev"
+      chair: null
+    - instrument: "Musician"
+      performer: "Boris Udalikh"
+      person_id: "12507"
+      chair: null
+    - instrument: "Musician"
+      performer: "Aleksandr Mischenko"
+      person_id: "pbp-aleksandrmischenko"
+      chair: null
     - instrument: "Executive Producer for the Nederlander Organization"
       performer: "Peter H Russell"
       person_id: "89199"
@@ -684,6 +764,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Conductor | Boris Ogurtsov |
+| Music Arrangements | Aleksandr Mischenko, Anatoly Kvasov, Andrei Golsky, Boris Ogurtsov, Raisa Kvasova |
 | composer | Boris Ogurtsov |
 | conductor | Boris Ogurtsov |
 
@@ -721,6 +802,8 @@ No stage crew credits recorded.
 | Role | Person |
 | --- | --- |
 | Executive Producer for the Nederlander Organization | Peter H Russell |
+| Musician | Aleksandr Mischenko, Anatoly Luzhnitsky, Andrei Golsky, Boris Udalikh, Evgeny Krimsky, Gennady Kayevsky, Georghi Boldyriev, Igor Chernitsin, Igor Pertsov, Sergei Abrosimov, Sergei Perlik, Vasily Barsukov, Viktor Abramenko, Viktor Kozhemiakin |
+| musician | Boris Udalikh |
 
 ## Other Credits
 
@@ -731,10 +814,7 @@ No stage crew credits recorded.
 | Featured Music | Boris Ogurtsov |
 | Featured Songs with Lyrics | B. Kulikov |
 | Featuring Music | B. Kornev |
-| Music Arrangements | Aleksandr Mischenko, Anatoly Kvasov, Andrei Golsky, Boris Ogurtsov, Raisa Kvasova |
-| Musician | Aleksandr Mischenko, Anatoly Luzhnitsky, Andrei Golsky, Boris Udalikh, Evgeny Krimsky, Gennady Kayevsky, Georghi Boldyriev, Igor Chernitsin, Igor Pertsov, Sergei Abrosimov, Sergei Perlik, Vasily Barsukov, Viktor Abramenko, Viktor Kozhemiakin |
 | Principal Folklorist | Raisa Kvasova |
-| musician | Boris Udalikh |
 | theatre owner / operator | The Messrs Nederlander |
 
 ## Box Office

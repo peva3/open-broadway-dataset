@@ -451,21 +451,39 @@ people:
     - role: "press representative"
       name: "Bill Evans +Associates"
       person_id: "11121"
+    - role: "dance captain"
+      name: "Christian Borle"
+      person_id: "17807"
     - role: "stage manager"
       name: "David Sugarman"
       person_id: "22327"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "assistant stage manager"
       name: "Jonathan Donahue"
       person_id: "59121"
     - role: "production stage manager"
       name: "Leila Knox"
       person_id: "65846"
+    - role: "music preparation"
+      name: "Miller Music Services"
+      person_id: "79963"
+    - role: "production supervisor"
+      name: "O'Donovan  Bradford"
+      person_id: "85592"
     - role: "advertising"
       name: "Inc. Serino Coyne"
       person_id: "99323"
     - role: "company manager"
       name: "Tom Senter"
       person_id: "105610"
+    - role: "Music Preparation"
+      name: "Miller Music Services"
+      person_id: "79963"
+    - role: "Production Supervisor"
+      name: "O'Donovan &amp; Bradford"
+      person_id: "pbp-odonovanampbradford"
     - role: "Production Stage Manager"
       name: "Leila Knox"
       person_id: "65846"
@@ -478,6 +496,9 @@ people:
     - role: "Casting"
       name: "Bernard Telsey"
       person_id: "9697"
+    - role: "Dance Captain"
+      name: "Christian Borle"
+      person_id: "17807"
     - role: "General Manager"
       name: "Niko Companies, Ltd."
       person_id: "pbp-nikocompaniesltd"
@@ -1060,20 +1081,27 @@ No guest appearances recorded.
 | Assistant Stage Manager | Jonathan Donahue |
 | Casting | Bernard Telsey, Bernard Telsey Casting, Inc. |
 | Company Manager | Tom Senter |
+| Dance Captain | Christian Borle |
 | General Manager | Niko Associates, Inc. (Manny Kladitis, Founder and President), Niko Companies, Ltd. |
 | General Press Representative | Bill Evans &amp; Associates |
 | Marketing | The Nancy Richards Group |
+| Music Preparation | Miller Music Services |
 | Press Representative | Bill Evans +Associates, Jim Randolph |
 | Production Stage Manager | Leila Knox |
+| Production Supervisor | O'Donovan &amp; Bradford |
 | Stage Manager | David Sugarman |
 | advertising | Inc. Serino Coyne |
 | assistant stage manager | Jonathan Donahue |
 | casting | Inc. Bernard Telsey Casting |
 | company manager | Tom Senter |
+| dance captain | Christian Borle |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| music preparation | Miller Music Services |
 | press representative | Bill Evans +Associates |
+| production photographer | Joan Marcus |
 | production stage manager | Leila Knox |
+| production supervisor | O'Donovan  Bradford |
 | stage manager | David Sugarman |
 
 ## Orchestra
@@ -1091,19 +1119,12 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Adapted from "Le Passe-Muraille" by | Marcel Aymé |
-| Dance Captain | Christian Borle |
 | Illusion Design | Jim Steinmeyer |
 | Lighting Assistant | Scott Davis |
 | Music Coordinator | Bill Hayes |
 | Music Copying | Peter Miller |
-| Music Preparation | Miller Music Services |
 | Photographer | Joan Marcus |
 | Pianist | Antony Geralis, Todd Ellison |
-| Production Supervisor | O'Donovan &amp; Bradford |
-| dance captain | Christian Borle |
-| music preparation | Miller Music Services |
-| production photographer | Joan Marcus |
-| production supervisor | O'Donovan  Bradford |
 | theatre owner / operator | Irving Berlin |
 
 ## Box Office

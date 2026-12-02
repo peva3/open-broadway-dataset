@@ -605,6 +605,18 @@ people:
     - role: "Casting"
       name: "Claire Burke"
       person_id: "18327"
+    - role: "Dance Captain"
+      name: "Brandon Block"
+      person_id: "pbp-brandonblock"
+    - role: "Fight Captain"
+      name: "Brandon Block"
+      person_id: "pbp-brandonblock"
+    - role: "Co-Circus Captain"
+      name: "Keaton Hentoff-Killian"
+      person_id: "pbp-keatonhentoffkillian"
+    - role: "Co-Circus Captain"
+      name: "Harley McLeish"
+      person_id: "pbp-harleymcleish"
     - role: "Production Stage Manager"
       name: "Timothy R Semon"
       person_id: "105093"
@@ -650,6 +662,12 @@ people:
     - role: "Digital Marketing"
       name: "SINE Digital"
       person_id: "pbp-sinedigital"
+    - role: "Co-Circus Captain"
+      name: "Samuel Renaud"
+      person_id: "pbp-samuelrenaud"
+    - role: "Production Supervisor"
+      name: "Timothy R Semon"
+      person_id: "105093"
     - role: "Production Stage Manager"
       name: "Arabella Powell"
       person_id: "6431"
@@ -1602,13 +1620,17 @@ No guest appearances recorded.
 | Assistant Company Manager | Jayla Pollock, Marcus Alan Wynn |
 | Assistant Stage Manager | Adriana Guerrero, Jonathan Castanien, Katherine Wallace |
 | Casting | Claire Burke, The TRC Company |
+| Co-Circus Captain | Harley McLeish, Keaton Hentoff-Killian, Samuel Renaud |
 | Company Manager | Justin Gleiberman |
+| Dance Captain | Brandon Block |
 | Digital Marketing | SINE Digital |
+| Fight Captain | Brandon Block |
 | General Press Representative | Polk &amp; Co. |
 | Marketing Direction | Bond Theatrical Group |
 | Press Representative | Lilly Claar, Matt Polk, Nina Chae-Gordon, Wayne Wolfe |
 | Production Props | JR Goodman, Ray Wetmore |
 | Production Stage Manager | Arabella Powell, Timothy R Semon |
+| Production Supervisor | Timothy R Semon |
 | Stage Manager | Joanne Pan, Katherine Wallace |
 
 ## Orchestra
@@ -1634,10 +1656,7 @@ No guest appearances recorded.
 | --- | --- |
 | Based on the novel by | Sara Gruen |
 | Book | Rick Elice |
-| Co-Circus Captain | Harley McLeish, Keaton Hentoff-Killian, Samuel Renaud |
-| Dance Captain | Brandon Block |
 | Digital Content & Community | Super Awesome Friends |
-| Fight Captain | Brandon Block |
 | Fight Direction | Cha Ramos |
 | General Management | Allan Williams, Foresight Theatrical, Jalaina Ross |
 | Music & Lyrics | PigPen Theatre Co. |
@@ -1645,7 +1664,6 @@ No guest appearances recorded.
 | Music Copying | Adriana Grace, Emily Grishman Music Preparation |
 | Production & Unit Photography | Evan Zimmerman, Matthew Murphy, MurphyMade |
 | Production Management | Juniper Street Productions |
-| Production Supervisor | Timothy R Semon |
 | Puppetry Design | Camille Labarre, JR Goodman, Ray Wetmore |
 | Reed 1 | David Mann |
 | Reed 2 | Alden Banta, Chris Smucker |

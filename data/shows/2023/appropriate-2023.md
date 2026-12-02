@@ -337,6 +337,12 @@ people:
     - role: "Production Props Supervisor"
       name: "Matthew Frew"
       person_id: "pbp-matthewfrew"
+    - role: "Fight Captain"
+      name: "Graham Campbell"
+      person_id: "pbp-grahamcampbell"
+    - role: "Vocal Coach"
+      name: "Kate Wilson"
+      person_id: "62142"
     - role: "General Manager, Second Stage Theater"
       name: "Chris McGinnis"
       person_id: "pbp-chrismcginnis"
@@ -367,6 +373,9 @@ people:
     - role: "Chief Marketing Officer, Second Stage Theater"
       name: "Laura DiLorenzo"
       person_id: "pbp-lauradilorenzo"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "Stage Manager"
       name: "Kelly Levy"
       person_id: "pbp-kellylevy"
@@ -1070,15 +1079,18 @@ No music credits recorded.
 | Casting | Alexandre Bleau, Jim Carnahan |
 | Chief Marketing Officer, Second Stage Theater | Laura DiLorenzo |
 | Company Manager | Edward J Nelson |
+| Fight Captain | Graham Campbell |
 | General Manager | 101 Productions, Ltd., Jeff Klein |
 | General Manager, Second Stage Theater | Chris McGinnis |
 | General Press Representative | Polk &amp; Co. |
 | Hayes Company Manager | Ashlyn Smith |
 | Interim Associate General Manager | Jeremy Ehlinger |
 | Press Representative | Emma Bird, Kathryn Weakland, Lauren Duffy, Matt Polk, Tom D'Ambrosio |
+| Production Photographer | Joan Marcus |
 | Production Props Supervisor | Matthew Frew |
 | Production Stage Manager | Barclay Stiff |
 | Stage Manager | Kelly Levy |
+| Vocal Coach | Kate Wilson |
 
 ## Orchestra
 
@@ -1088,11 +1100,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Fight Captain | Graham Campbell |
 | Produced in association with | ATG Entertainment, Amanda Dubois, Annapurna Theatre, Bad Robot Live |
 | Production Management | Aurora Productions, Joshua Helman |
-| Production Photographer | Joan Marcus |
-| Vocal Coach | Kate Wilson |
 | World Premiere | Actors Theatre of Louisville |
 
 ## Box Office

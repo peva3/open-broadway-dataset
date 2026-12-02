@@ -279,6 +279,9 @@ people:
     - role: "Stage Manager"
       name: "Colleen M Sherry"
       person_id: "19360"
+    - role: "Vocal Coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
     - role: "Original Casting"
       name: "Calleri Casting"
       person_id: "14007"
@@ -594,6 +597,7 @@ No music credits recorded.
 | Production Manager | Joshua Helman |
 | Production Stage Manager | Kyle Gates |
 | Stage Manager | Colleen M Sherry |
+| Vocal Coach | Deborah Hecht |
 | casting | Calleri Casting |
 | production stage manager | Kyle Gates |
 | stage manager | Colleen M Sherry |
@@ -608,7 +612,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Movement and Fights | David S Leong |
 | Produced in association with | The Williamstown Theatre Festival |
-| Vocal Coach | Deborah Hecht |
 
 ## Box Office
 

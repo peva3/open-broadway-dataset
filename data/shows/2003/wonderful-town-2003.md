@@ -845,24 +845,48 @@ people:
     - role: "press representative"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "production supervisor"
+      name: "Arthur Siccardi"
+      person_id: "7303"
     - role: "general manager"
       name: "BJ Holt"
       person_id: "8000"
     - role: "company manager"
       name: "Hilary Hamilton"
       person_id: "46955"
+    - role: "moving light programmer"
+      name: "Josh Weitzman"
+      person_id: "60331"
     - role: "casting"
       name: "Laura Stanczyk"
       person_id: "65013"
     - role: "stage manager"
       name: "Maximo Torres"
       person_id: "77462"
+    - role: "production photographer"
+      name: "Paul Kolnik"
+      person_id: "87759"
     - role: "production stage manager"
       name: "Peter Hanson"
       person_id: "89208"
+    - role: "production assistant"
+      name: "Rachel Zack"
+      person_id: "90888"
     - role: "advertising"
       name: "Inc. Spotco"
       person_id: "97728"
+    - role: "musical coordinator"
+      name: "\"Red\" Seymour Press"
+      person_id: "99366"
+    - role: "Musical Coordinator"
+      name: "Seymour Red Press"
+      person_id: "99389"
+    - role: "Dance Captain"
+      name: "Vince Pesce"
+      person_id: "107385"
+    - role: "Production Supervisor"
+      name: "Arthur P Siccardi"
+      person_id: "7224"
     - role: "Production Stage Manager"
       name: "Peter Hanson"
       person_id: "89208"
@@ -1973,10 +1997,13 @@ No guest appearances recorded.
 | Advertising | SPOTCo, Inc., SpotCo |
 | Casting | Jay Binder, Laura Stanczyk |
 | Company Manager | Bobby Driggers, Hilary Hamilton, Penelope Daulton |
+| Dance Captain | Vince Pesce |
 | General Manager | BJ Holt |
+| Musical Coordinator | Seymour Red Press |
 | Press Associate | Glenna Freedman, Jim Mannino |
 | Press Representative | Pete Sanders, The Pete Sanders Group |
 | Production Stage Manager | Peter Hanson |
+| Production Supervisor | Arthur P Siccardi |
 | Stage Manager | Kimberly Russell, Maximo Torres, Valerie Lau Kee |
 | V.P. Worldwide Marketing | Scott A Moore |
 | VP Worldwide Marketing | Scott Moore |
@@ -1985,8 +2012,13 @@ No guest appearances recorded.
 | casting | Laura Stanczyk |
 | company manager | Hilary Hamilton |
 | general manager | BJ Holt |
+| moving light programmer | Josh Weitzman |
+| musical coordinator | "Red" Seymour Press |
 | press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| production assistant | Rachel Zack |
+| production photographer | Paul Kolnik |
 | production stage manager | Peter Hanson |
+| production supervisor | Arthur Siccardi |
 | stage manager | Maximo Torres |
 
 ## Orchestra
@@ -2010,18 +2042,10 @@ No guest appearances recorded.
 | Based on the play "My Sister Eileen" by | Jerome Chodorov, Joseph A Fields |
 | Based on the stories by | Ruth McKenney |
 | Book | Jerome Chodorov, Joseph A Fields |
-| Dance Captain | Vince Pesce |
 | In Association with | Allen Spivak, Clear Channel Entertainment, Edwin W Schloss, Harvey Weinstein, Larry Magid |
 | Lyrics | Adolph Green, Betty Comden |
 | Music | Leonard Bernstein |
-| Musical Coordinator | Seymour Red Press |
 | Photographer | Paul Kolnik |
-| Production Supervisor | Arthur P Siccardi |
-| moving light programmer | Josh Weitzman |
-| musical coordinator | "Red" Seymour Press |
-| production assistant | Rachel Zack |
-| production photographer | Paul Kolnik |
-| production supervisor | Arthur Siccardi |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

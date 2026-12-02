@@ -220,6 +220,9 @@ people:
     - role: "press representative"
       name: "Abner D Klipstein"
       person_id: "598"
+    - role: "production assistant"
+      name: "Alexander Fedoroff"
+      person_id: "2614"
     - role: "press assistant"
       name: "Betty Lee Hunt"
       person_id: "10692"
@@ -507,6 +510,7 @@ No music credits recorded.
 | general manager | Herman Bernstein |
 | press assistant | Betty Lee Hunt |
 | press representative | Abner D Klipstein |
+| production assistant | Alexander Fedoroff |
 | production stage manager | Walter Wagner |
 | stage manager | Hugh Rennie |
 
@@ -519,7 +523,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Production Crew | Alexander Fedoroff |
-| production assistant | Alexander Fedoroff |
 
 ## Box Office
 

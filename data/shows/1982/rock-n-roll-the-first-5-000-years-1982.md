@@ -253,6 +253,10 @@ people:
       role: "Additional Orchestrations"
       name: "Joseph Daley"
       person_id: "pbp-josephdaley"
+    - department: "writing"
+      role: "conceiver"
+      name: "Robert Rabinowitz"
+      person_id: "94696"
     - department: "direction"
       role: "technical director"
       name: "Arthur Siccardi"
@@ -362,18 +366,36 @@ people:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "creative consultant"
+      name: "Dick Clark"
+      person_id: "23449"
     - role: "stage manager"
       name: "Jim Woolley"
       person_id: "55595"
+    - role: "musical coordinator"
+      name: "John Monaco"
+      person_id: "58182"
     - role: "casting"
       name: "Johnson Liff Associates"
       person_id: "58990"
     - role: "production stage manager"
       name: "\"i\" Peter Lawrence"
       person_id: "89291"
+    - role: "production associate"
+      name: "Robin Ullman"
+      person_id: "95185"
     - role: "assistant stage manager"
       name: "Sarah Whitham"
       person_id: "98824"
+    - role: "production assistant"
+      name: "Victor Lukas"
+      person_id: "107201"
+    - role: "Musical Coordinator"
+      name: "John Monaco"
+      person_id: "58182"
+    - role: "Creative Consultant"
+      name: "Dick Clark"
+      person_id: "23449"
     - role: "Production Stage Manager"
       name: "Peter Lawrence"
       person_id: "89290"
@@ -579,14 +601,20 @@ No guest appearances recorded.
 | Advertising | Serino, Coyne &amp; Nappi |
 | Assistant Stage Manager | Sarah Whitham |
 | Casting | Johnson Liff Associates |
+| Creative Consultant | Dick Clark |
 | General Manager | Marvin A. Krauss Associates |
+| Musical Coordinator | John Monaco |
 | Production Stage Manager | Peter Lawrence |
 | Publicity and Marketing | The Merlin Group, Ltd. |
 | Stage Manager | Jim Woolley |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Sarah Whitham |
 | casting | Johnson Liff Associates |
+| creative consultant | Dick Clark |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| musical coordinator | John Monaco |
+| production assistant | Victor Lukas |
+| production associate | Robin Ullman |
 | production stage manager | "i" Peter Lawrence |
 | stage manager | Jim Woolley |
 
@@ -599,21 +627,14 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Conception | Bob Gill, Robert Rabinowitz |
-| Creative Consultant | Dick Clark |
 | Dance Arrangements | John Simon |
 | Featured Songs | Al Lewis, Alice Cooper, Antoine Domino, Barry Gibb, Bernie Taupin, Berry Gordy, Billy Preston, Bob Dylan, Bob West, Boudleaux Bryant, Brian Holland, Brian Wilson, Bruce Fisher, Carl Feaster, Carl Smith, Carole King, Chosei Funahara, Chris Kenner, Chuck Berry, Claude Feaster, David Bowie, David Gilmour, Dino Fekaris, Don McLean, Don Raye, Donna Summer, Eddie Brigati, Eddie Holland, Ellie Greenwich, Elton John, Elvis Presley, Eric Clapton, Felice Bryant, Felix Cavaliere, Floyd F. McRae, Frankie Lymon, Fred Neil, Frederick J. Perren, Gary Brooker, Gary Jackson, Gene Simmons, George Harrison, Giorgio Moroder, Grace Slick, Hal Davis, Hank Ballard, Hoyt Axton, Hughie Prince, J. Robbie Robertson, Jack Bruce, Jack Hammer, James Brown, James Edwards, James Keyes, James Patrick Page, Jane Weidlin, Jeff Barry, Jerry Leiber, Jimmy DeKnight, Joe McDonald, John Baldwin, John Bonham, John C. Fogarty, John Lennon, John Sebastian, John Stafford Smith, Joni Mitchell, Keith Reid, Keith Richards, Lamont Dozier, Larry Stock, Lou Reed, Mae Boren Axton, Mark Mothersbaugh, Mark Sebastian, Maurice Gibb, Max Friedman, Michael Bruce, Mick Jagger, Mike Love, Mike Oldfield, Mike Stoller, Morris Levy, Otis Blackwell, Otis Redding, Paul McCartney, Paul Simon, Paul Stanley, Pete Bellote, Pete Townshend, Peter Brown, Phil Everly, Phil Spector, Renard Miner, Rick Wright, Robin Gibb, Roger Waters, Sammy Fain, Sonny Bono, Steve Boone, Sylvester Stewart, Terry Hall, Tommy Durden, Vera Matson, Vincent Rose, Willie Hutch |
 | Featured Songs with Lyrics | Francis Scott Key, Paul Francis Webster, Rod Swenson |
 | Media | Gill &amp; Rabinowitz |
 | Musical Continuity and Supervisor | John Simon |
-| Musical Coordinator | John Monaco |
 | Produced in Association with | Dick Clark Inc, Fred Disipio |
 | Supervising Film Editor for Media Presentation | Juliet Weber |
-| conceiver | Robert Rabinowitz |
-| creative consultant | Dick Clark |
 | media | Gill  Rabinowitz |
-| musical coordinator | John Monaco |
-| production assistant | Victor Lukas |
-| production associate | Robin Ullman |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

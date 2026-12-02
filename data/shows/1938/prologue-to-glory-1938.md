@@ -532,7 +532,13 @@ people:
     - role: "Producer"
       name: "Federal Theatre Project of The WPA"
       person_id: "pbp-federaltheatreprojectofthewpa"
-  crew: []
+  crew:
+    - role: "production supervisor"
+      name: "Morris Ankrum"
+      person_id: "81839"
+    - role: "Production Supervisor"
+      name: "Morris Ankrum"
+      person_id: "81839"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -576,7 +582,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -732,7 +737,10 @@ No guest appearances recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Supervisor | Morris Ankrum |
+| production supervisor | Morris Ankrum |
 
 ## Orchestra
 
@@ -740,10 +748,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Production Supervisor | Morris Ankrum |
-| production supervisor | Morris Ankrum |
+No other credits credits recorded.
 
 ## Box Office
 
@@ -766,7 +771,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.

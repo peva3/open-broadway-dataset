@@ -128,9 +128,15 @@ people:
       name: "Thomas Hammond"
       person_id: "104516"
   crew:
+    - role: "assistant to mr. oenslager"
+      name: "Cecil Holm"
+      person_id: "15590"
     - role: "general manager"
       name: "Joseph Moss"
       person_id: "59869"
+    - role: "production assistant"
+      name: "Marvin Mar"
+      person_id: "75481"
     - role: "press representative"
       name: "Maurice Turet"
       person_id: "77242"
@@ -140,6 +146,9 @@ people:
     - role: "assistant stage manager"
       name: "Roger Boxill"
       person_id: "95356"
+    - role: "Production Assistant"
+      name: "Marvin Mar"
+      person_id: "75481"
     - role: "Stage Manager"
       name: "Robert Woods"
       person_id: "95014"
@@ -319,10 +328,13 @@ No music credits recorded.
 | Assistant Stage Manager | Roger Boxill |
 | General Manager | Joseph Moss |
 | Press Representative | Maurice Turet |
+| Production Assistant | Marvin Mar |
 | Stage Manager | Robert Woods |
 | assistant stage manager | Roger Boxill |
+| assistant to mr. oenslager | Cecil Holm |
 | general manager | Joseph Moss |
 | press representative | Maurice Turet |
+| production assistant | Marvin Mar |
 | stage manager | Robert Woods |
 
 ## Orchestra
@@ -333,9 +345,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Production Assistant | Marvin Mar |
-| assistant to mr. oenslager | Cecil Holm |
-| production assistant | Marvin Mar |
 | theatre owner / operator | Select Theatres Corporation |
 
 ## Box Office

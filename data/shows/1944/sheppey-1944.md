@@ -178,7 +178,13 @@ people:
       role: "Scenic Designer"
       name: "Watson Barratt"
       person_id: "109569"
-  producers: []
+  producers:
+    - role: "presenter"
+      name: "Jacques Chambrun"
+      person_id: "51007"
+    - role: "Presenter"
+      name: "Jacques Chambrun"
+      person_id: "51007"
   crew: []
   orchestra: []
   replacements: []
@@ -328,7 +334,10 @@ No music credits recorded.
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Presenter | Jacques Chambrun |
+| presenter | Jacques Chambrun |
 
 ## Stage Crew
 
@@ -340,10 +349,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Presenter | Jacques Chambrun |
-| presenter | Jacques Chambrun |
+No other credits credits recorded.
 
 ## Box Office
 

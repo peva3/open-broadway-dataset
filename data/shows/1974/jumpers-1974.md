@@ -259,6 +259,10 @@ people:
       name: "Claus Ogerman"
       person_id: "18887"
     - department: "music"
+      role: "Music Arrangements"
+      name: "Claus Ogerman"
+      person_id: "18887"
+    - department: "music"
       role: "Lyricist"
       name: "Mort Goode"
       person_id: "pbp-mortgoode"
@@ -532,6 +536,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Lyricist | Mort Goode |
+| Music Arrangements | Claus Ogerman |
 | music arranger | Claus Ogerman |
 
 ## Direction and Choreography
@@ -587,7 +592,6 @@ No orchestra credits recorded.
 | --- | --- |
 | "Beyond My Reach" music | Claus Ogerman |
 | Miss Clayburgh\'s special bedroom costumes | Fernando Sanchez |
-| Music Arrangements | Claus Ogerman |
 | Original lyrics | Tom Stoppard |
 
 ## Box Office

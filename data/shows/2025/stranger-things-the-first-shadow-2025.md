@@ -770,6 +770,9 @@ people:
       name: "Dan Cohen"
       person_id: "pbp-dancohen"
   crew:
+    - role: "Movement Captain"
+      name: "Kelsey Anne Brown"
+      person_id: "pbp-kelseyannebrown"
     - role: "Production Stage Manager"
       name: "Rolt Smith"
       person_id: "95559"
@@ -791,6 +794,12 @@ people:
     - role: "U.K. Props Supervisor"
       name: "Mary Halliday"
       person_id: "75829"
+    - role: "Fight Captain"
+      name: "Logan Gould"
+      person_id: "pbp-logangould"
+    - role: "Vocal Coach"
+      name: "Liz Hayes"
+      person_id: "pbp-lizhayes"
     - role: "Associate General Manager"
       name: "Mattea Cogliano-Benedict"
       person_id: "pbp-matteacoglianobenedict"
@@ -830,6 +839,9 @@ people:
     - role: "Advertising & Marketing"
       name: "AKA"
       person_id: "pbp-aka"
+    - role: "Production Supervisor"
+      name: "Rolt Smith"
+      person_id: "95559"
     - role: "Production Stage Manager"
       name: "Michelle Bosch"
       person_id: "79412"
@@ -1980,14 +1992,18 @@ No guest appearances recorded.
 | Associate Company Manager | Anna Cortabitarte, Mikayla Bump |
 | Associate General Manager | Mattea Cogliano-Benedict |
 | Company Manager | Deirdre Murphy |
+| Fight Captain | Logan Gould |
 | General Manager | Mattea Cogliano-Benedict |
 | General Press Representative | Polk &amp; Co. |
+| Movement Captain | Kelsey Anne Brown |
 | Press Representative | Alex Seeley, Colgan McNeil, Lilly Claar, Matt Polk, Meredith Foster |
 | Press Representative for Netflix | Halle Herman, Rae Murillo, Shannen Heath |
 | Production Stage Manager | Michelle Bosch, Rolt Smith |
+| Production Supervisor | Rolt Smith |
 | Props Supervisor | JR Goodman, Ray Wetmore |
 | Stage Manager | Anita Shastri, Kaitlin Leigh Marsh, Matthew Kurtis Lutz, Michelle Bosch |
 | U.K. Props Supervisor | Mary Halliday |
+| Vocal Coach | Liz Hayes |
 
 ## Orchestra
 
@@ -1998,18 +2014,14 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Based on the Netflix Series "Stranger Things" Created by | The Duffer Brothers |
-| Fight Captain | Logan Gould |
 | General Management | Bespoke Theatricals |
-| Movement Captain | Kelsey Anne Brown |
 | Production Management | Sightline Productions |
 | Production Photography | Evan Zimmerman, Matthew Murphy |
-| Production Supervisor | Rolt Smith |
 | Ship & Mindflayer—Special Effects Design Consultant | Carl Robertshaw |
 | U.K. Technical Consultant | Dan Smith |
 | VP Experiences for Netflix | Greg Lombardo |
 | Video Content Assistant | Rhia Mitsuhashi |
 | Video Content Associate | Matt Taylor |
-| Vocal Coach | Liz Hayes |
 
 ## Box Office
 

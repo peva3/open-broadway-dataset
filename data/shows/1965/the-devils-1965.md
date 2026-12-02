@@ -603,9 +603,18 @@ people:
       name: "Alexander H Cohen"
       person_id: "2633"
   crew:
+    - role: "production assistant"
+      name: "Davina Crawford"
+      person_id: "22460"
+    - role: "assistant to motley"
+      name: "Don Foote"
+      person_id: "23963"
     - role: "assistant stage manager"
       name: "Frank Rowley"
       person_id: "35914"
+    - role: "production associate"
+      name: "Hildy Parks"
+      person_id: "47057"
     - role: "advertising"
       name: "Ingram Ash"
       person_id: "48294"
@@ -618,15 +627,24 @@ people:
     - role: "production stage manager"
       name: "Jean Barrere"
       person_id: "53430"
+    - role: "assistant to mr. ter-artunian"
+      name: "Klaus Holm"
+      person_id: "64071"
     - role: "press associate"
       name: "Louise Weiner"
       person_id: "69655"
+    - role: "sound consultant"
+      name: "Robert Liftin"
+      person_id: "94422"
     - role: "general manager"
       name: "Roy A Somlyo"
       person_id: "96474"
     - role: "company manager"
       name: "Seymour Herscher"
       person_id: "99375"
+    - role: "Sound Consultant"
+      name: "Robert Liftin"
+      person_id: "94422"
     - role: "Production Stage Manager"
       name: "Jean Barrere"
       person_id: "53430"
@@ -882,14 +900,20 @@ No music credits recorded.
 | General Press Representative | James D Proctor, Max Gendel |
 | Press Associate | Louise Weiner |
 | Production Stage Manager | Jean Barrere |
+| Sound Consultant | Robert Liftin |
 | Stage Manager | Jake Hamilton |
 | advertising | Ingram Ash |
 | assistant stage manager | Frank Rowley |
+| assistant to motley | Don Foote |
+| assistant to mr. ter-artunian | Klaus Holm |
 | company manager | Seymour Herscher |
 | general manager | Roy A Somlyo |
 | general press representative | James D Proctor |
 | press associate | Louise Weiner |
+| production assistant | Davina Crawford |
+| production associate | Hildy Parks |
 | production stage manager | Jean Barrere |
+| sound consultant | Robert Liftin |
 | stage manager | Jake Hamilton |
 
 ## Orchestra
@@ -901,12 +925,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Based upon "The Devils of Loudun" | Aldous Huxley |
-| Sound Consultant | Robert Liftin |
-| assistant to motley | Don Foote |
-| assistant to mr. ter-artunian | Klaus Holm |
-| production assistant | Davina Crawford |
-| production associate | Hildy Parks |
-| sound consultant | Robert Liftin |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

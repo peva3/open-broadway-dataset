@@ -175,6 +175,14 @@ people:
       role: "Musical Director"
       name: "Lisandro Adrover"
       person_id: "68071"
+    - department: "music"
+      role: "Music Arrangements"
+      name: "Lisandro Adrover"
+      person_id: "68071"
+    - department: "writing"
+      role: "conceiver"
+      name: "Luis Bravo"
+      person_id: "70121"
     - department: "direction"
       role: "assistant director"
       name: "Carlos Diaz"
@@ -347,6 +355,9 @@ people:
       name: "Thomas Viertel"
       person_id: "104792"
   crew:
+    - role: "technical supervisor"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "press representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
@@ -365,9 +376,18 @@ people:
     - role: "general manager"
       name: "Richard Frankel Productions"
       person_id: "92732"
+    - role: "promotions"
+      name: "Scott Walton Communications"
+      person_id: "99079"
     - role: "advertising"
       name: "Inc. Serino Coyne"
       person_id: "99323"
+    - role: "Dance Captain"
+      name: "Jorge Torres"
+      person_id: "59288"
+    - role: "New York Production Supervisor"
+      name: "Jim Woolley"
+      person_id: "55595"
     - role: "Production Manager"
       name: "Mark Gilmore"
       person_id: "74637"
@@ -407,6 +427,12 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Promotions"
+      name: "TMG - The Marketing Group"
+      person_id: "pbp-tmgthemarketinggroup"
+    - role: "Promotions"
+      name: "Scott Walton Communications"
+      person_id: "99079"
     - role: "Press Representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
@@ -958,6 +984,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Music Arrangements | Lisandro Adrover |
 | Musical Director | Lisandro Adrover |
 | music arranger | Lisandro Adrover |
 
@@ -1005,12 +1032,15 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Company Manager | Miguel Barreiro |
+| Dance Captain | Jorge Torres |
 | General Manager | Richard Frankel Productions |
 | General Press Representative | Aperture Public Relations |
 | Marketing | Leanne Schanzer Promotions |
 | New York Company Manager | Richard Biederman |
+| New York Production Supervisor | Jim Woolley |
 | Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Chris Boneau, Jackie Green, John Wimbs, Stephen Pitalo |
 | Production Manager | Mark Gilmore |
+| Promotions | Scott Walton Communications, TMG - The Marketing Group |
 | Stage Manager | Jorge González |
 | advertising | Inc. Serino Coyne |
 | company manager | Miguel Barreiro |
@@ -1018,7 +1048,9 @@ No guest appearances recorded.
 | marketing | Leanne Schanzer Promotions |
 | press representative | Boneau  Bryan Brown |
 | production manager | Mark Gilmore |
+| promotions | Scott Walton Communications |
 | stage manager | Jorge González |
+| technical supervisor | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Orchestra
 
@@ -1044,16 +1076,9 @@ No guest appearances recorded.
 | --- | --- |
 | Bandoneón | Carlos Niesi, Hector Del Curto, Lisandro Adrover, Victor Lavallén |
 | Conception | Luis Bravo |
-| Dance Captain | Jorge Torres |
-| Music Arrangements | Lisandro Adrover |
-| New York Production Supervisor | Jim Woolley |
 | New York Technical Supervison | Tech Production Services, Inc. |
 | Photographer | Marty Sohl |
-| Promotions | Scott Walton Communications, TMG - The Marketing Group |
 | Technical Supervison | Peter Fulbright |
-| conceiver | Luis Bravo |
-| promotions | Scott Walton Communications |
-| technical supervisor | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

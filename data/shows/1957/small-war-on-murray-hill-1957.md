@@ -271,12 +271,24 @@ people:
       name: "The Playwrights' Company"
       person_id: "103876"
   crew:
+    - role: "assistant to miss sharaff"
+      name: "Ann Roth"
+      person_id: "5403"
+    - role: "assistant to mr. kanin"
+      name: "Kip Good"
+      person_id: "63896"
     - role: "stage manager"
       name: "Porter Van Zandt"
       person_id: "90351"
+    - role: "assistant to mr. aronson"
+      name: "Robert Randolph"
+      person_id: "94704"
     - role: "press representative"
       name: "Ted Goldsmith"
       person_id: "103209"
+    - role: "Assistant to Miss Sharaff"
+      name: "Ann Roth"
+      person_id: "5403"
     - role: "Stage Manager"
       name: "Porter Van Zandt"
       person_id: "90351"
@@ -497,9 +509,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Miss Sharaff | Ann Roth |
 | Company Manager | Ben Rosenberg |
 | Press Representative | Reginald Denenholz, Ted Goldsmith, William Fields |
 | Stage Manager | Porter Van Zandt, Warner LeRoy, William Strange |
+| assistant to miss sharaff | Ann Roth |
+| assistant to mr. aronson | Robert Randolph |
+| assistant to mr. kanin | Kip Good |
 | press representative | Ted Goldsmith |
 | stage manager | Porter Van Zandt |
 
@@ -509,12 +525,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Assistant to Miss Sharaff | Ann Roth |
-| assistant to miss sharaff | Ann Roth |
-| assistant to mr. aronson | Robert Randolph |
-| assistant to mr. kanin | Kip Good |
+No other credits credits recorded.
 
 ## Box Office
 

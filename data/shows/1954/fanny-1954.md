@@ -803,6 +803,10 @@ people:
       name: "Ernest Adler"
       person_id: "31438"
     - department: "design"
+      role: "settings/lighting"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
       role: "Scenic Design"
       name: "Jo Mielziner"
       person_id: "55771"
@@ -870,21 +874,39 @@ people:
     - role: "production stage manager"
       name: "David Kanter"
       person_id: "21898"
+    - role: "assistant to miss tamaris"
+      name: "Dorothy Etheridge"
+      person_id: "25067"
+    - role: "assistant to mr. colt"
+      name: "Frank Spencer"
+      person_id: "35974"
     - role: "general manager"
       name: "Jack Schlissel"
       person_id: "50635"
     - role: "production manager"
       name: "Jean Barrere"
       person_id: "53430"
+    - role: "assistant to mr. rome"
+      name: "John Childs"
+      person_id: "57117"
     - role: "advertising"
       name: "John Golden"
       person_id: "57569"
+    - role: "assistant to mr. mielziner"
+      name: "John Harvey"
+      person_id: "57667"
     - role: "stage manager"
       name: "Kermit Kegley"
       person_id: "63554"
+    - role: "music contractor"
+      name: "Morris Stonzek"
+      person_id: "81885"
     - role: "press representative"
       name: "Robert Hector"
       person_id: "94233"
+    - role: "Music Contractor"
+      name: "Morris Stonzek"
+      person_id: "81885"
     - role: "Production Manager"
       name: "Jean Barrere"
       person_id: "53430"
@@ -1319,6 +1341,7 @@ No guest appearances recorded.
 | Scenic Designer | Jo Mielziner |
 | costume designer | Alvin Colt |
 | make-up designer | Ernest Adler |
+| settings/lighting | Jo Mielziner |
 
 ## Producing and Management
 
@@ -1335,14 +1358,20 @@ No guest appearances recorded.
 | Assistant Stage Manager | Beau Tilden, Kevin Scott |
 | Casting Consultant | Abe Newborn, Martin Baum |
 | General Manager | Jack Schlissel |
+| Music Contractor | Morris Stonzek |
 | Press Representative | Robert Hector |
 | Production Manager | Jean Barrere |
 | Production Stage Manager | David Kanter |
 | Stage Manager | Charles Blackwell, Kermit Kegley |
 | advertising | John Golden |
 | assistant stage manager | Beau Tilden |
+| assistant to miss tamaris | Dorothy Etheridge |
+| assistant to mr. colt | Frank Spencer |
+| assistant to mr. mielziner | John Harvey |
+| assistant to mr. rome | John Childs |
 | casting consultant | Abe Newborn |
 | general manager | Jack Schlissel |
+| music contractor | Morris Stonzek |
 | press representative | Robert Hector |
 | production manager | Jean Barrere |
 | production stage manager | David Kanter |
@@ -1360,15 +1389,8 @@ No orchestra credits recorded.
 | Book | Joshua Logan, SN Behrman |
 | Lyrics | Harold J Rome |
 | Music | Harold J Rome |
-| Music Contractor | Morris Stonzek |
 | Musical Continuity | Trude Rittman |
 | Speech Consultant | Dr. Simon R. Mitchneck |
-| assistant to miss tamaris | Dorothy Etheridge |
-| assistant to mr. colt | Frank Spencer |
-| assistant to mr. mielziner | John Harvey |
-| assistant to mr. rome | John Childs |
-| music contractor | Morris Stonzek |
-| settings/lighting | Jo Mielziner |
 | speech consultant | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre operator | Magoro Operating Corporation |
 | theatre owner | The Shubert Organization |

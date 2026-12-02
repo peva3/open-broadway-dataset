@@ -455,6 +455,12 @@ people:
     - role: "Production Props Supervisor"
       name: "Denise J. Grillo"
       person_id: "pbp-denisejgrillo"
+    - role: "Fight Captain"
+      name: "Alex J. Gould"
+      person_id: "pbp-alexjgould"
+    - role: "Dialect Coach"
+      name: "Kate Wilson"
+      person_id: "62142"
     - role: "General Manager"
       name: "Wagner Johnson Productions"
       person_id: "pbp-wagnerjohnsonproductions"
@@ -494,6 +500,12 @@ people:
     - role: "Digital Marketing"
       name: "SINE Digital"
       person_id: "pbp-sinedigital"
+    - role: "Production Photographer"
+      name: "Matthew Murphy"
+      person_id: "pbp-matthewmurphy"
+    - role: "Production Photographer"
+      name: "Evan Zimmerman"
+      person_id: "pbp-evanzimmerman"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -865,12 +877,15 @@ No music credits recorded.
 | Associate General Manager | Allison Kupfer |
 | Casting | Bernard Telsey, Karyn Casl, The Telsey Office |
 | Company Manager | Chandler Jez |
+| Dialect Coach | Kate Wilson |
 | Digital Marketing | SINE Digital |
+| Fight Captain | Alex J. Gould |
 | General Manager | Dylan Glen, Wagner Johnson Productions |
 | General Press Representative | Polk &amp; Co. |
 | Marketing | AKA |
 | Press Representative | Alex Hudome, Colgan McNeil, Matt Polk, Nina Chae-Gordon |
 | Production Manager | Juniper Street Productions |
+| Production Photographer | Evan Zimmerman, Matthew Murphy |
 | Production Props Supervisor | Denise J. Grillo |
 | Production Stage Manager | Barclay Stiff |
 
@@ -884,11 +899,8 @@ No orchestra credits recorded.
 | --- | --- |
 | Based on the article “The Boys in the Bank” written by | P.F. Kluge, Thomas Moore |
 | Based on the film "Dog Day Afternoon" by | Warner Bros. |
-| Dialect Coach | Kate Wilson |
 | Executive Vice President & Chief Creative Officer, Warner Brothers Theatre Ventures | Mark Kaufman |
-| Fight Captain | Alex J. Gould |
 | Fight Direction | Drew Leary |
-| Production Photographer | Evan Zimmerman, Matthew Murphy |
 | Special Effects | J&amp;M Special Effects, Jeremy Chernick, Lillis Meeh |
 
 ## Box Office

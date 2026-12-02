@@ -65,6 +65,10 @@ people:
       name: "Eva C Brooks"
       person_id: "32580"
     - department: "music"
+      role: "Music Arrangements"
+      name: "Ernie Scott"
+      person_id: "31653"
+    - department: "music"
       role: "Music orchestrated by"
       name: "Eva C Brooks"
       person_id: "32580"
@@ -187,6 +191,9 @@ people:
     - role: "Advertising"
       name: "Kelrom Agency Inc."
       person_id: "pbp-kelromagencyinc"
+    - role: "Promotions"
+      name: "Lone Hill Productions"
+      person_id: "pbp-lonehillproductions"
     - role: "General Press Representative"
       name: "David Rothenberg Associates"
       person_id: "22221"
@@ -321,6 +328,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Music Arrangements | Ernie Scott |
 | Music Orchestrations / Special Arrangements | Eva C Brooks |
 | Music orchestrated by | Eva C Brooks |
 | Musical Director | Ernie Scott |
@@ -367,6 +375,7 @@ No guest appearances recorded.
 | General Press Representative | David P Rothenberg, David Rothenberg Associates |
 | Press Representative | David Gersten, David Lotz, Meg Gordean, Peter Webb |
 | Production Stage Manager | Doug Hosney |
+| Promotions | Lone Hill Productions |
 | advertising | Kelrom Agency |
 | company manager | Jonathan Shulman |
 | general manager | Paul Morer |
@@ -390,9 +399,7 @@ No guest appearances recorded.
 | Featured Songs with Lyrics ("Joe Hill") | Alfred Hayes |
 | Featured Songs with Lyrics ("Nobody Knows You When You're Down and Out") | James Cox |
 | Featured Songs with Lyrics ("Ol' Man River") | Oscar Hammerstein II |
-| Music Arrangements | Ernie Scott |
 | Production Conception | Crossroads Theatre Company |
-| Promotions | Lone Hill Productions |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

@@ -177,6 +177,10 @@ people:
       name: "Tommy Wolf"
       person_id: "105777"
     - department: "music"
+      role: "Music Arrangements"
+      name: "Tommy Wolf"
+      person_id: "105777"
+    - department: "music"
       role: "Composer"
       name: "Tommy Wolf"
       person_id: "105777"
@@ -400,6 +404,7 @@ No guest appearances recorded.
 | --- | --- |
 | Composer | Tommy Wolf |
 | Lyricist | Fran Landesman |
+| Music Arrangements | Tommy Wolf |
 | Musical Director | Tommy Wolf |
 | composer | Tommy Wolf |
 | lyricist | Fran Landesman |
@@ -457,7 +462,6 @@ No orchestra credits recorded.
 | Book | Jay Landesman, Theodore J Flicker |
 | Lyrics | Fran Landesman |
 | Music | Tommy Wolf |
-| Music Arrangements | Tommy Wolf |
 
 ## Box Office
 

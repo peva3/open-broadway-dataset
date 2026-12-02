@@ -814,6 +814,9 @@ people:
     - role: "Executive Producer"
       name: "Alecia Parker"
       person_id: "2406"
+    - role: "Presenter"
+      name: "Target Stores"
+      person_id: "103096"
     - role: "Producer"
       name: "SFX Theatrical Group"
       person_id: "97725"
@@ -830,6 +833,15 @@ people:
     - role: "press representative"
       name: "Barlow Hartman Public Relations"
       person_id: "8447"
+    - role: "production supervisor"
+      name: "Bonnie Panson"
+      person_id: "12441"
+    - role: "assistant to mr. long"
+      name: "Brian Russman"
+      person_id: "12943"
+    - role: "music preparation"
+      name: "Emily Grishman Music Preparation"
+      person_id: "30709"
     - role: "production manager"
       name: "Juniper Street Productions"
       person_id: "61541"
@@ -845,6 +857,15 @@ people:
     - role: "associate company manager"
       name: "Thomas Schlenk"
       person_id: "104743"
+    - role: "Musical Coordinator"
+      name: "John Miller"
+      person_id: "58164"
+    - role: "Synthesizer Programmer"
+      name: "Bruce Samuels"
+      person_id: "13243"
+    - role: "Production Supervisor"
+      name: "Bonnie Panson"
+      person_id: "12441"
     - role: "Production Manager"
       name: "Juniper Street Productions"
       person_id: "61541"
@@ -866,6 +887,9 @@ people:
     - role: "Casting"
       name: "Sherry Dayton"
       person_id: "99816"
+    - role: "Assistant Dance Captain"
+      name: "Darren Lee"
+      person_id: "21328"
     - role: "General Manager"
       name: "Alan Wasser Associates"
       person_id: "1954"
@@ -1003,6 +1027,22 @@ people:
     - instrument: "Woodwind"
       performer: "Dan Willis"
       person_id: "20772"
+      chair: null
+    - instrument: "Concertina [Onstage Musician]"
+      performer: "Justin Greer"
+      person_id: "61569"
+      chair: null
+    - instrument: "Recorder [Onstage Musician]"
+      performer: "Joyce Chittick"
+      person_id: "60497"
+      chair: null
+    - instrument: "Triangle [Onstage Musician]"
+      performer: "Mary Ann Lamb"
+      person_id: "75541"
+      chair: null
+    - instrument: "Ukelele [Onstage Musician]"
+      performer: "Tom Plotkin"
+      person_id: "105563"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -1486,6 +1526,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Executive Producer | Alecia Parker, Gary Gunas |
+| Presenter | Target Stores |
 | Producer | Barry & Fran Weissler, Barry &amp; Fran Weissler, Clear Channel Entertainment, SFX Theatrical Group, Universal Studios, Universal Theatrical Group |
 | executive producer | Alecia Parker |
 | producer | Fran Weissler |
@@ -1496,20 +1537,27 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | SpotCo |
+| Assistant Dance Captain | Darren Lee |
 | Associate Company Manager | Dwayne Mann, Thomas Schlenk |
 | Casting | Jay Binder, Sherry Dayton |
 | Company Manager | Lizbeth Cone |
 | General Manager | Alan Wasser Associates |
 | General Press Representative | Barlow Hartman |
+| Musical Coordinator | John Miller |
 | Press Representative | Ash Curtis, Barlow Hartman Public Relations, John Barlow, Michael Hartman |
 | Production Manager | Hillary Blanken, John H. Paull, III, Juniper Street Productions |
+| Production Supervisor | Bonnie Panson |
 | Stage Manager | Andrew Fenton, Joshua Halperin, Kenneth J McGee |
+| Synthesizer Programmer | Bruce Samuels |
+| assistant to mr. long | Brian Russman |
 | associate company manager | Thomas Schlenk |
 | casting | Sherry Dayton |
 | company manager | Lizbeth Cone |
 | general manager | Alan Wasser Associates |
+| music preparation | Emily Grishman Music Preparation |
 | press representative | Barlow Hartman Public Relations |
 | production manager | Juniper Street Productions |
+| production supervisor | Bonnie Panson |
 | stage manager | Kenneth J McGee |
 
 ## Orchestra
@@ -1517,13 +1565,17 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Cello | Stephanie Cummins |
+| Concertina [Onstage Musician] | Justin Greer |
 | Drums | Warren Odze |
 | Electric Bass | Francisco Centeno |
 | Guitar | Jack Cavari, Jeffrey Lee Campbell |
 | Keyboard | Philip Fortenberry, Steve Marzullo |
 | Percussion | Charles Descarfino |
+| Recorder [Onstage Musician] | Joyce Chittick |
+| Triangle [Onstage Musician] | Mary Ann Lamb |
 | Trombone | Larry Farrell |
 | Trumpet | Brian O'Flaherty, John Reid |
+| Ukelele [Onstage Musician] | Tom Plotkin |
 | Viola | Maxine Roach |
 | Violin | Karl Kawahara |
 | Woodwind | Dan Willis, John Winder, Paul Sundfor |
@@ -1542,31 +1594,19 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Dance Captain | Darren Lee |
 | Based on the works of | Theodor Seuss Geisel |
 | Book | Lynn Ahrens, Stephen Flaherty |
 | Conception | Eric Idle, Lynn Ahrens, Stephen Flaherty |
-| Concertina [Onstage Musician] | Justin Greer |
 | Concertmistress | Naomi Katz |
 | Dance Arrangements | David Chase |
 | Dance Supervisor | Joyce Chittick |
 | Lyrics | Lynn Ahrens |
 | Music | Stephen Flaherty |
 | Music Copying | Emily Grishman Music Preparation |
-| Musical Coordinator | John Miller |
-| Presenter | Target Stores |
 | Produced in association with | Hal Luftig, Kardana Productions, Michael Watt |
-| Production Supervisor | Bonnie Panson |
-| Recorder [Onstage Musician] | Joyce Chittick |
-| Synthesizer Programmer | Bruce Samuels |
 | Technical Consultant | Fred Gallo Jr. |
-| Triangle [Onstage Musician] | Mary Ann Lamb |
-| Ukelele [Onstage Musician] | Tom Plotkin |
-| assistant to mr. long | Brian Russman |
 | concertmistress | Naomi Katz |
 | dance supervisor | Joyce Chittick |
-| music preparation | Emily Grishman Music Preparation |
-| production supervisor | Bonnie Panson |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

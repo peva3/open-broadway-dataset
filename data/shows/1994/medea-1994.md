@@ -278,6 +278,9 @@ people:
     - role: "production stage manager"
       name: "Dianne Trulock"
       person_id: "23429"
+    - role: "technical supervisor"
+      name: "Gene O'Donovan"
+      person_id: "38003"
     - role: "general press representative"
       name: "Philip+Rinaldi+Publicity"
       person_id: "89827"
@@ -296,6 +299,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Terrence J Witter"
       person_id: "103490"
+    - role: "Technical Supervisor"
+      name: "Gene O'Donovan"
+      person_id: "38003"
     - role: "General Manager"
       name: "Stuart Thompson Productions"
       person_id: "101875"
@@ -695,11 +701,13 @@ No guest appearances recorded.
 | General Manager | Stuart Thompson Productions |
 | General Press Representative | Philip+Rinaldi+Publicity |
 | Production Stage Manager | Dianne Trulock |
+| Technical Supervisor | Gene O'Donovan |
 | advertising | Inc. Serino Coyne |
 | assistant stage manager | Terrence J Witter |
 | general manager | Stuart Thompson Productions |
 | general press representative | Philip+Rinaldi+Publicity |
 | production stage manager | Dianne Trulock |
+| technical supervisor | Gene O'Donovan |
 
 ## Orchestra
 
@@ -712,9 +720,7 @@ No orchestra credits recorded.
 | Music Associate | Matthew Scott |
 | New Translation | Alistair Elliot |
 | Produced in Association with | The Liverpool Playhouse |
-| Technical Supervisor | Gene O'Donovan |
 | UK Assistant Set Design | Giles Cadle |
-| technical supervisor | Gene O'Donovan |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

@@ -300,9 +300,15 @@ people:
     - role: "assistant stage manager"
       name: "Jack Woods"
       person_id: "50765"
+    - role: "production assistant"
+      name: "Joan Stanton"
+      person_id: "56027"
     - role: "business manager"
       name: "Victor Samrock"
       person_id: "107230"
+    - role: "assistant to mr. mielziner"
+      name: "Walter Jagemann"
+      person_id: "109134"
     - role: "press representative"
       name: "William Fields"
       person_id: "110608"
@@ -321,6 +327,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "David Pressman"
       person_id: "22155"
+    - role: "Production Assistant"
+      name: "Joan Stanton"
+      person_id: "56027"
     - role: "Business Manager"
       name: "Victor Samrock"
       person_id: "107230"
@@ -507,11 +516,14 @@ No music credits recorded.
 | Business Manager | Victor Samrock |
 | Company Manager | Edgar Runkle |
 | Press Representative | Reginald Denenholz, William Fields |
+| Production Assistant | Joan Stanton |
 | Stage Manager | Elmer Brown |
 | assistant stage manager | Jack Woods |
+| assistant to mr. mielziner | Walter Jagemann |
 | business manager | Victor Samrock |
 | company manager | Edgar Runkle |
 | press representative | William Fields |
+| production assistant | Joan Stanton |
 | stage manager | Elmer Brown |
 
 ## Orchestra
@@ -522,9 +534,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Production Assistant | Joan Stanton |
-| assistant to mr. mielziner | Walter Jagemann |
-| production assistant | Joan Stanton |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

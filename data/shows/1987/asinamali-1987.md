@@ -160,6 +160,15 @@ people:
     - role: "associate general manager"
       name: "Karen Leahy"
       person_id: "61804"
+    - role: "production supervisor"
+      name: "Makalo Mofokeng"
+      person_id: "71729"
+    - role: "production photographer"
+      name: "Pamela Frank"
+      person_id: "86633"
+    - role: "Production Supervisor"
+      name: "Makalo Mofokeng"
+      person_id: "71729"
     - role: "Production Stage Manager"
       name: "Bruce A Hoover"
       person_id: "13111"
@@ -361,12 +370,15 @@ No music credits recorded.
 | General Manager | Waissman and Buckley Associates |
 | Press Representative | Jeffrey Richards Associates |
 | Production Stage Manager | Bruce A Hoover, Bruce Hoover |
+| Production Supervisor | Makalo Mofokeng |
 | Stage Manager | Judith Binus |
 | advertising | Inc. Attisano Levine |
 | associate general manager | Karen Leahy |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press representative | Jeffrey Richards Associates |
+| production photographer | Pamela Frank |
 | production stage manager | Bruce Hoover |
+| production supervisor | Makalo Mofokeng |
 | stage manager | Judith Binus |
 
 ## Orchestra
@@ -380,9 +392,6 @@ No orchestra credits recorded.
 | Originally presented in the United States at | Roger Furman New Heritage Theatre |
 | Photographer | Pamela Frank |
 | Produced in association with | Duma Ndlovu, Hamilton Fish III, Harry Belafonte, Miriam Makeba, Paul Simon |
-| Production Supervisor | Makalo Mofokeng |
-| production photographer | Pamela Frank |
-| production supervisor | Makalo Mofokeng |
 | theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

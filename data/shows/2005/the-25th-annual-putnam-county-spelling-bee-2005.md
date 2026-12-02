@@ -381,9 +381,25 @@ people:
       name: "Carmel Dean"
       person_id: "14595"
     - department: "writing"
+      role: "additional material"
+      name: "Jay Reiss"
+      person_id: "53342"
+    - department: "writing"
       role: "bookwriter"
       name: "Rachel Sheinkin"
       person_id: "90876"
+    - department: "writing"
+      role: "conceiver"
+      name: "Rebecca Feldman"
+      person_id: "91865"
+    - department: "writing"
+      role: "Conceiver"
+      name: "Rebecca Feldman"
+      person_id: "91865"
+    - department: "writing"
+      role: "Additional Material"
+      name: "Jay Reiss"
+      person_id: "53342"
     - department: "writing"
       role: "Book Writer"
       name: "Rachel Sheinkin"
@@ -561,15 +577,27 @@ people:
     - role: "stage manager"
       name: "Dan Shaheen"
       person_id: "20746"
+    - role: "dance captain"
+      name: "Jacqui Polk"
+      person_id: "51051"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "production manager"
       name: "Kai Brothers"
       person_id: "61690"
+    - role: "automated lights programmer"
+      name: "Laura Frank"
+      person_id: "64907"
     - role: "company manager"
       name: "Lisa Koch Rao"
       person_id: "68008"
     - role: "assistant stage manager"
       name: "Lisa Yuen"
       person_id: "68066"
+    - role: "musical coordinator"
+      name: "Michael Keller"
+      person_id: "78841"
     - role: "advertising"
       name: "Inc. Serino Coyne"
       person_id: "99323"
@@ -597,6 +625,9 @@ people:
     - role: "Casting"
       name: "The TRC Company"
       person_id: "pbp-thetrccompany"
+    - role: "Dance Captain"
+      name: "Derrick Baskin"
+      person_id: "23153"
     - role: "General Manager"
       name: "321 Theatrical Management"
       person_id: "88"
@@ -2071,6 +2102,7 @@ No guest appearances recorded.
 | Assistant Stage Manager | Alex Lyu Volckhausen, Cathryn Basile, Charlene Speyerer, Lisa Yuen |
 | Casting | Tara Rubin Casting, The TRC Company |
 | Company Manager | Lisa Koch Rao, Seth Marquette |
+| Dance Captain | Derrick Baskin |
 | General Manager | 321 Theatrical Management |
 | General Press Representative | The Publicity Office |
 | Marketing | The Araca Group |
@@ -2080,11 +2112,15 @@ No guest appearances recorded.
 | Stage Manager | Dan Shaheen, Kelly Hance |
 | advertising | Inc. Serino Coyne |
 | assistant stage manager | Lisa Yuen |
+| automated lights programmer | Laura Frank |
 | casting | Tara Rubin Casting |
 | company manager | Lisa Koch Rao |
+| dance captain | Jacqui Polk |
 | marketing | The Araca Group |
+| musical coordinator | Michael Keller |
 | press representative | The Publicity Office |
 | production manager | Kai Brothers |
+| production photographer | Joan Marcus |
 | production stage manager | "Spook" Andrea Testani |
 | stage manager | Dan Shaheen |
 
@@ -2103,12 +2139,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Additional Material | Jay Reiss |
 | Based on <i>C-R-E-P-U-S-C-U-L-E</I>, an original play by | The Farm |
 | Book | Rachel Sheinkin |
-| Conceiver | Rebecca Feldman |
 | Dance Arrangements | Vadim Feichtner |
-| Dance Captain | Derrick Baskin |
 | Lyrics | William Finn |
 | Music | William Finn |
 | Music Coordinator | Michael Keller |
@@ -2118,13 +2151,7 @@ No guest appearances recorded.
 | Set Design | Beowulf Boritt |
 | Synthesizer | Carmel Dean |
 | Synthesizer Programming | Bruce Samuels |
-| additional material | Jay Reiss |
-| automated lights programmer | Laura Frank |
 | book | Rachel Sheinkin |
-| conceiver | Rebecca Feldman |
-| dance captain | Jacqui Polk |
-| musical coordinator | Michael Keller |
-| production photographer | Joan Marcus |
 | reed | Rick Heckman |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

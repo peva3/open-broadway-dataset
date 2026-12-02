@@ -2731,6 +2731,10 @@ people:
       name: "John Cameron"
       person_id: "57064"
     - department: "writing"
+      role: "additional material"
+      name: "James Fenton"
+      person_id: "51507"
+    - department: "writing"
       role: "bookwriter (original french text)"
       name: "Jean Marc Natel"
       person_id: "53834"
@@ -2742,6 +2746,10 @@ people:
       role: "source material (based on novel)"
       name: "Victor Hugo"
       person_id: "107179"
+    - department: "writing"
+      role: "Additional Material"
+      name: "James Fenton"
+      person_id: "51507"
     - department: "direction"
       role: "resident director"
       name: "Jason Moore"
@@ -2916,6 +2924,9 @@ people:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "production photographer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "general manager"
       name: "Alan Wasser"
       person_id: "1953"
@@ -2937,9 +2948,18 @@ people:
     - role: "press associate"
       name: "Marc Thibodeau"
       person_id: "72062"
+    - role: "music preparation"
+      name: "Mathilde Pincus"
+      person_id: "76532"
+    - role: "music contractor"
+      name: "Mel Rodnon"
+      person_id: "78022"
     - role: "press representative"
       name: "Michael S Borowski"
       person_id: "79137"
+    - role: "dance captain"
+      name: "Randy Glass"
+      person_id: "91365"
     - role: "company manager"
       name: "Robert Nolan"
       person_id: "94600"
@@ -2949,6 +2969,18 @@ people:
     - role: "general press representative"
       name: "The Publicity Office"
       person_id: "103886"
+    - role: "promotions"
+      name: "The Walton Group"
+      person_id: "103955"
+    - role: "Music Preparation"
+      name: "Chelsea Music Services, Inc."
+      person_id: "pbp-chelseamusicservicesinc"
+    - role: "Music Preparation"
+      name: "Mathilde Pincus"
+      person_id: "76532"
+    - role: "Music Preparation"
+      name: "Victor Jaroway"
+      person_id: "pbp-victorjaroway"
     - role: "Technical Production Manager"
       name: "John H. Paull, III"
       person_id: "pbp-johnhpaulliii"
@@ -2970,6 +3002,9 @@ people:
     - role: "Casting Assistant"
       name: "The TRC Company"
       person_id: "pbp-thetrccompany"
+    - role: "Dance Captain"
+      name: "Joanna Glushak"
+      person_id: "56083"
     - role: "General Manager"
       name: "Alan Wasser"
       person_id: "1953"
@@ -3024,6 +3059,12 @@ people:
     - role: "1st Assistant Stage Manager"
       name: "Bryan Landrine"
       person_id: "13303"
+    - role: "Dance Captain"
+      name: "David Benoit"
+      person_id: "21539"
+    - role: "Dance Captain"
+      name: "Randy Glass"
+      person_id: "91365"
     - role: "Associate General Manager"
       name: "Allan Williams"
       person_id: "3730"
@@ -3039,6 +3080,12 @@ people:
     - role: "Press Representative"
       name: "Michael S Borowski"
       person_id: "79137"
+    - role: "Promotions"
+      name: "The Walton Group"
+      person_id: "103955"
+    - role: "Promotions"
+      name: "HHC Marketing"
+      person_id: "pbp-hhcmarketing"
     - role: "Stage Manager"
       name: "Fredric Hanson"
       person_id: "37121"
@@ -10064,12 +10111,15 @@ No guest appearances recorded.
 | Casting Assistant | The TRC Company |
 | Casting Associate | Andrew M. Zerman |
 | Company Manager | Gordon G Forbes, Robert Nolan |
+| Dance Captain | David Benoit, Joanna Glushak, Randy Glass |
 | General Manager | Alan Wasser |
 | General Press Representative | Anne S. Abrams, Fred Nathan &amp; Associates, The Fred Nathan Company, Inc., The Publicity Office |
+| Music Preparation | Chelsea Music Services, Inc., Mathilde Pincus, Victor Jaroway |
 | Press Assistant | Dennis Crowley |
 | Press Associate | Bert Fink, Dennis Crowley, Marc Thibodeau, Merle Frimark |
 | Press Representative | Michael S Borowski |
 | Production Stage Manager | Gregg N Kirsopp, Marybeth Abel, Sam Stickler |
+| Promotions | HHC Marketing, The Walton Group |
 | Stage Manager | Brent Peterson, Fred Hanson, Fredric Hanson, Jim Athens, Mitchell Lemsky |
 | Technical Production Manager | John H. Paull, III |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -10077,11 +10127,16 @@ No guest appearances recorded.
 | associate general manager | Allan Williams |
 | casting | Johnson Liff Associates |
 | company manager | Robert Nolan |
+| dance captain | Randy Glass |
 | general manager | Alan Wasser |
 | general press representative | The Publicity Office |
+| music contractor | Mel Rodnon |
+| music preparation | Mathilde Pincus |
 | press associate | Marc Thibodeau |
 | press representative | Michael S Borowski |
+| production photographer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Sam Stickler |
+| promotions | The Walton Group |
 | stage manager | Brent Peterson |
 
 ## Orchestra
@@ -10126,15 +10181,12 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Adaptor | John Caird, Trevor Nunn |
-| Additional Material | James Fenton |
 | Assistant Production Technical Manager | Rhys Williams |
 | Based on the Novel by | Victor Hugo |
 | Book | Alain Boublil, Claude Michel Schönberg |
 | Concertmistress | Marilyn Reynolds |
-| Dance Captain | David Benoit, Joanna Glushak, Randy Glass |
 | Lyrics | Herbert Kretzmer |
 | Music | Claude Michel Schönberg |
-| Music Preparation | Chelsea Music Services, Inc., Mathilde Pincus, Victor Jaroway |
 | Orchestra Contractor | Mel Rodnon |
 | Orchestral Score | John Cameron |
 | Original French Lyrics | Alain Boublil |
@@ -10144,18 +10196,11 @@ No guest appearances recorded.
 | Produced in Association with | The John F. Kennedy Center for the Performing Arts |
 | Production Design | John Napier |
 | Production Technical Manager | Jake Bell |
-| Promotions | HHC Marketing, The Walton Group |
 | Rehearsal Pianist | Lawrence Yurman |
 | Synthesizer | Jeffrey Silverman |
 | U.S. Lighting Coordinator | Betsy Pool |
-| additional material | James Fenton |
 | concertmistress | Marilyn Reynolds |
-| dance captain | Randy Glass |
-| music contractor | Mel Rodnon |
-| music preparation | Mathilde Pincus |
-| production photographer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production technical manager | Jake Bell |
-| promotions | The Walton Group |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

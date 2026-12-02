@@ -709,15 +709,51 @@ people:
     - role: "press representative"
       name: "Louise Weiner Ment"
       person_id: "69656"
+    - role: "music preparation"
+      name: "Mathilde Pincus"
+      person_id: "76532"
     - role: "advertising"
       name: "Matthew Serino"
       person_id: "76770"
+    - role: "music contractor"
+      name: "Mel Rodnon"
+      person_id: "78022"
+    - role: "production supervisor"
+      name: "Michael Thoma"
+      person_id: "79226"
     - role: "stage manager"
       name: "Mitch Dana"
       person_id: "81163"
+    - role: "production assistant"
+      name: "Nicholas Gill"
+      person_id: "84565"
+    - role: "assistant to mr. kidd/dance captain"
+      name: "Patrick Cummings"
+      person_id: "87165"
     - role: "press assistant"
       name: "Rod Jacobsen"
       person_id: "95257"
+    - role: "Music Contractor"
+      name: "Mel Rodnon"
+      person_id: "78022"
+    - role: "Music Preparation"
+      name: "Mathilde Pincus"
+      person_id: "76532"
+    - role: "Music Preparation"
+      name: "Al Miller"
+      person_id: "pbp-almiller"
+    - role: "Production Assistant"
+      name: "Ted Chapin"
+      person_id: "pbp-tedchapin"
+    - role: "Scenery and Costume Supervisor"
+      name: "Fred Voelpel"
+      person_id: "36679"
+    - role: "Production Assistant"
+      name: "Nicholas Gill"
+      person_id: "84565"
+    - role: "Production Supervisor"
+      name: "Michael Thoma"
+      person_id: "79226"
     - role: "Production Stage Manager"
       name: "Charles Gray"
       person_id: "16370"
@@ -757,6 +793,9 @@ people:
     - role: "Stage Manager"
       name: "Larry Forde"
       person_id: "64695"
+    - role: "Dance Captain"
+      name: "Patrick Cummings"
+      person_id: "87165"
     - role: "Press Representative"
       name: "Shirley Herz"
       person_id: "99918"
@@ -1308,18 +1347,29 @@ No guest appearances recorded.
 | Advertising | Ingram Ash, Matthew Serino, The Blaine Thompson Agency, The Blaine Thompson Company |
 | Casting Consultant | Linda Otto |
 | Company Manager | Edmonstone F. Thompson, Jr., Edmonstone Thompson Jr. |
+| Dance Captain | Patrick Cummings |
 | General Manager | Emanuel Azenberg |
+| Music Contractor | Mel Rodnon |
+| Music Preparation | Al Miller, Mathilde Pincus |
 | Press Assistant | Rod Jacobsen |
 | Press Representative | Louise Weiner Ment, Shirley Herz |
+| Production Assistant | Nicholas Gill, Ted Chapin |
 | Production Stage Manager | Charles Gray, John Actman |
+| Production Supervisor | Michael Thoma |
+| Scenery and Costume Supervisor | Fred Voelpel |
 | Stage Manager | John Actman, Larry Forde, Mitch Dana |
 | advertising | Matthew Serino |
+| assistant to mr. kidd/dance captain | Patrick Cummings |
 | casting consultant | Linda Otto |
 | company manager | Edmonstone Thompson Jr. |
 | general manager | Emanuel Azenberg |
+| music contractor | Mel Rodnon |
+| music preparation | Mathilde Pincus |
 | press assistant | Rod Jacobsen |
 | press representative | Louise Weiner Ment |
+| production assistant | Nicholas Gill |
 | production stage manager | Charlie Gray |
+| production supervisor | Michael Thoma |
 | stage manager | Mitch Dana |
 
 ## Orchestra
@@ -1333,21 +1383,10 @@ No orchestra credits recorded.
 | Based on "The Rothschilds" | Frederic Morton |
 | Book | Sherman Yellen |
 | Dance Arrangements | Clay Fullum |
-| Dance Captain | Patrick Cummings |
 | For Elkins Productions International Corp. | Emanuel Azenberg, George Platt |
 | For Lester Osterman Productions | Richard Horner |
 | Lyrics | Sheldon Harnick |
 | Music | Jerry Bock |
-| Music Contractor | Mel Rodnon |
-| Music Preparation | Al Miller, Mathilde Pincus |
-| Production Assistant | Nicholas Gill, Ted Chapin |
-| Production Supervisor | Michael Thoma |
-| Scenery and Costume Supervisor | Fred Voelpel |
-| assistant to mr. kidd/dance captain | Patrick Cummings |
-| music contractor | Mel Rodnon |
-| music preparation | Mathilde Pincus |
-| production assistant | Nicholas Gill |
-| production supervisor | Michael Thoma |
 
 ## Box Office
 

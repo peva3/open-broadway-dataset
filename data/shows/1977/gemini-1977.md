@@ -351,12 +351,18 @@ people:
       name: "PAF Playhouse"
       person_id: "pbp-pafplayhouse"
   crew:
+    - role: "production assistant"
+      name: "Bonnie Sue Schloss"
+      person_id: "12450"
     - role: "assistant company manager"
       name: "Dennis Purcell"
       person_id: "23073"
     - role: "press assistant"
       name: "Francine L Trevens"
       person_id: "34945"
+    - role: "production supervisor"
+      name: "Fred Reinglas"
+      person_id: "36607"
     - role: "advertising"
       name: "Great Scott Advertising"
       person_id: "41864"
@@ -366,15 +372,30 @@ people:
     - role: "general manager"
       name: "Jerry Arrow"
       person_id: "54882"
+    - role: "production photographer"
+      name: "Ken Howard"
+      person_id: "63167"
     - role: "assistant stage manager"
       name: "Michael K Klingher"
       person_id: "78825"
     - role: "company manager"
       name: "Robert Lussier"
       person_id: "94460"
+    - role: "Broadway Production Supervisor"
+      name: "Marshall W Mason"
+      person_id: "75007"
+    - role: "Production Supervisor"
+      name: "Fred Reinglas"
+      person_id: "36607"
     - role: "Production Stage Manager"
       name: "Fred Reinglas"
       person_id: "36607"
+    - role: "Production Assistant"
+      name: "James M Arnemann"
+      person_id: "51832"
+    - role: "Production Assistant"
+      name: "Bonnie Sue Schloss"
+      person_id: "12450"
     - role: "Assistant Stage Manager"
       name: "Michael K Klingher"
       person_id: "78825"
@@ -628,11 +649,14 @@ No music credits recorded.
 | --- | --- |
 | Advertising | Great Scott Advertising |
 | Assistant Stage Manager | Jeff Daniels, Michael K Klingher |
+| Broadway Production Supervisor | Marshall W Mason |
 | Company Manager | Robert Lussier |
 | General Manager | Jerry Arrow |
 | Press Assistant | Francine L Trevens |
 | Press Representative | Irene Gandy, Rima Corben |
+| Production Assistant | Bonnie Sue Schloss, James M Arnemann |
 | Production Stage Manager | Fred Reinglas, James M Arnemann |
+| Production Supervisor | Fred Reinglas |
 | advertising | Great Scott Advertising |
 | assistant company manager | Dennis Purcell |
 | assistant stage manager | Michael K Klingher |
@@ -640,6 +664,9 @@ No music credits recorded.
 | general manager | Jerry Arrow |
 | press assistant | Francine L Trevens |
 | press representative | Irene Gandy |
+| production assistant | Bonnie Sue Schloss |
+| production photographer | Ken Howard |
+| production supervisor | Fred Reinglas |
 
 ## Orchestra
 
@@ -650,14 +677,8 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Manager | Dennis Purcell |
-| Broadway Production Supervisor | Marshall W Mason |
 | First Performed in a Workshop Production at | Playwrights Horizons |
 | Photographer | Ken Howard |
-| Production Assistant | Bonnie Sue Schloss, James M Arnemann |
-| Production Supervisor | Fred Reinglas |
-| production assistant | Bonnie Sue Schloss |
-| production photographer | Ken Howard |
-| production supervisor | Fred Reinglas |
 
 ## Box Office
 

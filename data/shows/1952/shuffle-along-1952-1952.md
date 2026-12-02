@@ -510,6 +510,22 @@ people:
       role: "Vocal Arrangements"
       name: "Claude Garreau"
       person_id: "18775"
+    - department: "music"
+      role: "Composer"
+      name: "Eubie Blake"
+      person_id: "32298"
+    - department: "music"
+      role: "Lyricist"
+      name: "Noble Sissle"
+      person_id: "85070"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Charles Cook"
+      person_id: "16114"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Claude Garreau"
+      person_id: "18775"
     - department: "writing"
       role: "bookwriter"
       name: "Paul Gerard Smith"
@@ -546,6 +562,14 @@ people:
       role: "Costume Design"
       name: "Waldo Angelo"
       person_id: "108780"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Albert R Johnson"
+      person_id: "2202"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Waldo Angelo"
+      person_id: "108780"
   producers:
     - role: "producer (in association with)"
       name: "Grace Rosenfeld"
@@ -566,6 +590,9 @@ people:
     - role: "Press Representative"
       name: "Merle Debuskey"
       person_id: "78261"
+    - role: "Production Stage Manager"
+      name: "Lawrence Seymour"
+      person_id: "ibdbp-lawrenceseymour"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -742,8 +769,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Eubie Blake |
+| Lyricist | Noble Sissle |
 | Music Orchestrator | Charles C Cooke |
+| Orchestrator | Charles Cook |
 | Vocal Arrangements | Claude Garreau |
+| Vocal arrangements by | Claude Garreau |
 | composer | Eubie Blake |
 | composer (additional music) | Joseph Meyer |
 | lyricist | Noble Sissle |
@@ -764,7 +795,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Waldo Angelo |
+| Costume Designer | Waldo Angelo |
 | Scenic Design | Albert R Johnson |
+| Scenic Designer | Albert R Johnson |
 | costume designer | Waldo Angelo |
 | scenic designer | Albert R Johnson |
 
@@ -781,6 +814,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Press Representative | Harvey B Sabinson, Karl N Bernstein, Merle Debuskey |
+| Production Stage Manager | Lawrence Seymour |
 
 ## Orchestra
 
@@ -831,3 +865,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Shuffle Along](https://en.wikipedia.org/wiki/Shuffle_Along) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/shuffle-along-1952-2327): opening-night credits, orchestra and understudies.

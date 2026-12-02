@@ -166,6 +166,9 @@ people:
     - role: "assistant stage manager"
       name: "John Drew Devereaux"
       person_id: "57310"
+    - role: "assistant to mr. fox"
+      name: "Margery Quitzau"
+      person_id: "72793"
     - role: "press representative"
       name: "Robert Ullman"
       person_id: "94916"
@@ -344,6 +347,7 @@ No music credits recorded.
 | Press Representative | Bob Ullman |
 | Production Stage Manager | Ben Kranz |
 | assistant stage manager | John Drew Devereaux |
+| assistant to mr. fox | Margery Quitzau |
 | business manager | Edward Choate |
 | company manager | George Banyai |
 | national press representative | Bill Doll |
@@ -360,7 +364,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Assistant | Margery Quitzau |
 | Radio and Television Promotion | Seymour Krawitz |
-| assistant to mr. fox | Margery Quitzau |
 
 ## Box Office
 

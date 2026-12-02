@@ -42,6 +42,10 @@ people:
   standbys: []
   creative:
     - department: "writing"
+      role: "Additional material by"
+      name: "John Bowman"
+      person_id: "pbp-johnbowman"
+    - department: "writing"
       role: "Writer"
       name: "Lewis Black"
       person_id: "66996"
@@ -58,7 +62,22 @@ people:
     - role: "Associate Producer"
       name: "Ben Brewer"
       person_id: "9148"
+    - role: "Presenter"
+      name: "James H. Gosnell"
+      person_id: "pbp-jameshgosnell"
   crew:
+    - role: "technical supervisor"
+      name: "Neil A Mazzella"
+      person_id: "84093"
+    - role: "sound consultant"
+      name: "SCK Sound Design"
+      person_id: "97722"
+    - role: "Sound Consultant"
+      name: "SCK Sound Design"
+      person_id: "97722"
+    - role: "Technical Supervisor"
+      name: "Hudson Theatrical Associates"
+      person_id: "47629"
     - role: "Press Representative"
       name: "Cyberlaff Inc./Glenn Schwartz"
       person_id: "pbp-cyberlaffincglennschwartz"
@@ -190,6 +209,7 @@ No design credits recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Ben Brewer |
+| Presenter | James H. Gosnell |
 | Producer | James L Nederlander |
 | associate producer | Ben Brewer |
 | producer | James L Nederlander |
@@ -200,6 +220,10 @@ No design credits recorded.
 | --- | --- |
 | Advertising | Serino Coyne |
 | Press Representative | Cyberlaff Inc., Cyberlaff Inc./Glenn Schwartz, Eve Sadof, Glenn Schwartz |
+| Sound Consultant | SCK Sound Design |
+| Technical Supervisor | Hudson Theatrical Associates |
+| sound consultant | SCK Sound Design |
+| technical supervisor | Neil A Mazzella |
 
 ## Orchestra
 
@@ -209,17 +233,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Additional material by | John Bowman |
 | Lighting Consultant | Timothy Reed |
-| Presenter | James H. Gosnell |
-| Sound Consultant | SCK Sound Design |
 | Technical Supervision | Neil A Mazzella |
-| Technical Supervisor | Hudson Theatrical Associates |
 | Visual Consultant | Susan Hilferty |
 | Written by | Lewis Black |
 | lighting consultant | Timothy Reed |
-| sound consultant | SCK Sound Design |
-| technical supervisor | Neil A Mazzella |
 | visual consultant | Susan Hilferty |
 
 ## Box Office

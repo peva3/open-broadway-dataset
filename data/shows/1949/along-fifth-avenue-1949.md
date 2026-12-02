@@ -598,6 +598,14 @@ people:
       role: "Lyricist"
       name: "Tom Adair"
       person_id: "pbp-tomadair"
+    - department: "music"
+      role: "Composer"
+      name: "Gordon Jenkins"
+      person_id: "41298"
+    - department: "music"
+      role: "Musical and Vocal Arrangements by"
+      name: "Gordon Jenkins"
+      person_id: "41298"
     - department: "writing"
       role: "sketches"
       name: "Charles Sherman"
@@ -608,6 +616,14 @@ people:
       person_id: "16977"
     - department: "writing"
       role: "Sketches"
+      name: "Nat Hiken"
+      person_id: "pbp-nathiken"
+    - department: "writing"
+      role: "Sketches by"
+      name: "Charles Sherman"
+      person_id: "16977"
+    - department: "writing"
+      role: "Sketches by"
       name: "Nat Hiken"
       person_id: "pbp-nathiken"
     - department: "direction"
@@ -642,6 +658,18 @@ people:
       role: "Lighting Design"
       name: "Peggy Clark"
       person_id: "88510"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Designer"
+      name: "David Ffolkes"
+      person_id: "21728"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Peggy Clark"
+      person_id: "88510"
   producers:
     - role: "producer"
       name: "Arthur Lesser"
@@ -656,15 +684,39 @@ people:
     - role: "general manager"
       name: "Eddie Lewis"
       person_id: "26775"
+    - role: "assistant to mr. ffolkes"
+      name: "Frank Thompson"
+      person_id: "36014"
+    - role: "orchestra personnel manager"
+      name: "Milton Yaner"
+      person_id: "80161"
     - role: "press representative"
       name: "Richard Maney"
       person_id: "92951"
+    - role: "vocal coach"
+      name: "Robert Lenn"
+      person_id: "94407"
     - role: "stage manager"
       name: "Samuel Liff"
       person_id: "98381"
+    - role: "assistant to robert sidney"
+      name: "Ted Cappy"
+      person_id: "103185"
+    - role: "Orchestra Personnel Manager"
+      name: "Milton Yaner"
+      person_id: "80161"
+    - role: "Assistant to Robert Sidney"
+      name: "Ted Cappy"
+      person_id: "103185"
     - role: "Assistant Stage Manager"
       name: "Ted Cappy"
       person_id: "103185"
+    - role: "Assistant to Robert Sidney"
+      name: "Rod Alexander"
+      person_id: "95248"
+    - role: "Assistant to Mr. Ffolkes"
+      name: "Frank Thompson"
+      person_id: "36014"
     - role: "Production Stage Manager"
       name: "Ben Kranz"
       person_id: "9237"
@@ -674,6 +726,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Harry Asmus"
       person_id: "43729"
+    - role: "Vocal Coach"
+      name: "Robert Lenn"
+      person_id: "94407"
     - role: "General Manager"
       name: "Eddie Lewis"
       person_id: "26775"
@@ -683,6 +738,9 @@ people:
     - role: "Press Representative"
       name: "Frank Goodman"
       person_id: "35496"
+    - role: "Production Stage Manager"
+      name: "BD Kranz"
+      person_id: "7987"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -912,9 +970,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Conductor | Rachmael Weinstock |
+| Composer | Gordon Jenkins |
 | Lyricist | Tom Adair |
 | Musical Director | Irving Actman |
 | Musical and Vocal Arrangements | Gordon Jenkins |
+| Musical and Vocal Arrangements by | Gordon Jenkins |
 | assistant conductor | Rachmael Weinstock |
 | composer | Richard Stutz |
 | composer (additional music) | Richard Stutz |
@@ -932,8 +992,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | David Ffolkes |
+| Costume Designer | David Ffolkes |
 | Lighting Design | Peggy Clark |
+| Lighting Designer | Peggy Clark |
 | Scenic Design | Oliver Smith |
+| Scenic Designer | Oliver Smith |
 | costume designer | David Ffolkes |
 | lighting designer | Peggy Clark |
 | scenic designer | Oliver Smith |
@@ -950,14 +1013,22 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Harry Asmus, Ted Cappy |
+| Assistant to Mr. Ffolkes | Frank Thompson |
+| Assistant to Robert Sidney | Rod Alexander, Ted Cappy |
 | General Manager | Eddie Lewis |
+| Orchestra Personnel Manager | Milton Yaner |
 | Press Representative | Frank Goodman, Richard Maney |
-| Production Stage Manager | Ben Kranz |
+| Production Stage Manager | BD Kranz, Ben Kranz |
 | Stage Manager | Samuel Liff |
+| Vocal Coach | Robert Lenn |
+| assistant to mr. ffolkes | Frank Thompson |
+| assistant to robert sidney | Ted Cappy |
 | general manager | Eddie Lewis |
+| orchestra personnel manager | Milton Yaner |
 | press representative | Richard Maney |
 | production stage manager | BD Kranz |
 | stage manager | Samuel Liff |
+| vocal coach | Robert Lenn |
 
 ## Orchestra
 
@@ -970,16 +1041,8 @@ No orchestra credits recorded.
 | Additional Direction | Charles Friedman |
 | Additional lyrics | Milton Pascal, Nat Hiken, Richard Stutz |
 | Additional music | Milton Pascal, Nat Hiken, Richard Stutz |
-| Assistant to Mr. Ffolkes | Frank Thompson |
-| Assistant to Robert Sidney | Rod Alexander, Ted Cappy |
 | Music | Gordon Jenkins |
-| Orchestra Personnel Manager | Milton Yaner |
-| Vocal Coach | Robert Lenn |
-| assistant to mr. ffolkes | Frank Thompson |
-| assistant to robert sidney | Ted Cappy |
-| orchestra personnel manager | Milton Yaner |
 | theatre owner / operator | Select Operating Corporation |
-| vocal coach | Robert Lenn |
 
 ## Box Office
 
@@ -1025,4 +1088,5 @@ Flags: `no-understudies`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Along Fifth Avenue](https://en.wikipedia.org/wiki/Along_Fifth_Avenue) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/along-fifth-avenue-2056): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.

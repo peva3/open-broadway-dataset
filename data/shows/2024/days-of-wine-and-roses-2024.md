@@ -276,12 +276,24 @@ people:
       name: "TOHO Co., LTD."
       person_id: "pbp-tohocoltd"
   crew:
+    - role: "Music Contractor"
+      name: "Antoine Silverman"
+      person_id: "6293"
+    - role: "Music Preparation"
+      name: "Matt Hinkley"
+      person_id: "76587"
     - role: "Casting"
       name: "The Telsey Office"
       person_id: "pbp-thetelseyoffice"
     - role: "Casting"
       name: "Craig Burns"
       person_id: "pbp-craigburns"
+    - role: "Dance Captain"
+      name: "Olivia Hernandez"
+      person_id: "pbp-oliviahernandez"
+    - role: "Technical Supervisor"
+      name: "Hudson Theatrical Associates"
+      person_id: "47629"
     - role: "Production Stage Manager"
       name: "Judith Schoenfeld"
       person_id: "60736"
@@ -321,6 +333,9 @@ people:
     - role: "Advertising & Marketing"
       name: "The Pekoe Group"
       person_id: "103860"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
   orchestra:
     - instrument: "Reeds"
       performer: "Vito Chiavuzzo"
@@ -789,12 +804,17 @@ No guest appearances recorded.
 | Assistant Stage Manager | Eric Nolan Mattingly |
 | Casting | Craig Burns, The Telsey Office |
 | Company Manager | Wes Haskell |
+| Dance Captain | Olivia Hernandez |
 | General Manager | Ashley Berman, John E Gendron |
 | General Press Representative | Aperture Public Relations |
+| Music Contractor | Antoine Silverman |
+| Music Preparation | Matt Hinkley |
 | Press Representative | Angela Yamarone, Chris Boneau, Susanne Tighe |
+| Production Photographer | Joan Marcus |
 | Production Props Supervisor | Denise J. Grillo |
 | Production Stage Manager | Judith Schoenfeld |
 | Stage Manager | J E Nash |
+| Technical Supervisor | Hudson Theatrical Associates |
 
 ## Orchestra
 
@@ -814,19 +834,14 @@ No guest appearances recorded.
 | --- | --- |
 | Based on the play and the Warner Bros. film written by | JP Miller |
 | Book | Craig Lucas |
-| Dance Captain | Olivia Hernandez |
 | Diversity & Culture Partner | Tiffanie Claude |
 | Electronic Music Design | Billy Jay Stein, Hiro Iida, Strange Cranium |
 | General Management | Theater Matters |
 | Lyrics | Adam Guettel |
 | Music | Adam Guettel |
-| Music Contractor | Antoine Silverman |
 | Music Direction | Kimberly Grigsby |
-| Music Preparation | Matt Hinkley |
 | Produced by Special Arrangement With | Warner Brothers Theatre Ventures |
 | Produced in Association With | Roundabout Theatre Company |
-| Production Photographer | Joan Marcus |
-| Technical Supervisor | Hudson Theatrical Associates |
 
 ## Box Office
 

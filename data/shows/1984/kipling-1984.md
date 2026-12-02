@@ -101,6 +101,9 @@ people:
     - role: "company manager"
       name: "Jodi Moss"
       person_id: "56193"
+    - role: "technical supervisor"
+      name: "Joseph Monaco"
+      person_id: "59861"
     - role: "stage manager"
       name: "Keith Waggoner"
       person_id: "63032"
@@ -113,6 +116,9 @@ people:
     - role: "Stage Manager"
       name: "Keith Waggoner"
       person_id: "63032"
+    - role: "Technical Supervisor"
+      name: "Joseph Monaco"
+      person_id: "59861"
     - role: "Company Manager"
       name: "Jodi Moss"
       person_id: "56193"
@@ -280,11 +286,13 @@ No music credits recorded.
 | Press Representative | Michael Alpert Public Relations |
 | Production Stage Manager | Thomas A Kelly |
 | Stage Manager | Keith Waggoner |
+| Technical Supervisor | Joseph Monaco |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Jodi Moss |
 | press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Thomas A Kelly |
 | stage manager | Keith Waggoner |
+| technical supervisor | Joseph Monaco |
 
 ## Orchestra
 
@@ -296,9 +304,7 @@ No orchestra credits recorded.
 | --- | --- |
 | Produced by arrangement with | Astramead Ltd., Freeshooter Productions Ltd. |
 | Technical Coordinator | Arthur P Siccardi |
-| Technical Supervisor | Joseph Monaco |
 | technical coordinator | Arthur Siccardi |
-| technical supervisor | Joseph Monaco |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

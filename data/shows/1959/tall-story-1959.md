@@ -325,6 +325,10 @@ people:
       role: "music arranger"
       name: "Edward Thomas"
       person_id: "28339"
+    - department: "music"
+      role: "Music Arrangements"
+      name: "Edward Thomas"
+      person_id: "28339"
     - department: "writing"
       role: "playwright"
       name: "Howard Lindsay"
@@ -388,12 +392,18 @@ people:
     - role: "advertising"
       name: "Fred Golden"
       person_id: "36413"
+    - role: "assistant to mr. taylor"
+      name: "George Sullivan"
+      person_id: "39451"
     - role: "general manager"
       name: "Herman Bernstein"
       person_id: "46776"
     - role: "production stage manager"
       name: "Michael Thoma"
       person_id: "79226"
+    - role: "assistant to mr. jenkins"
+      name: "William Wallace Bellin"
+      person_id: "111671"
     - role: "Production Stage Manager"
       name: "Michael Thoma"
       person_id: "79226"
@@ -590,6 +600,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Music Arrangements | Edward Thomas |
 | music arranger | Edward Thomas |
 
 ## Direction and Choreography
@@ -627,6 +638,8 @@ No guest appearances recorded.
 | Stage Manager | Edward Nayor, Richard Franchot |
 | advertising | Fred Golden |
 | assistant stage manager | Edmund Williams |
+| assistant to mr. jenkins | William Wallace Bellin |
+| assistant to mr. taylor | George Sullivan |
 | general manager | Herman Bernstein |
 | press representative | Abner D Klipstein |
 | production stage manager | Michael Thoma |
@@ -641,10 +654,7 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Featured Songs | Ben G. Allen, Jerry Teifer, Joe Hornsby |
-| Music Arrangements | Edward Thomas |
 | Suggested by the novel "The Homecoming Game" by | Howard Nemerov |
-| assistant to mr. jenkins | William Wallace Bellin |
-| assistant to mr. taylor | George Sullivan |
 
 ## Box Office
 

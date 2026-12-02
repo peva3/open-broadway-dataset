@@ -160,6 +160,9 @@ people:
     - role: "stage manager"
       name: "John Handy"
       person_id: "57653"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
     - role: "company manager"
       name: "Martin Cohen"
       person_id: "75233"
@@ -384,6 +387,7 @@ No music credits recorded.
 | general manager | Ben Rosenberg |
 | general press representative | Milly Schoenbaum |
 | press representative | Rima Corben |
+| production photographer | Martha Swope |
 | production stage manager | Warren Crane |
 | stage manager | John Handy |
 
@@ -397,7 +401,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Photographer | Martha Swope |
 | Poster Design | Gilbert Lesser |
-| production photographer | Martha Swope |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

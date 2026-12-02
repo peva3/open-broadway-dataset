@@ -621,6 +621,9 @@ people:
     - role: "general manager"
       name: "Bespoke Theatricals"
       person_id: "10137"
+    - role: "Dance Captain"
+      name: "Grasan Kingsberry"
+      person_id: "41843"
     - role: "Production Properties Supervisor"
       name: "Buist Bickley"
       person_id: "13458"
@@ -628,6 +631,9 @@ people:
       name: "Matt DiCarlo"
       person_id: "pbp-mattdicarlo"
     - role: "Stage Manager"
+      name: "Sharika Niles"
+      person_id: "99509"
+    - role: "Fight Captain"
       name: "Sharika Niles"
       person_id: "99509"
     - role: "Assistant Stage Manager"
@@ -672,6 +678,9 @@ people:
     - role: "Marketing and Press Outreach"
       name: "Linda J. Stewart"
       person_id: "pbp-lindajstewart"
+    - role: "Production Photographer"
+      name: "Matthew Murphy"
+      person_id: "pbp-matthewmurphy"
     - role: "Marketing"
       name: "AKA"
       person_id: "pbp-aka"
@@ -1575,12 +1584,15 @@ No guest appearances recorded.
 | Assistant Stage Manager | Phoenix Best |
 | Casting | Justin Huff, Justin Huff, C.S.A., Telsey + Company |
 | Company Manager | Doug Gaeta |
+| Dance Captain | Grasan Kingsberry |
+| Fight Captain | Sharika Niles |
 | General Manager | Amy Jacobs, Bespoke Theatricals |
 | General Press Representative | Polk &amp; Co. |
 | Marketing | AKA, Elyce Henkin, Type A Marketing |
 | Marketing and Press Outreach | Linda J. Stewart, Linda Stewart |
 | Press Representative | Kelly Stotmeister, Lauren Murphy, Matt Polk, Polk  Co, Tom D'Ambrosio |
 | Production Manager | Juniper Street Productions |
+| Production Photographer | Matthew Murphy |
 | Production Properties Supervisor | Buist Bickley |
 | Production Stage Manager | Matt DiCarlo |
 | Stage Manager | Sharika Niles |
@@ -1608,9 +1620,7 @@ No guest appearances recorded.
 | Based upon the Motion Picture by | Amblin Entertainment Inc, Warner Brothers Theatre Ventures |
 | Based upon the novel written by | Alice Walker |
 | Book | Marsha Norman |
-| Dance Captain | Grasan Kingsberry |
 | Digital | Situation Interactive |
-| Fight Captain | Sharika Niles |
 | Fight Consultant | Thomas Schall |
 | General Management | Bespoke Theatricals |
 | Lyrics | Allee Willis, Brenda Russell, Stephen Bray |
@@ -1618,7 +1628,6 @@ No guest appearances recorded.
 | Music Coordinator | Michael Aarons, Michael Keller |
 | Music Copying | Emily Grishman, Emily Grishman Music Preparation, Katharine Edmonds |
 | Production Management | Juniper Street Productions |
-| Production Photographer | Matthew Murphy |
 | Reed 1 | Jack Bashkow |
 | Reed 2 | Greg Riley, Jay Brandford |
 | Set Design | John Doyle |

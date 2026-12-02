@@ -146,6 +146,10 @@ people:
       role: "Incidental Music"
       name: "John Barrows"
       person_id: "56852"
+    - department: "music"
+      role: "Incidental music by"
+      name: "John Barrows"
+      person_id: "56852"
     - department: "writing"
       role: "playwright"
       name: "Irving Elman"
@@ -176,6 +180,18 @@ people:
       person_id: "29283"
     - department: "design"
       role: "Lighting Design"
+      name: "Elfi Von Kantzow"
+      person_id: "29283"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Elfi Von Kantzow"
+      person_id: "29283"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Elfi Von Kantzow"
+      person_id: "29283"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Elfi Von Kantzow"
       person_id: "29283"
   producers:
@@ -222,6 +238,9 @@ people:
     - role: "Assistant Press Representative"
       name: "Johanna Grant"
       person_id: "56693"
+    - role: "General Manager"
+      name: "Forrest Haring"
+      person_id: "34440"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -363,6 +382,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | John Barrows |
+| Incidental music by | John Barrows |
 | composer (incidental music) | John Barrows |
 
 ## Direction and Choreography
@@ -377,8 +397,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Elfi Von Kantzow |
+| Costume Designer | Elfi Von Kantzow |
 | Lighting Design | Elfi Von Kantzow |
+| Lighting Designer | Elfi Von Kantzow |
 | Scenic Design | Elfi Von Kantzow |
+| Scenic Designer | Elfi Von Kantzow |
 | scenic designer | Elfi Von Kantzow |
 
 ## Producing and Management
@@ -395,7 +418,7 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Press Representative | Johanna Grant |
 | Assistant Stage Manager | Geoffrey Barr |
-| General Manager | Forrest C Haring |
+| General Manager | Forrest C Haring, Forrest Haring |
 | Press Representative | James D Proctor, Lewis Harmon |
 | Stage Manager | Philippa Hastings |
 | assistant press representative | Johanna Grant |
@@ -465,5 +488,6 @@ Flags: `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-brass-ring-2059): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

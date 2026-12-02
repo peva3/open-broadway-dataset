@@ -504,12 +504,27 @@ people:
       name: "Neil deGrasse Tyson"
       person_id: "pbp-neildegrassetyson"
   crew:
+    - role: "Music Preparation"
+      name: "Russ Anixter"
+      person_id: "pbp-russanixter"
+    - role: "Music Preparation"
+      name: "Danielle Gimbal"
+      person_id: "pbp-daniellegimbal"
+    - role: "Music Preparation"
+      name: "Richard Rockage"
+      person_id: "pbp-richardrockage"
+    - role: "Music Preparation"
+      name: "Anixter Rice Music Services"
+      person_id: "pbp-anixterricemusicservices"
     - role: "Casting"
       name: "Jim Carnahan"
       person_id: "55454"
     - role: "Casting"
       name: "Jason Thinger"
       person_id: "pbp-jasonthinger"
+    - role: "Dance Captain"
+      name: "Michał Kołaczkowski"
+      person_id: "pbp-michałkołaczkowski"
     - role: "Production Manager"
       name: "Aurora Productions"
       person_id: "7773"
@@ -813,8 +828,10 @@ No guest appearances recorded.
 | Associate General Manager | Siani Woods |
 | Casting | Jason Thinger, Jim Carnahan |
 | Company Manager | Ryan Sweeney |
+| Dance Captain | Michał Kołaczkowski |
 | General Manager | Celina Lam, Nathan Gehan, ShowTown Productions |
 | Influencer Marketing | Our Time Influence |
+| Music Preparation | Anixter Rice Music Services, Danielle Gimbal, Richard Rockage, Russ Anixter |
 | Press Representative | David Estabrooks, Ellie Detweiler, Michael Jorgensen, Rick Miramontez |
 | Production Manager | Aurora Productions |
 | Production Props | Matthew Frew |
@@ -842,12 +859,10 @@ No guest appearances recorded.
 | Arrangements | Michael Weiner, Zoe Sarnak |
 | Associate Music Coordinator | Anja Wood |
 | Book | Danny Strong |
-| Dance Captain | Michał Kołaczkowski |
 | Development Consultant | Adam Abraham |
 | Lyrics | Michael Weiner, Zoe Sarnak |
 | Music | Michael Weiner, Zoe Sarnak |
 | Music Coordinator | Michael Aarons, M² Music |
-| Music Preparation | Anixter Rice Music Services, Danielle Gimbal, Richard Rockage, Russ Anixter |
 | Music Supervision | Brian Usifer |
 | Originating Theatre | Berkeley Repertory Theatre |
 | Production Photography | Evan Zimmerman, Matthew Murphy |

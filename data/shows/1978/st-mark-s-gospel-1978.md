@@ -69,6 +69,9 @@ people:
     - role: "house manager"
       name: "Daniel Melnick"
       person_id: "21007"
+    - role: "assistant to mr. cantor"
+      name: "Harvey Elliott"
+      person_id: "44561"
     - role: "advertising"
       name: "Jon Wilner"
       person_id: "59077"
@@ -242,6 +245,7 @@ No direction and choreography credits recorded.
 | Press Representative | C George Willard |
 | Production Manager | Keith Waggoner |
 | advertising | Jon Wilner |
+| assistant to mr. cantor | Harvey Elliott |
 | company manager | Arthur Cantor |
 | house manager | Daniel Melnick |
 | press representative | C George Willard |
@@ -253,9 +257,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| assistant to mr. cantor | Harvey Elliott |
+No other credits credits recorded.
 
 ## Box Office
 

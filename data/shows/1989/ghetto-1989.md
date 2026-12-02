@@ -408,6 +408,9 @@ people:
     - role: "associate company manager"
       name: "William Schaeffer"
       person_id: "111456"
+    - role: "fight captain"
+      name: "William Verderber"
+      person_id: "111642"
     - role: "production stage manager"
       name: "Hare"
       person_id: "112063"
@@ -417,6 +420,12 @@ people:
     - role: "Stage Manager"
       name: "A Robert Scott"
       person_id: "319"
+    - role: "Fight Captain"
+      name: "William Verderber"
+      person_id: "111642"
+    - role: "Ventriloquism Coach"
+      name: "George Schindler"
+      person_id: "pbp-georgeschindler"
     - role: "Casting"
       name: "Hughes / Moss Casting"
       person_id: "pbp-hughesmosscasting"
@@ -682,15 +691,18 @@ No guest appearances recorded.
 | Casting | Hughes / Moss Casting |
 | Circle in the Square Senior Press Agent | Merle Debuskey |
 | Company Manager | Susan Elrod |
+| Fight Captain | William Verderber |
 | Press Representative | Leo Stern |
 | Production Stage Manager | Wm. Hare |
 | Senior Press Agent | Merle Debuskey |
 | Stage Manager | A Robert Scott |
+| Ventriloquism Coach | George Schindler |
 | advertising | The Golden Group |
 | associate company manager | William Schaeffer |
 | casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | circle in the square senior press agent | Merle Debuskey |
 | company manager | Susan Elrod |
+| fight captain | William Verderber |
 | press representative | Leo Stern |
 | production stage manager | Hare |
 | stage manager | A Robert Scott |
@@ -705,11 +717,8 @@ No orchestra credits recorded.
 | --- | --- |
 | Arrangements of Authentic Ghetto Songs | William Schimmel |
 | English Lyrics | Jeremy Sams |
-| Fight Captain | William Verderber |
 | Translation Commissioned by and London Premiere | National Theatre |
 | Translator | David Lan |
-| Ventriloquism Coach | George Schindler |
-| fight captain | William Verderber |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

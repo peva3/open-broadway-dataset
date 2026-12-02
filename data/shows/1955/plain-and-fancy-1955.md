@@ -761,6 +761,10 @@ people:
       name: "Helen Tamiris"
       person_id: "45632"
     - department: "design"
+      role: "settings/costumes"
+      name: "Raoul Pène+Du+Bois"
+      person_id: "91409"
+    - department: "design"
       role: "Scenic Design"
       name: "Raoul Pène+Du+Bois"
       person_id: "91409"
@@ -805,12 +809,18 @@ people:
     - role: "production stage manager"
       name: "John Cornell"
       person_id: "57168"
+    - role: "music contractor"
+      name: "Meyer Davis"
+      person_id: "78364"
     - role: "press representative"
       name: "Robert Ullman"
       person_id: "94916"
     - role: "press assistant"
       name: "Seymour Krawitz"
       person_id: "99379"
+    - role: "Music Contractor"
+      name: "Meyer Davis"
+      person_id: "78364"
     - role: "Production Stage Manager"
       name: "John Cornell"
       person_id: "57168"
@@ -838,7 +848,11 @@ people:
     - role: "Press Representative"
       name: "Robert Ullman"
       person_id: "94916"
-  orchestra: []
+  orchestra:
+    - instrument: "Musician"
+      performer: "Laurie Carroll"
+      person_id: "pbp-lauriecarroll"
+      chair: null
   replacements:
     - role: "Replacement Performer"
       name: "Alan North"
@@ -930,7 +944,6 @@ flags:
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -1130,6 +1143,7 @@ No guest appearances recorded.
 | Lighting Design | Peggy Clark |
 | Lighting Designer | Peggy Clark |
 | Scenic Design | Raoul Pène+Du+Bois |
+| settings/costumes | Raoul Pène+Du+Bois |
 
 ## Producing and Management
 
@@ -1146,6 +1160,7 @@ No guest appearances recorded.
 | Assistant Stage Manager | Alan North |
 | Company Manager | Al Jones |
 | General Manager | Al Jones |
+| Music Contractor | Meyer Davis |
 | National Press Representative | Bill Doll |
 | Press Assistant | Seymour Krawitz |
 | Press Representative | Bob Ullman, Robert Ullman |
@@ -1153,6 +1168,7 @@ No guest appearances recorded.
 | Stage Manager | Edward Strum |
 | assistant stage manager | Alan North |
 | company manager | Al Jones |
+| music contractor | Meyer Davis |
 | national press representative | Bill Doll |
 | press assistant | Seymour Krawitz |
 | press representative | Robert Ullman |
@@ -1161,7 +1177,9 @@ No guest appearances recorded.
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Musician | Laurie Carroll |
 
 ## Other Credits
 
@@ -1170,12 +1188,8 @@ No orchestra credits recorded.
 | Book | Joseph Stein, Will Glickman |
 | Lyrics | Arnold B Horwitt |
 | Music | Albert Hague |
-| Music Contractor | Meyer Davis |
-| Musician | Laurie Carroll |
 | Orchestra And Chorus Direction | Franz Allers |
 | Produced In Association With | Yvette Schumer |
-| music contractor | Meyer Davis |
-| settings/costumes | Raoul Pène+Du+Bois |
 | theatre owner / operator | Anthony Brady Farrell |
 
 ## Box Office
@@ -1205,7 +1219,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.

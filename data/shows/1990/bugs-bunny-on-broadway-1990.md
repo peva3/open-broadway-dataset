@@ -252,12 +252,18 @@ people:
       name: "Steven Goldberg"
       person_id: "101652"
   crew:
+    - role: "music contractor"
+      name: "Arnold Roth"
+      person_id: "6737"
     - role: "general press representative"
       name: "David Lotz"
       person_id: "22007"
     - role: "advertising"
       name: "Lawrence Weiner And Associates"
       person_id: "65401"
+    - role: "Music Contractor"
+      name: "Arnold Roth"
+      person_id: "6737"
     - role: "Production Stage Manager"
       name: "John Larabee"
       person_id: "57947"
@@ -450,9 +456,11 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Lawrence Weiner And Associates, Weiner Associates |
 | General Press Representative | Cromarty and Company, David Katz, David Lotz |
+| Music Contractor | Arnold Roth |
 | Production Stage Manager | John Larabee |
 | advertising | Lawrence Weiner And Associates |
 | general press representative | David Lotz |
+| music contractor | Arnold Roth |
 
 ## Orchestra
 
@@ -468,10 +476,8 @@ No orchestra credits recorded.
 | Creative Advisor | Kathleen Helppie |
 | Creator | George Daugherty |
 | Music | Carl Stalling, Milt Franklyn |
-| Music Contractor | Arnold Roth |
 | Produced in Association with | Industrial FX Productions, Inc. |
 | Production Tour Manager | Wilbert Turrel |
-| music contractor | Arnold Roth |
 | production consultant | Foote Kirkpatrick |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

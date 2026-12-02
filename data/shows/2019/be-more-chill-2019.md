@@ -462,6 +462,15 @@ people:
     - role: "casting"
       name: "Rebecca Scholl"
       person_id: "91895"
+    - role: "Synthesizer Programmer"
+      name: "Randy Cohen"
+      person_id: "91355"
+    - role: "Ableton Programmer"
+      name: "Taylor Williams"
+      person_id: "103146"
+    - role: "Ableton Programmer"
+      name: "Dana Haynes"
+      person_id: "pbp-danahaynes"
     - role: "Casting"
       name: "Telsey + Company"
       person_id: "103384"
@@ -471,6 +480,15 @@ people:
     - role: "Casting"
       name: "Rebecca Rebecca"
       person_id: "pbp-rebeccarebecca"
+    - role: "Dance Captain"
+      name: "Anthony Chatmon II"
+      person_id: "6145"
+    - role: "Assistant Dance Captain"
+      name: "Talia Suskauer"
+      person_id: "102959"
+    - role: "Production Supervisor"
+      name: "SenovvA"
+      person_id: "pbp-senovva"
     - role: "Production Stage Manager"
       name: "Amanda Michaels"
       person_id: "4190"
@@ -480,6 +498,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "Kaleigh Bernier"
       person_id: "pbp-kaleighbernier"
+    - role: "Fight Captain"
+      name: "Jason SweetTooth Williams"
+      person_id: "53199"
+    - role: "Vocal Coach"
+      name: "Amanda Flynn"
+      person_id: "pbp-amandaflynn"
     - role: "General Manager"
       name: "LDK Productions"
       person_id: "pbp-ldkproductions"
@@ -1101,16 +1125,23 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Ableton Programmer | Dana Haynes, Taylor Williams |
 | Advertising | AKA |
 | Assistant Company Manager | Andy Lieberman |
+| Assistant Dance Captain | Talia Suskauer |
 | Assistant Stage Manager | Kaleigh Bernier |
 | Casting | Adam Caldwell, Rebecca Rebecca, Telsey + Company |
 | Company Manager | Daniel Hoyos |
+| Dance Captain | Anthony Chatmon II |
+| Fight Captain | Jason SweetTooth Williams |
 | General Manager | LDK Productions, Lisa Dozier King |
 | General Press Representatives | Aperture Public Relations, Keith Sherman &amp; Associates |
 | Press Representative | Brett Oberman, Chris Boneau, Imani Punch, Keith Sherman, Logan Metzler, Michelle Farabaugh, Scott Klein |
 | Production Stage Manager | Amanda Michaels |
+| Production Supervisor | SenovvA |
 | Stage Manager | Michael Rico Cohen |
+| Synthesizer Programmer | Randy Cohen |
+| Vocal Coach | Amanda Flynn |
 | casting | Rebecca Scholl |
 | general manager | Lisa Dozier King |
 | production stage manager | Amanda Michaels |
@@ -1131,20 +1162,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Ableton Programmer | Dana Haynes, Taylor Williams |
-| Assistant Dance Captain | Talia Suskauer |
 | Book | Joe Tracz |
 | Dance Arrangements | Robert Berman |
-| Dance Captain | Anthony Chatmon II |
-| Fight Captain | Jason SweetTooth Williams |
 | Music Coordinator | Michael Aarons |
 | Music Copying | Danielle Gimbal |
 | Music Supervision | Charlie Rosen |
 | Music and Lyrics | Joe Iconis |
-| Production Supervisor | SenovvA |
 | Social Media | Marathon Digital |
-| Synthesizer Programmer | Randy Cohen |
-| Vocal Coach | Amanda Flynn |
 
 ## Box Office
 

@@ -219,6 +219,10 @@ people:
       name: "August Wilson"
       person_id: "7678"
     - department: "writing"
+      role: "LCT Dramaturg"
+      name: "Anne Cattaneo"
+      person_id: "5791"
+    - department: "writing"
       role: "Writer"
       name: "August Wilson"
       person_id: "7678"
@@ -438,6 +442,9 @@ people:
     - role: "advertising"
       name: "Inc. Serino Coyne"
       person_id: "99323"
+    - role: "production photographer"
+      name: "T Charles Erickson"
+      person_id: "102765"
     - role: "LCT Production Manager"
       name: "Jeff Hamlin"
       person_id: "54180"
@@ -450,6 +457,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "Michael P Zaleski"
       person_id: "79040"
+    - role: "Vocal Coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
+    - role: "Technical Supervisor"
+      name: "William Nagle"
+      person_id: "pbp-williamnagle"
+    - role: "Technical Supervisor"
+      name: "Patrick Merryman"
+      person_id: "pbp-patrickmerryman"
     - role: "LCT General Manager"
       name: "Adam Siegel"
       person_id: "824"
@@ -881,6 +897,8 @@ No guest appearances recorded.
 | Press Associate | Barbara Carroll |
 | Production Manager | Jeff Hamlin |
 | Stage Manager | Narda Alcorn, Narda E Alcorn |
+| Technical Supervisor | Patrick Merryman, William Nagle |
+| Vocal Coach | Deborah Hecht |
 | advertising | Inc. Serino Coyne |
 | assistant stage manager | Michael P Zaleski |
 | associate general manager | Jessica Niebanck |
@@ -890,6 +908,7 @@ No guest appearances recorded.
 | general press representative | Philip+Rinaldi+Publicity |
 | press associate | Barbara Carroll |
 | production manager | Jeff Hamlin |
+| production photographer | T Charles Erickson |
 | stage manager | Narda Alcorn |
 
 ## Orchestra
@@ -903,15 +922,11 @@ No orchestra credits recorded.
 | Animal Trainer | William Berloni Theatrical Animals, Inc. |
 | Associate Set Design | Mikiko Suzuki MacAdams |
 | House Property Person | Laura Koch |
-| LCT Dramaturg | Anne Cattaneo |
 | LCT General Management Assistant | Meghan Lantzy |
 | Movement | Dianne McIntyre |
 | Music | Taj Mahal |
 | Photographer | T Charles Erickson |
 | Set Design | Michael Yeargan |
-| Technical Supervisor | Patrick Merryman, William Nagle |
-| Vocal Coach | Deborah Hecht |
-| production photographer | T Charles Erickson |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

@@ -440,6 +440,18 @@ people:
       name: "Diablo Cody"
       person_id: "23232"
     - department: "writing"
+      role: "Dramaturg"
+      name: "Martine Kei Green-Rogers"
+      person_id: "pbp-martinekeigreenrogers"
+    - department: "writing"
+      role: "Dramaturg"
+      name: "MJ Kaufman"
+      person_id: "pbp-mjkaufman"
+    - department: "writing"
+      role: "Dramaturg"
+      name: "Lauren Whitehead"
+      person_id: "pbp-laurenwhitehead"
+    - department: "writing"
       role: "Book Writer"
       name: "Diablo Cody"
       person_id: "23232"
@@ -825,9 +837,15 @@ people:
     - role: "production stage manager"
       name: "Ira Mont"
       person_id: "48368"
+    - role: "Music Preparation"
+      name: "Emily Grishman"
+      person_id: "30708"
     - role: "Casting"
       name: "Stephen Kopel"
       person_id: "101315"
+    - role: "Dance Captain"
+      name: "Kelsey Orem"
+      person_id: "63122"
     - role: "Production Stage Manager"
       name: "Ira Mont"
       person_id: "48368"
@@ -867,9 +885,15 @@ people:
     - role: "Interactive Marketing"
       name: "Situation Interactive"
       person_id: "100362"
+    - role: "Production Photographer"
+      name: "Matthew Murphy"
+      person_id: "pbp-matthewmurphy"
     - role: "Casting"
       name: "C12 Casting"
       person_id: "pbp-c12casting"
+    - role: "Assistant Dance Captain"
+      name: "Yeman Brown"
+      person_id: "112259"
     - role: "Stage Manager"
       name: "Victoria Navarro"
       person_id: "pbp-victorianavarro"
@@ -1724,14 +1748,18 @@ No guest appearances recorded.
 | Advertising | RPM |
 | Advertising & Marketing | SpotCo |
 | Assistant Company Manager | Ryan Sweeney |
+| Assistant Dance Captain | Yeman Brown |
 | Assistant Stage Manager | Alex Eberle, Taylor Brennan |
 | Casting | C12 Casting, Stephen Kopel, Stephen Kopel C.S.A. |
 | Company Manager | Roseanna Sharrow |
+| Dance Captain | Kelsey Orem |
 | General Manager | RCI Theatricals |
 | General Press Representative | Vivacity Media Group |
 | House Manager | Joseph Tantalo |
 | Interactive Marketing | Situation Interactive |
+| Music Preparation | Emily Grishman |
 | Press Representative | Kelly Wells, Leslie Papa, Macy Sullivan, Maggie Trabucco, Vivacity Media Group, Whitney Holden Gore |
+| Production Photographer | Matthew Murphy |
 | Production Stage Manager | Ira Mont |
 | Stage Manager | Jennifer N Rogers, Jennifer Rogers, Victoria Navarro |
 | production stage manager | Ira Mont |
@@ -1758,16 +1786,11 @@ No guest appearances recorded.
 | --- | --- |
 | Additional Music | Michael Farrell &amp; Guy Sigsworth |
 | Arrangements | Tom Kitt |
-| Assistant Dance Captain | Yeman Brown |
 | Book | Diablo Cody |
-| Dance Captain | Kelsey Orem |
-| Dramaturg | Lauren Whitehead, MJ Kaufman, Martine Kei Green-Rogers |
 | Lyrics | Alanis Morissette |
 | Music | Alanis Morissette, Glen Ballard |
 | Music Coordinator | Michael Aarons |
-| Music Preparation | Emily Grishman |
 | Original Production | American Repertory Theater |
-| Production Photographer | Matthew Murphy |
 | Technical Supervision | Hudson Theatrical Associates |
 | Video Design | Lucy Mackinnon |
 

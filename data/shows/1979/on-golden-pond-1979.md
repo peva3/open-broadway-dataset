@@ -241,6 +241,12 @@ people:
     - role: "stage manager"
       name: "Judith Elizabeth Lowry"
       person_id: "60690"
+    - role: "production coordinator"
+      name: "Louis D Pietig"
+      person_id: "69034"
+    - role: "Production Coordinator"
+      name: "Louis D Pietig"
+      person_id: "69034"
     - role: "Production Stage Manager"
       name: "Daniel Morris"
       person_id: "21012"
@@ -533,12 +539,14 @@ No music credits recorded.
 | General Manager | Cantor +Garson Productions, Harvey Elliott |
 | General Press Representative | Kevin Patterson |
 | Press Representative | C George Willard, Kevin Patterson |
+| Production Coordinator | Louis D Pietig |
 | Production Stage Manager | Daniel Morris |
 | Stage Manager | Judith Elizabeth Lowry |
 | advertising | Ash  LeDonne |
 | company manager | Jim Fiore |
 | general manager | Cantor +Garson Productions |
 | press representative | C George Willard |
+| production coordinator | Louis D Pietig |
 | production stage manager | Daniel Miller Morris |
 | stage manager | Judith Elizabeth Lowry |
 
@@ -548,10 +556,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Production Coordinator | Louis D Pietig |
-| production coordinator | Louis D Pietig |
+No other credits credits recorded.
 
 ## Box Office
 

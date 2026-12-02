@@ -348,15 +348,27 @@ people:
       name: "The Theatre Guild"
       person_id: "pbp-thetheatreguild"
   crew:
+    - role: "assistant to miss lutyens"
+      name: "Evelyn Erb"
+      person_id: "32864"
     - role: "company manager"
       name: "Irving Cooper"
       person_id: "48733"
     - role: "stage manager"
       name: "Karl Nielsen"
       person_id: "61921"
+    - role: "production supervisor"
+      name: "Lawrence Langner"
+      person_id: "65337"
     - role: "assistant stage manager"
       name: "Richard Hepburn"
       person_id: "92813"
+    - role: "Production Supervisor"
+      name: "Lawrence Langner"
+      person_id: "65337"
+    - role: "Production Supervisor"
+      name: "Theresa Helburn"
+      person_id: "104241"
     - role: "Stage Manager"
       name: "Karl Nielsen"
       person_id: "61921"
@@ -620,9 +632,12 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Stage Manager | Allen Collins, Richard Hepburn |
 | Company Manager | Irving Cooper |
+| Production Supervisor | Lawrence Langner, Theresa Helburn |
 | Stage Manager | Karl Nielsen |
 | assistant stage manager | Richard Hepburn |
+| assistant to miss lutyens | Evelyn Erb |
 | company manager | Irving Cooper |
+| production supervisor | Lawrence Langner |
 | stage manager | Karl Nielsen |
 
 ## Orchestra
@@ -635,10 +650,7 @@ No orchestra credits recorded.
 | --- | --- |
 | Conception | Michael Benthall |
 | Costumes Execution | Edith Lutyens |
-| Production Supervisor | Lawrence Langner, Theresa Helburn |
 | Traditional Song Arrangements | Robert Irving |
-| assistant to miss lutyens | Evelyn Erb |
-| production supervisor | Lawrence Langner |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

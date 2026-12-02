@@ -657,21 +657,48 @@ people:
     - role: "stage manager"
       name: "E Bronson Platt"
       person_id: "26047"
+    - role: "production associate"
+      name: "Edward Merkow"
+      person_id: "28139"
     - role: "business manager"
       name: "Frank Scardino"
       person_id: "35938"
     - role: "production stage manager"
       name: "George Martin"
       person_id: "39096"
+    - role: "dance captain"
+      name: "Gerald Teijelo"
+      person_id: "39949"
     - role: "advertising"
       name: "J Walter Thompson"
       person_id: "49828"
     - role: "casting"
       name: "Joanna Merlin"
       person_id: "56093"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
+    - role: "music contractor"
+      name: "Mel Rodnon"
+      person_id: "78022"
+    - role: "Music Contractor"
+      name: "Mel Rodnon"
+      person_id: "78022"
     - role: "Assistant Stage Manager"
       name: "Gerald Teijelo"
       person_id: "39949"
+    - role: "Dance Captain"
+      name: "Gerald Teijelo"
+      person_id: "39949"
+    - role: "Production Associate"
+      name: "Nina Goodman"
+      person_id: "pbp-ninagoodman"
+    - role: "Production Associate"
+      name: "Edward Merkow"
+      person_id: "28139"
+    - role: "Production Associate"
+      name: "Rick Mandel"
+      person_id: "pbp-rickmandel"
     - role: "Production Stage Manager"
       name: "George Martin"
       person_id: "39096"
@@ -1202,14 +1229,21 @@ No guest appearances recorded.
 | Assistant Stage Manager | Andrew Cadiff, Gerald Teijelo |
 | Business Manager | Frank Scardino |
 | Casting | Joanna Merlin |
+| Dance Captain | Gerald Teijelo |
 | General Manager | Ira Bernstein, Joseph Harris |
+| Music Contractor | Mel Rodnon |
 | Press Representative | Bill Evans, Mary Bryant |
+| Production Associate | Edward Merkow, Nina Goodman, Rick Mandel |
 | Production Stage Manager | George Martin |
 | Stage Manager | E Bronson Platt |
 | advertising | J Walter Thompson |
 | business manager | Frank Scardino |
 | casting | Joanna Merlin |
+| dance captain | Gerald Teijelo |
+| music contractor | Mel Rodnon |
 | press representative | Bill Evans |
+| production associate | Edward Merkow |
+| production photographer | Martha Swope |
 | production stage manager | George Martin |
 | stage manager | E Bronson Platt |
 
@@ -1223,18 +1257,11 @@ No orchestra credits recorded.
 | --- | --- |
 | Based on the play by | Ben Hecht, Charles Bruce Millholland, Charles MacArthur |
 | Book | Adolph Green, Betty Comden |
-| Dance Captain | Gerald Teijelo |
 | Furs | Ben Kahn Furs |
 | Lyrics | Adolph Green, Betty Comden |
 | Music | Cy Coleman |
-| Music Contractor | Mel Rodnon |
 | Photographer | Martha Swope |
 | Produced in Association with | Ira Bernstein, Joseph Harris |
-| Production Associate | Edward Merkow, Nina Goodman, Rick Mandel |
-| dance captain | Gerald Teijelo |
-| music contractor | Mel Rodnon |
-| production associate | Edward Merkow |
-| production photographer | Martha Swope |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

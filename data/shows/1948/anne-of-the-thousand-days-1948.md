@@ -364,6 +364,9 @@ people:
     - role: "press assistant"
       name: "Arthur Cantor"
       person_id: "6901"
+    - role: "assistant to mr. mielziner"
+      name: "John Harvey"
+      person_id: "57667"
     - role: "stage manager"
       name: "Maury Tuckerman"
       person_id: "77277"
@@ -376,6 +379,9 @@ people:
     - role: "press representative"
       name: "William Fields"
       person_id: "110608"
+    - role: "Assistant to Mr. Mielziner"
+      name: "John Harvey"
+      person_id: "57667"
     - role: "Production Stage Manager"
       name: "Walter Wagner"
       person_id: "109352"
@@ -684,11 +690,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Mr. Mielziner | John Harvey |
 | Business Manager | Victor Samrock |
 | Press Assistant | Arthur Cantor |
 | Press Representative | Walter Alford, William Fields |
 | Production Stage Manager | Walter Wagner |
 | Stage Manager | Maury Tuckerman, Scott Jackson, Terence Anderson |
+| assistant to mr. mielziner | John Harvey |
 | business manager | Victor Samrock |
 | press assistant | Arthur Cantor |
 | press representative | William Fields |
@@ -703,8 +711,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant to Mr. Mielziner | John Harvey |
-| assistant to mr. mielziner | John Harvey |
 | theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner | The Shubert Organization |
 

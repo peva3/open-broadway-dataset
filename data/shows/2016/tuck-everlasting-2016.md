@@ -566,6 +566,21 @@ people:
     - role: "casting"
       name: "Telsey + Company"
       person_id: "103384"
+    - role: "Music Copyist"
+      name: "Kaye Houston Music"
+      person_id: "62914"
+    - role: "Music Copyist"
+      name: "Anne Kaye"
+      person_id: "5846"
+    - role: "Music Copyist"
+      name: "Doug Houston"
+      person_id: "pbp-doughouston"
+    - role: "Dance Captain"
+      name: "Callie Carter"
+      person_id: "14009"
+    - role: "Assistant Dance Captain"
+      name: "Matt Meigs"
+      person_id: "76611"
     - role: "Production Stage Manager"
       name: "Holly R. Coombs"
       person_id: "pbp-hollyrcoombs"
@@ -611,6 +626,9 @@ people:
     - role: "Marketing Direction"
       name: "Type A Marketing"
       person_id: "106356"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
   orchestra:
     - instrument: "Keyboards"
       performer: "Nils-Petter Ankarblom"
@@ -1040,13 +1058,17 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Serino Coyne |
 | Assistant Company Manager | Jason Haft |
+| Assistant Dance Captain | Matt Meigs |
 | Assistant Stage Manager | Andrea Saraffian |
 | Associate General Manager | Jalaina Ross |
 | Casting | Bethany Knox, Telsey + Company |
 | Company Manager | Thom Clay |
+| Dance Captain | Callie Carter |
 | General Press Representative | Print Shop PR |
 | Marketing Direction | Type A Marketing |
+| Music Copyist | Anne Kaye, Doug Houston, Kaye Houston Music |
 | Press Representative | Claire Wojciechowski, Matt Ross, Nancy Alligood, Nicole Capatasto |
+| Production Photographer | Joan Marcus |
 | Production Stage Manager | Holly R. Coombs |
 | Stage Manager | McKenzie Murphy |
 | casting | Telsey + Company |
@@ -1070,18 +1092,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Dance Captain | Matt Meigs |
 | Based on the novel <i>Tuck Everlasting</i> by | Natalie Babbitt |
 | Book | Claudia Shear, Tim Federle |
-| Dance Captain | Callie Carter |
 | Electronic Music Design | Billy Jay Stein, Hiro Iida, Strange Cranium |
 | General Management | Foresight Theatrical |
 | Lyrics | Nathan Tysen |
 | Music | Chris Miller |
 | Music Coordinator | Antoine Silverman |
-| Music Copyist | Anne Kaye, Doug Houston, Kaye Houston Music |
 | Production Management | Juniper Street Productions |
-| Production Photographer | Joan Marcus |
 | Regional Premiere | Alliance Theatre |
 | Special Effect Creatures by | Legacy Effects |
 | book | Claudia Shear |

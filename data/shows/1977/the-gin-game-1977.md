@@ -146,15 +146,30 @@ people:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "sound consultant"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "press representative"
       name: "David A Powers"
       person_id: "21469"
     - role: "company manager"
       name: "James Mennen"
       person_id: "51914"
+    - role: "production supervisor"
+      name: "Nina Seely"
+      person_id: "84976"
     - role: "assistant stage manager"
       name: "William Chance"
       person_id: "110379"
+    - role: "production photographer"
+      name: "Zoë Dominic"
+      person_id: "112643"
+    - role: "Sound Consultant"
+      name: "Erskine-Shapiro Theatre Technology, Inc."
+      person_id: "pbp-erskineshapirotheatretechnologyinc"
+    - role: "Production Supervisor"
+      name: "Nina Seely"
+      person_id: "84976"
     - role: "Assistant Stage Manager"
       name: "William Chance"
       person_id: "110379"
@@ -500,11 +515,16 @@ No music credits recorded.
 | Company Manager | James Mennen |
 | General Manager | McCann & Nugent Productions, Inc., McCann &amp; Nugent Productions, Inc. |
 | Press Representative | David A Powers, David Powers |
+| Production Supervisor | Nina Seely |
+| Sound Consultant | Erskine-Shapiro Theatre Technology, Inc. |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | William Chance |
 | company manager | James Mennen |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press representative | David A Powers |
+| production photographer | Zoë Dominic |
+| production supervisor | Nina Seely |
+| sound consultant | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Orchestra
 
@@ -517,11 +537,6 @@ No orchestra credits recorded.
 | Originally Presented | The Long Wharf Theatre |
 | Photographer | Zoë Dominic |
 | Playbill cover art | Paul Davis |
-| Production Supervisor | Nina Seely |
-| Sound Consultant | Erskine-Shapiro Theatre Technology, Inc. |
-| production photographer | Zoë Dominic |
-| production supervisor | Nina Seely |
-| sound consultant | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

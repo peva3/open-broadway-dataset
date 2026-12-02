@@ -322,6 +322,21 @@ people:
       name: "Bee Carrozzini"
       person_id: "pbp-beecarrozzini"
   crew:
+    - role: "Synthesizer Programmer"
+      name: "Karl Mansfield"
+      person_id: "61917"
+    - role: "Dance & Vocal Captain"
+      name: "Chris Giarmo"
+      person_id: "17710"
+    - role: "Technical Supervisor"
+      name: "Mark Edwards"
+      person_id: "pbp-markedwards"
+    - role: "Technical Supervisor"
+      name: "Hudson Theatrical Associates"
+      person_id: "47629"
+    - role: "Production Supervisor"
+      name: "Gregory T. Livoti"
+      person_id: "pbp-gregorytlivoti"
     - role: "Production Stage Manager"
       name: "Julie DeVore"
       person_id: "pbp-juliedevore"
@@ -543,10 +558,14 @@ No guest appearances recorded.
 | Advertising & Digital Marketing | SpotCo |
 | Assistant Company Manager | Anna Elisabeth Wheeler |
 | Company Manager | Miguel Ortiz |
+| Dance & Vocal Captain | Chris Giarmo |
 | General Press Representative | Aperture Public Relations |
 | Press Representative | Adrian Bryan Brown, Kenya Williams, Michelle Farabaugh, Susanne Tighe |
 | Production Stage Manager | Julie DeVore |
+| Production Supervisor | Gregory T. Livoti |
 | Stage Manager | Lauren Cavanaugh |
+| Synthesizer Programmer | Karl Mansfield |
+| Technical Supervisor | Hudson Theatrical Associates, Mark Edwards |
 
 ## Orchestra
 
@@ -556,14 +575,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Dance & Vocal Captain | Chris Giarmo |
 | General Management | Foresight Theatrical |
 | Music | David Byrne |
 | Production Consultant | Alex Timbers |
 | Production Photography | Matthew Murphy |
-| Production Supervisor | Gregory T. Livoti |
-| Synthesizer Programmer | Karl Mansfield |
-| Technical Supervisor | Hudson Theatrical Associates, Mark Edwards |
 | music, lyrics | David Byrne |
 
 ## Box Office

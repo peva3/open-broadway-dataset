@@ -409,6 +409,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Ben Freedman"
       person_id: "pbp-benfreedman"
+    - role: "Fight Captain"
+      name: "Claybourne Elder"
+      person_id: "18919"
     - role: "General Manager"
       name: "RCI Theatricals"
       person_id: "90812"
@@ -433,6 +436,9 @@ people:
     - role: "Advertising & Marketing"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Production Photographer"
+      name: "Matthew Murphy"
+      person_id: "pbp-matthewmurphy"
     - role: "Stage Manager"
       name: "Ben Freedman"
       person_id: "pbp-benfreedman"
@@ -757,11 +763,13 @@ No music credits recorded.
 | Assistant Stage Manager | Ben Freedman |
 | Casting | Adam Caldwell, Adam Caldwell, CSA, Telsey + Company |
 | Company Manager | Catharine Guiher |
+| Fight Captain | Claybourne Elder |
 | General Manager | RCI Theatricals |
 | General Press Representative | DKC/O&amp;M |
 | Marketing | Serino Coyne |
 | Press Representative | Aaron Meier, DKC/O&M, Marie Bshara, Rick Miramontez |
 | Production Manager | Bethany Weinstein Stewert |
+| Production Photographer | Matthew Murphy |
 | Production Stage Manager | Frank Lombardi |
 | Stage Manager | Ben Freedman |
 | general manager | RCI Theatricals |
@@ -772,10 +780,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Fight Captain | Claybourne Elder |
-| Production Photographer | Matthew Murphy |
+No other credits credits recorded.
 
 ## Box Office
 

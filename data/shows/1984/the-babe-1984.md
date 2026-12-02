@@ -140,6 +140,9 @@ people:
     - role: "stage manager"
       name: "John O'Neill"
       person_id: "58262"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
     - role: "general press representative"
       name: "Max Eisen"
       person_id: "77319"
@@ -335,6 +338,7 @@ No music credits recorded.
 | company manager | Jerry Livengood |
 | general manager | Paul B Berkowsky |
 | general press representative | Max Eisen |
+| production photographer | Martha Swope |
 | production stage manager | Doug Laidlaw |
 | stage manager | John O'Neill |
 
@@ -347,7 +351,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Photographer | Martha Swope |
-| production photographer | Martha Swope |
 | theatre owner / operator | Ruetoo Management |
 
 ## Box Office

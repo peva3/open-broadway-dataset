@@ -199,6 +199,9 @@ people:
     - role: "press representative"
       name: "David Roggensack"
       person_id: "22206"
+    - role: "production photographer"
+      name: "Gerry Goodstein"
+      person_id: "40109"
     - role: "production stage manager"
       name: "Pat Sosnow"
       person_id: "86869"
@@ -541,6 +544,7 @@ No music credits recorded.
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | David Powers |
 | press representative | David Roggensack |
+| production photographer | Gerry Goodstein |
 | production stage manager | Pat Sosnow |
 | stage manager | Tammy Taylor |
 
@@ -553,7 +557,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Photographer | Gerry Goodstein |
-| production photographer | Gerry Goodstein |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

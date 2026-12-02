@@ -180,9 +180,15 @@ people:
     - role: "general manager"
       name: "Max Allentuck"
       person_id: "77291"
+    - role: "assistant to mr. marre"
+      name: "Michael Wager"
+      person_id: "79270"
     - role: "press representative"
       name: "Phillip Bloom"
       person_id: "89896"
+    - role: "Production Supervisor"
+      name: "Lemuel Ayers"
+      person_id: "65915"
     - role: "Production Stage Manager"
       name: "Burry Fredrik"
       person_id: "13535"
@@ -388,7 +394,9 @@ No music credits recorded.
 | General Manager | Max Allentuck |
 | Press Representative | Philip Bloom, Phillip Bloom |
 | Production Stage Manager | Burry Fredrik |
+| Production Supervisor | Lemuel Ayers |
 | Stage Manager | MacGregor Gibb |
+| assistant to mr. marre | Michael Wager |
 | company manager | Gilman Haskell |
 | general manager | Max Allentuck |
 | press representative | Phillip Bloom |
@@ -403,8 +411,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Production Supervisor | Lemuel Ayers |
-| assistant to mr. marre | Michael Wager |
 | theatre owner / operator | Barrymore Theatre Corporation |
 
 ## Box Office

@@ -421,6 +421,30 @@ people:
       role: "Costume Design"
       name: "Dorothy Jeakins"
       person_id: "25169"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "John Harvey"
+      person_id: "57667"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Dorothy Jeakins"
+      person_id: "25169"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Ming Cho Lee"
+      person_id: "80250"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Will Steven Armstrong"
+      person_id: "110050"
   producers:
     - role: "assistant to the producer"
       name: "Edward Fuller"
@@ -438,6 +462,9 @@ people:
       name: "Mansfield Prods."
       person_id: "pbp-mansfieldprods"
   crew:
+    - role: "assistant to mr. merrick"
+      name: "Eduard Fuller"
+      person_id: "27614"
     - role: "general manager"
       name: "Jack Schlissel"
       person_id: "50635"
@@ -447,6 +474,15 @@ people:
     - role: "stage manager"
       name: "John Drew Devereaux"
       person_id: "57310"
+    - role: "assistant to mr. logan"
+      name: "Joseph Curtis"
+      person_id: "59518"
+    - role: "production assistant"
+      name: "Judith S Davidson"
+      person_id: "60734"
+    - role: "production associate"
+      name: "Michael Mindlin Jr."
+      person_id: "78993"
     - role: "production stage manager"
       name: "Neil Hartley"
       person_id: "84128"
@@ -483,6 +519,15 @@ people:
     - role: "Press Representative"
       name: "Merle Debuskey"
       person_id: "78261"
+    - role: "Production Stage Manager"
+      name: "Neil Hartley"
+      person_id: "84128"
+    - role: "Assistant Stage Manager"
+      name: "William Becker"
+      person_id: "110242"
+    - role: "Press Assistant"
+      name: "Ruth Cage"
+      person_id: "97082"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -739,9 +784,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Scenic Design | Ming Cho Lee, Will Steven Armstrong |
+| Associate Lighting Design | John Harvey |
 | Costume Design | Dorothy Jeakins |
+| Costume Designer | Dorothy Jeakins |
 | Lighting Design | Jo Mielziner |
+| Lighting Designer | Jo Mielziner |
 | Scenic Design | Jo Mielziner |
+| Scenic Designer | Jo Mielziner |
 | assistant scenic designer | Ming Cho Lee |
 | associate lighting designer | John Harvey |
 | costume designer | Dorothy Jeakins |
@@ -759,16 +809,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Stage Manager | William Garrett |
+| Assistant Stage Manager | William Becker, William Garrett |
 | Company Manager | Vince McKnight |
 | General Manager | Jack Schlissel |
+| Press Assistant | Ruth Cage |
 | Press Representative | Frank Goodman, James D Proctor, Merle Debuskey, Seymour Krawitz |
+| Production Stage Manager | Neil Hartley |
 | Stage Manager | John Drew Devereaux |
 | assistant stage manager | "ii" William Garrett |
+| assistant to mr. logan | Joseph Curtis |
+| assistant to mr. merrick | Eduard Fuller |
 | company manager | Vince McKnight |
 | general manager | Jack Schlissel |
 | press assistant | Ruth Cage |
 | press representative | James D Proctor |
+| production assistant | Judith S Davidson |
+| production associate | Michael Mindlin Jr. |
 | production stage manager | Neil Hartley |
 | stage manager | John Drew Devereaux |
 
@@ -786,10 +842,6 @@ No orchestra credits recorded.
 | Paintings by | Wade Reynolds |
 | Special arrangements | Benny Goodman |
 | Speech Consultant | Dr. Simon R. Mitchneck |
-| assistant to mr. logan | Joseph Curtis |
-| assistant to mr. merrick | Eduard Fuller |
-| production assistant | Judith S Davidson |
-| production associate | Michael Mindlin Jr. |
 | speech consultant | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
@@ -831,5 +883,6 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The World of Suzie Wong (play)](https://en.wikipedia.org/wiki/The_World_of_Suzie_Wong_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-world-of-suzie-wong-2699): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

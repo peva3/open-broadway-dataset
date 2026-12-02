@@ -748,18 +748,30 @@ people:
     - role: "casting"
       name: "Inc. Bernard Telsey Casting"
       person_id: "9698"
+    - role: "dance captain"
+      name: "Carla J Hargrove"
+      person_id: "14428"
     - role: "assistant stage manager"
       name: "Claudia Lynch"
       person_id: "18849"
     - role: "associate company manager"
       name: "Grant A Rice"
       person_id: "41802"
+    - role: "musical coordinator"
+      name: "John Miller"
+      person_id: "58164"
     - role: "production manager"
       name: "Juniper Street Productions"
       person_id: "61541"
     - role: "production stage manager"
       name: "Karen Armstrong"
       person_id: "61756"
+    - role: "music preparation"
+      name: "Miller Music Services"
+      person_id: "79963"
+    - role: "production photographer"
+      name: "Paul Kolnik"
+      person_id: "87759"
     - role: "general manager"
       name: "Richard Frankel Productions"
       person_id: "92732"
@@ -769,6 +781,12 @@ people:
     - role: "advertising"
       name: "Inc. Serino Coyne"
       person_id: "99323"
+    - role: "Musical Coordinator"
+      name: "John Miller"
+      person_id: "58164"
+    - role: "Music Preparation"
+      name: "Miller Music Services"
+      person_id: "79963"
     - role: "Production Manager"
       name: "Juniper Street Productions"
       person_id: "61541"
@@ -784,6 +802,9 @@ people:
     - role: "Casting"
       name: "Bernard Telsey"
       person_id: "9697"
+    - role: "Dance Captain"
+      name: "Carla J Hargrove"
+      person_id: "14428"
     - role: "General Manager"
       name: "Richard Frankel Productions"
       person_id: "92732"
@@ -827,6 +848,10 @@ people:
       name: "TMG - The Marketing Group"
       person_id: "pbp-tmgthemarketinggroup"
   orchestra:
+    - instrument: "musician"
+      performer: "David Spier"
+      person_id: "22304"
+      chair: null
     - instrument: "percussion"
       performer: "David Yee"
       person_id: "22441"
@@ -1521,8 +1546,11 @@ No guest appearances recorded.
 | Associate Company Manager | Grant A Rice |
 | Casting | Bernard Telsey, Bernard Telsey Casting, Inc. |
 | Company Manager | Sammy Ledbetter |
+| Dance Captain | Carla J Hargrove |
 | General Manager | Jo Porter, Richard Frankel Productions |
 | General Press Representative | Barlow Hartman |
+| Music Preparation | Miller Music Services |
+| Musical Coordinator | John Miller |
 | Press Representative | Barlow Hartman Public Relations, Jeremy Shaffer, John Barlow, Michael Hartman |
 | Production Manager | Juniper Street Productions |
 | Production Stage Manager | Karen Armstrong |
@@ -1534,9 +1562,13 @@ No guest appearances recorded.
 | associate company manager | Grant A Rice |
 | casting | Inc. Bernard Telsey Casting |
 | company manager | Sammy Ledbetter |
+| dance captain | Carla J Hargrove |
 | general manager | Richard Frankel Productions |
+| music preparation | Miller Music Services |
+| musical coordinator | John Miller |
 | press representative | Barlow Hartman Public Relations |
 | production manager | Juniper Street Productions |
+| production photographer | Paul Kolnik |
 | production stage manager | Karen Armstrong |
 | stage manager | Adam John Hunter |
 
@@ -1556,6 +1588,7 @@ No guest appearances recorded.
 | drums | Rich Mercurio |
 | guitars/mandolin | John Benthal |
 | keyboard | John Samorian |
+| musician | David Spier |
 | percussion | David Yee |
 | trumpet | Tony Kadleck |
 | woodwinds | Tom Murray |
@@ -1568,22 +1601,14 @@ No guest appearances recorded.
 | Based on the Film by | Roger Corman |
 | Based on the Screenplay by | Charles Griffith |
 | Book | Howard Ashman |
-| Dance Captain | Carla J Hargrove |
 | Lyrics | Howard Ashman |
 | Music | Alan Menken |
-| Music Preparation | Miller Music Services |
-| Musical Coordinator | John Miller |
 | New Arrangements | Michael Kosarin |
 | Originally Produced at the Orpheum Theatre, NYC, by | David Geffen, WPA Theatre |
 | Photographer | Paul Kolnik |
 | Puppet Design | Jim Henson, Martin P Robinson |
 | Set Design | Scott Pask |
 | Synthesizer Programming | Henry Aronson |
-| dance captain | Carla J Hargrove |
-| music preparation | Miller Music Services |
-| musical coordinator | John Miller |
-| musician | David Spier |
-| production photographer | Paul Kolnik |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

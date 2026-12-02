@@ -267,6 +267,9 @@ people:
     - role: "general manager"
       name: "Jack Schlissel"
       person_id: "50635"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
     - role: "Production Stage Manager"
       name: "Franklin Keysar"
       person_id: "36179"
@@ -476,6 +479,7 @@ No guest appearances recorded.
 | general manager | Jack Schlissel |
 | general press representative | Henry Luhrman Associates |
 | press representative | Anne Obert Weinberg |
+| production photographer | Martha Swope |
 | production stage manager | Franklin Keysar |
 
 ## Orchestra
@@ -495,7 +499,6 @@ No orchestra credits recorded.
 | Production Design | Edward Gorey |
 | Scenery Supervisor | Lynn Pecktal |
 | costumes supervisor | David Murin |
-| production photographer | Martha Swope |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

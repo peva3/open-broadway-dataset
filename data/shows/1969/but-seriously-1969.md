@@ -312,6 +312,9 @@ people:
     - role: "press representative"
       name: "Violet Welles"
       person_id: "107733"
+    - role: "Production Supervisor"
+      name: "Gerald Oestreicher"
+      person_id: "39923"
     - role: "Production Stage Manager"
       name: "Burry Fredrik"
       person_id: "13535"
@@ -496,6 +499,7 @@ No music credits recorded.
 | --- | --- |
 | Press Representative | Faith Geer, Merle Debuskey, Violet Welles |
 | Production Stage Manager | Burry Frederick, Burry Fredrik |
+| Production Supervisor | Gerald Oestreicher |
 | Stage Manager | Schorling Schneider |
 | press representative | Violet Welles |
 | production stage manager | Burry Frederick |
@@ -506,9 +510,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Production Supervisor | Gerald Oestreicher |
+No other credits credits recorded.
 
 ## Box Office
 

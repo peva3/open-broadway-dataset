@@ -124,6 +124,10 @@ people:
       role: "Playwright"
       name: "Jonathan Spector"
       person_id: "pbp-jonathanspector"
+    - department: "writing"
+      role: "Dramaturg"
+      name: "Sarah Rose Leonard"
+      person_id: "pbp-sarahroseleonard"
     - department: "direction"
       role: "Director"
       name: "Anna D Shapiro"
@@ -222,6 +226,9 @@ people:
     - role: "Properties Supervisor"
       name: "Jessica Zivny"
       person_id: "pbp-jessicazivny"
+    - role: "Vocal Coach"
+      name: "Gigi Buffington"
+      person_id: "pbp-gigibuffington"
     - role: "General Manager, Manhattan Theatre Club"
       name: "Robert Carroll"
       person_id: "93858"
@@ -582,6 +589,7 @@ No music credits recorded.
 | Production Stage Manager | Charles M. Turner III, Kevin Bertolacci |
 | Properties Supervisor | Jessica Zivny |
 | Stage Manager | Denise Cardarelli |
+| Vocal Coach | Gigi Buffington |
 
 ## Orchestra
 
@@ -593,11 +601,9 @@ No orchestra credits recorded.
 | --- | --- |
 | Chief Development Officer, Manhattan Theatre Club | Kate Nogueira |
 | Chief Strategy and Communications Officer, Manhattan Theatre Club | Amy Gilkes Loe |
-| Dramaturg | Sarah Rose Leonard |
 | Intimacy & Sensitivity Coordinator | Ann James |
 | Produced by special arrangement with | Seaview, Sonia Friedman Productions, Wagner Johnson Productions |
 | Production Photography | Jeremy Daniel |
-| Vocal Coach | Gigi Buffington |
 
 ## Box Office
 

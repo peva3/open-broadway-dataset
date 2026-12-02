@@ -291,6 +291,9 @@ people:
       name: "Peter Saunders"
       person_id: "89416"
   crew:
+    - role: "production assistant"
+      name: "Betsy Holland"
+      person_id: "10393"
     - role: "assistant stage manager"
       name: "Eugene Stuckmann"
       person_id: "32454"
@@ -556,6 +559,7 @@ No music credits recorded.
 | company manager | Samuel H Schwartz |
 | general manager | George Banyai |
 | press representative | Peggy Phillips |
+| production assistant | Betsy Holland |
 | production stage manager | John Effrat |
 
 ## Orchestra
@@ -567,7 +571,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Production Design | Raymond Sovey |
-| production assistant | Betsy Holland |
 | theatre owner / operator | Gilbert Miller |
 
 ## Box Office

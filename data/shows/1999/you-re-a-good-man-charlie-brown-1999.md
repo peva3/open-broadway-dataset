@@ -153,6 +153,10 @@ people:
       name: "Andrew Lippa"
       person_id: "4749"
     - department: "music"
+      role: "Music Arrangements"
+      name: "Andrew Lippa"
+      person_id: "4749"
+    - department: "music"
       role: "Orchestrator"
       name: "Michael Gibson"
       person_id: "78695"
@@ -176,6 +180,10 @@ people:
       role: "bookwriter (1999 broadway revival)"
       name: "Clark Gesner"
       person_id: "18710"
+    - department: "writing"
+      role: "Additional Material"
+      name: "Andrew Lippa"
+      person_id: "4749"
     - department: "writing"
       role: "Book Writer"
       name: "Clark Gesner"
@@ -350,12 +358,27 @@ people:
     - role: "press associate"
       name: "Don Summa"
       person_id: "24116"
+    - role: "moving lights programmer"
+      name: "Doug Gentile"
+      person_id: "25580"
+    - role: "music preparation"
+      name: "Emily Grishman"
+      person_id: "30708"
     - role: "casting"
       name: "Jay Binder"
       person_id: "53242"
+    - role: "assistant to mr. ronan"
+      name: "Joan Curcio"
+      person_id: "55878"
     - role: "marketing"
       name: "The Richards Group"
       person_id: "103895"
+    - role: "Music Contractor"
+      name: "Michael Keller"
+      person_id: "78841"
+    - role: "Music Preparation"
+      name: "Emily Grishman"
+      person_id: "30708"
     - role: "Production Manager"
       name: "Arthur P Siccardi"
       person_id: "7224"
@@ -371,6 +394,9 @@ people:
     - role: "Casting"
       name: "Jay Binder"
       person_id: "53242"
+    - role: "Dance Captain"
+      name: "Mark Price"
+      person_id: "74766"
     - role: "General Manager"
       name: "Nina Lannan"
       person_id: "84947"
@@ -393,6 +419,9 @@ people:
       name: "Rick Miramontez"
       person_id: "93343"
     - role: "Marketing"
+      name: "The Nancy Richards Group"
+      person_id: "pbp-thenancyrichardsgroup"
+    - role: "Promotions"
       name: "The Nancy Richards Group"
       person_id: "pbp-thenancyrichardsgroup"
     - role: "Advertising"
@@ -907,6 +936,7 @@ No guest appearances recorded.
 | Composer | Clark Gesner |
 | Conductor | Kimberly Grigsby |
 | Lyricist | Clark Gesner |
+| Music Arrangements | Andrew Lippa |
 | Music orchestrated by | Michael Gibson |
 | Musical Director | Kimberly Grigsby |
 | Musical Supervisor | Andrew Lippa |
@@ -972,20 +1002,27 @@ No guest appearances recorded.
 | Assistant Stage Manager | Doan MacKenzie |
 | Casting | Jay Binder |
 | Company Manager | Amy Beth Jacobs, Amy Jacobs |
+| Dance Captain | Mark Price |
 | General Manager | Nina Lannan, Nina Lannan Associates |
 | General Press Representative | Richard Kornberg &amp; Associates |
 | Marketing | The Nancy Richards Group, The Richards Group |
+| Music Contractor | Michael Keller |
+| Music Preparation | Emily Grishman |
 | Press Associate | Don Summa, Jim Byk, Rick Miramontez |
 | Press Representative | Don Summa, Jim Byk, Richard Kornberg, Richard Kornberg +Associates, Rick Miramontez |
 | Production Manager | Arthur P Siccardi, Arthur Siccardi |
 | Production Stage Manager | James Harker |
+| Promotions | The Nancy Richards Group |
 | Stage Manager | Allison Sommers |
 | assistant production manager | Christopher C Smith |
 | assistant stage manager | Doan MacKenzie |
+| assistant to mr. ronan | Joan Curcio |
 | casting | Jay Binder |
 | company manager | Amy Beth Jacobs |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | marketing | The Richards Group |
+| moving lights programmer | Doug Gentile |
+| music preparation | Emily Grishman |
 | press associate | Don Summa |
 | production manager | Arthur Siccardi |
 | stage manager | Allison Sommers |
@@ -1009,21 +1046,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Additional Material | Andrew Lippa |
 | Based on the comic strip "Peanuts" | Charles M Schulz |
 | Book | Clark Gesner |
-| Dance Captain | Mark Price |
 | In Association with | Larry Payton |
 | Lyrics | Clark Gesner |
 | Music | Clark Gesner |
-| Music Arrangements | Andrew Lippa |
-| Music Contractor | Michael Keller |
-| Music Preparation | Emily Grishman |
 | Photographer | Carol Rosegg |
-| Promotions | The Nancy Richards Group |
-| assistant to mr. ronan | Joan Curcio |
-| moving lights programmer | Doug Gentile |
-| music preparation | Emily Grishman |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

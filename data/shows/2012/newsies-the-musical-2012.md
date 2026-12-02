@@ -394,9 +394,15 @@ people:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "music preparation"
+      name: "Anixter+Rice+Music+Service"
+      person_id: "5172"
     - role: "assistant stage manager"
       name: "Becky Fleming"
       person_id: "8976"
+    - role: "production photographer"
+      name: "Deen Van+Meer"
+      person_id: "22785"
     - role: "press representative"
       name: "Dennis Crowley"
       person_id: "23021"
@@ -406,15 +412,39 @@ people:
     - role: "assistant company manager"
       name: "Emily Powell"
       person_id: "30765"
+    - role: "technical supervisor"
+      name: "Geoffrey Quart"
+      person_id: "38218"
+    - role: "electronic music programmer"
+      name: "Jeff Marder"
+      person_id: "54201"
+    - role: "musical coordinator"
+      name: "John Miller"
+      person_id: "58164"
     - role: "casting"
       name: "Justin Huff"
       person_id: "61572"
+    - role: "fight captain"
+      name: "Kevin Carolan"
+      person_id: "63607"
+    - role: "assistant dance captain"
+      name: "Michael Fatica"
+      person_id: "78651"
+    - role: "dance captain"
+      name: "Ryan Steele"
+      person_id: "97565"
+    - role: "dialect & vocal coach"
+      name: "Shane Ann Younts"
+      person_id: "99470"
     - role: "production stage manager"
       name: "Thomas J Gates"
       person_id: "104552"
     - role: "stage manager"
       name: "Timothy Eaker"
       person_id: "105049"
+    - role: "moving light programmer"
+      name: "Victor Seastone"
+      person_id: "107234"
   orchestra:
     - instrument: "guitar"
       performer: "Brian Koonin"
@@ -760,12 +790,22 @@ No guest appearances recorded.
 | --- | --- |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant company manager | Emily Powell |
+| assistant dance captain | Michael Fatica |
 | assistant stage manager | Becky Fleming |
 | casting | Justin Huff |
 | company manager | Eduardo Castro |
+| dance captain | Ryan Steele |
+| dialect & vocal coach | Shane Ann Younts |
+| electronic music programmer | Jeff Marder |
+| fight captain | Kevin Carolan |
+| moving light programmer | Victor Seastone |
+| music preparation | Anixter+Rice+Music+Service |
+| musical coordinator | John Miller |
 | press representative | Dennis Crowley |
+| production photographer | Deen Van+Meer |
 | production stage manager | Thomas J Gates |
 | stage manager | Timothy Eaker |
+| technical supervisor | Geoffrey Quart |
 
 ## Orchestra
 
@@ -785,16 +825,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| assistant dance captain | Michael Fatica |
-| dance captain | Ryan Steele |
-| dialect & vocal coach | Shane Ann Younts |
-| electronic music programmer | Jeff Marder |
-| fight captain | Kevin Carolan |
-| moving light programmer | Victor Seastone |
-| music preparation | Anixter+Rice+Music+Service |
-| musical coordinator | John Miller |
-| production photographer | Deen Van+Meer |
-| technical supervisor | Geoffrey Quart |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

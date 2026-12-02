@@ -142,6 +142,10 @@ people:
       role: "Playwright"
       name: "Leslye Headland"
       person_id: "pbp-leslyeheadland"
+    - department: "writing"
+      role: "Dramaturg"
+      name: "Eleanor Skimin"
+      person_id: "pbp-eleanorskimin"
     - department: "direction"
       role: "Director"
       name: "Trip Cullman"
@@ -246,12 +250,18 @@ people:
     - role: "Production Stage Manager"
       name: "John C. Moore"
       person_id: "pbp-johncmoore"
+    - role: "Fight Captain"
+      name: "John C. Moore"
+      person_id: "pbp-johncmoore"
     - role: "Stage Manager"
       name: "Lilian McGrail"
       person_id: "pbp-lilianmcgrail"
     - role: "Production Props Supervisor"
       name: "Andrew Diaz"
       person_id: "pbp-andrewdiaz"
+    - role: "Vocal Coach"
+      name: "Gigi Buffington"
+      person_id: "pbp-gigibuffington"
     - role: "General Manager, Second Stage Theater"
       name: "Chris McGinnis"
       person_id: "pbp-chrismcginnis"
@@ -565,6 +575,7 @@ No guest appearances recorded.
 | Casting | Jim Carnahan, Liz Fraser |
 | Chief Marketing Officer, Second Stage Theater | Laura DiLorenzo |
 | Company Manager | Kimberly Shaw |
+| Fight Captain | John C. Moore |
 | General Manager, Second Stage Theater | Chris McGinnis |
 | General Press Representative | Polk &amp; Co. |
 | Press Representative | Kathryn Weakland, Lauren Duffy, Matt Polk, Tom D'Ambrosio |
@@ -573,6 +584,7 @@ No guest appearances recorded.
 | Production Stage Manager | John C. Moore |
 | Senior Production Manager | Michael Catalan |
 | Stage Manager | Lilian McGrail |
+| Vocal Coach | Gigi Buffington |
 
 ## Orchestra
 
@@ -583,11 +595,8 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Chief Development Officer, Second Stage Theater | Lindsey Forden |
-| Dramaturg | Eleanor Skimin |
-| Fight Captain | John C. Moore |
 | Produced in Association with | Berkeley Repertory Theatre |
 | Singing Consultant | Deborah Lapidus |
-| Vocal Coach | Gigi Buffington |
 
 ## Box Office
 

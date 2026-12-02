@@ -154,6 +154,9 @@ people:
       name: "Kermit Bloomgarden"
       person_id: "63551"
   crew:
+    - role: "production supervisor"
+      name: "Del Hughes"
+      person_id: "22821"
     - role: "company manager"
       name: "Jack Schlissel"
       person_id: "50635"
@@ -166,6 +169,9 @@ people:
     - role: "general manager"
       name: "Max Allentuck"
       person_id: "77291"
+    - role: "Production Supervisor"
+      name: "Del Hughes"
+      person_id: "22821"
     - role: "Production Stage Manager"
       name: "Leonard Patrick"
       person_id: "66432"
@@ -335,11 +341,13 @@ No music credits recorded.
 | General Manager | Max Allentuck |
 | Press Representative | James D Proctor, Peggy Phillips |
 | Production Stage Manager | Leonard Patrick |
+| Production Supervisor | Del Hughes |
 | Stage Manager | Leonard Patrick |
 | company manager | Jack Schlissel |
 | general manager | Max Allentuck |
 | press representative | James D Proctor |
 | production stage manager | Leonard Patrick |
+| production supervisor | Del Hughes |
 
 ## Orchestra
 
@@ -349,8 +357,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Production Supervisor | Del Hughes |
-| production supervisor | Del Hughes |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

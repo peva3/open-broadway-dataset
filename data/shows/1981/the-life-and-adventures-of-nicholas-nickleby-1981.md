@@ -753,9 +753,15 @@ people:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "production coordinator"
+      name: "Brent Peek"
+      person_id: "12761"
     - role: "general press representative"
       name: "Louise Weiner Ment"
       person_id: "69656"
+    - role: "music contractor"
+      name: "Mel Rodnon"
+      person_id: "78022"
     - role: "production stage manager"
       name: "\"i\" Robert Bennett"
       person_id: "93760"
@@ -765,6 +771,15 @@ people:
     - role: "stage manager"
       name: "Sally Greenhut"
       person_id: "97926"
+    - role: "Music Contractor"
+      name: "Mel Rodnon"
+      person_id: "78022"
+    - role: "Production Photographer"
+      name: "John Napier"
+      person_id: "58223"
+    - role: "Production Coordinator"
+      name: "Brent Peek"
+      person_id: "12761"
     - role: "Production Stage Manager"
       name: "Robert Bennett"
       person_id: "93759"
@@ -813,6 +828,9 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
+    - role: "Production Photographer and Playbill Cover Photograph"
+      name: "Chris Davies"
+      person_id: "17694"
     - role: "General Manager"
       name: "McCann & Nugent Productions, Inc."
       person_id: "ibdbp-mccannnugentproductionsinc"
@@ -1294,6 +1312,10 @@ No guest appearances recorded.
 | Company Manager | Rob Wallner, Robert H Wallner |
 | General Manager | McCann & Nugent Productions, Inc., McCann &amp; Nugent Productions, Inc. |
 | General Press Representative | Becky Flora, Cindy Valk, David LeShay, Joshua Ellis, Louise Weiner Ment, Solters / Roskin / Friedman, Inc. |
+| Music Contractor | Mel Rodnon |
+| Production Coordinator | Brent Peek |
+| Production Photographer | John Napier |
+| Production Photographer and Playbill Cover Photograph | Chris Davies |
 | Production Stage Manager | Robert Bennett |
 | RSC Casting | Joyce Nettles |
 | RSC Company Manager | Harold Rogers |
@@ -1303,6 +1325,8 @@ No guest appearances recorded.
 | company manager | Robert H Wallner |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Louise Weiner Ment |
+| music contractor | Mel Rodnon |
+| production coordinator | Brent Peek |
 | production stage manager | "i" Robert Bennett |
 | stage manager | Sally Greenhut |
 
@@ -1335,16 +1359,10 @@ No guest appearances recorded.
 | First Produced on June 6, 1980 | Aldwych Theatre |
 | Lyrics | Stephen Oliver |
 | Music | Stephen Oliver |
-| Music Contractor | Mel Rodnon |
 | Playbill Cover Design | Ginni Moo Young |
 | Produced by Arrangement with | The Royal Shakespeare Company |
-| Production Coordinator | Brent Peek |
-| Production Photographer | John Napier |
-| Production Photographer and Playbill Cover Photograph | Chris Davies |
 | Special Effects | Chic Silber |
 | Speech Consultant | Elizabeth Smith |
-| music contractor | Mel Rodnon |
-| production coordinator | Brent Peek |
 | speech consultant | Liz Smith |
 
 ## Box Office

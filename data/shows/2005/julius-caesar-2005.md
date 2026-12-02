@@ -488,6 +488,10 @@ people:
       name: "Dan Moses Schreier"
       person_id: "20711"
     - department: "writing"
+      role: "dramaturg"
+      name: "Dakin Matthews"
+      person_id: "20504"
+    - department: "writing"
       role: "playwright"
       name: "William Shakespeare"
       person_id: "111483"
@@ -495,6 +499,10 @@ people:
       role: "Writer"
       name: "William Shakespeare"
       person_id: "111483"
+    - department: "writing"
+      role: "Dramaturg"
+      name: "Dakin Matthews"
+      person_id: "20504"
     - department: "direction"
       role: "fight director"
       name: "Robin H McFarquhar"
@@ -656,6 +664,9 @@ people:
     - role: "general manager"
       name: "James Triner"
       person_id: "52228"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "assistant stage manager"
       name: "Kevin Bertolacci"
       person_id: "63593"
@@ -665,6 +676,9 @@ people:
     - role: "production stage manager"
       name: "Lisa Dawn Cave"
       person_id: "67973"
+    - role: "fight captain"
+      name: "Mark Mineart"
+      person_id: "74733"
     - role: "advertising"
       name: "Inc. Spotco"
       person_id: "97728"
@@ -683,6 +697,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Kevin Bertolacci"
       person_id: "63593"
+    - role: "Fight Captain"
+      name: "Mark Mineart"
+      person_id: "74733"
     - role: "Casting"
       name: "Daniel Swee"
       person_id: "21074"
@@ -1011,6 +1028,7 @@ No guest appearances recorded.
 | Assistant Stage Manager | Kevin Bertolacci |
 | Casting | Daniel Swee |
 | Company Manager | Edward J Nelson |
+| Fight Captain | Mark Mineart |
 | General Manager | James Triner, Stuart Thompson Productions |
 | Marketing | Eric Schnall |
 | Press Representative | Aperture Public Relations |
@@ -1023,10 +1041,12 @@ No guest appearances recorded.
 | assistant stage manager | Kevin Bertolacci |
 | casting | Daniel Swee |
 | company manager | Edward Nelson |
+| fight captain | Mark Mineart |
 | general manager | James Triner |
 | marketing | Eric Schnall |
 | press representative | Boneau  Bryan Brown |
 | production manager | Aurora Productions |
+| production photographer | Joan Marcus |
 | production stage manager | Lisa Dawn Cave |
 | stage manager | Brian Meister |
 | website design/online marketing | Situation Marketing |
@@ -1039,17 +1059,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Dramaturg | Dakin Matthews |
-| Fight Captain | Mark Mineart |
 | Music | Dan Moses Schreier |
 | Photographer | Joan Marcus |
 | Set Design | Ralph Funicello |
 | Special Effects | Angelina Avallone, Gregory Meeh |
 | Vocal Consultant | Elizabeth Smith |
 | assistant (to stuart thompson) | Caroline Prugh |
-| dramaturg | Dakin Matthews |
-| fight captain | Mark Mineart |
-| production photographer | Joan Marcus |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | vocal consultant | Elizabeth Smith |
 

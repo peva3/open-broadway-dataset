@@ -112,14 +112,26 @@ people:
       role: "composer (original music & arrangement)"
       name: "Dan Moses Schreier"
       person_id: "20711"
+    - department: "music"
+      role: "Music Arrangement"
+      name: "Dan Moses Schreier"
+      person_id: "20711"
     - department: "writing"
       role: "playwright"
       name: "August Wilson"
       person_id: "7678"
     - department: "writing"
+      role: "dramaturg"
+      name: "Todd Kreidler"
+      person_id: "105237"
+    - department: "writing"
       role: "Playwright"
       name: "August Wilson"
       person_id: "7678"
+    - department: "writing"
+      role: "Dramaturg"
+      name: "Todd Kreidler"
+      person_id: "105237"
     - department: "writing"
       role: "Writer"
       name: "August Wilson"
@@ -301,9 +313,15 @@ people:
     - role: "press representative"
       name: "Barlow Hartman Public Relations"
       person_id: "8447"
+    - role: "production photographer"
+      name: "Carol Rosegg"
+      person_id: "14815"
     - role: "company manager"
       name: "Chris Morey"
       person_id: "17745"
+    - role: "vocal coach"
+      name: "Erin Annarella"
+      person_id: "31368"
     - role: "casting (original)"
       name: "Harriet Bass"
       person_id: "43508"
@@ -325,12 +343,18 @@ people:
     - role: "Production Manager"
       name: "Aurora Productions"
       person_id: "7773"
+    - role: "Technical Supervisor"
+      name: "Aurora Productions"
+      person_id: "7773"
     - role: "Production Stage Manager"
       name: "Narda Alcorn"
       person_id: "83699"
     - role: "Stage Manager"
       name: "Marion Friedman"
       person_id: "74054"
+    - role: "Vocal Coach"
+      name: "Erin Annarella"
+      person_id: "31368"
     - role: "Casting"
       name: "StanczykCherpakov Casting"
       person_id: "100818"
@@ -376,6 +400,9 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Production Photographer"
+      name: "Carol Rosegg"
+      person_id: "14815"
     - role: "Press Representative"
       name: "Barlow Hartman Public Relations"
       person_id: "8447"
@@ -733,6 +760,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Music Arrangement | Dan Moses Schreier |
 | composer (original music & arrangement) | Dan Moses Schreier |
 
 ## Direction and Choreography
@@ -794,8 +822,11 @@ No guest appearances recorded.
 | Original casting by | Harriet Bass |
 | Press Representative | Barlow Hartman Public Relations |
 | Production Manager | Aurora Productions |
+| Production Photographer | Carol Rosegg |
 | Production Stage Manager | Narda Alcorn |
 | Stage Manager | Marion Friedman |
+| Technical Supervisor | Aurora Productions |
+| Vocal Coach | Erin Annarella |
 | advertising | Inc. Spotco |
 | casting | StanczykCherpakov Casting |
 | casting (original) | Harriet Bass |
@@ -804,8 +835,10 @@ No guest appearances recorded.
 | marketing | Images USA |
 | press representative | Barlow Hartman Public Relations |
 | production manager | Aurora Productions |
+| production photographer | Carol Rosegg |
 | production stage manager | Narda Alcorn |
 | stage manager | Marion Friedman |
+| vocal coach | Erin Annarella |
 
 ## Orchestra
 
@@ -815,17 +848,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Dramaturg | Todd Kreidler |
 | First Produced in April 2005 in New Haven, CT | Yale Repertory Theatre |
-| Music Arrangement | Dan Moses Schreier |
 | Music Composition | Dan Moses Schreier |
-| Production Photographer | Carol Rosegg |
-| Technical Supervisor | Aurora Productions |
-| Vocal Coach | Erin Annarella |
-| dramaturg | Todd Kreidler |
-| production photographer | Carol Rosegg |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| vocal coach | Erin Annarella |
 
 ## Box Office
 

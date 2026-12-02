@@ -250,6 +250,9 @@ people:
     - role: "production stage manager"
       name: "Bill Ross"
       person_id: "11259"
+    - role: "assistant to mr. smith"
+      name: "Jack Brown"
+      person_id: "50103"
     - role: "company manager"
       name: "James Awe"
       person_id: "51166"
@@ -268,6 +271,9 @@ people:
     - role: "casting"
       name: "Terry Fay"
       person_id: "103537"
+    - role: "Production Assistant to Miss Rosenthal"
+      name: "Anne Sullivan"
+      person_id: "pbp-annesullivan"
     - role: "Production Stage Manager"
       name: "Bill Ross"
       person_id: "11259"
@@ -467,8 +473,10 @@ No music credits recorded.
 | General Press Representative | Samuel Lurie |
 | Press Assistant | Stanley F Kamkinsky, Stanley F. Kaminsky |
 | Press Representative | Judith S Davidson, Ruth Cage |
+| Production Assistant to Miss Rosenthal | Anne Sullivan |
 | Production Stage Manager | Bill Ross |
 | Stage Manager | Julian Barry |
+| assistant to mr. smith | Jack Brown |
 | casting | Terry Fay |
 | company manager | James Awe |
 | general press representative | Samuel Lurie |
@@ -486,8 +494,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant | Ann McIntosh |
-| Production Assistant to Miss Rosenthal | Anne Sullivan |
-| assistant to mr. smith | Jack Brown |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

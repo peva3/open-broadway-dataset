@@ -257,6 +257,9 @@ people:
     - role: "general press representative"
       name: "Barlow Hartman Public Relations"
       person_id: "8447"
+    - role: "assistant to stuart thompson"
+      name: "Caroline Prugh"
+      person_id: "14952"
     - role: "casting"
       name: "Daniel Swee"
       person_id: "21074"
@@ -269,6 +272,9 @@ people:
     - role: "general manager"
       name: "James Triner"
       person_id: "52228"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "associate company manager"
       name: "Matthew Aibel"
       person_id: "76653"
@@ -712,11 +718,13 @@ No guest appearances recorded.
 | Production Stage Manager | Roy Harris |
 | Stage Manager | Denise Yaney |
 | advertising | Inc. Spotco |
+| assistant to stuart thompson | Caroline Prugh |
 | associate company manager | Matthew Aibel |
 | casting | Daniel Swee |
 | general manager | James Triner |
 | general press representative | Barlow Hartman Public Relations |
 | production manager | Gene O'Donovan |
+| production photographer | Joan Marcus |
 | production stage manager | Roy Harris |
 | stage manager | Denise Yaney |
 
@@ -732,9 +740,7 @@ No orchestra credits recorded.
 | Fight Consultant | Thomas Schall |
 | Photographer | Joan Marcus |
 | Vocal Consultant | Elizabeth Smith |
-| assistant to stuart thompson | Caroline Prugh |
 | fight consultant | Thomas Schall |
-| production photographer | Joan Marcus |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | vocal consultant | Elizabeth Smith |
 

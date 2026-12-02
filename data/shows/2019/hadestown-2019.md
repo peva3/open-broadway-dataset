@@ -706,6 +706,18 @@ people:
       role: "Musical Director"
       name: "Liam Robinson"
       person_id: "67114"
+    - department: "writing"
+      role: "co-conceiver"
+      name: "Ben t Matchstick"
+      person_id: "9351"
+    - department: "writing"
+      role: "dramaturg"
+      name: "Ken Cerniglia"
+      person_id: "63147"
+    - department: "writing"
+      role: "Dramaturgy"
+      name: "Ken Cerniglia"
+      person_id: "63147"
     - department: "direction"
       role: "choreography"
       name: "David Neumann"
@@ -1101,6 +1113,9 @@ people:
     - role: "casting"
       name: "StewartWhitley"
       person_id: "101770"
+    - role: "Music Copyist"
+      name: "Jon Gingell"
+      person_id: "pbp-jongingell"
     - role: "Casting"
       name: "StewartWhitley"
       person_id: "101770"
@@ -1110,6 +1125,9 @@ people:
     - role: "Casting"
       name: "Benton Whitley"
       person_id: "9517"
+    - role: "Dance Captain"
+      name: "T+Oliver Reid"
+      person_id: "102823"
     - role: "Production Stage Manager"
       name: "Beverly Jenkins"
       person_id: "10941"
@@ -1140,21 +1158,63 @@ people:
     - role: "Advertising, Digital, & Marketing"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Production Photographer"
+      name: "Matthew Murphy"
+      person_id: "pbp-matthewmurphy"
     - role: "Casting"
       name: "Whitley Theatrical"
       person_id: "pbp-whitleytheatrical"
+    - role: "Fight Captain"
+      name: "T+Oliver Reid"
+      person_id: "102823"
+    - role: "Dance Captain"
+      name: "Brandon Cameron"
+      person_id: "pbp-brandoncameron"
+    - role: "Assistant Dance Captain"
+      name: "Brandon Cameron"
+      person_id: "pbp-brandoncameron"
+    - role: "Dance Captain"
+      name: "Tara Jackson"
+      person_id: "pbp-tarajackson"
+    - role: "Assistant Dance Captain"
+      name: "Tara Jackson"
+      person_id: "pbp-tarajackson"
+    - role: "Assistant Dance Captain"
+      name: "KC Dela Cruz"
+      person_id: "pbp-kcdelacruz"
+    - role: "Assistant Dance Captain"
+      name: "Alex Lugo"
+      person_id: "pbp-alexlugo"
+    - role: "Assistant Dance Captain"
+      name: "Yael \"YaYa\" Reich"
+      person_id: "pbp-yaelyayareich"
+    - role: "Dance Captain"
+      name: "Yael \"YaYa\" Reich"
+      person_id: "pbp-yaelyayareich"
     - role: "Assistant Stage Manager"
       name: "Edmond O'Neal"
       person_id: "pbp-edmondoneal"
+    - role: "Assistant Dance Captain"
+      name: "Allysa Shorte"
+      person_id: "3906"
     - role: "Assistant Stage Manager"
       name: "Christopher Kee Anaya-Gorman"
       person_id: "pbp-christopherkeeanayagorman"
+    - role: "Fight Captain"
+      name: "Malcolm Armwood"
+      person_id: "71744"
+    - role: "Assistant Dance Captain"
+      name: "Sayo Oni"
+      person_id: "pbp-sayooni"
     - role: "Assistant Stage Manager"
       name: "Stacey Zaloga"
       person_id: "100752"
     - role: "Stage Manager"
       name: "Stacey Zaloga"
       person_id: "100752"
+    - role: "Assistant Dance Captain"
+      name: "Khaila Wilcoxon"
+      person_id: "63741"
     - role: "Production Stage Manager"
       name: "Kevin Bertolacci"
       person_id: "63593"
@@ -3972,15 +4032,20 @@ No guest appearances recorded.
 | Advertising, Digital, & Marketing | SpotCo |
 | Advertising/Marketing | SPOTCo, Inc. |
 | Assistant Company Manager | Andrew Hartman |
+| Assistant Dance Captain | Alex Lugo, Allysa Shorte, Brandon Cameron, KC Dela Cruz, Khaila Wilcoxon, Sayo Oni, Tara Jackson, Yael "YaYa" Reich |
 | Assistant General Manager | Justin Black |
 | Assistant Stage Manager | Aldora Neal, Cherie B. Tay, Christopher Kee Anaya-Gorman, Edmond O'Neal, Kamra A. Jacobs, Stacey Zaloga |
 | Associate Company Manager | Andrew Hartman, Lindsay Kaplan |
 | Associate General Manager | Justin Black |
 | Casting | Benton Whitley, Duncan Stewart, StewartWhitley, Whitley Theatrical |
 | Company Manager | Andrew Hartman, J Anthony Magner, Kimberly Kelley |
+| Dance Captain | Brandon Cameron, T+Oliver Reid, Tara Jackson, Yael "YaYa" Reich |
+| Fight Captain | Malcolm Armwood, T+Oliver Reid |
 | General Manager | RCI Theatricals |
 | General Press Representative | DKC/O&amp;M |
+| Music Copyist | Jon Gingell |
 | Press Representative | Aaron Meier, Bailey Everett, Briana Sanchez, DKC/O&M, Ellie Detweiler, Kendall Edwards, Marie Bshara, Michael Jorgensen, Morgan Zysman, Rick Miramontez, Sammy Wolfin, Timmy Boyko |
+| Production Photographer | Matthew Murphy |
 | Production Stage Manager | Beverly Jenkins, Kevin Bertolacci, Paul J Smith |
 | Stage Manager | Paul J Smith, Stacey Zaloga |
 | casting | StewartWhitley |
@@ -4002,23 +4067,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Dance Captain | Alex Lugo, Allysa Shorte, Brandon Cameron, KC Dela Cruz, Khaila Wilcoxon, Sayo Oni, Tara Jackson, Yael "YaYa" Reich |
 | Co-conceived by | Ben t Matchstick |
-| Dance Captain | Brandon Cameron, T+Oliver Reid, Tara Jackson, Yael "YaYa" Reich |
 | Developed with & Directed by | Rachel Chavkin |
 | Diversity Consultant | REALEMN Productions, Toni R. Isreal |
-| Dramaturgy | Ken Cerniglia |
-| Fight Captain | Malcolm Armwood, T+Oliver Reid |
 | General Management | RCI Theatricals |
 | Music Coordinator | David Lai |
-| Music Copyist | Jon Gingell |
 | Music, Lyrics, & Book | Anais Mitchell |
-| Production Photographer | Matthew Murphy |
 | Social Media | Marathon Digital |
 | Technical Supervision | Hudson Theatrical Associates |
-| co-conceiver | Ben t Matchstick |
 | developed by | Rachel Chavkin |
-| dramaturg | Ken Cerniglia |
 | music, lyrics | Anais Mitchell |
 
 ## Box Office

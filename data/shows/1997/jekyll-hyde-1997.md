@@ -584,6 +584,10 @@ people:
       name: "Ron Melrose"
       person_id: "95652"
     - department: "writing"
+      role: "conceiver"
+      name: "Frank Wildhorn"
+      person_id: "36091"
+    - department: "writing"
       role: "bookwriter"
       name: "Leslie Bricusse"
       person_id: "66657"
@@ -788,12 +792,18 @@ people:
     - role: "production stage manager"
       name: "David Hyslop"
       person_id: "21874"
+    - role: "fight captain"
+      name: "David Koch"
+      person_id: "21925"
     - role: "press representative"
       name: "Don Summa"
       person_id: "24116"
     - role: "stage manager"
       name: "James Mountcastle"
       person_id: "51947"
+    - role: "musical coordinator"
+      name: "John Miller"
+      person_id: "58164"
     - role: "marketing"
       name: "Nancy Richards"
       person_id: "83579"
@@ -803,6 +813,12 @@ people:
     - role: "assistant stage manager"
       name: "Suzie Tucker"
       person_id: "102412"
+    - role: "Musical Coordinator"
+      name: "John Miller"
+      person_id: "58164"
+    - role: "Music Preparation Supervisor"
+      name: "Chelsea Music Services, Inc."
+      person_id: "pbp-chelseamusicservicesinc"
     - role: "Properties and Set Dressing"
       name: "Christina Poddubiuk"
       person_id: "pbp-christinapoddubiuk"
@@ -815,12 +831,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "Suzie Tucker"
       person_id: "102412"
+    - role: "Fight Captain"
+      name: "David Koch"
+      person_id: "21925"
+    - role: "Technical Supervisor"
+      name: "Joseph Patria"
+      person_id: "pbp-josephpatria"
     - role: "Casting"
       name: "Julie Hughes"
       person_id: "61193"
     - role: "Casting"
       name: "Barry Moss"
       person_id: "8577"
+    - role: "Dance Captain"
+      name: "Bonnie Schon"
+      person_id: "12446"
     - role: "General Manager"
       name: "Niko Companies, Ltd."
       person_id: "pbp-nikocompaniesltd"
@@ -858,6 +883,10 @@ people:
       name: "Carl Pasbjerg"
       person_id: "14356"
   orchestra:
+    - instrument: "concert master"
+      performer: "Dale Stuckenbruck"
+      person_id: "20546"
+      chair: null
     - instrument: "bass"
       performer: "David Finck"
       person_id: "21731"
@@ -2496,19 +2525,26 @@ No guest appearances recorded.
 | Assistant Stage Manager | Suzie Tucker |
 | Casting | Barry Moss, Julie Hughes |
 | Company Manager | Bruce Klinger, Carl Pasbjerg |
+| Dance Captain | Bonnie Schon |
+| Fight Captain | David Koch |
 | General Manager | Niko Companies, Ltd. |
 | General Press Representative | Richard Kornberg &amp; Associates |
 | Marketing | Nancy Richards |
+| Music Preparation Supervisor | Chelsea Music Services, Inc. |
+| Musical Coordinator | John Miller |
 | Press Representative | Don Summa, Jim Byk, Richard Kornberg, Rick Miramontez |
 | Production Stage Manager | David Hyslop, Maureen F Gibson |
 | Properties and Set Dressing | Christina Poddubiuk |
 | Stage Manager | David Hyslop, James Mountcastle |
+| Technical Supervisor | Joseph Patria |
 | advertising | Inc. Serino Coyne |
 | assistant stage manager | Suzie Tucker |
 | casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Bruce Klinger |
+| fight captain | David Koch |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | marketing | Nancy Richards |
+| musical coordinator | John Miller |
 | press representative | Don Summa |
 | production stage manager | David Hyslop |
 | stage manager | James Mountcastle |
@@ -2529,6 +2565,7 @@ No guest appearances recorded.
 | Woodwinds | Matt Dine, Paul Garment, Robert Bush |
 | bass | David Finck |
 | cello | Ted Mook |
+| concert master | Dale Stuckenbruck |
 | horn | RJ Kelley |
 | keyboards | William Stein |
 | percussion | James Saporito |
@@ -2544,25 +2581,16 @@ No guest appearances recorded.
 | Book | Leslie Bricusse |
 | Conceived for the stage by | Frank Wildhorn, Steve Cuden |
 | Costume Assistant | Milan Shahani |
-| Dance Captain | Bonnie Schon |
 | Electronic Music System Design | Jeremy Roberts |
-| Fight Captain | David Koch |
 | Fight Coordinator | J Allen Suddeth |
 | From the novella <i>The Strange Case of Dr. Jekyll and Mr. Hyde</i> | Robert Louis Stevenson |
 | In Association with | Jerry Frankel, Magicworks Entertainment, The Landmark Entertainment Group |
 | Lyrics | Leslie Bricusse |
 | Music | Frank Wildhorn |
-| Music Preparation Supervisor | Chelsea Music Services, Inc. |
-| Musical Coordinator | John Miller |
 | Photographer | Cylla von+Tiedemann |
 | Previous Developmental Production | The 5th Avenue Theatre, The Alley Theatre, Theatre Under the Stars |
 | Special Effects Design | Gregory Meeh |
 | Special Effects Technical Assistant | Dominic McGill |
-| Technical Supervisor | Joseph Patria |
-| conceiver | Frank Wildhorn |
-| concert master | Dale Stuckenbruck |
-| fight captain | David Koch |
-| musical coordinator | John Miller |
 | public relations | Richard Kornberg +Associates |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

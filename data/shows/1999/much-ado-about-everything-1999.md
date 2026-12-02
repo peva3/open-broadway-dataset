@@ -123,6 +123,9 @@ people:
       name: "Fred Krohn"
       person_id: "pbp-fredkrohn"
   crew:
+    - role: "production supervisor"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "stage manager"
       name: "Don Myers"
       person_id: "24053"
@@ -138,6 +141,9 @@ people:
     - role: "Production Manager"
       name: "Lisa Seidman"
       person_id: "pbp-lisaseidman"
+    - role: "Production Supervisor"
+      name: "HPS/ Entolo"
+      person_id: "pbp-hpsentolo"
     - role: "Production Stage Manager"
       name: "Don Myers"
       person_id: "24053"
@@ -489,10 +495,12 @@ No music credits recorded.
 | Press Representative | Larry Weinberg |
 | Production Manager | Lisa Seidman |
 | Production Stage Manager | Don Myers |
+| Production Supervisor | HPS/ Entolo |
 | Stage Manager | Don Myers |
 | company manager | Kathy Lowe |
 | general manager | Joseph Harris |
 | press representative | Larry Weinberg |
+| production supervisor | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | stage manager | Don Myers |
 
 ## Orchestra
@@ -503,8 +511,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Production Supervisor | HPS/ Entolo |
-| production supervisor | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

@@ -164,6 +164,9 @@ people:
     - role: "casting"
       name: "Jane Broder"
       person_id: "52490"
+    - role: "assistant to mr. chaney"
+      name: "John Sutton"
+      person_id: "58626"
     - role: "press representative"
       name: "Richard Maney"
       person_id: "92951"
@@ -334,6 +337,7 @@ No music credits recorded.
 | General Manager | Hugo Schaaf |
 | Press Representative | Richard Maney, Sol Jacobson |
 | Stage Manager | Del Hughes |
+| assistant to mr. chaney | John Sutton |
 | casting | Jane Broder |
 | general manager | Hugo Schaaf |
 | press representative | Richard Maney |
@@ -348,7 +352,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Written in Collaboration With | Eugenie Leontovich |
-| assistant to mr. chaney | John Sutton |
 | theatre owner / operator | Select Operating Corporation |
 
 ## Box Office

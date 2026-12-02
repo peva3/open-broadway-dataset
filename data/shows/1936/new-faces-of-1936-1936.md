@@ -425,6 +425,9 @@ people:
     - role: "stage manager"
       name: "D Hallaran"
       person_id: "20327"
+    - role: "assistant to mr. sillman"
+      name: "June Sillman"
+      person_id: "61504"
     - role: "press representative"
       name: "Milton Lazarus"
       person_id: "80099"
@@ -623,6 +626,7 @@ No guest appearances recorded.
 | General Manager | Arthur Hanna |
 | Press Representative | Milton Lazarus |
 | Stage Manager | D Hallaran |
+| assistant to mr. sillman | June Sillman |
 | company manager | A C Mester |
 | general manager | Arthur Hanna |
 | press representative | Milton Lazarus |
@@ -639,7 +643,6 @@ No orchestra credits recorded.
 | Lyrics | Bickley Reichner, Edward Heyman, Edwin Gilbert, June Carroll |
 | Music | Alexander Fogarty, Irvin Graham, Joseph Meyer |
 | Technical Staff | Nina Belmonte |
-| assistant to mr. sillman | June Sillman |
 | technical advisor | Nina Belmonte |
 
 ## Box Office

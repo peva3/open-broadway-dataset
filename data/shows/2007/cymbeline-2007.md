@@ -374,6 +374,10 @@ people:
       name: "Curtis Moore"
       person_id: "20141"
     - department: "writing"
+      role: "dramaturg"
+      name: "Anne Cattaneo"
+      person_id: "5791"
+    - department: "writing"
       role: "playwright"
       name: "William Shakespeare"
       person_id: "111483"
@@ -381,6 +385,10 @@ people:
       role: "Writer"
       name: "William Shakespeare"
       person_id: "111483"
+    - department: "writing"
+      role: "LCT Dramaturg"
+      name: "Anne Cattaneo"
+      person_id: "5791"
     - department: "direction"
       role: "lct casting director"
       name: "Daniel Swee"
@@ -626,6 +634,12 @@ people:
     - role: "stage manager"
       name: "Michael McGoff"
       person_id: "78968"
+    - role: "fight captain"
+      name: "Michael Rossmy"
+      person_id: "79128"
+    - role: "production photographer"
+      name: "Paul Kolnik"
+      person_id: "87759"
     - role: "associate production manager"
       name: "Paul Smithyman"
       person_id: "87999"
@@ -644,6 +658,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "Elizabeth Miller"
       person_id: "29680"
+    - role: "Fight Captain"
+      name: "Jeffrey M. Bender"
+      person_id: "pbp-jeffreymbender"
+    - role: "Fight Captain"
+      name: "Michael Rossmy"
+      person_id: "79128"
     - role: "LCT General Manager"
       name: "Adam Siegel"
       person_id: "824"
@@ -958,6 +978,7 @@ No guest appearances recorded.
 | Assistant Stage Manager | Elizabeth Miller |
 | Associate General Manager | Jessica Niebanck |
 | Company Manager | Matthew Markoff |
+| Fight Captain | Jeffrey M. Bender, Michael Rossmy |
 | LCT Associate General Manager | Jessica Niebanck |
 | LCT General Manager | Adam Siegel |
 | LCT General Press Agent | Philip Rinaldi |
@@ -968,9 +989,11 @@ No guest appearances recorded.
 | assistant stage manager | Elizabeth Miller |
 | associate production manager | Paul Smithyman |
 | company manager | Matthew Markoff |
+| fight captain | Michael Rossmy |
 | lct general manager | Adam Siegel |
 | lct general press agent | Philip Rinaldi |
 | lct production manager | Jeff Hamlin |
+| production photographer | Paul Kolnik |
 | stage manager | Michael McGoff |
 
 ## Orchestra
@@ -981,17 +1004,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Fight Captain | Jeffrey M. Bender, Michael Rossmy |
-| LCT Dramaturg | Anne Cattaneo |
 | Movement Consultant | Seán Curran |
 | Original Music | Mel Marvin |
 | Photographer | Paul Kolnik |
 | Set Design | Michael Yeargan |
 | Vocal Consultant | Elizabeth Smith |
-| dramaturg | Anne Cattaneo |
-| fight captain | Michael Rossmy |
 | movement consultant | Seán Curran |
-| production photographer | Paul Kolnik |
 | vocal consultant | Elizabeth Smith |
 
 ## Box Office

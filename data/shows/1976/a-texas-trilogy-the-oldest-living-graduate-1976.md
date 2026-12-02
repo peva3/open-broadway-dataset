@@ -262,6 +262,9 @@ people:
     - role: "company manager"
       name: "James Walsh"
       person_id: "52272"
+    - role: "assistant to mr. stevens"
+      name: "Jean Bankier"
+      person_id: "53425"
     - role: "press associate"
       name: "Louise Ment"
       person_id: "69553"
@@ -536,6 +539,7 @@ No music credits recorded.
 | Production Stage Manager | William Dodds |
 | Stage Manager | Charles Kindl, Stephen Nasuta |
 | advertising | Norman Weiner |
+| assistant to mr. stevens | Jean Bankier |
 | company manager | James Walsh |
 | general manager | Oscar E Olesen |
 | general press representative | Seymour Krawitz |
@@ -552,7 +556,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Speech Consultant | Robert Williams |
-| assistant to mr. stevens | Jean Bankier |
 | speech consultant | Robert Williams |
 
 ## Box Office

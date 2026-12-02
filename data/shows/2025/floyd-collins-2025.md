@@ -317,12 +317,18 @@ people:
       name: "Ira Weitzman"
       person_id: "48377"
   crew:
+    - role: "Music Contractor"
+      name: "Tomoko Akaboshi"
+      person_id: "pbp-tomokoakaboshi"
     - role: "Casting"
       name: "The Telsey Office"
       person_id: "pbp-thetelseyoffice"
     - role: "Casting"
       name: "Patrick Goodwin"
       person_id: "87184"
+    - role: "Dance Captain"
+      name: "Jeremy Davis"
+      person_id: "54724"
     - role: "Production Manager"
       name: "Paul Smithyman"
       person_id: "87999"
@@ -335,9 +341,15 @@ people:
     - role: "2nd Assistant Stage Manager"
       name: "Zachry J. Bailey"
       person_id: "pbp-zachryjbailey"
+    - role: "Fight Captain"
+      name: "Zachry J. Bailey"
+      person_id: "pbp-zachryjbailey"
     - role: "Props Supervisor"
       name: "Rachel M. F. Kenner"
       person_id: "pbp-rachelmfkenner"
+    - role: "Vocal and Dialect Coach"
+      name: "Dawn-Elin Fraser"
+      person_id: "pbp-dawnelinfraser"
     - role: "General Manager"
       name: "Jessica Niebanck"
       person_id: "55188"
@@ -356,6 +368,9 @@ people:
     - role: "Press Associate"
       name: "Nicholas Buchholz"
       person_id: "pbp-nicholasbuchholz"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
   orchestra:
     - instrument: "Viola/Violin"
       performer: "Will Curry"
@@ -882,12 +897,17 @@ No guest appearances recorded.
 | Associate General Manager | Laura Stuart |
 | Casting | Patrick Goodwin, The Telsey Office |
 | Company Manager | Matthew Markoff |
+| Dance Captain | Jeremy Davis |
+| Fight Captain | Zachry J. Bailey |
 | General Manager | Jessica Niebanck |
 | General Press Agent | Juliana Hannett |
+| Music Contractor | Tomoko Akaboshi |
 | Press Associate | Nicholas Buchholz |
 | Production Manager | Paul Smithyman |
+| Production Photographer | Joan Marcus |
 | Props Supervisor | Rachel M. F. Kenner |
 | Stage Manager | Bonnie Panson |
+| Vocal and Dialect Coach | Dawn-Elin Fraser |
 
 ## Orchestra
 
@@ -912,21 +932,16 @@ No guest appearances recorded.
 | Additional Lyrics | Tina Landau |
 | Book | Tina Landau |
 | Costumes | Anita Yavich |
-| Dance Captain | Jeremy Davis |
 | Dance Sequences | Jon Rua |
 | Dance Sequences Associate | Brianna Mercado |
 | Electronic Music Programming | Billy Jay Stein, Harrison Roth, Hiro Iida, Strange Cranium |
-| Fight Captain | Zachry J. Bailey |
 | Lighting | Scott Zielinski |
 | Music & Lyrics | Adam Guettel |
-| Music Contractor | Tomoko Akaboshi |
 | Music Copying | Adriana Grace, Alden Terry, Emily Grishman Music Preparation, Timothy Hanson |
 | Music Direction | Ted Sperling |
 | Produced in Association with | Creative Partners Productions, Mark Cortale &amp; Charles D. Urstadt |
-| Production Photographer | Joan Marcus |
 | Sets | dots |
 | Sound | Dan Moses Schreier |
-| Vocal and Dialect Coach | Dawn-Elin Fraser |
 
 ## Box Office
 

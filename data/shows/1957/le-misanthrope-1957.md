@@ -153,6 +153,14 @@ people:
       role: "Costume Design"
       name: "Marcel Escoffier"
       person_id: "72078"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Pierre Delbee"
+      person_id: "90163"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Marcel Escoffier"
+      person_id: "72078"
   producers:
     - role: "producer (by arrangement with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -200,6 +208,9 @@ people:
     - role: "Advertising"
       name: "Lawrence Weiner"
       person_id: "65400"
+    - role: "Production Stage Manager"
+      name: "Marvin Krauss"
+      person_id: "ibdbp-marvinkrauss"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -328,7 +339,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Marcel Escoffier |
+| Costume Designer | Marcel Escoffier |
 | Scenic Design | Pierre Delbee |
+| Scenic Designer | Pierre Delbee |
 | costume designer | Marcel Escoffier |
 | scenic designer | Pierre Delbee |
 
@@ -349,6 +362,7 @@ No music credits recorded.
 | Company Manager | James S Miller |
 | General Manager for Compagnie Renaud - Barrault | C. Leonard |
 | General Press Representative | Martin Feinstein |
+| Production Stage Manager | Marvin Krauss |
 | Stage Manager for Compagnie Renaud - Barrault | Jean Salerno |
 | advertising | Lawrence Weiner |
 | associate press representative | Michael Sweeley |
@@ -402,3 +416,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/le-misanthrope-2610): opening-night credits, orchestra and understudies.

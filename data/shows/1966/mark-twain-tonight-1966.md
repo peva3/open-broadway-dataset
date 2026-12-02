@@ -77,6 +77,12 @@ people:
     - role: "press representative"
       name: "Harvey B Sabinson"
       person_id: "44551"
+    - role: "production supervisor"
+      name: "Jerry Adler"
+      person_id: "54877"
+    - role: "Production Supervisor"
+      name: "Jerry Adler"
+      person_id: "54877"
     - role: "Press Representative"
       name: "Harvey B Sabinson"
       person_id: "44551"
@@ -253,7 +259,9 @@ No design credits recorded.
 | Role | Person |
 | --- | --- |
 | Press Representative | David Powers, Harvey B Sabinson |
+| Production Supervisor | Jerry Adler |
 | press representative | Harvey B Sabinson |
+| production supervisor | Jerry Adler |
 
 ## Orchestra
 
@@ -264,8 +272,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced in association with | John Lolas |
-| Production Supervisor | Jerry Adler |
-| production supervisor | Jerry Adler |
 
 ## Box Office
 

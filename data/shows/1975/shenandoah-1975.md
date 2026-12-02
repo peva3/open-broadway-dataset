@@ -629,6 +629,9 @@ people:
     - role: "Producer"
       name: "Louis K Sher"
       person_id: "69145"
+    - role: "Original Presenter"
+      name: "The Goodspeed Opera House"
+      person_id: "pbp-thegoodspeedoperahouse"
     - role: "Producer"
       name: "Gloria Sher"
       person_id: "41134"
@@ -1291,6 +1294,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Original Presenter | The Goodspeed Opera House |
 | Producer | Gloria Hope Sher, Gloria Sher, Louis K Sher, Philip Rose |
 | producer | Gloria Sher |
 
@@ -1330,7 +1334,6 @@ No orchestra credits recorded.
 | Conducted | Lynn Crigler |
 | Dance Arrangements | Russell Warner |
 | Lyrics | Peter Udell |
-| Original Presenter | The Goodspeed Opera House |
 
 ## Box Office
 

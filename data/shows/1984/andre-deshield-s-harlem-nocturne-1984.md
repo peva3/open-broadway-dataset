@@ -119,15 +119,27 @@ people:
     - role: "production stage manager"
       name: "Bruce Lumpkin"
       person_id: "13209"
+    - role: "vocal coach"
+      name: "Debra Byrd"
+      person_id: "22724"
+    - role: "production photographer"
+      name: "Kenn Duncan"
+      person_id: "63273"
     - role: "press representative"
       name: "Merle Frimark Associates"
       person_id: "78264"
     - role: "stage manager"
       name: "Meryl Vladimer"
       person_id: "78329"
+    - role: "music contractor"
+      name: "\"Red\" Seymour Press"
+      person_id: "99366"
     - role: "advertising"
       name: "The Manhattan Group"
       person_id: "103830"
+    - role: "technical supervisor"
+      name: "Val Medina"
+      person_id: "106534"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -269,9 +281,13 @@ No guest appearances recorded.
 | --- | --- |
 | advertising | The Manhattan Group |
 | general manager | Barbara Darwall |
+| music contractor | "Red" Seymour Press |
 | press representative | Merle Frimark Associates |
+| production photographer | Kenn Duncan |
 | production stage manager | Bruce Lumpkin |
 | stage manager | Meryl Vladimer |
+| technical supervisor | Val Medina |
+| vocal coach | Debra Byrd |
 
 ## Orchestra
 
@@ -279,12 +295,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| music contractor | "Red" Seymour Press |
-| production photographer | Kenn Duncan |
-| technical supervisor | Val Medina |
-| vocal coach | Debra Byrd |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -900,6 +900,12 @@ people:
     - role: "general press representative"
       name: "The+Hartman+Group++ID"
       person_id: "103795"
+    - role: "Music Preparation"
+      name: "Anixter Rice Music Services"
+      person_id: "pbp-anixterricemusicservices"
+    - role: "Production Supervisor"
+      name: "Steven Beckler"
+      person_id: "101619"
     - role: "Production Stage Manager"
       name: "Steven Beckler"
       person_id: "101619"
@@ -912,6 +918,9 @@ people:
     - role: "Casting"
       name: "Telsey + Company"
       person_id: "103384"
+    - role: "Dance Captain"
+      name: "Louise Madison"
+      person_id: "69537"
     - role: "General Manager"
       name: "321 Theatrical Management"
       person_id: "88"
@@ -951,6 +960,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Mark Gordon"
       person_id: "74640"
+    - role: "Assistant Dance Captain"
+      name: "Ernie Pruneda"
+      person_id: "31649"
     - role: "Company Manager"
       name: "Eric Cornell"
       person_id: "31134"
@@ -989,6 +1001,10 @@ people:
     - instrument: "Keyboards"
       performer: "Aron Accurso"
       person_id: "6766"
+      chair: null
+    - instrument: "Concert Master"
+      performer: "Suzanne Ornstein"
+      person_id: "102367"
       chair: null
     - instrument: "Bass"
       performer: "Richard Sarpola"
@@ -2191,17 +2207,21 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | SPOTCo, Inc., SpotCo |
+| Assistant Dance Captain | Ernie Pruneda |
 | Assistant Stage Manager | Mark Gordon, Mary Macleod |
 | Associate Company Manager | Eric Cornell, Susan Brumley, Susan Keappock |
 | Casting | Telsey + Company |
 | Company Manager | Eric Cornell, Roeya Banuazizi |
+| Dance Captain | Louise Madison |
 | General Manager | 321 Theatrical Management |
 | General Press Representative | The Hartman Group |
 | Interactive Marketing | SPOTCo, Inc. |
 | Marketing | AKA, SpotCo |
+| Music Preparation | Anixter Rice Music Services |
 | Press Representative | Frances White, Michael Hartman, Michelle Bergmann, The Hartman Group, Tom D'Ambrosio |
 | Production Manager | Aurora Productions |
 | Production Stage Manager | Jason Trubitt, Steve Beckler, Steven Beckler |
+| Production Supervisor | Steven Beckler |
 | Stage Manager | J Philip Bassett, Jason Trubitt, Mary Macleod |
 | company manager | Roeya Banuazizi |
 | general manager | 321 Theatrical Management |
@@ -2213,6 +2233,7 @@ No guest appearances recorded.
 | --- | --- |
 | Bass | Dick Sarpola, Richard Sarpola, Zev Katz |
 | Cello | Roger Shell |
+| Concert Master | Suzanne Ornstein |
 | Drums | Rich Mercurio |
 | Guitar | John Benthal |
 | Keyboards | Aron Accurso, Brent-Alan Huffman, Joseph Church |
@@ -2230,25 +2251,20 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Additional Book Material | Douglas Carter Beane |
-| Assistant Dance Captain | Ernie Pruneda |
 | Based on the Motion Picture by | Touchstone Pictures |
 | Based on the Touchstone Pictures Motion Picture Written by | Joseph Howard |
 | Book | Bill Steinkellner, Cheri Steinkellner |
-| Concert Master | Suzanne Ornstein |
 | Creative Development Advisor | Ulrike Bürger-Bruijs |
 | Dance Arrangements | Mark Hummel |
-| Dance Captain | Louise Madison |
 | Electronic Music Design | Andrew Barrett, Lionella Music LLC |
 | Lyrics | Glenn Slater |
 | Music | Alan Menken |
 | Music Coordinator | John Miller |
-| Music Preparation | Anixter Rice Music Services |
 | Original Production | Alliance Theatre, Pasadena Playhouse |
 | Original Production Developed in Association with | Michael Reno, Peter Schneider |
 | Produced in Association with | Disney Theatrical Productions, The Shubert Organization |
 | Production Management | Aurora Productions |
 | Production Photography | Joan Marcus |
-| Production Supervisor | Steven Beckler |
 | Rehearsal Drummer | Rich Mercurio |
 | Rehearsal Pianist | Aron Accurso, Steven Malone |
 | Script Associate | Paul Downs Colaizzo |

@@ -129,6 +129,9 @@ people:
     - role: "general manager"
       name: "Joseph Harris"
       person_id: "59656"
+    - role: "production supervisor"
+      name: "Juniper Street Productions"
+      person_id: "61541"
     - role: "general press representative"
       name: "Larry Weinberg"
       person_id: "64822"
@@ -138,6 +141,9 @@ people:
     - role: "advertising"
       name: "Inc. Spotco"
       person_id: "97728"
+    - role: "Production Supervisor"
+      name: "Juniper Street Productions"
+      person_id: "61541"
     - role: "Production Stage Manager"
       name: "Don Myers"
       person_id: "24053"
@@ -342,11 +348,13 @@ No music credits recorded.
 | General Manager | Joseph Harris |
 | General Press Representative | Larry Weinberg |
 | Production Stage Manager | Don Myers |
+| Production Supervisor | Juniper Street Productions |
 | advertising | Inc. Spotco |
 | company manager | Laura Janik Cronin |
 | general manager | Joseph Harris |
 | general press representative | Larry Weinberg |
 | production stage manager | Don Myers |
+| production supervisor | Juniper Street Productions |
 
 ## Orchestra
 
@@ -357,9 +365,7 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Legal Counsel | Donald Kaplan, Grubman, Indursky, and Schindler, P.C., Raoul Lionel Felder |
-| Production Supervisor | Juniper Street Productions |
 | associate to joseph harris | Nancy Simmons |
-| production supervisor | Juniper Street Productions |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

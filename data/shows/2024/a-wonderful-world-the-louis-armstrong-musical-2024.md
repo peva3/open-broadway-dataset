@@ -152,6 +152,18 @@ people:
       role: "Associate Music Director"
       name: "Marco Paguia"
       person_id: "72206"
+    - department: "writing"
+      role: "Co-Conceiver"
+      name: "Christopher Renshaw"
+      person_id: "18141"
+    - department: "writing"
+      role: "Co-Conceiver"
+      name: "Andrew Delaplaine"
+      person_id: "pbp-andrewdelaplaine"
+    - department: "writing"
+      role: "Dramaturg"
+      name: "Faye M. Price"
+      person_id: "pbp-fayemprice"
     - department: "direction"
       role: "Director"
       name: "Tally Sessions"
@@ -313,6 +325,12 @@ people:
     - role: "Casting"
       name: "Patrick Maravilla"
       person_id: "pbp-patrickmaravilla"
+    - role: "Co-Dance Captain"
+      name: "Eean Sherrod Cochran"
+      person_id: "pbp-eeansherrodcochran"
+    - role: "Co-Dance Captain"
+      name: "Alysha Morgan"
+      person_id: "pbp-alyshamorgan"
     - role: "Production Stage Manager"
       name: "RL Campbell"
       person_id: "pbp-rlcampbell"
@@ -322,6 +340,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "Alex Luong"
       person_id: "pbp-alexluong"
+    - role: "Fight Captain"
+      name: "Matt Magnusson"
+      person_id: "pbp-mattmagnusson"
+    - role: "Dialect Coach"
+      name: "Jerome Butler"
+      person_id: "pbp-jeromebutler"
+    - role: "Vocal Coach for Louis Armstrong"
+      name: "Deric Rosenblatt"
+      person_id: "pbp-dericrosenblatt"
     - role: "Assistant General Manager"
       name: "Michael Guariglia"
       person_id: "pbp-michaelguariglia"
@@ -349,6 +376,9 @@ people:
     - role: "Digital Marketing & Audience Development"
       name: "Biz Chica Media"
       person_id: "pbp-bizchicamedia"
+    - role: "Production Photographer"
+      name: "Jeremy Daniel"
+      person_id: "pbp-jeremydaniel"
     - role: "Press Representative"
       name: "Gerilyn Shur"
       person_id: "pbp-gerilynshur"
@@ -751,12 +781,17 @@ No guest appearances recorded.
 | Assistant General Manager | Michael Guariglia |
 | Assistant Stage Manager | Alex Luong |
 | Casting | ARC, Duncan Stewart, Patrick Maravilla |
+| Co-Dance Captain | Alysha Morgan, Eean Sherrod Cochran |
 | Company Manager | Michelle Tamagawa |
+| Dialect Coach | Jerome Butler |
 | Digital Marketing & Audience Development | Biz Chica Media |
+| Fight Captain | Matt Magnusson |
 | General Press Representative | The Press Room |
 | Press Representative | Gerilyn Shur, Jim Byk, Nina Marie Ward, Shane Marshall Brown |
+| Production Photographer | Jeremy Daniel |
 | Production Stage Manager | RL Campbell |
 | Stage Manager | J E Nash |
+| Vocal Coach for Louis Armstrong | Deric Rosenblatt |
 
 ## Orchestra
 
@@ -782,17 +817,12 @@ No guest appearances recorded.
 | Book | Aurin Squire |
 | Chief Administrative Officer, Roundabout Theatre Company | Steven Showalter |
 | Chief Advancement Officer, Roundabout Theatre Company | Christopher Nave |
-| Co-Conceiver | Andrew Delaplaine, Christopher Renshaw |
-| Co-Dance Captain | Alysha Morgan, Eean Sherrod Cochran |
 | Crooner | Jason Forbach |
 | Daisy Parker | Dionne Figgins |
-| Dialect Coach | Jerome Butler |
-| Dramaturg | Faye M. Price |
 | Electronic Music Design | Billy Jay Stein, Hiro Iida, Strange Cranium |
 | Ensemble | Brandon Louis Armstrong, Brett Sturgis, Dori Waymer, Jodeci Milhouse, Kate Louissaint, Khadijah Rolle, Renell Taylor, Ronnie S. Bowman Jr., Tally Sessions, Wesley J. Barnes |
 | Esnemble | Alysha Morgan |
 | Fate Marable | DeWitt Fleming, Jr. |
-| Fight Captain | Matt Magnusson |
 | General Management | Carl D White, Gregory Rae, Jim Brady, Martian Entertainment |
 | Intimacy Coordinator | Ann James |
 | Joe Glaser | Jimmy Smagula |
@@ -809,12 +839,10 @@ No guest appearances recorded.
 | President/CEO, Roundabout Theatre Company, in memoriam | Todd Haimes |
 | Produced in association with | Roundabout Theatre Company |
 | Production Management | Sightline Productions |
-| Production Photographer | Jeremy Daniel |
 | Professor Davis | Brandon Louis Armstrong |
 | Prop Design | Lilian Sun |
 | Scenic & Video Design | Adam Koch, Steven Royal |
 | Sound Engineer | Tally Sessions |
-| Vocal Coach for Louis Armstrong | Deric Rosenblatt |
 | White Gangster | Jason Forbach |
 
 ## Box Office

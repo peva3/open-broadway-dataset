@@ -811,7 +811,10 @@ people:
     - role: "Producer"
       name: "Arthur Hammerstein"
       person_id: "7048"
-  crew: []
+  crew:
+    - role: "Production Supervisor"
+      name: "Arthur Hammerstein"
+      person_id: "7048"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -854,7 +857,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -1071,7 +1073,9 @@ No guest appearances recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Supervisor | Arthur Hammerstein |
 
 ## Orchestra
 
@@ -1084,7 +1088,6 @@ No orchestra credits recorded.
 | Book | Howard Emmett Rogers |
 | Lyrics | J Keirn Brennan |
 | Music | Rudolf Friml |
-| Production Supervisor | Arthur Hammerstein |
 
 ## Box Office
 
@@ -1107,7 +1110,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.

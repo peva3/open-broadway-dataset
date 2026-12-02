@@ -238,9 +238,15 @@ people:
     - role: "associate company manager"
       name: "Bruce Klinger"
       person_id: "13200"
+    - role: "production photographer"
+      name: "Jean Pagliouso"
+      person_id: "53697"
     - role: "general press representative"
       name: "Jeffrey Richards Associates"
       person_id: "54339"
+    - role: "technical supervisor"
+      name: "Jeremiah J Harris"
+      person_id: "54704"
     - role: "production stage manager"
       name: "John Brigleb"
       person_id: "56967"
@@ -262,6 +268,9 @@ people:
     - role: "Production Stage Manager"
       name: "John Brigleb"
       person_id: "56967"
+    - role: "Technical Supervisor"
+      name: "Jeremiah J Harris"
+      person_id: "54704"
     - role: "General Manager"
       name: "Joseph Harris"
       person_id: "59656"
@@ -447,6 +456,7 @@ No music credits recorded.
 | General Manager | Ira Bernstein, Joseph Harris |
 | General Press Representative | Jeffrey Richards Associates |
 | Production Stage Manager | John Brigleb |
+| Technical Supervisor | Jeremiah J Harris |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate company manager | Bruce Klinger |
 | associate general manager | Peter T Kulok |
@@ -454,7 +464,9 @@ No music credits recorded.
 | company manager | Mitzi Harder |
 | general manager | Joseph Harris |
 | general press representative | Jeffrey Richards Associates |
+| production photographer | Jean Pagliouso |
 | production stage manager | John Brigleb |
+| technical supervisor | Jeremiah J Harris |
 
 ## Orchestra
 
@@ -466,9 +478,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Original New York Production | The Hudson Guild Theatre |
 | Photographer | Jean Pagliouso |
-| Technical Supervisor | Jeremiah J Harris |
-| production photographer | Jean Pagliouso |
-| technical supervisor | Jeremiah J Harris |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

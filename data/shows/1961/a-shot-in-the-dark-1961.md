@@ -230,9 +230,15 @@ people:
     - role: "stage manager"
       name: "Pierre Epstein"
       person_id: "90168"
+    - role: "assistant to mr. edwards"
+      name: "Richard Burns"
+      person_id: "92565"
     - role: "company manager"
       name: "Richard Skinner"
       person_id: "93155"
+    - role: "Assistant to Mr. Edwards"
+      name: "Richard Burns"
+      person_id: "92565"
     - role: "Production Stage Manager"
       name: "David Gray Jr."
       person_id: "21791"
@@ -451,12 +457,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Mr. Edwards | Richard Burns |
 | Company Manager | Richard Skinner |
 | General Manager | Herman Bernstein |
 | Press Assistant | David P Rothenberg, David Rothenberg, Fred Weterick |
 | Press Representative | Ben Washer, Frank Goodman |
 | Production Stage Manager | David Gray Jr. |
 | Stage Manager | Pierre Epstein, Thomas Ruisinger |
+| assistant to mr. edwards | Richard Burns |
 | company manager | Richard Skinner |
 | general manager | Herman Bernstein |
 | press assistant | Fred Weterick |
@@ -473,8 +481,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Adapted | Harry Kurnitz |
-| Assistant to Mr. Edwards | Richard Burns |
-| assistant to mr. edwards | Richard Burns |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

@@ -192,6 +192,9 @@ people:
     - role: "general manager"
       name: "Leonard Soloway"
       person_id: "66452"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
     - role: "advertising"
       name: "Mike Mones"
       person_id: "79621"
@@ -509,6 +512,7 @@ No music credits recorded.
 | company manager | John Corkill |
 | general manager | Leonard Soloway |
 | press representative | Henry Luhrman Associates |
+| production photographer | Martha Swope |
 | production stage manager | Robert Vandergriff |
 | stage manager | Greg Taylor |
 
@@ -524,7 +528,6 @@ No orchestra credits recorded.
 | Photographer | Martha Swope |
 | Produced by Arrangement with | The Circle Repertory Company |
 | Special Effects | Robert E McCarthy |
-| production photographer | Martha Swope |
 | theatre owner / operator | David J Cogan |
 
 ## Box Office

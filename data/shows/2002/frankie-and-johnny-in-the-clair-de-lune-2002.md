@@ -274,6 +274,9 @@ people:
     - role: "company manager"
       name: "Edward Nelson"
       person_id: "28171"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "production manager"
       name: "Kai Brothers"
       person_id: "61690"
@@ -726,6 +729,7 @@ No music credits recorded.
 | company manager | Edward Nelson |
 | press representative | Boneau  Bryan Brown |
 | production manager | Kai Brothers |
+| production photographer | Joan Marcus |
 | production stage manager | Andrea J Testani |
 | stage manager | Bess Marie Glorioso |
 
@@ -741,7 +745,6 @@ No orchestra credits recorded.
 | Originally Produced on June 2, 1987 | Manhattan+Theatre+Club |
 | Photographer | Joan Marcus |
 | Produced Off-Broadway in 1987 | Jujamcyn Theaters, Margo Lion, Richard Frankel, Steven Baruch, Tom Viertel |
-| production photographer | Joan Marcus |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

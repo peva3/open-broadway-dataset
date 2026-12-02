@@ -657,6 +657,10 @@ people:
       name: "Jacques Dallin"
       person_id: "51013"
     - department: "music"
+      role: "Music Arrangement"
+      name: "Jacques Dallin"
+      person_id: "51013"
+    - department: "music"
       role: "Vocal Arrangements"
       name: "Pete King"
       person_id: "88976"
@@ -1051,6 +1055,7 @@ No guest appearances recorded.
 | --- | --- |
 | Composer | Irvin Graham |
 | Lyricist | Irvin Graham |
+| Music Arrangement | Jacques Dallin |
 | Music Orchestration | Jacques Dallin |
 | Orchestrator | Jacques Dallin |
 | Vocal Arrangements | Pete King |
@@ -1110,7 +1115,6 @@ No orchestra credits recorded.
 | Featuring Lyrics | Jack Lawrence, Kurt Kasznar, Maurice Vandair, Pete Kite Smith, Richard Kollmar, Walter Nones |
 | Lyrics | Irvin Graham |
 | Music | Irvin Graham |
-| Music Arrangement | Jacques Dallin |
 | Some Production Ideas | John Cleveland, Kay Kenney, Luther Davis |
 
 ## Box Office

@@ -806,6 +806,10 @@ people:
       name: "Kevin Stites"
       person_id: "63724"
     - department: "writing"
+      role: "additional material"
+      name: "James Fenton"
+      person_id: "51507"
+    - department: "writing"
       role: "bookwriter (original french text)"
       name: "Jean Marc Natel"
       person_id: "53834"
@@ -818,6 +822,10 @@ people:
       name: "Victor Hugo"
       person_id: "107179"
     - department: "writing"
+      role: "Conceiver"
+      name: "Alain Boublil"
+      person_id: "1729"
+    - department: "writing"
       role: "Adaptation"
       name: "John Caird"
       person_id: "57058"
@@ -825,6 +833,10 @@ people:
       role: "Adaptation"
       name: "Trevor Nunn"
       person_id: "106147"
+    - department: "writing"
+      role: "Additional Material"
+      name: "James Fenton"
+      person_id: "51507"
     - department: "writing"
       role: "Orchestral Adaptation"
       name: "Stephen Brooker"
@@ -1064,21 +1076,39 @@ people:
     - role: "technical production manager"
       name: "Jake Bell"
       person_id: "51083"
+    - role: "dance captain"
+      name: "Matt Clemens"
+      person_id: "76562"
     - role: "production stage manager"
       name: "Michael J Passaro"
       person_id: "78797"
+    - role: "production photographer"
+      name: "Michael Le Poer"
+      person_id: "78884"
+    - role: "moving lights programmer"
+      name: "Robert Halliday"
+      person_id: "94201"
     - role: "advertising"
       name: "Inc. Serino Coyne"
       person_id: "99323"
     - role: "associate company manager"
       name: "Steve Greer"
       person_id: "101522"
+    - role: "synthesizer programmer"
+      name: "Stuart Andrews"
+      person_id: "101804"
     - role: "casting"
       name: "Tara Rubin Casting"
       person_id: "103089"
     - role: "general press representative"
       name: "The Publicity Office"
       person_id: "103886"
+    - role: "Synthesizer Programmer"
+      name: "Stuart Andrews"
+      person_id: "101804"
+    - role: "Music Copyist (US)"
+      name: "Emily Grishman Music Preparation"
+      person_id: "30709"
     - role: "Production Stage Manager"
       name: "Michael J Passaro"
       person_id: "78797"
@@ -1094,6 +1124,9 @@ people:
     - role: "Casting"
       name: "The TRC Company"
       person_id: "pbp-thetrccompany"
+    - role: "Dance Captain"
+      name: "Matt Clemens"
+      person_id: "76562"
     - role: "General Manager"
       name: "Alan Wasser Associates"
       person_id: "1954"
@@ -1127,6 +1160,18 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Production Photographer"
+      name: "Michael Le Poer Trench"
+      person_id: "pbp-michaellepoertrench"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
+    - role: "Music Copyist (UK)"
+      name: "Dakota Music Service"
+      person_id: "pbp-dakotamusicservice"
+    - role: "Dance Captain"
+      name: "Marissa McGowan"
+      person_id: "74282"
     - role: "Associate Company Manager"
       name: "Christopher D'Angelo"
       person_id: "18053"
@@ -2097,20 +2142,29 @@ No guest appearances recorded.
 | Associate Company Manager | Christopher D'Angelo, Steve Greer |
 | Casting | Tara Rubin Casting, The TRC Company |
 | Company Manager | Abra Stanley Leonard |
+| Dance Captain | Marissa McGowan, Matt Clemens |
 | General Manager | Alan Wasser Associates, Allan Williams, Robert Nolan |
 | General Press Representative | The Publicity Office |
+| Music Copyist (UK) | Dakota Music Service |
+| Music Copyist (US) | Emily Grishman Music Preparation |
 | Press Representative | Bob Fennell, Candi Adams, Marc Thibodeau, Michael S Borowski |
+| Production Photographer | Joan Marcus, Michael Le Poer Trench |
 | Production Stage Manager | Michael J Passaro |
 | Stage Manager | Charles Underhill, Jim Athens |
+| Synthesizer Programmer | Stuart Andrews |
 | Technical Production Manager | Jake Bell |
 | advertising | Inc. Serino Coyne |
 | associate company manager | Steve Greer |
 | casting | Tara Rubin Casting |
 | company manager | Abra Stanley Leonard |
+| dance captain | Matt Clemens |
 | general manager | Allan Williams |
 | general press representative | The Publicity Office |
+| moving lights programmer | Robert Halliday |
+| production photographer | Michael Le Poer |
 | production stage manager | Michael J Passaro |
 | stage manager | Charles Underhill |
+| synthesizer programmer | Stuart Andrews |
 | technical production manager | Jake Bell |
 
 ## Orchestra
@@ -2145,33 +2199,21 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Additional Material | James Fenton |
 | Based on the Novel by | Victor Hugo |
 | Book | Alain Boublil, Claude Michel Schönberg |
-| Conceiver | Alain Boublil |
-| Dance Captain | Marissa McGowan, Matt Clemens |
 | Lyrics | Herbert Kretzmer |
 | Movement Consultant | Kate Flatt |
 | Music | Claude Michel Schönberg |
 | Music Coordinator | John Miller |
-| Music Copyist (UK) | Dakota Music Service |
-| Music Copyist (US) | Emily Grishman Music Preparation |
 | Original French Lyrics | Alain Boublil |
 | Original French Text | Jean Marc Natel |
 | Original London Production | Cameron Mackintosh, The Royal Shakespeare Company |
 | Production Design | John Napier |
-| Production Photographer | Joan Marcus, Michael Le Poer Trench |
 | Production Staff | Actors' Equity Association |
 | Rehearsal Pianist | Andy Grobengieser, Annbritt duChateau, Paul Raiman |
-| Synthesizer Programmer | Stuart Andrews |
-| additional material | James Fenton |
 | conception, book and original french lyrics | Alain Boublil |
-| dance captain | Matt Clemens |
 | movement consultant | Kate Flatt |
-| moving lights programmer | Robert Halliday |
 | original text | Jean Marc Natel |
-| production photographer | Michael Le Poer |
-| synthesizer programmer | Stuart Andrews |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

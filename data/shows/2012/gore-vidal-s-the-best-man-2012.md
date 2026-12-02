@@ -620,6 +620,9 @@ people:
     - role: "Casting"
       name: "William Cantler"
       person_id: "110356"
+    - role: "Dialect Coach"
+      name: "Kate Wilson"
+      person_id: "62142"
     - role: "Company Manager"
       name: "Brig Berney"
       person_id: "12997"
@@ -641,6 +644,9 @@ people:
     - role: "Website Design/Online Marketing Strategy"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "Stage Manager"
       name: "Jason Brouillard"
       person_id: "53109"
@@ -1028,10 +1034,12 @@ No music credits recorded.
 | Advertising | Serino Coyne |
 | Casting | Telsey + Company, William Cantler |
 | Company Manager | Brig Berney |
+| Dialect Coach | Kate Wilson |
 | General Manager | RichardsCliman Inc |
 | General Press Representative | Jeffrey Richards Associates |
 | Interactive Marketing | Andy Drachenberg, Broadway's+Best+Shows, Christopher Pineda |
 | Press Representative | Alana Karpoff, Christopher Pineda, Irene Gandy, Jeffrey Richards Associates, Ryan Hallett, Thomas Raynor |
+| Production Photographer | Joan Marcus |
 | Production Stage Manager | Matthew Farrell |
 | Stage Manager | Jason Brouillard, Kenneth J McGee |
 | Website Design and Online Marketing Strategy | Situation Interactive |
@@ -1046,9 +1054,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Dialect Coach | Kate Wilson |
 | General Management | RichardsCliman Inc |
-| Production Photographer | Joan Marcus |
 | Technical Supervision | Hudson Theatrical Associates, Neil A Mazzella |
 
 ## Box Office

@@ -286,6 +286,14 @@ people:
       role: "Incidental Music"
       name: "Lucia Hwong"
       person_id: "69760"
+    - department: "music"
+      role: "Live Music Arrangements"
+      name: "Jason Hwang"
+      person_id: "53136"
+    - department: "music"
+      role: "Live Music Arrangements"
+      name: "Yukio Tsuji"
+      person_id: "112341"
     - department: "writing"
       role: "playwright"
       name: "David Henry Hwang"
@@ -382,18 +390,42 @@ people:
     - role: "production stage manager"
       name: "Bob Borod"
       person_id: "11940"
+    - role: "assistant to phillips"
+      name: "Brian Nason"
+      person_id: "12919"
     - role: "assistant stage manager"
       name: "Glen Gardali"
       person_id: "40919"
     - role: "advertising"
       name: "Grey Entertainment & Media"
       person_id: "42110"
+    - role: "technical supervisor"
+      name: "Jeremiah Harris Associates"
+      person_id: "54703"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
+    - role: "musical coordinator"
+      name: "John Miller"
+      person_id: "58164"
+    - role: "production associate"
+      name: "June Reimer"
+      person_id: "61495"
     - role: "casting"
       name: "Meg Simon"
       person_id: "77948"
+    - role: "assistant to mr. dexter"
+      name: "Miguel Braganza Jr."
+      person_id: "79547"
     - role: "general press representative"
       name: "Inc. Springer Associates"
       person_id: "100713"
+    - role: "assistant to ms. ishioka"
+      name: "Susan O'Donnell"
+      person_id: "102153"
+    - role: "Musical Coordinator"
+      name: "John Miller"
+      person_id: "58164"
     - role: "Production Stage Manager"
       name: "Robert L Borod"
       person_id: "94362"
@@ -403,6 +435,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Glen Gardali"
       person_id: "40919"
+    - role: "Technical Supervisor"
+      name: "Jeremiah J Harris"
+      person_id: "54704"
     - role: "Casting"
       name: "Meg Simon"
       person_id: "77948"
@@ -1371,6 +1406,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Giacomo Puccini, Lucia Hwong |
+| Live Music Arrangements | Jason Hwang, Yukio Tsuji |
 | Musical Director | Lucia Hwong |
 | composer (incidental music) | Giacomo Puccini |
 | musical director | Lucia Hwong |
@@ -1418,15 +1454,24 @@ No guest appearances recorded.
 | Casting | Fran Kumin, Meg Simon |
 | General Manager | Joseph Harris |
 | General Press Representative | Springer Associates PR |
+| Musical Coordinator | John Miller |
 | Production Stage Manager | Robert L Borod |
 | Stage Manager | Barry Kearsley |
+| Technical Supervisor | Jeremiah J Harris |
 | advertising | Grey Entertainment & Media |
 | assistant stage manager | Glen Gardali |
+| assistant to mr. dexter | Miguel Braganza Jr. |
+| assistant to ms. ishioka | Susan O'Donnell |
+| assistant to phillips | Brian Nason |
 | casting | Meg Simon |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Inc. Springer Associates |
+| musical coordinator | John Miller |
+| production associate | June Reimer |
+| production photographer | Joan Marcus |
 | production stage manager | Bob Borod |
 | stage manager | Barry Kearsley |
+| technical supervisor | Jeremiah Harris Associates |
 
 ## Orchestra
 
@@ -1441,18 +1486,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Live Music Arrangements | Jason Hwang, Yukio Tsuji |
 | Lute | Lucia Hwong |
-| Musical Coordinator | John Miller |
 | Photographer | Joan Marcus |
-| Technical Supervisor | Jeremiah J Harris |
-| assistant to mr. dexter | Miguel Braganza Jr. |
-| assistant to ms. ishioka | Susan O'Donnell |
-| assistant to phillips | Brian Nason |
-| musical coordinator | John Miller |
-| production associate | June Reimer |
-| production photographer | Joan Marcus |
-| technical supervisor | Jeremiah Harris Associates |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

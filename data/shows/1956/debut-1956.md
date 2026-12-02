@@ -135,6 +135,9 @@ people:
     - role: "stage manager"
       name: "Jack Woods"
       person_id: "50765"
+    - role: "Based On The Novel \"Maria and the Captain\" By"
+      name: "Isabel Dunn"
+      person_id: "pbp-isabeldunn"
     - role: "Stage Manager"
       name: "Jack Woods"
       person_id: "50765"
@@ -284,6 +287,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based On The Novel "Maria and the Captain" By | Isabel Dunn |
 | General Press Representative | Howard Newman, Reuben Rabinovitch |
 | Stage Manager | Don Hayden, Jack Woods |
 | stage manager | Jack Woods |
@@ -294,9 +298,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Based On The Novel "Maria and the Captain" By | Isabel Dunn |
+No other credits credits recorded.
 
 ## Box Office
 

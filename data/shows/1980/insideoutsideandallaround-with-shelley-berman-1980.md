@@ -60,6 +60,12 @@ people:
     - role: "press representative"
       name: "C George Willard"
       person_id: "13742"
+    - role: "production supervisor"
+      name: "Kitzi Becker"
+      person_id: "64061"
+    - role: "Production Supervisor"
+      name: "Kitzi Becker"
+      person_id: "64061"
     - role: "Press Representative"
       name: "Jeffrey Richards Associates"
       person_id: "54339"
@@ -201,7 +207,9 @@ No design credits recorded.
 | Role | Person |
 | --- | --- |
 | Press Representative | Ben Morse, C George Willard, Helen Stern, Jeffrey Richards Associates, Robert Ganshaw, Ted Killmer |
+| Production Supervisor | Kitzi Becker |
 | press representative | C George Willard |
+| production supervisor | Kitzi Becker |
 
 ## Orchestra
 
@@ -209,10 +217,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Production Supervisor | Kitzi Becker |
-| production supervisor | Kitzi Becker |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -258,6 +258,9 @@ people:
     - role: "Production Properties Supervisor"
       name: "Samantha Shoffner"
       person_id: "pbp-samanthashoffner"
+    - role: "Dialect Coach"
+      name: "Kate Wilson"
+      person_id: "62142"
     - role: "General Manager"
       name: "Denise Cooper"
       person_id: "22954"
@@ -288,6 +291,9 @@ people:
     - role: "Digital Marketing"
       name: "Situation Interactive"
       person_id: "100362"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "General Manager, Roundabout Theatre Company"
       name: "Sydney Beers"
       person_id: "102516"
@@ -694,11 +700,13 @@ No music credits recorded.
 | Assistant Stage Manager | Fatimah Amill |
 | Casting | Carrie Gardner, Jillian Cimini, Stephen Kopel |
 | Company Manager | Kathryn McCumber |
+| Dialect Coach | Kate Wilson |
 | Digital Marketing | Situation Interactive |
 | General Manager | Denise Cooper |
 | General Manager, Roundabout Theatre Company | Sydney Beers |
 | General Press Representative | Polk &amp; Co. |
 | Press Representative | Alana Karpoff, Chaliece Dillon, Jeffrey Fauver, Jessica Johnson, Matt Polk |
+| Production Photographer | Joan Marcus |
 | Production Properties Supervisor | Samantha Shoffner |
 | Production Stage Manager | Alfredo Macias |
 
@@ -711,10 +719,8 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Chief Administrative Officer, Roundabout Theatre Company | Steve Dow |
-| Dialect Coach | Kate Wilson |
 | Original Music | Nona Hendryx |
 | Production Management | Aurora Productions |
-| Production Photographer | Joan Marcus |
 | Set Design | Arnulfo Maldonado |
 
 ## Box Office

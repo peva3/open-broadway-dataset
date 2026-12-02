@@ -769,6 +769,9 @@ people:
     - role: "production manager"
       name: "Archie Thomson"
       person_id: "6488"
+    - role: "assistant to mr. white"
+      name: "Frank Thompson"
+      person_id: "36014"
     - role: "stage manager"
       name: "George Hunter"
       person_id: "38918"
@@ -787,6 +790,18 @@ people:
     - role: "general press representative"
       name: "Karl Bernstein"
       person_id: "61881"
+    - role: "technical supervisor"
+      name: "Peggy Clark"
+      person_id: "88510"
+    - role: "orchestra personnel manager"
+      name: "Philip Palmer"
+      person_id: "89810"
+    - role: "Orchestra Personnel Manager"
+      name: "Philip Palmer"
+      person_id: "89810"
+    - role: "Technical Supervisor"
+      name: "Peggy Clark"
+      person_id: "88510"
     - role: "Production Manager"
       name: "Archie Thomson"
       person_id: "6488"
@@ -1151,15 +1166,20 @@ No guest appearances recorded.
 | Company Manager | Jesse Long |
 | General Manager | Jack Small |
 | General Press Representative | Karl Bernstein |
+| Orchestra Personnel Manager | Philip Palmer |
 | Production Manager | Archie Thomson |
 | Stage Manager | George Hunter |
+| Technical Supervisor | Peggy Clark |
 | assistant stage manager | Howard Lenters |
+| assistant to mr. white | Frank Thompson |
 | casting | Howard Hoyt |
 | company manager | Jesse Long |
 | general manager | Jack Small |
 | general press representative | Karl Bernstein |
+| orchestra personnel manager | Philip Palmer |
 | production manager | Archie Thomson |
 | stage manager | George Hunter |
+| technical supervisor | Peggy Clark |
 
 ## Orchestra
 
@@ -1174,11 +1194,6 @@ No orchestra credits recorded.
 | Dance Arrangements | Genevieve Pitot |
 | Lyrics | Sammy Cahn |
 | Music | Jule Styne |
-| Orchestra Personnel Manager | Philip Palmer |
-| Technical Supervisor | Peggy Clark |
-| assistant to mr. white | Frank Thompson |
-| orchestra personnel manager | Philip Palmer |
-| technical supervisor | Peggy Clark |
 
 ## Box Office
 

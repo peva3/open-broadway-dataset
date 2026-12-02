@@ -278,6 +278,12 @@ people:
     - role: "Interactive Marketing Service"
       name: "Broadway's+Best+Shows"
       person_id: "13043"
+    - role: "Production Photographer"
+      name: "Brigitte Lacombe"
+      person_id: "13003"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "Casting"
       name: "Will Cantler, CSA"
       person_id: "ibdbp-willcantlercsa"
@@ -496,6 +502,7 @@ No music credits recorded.
 | Marketing | AKA |
 | Press Associate | Christopher Pineda, Laura Kaplow-Goldman, Thomas Raynor |
 | Press Representative | Alana Karpoff, Christopher Pineda, Irene Gandy, Laura Kaplow-Goldman, Thomas Raynor |
+| Production Photographer | Brigitte Lacombe, Joan Marcus |
 | Production Stage Manager | William Joseph Barnes |
 | Props Coordinator | Kathy FabianPropstar |
 | Stage Manager | Chris Zaccardi |
@@ -509,7 +516,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Production Photographer | Brigitte Lacombe, Joan Marcus |
 | Technical Supervision | Hudson Theatrical Associates |
 
 ## Box Office

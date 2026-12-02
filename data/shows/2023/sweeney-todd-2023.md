@@ -536,6 +536,15 @@ people:
     - role: "Casting"
       name: "Geoff Josselson"
       person_id: "38170"
+    - role: "Dance Captain"
+      name: "Taeler Elyse Cyrus"
+      person_id: "102928"
+    - role: "Dance Captain"
+      name: "Samantha Pollino"
+      person_id: "98253"
+    - role: "Technical Supervisor"
+      name: "Hudson Theatrical Associates"
+      person_id: "47629"
     - role: "Production Stage Manager"
       name: "Cody Renard Richard"
       person_id: "19253"
@@ -551,6 +560,9 @@ people:
     - role: "Production Props"
       name: "Denise J. Grillo"
       person_id: "pbp-denisejgrillo"
+    - role: "Dialect Coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
     - role: "Associate General Manager"
       name: "James Hickey"
       person_id: "pbp-jameshickey"
@@ -584,12 +596,24 @@ people:
     - role: "Marketing"
       name: "RPM"
       person_id: "pbp-rpm"
+    - role: "Production Photographer"
+      name: "Matthew Murphy"
+      person_id: "pbp-matthewmurphy"
+    - role: "Dance Captain"
+      name: "Timothy Hughes"
+      person_id: "105065"
+    - role: "Dance Captain"
+      name: "Megan Ort"
+      person_id: "77968"
     - role: "Assistant Stage Manager"
       name: "Jillian M Oliver"
       person_id: "55426"
     - role: "Stage Manager"
       name: "Jillian M Oliver"
       person_id: "55426"
+    - role: "Fight Captain"
+      name: "Raymond J Lee"
+      person_id: "91731"
     - role: "Assistant Stage Manager"
       name: "John C. Moore"
       person_id: "pbp-johncmoore"
@@ -602,9 +626,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "Nic Steffes"
       person_id: "pbp-nicsteffes"
+    - role: "Fight Captain"
+      name: "Michael Kuhn"
+      person_id: "pbp-michaelkuhn"
     - role: "Assistant Company Manager"
       name: "Kelley Ho"
       person_id: "pbp-kelleyho"
+    - role: "Production Photographer"
+      name: "Evan Zimmerman"
+      person_id: "pbp-evanzimmerman"
   orchestra:
     - instrument: "Organ"
       performer: "Fred Lassen"
@@ -1634,12 +1664,17 @@ No guest appearances recorded.
 | Associate General Manager | James Hickey |
 | Casting | Bernard Telsey, Geoff Josselson, The Telsey Office |
 | Company Manager | Jessica Fried |
+| Dance Captain | Megan Ort, Samantha Pollino, Taeler Elyse Cyrus, Timothy Hughes |
+| Dialect Coach | Deborah Hecht |
+| Fight Captain | Michael Kuhn, Raymond J Lee |
 | General Press Representative | Print Shop PR |
 | Marketing | RPM |
 | Press Representative | Claire Wojciechowski, Liz Lombardi, Matt Ross, Nicole Capatasto, Sarah Sgro |
+| Production Photographer | Evan Zimmerman, Matthew Murphy |
 | Production Props | Denise J. Grillo |
 | Production Stage Manager | Cody Renard Richard, Johnny Milani |
 | Stage Manager | Aaron Elgart, Jillian M Oliver |
+| Technical Supervisor | Hudson Theatrical Associates |
 
 ## Orchestra
 
@@ -1673,10 +1708,7 @@ No guest appearances recorded.
 | Assistant Music Coordinator | Susannah Karron |
 | Book | Hugh Wheeler |
 | Celesta | Adam Rothenberg, Fred Lassen |
-| Dance Captain | Megan Ort, Samantha Pollino, Taeler Elyse Cyrus, Timothy Hughes |
-| Dialect Coach | Deborah Hecht |
 | Diversity, Equity & Inclusion | Harriet Tubman Effect |
-| Fight Captain | Michael Kuhn, Raymond J Lee |
 | General Management | Andy Jones, Baseline Theatrical, Nick Lugo |
 | Harmonium | Adam Rothenberg, Fred Lassen |
 | Intimacy Coordinator | Ann James |
@@ -1684,10 +1716,8 @@ No guest appearances recorded.
 | Music Coordinator | David Lai |
 | Music Copying | Emily Grishman Music Preparation |
 | Originally Directed on Broadway by | Harold Prince |
-| Production Photographer | Evan Zimmerman, Matthew Murphy |
 | Recorder | Liz Mann |
 | Social Media | Marathon Digital |
-| Technical Supervisor | Hudson Theatrical Associates |
 
 ## Box Office
 

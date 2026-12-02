@@ -435,6 +435,26 @@ people:
       role: "lyricist"
       name: "Oscar Hammerstein II"
       person_id: "86224"
+    - department: "music"
+      role: "Composer"
+      name: "Sigmund Romberg"
+      person_id: "100216"
+    - department: "music"
+      role: "Lyricist"
+      name: "Oscar Hammerstein II"
+      person_id: "86224"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Don Walker"
+      person_id: "24133"
+    - department: "music"
+      role: "Conductor"
+      name: "Jacob Schwartzdorf"
+      person_id: "50901"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Oscar Hammerstein II"
+      person_id: "86224"
     - department: "direction"
       role: "choreographer"
       name: "Carl Randall"
@@ -451,6 +471,14 @@ people:
       role: "Choreography"
       name: "Carl Randall"
       person_id: "14360"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Carl Randall"
+      person_id: "14360"
+    - department: "direction"
+      role: "Director"
+      name: "Reginald Hammerstein"
+      person_id: "92043"
     - department: "design"
       role: "costume designer"
       name: "Irene Sharaff"
@@ -467,6 +495,14 @@ people:
       role: "Costume Design"
       name: "Irene Sharaff"
       person_id: "48549"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Stewart Chaney"
+      person_id: "101745"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Irene Sharaff"
+      person_id: "48549"
   producers:
     - role: "producer"
       name: "Max Gordon"
@@ -474,7 +510,37 @@ people:
     - role: "Producer"
       name: "Max Gordon"
       person_id: "77337"
-  crew: []
+  crew:
+    - role: "General Manager"
+      name: "Ben A Boyar"
+      person_id: "9125"
+    - role: "Assistant Stage Manager"
+      name: "Mildred Sherman"
+      person_id: "79879"
+    - role: "Stage Manager"
+      name: "Eddie Brinkmann"
+      person_id: "ibdbp-eddiebrinkmann"
+    - role: "General Press Representative"
+      name: "Nat N Dorfman"
+      person_id: "83740"
+    - role: "Press Representative"
+      name: "Martha Dreiblatt"
+      person_id: "75065"
+    - role: "Press Representative"
+      name: "Jack Charash"
+      person_id: "50134"
+    - role: "Electrician"
+      name: "Al Alloy"
+      person_id: "1532"
+    - role: "Carpenter"
+      name: "Al Johnson"
+      person_id: "ibdbp-aljohnson"
+    - role: "Wardrobe Supervisor"
+      name: "Rose Le Gant"
+      person_id: "96149"
+    - role: "Advertising"
+      name: "Kenneth Gray"
+      person_id: "63347"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -518,7 +584,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -635,6 +700,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Sigmund Romberg |
+| Conductor | Jacob Schwartzdorf |
+| Lyricist | Oscar Hammerstein II |
+| Orchestrator | Don Walker |
 | conductor | Jacob Schwartzdorf |
 | lyricist | Oscar Hammerstein II |
 
@@ -642,8 +711,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Carl Randall |
 | Choreography | Carl Randall |
-| Director | Oscar Hammerstein II |
+| Director | Oscar Hammerstein II, Reginald Hammerstein |
 | choreographer | Carl Randall |
 | director | Oscar Hammerstein II |
 
@@ -652,7 +722,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Irene Sharaff |
+| Costume Designer | Irene Sharaff |
 | Scenic Design | Stewart Chaney |
+| Scenic Designer | Stewart Chaney |
 | costume designer | Irene Sharaff |
 | scenic designer | Stewart Chaney |
 
@@ -665,7 +737,17 @@ No guest appearances recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Advertising | Kenneth Gray |
+| Assistant Stage Manager | Mildred Sherman |
+| Carpenter | Al Johnson |
+| Electrician | Al Alloy |
+| General Manager | Ben A Boyar |
+| General Press Representative | Nat N Dorfman |
+| Press Representative | Jack Charash, Martha Dreiblatt |
+| Stage Manager | Eddie Brinkmann |
+| Wardrobe Supervisor | Rose Le Gant |
 
 ## Orchestra
 
@@ -701,7 +783,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
@@ -713,3 +794,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/sunny-river-1144): opening-night credits, orchestra and understudies.

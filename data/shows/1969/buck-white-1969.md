@@ -170,6 +170,14 @@ people:
       name: "Mike Terry"
       person_id: "79648"
     - department: "music"
+      role: "Music Arrangements"
+      name: "Mike Terry"
+      person_id: "79648"
+    - department: "music"
+      role: "Music Arrangements"
+      name: "Merl Saunders"
+      person_id: "78256"
+    - department: "music"
       role: "Composer"
       name: "Oscar Brown Jr."
       person_id: "86212"
@@ -391,6 +399,7 @@ No guest appearances recorded.
 | --- | --- |
 | Composer | Oscar Brown Jr. |
 | Lyricist | Oscar Brown Jr. |
+| Music Arrangements | Merl Saunders, Mike Terry |
 | Music Orchestrations | Mike Terry |
 | Music orchestrated by | Mike Terry |
 | Musical Director | Merl Saunders |
@@ -446,7 +455,6 @@ No orchestra credits recorded.
 | Based on the play "Big Time Buck White" by | Joseph Dolan Tuotti |
 | Lyrics | Oscar Brown Jr. |
 | Music | Oscar Brown Jr. |
-| Music Arrangements | Merl Saunders, Mike Terry |
 | Produced in association with | High John Prods. |
 
 ## Box Office

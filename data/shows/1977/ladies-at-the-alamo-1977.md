@@ -183,6 +183,9 @@ people:
     - role: "production stage manager"
       name: "Marnel Sumner"
       person_id: "74908"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
     - role: "stage manager"
       name: "Maureen Sadusk"
       person_id: "77088"
@@ -364,6 +367,7 @@ No music credits recorded.
 | general manager | James Walsh |
 | general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press representative | Warren Knowlton |
+| production photographer | Martha Swope |
 | production stage manager | Marnel Sumner |
 | stage manager | Maureen Sadusk |
 
@@ -376,7 +380,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Photographer | Martha Swope |
-| production photographer | Martha Swope |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

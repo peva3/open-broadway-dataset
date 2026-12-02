@@ -238,9 +238,15 @@ people:
       name: "David Merrick"
       person_id: "22057"
   crew:
+    - role: "assistant to mr. merrick"
+      name: "David M Pelham"
+      person_id: "22018"
     - role: "stage manager"
       name: "Donald Wilson"
       person_id: "24406"
+    - role: "production assistant"
+      name: "Eduard Fuller"
+      person_id: "27614"
     - role: "advertising"
       name: "Fred Golden"
       person_id: "36413"
@@ -522,10 +528,12 @@ No guest appearances recorded.
 | Production Stage Manager | Neil C Hartley, Neil Hartley |
 | Stage Manager | Ben Janney, Don Wilson, Roland Bull |
 | advertising | Fred Golden |
+| assistant to mr. merrick | David M Pelham |
 | company manager | Vince McKnight |
 | general manager | Jack Schlissel |
 | general press representative | Harvey B Sabinson |
 | press representative | Sol Jacobson |
+| production assistant | Eduard Fuller |
 | production stage manager | Neil Hartley |
 | stage manager | Donald Wilson |
 
@@ -540,8 +548,6 @@ No orchestra credits recorded.
 | Lawrence Olivier's Numbers Arranged by | Honor Blair |
 | Produced by Arrangement With | L.O.P. Ltd., The English Stage Company |
 | Production Crew | David M Pelham |
-| assistant to mr. merrick | David M Pelham |
-| production assistant | Eduard Fuller |
 
 ## Box Office
 

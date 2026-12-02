@@ -472,12 +472,18 @@ people:
       name: "Henry R. Muñoz III"
       person_id: "pbp-henryrmunoziii"
   crew:
+    - role: "Creative Consultant"
+      name: "Mark Kaufman"
+      person_id: "74684"
     - role: "Casting"
       name: "X Casting"
       person_id: "pbp-xcasting"
     - role: "Casting"
       name: "ARC"
       person_id: "pbp-arc"
+    - role: "Dance Captain"
+      name: "Elisa Galindez"
+      person_id: "pbp-elisagalindez"
     - role: "Production Stage Manager"
       name: "Tripp Phillips"
       person_id: "106182"
@@ -490,6 +496,9 @@ people:
     - role: "Production Props"
       name: "Buist Bickley"
       person_id: "13458"
+    - role: "Dialect Coach"
+      name: "Elisa Gonzales"
+      person_id: "pbp-elisagonzales"
     - role: "General Manager"
       name: "BJ Holt"
       person_id: "8000"
@@ -1070,6 +1079,9 @@ No guest appearances recorded.
 | Assistant Stage Manager | Alfredo Macias |
 | Casting | ARC, X Casting |
 | Company Manager | Dave Harris |
+| Creative Consultant | Mark Kaufman |
+| Dance Captain | Elisa Galindez |
+| Dialect Coach | Elisa Gonzales |
 | General Manager | BJ Holt |
 | General Press Representative | Rubenstein |
 | Hispanic Market Publicity | Creative Link |
@@ -1100,10 +1112,7 @@ No guest appearances recorded.
 | Based on the HBO Screenplay by | George LaVoo |
 | Based on the Play and HBO Screenplay by | Josefina López |
 | Book | Lisa Loomer, Nell Benjamin |
-| Creative Consultant | Mark Kaufman |
 | Dance Arrangements | Benjamin Velez, Jaime Lozano, Joy Huerta, Nadia DiGiallonardo, Rich Mercurio |
-| Dance Captain | Elisa Galindez |
-| Dialect Coach | Elisa Gonzales |
 | Intimacy Coordinator | Lauren Kiele DeLeon |
 | Music & Lyrics | Benjamin Velez, Joy Huerta |
 | Music Coordinator | Michael Aarons, M² Music |

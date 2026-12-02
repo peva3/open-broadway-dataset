@@ -289,6 +289,9 @@ people:
     - role: "company manager"
       name: "Denys Baker"
       person_id: "23102"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "production stage manager"
       name: "Leslie C Lyter"
       person_id: "66664"
@@ -298,6 +301,9 @@ people:
     - role: "general manager"
       name: "Nichole Larson"
       person_id: "84633"
+    - role: "roundabout technical supervisor"
+      name: "Steve Beers"
+      person_id: "101481"
     - role: "roundabout general manager"
       name: "Sydney Beers"
       person_id: "102516"
@@ -577,8 +583,10 @@ No music credits recorded.
 | company manager | Denys Baker |
 | general manager | Nichole Larson |
 | press representative | Boneau  Bryan Brown |
+| production photographer | Joan Marcus |
 | production stage manager | Leslie C Lyter |
 | roundabout general manager | Sydney Beers |
+| roundabout technical supervisor | Steve Beers |
 | stage manager | Amy Patricia Stern |
 
 ## Orchestra
@@ -590,8 +598,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | dialect consultant | Kate Maré |
-| production photographer | Joan Marcus |
-| roundabout technical supervisor | Steve Beers |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

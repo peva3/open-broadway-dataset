@@ -310,6 +310,9 @@ people:
       name: "SonyATV+Music+Publishing"
       person_id: "100578"
   crew:
+    - role: "production photographer"
+      name: "Cylla von+Tiedemann"
+      person_id: "20170"
     - role: "company manager"
       name: "Jesse White"
       person_id: "55135"
@@ -322,6 +325,9 @@ people:
     - role: "general manager"
       name: "Niko Companies"
       person_id: "84857"
+    - role: "production supervisor"
+      name: "Pat Sullivan"
+      person_id: "86871"
     - role: "interactive online marketing strategy"
       name: "Inc. Spotco"
       person_id: "97728"
@@ -331,6 +337,15 @@ people:
     - role: "Production Manager"
       name: "Scott Christensen"
       person_id: "98945"
+    - role: "Production Supervisor"
+      name: "Theatrical Services, Inc."
+      person_id: "pbp-theatricalservicesinc"
+    - role: "Production Supervisor"
+      name: "Arthur P Siccardi"
+      person_id: "7224"
+    - role: "Production Supervisor"
+      name: "Patrick Sullivan"
+      person_id: "87261"
     - role: "Production Stage Manager"
       name: "Lurie Horns Pfeffer"
       person_id: "70235"
@@ -749,12 +764,15 @@ No music credits recorded.
 | Press/Marketing Representative | Merle Frimark Associates |
 | Production Manager | Scott Christensen |
 | Production Stage Manager | Lurie Horns Pfeffer |
+| Production Supervisor | Arthur P Siccardi, Patrick Sullivan, Theatrical Services, Inc. |
 | company manager | Jesse White |
 | general manager | Niko Companies |
 | interactive online marketing strategy | Inc. Spotco |
 | press representative | Merle Frimark Associates |
 | production manager | Scott Christensen |
+| production photographer | Cylla von+Tiedemann |
 | production stage manager | Lurie Horns Pfeffer |
+| production supervisor | Pat Sullivan |
 
 ## Orchestra
 
@@ -769,12 +787,9 @@ No orchestra credits recorded.
 | Founder | Mark Lewis |
 | General Management | Niko Companies, Ltd., Steve Boulay |
 | Photographer | Cylla von+Tiedemann, Joan Marcus |
-| Production Supervisor | Arthur P Siccardi, Patrick Sullivan, Theatrical Services, Inc. |
 | Talent Coordinator | Dave Clemmons |
 | Video Design | Darren McCaulley, Mathieu St Arnaud |
 | brand manager | Mark Lewis |
-| production photographer | Cylla von+Tiedemann |
-| production supervisor | Pat Sullivan |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

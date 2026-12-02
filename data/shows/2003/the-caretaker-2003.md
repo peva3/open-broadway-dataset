@@ -278,18 +278,27 @@ people:
     - role: "general press representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
+    - role: "dialect coach"
+      name: "Elizabeth Smith"
+      person_id: "29754"
     - role: "associate general manager"
       name: "Greg Backstrom"
       person_id: "41875"
     - role: "company manager"
       name: "Jean Haring"
       person_id: "53582"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "stage manager"
       name: "Leslie C Lyter"
       person_id: "66664"
     - role: "production stage manager"
       name: "Matthew Silver"
       person_id: "76773"
+    - role: "roundabout technical supervisor"
+      name: "Steve Beers"
+      person_id: "101481"
     - role: "roundabout general manager"
       name: "Sydney Davolos"
       person_id: "102532"
@@ -299,6 +308,15 @@ people:
     - role: "Stage Manager"
       name: "Leslie C Lyter"
       person_id: "66664"
+    - role: "Roundabout Technical Supervisor"
+      name: "Steve Beers"
+      person_id: "101481"
+    - role: "Dialect Coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
+    - role: "Dialect Coach"
+      name: "Elizabeth Smith"
+      person_id: "29754"
     - role: "Roundabout General Manager"
       name: "Sydney Beers"
       person_id: "102516"
@@ -632,17 +650,22 @@ No music credits recorded.
 | Advertising | Eliran Murphy Group, The Eliran Murphy Group, Ltd. |
 | Associate General Manager | Greg Backstrom |
 | Company Manager | Jean Haring |
+| Dialect Coach | Deborah Hecht, Elizabeth Smith |
 | General Press Representative | Aperture Public Relations, Boneau  Bryan Brown |
 | Press Representative | Adrian Bryan Brown, Jessica Johnson, Matt Polk |
 | Production Stage Manager | Matthew Silver |
 | Roundabout General Manager | Sydney Beers, Sydney Davolos |
+| Roundabout Technical Supervisor | Steve Beers |
 | Stage Manager | Leslie C Lyter |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate general manager | Greg Backstrom |
 | company manager | Jean Haring |
+| dialect coach | Elizabeth Smith |
 | general press representative | Boneau  Bryan Brown |
+| production photographer | Joan Marcus |
 | production stage manager | Matthew Silver |
 | roundabout general manager | Sydney Davolos |
+| roundabout technical supervisor | Steve Beers |
 | stage manager | Leslie C Lyter |
 
 ## Orchestra
@@ -654,13 +677,8 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Set Design | Eric Renschler, Matthew Myhrum |
-| Dialect Coach | Deborah Hecht, Elizabeth Smith |
 | Photographer | Joan Marcus |
-| Roundabout Technical Supervisor | Steve Beers |
 | Set Design | John Lee Beatty |
-| dialect coach | Elizabeth Smith |
-| production photographer | Joan Marcus |
-| roundabout technical supervisor | Steve Beers |
 
 ## Box Office
 

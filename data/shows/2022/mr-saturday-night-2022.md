@@ -321,9 +321,15 @@ people:
       name: "Alecia Parker"
       person_id: "2406"
   crew:
+    - role: "Music Copyist"
+      name: "John Blane"
+      person_id: "pbp-johnblane"
     - role: "Casting"
       name: "The TRC Company"
       person_id: "pbp-thetrccompany"
+    - role: "Dance Captain"
+      name: "Tari Kelly"
+      person_id: "103097"
     - role: "Production Stage Manager"
       name: "Tripp Phillips"
       person_id: "106182"
@@ -366,6 +372,9 @@ people:
     - role: "Advertising & Marketing"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Production Photographer"
+      name: "Matthew Murphy"
+      person_id: "pbp-matthewmurphy"
     - role: "Company Manager"
       name: "Dave Harris"
       person_id: "21407"
@@ -966,9 +975,12 @@ No guest appearances recorded.
 | Assistant Stage Manager | Monét Thibou |
 | Casting | The TRC Company |
 | Company Manager | Dave Harris, Michael Altbaum |
+| Dance Captain | Tari Kelly |
 | General Manager | BJ Holt, National Artists Management Company |
 | General Press Representative | Polk &amp; Co. |
+| Music Copyist | John Blane |
 | Press Representative | Lauren Duffy, Matt Polk, Tom D'Ambrosio |
+| Production Photographer | Matthew Murphy |
 | Production Props | Ray Wetmore |
 | Production Stage Manager | Tripp Phillips |
 | Stage Manager | Michael Wilhoite, Rebecca Azenberg |
@@ -993,14 +1005,11 @@ No guest appearances recorded.
 | Based on the Castle Rock Entertainment motion picture “Mr. Saturday Night,” written by | Babaloo Mandel, Billy Crystal, Lowell Ganz |
 | Book | Babaloo Mandel, Billy Crystal, Lowell Ganz |
 | By Special Arrangement with | Warner Brothers Theatre Ventures |
-| Dance Captain | Tari Kelly |
 | Lyrics | Amanda Green |
 | Music | Jason Robert Brown |
 | Music Coordinator | Kristy Norter |
-| Music Copyist | John Blane |
 | Original Developmental Presentation Produced By | Barrington Stage Company |
 | Production Management | Juniper Street Productions |
-| Production Photographer | Matthew Murphy |
 
 ## Box Office
 

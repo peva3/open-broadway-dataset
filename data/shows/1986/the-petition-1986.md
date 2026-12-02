@@ -91,6 +91,9 @@ people:
     - role: "stage manager"
       name: "Amy Pell"
       person_id: "4416"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "advertising"
       name: "Lawrence Weiner And Associates"
       person_id: "65401"
@@ -346,6 +349,7 @@ No music credits recorded.
 | advertising | Lawrence Weiner And Associates |
 | general manager | Max Allentuck |
 | general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| production photographer | Joan Marcus |
 | production stage manager | William Dodds |
 | stage manager | Amy Pell |
 
@@ -360,7 +364,6 @@ No orchestra credits recorded.
 | Photographer | Joan Marcus |
 | Produced in association with | Astramead Ltd., Freeshooter Productions Ltd. |
 | Production Design | John Bury |
-| production photographer | Joan Marcus |
 | speech consultant | Timothy Monich |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

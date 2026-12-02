@@ -190,6 +190,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Katherine Shea"
       person_id: "62381"
+    - role: "Vocal Coach"
+      name: "Kate Wilson"
+      person_id: "62142"
     - role: "Company Manager"
       name: "Kate Wall"
       person_id: "pbp-katewall"
@@ -662,6 +665,7 @@ No music credits recorded.
 | Production Manager | Cameron Camden |
 | Production Stage Manager | Bess Marie Glorioso |
 | Senior Production Manager | Michael Catalan |
+| Vocal Coach | Kate Wilson |
 
 ## Orchestra
 
@@ -675,7 +679,6 @@ No orchestra credits recorded.
 | General Manger, Second Stage Theater | Chris McGinnis |
 | Intimacy Consultant | David Anzuelo |
 | Production Prop Supervisor | Matt Carlin |
-| Vocal Coach | Kate Wilson |
 
 ## Box Office
 

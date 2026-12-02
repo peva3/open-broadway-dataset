@@ -358,6 +358,9 @@ people:
     - role: "Casting"
       name: "Carrie Gardner"
       person_id: "15107"
+    - role: "Dialect Coach"
+      name: "Kate Wilson"
+      person_id: "62142"
     - role: "Properties Supervisor"
       name: "Matthew Hodges"
       person_id: "pbp-matthewhodges"
@@ -391,6 +394,9 @@ people:
     - role: "Interactive Marketing"
       name: "Situation Interactive"
       person_id: "100362"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "General Press Representative"
       name: "Polk &amp; Co."
       person_id: "pbp-polkampco"
@@ -650,9 +656,11 @@ No guest appearances recorded.
 | Advertising | SpotCo |
 | Casting | Carrie Gardner, Jim Carnahan |
 | Company Manager | Carly DiFulvio Allen |
+| Dialect Coach | Kate Wilson |
 | General Press Representative | Aperture Public Relations, Polk &amp; Co. |
 | Interactive Marketing | Situation Interactive |
 | Press Representative | Adrian Bryan Brown, Amy Kass, Jessica Johnson, Layne McNish, Matt Polk, Steven Pipps |
+| Production Photographer | Joan Marcus |
 | Production Stage Manager | Jill Cordle |
 | Properties Supervisor | Matthew Hodges |
 | Roundabout General Manager | Sydney Beers |
@@ -667,10 +675,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Dialect Coach | Kate Wilson |
 | Produced in Association with | Darren Bagert, Martin Massman |
 | Production Management | Aurora Productions |
-| Production Photographer | Joan Marcus |
 | Set Design | Andrew Lieberman |
 
 ## Box Office

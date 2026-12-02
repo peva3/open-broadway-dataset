@@ -270,6 +270,9 @@ people:
     - role: "general manager"
       name: "James Triner"
       person_id: "52228"
+    - role: "production photographer"
+      name: "Michal Daniel"
+      person_id: "79325"
     - role: "advertising"
       name: "Inc. Spotco"
       person_id: "97728"
@@ -318,6 +321,9 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Production Photographer"
+      name: "Michal Daniel"
+      person_id: "79325"
     - role: "General Manager"
       name: "Stuart Thompson Productions"
       person_id: "101875"
@@ -608,6 +614,7 @@ No music credits recorded.
 | General Manager | James Triner, Stuart Thompson, Stuart Thompson Productions |
 | Press Representative | Barlow Hartman, Barlow Hartman Public Relations, Dennis Crowley, John Barlow, Michael Hartman, Ryan Ratelle |
 | Production Manager | Aurora Productions |
+| Production Photographer | Michal Daniel |
 | Production Stage Manager | James Harker |
 | Stage Manager | Thea Bradshaw Gillies, Thea Bradshaw Scott |
 | UK Casting Consultant | Anne McNulty |
@@ -618,6 +625,7 @@ No music credits recorded.
 | general manager | James Triner |
 | press representative | Barlow Hartman Public Relations |
 | production manager | Aurora Productions |
+| production photographer | Michal Daniel |
 | stage manager | Thea Bradshaw Gillies |
 
 ## Orchestra
@@ -629,10 +637,8 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | General Management Assistant | Megan Curren |
-| Production Photographer | Michal Daniel |
 | Production Staff | Actors' Equity Association |
 | Set Design | Scott Pask |
-| production photographer | Michal Daniel |
 | theatre owner / operator | Irving Berlin |
 
 ## Box Office

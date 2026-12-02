@@ -173,6 +173,9 @@ people:
     - role: "stage manager"
       name: "Carlos Gorbea"
       person_id: "14511"
+    - role: "production photographer"
+      name: "Jay Thompson"
+      person_id: "53360"
     - role: "advertising"
       name: "Jon Wilner"
       person_id: "59077"
@@ -194,6 +197,9 @@ people:
     - role: "company manager"
       name: "Sally Campbell"
       person_id: "97899"
+    - role: "production associate"
+      name: "Tom Folino"
+      person_id: "105393"
     - role: "Production Stage Manager"
       name: "Martin Gold"
       person_id: "75259"
@@ -386,6 +392,8 @@ No guest appearances recorded.
 | general manager | Paul Libin |
 | general press representative | Merle Debuskey |
 | press representative | Leo Stern |
+| production associate | Tom Folino |
+| production photographer | Jay Thompson |
 | production stage manager | Martin Gold |
 | stage manager | Carlos Gorbea |
 
@@ -399,8 +407,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Photographer | Jay Thompson |
 | Produced in Association with | Matthew Alexander |
-| production associate | Tom Folino |
-| production photographer | Jay Thompson |
 | theatre owner / operator | The Nederlander Organization |
 
 ## Box Office

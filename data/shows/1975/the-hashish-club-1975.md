@@ -152,6 +152,9 @@ people:
     - role: "production stage manager"
       name: "Robert Vandergriff"
       person_id: "94924"
+    - role: "Costume Supervisor"
+      name: "Sara Brook"
+      person_id: "98610"
     - role: "Stage Manager"
       name: "Robert Vandergriff"
       person_id: "94924"
@@ -302,6 +305,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Supervisor | Sara Brook |
 | Press Representative | Betty Lee Hunt Associates, Inc., Stanley F. Kaminsky |
 | Production Stage Manager | Robert Vandergriff |
 | Stage Manager | Robert Vandergriff |
@@ -316,7 +320,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Costume Supervisor | Sara Brook |
 | Lighting Supervisor | Ken Billington |
 | Production and Special Effects | Russell Pyle |
 | Scenery Supervisor | Stuart Wurtzel |

@@ -275,6 +275,9 @@ people:
     - role: "casting"
       name: "Alan Filderman"
       person_id: "1812"
+    - role: "technical supervisor"
+      name: "Aurora Productions"
+      person_id: "7773"
     - role: "press representative"
       name: "Bill Evans +Associates"
       person_id: "11121"
@@ -293,6 +296,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Linda Barnes"
       person_id: "pbp-lindabarnes"
+    - role: "Technical Supervisor"
+      name: "Aurora Productions"
+      person_id: "7773"
     - role: "Casting"
       name: "Alan Filderman"
       person_id: "1812"
@@ -320,6 +326,9 @@ people:
     - role: "Advertising"
       name: "LeDonne, Wilner &amp; Weiner, Inc."
       person_id: "pbp-ledonnewilnerampweinerinc"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "Press Representative"
       name: "Bill Evans +Associates"
       person_id: "11121"
@@ -1102,13 +1111,16 @@ No guest appearances recorded.
 | General Manager | Stuart Thompson Productions |
 | General Press Representative | Bill Evans |
 | Press Representative | Bill Evans +Associates, Jim Randolph, Terry M. Lilly, Tom D'Ambrosio |
+| Production Photographer | Joan Marcus |
 | Production Stage Manager | Dianne Trulock |
+| Technical Supervisor | Aurora Productions |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Alan Filderman |
 | company manager | Bruce Klinger |
 | general manager | Stuart Thompson Productions |
 | press representative | Bill Evans +Associates |
 | production stage manager | Dianne Trulock |
+| technical supervisor | Aurora Productions |
 
 ## Orchestra
 
@@ -1121,10 +1133,7 @@ No orchestra credits recorded.
 | Featuring music by | Giacomo Puccini, Giuseppe Verdi, Vincenzo Bellini |
 | First produced by | The Philadelphia Theater Company |
 | Originally commissioned | The Circle Repertory Company |
-| Production Photographer | Joan Marcus |
 | Subsequently produced by | Center Theatre Group |
-| Technical Supervisor | Aurora Productions |
-| technical supervisor | Aurora Productions |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

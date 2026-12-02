@@ -354,6 +354,9 @@ people:
     - role: "Production Props"
       name: "Faye Armon-Troncoso"
       person_id: "pbp-fayearmontroncoso"
+    - role: "Dialect Coach"
+      name: "Dawn-Elin Fraser"
+      person_id: "pbp-dawnelinfraser"
     - role: "General Manager"
       name: "Chris Morey"
       person_id: "17745"
@@ -763,6 +766,7 @@ No guest appearances recorded.
 | Associate General Manager | Kathy Kim |
 | Casting | ARC, Duncan Stewart, Jarrett Reiche |
 | Company Manager | Edward J Nelson |
+| Dialect Coach | Dawn-Elin Fraser |
 | General Manager | Chris Morey |
 | General Press Representative | DKC/O&amp;M |
 | Marketing Direction | Bond Theatrical Group, Linda J. Stewart |
@@ -779,7 +783,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Dialect Coach | Dawn-Elin Fraser |
 | General Management | 101 Productions, Ltd. |
 | Production Management | Hudson Theatrical Associates |
 | Production Photography | Julieta Cervantes |

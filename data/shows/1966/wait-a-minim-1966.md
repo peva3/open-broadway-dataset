@@ -106,6 +106,10 @@ people:
       role: "Musical Director"
       name: "Andrew Tracey"
       person_id: "4809"
+    - department: "music"
+      role: "Music Arrangements"
+      name: "Andrew Tracey"
+      person_id: "4809"
     - department: "direction"
       role: "choreographer"
       name: "Frank Staff"
@@ -188,12 +192,21 @@ people:
     - role: "general manager"
       name: "Ira Bernstein"
       person_id: "48351"
+    - role: "production supervisor"
+      name: "Lanier Davis"
+      person_id: "64599"
+    - role: "costume supervisor"
+      name: "Patton Campbell"
+      person_id: "87378"
     - role: "press representative"
       name: "Reuben Rabinovitch"
       person_id: "92292"
     - role: "Stage Manager"
       name: "Frank Rembach"
       person_id: "35891"
+    - role: "Production Supervisor"
+      name: "Lanier Davis"
+      person_id: "64599"
     - role: "General Manager"
       name: "Ira Bernstein"
       person_id: "48351"
@@ -355,6 +368,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Music Arrangements | Andrew Tracey |
 | Musical Director | Andrew Tracey |
 | composer/lyricist (additional) | Jeremy Taylor |
 | music arranger | Andrew Tracey |
@@ -398,10 +412,13 @@ No guest appearances recorded.
 | Advertising | Ingram Ash |
 | General Manager | Ira Bernstein |
 | Press Representative | Reuben Rabinovitch |
+| Production Supervisor | Lanier Davis |
 | Stage Manager | Frank Rembach |
 | advertising | Ingram Ash |
+| costume supervisor | Patton Campbell |
 | general manager | Ira Bernstein |
 | press representative | Reuben Rabinovitch |
+| production supervisor | Lanier Davis |
 
 ## Orchestra
 
@@ -415,12 +432,8 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Conception | Leon Gluckman |
-| Music Arrangements | Andrew Tracey |
 | Original songs based on traditional South African music by | Jeremy Taylor |
-| Production Supervisor | Lanier Davis |
-| costume supervisor | Patton Campbell |
 | lighting supervisor | Klaus Holm |
-| production supervisor | Lanier Davis |
 
 ## Box Office
 

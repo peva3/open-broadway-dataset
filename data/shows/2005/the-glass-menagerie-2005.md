@@ -273,12 +273,21 @@ people:
     - role: "advertising"
       name: "Jon Bierman"
       person_id: "59010"
+    - role: "dialect coach"
+      name: "Kate Maré"
+      person_id: "62080"
     - role: "company manager"
       name: "Kimberly Kelley"
       person_id: "63855"
+    - role: "technical supervisor"
+      name: "Larry Morley"
+      person_id: "64758"
     - role: "casting"
       name: "Pat McCorkle"
       person_id: "86830"
+    - role: "production photographer"
+      name: "Paul Kolnik"
+      person_id: "87759"
     - role: "press representative"
       name: "Philip+Rinaldi+Publicity"
       person_id: "89827"
@@ -294,12 +303,18 @@ people:
     - role: "Stage Manager"
       name: "J Philip Bassett"
       person_id: "49691"
+    - role: "Technical Supervisor"
+      name: "Larry Morley"
+      person_id: "64758"
     - role: "Casting"
       name: "Pat McCorkle"
       person_id: "86830"
     - role: "Casting"
       name: "Bonnie Grisan"
       person_id: "12420"
+    - role: "Dialect Coach"
+      name: "Kate Wilson"
+      person_id: "62142"
     - role: "General Manager"
       name: "RichardsCliman Inc"
       person_id: "93289"
@@ -597,21 +612,26 @@ No guest appearances recorded.
 | Advertising | Eliran Murphy Group, Jon Bierman, The Eliran Murphy Group, Ltd. |
 | Casting | Bonnie Grisan, Pat McCorkle |
 | Company Manager | Kimberly Kelley |
+| Dialect Coach | Kate Wilson |
 | General Manager | RichardsCliman Inc |
 | General Press Representative | Philip Rinaldi |
 | Marketing | HHC Marketing, Hugh Hysell Communications |
 | Press Representative | Barbara Carroll, Philip+Rinaldi+Publicity |
 | Production Stage Manager | Bonnie L Becker |
 | Stage Manager | J Philip Bassett |
+| Technical Supervisor | Larry Morley |
 | advertising | Jon Bierman |
 | casting | Pat McCorkle |
 | company manager | Kimberly Kelley |
+| dialect coach | Kate Maré |
 | general manager | Inc. Richards / Climan |
 | general manager richards / climan, inc. | Tamar Climan |
 | marketing | Hugh Hysell Communications |
 | press representative | Philip+Rinaldi+Publicity |
+| production photographer | Paul Kolnik |
 | production stage manager | Bonnie L Becker |
 | stage manager | J Philip Bassett |
+| technical supervisor | Larry Morley |
 
 ## Orchestra
 
@@ -622,17 +642,12 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Set Design | Larry Gruber |
-| Dialect Coach | Kate Wilson |
 | Logo & Design | Frank Verlizzo |
 | Magic Consultant | Doug McKenzie |
 | Music | Dan Moses Schreier |
 | Photographer | Paul Kolnik |
 | Presented by Special Arrangement with | The University of the South, Sewanee, Tennessee |
-| Technical Supervisor | Larry Morley |
-| dialect coach | Kate Maré |
 | logo & design | Frank Verlizzo |
-| production photographer | Paul Kolnik |
-| technical supervisor | Larry Morley |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

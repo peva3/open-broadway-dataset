@@ -281,6 +281,14 @@ people:
       name: "Bob Dylan"
       person_id: "11977"
     - department: "writing"
+      role: "conceiver"
+      name: "Twyla Tharp"
+      person_id: "106328"
+    - department: "writing"
+      role: "Conceiver"
+      name: "Twyla Tharp"
+      person_id: "106328"
+    - department: "writing"
       role: "Musical Adaptation"
       name: "Michael Dansicker"
       person_id: "78581"
@@ -510,6 +518,12 @@ people:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "automated lighting programmer"
+      name: "Aland Henderson"
+      person_id: "1974"
+    - role: "dance captain"
+      name: "Alexander Brady"
+      person_id: "2585"
     - role: "associate company manager"
       name: "Alexandra Gushin"
       person_id: "2748"
@@ -519,21 +533,33 @@ people:
     - role: "stage manager"
       name: "David Sugarman"
       person_id: "22327"
+    - role: "musical coordinator"
+      name: "Howard Joines"
+      person_id: "47447"
     - role: "company manager"
       name: "James Lawson"
       person_id: "51792"
+    - role: "production assistant"
+      name: "James Valletti"
+      person_id: "52241"
     - role: "assistant stage manager"
       name: "Justin Scribner"
       person_id: "61599"
     - role: "casting"
       name: "Megan Larche"
       person_id: "77962"
+    - role: "production photographer"
+      name: "Richard Termine"
+      person_id: "93191"
     - role: "advertising"
       name: "Inc. Spotco"
       person_id: "97728"
     - role: "general press representative"
       name: "Shaffer Coyle Public Relations"
       person_id: "99455"
+    - role: "technical supervisor"
+      name: "Smitty"
+      person_id: "100433"
     - role: "Production Stage Manager"
       name: "Arthur Gaffin"
       person_id: "7008"
@@ -543,6 +569,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Justin Scribner"
       person_id: "61599"
+    - role: "Technical Supervisor"
+      name: "Smitty/Theatersmith, Inc."
+      person_id: "pbp-smittytheatersmithinc"
     - role: "Casting"
       name: "Jay Binder"
       person_id: "53242"
@@ -552,6 +581,9 @@ people:
     - role: "Casting"
       name: "Megan Larche Dominick"
       person_id: "pbp-meganlarchedominick"
+    - role: "Dance Captain"
+      name: "Alexander Brady"
+      person_id: "2585"
     - role: "General Manager"
       name: "The Charlotte Wilcox Company"
       person_id: "pbp-thecharlottewilcoxcompany"
@@ -576,6 +608,12 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Production Photographer"
+      name: "Richard Termine"
+      person_id: "93191"
+    - role: "Production Photographer"
+      name: "Bruce Glikas"
+      person_id: "pbp-bruceglikas"
     - role: "Casting"
       name: "Megan Larche"
       person_id: "77962"
@@ -898,21 +936,30 @@ No guest appearances recorded.
 | Associate Company Manager | Alexandra Gushin |
 | Casting | Jack Bowdan, Jay Binder, Megan Larche, Megan Larche Dominick |
 | Company Manager | James Lawson |
+| Dance Captain | Alexander Brady |
 | General Manager | The Charlotte Wilcox Company |
 | General Press Representative | Adriana Douzos, Bill Coyle, Jeremy Shaffer, Shaffer Coyle Public Relations |
 | Internet Marketing/Website Design | Chris Powers, Damian Bazadona, Ian Bennett, Samantha Mobarek, Sara Fitzpatrick, Situation Marketing |
 | Press Representative | Bill Coyle |
+| Production Photographer | Bruce Glikas, Richard Termine |
 | Production Stage Manager | Arthur Gaffin |
 | Stage Manager | David Sugarman |
+| Technical Supervisor | Smitty/Theatersmith, Inc. |
 | advertising | Inc. Spotco |
 | assistant stage manager | Justin Scribner |
 | associate company manager | Alexandra Gushin |
+| automated lighting programmer | Aland Henderson |
 | casting | Megan Larche |
 | company manager | James Lawson |
+| dance captain | Alexander Brady |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Shaffer Coyle Public Relations |
+| musical coordinator | Howard Joines |
+| production assistant | James Valletti |
+| production photographer | Richard Termine |
 | production stage manager | Arthur Gaffin |
 | stage manager | David Sugarman |
+| technical supervisor | Smitty |
 
 ## Orchestra
 
@@ -934,23 +981,12 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Set Design | Wilson Chin |
 | Associate Set Design - San Diego | Jenny Sawyers |
-| Conceiver | Twyla Tharp |
 | Dance Arrangements | Michael Dansicker |
-| Dance Captain | Alexander Brady |
 | Dance Supervisor | Kim Craven |
 | Lyrics | Bob Dylan |
 | Music | Bob Dylan |
 | Music Coordinator | Howard Joines |
-| Production Photographer | Bruce Glikas, Richard Termine |
-| Technical Supervisor | Smitty/Theatersmith, Inc. |
 | World Premiere | The Old Globe Theatre |
-| automated lighting programmer | Aland Henderson |
-| conceiver | Twyla Tharp |
-| dance captain | Alexander Brady |
-| musical coordinator | Howard Joines |
-| production assistant | James Valletti |
-| production photographer | Richard Termine |
-| technical supervisor | Smitty |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

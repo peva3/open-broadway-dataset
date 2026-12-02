@@ -49,6 +49,10 @@ people:
       role: "playwright"
       name: "Colin Quinn"
       person_id: "19335"
+    - department: "writing"
+      role: "Dramaturg"
+      name: "Dani Vetere"
+      person_id: "pbp-danivetere"
     - department: "direction"
       role: "director"
       name: "Jerry Seinfeld"
@@ -161,9 +165,15 @@ people:
       name: "Allen Spivak"
       person_id: "3817"
   crew:
+    - role: "production photographer"
+      name: "Carol Rosegg"
+      person_id: "14815"
     - role: "production stage manager"
       name: "Daniel Kells"
       person_id: "20965"
+    - role: "creative consultant"
+      name: "Hal Brooks"
+      person_id: "42862"
     - role: "advertising"
       name: "Hofstetter + Partners"
       person_id: "47110"
@@ -179,6 +189,9 @@ people:
     - role: "Production Stage Manager"
       name: "Daniel Kells"
       person_id: "20965"
+    - role: "Creative Consultant"
+      name: "Hal Brooks"
+      person_id: "42862"
     - role: "General Manager"
       name: "Cesa Entertainment"
       person_id: "pbp-cesaentertainment"
@@ -375,6 +388,7 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Agency 212, Hofstetter + Partners |
 | Company Manager | Holly Sutton |
+| Creative Consultant | Hal Brooks |
 | General Manager | Cesa Entertainment, Jamie Cesa, KL Management, MEP |
 | General Press Representative | Rubenstein Communications, Inc. |
 | Marketing | HHC Marketing |
@@ -382,8 +396,10 @@ No guest appearances recorded.
 | Production Stage Manager | Daniel Kells |
 | advertising | Hofstetter + Partners |
 | company manager | Holly Sutton |
+| creative consultant | Hal Brooks |
 | general manager | KL Management |
 | press representative | Rubenstein Communications |
+| production photographer | Carol Rosegg |
 | production stage manager | Daniel Kells |
 
 ## Orchestra
@@ -395,13 +411,9 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Author | Colin Quinn |
-| Creative Consultant | Hal Brooks |
-| Dramaturg | Dani Vetere |
 | Original Compositions | Scott Elmegreen |
 | Photographer | Carol Rosegg |
 | Website & Social Media | Bay+Bridge+Productions |
-| creative consultant | Hal Brooks |
-| production photographer | Carol Rosegg |
 | theatre owner / operator | Donald Tick |
 
 ## Box Office

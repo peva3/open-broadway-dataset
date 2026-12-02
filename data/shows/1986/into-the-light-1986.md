@@ -438,6 +438,9 @@ people:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "technical supervisor"
+      name: "Arthur Siccardi"
+      person_id: "7303"
     - role: "general manager"
       name: "Darwall Associates"
       person_id: "21355"
@@ -450,6 +453,9 @@ people:
     - role: "assistant stage manager"
       name: "Paul Reid Roman"
       person_id: "87934"
+    - role: "music contractor"
+      name: "\"Red\" Seymour Press"
+      person_id: "99366"
     - role: "stage manager"
       name: "Steven Shaw"
       person_id: "101708"
@@ -459,6 +465,9 @@ people:
     - role: "production stage manager"
       name: "William Dodds"
       person_id: "110504"
+    - role: "Dance Captain"
+      name: "Ron Chisholm"
+      person_id: "95606"
     - role: "Production Stage Manager"
       name: "William Dodds"
       person_id: "110504"
@@ -468,6 +477,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Paul Reid Roman"
       person_id: "87934"
+    - role: "Technical Supervisor"
+      name: "Arthur P Siccardi"
+      person_id: "7224"
     - role: "Casting"
       name: "Dennis D'Amico"
       person_id: "23022"
@@ -707,18 +719,22 @@ No guest appearances recorded.
 | Assistant Stage Manager | Paul Reid Roman |
 | Casting | Dennis D'Amico |
 | Company Manager | Mitzi C Harder, Mitzi Harder |
+| Dance Captain | Ron Chisholm |
 | General Manager | Darwall Associates |
 | General Press Representative | The Jacksina Company, The Jacksina Company, Inc. |
 | Production Stage Manager | William Dodds |
 | Stage Manager | Steven Shaw |
+| Technical Supervisor | Arthur P Siccardi |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Paul Reid Roman |
 | casting | Dennis D'Amico |
 | company manager | Mitzi Harder |
 | general manager | Darwall Associates |
 | general press representative | The Jacksina Company |
+| music contractor | "Red" Seymour Press |
 | production stage manager | William Dodds |
 | stage manager | Steven Shaw |
+| technical supervisor | Arthur Siccardi |
 
 ## Orchestra
 
@@ -729,13 +745,9 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Book | Jeff Tambornino |
-| Dance Captain | Ron Chisholm |
 | Lyricis | John Forster |
 | Music | Lee Holdridge |
 | Special Laser Effects | Laser Media, Inc. |
-| Technical Supervisor | Arthur P Siccardi |
-| music contractor | "Red" Seymour Press |
-| technical supervisor | Arthur Siccardi |
 | theatre owner / operator | The Messrs Nederlander |
 
 ## Box Office

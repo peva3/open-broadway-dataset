@@ -777,6 +777,9 @@ people:
     - role: "general press representative"
       name: "Bill Doll"
       person_id: "11105"
+    - role: "assistant to miss sharaff"
+      name: "Brion Gysin"
+      person_id: "13011"
     - role: "assistant stage manager"
       name: "David Jones"
       person_id: "21893"
@@ -786,6 +789,9 @@ people:
     - role: "general manager"
       name: "Joseph B Glick"
       person_id: "59398"
+    - role: "assistant to mr. todd"
+      name: "Sammy Lambert"
+      person_id: "98280"
     - role: "company press representative"
       name: "Samuel J Friedman"
       person_id: "98353"
@@ -1081,6 +1087,8 @@ No guest appearances recorded.
 | General Press Representative | Bill Doll |
 | General Stage Manager | Frank Hall |
 | assistant stage manager | David Jones |
+| assistant to miss sharaff | Brion Gysin |
+| assistant to mr. todd | Sammy Lambert |
 | company press representative | Samuel J Friedman |
 | general manager | Joseph B Glick |
 | general press representative | Bill Doll |
@@ -1109,8 +1117,6 @@ No guest appearances recorded.
 | "The Bunny" Music | Harold J Rome |
 | "The Girl on the Police Gazette" Lyrics | Harold Arlen |
 | "The Girl on the Police Gazette" and "Blues in the Night" Music | Harold Arlen |
-| assistant to miss sharaff | Brion Gysin |
-| assistant to mr. todd | Sammy Lambert |
 
 ## Box Office
 

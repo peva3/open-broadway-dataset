@@ -149,15 +149,24 @@ people:
     - role: "stage manager"
       name: "Ilyse Bosch"
       person_id: "48170"
+    - role: "production supervisor"
+      name: "Janet Beroza"
+      person_id: "52833"
     - role: "advertising"
       name: "Inc. Serino Coyne"
       person_id: "99323"
     - role: "company manager"
       name: "Susan Sampliner"
       person_id: "102179"
+    - role: "Production Supervisor"
+      name: "Janet Beroza"
+      person_id: "52833"
     - role: "Stage Manager"
       name: "Ilyse Bosch"
       person_id: "48170"
+    - role: "Dialect Coach"
+      name: "Robert Easton"
+      person_id: "94039"
     - role: "General Manager"
       name: "321 Theatrical Management"
       person_id: "88"
@@ -537,16 +546,19 @@ No music credits recorded.
 | Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant to the General Managers | Patrick Catullo |
 | Company Manager | Susan Sampliner |
+| Dialect Coach | Robert Easton |
 | General Manager | 321 Theatrical Management, David Stone, EGS |
 | Marketing Consultant | Cheryl Dolby, Cheryl Sue Dolby |
 | Ms. Tomlin's Press Representative | PMK Public Relations, PMK-BNC |
 | Press Assistant | Joe Perrotta |
 | Press Representative | Barlow Hartman, Barlow Hartman Public Relations, John Barlow, Michael Hartman, Wayne Wolfe |
+| Production Supervisor | Janet Beroza |
 | Stage Manager | Ilyse Bosch |
 | advertising | Inc. Serino Coyne |
 | company manager | Susan Sampliner |
 | marketing consultant | Cheryl Sue Dolby |
 | press representative | Barlow Hartman Public Relations |
+| production supervisor | Janet Beroza |
 | stage manager | Ilyse Bosch |
 
 ## Orchestra
@@ -558,12 +570,9 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Author | Jane Wagner |
-| Dialect Coach | Robert Easton |
 | In Association with | McCarter Theatre, Seattle Repertory Theatre |
 | Production Photos | Carol Rosegg |
-| Production Supervisor | Janet Beroza |
 | Set Design | Klara Zieglerova |
-| production supervisor | Janet Beroza |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

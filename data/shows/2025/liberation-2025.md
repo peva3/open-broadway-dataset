@@ -283,6 +283,9 @@ people:
     - role: "Production Props"
       name: "Andrew Diaz"
       person_id: "pbp-andrewdiaz"
+    - role: "Vocal & Dialect Coach"
+      name: "Gigi Buffington"
+      person_id: "pbp-gigibuffington"
     - role: "Associate General Manager"
       name: "Kyle Christopher"
       person_id: "pbp-kylechristopher"
@@ -313,6 +316,9 @@ people:
     - role: "Influencer Marketing"
       name: "Our Time Influence"
       person_id: "pbp-ourtimeinfluence"
+    - role: "Production Photographer"
+      name: "Little Fang"
+      person_id: "pbp-littlefang"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -684,9 +690,11 @@ No music credits recorded.
 | Influencer Marketing | Our Time Influence |
 | Press Representative | Diane Vadnal, Jim Byk, Shane Marshall Brown |
 | Production Manager | Sightline Productions |
+| Production Photographer | Little Fang |
 | Production Props | Andrew Diaz |
 | Production Stage Manager | Erin Gioia Albrecht |
 | Stage Manager | Andie Burns |
+| Vocal & Dialect Coach | Gigi Buffington |
 
 ## Orchestra
 
@@ -700,10 +708,8 @@ No orchestra credits recorded.
 | EDI and Culture Partner | Tiffanie Claude |
 | General Management | RCI Theatricals |
 | Originating Theatre | Roundabout Theatre Company |
-| Production Photographer | Little Fang |
 | Set Design | David Zinn |
 | Social Media | Austin Spero |
-| Vocal & Dialect Coach | Gigi Buffington |
 
 ## Box Office
 

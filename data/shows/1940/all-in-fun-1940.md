@@ -848,9 +848,15 @@ people:
     - role: "production manager"
       name: "Blanche Lederer"
       person_id: "11810"
+    - role: "assistant to john murray anderson"
+      name: "Carlton Winckler"
+      person_id: "14572"
     - role: "assistant stage manager"
       name: "Frank Milton"
       person_id: "35778"
+    - role: "assistant to mr. sillman"
+      name: "Jacqueline Adams"
+      person_id: "50921"
     - role: "general manager"
       name: "Joseph Goldin"
       person_id: "59620"
@@ -1129,6 +1135,8 @@ No guest appearances recorded.
 | General Press Representative | Karl Bernstein, Karl N Bernstein |
 | Production Manager | Blanche Lederer |
 | assistant stage manager | Frank Milton |
+| assistant to john murray anderson | Carlton Winckler |
+| assistant to mr. sillman | Jacqueline Adams |
 | associate press representative | Alfred H Tamarin |
 | general manager | Joseph Goldin |
 | general press representative | Karl Bernstein |
@@ -1152,8 +1160,6 @@ No orchestra credits recorded.
 | Orchestral Arrangements | Charles L Cooke, Hilding Anderson |
 | Special Music | Glen Bacon |
 | assistant | "ii" Stuart Ross |
-| assistant to john murray anderson | Carlton Winckler |
-| assistant to mr. sillman | Jacqueline Adams |
 | theatre owner / operator | Select Operating Corporation |
 
 ## Box Office

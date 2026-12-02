@@ -278,6 +278,9 @@ people:
     - role: "casting"
       name: "Ilene Starger"
       person_id: "48133"
+    - role: "technical supervisor"
+      name: "Neil A Mazzella"
+      person_id: "84093"
     - role: "marketing"
       name: "The Karpel Group"
       person_id: "103808"
@@ -287,6 +290,9 @@ people:
     - role: "Stage Manager"
       name: "David Sugarman"
       person_id: "22327"
+    - role: "Technical Supervisor"
+      name: "Neil A Mazzella"
+      person_id: "84093"
     - role: "Casting"
       name: "Ilene Starger"
       person_id: "48133"
@@ -576,6 +582,7 @@ No guest appearances recorded.
 | Press Representative | Faith Wilson, James LL Morrison, James LL Morrison & Associates |
 | Production Stage Manager | Arthur Gaffin |
 | Stage Manager | David Sugarman |
+| Technical Supervisor | Neil A Mazzella |
 | advertising | Grey Entertainment & Media |
 | casting | Ilene Starger |
 | company manager | Frank Lott |
@@ -584,6 +591,7 @@ No guest appearances recorded.
 | press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Arthur Gaffin |
 | stage manager | David Sugarman |
+| technical supervisor | Neil A Mazzella |
 
 ## Orchestra
 
@@ -604,8 +612,6 @@ No guest appearances recorded.
 | English lyrics | Jimmy Phillips, Tommy Connor |
 | Musical Contractor | Michael Keller |
 | Photographer | Carol Rosegg |
-| Technical Supervisor | Neil A Mazzella |
-| technical supervisor | Neil A Mazzella |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

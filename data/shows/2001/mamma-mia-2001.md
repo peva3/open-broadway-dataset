@@ -1748,6 +1748,18 @@ people:
       name: "Catherine Johnson"
       person_id: "15397"
     - department: "writing"
+      role: "additional material"
+      name: "Martin Koch"
+      person_id: "75291"
+    - department: "writing"
+      role: "additional material (additional songs)"
+      name: "Stig Anderson"
+      person_id: "101772"
+    - department: "writing"
+      role: "Additional Material"
+      name: "Martin Koch"
+      person_id: "75291"
+    - department: "writing"
       role: "Book Writer"
       name: "Catherine Johnson"
       person_id: "15397"
@@ -2010,6 +2022,9 @@ people:
     - role: "production manager"
       name: "Arthur P Siccardi"
       person_id: "7224"
+    - role: "technical supervisor"
+      name: "Arthur Siccardi"
+      person_id: "7303"
     - role: "press represenative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
@@ -2022,6 +2037,21 @@ people:
     - role: "stage manager"
       name: "Dean R Greer"
       person_id: "22589"
+    - role: "dance captain"
+      name: "Janet Rothermel"
+      person_id: "52939"
+    - role: "production assistant"
+      name: "Jason Trubitt"
+      person_id: "53204"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
+    - role: "creative consultant"
+      name: "McCabes"
+      person_id: "77902"
+    - role: "musical coordinator"
+      name: "Michael Keller"
+      person_id: "78841"
     - role: "company manager"
       name: "Rina L Saltzman"
       person_id: "93420"
@@ -2031,6 +2061,15 @@ people:
     - role: "casting"
       name: "Tara Rubin Casting"
       person_id: "103089"
+    - role: "production supervisor"
+      name: "Tom Capps"
+      person_id: "105321"
+    - role: "Synthesizer Programmer"
+      name: "Nick Gilpin"
+      person_id: "pbp-nickgilpin"
+    - role: "Production Supervisor"
+      name: "Tom Capps"
+      person_id: "105321"
     - role: "Production Manager"
       name: "Arthur P Siccardi"
       person_id: "7224"
@@ -2046,6 +2085,15 @@ people:
     - role: "Casting Consultant"
       name: "David Grindrod"
       person_id: "21798"
+    - role: "Dance Captain"
+      name: "Janet Rothermel"
+      person_id: "52939"
+    - role: "Dialect Coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
+    - role: "Creative Consultant"
+      name: "McCabes"
+      person_id: "77902"
     - role: "Marketing Direction (Worldwide)"
       name: "McCabes"
       person_id: "77902"
@@ -2091,6 +2139,27 @@ people:
     - role: "Assistant Stage Manager"
       name: "Charlene Speyerer"
       person_id: "15846"
+    - role: "Dance Captain"
+      name: "Tony Gonzalez"
+      person_id: "pbp-tonygonzalez"
+    - role: "Assistant Dance Captain"
+      name: "Tony Gonzalez"
+      person_id: "pbp-tonygonzalez"
+    - role: "Dance Captain"
+      name: "Lauren Sambataro"
+      person_id: "pbp-laurensambataro"
+    - role: "Dance Captain"
+      name: "Christopher Hudson Myers"
+      person_id: "pbp-christopherhudsonmyers"
+    - role: "Dance Captain"
+      name: "Ryan Sander"
+      person_id: "pbp-ryansander"
+    - role: "Assistant Dance Captain"
+      name: "Ryan Sander"
+      person_id: "pbp-ryansander"
+    - role: "Dance Captain"
+      name: "Tera Lee Pollin"
+      person_id: "103411"
     - role: "General Manager"
       name: "Bespoke Theatricals"
       person_id: "10137"
@@ -7062,11 +7131,15 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Company Manager | Lisa Jaeger, Liza Garcia, Margaret Skoglund |
+| Assistant Dance Captain | Ryan Sander, Tony Gonzalez |
 | Assistant Stage Manager | Charlene Speyerer |
 | Associate Company Manager | Danielle Saks, Ryan Conway |
 | Casting | Tara Rubin Casting, The TRC Company |
 | Casting Consultant | David Grindrod |
 | Company Manager | Devin Keudell, Devin M Keudell, J Anthony Magner, Rina L Saltzman |
+| Creative Consultant | McCabes |
+| Dance Captain | Christopher Hudson Myers, Janet Rothermel, Lauren Sambataro, Ryan Sander, Tera Lee Pollin, Tony Gonzalez |
+| Dialect Coach | Deborah Hecht |
 | General Manager | Amy Jacobs, Bespoke Theatricals, Devin Keudell, Nina Lannan Associates |
 | House Manager | Manuel L Levine |
 | Interactive Marketing | Situation Interactive |
@@ -7078,17 +7151,26 @@ No guest appearances recorded.
 | Press Representative | Adrian Bryan Brown, Aperture Public Relations, Boneau  Bryan Brown, Jackie Green, Jennie Mamary, Joe Perrotta, Karalee Dawn, Kelly Guiod, Steven Padla |
 | Production Manager | Arthur P Siccardi |
 | Production Stage Manager | Andrew Fenton, Sherry Cohen |
+| Production Supervisor | Tom Capps |
 | Stage Manager | Dean R Greer, Lisa Buxbaum, Michael Pule, Sherry Cohen |
+| Synthesizer Programmer | Nick Gilpin |
 | advertising | Inc. Serino Coyne |
 | assistant stage manager | Charlene Speyerer |
 | casting | Tara Rubin Casting |
 | casting consultant | David Grindrod |
 | company manager | Rina L Saltzman |
+| creative consultant | McCabes |
+| dance captain | Janet Rothermel |
 | marketing (us) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| musical coordinator | Michael Keller |
 | press represenative | Boneau  Bryan Brown |
+| production assistant | Jason Trubitt |
 | production manager | Arthur P Siccardi |
+| production photographer | Joan Marcus |
 | production stage manager | Andrew Fenton |
+| production supervisor | Tom Capps |
 | stage manager | Dean R Greer |
+| technical supervisor | Arthur Siccardi |
 
 ## Orchestra
 
@@ -7116,13 +7198,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Additional Material | Martin Koch |
 | Arrangements | Martin Koch |
-| Assistant Dance Captain | Ryan Sander, Tony Gonzalez |
 | Book | Catherine Johnson |
-| Creative Consultant | McCabes |
-| Dance Captain | Christopher Hudson Myers, Janet Rothermel, Lauren Sambataro, Ryan Sander, Tera Lee Pollin, Tony Gonzalez |
-| Dialect Coach | Deborah Hecht |
 | Music & Lyrics | Benny Andersson, Björn Ulvaeus |
 | Music Coordinator | Michael Keller |
 | Musical Transcription | Anders Neglin |
@@ -7130,20 +7207,9 @@ No guest appearances recorded.
 | Photographer | Joan Marcus |
 | Produced in Association with | Universal Music Group |
 | Production Design | Mark Thompson |
-| Production Supervisor | Tom Capps |
 | Rehearsal Pianist | Brad Garside, Paul Loesel, Sue Anschutz |
 | Some songs written with | Stig Anderson |
-| Synthesizer Programmer | Nick Gilpin |
-| additional material | Martin Koch |
-| additional material (additional songs) | Stig Anderson |
-| creative consultant | McCabes |
-| dance captain | Janet Rothermel |
 | general management | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| musical coordinator | Michael Keller |
-| production assistant | Jason Trubitt |
-| production photographer | Joan Marcus |
-| production supervisor | Tom Capps |
-| technical supervisor | Arthur Siccardi |
 
 ## Box Office
 

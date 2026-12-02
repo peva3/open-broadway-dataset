@@ -428,12 +428,18 @@ people:
     - role: "stage manager"
       name: "Nick Malekos"
       person_id: "84689"
+    - role: "costume supervisor"
+      name: "Ray Diffen"
+      person_id: "91501"
     - role: "press representative"
       name: "Shirley Herz"
       person_id: "99918"
     - role: "production stage manager"
       name: "Victor Straus"
       person_id: "107248"
+    - role: "Costume Supervisor"
+      name: "Ray Diffen"
+      person_id: "91501"
     - role: "Production Stage Manager"
       name: "Victor Straus"
       person_id: "107248"
@@ -648,9 +654,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Supervisor | Ray Diffen |
 | Press Representative | Shirley Herz, Stuart Fink |
 | Production Stage Manager | Victor Straus |
 | Stage Manager | Nick Malekos, Suzanne Egan |
+| costume supervisor | Ray Diffen |
 | press representative | Shirley Herz |
 | production stage manager | Victor Straus |
 | stage manager | Nick Malekos |
@@ -663,10 +671,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Costume Supervisor | Ray Diffen |
 | Produced by arrangement with | Lester Osterman Productions |
 | Produced in association with | John W. Merriam, Milton Moss |
-| costume supervisor | Ray Diffen |
 
 ## Box Office
 

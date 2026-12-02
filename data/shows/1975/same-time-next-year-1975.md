@@ -173,9 +173,15 @@ people:
     - role: "general press representative"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "assistant to jane greenwood"
+      name: "David Charles"
+      person_id: "21614"
     - role: "stage manager"
       name: "Kate Pollock"
       person_id: "62110"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
     - role: "company manager"
       name: "Martin Cohen"
       person_id: "75233"
@@ -185,9 +191,18 @@ people:
     - role: "press representative"
       name: "Milly Schoenbaum"
       person_id: "80027"
+    - role: "assistant to tharon musser"
+      name: "Richard Winkler"
+      person_id: "93268"
     - role: "production stage manager"
       name: "Warren Crane"
       person_id: "109491"
+    - role: "Assistant to Jane Greenwood"
+      name: "David Charles"
+      person_id: "21614"
+    - role: "Assistant to Tharon Musser"
+      name: "Richard Winkler"
+      person_id: "93268"
     - role: "Production Stage Manager"
       name: "Warren Crane"
       person_id: "109491"
@@ -557,6 +572,8 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Blaine Thompson, Matthew Serino, The Blaine Thompson Agency |
+| Assistant to Jane Greenwood | David Charles |
+| Assistant to Tharon Musser | Richard Winkler |
 | Company Manager | Martin Cohen |
 | General Manager | Ben Rosenberg |
 | General Press Representative | Solters & Roskin, Inc., Solters &amp; Roskin, Inc. |
@@ -564,9 +581,12 @@ No music credits recorded.
 | Production Stage Manager | Warren Crane |
 | Stage Manager | Kate Pollock |
 | advertising | Matthew Serino |
+| assistant to jane greenwood | David Charles |
+| assistant to tharon musser | Richard Winkler |
 | company manager | Martin Cohen |
 | general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press representative | Milly Schoenbaum |
+| production photographer | Martha Swope |
 | production stage manager | Warren Crane |
 | stage manager | Kate Pollock |
 
@@ -578,13 +598,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant to Jane Greenwood | David Charles |
-| Assistant to Tharon Musser | Richard Winkler |
 | Photographer | Martha Swope |
 | Propertyman | Barry-Robert Molitch |
-| assistant to jane greenwood | David Charles |
-| assistant to tharon musser | Richard Winkler |
-| production photographer | Martha Swope |
 | theatre owner / operator | The Nederlander Organization |
 
 ## Box Office

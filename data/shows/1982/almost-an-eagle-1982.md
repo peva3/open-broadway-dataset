@@ -233,6 +233,9 @@ people:
     - role: "casting"
       name: "Jane Iredale Associates"
       person_id: "52628"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
     - role: "company manager"
       name: "Robb Lady"
       person_id: "93637"
@@ -430,6 +433,7 @@ No music credits recorded.
 | company manager | Robb Lady |
 | general manager | Inc. Theatre Now |
 | general press representative | Jacksina and Freedman |
+| production photographer | Martha Swope |
 | production stage manager | Steve Beckler |
 | stage manager | Deborah Clelland |
 
@@ -443,7 +447,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Developed by | American Stage Festival |
 | Photographer | Martha Swope |
-| production photographer | Martha Swope |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

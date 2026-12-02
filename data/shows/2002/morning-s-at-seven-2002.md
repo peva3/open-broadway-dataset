@@ -177,6 +177,10 @@ people:
       role: "Writer"
       name: "Paul Osborn"
       person_id: "87887"
+    - department: "writing"
+      role: "Dramaturg"
+      name: "Anne Cattaneo"
+      person_id: "5791"
     - department: "direction"
       role: "director"
       name: "Daniel Sullivan"
@@ -360,6 +364,9 @@ people:
     - role: "lct production manager"
       name: "Jeff Hamlin"
       person_id: "54180"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "company manager"
       name: "LA Glassburn"
       person_id: "64413"
@@ -369,6 +376,9 @@ people:
     - role: "production stage manager"
       name: "Roy Harris"
       person_id: "96547"
+    - role: "technical supervisor"
+      name: "Walter Murphy"
+      person_id: "109218"
     - role: "LCT Production Manager"
       name: "Jeff Hamlin"
       person_id: "54180"
@@ -989,7 +999,9 @@ No music credits recorded.
 | lct general manager | Adam Siegel |
 | lct general press representative | Philip Rinaldi |
 | lct production manager | Jeff Hamlin |
+| production photographer | Joan Marcus |
 | production stage manager | Roy Harris |
+| technical supervisor | Walter Murphy |
 
 ## Orchestra
 
@@ -999,11 +1011,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Dramaturg | Anne Cattaneo |
 | Photographer | Joan Marcus |
 | Technical Supervision | Patrick Merryman, Walter Murphy |
-| production photographer | Joan Marcus |
-| technical supervisor | Walter Murphy |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

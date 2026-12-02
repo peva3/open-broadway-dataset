@@ -819,6 +819,12 @@ people:
     - role: "assistant stage manager"
       name: "Bethany Russell"
       person_id: "10363"
+    - role: "moving light programmer"
+      name: "Bobby Harrell"
+      person_id: "12287"
+    - role: "fight captain"
+      name: "Brian Charles Johnson"
+      person_id: "12815"
     - role: "production stage manager"
       name: "Bryan Landrine"
       person_id: "13303"
@@ -828,12 +834,27 @@ people:
     - role: "general press representative"
       name: "Jeffrey Richards Associates"
       person_id: "54339"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "company manager"
       name: "John E Gendron"
       person_id: "57344"
+    - role: "dance captain"
+      name: "Lauren Pritchard"
+      person_id: "65091"
+    - role: "musical coordinator"
+      name: "Michael Keller"
+      person_id: "78841"
+    - role: "technical supervisor"
+      name: "Neil A Mazella"
+      person_id: "84092"
     - role: "stage manager"
       name: "Rick Steiger"
       person_id: "93363"
+    - role: "associate technical supervisor"
+      name: "Sam Ellis"
+      person_id: "98076"
     - role: "assistant company manager"
       name: "Scott Turowsky"
       person_id: "99075"
@@ -843,6 +864,15 @@ people:
     - role: "website design/web marketing"
       name: "Situation Marketing"
       person_id: "100363"
+    - role: "music copyist"
+      name: "Steven M Alper"
+      person_id: "101679"
+    - role: "Musical Coordinator"
+      name: "Michael Keller"
+      person_id: "78841"
+    - role: "Music Copyist"
+      name: "Steven M Alper"
+      person_id: "101679"
     - role: "Production Stage Manager"
       name: "Heather Cousens"
       person_id: "44851"
@@ -852,12 +882,24 @@ people:
     - role: "Assistant Stage Manager"
       name: "Bethany Russell"
       person_id: "10363"
+    - role: "Fight Captain"
+      name: "Brian Charles Johnson"
+      person_id: "12815"
+    - role: "Technical Supervisor"
+      name: "Neil A Mazzella"
+      person_id: "84093"
+    - role: "Associate Technical Supervisor"
+      name: "Sam Ellis"
+      person_id: "98076"
     - role: "Casting"
       name: "Jim Carnahan"
       person_id: "55454"
     - role: "Casting"
       name: "Carrie Gardner"
       person_id: "15107"
+    - role: "Dance Captain"
+      name: "Lauren Pritchard"
+      person_id: "65091"
     - role: "General Manager"
       name: "Abbie M Strassler"
       person_id: "521"
@@ -912,6 +954,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "Gregg N Kirsopp"
       person_id: "41938"
+    - role: "Dance Captain"
+      name: "JoAnn M Hunter"
+      person_id: "55798"
+    - role: "Dance Captain"
+      name: "Emma Hunton"
+      person_id: "pbp-emmahunton"
+    - role: "Associate Dance Captain"
+      name: "Eryn Murman"
+      person_id: "pbp-erynmurman"
     - role: "Company Manager"
       name: "Eduardo Castro"
       person_id: "27618"
@@ -2382,25 +2433,40 @@ No guest appearances recorded.
 | Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Company Manager | Chelsea Salyer, Christopher A. Recker, Scott Turowsky |
 | Assistant Stage Manager | Bethany Russell, Bryan Landrine, Gregg N Kirsopp |
+| Associate Dance Captain | Eryn Murman |
+| Associate Technical Supervisor | Sam Ellis |
 | Casting | Carrie Gardner, Jim Carnahan |
 | Company Manager | Eduardo Castro, John E Gendron |
+| Dance Captain | Emma Hunton, JoAnn M Hunter, Lauren Pritchard |
+| Fight Captain | Brian Charles Johnson |
 | General Manager | Abbie M Strassler |
 | General Press Representative | Irene Gandy, Jeffrey Richards Associates, Michael Dressel |
 | Marketing and Promotions | Situation Interactive |
 | Marketing and Promotions, Website Design/Web Marketing | Damian Bazadona, Situation Marketing, Steve Tate |
+| Music Copyist | Steven M Alper |
+| Musical Coordinator | Michael Keller |
 | National Press Consultant | Alice McGillion, Amy Jacobs, Andy Shearer, Cory Martin, Fifteen Minutes Public Relations, Patrick Paris, Pete Sanders, Rubenstein Communications, Rubenstein Communications, Inc. |
 | Press Associate | Elon Rutberg, Mark Barber |
 | Production Stage Manager | Bryan Landrine, Heather Cousens |
 | Stage Manager | Bethany Russell, Bryan Landrine, Richard Rauscher, Rick Steiger |
+| Technical Supervisor | Neil A Mazzella |
 | advertising | Inc. Serino Coyne |
 | assistant company manager | Scott Turowsky |
 | assistant stage manager | Bethany Russell |
+| associate technical supervisor | Sam Ellis |
 | casting | Carrie Gardner |
 | company manager | John E Gendron |
+| dance captain | Lauren Pritchard |
+| fight captain | Brian Charles Johnson |
 | general manager | Abbie M Strassler |
 | general press representative | Jeffrey Richards Associates |
+| moving light programmer | Bobby Harrell |
+| music copyist | Steven M Alper |
+| musical coordinator | Michael Keller |
+| production photographer | Joan Marcus |
 | production stage manager | Bryan Landrine |
 | stage manager | Rick Steiger |
+| technical supervisor | Neil A Mazella |
 | website design/web marketing | Situation Marketing |
 
 ## Orchestra
@@ -2428,31 +2494,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Dance Captain | Eryn Murman |
-| Associate Technical Supervisor | Sam Ellis |
 | Based on the Play by | Frank Wedekind |
 | Book | Steven Sater |
-| Dance Captain | Emma Hunton, JoAnn M Hunter, Lauren Pritchard |
-| Fight Captain | Brian Charles Johnson |
 | General Management | Iron Mountain Productions |
 | Lyrics | Steven Sater |
 | Music | Duncan Sheik |
-| Music Copyist | Steven M Alper |
-| Musical Coordinator | Michael Keller |
 | Originally Produced by Special Arrangement with | Ira Pittelman, Tom Hulce |
 | Photographer | Joan Marcus |
-| Technical Supervisor | Neil A Mazzella |
-| associate technical supervisor | Sam Ellis |
 | author | Frank Wedekind |
 | book and lyrics | Steven Sater |
-| dance captain | Lauren Pritchard |
 | dance supervisor | Joanne M Hunter |
-| fight captain | Brian Charles Johnson |
-| moving light programmer | Bobby Harrell |
-| music copyist | Steven M Alper |
-| musical coordinator | Michael Keller |
-| production photographer | Joan Marcus |
-| technical supervisor | Neil A Mazella |
 
 ## Box Office
 

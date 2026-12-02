@@ -480,9 +480,15 @@ people:
     - role: "stage manager"
       name: "John Moorehead"
       person_id: "58191"
+    - role: "music copyist"
+      name: "Mathilde Pincus"
+      person_id: "76532"
     - role: "production stage manager"
       name: "Neil Hartley"
       person_id: "84128"
+    - role: "Music Copyist"
+      name: "Mathilde Pincus"
+      person_id: "76532"
     - role: "Production Stage Manager"
       name: "Neil C Hartley"
       person_id: "84107"
@@ -699,10 +705,12 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | General Manager | Ben A Boyar |
+| Music Copyist | Mathilde Pincus |
 | Press Representative | Irvin Dorfman, Nat N Dorfman |
 | Production Stage Manager | Neil C Hartley, Neil Hartley |
 | Stage Manager | John Moorehead, Philip E.Schrager |
 | general manager | Ben A Boyar |
+| music copyist | Mathilde Pincus |
 | press representative | Irvin Dorfman |
 | production stage manager | Neil Hartley |
 | stage manager | John Moorehead |
@@ -718,8 +726,6 @@ No orchestra credits recorded.
 | Book | Frank O'Neill |
 | Lyrics | Elizabeth Miele |
 | Music | Frederico Valerio |
-| Music Copyist | Mathilde Pincus |
-| music copyist | Mathilde Pincus |
 | theatre owner / operator | Anthony Brady Farrell |
 
 ## Box Office

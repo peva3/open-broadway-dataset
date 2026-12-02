@@ -500,6 +500,12 @@ people:
       name: "Max Gordon"
       person_id: "77337"
   crew:
+    - role: "production supervisor"
+      name: "Arnold Saint Subber"
+      person_id: "6740"
+    - role: "Production Supervisor"
+      name: "Arnold Saint Subber"
+      person_id: "6740"
     - role: "General Manager"
       name: "Ben A Boyar"
       person_id: "9125"
@@ -723,7 +729,9 @@ No guest appearances recorded.
 | General Manager | Ben A Boyar |
 | General Stage Manager | Yola Miller |
 | Press Representative | John Peter Toohey |
+| Production Supervisor | Arnold Saint Subber |
 | Stage Manager | Mortimer O'Brien |
+| production supervisor | Arnold Saint Subber |
 
 ## Orchestra
 
@@ -737,9 +745,7 @@ No orchestra credits recorded.
 | Based on "H.M.S. Pinafore" | Sir Arthur Sullivan, W S Gilbert |
 | Music | Sir Arthur Sullivan |
 | Produced in Association With | Meyer David |
-| Production Supervisor | Arnold Saint Subber |
 | Revision of Book and Lyrics | George S Kaufman |
-| production supervisor | Arnold Saint Subber |
 
 ## Box Office
 

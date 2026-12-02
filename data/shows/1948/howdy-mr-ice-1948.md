@@ -1111,6 +1111,10 @@ people:
       name: "Paul Van Loan"
       person_id: "88061"
     - department: "music"
+      role: "Music Arrangements"
+      name: "Paul Van Loan"
+      person_id: "88061"
+    - department: "music"
       role: "Composer"
       name: "Albert Stillman"
       person_id: "2255"
@@ -1638,6 +1642,7 @@ No guest appearances recorded.
 | Composer | Alan Moran, Albert Stillman |
 | Conductor | David Mendoza |
 | Lyricist | Alan Moran, Albert Stillman |
+| Music Arrangements | Paul Van Loan |
 | conductor | David Mendoza |
 | lyricist | Albert Stillman |
 | music arranger | Paul Van Loan |
@@ -1692,7 +1697,6 @@ No orchestra credits recorded.
 | Conducted | David Mendoza |
 | Lyrics | Alan Moran, Albert Stillman |
 | Music | Alan Moran, Albert Stillman |
-| Music Arrangements | Paul Van Loan |
 | theatre owner / operator | G S Eyssell |
 
 ## Box Office

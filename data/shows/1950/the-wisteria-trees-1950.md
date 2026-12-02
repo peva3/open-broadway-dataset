@@ -306,12 +306,21 @@ people:
     - role: "production stage manager"
       name: "Alan Anderson"
       person_id: "1747"
+    - role: "assistant to miss ballard"
+      name: "Ellen Freeman"
+      person_id: "29928"
     - role: "company manager"
       name: "Harry Kline"
       person_id: "44131"
     - role: "general manager"
       name: "Herman Bernstein"
       person_id: "46776"
+    - role: "assistant to mr. mielziner"
+      name: "John Harvey"
+      person_id: "57667"
+    - role: "assistant to mr. logan"
+      name: "Joseph Curtis"
+      person_id: "59518"
     - role: "stage manager"
       name: "Robert Linden"
       person_id: "94425"
@@ -552,6 +561,9 @@ No music credits recorded.
 | Press Representative | Abner D Klipstein, Leo Freedman |
 | Production Stage Manager | Alan Anderson |
 | Stage Manager | Robert Linden |
+| assistant to miss ballard | Ellen Freeman |
+| assistant to mr. logan | Joseph Curtis |
+| assistant to mr. mielziner | John Harvey |
 | company manager | Harry Kline |
 | general manager | Herman Bernstein |
 | press representative | Abner D Klipstein |
@@ -568,9 +580,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Based On "The Cherry Orchard" by | Anton Chekhov |
 | Musical Arrangements | Lehman Engel |
-| assistant to miss ballard | Ellen Freeman |
-| assistant to mr. logan | Joseph Curtis |
-| assistant to mr. mielziner | John Harvey |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

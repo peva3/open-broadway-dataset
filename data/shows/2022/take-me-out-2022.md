@@ -299,12 +299,18 @@ people:
     - role: "Production Stage Manager"
       name: "Barclay Stiff"
       person_id: "8440"
+    - role: "Fight Captain"
+      name: "Barclay Stiff"
+      person_id: "8440"
     - role: "Stage Manager"
       name: "Kelly Levy"
       person_id: "pbp-kellylevy"
     - role: "Production Props"
       name: "Dan Brown"
       person_id: "pbp-danbrown"
+    - role: "Vocal Coach"
+      name: "Kate Wilson"
+      person_id: "62142"
     - role: "General Manager, Second Stage Theater"
       name: "Reed Wilkerson"
       person_id: "pbp-reedwilkerson"
@@ -332,6 +338,9 @@ people:
     - role: "Advertising"
       name: "AKA"
       person_id: "pbp-aka"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -889,11 +898,14 @@ No music credits recorded.
 | Associate General Manager | Connor Davis |
 | Casting | Jim Carnahan |
 | Company Manager | Lee Poulin |
+| Fight Captain | Barclay Stiff |
 | General Manager, Second Stage Theater | Reed Wilkerson |
 | General Press Representative | Emma Bird, Lauren Duffy, Matt Polk, Polk &amp; Co., Tom D'Ambrosio |
+| Production Photographer | Joan Marcus |
 | Production Props | Dan Brown |
 | Production Stage Manager | Barclay Stiff |
 | Stage Manager | Kelly Levy |
+| Vocal Coach | Kate Wilson |
 
 ## Orchestra
 
@@ -903,10 +915,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Fight Captain | Barclay Stiff |
 | Intimacy Consultant | Sordelet, Inc. |
-| Production Photographer | Joan Marcus |
-| Vocal Coach | Kate Wilson |
 
 ## Box Office
 

@@ -296,6 +296,9 @@ people:
     - role: "Advertising"
       name: "AKA"
       person_id: "pbp-aka"
+    - role: "Production Photographer"
+      name: "Jeremy Daniel"
+      person_id: "pbp-jeremydaniel"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -663,6 +666,7 @@ No music credits recorded.
 | General Press Representative | Polk &amp; Co. |
 | Press Representative | Jessica Johnson, Matt Polk, Molly Wyatt |
 | Production Manager | James E. Cleveland |
+| Production Photographer | Jeremy Daniel |
 | Production Stage Manager | Richard A. Hodge |
 | Stage Manager | Ashley-Rose Galligan |
 
@@ -674,7 +678,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Production Photographer | Jeremy Daniel |
 | Production Supervision | SenovvA |
 | Technical Supervision | Hudson Theatrical Associates |
 

@@ -1052,6 +1052,10 @@ people:
       name: "Joseph Erens"
       person_id: "59575"
     - department: "writing"
+      role: "Additional Material"
+      name: "Joseph Erens"
+      person_id: "59575"
+    - department: "writing"
       role: "Sketches"
       name: "Charles Sherman"
       person_id: "16977"
@@ -1209,6 +1213,9 @@ people:
       name: "Messrs. Shubert (Lee and J. J.)"
       person_id: "ibdbp-messrsshubertleeandjj"
   crew:
+    - role: "assistant to watson barratt"
+      name: "Albert A Ostrander"
+      person_id: "1992"
     - role: "production manager"
       name: "Archie Thomson"
       person_id: "6488"
@@ -1218,12 +1225,21 @@ people:
     - role: "associate press representative"
       name: "Howard Newman"
       person_id: "47494"
+    - role: "assistant to miles white"
+      name: "Mary Grant"
+      person_id: "75818"
     - role: "company manager"
       name: "Phil Adler"
       person_id: "89545"
+    - role: "assistant to mr. anderson"
+      name: "Subber"
+      person_id: "97825"
     - role: "Stage Manager"
       name: "Frederick De Cordova"
       person_id: "36901"
+    - role: "Production Supervisor"
+      name: "Harry A Kaufman"
+      person_id: "43707"
     - role: "Production Manager"
       name: "Archie Thomson"
       person_id: "6488"
@@ -1655,7 +1671,11 @@ No guest appearances recorded.
 | Associate Press Representative | Howard Newman |
 | Company Manager | Phil Adler, Philip Adler |
 | Production Manager | Archie Thomson |
+| Production Supervisor | Harry A Kaufman |
 | Stage Manager | Danny Brennan, Fred DeCordova, Frederick De Cordova |
+| assistant to miles white | Mary Grant |
+| assistant to mr. anderson | Subber |
+| assistant to watson barratt | Albert A Ostrander |
 | associate press representative | Howard Newman |
 | company manager | Phil Adler |
 | production manager | Archie Thomson |
@@ -1670,7 +1690,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Additional Lyrics | Buddy Burston |
-| Additional Material | Joseph Erens |
 | Additional Music | Dan White |
 | Direction of Dialogue | Arthur Pierson, Frederick De Cordova |
 | Lyrics | Jack Yellen |
@@ -1678,10 +1697,6 @@ No orchestra credits recorded.
 | Prodced by Arrangement With | Billie Burke |
 | Produced In Association with | Lou Walters |
 | Produced in Association with | Alfred Bloomingdale |
-| Production Supervisor | Harry A Kaufman |
-| assistant to miles white | Mary Grant |
-| assistant to mr. anderson | Subber |
-| assistant to watson barratt | Albert A Ostrander |
 | lyrics | Jack Yellen |
 | lyrics (additional) | Buddy Burston[uncredited] |
 | music | Ray Henderson |

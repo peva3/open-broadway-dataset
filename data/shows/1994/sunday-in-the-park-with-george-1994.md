@@ -321,12 +321,18 @@ people:
       name: "Lucas Rico Corrubia"
       person_id: "69745"
   producers:
+    - role: "presenter"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "producer"
       name: "BT McNicholl"
       person_id: "8013"
     - role: "Producer"
       name: "BT McNicholl"
       person_id: "8013"
+    - role: "Presenter"
+      name: "Friends in Deed"
+      person_id: "pbp-friendsindeed"
   crew: []
   orchestra: []
   replacements: []
@@ -501,7 +507,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Presenter | Friends in Deed |
 | Producer | BT McNicholl |
+| presenter | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | BT McNicholl |
 
 ## Stage Crew
@@ -519,8 +527,6 @@ No orchestra credits recorded.
 | Book | James Lapine |
 | Lyrics | Stephen Sondheim |
 | Music | Stephen Sondheim |
-| Presenter | Friends in Deed |
-| presenter | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

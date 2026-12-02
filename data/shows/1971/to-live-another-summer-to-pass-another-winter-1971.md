@@ -282,6 +282,10 @@ people:
       name: "Naomi Shemer"
       person_id: "83689"
     - department: "music"
+      role: "Music Arrangements"
+      name: "David Krivoshei"
+      person_id: "21936"
+    - department: "music"
       role: "Musical Supervisor"
       name: "Gary McFarland"
       person_id: "37739"
@@ -527,6 +531,7 @@ No guest appearances recorded.
 | Composer | Dov Seltzer |
 | Conductor | David Krivoshei |
 | Lyricist | Hayim Hefer, Naomi Shemer |
+| Music Arrangements | David Krivoshei |
 | Musical Supervisor | Gary McFarland |
 | composer | Dov Seltzer |
 | composer (additional music) | Naomi Shemer |
@@ -585,7 +590,6 @@ No orchestra credits recorded.
 | Lyrics | Hayim Hefer, Naomi Shemer |
 | Lyrics translated | David Paulsen |
 | Music | Dov Seltzer |
-| Music Arrangements | David Krivoshei |
 
 ## Box Office
 

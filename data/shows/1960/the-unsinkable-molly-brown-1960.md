@@ -651,6 +651,10 @@ people:
       name: "Don Walker"
       person_id: "24133"
     - department: "music"
+      role: "Ballet Music Arrangements"
+      name: "Sol Berkowitz"
+      person_id: "100455"
+    - department: "music"
       role: "Vocal Arrangements"
       name: "Herbert Greene"
       person_id: "46612"
@@ -1191,6 +1195,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Ballet Music Arrangements | Sol Berkowitz |
 | Music Orchestrations | Don Walker |
 | Musical Director | Herbert Greene, Max Meth |
 | Vocal Arrangements | Herbert Greene |
@@ -1257,7 +1262,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Ballet Music Arrangements | Sol Berkowitz |
 | Book | Richard Morris |
 | Lyrics | Meredith Willson |
 | Music | Meredith Willson |

@@ -728,6 +728,10 @@ people:
   standbys: []
   creative:
     - department: "music"
+      role: "music arrangements"
+      name: "Ben Ludlow"
+      person_id: "9247"
+    - department: "music"
       role: "composer/lyricist"
       name: "Harold Rome"
       person_id: "43412"
@@ -740,9 +744,21 @@ people:
       name: "Lehman Engel"
       person_id: "65787"
     - department: "music"
+      role: "Music Arrangements"
+      name: "Ben Ludlow"
+      person_id: "9247"
+    - department: "music"
       role: "Choral Arrangements"
       name: "Lehman Engel"
       person_id: "65787"
+    - department: "music"
+      role: "Assistant Music Arrangements"
+      name: "Charles Huffine"
+      person_id: "pbp-charleshuffine"
+    - department: "music"
+      role: "Assistant Music Arrangements"
+      name: "Julian Work"
+      person_id: "61117"
     - department: "music"
       role: "Composer"
       name: "Harold Rome"
@@ -767,6 +783,10 @@ people:
       role: "sketches"
       name: "Arnold Auerbach"
       person_id: "6695"
+    - department: "writing"
+      role: "additional material"
+      name: "Arnold B Horwitt"
+      person_id: "6696"
     - department: "writing"
       role: "Sketches"
       name: "Arnold M. Auerbach"
@@ -854,9 +874,15 @@ people:
     - role: "advertising"
       name: "Lawrence Weiner"
       person_id: "65400"
+    - role: "music contractor"
+      name: "Morris Stonzek"
+      person_id: "81885"
     - role: "general manager"
       name: "Phil Adler"
       person_id: "89545"
+    - role: "Music Contractor"
+      name: "Morris Stonzek"
+      person_id: "81885"
     - role: "Production Stage Manager"
       name: "Ben Kranz"
       person_id: "9237"
@@ -1131,13 +1157,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Music Arrangements | Charles Huffine, Julian Work |
 | Assistant Music Arranger | Charles Huffine, Julian Work |
 | Choral Arrangements | Lehman Engel |
 | Choral arrangements by | Lehman Engel |
 | Composer | Harold Rome |
 | Lyricist | Harold Rome |
+| Music Arrangements | Ben Ludlow |
 | Musical Director | Lehman Engel |
 | composer/lyricist | Harold Rome |
+| music arrangements | Ben Ludlow |
 | musical director | Lehman Engel |
 
 ## Direction and Choreography
@@ -1176,11 +1205,13 @@ No guest appearances recorded.
 | Advertising | Lawrence Weiner |
 | Assistant Stage Manager | David Kanter, Steve Allison |
 | General Manager | Phil Adler, Philip Adler |
+| Music Contractor | Morris Stonzek |
 | Press Representative | Dorothy Ross |
 | Production Stage Manager | BD Kranz, Ben Kranz |
 | advertising | Lawrence Weiner |
 | assistant stage manager | David Kanter |
 | general manager | Phil Adler |
+| music contractor | Morris Stonzek |
 | press representative | Dorothy Ross |
 | production stage manager | BD Kranz |
 
@@ -1192,14 +1223,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Music Arrangements | Charles Huffine, Julian Work |
 | Lyrics | Harold J Rome |
 | Music | Harold J Rome |
-| Music Arrangements | Ben Ludlow |
-| Music Contractor | Morris Stonzek |
-| additional material | Arnold B Horwitt |
-| music arrangements | Ben Ludlow |
-| music contractor | Morris Stonzek |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

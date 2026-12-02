@@ -154,12 +154,18 @@ people:
     - role: "stage manager"
       name: "James Keach"
       person_id: "51735"
+    - role: "production associate"
+      name: "Lucia Victor"
+      person_id: "69772"
     - role: "advertising"
       name: "Mike Mones"
       person_id: "79621"
     - role: "press representative"
       name: "Sandra Manley"
       person_id: "98497"
+    - role: "Production Associate"
+      name: "Lucia Victor"
+      person_id: "69772"
     - role: "Production Stage Manager"
       name: "Alan Hall"
       person_id: "1834"
@@ -343,6 +349,7 @@ No music credits recorded.
 | General Manager | Jack Schlissel |
 | General Press Representative | Harvey B Sabinson |
 | Press Representative | Sandra Manley |
+| Production Associate | Lucia Victor |
 | Production Stage Manager | Alan Hall |
 | Stage Manager | James Keach |
 | advertising | Mike Mones |
@@ -350,6 +357,7 @@ No music credits recorded.
 | general manager | Jack Schlissel |
 | general press representative | Harvey B Sabinson |
 | press representative | Sandra Manley |
+| production associate | Lucia Victor |
 | production stage manager | Alan Hall |
 | stage manager | James Keach |
 
@@ -359,10 +367,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Production Associate | Lucia Victor |
-| production associate | Lucia Victor |
+No other credits credits recorded.
 
 ## Box Office
 

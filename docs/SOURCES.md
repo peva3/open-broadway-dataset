@@ -405,11 +405,17 @@ carries one open licence.
   and the design/music team. The corpus already credits 284 rows for the show,
   mostly performers, so the page fills the non-cast buckets rather than
   duplicating the cast.
-- **Result:** the full harvest matched **5,557 of 6,161 saved pages**
-  (90 %) and applied **5,111 of them**, adding **45,345 credit lines**
-  (389,985 → 435,330). Orchestra moved 813 → 871 shows, understudies
-  2,422 → 2,501, crew 4,004 → 4,135, producers 7,096 → 7,113, creative
-  7,213 → 7,224 and cast 7,068 → 7,078.
+- **Result:** three passes (newest-first, pre-1950, then a retry of every
+  deferred show) matched **5,915 of 6,525 saved pages** (91 %) and applied
+  **5,429 of them**, adding **60,036 credit lines** (389,985 → 450,021).
+  Orchestra moved 813 → 918 shows, understudies 2,422 → 2,501, crew
+  4,004 → 4,229, producers 7,096 → 7,118, creative 7,213 → 7,227 and cast
+  7,068 → 7,078.
+- **The final retry.** After the pre-1950 pass, 682 shows still had no page at
+  all — only transport failures. Re-running the fetcher matched **358** of
+  them, left 6 genuinely unmatched and 318 still deferred by refused
+  connections; those pages alone added **8,462 lines** on top of the 57,803
+  the first two passes produced.
 - **Era split, measured rather than assumed.** The first pass ran newest-first
   and was stopped after the 1950s: 2,389 pages applied, **+33,508 lines**
   (20.7 per page), the bulk of them producers, pit rosters, understudies and
@@ -537,11 +543,11 @@ Measured on all 7,360 rendered productions after the Playbill award build.
 | Field | Have | Missing | Why the remainder is not obtainable |
 | --- | ---: | ---: | --- |
 | cast | 7,078 | 282 | 4 of the 282 were filled from Variety opening reviews and 10 more from archived IBDB pages; 193 gaps have a matched Playbill page that contains no person list at all (verified by refetching *The Coast of Utopia*, *Decordoba and His Ballet* and *Marriage / I Forgot*); 103 have no Playbill index entry. The rest are undated, concert or variety bills. |
-| creative | 7,224 | 136 | Writers now render: the renderer previously kept only music, direction and design in `people.creative`, so playwright, bookwriter, librettist and adapter rows were stored but invisible. Adding a `writing` department (and Playbill page credits for pages that expose labelled rows) took the gap from 348 to 147; 13,335 writing rows are now written, and archived IBDB pages added 11 more shows. The rest are concert, dance and variety bills with no book or designers. |
-| producers | 7,113 | 247 | 126 of the 247 gaps are pre-1950; the seed and Playbill both lack a producer line for them, and archived IBDB pages added 17 more shows. |
-| crew | 4,135 | 3,225 | 2,985 of the 3,225 shows with an explicit empty list opened 1920–1949. Stage management, press and company management were not printed before the 1950s, so no public source holds them. House and business staff had been *stored* all along but classified as `production`, which the renderer drops unless the role contains `producer`; reclassifying general/company managers, press, publicity, casting and advertising as `crew` made **34,870 previously invisible credit rows** render and added 115 productions to the crew bucket. Archived IBDB pages then added 34 more shows. |
+| creative | 7,227 | 133 | Writers now render: the renderer previously kept only music, direction and design in `people.creative`, so playwright, bookwriter, librettist and adapter rows were stored but invisible. Adding a `writing` department (and Playbill page credits for pages that expose labelled rows) took the gap from 348 to 147; 13,335 writing rows are now written, and archived IBDB pages added 11 more shows. The rest are concert, dance and variety bills with no book or designers. |
+| producers | 7,118 | 242 | 121 of the 242 gaps are pre-1950; the seed and Playbill both lack a producer line for them, and archived IBDB pages added 22 more shows. |
+| crew | 4,229 | 3,131 | 2,891 of the 3,131 shows with an explicit empty list opened 1920–1949. Stage management, press and company management were not printed before the 1950s, so no public source holds them. House and business staff had been *stored* all along but classified as `production`, which the renderer drops unless the role contains `producer`; reclassifying general/company managers, press, publicity, casting and advertising as `crew` made **34,870 previously invisible credit rows** render and added 115 productions to the crew bucket. Archived IBDB pages then added 94 more shows, and classifying supervisory, coaching and programming staff (technical supervisor, production photographer, dance captain, dialect coach, music contractor, programmer) as crew rendered 6,229 more rows the renderer had been dropping. |
 | understudies | 2,501 | 4,859 | 3,392 of 4,859 explicit gaps opened 1920–1949. Understudies were rarely credited before the 1950s, and Playbill's list is empty for shows that had no formal covers. One production (*Streamers*, 1976) gained five covers from an archived Vault page, and archived IBDB pages added 79 more shows. The scanned programmes were searched for `(Understudy)`/`(Standby)`/`(Swing)` notes: only 9 of the 83 Broadway ones carry any, and each resolves to a non-Broadway programme, a production already credited (*Show Boat* 1994), or an editorial article — 0 rows. |
-| orchestra | 871 | 6,489 | 3,377 of 6,489 explicit gaps opened 1920–1949. Pit players are named only when a production published a full roster; Playbill does this for 813 shows, archived IBDB pages added 58 more with full rosters, and IBDB is the only other compiled source. A strict instrument-roster test over the scans fires on 2 of 616 OCR texts, and the only corpus match is a false regional title hit — 0 rows. Historical newspaper archives that might print pit rosters are blocked: NYS Historic Newspapers, Elephind, HathiTrust (all Cloudflare 403), fultonhistory (406/browser-only), UT Austin (Anubis challenge). |
+| orchestra | 918 | 6,442 | 3,330 of 6,442 explicit gaps opened 1920–1949. Pit players are named only when a production published a full roster; Playbill does this for 813 shows, archived IBDB pages added 105 more with full rosters; classifying `concert master`, `musician` and `music arrangement` rows recovered a further 20 shows, and IBDB is the only other compiled source. A strict instrument-roster test over the scans fires on 2 of 616 OCR texts, and the only corpus match is a false regional title hit — 0 rows. Historical newspaper archives that might print pit rosters are blocked: NYS Historic Newspapers, Elephind, HathiTrust (all Cloudflare 403), fultonhistory (406/browser-only), UT Austin (Anubis challenge). |
 | people | 7,315 | 45 | Productions with no credited person at all: announced-but-unopened, dance and one-off events. |
 | Wikipedia article | 3,561 | 3,799 | The search API finds no article for sampled misses; most are 1920s–40s flops with no encyclopedia coverage. |
 | plot | 2,966 | 4,394 | Wikipedia plot (2,314) plus the Playbill synopsis fallback (652 net). Both sources are exhausted: the remaining shows are 1920s–40s flops with no article and Playbill pages that print no synopsis. |
@@ -550,16 +556,16 @@ Measured on all 7,360 rendered productions after the Playbill award build.
 ### Proven ceilings — where a page exists it prints nothing
 
 Every show with an empty bucket was crossed against the archived IBDB pages
-already saved (5,557 matched pages). For each bucket, the second number is how
+already saved (5,915 matched pages). For each bucket, the second number is how
 many of the missing shows have a page on disk, and the third how many of those
 pages carry a row in that bucket:
 
 | Bucket | Missing | Page on disk | Page lists a row there |
 | --- | ---: | ---: | ---: |
-| cast | 282 | 128 | **0** |
-| understudies | 4,859 | 3,533 | **0** |
-| orchestra | 6,489 | 4,917 | **0** |
-| crew | 3,225 | 2,253 | **0** |
+| cast | 282 | 139 | **0** |
+| understudies | 4,859 | 3,872 | **0** |
+| orchestra | 6,442 | 5,228 | **0** |
+| crew | 3,131 | 2,437 | **0** |
 | producers | 247 | 90 | **0** |
 | creative | 136 | 85 | **0** |
 

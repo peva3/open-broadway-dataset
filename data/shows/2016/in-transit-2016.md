@@ -533,6 +533,9 @@ people:
     - role: "Casting"
       name: "Jay Binder"
       person_id: "53242"
+    - role: "Dance Captain"
+      name: "Arbender J Robinson"
+      person_id: "6434"
     - role: "Production Stage Manager"
       name: "Kim Vernace"
       person_id: "63829"
@@ -566,6 +569,9 @@ people:
     - role: "Advertising and Marketing"
       name: "AKA"
       person_id: "pbp-aka"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "Production Stage Manager"
       name: "Megan Schneid"
       person_id: "77973"
@@ -934,11 +940,13 @@ No guest appearances recorded.
 | Assistant Stage Manager | Jeffrey Rodriguez, Samantha Preiss |
 | Casting | Binder Casting, Jay Binder, Mark Brandon |
 | Company Manager | Daniel Hoyos, Jim Brady |
+| Dance Captain | Arbender J Robinson |
 | General Manager | Alchemy Production Group |
 | General Press Representative | Polk &amp; Co. |
 | Marketing | AKA |
 | Press Representative | Adriana Douzos, Colgan McNeil, Matt Polk, Molly Wyatt, Polk  Co |
 | Production Manager | Juniper Street Productions |
+| Production Photographer | Joan Marcus |
 | Production Stage Manager | Kim Vernace, Megan Schneid |
 | Stage Manager | Megan Schneid, Samantha Preiss |
 | casting (binder casting) | Mark Brandon |
@@ -956,13 +964,11 @@ No orchestra credits recorded.
 | A Cappella Arrangements | Deke Sharon |
 | Based on an original concept by | Gregory T. Christopher, James-Allen Ford, Karla Lant, Kristen Anderson-Lopez, Russ Kaplan, Sara Wordsworth |
 | Book | James-Allen Ford, Kristen Anderson-Lopez, Russ Kaplan, Sara Wordsworth |
-| Dance Captain | Arbender J Robinson |
 | General Management | Alchemy Production Group LLC |
 | Lyrics | James-Allen Ford, Kristen Anderson-Lopez, Russ Kaplan, Sara Wordsworth |
 | Music | James-Allen Ford, Kristen Anderson-Lopez, Russ Kaplan, Sara Wordsworth |
 | Musical Supervision | Rick Hip Flores |
 | Production Management | Juniper Street Productions |
-| Production Photographer | Joan Marcus |
 
 ## Box Office
 

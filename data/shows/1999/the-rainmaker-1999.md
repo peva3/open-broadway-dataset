@@ -397,12 +397,18 @@ people:
     - role: "general manager"
       name: "Ellen Richard"
       person_id: "29995"
+    - role: "vocal coach"
+      name: "Kate Wilson"
+      person_id: "62142"
     - role: "production stage manager"
       name: "Lori M Doyle"
       person_id: "68648"
     - role: "stage manager"
       name: "Michael Sisolak"
       person_id: "79184"
+    - role: "technical supervisor"
+      name: "Unitech"
+      person_id: "106378"
     - role: "Associate Production Manager"
       name: "Christine Dotterweich Bial"
       person_id: "pbp-christinedotterweichbial"
@@ -412,6 +418,9 @@ people:
     - role: "Stage Manager"
       name: "Michael Sisolak"
       person_id: "79184"
+    - role: "Vocal Coach"
+      name: "Kate Wilson"
+      person_id: "62142"
     - role: "Casting"
       name: "Amy Christopher"
       person_id: "4348"
@@ -725,6 +734,7 @@ No guest appearances recorded.
 | Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Erin Dunn, Johnny Woodnal |
 | Production Stage Manager | Lori M Doyle |
 | Stage Manager | Michael Sisolak |
+| Vocal Coach | Kate Wilson |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Amy Christopher |
 | company manager | Denys Baker |
@@ -732,6 +742,8 @@ No guest appearances recorded.
 | press representative | Boneau  Bryan Brown |
 | production stage manager | Lori M Doyle |
 | stage manager | Michael Sisolak |
+| technical supervisor | Unitech |
+| vocal coach | Kate Wilson |
 
 ## Orchestra
 
@@ -747,10 +759,7 @@ No orchestra credits recorded.
 | Set Design | James Noone |
 | Special Effects | Gregory Meeh |
 | Technical Supervision | Unitech II, Corp |
-| Vocal Coach | Kate Wilson |
-| technical supervisor | Unitech |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| vocal coach | Kate Wilson |
 
 ## Box Office
 

@@ -339,6 +339,12 @@ people:
     - role: "Stage Manager"
       name: "John Handy"
       person_id: "57653"
+    - role: "Technical Supervisor"
+      name: "Neil A Mazzella"
+      person_id: "84093"
+    - role: "Technical Supervisor"
+      name: "Gene O'Donovan"
+      person_id: "38003"
     - role: "Casting"
       name: "Pat McCorkle"
       person_id: "86830"
@@ -573,6 +579,7 @@ No guest appearances recorded.
 | General Press Representative | David Powers |
 | Production Stage Manager | Dianne Trulock |
 | Stage Manager | David Hyslop, John Handy |
+| Technical Supervisor | Gene O'Donovan, Neil A Mazzella |
 
 ## Orchestra
 
@@ -584,7 +591,6 @@ No orchestra credits recorded.
 | --- | --- |
 | In Association with | The John F. Kennedy Center for the Performing Arts |
 | Originally Presented | Heritage Repertory Theatre of The University of Virginia, Dept. of Drama |
-| Technical Supervisor | Gene O'Donovan, Neil A Mazzella |
 
 ## Box Office
 

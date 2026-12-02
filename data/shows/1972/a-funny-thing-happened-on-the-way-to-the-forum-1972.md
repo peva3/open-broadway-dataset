@@ -410,12 +410,27 @@ people:
     - role: "press associate"
       name: "Henry Luhrman"
       person_id: "46248"
+    - role: "production associate"
+      name: "Jose Véga"
+      person_id: "59334"
     - role: "assistant stage manager"
       name: "Patrick Spohn"
       person_id: "87260"
+    - role: "production assistant"
+      name: "Richard Pardy"
+      person_id: "93031"
     - role: "stage manager"
       name: "Scott Jackson"
       person_id: "98998"
+    - role: "production photographer"
+      name: "Steven Keull"
+      person_id: "101669"
+    - role: "Production Associate"
+      name: "Jose Véga"
+      person_id: "59334"
+    - role: "Production Assistant"
+      name: "Richard Pardy"
+      person_id: "93031"
     - role: "Stage Manager"
       name: "Scott Jackson"
       person_id: "98998"
@@ -727,6 +742,8 @@ No guest appearances recorded.
 | General Press Representative | Betty Lee Hunt, Betty Lee Hunt Associates, Inc. |
 | Lunt-Fontanne Theatre General Manager | Arthur Rubin |
 | Press Associate | Henry Luhrman |
+| Production Assistant | Richard Pardy |
+| Production Associate | Jose Véga |
 | Stage Manager | Scott Jackson |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant press representative | Harriett Trachtenberg |
@@ -734,6 +751,9 @@ No guest appearances recorded.
 | general manager | Eugene Wolsk |
 | general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press associate | Henry Luhrman |
+| production assistant | Richard Pardy |
+| production associate | Jose Véga |
+| production photographer | Steven Keull |
 | stage manager | Scott Jackson |
 
 ## Orchestra
@@ -753,11 +773,6 @@ No orchestra credits recorded.
 | Musical and vocal direction | Milton Rosenstock |
 | Photographer | Steven Keull |
 | Produced in association with | Henry Honeckman, Seymour Vall |
-| Production Assistant | Richard Pardy |
-| Production Associate | Jose Véga |
-| production assistant | Richard Pardy |
-| production associate | Jose Véga |
-| production photographer | Steven Keull |
 
 ## Box Office
 

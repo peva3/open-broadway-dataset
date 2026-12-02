@@ -134,6 +134,10 @@ people:
       role: "Director"
       name: "William B Friedlander"
       person_id: "110202"
+    - department: "direction"
+      role: "Director"
+      name: "WB Friedlander"
+      person_id: "108653"
   producers:
     - role: "producer"
       name: "L Lawrence Weber"
@@ -270,7 +274,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Director | William B Friedlander |
+| Director | WB Friedlander, William B Friedlander |
 | director | WB Friedlander |
 
 ## Design
@@ -329,3 +333,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Nice Women](https://en.wikipedia.org/wiki/Nice_Women) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/nice-women-9408): opening-night credits, orchestra and understudies.

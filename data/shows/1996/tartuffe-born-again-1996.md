@@ -273,6 +273,9 @@ people:
     - role: "general press representative"
       name: "Jeffrey Richards Associates"
       person_id: "54339"
+    - role: "dialect coach"
+      name: "KC Ligon"
+      person_id: "61670"
     - role: "stage manager"
       name: "Robert Bennet"
       person_id: "93758"
@@ -282,6 +285,9 @@ people:
     - role: "advertising"
       name: "Russek Advertising"
       person_id: "96911"
+    - role: "Production Supervisor"
+      name: "Frank Marino"
+      person_id: "35723"
     - role: "Production Stage Manager"
       name: "Frank Marino"
       person_id: "35723"
@@ -291,6 +297,9 @@ people:
     - role: "Casting"
       name: "Rosalie Joseph"
       person_id: "95948"
+    - role: "Dialect Coach"
+      name: "KC Ligon"
+      person_id: "61670"
     - role: "Circle in the Square Company Manager"
       name: "Don Roe"
       person_id: "24090"
@@ -469,13 +478,16 @@ No music credits recorded.
 | Advertising | Russek Advertising |
 | Casting | Rosalie Joseph |
 | Circle in the Square Company Manager | Don Roe |
+| Dialect Coach | KC Ligon |
 | General Press Representative | Jeffrey Richards Associates |
 | Press Representative | Irene Gandy, Roger Bean |
 | Production Stage Manager | Frank Marino |
+| Production Supervisor | Frank Marino |
 | Stage Manager | Robert Bennet |
 | advertising | Russek Advertising |
 | casting | Rosalie Joseph |
 | company manager | Don Roe |
+| dialect coach | KC Ligon |
 | general press representative | Jeffrey Richards Associates |
 | production stage manager | Frank Marino |
 | stage manager | Robert Bennet |
@@ -489,11 +501,8 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Book Adaptor | Freyda Thomas |
-| Dialect Coach | KC Ligon |
 | Photographer | Gerry Goodstein |
-| Production Supervisor | Frank Marino |
 | Video Design | Ben Rubin |
-| dialect coach | KC Ligon |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

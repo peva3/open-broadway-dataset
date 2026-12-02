@@ -432,6 +432,9 @@ people:
     - role: "press representative"
       name: "David Roggensack"
       person_id: "22206"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
     - role: "production stage manager"
       name: "Randall Brooks"
       person_id: "91286"
@@ -673,6 +676,7 @@ No music credits recorded.
 | advertising | Ash  LeDonne |
 | company manager | William Conn |
 | press representative | David Roggensack |
+| production photographer | Martha Swope |
 | production stage manager | Randall Brooks |
 | stage manager | Rick Ralston |
 
@@ -685,7 +689,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Photographer | Martha Swope |
-| production photographer | Martha Swope |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

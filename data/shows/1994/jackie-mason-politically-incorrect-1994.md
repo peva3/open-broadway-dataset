@@ -87,6 +87,9 @@ people:
     - role: "production stage manager"
       name: "Don Myers"
       person_id: "24053"
+    - role: "technical supervisor"
+      name: "Harris Production Services"
+      person_id: "43656"
     - role: "general manager"
       name: "Joseph Harris"
       person_id: "59656"
@@ -99,6 +102,9 @@ people:
     - role: "Production Stage Manager"
       name: "Don Myers"
       person_id: "24053"
+    - role: "Technical Supervisor"
+      name: "Harris Production Services"
+      person_id: "43656"
     - role: "General Manager"
       name: "Joseph Harris"
       person_id: "59656"
@@ -544,11 +550,13 @@ No direction and choreography credits recorded.
 | General Manager | Joseph Harris |
 | Press Representative | Zarem Inc. |
 | Production Stage Manager | Don Myers |
+| Technical Supervisor | Harris Production Services |
 | advertising | Inc. Serino Coyne |
 | company manager | Beth Riedmann |
 | general manager | Joseph Harris |
 | press representative | Inc. Zarem |
 | production stage manager | Don Myers |
+| technical supervisor | Harris Production Services |
 
 ## Orchestra
 
@@ -560,8 +568,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Cover Art | Al Hirschfeld |
 | Production Design | Neil Peter Jampolis |
-| Technical Supervisor | Harris Production Services |
-| technical supervisor | Harris Production Services |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

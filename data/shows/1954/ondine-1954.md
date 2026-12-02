@@ -277,6 +277,10 @@ people:
       role: "lighting designer"
       name: "Jean Rosenthal"
       person_id: "53730"
+    - department: "design"
+      role: "Settings"
+      name: "Peter Larkin"
+      person_id: "89287"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -291,6 +295,9 @@ people:
     - role: "company manager"
       name: "Lawrence Farrell"
       person_id: "65290"
+    - role: "music contractor"
+      name: "Morris Stonzek"
+      person_id: "81885"
     - role: "associate press representative"
       name: "Reginald Denenholz"
       person_id: "92034"
@@ -306,6 +313,9 @@ people:
     - role: "press representative"
       name: "William Fields"
       person_id: "110608"
+    - role: "Music Contractor"
+      name: "Morris Stonzek"
+      person_id: "81885"
     - role: "Stage Manager"
       name: "William Chambers"
       person_id: "110378"
@@ -582,6 +592,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Settings | Peter Larkin |
 | lighting designer | Jean Rosenthal |
 
 ## Producing and Management
@@ -600,12 +611,14 @@ No guest appearances recorded.
 | Associate Press Representative | Reginald Denenholz |
 | Business Manager | Victor Samrock |
 | Company Manager | Lawrence Farrell |
+| Music Contractor | Morris Stonzek |
 | Press Representative | William Fields |
 | Stage Manager | William Chambers |
 | assistant stage manager | Robert Crawley |
 | associate press representative | Reginald Denenholz |
 | business manager | Victor Samrock |
 | company manager | Lawrence Farrell |
+| music contractor | Morris Stonzek |
 | press representative | William Fields |
 | stage manager | William Chambers |
 
@@ -620,10 +633,7 @@ No orchestra credits recorded.
 | Costumes | Richard Whorf |
 | Lighting | Jean Rosenthal |
 | Music | Virgil Thomson |
-| Music Contractor | Morris Stonzek |
 | Produced by arrangement with | Schuyler Watts |
-| Settings | Peter Larkin |
-| music contractor | Morris Stonzek |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

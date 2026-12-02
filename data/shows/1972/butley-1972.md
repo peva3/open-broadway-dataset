@@ -253,6 +253,9 @@ people:
     - role: "advertising"
       name: "Inc. Spotco"
       person_id: "97728"
+    - role: "dialect coach"
+      name: "Stephen Gabis"
+      person_id: "101270"
     - role: "press representative"
       name: "Tobi Louis"
       person_id: "105180"
@@ -506,6 +509,7 @@ No music credits recorded.
 | assistant general manager | John Johnson |
 | casting | Jack Bowdan |
 | company manager | Kim Sellon |
+| dialect coach | Stephen Gabis |
 | general press representative | Boneau  Bryan Brown |
 | marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press representative | Tobi Louis |
@@ -521,7 +525,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Original production directed | Harold Pinter |
 | Produced in association with | Michael Codron |
-| dialect coach | Stephen Gabis |
 
 ## Box Office
 

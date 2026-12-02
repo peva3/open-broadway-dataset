@@ -1098,15 +1098,36 @@ people:
     - role: "press representative"
       name: "Barlow Hartman Public Relations"
       person_id: "8447"
+    - role: "dance captain"
+      name: "Courtney Young"
+      person_id: "19917"
     - role: "stage manager"
       name: "Ira Mont"
       person_id: "48368"
     - role: "associate company manager"
       name: "Jackie Newman"
       person_id: "50824"
+    - role: "musical coordinator"
+      name: "John Miller"
+      person_id: "58164"
+    - role: "automated lighting programmer"
+      name: "Josh Weitzman"
+      person_id: "60331"
+    - role: "technical supervisor"
+      name: "Juniper Street Productions"
+      person_id: "61541"
     - role: "company manager"
       name: "Kathy Lowe"
       person_id: "62725"
+    - role: "assistant to william ivey long"
+      name: "Laura Oppenheimer"
+      person_id: "64987"
+    - role: "music preparation"
+      name: "Miller Music Services"
+      person_id: "79963"
+    - role: "production photographer"
+      name: "Norma Jean Roy"
+      person_id: "85305"
     - role: "general manager"
       name: "Richard Frankel Productions"
       person_id: "92732"
@@ -1116,18 +1137,33 @@ people:
     - role: "casting"
       name: "Tara Rubin Casting"
       person_id: "103089"
+    - role: "Music Preparation"
+      name: "Miller Music Services"
+      person_id: "79963"
     - role: "Production Stage Manager"
       name: "Steven Zweigbaum"
       person_id: "101734"
+    - role: "Automated Light Programmer"
+      name: "Josh Weitzman"
+      person_id: "60331"
     - role: "Stage Manager"
       name: "Ira Mont"
       person_id: "48368"
     - role: "Assistant Stage Manager"
       name: "Casey Aileen Rafter"
       person_id: "pbp-caseyaileenrafter"
+    - role: "Technical Supervisor"
+      name: "Juniper Street Productions"
+      person_id: "61541"
     - role: "Casting"
       name: "Johnson Liff Associates"
       person_id: "58990"
+    - role: "Dance Captain"
+      name: "Brad Musgrove"
+      person_id: "12579"
+    - role: "Dance Captain"
+      name: "Christina Marie Norrup"
+      person_id: "17868"
     - role: "General Manager"
       name: "Richard Frankel Productions"
       person_id: "92732"
@@ -1164,6 +1200,12 @@ people:
     - role: "Casting"
       name: "The TRC Company"
       person_id: "pbp-thetrccompany"
+    - role: "Dance Captain"
+      name: "Courtney Young"
+      person_id: "19917"
+    - role: "Dance Captain"
+      name: "Justin Greer"
+      person_id: "61569"
     - role: "Press Representative"
       name: "Rick Miramontez"
       person_id: "93343"
@@ -1230,6 +1272,10 @@ people:
       performer: "Phil Reno"
       person_id: "89615"
       chair: null
+    - instrument: "concert master"
+      performer: "Rick Dolan"
+      person_id: "93315"
+      chair: null
     - instrument: "string bass"
       performer: "Robert Renino"
       person_id: "94725"
@@ -1241,6 +1287,10 @@ people:
     - instrument: "Keyboard"
       performer: "Phil Reno"
       person_id: "89615"
+      chair: null
+    - instrument: "Concert Master"
+      performer: "Rick Dolan"
+      person_id: "93315"
       chair: null
     - instrument: "Bass Trombone"
       performer: "Chris Olness"
@@ -4162,23 +4212,34 @@ No guest appearances recorded.
 | Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Stage Manager | Alexis Shorter, Casey Aileen Rafter, Àra Marx |
 | Associate Company Manager | Jackie Newman |
+| Automated Light Programmer | Josh Weitzman |
 | Casting | Johnson Liff Associates, The TRC Company |
 | Company Manager | Kathy Lowe |
+| Dance Captain | Brad Musgrove, Christina Marie Norrup, Courtney Young, Justin Greer |
 | General Manager | Laura Green, Richard Frankel Productions |
 | General Press Representative | Barlow Hartman |
+| Music Preparation | Miller Music Services |
 | Press Associate | Bill Coyle, Joe Perrotta |
 | Press Representative | Barlow Hartman Public Relations, Bill Coyle, John Barlow, Michael Hartman, Rick Miramontez |
 | Production Stage Manager | Steven Zweigbaum |
 | Promotions/Marketing | TMG - The Marketing Group, The Marketing Group |
 | Stage Manager | Ira Mont |
+| Technical Supervisor | Juniper Street Productions |
 | advertising | Inc. Serino Coyne |
 | assistant stage manager | Alexis Shorter |
+| assistant to william ivey long | Laura Oppenheimer |
 | associate company manager | Jackie Newman |
+| automated lighting programmer | Josh Weitzman |
 | casting | Tara Rubin Casting |
 | company manager | Kathy Lowe |
+| dance captain | Courtney Young |
 | general manager | Richard Frankel Productions |
+| music preparation | Miller Music Services |
+| musical coordinator | John Miller |
 | press representative | Barlow Hartman Public Relations |
+| production photographer | Norma Jean Roy |
 | stage manager | Ira Mont |
+| technical supervisor | Juniper Street Productions |
 
 ## Orchestra
 
@@ -4186,6 +4247,7 @@ No guest appearances recorded.
 | --- | --- |
 | Bass Trombone | Chris Olness |
 | Cello | Laura Bontrager, Leo Grinhauz |
+| Concert Master | Rick Dolan |
 | Drums | Cubby O'Brien, Larry Lelli |
 | French Horn | Jill Williamson, Nancy Billmann |
 | Harp | Anna Reinersman |
@@ -4199,6 +4261,7 @@ No guest appearances recorded.
 | Woodwinds | Alva Hunt, Christine MacDonnell, Frank Santagata, Jay Hassler, Steven J Greenfield, Vincent DellaRocca |
 | bass trombone | Chris Olness |
 | cello | Leo Grinhauz |
+| concert master | Rick Dolan |
 | drums | Cubby O'Brien |
 | french horn | Jill Williamson |
 | harp | Anna Reinersman |
@@ -4216,30 +4279,17 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Music Coordinator | Todd Cutrona |
-| Automated Light Programmer | Josh Weitzman |
 | Book | Mel Brooks, Thomas Meehan |
 | By Special Arrangement with | STUDIOCANAL |
-| Concert Master | Rick Dolan |
-| Dance Captain | Brad Musgrove, Christina Marie Norrup, Courtney Young, Justin Greer |
 | Head Property Master | Laura Koch |
 | Lyrics | Mel Brooks |
 | Music | Mel Brooks |
 | Music Coordinator | John Miller |
-| Music Preparation | Miller Music Services |
 | Musical Arrangements | Glen Kelly |
 | Photographer | Norma Jean Roy, Paul Kolnik |
 | Produced in Association with | Douglas L. Meyer, James D Stern |
 | Rehearsal Drummer | Cubby O'Brien |
 | Synthesizer Programming | Brett Alan Sommer, Music Arts Technologies |
-| Technical Supervisor | Juniper Street Productions |
-| assistant to william ivey long | Laura Oppenheimer |
-| automated lighting programmer | Josh Weitzman |
-| concert master | Rick Dolan |
-| dance captain | Courtney Young |
-| music preparation | Miller Music Services |
-| musical coordinator | John Miller |
-| production photographer | Norma Jean Roy |
-| technical supervisor | Juniper Street Productions |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

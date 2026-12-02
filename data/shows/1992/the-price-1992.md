@@ -203,6 +203,9 @@ people:
     - role: "roundabout general manager"
       name: "Ellen Richard"
       person_id: "29995"
+    - role: "production supervisor"
+      name: "Jay Adler"
+      person_id: "53230"
     - role: "assistant stage manager"
       name: "Kathy J Faul"
       person_id: "62721"
@@ -215,12 +218,21 @@ people:
     - role: "advertising"
       name: "Renée Mandis"
       person_id: "92271"
+    - role: "technical supervisor"
+      name: "Sam Gossard"
+      person_id: "98090"
+    - role: "Production Supervisor"
+      name: "Jay Adler"
+      person_id: "53230"
     - role: "Production Stage Manager"
       name: "Matthew T Mundinger"
       person_id: "76783"
     - role: "Assistant Stage Manager"
       name: "Kathy J Faul"
       person_id: "62721"
+    - role: "Technical Supervisor"
+      name: "Sam Gossard"
+      person_id: "98090"
     - role: "Casting"
       name: "McCorkleCole Casting"
       person_id: "77910"
@@ -490,12 +502,16 @@ No music credits recorded.
 | Assistant Stage Manager | Kathy J Faul |
 | Casting | McCorkleCole Casting |
 | Production Stage Manager | Matthew T Mundinger |
+| Production Supervisor | Jay Adler |
 | Roundabout General Manager | Ellen Richard |
+| Technical Supervisor | Sam Gossard |
 | advertising | Renée Mandis |
 | assistant stage manager | Kathy J Faul |
 | casting | McCorkleCole Casting |
 | production stage manager | Matthew T Mundinger |
+| production supervisor | Jay Adler |
 | roundabout general manager | Ellen Richard |
+| technical supervisor | Sam Gossard |
 
 ## Orchestra
 
@@ -505,12 +521,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Production Supervisor | Jay Adler |
 | Roundabout Artistic Associate | Gloria Muzio |
-| Technical Supervisor | Sam Gossard |
-| production supervisor | Jay Adler |
 | roundabout artistic associate | Gloria Muzio |
-| technical supervisor | Sam Gossard |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

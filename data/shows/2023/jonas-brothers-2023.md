@@ -94,6 +94,9 @@ people:
     - role: "Wardrobe"
       name: "Katrina Doy"
       person_id: "pbp-katrinadoy"
+    - role: "Production Coordinator"
+      name: "Phoebe Baldwin"
+      person_id: "pbp-phoebebaldwin"
     - role: "Production Manager"
       name: "Justin “Boot” DeMeulenaere"
       person_id: "pbp-justinbootdemeulenaere"
@@ -264,6 +267,7 @@ No producing and management credits recorded.
 | Role | Person |
 | --- | --- |
 | Company Manager | Mary Duffe |
+| Production Coordinator | Phoebe Baldwin |
 | Production Manager | Justin “Boot” DeMeulenaere |
 | Publicity | Rogers &amp; Cowan PMK |
 | Wardrobe | Katrina Doy |
@@ -285,7 +289,6 @@ No producing and management credits recorded.
 | Keys | Michael Wooten |
 | Management | Philymack |
 | Photographer | Cole Gentry, Cynthia Parkhurst |
-| Production Coordinator | Phoebe Baldwin |
 | Social | Teammate |
 | Tour Manager | Joe Skarzynski |
 

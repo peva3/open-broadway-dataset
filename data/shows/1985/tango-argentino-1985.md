@@ -173,6 +173,10 @@ people:
       role: "Musical Director"
       name: "Osvaldo Berlingieri"
       person_id: "pbp-osvaldoberlingieri"
+    - department: "writing"
+      role: "conceiver"
+      name: "Claudio Segovia"
+      person_id: "18880"
     - department: "direction"
       role: "director"
       name: "Claudio Segovia"
@@ -246,6 +250,9 @@ people:
       person_id: "24288"
   crew:
     - role: "general manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "production photographer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
     - role: "company manager"
@@ -712,6 +719,7 @@ No guest appearances recorded.
 | company manager | Daniel Kearns |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press representative | Marilynn LeVine |
+| production photographer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | stage manager | Otto von Breuning |
 
 ## Orchestra
@@ -736,9 +744,7 @@ No guest appearances recorded.
 | Bandoneón | José Libertella, Lisandro Adrover, Luis Stazo |
 | Conception | Claudio Segovia, Hector Orezzoli |
 | Photographer | Marion-Valentine |
-| conceiver | Claudio Segovia |
 | lighting (supervision) | Eugene Lowery |
-| production photographer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner / operator | The Nederlander Organization |
 
 ## Box Office

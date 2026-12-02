@@ -260,12 +260,21 @@ people:
     - role: "production stage manager"
       name: "Steven Beckler"
       person_id: "101619"
+    - role: "technical supervisor"
+      name: "Inc. Theatrical Services"
+      person_id: "104001"
+    - role: "Production Supervisor"
+      name: "Steven Beckler"
+      person_id: "101619"
     - role: "Production Stage Manager"
       name: "Steven Beckler"
       person_id: "101619"
     - role: "Stage Manager"
       name: "Fredric H Orner"
       person_id: "37120"
+    - role: "Technical Supervisor"
+      name: "Theatrical Services, Inc."
+      person_id: "pbp-theatricalservicesinc"
     - role: "Casting"
       name: "Stuart Howard"
       person_id: "101838"
@@ -686,13 +695,16 @@ No music credits recorded.
 | General Manager | Leonard Soloway |
 | Press Representative | Bill Evans &amp; Associates |
 | Production Stage Manager | Steven Beckler |
+| Production Supervisor | Steven Beckler |
 | Stage Manager | Frank Marino, Fredric H Orner |
+| Technical Supervisor | Theatrical Services, Inc. |
 | advertising | Inc. Serino Coyne |
 | casting | Amy Schecter |
 | company manager | Sammy Ledbetter |
 | press representative | Bill Evans +Associates |
 | production stage manager | Steven Beckler |
 | stage manager | Fredric H Orner |
+| technical supervisor | Inc. Theatrical Services |
 
 ## Orchestra
 
@@ -703,9 +715,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Originally Performed at | Duke University |
-| Production Supervisor | Steven Beckler |
-| Technical Supervisor | Theatrical Services, Inc. |
-| technical supervisor | Inc. Theatrical Services |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

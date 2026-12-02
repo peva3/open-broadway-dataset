@@ -363,6 +363,9 @@ people:
     - role: "advertising"
       name: "Fred Golden"
       person_id: "36413"
+    - role: "assistant to mr. merrick"
+      name: "Helen Nickerson"
+      person_id: "45489"
     - role: "general manager"
       name: "Jack Schlissel"
       person_id: "50635"
@@ -372,6 +375,12 @@ people:
     - role: "stage manager"
       name: "Jeff Chambers"
       person_id: "54153"
+    - role: "assistant to mr. schlissel"
+      name: "Joel Thurm"
+      person_id: "56624"
+    - role: "assistant to mr. aronstein"
+      name: "Lawrence Metzler"
+      person_id: "65355"
     - role: "general press representative"
       name: "Lee Solters"
       person_id: "65735"
@@ -381,6 +390,9 @@ people:
     - role: "assistant stage manager"
       name: "Michael Nouri"
       person_id: "79017"
+    - role: "assistant to mr. adler"
+      name: "Ray Iagnocco"
+      person_id: "91545"
     - role: "company manager"
       name: "Richard Highley"
       person_id: "92819"
@@ -664,6 +676,10 @@ No music credits recorded.
 | Stage Manager | Jeff Chambers, Jim Stevenson |
 | advertising | Fred Golden |
 | assistant stage manager | Michael Nouri |
+| assistant to mr. adler | Ray Iagnocco |
+| assistant to mr. aronstein | Lawrence Metzler |
+| assistant to mr. merrick | Helen Nickerson |
+| assistant to mr. schlissel | Joel Thurm |
 | casting | Alan Shayne Associates |
 | company manager | Richard Highley |
 | general manager | Jack Schlissel |
@@ -682,10 +698,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Adapted by | Jay Presson Allen |
 | Produced in association with | Beresford Productions, Ltd. |
-| assistant to mr. adler | Ray Iagnocco |
-| assistant to mr. aronstein | Lawrence Metzler |
-| assistant to mr. merrick | Helen Nickerson |
-| assistant to mr. schlissel | Joel Thurm |
 | theatre owner | Bankers Trust Company |
 
 ## Box Office

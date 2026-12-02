@@ -289,6 +289,12 @@ people:
     - role: "general manager"
       name: "David Hedges"
       person_id: "21831"
+    - role: "production associate"
+      name: "Doris Blum"
+      person_id: "24626"
+    - role: "production photographer"
+      name: "Inge Morath"
+      person_id: "48282"
     - role: "advertising"
       name: "Lawrence Weiner And Associates"
       person_id: "65401"
@@ -304,6 +310,12 @@ people:
     - role: "production stage manager"
       name: "Thomas A Kelly"
       person_id: "104325"
+    - role: "sound consultant"
+      name: "Tom Morse"
+      person_id: "105525"
+    - role: "Sound Consultant"
+      name: "Thomas Morse"
+      person_id: "104668"
     - role: "Production Stage Manager"
       name: "Thomas A Kelly"
       person_id: "104325"
@@ -622,6 +634,7 @@ No guest appearances recorded.
 | General Manager | David Hedges |
 | General Press Representative | Patricia Krawitz |
 | Production Stage Manager | Thomas A Kelly |
+| Sound Consultant | Thomas Morse |
 | Stage Manager | Charles Kindl, Patricia Fay |
 | advertising | Lawrence Weiner And Associates |
 | assistant company manager | Bruce Klinger |
@@ -629,7 +642,10 @@ No guest appearances recorded.
 | casting | Terry Fay |
 | general manager | David Hedges |
 | general press representative | Patricia Krawitz |
+| production associate | Doris Blum |
+| production photographer | Inge Morath |
 | production stage manager | Thomas A Kelly |
+| sound consultant | Tom Morse |
 | stage manager | Charles Kindl |
 
 ## Orchestra
@@ -641,10 +657,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Photographer | Inge Morath |
-| Sound Consultant | Thomas Morse |
-| production associate | Doris Blum |
-| production photographer | Inge Morath |
-| sound consultant | Tom Morse |
 
 ## Box Office
 

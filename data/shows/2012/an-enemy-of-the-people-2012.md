@@ -204,6 +204,10 @@ people:
       name: "Rebecca Lenkiewicz"
       person_id: "91880"
     - department: "writing"
+      role: "Production Dramaturg"
+      name: "Mark Bly"
+      person_id: "74588"
+    - department: "writing"
       role: "Writer"
       name: "Henrik Ibsen"
       person_id: "45979"
@@ -433,6 +437,9 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "MTC Associate General Manager"
       name: "Lindsey Brooks Sag"
       person_id: "ibdbp-lindseybrookssag"
@@ -710,6 +717,7 @@ No guest appearances recorded.
 | Press Associate | Christine Olver |
 | Press Representative | Aaron Meier, Boneau  Bryan Brown, Chris Boneau, Christine Olver, Emily Meagher |
 | Production Manager | Joshua Helman |
+| Production Photographer | Joan Marcus |
 | Production Stage Manager | Winnie Y Lok |
 | Stage Manager | Carlos Maisonet |
 | production stage manager | Winnie Y Lok |
@@ -724,8 +732,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Literal Translation | Charlotte Barslund |
-| Production Dramaturg | Mark Bly |
-| Production Photographer | Joan Marcus |
 | Production support provided by | Alfred P. Sloan Foundation |
 | This version was commissioned and first produced by | Arcola Theatre |
 | adaptor | Rebecca Lenkiewicz |

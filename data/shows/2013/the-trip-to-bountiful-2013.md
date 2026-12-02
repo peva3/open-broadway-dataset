@@ -448,15 +448,24 @@ people:
     - role: "general manager"
       name: "Peter Bogyo"
       person_id: "89032"
+    - role: "Production Coordinator"
+      name: "Patrick Mediate"
+      person_id: "pbp-patrickmediate"
     - role: "Production Stage Manager"
       name: "Robert Bennett"
       person_id: "93759"
     - role: "Stage Manager"
       name: "Diane DiVita"
       person_id: "23367"
+    - role: "Technical Supervisor"
+      name: "Hudson Theatrical Associates"
+      person_id: "47629"
     - role: "Casting"
       name: "Caparelliotis Casting"
       person_id: "14156"
+    - role: "Voice Coach"
+      name: "Kate Wilson"
+      person_id: "62142"
     - role: "General Manager"
       name: "Peter Bogyo"
       person_id: "89032"
@@ -478,6 +487,9 @@ people:
     - role: "Advertising and Marketing"
       name: "AKA"
       person_id: "pbp-aka"
+    - role: "Special Promotions"
+      name: "Jeffrey Solis"
+      person_id: "54353"
     - role: "Stage Manager"
       name: "Jereme Kyle Lewis"
       person_id: "pbp-jeremekylelewis"
@@ -844,7 +856,7 @@ awards:
     result: "nominated"
     recipient: "Vanessa Williams"
     recipient_type: "person"
-    person_id: "106718"
+    person_id: "106717"
     productions:
       - "The Trip to Bountiful"
     production_ids:
@@ -1043,8 +1055,12 @@ No guest appearances recorded.
 | General Manager | Peter Bogyo |
 | General Press Representative | The Hartman Group |
 | Press Representative | Frances White, Michael Hartman, Tom D'Ambrosio |
+| Production Coordinator | Patrick Mediate |
 | Production Stage Manager | Robert Bennett |
+| Special Promotions | Jeffrey Solis |
 | Stage Manager | Diane DiVita, Jereme Kyle Lewis |
+| Technical Supervisor | Hudson Theatrical Associates |
+| Voice Coach | Kate Wilson |
 | general manager | Peter Bogyo |
 
 ## Orchestra
@@ -1063,12 +1079,8 @@ No guest appearances recorded.
 | --- | --- |
 | Digital | AKA |
 | Produced in Association with | Andrea M. Price, Charles Salameno, Howard &amp; Janet Kagan, Joe Sirola, Patricia R. Klausner, Ray Gaspard, Reginald M. Browne, Sharon A. Carr, Willette Murphy Klausner |
-| Production Coordinator | Patrick Mediate |
 | Production Photography | Joan Marcus |
-| Special Promotions | Jeffrey Solis |
-| Technical Supervisor | Hudson Theatrical Associates |
 | Vocals | Aisha de+Haas |
-| Voice Coach | Kate Wilson |
 
 ## Box Office
 

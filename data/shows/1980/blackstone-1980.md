@@ -275,6 +275,12 @@ people:
     - role: "company manager"
       name: "Hans Hortig"
       person_id: "43107"
+    - role: "production supervisor"
+      name: "Jackie Schrock"
+      person_id: "50832"
+    - role: "production photographer"
+      name: "Ken Howard"
+      person_id: "63167"
     - role: "production stage manager"
       name: "Sam Clester"
       person_id: "98058"
@@ -284,6 +290,9 @@ people:
     - role: "general manager"
       name: "Inc. Theatre Now"
       person_id: "103987"
+    - role: "Production Supervisor"
+      name: "Jackie Schrock"
+      person_id: "50832"
     - role: "Production Stage Manager"
       name: "Sam Clester"
       person_id: "98058"
@@ -507,12 +516,15 @@ No guest appearances recorded.
 | General Manager | Theatre Now, Inc. |
 | General Press Representative | Alpert  LeVine |
 | Production Stage Manager | Sam Clester |
+| Production Supervisor | Jackie Schrock |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Stephen Nimmer |
 | company manager | Hans Hortig |
 | general manager | Inc. Theatre Now |
 | general press representative | Alpert  LeVine |
+| production photographer | Ken Howard |
 | production stage manager | Sam Clester |
+| production supervisor | Jackie Schrock |
 
 ## Orchestra
 
@@ -529,10 +541,7 @@ No orchestra credits recorded.
 | Magic Direction | Charles Reynolds |
 | Manager | Hans Hortig |
 | Photographer | Ken Howard |
-| Production Supervisor | Jackie Schrock |
 | magic (direction) | Charles Reynolds |
-| production photographer | Ken Howard |
-| production supervisor | Jackie Schrock |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

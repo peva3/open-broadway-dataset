@@ -204,6 +204,10 @@ people:
       role: "source material (based on material)"
       name: "Ann Corio"
       person_id: "5227"
+    - department: "writing"
+      role: "conceiver"
+      name: "Joe Dimona"
+      person_id: "56293"
     - department: "direction"
       role: "director"
       name: "Ann Corio"
@@ -479,7 +483,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | A Musical Satire Based on Recollections of | Ann Corio |
-| conceiver | Joe Dimona |
 | theatre owner / operator | Orator Theatre Productions |
 
 ## Box Office

@@ -181,6 +181,9 @@ people:
     - role: "company manager"
       name: "Joseph M Grossman"
       person_id: "59792"
+    - role: "assistant to mr. fox"
+      name: "Margery Quitzau"
+      person_id: "72793"
     - role: "general manager"
       name: "Phil Adler"
       person_id: "89545"
@@ -384,6 +387,7 @@ No music credits recorded.
 | Press Representative | Frank Goodman, Richard Maney |
 | Stage Manager | Harry Davis, John Cornell |
 | assistant stage manager | Frances Robinson |
+| assistant to mr. fox | Margery Quitzau |
 | company manager | Joseph M Grossman |
 | general manager | Phil Adler |
 | press assistant | Seymour Krawitz |
@@ -400,7 +404,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Painting of "The Reclining Figure" | Tully Filmus |
 | Produced In Association With | Peter Cusick |
-| assistant to mr. fox | Margery Quitzau |
 
 ## Box Office
 

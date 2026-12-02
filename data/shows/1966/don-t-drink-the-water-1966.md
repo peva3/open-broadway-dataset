@@ -383,6 +383,9 @@ people:
     - role: "advertising"
       name: "Fred Golden"
       person_id: "36413"
+    - role: "assistant to mr. merrick"
+      name: "Helen Nickerson"
+      person_id: "45489"
     - role: "press representative"
       name: "Jay Russell"
       person_id: "53347"
@@ -392,9 +395,15 @@ people:
     - role: "general press representative"
       name: "Lee Solters"
       person_id: "65735"
+    - role: "assistant to mr. mielziner"
+      name: "Leor C Warner"
+      person_id: "66574"
     - role: "company manager"
       name: "Richard Osorio"
       person_id: "93028"
+    - role: "assistant to mr. schlissel"
+      name: "Robert Greenwald"
+      person_id: "94174"
     - role: "Production Manager"
       name: "Ross Bowman"
       person_id: "96385"
@@ -647,6 +656,9 @@ No music credits recorded.
 | Production Manager | Jim Stevenson, Ross Bowman |
 | Stage Manager | Jim Stevenson, John Hallow |
 | advertising | Fred Golden |
+| assistant to mr. merrick | Helen Nickerson |
+| assistant to mr. mielziner | Leor C Warner |
+| assistant to mr. schlissel | Robert Greenwald |
 | company manager | Richard Osorio |
 | general press representative | Lee Solters |
 | press representative | Jay Russell |
@@ -661,9 +673,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced in association with | Charles Joffe, Jack Rollins |
-| assistant to mr. merrick | Helen Nickerson |
-| assistant to mr. mielziner | Leor C Warner |
-| assistant to mr. schlissel | Robert Greenwald |
 | staff associate | Sylvia Schwartz |
 | theatre owner / operator | The Shubert Organization |
 

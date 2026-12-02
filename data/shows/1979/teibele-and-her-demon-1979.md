@@ -234,6 +234,12 @@ people:
     - role: "advertising"
       name: "Ash  LeDonne"
       person_id: "7455"
+    - role: "musical coordinator"
+      name: "Earl Shendell"
+      person_id: "26438"
+    - role: "production supervisor"
+      name: "Fritz Holt"
+      person_id: "37199"
     - role: "associate general manager"
       name: "Gary Gunas"
       person_id: "37708"
@@ -249,6 +255,15 @@ people:
     - role: "general press representative"
       name: "Seymour Krawitz"
       person_id: "99379"
+    - role: "production photographer"
+      name: "Sy Friedman"
+      person_id: "102445"
+    - role: "Musical Coordinator"
+      name: "Earl Shendell"
+      person_id: "26438"
+    - role: "Production Supervisor"
+      name: "Fritz Holt"
+      person_id: "37199"
     - role: "Assistant Stage Manager"
       name: "Mimi Turque"
       person_id: "80197"
@@ -517,14 +532,19 @@ No guest appearances recorded.
 | Casting | Peter Cereghetti |
 | General Manager | Marvin A. Krauss Associates, Marvin A. Krauss Associates, Inc. |
 | General Press Representative | Patricia Krawitz, Patricia McLean Krawitz, Seymour Krawitz |
+| Musical Coordinator | Earl Shendell |
 | Press Assistant | Scott Mauro |
+| Production Supervisor | Fritz Holt |
 | advertising | Ash  LeDonne |
 | assistant stage manager | Mimi Turque |
 | associate general manager | Gary Gunas |
 | casting | Peter Cereghetti |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Seymour Krawitz |
+| musical coordinator | Earl Shendell |
 | press assistant | Scott Mauro |
+| production photographer | Sy Friedman |
+| production supervisor | Fritz Holt |
 
 ## Orchestra
 
@@ -534,14 +554,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Musical Coordinator | Earl Shendell |
 | Originally Produced by | Guthrie Theater |
 | Photographer | Sy Friedman |
-| Production Supervisor | Fritz Holt |
 | Writen | Isaac Bashevis Singer |
-| musical coordinator | Earl Shendell |
-| production photographer | Sy Friedman |
-| production supervisor | Fritz Holt |
 | theatre owner / operator | The Messrs Nederlander |
 
 ## Box Office

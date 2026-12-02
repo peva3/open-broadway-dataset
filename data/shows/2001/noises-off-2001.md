@@ -437,18 +437,33 @@ people:
     - role: "casting"
       name: "Jim Carnahan"
       person_id: "55454"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
+    - role: "production assistant"
+      name: "Kelly McGrath"
+      person_id: "63099"
     - role: "advertising"
       name: "Inc. Spotco"
       person_id: "97728"
+    - role: "technical supervisor"
+      name: "Unitech"
+      person_id: "106378"
     - role: "Production Stage Manager"
       name: "David O'Brien"
       person_id: "22110"
     - role: "Stage Manager"
       name: "Allison Sommers"
       person_id: "3884"
+    - role: "Technical Supervisor"
+      name: "Unitech II, Corp"
+      person_id: "pbp-unitechiicorp"
     - role: "Casting"
       name: "Jim Carnahan"
       person_id: "55454"
+    - role: "Production Assistant"
+      name: "Lisa Gilbar"
+      person_id: "67986"
     - role: "General Manager"
       name: "101 Productions, Ltd."
       person_id: "pbp-101productionsltd"
@@ -1085,8 +1100,10 @@ No music credits recorded.
 | General Press Representative | Barlow Hartman |
 | Marketing | TMG - The Marketing Group |
 | Press Representative | Barlow Hartman Public Relations, John Barlow, Michael Hartman, Wayne Wolfe |
+| Production Assistant | Lisa Gilbar |
 | Production Stage Manager | David O'Brien |
 | Stage Manager | Allison Sommers |
+| Technical Supervisor | Unitech II, Corp |
 | advertising | Inc. Spotco |
 | associate general manager | David Auster |
 | casting | Jim Carnahan |
@@ -1094,8 +1111,11 @@ No music credits recorded.
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press representative | Barlow Hartman Public Relations |
+| production assistant | Kelly McGrath |
+| production photographer | Joan Marcus |
 | production stage manager | David O'Brien |
 | stage manager | Allison Sommers |
+| technical supervisor | Unitech |
 
 ## Orchestra
 
@@ -1107,12 +1127,7 @@ No orchestra credits recorded.
 | --- | --- |
 | Dialectician | Elizabeth Smith |
 | Photographer | Joan Marcus |
-| Production Assistant | Lisa Gilbar |
-| Technical Supervisor | Unitech II, Corp |
 | dialectician | Elizabeth Smith |
-| production assistant | Kelly McGrath |
-| production photographer | Joan Marcus |
-| technical supervisor | Unitech |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

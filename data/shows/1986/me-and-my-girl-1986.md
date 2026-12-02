@@ -1013,21 +1013,39 @@ people:
       name: "Robert Neal Marshall"
       person_id: "ibdbp-robertnealmarshall"
   crew:
+    - role: "music preparation"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "synthesizer programmer"
+      name: "Andrew Barrett"
+      person_id: "4643"
     - role: "stage manager"
       name: "Arturo E Porazzi"
       person_id: "7435"
+    - role: "assistant to miss curtis"
+      name: "Bushy Westfallen"
+      person_id: "13594"
     - role: "general press representative"
       name: "C George Willard"
       person_id: "13742"
     - role: "assistant stage manager"
       name: "Cheryl Mintz"
       person_id: "17509"
+    - role: "assistant to mr. johns"
+      name: "Durfee"
+      person_id: "25901"
+    - role: "dialect coach"
+      name: "Elizabeth Smith"
+      person_id: "29754"
     - role: "casting"
       name: "Johnson Liff  Zerman"
       person_id: "58989"
     - role: "advertising"
       name: "Lawrence Weiner And Associates"
       person_id: "65401"
+    - role: "music preparation supervisor"
+      name: "Mathilde Pincus"
+      person_id: "76532"
     - role: "general manager"
       name: "Ralph Roseman"
       person_id: "91170"
@@ -1040,6 +1058,15 @@ people:
     - role: "production stage manager"
       name: "Steven Zweigbaum"
       person_id: "101734"
+    - role: "dance captain"
+      name: "Tony Parise"
+      person_id: "105946"
+    - role: "Synthesizer Programmer"
+      name: "Andrew Barrett"
+      person_id: "4643"
+    - role: "Music Preparation"
+      name: "Chelsea Music Services, Inc."
+      person_id: "pbp-chelseamusicservicesinc"
     - role: "Production Stage Manager"
       name: "Steven Zweigbaum"
       person_id: "101734"
@@ -1055,6 +1082,12 @@ people:
     - role: "Casting"
       name: "Johnson Liff Associates"
       person_id: "58990"
+    - role: "Dance Captain"
+      name: "Tony Parise"
+      person_id: "105946"
+    - role: "Dialect Coach"
+      name: "Elizabeth Smith"
+      person_id: "29754"
     - role: "General Manager"
       name: "Ralph Roseman"
       person_id: "91170"
@@ -3004,20 +3037,31 @@ No guest appearances recorded.
 | Assistant Stage Manager | Cheryl Mintz, John J Bonanni, Tracy Crum |
 | Casting | Howard Feuer, Johnson Liff  Zerman, Johnson Liff Associates |
 | Company Manager | Robb Lady |
+| Dance Captain | Tony Parise |
+| Dialect Coach | Elizabeth Smith |
 | General Manager | Ralph Roseman |
 | General Press Representative | Ben Morse, C George Willard, Diane Judge, Irene Gandy, Jeffrey Richards, Jeffrey Richards Associates, Ken Mandlebaum, Marie-Louise Silva, Susan Chicoine, Susan E. Lee, Susan Lee |
+| Music Preparation | Chelsea Music Services, Inc. |
 | Press Assistant | Jillana Devine, Roger Lane |
 | Production Stage Manager | Steven Zweigbaum |
 | Stage Manager | Arturo E Porazzi |
+| Synthesizer Programmer | Andrew Barrett |
 | advertising | Lawrence Weiner And Associates |
 | assistant stage manager | Cheryl Mintz |
+| assistant to miss curtis | Bushy Westfallen |
+| assistant to mr. johns | Durfee |
 | casting | Johnson Liff  Zerman |
 | company manager | Robb Lady |
+| dance captain | Tony Parise |
+| dialect coach | Elizabeth Smith |
 | general manager | Ralph Roseman |
 | general press representative | C George Willard |
+| music preparation | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| music preparation supervisor | Mathilde Pincus |
 | press assistant | Roger Lane |
 | production stage manager | Steven Zweigbaum |
 | stage manager | Arturo E Porazzi |
+| synthesizer programmer | Andrew Barrett |
 
 ## Orchestra
 
@@ -3032,21 +3076,10 @@ No guest appearances recorded.
 | Book | Douglas Furber, L Arthur Rose |
 | Contributions to the revisions | Mike Ockrent |
 | Dance Arrangements | Chris Walker |
-| Dance Captain | Tony Parise |
-| Dialect Coach | Elizabeth Smith |
 | Lyrics | Douglas Furber, L Arthur Rose |
 | Music | Noel Gay |
-| Music Preparation | Chelsea Music Services, Inc. |
 | Revised Book | Stephen Fry |
-| Synthesizer Programmer | Andrew Barrett |
-| assistant to miss curtis | Bushy Westfallen |
-| assistant to mr. johns | Durfee |
 | book revisions | Stephen Fry |
-| dance captain | Tony Parise |
-| dialect coach | Elizabeth Smith |
-| music preparation | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| music preparation supervisor | Mathilde Pincus |
-| synthesizer programmer | Andrew Barrett |
 | theatre owner / operator | Harry J Nederlander |
 | theatre owner / operator (in association with) | Jesse Philips |
 

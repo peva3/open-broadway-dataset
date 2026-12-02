@@ -788,6 +788,9 @@ people:
     - role: "advertising"
       name: "Grey Entertainment & Media"
       person_id: "42110"
+    - role: "musical coordinator"
+      name: "John Miller"
+      person_id: "58164"
     - role: "marketing consultant"
       name: "Margery Singer"
       person_id: "72795"
@@ -806,6 +809,9 @@ people:
     - role: "casting"
       name: "Wendy Ettinger"
       person_id: "109691"
+    - role: "Musical Coordinator"
+      name: "John Miller"
+      person_id: "58164"
     - role: "Production Manager"
       name: "Peter Fulbright"
       person_id: "89162"
@@ -855,6 +861,10 @@ people:
       name: "Doug Johnson"
       person_id: "25588"
   orchestra:
+    - instrument: "concert master"
+      performer: "Dale Stuckenbruck"
+      person_id: "20546"
+      chair: null
     - instrument: "percussion"
       performer: "James Saporito"
       person_id: "52129"
@@ -902,6 +912,10 @@ people:
     - instrument: "Keyboard"
       performer: "Jeanine Tesori"
       person_id: "53921"
+      chair: null
+    - instrument: "Concert Master"
+      performer: "Dale Stuckenbruck"
+      person_id: "20546"
       chair: null
     - instrument: "Bass"
       performer: "Jeffrey Carney"
@@ -2193,6 +2207,7 @@ No guest appearances recorded.
 | Company Manager | Sandra Carlson, Sandy Carlson |
 | General Manager | David, Strong, Warner, Inc. |
 | Marketing Consultant | Margery Singer |
+| Musical Coordinator | John Miller |
 | Press Representative | Adrian Bryan Brown |
 | Production Manager | Peter Fulbright |
 | Production Stage Manager | Perry Cline |
@@ -2202,6 +2217,7 @@ No guest appearances recorded.
 | company manager | Sandy Carlson |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | marketing consultant | Margery Singer |
+| musical coordinator | John Miller |
 | press representative | Adrian Bryan Brown |
 | production manager | Peter Fulbright |
 | production stage manager | Perry Cline |
@@ -2213,6 +2229,7 @@ No guest appearances recorded.
 | --- | --- |
 | Bass | Jeffrey Carney |
 | Cello | Maria Kitsopoulous, Mark Shuman |
+| Concert Master | Dale Stuckenbruck |
 | French Horn | Kaitilin Mahoney, Kate Dennis, Katharine Dennis, Leise Anschuetz Paer |
 | Guitar | Kevin Kuhn |
 | Harp | Susan Jolles |
@@ -2225,6 +2242,7 @@ No guest appearances recorded.
 | Woodwinds | Andrew Sterman, Don McGeen, Keith Underwood, Vicki Bodner |
 | bass | Jeffrey Carney |
 | cello | Mark Shuman |
+| concert master | Dale Stuckenbruck |
 | french horn | Leise Anschuetz Paer |
 | guitar | Kevin Kuhn |
 | harp | Susan Jolles |
@@ -2241,15 +2259,11 @@ No guest appearances recorded.
 | --- | --- |
 | Based on the novel | Frances Hodgson Burnett |
 | Book | Marsha Norman |
-| Concert Master | Dale Stuckenbruck |
 | Dance Arrangements | Jeanine Tesori |
 | Hammered Dulcimer | Steve Schneider |
 | Lyrics | Marsha Norman |
 | Music | Lucy Simon |
-| Musical Coordinator | John Miller |
 | Rehearsal Pianist | John Boswell, Paul Ford |
-| concert master | Dale Stuckenbruck |
-| musical coordinator | John Miller |
 | rehearsal pianist | Paul Ford |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

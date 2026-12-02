@@ -1019,6 +1019,10 @@ people:
       name: "Mark C. Mitchell"
       person_id: "ibdbp-markcmitchell"
     - department: "writing"
+      role: "additional material"
+      name: "James Fenton"
+      person_id: "51507"
+    - department: "writing"
       role: "bookwriter (original french text)"
       name: "Jean Marc Natel"
       person_id: "53834"
@@ -1026,6 +1030,10 @@ people:
       role: "source material (based on novel)"
       name: "Victor Hugo"
       person_id: "107179"
+    - department: "writing"
+      role: "Additional Material"
+      name: "James Fenton"
+      person_id: "51507"
     - department: "writing"
       role: "Adaptation"
       name: "Trevor Nunn"
@@ -1230,6 +1238,9 @@ people:
     - role: "general manager"
       name: "Foresight Theatrical"
       person_id: "34423"
+    - role: "Musical Coordinator"
+      name: "John Miller"
+      person_id: "58164"
     - role: "Production Manager"
       name: "Kevin Broomell"
       person_id: "pbp-kevinbroomell"
@@ -1248,6 +1259,12 @@ people:
     - role: "Casting"
       name: "The TRC Company"
       person_id: "pbp-thetrccompany"
+    - role: "Dance Captain"
+      name: "Ben Gunderson"
+      person_id: "9197"
+    - role: "Fight Captain"
+      name: "Ben Gunderson"
+      person_id: "9197"
     - role: "General Manager"
       name: "Foresight Theatrical"
       person_id: "34423"
@@ -1281,10 +1298,25 @@ people:
     - role: "Website & Interactive Marketing"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Production Photographer"
+      name: "Michael Le Poer Trench"
+      person_id: "pbp-michaellepoertrench"
+    - role: "Production Photographer"
+      name: "Matthew Murphy"
+      person_id: "pbp-matthewmurphy"
+    - role: "Dance Captain"
+      name: "Max Quinlan"
+      person_id: "77384"
+    - role: "Fight Captain"
+      name: "Max Quinlan"
+      person_id: "77384"
     - role: "Production Stage Manager"
       name: "Davin De Santis"
       person_id: "pbp-davindesantis"
     - role: "Stage Manager"
+      name: "Davin De Santis"
+      person_id: "pbp-davindesantis"
+    - role: "Fight Captain"
       name: "Davin De Santis"
       person_id: "pbp-davindesantis"
     - role: "Stage Manager"
@@ -1308,6 +1340,18 @@ people:
     - role: "Casting"
       name: "Eric Woodall"
       person_id: "31289"
+    - role: "Dance Captain"
+      name: "Alan Shaw"
+      person_id: "pbp-alanshaw"
+    - role: "Fight Captain"
+      name: "Alan Shaw"
+      person_id: "pbp-alanshaw"
+    - role: "Dance Captain"
+      name: "Weston Wells Olson"
+      person_id: "109776"
+    - role: "Dance Captain"
+      name: "Rachel Rincione"
+      person_id: "90868"
     - role: "Marketing"
       name: "AKA"
       person_id: "pbp-aka"
@@ -1337,6 +1381,10 @@ people:
     - instrument: "Keyboards"
       performer: "Danny Percefull"
       person_id: "pbp-dannypercefull"
+      chair: null
+    - instrument: "Concert Master"
+      performer: "Belinda Whitney"
+      person_id: "9025"
       chair: null
     - instrument: "French Horn"
       performer: "Chris Komer"
@@ -1405,6 +1453,10 @@ people:
     - instrument: "Keyboards"
       performer: "Brian Hertz"
       person_id: "pbp-brianhertz"
+      chair: null
+    - instrument: "Concert Master"
+      performer: "Maria Kistner Conti"
+      person_id: "pbp-mariakistnerconti"
       chair: null
     - instrument: "Violin"
       performer: "Maria Kistner Conti"
@@ -2820,11 +2872,15 @@ No guest appearances recorded.
 | Associate Production Manager | Ana Rose Greene |
 | Casting | Eric Woodall, Tara Rubin Casting, The TRC Company |
 | Company Manager | Dave Ehle, David Ehle |
+| Dance Captain | Alan Shaw, Ben Gunderson, Max Quinlan, Rachel Rincione, Weston Wells Olson |
+| Fight Captain | Alan Shaw, Ben Gunderson, Davin De Santis, Max Quinlan |
 | General Manager | Aaron Lustbader, Foresight Theatrical |
 | General Press Representative | The Publicity Office |
 | Marketing | AKA, Type A Marketing |
+| Musical Coordinator | John Miller |
 | Press Representative | Jeremy Shaffer, Marc Thibodeau, Michael S Borowski |
 | Production Manager | Kevin Broomell |
+| Production Photographer | Matthew Murphy, Michael Le Poer Trench |
 | Production Stage Manager | Davin De Santis, Trinity Wheeler |
 | Stage Manager | Davin De Santis, Mary Kathryn Flynt, Michelle Heller |
 | Website & Interactive Marketing | Serino Coyne |
@@ -2838,6 +2894,7 @@ No guest appearances recorded.
 | Bass | Jeffrey Carney |
 | Bass Trombone/Tuba | Jeff Nelson, Jeffrey Nelson |
 | Cello | Laura Bontrager, Summer Boggess |
+| Concert Master | Belinda Whitney, Maria Kistner Conti |
 | French Horn | Chris Komer, Eric Reed, Lawrence DiBello, Patrick Pridemore |
 | Keyboard | Danny Percefull, Mark C. Mitchell |
 | Keyboard Programmer | Stuart Andrews |
@@ -2852,21 +2909,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Additional Material | James Fenton |
 | Based on the novel by | Victor Hugo |
 | Book | Alain Boublil, Claude Michel Schönberg |
-| Concert Master | Belinda Whitney, Maria Kistner Conti |
-| Dance Captain | Alan Shaw, Ben Gunderson, Max Quinlan, Rachel Rincione, Weston Wells Olson |
-| Fight Captain | Alan Shaw, Ben Gunderson, Davin De Santis, Max Quinlan |
 | Lyrics | Herbert Kretzmer |
 | Music | Claude Michel Schönberg |
-| Musical Coordinator | John Miller |
 | Original French Text | Alain Boublil, Jean Marc Natel |
-| Production Photographer | Matthew Murphy, Michael Le Poer Trench |
 | Set & Image Design | Matt Kinley |
 | Set & Image Design inspired by the paintings of | Victor Hugo |
 | adaptor | Trevor Nunn |
-| additional material | James Fenton |
 | book and original lyrics | Alain Boublil |
 | lyrics | Herbert Kretzmer |
 | musical supervision | Stephen Brooker |

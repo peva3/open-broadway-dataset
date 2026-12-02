@@ -170,6 +170,10 @@ people:
   standbys: []
   creative:
     - department: "writing"
+      role: "dramaturg"
+      name: "Edward Sobel"
+      person_id: "28303"
+    - department: "writing"
       role: "playwright"
       name: "Tracy Letts"
       person_id: "106077"
@@ -177,6 +181,10 @@ people:
       role: "Playwright"
       name: "Tracy Letts"
       person_id: "106077"
+    - department: "writing"
+      role: "Dramaturg"
+      name: "Edward Sobel"
+      person_id: "28303"
     - department: "direction"
       role: "fight director"
       name: "Rick Sordelet"
@@ -390,6 +398,9 @@ people:
     - role: "casting (original)"
       name: "Erica Daniels"
       person_id: "31293"
+    - role: "technical supervisor"
+      name: "Hudson Theatrical Associates"
+      person_id: "47629"
     - role: "general press representative"
       name: "Irene Gandy"
       person_id: "48451"
@@ -402,6 +413,9 @@ people:
     - role: "general manager"
       name: "Inc. Richards / Climan"
       person_id: "93288"
+    - role: "production photographer"
+      name: "Robert J Saferstein"
+      person_id: "94294"
     - role: "advertising"
       name: "Inc. Spotco"
       person_id: "97728"
@@ -420,6 +434,15 @@ people:
     - role: "Stage Manager"
       name: "Lauren Hickman"
       person_id: "65074"
+    - role: "Fight Captain"
+      name: "Michael Rossmy"
+      person_id: "79128"
+    - role: "Technical Supervisor"
+      name: "Neil A Mazzella"
+      person_id: "84093"
+    - role: "Technical Supervisor"
+      name: "Hudson Theatrical Associates"
+      person_id: "47629"
     - role: "New York Casting"
       name: "Telsey + Company"
       person_id: "103384"
@@ -783,6 +806,7 @@ No music credits recorded.
 | Advertising | SpotCo |
 | Associate General Manager | Michael Sag |
 | Company Manager | Mary Miller |
+| Fight Captain | Michael Rossmy |
 | General Manager | RichardsCliman Inc |
 | General Press Representative | Irene Gandy, Jeffrey Richards Associates |
 | Interactive Marketing | Situation Interactive |
@@ -791,6 +815,7 @@ No music credits recorded.
 | Press Representative | Alana Karpoff, Diana Rissetto, Elon Rutberg |
 | Production Stage Manager | Arthur Gaffin |
 | Stage Manager | Lauren Hickman |
+| Technical Supervisor | Hudson Theatrical Associates, Neil A Mazzella |
 | advertising | Inc. Spotco |
 | casting (new york) | Telsey + Company |
 | casting (original) | Erica Daniels |
@@ -799,8 +824,10 @@ No music credits recorded.
 | general manager richards / climan, inc. | Tamar Climan |
 | general press representative | Irene Gandy |
 | interactive marketing | Situation Interactive |
+| production photographer | Robert J Saferstein |
 | production stage manager | Arthur Gaffin |
 | stage manager | Lauren Hickman |
+| technical supervisor | Hudson Theatrical Associates |
 
 ## Orchestra
 
@@ -810,14 +837,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Dramaturg | Edward Sobel |
-| Fight Captain | Michael Rossmy |
 | Photographer | Robert J Saferstein |
-| Technical Supervisor | Hudson Theatrical Associates, Neil A Mazzella |
 | World Premiere Presented at | Steppenwolf Theatre Company |
-| dramaturg | Edward Sobel |
-| production photographer | Robert J Saferstein |
-| technical supervisor | Hudson Theatrical Associates |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

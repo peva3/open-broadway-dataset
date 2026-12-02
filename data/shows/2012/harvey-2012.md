@@ -331,18 +331,27 @@ people:
     - role: "production stage manager"
       name: "Arthur Gaffin"
       person_id: "7008"
+    - role: "technical supervisor"
+      name: "Steve Beers"
+      person_id: "101481"
     - role: "Production Stage Manager"
       name: "Arthur Gaffin"
       person_id: "7008"
     - role: "Stage Manager"
       name: "Jamie Greathouse"
       person_id: "52342"
+    - role: "Roundabout Technical Supervisor"
+      name: "Steve Beers"
+      person_id: "101481"
     - role: "Casting"
       name: "Jim Carnahan"
       person_id: "55454"
     - role: "Casting"
       name: "Stephen Kopel"
       person_id: "101315"
+    - role: "Dialect Coach"
+      name: "Kate Wilson"
+      person_id: "62142"
     - role: "General Manager"
       name: "Sydney Beers"
       person_id: "102516"
@@ -373,6 +382,9 @@ people:
     - role: "Interactive Marketing"
       name: "Situation Interactive"
       person_id: "100362"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "Advertising"
       name: "SPOTCo, Inc."
       person_id: "ibdbp-spotcoinc"
@@ -631,13 +643,17 @@ No music credits recorded.
 | Advertising | SPOTCo, Inc., SpotCo |
 | Casting | Jim Carnahan, Jim Carnahan C.S.A., Stephen Kopel |
 | Company Manager | James Lawson |
+| Dialect Coach | Kate Wilson |
 | General Manager | Maggie Cantrick, Sydney Beers |
 | General Press Representative | Aperture Public Relations |
 | Interactive Marketing | Situation Interactive |
 | Press Representative | Adrian Bryan Brown, Amy Kass, Boneau  Bryan Brown, Jessica Johnson, Matt Polk |
+| Production Photographer | Joan Marcus |
 | Production Stage Manager | Arthur Gaffin |
+| Roundabout Technical Supervisor | Steve Beers |
 | Stage Manager | Jamie Greathouse |
 | production stage manager | Arthur Gaffin |
+| technical supervisor | Steve Beers |
 
 ## Orchestra
 
@@ -647,13 +663,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Dialect Coach | Kate Wilson |
 | Magic Consultant | Peter Samelson |
 | Produced in Association with | Don Gregory |
-| Production Photographer | Joan Marcus |
-| Roundabout Technical Supervisor | Steve Beers |
 | Set Design | David Rockwell |
-| technical supervisor | Steve Beers |
 
 ## Box Office
 

@@ -692,6 +692,12 @@ people:
       name: "Robert Fryer"
       person_id: "94126"
   crew:
+    - role: "assistant to donald saddler"
+      name: "Albia Kavan"
+      person_id: "2341"
+    - role: "assistant to lehman engel"
+      name: "Bill Jonson"
+      person_id: "11171"
     - role: "general manager"
       name: "Charles Harris"
       person_id: "16448"
@@ -704,12 +710,27 @@ people:
     - role: "stage manager"
       name: "Hal Prince"
       person_id: "42927"
+    - role: "music contractor"
+      name: "Morris Stonzek"
+      person_id: "81885"
     - role: "press representative"
       name: "Phyllis Perlman"
       person_id: "90091"
     - role: "production stage manager"
       name: "Robert Griffith"
       person_id: "94178"
+    - role: "assistant to don walker"
+      name: "Sid Ramin"
+      person_id: "100038"
+    - role: "assistant to raoul pene du bois"
+      name: "Willa Kim"
+      person_id: "110069"
+    - role: "Music Contractor"
+      name: "Morris Stonzek"
+      person_id: "81885"
+    - role: "Music Copyist"
+      name: "Mathilde Pincus"
+      person_id: "76532"
     - role: "Production Stage Manager"
       name: "Robert E Griffith"
       person_id: "94023"
@@ -1267,12 +1288,19 @@ No guest appearances recorded.
 | Assistant Stage Manager | Edmund Balin, Walter Rinner |
 | Associate Press Representative | David Powers |
 | General Manager | Charles Harris |
+| Music Contractor | Morris Stonzek |
+| Music Copyist | Mathilde Pincus |
 | Press Representative | Marian Byram, Phyllis Perlman |
 | Production Stage Manager | Robert E Griffith, Robert Griffith |
 | Stage Manager | Hal Prince, Harold Prince |
 | assistant stage manager | Edmund Balin |
+| assistant to don walker | Sid Ramin |
+| assistant to donald saddler | Albia Kavan |
+| assistant to lehman engel | Bill Jonson |
+| assistant to raoul pene du bois | Willa Kim |
 | associate press representative | David Powers |
 | general manager | Charles Harris |
+| music contractor | Morris Stonzek |
 | press representative | Phyllis Perlman |
 | production stage manager | Robert Griffith |
 | stage manager | Hal Prince |
@@ -1291,15 +1319,8 @@ No orchestra credits recorded.
 | Book | Jerome Chodorov, Joseph A Fields |
 | Lyrics | Adolph Green, Betty Comden |
 | Music | Leonard Bernstein |
-| Music Contractor | Morris Stonzek |
-| Music Copyist | Mathilde Pincus |
 | Uncredited Show Doctoring | Jerome Robbins |
-| assistant to don walker | Sid Ramin |
-| assistant to donald saddler | Albia Kavan |
-| assistant to lehman engel | Bill Jonson |
-| assistant to raoul pene du bois | Willa Kim |
 | copyist | Mathilde Pincus |
-| music contractor | Morris Stonzek |
 | theatre owner / operator | J J Shubert |
 
 ## Box Office

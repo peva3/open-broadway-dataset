@@ -259,6 +259,9 @@ people:
     - role: "advertising"
       name: "The Golden Group"
       person_id: "103779"
+    - role: "production photographer"
+      name: "Tom Lawlor"
+      person_id: "105479"
     - role: "Production Stage Manager"
       name: "Bill McComb"
       person_id: "11202"
@@ -520,6 +523,7 @@ No guest appearances recorded.
 | circle in the square senior press agent | Merle Debuskey |
 | company manager | Susan Elrod |
 | general manager | George Elmer |
+| production photographer | Tom Lawlor |
 | production stage manager | Bill McComb |
 | stage manager | Lita O'Connell |
 
@@ -532,7 +536,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Photographer | Tom Lawlor |
-| production photographer | Tom Lawlor |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

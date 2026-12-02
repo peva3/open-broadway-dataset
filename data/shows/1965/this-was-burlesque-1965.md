@@ -269,6 +269,10 @@ people:
       name: "Ann Corio"
       person_id: "5227"
     - department: "writing"
+      role: "conceiver"
+      name: "Joe Dimona"
+      person_id: "56293"
+    - department: "writing"
       role: "Book Writer"
       name: "Ann Corio"
       person_id: "5227"
@@ -491,7 +495,6 @@ No orchestra credits recorded.
 | Book | Ann Corio |
 | Lyrics | Bill Grundy, Sonny Lester |
 | Music | Bill Grundy, Sonny Lester |
-| conceiver | Joe Dimona |
 
 ## Box Office
 

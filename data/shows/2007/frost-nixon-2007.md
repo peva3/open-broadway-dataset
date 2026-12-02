@@ -400,6 +400,9 @@ people:
     - role: "casting (uk)"
       name: "Anne McNulty"
       person_id: "5872"
+    - role: "technical supervisor (us)"
+      name: "Aurora Productions"
+      person_id: "7773"
     - role: "press representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
@@ -409,21 +412,39 @@ people:
     - role: "marketing"
       name: "Eric Schnall"
       person_id: "31247"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
+    - role: "production photographer (uk)"
+      name: "Johan Perrson"
+      person_id: "56677"
     - role: "stage manager"
       name: "Lisa Buxbaum"
       person_id: "67966"
+    - role: "technical supervisor (uk)"
+      name: "Patrick Molony"
+      person_id: "87236"
     - role: "production stage manager"
       name: "Rick Steiger"
       person_id: "93363"
     - role: "advertising"
       name: "Inc. Spotco"
       person_id: "97728"
+    - role: "moving lights programmer"
+      name: "Victoria Smerdon"
+      person_id: "107316"
     - role: "Production Stage Manager"
       name: "Rick Steiger"
       person_id: "93363"
     - role: "Stage Manager"
       name: "Lisa Buxbaum"
       person_id: "67966"
+    - role: "U.S. Technical Supervisor"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "U.K. Technical Supervisor"
+      name: "Patrick Molony"
+      person_id: "87236"
     - role: "Casting"
       name: "Daniel Swee"
       person_id: "21074"
@@ -454,6 +475,12 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
+    - role: "UK Production Photographer"
+      name: "Johan Perrson"
+      person_id: "56677"
     - role: "UK Casting"
       name: "Anne McNulty"
       person_id: "5872"
@@ -987,19 +1014,28 @@ No guest appearances recorded.
 | Marketing | Eric Schnall |
 | Press Associate | Heath Schwartz |
 | Press Representative | Boneau  Bryan Brown |
+| Production Photographer | Joan Marcus |
 | Production Stage Manager | Rick Steiger |
 | Stage Manager | Lisa Buxbaum |
 | U.K. Casting | Anne McNulty |
+| U.K. Technical Supervisor | Patrick Molony |
+| U.S. Technical Supervisor | Aurora Productions |
 | UK Casting | Anne McNulty |
+| UK Production Photographer | Johan Perrson |
 | advertising | Inc. Spotco |
 | casting | Daniel Swee |
 | casting (uk) | Anne McNulty |
 | company manager | Alexandra Gushin |
 | general manager | Ltd. 101 Productions |
 | marketing | Eric Schnall |
+| moving lights programmer | Victoria Smerdon |
 | press representative | Boneau  Bryan Brown |
+| production photographer | Joan Marcus |
+| production photographer (uk) | Johan Perrson |
 | production stage manager | Rick Steiger |
 | stage manager | Lisa Buxbaum |
+| technical supervisor (uk) | Patrick Molony |
+| technical supervisor (us) | Aurora Productions |
 
 ## Orchestra
 
@@ -1009,18 +1045,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Production Photographer | Joan Marcus |
 | Production Staff | Actors' Equity Association |
 | Set Design | Christopher Oram |
-| U.K. Technical Supervisor | Patrick Molony |
-| U.S. Technical Supervisor | Aurora Productions |
-| UK Production Photographer | Johan Perrson |
 | Video Design | Jon Driscoll |
-| moving lights programmer | Victoria Smerdon |
-| production photographer | Joan Marcus |
-| production photographer (uk) | Johan Perrson |
-| technical supervisor (uk) | Patrick Molony |
-| technical supervisor (us) | Aurora Productions |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

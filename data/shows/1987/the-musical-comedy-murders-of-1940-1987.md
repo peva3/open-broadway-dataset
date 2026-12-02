@@ -169,6 +169,10 @@ people:
       name: "Ted Simons"
       person_id: "103280"
     - department: "writing"
+      role: "dramaturg"
+      name: "Joe Mathewson"
+      person_id: "56413"
+    - department: "writing"
       role: "playwright"
       name: "John Bishop"
       person_id: "56911"
@@ -176,6 +180,10 @@ people:
       role: "Writer"
       name: "John Bishop"
       person_id: "56911"
+    - department: "writing"
+      role: "Dramaturg"
+      name: "Joseph Mathewson"
+      person_id: "59825"
     - department: "direction"
       role: "director"
       name: "John Bishop"
@@ -277,6 +285,12 @@ people:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "technical supervisor"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "dialect coach"
+      name: "Curt Vogelsang"
+      person_id: "20121"
     - role: "production stage manager"
       name: "Fred Reinglas"
       person_id: "36607"
@@ -286,12 +300,21 @@ people:
     - role: "stage manager"
       name: "Leslie Loeb"
       person_id: "66721"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
     - role: "Production Stage Manager"
       name: "Fred Reinglas"
       person_id: "36607"
     - role: "Stage Manager"
       name: "Leslie Loeb"
       person_id: "66721"
+    - role: "Technical Supervisor"
+      name: "Technical Theater Services, Ltd."
+      person_id: "pbp-technicaltheaterservicesltd"
+    - role: "Dialect Coach"
+      name: "Curt Vogelsang"
+      person_id: "20121"
     - role: "General Manager"
       name: "George Elmer"
       person_id: "38675"
@@ -564,14 +587,19 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Dialect Coach | Curt Vogelsang |
 | General Manager | George Elmer, George Elmer Productions, Ltd. |
 | General Press Representative | Jeffrey Richards Associates |
 | Production Stage Manager | Fred Reinglas |
 | Stage Manager | Leslie Loeb |
+| Technical Supervisor | Technical Theater Services, Ltd. |
+| dialect coach | Curt Vogelsang |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Jeffrey Richards Associates |
+| production photographer | Martha Swope |
 | production stage manager | Fred Reinglas |
 | stage manager | Leslie Loeb |
+| technical supervisor | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Orchestra
 
@@ -582,8 +610,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Bernice Roth | Bobo Lewis |
-| Dialect Coach | Curt Vogelsang |
-| Dramaturg | Joseph Mathewson |
 | Eddie McCuen | Kelly Connell |
 | Elsa von Grossenknueten | Ruby Holbrook |
 | Helsa Wenzel | Lily Knight |
@@ -594,11 +620,6 @@ No orchestra credits recorded.
 | Patrick O'Reilly | Nick Wyman |
 | Photographer | Carol Rosegg, Martha Swope |
 | Roger Hopewell | Richard Seff+ |
-| Technical Supervisor | Technical Theater Services, Ltd. |
-| dialect coach | Curt Vogelsang |
-| dramaturg | Joe Mathewson |
-| production photographer | Martha Swope |
-| technical supervisor | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

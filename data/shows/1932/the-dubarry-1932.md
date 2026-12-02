@@ -590,6 +590,10 @@ people:
       name: "Gustave Salzer"
       person_id: "42279"
     - department: "music"
+      role: "Music Arrangements"
+      name: "Theo Mackaben"
+      person_id: "104086"
+    - department: "music"
       role: "Composer"
       name: "Carl Millocker"
       person_id: "14344"
@@ -900,6 +904,7 @@ No guest appearances recorded.
 | --- | --- |
 | Composer | Carl Millocker |
 | Lyricist | Rowland Leigh |
+| Music Arrangements | Theo Mackaben |
 | Musical Director | Gustave Salzer |
 | composer | Karl Millocker |
 | music arranger | Theo Mackaben |
@@ -955,7 +960,6 @@ No orchestra credits recorded.
 | Book Direction | Rowland Leigh |
 | Lyrics | Rowland Leigh |
 | Music | Carl Millocker |
-| Music Arrangements | Theo Mackaben |
 | Painting | Joseph Teichner Studios |
 | Stage Direction | A O Huhn |
 

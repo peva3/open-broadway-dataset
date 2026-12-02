@@ -177,6 +177,9 @@ people:
     - role: "assistant stage manager"
       name: "Bob Beard"
       person_id: "11929"
+    - role: "production photographer"
+      name: "Carl Samrock"
+      person_id: "14373"
     - role: "company manager"
       name: "David Lawlor"
       person_id: "21963"
@@ -454,6 +457,7 @@ No music credits recorded.
 | general manager | Jack Schlissel |
 | general press representative | Lee Solters |
 | press representative | Ted Goldsmith |
+| production photographer | Carl Samrock |
 | production stage manager | Lo Hardin |
 
 ## Orchestra
@@ -466,7 +470,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Miss Grimes' Costumes | Barbara Matera |
 | Photographer | Carl Samrock |
-| production photographer | Carl Samrock |
 
 ## Box Office
 

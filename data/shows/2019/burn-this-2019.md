@@ -234,6 +234,9 @@ people:
     - role: "general manager"
       name: "Ltd. 101 Productions"
       person_id: "79"
+    - role: "light programmer"
+      name: "Tommy Hague"
+      person_id: "105728"
     - role: "Casting"
       name: "Jim Carnahan"
       person_id: "55454"
@@ -246,9 +249,15 @@ people:
     - role: "Production Stage Manager"
       name: "Lisa Iacucci"
       person_id: "67999"
+    - role: "Fight Captain"
+      name: "Lisa Iacucci"
+      person_id: "67999"
     - role: "Stage Manager"
       name: "Howard Tilkin"
       person_id: "pbp-howardtilkin"
+    - role: "Dialect Coach"
+      name: "Kate Wilson"
+      person_id: "62142"
     - role: "General Manager"
       name: "101 Productions, Ltd."
       person_id: "pbp-101productionsltd"
@@ -273,6 +282,9 @@ people:
     - role: "Advertising"
       name: "RPM"
       person_id: "pbp-rpm"
+    - role: "Production Photographer"
+      name: "Matthew Murphy"
+      person_id: "pbp-matthewmurphy"
     - role: "Assistant Company Manager"
       name: "Emily Cates"
       person_id: "pbp-emilycates"
@@ -633,12 +645,16 @@ No music credits recorded.
 | Assistant Company Manager | Emily Cates |
 | Casting | Erica Jensen, James Calleri, Jim Carnahan |
 | Company Manager | Katie Pope |
+| Dialect Coach | Kate Wilson |
+| Fight Captain | Lisa Iacucci |
 | General Manager | 101 Productions, Ltd. |
 | General Press Representative | Polk &amp; Co. |
 | Press Representative | Colgan McNeil, Kelly Stotmeister, Lauren Duffy, Matt Polk |
+| Production Photographer | Matthew Murphy |
 | Production Stage Manager | Lisa Iacucci |
 | Stage Manager | Howard Tilkin |
 | general manager | Ltd. 101 Productions |
+| light programmer | Tommy Hague |
 
 ## Orchestra
 
@@ -651,11 +667,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Dialect Coach | Kate Wilson |
-| Fight Captain | Lisa Iacucci |
 | Production Management | Aurora Productions |
-| Production Photographer | Matthew Murphy |
-| light programmer | Tommy Hague |
 | music | Peter Kater |
 
 ## Box Office

@@ -252,6 +252,9 @@ people:
     - role: "Stage Manager"
       name: "Pat Sosnow"
       person_id: "86869"
+    - role: "Dialect Coach"
+      name: "Jess Platt"
+      person_id: "55084"
     - role: "Casting"
       name: "Jim Carnahan"
       person_id: "55454"
@@ -560,6 +563,7 @@ No guest appearances recorded.
 | Advertising | SPOTCo, Inc., SpotCo |
 | Casting | Amy Ball, Jim Carnahan, Jim Carnahan C.S.A. |
 | Company Manager | Heidi Neven |
+| Dialect Coach | Jess Platt |
 | Digital Marketing | SPOTCo, Inc. |
 | General Manager, Circle in the Square | Susan Frankel |
 | General Press Representative | Aperture Public Relations |
@@ -580,7 +584,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Dialect Coach | Jess Platt |
 | President of Circle in the Square Theatre and Theatre School | Paul Libin |
 | Production Management | Aurora Productions |
 | U.K. General Management | Sonia Friedman Productions |

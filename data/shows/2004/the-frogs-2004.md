@@ -482,6 +482,10 @@ people:
       role: "bookwriter"
       name: "Burt Shevelove"
       person_id: "13562"
+    - department: "writing"
+      role: "LCT Dramaturg"
+      name: "Anne Cattaneo"
+      person_id: "5791"
     - department: "direction"
       role: "lct director of marketing"
       name: "Andrew Flatt"
@@ -645,30 +649,57 @@ people:
     - role: "lct general manager"
       name: "Adam Siegel"
       person_id: "824"
+    - role: "assistant to william ivey long"
+      name: "Donald Sanders"
+      person_id: "24366"
+    - role: "music copyist"
+      name: "Emily Grishman Music Preparation"
+      person_id: "30709"
     - role: "lct production manager"
       name: "Jeff Hamlin"
       person_id: "54180"
+    - role: "dance captain"
+      name: "Joanne Manning"
+      person_id: "56135"
     - role: "assistant company manager"
       name: "Josh Lowenthal"
       person_id: "60313"
     - role: "lct company manager"
       name: "Matthew Markoff"
       person_id: "76734"
+    - role: "assistant to kenneth posner"
+      name: "Paul Hackenmueller"
+      person_id: "87663"
+    - role: "production photographer"
+      name: "Paul Kolnik"
+      person_id: "87759"
     - role: "general press representative"
       name: "Philip Rinaldi"
       person_id: "89826"
+    - role: "production assistant"
+      name: "Rachel Wolff"
+      person_id: "90886"
     - role: "assistant stage manager"
       name: "Scott Taylor Rollison"
       person_id: "99072"
     - role: "advertising"
       name: "Inc. Serino Coyne"
       person_id: "99323"
+    - role: "dialect coach"
+      name: "Stephen Gabis"
+      person_id: "101270"
     - role: "casting"
       name: "Tara Rubin Casting"
       person_id: "103089"
     - role: "stage manager"
       name: "Thom Widmann"
       person_id: "104316"
+    - role: "automated lighting programmer"
+      name: "Timothy F Rogers"
+      person_id: "105052"
+    - role: "Assistant to Kenneth Posner"
+      name: "Paul Hackenmueller"
+      person_id: "87663"
     - role: "LCT Production Manager"
       name: "Jeff Hamlin"
       person_id: "54180"
@@ -684,6 +715,15 @@ people:
     - role: "Casting"
       name: "The TRC Company"
       person_id: "pbp-thetrccompany"
+    - role: "Dance Captain"
+      name: "James Brown III"
+      person_id: "51260"
+    - role: "Dance Captain"
+      name: "Joanne Manning"
+      person_id: "56135"
+    - role: "Dialect Coach"
+      name: "Stephen Gabis"
+      person_id: "101270"
     - role: "LCT General Manager"
       name: "Adam Siegel"
       person_id: "824"
@@ -1158,8 +1198,11 @@ No guest appearances recorded.
 | Advertising | Serino Coyne |
 | Assistant Company Manager | Josh Lowenthal |
 | Assistant Stage Manager | Sarah Marie Elliott, Scott Taylor Rollison |
+| Assistant to Kenneth Posner | Paul Hackenmueller |
 | Casting | The TRC Company |
 | Company Manager | Matthew Markoff |
+| Dance Captain | James Brown III, Joanne Manning |
+| Dialect Coach | Stephen Gabis |
 | LCT Assistant General Manager | Melanie Weinraub |
 | LCT General Manager | Adam Siegel |
 | LCT General Press Agent | Philip Rinaldi |
@@ -1168,11 +1211,19 @@ No guest appearances recorded.
 | advertising | Inc. Serino Coyne |
 | assistant company manager | Josh Lowenthal |
 | assistant stage manager | Scott Taylor Rollison |
+| assistant to kenneth posner | Paul Hackenmueller |
+| assistant to william ivey long | Donald Sanders |
+| automated lighting programmer | Timothy F Rogers |
 | casting | Tara Rubin Casting |
+| dance captain | Joanne Manning |
+| dialect coach | Stephen Gabis |
 | general press representative | Philip Rinaldi |
 | lct company manager | Matthew Markoff |
 | lct general manager | Adam Siegel |
 | lct production manager | Jeff Hamlin |
+| music copyist | Emily Grishman Music Preparation |
+| production assistant | Rachel Wolff |
+| production photographer | Paul Kolnik |
 | stage manager | Thom Widmann |
 
 ## Orchestra
@@ -1221,13 +1272,9 @@ No guest appearances recorded.
 | "The Frogs" freely adapted by | Burt Shevelove |
 | A comedy written in 405 b.c. by | Aristophanes |
 | Aerial Design | Antigravity, Inc. |
-| Assistant to Kenneth Posner | Paul Hackenmueller |
 | Concertmistress | Marilyn Reynolds |
 | Dance Arrangements | Glen Kelly |
-| Dance Captain | James Brown III, Joanne Manning |
-| Dialect Coach | Stephen Gabis |
 | In Association with | Bob Boyett |
-| LCT Dramaturg | Anne Cattaneo |
 | Lyrics | Stephen Sondheim |
 | Lyrics for "Fear No More" from "Cymbeline" | William Shakespeare |
 | Music | Stephen Sondheim |
@@ -1239,16 +1286,8 @@ No guest appearances recorded.
 | Special Effects | Gregory Meeh |
 | Special Effects Associate | Patrick Boyd |
 | aerial design | Inc. Antigravity |
-| assistant to kenneth posner | Paul Hackenmueller |
-| assistant to william ivey long | Donald Sanders |
-| automated lighting programmer | Timothy F Rogers |
 | concertmistress | Marilyn Reynolds |
-| dance captain | Joanne Manning |
-| dialect coach | Stephen Gabis |
-| music copyist | Emily Grishman Music Preparation |
 | plaza frogs soundscape | Aural Fixation |
-| production assistant | Rachel Wolff |
-| production photographer | Paul Kolnik |
 | special effects associate | Patrick M Boyd |
 
 ## Box Office

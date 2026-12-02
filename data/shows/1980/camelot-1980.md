@@ -605,6 +605,10 @@ people:
       name: "Dee Erickson"
       person_id: "22764"
     - department: "design"
+      role: "settings/costumes"
+      name: "Desmond Heeley"
+      person_id: "23182"
+    - department: "design"
       role: "special effects designer"
       name: "Robert Joyce"
       person_id: "94319"
@@ -656,33 +660,63 @@ people:
       name: "Dome Productions"
       person_id: "pbp-domeproductions"
   crew:
+    - role: "technical supervisor"
+      name: "Arthur Siccardi"
+      person_id: "7303"
     - role: "casting"
       name: "Barry Moss"
       person_id: "8577"
     - role: "assistant stage manager"
       name: "Cathy Rice"
       person_id: "15526"
+    - role: "music contractor"
+      name: "Fred Manzella"
+      person_id: "36536"
     - role: "company manager"
       name: "James Awe"
       person_id: "51166"
+    - role: "production supervisor"
+      name: "Jerry Adler"
+      person_id: "54877"
     - role: "stage manager"
       name: "Jonathan Weiss"
       person_id: "59220"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
     - role: "advertising"
       name: "Norman Weiner"
       person_id: "85517"
     - role: "press representative"
       name: "Patricia McLean Krawitz"
       person_id: "87053"
+    - role: "musical coordinator"
+      name: "Robert Kreis"
+      person_id: "94359"
     - role: "general press representative"
       name: "Seymour Krawitz"
       person_id: "99379"
+    - role: "Musical Coordinator"
+      name: "Robert Kreis"
+      person_id: "94359"
+    - role: "Music Contractor"
+      name: "Fred Manzella"
+      person_id: "36536"
+    - role: "Production Supervisor"
+      name: "Jerry Adler"
+      person_id: "54877"
     - role: "Stage Manager"
       name: "Jonathan Weiss"
       person_id: "59220"
     - role: "Assistant Stage Manager"
       name: "Cathy Rice"
       person_id: "15526"
+    - role: "Dance Captain"
+      name: "Cathy Rice"
+      person_id: "15526"
+    - role: "Technical Supervisor"
+      name: "Arthur P Siccardi"
+      person_id: "7224"
     - role: "Casting"
       name: "Julie Hughes"
       person_id: "61193"
@@ -921,6 +955,7 @@ No guest appearances recorded.
 | Sound Design | John McClure |
 | hair designer | Vincenzo Prestia |
 | lighting designer | Thomas Skelton |
+| settings/costumes | Desmond Heeley |
 | special effects designer | Robert Joyce |
 
 ## Producing and Management
@@ -941,16 +976,26 @@ No guest appearances recorded.
 | Assistant Stage Manager | Cathy Rice |
 | Casting | Barry Moss, Julie Hughes |
 | Company Manager | James Awe |
+| Dance Captain | Cathy Rice |
 | General Press Representative | Seymour Krawitz |
+| Music Contractor | Fred Manzella |
+| Musical Coordinator | Robert Kreis |
 | Press Representative | Patricia Krawitz |
+| Production Supervisor | Jerry Adler |
 | Stage Manager | Jonathan Weiss |
+| Technical Supervisor | Arthur P Siccardi |
 | advertising | Norman Weiner |
 | assistant stage manager | Cathy Rice |
 | casting | Barry Moss |
 | company manager | James Awe |
 | general press representative | Seymour Krawitz |
+| music contractor | Fred Manzella |
+| musical coordinator | Robert Kreis |
 | press representative | Patricia McLean Krawitz |
+| production photographer | Martha Swope |
+| production supervisor | Jerry Adler |
 | stage manager | Jonathan Weiss |
+| technical supervisor | Arthur Siccardi |
 
 ## Orchestra
 
@@ -964,22 +1009,11 @@ No orchestra credits recorded.
 | Artistic Consultant | Stone Widney |
 | Based on <i>The Once and Future King</i> | T H White |
 | Book | Alan Jay Lerner |
-| Dance Captain | Cathy Rice |
 | Lyrics | Alan Jay Lerner |
 | Music | Frederick Loewe |
-| Music Contractor | Fred Manzella |
-| Musical Coordinator | Robert Kreis |
 | Photographer | Martha Swope |
 | Produced by Arrangement with | James M Nederlander |
-| Production Supervisor | Jerry Adler |
 | Special Effects | Robert Joyce |
-| Technical Supervisor | Arthur P Siccardi |
-| music contractor | Fred Manzella |
-| musical coordinator | Robert Kreis |
-| production photographer | Martha Swope |
-| production supervisor | Jerry Adler |
-| settings/costumes | Desmond Heeley |
-| technical supervisor | Arthur Siccardi |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

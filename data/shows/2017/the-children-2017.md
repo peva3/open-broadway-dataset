@@ -230,6 +230,9 @@ people:
     - role: "Stage Manager"
       name: "Amanda Michaels"
       person_id: "4190"
+    - role: "Dialect Coach"
+      name: "Ben Furey"
+      person_id: "9184"
     - role: "General Manager"
       name: "Florie Seery"
       person_id: "34349"
@@ -505,6 +508,7 @@ No music credits recorded.
 | --- | --- |
 | Additional Casting | Nancy Piccione |
 | Company Manager | Robert Carroll |
+| Dialect Coach | Ben Furey |
 | General Manager | Florie Seery |
 | General Press Representative | Aperture Public Relations |
 | Original Casting | Amy Ball |
@@ -521,7 +525,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Dialect Coach | Ben Furey |
 | Fight Consultant | Lisa Kopitsky |
 | Producing Fund Partner | Andrew Martin Weber |
 | Production Photography | Matthew Murphy |

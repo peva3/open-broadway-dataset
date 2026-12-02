@@ -299,6 +299,12 @@ people:
     - role: "Production Props"
       name: "Denise J. Grillo"
       person_id: "pbp-denisejgrillo"
+    - role: "Fight Captain"
+      name: "Michael Holding"
+      person_id: "pbp-michaelholding"
+    - role: "Dialect Coach"
+      name: "Patrick Mulryan"
+      person_id: "pbp-patrickmulryan"
     - role: "General Manager"
       name: "Envoy Theatricals"
       person_id: "pbp-envoytheatricals"
@@ -571,6 +577,8 @@ No music credits recorded.
 | Assistant Company Manager | George Finley-Pyle |
 | Assistant General Manager | Anna Rhoads |
 | Company Manager | Nicole Parlamas |
+| Dialect Coach | Patrick Mulryan |
+| Fight Captain | Michael Holding |
 | General Manager | Envoy Theatricals, Marty McGuire, Samuel Dallas |
 | General Press Representative | Polk &amp; Co. |
 | Original Chicago Casting | Alexis Taylor, Bob Mason |
@@ -591,8 +599,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Based on the "Paranormal Activity" Films, Brought to the Screen by | Blumhouse, Solana Films |
 | Based on the "Paranormal Activity" Films, First Written and Directed by | Oren Peli |
-| Dialect Coach | Patrick Mulryan |
-| Fight Captain | Michael Holding |
 | Illusion Design | Chris Fisher |
 | Intimacy Staged by | Chels Morgan |
 | Produced By Arrangement With | Paramount Pictures Corporation |

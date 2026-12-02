@@ -170,6 +170,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Mrs. Ferguson"
+      performer: "Margaret Thomas"
+      person_id: "ibdbp-margaretthomas"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -190,6 +197,10 @@ people:
       role: "Staging"
       name: "George Abbott"
       person_id: "38274"
+    - department: "direction"
+      role: "Director"
+      name: "George Abbott"
+      person_id: "38274"
     - department: "design"
       role: "costume designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -204,6 +215,14 @@ people:
       person_id: "58457"
     - department: "design"
       role: "Costume Design"
+      name: "Motley"
+      person_id: "pbp-motley"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Root"
+      person_id: "58457"
+    - department: "design"
+      role: "Costume Designer"
       name: "Motley"
       person_id: "pbp-motley"
   producers:
@@ -310,6 +329,7 @@ No pre-Broadway engagement recorded.
 | Mr. MacDonald | James C Lane |
 | Mr. MacDonald | James Lane |
 | Mrs. Ferguson | Margaret Julia Thomas |
+| Mrs. Ferguson | Margaret Thomas |
 | Mrs. MacGill | Margaret Morrissey |
 | Rabbie MacGregor | Karl Swenson |
 | Sandy MacGill | Nicholas Saunders |
@@ -339,6 +359,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | George Abbott |
 | Staging | George Abbott |
 | director (staging) | George Abbott |
 
@@ -347,7 +368,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Motley |
+| Costume Designer | Motley |
 | Scenic Design | John Root |
+| Scenic Designer | John Root |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | John Root |
 
@@ -402,3 +425,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/a-highland-fling-1420): opening-night credits, orchestra and understudies.

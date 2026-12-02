@@ -107,6 +107,9 @@ people:
     - role: "press assistant"
       name: "Anne Obert Weinberg"
       person_id: "5892"
+    - role: "assistant to mr. mulhern"
+      name: "David Relyea"
+      person_id: "22195"
     - role: "general manager"
       name: "Leonard A Mulhern"
       person_id: "66332"
@@ -268,6 +271,7 @@ No direction and choreography credits recorded.
 | General Manager | Leonard A Mulhern |
 | Press Assistant | Anne Obert Weinberg, Warren Knowlton |
 | Press Representative | Ellen Levene, Marilynn LeVine, Michael Alpert Public Relations |
+| assistant to mr. mulhern | David Relyea |
 | general manager | Leonard A Mulhern |
 | press assistant | Anne Obert Weinberg |
 | press representative | Marilynn LeVine |
@@ -288,7 +292,6 @@ No orchestra credits recorded.
 | Featuring the Overture from "Tommy" by | Pete Townshend |
 | Orchestra Supervision | Mel Rodnon |
 | Uris Theatre Set Designed by | Neil Peter Jampolis |
-| assistant to mr. mulhern | David Relyea |
 | theatre owner / operator | Gerald Oestreicher |
 
 ## Box Office

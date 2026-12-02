@@ -421,6 +421,9 @@ people:
     - role: "casting consultant"
       name: "Lynn Kressel"
       person_id: "70446"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
     - role: "production stage manager"
       name: "Randall Brooks"
       person_id: "91286"
@@ -669,6 +672,7 @@ No guest appearances recorded.
 | casting consultant | Lynn Kressel |
 | company manager | William Conn |
 | press representative | David Roggensack |
+| production photographer | Martha Swope |
 | production stage manager | Randall Brooks |
 | stage manager | James Bernardi |
 
@@ -682,7 +686,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Photographer | Martha Swope |
 | Poster Art | Barbara Sandler |
-| production photographer | Martha Swope |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

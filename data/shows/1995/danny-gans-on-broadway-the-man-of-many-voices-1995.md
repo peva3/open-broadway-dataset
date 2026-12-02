@@ -103,12 +103,18 @@ people:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "production supervisor"
+      name: "Chip Lightman"
+      person_id: "17635"
     - role: "general manager"
       name: "Leo K Cohen"
       person_id: "66092"
     - role: "company manager"
       name: "Steven M Levy"
       person_id: "101681"
+    - role: "Production Supervisor"
+      name: "Chip Lightman"
+      person_id: "17635"
     - role: "General Manager"
       name: "Leo K Cohen"
       person_id: "66092"
@@ -312,10 +318,12 @@ No direction and choreography credits recorded.
 | General Press Representative | The Pete Sanders Group |
 | Press Associate | Glenna Freedman |
 | Press Representative | Glenna Freedman, Michael Hartman, Pete Sanders, The Pete Sanders Group |
+| Production Supervisor | Chip Lightman |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Steven M Levy |
 | general manager | Leo K Cohen |
 | press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| production supervisor | Chip Lightman |
 
 ## Orchestra
 
@@ -334,8 +342,6 @@ No direction and choreography credits recorded.
 | Role | Person |
 | --- | --- |
 | Photographer | Carol Rosegg |
-| Production Supervisor | Chip Lightman |
-| production supervisor | Chip Lightman |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

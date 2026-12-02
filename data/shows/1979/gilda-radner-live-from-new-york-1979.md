@@ -270,9 +270,18 @@ people:
     - role: "advertising"
       name: "Concerts on the Green Advertising"
       person_id: "19419"
+    - role: "musical coordinator"
+      name: "Earl Shendell"
+      person_id: "26438"
+    - role: "production photographer"
+      name: "Edie Baskin"
+      person_id: "26973"
     - role: "associate general manager"
       name: "Gary Gunas"
       person_id: "37708"
+    - role: "Musical Coordinator"
+      name: "Earl Shendell"
+      person_id: "26438"
     - role: "Production Stage Manager"
       name: "Alisa Adler"
       person_id: "3572"
@@ -297,7 +306,27 @@ people:
     - role: "General Press Representative"
       name: "Solters & Roskin, Inc."
       person_id: "ibdbp-soltersroskininc"
-  orchestra: []
+  orchestra:
+    - instrument: "musician"
+      performer: "Maria Vidal"
+      person_id: "73167"
+      chair: null
+    - instrument: "Musician"
+      performer: "Bob Christianson"
+      person_id: "pbp-bobchristianson"
+      chair: null
+    - instrument: "Musician"
+      performer: "Maria Vidal"
+      person_id: "73167"
+      chair: null
+    - instrument: "Musician"
+      performer: "Miriam Valle"
+      person_id: "pbp-miriamvalle"
+      chair: null
+    - instrument: "Musician"
+      performer: "Diana Grasselli"
+      person_id: "23276"
+      chair: null
   replacements: []
   guest_appearances: []
 box_office:
@@ -353,7 +382,6 @@ flags:
   - "no-wikipedia-match"
 gaps:
   - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -473,31 +501,32 @@ No guest appearances recorded.
 | Associate General Manager | Gary Gunas |
 | General Manager | Marvin A. Krauss Associates, Marvin A. Krauss Associates, Inc. |
 | General Press Representative | Elizabeth Rodman, Solters & Roskin, Inc., Solters &amp; Roskin, Inc. |
+| Musical Coordinator | Earl Shendell |
 | Production Stage Manager | Alisa Adler |
 | advertising | Concerts on the Green Advertising |
 | associate general manager | Gary Gunas |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| musical coordinator | Earl Shendell |
+| production photographer | Edie Baskin |
 | production stage manager | Alisa Adler |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Musician | Bob Christianson, Diana Grasselli, Maria Vidal, Miriam Valle |
+| musician | Maria Vidal |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | Music Consultant | Paul Shaffer |
-| Musical Coordinator | Earl Shendell |
-| Musician | Bob Christianson, Diana Grasselli, Maria Vidal, Miriam Valle |
 | Photographer | Edie Baskin |
 | Production Design | Akira Yoshimura, Eugene Lee |
 | Slide presentation | Kenneth Kneitel |
-| musical coordinator | Earl Shendell |
-| musician | Maria Vidal |
 | production design | Akira Yoshimura |
-| production photographer | Edie Baskin |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
@@ -527,7 +556,6 @@ Gilda Radner headlines a musical revue showcasing many of her comic characters f
 ## Data Gaps
 
 - No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.

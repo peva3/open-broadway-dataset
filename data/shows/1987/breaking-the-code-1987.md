@@ -235,6 +235,9 @@ people:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "technical supervisor"
+      name: "Jeremiah Harris Associates"
+      person_id: "54703"
     - role: "stage manager"
       name: "Laura deBuys"
       person_id: "65041"
@@ -256,6 +259,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Mary Susan Gregson"
       person_id: "76365"
+    - role: "Technical Supervisor"
+      name: "Jeremiah Harris Associates"
+      person_id: "54703"
     - role: "Casting"
       name: "Hughes / Moss Casting"
       person_id: "pbp-hughesmosscasting"
@@ -635,6 +641,7 @@ No music credits recorded.
 | General Press Representative | Fred Nathan &amp; Associates, The Fred Nathan Company, Inc. |
 | Production Stage Manager | Susie Cordon |
 | Stage Manager | Laura deBuys |
+| Technical Supervisor | Jeremiah Harris Associates |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Mary Susan Gregson |
 | casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -643,6 +650,7 @@ No music credits recorded.
 | general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Susie Cordon |
 | stage manager | Laura deBuys |
+| technical supervisor | Jeremiah Harris Associates |
 
 ## Orchestra
 
@@ -655,8 +663,6 @@ No orchestra credits recorded.
 | Based on the book <i>Alan Turing, The Enigma</i> | Andrew Hodges |
 | Produced by Arrangement with | Michael Redington, Triumph Theatre Productions, LTD. |
 | Sound Effects | Peter John Still |
-| Technical Supervisor | Jeremiah Harris Associates |
-| technical supervisor | Jeremiah Harris Associates |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

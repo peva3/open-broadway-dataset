@@ -636,6 +636,12 @@ people:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "production photographer"
+      name: "Bert Andrews"
+      person_id: "9814"
+    - role: "dance captain"
+      name: "Bert Michaels"
+      person_id: "9897"
     - role: "production stage manager"
       name: "Elizabeth Caldwell"
       person_id: "29513"
@@ -645,6 +651,9 @@ people:
     - role: "press representative"
       name: "Lee Solters"
       person_id: "65735"
+    - role: "music contractor"
+      name: "Morris Stonzek"
+      person_id: "81885"
     - role: "general manager"
       name: "Ralph Roseman"
       person_id: "91170"
@@ -654,6 +663,12 @@ people:
     - role: "stage manager"
       name: "Wade Miller"
       person_id: "108754"
+    - role: "Music Contractor"
+      name: "Morris Stonzek"
+      person_id: "81885"
+    - role: "Dance Captain"
+      name: "Bert Michaels"
+      person_id: "9897"
     - role: "Production Stage Manager"
       name: "Elizabeth Caldwell"
       person_id: "29513"
@@ -998,15 +1013,20 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | The Blaine Thompson Agency |
 | Assistant Stage Manager | Roger Franklin |
+| Dance Captain | Bert Michaels |
 | General Manager | Ralph Roseman |
+| Music Contractor | Morris Stonzek |
 | Press Representative | Harvey B Sabinson, Lee Solters |
 | Production Stage Manager | Elizabeth Caldwell |
 | Stage Manager | Wade Miller |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Roger Franklin |
 | casting consultant | Esther Feinerman |
+| dance captain | Bert Michaels |
 | general manager | Ralph Roseman |
+| music contractor | Morris Stonzek |
 | press representative | Lee Solters |
+| production photographer | Bert Andrews |
 | production stage manager | Elizabeth Caldwell |
 | stage manager | Wade Miller |
 
@@ -1021,15 +1041,10 @@ No orchestra credits recorded.
 | Based on "The Canterbury Tales" by | Geoffrey Chaucer |
 | Book | Martin Starkie, Neville Coghill |
 | Dance Arrangements | Oscar Kosarin |
-| Dance Captain | Bert Michaels |
 | Lyrics | Neville Coghill |
 | Music | John Hawkins, Richard Hill |
-| Music Contractor | Morris Stonzek |
 | Photographer | Bert Andrews |
 | Produced by arrangement with | Classic Presentations Limited |
-| dance captain | Bert Michaels |
-| music contractor | Morris Stonzek |
-| production photographer | Bert Andrews |
 | theatre owner / operator | Inc. Nancy Enterprises |
 
 ## Box Office

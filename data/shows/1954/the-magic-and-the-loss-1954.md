@@ -138,9 +138,15 @@ people:
     - role: "press representative"
       name: "Ben Washer"
       person_id: "9332"
+    - role: "assistant to mr. alswang"
+      name: "Carol Steiner"
+      person_id: "14828"
     - role: "stage manager"
       name: "John Barry Ryan"
       person_id: "56855"
+    - role: "production assistant"
+      name: "Mary Ellen Hecht"
+      person_id: "75739"
     - role: "general manager"
       name: "Philip Adler"
       person_id: "89649"
@@ -299,8 +305,10 @@ No music credits recorded.
 | General Manager | Philip Adler |
 | Press Representative | Ben Washer, Frank Goodman |
 | Stage Manager | John Barry Ryan |
+| assistant to mr. alswang | Carol Steiner |
 | general manager | Philip Adler |
 | press representative | Ben Washer |
+| production assistant | Mary Ellen Hecht |
 | stage manager | John Barry Ryan |
 
 ## Orchestra
@@ -311,8 +319,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| assistant to mr. alswang | Carol Steiner |
-| production assistant | Mary Ellen Hecht |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

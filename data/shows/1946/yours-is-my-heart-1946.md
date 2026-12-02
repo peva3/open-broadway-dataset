@@ -409,6 +409,10 @@ people:
       name: "George Schick"
       person_id: "39379"
     - department: "music"
+      role: "Music Arrangements"
+      name: "Felix Guenther"
+      person_id: "33618"
+    - department: "music"
       role: "Lyricist"
       name: "Harry Graham"
       person_id: "44001"
@@ -488,6 +492,9 @@ people:
       name: "Arthur Spitz"
       person_id: "7318"
   crew:
+    - role: "orchestra personnel manager"
+      name: "Charles Kunen"
+      person_id: "16589"
     - role: "company manager"
       name: "Charles Stewart"
       person_id: "17009"
@@ -506,6 +513,9 @@ people:
     - role: "stage manager"
       name: "Monroe Manning"
       person_id: "81694"
+    - role: "Orchestra Personnel Manager"
+      name: "Charles Kunen"
+      person_id: "16589"
     - role: "Stage Manager"
       name: "Monroe Manning"
       person_id: "81694"
@@ -685,6 +695,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Lyricist | Harry Graham, Ira Cobb, Karl Farkas |
+| Music Arrangements | Felix Guenther |
 | Musical Director | George Schick |
 | lyricist | Harry Graham |
 | music arranger | Felix Guenther |
@@ -727,12 +738,14 @@ No guest appearances recorded.
 | Business Manager | Felix G Gerstman |
 | Company Manager | Charles Stewart |
 | General Manager | Jacob L Steisel |
+| Orchestra Personnel Manager | Charles Kunen |
 | Press Representative | Karl Bernstein, Karl N Bernstein, Martha Dreiblatt |
 | Stage Manager | Monroe Manning |
 | assistant stage manager | Edward Groag |
 | business manager | Felix G Gerstman |
 | company manager | Charles Stewart |
 | general manager | Jacob L Steisel |
+| orchestra personnel manager | Charles Kunen |
 | press representative | Martha Dreiblatt |
 | stage manager | Monroe Manning |
 
@@ -750,9 +763,6 @@ No orchestra credits recorded.
 | Lyrics | Harry Graham, Ira Cobb, Karl Farkas |
 | Music | Franz Lehár |
 | Music Adaption | Felix Guenther |
-| Music Arrangements | Felix Guenther |
-| Orchestra Personnel Manager | Charles Kunen |
-| orchestra personnel manager | Charles Kunen |
 | theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner | The Shubert Organization |
 

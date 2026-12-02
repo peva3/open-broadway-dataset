@@ -414,6 +414,9 @@ people:
     - role: "Interactive Marketing"
       name: "Situation Interactive"
       person_id: "100362"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "General Manager, Roundabout Theatre Company"
       name: "Sydney Beers"
       person_id: "102516"
@@ -775,6 +778,7 @@ No music credits recorded.
 | Interactive Marketing | Situation Interactive |
 | Press Representative | Jeffrey Fauver, Jessica Johnson, Maral Chouljian, Matt Polk, Polk  Co |
 | Production Manager | Aurora Productions |
+| Production Photographer | Joan Marcus |
 | Production Properties Supervisor | Kathy FabianPropstar |
 | Production Stage Manager | James FitzSimmons |
 | general manager | Denise Cooper |
@@ -792,7 +796,6 @@ No orchestra credits recorded.
 | Dialect Consultant | Stephen Gabis |
 | Fight Consultant | Robert Westley |
 | Production Management | Aurora Productions |
-| Production Photographer | Joan Marcus |
 | Set Design | Beowulf Boritt |
 
 ## Box Office

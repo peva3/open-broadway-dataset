@@ -323,6 +323,10 @@ people:
       name: "Kurt Weill"
       person_id: "64241"
     - department: "music"
+      role: "Music Arrangements"
+      name: "Kurt Weill"
+      person_id: "64241"
+    - department: "music"
       role: "Composer"
       name: "Kurt Weill"
       person_id: "64241"
@@ -565,6 +569,7 @@ No guest appearances recorded.
 | --- | --- |
 | Composer | Kurt Weill |
 | Lyricist | Ira Gershwin |
+| Music Arrangements | Kurt Weill |
 | Music Orchestrator | Kurt Weill |
 | Musical Director | Maurice Abravanel |
 | Orchestrator | Kurt Weill |
@@ -623,7 +628,6 @@ No orchestra credits recorded.
 | Direction of Book | John Haggott |
 | Lyrics | Ira Gershwin |
 | Music | Kurt Weill |
-| Music Arrangements | Kurt Weill |
 
 ## Box Office
 

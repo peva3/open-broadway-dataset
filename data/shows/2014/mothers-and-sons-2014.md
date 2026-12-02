@@ -319,6 +319,9 @@ people:
     - role: "Stage Manager"
       name: "Bethany Russell"
       person_id: "10363"
+    - role: "Technical Supervisor"
+      name: "Hudson Theatrical Associates"
+      person_id: "47629"
     - role: "Casting"
       name: "The TRC Company"
       person_id: "pbp-thetrccompany"
@@ -349,6 +352,9 @@ people:
     - role: "Marketing"
       name: "DTE Agency"
       person_id: "pbp-dteagency"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "Company Manager"
       name: "Edward Nelson"
       person_id: "28171"
@@ -713,8 +719,10 @@ No music credits recorded.
 | Interactive Marketing | SPOTCo, Inc. |
 | Marketing | DTE Agency, SPOTCo, Inc. |
 | Press Representative | Andy Snyder, Michael Jorgensen, O+M Co, Rick Miramontez, Scott Braun |
+| Production Photographer | Joan Marcus |
 | Production Stage Manager | James Harker |
 | Stage Manager | Bethany Russell |
+| Technical Supervisor | Hudson Theatrical Associates |
 | general manager | RichardsCliman Inc |
 | general manager richards / climan, inc. | Tamar Climan |
 | press representative | OM Co |
@@ -728,8 +736,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Originating Theatre | Bucks County Playhouse |
-| Production Photographer | Joan Marcus |
-| Technical Supervisor | Hudson Theatrical Associates |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

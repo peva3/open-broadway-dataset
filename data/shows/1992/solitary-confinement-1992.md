@@ -235,6 +235,9 @@ people:
     - role: "assistant stage manager"
       name: "Bruce Gooch"
       person_id: "13172"
+    - role: "technical supervisor"
+      name: "Harris Production Services"
+      person_id: "43656"
     - role: "general press representative"
       name: "Jeffrey Richards Associates"
       person_id: "54339"
@@ -262,6 +265,12 @@ people:
     - role: "2nd Assistant Stage Manager"
       name: "Michael J Thompson"
       person_id: "78802"
+    - role: "Technical Supervisor"
+      name: "Jeremiah J Harris"
+      person_id: "54704"
+    - role: "Technical Supervisor"
+      name: "Harris Production Services"
+      person_id: "43656"
     - role: "General Manager"
       name: "Niko Companies, Ltd."
       person_id: "pbp-nikocompaniesltd"
@@ -488,6 +497,7 @@ No guest appearances recorded.
 | Production Manager | Roy Sears, Roy Sears Jr. |
 | Production Stage Manager | Joe Cappelli, Joseph Cappelli |
 | Stage Manager | Arthur Gaffin, Artie Gaffin |
+| Technical Supervisor | Harris Production Services, Jeremiah J Harris |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Bruce Gooch |
 | company manager | Brig Berney |
@@ -496,6 +506,7 @@ No guest appearances recorded.
 | production manager | Roy Sears Jr. |
 | production stage manager | Joe Cappelli |
 | stage manager | Artie Gaffin |
+| technical supervisor | Harris Production Services |
 
 ## Orchestra
 
@@ -508,8 +519,6 @@ No orchestra credits recorded.
 | Based on the original direction by | Kenneth Frankel |
 | Fight Direction | David S Leong |
 | Produced in Association with | Normand Kurtz |
-| Technical Supervisor | Harris Production Services, Jeremiah J Harris |
-| technical supervisor | Harris Production Services |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

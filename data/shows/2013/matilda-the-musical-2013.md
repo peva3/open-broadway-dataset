@@ -806,6 +806,10 @@ people:
       name: "Dennis Kelly"
       person_id: "23045"
     - department: "writing"
+      role: "rsc commissioning dramaturg"
+      name: "Jeanie O'Hare"
+      person_id: "53916"
+    - department: "writing"
       role: "source material (based on novel)"
       name: "Roald Dahl"
       person_id: "93575"
@@ -813,6 +817,10 @@ people:
       role: "Writer"
       name: "Roald Dahl"
       person_id: "93575"
+    - department: "writing"
+      role: "RSC Commissioning Dramaturg"
+      name: "Jeanie O'Hare"
+      person_id: "53916"
     - department: "writing"
       role: "Book Writer"
       name: "Dennis Kelly"
@@ -1124,12 +1132,30 @@ people:
       name: "André Ptaszynski"
       person_id: "pbp-andreptaszynski"
   crew:
+    - role: "assistant vocal coach"
+      name: "Alithea Phillips"
+      person_id: "3625"
     - role: "assistant stage manager"
       name: "Amy Marsico"
       person_id: "4401"
+    - role: "technical supervisor"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "associate dialect coach"
+      name: "Ben Furey"
+      person_id: "9184"
     - role: "press representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
+    - role: "assistant/children's dance captain"
+      name: "Celia Mei Rubin"
+      person_id: "15728"
+    - role: "gym captain"
+      name: "Clay Thomson"
+      person_id: "18916"
+    - role: "automated lighting programmer"
+      name: "David Arch"
+      person_id: "21499"
     - role: "stage manager"
       name: "David Lober"
       person_id: "22000"
@@ -1139,12 +1165,18 @@ people:
     - role: "marketing"
       name: "Dodger Marketing"
       person_id: "23692"
+    - role: "music copyist (new york)"
+      name: "Katharine Edmonds Emily Grishman Music Preparation/emily G"
+      person_id: "30711"
     - role: "marketing manager"
       name: "Jessica Morris"
       person_id: "55185"
     - role: "casting"
       name: "Jim Carnahan C.S.A."
       person_id: "55455"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "production stage manager"
       name: "Kelly A Martindale"
       person_id: "63068"
@@ -1154,9 +1186,18 @@ people:
     - role: "assistant company manager"
       name: "Michael Altbaum"
       person_id: "78412"
+    - role: "dance captain"
+      name: "Nadine Isenegger"
+      person_id: "83306"
     - role: "marketing assistant"
       name: "Tony Lance"
       person_id: "105916"
+    - role: "London Music Preparation"
+      name: "Laurie Perkins"
+      person_id: "65197"
+    - role: "New York Music Copyist"
+      name: "Emily Grishman Music Preparation"
+      person_id: "30709"
     - role: "Production Stage Manager"
       name: "Kelly A Martindale"
       person_id: "63068"
@@ -1169,6 +1210,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "Amy Marsico"
       person_id: "4401"
+    - role: "Associate Dialect Coach"
+      name: "Ben Furey"
+      person_id: "9184"
+    - role: "Dance Captain"
+      name: "Nadine Isenegger"
+      person_id: "83306"
+    - role: "Assistant Dance Captain"
+      name: "Celia Mei Rubin"
+      person_id: "15728"
+    - role: "Children's Dance Captain"
+      name: "Celia Mei Rubin"
+      person_id: "15728"
+    - role: "Gym Captain"
+      name: "Clay Rice-Thomson"
+      person_id: "pbp-clayricethomson"
     - role: "General Manager"
       name: "Dodger Management Group"
       person_id: "23691"
@@ -1202,6 +1258,12 @@ people:
     - role: "Marketing"
       name: "Dodger Marketing"
       person_id: "23692"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
+    - role: "Dance Captain"
+      name: "Sara Brians"
+      person_id: "98609"
     - role: "Production Stage Manager"
       name: "David Lober"
       person_id: "22000"
@@ -1226,6 +1288,27 @@ people:
     - role: "Assistant Stage Manager"
       name: "Carolyn Kelson"
       person_id: "15026"
+    - role: "Dance Captain"
+      name: "Heather Tepe"
+      person_id: "44889"
+    - role: "Assistant Dance Captain"
+      name: "Heather Tepe"
+      person_id: "44889"
+    - role: "Children's Dance Captain"
+      name: "Heather Tepe"
+      person_id: "44889"
+    - role: "Dance Captain"
+      name: "Ashley Elizabeth Hale"
+      person_id: "7476"
+    - role: "Assistant Dance Captain"
+      name: "Ashley Elizabeth Hale"
+      person_id: "7476"
+    - role: "Assistant Dance Captain"
+      name: "Scott Difford"
+      person_id: "pbp-scottdifford"
+    - role: "Gym Captain"
+      name: "Scott Difford"
+      person_id: "pbp-scottdifford"
     - role: "Company Manager"
       name: "Tim Sulka"
       person_id: "105002"
@@ -1281,6 +1364,10 @@ people:
       performer: "Jeanne LeBlanc"
       person_id: "54000"
       chair: null
+    - instrument: "concert master"
+      performer: "Jonathan Dinklage"
+      person_id: "59119"
+      chair: null
     - instrument: "bass"
       performer: "Mat Fieldes"
       person_id: "76505"
@@ -1300,6 +1387,126 @@ people:
     - instrument: "viola/violin"
       performer: "Whitney LaGrange"
       person_id: "109805"
+      chair: null
+    - instrument: "Musician"
+      performer: "Mattea Conforti"
+      person_id: "76650"
+      chair: null
+    - instrument: "Musician"
+      performer: "Tori Feinstein"
+      person_id: "pbp-torifeinstein"
+      chair: null
+    - instrument: "Musician"
+      performer: "Willow McCarthy"
+      person_id: "111822"
+      chair: null
+    - instrument: "Musician"
+      performer: "Aviva Winick"
+      person_id: "pbp-avivawinick"
+      chair: null
+    - instrument: "Musician"
+      performer: "Ava Briglia"
+      person_id: "pbp-avabriglia"
+      chair: null
+    - instrument: "Musician"
+      performer: "Alexandra Vlachos"
+      person_id: "pbp-alexandravlachos"
+      chair: null
+    - instrument: "Musician"
+      performer: "MiMi Ryder"
+      person_id: "pbp-mimiryder"
+      chair: null
+    - instrument: "Musician"
+      performer: "Rileigh McDonald"
+      person_id: "pbp-rileighmcdonald"
+      chair: null
+    - instrument: "Musician"
+      performer: "Fina Strazza"
+      person_id: "pbp-finastrazza"
+      chair: null
+    - instrument: "Musician"
+      performer: "Eliza Holland Madore"
+      person_id: "pbp-elizahollandmadore"
+      chair: null
+    - instrument: "Musician"
+      performer: "Brooklyn Shuck"
+      person_id: "13082"
+      chair: null
+    - instrument: "Musician"
+      performer: "Gabriella Pizzolo"
+      person_id: "37455"
+      chair: null
+    - instrument: "Musician"
+      performer: "Ava Ulloa"
+      person_id: "pbp-avaulloa"
+      chair: null
+    - instrument: "Musician"
+      performer: "Ripley Sobo"
+      person_id: "93429"
+      chair: null
+    - instrument: "Musician"
+      performer: "Paige Brady"
+      person_id: "pbp-paigebrady"
+      chair: null
+    - instrument: "Musician"
+      performer: "Bryce Ryness"
+      person_id: "13336"
+      chair: null
+    - instrument: "Musician"
+      performer: "Christopher Sieber"
+      person_id: "18151"
+      chair: null
+    - instrument: "Musician"
+      performer: "Ben Thompson"
+      person_id: "9319"
+      chair: null
+    - instrument: "Musician"
+      performer: "Chris Hoch"
+      person_id: "17717"
+      chair: null
+    - instrument: "Musician"
+      performer: "Craig Bierko"
+      person_id: "19953"
+      chair: null
+    - instrument: "Musician"
+      performer: "John Sanders"
+      person_id: "58500"
+      chair: null
+    - instrument: "Musician"
+      performer: "Rick Holmes"
+      person_id: "93331"
+      chair: null
+    - instrument: "Musician"
+      performer: "Matt Harrington"
+      person_id: "76586"
+      chair: null
+    - instrument: "Musician"
+      performer: "Amy Spanger"
+      person_id: "4439"
+      chair: null
+    - instrument: "Musician"
+      performer: "Jennifer Blood"
+      person_id: "54504"
+      chair: null
+    - instrument: "Musician"
+      performer: "Allison Case"
+      person_id: "3861"
+      chair: null
+    - instrument: "Musician"
+      performer: "Alison Luff"
+      person_id: "3599"
+      chair: null
+    - instrument: "Musician"
+      performer: "Jill Paice"
+      person_id: "55402"
+      chair: null
+    - instrument: "Musician"
+      performer: "Ora Jones"
+      person_id: "86100"
+      chair: null
+    - instrument: "Musician"
+      performer: "Natalie Venetia Belcon"
+      person_id: "83857"
       chair: null
     - instrument: "Drums/Percussion"
       performer: "Howard Joines"
@@ -3452,30 +3659,47 @@ No guest appearances recorded.
 | Advertising | AKA |
 | Advertising & Marketing | AKA |
 | Assistant Company Manager | Michael Altbaum |
+| Assistant Dance Captain | Ashley Elizabeth Hale, Celia Mei Rubin, Heather Tepe, Scott Difford |
 | Assistant Stage Manager | Amy Marsico, Andrew C. Gottlieb, Carolyn Kelson, Katelynn Cooper, Melissa M Spengler, Michael Krug, Samantha Preiss |
 | Associate Company Manager | Michael Altbaum |
+| Associate Dialect Coach | Ben Furey |
 | Casting | Jim Carnahan C.S.A., Nora Brennan C.S.A. |
+| Children's Dance Captain | Celia Mei Rubin, Heather Tepe |
 | Company Manager | Kimberly Kelley, Michael Altbaum, Tim Sulka |
+| Dance Captain | Ashley Elizabeth Hale, Heather Tepe, Nadine Isenegger, Sara Brians |
 | Digital Marketing | AKA |
 | General Manager | Dodger Management Group |
+| Gym Captain | Clay Rice-Thomson, Scott Difford |
+| London Music Preparation | Laurie Perkins |
 | Marketing | AKA, Dodger Marketing |
 | Marketing Assistant | Tony Lance |
 | Marketing Manager | Jessica Morris |
 | National Press Representative | Aperture Public Relations |
+| New York Music Copyist | Emily Grishman Music Preparation |
 | Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Jackie Green, Kelly Guiod, Michelle Farabaugh |
+| Production Photographer | Joan Marcus |
 | Production Stage Manager | David Lober, Kelly A Martindale |
 | Stage Manager | Andrew C. Gottlieb, David Lober, Michael Krug |
 | assistant company manager | Michael Altbaum |
 | assistant stage manager | Amy Marsico |
+| assistant vocal coach | Alithea Phillips |
+| assistant/children's dance captain | Celia Mei Rubin |
+| associate dialect coach | Ben Furey |
+| automated lighting programmer | David Arch |
 | casting | Jim Carnahan C.S.A. |
 | company manager | Kimberly Kelley |
+| dance captain | Nadine Isenegger |
 | general manager | Dodger Management Group |
+| gym captain | Clay Thomson |
 | marketing | Dodger Marketing |
 | marketing assistant | Tony Lance |
 | marketing manager | Jessica Morris |
+| music copyist (new york) | Katharine Edmonds Emily Grishman Music Preparation/emily G |
 | press representative | Boneau  Bryan Brown |
+| production photographer | Joan Marcus |
 | production stage manager | Kelly A Martindale |
 | stage manager | David Lober |
+| technical supervisor | Aurora Productions |
 
 ## Orchestra
 
@@ -3490,6 +3714,7 @@ No guest appearances recorded.
 | Guitars | Eric B Davis |
 | Keyboard 1 | Chris Haberl, Michael Gacetta, Sue Anschutz |
 | Keyboard 2 | Chris Haberl, Sue Anschutz |
+| Musician | Alexandra Vlachos, Alison Luff, Allison Case, Amy Spanger, Ava Briglia, Ava Ulloa, Aviva Winick, Ben Thompson, Brooklyn Shuck, Bryce Ryness, Chris Hoch, Christopher Sieber, Craig Bierko, Eliza Holland Madore, Fina Strazza, Gabriella Pizzolo, Jennifer Blood, Jill Paice, John Sanders, Matt Harrington, Mattea Conforti, MiMi Ryder, Natalie Venetia Belcon, Ora Jones, Paige Brady, Rick Holmes, Rileigh McDonald, Ripley Sobo, Tori Feinstein, Willow McCarthy |
 | Trombone/Bass Trombone | Mike Boschen |
 | Trumpet 1 | Matthew Peterson |
 | Trumpet 2 | CJ Camerieri |
@@ -3498,6 +3723,7 @@ No guest appearances recorded.
 | bass | Mat Fieldes |
 | cello | Jeanne LeBlanc |
 | clarinet, bass clarinet, tenor sax | Hideaki Aomori |
+| concert master | Jonathan Dinklage |
 | drums/percussion | Howard Joines |
 | flute, clarinet, alto sax | Steve Kenyon |
 | guitars | Eric B Davis |
@@ -3514,22 +3740,16 @@ No guest appearances recorded.
 | Additional Music | Chris Nightingale |
 | Alice | Ava DeMary |
 | Amanda | Beatrice Tulchin |
-| Assistant Dance Captain | Ashley Elizabeth Hale, Celia Mei Rubin, Heather Tepe, Scott Difford |
-| Associate Dialect Coach | Ben Furey |
 | Book | Dennis Kelly |
 | Bruce | Jack Broderick |
-| Children's Dance Captain | Celia Mei Rubin, Heather Tepe |
 | Commissioned by and first performed in Stratford-upon-Avon on 9 November 2010 | The Royal Shakespeare Company |
-| Dance Captain | Ashley Elizabeth Hale, Heather Tepe, Nadine Isenegger, Sara Brians |
 | Doctor | John Arthur Greene |
 | Ensemble | Betsy Struxness, Ryan Steele, Tamika Lawrence, Thayne Jasperson |
 | Eric | Ted Wilson |
 | Escape Artist | Ben Thompson |
-| Gym Captain | Clay Rice-Thomson, Scott Difford |
 | Hortensia | Emma Howard |
 | Illusion | Paul Kieve |
 | Lavender | Frenie Acoba |
-| London Music Preparation | Laurie Perkins |
 | Matilda | Bailey Ryon, Milly Shapiro, Oona Laurence, Sophia Gennusa |
 | Michael Wormwood | Taylor Trensch |
 | Miss Honey | Lauren Ward |
@@ -3541,33 +3761,18 @@ No guest appearances recorded.
 | Music Technology Programming | Phij Adams |
 | Music and Lyrics | Tim Minchin |
 | Musical Supervision | Chris Nightingale |
-| Musician | Alexandra Vlachos, Alison Luff, Allison Case, Amy Spanger, Ava Briglia, Ava Ulloa, Aviva Winick, Ben Thompson, Brooklyn Shuck, Bryce Ryness, Chris Hoch, Christopher Sieber, Craig Bierko, Eliza Holland Madore, Fina Strazza, Gabriella Pizzolo, Jennifer Blood, Jill Paice, John Sanders, Matt Harrington, Mattea Conforti, MiMi Ryder, Natalie Venetia Belcon, Ora Jones, Paige Brady, Rick Holmes, Rileigh McDonald, Ripley Sobo, Tori Feinstein, Willow McCarthy |
-| New York Music Copyist | Emily Grishman Music Preparation |
 | Nigel | Jared Parker |
 | Party Entertainer | John Sanders |
 | Production Management | Aurora Productions |
-| Production Photographer | Joan Marcus |
-| RSC Commissioning Dramaturg | Jeanie O'Hare |
 | Rudolpho | Phillip Spaeth |
 | Sergei | John Sanders |
 | The Acrobat | Samantha Sturm |
 | Tommy | Judah Bellamy |
-| assistant vocal coach | Alithea Phillips |
-| assistant/children's dance captain | Celia Mei Rubin |
-| associate dialect coach | Ben Furey |
-| automated lighting programmer | David Arch |
-| concert master | Jonathan Dinklage |
-| dance captain | Nadine Isenegger |
-| gym captain | Clay Thomson |
-| music copyist (new york) | Katharine Edmonds Emily Grishman Music Preparation/emily G |
 | music technology | Phij Adams |
-| production photographer | Joan Marcus |
 | puppeteer | Mandy Travis |
-| rsc commissioning dramaturg | Jeanie O'Hare |
 | sales assistant | Priya Iyer |
 | sales manager | Ann E Van+Nostrand |
 | synthesizer technician | Randy Cohen |
-| technical supervisor | Aurora Productions |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

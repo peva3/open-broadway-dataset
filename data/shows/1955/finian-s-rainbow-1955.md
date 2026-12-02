@@ -598,9 +598,18 @@ people:
     - role: "production stage manager"
       name: "Bernard Gersten"
       person_id: "9601"
+    - role: "costume supervisor"
+      name: "Frank Spencer"
+      person_id: "35974"
+    - role: "assistant to mr. hammerstein"
+      name: "Michael Shurtleff"
+      person_id: "79177"
     - role: "stage manager"
       name: "Richard Blofson"
       person_id: "92533"
+    - role: "Costume Supervisor"
+      name: "Frank Spencer"
+      person_id: "35974"
     - role: "Production Stage Manager"
       name: "Bernard Gersten"
       person_id: "9601"
@@ -843,8 +852,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Supervisor | Frank Spencer |
 | Production Stage Manager | Bernard Gersten |
 | Stage Manager | Richard Blofson |
+| assistant to mr. hammerstein | Michael Shurtleff |
+| costume supervisor | Frank Spencer |
 | production stage manager | Bernard Gersten |
 | stage manager | Richard Blofson |
 
@@ -858,11 +870,8 @@ No orchestra credits recorded.
 | --- | --- |
 | Book | EY Harburg, Fred Saidy |
 | Conducted | Julius Rudel |
-| Costume Supervisor | Frank Spencer |
 | Lyrics | EY Harburg |
 | Music | Burton Lane |
-| assistant to mr. hammerstein | Michael Shurtleff |
-| costume supervisor | Frank Spencer |
 
 ## Box Office
 

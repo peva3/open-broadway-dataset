@@ -214,6 +214,9 @@ people:
     - role: "general press representative"
       name: "David Powers"
       person_id: "22154"
+    - role: "production supervisor"
+      name: "Gene O'Donovan"
+      person_id: "38003"
     - role: "stage manager"
       name: "Jay Adler"
       person_id: "53230"
@@ -232,6 +235,9 @@ people:
     - role: "production stage manager"
       name: "William Dodds"
       person_id: "110504"
+    - role: "Production Supervisor"
+      name: "Gene O'Donovan"
+      person_id: "38003"
     - role: "Production Stage Manager"
       name: "William Dodds"
       person_id: "110504"
@@ -534,6 +540,7 @@ No guest appearances recorded.
 | General Manager | Stuart Thompson |
 | General Press Representative | David Powers |
 | Production Stage Manager | William Dodds |
+| Production Supervisor | Gene O'Donovan |
 | Stage Manager | Jay Adler |
 | advertising | The Golden Group |
 | casting | Terry Fay |
@@ -541,6 +548,7 @@ No guest appearances recorded.
 | general manager | Stuart Thompson |
 | general press representative | David Powers |
 | production stage manager | William Dodds |
+| production supervisor | Gene O'Donovan |
 | stage manager | Jay Adler |
 
 ## Orchestra
@@ -551,9 +559,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Production Supervisor | Gene O'Donovan |
 | The premiere production of | The Broadway Alliance |
-| production supervisor | Gene O'Donovan |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

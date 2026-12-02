@@ -290,6 +290,9 @@ people:
     - role: "press representative"
       name: "Anne Woll"
       person_id: "5946"
+    - role: "assistant to miss aldredge"
+      name: "Domingo Rodriguez"
+      person_id: "23865"
     - role: "stage manager"
       name: "Harry Young"
       person_id: "44530"
@@ -598,6 +601,7 @@ No music credits recorded.
 | Production Stage Manager | Jean Barrere |
 | Stage Manager | Harry Young |
 | assistant stage manager | Steve Karmen |
+| assistant to miss aldredge | Domingo Rodriguez |
 | casting | Susan Slade |
 | company manager | Jesse Long |
 | general manager | Peter Davis |
@@ -614,7 +618,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Based on the novel by | Morris L West |
-| assistant to miss aldredge | Domingo Rodriguez |
 
 ## Box Office
 

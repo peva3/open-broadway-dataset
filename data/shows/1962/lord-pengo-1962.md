@@ -193,18 +193,39 @@ people:
     - role: "press representative"
       name: "Ben Kornzweig"
       person_id: "9235"
+    - role: "assistant to miss ballard"
+      name: "Florence Klotz"
+      person_id: "34110"
     - role: "general manager"
       name: "Irving Cooper"
       person_id: "48733"
+    - role: "assistant to mr. smith"
+      name: "Jack Brown"
+      person_id: "50103"
+    - role: "assistant to mr. donehue"
+      name: "Janet O'Morrison"
+      person_id: "52922"
+    - role: "assistant to mr. gregory"
+      name: "John Disborough"
+      person_id: "57280"
     - role: "general press representative"
       name: "Karl Bernstein"
       person_id: "61881"
+    - role: "assistant to miss rosenthal"
+      name: "Marian Kinsella"
+      person_id: "73216"
     - role: "stage manager"
       name: "Paul Bertelsen"
       person_id: "87459"
     - role: "production stage manager"
       name: "Randall Brooks"
       person_id: "91286"
+    - role: "Assistant to Mr. Smith"
+      name: "Jack Brown"
+      person_id: "50103"
+    - role: "Assistant to Miss Ballard"
+      name: "Florence Klotz"
+      person_id: "34110"
     - role: "Production Stage Manager"
       name: "Randall Brooks"
       person_id: "91286"
@@ -392,12 +413,19 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Miss Ballard | Florence Klotz |
+| Assistant to Mr. Smith | Jack Brown |
 | General Manager | Irving Cooper |
 | General Press Representative | Karl Bernstein, Karl N Bernstein |
 | Press Representative | Ben Kornzweig |
 | Production Stage Manager | Randall Brooks |
 | Stage Manager | Paul Bertelsen |
 | West Coast Press Representative | Frank Liberman |
+| assistant to miss ballard | Florence Klotz |
+| assistant to miss rosenthal | Marian Kinsella |
+| assistant to mr. donehue | Janet O'Morrison |
+| assistant to mr. gregory | John Disborough |
+| assistant to mr. smith | Jack Brown |
 | general manager | Irving Cooper |
 | general press representative | Karl Bernstein |
 | press representative | Ben Kornzweig |
@@ -412,14 +440,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant to Miss Ballard | Florence Klotz |
-| Assistant to Mr. Smith | Jack Brown |
 | Suggested by his New Yorker Series "The Days of Duveen" | SN Behrman |
-| assistant to miss ballard | Florence Klotz |
-| assistant to miss rosenthal | Marian Kinsella |
-| assistant to mr. donehue | Janet O'Morrison |
-| assistant to mr. gregory | John Disborough |
-| assistant to mr. smith | Jack Brown |
 
 ## Box Office
 

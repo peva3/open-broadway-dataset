@@ -1113,6 +1113,12 @@ people:
     - role: "stage manager"
       name: "Ted Hammerstein"
       person_id: "103214"
+    - role: "Production Supervisor"
+      name: "Theresa Helburn"
+      person_id: "104241"
+    - role: "Production Supervisor"
+      name: "Lawrence Langner"
+      person_id: "65337"
     - role: "Production Manager"
       name: "John Haggott"
       person_id: "57634"
@@ -1862,6 +1868,7 @@ No guest appearances recorded.
 | General Stage Manager | Reginald Hammerstein |
 | Press Representative | Alfred H Tamarin, Dick Weaver, Joseph Heidt |
 | Production Manager | John Haggott |
+| Production Supervisor | Lawrence Langner, Theresa Helburn |
 | Stage Manager | Jerome Whyte, Ted Hammerstein |
 | assistant stage manager | Herbert Rissman |
 | associate press representative | June Greenwall |
@@ -1884,7 +1891,6 @@ No orchestra credits recorded.
 | Lyrics | Oscar Hammerstein II |
 | Music | Richard Rodgers |
 | Orchestra Contractor | Sol Gusikoff |
-| Production Supervisor | Lawrence Langner, Theresa Helburn |
 | Supervisor of Ballet | Vladimir Kostenko |
 | orchestra contractor | Sol Gusikoff |
 | supervisor of ballet | Vladimir Kostenko |

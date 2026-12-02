@@ -147,6 +147,10 @@ people:
   standbys: []
   creative:
     - department: "music"
+      role: "Music Arrangements"
+      name: "Ami Gilad"
+      person_id: "4308"
+    - department: "music"
       role: "Conductor"
       name: "Ami Gilad"
       person_id: "4308"
@@ -311,6 +315,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Conductor | Ami Gilad |
+| Music Arrangements | Ami Gilad |
 
 ## Direction and Choreography
 
@@ -350,7 +355,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Based on texts and music | Asaf Halevi, E. Kishon, H. Kon, Joel Chayes, M. Neu, M. Warshavsky, Moishe Broderson, Shlomo Weisfisch, Wolf Younin |
 | Conducted | Ami Gilad |
-| Music Arrangements | Ami Gilad |
 | Special material | M. Nudelman |
 
 ## Box Office

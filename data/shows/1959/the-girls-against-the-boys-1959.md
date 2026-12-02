@@ -559,6 +559,10 @@ people:
       name: "Nina Popova"
       person_id: "84964"
     - department: "design"
+      role: "settings/lighting"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
       role: "costume designer"
       name: "Sal Anthony"
       person_id: "97829"
@@ -603,9 +607,15 @@ people:
     - role: "general press representative"
       name: "Arthur Cantor"
       person_id: "6901"
+    - role: "music copyist supervisor"
+      name: "Bert Clayton Williams"
+      person_id: "9832"
     - role: "assistant stage manager"
       name: "Jim Smock"
       person_id: "55560"
+    - role: "music contractor"
+      name: "Meyer Davis"
+      person_id: "78364"
     - role: "production stage manager"
       name: "Paul Leaf"
       person_id: "87777"
@@ -618,6 +628,12 @@ people:
     - role: "general manager"
       name: "Walter Fried"
       person_id: "109066"
+    - role: "Music Contractor"
+      name: "Meyer Davis"
+      person_id: "78364"
+    - role: "Music Copyist Supervisor"
+      name: "Bert Clayton Williams"
+      person_id: "9832"
     - role: "Production Stage Manager"
       name: "Paul Leaf"
       person_id: "87777"
@@ -839,6 +855,7 @@ No guest appearances recorded.
 | Scenic Design | Ralph Alswang |
 | Scenic Designer | Ralph Alswang |
 | costume designer | Sal Anthony |
+| settings/lighting | Ralph Alswang |
 
 ## Producing and Management
 
@@ -855,6 +872,8 @@ No guest appearances recorded.
 | Company Manager | Abe Cohen |
 | General Manager | Walter Fried |
 | General Press Representative | Arthur Cantor |
+| Music Contractor | Meyer Davis |
+| Music Copyist Supervisor | Bert Clayton Williams |
 | Press Representative | Tony Geiss |
 | Production Stage Manager | Paul Leaf |
 | Stage Manager | Sterling Mace |
@@ -862,6 +881,8 @@ No guest appearances recorded.
 | company manager | Abe Cohen |
 | general manager | Walter Fried |
 | general press representative | Arthur Cantor |
+| music contractor | Meyer Davis |
+| music copyist supervisor | Bert Clayton Williams |
 | press representative | Tony Geiss |
 | production stage manager | Paul Leaf |
 | stage manager | Sterling Mace |
@@ -878,11 +899,6 @@ No orchestra credits recorded.
 | Dances and Musical Numbers Staged | Boris Runanin |
 | Lyrics | Arnold B Horwitt |
 | Music | Richard Lewine |
-| Music Contractor | Meyer Davis |
-| Music Copyist Supervisor | Bert Clayton Williams |
-| music contractor | Meyer Davis |
-| music copyist supervisor | Bert Clayton Williams |
-| settings/lighting | Ralph Alswang |
 
 ## Box Office
 

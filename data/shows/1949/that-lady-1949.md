@@ -176,6 +176,10 @@ people:
       role: "Staging"
       name: "Guthrie McClintic"
       person_id: "42299"
+    - department: "direction"
+      role: "Director"
+      name: "Guthrie McClintic"
+      person_id: "42299"
     - department: "design"
       role: "scenic designer"
       name: "Rolf Gerard"
@@ -186,6 +190,14 @@ people:
       person_id: "95537"
     - department: "design"
       role: "Costume Design"
+      name: "Rolf Gerard"
+      person_id: "95537"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Rolf Gerard"
+      person_id: "95537"
+    - department: "design"
+      role: "Costume Designer"
       name: "Rolf Gerard"
       person_id: "95537"
   producers:
@@ -229,6 +241,12 @@ people:
     - role: "Press Assistant"
       name: "Robert Ganshaw"
       person_id: "94139"
+    - role: "Assistant Stage Manager"
+      name: "Patricia Cheyney"
+      person_id: "86946"
+    - role: "Stage Manager"
+      name: "James Nielson"
+      person_id: "ibdbp-jamesnielson"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -385,6 +403,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Guthrie McClintic |
 | Staging | Guthrie McClintic |
 | director (staging) | Guthrie McClintic |
 
@@ -393,7 +412,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Rolf Gerard |
+| Costume Designer | Rolf Gerard |
 | Scenic Design | Rolf Gerard |
+| Scenic Designer | Rolf Gerard |
 | scenic designer | Rolf Gerard |
 
 ## Producing and Management
@@ -407,11 +428,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Patricia Cheyney |
 | Associate Press Representative | Howard Newman |
 | Company Manager | William G Tisdale |
 | General Manager | Gertrude Macy |
 | Press Assistant | Robert Ganshaw |
 | Press Representative | Bernard Simon |
+| Stage Manager | James Nielson |
 | assistant stage manager | Patricia Cheyney |
 | associate press representative | Howard Newman |
 | company manager | William G Tisdale |
@@ -476,4 +499,5 @@ Flags: `no-understudies`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/that-lady-martin-beck-theatre-vault-0000008286): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/that-lady-1817): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.

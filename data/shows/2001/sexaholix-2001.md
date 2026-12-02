@@ -46,9 +46,17 @@ people:
       name: "John Leguizamo"
       person_id: "57967"
     - department: "writing"
+      role: "additional material"
+      name: "Rob Tattenbaum"
+      person_id: "93627"
+    - department: "writing"
       role: "Writer"
       name: "John Leguizamo"
       person_id: "57967"
+    - department: "writing"
+      role: "Additional Material"
+      name: "Rob Tannenbaum"
+      person_id: "pbp-robtannenbaum"
     - department: "direction"
       role: "director"
       name: "Peter Askin"
@@ -106,12 +114,18 @@ people:
     - role: "associate general manager"
       name: "Paul Morer Productions"
       person_id: "87852"
+    - role: "sound consultant"
+      name: "Richard Fitzgerald"
+      person_id: "92720"
     - role: "marketing"
       name: "The Karpel Group"
       person_id: "103808"
     - role: "production stage manager"
       name: "Todd Grove"
       person_id: "105228"
+    - role: "Sound Consultant"
+      name: "T Richard Fitzgerald"
+      person_id: "102831"
     - role: "Production Stage Manager"
       name: "Pat Sosnow"
       person_id: "86869"
@@ -407,6 +421,7 @@ No music credits recorded.
 | Personal Publicity for Mr. Leguizamo | Ina Treciokas, Lisa Kussell |
 | Press Representative | Bill Evans +Associates, Jim Randolph, Terry M. Lilly |
 | Production Stage Manager | Pat Sosnow, Todd Grove |
+| Sound Consultant | T Richard Fitzgerald |
 | Stage Manager | Pat Sosnow |
 | advertising | Jim Weiner |
 | associate general manager | Paul Morer Productions |
@@ -415,6 +430,7 @@ No music credits recorded.
 | marketing | The Karpel Group |
 | personal publicity for mr. leguizamo | Ina Treciokas |
 | production stage manager | Todd Grove |
+| sound consultant | Richard Fitzgerald |
 | stage manager | Pat Sosnow |
 
 ## Orchestra
@@ -425,15 +441,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Additional Material | Rob Tannenbaum |
 | Contributing Editor | Stephen Chbosky |
 | Costume Consultant | Santiago |
 | Music Consultant | Tony Touch |
-| Sound Consultant | T Richard Fitzgerald |
-| additional material | Rob Tattenbaum |
 | costume consultant | Santiago |
 | music consultant | Tony Touch |
-| sound consultant | Richard Fitzgerald |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

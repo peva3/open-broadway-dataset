@@ -483,9 +483,21 @@ people:
     - role: "casting"
       name: "Michael Shurtleff"
       person_id: "79177"
+    - role: "music contractor"
+      name: "Morris Stonzek"
+      person_id: "81885"
+    - role: "production supervisor"
+      name: "Neil Hartley"
+      person_id: "84128"
     - role: "company manager"
       name: "Vince McKnight"
       person_id: "107382"
+    - role: "Music Contractor"
+      name: "Morris Stonzek"
+      person_id: "81885"
+    - role: "Production Supervisor"
+      name: "Neil C Hartley"
+      person_id: "84107"
     - role: "General Stage Manager"
       name: "Ben Janney"
       person_id: "9220"
@@ -854,7 +866,9 @@ No guest appearances recorded.
 | Company Manager | Vince McKnight |
 | General Manager | Jack Schlissel |
 | General Stage Manager | Ben Janney |
+| Music Contractor | Morris Stonzek |
 | Press Representative | Ben Washer, Frank Goodman |
+| Production Supervisor | Neil C Hartley |
 | Stage Manager | David Clive, Harold Stone |
 | advertising | Fred Golden |
 | assistant stage manager | John Ray |
@@ -862,7 +876,9 @@ No guest appearances recorded.
 | company manager | Vince McKnight |
 | general manager | Jack Schlissel |
 | general stage manager | Ben Janney |
+| music contractor | Morris Stonzek |
 | press representative | Ben Washer |
+| production supervisor | Neil Hartley |
 | stage manager | David Clive |
 
 ## Orchestra
@@ -876,14 +892,10 @@ No orchestra credits recorded.
 | English book | David Heneker, Julian More, Monty Norman |
 | English lyrics | David Heneker, Julian More, Monty Norman |
 | Music | Marguerite Monnot |
-| Music Contractor | Morris Stonzek |
 | Original book | Alexandre Breffort |
 | Original lyrics | Alexandre Breffort |
 | Produced by Arrangement with | Henry Hall |
 | Produced in Association with | Donald Albery, H.M. Tennent, Ltd. |
-| Production Supervisor | Neil C Hartley |
-| music contractor | Morris Stonzek |
-| production supervisor | Neil Hartley |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

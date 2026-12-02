@@ -824,12 +824,27 @@ people:
     - role: "general manager"
       name: "Baseline Theatrical"
       person_id: "8650"
+    - role: "voice coach"
+      name: "Kate Wilson"
+      person_id: "62142"
+    - role: "Music Preparation"
+      name: "Adriana Grace"
+      person_id: "pbp-adrianagrace"
+    - role: "Music Preparation"
+      name: "Emily Grishman"
+      person_id: "30708"
     - role: "Casting"
       name: "Telsey + Company"
       person_id: "103384"
     - role: "Casting"
       name: "Patrick Goodwin"
       person_id: "87184"
+    - role: "Dance Captain"
+      name: "Ryan Worsing"
+      person_id: "97573"
+    - role: "Assistant Dance Captain"
+      name: "Amy Quanbeck"
+      person_id: "4418"
     - role: "Production Stage Manager"
       name: "Michael J Passaro"
       person_id: "78797"
@@ -839,6 +854,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Tiffany N. Robinson"
       person_id: "pbp-tiffanynrobinson"
+    - role: "Dialect Coach"
+      name: "Kate Wilson"
+      person_id: "62142"
     - role: "Company Manager"
       name: "Roseanna Sharrow"
       person_id: "pbp-roseannasharrow"
@@ -1701,15 +1719,20 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | RPM |
 | Assistant Company Manager | Andrew Fick |
+| Assistant Dance Captain | Amy Quanbeck |
 | Assistant Stage Manager | Haley Wilson, Tiffany N. Robinson |
 | Casting | Patrick Goodwin, Patrick Goodwin C.S.A., Telsey + Company |
 | Company Manager | Roseanna Sharrow |
+| Dance Captain | Ryan Worsing |
+| Dialect Coach | Kate Wilson |
 | General Manager | Andy Jones, Baseline Theatrical, Nick Lugo |
 | General Press Representative | Rubenstein |
+| Music Preparation | Adriana Grace, Emily Grishman |
 | Press Representative | Alexis Reynolds, Amy Jacobs, Brady Littlefield, Juliana Hannett, Nicole Suder, Rubenstein |
 | Production Stage Manager | Frank Lombardi, Michael J Passaro |
 | Stage Manager | Michelle Bosch |
 | general manager | Baseline Theatrical |
+| voice coach | Kate Wilson |
 
 ## Orchestra
 
@@ -1738,15 +1761,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Arrangements | Daryl Waters |
-| Assistant Dance Captain | Amy Quanbeck |
 | Book | Rick Elice |
-| Dance Captain | Ryan Worsing |
-| Dialect Coach | Kate Wilson |
 | Electronic Music Design | Andrew Barrett |
 | General Management | Andy Jones, Baseline Theatrical, Nick Lugo |
 | Music Coordinator | Dean Sharenow |
 | Music Copying | Emily Grishman Music Preparation |
-| Music Preparation | Adriana Grace, Emily Grishman |
 | Music Supervision | Daryl Waters |
 | Set Design | Brett J Banakis, Christine Jones |
 | Social Media | Marathon Digital |
@@ -1754,7 +1773,6 @@ No guest appearances recorded.
 | book | Rick Elice |
 | electronic music design | Andrew Barrett |
 | music coordinator | Dean Sharenow |
-| voice coach | Kate Wilson |
 
 ## Box Office
 

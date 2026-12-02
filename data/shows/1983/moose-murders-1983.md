@@ -254,6 +254,12 @@ people:
     - role: "stage manager"
       name: "Clifford Schwartz"
       person_id: "19112"
+    - role: "production photographer"
+      name: "Gerry Goodstein"
+      person_id: "40109"
+    - role: "technical supervisor"
+      name: "Jeremiah Harris"
+      person_id: "54702"
     - role: "production stage manager"
       name: "Jerry Bihm"
       person_id: "54888"
@@ -263,12 +269,18 @@ people:
     - role: "general manager"
       name: "Inc. Theatre Now"
       person_id: "103987"
+    - role: "Assistant to Miss Kellogg"
+      name: "Matthew Bliss"
+      person_id: "pbp-matthewbliss"
     - role: "Production Stage Manager"
       name: "Jerry Bihm"
       person_id: "54888"
     - role: "Stage Manager"
       name: "Clifford Schwartz"
       person_id: "19112"
+    - role: "Technical Supervisor"
+      name: "Jeremiah J Harris"
+      person_id: "54704"
     - role: "Casting"
       name: "Stuart Howard"
       person_id: "101838"
@@ -311,6 +323,9 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
+    - role: "Production Photographer"
+      name: "Gerry Goodstein"
+      person_id: "40109"
     - role: "Casting"
       name: "Pulvino & Howard, Ltd."
       person_id: "ibdbp-pulvinohowardltd"
@@ -484,18 +499,23 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
+| Assistant to Miss Kellogg | Matthew Bliss |
 | Assistant to the General Manager | Dorothy Finn |
 | Casting | Pulvino & Howard, Ltd., Pulvino &amp; Howard, Ltd., Stuart Howard |
 | General Manager | Edward H Davis, Norman E Rothstein, Ralph Roseman, Theatre Now, Inc., William C. Cohen |
 | General Press Representative | Betty Lee Hunt, Hunt / Pucci Associates, James Sapp, Maria Cristina Pucci, Maurice Turet |
+| Production Photographer | Gerry Goodstein |
 | Production Stage Manager | Jerry Bihm |
 | Stage Manager | Clifford Schwartz |
+| Technical Supervisor | Jeremiah J Harris |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Stuart Howard |
 | general manager | Inc. Theatre Now |
 | general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| production photographer | Gerry Goodstein |
 | production stage manager | Jerry Bihm |
 | stage manager | Clifford Schwartz |
+| technical supervisor | Jeremiah Harris |
 
 ## Orchestra
 
@@ -505,16 +525,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant to Miss Kellogg | Matthew Bliss |
 | Dance Coordinator | Mary Jane Houdina |
 | Logo Art | Joseph Bahl |
-| Production Photographer | Gerry Goodstein |
 | Production Property Person | Laura Koch |
 | Set Decoration | David Smith |
 | Stage Violence | Kent Shelton |
-| Technical Supervisor | Jeremiah J Harris |
-| production photographer | Gerry Goodstein |
-| technical supervisor | Jeremiah Harris |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

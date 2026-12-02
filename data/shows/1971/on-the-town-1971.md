@@ -562,6 +562,10 @@ people:
       name: "Bob Mackie"
       person_id: "12077"
     - department: "design"
+      role: "settings"
+      name: "James Trittipo"
+      person_id: "52231"
+    - department: "design"
       role: "hair designer"
       name: "Ted Azar"
       person_id: "103171"
@@ -647,27 +651,54 @@ people:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "musical coordinator"
+      name: "Dorothea Freitag"
+      person_id: "24805"
     - role: "general manager"
       name: "George Thorn"
       person_id: "39476"
     - role: "press assistant"
       name: "Harriett Trachtenberg"
       person_id: "43623"
+    - role: "production associate"
+      name: "Henry Honeckman"
+      person_id: "46187"
     - role: "associate press representative"
       name: "Henry Luhrman"
       person_id: "46248"
+    - role: "assistant to mr. schlossberg"
+      name: "Howard Feuer"
+      person_id: "47405"
+    - role: "assistant to mr. trittipo"
+      name: "John Braden"
+      person_id: "56950"
+    - role: "assistant to mr. aghyan & mr. mackie"
+      name: "Joseph E Miller"
+      person_id: "59563"
     - role: "stage manager"
       name: "Lee Murray"
       person_id: "65687"
+    - role: "assistant to mr. field"
+      name: "Marcia Hewitt"
+      person_id: "72156"
     - role: "assistant stage manager"
       name: "Martin Di Martino"
       person_id: "75245"
     - role: "assistant general manager"
       name: "Nancy Van+Rijn"
       person_id: "83608"
+    - role: "assistant to miss musser"
+      name: "Spencer Mosse"
+      person_id: "100687"
     - role: "production stage manager"
       name: "Terence Little"
       person_id: "103420"
+    - role: "Musical Coordinator"
+      name: "Dorothea Freitag"
+      person_id: "24805"
+    - role: "Production Associate"
+      name: "Henry Honeckman"
+      person_id: "46187"
     - role: "Production Stage Manager"
       name: "Terence J. Little"
       person_id: "pbp-terencejlittle"
@@ -973,6 +1004,7 @@ No guest appearances recorded.
 | costume designer | Bob Mackie |
 | hair designer | Ted Azar |
 | lighting designer | Tharon Musser |
+| settings | James Trittipo |
 
 ## Producing and Management
 
@@ -993,16 +1025,25 @@ No guest appearances recorded.
 | Associate Press Representative | Henry Luhrman |
 | General Manager | George Thorn, Leonard A Mulhern |
 | General Press Representative | Betty Lee Hunt, Betty Lee Hunt Associates, Inc. |
+| Musical Coordinator | Dorothea Freitag |
 | Press Assistant | Harriett Trachtenberg, Maria Cristina Pucci, Maria Pucci |
+| Production Associate | Henry Honeckman |
 | Production Stage Manager | Terence J. Little, Terence Little |
 | Stage Manager | Lee Murray, Robert Corpora |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant general manager | Nancy Van+Rijn |
 | assistant stage manager | Martin Di Martino |
+| assistant to miss musser | Spencer Mosse |
+| assistant to mr. aghyan & mr. mackie | Joseph E Miller |
+| assistant to mr. field | Marcia Hewitt |
+| assistant to mr. schlossberg | Howard Feuer |
+| assistant to mr. trittipo | John Braden |
 | associate press representative | Henry Luhrman |
 | general manager | George Thorn |
 | general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| musical coordinator | Dorothea Freitag |
 | press assistant | Harriett Trachtenberg |
+| production associate | Henry Honeckman |
 | production stage manager | Terence Little |
 | stage manager | Lee Murray |
 
@@ -1019,17 +1060,7 @@ No orchestra credits recorded.
 | Head Copyist | Bob Haring Jr. |
 | Lyrics | Adolph Green, Betty Comden |
 | Music | Leonard Bernstein |
-| Musical Coordinator | Dorothea Freitag |
-| Production Associate | Henry Honeckman |
-| assistant to miss musser | Spencer Mosse |
-| assistant to mr. aghyan & mr. mackie | Joseph E Miller |
-| assistant to mr. field | Marcia Hewitt |
-| assistant to mr. schlossberg | Howard Feuer |
-| assistant to mr. trittipo | John Braden |
 | music | Leonard Bernstein |
-| musical coordinator | Dorothea Freitag |
-| production associate | Henry Honeckman |
-| settings | James Trittipo |
 
 ## Box Office
 

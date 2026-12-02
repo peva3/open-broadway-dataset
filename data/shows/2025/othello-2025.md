@@ -449,6 +449,12 @@ people:
     - role: "Production Props"
       name: "Buist Bickley"
       person_id: "13458"
+    - role: "Fight Captain"
+      name: "Neal Bledsoe"
+      person_id: "84004"
+    - role: "Voice Coach"
+      name: "Dawn-Elin Fraser"
+      person_id: "pbp-dawnelinfraser"
     - role: "Company Manager"
       name: "Eduardo Castro"
       person_id: "27618"
@@ -774,11 +780,13 @@ No music credits recorded.
 | Associate Company Manager | Bria Woodyard |
 | Casting | ARC |
 | Company Manager | Eduardo Castro |
+| Fight Captain | Neal Bledsoe |
 | General Press Representative | DKC/O&amp;M |
 | Press Representative | Aaron Meier, Briana Sanchez, Morgan Zysman, Rick Miramontez, Shea McGovern |
 | Production Props | Buist Bickley |
 | Production Stage Manager | Narda Alcorn |
 | Stage Manager | Benjamin E.C. Pfister |
+| Voice Coach | Dawn-Elin Fraser |
 
 ## Orchestra
 
@@ -788,13 +796,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Fight Captain | Neal Bledsoe |
 | General Management | 101 Productions, Ltd., Christopher Taggart |
 | Production Management | Neil A Mazzella |
 | Production Photography | Julieta Cervantes |
 | Shakespeare Consultant | James Shapiro |
 | Technical Supervision | Hudson Theatrical Associates |
-| Voice Coach | Dawn-Elin Fraser |
 
 ## Box Office
 

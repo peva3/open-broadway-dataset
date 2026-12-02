@@ -248,6 +248,9 @@ people:
     - role: "casting"
       name: "Lynn Kressel"
       person_id: "70446"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
     - role: "assistant stage manager"
       name: "Martin Rabbett"
       person_id: "75339"
@@ -503,6 +506,7 @@ No music credits recorded.
 | circle in the square general press representative | Merle Debuskey |
 | company manager | William Conn |
 | press representative | Susan L Schulman |
+| production photographer | Martha Swope |
 | production stage manager | Randall Brooks |
 | stage manager | James Bernardi |
 
@@ -515,7 +519,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Photographer | Martha Swope |
-| production photographer | Martha Swope |
 
 ## Box Office
 

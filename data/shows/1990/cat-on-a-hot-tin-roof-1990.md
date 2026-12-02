@@ -322,6 +322,9 @@ people:
     - role: "casting"
       name: "Amy Schecter"
       person_id: "4431"
+    - role: "technical supervisor"
+      name: "Arthur Siccardi"
+      person_id: "7303"
     - role: "stage manager"
       name: "Betsy Nicholson"
       person_id: "10400"
@@ -352,12 +355,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Ron Brice"
       person_id: "95600"
+    - role: "Technical Supervisor"
+      name: "Arthur P Siccardi"
+      person_id: "7224"
     - role: "Casting"
       name: "Stuart Howard"
       person_id: "101838"
     - role: "Casting"
       name: "Amy Schecter"
       person_id: "4431"
+    - role: "Speech and Dialect Coach"
+      name: "Sam Chwat"
+      person_id: "98056"
     - role: "General Manager"
       name: "Charlotte W Wilcox"
       person_id: "17391"
@@ -809,7 +818,9 @@ No guest appearances recorded.
 | Press Associate | Miller Wright |
 | Press Representative | Pete Sanders, Shirley+Herz+Associates |
 | Production Stage Manager | Patrick Horrigan |
+| Speech and Dialect Coach | Sam Chwat |
 | Stage Manager | Betsy Nicholson |
+| Technical Supervisor | Arthur P Siccardi |
 | advertising | Grey Entertainment & Media |
 | assistant stage manager | Ron Brice |
 | casting | Amy Schecter |
@@ -818,6 +829,7 @@ No guest appearances recorded.
 | press representative | Shirley+Herz+Associates |
 | production stage manager | Patrick Horrigan |
 | stage manager | Betsy Nicholson |
+| technical supervisor | Arthur Siccardi |
 
 ## Orchestra
 
@@ -831,9 +843,6 @@ No guest appearances recorded.
 | --- | --- |
 | Produced in Association with | James Cushing, Jujamcyn Theaters, Maureen O'Sullivan |
 | Sound Effects Programming | Dan Tramon |
-| Speech and Dialect Coach | Sam Chwat |
-| Technical Supervisor | Arthur P Siccardi |
-| technical supervisor | Arthur Siccardi |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

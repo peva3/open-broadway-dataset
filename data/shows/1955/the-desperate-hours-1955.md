@@ -209,6 +209,9 @@ people:
       name: "Howard Erskine"
       person_id: "47400"
   crew:
+    - role: "assistant to mr. bay"
+      name: "Carl Kent"
+      person_id: "14318"
     - role: "production manager"
       name: "Clayre Ribner"
       person_id: "18920"
@@ -489,6 +492,7 @@ No music credits recorded.
 | Stage Manager | William Weaver |
 | advertising representative | Fred Golden |
 | assistant stage manager | Joe Bishop |
+| assistant to mr. bay | Carl Kent |
 | general manager | SM Handelsman |
 | press associate | David Powers |
 | press representative | Phyllis Perlman |
@@ -505,7 +509,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | From The Novel Of The Same Name | Joseph Hayes |
-| assistant to mr. bay | Carl Kent |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

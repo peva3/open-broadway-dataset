@@ -190,9 +190,15 @@ people:
     - role: "production stage manager"
       name: "David Hyslop"
       person_id: "21874"
+    - role: "technical supervisor"
+      name: "Gene O'Donovan"
+      person_id: "38003"
     - role: "company manager"
       name: "James Triner"
       person_id: "52228"
+    - role: "dialect coach"
+      name: "Penny Dyer"
+      person_id: "88775"
     - role: "stage manager"
       name: "Sally J Jacobs"
       person_id: "97938"
@@ -205,6 +211,18 @@ people:
     - role: "Stage Manager"
       name: "Sally Jacobs"
       person_id: "97939"
+    - role: "Vocal Coach"
+      name: "Patsy Rodenburg"
+      person_id: "pbp-patsyrodenburg"
+    - role: "Technical Supervisor"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "Technical Supervisor"
+      name: "Gene O'Donovan"
+      person_id: "38003"
+    - role: "Dialect Coach"
+      name: "Penny Dyer"
+      person_id: "88775"
     - role: "General Manager"
       name: "Stuart Thompson Productions"
       person_id: "101875"
@@ -490,16 +508,21 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | SpotCo |
 | Company Manager | James Triner |
+| Dialect Coach | Penny Dyer |
 | General Manager | Stuart Thompson, Stuart Thompson Productions |
 | General Press Representative | Aperture Public Relations |
 | Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Jim Sapp, John Barlow |
 | Production Stage Manager | David Hyslop |
 | Stage Manager | Sally J Jacobs, Sally Jacobs |
+| Technical Supervisor | Aurora Productions, Gene O'Donovan |
+| Vocal Coach | Patsy Rodenburg |
 | company manager | James Triner |
+| dialect coach | Penny Dyer |
 | general manager | Stuart Thompson |
 | press representative | Boneau  Bryan Brown |
 | production stage manager | David Hyslop |
 | stage manager | Sally J Jacobs |
+| technical supervisor | Gene O'Donovan |
 
 ## Orchestra
 
@@ -509,13 +532,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Dialect Coach | Penny Dyer |
 | Freely adapted from "La Ronde" by | Arthur Schnitzler |
 | Original Music | Paddy Cunneen |
-| Technical Supervisor | Aurora Productions, Gene O'Donovan |
-| Vocal Coach | Patsy Rodenburg |
-| dialect coach | Penny Dyer |
-| technical supervisor | Gene O'Donovan |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

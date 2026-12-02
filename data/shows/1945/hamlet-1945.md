@@ -365,6 +365,9 @@ people:
     - role: "general press representative"
       name: "Bill Doll"
       person_id: "11105"
+    - role: "music contractor"
+      name: "Charles Kunen"
+      person_id: "16589"
     - role: "company press representative"
       name: "Dick Williams"
       person_id: "23544"
@@ -637,6 +640,7 @@ No guest appearances recorded.
 | general manager | James Colligan |
 | general press representative | Bill Doll |
 | general stage manager | Sammy Lambert |
+| music contractor | Charles Kunen |
 | production manager | Walter Williams |
 | production stage manager | Robert Downing |
 | stage manager | George Cotton |
@@ -651,7 +655,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Conducted | William Brooks |
 | Musical Contractor | Charles Kunen |
-| music contractor | Charles Kunen |
 | theatre owner / operator | Michael Todd |
 
 ## Box Office

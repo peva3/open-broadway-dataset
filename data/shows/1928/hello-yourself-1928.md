@@ -583,6 +583,22 @@ people:
       name: "Paul Martin"
       person_id: "87816"
     - department: "music"
+      role: "Music Arrangements"
+      name: "Fred C. Buck, Jr."
+      person_id: "pbp-fredcbuckjr"
+    - department: "music"
+      role: "Music Arrangement"
+      name: "Maurice DePackh"
+      person_id: "77127"
+    - department: "music"
+      role: "Music Arrangements"
+      name: "Frank W Hower"
+      person_id: "36057"
+    - department: "music"
+      role: "Music Arrangements"
+      name: "Paul Mertz"
+      person_id: "87843"
+    - department: "music"
       role: "Lyricist"
       name: "Leo Robin"
       person_id: "66134"
@@ -657,7 +673,10 @@ people:
     - role: "Producer"
       name: "George Choos"
       person_id: "38513"
-  crew: []
+  crew:
+    - role: "Production Supervisor"
+      name: "George Choos"
+      person_id: "38513"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -701,7 +720,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -840,6 +858,8 @@ No guest appearances recorded.
 | --- | --- |
 | Composer | Richard Myers |
 | Lyricist | Leo Robin |
+| Music Arrangement | Maurice DePackh |
+| Music Arrangements | Frank W Hower, Fred C. Buck, Jr., Paul Mertz |
 | Musical Director | Paul Martin |
 | lyricist | Leo Robin |
 | music arranger | Paul Mertz |
@@ -875,7 +895,9 @@ No guest appearances recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Supervisor | George Choos |
 
 ## Orchestra
 
@@ -888,9 +910,6 @@ No orchestra credits recorded.
 | Book | Walter De Leon |
 | Lyrics | Leo Robin |
 | Music | Richard Myers |
-| Music Arrangement | Maurice DePackh |
-| Music Arrangements | Frank W Hower, Fred C. Buck, Jr., Paul Mertz |
-| Production Supervisor | George Choos |
 
 ## Box Office
 
@@ -913,7 +932,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.

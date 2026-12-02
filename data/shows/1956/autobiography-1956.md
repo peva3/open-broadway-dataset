@@ -54,6 +54,10 @@ people:
       name: "Kurt Adler"
       person_id: "pbp-kurtadler"
     - department: "music"
+      role: "Music Arrangements"
+      name: "Dorothea Freitag"
+      person_id: "24805"
+    - department: "music"
       role: "Composer"
       name: "Dorothea Freitag"
       person_id: "24805"
@@ -220,6 +224,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Composer | Dorothea Freitag |
+| Music Arrangements | Dorothea Freitag |
 | Musical Director | Kurt Adler |
 | composer | Dorothea Freitag |
 | music arranger | Dorothea Freitag |
@@ -268,7 +273,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Music | Dorothea Freitag |
-| Music Arrangements | Dorothea Freitag |
 | Pianist | Dorothea Freitag, Kurt Adler, Lucy Brown |
 
 ## Box Office

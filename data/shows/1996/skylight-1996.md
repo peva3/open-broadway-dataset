@@ -202,6 +202,9 @@ people:
     - role: "associate company manager"
       name: "Eric Muratalla"
       person_id: "31212"
+    - role: "technical supervisor"
+      name: "Gene O'Donovan"
+      person_id: "38003"
     - role: "advertising"
       name: "Inc. Serino Coyne"
       person_id: "99323"
@@ -220,6 +223,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Thom Widmann"
       person_id: "104316"
+    - role: "Technical Supervisor"
+      name: "Gene O'Donovan"
+      person_id: "38003"
     - role: "General Manager"
       name: "Stuart Thompson Productions"
       person_id: "101875"
@@ -627,12 +633,14 @@ No music credits recorded.
 | General Press Representative | Aperture Public Relations |
 | Press Representative | Adrian Bryan Brown, Bob Fennell, Boneau  Bryan Brown |
 | Production Stage Manager | Susie Cordon |
+| Technical Supervisor | Gene O'Donovan |
 | advertising | Inc. Serino Coyne |
 | assistant stage manager | Thom Widmann |
 | associate company manager | Eric Muratalla |
 | general manager | Stuart Thompson Productions |
 | press representative | Boneau  Bryan Brown |
 | production stage manager | Susie Cordon |
+| technical supervisor | Gene O'Donovan |
 
 ## Orchestra
 
@@ -643,8 +651,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Photographer | Joan Marcus, John Haynes |
-| Technical Supervisor | Gene O'Donovan |
-| technical supervisor | Gene O'Donovan |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

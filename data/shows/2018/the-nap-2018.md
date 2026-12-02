@@ -379,6 +379,9 @@ people:
       name: "Nicki Hunter"
       person_id: "pbp-nickihunter"
   crew:
+    - role: "dialect coach"
+      name: "Ben Furey"
+      person_id: "9184"
     - role: "general manager"
       name: "Florie Seery"
       person_id: "34349"
@@ -397,6 +400,12 @@ people:
     - role: "Stage Manager"
       name: "Janet Takami"
       person_id: "52955"
+    - role: "Snooker Coach"
+      name: "Ahmed Aly Elsayed"
+      person_id: "1409"
+    - role: "Dialect Coach"
+      name: "Ben Furey"
+      person_id: "9184"
     - role: "General Manager"
       name: "Florie Seery"
       person_id: "34349"
@@ -421,6 +430,9 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "Press Representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
@@ -666,11 +678,15 @@ No music credits recorded.
 | Advertising | Serino Coyne |
 | Casting | Caparelliotis Casting, Kelly Gillespie, Nancy Piccione |
 | Company Manager | Robert Carroll |
+| Dialect Coach | Ben Furey |
 | General Manager | Florie Seery |
 | General Press Representative | Aperture Public Relations |
 | Press Representative | Amy Kass, Boneau  Bryan Brown, Chris Boneau, Melissa Cohen, Michelle Farabaugh |
+| Production Photographer | Joan Marcus |
 | Production Stage Manager | Kevin Bertolacci |
+| Snooker Coach | Ahmed Aly Elsayed |
 | Stage Manager | Janet Takami |
+| dialect coach | Ben Furey |
 | general manager | Florie Seery |
 
 ## Orchestra
@@ -679,12 +695,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Dialect Coach | Ben Furey |
-| Production Photographer | Joan Marcus |
-| Snooker Coach | Ahmed Aly Elsayed |
-| dialect coach | Ben Furey |
+No other credits credits recorded.
 
 ## Box Office
 

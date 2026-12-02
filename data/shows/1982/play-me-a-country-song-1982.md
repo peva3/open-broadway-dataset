@@ -323,15 +323,27 @@ people:
     - role: "casting"
       name: "Cheryl Raab"
       person_id: "17511"
+    - role: "musical coordinator"
+      name: "John Baldon"
+      person_id: "56824"
     - role: "advertising"
       name: "Jon Wilner"
       person_id: "59077"
     - role: "production stage manager"
       name: "Jonathan Weiss"
       person_id: "59220"
+    - role: "production photographer"
+      name: "Ken Howard"
+      person_id: "63167"
+    - role: "dance captain"
+      name: "Reed Jones"
+      person_id: "91948"
     - role: "general manager"
       name: "Robert S Fishko"
       person_id: "94768"
+    - role: "Musical Coordinator"
+      name: "John Baldon"
+      person_id: "56824"
     - role: "Production Stage Manager"
       name: "Alisa Adler"
       person_id: "3572"
@@ -341,6 +353,9 @@ people:
     - role: "Casting"
       name: "Cheryl Raab"
       person_id: "17511"
+    - role: "Dance Captain"
+      name: "Reed Jones"
+      person_id: "91948"
     - role: "General Manager"
       name: "Robert S Fishko"
       person_id: "94768"
@@ -529,13 +544,18 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Ash  LeDonne, Jon Wilner |
 | Casting | Cheryl Raab |
+| Dance Captain | Reed Jones |
 | General Manager | Robert S Fishko |
 | General Press Representative | Alpert  LeVine |
+| Musical Coordinator | John Baldon |
 | Production Stage Manager | Alisa Adler, Jonathan Weiss |
 | advertising | Jon Wilner |
 | casting | Cheryl Raab |
+| dance captain | Reed Jones |
 | general manager | Robert S Fishko |
 | general press representative | Alpert  LeVine |
+| musical coordinator | John Baldon |
+| production photographer | Ken Howard |
 | production stage manager | Jonathan Weiss |
 
 ## Orchestra
@@ -547,15 +567,10 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Book | Jay Broad |
-| Dance Captain | Reed Jones |
 | Developmental Supervision | Milton Moss |
 | Lyrics | Harry Manfredini, John R. Briggs |
 | Music | Harry Manfredini, John R. Briggs |
-| Musical Coordinator | John Baldon |
 | Photographer | Ken Howard |
-| dance captain | Reed Jones |
-| musical coordinator | John Baldon |
-| production photographer | Ken Howard |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

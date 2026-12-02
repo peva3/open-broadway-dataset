@@ -217,9 +217,15 @@ people:
     - role: "stage manager"
       name: "John Drew Devereaux"
       person_id: "57310"
+    - role: "assistant to mr. edwards (scenery)"
+      name: "Richard Burns"
+      person_id: "92565"
     - role: "associate press representative"
       name: "Robert Ullman"
       person_id: "94916"
+    - role: "assistant to mr. edwards (costumes)"
+      name: "Ruth Morley"
+      person_id: "97332"
     - role: "press assistant"
       name: "Seymour Krawitz"
       person_id: "99379"
@@ -464,6 +470,8 @@ No music credits recorded.
 | National Press Representative | Bill Doll |
 | Press Assistant | Seymour Krawitz |
 | Stage Manager | John Drew Devereaux |
+| assistant to mr. edwards (costumes) | Ruth Morley |
+| assistant to mr. edwards (scenery) | Richard Burns |
 | associate press representative | Robert Ullman |
 | business manager | Edward Choate |
 | company manager | Albert H Rosen |
@@ -480,8 +488,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Speech Consultant | Dr. Simon R. Mitchneck |
-| assistant to mr. edwards (costumes) | Ruth Morley |
-| assistant to mr. edwards (scenery) | Richard Burns |
 | speech consultant | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

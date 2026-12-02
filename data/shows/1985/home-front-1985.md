@@ -203,15 +203,24 @@ people:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "dialect coach"
+      name: "Barrett Heins"
+      person_id: "8492"
     - role: "stage manager"
       name: "Charles Kindl"
       person_id: "16567"
     - role: "production stage manager"
       name: "Donald Walters"
       person_id: "24397"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
     - role: "general manager"
       name: "Michael Kasdan"
       person_id: "78834"
+    - role: "assistant to mr. fallabella"
+      name: "Richard Schurkamp"
+      person_id: "93127"
     - role: "press associate"
       name: "Sam Rudy"
       person_id: "98184"
@@ -224,6 +233,9 @@ people:
     - role: "Stage Manager"
       name: "Charles Kindl"
       person_id: "16567"
+    - role: "Dialect Coach"
+      name: "Barry Heins"
+      person_id: "8540"
     - role: "General Manager"
       name: "Michael Kasdan"
       person_id: "78834"
@@ -400,15 +412,19 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Ash / LeDonne / Fisher |
+| Dialect Coach | Barry Heins |
 | General Manager | Michael Kasdan |
 | General Press Representative | Shirley Herz, Shirley+Herz+Associates |
 | Press Associate | Peter Cromarty, Sam Rudy |
 | Production Stage Manager | Donald Walters |
 | Stage Manager | Charles Kindl |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| assistant to mr. fallabella | Richard Schurkamp |
+| dialect coach | Barrett Heins |
 | general manager | Michael Kasdan |
 | general press representative | Shirley+Herz+Associates |
 | press associate | Sam Rudy |
+| production photographer | Martha Swope |
 | production stage manager | Donald Walters |
 | stage manager | Charles Kindl |
 
@@ -420,11 +436,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Dialect Coach | Barry Heins |
 | Photographer | Martha Swope |
-| assistant to mr. fallabella | Richard Schurkamp |
-| dialect coach | Barrett Heins |
-| production photographer | Martha Swope |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

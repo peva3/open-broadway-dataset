@@ -162,6 +162,9 @@ people:
     - role: "stage manager"
       name: "Patrick O'Connor"
       person_id: "87238"
+    - role: "promotions"
+      name: "Richard Falk"
+      person_id: "92706"
     - role: "press representative"
       name: "Stanley Seiden"
       person_id: "100949"
@@ -177,6 +180,9 @@ people:
     - role: "Press Representative"
       name: "Stanley Seiden"
       person_id: "100949"
+    - role: "Promotions"
+      name: "Richard Falk"
+      person_id: "92706"
     - role: "Press Representative"
       name: "CP Greneker"
       person_id: "13932"
@@ -323,9 +329,11 @@ No music credits recorded.
 | --- | --- |
 | Company Manager | Gerson H Werner |
 | Press Representative | CP Greneker, Claude Greneker, Stanley Seiden |
+| Promotions | Richard Falk |
 | Stage Manager | Patrick O'Connor |
 | company manager | Gerson H Werner |
 | press representative | Stanley Seiden |
+| promotions | Richard Falk |
 | stage manager | Patrick O'Connor |
 
 ## Orchestra
@@ -337,8 +345,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced by Arrangement With | B A Meyer, Farndale Ltd. |
-| Promotions | Richard Falk |
-| promotions | Richard Falk |
 | theatre operator | Plymouth Theatre Corporation |
 | theatre owner / operator | The Shubert Organization |
 

@@ -549,12 +549,18 @@ people:
     - role: "casting"
       name: "Elissa Meyers"
       person_id: "29458"
+    - role: "music contractor"
+      name: "Jim Young"
+      person_id: "55597"
     - role: "advertising"
       name: "LeDonne  Wilner"
       person_id: "65444"
     - role: "assistant stage manager"
       name: "Michael A Clarke"
       person_id: "78401"
+    - role: "promotions"
+      name: "Rachel Hirshfeld"
+      person_id: "90845"
     - role: "company manager"
       name: "Richard Berg"
       person_id: "92520"
@@ -567,6 +573,12 @@ people:
     - role: "stage manager"
       name: "Susan Whelan"
       person_id: "102221"
+    - role: "technical supervisor"
+      name: "Inc. Theatrical Services"
+      person_id: "104001"
+    - role: "Music Contractor"
+      name: "Jim Young"
+      person_id: "55597"
     - role: "Production Stage Manager"
       name: "Steven Ehrenberg"
       person_id: "101643"
@@ -576,6 +588,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Michael A Clarke"
       person_id: "78401"
+    - role: "Technical Supervisor"
+      name: "Theatrical Services, Inc."
+      person_id: "pbp-theatricalservicesinc"
     - role: "Casting"
       name: "Elissa Meyers"
       person_id: "29458"
@@ -594,6 +609,9 @@ people:
     - role: "Advertising"
       name: "LeDonne &amp; Wilner"
       person_id: "pbp-ledonneampwilner"
+    - role: "Promotions"
+      name: "Rachel Hirshfeld"
+      person_id: "90845"
     - role: "General Manager"
       name: "George Elmer Productions, Ltd."
       person_id: "ibdbp-georgeelmerproductionsltd"
@@ -842,18 +860,24 @@ No guest appearances recorded.
 | Company Manager | Richard Berg |
 | General Manager | George Elmer, George Elmer Productions, Ltd. |
 | General Press Representative | Shirley+Herz+Associates |
+| Music Contractor | Jim Young |
 | Press Representative | Glenna Freedman, Robert H. Tompkins Company |
 | Production Stage Manager | Steven Ehrenberg |
+| Promotions | Rachel Hirshfeld |
 | Stage Manager | Susan Whelan |
+| Technical Supervisor | Theatrical Services, Inc. |
 | advertising | LeDonne  Wilner |
 | assistant stage manager | Michael A Clarke |
 | casting | Elissa Meyers |
 | company manager | Richard Berg |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Shirley+Herz+Associates |
+| music contractor | Jim Young |
 | press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Steven Ehrenberg |
+| promotions | Rachel Hirshfeld |
 | stage manager | Susan Whelan |
+| technical supervisor | Inc. Theatrical Services |
 
 ## Orchestra
 
@@ -869,13 +893,7 @@ No orchestra credits recorded.
 | Dog Owner and Handler | Dawn Animal Agency, Inc. |
 | Lyrics | Gloria Nissenson |
 | Music | Don Sebesky |
-| Music Contractor | Jim Young |
-| Promotions | Rachel Hirshfeld |
 | Subsequently Produced | The Al Hirschfeld Theatre |
-| Technical Supervisor | Theatrical Services, Inc. |
-| music contractor | Jim Young |
-| promotions | Rachel Hirshfeld |
-| technical supervisor | Inc. Theatrical Services |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

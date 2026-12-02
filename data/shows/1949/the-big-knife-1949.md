@@ -187,9 +187,15 @@ people:
     - role: "stage manager"
       name: "Amby Costello"
       person_id: "4240"
+    - role: "production supervisor"
+      name: "Forrest C Haring"
+      person_id: "34433"
     - role: "assistant stage manager"
       name: "James Noble"
       person_id: "51975"
+    - role: "assistant to mr. wiman"
+      name: "Lina Abarbanell"
+      person_id: "67695"
     - role: "press representative"
       name: "Tom Weatherly"
       person_id: "105669"
@@ -199,6 +205,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "James Noble"
       person_id: "51975"
+    - role: "Production Supervisor"
+      name: "Forrest C Haring"
+      person_id: "34433"
     - role: "Business Manager"
       name: "Forrest C Haring"
       person_id: "34433"
@@ -436,9 +445,12 @@ No music credits recorded.
 | Assistant Stage Manager | James Noble |
 | Business Manager | Forrest C Haring, JH Del Bondio, John H. Del Bondio |
 | Press Representative | Tom Weatherly |
+| Production Supervisor | Forrest C Haring |
 | Stage Manager | Ambrose Costello, Amby Costello |
 | assistant stage manager | James Noble |
+| assistant to mr. wiman | Lina Abarbanell |
 | press representative | Tom Weatherly |
+| production supervisor | Forrest C Haring |
 | stage manager | Amby Costello |
 
 ## Orchestra
@@ -447,11 +459,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Production Supervisor | Forrest C Haring |
-| assistant to mr. wiman | Lina Abarbanell |
-| production supervisor | Forrest C Haring |
+No other credits credits recorded.
 
 ## Box Office
 

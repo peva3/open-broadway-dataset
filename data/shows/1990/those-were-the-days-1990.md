@@ -175,6 +175,50 @@ people:
       role: "Composer"
       name: "Samuel Steinberg"
       person_id: "pbp-samuelsteinberg"
+    - department: "writing"
+      role: "conceiver"
+      name: "Moishe Rosenfeld"
+      person_id: "81480"
+    - department: "writing"
+      role: "Additional material"
+      name: "Robert Abelson"
+      person_id: "93674"
+    - department: "writing"
+      role: "Additional material"
+      name: "E. Cecuona"
+      person_id: "pbp-ececuona"
+    - department: "writing"
+      role: "Additional material"
+      name: "Jacques Offenbach"
+      person_id: "51033"
+    - department: "writing"
+      role: "Additional material"
+      name: "M. Makeba"
+      person_id: "pbp-mmakeba"
+    - department: "writing"
+      role: "Additional material"
+      name: "Frank Loesser"
+      person_id: "35685"
+    - department: "writing"
+      role: "Additional material"
+      name: "Manos Hadjidakis"
+      person_id: "71893"
+    - department: "writing"
+      role: "Additional material"
+      name: "B. Towne"
+      person_id: "pbp-btowne"
+    - department: "writing"
+      role: "Additional material"
+      name: "Bruce Adler"
+      person_id: "13115"
+    - department: "writing"
+      role: "Additional material"
+      name: "Mina Bern"
+      person_id: "80204"
+    - department: "writing"
+      role: "Additional material"
+      name: "Eleanor Reissa"
+      person_id: "29144"
     - department: "direction"
       role: "choreographer"
       name: "Eleanor Reissa"
@@ -290,6 +334,12 @@ people:
     - role: "production manager"
       name: "Peter Lawrence"
       person_id: "89290"
+    - role: "technical supervisor"
+      name: "Inc. Theatrical Services"
+      person_id: "104001"
+    - role: "Music Contractor"
+      name: "Howard Leshaw"
+      person_id: "47469"
     - role: "Production Manager"
       name: "Peter Lawrence"
       person_id: "89290"
@@ -299,6 +349,9 @@ people:
     - role: "Stage Manager"
       name: "Greta Minsky"
       person_id: "42049"
+    - role: "Technical Supervisor"
+      name: "Theatrical Services, Inc."
+      person_id: "pbp-theatricalservicesinc"
     - role: "General Manager"
       name: "Leonard Soloway"
       person_id: "66452"
@@ -678,10 +731,12 @@ No guest appearances recorded.
 | Company Manager | Abby Evans |
 | General Manager | Leonard Soloway |
 | General Press Representative | Max Eisen |
+| Music Contractor | Howard Leshaw |
 | Press Representative | Madelon Rosen Solomon |
 | Production Manager | Peter Lawrence |
 | Production Stage Manager | Charles Blackwell |
 | Stage Manager | Greta Minsky |
+| Technical Supervisor | Theatrical Services, Inc. |
 | advertising | LeDonne  Wilner |
 | company manager | Abby Evans |
 | general manager | Leonard Soloway |
@@ -690,6 +745,7 @@ No guest appearances recorded.
 | production manager | Peter Lawrence |
 | production stage manager | Charles Blackwell |
 | stage manager | Greta Minsky |
+| technical supervisor | Inc. Theatrical Services |
 
 ## Orchestra
 
@@ -709,7 +765,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Additional material | B. Towne, Bruce Adler, E. Cecuona, Eleanor Reissa, Frank Loesser, Jacques Offenbach, M. Makeba, Manos Hadjidakis, Mina Bern, Robert Abelson |
 | American folksong adapted by | Wolf Younin |
 | Based on a song by | Fishl Kanapoff |
 | Based on a story by | I. L. Peretz, Sholom Aleichem |
@@ -719,12 +774,8 @@ No guest appearances recorded.
 | From the "Forbidden Songs" of Soviet Jews as recorded by | David Eshet |
 | From the repertoire of | Menashe Oppenheim |
 | Music | A. Lebedeff, Bella Meisel, Ben Bonus, Ben Yomen, Gene Raskin, Gioacchino Rossini, Herman Yablokoff, Hy Jacobson, Itzik Manger, Jack Yeller, Jacob Jacobs, Joseph Rumshinsky, Lew Pollack, M. Gebirtig, M. Warshavsky, Mani Leib, Mel Tolkin, Nellie Casman, Samuel Steinberg, Sholom Secunda |
-| Music Contractor | Howard Leshaw |
 | Produced in Association with | Moishe Rosenfeld, Victor Potamkin, Zalmen Mlotek |
-| Technical Supervisor | Theatrical Services, Inc. |
 | Yiddish Lyrics | Chana Mlotek, Moishe Rosenfeld, Robert Abelson |
-| conceiver | Moishe Rosenfeld |
-| technical supervisor | Inc. Theatrical Services |
 | theatre owner / operator | Edison Management Corporation |
 
 ## Box Office

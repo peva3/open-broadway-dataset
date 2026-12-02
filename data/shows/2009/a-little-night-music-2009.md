@@ -610,9 +610,18 @@ people:
     - role: "online advertising, marketing & design"
       name: "Art Meets Commerce"
       person_id: "6792"
+    - role: "technical supervisor"
+      name: "Aurora Productions"
+      person_id: "7773"
     - role: "press representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
+    - role: "dialect coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
+    - role: "music preparation"
+      name: "Emily Grishman Music Preparation"
+      person_id: "30709"
     - role: "general manager"
       name: "Frankel Green Theatrical Management"
       person_id: "36121"
@@ -622,9 +631,15 @@ people:
     - role: "production stage manager"
       name: "Ira Mont"
       person_id: "48368"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "stage manager"
       name: "Julia P Jones"
       person_id: "61008"
+    - role: "dance captain"
+      name: "\"i\" Mary Macleod"
+      person_id: "76036"
     - role: "company manager"
       name: "Sammy Ledbetter"
       person_id: "98281"
@@ -634,6 +649,12 @@ people:
     - role: "casting"
       name: "Tara Rubin Casting"
       person_id: "103089"
+    - role: "Synthesizer Programmer"
+      name: "Bruce Samuels"
+      person_id: "13243"
+    - role: "US Music Preparation"
+      name: "Emily Grishman"
+      person_id: "30708"
     - role: "Production Stage Manager"
       name: "Ira Mont"
       person_id: "48368"
@@ -643,9 +664,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "Mary Macleod"
       person_id: "76042"
+    - role: "Dance Captain"
+      name: "Mary Macleod"
+      person_id: "76042"
     - role: "Casting"
       name: "The TRC Company"
       person_id: "pbp-thetrccompany"
+    - role: "Dialect Coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
     - role: "Company Manager"
       name: "Sammy Ledbetter"
       person_id: "98281"
@@ -714,6 +741,10 @@ people:
       performer: "Mairi Dorman Phaneuf"
       person_id: "71707"
       chair: null
+    - instrument: "concert master"
+      performer: "Matthew Lehmann"
+      person_id: "76725"
+      chair: null
     - instrument: "harp"
       performer: "Susan Jolles"
       person_id: "102115"
@@ -726,9 +757,29 @@ people:
       performer: "Tom Murray"
       person_id: "105529"
       chair: null
+    - instrument: "Musician"
+      performer: "Bernadette Peters"
+      person_id: "9560"
+      chair: null
+    - instrument: "Musician"
+      performer: "Elaine Stritch"
+      person_id: "28929"
+      chair: null
+    - instrument: "Musician"
+      performer: "Stephen R Buntrock"
+      person_id: "101377"
+      chair: null
+    - instrument: "Musician"
+      performer: "Bradley Dean"
+      person_id: "12611"
+      chair: null
     - instrument: "Keyboard"
       performer: "Tom Murray"
       person_id: "105529"
+      chair: null
+    - instrument: "Concert Master"
+      performer: "Matthew Lehmann"
+      person_id: "76725"
       chair: null
     - instrument: "Bass"
       performer: "Richard Sarpola"
@@ -1521,21 +1572,30 @@ No guest appearances recorded.
 | Campaign Management - Marketing & Promotions | AKA |
 | Casting | Tara Rubin Casting, The TRC Company |
 | Company Manager | Sammy Ledbetter |
+| Dance Captain | Mary Macleod |
+| Dialect Coach | Deborah Hecht |
 | General Manager | Frankel Green Theatrical Management |
 | General Press Representative | Aperture Public Relations |
 | Online Advertising, Marketing & Design | Art Meets Commerce |
 | Press Representative | Boneau  Bryan Brown, Chris Boneau, Heath Schwartz, Michael Strassheim |
 | Production Stage Manager | Ira Mont, Julia P Jones |
 | Stage Manager | Joseph Sheridan, Julia P Jones |
+| Synthesizer Programmer | Bruce Samuels |
+| US Music Preparation | Emily Grishman |
 | advertising | Inc. Serino Coyne |
 | associate company manager | Grant A Rice |
 | casting | Tara Rubin Casting |
 | company manager | Sammy Ledbetter |
+| dance captain | "i" Mary Macleod |
+| dialect coach | Deborah Hecht |
 | general manager | Frankel Green Theatrical Management |
+| music preparation | Emily Grishman Music Preparation |
 | online advertising, marketing & design | Art Meets Commerce |
 | press representative | Boneau  Bryan Brown |
+| production photographer | Joan Marcus |
 | production stage manager | Ira Mont |
 | stage manager | Julia P Jones |
+| technical supervisor | Aurora Productions |
 
 ## Orchestra
 
@@ -1544,15 +1604,18 @@ No guest appearances recorded.
 | Bass | Dick Sarpola, Richard Sarpola |
 | Bassoon | Thomas Sefcovic |
 | Cello | Mairi Dorman Phaneuf |
+| Concert Master | Matthew Lehmann |
 | Conductor/Keyboard | Tom Murray |
 | Harp | Susan Jolles |
 | Keyboard | Tom Murray |
+| Musician | Bernadette Peters, Bradley Dean, Elaine Stritch, Stephen R Buntrock |
 | Viola | David Blinn |
 | Woodwind | David Young |
 | Woodwinds | David Young |
 | bass | Dick Sarpola |
 | bassoon | Thomas Sefcovic |
 | cello | Mairi Dorman Phaneuf |
+| concert master | Matthew Lehmann |
 | conductor/keyboard | Tom Murray |
 | harp | Susan Jolles |
 | viola | David Blinn |
@@ -1565,12 +1628,9 @@ No guest appearances recorded.
 | Alexander Hanson appeared with the permission of | Actors' Equity Association |
 | Anne Egerman | Ramona Mallory |
 | Book | Hugh Wheeler |
-| Concert Master | Matthew Lehmann |
 | Count Carl-Magnus Malcolm | Aaron Lazar |
 | Countess Charlotte Malcolm | Erin Davie |
-| Dance Captain | Mary Macleod |
 | Desiree Armfeldt | Catherine Zeta Jones |
-| Dialect Coach | Deborah Hecht |
 | Fredrik Egerman | Alexander Hanson |
 | Fredrika Armfeldt | Katherine Leigh Doherty, Keaton Whittaker |
 | Frid | Bradley Dean |
@@ -1586,23 +1646,14 @@ No guest appearances recorded.
 | Music | Stephen Sondheim |
 | Music Coordinator | John Miller |
 | Music Copying | Emily Grishman Music Preparation, Katharine Edmonds |
-| Musician | Bernadette Peters, Bradley Dean, Elaine Stritch, Stephen R Buntrock |
 | Petra | Leigh Ann Larkin |
 | Photographer | Joan Marcus |
 | Production Premiered November 22, 2008 at | The Menier Chocolate Factory |
 | Rehearsal Pianist | Mat Eisenstein, Paul Staroba |
 | Set Design | David Farley |
 | Suggested by a Film by | Ingmar Bergman |
-| Synthesizer Programmer | Bruce Samuels |
 | Technical Supervision | Aurora Productions |
-| US Music Preparation | Emily Grishman |
-| concert master | Matthew Lehmann |
-| dance captain | "i" Mary Macleod |
-| dialect coach | Deborah Hecht |
 | music coordinator | John Miller |
-| music preparation | Emily Grishman Music Preparation |
-| production photographer | Joan Marcus |
-| technical supervisor | Aurora Productions |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

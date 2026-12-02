@@ -707,6 +707,10 @@ people:
   standbys: []
   creative:
     - department: "music"
+      role: "music arrangements (additional)"
+      name: "Don Walker"
+      person_id: "24133"
+    - department: "music"
       role: "orchestrator"
       name: "Hans Spialek"
       person_id: "43127"
@@ -724,6 +728,30 @@ people:
       person_id: "43127"
     - department: "music"
       role: "Choral Numbers"
+      name: "Al Siegal"
+      person_id: "1679"
+    - department: "music"
+      role: "Composer"
+      name: "Sammy Fain"
+      person_id: "98276"
+    - department: "music"
+      role: "Lyricist"
+      name: "Jack Yellen"
+      person_id: "50770"
+    - department: "music"
+      role: "Lyricist"
+      name: "Irving Kahal"
+      person_id: "48765"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Hans Spialek"
+      person_id: "43127"
+    - department: "music"
+      role: "Musical Director"
+      name: "John McManus"
+      person_id: "58129"
+    - department: "music"
+      role: "Choral numbers by"
       name: "Al Siegal"
       person_id: "1679"
     - department: "writing"
@@ -754,6 +782,14 @@ people:
       role: "Choreography for the De Marcos"
       name: "Tony De+Marco"
       person_id: "105872"
+    - department: "direction"
+      role: "Director"
+      name: "Ed Wynn"
+      person_id: "26649"
+    - department: "direction"
+      role: "Choreography for the De Marcos by"
+      name: "Tony De+Marco"
+      person_id: "105872"
     - department: "design"
       role: "costume designer"
       name: "Irene Sharaff"
@@ -764,6 +800,10 @@ people:
       person_id: "85665"
     - department: "design"
       role: "Costume Design"
+      name: "Irene Sharaff"
+      person_id: "48549"
+    - department: "design"
+      role: "Costume Designer"
       name: "Irene Sharaff"
       person_id: "48549"
   producers:
@@ -780,6 +820,9 @@ people:
     - role: "casting"
       name: "George Wood"
       person_id: "39622"
+    - role: "assistant to miss sharaff"
+      name: "Grace Kaye"
+      person_id: "41580"
     - role: "stage manager"
       name: "Herbert Burns"
       person_id: "46544"
@@ -1004,9 +1047,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choral Numbers | Al Siegal |
+| Choral numbers by | Al Siegal |
+| Composer | Sammy Fain |
+| Lyricist | Irving Kahal, Jack Yellen |
 | Music Orchestration | Hans Spialek |
-| Musical Director | Al Siegal |
+| Musical Director | Al Siegal, John McManus |
+| Orchestrator | Hans Spialek |
 | lyricist | Jack Yellen |
+| music arrangements (additional) | Don Walker |
 | orchestrator | Hans Spialek |
 
 ## Direction and Choreography
@@ -1015,6 +1063,8 @@ No guest appearances recorded.
 | --- | --- |
 | Choreographer | Albertina Rasch |
 | Choreography for the De Marcos | Tony De+Marco |
+| Choreography for the De Marcos by | Tony De+Marco |
+| Director | Ed Wynn |
 | Staging | Ed Wynn |
 | choreographer | Albertina Rasch |
 | choreographer (additional choreography) | Tony De+Marco |
@@ -1025,6 +1075,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Irene Sharaff |
+| Costume Designer | Irene Sharaff |
 | costume designer | Irene Sharaff |
 | scenic designer | Oden Waller |
 
@@ -1043,6 +1094,7 @@ No guest appearances recorded.
 | General Stage Manager | Al Baron |
 | Press Representative | Richard Maney, Ted Goldsmith |
 | Stage Manager | Herbert Burns |
+| assistant to miss sharaff | Grace Kaye |
 | casting | George Wood |
 | general manager | Fred R Zweifel |
 | general stage manager | Al Baron |
@@ -1063,8 +1115,6 @@ No orchestra credits recorded.
 | Music | Sammy Fain |
 | Set Design | Oden Waller |
 | Talk | Ed Wynn, Pat C Flick |
-| assistant to miss sharaff | Grace Kaye |
-| music arrangements (additional) | Don Walker |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
@@ -1099,3 +1149,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/boys-and-girls-together-1017): opening-night credits, orchestra and understudies.

@@ -148,6 +148,10 @@ people:
       role: "Staging"
       name: "Auriol Lee"
       person_id: "7767"
+    - department: "direction"
+      role: "Director"
+      name: "Auriol Lee"
+      person_id: "7767"
     - department: "design"
       role: "scenic designer"
       name: "Raymond Sovey"
@@ -297,6 +301,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Auriol Lee |
 | Staging | Auriol Lee |
 | director (staging) | Auriol Lee |
 
@@ -360,3 +365,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Distaff Side](https://en.wikipedia.org/wiki/The_Distaff_Side) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-distaff-side-11918): opening-night credits, orchestra and understudies.

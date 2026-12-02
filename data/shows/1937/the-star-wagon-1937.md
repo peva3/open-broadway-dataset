@@ -240,12 +240,20 @@ people:
       role: "Staging"
       name: "Guthrie McClintic"
       person_id: "42299"
+    - department: "direction"
+      role: "Director"
+      name: "Guthrie McClintic"
+      person_id: "42299"
     - department: "design"
       role: "scenic designer"
       name: "Jo Mielziner"
       person_id: "55771"
     - department: "design"
       role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Jo Mielziner"
       person_id: "55771"
   producers:
@@ -265,6 +273,9 @@ people:
     - role: "general manager"
       name: "Stanley Gilkey"
       person_id: "100877"
+    - role: "assistant to mr. mielziner"
+      name: "Walter Jagemann"
+      person_id: "109134"
     - role: "company manager"
       name: "William G Tisdale"
       person_id: "110655"
@@ -426,6 +437,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Guthrie McClintic |
 | Staging | Guthrie McClintic |
 | director (staging) | Guthrie McClintic |
 
@@ -434,6 +446,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Jo Mielziner |
+| Scenic Designer | Jo Mielziner |
 | scenic designer | Jo Mielziner |
 
 ## Producing and Management
@@ -452,6 +465,7 @@ No guest appearances recorded.
 | Press Representative | Richard Maney |
 | Stage Manager | James Neilson |
 | assistant stage manager | Alan Anderson |
+| assistant to mr. mielziner | Walter Jagemann |
 | company manager | William G Tisdale |
 | general manager | Stanley Gilkey |
 | press representative | Richard Maney |
@@ -465,7 +479,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| assistant to mr. mielziner | Walter Jagemann |
 | theatre owner / operator | Inc. Charles Frohman |
 
 ## Box Office
@@ -500,3 +513,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Star-Wagon](https://en.wikipedia.org/wiki/The_Star-Wagon) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-star-wagon-12288): opening-night credits, orchestra and understudies.

@@ -521,6 +521,9 @@ people:
     - role: "associate general manager"
       name: "Florie Seery"
       person_id: "34349"
+    - role: "technical supervisor"
+      name: "Gene O'Donovan"
+      person_id: "38003"
     - role: "casting"
       name: "Jay Binder"
       person_id: "53242"
@@ -533,6 +536,12 @@ people:
     - role: "stage manager"
       name: "Rolt Smith"
       person_id: "95559"
+    - role: "music contractor"
+      name: "Ronald Sell"
+      person_id: "95810"
+    - role: "production supervisor"
+      name: "Steven Zweigbaum"
+      person_id: "101734"
     - role: "general manager"
       name: "Stuart Thompson"
       person_id: "101874"
@@ -545,6 +554,15 @@ people:
     - role: "assistant company manager"
       name: "Thia Calloway"
       person_id: "104296"
+    - role: "dance captain"
+      name: "Vince Pesce"
+      person_id: "107385"
+    - role: "Music Contractor"
+      name: "Ronald Sell"
+      person_id: "95810"
+    - role: "Production Supervisor"
+      name: "Steven Zweigbaum"
+      person_id: "101734"
     - role: "Production Stage Manager"
       name: "Steven Zweigbaum"
       person_id: "101734"
@@ -554,9 +572,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "Tamlyn Freund"
       person_id: "103013"
+    - role: "Technical Supervisor"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "Technical Supervisor"
+      name: "Gene O'Donovan"
+      person_id: "38003"
     - role: "Casting"
       name: "Jay Binder"
       person_id: "53242"
+    - role: "Dance Captain"
+      name: "Vince Pesce"
+      person_id: "107385"
+    - role: "Text and Dialect Coach"
+      name: "Robert Neff Williams"
+      person_id: "pbp-robertneffwilliams"
     - role: "General Manager"
       name: "Stuart Thompson"
       person_id: "101874"
@@ -635,6 +665,10 @@ people:
       performer: "Scott Shachter"
       person_id: "99058"
       chair: null
+    - instrument: "concert master"
+      performer: "Suzanne Ornstein"
+      person_id: "102367"
+      chair: null
     - instrument: "percussion"
       performer: "Thad Wheeler"
       person_id: "103634"
@@ -646,6 +680,10 @@ people:
     - instrument: "Percussion"
       performer: "Thad Wheeler"
       person_id: "103634"
+      chair: null
+    - instrument: "Concert Master"
+      performer: "Suzanne Ornstein"
+      person_id: "102367"
       chair: null
     - instrument: "Violin"
       performer: "Suzanne Ornstein"
@@ -1199,28 +1237,38 @@ No guest appearances recorded.
 | Assistant Stage Manager | Tamlyn Freund |
 | Casting | Jay Binder |
 | Company Manager | Kimberly Kelley |
+| Dance Captain | Vince Pesce |
 | General Manager | Florie Seery, Stuart Thompson |
 | General Press Representative | Aperture Public Relations |
 | Marketing Consultant | Margery Singer |
+| Music Contractor | Ronald Sell |
 | Press Representative | Adrian Bryan Brown, Amy Jacobs, Jim Sapp, Susanne Tighe |
 | Production Stage Manager | Steven Zweigbaum |
+| Production Supervisor | Steven Zweigbaum |
 | Stage Manager | Rolt Smith |
+| Technical Supervisor | Aurora Productions, Gene O'Donovan |
+| Text and Dialect Coach | Robert Neff Williams |
 | assistant company manager | Thia Calloway |
 | assistant stage manager | Tamlyn Freund |
 | associate general manager | Florie Seery |
 | casting | Jay Binder |
 | company manager | Kimberly Kelley |
+| dance captain | Vince Pesce |
 | general manager | Stuart Thompson |
 | marketing | Margery Singer |
+| music contractor | Ronald Sell |
 | press associate | Susanne Tighe |
 | press representative | Boneau  Bryan Brown |
+| production supervisor | Steven Zweigbaum |
 | stage manager | Rolt Smith |
+| technical supervisor | Gene O'Donovan |
 
 ## Orchestra
 
 | Role | Person |
 | --- | --- |
 | Cello | Clay C Ruede |
+| Concert Master | Suzanne Ornstein |
 | Drums | Paul Pizzuti |
 | Guitar/Banjo | Andrew Schwartz |
 | Keyboard 1 | Nicholas Archer |
@@ -1236,6 +1284,7 @@ No guest appearances recorded.
 | Woodwind 1 | Scott Shachter |
 | Woodwind 2 | Dennis Anderson |
 | cello | Clay C Ruede |
+| concert master | Suzanne Ornstein |
 | drums | Paul Pizzuti |
 | guitar / banjo | Andy Schwartz |
 | keyboard 2 | Paul Ford |
@@ -1256,22 +1305,11 @@ No guest appearances recorded.
 | Also based on the motion picture "High Society" | Turner Entertainment Co |
 | Based on the play "The Philadelphia Story" | Philip Barry |
 | Book | Arthur Kopit |
-| Concert Master | Suzanne Ornstein |
-| Dance Captain | Vince Pesce |
 | Lyrics | Cole Porter |
 | Music | Cole Porter |
-| Music Contractor | Ronald Sell |
 | Photographer | Joan Marcus |
-| Production Supervisor | Steven Zweigbaum |
 | Rehearsal Pianist | Glen Kelly, Paul Ford |
 | Set Design | Loy Arcenas |
-| Technical Supervisor | Aurora Productions, Gene O'Donovan |
-| Text and Dialect Coach | Robert Neff Williams |
-| concert master | Suzanne Ornstein |
-| dance captain | Vince Pesce |
-| music contractor | Ronald Sell |
-| production supervisor | Steven Zweigbaum |
-| technical supervisor | Gene O'Donovan |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

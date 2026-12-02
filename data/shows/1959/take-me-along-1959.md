@@ -774,6 +774,9 @@ people:
       name: "David Merrick"
       person_id: "22057"
   crew:
+    - role: "assistant to miles white"
+      name: "Ann Roth"
+      person_id: "5403"
     - role: "stage manager"
       name: "Charles Blackwell"
       person_id: "15985"
@@ -792,9 +795,21 @@ people:
     - role: "casting"
       name: "Michael Shurtleff"
       person_id: "79177"
+    - role: "production supervisor"
+      name: "Neil Hartley"
+      person_id: "84128"
     - role: "company manager"
       name: "Vince McKnight"
       person_id: "107382"
+    - role: "assistant to oliver smith"
+      name: "William Pitkin"
+      person_id: "111320"
+    - role: "Assistant to Miles White"
+      name: "Ann Roth"
+      person_id: "5403"
+    - role: "Production Supervisor"
+      name: "Neil C Hartley"
+      person_id: "84107"
     - role: "Production Stage Manager"
       name: "Lucia Victor"
       person_id: "69772"
@@ -1319,19 +1334,24 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Fred Golden, The Blaine Thompson Agency, The Blaine Thompson Company |
+| Assistant to Miles White | Ann Roth |
 | Casting | Michael Shurtleff |
 | Chief Electrician | Al Alloy |
 | Company Manager | Richard Horner, Vince McKnight |
 | General Manager | Jack Schlissel |
 | Press Representative | David Powers, Harvey B Sabinson, Maurice Turet, Samuel J Friedman, Ted Goldsmith |
 | Production Stage Manager | Lucia Victor |
+| Production Supervisor | Neil C Hartley |
 | Stage Manager | Charles Blackwell, Frank Dudley |
 | advertising | Fred Golden |
+| assistant to miles white | Ann Roth |
+| assistant to oliver smith | William Pitkin |
 | casting | Michael Shurtleff |
 | company manager | Vince McKnight |
 | general manager | Jack Schlissel |
 | press representative | Maurice Turet |
 | production stage manager | Lucia Victor |
+| production supervisor | Neil Hartley |
 | stage manager | Charles Blackwell |
 
 ## Orchestra
@@ -1342,7 +1362,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant to Miles White | Ann Roth |
 | Based on the play "Ah, Wilderness" by | Eugene O'Neill |
 | Book | Joseph Stein, Robert Russell |
 | Head Copyist | Thomas Brown |
@@ -1350,11 +1369,7 @@ No orchestra credits recorded.
 | Music | Bob Merrill |
 | Orchestra Contractor | Morris Stonzek |
 | Production Design | Oliver Smith |
-| Production Supervisor | Neil C Hartley |
-| assistant to miles white | Ann Roth |
-| assistant to oliver smith | William Pitkin |
 | orchestra contractor | Morris Stonzek |
-| production supervisor | Neil Hartley |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

@@ -835,6 +835,9 @@ people:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "synthesizer programmer"
+      name: "Andrew Barrett"
+      person_id: "4643"
     - role: "production stage manager"
       name: "Beverley Randolph"
       person_id: "10917"
@@ -853,12 +856,33 @@ people:
     - role: "assistant stage manager"
       name: "James Marr"
       person_id: "51867"
+    - role: "musical coordinator"
+      name: "John Monaco"
+      person_id: "58182"
     - role: "casting"
       name: "Johnson Liff Associates"
       person_id: "58990"
+    - role: "dialect coach"
+      name: "KC Ligon"
+      person_id: "61670"
+    - role: "assistant dance captain"
+      name: "Scott Taylor"
+      person_id: "99071"
     - role: "advertising"
       name: "Inc. Serino Coyne"
       person_id: "99323"
+    - role: "Musical Coordinator"
+      name: "John Monaco"
+      person_id: "58182"
+    - role: "Synthesizer Programmer"
+      name: "Andrew Barrett"
+      person_id: "4643"
+    - role: "Music Copyist"
+      name: "Chelsea Music Services, Inc."
+      person_id: "pbp-chelseamusicservicesinc"
+    - role: "Dance Captain"
+      name: "Chris Peterson"
+      person_id: "17758"
     - role: "Production Stage Manager"
       name: "Beverley Randolph"
       person_id: "10917"
@@ -871,6 +895,15 @@ people:
     - role: "Casting"
       name: "Johnson Liff Associates"
       person_id: "58990"
+    - role: "Assistant Dance Captain"
+      name: "Angelique Ilo"
+      person_id: "5016"
+    - role: "Assistant Dance Captain"
+      name: "Scott Taylor"
+      person_id: "99071"
+    - role: "Dialect Coach"
+      name: "KC Ligon"
+      person_id: "61670"
     - role: "General Manager"
       name: "Marvin A. Krauss Associates"
       person_id: "pbp-marvinakraussassociates"
@@ -883,6 +916,9 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Promotions"
+      name: "Grey Entertainment, Inc."
+      person_id: "pbp-greyentertainmentinc"
     - role: "General Manager"
       name: "Marvin A. Krauss Associates, Inc."
       person_id: "ibdbp-marvinakraussassociatesinc"
@@ -896,6 +932,10 @@ people:
       name: "Laura Koch"
       person_id: "64949"
   orchestra:
+    - instrument: "concert master"
+      performer: "Alexander Vselensky"
+      person_id: "2721"
+      chair: null
     - instrument: "drums"
       performer: "Bruce Doctor"
       person_id: "13156"
@@ -947,6 +987,10 @@ people:
     - instrument: "Keyboard"
       performer: "James Moore"
       person_id: "51931"
+      chair: null
+    - instrument: "Concert Master"
+      performer: "Sasha Vselensky"
+      person_id: "98857"
       chair: null
     - instrument: "Violin"
       performer: "Sasha Vselensky"
@@ -1898,24 +1942,35 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Serino Coyne, Serino Coyne, Inc. |
+| Assistant Dance Captain | Angelique Ilo, Scott Taylor |
 | Assistant Stage Manager | James Marr |
 | Casting | Johnson Liff Associates |
 | Company Manager | Carl Pasbjerg |
+| Dance Captain | Chris Peterson |
+| Dialect Coach | KC Ligon |
 | General Manager | Marvin A. Krauss Associates, Marvin A. Krauss Associates, Inc. |
 | General Press Representative | Aperture Public Relations |
 | Head Props | Laura Koch |
+| Music Copyist | Chelsea Music Services, Inc. |
+| Musical Coordinator | John Monaco |
 | Press Representative | Boneau  Bryan Brown |
 | Production Stage Manager | Beverley Randolph |
+| Promotions | Grey Entertainment, Inc. |
 | Stage Manager | Frank Lombardi |
+| Synthesizer Programmer | Andrew Barrett |
 | advertising | Inc. Serino Coyne |
 | assistant company manager | Craig Clare |
+| assistant dance captain | Scott Taylor |
 | assistant stage manager | James Marr |
 | casting | Johnson Liff Associates |
 | company manager | Carl Pasbjerg |
+| dialect coach | KC Ligon |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| musical coordinator | John Monaco |
 | press representative | Boneau  Bryan Brown |
 | production stage manager | Beverley Randolph |
 | stage manager | Frank Lombardi |
+| synthesizer programmer | Andrew Barrett |
 
 ## Orchestra
 
@@ -1924,6 +1979,7 @@ No guest appearances recorded.
 | Bass | Robert Renino |
 | Bass Trombone / Tuba | Earl McIntyre |
 | Cello | Jennifer Langham |
+| Concert Master | Sasha Vselensky |
 | Drums | Bruce Doctor |
 | French Horn | Anita Miller, Roger Wendt |
 | Guitar / Banjo | Greg Utzig |
@@ -1937,6 +1993,7 @@ No guest appearances recorded.
 | bass | Robert Renino |
 | bass trombone / tuba | Earl McIntyre |
 | cello | Jennifer Langham |
+| concert master | Alexander Vselensky |
 | drums | Bruce Doctor |
 | french horn | Roger Wendt |
 | guitar / banjo | Greg Utzig |
@@ -1951,31 +2008,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Dance Captain | Angelique Ilo, Scott Taylor |
 | Book | David Thompson |
 | Conception | David Thompson, Scott Ellis, Susan Stroman |
-| Concert Master | Sasha Vselensky |
 | Dance Arrangements | Glen Kelly |
-| Dance Captain | Chris Peterson |
-| Dialect Coach | KC Ligon |
 | Lyrics | Fred Ebb |
 | Magic Consultant | Mike Makman |
 | Music | John Kander |
-| Music Copyist | Chelsea Music Services, Inc. |
-| Musical Coordinator | John Monaco |
 | Photographer | Carol Rosegg, Joan Marcus |
-| Promotions | Grey Entertainment, Inc. |
 | Setting Design | Tony Walton |
 | Special Effects Assistant | Elaine J McCarthy |
-| Synthesizer Programmer | Andrew Barrett |
 | assistant (to mr. kaczorowski) | Philip S Rosenberg |
-| assistant dance captain | Scott Taylor |
-| concert master | Alexander Vselensky |
-| dialect coach | KC Ligon |
 | magic consultant | Mike Makman |
-| musical coordinator | John Monaco |
 | special effects assistant | Elaine J McCarthy |
-| synthesizer programmer | Andrew Barrett |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

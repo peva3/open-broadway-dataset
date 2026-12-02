@@ -278,15 +278,24 @@ people:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "production supervisor"
+      name: "Jeremiah Harris Associates"
+      person_id: "54703"
     - role: "stage manager"
       name: "John Vivian"
       person_id: "58740"
     - role: "company manager"
       name: "Kathleen Lowe"
       person_id: "62509"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
     - role: "production stage manager"
       name: "Martin Gold"
       person_id: "75259"
+    - role: "Production Supervisor"
+      name: "Jeremiah Harris Associates"
+      person_id: "54703"
     - role: "Production Stage Manager"
       name: "Martin Gold"
       person_id: "75259"
@@ -587,12 +596,15 @@ No music credits recorded.
 | General Manager | Joseph P. Harris Associates |
 | General Press Representative | Fred Nathan &amp; Associates |
 | Production Stage Manager | Martin Gold |
+| Production Supervisor | Jeremiah Harris Associates |
 | Stage Manager | John Vivian |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Kathleen Lowe |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| production photographer | Martha Swope |
 | production stage manager | Martin Gold |
+| production supervisor | Jeremiah Harris Associates |
 | stage manager | John Vivian |
 
 ## Orchestra
@@ -604,9 +616,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Photographer | Martha Swope |
-| Production Supervisor | Jeremiah Harris Associates |
-| production photographer | Martha Swope |
-| production supervisor | Jeremiah Harris Associates |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

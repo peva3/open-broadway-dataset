@@ -631,6 +631,18 @@ people:
     - role: "marketing"
       name: "Scott Moore"
       person_id: "99028"
+    - role: "Synthesizer Programmer"
+      name: "Bruce Samuels"
+      person_id: "13243"
+    - role: "Music Preparation"
+      name: "Chelsea Music Services, Inc."
+      person_id: "pbp-chelseamusicservicesinc"
+    - role: "Dance Captain"
+      name: "Kelli Barclay"
+      person_id: "63053"
+    - role: "Assistant Dance Captain"
+      name: "Mary Giattino"
+      person_id: "75804"
     - role: "Production Stage Manager"
       name: "Peter Wolf"
       person_id: "89484"
@@ -640,6 +652,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "Jim Athens"
       person_id: "pbp-jimathens"
+    - role: "Technical Supervisor"
+      name: "Brian Lynch"
+      person_id: "12898"
+    - role: "Technical Supervisor"
+      name: "Theatretech, Inc."
+      person_id: "pbp-theatretechinc"
     - role: "Casting"
       name: "Jay Binder"
       person_id: "53242"
@@ -1180,16 +1198,21 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | SPOTCo, Inc., SpotCo |
+| Assistant Dance Captain | Mary Giattino |
 | Assistant Stage Manager | Jim Athens |
 | Associate Company Manager | Andy Jones |
 | Casting | Jay Binder, Nikole Vallins |
 | Company Manager | Barbara Crompton |
+| Dance Captain | Kelli Barclay |
 | General Manager | Barbara Crompton, John S Corker |
 | General Press Representative | Boneau  Bryan Brown |
 | Marketing | Scott A Moore, Scott Moore |
+| Music Preparation | Chelsea Music Services, Inc. |
 | Press Representative | Aperture Public Relations, Chris Boneau, Joe Perrotta, Kelly Guiod |
 | Production Stage Manager | Peter Wolf |
 | Stage Manager | Jack McLeod, Jay McLeod |
+| Synthesizer Programmer | Bruce Samuels |
+| Technical Supervisor | Brian Lynch, Theatretech, Inc. |
 | Website/Internet Marketing | SpotCo |
 | advertising | Inc. Spotco |
 | casting | Jay Binder |
@@ -1220,20 +1243,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | A Developmental Production was Presented at | The St. Louis MUNY |
-| Assistant Dance Captain | Mary Giattino |
 | Based upon the Paramount Pictures film written for the screen by | Melvin Frank, Norman Krasna, Norman Panama |
 | Book | David Ives, Paul Blake |
-| Dance Captain | Kelli Barclay |
 | Licensor | Paramount Pictures Corporation, The Rodgers &amp; Hammerstein Organization |
 | Lyrics | Irving Berlin |
 | Music | Irving Berlin |
 | Music Coordinator | Seymour Red Press |
-| Music Preparation | Chelsea Music Services, Inc. |
 | Produced in Association with | Paramount Pictures Corporation |
 | Rehearsal Pianist | Andrew Graham, Paul Masse |
 | Set Design | Anna Louizos |
-| Synthesizer Programmer | Bruce Samuels |
-| Technical Supervisor | Brian Lynch, Theatretech, Inc. |
 
 ## Box Office
 

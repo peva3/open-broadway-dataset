@@ -493,12 +493,18 @@ people:
     - role: "general press representative"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "production photographer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "general manager"
       name: "Edward H Davis"
       person_id: "27936"
     - role: "press representative"
       name: "Harriett Trachtenberg"
       person_id: "43623"
+    - role: "dance captain"
+      name: "John Mineo"
+      person_id: "58173"
     - role: "company manager"
       name: "Leo K Cohen"
       person_id: "66092"
@@ -514,6 +520,9 @@ people:
     - role: "production stage manager"
       name: "T Schuyler Smith"
       person_id: "102839"
+    - role: "Musical Coordinator"
+      name: "Louis St Louis"
+      person_id: "69275"
     - role: "Production Stage Manager"
       name: "T Schuyler Smith"
       person_id: "102839"
@@ -532,6 +541,9 @@ people:
     - role: "Casting"
       name: "Otto &amp; Windsor"
       person_id: "pbp-ottoampwindsor"
+    - role: "Dance Captain"
+      name: "John Mineo"
+      person_id: "58173"
     - role: "General Manager"
       name: "Edward H Davis"
       person_id: "27936"
@@ -900,7 +912,7 @@ awards:
     result: "won"
     recipient: "John Driver"
     recipient_type: "person"
-    person_id: "57314"
+    person_id: "57315"
     productions:
       - "Over Here!"
     production_ids:
@@ -1111,17 +1123,21 @@ No guest appearances recorded.
 | Assistant Stage Manager | John Fennessy, John Scoullar, Richard Maxon |
 | Casting | Otto  Windsor, Otto &amp; Windsor |
 | Company Manager | Leo K Cohen |
+| Dance Captain | John Mineo |
 | General Manager | Edward H Davis |
 | General Press Representative | Betty Lee Hunt Associates, Inc. |
+| Musical Coordinator | Louis St Louis |
 | Press Representative | Harriett Trachtenberg, Maria Pucci |
 | Production Stage Manager | T Schuyler Smith |
 | Stage Manager | Martha Knight, Stacy McAdams |
 | assistant stage manager | Richard Maxon |
 | casting | Otto  Windsor |
 | company manager | Leo K Cohen |
+| dance captain | John Mineo |
 | general manager | Edward H Davis |
 | general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press representative | Harriett Trachtenberg |
+| production photographer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | T Schuyler Smith |
 | stage manager | Stacy McAdams |
 
@@ -1166,18 +1182,14 @@ No guest appearances recorded.
 | Big Band Leader | Joseph Klein |
 | Book | Will Holt |
 | Dance Arrangements | Louis St Louis |
-| Dance Captain | John Mineo |
 | Lyrics | Richard M Sherman, Robert B Sherman |
 | Media Design | Jean Livingston, Stan Goldberg |
 | Music | Richard M Sherman, Robert B Sherman |
-| Musical Coordinator | Louis St Louis |
 | Musical Supervision & Copying | Al Miller, Mathilde Pincus |
 | Photographer | Friedman-Abeles |
 | Production Crew | Linda Scoullar |
-| dance captain | John Mineo |
 | lead saxaphone | Bernie Berger |
 | lead trompbone | Harry Di Vito |
-| production photographer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

@@ -771,6 +771,12 @@ people:
       name: "Lynn Loesser"
       person_id: "70450"
   crew:
+    - role: "music contractor"
+      name: "Al Nano"
+      person_id: "1645"
+    - role: "assistant to miss krupska"
+      name: "Arthur Partington"
+      person_id: "7227"
     - role: "assistant stage manager"
       name: "Arthur Rubin"
       person_id: "7274"
@@ -1265,8 +1271,10 @@ No guest appearances recorded.
 | Production Stage Manager | Henri Caubisens |
 | Stage Manager | Henri Caubisens, Terence Little |
 | assistant stage manager | Arthur Rubin |
+| assistant to miss krupska | Arthur Partington |
 | company manager | Joseph Harris |
 | general manager | Max Allentuck |
+| music contractor | Al Nano |
 | press representative | Robert Ganshaw |
 | production stage manager | Henri Caubisens |
 | stage manager | Terence Little |
@@ -1284,8 +1292,6 @@ No orchestra credits recorded.
 | Lyrics | Frank Loesser |
 | Music | Frank Loesser |
 | Musical Contractor | Al Nano |
-| assistant to miss krupska | Arthur Partington |
-| music contractor | Al Nano |
 
 ## Box Office
 

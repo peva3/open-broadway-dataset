@@ -234,9 +234,15 @@ people:
     - role: "general manager"
       name: "Edward H Davis"
       person_id: "27936"
+    - role: "assistant to miss musser"
+      name: "Ken Billington"
+      person_id: "63139"
     - role: "stage manager"
       name: "Nelle Nugent"
       person_id: "84247"
+    - role: "assistant to mr. rodriguez"
+      name: "Robert Pusilo"
+      person_id: "94686"
     - role: "press representative"
       name: "Sol Jacobson"
       person_id: "100469"
@@ -431,6 +437,8 @@ No music credits recorded.
 | Production Stage Manager | Ben Janney |
 | Stage Manager | Nelle Nugent |
 | advertising | Blaine Thompson |
+| assistant to miss musser | Ken Billington |
+| assistant to mr. rodriguez | Robert Pusilo |
 | general manager | Edward H Davis |
 | press representative | Sol Jacobson |
 | production stage manager | Ben Janney |
@@ -446,8 +454,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Produced by arrangement with | John Roberts |
 | Sets executed | Paul Morrison |
-| assistant to miss musser | Ken Billington |
-| assistant to mr. rodriguez | Robert Pusilo |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

@@ -674,6 +674,12 @@ people:
     - role: "general manager"
       name: "Baseline Theatricals"
       person_id: "8651"
+    - role: "Music Copyist"
+      name: "Mike Casteel"
+      person_id: "pbp-mikecasteel"
+    - role: "Music Copyist"
+      name: "Peter Foley"
+      person_id: "pbp-peterfoley"
     - role: "Production Stage Manager"
       name: "J Philip Bassett"
       person_id: "49691"
@@ -683,6 +689,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "Eric Tysinger"
       person_id: "pbp-erictysinger"
+    - role: "Fight Captain"
+      name: "Colby Foytik"
+      person_id: "19266"
+    - role: "Production Supervisor"
+      name: "Brian Lynch"
+      person_id: "12898"
+    - role: "Production Supervisor"
+      name: "Theatretech, Inc."
+      person_id: "pbp-theatretechinc"
     - role: "Casting"
       name: "Telsey + Company"
       person_id: "103384"
@@ -692,9 +707,18 @@ people:
     - role: "UK Casting"
       name: "Pippa Ailion"
       person_id: "pbp-pippaailion"
+    - role: "Dance Captain"
+      name: "Jeremy Davis"
+      person_id: "54724"
+    - role: "Assistant Dance Captain"
+      name: "Cullen R. Titmas"
+      person_id: "pbp-cullenrtitmas"
     - role: "Props Supervisor"
       name: "Buist Bickley"
       person_id: "13458"
+    - role: "Dialect Coach"
+      name: "Ben Furey"
+      person_id: "9184"
     - role: "Company Manager"
       name: "Nick Lugo"
       person_id: "84688"
@@ -713,6 +737,9 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "General Manager"
       name: "Baseline Theatrical"
       person_id: "8650"
@@ -1257,13 +1284,20 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | SPOTCo, Inc., SpotCo |
 | Assistant Company Manager | Kaitlin Fine |
+| Assistant Dance Captain | Cullen R. Titmas |
 | Assistant Stage Manager | Eric Tysinger |
 | Casting | Craig Burns, Craig Burns CSA, Telsey + Company |
 | Company Manager | Nick Lugo |
+| Dance Captain | Jeremy Davis |
+| Dialect Coach | Ben Furey |
+| Fight Captain | Colby Foytik |
 | General Manager | Andy Jones, Baseline Theatrical |
 | General Press Representative | Sam+Rudy+Media+Relations |
+| Music Copyist | Mike Casteel, Peter Foley |
 | Press Representative | Sam Rudy, Sam+Rudy+Media+Relations, Shane Marshall Brown |
+| Production Photographer | Joan Marcus |
 | Production Stage Manager | J Philip Bassett |
+| Production Supervisor | Brian Lynch, Theatretech, Inc. |
 | Props Supervisor | Buist Bickley |
 | Stage Manager | Amber White |
 | UK Casting | Pippa Ailion, Pippa Ailion, CDG |
@@ -1287,25 +1321,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Dance Captain | Cullen R. Titmas |
 | Book | Brian Yorkey, John Logan |
 | Costume Assistant | Michelle Ridley |
-| Dance Captain | Jeremy Davis |
-| Dialect Coach | Ben Furey |
 | Fiddle 1 | Paul Woodiel |
 | Fiddle 2 | Lisa Gutkin |
-| Fight Captain | Colby Foytik |
 | General Management | Andy Jones, Baseline Theatrical |
 | Interactive | SpotCo |
 | Lyrics | Sting |
 | Melodeon | Mick McAuley |
 | Music | Sting |
 | Music Coordinator | Dean Sharenow |
-| Music Copyist | Mike Casteel, Peter Foley |
 | Music Direction | Rob Mathes |
 | Music Supervision | Rob Mathes |
-| Production Photographer | Joan Marcus |
-| Production Supervisor | Brian Lynch, Theatretech, Inc. |
 | Social Media | Mike Karns |
 | Special Effects Design | Gregory Meeh |
 | Special Effects Design Assistant | Megan Lang |

@@ -140,6 +140,10 @@ people:
       role: "Conductor"
       name: "Norman Bergen"
       person_id: "85360"
+    - department: "writing"
+      role: "conceiver"
+      name: "Kenneth Tynan"
+      person_id: "63465"
     - department: "direction"
       role: "director"
       name: "Jacques Levy"
@@ -259,6 +263,9 @@ people:
     - role: "production stage manager"
       name: "David Rubinstein"
       person_id: "22225"
+    - role: "production photographer"
+      name: "David Vance"
+      person_id: "22377"
     - role: "casting"
       name: "Feuer  Ritzer"
       person_id: "33737"
@@ -268,6 +275,12 @@ people:
     - role: "company manager"
       name: "James Fiore"
       person_id: "51513"
+    - role: "technical supervisor"
+      name: "Jim Bryne"
+      person_id: "55449"
+    - role: "production associate"
+      name: "Karen Nagle"
+      person_id: "61820"
     - role: "general press representative"
       name: "Les Schecter Associates"
       person_id: "66610"
@@ -280,6 +293,9 @@ people:
     - role: "production manager"
       name: "Sam Stickler"
       person_id: "98209"
+    - role: "promotions"
+      name: "Sy Presten"
+      person_id: "102450"
     - role: "assistant general manager"
       name: "Tobias Beckwith"
       person_id: "105181"
@@ -295,6 +311,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Maria Di Dia"
       person_id: "73078"
+    - role: "Technical Supervisor"
+      name: "Jim Bryne"
+      person_id: "55449"
     - role: "Casting"
       name: "Feuer &amp; Ritzer"
       person_id: "pbp-feuerampritzer"
@@ -313,9 +332,21 @@ people:
     - role: "Advertising"
       name: "The Blaine Thompson Agency"
       person_id: "pbp-theblainethompsonagency"
+    - role: "Promotions"
+      name: "Sy Presten"
+      person_id: "102450"
+    - role: "Production Supervisor"
+      name: "Ron Nash"
+      person_id: "95659"
     - role: "Stage Manager"
       name: "Ron Nash"
       person_id: "95659"
+    - role: "Dance Captain"
+      name: "Ron Nash"
+      person_id: "95659"
+    - role: "Production Associate"
+      name: "Karen Nagle"
+      person_id: "61820"
     - role: "Stage Manager"
       name: "Maria Di Dia"
       person_id: "73078"
@@ -1711,21 +1742,30 @@ No guest appearances recorded.
 | Assistant Stage Manager | Maria Di Dia |
 | Casting | Feuer  Ritzer, Feuer &amp; Ritzer |
 | Company Manager | Doris J. Buberl, James Fiore |
+| Dance Captain | Ron Nash |
 | General Manager | Doris J. Buberl, Norman Kean |
 | General Press Representative | Les Schecter Associates |
 | Press Associate | Herb Striesfield |
+| Production Associate | Karen Nagle |
 | Production Manager | Sam Stickler |
 | Production Stage Manager | David Rubinstein |
+| Production Supervisor | Ron Nash |
+| Promotions | Sy Presten |
 | Stage Manager | Maria Di Dia, Ron Nash |
+| Technical Supervisor | Jim Bryne |
 | advertising | Michael DeLuise |
 | assistant general manager | Tobias Beckwith |
 | casting | Feuer  Ritzer |
 | company manager | James Fiore |
 | general press representative | Les Schecter Associates |
 | press associate | Herb Striesfield |
+| production associate | Karen Nagle |
 | production manager | Sam Stickler |
+| production photographer | David Vance |
 | production stage manager | David Rubinstein |
+| promotions | Sy Presten |
 | stage manager | Ron Nash |
+| technical supervisor | Jim Bryne |
 
 ## Orchestra
 
@@ -1739,25 +1779,15 @@ No orchestra credits recorded.
 | Conception | Jacques Levy |
 | Conducted | Ronnie Lawson |
 | Contributions | Clovis Trouille, Dan Greenburg, David Newman, Jacques Levy, John Lennon, Jules Feiffer, Kenneth Tynan, Lenore Kandel, Leonard Melfi, Robert Benton, Sam Shepard, Sherman Yellen |
-| Dance Captain | Ron Nash |
 | Devised by | Kenneth Tynan |
 | Lighting Supervisor | William H Batchelder |
 | Live Action Film | Ron Merk |
 | Music and lyrics | Peter Schickele, Robert Dennis, Stanley Walden |
 | Photographer | David Vance, Kenn Duncan, Martha Swope |
-| Production Associate | Karen Nagle |
-| Production Supervisor | Ron Nash |
 | Projected Media designed | Gardner Compton |
-| Promotions | Sy Presten |
 | Technical Staff | Jim Bryne |
-| Technical Supervisor | Jim Bryne |
 | The Production Played 23 Weeks At | The Coconut Grove Playhouse |
-| conceiver | Kenneth Tynan |
 | lighting supervisor | William H Batchelder |
-| production associate | Karen Nagle |
-| production photographer | David Vance |
-| promotions | Sy Presten |
-| technical supervisor | Jim Bryne |
 
 ## Box Office
 

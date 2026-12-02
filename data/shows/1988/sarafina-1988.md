@@ -316,6 +316,14 @@ people:
       name: "Mbongeni Ngema"
       person_id: "77900"
     - department: "music"
+      role: "Music Arrangements"
+      name: "Mbongeni Ngema"
+      person_id: "77900"
+    - department: "music"
+      role: "Music Arrangements"
+      name: "Hugh Masekela"
+      person_id: "pbp-hughmasekela"
+    - department: "music"
       role: "Composer"
       name: "Mbongeni Ngema"
       person_id: "77900"
@@ -327,6 +335,14 @@ people:
       role: "Conductor"
       name: "Ndaba Mhlongo"
       person_id: "83998"
+    - department: "writing"
+      role: "lct dramaturg"
+      name: "Anne Cattaneo"
+      person_id: "5791"
+    - department: "writing"
+      role: "LCT Dramaturg"
+      name: "Anne Cattaneo"
+      person_id: "5791"
     - department: "writing"
       role: "Book Writer"
       name: "Mbongeni Ngema"
@@ -430,6 +446,9 @@ people:
     - role: "casting"
       name: "Billy Hopkins"
       person_id: "11537"
+    - role: "production photographer"
+      name: "Brigitte Lacombe"
+      person_id: "13003"
     - role: "production stage manager"
       name: "Bruce A Hoover"
       person_id: "13111"
@@ -1203,6 +1222,7 @@ No guest appearances recorded.
 | Composer | Mbongeni Ngema |
 | Conductor | Ndaba Mhlongo |
 | Lyricist | Mbongeni Ngema |
+| Music Arrangements | Hugh Masekela, Mbongeni Ngema |
 | composer | Mbongeni Ngema |
 | music arranger | Mbongeni Ngema |
 
@@ -1269,6 +1289,7 @@ No guest appearances recorded.
 | lct general manager | Steven C Callahan |
 | lct general press representative | Merle Debuskey |
 | lct production manager | Jeff Hamlin |
+| production photographer | Brigitte Lacombe |
 | production stage manager | Bruce A Hoover |
 | stage manager | Jerry Cleveland |
 
@@ -1298,16 +1319,12 @@ No guest appearances recorded.
 | Conception | Mbongeni Ngema |
 | Conducted | Ndaba Mhlongo |
 | First Presented in June 1987 at | The Market Theatre |
-| LCT Dramaturg | Anne Cattaneo |
 | Lyrics | Mbongeni Ngema |
 | Music | Mbongeni Ngema |
-| Music Arrangements | Hugh Masekela, Mbongeni Ngema |
 | Photographer | Brigitte Lacombe |
 | Produced in Association with | Lucille Lortel, The Shubert Organization |
 | Production Consultant | Duma Ndlovu |
-| lct dramaturg | Anne Cattaneo |
 | production consultant | Duma Ndlovu |
-| production photographer | Brigitte Lacombe |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

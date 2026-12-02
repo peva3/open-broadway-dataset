@@ -499,6 +499,10 @@ people:
       name: "Stephen Flaherty"
       person_id: "101263"
     - department: "music"
+      role: "Additional Music Arrangements"
+      name: "Stephen Flaherty"
+      person_id: "101263"
+    - department: "music"
       role: "Orchestrations"
       name: "Stephen Trask"
       person_id: "101421"
@@ -863,6 +867,9 @@ people:
     - role: "stage manager"
       name: "Charles Underhill"
       person_id: "17069"
+    - role: "dialect coach"
+      name: "Kate Wilson"
+      person_id: "62142"
     - role: "assistant stage manager"
       name: "Kelly Stillwell"
       person_id: "63109"
@@ -872,6 +879,21 @@ people:
     - role: "general press representative"
       name: "The Hartman Group"
       person_id: "103794"
+    - role: "Synthesizer Programmer"
+      name: "Randy Cohen"
+      person_id: "91355"
+    - role: "Assistant Synth Programmer"
+      name: "Taylor Williams"
+      person_id: "103146"
+    - role: "Assistant Synth Programmer"
+      name: "Tim Crook"
+      person_id: "pbp-timcrook"
+    - role: "Music Copyist"
+      name: "Emily Grishman"
+      person_id: "30708"
+    - role: "Assistant to John Miller"
+      name: "Jennifer Coolbaugh"
+      person_id: "pbp-jennifercoolbaugh"
     - role: "Production Stage Manager"
       name: "Lisa Dawn Cave"
       person_id: "67973"
@@ -890,6 +912,15 @@ people:
     - role: "Casting"
       name: "Carrie Gardner"
       person_id: "15107"
+    - role: "Dance Captain"
+      name: "James Brown III"
+      person_id: "51260"
+    - role: "Fight Captain"
+      name: "Vince Oddo"
+      person_id: "107384"
+    - role: "Dialect Coach"
+      name: "Kate Wilson"
+      person_id: "62142"
     - role: "Associate General Manager"
       name: "David Roth"
       person_id: "pbp-davidroth"
@@ -920,6 +951,9 @@ people:
     - role: "Advertising/Marketing"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Production Photographer"
+      name: "Matthew Murphy"
+      person_id: "pbp-matthewmurphy"
     - role: "General Manager"
       name: "Bespoke Theatricals"
       person_id: "10137"
@@ -961,6 +995,10 @@ people:
     - instrument: "Keyboards"
       performer: "Daniel Green"
       person_id: "pbp-danielgreen"
+      chair: null
+    - instrument: "Concert Master"
+      performer: "Martin Agee"
+      person_id: "75206"
       chair: null
     - instrument: "Bass"
       performer: "Alan Stevens Hewitt"
@@ -1730,6 +1768,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Music Arrangements | Stephen Flaherty |
 | Assistant Conductor | Daniel Green |
 | Associate Conductor | Daniel Green, Philip Fortenberry |
 | Composer | Stephen Flaherty |
@@ -1825,20 +1864,29 @@ No guest appearances recorded.
 | Advertising | SPOTCo, Inc. |
 | Advertising/Marketing | SpotCo |
 | Assistant Stage Manager | Kelly Stillwell, Kevin Bertolacci |
+| Assistant Synth Programmer | Taylor Williams, Tim Crook |
+| Assistant to John Miller | Jennifer Coolbaugh |
 | Associate Company Manager | Adam Jackson |
 | Associate General Manager | David Roth |
 | Casting | Carrie Gardner, Carrie Gardner C.S.A., Jim Carnahan, Jim Carnahan C.S.A. |
 | Company Manager | Kate Egan |
+| Dance Captain | James Brown III |
+| Dialect Coach | Kate Wilson |
+| Fight Captain | Vince Oddo |
 | General Manager | Bespoke Theatricals |
 | General Press Representative | Polk  Co, Polk &amp; Co. |
 | Interactive Marketing | SPOTCo, Inc. |
 | Marketing | SPOTCo, Inc. |
+| Music Copyist | Emily Grishman |
 | Press Representative | Frances White, Matt Polk, Sasha Pensanti, Tom D'Ambrosio |
+| Production Photographer | Matthew Murphy |
 | Production Stage Manager | Lisa Dawn Cave |
 | Stage Manager | Charles Underhill |
+| Synthesizer Programmer | Randy Cohen |
 | VP Marketing & Communications | Michele Groner |
 | assistant stage manager | Kelly Stillwell |
 | casting | Carrie Gardner |
+| dialect coach | Kate Wilson |
 | general manager | Bespoke Theatricals |
 | general press representative | The Hartman Group |
 | production stage manager | Lisa Dawn Cave |
@@ -1850,6 +1898,7 @@ No guest appearances recorded.
 | --- | --- |
 | Bass | Alan Stevens Hewitt |
 | Cello | Stephanie Cummins |
+| Concert Master | Martin Agee |
 | Drums | Warren Odze |
 | Guitar | Andrew Zinsmeister, Eric J Stockton, JJ McGeehan |
 | Guitars | Andrew Zinsmeister, Eric J Stockton, JJ McGeehan |
@@ -1869,29 +1918,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Additional Music Arrangements | Stephen Flaherty |
-| Assistant Synth Programmer | Taylor Williams, Tim Crook |
-| Assistant to John Miller | Jennifer Coolbaugh |
 | Based on the Motion Picture by | MGM/United Artists Home Entertainment Group, Inc. |
 | Book | Sylvester Stallone, Thomas Meehan |
-| Concert Master | Martin Agee |
-| Dance Captain | James Brown III |
-| Dialect Coach | Kate Wilson |
-| Fight Captain | Vince Oddo |
 | General Management | Bespoke Theatricals |
 | Lyrics | Lynn Ahrens |
 | Music | Stephen Flaherty |
 | Music Coordinator | John Miller |
-| Music Copyist | Emily Grishman |
 | Original Production | Stage Entertainment GmbH |
-| Production Photographer | Matthew Murphy |
 | Prop Supervisor | Kathy FabianPropstar |
 | Special Effects Design | Jeremy Chernick |
-| Synthesizer Programmer | Randy Cohen |
 | Technical Supervision | Jake Bell, Lily Twining |
 | Video Design | Dan Scully, Pablo N. Molina |
 | book | Sylvester Stallone |
-| dialect coach | Kate Wilson |
 | music coordinator | John Miller |
 | prop supervisor | Kathy Fabian |
 | special effects design | Jeremy Chernick |

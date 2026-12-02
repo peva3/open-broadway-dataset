@@ -407,15 +407,24 @@ people:
     - role: "general manager"
       name: "Al Goldin"
       person_id: "1585"
+    - role: "production supervisor"
+      name: "David Pardoll"
+      person_id: "22121"
     - role: "casting"
       name: "Helen Clayton"
       person_id: "45083"
     - role: "general press representative"
       name: "James D Proctor"
       person_id: "51383"
+    - role: "assistant to mr. kanin"
+      name: "Joan Suny"
+      person_id: "56032"
     - role: "associate press representative"
       name: "Leo Stern"
       person_id: "66144"
+    - role: "assistant to mr. aronson"
+      name: "Lisa Jalowetz"
+      person_id: "68001"
     - role: "press assistant"
       name: "Louise Weiner"
       person_id: "69655"
@@ -425,6 +434,9 @@ people:
     - role: "assistant stage manager"
       name: "Peter Levin"
       person_id: "89296"
+    - role: "Production Supervisor"
+      name: "David M Pardoll"
+      person_id: "22017"
     - role: "Stage Manager"
       name: "Paul Leaf"
       person_id: "87777"
@@ -666,14 +678,18 @@ No music credits recorded.
 | General Manager | Al Goldin |
 | General Press Representative | James D Proctor |
 | Press Assistant | Louise Weiner |
+| Production Supervisor | David M Pardoll |
 | Stage Manager | Paul Leaf |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Peter Levin |
+| assistant to mr. aronson | Lisa Jalowetz |
+| assistant to mr. kanin | Joan Suny |
 | associate press representative | Leo Stern |
 | casting | Helen Clayton |
 | general manager | Al Goldin |
 | general press representative | James D Proctor |
 | press assistant | Louise Weiner |
+| production supervisor | David Pardoll |
 | stage manager | Paul Leaf |
 
 ## Orchestra
@@ -688,10 +704,6 @@ No orchestra credits recorded.
 | Coiffures | Michel Kazan |
 | Produced in Association with | David Shaber, William Snyder, Jr. |
 | Production Design | Boris Aronson |
-| Production Supervisor | David M Pardoll |
-| assistant to mr. aronson | Lisa Jalowetz |
-| assistant to mr. kanin | Joan Suny |
-| production supervisor | David Pardoll |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

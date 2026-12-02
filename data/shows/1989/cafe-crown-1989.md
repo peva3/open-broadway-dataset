@@ -339,12 +339,21 @@ people:
       name: "New York Shakespeare Festival"
       person_id: "pbp-newyorkshakespearefestival"
   crew:
+    - role: "technical supervisor"
+      name: "Jeremiah Harris Associates"
+      person_id: "54703"
     - role: "advertising"
       name: "Lawrence Weiner And Associates"
       person_id: "65401"
     - role: "stage manager"
       name: "Lisa Buxbaum"
       person_id: "67966"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
+    - role: "sound consultant"
+      name: "Peter Fitzgerald"
+      person_id: "89144"
     - role: "general manager"
       name: "Peter T Kulok"
       person_id: "89444"
@@ -357,12 +366,18 @@ people:
     - role: "production stage manager"
       name: "Thomas A Kelly"
       person_id: "104325"
+    - role: "Sound Consultant"
+      name: "Peter Fitzgerald"
+      person_id: "89144"
     - role: "Production Stage Manager"
       name: "Thomas A Kelly"
       person_id: "104325"
     - role: "Stage Manager"
       name: "Lisa Buxbaum"
       person_id: "67966"
+    - role: "Technical Supervisor"
+      name: "Jeremiah Harris Associates"
+      person_id: "54703"
     - role: "Casting"
       name: "Rosemarie Tichler"
       person_id: "96268"
@@ -674,13 +689,18 @@ No music credits recorded.
 | General Manager | Joseph Harris, Peter T Kulok |
 | Press Representative | Richard Kornberg &amp; Associates, Richard Kornberg +Associates, Shirley+Herz+Associates |
 | Production Stage Manager | Thomas A Kelly |
+| Sound Consultant | Peter Fitzgerald |
 | Stage Manager | Lisa Buxbaum |
+| Technical Supervisor | Jeremiah Harris Associates |
 | advertising | Lawrence Weiner And Associates |
 | casting | Rosemarie Tichler |
 | general manager | Peter T Kulok |
 | press representative | Richard Kornberg +Associates |
+| production photographer | Martha Swope |
 | production stage manager | Thomas A Kelly |
+| sound consultant | Peter Fitzgerald |
 | stage manager | Lisa Buxbaum |
+| technical supervisor | Jeremiah Harris Associates |
 
 ## Orchestra
 
@@ -691,11 +711,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Photographer | Martha Swope |
-| Sound Consultant | Peter Fitzgerald |
-| Technical Supervisor | Jeremiah Harris Associates |
-| production photographer | Martha Swope |
-| sound consultant | Peter Fitzgerald |
-| technical supervisor | Jeremiah Harris Associates |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

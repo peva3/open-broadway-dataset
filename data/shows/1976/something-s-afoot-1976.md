@@ -339,30 +339,57 @@ people:
     - role: "general press representative"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "musical coordinator"
+      name: "Earl Shendell"
+      person_id: "26438"
     - role: "press representative"
       name: "Harriett Trachtenberg"
       person_id: "43623"
+    - role: "production photographer"
+      name: "Ken Howard"
+      person_id: "63167"
     - role: "stage manager"
       name: "Marilyn Wilt"
       person_id: "73885"
     - role: "general manager"
       name: "Marvin A Krauss"
       person_id: "75455"
+    - role: "music preparation supervisor"
+      name: "Mathilde Pincus"
+      person_id: "76532"
     - role: "advertising"
       name: "Michael DeLuise"
       person_id: "78596"
+    - role: "production assistant"
+      name: "Pete Sanders"
+      person_id: "88982"
     - role: "company manager"
       name: "Robert Frissell"
       person_id: "94125"
     - role: "production stage manager"
       name: "Robert V Straus"
       person_id: "94920"
+    - role: "dance captain"
+      name: "Sal Mistretta"
+      person_id: "97834"
+    - role: "Musical Coordinator"
+      name: "Earl Shendell"
+      person_id: "26438"
+    - role: "Music Preparation Supervisor"
+      name: "Mathilde Pincus"
+      person_id: "76532"
+    - role: "Production Assistant"
+      name: "Pete Sanders"
+      person_id: "88982"
     - role: "Production Stage Manager"
       name: "Robert V Straus"
       person_id: "94920"
     - role: "Stage Manager"
       name: "Marilyn Wilt"
       person_id: "73885"
+    - role: "Dance Captain"
+      name: "Sal Mistretta"
+      person_id: "97834"
     - role: "General Manager"
       name: "Marvin A Krauss"
       person_id: "75455"
@@ -570,16 +597,25 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Michael DeLuise, The Blaine Thompson Agency, The Blaine Thompson Company |
 | Company Manager | Robert Frissell |
+| Dance Captain | Sal Mistretta |
 | General Manager | Marvin A Krauss |
 | General Press Representative | The Merlin Group, Ltd. |
+| Music Preparation Supervisor | Mathilde Pincus |
+| Musical Coordinator | Earl Shendell |
 | Press Representative | Cheryl Sue Dolby, Harriett Trachtenberg |
+| Production Assistant | Pete Sanders |
 | Production Stage Manager | Robert V Straus |
 | Stage Manager | Marilyn Wilt |
 | advertising | Michael DeLuise |
 | company manager | Robert Frissell |
+| dance captain | Sal Mistretta |
 | general manager | Marvin A Krauss |
 | general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| music preparation supervisor | Mathilde Pincus |
+| musical coordinator | Earl Shendell |
 | press representative | Harriett Trachtenberg |
+| production assistant | Pete Sanders |
+| production photographer | Ken Howard |
 | production stage manager | Robert V Straus |
 | stage manager | Marilyn Wilt |
 
@@ -595,18 +631,9 @@ No guest appearances recorded.
 | --- | --- |
 | Additional music | Ed Linderman |
 | Book | Davis Vos, James McDonald, Robert Gerlach |
-| Dance Captain | Sal Mistretta |
 | Lyrics | Davis Vos, James McDonald, Robert Gerlach |
 | Music | Davis Vos, James McDonald, Robert Gerlach |
-| Music Preparation Supervisor | Mathilde Pincus |
-| Musical Coordinator | Earl Shendell |
 | Photographer | Ken Howard |
-| Production Assistant | Pete Sanders |
-| dance captain | Sal Mistretta |
-| music preparation supervisor | Mathilde Pincus |
-| musical coordinator | Earl Shendell |
-| production assistant | Pete Sanders |
-| production photographer | Ken Howard |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

@@ -176,12 +176,20 @@ people:
       role: "Staging"
       name: "Gregory Deane"
       person_id: "41958"
+    - department: "direction"
+      role: "Director"
+      name: "Gregory Deane"
+      person_id: "41958"
     - department: "design"
       role: "scenic designer"
       name: "Clark Robinson"
       person_id: "18727"
     - department: "design"
       role: "Scenic Design"
+      name: "Clark Robinson"
+      person_id: "18727"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Clark Robinson"
       person_id: "18727"
   producers:
@@ -318,6 +326,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Gregory Deane |
 | Staging | Gregory Deane |
 | director (staging) | Gregory Deane |
 
@@ -326,6 +335,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Clark Robinson |
+| Scenic Designer | Clark Robinson |
 | scenic designer | Clark Robinson |
 
 ## Producing and Management
@@ -380,3 +390,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/call-me-ziggy-12198): opening-night credits, orchestra and understudies.

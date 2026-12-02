@@ -358,6 +358,9 @@ people:
     - role: "stage manager"
       name: "Edwin Cushman"
       person_id: "28462"
+    - role: "assistant to mr. bragdon"
+      name: "Emeline C Roche"
+      person_id: "30543"
     - role: "assistant stage manager"
       name: "Herbert Treitel"
       person_id: "46740"
@@ -547,6 +550,7 @@ No design credits recorded.
 | Business Manager | Richard Highley |
 | Stage Manager | Edwin Cushman |
 | assistant stage manager | Herbert Treitel |
+| assistant to mr. bragdon | Emeline C Roche |
 | business manager | Richard Highley |
 | stage manager | Edwin Cushman |
 
@@ -559,7 +563,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Production | Claude Bragdon |
-| assistant to mr. bragdon | Emeline C Roche |
 
 ## Box Office
 

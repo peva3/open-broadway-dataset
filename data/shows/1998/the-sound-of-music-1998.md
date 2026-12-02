@@ -754,15 +754,27 @@ people:
       name: "Thomas Viertel"
       person_id: "104792"
   crew:
+    - role: "technical supervisor"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "marketing"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "production supervisor"
+      name: "Beverley Randolph"
+      person_id: "10917"
     - role: "press representative"
       name: "Cromarty and Company"
       person_id: "20059"
+    - role: "dialect coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
     - role: "stage manager"
       name: "Ira Mont"
       person_id: "48368"
+    - role: "musical coordinator"
+      name: "John Miller"
+      person_id: "58164"
     - role: "company manager"
       name: "Kathy Lowe"
       person_id: "62725"
@@ -772,24 +784,48 @@ people:
     - role: "general manager"
       name: "Richard Frankel Productions"
       person_id: "92732"
+    - role: "promotions"
+      name: "Scott Walton"
+      person_id: "99078"
     - role: "advertising"
       name: "Inc. Serino Coyne"
       person_id: "99323"
     - role: "assistant stage manager"
       name: "Thom Widmann"
       person_id: "104316"
+    - role: "Captain Georg von Trapp"
+      name: "Michael Siberry"
+      person_id: "79178"
+    - role: "Musical Coordinator"
+      name: "John Miller"
+      person_id: "58164"
+    - role: "Music Preparation"
+      name: "Miller Music Services"
+      person_id: "79963"
     - role: "Assistant Stage Manager"
+      name: "Joe Bowerman"
+      person_id: "56246"
+    - role: "Dance Captain"
       name: "Joe Bowerman"
       person_id: "56246"
     - role: "Production Manager"
       name: "Peter Fulbright"
       person_id: "89162"
+    - role: "Production Supervisor"
+      name: "Beverley Randolph"
+      person_id: "10917"
     - role: "Stage Manager"
       name: "Ira Mont"
       person_id: "48368"
     - role: "Assistant Stage Manager"
       name: "Thom Widmann"
       person_id: "104316"
+    - role: "Technical Supervisor"
+      name: "Tech Production Services, Inc."
+      person_id: "pbp-techproductionservicesinc"
+    - role: "Dialect Coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
     - role: "General Manager"
       name: "Richard Frankel Productions"
       person_id: "92732"
@@ -823,6 +859,18 @@ people:
     - role: "Advertising"
       name: "Sandy Block"
       person_id: "98530"
+    - role: "Promotions"
+      name: "Scott Walton Communications"
+      person_id: "99079"
+    - role: "Promotions"
+      name: "Scott Walton"
+      person_id: "99078"
+    - role: "Promotions"
+      name: "Kathi Iannacone"
+      person_id: "pbp-kathiiannacone"
+    - role: "Promotions"
+      name: "Leanne Schanzer Promotions"
+      person_id: "65526"
     - role: "Casting"
       name: "Jay Binder"
       person_id: "53242"
@@ -884,6 +932,46 @@ people:
       performer: "Steven Tyler"
       person_id: "101724"
       chair: null
+    - instrument: "Musician"
+      performer: "Laura Benanti"
+      person_id: "64856"
+      chair: null
+    - instrument: "Musician"
+      performer: "Richard Chamberlain"
+      person_id: "92591"
+      chair: null
+    - instrument: "Musician"
+      performer: "Dennis Parlato"
+      person_id: "23066"
+      chair: null
+    - instrument: "Musician"
+      performer: "Jeanne Lehman"
+      person_id: "54002"
+      chair: null
+    - instrument: "Musician"
+      performer: "Kay McClelland"
+      person_id: "62860"
+      chair: null
+    - instrument: "Musician"
+      performer: "Lenny Wolpe"
+      person_id: "65986"
+      chair: null
+    - instrument: "Musician"
+      performer: "Patrick Quinn"
+      person_id: "87248"
+      chair: null
+    - instrument: "Musician"
+      performer: "Ben Sheaffer"
+      person_id: "9296"
+      chair: null
+    - instrument: "Musician"
+      performer: "Marshall Pailet"
+      person_id: "74994"
+      chair: null
+    - instrument: "Musician"
+      performer: "Roxann Parker"
+      person_id: "pbp-roxannparker"
+      chair: null
     - instrument: "Keyboard / Accordian"
       performer: "Steven Tyler"
       person_id: "101724"
@@ -891,6 +979,10 @@ people:
     - instrument: "Percussion"
       performer: "James Baker"
       person_id: "51192"
+      chair: null
+    - instrument: "Concert Master"
+      performer: "Elizabeth Lim Dutton"
+      person_id: "29655"
       chair: null
     - instrument: "Violins"
       performer: "Elizabeth Lim Dutton"
@@ -1785,23 +1877,36 @@ No guest appearances recorded.
 | Advertising | Sandy Block, Serino Coyne, Serino Coyne, Inc., Tina Braun |
 | Assistant Company Manager | Jackie Newman |
 | Assistant Stage Manager | Joe Bowerman, Thom Widmann |
+| Captain Georg von Trapp | Michael Siberry |
 | Casting | Jay Binder |
 | Company Manager | Kathy Lowe |
+| Dance Captain | Joe Bowerman |
+| Dialect Coach | Deborah Hecht |
 | General Manager | Laura Green, Richard Frankel Productions |
 | General Press Representative | Cromarty and Company |
 | Marketing | TMG - The Marketing Group, TMG Marketing & Publicity |
+| Music Preparation | Miller Music Services |
+| Musical Coordinator | John Miller |
 | Press Associate | Alice C. Herrick |
 | Press Representative | Cromarty and Company, Peter Cromarty |
 | Production Manager | Peter Fulbright |
+| Production Supervisor | Beverley Randolph |
+| Promotions | Kathi Iannacone, Leanne Schanzer Promotions, Scott Walton, Scott Walton Communications |
 | Stage Manager | Ira Mont |
+| Technical Supervisor | Tech Production Services, Inc. |
 | advertising | Inc. Serino Coyne |
 | assistant stage manager | Thom Widmann |
 | company manager | Kathy Lowe |
+| dialect coach | Deborah Hecht |
 | general manager | Richard Frankel Productions |
 | marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| musical coordinator | John Miller |
 | press representative | Cromarty and Company |
 | production manager | Peter Fulbright |
+| production supervisor | Beverley Randolph |
+| promotions | Scott Walton |
 | stage manager | Ira Mont |
+| technical supervisor | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Orchestra
 
@@ -1811,10 +1916,12 @@ No guest appearances recorded.
 | Bass Trombone / Tuba | Matthew Ingman |
 | Cello | Adam Grabois, Sarah Seiver |
 | Cellos | Adam Grabois |
+| Concert Master | Elizabeth Lim Dutton |
 | French Horn | Javier Gandara, Leise Anschuetz Paer |
 | French Horns | Javier Gandara, Leise Anschuetz Paer |
 | Guitar / Mandolin / Zither / Autoharp | Scott Kuney |
 | Keyboard / Accordian | Steven Tyler |
+| Musician | Ben Sheaffer, Dennis Parlato, Jeanne Lehman, Kay McClelland, Laura Benanti, Lenny Wolpe, Marshall Pailet, Patrick Quinn, Richard Chamberlain, Roxann Parker |
 | Percussion | James Baker |
 | Trombone | Dick Clark |
 | Trombones | Dick Clark |
@@ -1849,11 +1956,7 @@ No guest appearances recorded.
 | Baroness Elberfeld | Martha Hawley |
 | Book | Howard Lindsay, Russel Crouse |
 | Brigitta von Trapp | Tracy Alison Walsh |
-| Captain Georg von Trapp | Michael Siberry |
-| Concert Master | Elizabeth Lim Dutton |
 | Dance Arrangements | Jeanine Tesori |
-| Dance Captain | Joe Bowerman |
-| Dialect Coach | Deborah Hecht |
 | Elsa Schraeder | Jan Maxwell |
 | Ensemble | Ann Brown, Anne Allgood, Ben Sheaffer, Gina Ferrall, Joan Susswein Barber, Julie Prosser, Kelly Cae Hogan, Kristie Dale Sanders, Laura Benanti, Lynn C Pinto, Martha Hawley, Matt Loney, Natalie Hall, Patricia Conolly, Patricia Phillips, Reno Roop, Sara Zelle, Siri Howard |
 | Franz | John Curless |
@@ -1869,29 +1972,18 @@ No guest appearances recorded.
 | Marta von Trapp | Andrea Bowen |
 | Max Detweiler | Fred Applegate |
 | Music | Richard Rodgers |
-| Music Preparation | Miller Music Services |
-| Musical Coordinator | John Miller |
-| Musician | Ben Sheaffer, Dennis Parlato, Jeanne Lehman, Kay McClelland, Laura Benanti, Lenny Wolpe, Marshall Pailet, Patrick Quinn, Richard Chamberlain, Roxann Parker |
 | Nazi Lieutenant | Matt Loney |
 | Original Dance Arrangements | Trude Rittman |
 | Produced in Association with | Charles Kelman Productions, Inc., Jay Binder, Marc Routh, Robert Halmi, Jr., Simone Genatt Haft, The Rodgers &amp; Hammerstein Organization |
-| Production Supervisor | Beverley Randolph |
-| Promotions | Kathi Iannacone, Leanne Schanzer Promotions, Scott Walton, Scott Walton Communications |
 | Rehearsal Pianist | Antony Geralis |
 | Rolf Gruber | Dashiell Eaves |
 | Sister Berthe | Gina Ferrall |
 | Sister Margaretta | Jeanne Lehman |
 | Sister Sophia | Ann Brown |
 | Suggested by "The Trapp Family Singers" | Maria Augusta Trapp |
-| Technical Supervisor | Tech Production Services, Inc. |
 | The Mother Abbess | Patti Cohenour |
 | The Trio of the Saengerbund of Herwegan | Ann Brown, Gina Ferrall, Joan Susswein Barber |
 | Ursula | Lynn C Pinto |
-| dialect coach | Deborah Hecht |
-| musical coordinator | John Miller |
-| production supervisor | Beverley Randolph |
-| promotions | Scott Walton |
-| technical supervisor | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

@@ -450,12 +450,32 @@ people:
       role: "Orchestration"
       name: "Louis Katzman"
       person_id: "69146"
+    - department: "music"
+      role: "Composer"
+      name: "Philip Charig"
+      person_id: "89687"
+    - department: "music"
+      role: "Lyricist"
+      name: "James Dyrenforth"
+      person_id: "51439"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Louis Katzman"
+      person_id: "69146"
+    - department: "writing"
+      role: "Book Writer"
+      name: "John Monk Saunders"
+      person_id: "58183"
     - department: "direction"
       role: "director (staging)"
       name: "William B Friedlander"
       person_id: "110202"
     - department: "direction"
       role: "Staging"
+      name: "William B Friedlander"
+      person_id: "110202"
+    - department: "direction"
+      role: "Director"
       name: "William B Friedlander"
       person_id: "110202"
     - department: "design"
@@ -498,6 +518,38 @@ people:
       role: "Costume Design"
       name: "Samuel Lorber"
       person_id: "98383"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "P Dodd Ackerman"
+      person_id: "86450"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "James Morcom"
+      person_id: "51935"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Karle O Amend"
+      person_id: "61945"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Bergdorf Goodman"
+      person_id: "9536"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Samuel Lorber"
+      person_id: "98383"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Stein & Blaine"
+      person_id: "ibdbp-steinblaine"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Faye Graham"
+      person_id: "pbp-fayegraham"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Edith Faggen"
+      person_id: "pbp-edithfaggen"
   producers:
     - role: "producer"
       name: "Harrison Hall"
@@ -666,8 +718,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Philip Charig |
+| Lyricist | James Dyrenforth |
 | Musical Director | Jules Lenzberg |
 | Orchestration | Louis Katzman |
+| Orchestrator | Louis Katzman |
 | composer | Philip Charig |
 | lyricist | James Dyrenforth |
 | musical director | Jules Lenzberg |
@@ -677,6 +732,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | William B Friedlander |
 | Staging | William B Friedlander |
 | director (staging) | William B Friedlander |
 
@@ -685,7 +741,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Bergdorf Goodman, Edith Faggen, Faye Graham, Samuel Lorber, Stein &amp; Blaine |
+| Costume Designer | Bergdorf Goodman, Edith Faggen, Faye Graham, Samuel Lorber, Stein & Blaine |
 | Scenic Design | James Morcom, Karl O Amend, P Dodd Ackerman |
+| Scenic Designer | James Morcom, Karle O Amend, P Dodd Ackerman |
 | costume designer | Samuel Lorber |
 | scenic designer | James Morcom |
 
@@ -746,3 +804,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/nikki-11174): opening-night credits, orchestra and understudies.

@@ -207,9 +207,15 @@ people:
     - role: "assistant stage manager"
       name: "Joanne Taylor"
       person_id: "56142"
+    - role: "assistant to mr. aronson"
+      name: "Lisa Jalowetz"
+      person_id: "68001"
     - role: "general manager"
       name: "Max Allentuck"
       person_id: "77291"
+    - role: "production associate"
+      name: "Shirley Bernstein"
+      person_id: "99889"
     - role: "Production Stage Manager"
       name: "James S Gelb"
       person_id: "52116"
@@ -396,8 +402,10 @@ No music credits recorded.
 | Press Representative | Harvey B Sabinson, Harvey Sabinson, Karl Bernstein, Karl N Bernstein, Robert Ganshaw |
 | Production Stage Manager | James Gelb, James S Gelb |
 | assistant stage manager | Joanne Taylor |
+| assistant to mr. aronson | Lisa Jalowetz |
 | general manager | Max Allentuck |
 | press representative | Harvey B Sabinson |
+| production associate | Shirley Bernstein |
 | production stage manager | James Gelb |
 
 ## Orchestra
@@ -409,8 +417,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Production Design | Boris Aronson |
-| assistant to mr. aronson | Lisa Jalowetz |
-| production associate | Shirley Bernstein |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

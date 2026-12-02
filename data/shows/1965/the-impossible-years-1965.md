@@ -395,6 +395,9 @@ people:
     - role: "press representative"
       name: "Martin Shwartz"
       person_id: "75364"
+    - role: "assistant to miss roth"
+      name: "Ramse Mostoller"
+      person_id: "91267"
     - role: "assistant stage manager"
       name: "Robert Jundelin"
       person_id: "94321"
@@ -670,6 +673,7 @@ No music credits recorded.
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant company manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Robert Jundelin |
+| assistant to miss roth | Ramse Mostoller |
 | casting | Alan Shayne Associates |
 | company manager | Emanuel Azenberg |
 | general manager | Eugene V Wolsk |
@@ -683,9 +687,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| assistant to miss roth | Ramse Mostoller |
+No other credits credits recorded.
 
 ## Box Office
 

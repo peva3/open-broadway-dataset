@@ -625,6 +625,9 @@ people:
       name: "Sydney Beers"
       person_id: "102516"
   crew:
+    - role: "Dance Captain"
+      name: "Jenifer Foote"
+      person_id: "54407"
     - role: "Production Props"
       name: "Denise J. Grillo"
       person_id: "pbp-denisejgrillo"
@@ -634,6 +637,9 @@ people:
     - role: "Stage Manager"
       name: "Zac Chandler"
       person_id: "pbp-zacchandler"
+    - role: "Technical Supervisor"
+      name: "Steve Beers"
+      person_id: "101481"
     - role: "Casting"
       name: "Jim Carnahan"
       person_id: "55454"
@@ -1697,6 +1703,7 @@ No guest appearances recorded.
 | Assistant Stage Manager | Alexandra Hall |
 | Casting | Jim Carnahan, Jim Carnahan C.S.A., Stephen Kopel, Stephen Kopel C.S.A. |
 | Company Manager | Roseanna Sharrow |
+| Dance Captain | Jenifer Foote |
 | General Manager, Roundabout Theatre Company | Sydney Beers |
 | General Press Representative | Polk &amp; Co. |
 | Interactive Marketing | Situation Interactive |
@@ -1704,6 +1711,7 @@ No guest appearances recorded.
 | Production Props | Denise J. Grillo |
 | Production Stage Manager | Scott Taylor Rollison |
 | Stage Manager | Zac Chandler |
+| Technical Supervisor | Steve Beers |
 
 ## Orchestra
 
@@ -1733,12 +1741,10 @@ No guest appearances recorded.
 | --- | --- |
 | Based on a play by | Miklos Laszlo |
 | Book | Joe Masteroff |
-| Dance Captain | Jenifer Foote |
 | Lyrics | Sheldon Harnick |
 | Music | Jerry Bock |
 | Music Copying | Emily Grishman Music Preparation, Katharine Edmonds |
 | Set Design | David Rockwell |
-| Technical Supervisor | Steve Beers |
 | musical direction | Paul Gemignani |
 | set design | David Rockwell |
 

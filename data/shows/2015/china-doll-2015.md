@@ -295,6 +295,9 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Production Photographer"
+      name: "Jeremy Daniel"
+      person_id: "pbp-jeremydaniel"
     - role: "Casting"
       name: "Will Cantler, CSA"
       person_id: "ibdbp-willcantlercsa"
@@ -546,6 +549,7 @@ No music credits recorded.
 | Marketing and Promotions | Jeffrey Richards Associates |
 | Press Associate | Bill Coyle |
 | Press Representative | Alana Karpoff, Bill Coyle, Dan Fortune, Hayley Hall, Irene Gandy, Jeffrey Richards Associates, Rachael Singer |
+| Production Photographer | Jeremy Daniel |
 | Production Stage Manager | Matthew Farrell |
 | Props Supervisor | Kathy FabianPropstar |
 | Stage Manager | Kenneth J McGee |
@@ -560,7 +564,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Production Photographer | Jeremy Daniel |
 | Technical Supervision | Hudson Theatrical Associates |
 | author | David Mamet |
 

@@ -177,12 +177,18 @@ people:
       name: "Arthur Cantor"
       person_id: "6901"
   crew:
+    - role: "assistant to mr. cantor"
+      name: "Arline Mann"
+      person_id: "6613"
     - role: "stage manager"
       name: "Bill Biskup"
       person_id: "11043"
     - role: "general press representative"
       name: "C George Willard"
       person_id: "13742"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
     - role: "company manager"
       name: "Maurice Schaded"
       person_id: "77222"
@@ -192,12 +198,18 @@ people:
     - role: "production stage manager"
       name: "Mortimer Halpern"
       person_id: "81912"
+    - role: "assistant to mr. coe"
+      name: "Tom Greene"
+      person_id: "105417"
     - role: "Production Stage Manager"
       name: "Mortimer V Halpern"
       person_id: "81921"
     - role: "Stage Manager"
       name: "Bill Biskup"
       person_id: "11043"
+    - role: "Research Assistant to Mr. Melziner"
+      name: "J Robin Modereger"
+      person_id: "49737"
     - role: "Company Manager"
       name: "Maurice Schaded"
       person_id: "77222"
@@ -420,10 +432,14 @@ No music credits recorded.
 | General Press Representative | Arthur Cantor Associates, C George Willard, Carl Samrock |
 | Press | C George Willard |
 | Production Stage Manager | Mortimer Halpern, Mortimer V Halpern |
+| Research Assistant to Mr. Melziner | J Robin Modereger |
 | Stage Manager | Bill Biskup |
 | advertising | Mike Mones |
+| assistant to mr. cantor | Arline Mann |
+| assistant to mr. coe | Tom Greene |
 | company manager | Maurice Schaded |
 | general press representative | C George Willard |
+| production photographer | Martha Swope |
 | production stage manager | Mortimer Halpern |
 | stage manager | Bill Biskup |
 
@@ -436,10 +452,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Photographer | Martha Swope |
-| Research Assistant to Mr. Melziner | J Robin Modereger |
-| assistant to mr. cantor | Arline Mann |
-| assistant to mr. coe | Tom Greene |
-| production photographer | Martha Swope |
 
 ## Box Office
 

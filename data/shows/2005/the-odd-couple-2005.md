@@ -341,9 +341,15 @@ people:
     - role: "casting"
       name: "Inc. Bernard Telsey Casting"
       person_id: "9698"
+    - role: "production photographer"
+      name: "Carol Rosegg"
+      person_id: "14815"
     - role: "company manager"
       name: "John E Gendron"
       person_id: "57344"
+    - role: "technical supervisor"
+      name: "Neil A Mazzella"
+      person_id: "84093"
     - role: "stage manager"
       name: "Richard Costabile"
       person_id: "92620"
@@ -764,7 +770,9 @@ No guest appearances recorded.
 | casting | Inc. Bernard Telsey Casting |
 | company manager | John E Gendron |
 | general manager | Abbie M Strassler |
+| production photographer | Carol Rosegg |
 | stage manager | Richard Costabile |
+| technical supervisor | Neil A Mazzella |
 
 ## Orchestra
 
@@ -777,8 +785,6 @@ No orchestra credits recorded.
 | Original Music | Marc Shaiman |
 | Photographer | Carol Rosegg |
 | Technical Supervision | Brian Lynch, Neil A Mazzella, Theatretech, Inc. |
-| production photographer | Carol Rosegg |
-| technical supervisor | Neil A Mazzella |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

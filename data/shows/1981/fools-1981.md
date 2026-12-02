@@ -230,6 +230,9 @@ people:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "technical supervisor"
+      name: "Arthur Siccardi"
+      person_id: "7303"
     - role: "general press representative"
       name: "Bill Evans +Associates"
       person_id: "11121"
@@ -245,12 +248,21 @@ people:
     - role: "general manager"
       name: "Jose Véga"
       person_id: "59334"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
     - role: "production stage manager"
       name: "Martin Herzer"
       person_id: "75273"
     - role: "casting"
       name: "TNI Casting"
       person_id: "102898"
+    - role: "sound consultant"
+      name: "Thomas Morse"
+      person_id: "104668"
+    - role: "Sound Consultant"
+      name: "Thomas Morse"
+      person_id: "104668"
     - role: "Production Stage Manager"
       name: "Martin Herzer"
       person_id: "75273"
@@ -260,6 +272,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Jeff Abbott"
       person_id: "54135"
+    - role: "Technical Supervisor"
+      name: "Arthur P Siccardi"
+      person_id: "7224"
     - role: "Casting"
       name: "TNI Casting"
       person_id: "102898"
@@ -468,15 +483,20 @@ No guest appearances recorded.
 | General Manager | Jose Véga |
 | General Press Representative | Bill Evans &amp; Associates, Bill Evans +Associates |
 | Production Stage Manager | Martin Herzer |
+| Sound Consultant | Thomas Morse |
 | Stage Manager | Cathy B Blaser |
+| Technical Supervisor | Arthur P Siccardi |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Jeff Abbott |
 | associate general manager | Bruce Birkenhead |
 | casting | TNI Casting |
 | general manager | Jose Véga |
 | general press representative | Bill Evans +Associates |
+| production photographer | Martha Swope |
 | production stage manager | Martin Herzer |
+| sound consultant | Thomas Morse |
 | stage manager | Cathy B Blaser |
+| technical supervisor | Arthur Siccardi |
 
 ## Orchestra
 
@@ -488,11 +508,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Photographer | Martha Swope |
 | Production Property Person | Laura Koch |
-| Sound Consultant | Thomas Morse |
-| Technical Supervisor | Arthur P Siccardi |
-| production photographer | Martha Swope |
-| sound consultant | Thomas Morse |
-| technical supervisor | Arthur Siccardi |
 | theatre owner / operator | Inc. Nancy Enterprises |
 
 ## Box Office

@@ -264,9 +264,18 @@ people:
       name: "Elizabeth Ireland McCann"
       person_id: "29623"
   crew:
+    - role: "assistant to scott rudin"
+      name: "Aaron Janus"
+      person_id: "482"
     - role: "stage manager"
       name: "Allison Sommers"
       person_id: "3884"
+    - role: "production photographer"
+      name: "Carol Rosegg"
+      person_id: "14815"
+    - role: "fight captain"
+      name: "David Furr"
+      person_id: "21748"
     - role: "company manager"
       name: "Elizabeth M Blitzer"
       person_id: "29662"
@@ -288,6 +297,9 @@ people:
     - role: "Stage Manager"
       name: "Allison Sommers"
       person_id: "3884"
+    - role: "Fight Captain"
+      name: "David Furr"
+      person_id: "21748"
     - role: "Casting"
       name: "Jay Binder"
       person_id: "53242"
@@ -751,6 +763,7 @@ No music credits recorded.
 | Associate General Manager | Elizabeth M Blitzer |
 | Casting | Jack Bowdan, Jay Binder, Laura Stanczyk |
 | Company Manager | Elizabeth M Blitzer |
+| Fight Captain | David Furr |
 | General Manager | Joey Parnes |
 | General Press Representative | Shirley+Herz+Associates |
 | Marketing | HHC Marketing |
@@ -758,9 +771,12 @@ No music credits recorded.
 | Production Stage Manager | Susie Cordon |
 | Stage Manager | Allison Sommers |
 | advertising | Inc. Spotco |
+| assistant to scott rudin | Aaron Janus |
 | casting | Laura Stanczyk |
 | company manager | Elizabeth M Blitzer |
+| fight captain | David Furr |
 | press representative | Sam Rudy |
+| production photographer | Carol Rosegg |
 | production stage manager | Susie Cordon |
 | stage manager | Allison Sommers |
 
@@ -773,14 +789,10 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Associate Set Design | Eric Renschler |
-| Fight Captain | David Furr |
 | Fight Direction | Rick Sordelet |
 | Literary Manager | Gaydon Phillips |
 | Photographer | Carol Rosegg |
-| assistant to scott rudin | Aaron Janus |
-| fight captain | David Furr |
 | management associate | SD Wagner |
-| production photographer | Carol Rosegg |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

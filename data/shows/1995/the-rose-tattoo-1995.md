@@ -399,6 +399,9 @@ people:
     - role: "general press representative"
       name: "Jeffrey Richards Associates"
       person_id: "54339"
+    - role: "dialect coach"
+      name: "KC Ligon"
+      person_id: "61670"
     - role: "stage manager"
       name: "Peggy Peterson"
       person_id: "88659"
@@ -417,6 +420,9 @@ people:
     - role: "Casting"
       name: "Amy Schecter"
       person_id: "4431"
+    - role: "Dialect Coach"
+      name: "KC Ligon"
+      person_id: "61670"
     - role: "General Manager"
       name: "Don Roe"
       person_id: "24090"
@@ -748,6 +754,7 @@ No music credits recorded.
 | Assistant Stage Manager | Wm. Hare |
 | Casting | Amy Schecter, Stuart Howard |
 | Circle in the Square General Manager | Don Roe |
+| Dialect Coach | KC Ligon |
 | General Manager | Don Roe |
 | General Press Representative | Jeffrey Richards Associates |
 | Stage Manager | Peggy Peterson |
@@ -755,6 +762,7 @@ No music credits recorded.
 | assistant stage manager | Hare |
 | casting | Amy Schecter |
 | circle in the square general manager | Don Roe |
+| dialect coach | KC Ligon |
 | general press representative | Jeffrey Richards Associates |
 | stage manager | Peggy Peterson |
 
@@ -767,10 +775,8 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Animals | Dawn Animal Agency, Inc. |
-| Dialect Coach | KC Ligon |
 | Management Consultant | Gordon G Forbes |
 | circle in the square management consultant | Gordon G Forbes |
-| dialect coach | KC Ligon |
 
 ## Box Office
 

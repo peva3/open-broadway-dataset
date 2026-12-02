@@ -528,6 +528,10 @@ people:
       role: "Associate Conductor"
       name: "James Lutz"
       person_id: "pbp-jameslutz"
+    - department: "writing"
+      role: "Director and Conceiver"
+      name: "Philippe Decoufle"
+      person_id: "89887"
     - department: "direction"
       role: "choreographer"
       name: "Daphne Mauger"
@@ -556,10 +560,6 @@ people:
       role: "Creative Guide and Creative Director"
       name: "Jean Francois Bouchard"
       person_id: "53823"
-    - department: "direction"
-      role: "Director and Conceiver"
-      name: "Philippe Decoufle"
-      person_id: "89887"
     - department: "direction"
       role: "Associate Creative Director, Scene Director & Story"
       name: "West Hyler"
@@ -826,6 +826,9 @@ people:
     - role: "Casting, New York"
       name: "Cesar A. Rocha"
       person_id: "pbp-cesararocha"
+    - role: "Technical Supervisor"
+      name: "David Benken"
+      person_id: "21536"
     - role: "Production Stage Manager"
       name: "Claudette Waddle"
       person_id: "pbp-claudettewaddle"
@@ -838,6 +841,24 @@ people:
     - role: "Assistant Stage Manager"
       name: "Cody Renard Richard"
       person_id: "19253"
+    - role: "Dance Captain"
+      name: "Bruce Weber"
+      person_id: "13262"
+    - role: "Acrobatic Coach"
+      name: "Mikhail Galkin"
+      person_id: "pbp-mikhailgalkin"
+    - role: "Acrobatic Coach"
+      name: "Itzel Viruega"
+      person_id: "pbp-itzelviruega"
+    - role: "Acrobatic Coach"
+      name: "Véronique Thibeault"
+      person_id: "pbp-veroniquethibeault"
+    - role: "Acrobatic Coach"
+      name: "Alexey Karuline"
+      person_id: "pbp-alexeykaruline"
+    - role: "Vocal Coach"
+      name: "Chris York"
+      person_id: "pbp-chrisyork"
     - role: "Production Props Supervisor"
       name: "Ray Wetmore"
       person_id: "pbp-raywetmore"
@@ -1382,7 +1403,6 @@ No guest appearances recorded.
 | Associate Creative Director, Scene Director & Story | West Hyler |
 | Choreographer | Daphne Mauger, Shana Carroll |
 | Creative Guide and Creative Director | Jean Francois Bouchard |
-| Director and Conceiver | Philippe Decoufle |
 | Flying Machine Design & Choreography | Raffaello D'andrea, Verity Studios |
 | Flying Machine Design and Choreography | Raffaello D'andrea, Verity Studios |
 | President and Managing Director, Cirque du Soleil Theatrical | Scott Zeiger |
@@ -1450,11 +1470,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Acrobatic Casting | Cirque du Soleil Casting |
+| Acrobatic Coach | Alexey Karuline, Itzel Viruega, Mikhail Galkin, Véronique Thibeault |
 | Advertising & Marketing | SPOTCo, Inc., SpotCo |
 | Assistant Stage Manager | Cody Renard Richard, Rachel Sterner |
 | Casting New York | Cesar A. Rocha, CSA, Telsey + Company |
 | Casting, New York | Cesar A. Rocha, Telsey + Company |
 | Company Manager | Michelle H Tamagawa |
+| Dance Captain | Bruce Weber |
 | General Manager | Amy Jacobs, Bespoke Theatricals |
 | General Press Representative | Aperture Public Relations, Boneau  Bryan Brown |
 | Marketing | Kristina Heney |
@@ -1463,6 +1485,8 @@ No guest appearances recorded.
 | Production Props Supervisor | Ray Wetmore |
 | Production Stage Manager | Claudette Waddle |
 | Stage Manager | Timothy R Semon |
+| Technical Supervisor | David Benken |
+| Vocal Coach | Chris York |
 | associate general manager | Nathan Gehan |
 | casting- new york | Telsey + Company |
 | company manager | Michelle H Tamagawa |
@@ -1489,16 +1513,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Acrobatic Coach | Alexey Karuline, Itzel Viruega, Mikhail Galkin, Véronique Thibeault |
 | Creative Associate | Glenda Castro |
-| Dance Captain | Bruce Weber |
 | Digital & Social Media | Situation Interactive |
 | Joey | James Lutz |
 | Music Coordinator | Howard Joines |
 | Music Copying | Christian Turcotte, Eric Melanson |
 | Production Photography | Joan Marcus, Richard Termine |
-| Technical Supervisor | David Benken |
-| Vocal Coach | Chris York |
 | creative guide | Jean Francois Bouchard |
 
 ## Box Office

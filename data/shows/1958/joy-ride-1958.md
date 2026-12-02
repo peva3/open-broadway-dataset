@@ -226,6 +226,10 @@ people:
       role: "costume designer"
       name: "Bill Campbell"
       person_id: "11070"
+    - department: "design"
+      role: "settings"
+      name: "Jay Krause"
+      person_id: "53302"
   producers:
     - role: "producer"
       name: "Huntington Hartford"
@@ -381,6 +385,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | costume designer | Bill Campbell |
+| settings | Jay Krause |
 
 ## Producing and Management
 
@@ -398,9 +403,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| settings | Jay Krause |
+No other credits credits recorded.
 
 ## Box Office
 

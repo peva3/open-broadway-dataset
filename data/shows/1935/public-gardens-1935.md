@@ -38,6 +38,10 @@ people:
       role: "composer"
       name: "Vladimir Dukelsky"
       person_id: "108262"
+    - department: "music"
+      role: "Composer"
+      name: "Vladimir Dukelsky"
+      person_id: "108262"
     - department: "direction"
       role: "choreographer"
       name: "Léonide Massine"
@@ -56,6 +60,14 @@ people:
       person_id: "53636"
     - department: "design"
       role: "Costume Design"
+      name: "Jean Lurcot"
+      person_id: "53636"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jean Lurcot"
+      person_id: "53636"
+    - department: "design"
+      role: "Costume Designer"
       name: "Jean Lurcot"
       person_id: "53636"
   producers:
@@ -172,6 +184,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Vladimir Dukelsky |
 | composer | Vladimir Dukelsky |
 
 ## Direction and Choreography
@@ -186,7 +199,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Jean Lurcot |
+| Costume Designer | Jean Lurcot |
 | Scenic Design | Jean Lurcot |
+| Scenic Designer | Jean Lurcot |
 | costume designer | Jean Lurcot |
 
 ## Producing and Management
@@ -245,3 +260,4 @@ Flags: `no-cast`, `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/public-gardens-9716): opening-night credits, orchestra and understudies.

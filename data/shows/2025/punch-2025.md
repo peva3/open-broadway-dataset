@@ -239,6 +239,12 @@ people:
     - role: "Properties Supervisor"
       name: "Carly Anders"
       person_id: "pbp-carlyanders"
+    - role: "Dialect Coach"
+      name: "Charlotte Fleck"
+      person_id: "17304"
+    - role: "Dialect Coach"
+      name: "Ben Furey"
+      person_id: "9184"
     - role: "General Manager, Manhattan Theatre Club"
       name: "Robert Carroll"
       person_id: "93858"
@@ -530,6 +536,7 @@ No music credits recorded.
 | Casting | Caparelliotis Casting, Kelly Gillespie |
 | Chief Marketing Officer, Manhattan Theatre Club | Debra Waxman Pilla |
 | Company Manager | Carissa Barry-Moilanen |
+| Dialect Coach | Ben Furey, Charlotte Fleck |
 | General Manager, Manhattan Theatre Club | Robert Carroll |
 | General Press Representative | The Press Room |
 | Press Representative | Jim Byk, Shane Marshall Brown |
@@ -549,7 +556,6 @@ No orchestra credits recorded.
 | Based on the book "Right from Wrong" by | Jacob Dunne |
 | Chief Development Officer, Manhattan Theatre Club | Kate Nogueira |
 | Chief Strategy and Communications Officer, Manhattan Theatre Club | Amy Gilkes Loe |
-| Dialect Coach | Ben Furey, Charlotte Fleck |
 | Digital and Social Media Manager | Zach Raffio |
 | Fight Consultant | Thomas Schall |
 | Presented in association with | Nottingham Playhouse |

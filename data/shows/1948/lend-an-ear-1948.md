@@ -512,9 +512,15 @@ people:
     - role: "production stage manager"
       name: "David Kanter"
       person_id: "21898"
+    - role: "production coordinator"
+      name: "Frances Deitz"
+      person_id: "34591"
     - role: "advertising"
       name: "Fred Golden"
       person_id: "36413"
+    - role: "orchestra personnel manager"
+      name: "Gerald Rudy"
+      person_id: "39934"
     - role: "press representative"
       name: "Harvey B Sabinson"
       person_id: "44551"
@@ -527,6 +533,12 @@ people:
     - role: "general press representative"
       name: "Samuel J Friedman"
       person_id: "98353"
+    - role: "Orchestra Personnel Manager"
+      name: "Gerald Rudy"
+      person_id: "39934"
+    - role: "Production Coordinator"
+      name: "Frances Deitz"
+      person_id: "34591"
     - role: "Production Stage Manager"
       name: "David Kanter"
       person_id: "21898"
@@ -873,13 +885,17 @@ No guest appearances recorded.
 | Assistant Stage Manager | Hal Hackett, Raymond Thomas |
 | General Manager | Michael Goldreyer |
 | General Press Representative | Samuel J Friedman |
+| Orchestra Personnel Manager | Gerald Rudy |
 | Press Representative | Harvey B Sabinson, Harvey Sabinson |
+| Production Coordinator | Frances Deitz |
 | Production Stage Manager | David Kanter |
 | Stage Manager | Peter Lawrence, Raymond Thomas |
 | advertising | Fred Golden |
 | general manager | Michael Goldreyer |
 | general press representative | Samuel J Friedman |
+| orchestra personnel manager | Gerald Rudy |
 | press representative | Harvey B Sabinson |
+| production coordinator | Frances Deitz |
 | production stage manager | David Kanter |
 | stage manager | Raymond Thomas |
 
@@ -896,10 +912,6 @@ No orchestra credits recorded.
 | Duo Pianist | Dorothea Freitag, George Bauer |
 | Lyrics | Charles Gaynor |
 | Music | Charles Gaynor |
-| Orchestra Personnel Manager | Gerald Rudy |
-| Production Coordinator | Frances Deitz |
-| orchestra personnel manager | Gerald Rudy |
-| production coordinator | Frances Deitz |
 | theatre owner / operator | Select Theatres Corporation |
 
 ## Box Office

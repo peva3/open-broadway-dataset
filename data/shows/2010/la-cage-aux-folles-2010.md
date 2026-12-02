@@ -600,6 +600,12 @@ people:
     - role: "press associate"
       name: "Jim Byk"
       person_id: "55452"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
+    - role: "musical coordinator"
+      name: "John Miller"
+      person_id: "58164"
     - role: "company manager"
       name: "Kimberly Kelley"
       person_id: "63855"
@@ -612,9 +618,24 @@ people:
     - role: "general manager (uk)"
       name: "Pam Skinner"
       person_id: "86603"
+    - role: "technical supervisor"
+      name: "Patrick Sullivan"
+      person_id: "87261"
+    - role: "synthesizer programmer"
+      name: "Randy Cohen"
+      person_id: "91355"
     - role: "advertising"
       name: "Inc. Spotco"
       person_id: "97728"
+    - role: "Musical Coordinator"
+      name: "John Miller"
+      person_id: "58164"
+    - role: "Synthesizer Programmer"
+      name: "Randy Cohen"
+      person_id: "91355"
+    - role: "Dance Captain"
+      name: "Nicholas Cunningham"
+      person_id: "84550"
     - role: "Production Stage Manager"
       name: "Kristen Harris"
       person_id: "64135"
@@ -624,6 +645,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "Neveen Mahmoud"
       person_id: "84467"
+    - role: "Technical Supervisor"
+      name: "Arthur P Siccardi"
+      person_id: "7224"
+    - role: "Technical Supervisor"
+      name: "Patrick Sullivan"
+      person_id: "87261"
     - role: "General Manager"
       name: "BJ Holt"
       person_id: "8000"
@@ -654,6 +681,12 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Dance Captain"
+      name: "Christophe Caballero"
+      person_id: "17993"
+    - role: "Assistant Dance Captain"
+      name: "Caitlin Abraham"
+      person_id: "13968"
     - role: "Company Manager"
       name: "Hilary Hamilton"
       person_id: "46955"
@@ -1603,14 +1636,19 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | SpotCo |
 | Assistant Company Manager | Dominic Shiach |
+| Assistant Dance Captain | Caitlin Abraham |
 | Assistant Stage Manager | Neveen Mahmoud |
 | Associate General Manager | Hilary Hamilton |
 | Company Manager | Hilary Hamilton, Kimberly Kelley |
+| Dance Captain | Christophe Caballero, Nicholas Cunningham |
 | General Manager | BJ Holt |
 | General Press Representative | Aperture Public Relations |
+| Musical Coordinator | John Miller |
 | Press Representative | Adrian Bryan Brown, Jim Byk, Michael Strassheim |
 | Production Stage Manager | Kristen Harris |
 | Stage Manager | Glynn David Turner |
+| Synthesizer Programmer | Randy Cohen |
+| Technical Supervisor | Arthur P Siccardi, Patrick Sullivan |
 | Website Design/Online Marketing Strategy | SpotCo |
 | advertising | Inc. Spotco |
 | assistant company manager | Dominic Schiach |
@@ -1621,9 +1659,13 @@ No guest appearances recorded.
 | general manager | BJ Holt |
 | general manager (uk) | Pam Skinner |
 | general press representative | Boneau  Bryan Brown |
+| musical coordinator | John Miller |
 | press associate | Jim Byk |
+| production photographer | Joan Marcus |
 | production stage manager | Kristen Harris |
 | stage manager | Glynn David Turner |
+| synthesizer programmer | Randy Cohen |
+| technical supervisor | Patrick Sullivan |
 
 ## Orchestra
 
@@ -1645,24 +1687,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Dance Captain | Caitlin Abraham |
 | Based on the play <i>La Cage Aux Folles</i> by | Jean Poiret |
 | Book | Harvey Fierstein |
 | Dance Arrangements | Jason Carr |
-| Dance Captain | Christophe Caballero, Nicholas Cunningham |
 | Lyrics | Jerry Herman |
 | Music | Jerry Herman |
-| Musical Coordinator | John Miller |
 | Musical Supervision | Jason Carr |
 | Original Theatre | The Menier Chocolate Factory |
 | Photographer | Joan Marcus |
-| Synthesizer Programmer | Randy Cohen |
-| Technical Supervisor | Arthur P Siccardi, Patrick Sullivan |
 | UK General Management | Diane Benjamin, Pam Skinner, Tom Siracusa |
-| musical coordinator | John Miller |
-| production photographer | Joan Marcus |
-| synthesizer programmer | Randy Cohen |
-| technical supervisor | Patrick Sullivan |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

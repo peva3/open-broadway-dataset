@@ -107,15 +107,27 @@ people:
     - role: "general manager"
       name: "Childs Management Corporation"
       person_id: "17617"
+    - role: "technical supervisor"
+      name: "Ken Keneally"
+      person_id: "63175"
     - role: "advertising"
       name: "Inc. Serino Coyne"
       person_id: "99323"
     - role: "stage manager"
       name: "Shannon Rhodes"
       person_id: "99498"
+    - role: "sound consultant"
+      name: "Tom Morse"
+      person_id: "105525"
+    - role: "Sound Consultant"
+      name: "Thomas Morse"
+      person_id: "104668"
     - role: "Stage Manager"
       name: "Shannon Rhodes"
       person_id: "99498"
+    - role: "Technical Supervisor"
+      name: "Kenneth G Keneally"
+      person_id: "63343"
     - role: "General Manager"
       name: "Childs Management Corporation"
       person_id: "17617"
@@ -303,12 +315,16 @@ No design credits recorded.
 | Company Manager | Abby Evans |
 | General Manager | Childs Management Corporation |
 | General Press Representative | Aperture Public Relations, Boneau  Bryan Brown |
+| Sound Consultant | Thomas Morse |
 | Stage Manager | Shannon Rhodes |
+| Technical Supervisor | Kenneth G Keneally |
 | advertising | Inc. Serino Coyne |
 | company manager | Abby Evans |
 | general manager | Childs Management Corporation |
 | general press representative | Boneau  Bryan Brown |
+| sound consultant | Tom Morse |
 | stage manager | Shannon Rhodes |
+| technical supervisor | Ken Keneally |
 
 ## Orchestra
 
@@ -319,10 +335,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Orchestra | Kamikaze Ground Crew |
-| Sound Consultant | Thomas Morse |
-| Technical Supervisor | Kenneth G Keneally |
-| sound consultant | Tom Morse |
-| technical supervisor | Ken Keneally |
 | theatre owner / operator | Donald Tick |
 
 ## Box Office

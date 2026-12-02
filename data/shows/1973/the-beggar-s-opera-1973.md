@@ -232,6 +232,10 @@ people:
       name: "Roland Gagnon"
       person_id: "95495"
     - department: "music"
+      role: "Music Arrangements"
+      name: "Roland Gagnon"
+      person_id: "95495"
+    - department: "music"
       role: "Composer"
       name: "John Gay"
       person_id: "57539"
@@ -496,6 +500,7 @@ No guest appearances recorded.
 | --- | --- |
 | Composer | John Gay |
 | Lyricist | John Gay |
+| Music Arrangements | Roland Gagnon |
 | Musical Director | Roland Gagnon |
 | dance music arranger | Elizabeth Keen |
 | lyricist | John Gay |
@@ -555,7 +560,6 @@ No guest appearances recorded.
 | Dance Arrangements | Elizabeth Keen |
 | Lyrics | John Gay |
 | Music | John Gay |
-| Music Arrangements | Roland Gagnon |
 | Production Staff | City Center Acting Company |
 
 ## Box Office

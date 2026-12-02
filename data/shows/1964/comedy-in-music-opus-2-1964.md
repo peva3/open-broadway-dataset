@@ -110,6 +110,9 @@ people:
     - role: "production stage manager"
       name: "Jean Barrere"
       person_id: "53430"
+    - role: "production assistant"
+      name: "Robin Rudd"
+      person_id: "95174"
     - role: "stage manager"
       name: "Ross Miller"
       person_id: "96410"
@@ -119,6 +122,12 @@ people:
     - role: "company manager"
       name: "Seymour Herscher"
       person_id: "99375"
+    - role: "music contractor"
+      name: "Vincent Rifici"
+      person_id: "107461"
+    - role: "Music Contractor"
+      name: "Vincent Rifici"
+      person_id: "107461"
     - role: "Production Stage Manager"
       name: "Jean Barrere"
       person_id: "53430"
@@ -270,11 +279,14 @@ No direction and choreography credits recorded.
 | Company Manager | Seymour Herscher |
 | General Manager | Roy A Somlyo |
 | General Press Representative | James D Proctor |
+| Music Contractor | Vincent Rifici |
 | Production Stage Manager | Jean Barrere |
 | Stage Manager | Ross Miller |
 | company manager | Seymour Herscher |
 | general manager | Roy A Somlyo |
 | general press representative | James D Proctor |
+| music contractor | Vincent Rifici |
+| production assistant | Robin Rudd |
 | production stage manager | Jean Barrere |
 | stage manager | Ross Miller |
 
@@ -286,9 +298,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Music Contractor | Vincent Rifici |
-| music contractor | Vincent Rifici |
-| production assistant | Robin Rudd |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

@@ -398,6 +398,9 @@ people:
       name: "Philip M Getter"
       person_id: "89781"
   crew:
+    - role: "dance captain"
+      name: "Albert Stephenson"
+      person_id: "2251"
     - role: "press representative"
       name: "Alpert  LeVine"
       person_id: "4025"
@@ -416,18 +419,45 @@ people:
     - role: "company manager"
       name: "Joel Wyman"
       person_id: "56634"
+    - role: "music contractor"
+      name: "John Monaco"
+      person_id: "58182"
+    - role: "technical supervisor"
+      name: "Joseph Monaco"
+      person_id: "59861"
+    - role: "production assistant"
+      name: "Margaret Barrett"
+      person_id: "72289"
     - role: "press associate"
       name: "Mark Goldstaub"
       person_id: "74639"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
+    - role: "assistant to ms. parks"
+      name: "Mary Louise Robbins"
+      person_id: "76019"
     - role: "casting"
       name: "Meg Simon"
       person_id: "77948"
+    - role: "assistant to mr. walton"
+      name: "Pim Koenig"
+      person_id: "90220"
     - role: "general manager"
       name: "Roy A Somlyo"
       person_id: "96474"
+    - role: "production associate"
+      name: "Seymour Herscher"
+      person_id: "99375"
+    - role: "assistant to mr. cohen"
+      name: "Suzanne Golden"
+      person_id: "102337"
     - role: "production stage manager"
       name: "Thomas Kelly"
       person_id: "104583"
+    - role: "Music Contractor"
+      name: "John Monaco"
+      person_id: "58182"
     - role: "Production Stage Manager"
       name: "Thomas A Kelly"
       person_id: "104325"
@@ -437,12 +467,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Jack Magradey"
       person_id: "50451"
+    - role: "Technical Supervisor"
+      name: "Joseph Monaco"
+      person_id: "59861"
     - role: "Casting"
       name: "Meg Simon"
       person_id: "77948"
     - role: "Casting"
       name: "Fran Kumin"
       person_id: "pbp-frankumin"
+    - role: "Dance Captain"
+      name: "Albert Stephenson"
+      person_id: "2251"
     - role: "General Manager"
       name: "Roy A Somlyo"
       person_id: "96474"
@@ -471,6 +507,10 @@ people:
       name: "Christopher A Cohen"
       person_id: "17997"
   orchestra:
+    - instrument: "Musician"
+      performer: "John Sloman"
+      person_id: "58569"
+      chair: null
     - instrument: "Kawai Pianos provided by"
       performer: "The Jack Kahn Piano Corp."
       person_id: "ibdbp-thejackkahnpianocorp"
@@ -885,27 +925,40 @@ No guest appearances recorded.
 | Assistant Stage Manager | Jack Magradey |
 | Casting | Fran Kumin, Meg Simon |
 | Company Manager | Charles Willard, Joel Wyman |
+| Dance Captain | Albert Stephenson |
 | General Manager | Roy A Somlyo |
+| Music Contractor | John Monaco |
 | Press Associate | Mark Goldstaub |
 | Press Representative | Alpert  LeVine |
 | Production Stage Manager | Thomas A Kelly, Thomas Kelly |
 | Stage Manager | Christopher A Cohen, Christopher Cohen |
+| Technical Supervisor | Joseph Monaco |
 | advertising | Ash  LeDonne |
 | assistant company manager | Jodi Moss |
 | assistant stage manager | Jack Magradey |
+| assistant to mr. cohen | Suzanne Golden |
+| assistant to mr. walton | Pim Koenig |
+| assistant to ms. parks | Mary Louise Robbins |
 | casting | Meg Simon |
 | company manager | Joel Wyman |
+| dance captain | Albert Stephenson |
 | general manager | Roy A Somlyo |
+| music contractor | John Monaco |
 | press associate | Mark Goldstaub |
 | press representative | Alpert  LeVine |
+| production assistant | Margaret Barrett |
+| production associate | Seymour Herscher |
+| production photographer | Martha Swope |
 | production stage manager | Thomas Kelly |
 | stage manager | Christopher A Cohen |
+| technical supervisor | Joseph Monaco |
 
 ## Orchestra
 
 | Role | Person |
 | --- | --- |
 | Kawai Pianos provided by | The Jack Kahn Piano Corp. |
+| Musician | John Sloman |
 
 ## Other Credits
 
@@ -915,29 +968,16 @@ No guest appearances recorded.
 | Book | Dick Vosburgh |
 | Conducted | Allen Cohen |
 | Dance Arrangements | Wally Harper |
-| Dance Captain | Albert Stephenson |
 | Featured Songs | Ange Lorenzo, Arthur Johnston, Cole Porter, Frank Harling, Harold Arlen, Jerry Herman, Johnny Mercer, Ralph Rainger, Richard A Whiting, Sam Coslow, Trevor Lyttleton |
 | Featured Songs with Lyrics | Arthur Johnston, Cole Porter, EY Harburg, Frank Lazarus, Frank Loesser, Gus Kahn, Jerry Herman, Johnny Mercer, Joseph R. Alden, Leo Robin, Ralph Rainger, Raymond B Egan, Richard A Whiting, Sam Coslow, Sidney Clare |
 | Furs Provided | Alexandros Furs |
 | Lyrics | Dick Vosburgh |
 | Music | Frank Lazarus |
-| Music Contractor | John Monaco |
-| Musician | John Sloman |
 | Natural Shadow Fox Fur | Valerie-Schreibman-Raphael |
 | Photographer | Martha Swope |
 | Pianist | Allen Cohen, Paul Ford, Rod Derefinko |
 | Technical Coordinator | Arthur P Siccardi |
-| Technical Supervisor | Joseph Monaco |
-| assistant to mr. cohen | Suzanne Golden |
-| assistant to mr. walton | Pim Koenig |
-| assistant to ms. parks | Mary Louise Robbins |
-| dance captain | Albert Stephenson |
-| music contractor | John Monaco |
 | pianist | Rod Derefinko |
-| production assistant | Margaret Barrett |
-| production associate | Seymour Herscher |
-| production photographer | Martha Swope |
-| technical supervisor | Joseph Monaco |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

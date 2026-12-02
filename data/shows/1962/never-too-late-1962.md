@@ -246,6 +246,9 @@ people:
     - role: "advertising"
       name: "Ingram Ash"
       person_id: "48294"
+    - role: "assistant to mr. abbott"
+      name: "Judith Abbott"
+      person_id: "60666"
     - role: "press representative"
       name: "Mary Bryant"
       person_id: "75633"
@@ -499,6 +502,7 @@ No guest appearances recorded.
 | Production Stage Manager | Wally Peterson |
 | Stage Manager | Wallace Engelhardt |
 | advertising | Ingram Ash |
+| assistant to mr. abbott | Judith Abbott |
 | company manager | Helen Richards |
 | general manager | C Edwin Knill |
 | press representative | Mary Bryant |
@@ -515,7 +519,6 @@ No orchestra credits recorded.
 | --- | --- |
 | "Never Too Late Cha-Cha" | Jerry Bock |
 | Lyrics for "Never Too Late Cha-Cha" | Sheldon Harnick |
-| assistant to mr. abbott | Judith Abbott |
 
 ## Box Office
 

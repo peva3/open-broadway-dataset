@@ -276,12 +276,18 @@ people:
     - role: "general press representative"
       name: "Frank Goodman"
       person_id: "35496"
+    - role: "production supervisor"
+      name: "Howard Whitfield"
+      person_id: "47567"
     - role: "stage manager"
       name: "Stanley Greene"
       person_id: "100881"
     - role: "general manager"
       name: "Victor Samrock"
       person_id: "107230"
+    - role: "Production Supervisor"
+      name: "Howard Whitfield"
+      person_id: "47567"
     - role: "Stage Manager"
       name: "Stanley Greene"
       person_id: "100881"
@@ -468,12 +474,14 @@ No music credits recorded.
 | General Manager | Victor Samrock |
 | General Press Representative | Frank Goodman |
 | Press Representative | Alan Eichler |
+| Production Supervisor | Howard Whitfield |
 | Stage Manager | Stanley Greene |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Ben Rosenberg |
 | general manager | Victor Samrock |
 | general press representative | Frank Goodman |
 | press representative | Alan Eichler |
+| production supervisor | Howard Whitfield |
 | stage manager | Stanley Greene |
 
 ## Orchestra
@@ -485,8 +493,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced in association with | Gerald B Seiff |
-| Production Supervisor | Howard Whitfield |
-| production supervisor | Howard Whitfield |
 
 ## Box Office
 

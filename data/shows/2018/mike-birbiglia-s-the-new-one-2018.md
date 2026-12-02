@@ -150,6 +150,15 @@ people:
       name: "Joseph Birbiglia"
       person_id: "pbp-josephbirbiglia"
   crew:
+    - role: "Creative Consultant"
+      name: "Peter Salomone"
+      person_id: "pbp-petersalomone"
+    - role: "Creative Consultant"
+      name: "Jonny Levin"
+      person_id: "pbp-jonnylevin"
+    - role: "Technical Supervisor"
+      name: "Hudson Theatrical Associates"
+      person_id: "47629"
     - role: "Production Stage Manager"
       name: "Ira Mont"
       person_id: "48368"
@@ -177,6 +186,9 @@ people:
     - role: "Advertising"
       name: "RPM"
       person_id: "pbp-rpm"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -418,11 +430,14 @@ No music credits recorded.
 | --- | --- |
 | Advertising | RPM |
 | Company Manager | J Anthony Magner |
+| Creative Consultant | Jonny Levin, Peter Salomone |
 | General Manager | Bespoke Theatricals |
 | General Press Representative | Aperture Public Relations |
 | Press Representative | Adrian Bryan Brown, Jackie Green, Lana Picciano |
+| Production Photographer | Joan Marcus |
 | Production Stage Manager | Ira Mont |
 | Stage Manager | Lauren Cavanaugh |
+| Technical Supervisor | Hudson Theatrical Associates |
 
 ## Orchestra
 
@@ -434,10 +449,7 @@ No orchestra credits recorded.
 | --- | --- |
 | Additional Writing | Jennifer Hope Stein |
 | Consigliere | Mike Berkowitz |
-| Creative Consultant | Jonny Levin, Peter Salomone |
 | Production Consultant | Mike Lavoie |
-| Production Photographer | Joan Marcus |
-| Technical Supervisor | Hudson Theatrical Associates |
 | production consultant | Mike Lavoie |
 
 ## Box Office

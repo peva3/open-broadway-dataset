@@ -263,6 +263,12 @@ people:
     - role: "production stage manager"
       name: "Jim Semmelman"
       person_id: "55554"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
+    - role: "technical supervisor"
+      name: "Larry Morley"
+      person_id: "64758"
     - role: "company manager"
       name: "Laura Janik Cronin"
       person_id: "64938"
@@ -275,6 +281,9 @@ people:
     - role: "general manager"
       name: "Inc. Richards / Climan"
       person_id: "93288"
+    - role: "production assistant"
+      name: "Ryan Mekenian"
+      person_id: "97549"
     - role: "advertising"
       name: "Inc. Spotco"
       person_id: "97728"
@@ -287,6 +296,9 @@ people:
     - role: "Stage Manager"
       name: "Marci Glotzer"
       person_id: "72140"
+    - role: "Technical Supervisor"
+      name: "Larry Morley"
+      person_id: "64758"
     - role: "Casting"
       name: "Cindi Rush Casting"
       person_id: "18260"
@@ -537,6 +549,7 @@ No music credits recorded.
 | Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Jackie Green, Juliana Hannett, Susanne Tighe |
 | Production Stage Manager | Jim Semmelman |
 | Stage Manager | Marci Glotzer |
+| Technical Supervisor | Larry Morley |
 | advertising | Inc. Spotco |
 | casting (additional casting) | Cindi Rush Casting |
 | company manager | Laura Janik Cronin |
@@ -544,8 +557,11 @@ No music credits recorded.
 | general manager richards / climan, inc. | Tamar Climan |
 | marketing | Leanne Schanzer Promotions |
 | press representative | Boneau  Bryan Brown |
+| production assistant | Ryan Mekenian |
+| production photographer | Joan Marcus |
 | production stage manager | Jim Semmelman |
 | stage manager | Marci Glotzer |
+| technical supervisor | Larry Morley |
 
 ## Orchestra
 
@@ -556,10 +572,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Photographer | Carol Rosegg |
-| Technical Supervisor | Larry Morley |
-| production assistant | Ryan Mekenian |
-| production photographer | Joan Marcus |
-| technical supervisor | Larry Morley |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

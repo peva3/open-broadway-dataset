@@ -239,12 +239,20 @@ people:
       role: "Staging"
       name: "Stephen Van Gluck"
       person_id: "101425"
+    - department: "direction"
+      role: "Director"
+      name: "Stephen Van Gluck"
+      person_id: "101425"
     - department: "design"
       role: "scenic designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
     - department: "design"
       role: "Scenic Design"
+      name: "Ward and Harvey Studios"
+      person_id: "pbp-wardandharveystudios"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Ward and Harvey Studios"
       person_id: "pbp-wardandharveystudios"
   producers:
@@ -390,6 +398,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Stephen Van Gluck |
 | Staging | Stephen Van Gluck |
 | director (staging) | Stephen Van Gluck |
 
@@ -398,6 +407,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Ward and Harvey Studios |
+| Scenic Designer | Ward and Harvey Studios |
 | scenic designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Producing and Management
@@ -452,3 +462,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-surgeon-11660): opening-night credits, orchestra and understudies.

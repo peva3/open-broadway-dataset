@@ -330,6 +330,9 @@ people:
     - role: "Advertising"
       name: "AKA"
       person_id: "pbp-aka"
+    - role: "Production Photographer"
+      name: "Marc Brenner"
+      person_id: "pbp-marcbrenner"
     - role: "House Manager"
       name: "Heidi Giovine"
       person_id: "ibdbp-heidigiovine"
@@ -700,6 +703,7 @@ No music credits recorded.
 | House Manager | Heidi Giovine |
 | Press Representative | DKC/O&M, Kendall Edwards, Michael Jorgensen, Rick Miramontez |
 | Production Manager | Aurora Productions |
+| Production Photographer | Marc Brenner |
 | Production Stage Manager | Frank Lombardi |
 | Stage Manager | Diane DiVita |
 | U.K. General Manager | Ambassador Theatre Group Productions U.K. |
@@ -715,7 +719,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Production Management | Aurora Productions |
-| Production Photographer | Marc Brenner |
 
 ## Box Office
 

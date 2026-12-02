@@ -270,6 +270,10 @@ people:
       name: "Doug Besterman"
       person_id: "25574"
     - department: "music"
+      role: "Dance & Music Arrangements"
+      name: "Sam Davis"
+      person_id: "98068"
+    - department: "music"
       role: "Assistant Music Director"
       name: "Alejandro Senior"
       person_id: "pbp-alejandrosenior"
@@ -412,6 +416,18 @@ people:
     - role: "Casting"
       name: "Kevin Metzger-Timson"
       person_id: "pbp-kevinmetzgertimson"
+    - role: "Dance Captain"
+      name: "Amy Quanbeck"
+      person_id: "4418"
+    - role: "Assistant Dance Captain"
+      name: "Ryan Worsing"
+      person_id: "97573"
+    - role: "Fight Captain"
+      name: "Ryan Worsing"
+      person_id: "97573"
+    - role: "Acrobatics Captain & Stunts"
+      name: "Warren Yang"
+      person_id: "109560"
     - role: "Production Stage Manager"
       name: "Rachel Sterner"
       person_id: "pbp-rachelsterner"
@@ -460,6 +476,21 @@ people:
     - role: "Marketing Supervision"
       name: "Michele Groner"
       person_id: "pbp-michelegroner"
+    - role: "Production Photographer"
+      name: "Matthew Murphy"
+      person_id: "pbp-matthewmurphy"
+    - role: "Production Photographer"
+      name: "Evan Zimmerman"
+      person_id: "pbp-evanzimmerman"
+    - role: "Dance Captain"
+      name: "Lakota Knuckle"
+      person_id: "pbp-lakotaknuckle"
+    - role: "Assistant Dance Captain"
+      name: "Lakota Knuckle"
+      person_id: "pbp-lakotaknuckle"
+    - role: "Assistant Dance Captain"
+      name: "Alex Hartman"
+      person_id: "pbp-alexhartman"
     - role: "Stage Manager"
       name: "Luke Anderson"
       person_id: "pbp-lukeanderson"
@@ -1779,6 +1810,7 @@ No guest appearances recorded.
 | Assistant Music Director | Alejandro Senior |
 | Associate Conductor | Cameron Moncur |
 | Conductor | Ben Cohn, Mary Mitchell Campbell |
+| Dance & Music Arrangements | Sam Davis |
 | Music Director | Mary Mitchell Campbell |
 | Orchestrations | Doug Besterman |
 | Vocal Arrangements | Julia Mattison, Mary Mitchell Campbell, Noel Carey |
@@ -1826,15 +1858,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Acrobatics Captain & Stunts | Warren Yang |
 | Advertising/Social | RPM |
 | Assistant Company Manager | Allen Porterie, Logan Craig McDonald |
+| Assistant Dance Captain | Alex Hartman, Lakota Knuckle, Ryan Worsing |
 | Assistant Stage Manager | Alex Eberle, Derric Nolte, Lee Micklin, Luke Anderson, Michelle Bosch |
 | Associate Company Manager | Logan Craig McDonald |
 | Casting | Kevin Metzger-Timson, The TRC Company |
 | Company Manager | Roseanna Sharrow, Spencer Smith |
+| Dance Captain | Amy Quanbeck, Lakota Knuckle |
+| Fight Captain | Ryan Worsing |
 | General Press Representative | Polk &amp; Co. |
 | Marketing Supervision | Brand Nexus, Michele Groner |
 | Press Representative | Alex Seeley, Colleen Dunn, Matt Polk, Meredith Foster, Nicolette Carcaldi, Wayne Wolfe |
+| Production Photographer | Evan Zimmerman, Matthew Murphy |
 | Production Props Supervisor | Buist Bickley |
 | Production Stage Manager | Rachel Sterner |
 | Stage Manager | Luke Anderson, McKenzie Murphy |
@@ -1862,15 +1899,10 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Ableton Programming and Music Production | Enrico de Trizio |
-| Acrobatics Captain & Stunts | Warren Yang |
 | Additional Fight Direction | Thomas Schall |
-| Assistant Dance Captain | Alex Hartman, Lakota Knuckle, Ryan Worsing |
 | Based on the Universal Pictures Film Directed by | Robert Zemeckis |
 | Based on the Universal Pictures Film Written by | David Koepp, Martin Donovan |
 | Book | Marco Pennette |
-| Dance & Music Arrangements | Sam Davis |
-| Dance Captain | Amy Quanbeck, Lakota Knuckle |
-| Fight Captain | Ryan Worsing |
 | General Management | 321 Theatrical Management |
 | Illusions | Tim Clothier |
 | Initial Illusion Contributions | Rob Lake |
@@ -1880,7 +1912,6 @@ No guest appearances recorded.
 | Music Direction | Ben Cohn |
 | Music Supervision | Mary Mitchell Campbell |
 | Production Management | Juniper Street Productions |
-| Production Photographer | Evan Zimmerman, Matthew Murphy |
 | Video Design | Derek McLane |
 
 ## Box Office

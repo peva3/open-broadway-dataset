@@ -404,6 +404,9 @@ people:
       name: "Nicki Hunter"
       person_id: "pbp-nickihunter"
   crew:
+    - role: "lighting programmer"
+      name: "Brad Gray"
+      person_id: "12568"
     - role: "general manager"
       name: "Florie Seery"
       person_id: "34349"
@@ -422,6 +425,9 @@ people:
     - role: "Stage Manager"
       name: "Denise Yaney"
       person_id: "22988"
+    - role: "Dialect Coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
     - role: "General Manager"
       name: "Florie Seery"
       person_id: "34349"
@@ -446,6 +452,9 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "Press Representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
@@ -973,14 +982,17 @@ No music credits recorded.
 | Advertising | Serino Coyne |
 | Casting | Caparelliotis Casting |
 | Company Manager | Robert Carroll |
+| Dialect Coach | Deborah Hecht |
 | General Manager | Florie Seery |
 | General Press Representative | Aperture Public Relations |
 | Press Representative | Aaron Meier, Boneau  Bryan Brown, Chris Boneau, Melissa Cohen, Michelle Farabaugh |
+| Production Photographer | Joan Marcus |
 | Production Stage Manager | Roy Harris |
 | Stage Manager | Denise Yaney |
 | associate general manager | Lindsey Sag |
 | company manager | Robert Carroll |
 | general manager | Florie Seery |
+| lighting programmer | Brad Gray |
 
 ## Orchestra
 
@@ -990,11 +1002,7 @@ No music credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Dialect Coach | Deborah Hecht |
-| Production Photographer | Joan Marcus |
-| lighting programmer | Brad Gray |
+No other credits credits recorded.
 
 ## Box Office
 

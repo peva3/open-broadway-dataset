@@ -357,6 +357,9 @@ people:
     - role: "general manager"
       name: "Inc. Richards / Climan"
       person_id: "93288"
+    - role: "production photographer"
+      name: "Robert J Saferstein"
+      person_id: "94294"
     - role: "advertising"
       name: "Inc. Serino Coyne"
       person_id: "99323"
@@ -375,6 +378,9 @@ people:
     - role: "Production Manager"
       name: "Aurora Productions"
       person_id: "7773"
+    - role: "Production Supervisor"
+      name: "Steven Zweigbaum"
+      person_id: "101734"
     - role: "Production Stage Manager"
       name: "Steven Zweigbaum"
       person_id: "101734"
@@ -417,6 +423,9 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Production Photographer"
+      name: "Robert J Saferstein"
+      person_id: "94294"
     - role: "General Press Representative"
       name: "Jeffrey Richards Associates"
       person_id: "54339"
@@ -915,7 +924,9 @@ No music credits recorded.
 | Press Associate | Alana Karpoff, Diana Rissetto, Elon Rutberg, Shane Marshall Brown |
 | Press Representative | Alana Karpoff, Diana Rissetto, Elon Rutberg, Irene Gandy, Jeffrey Richards Associates, Shane Marshall Brown |
 | Production Manager | Aurora Productions |
+| Production Photographer | Robert J Saferstein |
 | Production Stage Manager | Steven Zweigbaum |
+| Production Supervisor | Steven Zweigbaum |
 | Stage Manager | Àra Marx |
 | advertising | Inc. Serino Coyne |
 | associate general manager | John Gendron |
@@ -926,6 +937,7 @@ No music credits recorded.
 | general press representative | Irene Gandy |
 | press associate | Elon Rutberg |
 | production manager | Aurora Productions |
+| production photographer | Robert J Saferstein |
 | production stage manager | Steven Zweigbaum |
 | stage manager | Àra Marx |
 
@@ -939,10 +951,7 @@ No orchestra credits recorded.
 | --- | --- |
 | General Management Assistant | Cesar Hawas |
 | General Management Associate | Jeromy Smith |
-| Production Photographer | Robert J Saferstein |
-| Production Supervisor | Steven Zweigbaum |
 | Psychic Consultant | Paula Roberts |
-| production photographer | Robert J Saferstein |
 | psychic consultant | Paula Roberts |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

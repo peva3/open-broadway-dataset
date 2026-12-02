@@ -776,12 +776,21 @@ people:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "assistant to mr. billington"
+      name: "Benjamin Pearcy"
+      person_id: "9435"
+    - role: "dance captain"
+      name: "Bill Bateman"
+      person_id: "11036"
     - role: "company manager"
       name: "Brig Berney"
       person_id: "12997"
     - role: "press representative"
       name: "Dennis Crowley"
       person_id: "23021"
+    - role: "production supervisor"
+      name: "Jerry Herman"
+      person_id: "54944"
     - role: "stage manager"
       name: "Jim Semmelman"
       person_id: "55554"
@@ -794,6 +803,15 @@ people:
     - role: "production stage manager"
       name: "Thomas P Carr"
       person_id: "104687"
+    - role: "Musical Coordinator"
+      name: "William Meade"
+      person_id: "111167"
+    - role: "Production Supervisor"
+      name: "Jerry Herman"
+      person_id: "54944"
+    - role: "Dance Captain"
+      name: "Bill Bateman"
+      person_id: "11036"
     - role: "Production Stage Manager"
       name: "Thomas P Carr"
       person_id: "104687"
@@ -1306,18 +1324,24 @@ No guest appearances recorded.
 | Assistant Stage Manager | John Salvatore |
 | Casting | Mark Reiner |
 | Company Manager | Brig Berney |
+| Dance Captain | Bill Bateman |
 | General Manager | Niko Associates, Inc. (Manny Kladitis, Founder and President), Niko Companies, Ltd. |
 | Marketing Consultant | McCabes |
+| Musical Coordinator | William Meade |
 | Press Representative | Aperture Public Relations, Boneau  Bryan Brown, Dennis Crowley |
 | Production Stage Manager | Thomas P Carr |
+| Production Supervisor | Jerry Herman |
 | Stage Manager | Jim Semmelman |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant company manager | John Salvatore |
+| assistant to mr. billington | Benjamin Pearcy |
 | casting | Mark Reiner |
 | company manager | Brig Berney |
+| dance captain | Bill Bateman |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press representative | Dennis Crowley |
 | production stage manager | Thomas P Carr |
+| production supervisor | Jerry Herman |
 | stage manager | Jim Semmelman |
 
 ## Orchestra
@@ -1353,17 +1377,11 @@ No guest appearances recorded.
 | Based on the play <i>The Matchmaker</i> | Thornton Wilder |
 | Book | Michael Stewart |
 | Dance Arrangements | Peter Howard |
-| Dance Captain | Bill Bateman |
 | Lyrics | Jerry Herman |
 | Music | Jerry Herman |
-| Musical Coordinator | William Meade |
 | Photographer | Joan Marcus |
-| Production Supervisor | Jerry Herman |
 | Reed | Bill Meade, Frank Santigata, Lawrence Feldman, Robert Keller |
 | Scenic Supervision | Rosaria Sinisi |
-| assistant to mr. billington | Benjamin Pearcy |
-| dance captain | Bill Bateman |
-| production supervisor | Jerry Herman |
 | reed | Frank Santigata |
 | scenic supervisor | Rosaria Sinisi |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

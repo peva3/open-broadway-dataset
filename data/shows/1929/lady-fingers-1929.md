@@ -469,7 +469,13 @@ people:
     - role: "Producer"
       name: "Lyle D Andrews"
       person_id: "70338"
-  crew: []
+  crew:
+    - role: "production supervisor"
+      name: "Lew Levenson"
+      person_id: "66956"
+    - role: "Production Supervisor"
+      name: "Lew Levenson"
+      person_id: "66956"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -513,7 +519,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -660,7 +665,10 @@ No guest appearances recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Supervisor | Lew Levenson |
+| production supervisor | Lew Levenson |
 
 ## Orchestra
 
@@ -675,8 +683,6 @@ No orchestra credits recorded.
 | Featured Songs | Richard Rodgers |
 | Lyrics | Edward Eliscu |
 | Music | Joseph Meyer |
-| Production Supervisor | Lew Levenson |
-| production supervisor | Lew Levenson |
 
 ## Box Office
 
@@ -699,7 +705,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.

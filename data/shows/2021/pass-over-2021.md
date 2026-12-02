@@ -189,6 +189,9 @@ people:
     - role: "Stage Manager"
       name: "John C. Moore"
       person_id: "pbp-johncmoore"
+    - role: "Voice and Text Coach"
+      name: "Gigi Buffington"
+      person_id: "pbp-gigibuffington"
     - role: "Associate General Manager"
       name: "James Hickey"
       person_id: "pbp-jameshickey"
@@ -216,6 +219,9 @@ people:
     - role: "Diversity Marketing Consultant"
       name: "REALEMN Productions"
       person_id: "pbp-realemnproductions"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "Production Stage Manager"
       name: "John C. Moore"
       person_id: "pbp-johncmoore"
@@ -436,8 +442,10 @@ No music credits recorded.
 | Company Manager | Jessica Fried |
 | Diversity Marketing Consultant | REALEMN Productions |
 | Press Representative | Liz Lombardi, Nicole Capatasto, Print Shop PR, Sarah Sgro |
+| Production Photographer | Joan Marcus |
 | Production Stage Manager | Cody Renard Richard, John C. Moore |
 | Stage Manager | Angela M. Griggs, John C. Moore |
+| Voice and Text Coach | Gigi Buffington |
 
 ## Orchestra
 
@@ -451,10 +459,8 @@ No orchestra credits recorded.
 | Intimacy Coordinator | Ann James |
 | Movement Consultant | Bill Irwin |
 | Originating Theatre | Steppenwolf Theatre Company |
-| Production Photographer | Joan Marcus |
 | Set Design | Wilson Chin |
 | Technical Supervision | Hudson Theatrical Associates |
-| Voice and Text Coach | Gigi Buffington |
 
 ## Box Office
 

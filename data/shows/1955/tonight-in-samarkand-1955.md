@@ -127,6 +127,10 @@ people:
       name: "Sol Kaplan"
       person_id: "100470"
     - department: "music"
+      role: "Music Arrangements"
+      name: "Sol Kaplan"
+      person_id: "100470"
+    - department: "music"
       role: "Incidental music by"
       name: "Sol Kaplan"
       person_id: "100470"
@@ -320,6 +324,7 @@ No guest appearances recorded.
 | --- | --- |
 | Incidental Music | Sol Kaplan |
 | Incidental music by | Sol Kaplan |
+| Music Arrangements | Sol Kaplan |
 | composer (incidental music) | Sol Kaplan |
 
 ## Direction and Choreography
@@ -363,9 +368,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Music Arrangements | Sol Kaplan |
+No other credits credits recorded.
 
 ## Box Office
 

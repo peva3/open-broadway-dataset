@@ -106,6 +106,9 @@ people:
     - role: "press representative"
       name: "David Powers"
       person_id: "22154"
+    - role: "production assistant"
+      name: "Jane Tishman"
+      person_id: "52778"
     - role: "general manager"
       name: "Roy A Somlyo"
       person_id: "96474"
@@ -270,6 +273,7 @@ No music credits recorded.
 | associate general manager | Seymour Herscher |
 | general manager | Roy A Somlyo |
 | press representative | David Powers |
+| production assistant | Jane Tishman |
 | production stage manager | Alan Coleridge |
 | stage manager | Tom Urban |
 
@@ -283,7 +287,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Film Sequences Directed by | Joe McGrath |
 | Produced in Association with | Hemdale, Ltd. |
-| production assistant | Jane Tishman |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

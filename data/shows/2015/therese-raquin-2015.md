@@ -320,6 +320,9 @@ people:
     - role: "properties supervisor"
       name: "Buist Bickley"
       person_id: "13458"
+    - role: "dialect coach"
+      name: "Kate Wilson"
+      person_id: "62142"
     - role: "Properties Supervisor"
       name: "Buist Bickley"
       person_id: "13458"
@@ -329,6 +332,9 @@ people:
     - role: "Stage Manager"
       name: "Jeffrey Rodriguez"
       person_id: "pbp-jeffreyrodriguez"
+    - role: "Dialect Coach"
+      name: "Kate Wilson"
+      person_id: "62142"
     - role: "Casting"
       name: "Jim Carnahan"
       person_id: "55454"
@@ -685,6 +691,7 @@ No music credits recorded.
 | Advertising | SpotCo |
 | Casting | Carrie Gardner, Jim Carnahan |
 | Company Manager | Roseanna Sharrow |
+| Dialect Coach | Kate Wilson |
 | General Manager, Roundabout Theatre Company | Sydney Beers |
 | General Press Representative | Polk &amp; Co. |
 | Interactive Marketing | Situation Interactive |
@@ -692,6 +699,7 @@ No music credits recorded.
 | Production Stage Manager | Jeffrey Rodriguez, Peter Hanson |
 | Properties Supervisor | Buist Bickley |
 | Stage Manager | Amanda Michaels, Jeffrey Rodriguez |
+| dialect coach | Kate Wilson |
 | properties supervisor | Buist Bickley |
 
 ## Orchestra
@@ -703,11 +711,9 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Based on the novel | Emile Zola |
-| Dialect Coach | Kate Wilson |
 | Movement Consultant | Jim Calder |
 | Set Design | Beowulf Boritt |
 | Technical Supervision | Hudson Theatrical Associates |
-| dialect coach | Kate Wilson |
 | set design | Beowulf Boritt |
 
 ## Box Office

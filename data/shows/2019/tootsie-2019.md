@@ -754,6 +754,12 @@ people:
     - role: "Casting"
       name: "Jim Carnahan"
       person_id: "55454"
+    - role: "Dance Captain"
+      name: "Barry Busby"
+      person_id: "8515"
+    - role: "Assistant Dance Captain"
+      name: "Leslie Donna Flesner"
+      person_id: "66677"
     - role: "Production Stage Manager"
       name: "Scott Taylor Rollison"
       person_id: "99072"
@@ -763,6 +769,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Samantha Fremer"
       person_id: "pbp-samanthafremer"
+    - role: "Vocal Coach"
+      name: "Kate Wilson"
+      person_id: "62142"
     - role: "Company Manager"
       name: "Claire Trempe"
       person_id: "18418"
@@ -790,6 +799,12 @@ people:
     - role: "Marketing Supervision"
       name: "Michele Groner"
       person_id: "pbp-michelegroner"
+    - role: "Production Photographer"
+      name: "Matthew Murphy"
+      person_id: "pbp-matthewmurphy"
+    - role: "Fight Captain"
+      name: "Jeff Kready"
+      person_id: "54191"
     - role: "General Manager"
       name: "Bespoke Theatricals"
       person_id: "10137"
@@ -1920,17 +1935,22 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising & Marketing | SPOTCo, Inc. |
 | Advertising and Marketing | SpotCo |
+| Assistant Dance Captain | Leslie Donna Flesner |
 | Assistant Stage Manager | Samantha Fremer |
 | Associate Company Manager | Todd Piskin |
 | Casting | Jim Carnahan, Jim Carnahan C.S.A. |
 | Company Manager | Claire Trempe |
+| Dance Captain | Barry Busby |
+| Fight Captain | Jeff Kready |
 | General Manager | Bespoke Theatricals |
 | General Press Representative | Polk &amp; Co. |
 | Marketing Supervision | Michele Groner |
 | Press Representative | Alex Seeley, Lauren Murphy, Matt Polk, Polk  Co, Tom D'Ambrosio |
 | Production Manager | Aurora Productions |
+| Production Photographer | Matthew Murphy |
 | Production Stage Manager | Scott Taylor Rollison |
 | Stage Manager | Matthew Lacey |
+| Vocal Coach | Kate Wilson |
 | casting | Jim Carnahan C.S.A. |
 
 ## Orchestra
@@ -1971,16 +1991,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Dance Captain | Leslie Donna Flesner |
 | Based on the motion picture by | Columbia Pictures |
 | Based on the motion picture produced by | Punch Productions |
 | Based on the motion picture starring | Dustin Hoffman |
 | Based on the story by | Don McGuire, Larry Gelbart |
 | Book | Robert Horn |
 | Dance Arrangements | David Chase |
-| Dance Captain | Barry Busby |
 | Electronic Music Design | Billy Jay Stein, Hiro Iida |
-| Fight Captain | Jeff Kready |
 | Fight Consultant | Thomas Schall |
 | General Management | Bespoke Theatricals |
 | Music Coordination | Dean Sharenow |
@@ -1989,8 +2006,6 @@ No guest appearances recorded.
 | Music and Lyrics | David Yazbek |
 | Musical Direction | Andrea Grody |
 | Production Management | Aurora Productions |
-| Production Photographer | Matthew Murphy |
-| Vocal Coach | Kate Wilson |
 | Vocal and Incidental Arrangements | Andrea Grody |
 | dance arrangements | David Chase |
 | music supervision | Dean Sharenow |

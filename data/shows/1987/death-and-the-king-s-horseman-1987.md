@@ -494,6 +494,9 @@ people:
     - role: "lct production manager"
       name: "Jeff Hamlin"
       person_id: "54180"
+    - role: "production supervisor"
+      name: "Joseph Busheme"
+      person_id: "59450"
     - role: "lct company manager"
       name: "Lynn Landis"
       person_id: "70447"
@@ -512,6 +515,9 @@ people:
     - role: "LCT Production Manager"
       name: "Jeff Hamlin"
       person_id: "54180"
+    - role: "Production Supervisor"
+      name: "Joseph Busheme"
+      person_id: "59450"
     - role: "Production Stage Manager"
       name: "Clinton Turner Davis"
       person_id: "19177"
@@ -779,6 +785,7 @@ No music credits recorded.
 | LCT Production Manager | Jeff Hamlin |
 | Marketing | Ziff Marketing |
 | Production Stage Manager | Clinton Turner Davis |
+| Production Supervisor | Joseph Busheme |
 | Stage Manager | Bonnie Panson |
 | advertising | Russek Advertising |
 | lct company manager | Lynn Landis |
@@ -787,6 +794,7 @@ No music credits recorded.
 | lct production manager | Jeff Hamlin |
 | marketing | Ziff Marketing |
 | production stage manager | Clinton Turner Davis |
+| production supervisor | Joseph Busheme |
 | stage manager | Bonnie Panson |
 
 ## Orchestra
@@ -797,8 +805,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Production Supervisor | Joseph Busheme |
-| production supervisor | Joseph Busheme |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

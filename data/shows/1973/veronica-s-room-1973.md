@@ -183,15 +183,30 @@ people:
     - role: "press assistant"
       name: "Joshua Ellis"
       person_id: "60351"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
     - role: "company manager"
       name: "Martin Cohen"
       person_id: "75233"
     - role: "advertising"
       name: "Matthew Serino"
       person_id: "76770"
+    - role: "assistant to miss potts"
+      name: "Patricia Adshead"
+      person_id: "86912"
+    - role: "assistant to mr. schmidt"
+      name: "Paul Zalon"
+      person_id: "88106"
+    - role: "production assistant"
+      name: "Quentin Vidor"
+      person_id: "90595"
     - role: "general press representative"
       name: "Ruth Cage"
       person_id: "97082"
+    - role: "assistant to mr. gleason"
+      name: "Shirley Prendergast"
+      person_id: "99946"
     - role: "production stage manager"
       name: "Warren Crane"
       person_id: "109491"
@@ -415,10 +430,15 @@ No music credits recorded.
 | Production Stage Manager | Warren Crane |
 | Stage Manager | Everett McGill |
 | advertising | Matthew Serino |
+| assistant to miss potts | Patricia Adshead |
+| assistant to mr. gleason | Shirley Prendergast |
+| assistant to mr. schmidt | Paul Zalon |
 | company manager | Martin Cohen |
 | general manager | Ben Rosenberg |
 | general press representative | Ruth Cage |
 | press assistant | Joshua Ellis |
+| production assistant | Quentin Vidor |
+| production photographer | Martha Swope |
 | production stage manager | Warren Crane |
 | stage manager | Everett McGill |
 
@@ -431,11 +451,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Photographer | Martha Swope |
-| assistant to miss potts | Patricia Adshead |
-| assistant to mr. gleason | Shirley Prendergast |
-| assistant to mr. schmidt | Paul Zalon |
-| production assistant | Quentin Vidor |
-| production photographer | Martha Swope |
 | theatre owner / operator | Select Theatres Corporation |
 
 ## Box Office

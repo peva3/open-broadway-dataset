@@ -379,6 +379,10 @@ people:
       role: "Staging"
       name: "Herbert Biberman"
       person_id: "46530"
+    - department: "direction"
+      role: "Director"
+      name: "Herbert J Biberman"
+      person_id: "46633"
   producers:
     - role: "producer"
       name: "L Lawrence Weber"
@@ -552,6 +556,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Herbert J Biberman |
 | Staging | Herbert Biberman |
 | director (staging) | Herbert J Biberman |
 
@@ -615,3 +620,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Man Who Reclaimed His Head](https://en.wikipedia.org/wiki/The_Man_Who_Reclaimed_His_Head) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-man-who-reclaimed-his-head-11620): opening-night credits, orchestra and understudies.

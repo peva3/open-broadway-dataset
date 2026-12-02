@@ -226,6 +226,9 @@ people:
     - role: "stage manager"
       name: "Paul Phillips"
       person_id: "87907"
+    - role: "Production Supervisor"
+      name: "Will Steven Armstrong"
+      person_id: "110050"
     - role: "Production Stage Manager"
       name: "Lucia Victor"
       person_id: "69772"
@@ -405,6 +408,7 @@ No music credits recorded.
 | --- | --- |
 | Press Representative | Betty Lee Hunt, Harvey B Sabinson, James D Proctor, Lee Solters |
 | Production Stage Manager | Lucia Victor |
+| Production Supervisor | Will Steven Armstrong |
 | Stage Manager | Paul Phillips |
 | press representative | Lee Solters |
 | production stage manager | Lucia Victor |
@@ -419,7 +423,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced By Arrangement With | H.M. Tennent, Ltd. |
-| Production Supervisor | Will Steven Armstrong |
 
 ## Box Office
 

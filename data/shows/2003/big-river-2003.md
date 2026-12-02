@@ -648,24 +648,45 @@ people:
     - role: "company manager"
       name: "Jean Haring"
       person_id: "53582"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
+    - role: "musical coordinator"
+      name: "John Miller"
+      person_id: "58164"
     - role: "production stage manager"
       name: "Peter Hanson"
       person_id: "89208"
+    - role: "roundabout technical supervisor"
+      name: "Steve Beers"
+      person_id: "101481"
     - role: "roundabout general manager"
       name: "Sydney Davolos"
       person_id: "102532"
+    - role: "Musical Coordinator"
+      name: "John Miller"
+      person_id: "58164"
     - role: "Production Stage Manager"
       name: "Peter Hanson"
       person_id: "89208"
     - role: "Assistant Stage Manager"
       name: "C Scott Crawford"
       person_id: "13838"
+    - role: "ASL Captain"
+      name: "Alexandria Wailes"
+      person_id: "2785"
+    - role: "Roundabout Technical Supervisor"
+      name: "Steve Beers"
+      person_id: "101481"
     - role: "Los Angeles Casting"
       name: "Amy Lieberman"
       person_id: "4397"
     - role: "Los Angeles Casting"
       name: "Bruce H Newberg"
       person_id: "13177"
+    - role: "Dance Captain"
+      name: "Rod Keller"
+      person_id: "95258"
     - role: "General Manager"
       name: "Don Scott Cooper"
       person_id: "24145"
@@ -1141,24 +1162,31 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| ASL Captain | Alexandria Wailes |
 | Advertising | Eliran Murphy Group, The Eliran Murphy Group, Ltd. |
 | Assistant Stage Manager | C Scott Crawford |
 | Associate General Manager | Greg Backstrom |
 | Company Manager | Jean Haring |
+| Dance Captain | Rod Keller |
 | General Manager | Don Scott Cooper |
 | General Press Representative | Aperture Public Relations |
 | Los Angeles Casting | Amy Lieberman, Bruce H Newberg, Bruce Newberg, CSA |
+| Musical Coordinator | John Miller |
 | Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Jessica Johnson, Matt Polk |
 | Production Stage Manager | Peter Hanson |
 | Roundabout General Manager | Sydney Beers, Sydney Davolos |
+| Roundabout Technical Supervisor | Steve Beers |
 | Stage Manager | C Scott Crawford |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate general manager | Greg Backstrom |
 | company manager | Jean Haring |
 | general manager | Don Scott Cooper |
+| musical coordinator | John Miller |
 | press representative | Boneau  Bryan Brown |
+| production photographer | Joan Marcus |
 | production stage manager | Peter Hanson |
 | roundabout general manager | Sydney Davolos |
+| roundabout technical supervisor | Steve Beers |
 | stage manager | C Scott Crawford |
 
 ## Orchestra
@@ -1176,22 +1204,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| ASL Captain | Alexandria Wailes |
 | ASL Master | Anthony Natale, Betsy Ford |
 | Adapted from the Novel by | Mark Twain |
 | Book | William Hauptman |
-| Dance Captain | Rod Keller |
 | Head ASL Master | Freda Norman, Linda Bove |
 | In Association with | Center Theatre Group |
 | Lyrics | Roger Miller |
 | Music | Roger Miller |
-| Musical Coordinator | John Miller |
 | Photographer | Joan Marcus |
-| Roundabout Technical Supervisor | Steve Beers |
 | Special Musical Arrangements | Steven Landau |
-| musical coordinator | John Miller |
-| production photographer | Joan Marcus |
-| roundabout technical supervisor | Steve Beers |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

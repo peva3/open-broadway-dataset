@@ -331,6 +331,9 @@ people:
     - role: "mtc general manager"
       name: "Harold Wolpert"
       person_id: "43485"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "casting"
       name: "Nancy Piccione"
       person_id: "83565"
@@ -705,6 +708,7 @@ No music credits recorded.
 | mtc production manager | Ryan McMahon |
 | press associate | Aaron Meier |
 | press representative | Boneau  Bryan Brown |
+| production photographer | Joan Marcus |
 | production stage manager | Roy Harris |
 | stage manager | Denise Yaney |
 
@@ -722,7 +726,6 @@ No orchestra credits recorded.
 | Original Music | Michael Roth |
 | Photographer | Joan Marcus |
 | Set Design | Ralph Funicello |
-| production photographer | Joan Marcus |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

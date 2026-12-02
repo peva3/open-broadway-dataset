@@ -533,6 +533,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "Lisa Ann Chernoff"
       person_id: "pbp-lisaannchernoff"
+    - role: "Fight Captain"
+      name: "Ty Jones"
+      person_id: "106333"
+    - role: "Dialect Coach"
+      name: "Dawn-Elin Fraser"
+      person_id: "pbp-dawnelinfraser"
     - role: "Company Manager"
       name: "Michael Altbaum"
       person_id: "78412"
@@ -560,6 +566,9 @@ people:
     - role: "Digital Marketing"
       name: "AKA"
       person_id: "pbp-aka"
+    - role: "Production Photographer"
+      name: "Matthew Murphy"
+      person_id: "pbp-matthewmurphy"
     - role: "General Manager"
       name: "RCI Theatricals"
       person_id: "90812"
@@ -864,10 +873,13 @@ No guest appearances recorded.
 | Casting | Daniel Swee, Daniel Swee, C.S.A. |
 | Casting Associate | Camille Hickman |
 | Company Manager | Michael Altbaum |
+| Dialect Coach | Dawn-Elin Fraser |
 | Digital Marketing | AKA |
+| Fight Captain | Ty Jones |
 | General Manager | RCI Theatricals |
 | General Press Representative | Polk &amp; Co. |
 | Press Representative | Jeffrey Fauver, Lauren Duffy, Lauren Murphy, Matt Polk, Polk  Co |
+| Production Photographer | Matthew Murphy |
 | Production Stage Manager | Jennifer Rae Moore |
 
 ## Orchestra
@@ -879,11 +891,8 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Community Outreach | Irene Gandy |
-| Dialect Coach | Dawn-Elin Fraser |
-| Fight Captain | Ty Jones |
 | General Management | RCI Theatricals |
 | Music | Paul James Prendergast |
-| Production Photographer | Matthew Murphy |
 | Technical Supervision | Hudson Theatrical Associates |
 
 ## Box Office

@@ -595,18 +595,30 @@ people:
     - role: "assistant stage manager"
       name: "Jason Hindelang"
       person_id: "53129"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "production properties supervisor"
       name: "Peter Safarin"
       person_id: "89409"
+    - role: "moving light programmer"
+      name: "Richard Tyndall"
+      person_id: "93215"
     - role: "advertising"
       name: "Inc. Spotco"
       person_id: "97728"
+    - role: "roundabout technical supervisor"
+      name: "Steve Beers"
+      person_id: "101481"
     - role: "roundabout general manager"
       name: "Sydney Beers"
       person_id: "102516"
     - role: "production stage manager"
       name: "Tripp Phillips"
       person_id: "106182"
+    - role: "Dance Captain"
+      name: "Seth Rudetsky"
+      person_id: "99346"
     - role: "Production Properties Supervisor"
       name: "Peter Sarafin"
       person_id: "pbp-petersarafin"
@@ -619,6 +631,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Jason Hindelang"
       person_id: "53129"
+    - role: "Roundabout Technical Supervisor"
+      name: "Steve Beers"
+      person_id: "101481"
     - role: "Roundabout General Manager"
       name: "Sydney Beers"
       person_id: "102516"
@@ -634,6 +649,9 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "Press Representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
@@ -970,21 +988,27 @@ No guest appearances recorded.
 | Advertising | SPOTCo, Inc., SpotCo |
 | Assistant Stage Manager | Jason Hindelang |
 | Company Manager | Denise Cooper |
+| Dance Captain | Seth Rudetsky |
 | General Press Representative | Aperture Public Relations |
 | Interactive Marketing | Situation Marketing |
 | Marketing | TMG - The Marketing Group |
 | Press Representative | Boneau  Bryan Brown |
+| Production Photographer | Joan Marcus |
 | Production Properties Supervisor | Peter Sarafin |
 | Production Stage Manager | Tripp Phillips |
 | Roundabout General Manager | Sydney Beers |
+| Roundabout Technical Supervisor | Steve Beers |
 | Stage Manager | Jason Hindelang |
 | advertising | Inc. Spotco |
 | assistant stage manager | Jason Hindelang |
 | company manager | Denise Cooper |
+| moving light programmer | Richard Tyndall |
 | press representative | Boneau  Bryan Brown |
+| production photographer | Joan Marcus |
 | production properties supervisor | Peter Safarin |
 | production stage manager | Tripp Phillips |
 | roundabout general manager | Sydney Beers |
+| roundabout technical supervisor | Steve Beers |
 
 ## Orchestra
 
@@ -994,16 +1018,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Dance Captain | Seth Rudetsky |
 | Events Photography | Anita Shevett, Steve Shevett |
 | Googie's Musical Number Arrangements | Seth Rudetsky |
-| Production Photographer | Joan Marcus |
 | Rehearsal Pianist | Steve Marzullo |
-| Roundabout Technical Supervisor | Steve Beers |
 | Set Design | Scott Pask |
-| moving light programmer | Richard Tyndall |
-| production photographer | Joan Marcus |
-| roundabout technical supervisor | Steve Beers |
 
 ## Box Office
 

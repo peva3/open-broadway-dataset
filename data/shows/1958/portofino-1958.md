@@ -388,6 +388,9 @@ people:
     - role: "stage manager"
       name: "\"ii\" Morgan James"
       person_id: "81798"
+    - role: "assistant to mr. ney"
+      name: "Teresa Calabrese"
+      person_id: "103436"
     - role: "Production Stage Manager"
       name: "Jerry Leider"
       person_id: "54964"
@@ -600,6 +603,7 @@ No guest appearances recorded.
 | Press Representative | David Lipsky |
 | Production Stage Manager | Jerry Leider |
 | Stage Manager | Morgan James, Webb Tilton |
+| assistant to mr. ney | Teresa Calabrese |
 | press representative | David Lipsky |
 | production stage manager | Jerry Leider |
 | stage manager | "ii" Morgan James |
@@ -615,7 +619,6 @@ No orchestra credits recorded.
 | Book | Richard Ney |
 | Lyrics | Richard Ney, Sheldon Harnick |
 | Music | Louis Bellson, Will Irwin |
-| assistant to mr. ney | Teresa Calabrese |
 | costumes | J Michael Travis |
 
 ## Box Office

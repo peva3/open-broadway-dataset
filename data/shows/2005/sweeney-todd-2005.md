@@ -520,9 +520,18 @@ people:
     - role: "associate company manager"
       name: "Jason Pelusio"
       person_id: "53173"
+    - role: "musical coordinator"
+      name: "John Miller"
+      person_id: "58164"
     - role: "stage manager"
       name: "Julia P Jones"
       person_id: "61008"
+    - role: "music preparation"
+      name: "Kaye Houston Music"
+      person_id: "62914"
+    - role: "production photographer"
+      name: "Nigel Perry"
+      person_id: "84825"
     - role: "general manager"
       name: "Richard Frankel Productions"
       person_id: "92732"
@@ -1426,8 +1435,11 @@ No guest appearances recorded.
 | casting | Inc. Bernard Telsey Casting |
 | company manager | Sammy Ledbetter |
 | general manager | Richard Frankel Productions |
+| music preparation | Kaye Houston Music |
+| musical coordinator | John Miller |
 | press representative | Barlow Hartman Public Relations |
 | production manager | Showman Fabricators |
+| production photographer | Nigel Perry |
 | production stage manager | Adam John Hunter |
 | stage manager | Julia P Jones |
 
@@ -1447,9 +1459,6 @@ No orchestra credits recorded.
 | Music Copying | Kaye Houston Music |
 | Originally Produced on Broadway in Association with | Dean Manos, Judy Manos |
 | Photography | Nigel Perry, Paul Kolnik |
-| music preparation | Kaye Houston Music |
-| musical coordinator | John Miller |
-| production photographer | Nigel Perry |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

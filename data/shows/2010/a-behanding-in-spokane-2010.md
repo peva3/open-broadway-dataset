@@ -310,6 +310,9 @@ people:
     - role: "casting"
       name: "Jim Carnahan"
       person_id: "55454"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "stage manager"
       name: "Lisa Buxbaum"
       person_id: "67966"
@@ -322,6 +325,9 @@ people:
     - role: "associate company manager"
       name: "Steve Dow"
       person_id: "101508"
+    - role: "technical supervisor"
+      name: "Inc. Theatersmith"
+      person_id: "103979"
     - role: "Properties Coordinator"
       name: "Kathy FabianPropstar"
       person_id: "62716"
@@ -716,8 +722,10 @@ No music credits recorded.
 | company manager | Beverly Edwards |
 | general manager | Maggie Brohn |
 | general press representative | Boneau  Bryan Brown |
+| production photographer | Joan Marcus |
 | production stage manager | Frank Lombardi |
 | stage manager | Lisa Buxbaum |
+| technical supervisor | Inc. Theatersmith |
 
 ## Orchestra
 
@@ -735,8 +743,6 @@ No music credits recorded.
 | Produced in Association with | Jamie deRoy, Lorraine Kirke, Rachel Neuburger, Robert G Bartner |
 | Production Management | Christopher C Smith, Full Stage Productions, LLC |
 | Prosthetic Effects Design | Prosthetic Renaissance, Inc. |
-| production photographer | Joan Marcus |
-| technical supervisor | Inc. Theatersmith |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

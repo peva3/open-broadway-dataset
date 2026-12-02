@@ -89,6 +89,10 @@ people:
       name: "Dorothea Freitag"
       person_id: "24805"
     - department: "music"
+      role: "Music Arrangements"
+      name: "Dorothea Freitag"
+      person_id: "24805"
+    - department: "music"
       role: "Composer"
       name: "Ronny Graham"
       person_id: "95883"
@@ -163,6 +167,9 @@ people:
     - role: "press representative"
       name: "Bill Doll"
       person_id: "11105"
+    - role: "production associate"
+      name: "Jacqueline Adams"
+      person_id: "50921"
     - role: "production stage manager"
       name: "Peter Pell"
       person_id: "89377"
@@ -307,6 +314,7 @@ No guest appearances recorded.
 | --- | --- |
 | Composer | Arthur Siegel, Dorothea Freitag, June Carroll, Ronny Graham |
 | Lyricist | Arthur Siegel, Dorothea Freitag, June Carroll, Ronny Graham |
+| Music Arrangements | Dorothea Freitag |
 | Musical Director | Dorothea Freitag |
 | composer | Arthur Siegel |
 | music arranger | Dorothea Freitag |
@@ -341,6 +349,7 @@ No guest appearances recorded.
 | Press Representative | Bill Doll, Lorella Val Mery, Samuel Friedman, Samuel J Friedman |
 | Production Stage Manager | Peter Pell |
 | press representative | Bill Doll |
+| production associate | Jacqueline Adams |
 | production stage manager | Peter Pell |
 
 ## Orchestra
@@ -359,8 +368,6 @@ No guest appearances recorded.
 | Drum accompaniment | Ralph Roberts |
 | Lyrics | Arthur Siegel, Dorothea Freitag, June Carroll, Ronny Graham |
 | Music | Arthur Siegel, Dorothea Freitag, June Carroll, Ronny Graham |
-| Music Arrangements | Dorothea Freitag |
-| production associate | Jacqueline Adams |
 
 ## Box Office
 

@@ -606,15 +606,30 @@ people:
     - role: "advertising"
       name: "Fred Golden"
       person_id: "36413"
+    - role: "production supervisor"
+      name: "Jose Véga"
+      person_id: "59334"
     - role: "assistant stage manager"
       name: "Lee Welling"
       person_id: "65762"
     - role: "press representative"
       name: "Martin Shwartz"
       person_id: "75364"
+    - role: "production assistant"
+      name: "Paula Lorge"
+      person_id: "88154"
     - role: "stage manager"
       name: "Tony Manzi"
       person_id: "105924"
+    - role: "assistant to mr. layton"
+      name: "Wakefield Poole"
+      person_id: "108766"
+    - role: "Head Music Copyist"
+      name: "Thomas Brown"
+      person_id: "104372"
+    - role: "Production Supervisor"
+      name: "Jose Véga"
+      person_id: "59334"
     - role: "Stage Manager"
       name: "Tony Manzi"
       person_id: "105924"
@@ -958,16 +973,21 @@ No guest appearances recorded.
 | Casting | Carol Capelletti |
 | Company Manager | R. Tyler Gatchell, Jr. |
 | General Manager | Allentuck, Azenberg, and Wolsk |
+| Head Music Copyist | Thomas Brown |
 | Press Assistant | Abby Quinn Hirsch |
 | Press Representative | Frank Goodman, Martin Shwartz |
+| Production Supervisor | Jose Véga |
 | Stage Manager | Tony Manzi |
 | advertising | Fred Golden |
 | assistant stage manager | Lee Welling |
+| assistant to mr. layton | Wakefield Poole |
 | casting | Carol Capelletti |
 | company manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press assistant | Abby Quinn Hirsch |
 | press representative | Martin Shwartz |
+| production assistant | Paula Lorge |
+| production supervisor | Jose Véga |
 | stage manager | Tony Manzi |
 
 ## Orchestra
@@ -980,14 +1000,9 @@ No orchestra credits recorded.
 | --- | --- |
 | Animals | Animal Talent Scouts, Inc. |
 | Book | Francine Pascal, John Pascal, Michael Stewart |
-| Head Music Copyist | Thomas Brown |
 | Lyrics | George M Cohan |
 | Lyrics and music revision | Mary Cohan |
 | Music | George M Cohan |
-| Production Supervisor | Jose Véga |
-| assistant to mr. layton | Wakefield Poole |
-| production assistant | Paula Lorge |
-| production supervisor | Jose Véga |
 
 ## Box Office
 

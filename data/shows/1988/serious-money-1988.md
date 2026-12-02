@@ -242,6 +242,10 @@ people:
       role: "Choral Director"
       name: "Allan Corduner"
       person_id: "3657"
+    - department: "music"
+      role: "Music Arrangements"
+      name: "Colin Sell"
+      person_id: "19339"
     - department: "writing"
       role: "playwright"
       name: "Caryl Churchill"
@@ -346,9 +350,15 @@ people:
     - role: "general manager"
       name: "Bob MacDonald"
       person_id: "12076"
+    - role: "dialect coach"
+      name: "Elizabeth Himelstein"
+      person_id: "29605"
     - role: "production stage manager"
       name: "James Bernardi"
       person_id: "51218"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
     - role: "associate company manager"
       name: "Mary C Miller"
       person_id: "75641"
@@ -376,6 +386,9 @@ people:
     - role: "Casting"
       name: "James Mulkin"
       person_id: "pbp-jamesmulkin"
+    - role: "Dialect Coach"
+      name: "Elizabeth Himelstein"
+      person_id: "29605"
     - role: "General Manager"
       name: "Bob MacDonald"
       person_id: "12076"
@@ -575,6 +588,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choral Director | Allan Corduner |
+| Music Arrangements | Colin Sell |
 | choral director | Allan Corduner |
 | music arranger | Colin Sell |
 
@@ -623,6 +637,7 @@ No guest appearances recorded.
 | Associate Company Manager | Mary Miller |
 | Casting | James Mulkin, Rosemarie Tichler |
 | Company Manager | Steven H David |
+| Dialect Coach | Elizabeth Himelstein |
 | General Manager | Bob MacDonald |
 | General Press Representative | Richard Kornberg |
 | Production Stage Manager | James Bernardi |
@@ -631,8 +646,10 @@ No guest appearances recorded.
 | associate company manager | Mary C Miller |
 | casting | Rosemarie Tichler |
 | company manager | Steven H David |
+| dialect coach | Elizabeth Himelstein |
 | general manager | Bob MacDonald |
 | general press representative | Richard Kornberg |
+| production photographer | Martha Swope |
 | production stage manager | James Bernardi |
 | stage manager | Pat Sosnow |
 
@@ -644,15 +661,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Dialect Coach | Elizabeth Himelstein |
 | Featured Songs | Chas Jankel, Mickey Gallagher |
 | Featured Songs with Lyrics | Ian Drury |
-| Music Arrangements | Colin Sell |
 | Photographer | Martha Swope |
 | Produced in Association with | The Shubert Organization |
 | Scene from "The Volunteers or The Stock Jobbers" by | Thomas Shadwell |
-| dialect coach | Elizabeth Himelstein |
-| production photographer | Martha Swope |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

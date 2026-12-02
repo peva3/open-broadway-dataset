@@ -362,12 +362,18 @@ people:
     - role: "general press representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
+    - role: "fight captain"
+      name: "Chris Chalk"
+      person_id: "17684"
     - role: "company manager"
       name: "Chris Morey"
       person_id: "17745"
     - role: "general manager"
       name: "\"ii\" David Turner"
       person_id: "22367"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "casting"
       name: "Melcap Casting"
       person_id: "78067"
@@ -389,6 +395,9 @@ people:
     - role: "Stage Manager"
       name: "Michael P Zaleski"
       person_id: "79040"
+    - role: "Fight Captain"
+      name: "Chris Chalk"
+      person_id: "17684"
     - role: "Casting"
       name: "Melcap Casting"
       person_id: "78067"
@@ -994,6 +1003,7 @@ No guest appearances recorded.
 | Advertising | SPOTCo, Inc., SpotCo |
 | Casting | Melcap Casting |
 | Company Manager | Chris Morey |
+| Fight Captain | Chris Chalk |
 | General Manager | David Turner, Stuart Thompson Productions |
 | General Press Representative | Boneau  Bryan Brown |
 | Marketing | Walk Tall Girl Productions |
@@ -1004,10 +1014,12 @@ No guest appearances recorded.
 | advertising | Inc. Spotco |
 | casting | Melcap Casting |
 | company manager | Chris Morey |
+| fight captain | Chris Chalk |
 | general manager | "ii" David Turner |
 | general press representative | Boneau  Bryan Brown |
 | marketing | Walk Tall Girl Productions |
 | production manager | Aurora Productions |
+| production photographer | Joan Marcus |
 | production stage manager | Narda E Alcorn |
 | stage manager | Michael P Zaleski |
 
@@ -1019,14 +1031,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Fight Captain | Chris Chalk |
 | General Management | David Turner, Stuart Thompson Productions |
 | Original Music | Branford Marsalis |
 | Photographer | Joan Marcus |
 | Production Management | Aurora Productions |
 | Set Design | Santo Loquasto |
-| fight captain | Chris Chalk |
-| production photographer | Joan Marcus |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

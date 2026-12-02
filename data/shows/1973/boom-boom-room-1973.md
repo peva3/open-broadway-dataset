@@ -319,12 +319,18 @@ people:
     - role: "production stage manager"
       name: "D W Koehler"
       person_id: "20376"
+    - role: "assistant to mr. loquasto"
+      name: "Edward Pisoni"
+      person_id: "28210"
     - role: "press representative"
       name: "Faith Geer"
       person_id: "33381"
     - role: "stage manager"
       name: "Jeff Hamlin"
       person_id: "54180"
+    - role: "assistant to mr. aronstein"
+      name: "Lawrence Metzler"
+      person_id: "65355"
     - role: "general press representative"
       name: "Merle Debuskey"
       person_id: "78261"
@@ -626,6 +632,8 @@ No music credits recorded.
 | Production Manager | Ron Abbott |
 | Production Stage Manager | D W Koehler |
 | Stage Manager | Jeff Hamlin |
+| assistant to mr. aronstein | Lawrence Metzler |
+| assistant to mr. loquasto | Edward Pisoni |
 | company manager | Charles Willard |
 | general manager | Robert Kamlot |
 | general press representative | Merle Debuskey |
@@ -643,8 +651,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Supervisor | Martin Aronstein |
-| assistant to mr. aronstein | Lawrence Metzler |
-| assistant to mr. loquasto | Edward Pisoni |
 | lighting supervisor | Martin Aronstein |
 
 ## Box Office

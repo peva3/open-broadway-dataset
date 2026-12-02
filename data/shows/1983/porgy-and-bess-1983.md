@@ -903,9 +903,15 @@ people:
       name: "Virginia Hymes"
       person_id: "107909"
   crew:
+    - role: "music preparation"
+      name: "George Darden"
+      person_id: "38574"
     - role: "general press representative"
       name: "Inc. Gifford / Wallace"
       person_id: "40427"
+    - role: "production supervisor"
+      name: "Helaine Head"
+      person_id: "44958"
     - role: "company manager"
       name: "Herbert Scholder"
       person_id: "46715"
@@ -1245,7 +1251,9 @@ No guest appearances recorded.
 | company manager | Herbert Scholder |
 | general manager | Mario De Maria |
 | general press representative | Inc. Gifford / Wallace |
+| music preparation | George Darden |
 | production stage manager | John Actman |
+| production supervisor | Helaine Head |
 | second assistant stage manager | Richert Easley |
 
 ## Orchestra
@@ -1254,10 +1262,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| music preparation | George Darden |
-| production supervisor | Helaine Head |
+No other credits credits recorded.
 
 ## Box Office
 

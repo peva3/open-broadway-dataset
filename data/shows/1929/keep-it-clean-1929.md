@@ -192,8 +192,52 @@ people:
       role: "composer"
       name: "Homer Violinsky"
       person_id: "47194"
+    - department: "music"
+      role: "Composer"
+      name: "Lester Lee"
+      person_id: "pbp-lesterlee"
+    - department: "music"
+      role: "Composer"
+      name: "Jimmy Duffy"
+      person_id: "55654"
+    - department: "music"
+      role: "Composer"
+      name: "Harry Archer"
+      person_id: "43723"
+    - department: "music"
+      role: "Composer"
+      name: "Benny Ryan"
+      person_id: "pbp-bennyryan"
+    - department: "music"
+      role: "Composer"
+      name: "James Hanley"
+      person_id: "51617"
+    - department: "music"
+      role: "Composer"
+      name: "Clarence Gaskill"
+      person_id: "18613"
+    - department: "music"
+      role: "Composer"
+      name: "Homer Violinsky"
+      person_id: "47194"
+    - department: "music"
+      role: "Composer"
+      name: "Charles Tobias"
+      person_id: "17055"
+    - department: "music"
+      role: "Composer"
+      name: "Harry Converse"
+      person_id: "43855"
     - department: "writing"
       role: "bookwriter"
+      name: "Will Morrissey"
+      person_id: "110018"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Jimmy Duffy"
+      person_id: "55654"
+    - department: "writing"
+      role: "Book Writer"
       name: "Will Morrissey"
       person_id: "110018"
     - department: "direction"
@@ -208,6 +252,10 @@ people:
       role: "Director"
       name: "Russell Markert"
       person_id: "96977"
+    - department: "direction"
+      role: "Director"
+      name: "William Morrissey"
+      person_id: "111207"
   producers:
     - role: "producer"
       name: "John Hickey Jr."
@@ -352,13 +400,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Benny Ryan, Charles Tobias, Clarence Gaskill, Harry Archer, Harry Converse, Homer Violinsky, James Hanley, Jimmy Duffy, Lester Lee |
 | composer | Homer Violinsky |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
-| Director | Russell Markert, Will Morrissey |
+| Director | Russell Markert, Will Morrissey, William Morrissey |
 | director | William Morrissey |
 
 ## Design
@@ -420,3 +469,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Keep It Clean](https://en.wikipedia.org/wiki/Keep_It_Clean) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/keep-it-clean-10907): opening-night credits, orchestra and understudies.

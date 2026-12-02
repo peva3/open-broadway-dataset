@@ -889,6 +889,21 @@ people:
       name: "Edward Padula"
       person_id: "28192"
   crew:
+    - role: "production photographer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "vocal coach"
+      name: "Dori Davis"
+      person_id: "24593"
+    - role: "production assistant"
+      name: "Dorian Granowski"
+      person_id: "24597"
+    - role: "production coordinator"
+      name: "Duane Camp"
+      person_id: "25859"
+    - role: "assistant to mr. white"
+      name: "Elinor Robbins"
+      person_id: "29358"
     - role: "assistant stage manager"
       name: "Elsa Walden"
       person_id: "30278"
@@ -904,12 +919,24 @@ people:
     - role: "general manager"
       name: "Robert Rapport"
       person_id: "94706"
+    - role: "music contractor"
+      name: "Stanley Fishelson"
+      person_id: "100869"
+    - role: "assistant to mr. champion"
+      name: "Tony Mordente"
+      person_id: "105939"
+    - role: "Production Coordinator"
+      name: "Duane Camp"
+      person_id: "25859"
     - role: "Production Stage Manager"
       name: "Michael Thoma"
       person_id: "79226"
     - role: "Stage Manager"
       name: "Edward Nayor"
       person_id: "28169"
+    - role: "Vocal Coach"
+      name: "Dori Davis"
+      person_id: "24593"
     - role: "General Manager"
       name: "Robert Rapport"
       person_id: "94706"
@@ -1416,13 +1443,22 @@ No guest appearances recorded.
 | General Manager | Robert Rapport |
 | Martin Beck General Manager | Louis A Lotito |
 | Press Representative | Reuben Rabinovitch |
+| Production Coordinator | Duane Camp |
 | Production Stage Manager | Michael Thoma |
 | Stage Manager | Edward Nayor, Elsa Walden |
+| Vocal Coach | Dori Davis |
 | advertising | Ingram Ash |
 | assistant stage manager | Elsa Walden |
+| assistant to mr. champion | Tony Mordente |
+| assistant to mr. white | Elinor Robbins |
 | general manager | Robert Rapport |
+| music contractor | Stanley Fishelson |
 | press representative | Reuben Rabinovitch |
+| production assistant | Dorian Granowski |
+| production coordinator | Duane Camp |
+| production photographer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Michael Thoma |
+| vocal coach | Dori Davis |
 
 ## Orchestra
 
@@ -1443,16 +1479,7 @@ No orchestra credits recorded.
 | Musical Contractor | Stanley Fishelson |
 | Photographer | Friedman-Abeles |
 | Produced in Association With | L Slade Brown |
-| Production Coordinator | Duane Camp |
-| Vocal Coach | Dori Davis |
-| assistant to mr. champion | Tony Mordente |
-| assistant to mr. white | Elinor Robbins |
-| music contractor | Stanley Fishelson |
-| production assistant | Dorian Granowski |
-| production coordinator | Duane Camp |
-| production photographer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| vocal coach | Dori Davis |
 
 ## Box Office
 

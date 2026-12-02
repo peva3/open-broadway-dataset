@@ -345,15 +345,30 @@ people:
       name: "Miranda Gohh"
       person_id: "pbp-mirandagohh"
   crew:
+    - role: "Music Copyist"
+      name: "Utsav Bhargava"
+      person_id: "pbp-utsavbhargava"
+    - role: "Music Copyist"
+      name: "Alexander Greenberg"
+      person_id: "pbp-alexandergreenberg"
     - role: "Casting"
       name: "Jim Carnahan"
       person_id: "55454"
     - role: "Casting"
       name: "Jason Thinger"
       person_id: "pbp-jasonthinger"
+    - role: "Dance Captain"
+      name: "Jess LeProtto"
+      person_id: "55081"
+    - role: "Dance Captain"
+      name: "Robert Pendilla"
+      person_id: "94655"
     - role: "Production Manager"
       name: "Aurora Productions"
       person_id: "7773"
+    - role: "Production Supervisor"
+      name: "Bonnie Panson"
+      person_id: "12441"
     - role: "Stage Manager"
       name: "Lee Micklin"
       person_id: "65673"
@@ -396,6 +411,12 @@ people:
     - role: "Digital Marketing"
       name: "Situation Interactive"
       person_id: "100362"
+    - role: "Production Photographer"
+      name: "Julieta Cervantes"
+      person_id: "pbp-julietacervantes"
+    - role: "Dance Captain"
+      name: "Ninako Donville"
+      person_id: "pbp-ninakodonville"
     - role: "Production Stage Manager"
       name: "Lee Micklin"
       person_id: "65673"
@@ -448,6 +469,18 @@ people:
       name: "Morgan Zysman"
       person_id: "pbp-morganzysman"
   orchestra:
+    - instrument: "Musician"
+      performer: "Amber Ardolino"
+      person_id: "4219"
+      chair: null
+    - instrument: "Musician"
+      performer: "Becky Gulsvig"
+      person_id: "8982"
+      chair: null
+    - instrument: "Musician"
+      performer: "Shirine Babb"
+      person_id: "99869"
+      chair: null
     - instrument: "Keyboard"
       performer: "Sonny Paladino"
       person_id: "100565"
@@ -1363,13 +1396,17 @@ No guest appearances recorded.
 | Associate General Manager | Lisa Jaeger, Mattea Cogliano-Benedict, Michael Demniak |
 | Casting | Jason Thinger, Jim Carnahan |
 | Company Manager | Miguel Ortiz |
+| Dance Captain | Jess LeProtto, Ninako Donville, Robert Pendilla |
 | Digital Marketing | Situation Interactive |
 | General Manager | Architect Theatrical, Bespoke Theatricals, Kate Egan, Ryan Conway |
 | General Press Representative | DKC/O&amp;M |
+| Music Copyist | Alexander Greenberg, Utsav Bhargava |
 | Press Representative | Aaron Meier, Briana Sanchez, Morgan Zysman, Rick Miramontez, Timmy Boyko |
 | Production Manager | Aurora Productions |
+| Production Photographer | Julieta Cervantes |
 | Production Props Supervisor | Kathy FabianPropstar |
 | Production Stage Manager | Julie DeVore, Lee Micklin, Rachel Sterner |
+| Production Supervisor | Bonnie Panson |
 | Stage Manager | Alexander Allen, Colyn W. Fiendel, Lee Micklin |
 
 ## Orchestra
@@ -1381,6 +1418,7 @@ No guest appearances recorded.
 | Drums | Grant Braddock |
 | Guitar | Ben Butler, Hidayat Honari, Kenny Brescia |
 | Keyboard | Hidayat Honari, Sinai Tabak, Sonny Paladino |
+| Musician | Amber Ardolino, Becky Gulsvig, Shirine Babb |
 | Percussion | Daniel Sadownick, Javier Diaz |
 | Reeds | Dave Mann, John De Simini |
 | Trombone | Timothy James Robinson |
@@ -1397,7 +1435,6 @@ No guest appearances recorded.
 | Bert Berns | Tom Alan Robbins |
 | Bitter End Trio Singer | Jess LeProtto, Jordan Dobson, Paige Faure |
 | Book | Anthony McCarten |
-| Dance Captain | Jess LeProtto, Ninako Donville, Robert Pendilla |
 | Direction | Michael Mayer |
 | Doctor | Linda Powell |
 | Ellie Greenwich | Bri Sudia |
@@ -1408,14 +1445,10 @@ No guest appearances recorded.
 | Marcia Murphey | Robyn Hurder |
 | Music | Neil Diamond |
 | Music Coordinator | John Miller |
-| Music Copyist | Alexander Greenberg, Utsav Bhargava |
 | Music Supervision | Sonny Paladino |
-| Musician | Amber Ardolino, Becky Gulsvig, Shirine Babb |
 | Neil – Now | Mark Jacoby |
 | Neil – Then | Will Swenson |
 | Paul Colby | Michael McCormick |
-| Production Photographer | Julieta Cervantes |
-| Production Supervisor | Bonnie Panson |
 | Rose Diamond | Bri Sudia |
 | Synthesizer Programming | Randy Cohen, Randy Cohen Keyboards |
 | The Beautiful Noise | Aaron James McKenzie, Alex Hairston, Jess LeProtto, Jordan Dobson, Kalonjee Gallimore, Mary Page Nance, Max Sangerman, MiMi Scardulla, Paige Faure, Tatiana Lofton |

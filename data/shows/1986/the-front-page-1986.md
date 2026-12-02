@@ -370,6 +370,9 @@ people:
       name: "Bernard Gersten"
       person_id: "9601"
   crew:
+    - role: "assistant to ms. kim"
+      name: "Allison Todd"
+      person_id: "3888"
     - role: "casting"
       name: "Billy Hopkins"
       person_id: "11537"
@@ -379,6 +382,9 @@ people:
     - role: "lct production manager"
       name: "Jeff Hamlin"
       person_id: "54180"
+    - role: "production supervisor"
+      name: "Joseph Busheme"
+      person_id: "59450"
     - role: "company manager"
       name: "Lynn Landis"
       person_id: "70447"
@@ -397,6 +403,9 @@ people:
     - role: "LCT Production Manager"
       name: "Jeff Hamlin"
       person_id: "54180"
+    - role: "Production Supervisor"
+      name: "Joseph Busheme"
+      person_id: "59450"
     - role: "Production Stage Manager"
       name: "George Darveris"
       person_id: "38575"
@@ -723,7 +732,9 @@ No music credits recorded.
 | LCT Production Manager | Jeff Hamlin |
 | Marketing | Ziff Marketing |
 | Production Stage Manager | George Darveris |
+| Production Supervisor | Joseph Busheme |
 | advertising | Russek Advertising |
+| assistant to ms. kim | Allison Todd |
 | casting | Billy Hopkins |
 | company manager | Lynn Landis |
 | lct general manager | Steven C Callahan |
@@ -731,6 +742,7 @@ No music credits recorded.
 | lct production manager | Jeff Hamlin |
 | marketing | Ziff Marketing |
 | production stage manager | George Darveris |
+| production supervisor | Joseph Busheme |
 
 ## Orchestra
 
@@ -740,11 +752,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Production Supervisor | Joseph Busheme |
 | Set Decoration | Vaughan Edwards |
 | Special Effects | Zeller International, Ltd. |
-| assistant to ms. kim | Allison Todd |
-| production supervisor | Joseph Busheme |
 
 ## Box Office
 

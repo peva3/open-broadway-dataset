@@ -510,6 +510,10 @@ people:
       name: "Ernest Adler"
       person_id: "31438"
     - department: "design"
+      role: "settings"
+      name: "Jean Eckart"
+      person_id: "53529"
+    - department: "design"
       role: "lighting designer"
       name: "Klaus Holm"
       person_id: "64071"
@@ -586,6 +590,15 @@ people:
     - role: "assistant stage manager"
       name: "David Hooks"
       person_id: "21857"
+    - role: "assistant to miss holm"
+      name: "Dorothy Jarnac"
+      person_id: "25167"
+    - role: "musical coordinator"
+      name: "Max Marlin"
+      person_id: "77367"
+    - role: "assistant to mr. colt"
+      name: "Peter Nelson"
+      person_id: "89352"
     - role: "production stage manager"
       name: "Robert Woods"
       person_id: "95014"
@@ -595,6 +608,9 @@ people:
     - role: "company manager"
       name: "Thelma Chandler"
       person_id: "104016"
+    - role: "Musical Coordinator"
+      name: "Max Marlin"
+      person_id: "77367"
     - role: "Production Stage Manager"
       name: "Robert Woods"
       person_id: "95014"
@@ -944,6 +960,7 @@ No guest appearances recorded.
 | lighting designer | Klaus Holm |
 | make-up designer | Ernest Adler |
 | scenic designer | William Eckart |
+| settings | Jean Eckart |
 
 ## Producing and Management
 
@@ -965,11 +982,15 @@ No guest appearances recorded.
 | Company Stage Manager | Thelma Chandler |
 | General Manager | C Edwin Knill |
 | General Manager of the Phoenix Theatre | Carl Fisher |
+| Musical Coordinator | Max Marlin |
 | Press Representative | Samuel J Friedman |
 | Production Stage Manager | Robert Woods |
 | assistant stage manager | David Hooks |
+| assistant to miss holm | Dorothy Jarnac |
+| assistant to mr. colt | Peter Nelson |
 | company manager | Thelma Chandler |
 | general manager | C Edwin Knill |
+| musical coordinator | Max Marlin |
 | press representative | Samuel J Friedman |
 | production stage manager | Robert Woods |
 
@@ -984,12 +1005,7 @@ No orchestra credits recorded.
 | Book | John Latouche |
 | Lyrics | John Latouche |
 | Music | Jerome Moross |
-| Musical Coordinator | Max Marlin |
 | Produced in association with | Norris Houghton, T Edward Hambleton |
-| assistant to miss holm | Dorothy Jarnac |
-| assistant to mr. colt | Peter Nelson |
-| musical coordinator | Max Marlin |
-| settings | Jean Eckart |
 | theatre owner / operator | Herman Bernstein |
 
 ## Box Office

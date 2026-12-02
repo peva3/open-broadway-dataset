@@ -300,6 +300,9 @@ people:
     - role: "stage manager"
       name: "Kimberly Russell"
       person_id: "63860"
+    - role: "technical supervisor"
+      name: "Peter Fulbright"
+      person_id: "89162"
     - role: "assistant company manager"
       name: "Todd Shotz"
       person_id: "105252"
@@ -309,6 +312,12 @@ people:
     - role: "Stage Manager"
       name: "Kimberly Russell"
       person_id: "63860"
+    - role: "Technical Supervisor"
+      name: "Tech Production Services, Inc."
+      person_id: "pbp-techproductionservicesinc"
+    - role: "Technical Supervisor"
+      name: "Peter Fulbright"
+      person_id: "89162"
     - role: "UK Casting"
       name: "Anne McNulty"
       person_id: "5872"
@@ -349,6 +358,9 @@ people:
       name: "Kila Packett"
       person_id: "pbp-kilapackett"
     - role: "Marketing"
+      name: "Pro-Marketing"
+      person_id: "pbp-promarketing"
+    - role: "Promotions"
       name: "Pro-Marketing"
       person_id: "pbp-promarketing"
     - role: "Advertising"
@@ -859,7 +871,9 @@ No music credits recorded.
 | Marketing | Pro-Marketing |
 | Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Brian Rubin, Jackie Green, Kila Packett |
 | Production Stage Manager | Bonnie L Becker |
+| Promotions | Pro-Marketing |
 | Stage Manager | Kimberly Russell |
+| Technical Supervisor | Peter Fulbright, Tech Production Services, Inc. |
 | UK Casting | Anne McNulty |
 | UK Company Manager | Wyn Howard-Thomas |
 | US Casting | Jim Carnahan |
@@ -871,6 +885,7 @@ No music credits recorded.
 | press representative | Boneau  Bryan Brown |
 | production stage manager | Bonnie L Becker |
 | stage manager | Kimberly Russell |
+| technical supervisor | Peter Fulbright |
 
 ## Orchestra
 
@@ -882,12 +897,9 @@ No orchestra credits recorded.
 | --- | --- |
 | Associate Set Design | Nancy Thun |
 | Photographer | Ivan Kyncl, Joan Marcus |
-| Promotions | Pro-Marketing |
 | Set Design | Vicki Mortimer |
 | Special Effects | Chic Silber |
-| Technical Supervisor | Peter Fulbright, Tech Production Services, Inc. |
 | UK Assistant Set Design | Jo Downs |
-| technical supervisor | Peter Fulbright |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

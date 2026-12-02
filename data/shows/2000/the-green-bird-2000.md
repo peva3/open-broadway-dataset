@@ -641,6 +641,9 @@ people:
     - role: "marketing"
       name: "The Walton Group"
       person_id: "103955"
+    - role: "dance captain"
+      name: "Tricia Paoluccio"
+      person_id: "106166"
     - role: "Production Manager"
       name: "Arthur P Siccardi"
       person_id: "7224"
@@ -653,9 +656,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "Jennifer Marik"
       person_id: "54568"
+    - role: "Assistant Vocal Coach"
+      name: "Ken Barnett"
+      person_id: "63136"
     - role: "Casting"
       name: "Deborah Brown"
       person_id: "22665"
+    - role: "Dance Captain"
+      name: "Tricia Paoluccio"
+      person_id: "106166"
     - role: "General Manager"
       name: "Nina Lannan Associates"
       person_id: "pbp-ninalannanassociates"
@@ -1078,8 +1087,10 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Serino Coyne |
 | Assistant Stage Manager | Jennifer Marik |
+| Assistant Vocal Coach | Ken Barnett |
 | Associate Company Manager | Maggie Edelman |
 | Casting | Deborah Brown |
+| Dance Captain | Tricia Paoluccio |
 | General Manager | Devin Keudell, Devin M Keudell, Nina Lannan Associates |
 | General Press Representative | The Publicity Office |
 | Marketing | The Walton Group |
@@ -1089,6 +1100,7 @@ No guest appearances recorded.
 | Stage Manager | Amanda Sloan |
 | associate company manager | Maggie Edelman |
 | casting | Deborah Brown |
+| dance captain | Tricia Paoluccio |
 | general manager | Devin M Keudell |
 | marketing | The Walton Group |
 | press representative | The Publicity Office |
@@ -1113,8 +1125,6 @@ No guest appearances recorded.
 | --- | --- |
 | Additional Lyrics | David Suehsdorf |
 | Additional Text | Eric Overmyer |
-| Assistant Vocal Coach | Ken Barnett |
-| Dance Captain | Tricia Paoluccio |
 | Magic Consultant | Charles Reynolds |
 | Mask Design | Julie Taymor |
 | Music | Elliot Goldenthal |
@@ -1124,7 +1134,6 @@ No guest appearances recorded.
 | Puppet Master | Stephen Kaplin |
 | Subsequent Presentor | LaJolla Playhouse |
 | Translation | Albert Bermel, Ted Emery |
-| dance captain | Tricia Paoluccio |
 | music | Elliot Goldenthal |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

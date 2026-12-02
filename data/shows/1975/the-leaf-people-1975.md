@@ -379,6 +379,9 @@ people:
     - role: "production stage manager"
       name: "Galen McKinley"
       person_id: "37554"
+    - role: "production supervisor"
+      name: "Jason Steven Cohen"
+      person_id: "53192"
     - role: "press representative"
       name: "Leo Stern"
       person_id: "66144"
@@ -397,6 +400,9 @@ people:
     - role: "Production Manager"
       name: "Andrew Minock"
       person_id: "4767"
+    - role: "Production Supervisor"
+      name: "Jason Steven Cohen"
+      person_id: "53192"
     - role: "Production Stage Manager"
       name: "Galen McKinley"
       person_id: "37554"
@@ -424,7 +430,31 @@ people:
     - role: "Advertising"
       name: "Case  McGrath"
       person_id: "15228"
-  orchestra: []
+  orchestra:
+    - instrument: "musician"
+      performer: "Efstratios Vavagiakis"
+      person_id: "28703"
+      chair: null
+    - instrument: "Musician"
+      performer: "Ruben Rivera"
+      person_id: "96700"
+      chair: null
+    - instrument: "Musician"
+      performer: "Donald Hettinger"
+      person_id: "24270"
+      chair: null
+    - instrument: "Musician"
+      performer: "Michael Lamont"
+      person_id: "78873"
+      chair: null
+    - instrument: "Musician"
+      performer: "Efstratios Vavagiakis"
+      person_id: "28703"
+      chair: null
+    - instrument: "Musician"
+      performer: "Joel Kaye"
+      person_id: "56589"
+      chair: null
   replacements: []
   guest_appearances: []
 box_office:
@@ -463,7 +493,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -610,6 +639,7 @@ No music credits recorded.
 | Press Representative | Leo Stern |
 | Production Manager | Andrew Minock |
 | Production Stage Manager | Galen McKinley |
+| Production Supervisor | Jason Steven Cohen |
 | Stage Manager | William Schill |
 | advertising | Case  McGrath |
 | assistant stage manager | Ron Capozzoli |
@@ -618,11 +648,15 @@ No music credits recorded.
 | press representative | Leo Stern |
 | production manager | Andrew Minock |
 | production stage manager | Galen McKinley |
+| production supervisor | Jason Steven Cohen |
 | stage manager | William Schill |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Musician | Donald Hettinger, Efstratios Vavagiakis, Joel Kaye, Michael Lamont, Ruben Rivera |
+| musician | Efstratios Vavagiakis |
 
 ## Other Credits
 
@@ -630,12 +664,8 @@ No orchestra credits recorded.
 | --- | --- |
 | Aerodance Consultant | Stephanie Evanitsky |
 | Musial Instruments | Serge Gubelmann |
-| Musician | Donald Hettinger, Efstratios Vavagiakis, Joel Kaye, Michael Lamont, Ruben Rivera |
 | Original Music | Xantheus Roh Leempoor |
-| Production Supervisor | Jason Steven Cohen |
-| musician | Efstratios Vavagiakis |
 | nysf general mangager | Robert Kamlot |
-| production supervisor | Jason Steven Cohen |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office
@@ -656,7 +686,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.

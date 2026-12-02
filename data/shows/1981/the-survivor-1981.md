@@ -380,6 +380,9 @@ people:
     - role: "general press representative"
       name: "Bill Evans"
       person_id: "11120"
+    - role: "musical coordinator"
+      name: "Earl Shendell"
+      person_id: "26438"
     - role: "company manager"
       name: "Harold Sogard"
       person_id: "43436"
@@ -392,6 +395,9 @@ people:
     - role: "stage manager"
       name: "Shari Genser"
       person_id: "99505"
+    - role: "Musical Coordinator"
+      name: "Earl Shendell"
+      person_id: "26438"
     - role: "Production Stage Manager"
       name: "Louis D Pietig"
       person_id: "69034"
@@ -603,6 +609,7 @@ No guest appearances recorded.
 | Company Manager | Harold Sogard |
 | General Manager | Harris Goldman |
 | General Press Representative | Bill Evans, Howard Atlee |
+| Musical Coordinator | Earl Shendell |
 | Production Stage Manager | Louis D Pietig |
 | Stage Manager | Shari Genser |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -610,6 +617,7 @@ No guest appearances recorded.
 | company manager | Harold Sogard |
 | general manager | Harris Goldman |
 | general press representative | Bill Evans |
+| musical coordinator | Earl Shendell |
 | production stage manager | Louis D Pietig |
 | stage manager | Shari Genser |
 
@@ -622,9 +630,7 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Based on the book by | Jack Eisner |
-| Musical Coordinator | Earl Shendell |
 | Originally Produced in New York City in May 1980 at | St. Clement's Church |
-| musical coordinator | Earl Shendell |
 
 ## Box Office
 

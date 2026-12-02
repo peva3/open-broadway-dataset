@@ -365,6 +365,9 @@ people:
     - role: "stage manager"
       name: "Bob Borod"
       person_id: "11940"
+    - role: "production supervisor"
+      name: "Bonnie Panson"
+      person_id: "12441"
     - role: "associate company manager"
       name: "Brig Berney"
       person_id: "12997"
@@ -377,6 +380,9 @@ people:
     - role: "general press representative"
       name: "Inc. Springer Associates"
       person_id: "100713"
+    - role: "Production Supervisor"
+      name: "Bonnie Panson"
+      person_id: "12441"
     - role: "Stage Manager"
       name: "Robert L Borod"
       person_id: "94362"
@@ -650,12 +656,14 @@ No guest appearances recorded.
 | General Manager | Niko Associates, Inc. (Manny Kladitis, Founder and President), Niko Companies, Ltd. |
 | General Press Representative | Springer Associates PR, Springer Associates, Inc. |
 | National Actors Theatre Advertising | Ziff Marketing |
+| Production Supervisor | Bonnie Panson |
 | Stage Manager | Bob Borod, Robert L Borod |
 | assistant stage manager | David John O'Brien |
 | associate company manager | Brig Berney |
 | casting | Georgianne Walken |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Inc. Springer Associates |
+| production supervisor | Bonnie Panson |
 | stage manager | Bob Borod |
 
 ## Orchestra
@@ -666,9 +674,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Production Supervisor | Bonnie Panson |
 | Technical | Christopher C Smith |
-| production supervisor | Bonnie Panson |
 | technical advisor | Christopher C Smith |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

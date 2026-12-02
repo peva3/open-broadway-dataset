@@ -351,6 +351,9 @@ people:
     - role: "stage manager"
       name: "John C McNamara"
       person_id: "57037"
+    - role: "music contractor"
+      name: "John Miller"
+      person_id: "58164"
     - role: "production stage manager"
       name: "Mary Porter Hall"
       person_id: "76188"
@@ -360,9 +363,15 @@ people:
     - role: "general manager"
       name: "Richard Seader"
       person_id: "93132"
+    - role: "dance captain"
+      name: "Terri White"
+      person_id: "103508"
     - role: "assistant stage manager"
       name: "Victor Lukas"
       person_id: "107201"
+    - role: "Music Contractor"
+      name: "John Miller"
+      person_id: "58164"
     - role: "Production Stage Manager"
       name: "Mary Porter Hall"
       person_id: "76188"
@@ -378,6 +387,9 @@ people:
     - role: "Casting"
       name: "Don Pemrick"
       person_id: "24061"
+    - role: "Dance Captain"
+      name: "Terri White"
+      person_id: "103508"
     - role: "General Manager"
       name: "Richard Seader"
       person_id: "93132"
@@ -700,16 +712,20 @@ No guest appearances recorded.
 | Assistant Stage Manager | Victor Lukas |
 | Casting | Deborah Aquila, Don Pemrick |
 | Company Manager | Paul B Berkowsky |
+| Dance Captain | Terri White |
 | General Manager | Richard Seader, Sylrich Management |
 | General Press Representative | Jeffrey Richards Associates |
+| Music Contractor | John Miller |
 | Production Stage Manager | Mary Porter Hall |
 | Stage Manager | John C McNamara |
 | advertising | Grey Entertainment & Media |
 | assistant stage manager | Victor Lukas |
 | casting | Don Pemrick |
 | company manager | Paul B Berkowsky |
+| dance captain | Terri White |
 | general manager | Richard Seader |
 | general press representative | Jeffrey Richards Associates |
+| music contractor | John Miller |
 | production stage manager | Mary Porter Hall |
 | stage manager | John C McNamara |
 
@@ -730,13 +746,9 @@ No guest appearances recorded.
 | --- | --- |
 | Book | AE Hotchner |
 | Conducted | David Pogue |
-| Dance Captain | Terri White |
 | In Association with | Raymond J Greenwald |
 | Lyrics | AE Hotchner, Cy Coleman |
 | Music | Cy Coleman |
-| Music Contractor | John Miller |
-| dance captain | Terri White |
-| music contractor | John Miller |
 | theatre owner / operator | Irving Berlin |
 
 ## Box Office

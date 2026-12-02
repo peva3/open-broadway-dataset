@@ -176,6 +176,9 @@ people:
       name: "John Roberts"
       person_id: "58446"
   crew:
+    - role: "production associate"
+      name: "Jacqueline Adams"
+      person_id: "50921"
     - role: "production stage manager"
       name: "Morty Halpern"
       person_id: "81961"
@@ -185,6 +188,9 @@ people:
     - role: "stage manager"
       name: "William Krot"
       person_id: "111014"
+    - role: "Production Associate"
+      name: "Jacqueline Adams"
+      person_id: "50921"
     - role: "Stage Manager"
       name: "William Krot"
       person_id: "111014"
@@ -376,9 +382,11 @@ No music credits recorded.
 | --- | --- |
 | General Manager | Leon Spachner |
 | Press Representative | Samuel J Friedman, Shirley Herz |
+| Production Associate | Jacqueline Adams |
 | Production Stage Manager | Morty Halpern |
 | Stage Manager | William Krot |
 | press representative | Samuel J Friedman |
+| production associate | Jacqueline Adams |
 | production stage manager | Morty Halpern |
 | stage manager | William Krot |
 
@@ -391,8 +399,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Entire production supervised | Leonard Sillman |
-| Production Associate | Jacqueline Adams |
-| production associate | Jacqueline Adams |
 
 ## Box Office
 

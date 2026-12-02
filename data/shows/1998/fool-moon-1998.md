@@ -150,6 +150,9 @@ people:
     - role: "press representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
+    - role: "production coordinator"
+      name: "Doug MacArthur"
+      person_id: "25597"
     - role: "general manager"
       name: "Inc. Fremont Associates"
       person_id: "37144"
@@ -159,9 +162,18 @@ people:
     - role: "stage manager"
       name: "Julie Baldauff"
       person_id: "61136"
+    - role: "production associate"
+      name: "Nancy Harrington"
+      person_id: "83494"
     - role: "company manager"
       name: "Nick Kaledin"
       person_id: "84676"
+    - role: "technical supervisor"
+      name: "Unitech"
+      person_id: "106378"
+    - role: "Production Coordinator"
+      name: "Doug MacArthur"
+      person_id: "25597"
     - role: "Production Stage Manager"
       name: "Nancy Harrington"
       person_id: "83494"
@@ -434,13 +446,17 @@ No direction and choreography credits recorded.
 | General Manager | Fremont Associates, Fremont Associates, Inc., Robert Cole, Robert Cole Productions, Inc., Steven Chaikelson |
 | General Press Representative | Aperture Public Relations |
 | Press Representative | Boneau  Bryan Brown, Chris Boneau, Cindy Valk, Colleen Hughes, Jackie Green, Matt Polk |
+| Production Coordinator | Doug MacArthur |
 | Production Stage Manager | Nancy Harrington |
 | Stage Manager | Julie Baldauff |
 | advertising | Grey Entertainment & Media |
 | company manager | Nick Kaledin |
 | general manager | Inc. Fremont Associates |
 | press representative | Boneau  Bryan Brown |
+| production associate | Nancy Harrington |
+| production coordinator | Doug MacArthur |
 | stage manager | Julie Baldauff |
+| technical supervisor | Unitech |
 
 ## Orchestra
 
@@ -460,12 +476,8 @@ No direction and choreography credits recorded.
 | Flying Effects | Flying by Foy |
 | Photographer | Joan Marcus |
 | Producing Associate | Nancy Harrington |
-| Production Coordinator | Doug MacArthur |
 | Set Design | Douglas Stein |
 | Technical Supervision | Unitech II, Corp |
-| production associate | Nancy Harrington |
-| production coordinator | Doug MacArthur |
-| technical supervisor | Unitech |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

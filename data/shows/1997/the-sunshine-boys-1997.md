@@ -237,6 +237,9 @@ people:
     - role: "production stage manager"
       name: "Anita Ross"
       person_id: "5152"
+    - role: "technical supervisor"
+      name: "Arthur Siccardi"
+      person_id: "7303"
     - role: "casting"
       name: "Deborah Brown"
       person_id: "22665"
@@ -249,12 +252,21 @@ people:
     - role: "press representative"
       name: "SpringerChicoine Public Relations"
       person_id: "100714"
+    - role: "Production Supervisor"
+      name: "Mitchell Erickson"
+      person_id: "81190"
     - role: "Assistant Stage Manager"
       name: "Mitchell Erickson"
       person_id: "81190"
     - role: "Production Stage Manager"
       name: "Anita Ross"
       person_id: "5152"
+    - role: "Technical Supervisor"
+      name: "Arthur P Siccardi"
+      person_id: "7224"
+    - role: "Technical Supervisor"
+      name: "Theatrical Services, Inc."
+      person_id: "pbp-theatricalservicesinc"
     - role: "Casting"
       name: "Deborah Brown"
       person_id: "22665"
@@ -642,6 +654,8 @@ No music credits recorded.
 | General Press Representative | SpringerChicoine Public Relations |
 | Press Representative | Ann Guzzi, Brooke Olstein, Charles J. Siedenburg, Gary Springer, Shameka Lawrence, SpringerChicoine Public Relations, Susan Chicoine |
 | Production Stage Manager | Anita Ross |
+| Production Supervisor | Mitchell Erickson |
+| Technical Supervisor | Arthur P Siccardi, Theatrical Services, Inc. |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Mitchell Erickson |
 | casting | Deborah Brown |
@@ -649,6 +663,7 @@ No music credits recorded.
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press representative | SpringerChicoine Public Relations |
 | production stage manager | Anita Ross |
+| technical supervisor | Arthur Siccardi |
 
 ## Orchestra
 
@@ -658,9 +673,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Production Supervisor | Mitchell Erickson |
-| Technical Supervisor | Arthur P Siccardi, Theatrical Services, Inc. |
-| technical supervisor | Arthur Siccardi |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

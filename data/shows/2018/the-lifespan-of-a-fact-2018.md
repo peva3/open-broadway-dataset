@@ -98,6 +98,10 @@ people:
       name: "Gordon Farrell"
       person_id: "pbp-gordonfarrell"
     - department: "writing"
+      role: "Dramaturg"
+      name: "John Dias"
+      person_id: "57272"
+    - department: "writing"
       role: "Writer"
       name: "Jeremy Kareken"
       person_id: "pbp-jeremykareken"
@@ -361,6 +365,9 @@ people:
     - role: "Advertising"
       name: "AKA"
       person_id: "pbp-aka"
+    - role: "Production Photographer"
+      name: "Peter Cunningham"
+      person_id: "89088"
     - role: "Production Stage Manager"
       name: "Cynthia Cahill"
       person_id: "20184"
@@ -690,6 +697,7 @@ No music credits recorded.
 | General Manager | Allan Williams, Foresight Theatrical |
 | General Press Representative | Polk &amp; Co. |
 | Press Representative | Alex Seeley, Alexander Kaufman, Lauren Murphy, Matt Polk, Polk  Co, Tom D'Ambrosio |
+| Production Photographer | Peter Cunningham |
 | Production Stage Manager | Cynthia Cahill, Martha Donaldson |
 | Stage Manager | Brian Rardin |
 | general manager | Alan Williams |
@@ -703,9 +711,7 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Based on the Essay/Book by | Jim Fingal, John D'Agata |
-| Dramaturg | John Dias |
 | General Management | Allan Williams, Foresight Theatrical |
-| Production Photographer | Peter Cunningham |
 | Technical Supervision | Hudson Theatrical Associates |
 
 ## Box Office

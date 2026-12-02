@@ -313,9 +313,21 @@ people:
     - role: "press representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
+    - role: "dialect coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
     - role: "company manager"
       name: "Denys Baker"
       person_id: "23102"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
+    - role: "assistant to mr. krass"
+      name: "Jonathan Solari"
+      person_id: "59202"
+    - role: "production assistant"
+      name: "Joshua Pilote"
+      person_id: "60368"
     - role: "stage manager"
       name: "Leslie C Lyter"
       person_id: "66664"
@@ -328,6 +340,9 @@ people:
     - role: "general manager"
       name: "Nichole Larson"
       person_id: "84633"
+    - role: "roundabout technical supervisor"
+      name: "Steve Beers"
+      person_id: "101481"
     - role: "roundabout general manager"
       name: "Sydney Beers"
       person_id: "102516"
@@ -337,12 +352,21 @@ people:
     - role: "Stage Manager"
       name: "Leslie C Lyter"
       person_id: "66664"
+    - role: "Technical Supervisor"
+      name: "Steve Beers"
+      person_id: "101481"
+    - role: "Assistant Technical Supervisor"
+      name: "Elisa Kuhar"
+      person_id: "29384"
     - role: "Casting"
       name: "Jim Carnahan"
       person_id: "55454"
     - role: "Casting"
       name: "Mele Nagler"
       person_id: "78071"
+    - role: "Dialect Coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
     - role: "Roundabout General Manager"
       name: "Sydney Beers"
       person_id: "102516"
@@ -730,20 +754,28 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Eliran Murphy Group |
+| Assistant Technical Supervisor | Elisa Kuhar |
 | Casting | Jim Carnahan, Mele Nagler |
 | Company Manager | Denys Baker |
+| Dialect Coach | Deborah Hecht |
 | General Manager | Nichole Larson |
 | General Press Representative | Aperture Public Relations |
 | Press Representative | Adrian Bryan Brown, Jessica Johnson, Joe Perrotta, Matt Polk |
 | Production Stage Manager | Lisa Buxbaum |
 | Roundabout General Manager | Sydney Beers |
 | Stage Manager | Leslie C Lyter |
+| Technical Supervisor | Steve Beers |
+| assistant to mr. krass | Jonathan Solari |
 | casting | Mele Nagler |
 | company manager | Denys Baker |
+| dialect coach | Deborah Hecht |
 | general manager | Nichole Larson |
 | press representative | Boneau  Bryan Brown |
+| production assistant | Joshua Pilote |
+| production photographer | Joan Marcus |
 | production stage manager | Lisa Buxbaum |
 | roundabout general manager | Sydney Beers |
+| roundabout technical supervisor | Steve Beers |
 | stage manager | Leslie C Lyter |
 
 ## Orchestra
@@ -754,17 +786,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Technical Supervisor | Elisa Kuhar |
-| Dialect Coach | Deborah Hecht |
 | Original Music | David Van+Tieghem |
 | Photographer | Joan Marcus |
 | Set Design | Allen Moyer |
-| Technical Supervisor | Steve Beers |
-| assistant to mr. krass | Jonathan Solari |
-| dialect coach | Deborah Hecht |
-| production assistant | Joshua Pilote |
-| production photographer | Joan Marcus |
-| roundabout technical supervisor | Steve Beers |
 
 ## Box Office
 

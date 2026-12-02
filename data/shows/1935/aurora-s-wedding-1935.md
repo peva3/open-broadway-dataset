@@ -52,6 +52,10 @@ people:
       role: "composer"
       name: "Peter Ilyich Tchaikovsky"
       person_id: "89236"
+    - department: "music"
+      role: "Composer"
+      name: "Peter Ilyich Tchaikovsky"
+      person_id: "89236"
     - department: "direction"
       role: "choreographer"
       name: "Léonide Massine"
@@ -64,6 +68,10 @@ people:
       role: "After the Choreography by"
       name: "Petipa"
       person_id: "pbp-petipa"
+    - department: "direction"
+      role: "After the choreography of"
+      name: "Marius Petipa"
+      person_id: "ibdbp-mariuspetipa"
     - department: "design"
       role: "costume designer"
       name: "Alexandre Benois"
@@ -78,6 +86,14 @@ people:
       person_id: "66170"
     - department: "design"
       role: "Costume Design"
+      name: "Alexandre Benois"
+      person_id: "2773"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Leon Bakst"
+      person_id: "66170"
+    - department: "design"
+      role: "Costume Designer"
       name: "Alexandre Benois"
       person_id: "2773"
   producers:
@@ -197,6 +213,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Peter Ilyich Tchaikovsky |
 | composer | Peter Ilyich Tchaikovsky |
 
 ## Direction and Choreography
@@ -204,6 +221,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | After the Choreography by | Petipa |
+| After the choreography of | Marius Petipa |
 | Choreographer | Léonide Massine |
 | choreographer | Léonide Massine |
 
@@ -212,7 +230,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Alexandre Benois |
+| Costume Designer | Alexandre Benois |
 | Scenic Design | Leon Bakst |
+| Scenic Designer | Leon Bakst |
 | costume designer | Alexandre Benois |
 | scenic designer | Leon Bakst |
 
@@ -270,3 +290,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/auroras-wedding-9715): opening-night credits, orchestra and understudies.

@@ -46,9 +46,17 @@ people:
       name: "Eve Ensler"
       person_id: "32761"
     - department: "writing"
+      role: "dramaturg"
+      name: "Priya Parmar"
+      person_id: "90445"
+    - department: "writing"
       role: "Writer"
       name: "Eve Ensler"
       person_id: "32761"
+    - department: "writing"
+      role: "Dramaturg"
+      name: "Priya Parmar"
+      person_id: "90445"
     - department: "direction"
       role: "director"
       name: "Peter Askin"
@@ -191,9 +199,18 @@ people:
     - role: "production stage manager"
       name: "Arabella Powell"
       person_id: "6431"
+    - role: "dialect coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
+    - role: "production supervisor"
+      name: "Drew Siccardi"
+      person_id: "25834"
     - role: "stage manager"
       name: "Elisa Guthertz"
       person_id: "29382"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "company manager"
       name: "Julie Crosby"
       person_id: "61159"
@@ -209,12 +226,21 @@ people:
     - role: "press representative"
       name: "The Publicity Office"
       person_id: "103886"
+    - role: "Production Supervisor"
+      name: "Drew Siccardi"
+      person_id: "25834"
     - role: "Production Stage Manager"
       name: "Arabella Powell"
       person_id: "6431"
     - role: "Assistant Stage Manager"
       name: "Elisa Guthertz"
       person_id: "29382"
+    - role: "Vocal Coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
+    - role: "Dialect Coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
     - role: "General Manager"
       name: "The Araca Group"
       person_id: "103674"
@@ -451,18 +477,24 @@ No music credits recorded.
 | Advertising | SPOTCo, Inc., SpotCo |
 | Assistant Stage Manager | Elisa Guthertz |
 | Company Manager | Julie Crosby |
+| Dialect Coach | Deborah Hecht |
 | General Manager | Leve Productions, The Araca Group |
 | General Press Representative | The Publicity Office |
 | Marketing | The Araca Group |
 | Press Representative | Bob Fennell, Marc Thibodeau, Michael S Borowski, The Publicity Office |
 | Production Stage Manager | Arabella Powell |
+| Production Supervisor | Drew Siccardi |
 | Stage Manager | Elisa Guthertz |
+| Vocal Coach | Deborah Hecht |
 | advertising | Inc. Spotco |
 | company manager | Julie Crosby |
+| dialect coach | Deborah Hecht |
 | general manager | Leve Productions |
 | marketing | The Araca Group |
 | press representative | The Publicity Office |
+| production photographer | Joan Marcus |
 | production stage manager | Arabella Powell |
+| production supervisor | Drew Siccardi |
 | stage manager | Elisa Guthertz |
 
 ## Orchestra
@@ -474,24 +506,16 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Video Design | Zachary Borovay |
-| Dialect Coach | Deborah Hecht |
-| Dramaturg | Priya Parmar |
 | In Association with | American Conservatory Theatre |
 | Movement Consultant | Lisa Leguillou |
 | Original Workshop | Seattle Repertory Theatre |
 | Performance Consultant | Carol Fox Prescott |
 | Photographer | Joan Marcus |
 | Production Staff | V-Day |
-| Production Supervisor | Drew Siccardi |
 | Set Design | Robert Brill |
 | Video Design | Wendall K Harrington |
-| Vocal Coach | Deborah Hecht |
-| dialect coach | Deborah Hecht |
-| dramaturg | Priya Parmar |
 | original workshop | Seattle Repertory Theatre |
 | performance consultant | Carol Fox Prescott |
-| production photographer | Joan Marcus |
-| production supervisor | Drew Siccardi |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

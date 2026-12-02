@@ -594,6 +594,10 @@ people:
       name: "Oscar Hammerstein II"
       person_id: "86224"
     - department: "design"
+      role: "settings"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
       role: "costume designer"
       name: "Lucinda Ballard"
       person_id: "69975"
@@ -821,6 +825,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | costume designer | Lucinda Ballard |
+| settings | Howard Bay |
 
 ## Producing and Management
 
@@ -845,7 +850,6 @@ No orchestra credits recorded.
 | Book | Oscar Hammerstein II |
 | Lyrics | Oscar Hammerstein II |
 | Music | Jerome Kern |
-| settings | Howard Bay |
 
 ## Box Office
 

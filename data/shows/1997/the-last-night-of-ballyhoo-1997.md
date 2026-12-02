@@ -392,15 +392,24 @@ people:
     - role: "company manager"
       name: "Peter Boygo"
       person_id: "89038"
+    - role: "technical supervisor"
+      name: "Unitech"
+      person_id: "106378"
     - role: "Production Stage Manager"
       name: "Franklin Keysar"
       person_id: "36179"
     - role: "Stage Manager"
       name: "Bob E Gasper"
       person_id: "11978"
+    - role: "Technical Supervisor"
+      name: "Unitech II, Corp"
+      person_id: "pbp-unitechiicorp"
     - role: "Casting"
       name: "Jay Binder"
       person_id: "53242"
+    - role: "Dialect Coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
     - role: "General Manager"
       name: "Albert Poland"
       person_id: "2197"
@@ -419,6 +428,9 @@ people:
     - role: "Advertising"
       name: "Jon Bierman"
       person_id: "59010"
+    - role: "Promotions"
+      name: "Leanne Schanzer Promotions"
+      person_id: "65526"
     - role: "Company Manager"
       name: "Peter Bogyo"
       person_id: "89032"
@@ -1227,11 +1239,14 @@ No guest appearances recorded.
 | Assistant Company Manager | Cheryl Rizzo |
 | Casting | Jay Binder |
 | Company Manager | Peter Bogyo, Peter Boygo |
+| Dialect Coach | Deborah Hecht |
 | General Manager | Albert Poland |
 | General Press Representative | Boneau  Bryan Brown |
 | Press Representative | Aperture Public Relations |
 | Production Stage Manager | Franklin Keysar |
+| Promotions | Leanne Schanzer Promotions |
 | Stage Manager | Bob E Gasper |
+| Technical Supervisor | Unitech II, Corp |
 | advertising | Grey Entertainment & Media |
 | assistant company manager | Cheryl Rizzo |
 | casting | Jay Binder |
@@ -1240,6 +1255,7 @@ No guest appearances recorded.
 | general press representative | Boneau  Bryan Brown |
 | production stage manager | Franklin Keysar |
 | stage manager | Bob E Gasper |
+| technical supervisor | Unitech |
 
 ## Orchestra
 
@@ -1250,12 +1266,8 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Commissioned for the 1996 Olympic Arts Festival by | Alliance Theatre, The Atlanta Committee for the Olympic Games Cultural Olympiad |
-| Dialect Coach | Deborah Hecht |
 | Photographer | T Charles Erickson |
-| Promotions | Leanne Schanzer Promotions |
 | Set Design | John Lee Beatty |
-| Technical Supervisor | Unitech II, Corp |
-| technical supervisor | Unitech |
 | theatre owner / operator | Donald Tick |
 
 ## Box Office

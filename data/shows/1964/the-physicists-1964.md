@@ -355,6 +355,9 @@ people:
     - role: "production stage manager"
       name: "Paul A Foley"
       person_id: "87405"
+    - role: "assistant to mr. allen"
+      name: "Stephanie Sills"
+      person_id: "101173"
     - role: "casting"
       name: "Terry Fay"
       person_id: "103537"
@@ -567,6 +570,7 @@ No music credits recorded.
 | Production Stage Manager | Paul A Foley, Paul Foley |
 | Stage Manager | Jack Woods |
 | advertising | Hy Jacobs |
+| assistant to mr. allen | Stephanie Sills |
 | casting | Terry Fay |
 | general press representative | Lee Solters |
 | production stage manager | Paul A Foley |
@@ -582,7 +586,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Book Adaptor | James Kirkup |
 | Produced by arrangement with | Robert Whitehead |
-| assistant to mr. allen | Stephanie Sills |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

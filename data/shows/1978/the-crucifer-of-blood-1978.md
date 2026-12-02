@@ -337,12 +337,18 @@ people:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "dialect coach"
+      name: "Elizabeth Smith"
+      person_id: "29754"
     - role: "press representative"
       name: "Louise Weiner Ment"
       person_id: "69656"
     - role: "company manager"
       name: "Malcolm Allen"
       person_id: "71743"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
     - role: "stage manager"
       name: "Robert Charles"
       person_id: "93870"
@@ -355,6 +361,9 @@ people:
     - role: "casting consultant"
       name: "Terry Fay"
       person_id: "103537"
+    - role: "Stunt Work Coached"
+      name: "Martin LaPlatney"
+      person_id: "75295"
     - role: "Production Stage Manager"
       name: "Robert L Borod"
       person_id: "94362"
@@ -367,6 +376,9 @@ people:
     - role: "Casting"
       name: "Terry Fay"
       person_id: "103537"
+    - role: "Dialect Coach"
+      name: "Elizabeth Smith"
+      person_id: "29754"
     - role: "Company Manager"
       name: "Malcolm Allen"
       person_id: "71743"
@@ -688,15 +700,19 @@ No music credits recorded.
 | Casting | Terry Fay |
 | Casting Consultant | Terry Fay |
 | Company Manager | Malcolm Allen |
+| Dialect Coach | Elizabeth Smith |
 | General Press Representative | Seymour Krawitz |
 | Press Representative | Louise Weiner Ment, Patricia Krawitz, Patricia McLean Krawitz |
 | Production Stage Manager | Robert L Borod |
 | Stage Manager | Alisa Adler, Alisa Jill Adler, Robert Charles |
+| Stunt Work Coached | Martin LaPlatney |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting consultant | Terry Fay |
 | company manager | Malcolm Allen |
+| dialect coach | Elizabeth Smith |
 | general press representative | Seymour Krawitz |
 | press representative | Louise Weiner Ment |
+| production photographer | Martha Swope |
 | production stage manager | Robert L Borod |
 | stage manager | Robert Charles |
 
@@ -710,15 +726,11 @@ No orchestra credits recorded.
 | --- | --- |
 | Based On Characters Created | Arthur Conan Doyle |
 | Consultant for military uniforms and Police Launch design | Robert Van Nutt |
-| Dialect Coach | Elizabeth Smith |
 | Photographer | Martha Swope |
 | Poster Design | Robert Van Nutt |
 | Scenery Supervisor | Lynn Pecktal |
 | Special Effects | Bran Ferren |
-| Stunt Work Coached | Martin LaPlatney |
 | Technical Advisor | Mitch Miller |
-| dialect coach | Elizabeth Smith |
-| production photographer | Martha Swope |
 | technical advisor | Mitch Miller |
 
 ## Box Office

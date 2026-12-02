@@ -842,6 +842,18 @@ people:
       role: "Music Orchestrations"
       name: "Hans Spialek"
       person_id: "43127"
+    - department: "music"
+      role: "Composer"
+      name: "Giuseppe Verdi"
+      person_id: "40699"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Hans Spialek"
+      person_id: "43127"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Charles Friedman"
+      person_id: "16313"
     - department: "direction"
       role: "Director"
       name: "Charles Friedman"
@@ -866,6 +878,18 @@ people:
       role: "Lighting Design"
       name: "Hassard Short"
       person_id: "44615"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Lemuel Ayers"
+      person_id: "65915"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Lemuel Ayers"
+      person_id: "65915"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Hassard Short"
+      person_id: "44615"
   producers:
     - role: "Associate Producer"
       name: "Paul Vroom"
@@ -880,6 +904,12 @@ people:
     - role: "company manager"
       name: "Clarence Taylor"
       person_id: "18657"
+    - role: "vocal coach"
+      name: "Elizabeth Westmoreland"
+      person_id: "29800"
+    - role: "assistant to mr. ayers"
+      name: "Frank Thompson"
+      person_id: "36014"
     - role: "assistant stage manager"
       name: "Gene Perlowin"
       person_id: "38015"
@@ -889,12 +919,36 @@ people:
     - role: "advertising"
       name: "Lawrence Weiner"
       person_id: "65400"
+    - role: "music contractor"
+      name: "Meyer Davis"
+      person_id: "78364"
     - role: "general manager"
       name: "Paul Vroom"
       person_id: "88067"
+    - role: "assistant to mr. friedman"
+      name: "Philip Mathias"
+      person_id: "89789"
+    - role: "assistant to miss holm"
+      name: "Ray Harrison"
+      person_id: "91530"
     - role: "stage manager"
       name: "Samuel Liff"
       person_id: "98381"
+    - role: "production associate"
+      name: "Shirley Bernstein"
+      person_id: "99889"
+    - role: "assistant to mr. short"
+      name: "William Strahlman"
+      person_id: "111546"
+    - role: "Music Contractor"
+      name: "Meyer Davis"
+      person_id: "78364"
+    - role: "Production Supervisor"
+      name: "Hassard Short"
+      person_id: "44615"
+    - role: "Production Associate"
+      name: "Shirley Bernstein"
+      person_id: "99889"
     - role: "Production Stage Manager"
       name: "Ben Kranz"
       person_id: "9237"
@@ -904,6 +958,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Gene Perlowin"
       person_id: "38015"
+    - role: "Vocal Coach"
+      name: "Elizabeth Westmoreland"
+      person_id: "29800"
     - role: "General Manager"
       name: "Paul Vroom"
       person_id: "88067"
@@ -919,6 +976,12 @@ people:
     - role: "Advertising"
       name: "Lawrence Weiner"
       person_id: "65400"
+    - role: "Press Representative"
+      name: "Karl Bernstein"
+      person_id: "61881"
+    - role: "Press Representative"
+      name: "Harvey Sabinson"
+      person_id: "ibdbp-harveysabinson"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -1180,8 +1243,10 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Conductor | David Sackson |
 | Choral Director | Robert Shaw |
+| Composer | Giuseppe Verdi |
 | Music Orchestrations | Hans Spialek |
 | Musical Director | Franz Allers |
+| Orchestrator | Hans Spialek |
 | assistant conductor | David Sackson |
 | choral director | "iii" Robert Shaw |
 
@@ -1197,8 +1262,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Lemuel Ayers |
+| Costume Designer | Lemuel Ayers |
 | Lighting Design | Hassard Short |
+| Lighting Designer | Hassard Short |
 | Scenic Design | Lemuel Ayers |
+| Scenic Designer | Lemuel Ayers |
 | production designer | Lemuel Ayers |
 
 ## Producing and Management
@@ -1216,16 +1284,27 @@ No guest appearances recorded.
 | Assistant Stage Manager | Gene Perlowin |
 | Company Manager | Clarence Taylor |
 | General Manager | Paul Vroom |
-| Press Representative | Harvey B Sabinson, Karl N Bernstein |
+| Music Contractor | Meyer Davis |
+| Press Representative | Harvey B Sabinson, Harvey Sabinson, Karl Bernstein, Karl N Bernstein |
+| Production Associate | Shirley Bernstein |
 | Production Stage Manager | Ben Kranz |
+| Production Supervisor | Hassard Short |
 | Stage Manager | Samuel Liff |
+| Vocal Coach | Elizabeth Westmoreland |
 | advertising | Lawrence Weiner |
 | assistant stage manager | Gene Perlowin |
+| assistant to miss holm | Ray Harrison |
+| assistant to mr. ayers | Frank Thompson |
+| assistant to mr. friedman | Philip Mathias |
+| assistant to mr. short | William Strahlman |
 | company manager | Clarence Taylor |
 | general manager | Paul Vroom |
+| music contractor | Meyer Davis |
 | press representative | Harvey B Sabinson |
+| production associate | Shirley Bernstein |
 | production stage manager | Ben Kranz |
 | stage manager | Samuel Liff |
+| vocal coach | Elizabeth Westmoreland |
 
 ## Orchestra
 
@@ -1238,18 +1317,7 @@ No orchestra credits recorded.
 | Based on "Aida" | Giuseppe Verdi |
 | Book | Charles Friedman |
 | Music | Giuseppe Verdi |
-| Music Contractor | Meyer Davis |
-| Production Associate | Shirley Bernstein |
 | Production Design | Lemuel Ayers |
-| Production Supervisor | Hassard Short |
-| Vocal Coach | Elizabeth Westmoreland |
-| assistant to miss holm | Ray Harrison |
-| assistant to mr. ayers | Frank Thompson |
-| assistant to mr. friedman | Philip Mathias |
-| assistant to mr. short | William Strahlman |
-| music contractor | Meyer Davis |
-| production associate | Shirley Bernstein |
-| vocal coach | Elizabeth Westmoreland |
 
 ## Box Office
 
@@ -1296,4 +1364,5 @@ Flags: `no-understudies`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [My Darlin' Aida](https://en.wikipedia.org/wiki/My_Darlin%27_Aida) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/my-darlin-aida-2348): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.

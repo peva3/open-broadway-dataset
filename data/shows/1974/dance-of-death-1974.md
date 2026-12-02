@@ -178,15 +178,24 @@ people:
       name: "Bernard Gersten"
       person_id: "9601"
   crew:
+    - role: "production assistant"
+      name: "Daniel Koetting"
+      person_id: "20971"
     - role: "press representative"
       name: "Faith Geer"
       person_id: "33381"
     - role: "production stage manager"
       name: "Frank Bayer"
       person_id: "35210"
+    - role: "assistant to miss aldredge"
+      name: "Hilary Rosenfeld"
+      person_id: "46965"
     - role: "stage manager"
       name: "John Beven"
       person_id: "56904"
+    - role: "assistant to mr. aronstein"
+      name: "Lawrence Metzler"
+      person_id: "65355"
     - role: "general press representative"
       name: "Merle Debuskey"
       person_id: "78261"
@@ -196,6 +205,9 @@ people:
     - role: "general manager"
       name: "Robert Kamlot"
       person_id: "94327"
+    - role: "Production Assistant"
+      name: "Daniel Koetting"
+      person_id: "20971"
     - role: "Production Stage Manager"
       name: "Frank Bayer"
       person_id: "35210"
@@ -365,12 +377,16 @@ No music credits recorded.
 | General Manager | Robert Kamlot |
 | General Press Representative | Merle Debuskey |
 | Press Representative | Faith Geer |
+| Production Assistant | Daniel Koetting |
 | Production Stage Manager | Frank Bayer |
 | Stage Manager | John Beven |
+| assistant to miss aldredge | Hilary Rosenfeld |
+| assistant to mr. aronstein | Lawrence Metzler |
 | company manager | Patricia Carney |
 | general manager | Robert Kamlot |
 | general press representative | Merle Debuskey |
 | press representative | Faith Geer |
+| production assistant | Daniel Koetting |
 | production stage manager | Frank Bayer |
 | stage manager | John Beven |
 
@@ -383,10 +399,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Adapted from the Elizabeth Sprigge translation by | AJ Antoon |
-| Production Assistant | Daniel Koetting |
-| assistant to miss aldredge | Hilary Rosenfeld |
-| assistant to mr. aronstein | Lawrence Metzler |
-| production assistant | Daniel Koetting |
 
 ## Box Office
 

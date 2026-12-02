@@ -770,6 +770,9 @@ people:
     - role: "press representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
+    - role: "Dance Captain"
+      name: "Sara Edwards"
+      person_id: "98621"
     - role: "Production Manager"
       name: "Juniper Street Productions"
       person_id: "61541"
@@ -785,6 +788,9 @@ people:
     - role: "Casting"
       name: "Laura Stanczyk"
       person_id: "65013"
+    - role: "Assistant Dance Captain"
+      name: "Amos Wolff"
+      person_id: "4321"
     - role: "Company Manager"
       name: "Kimberly Kelley"
       person_id: "63855"
@@ -1803,9 +1809,11 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Serino Coyne |
 | Assistant Company Manager | Michael Altbaum |
+| Assistant Dance Captain | Amos Wolff |
 | Assistant Stage Manager | Jamie Greathouse |
 | Casting | Laura Stanczyk |
 | Company Manager | Kimberly Kelley |
+| Dance Captain | Sara Edwards |
 | First Assistant Stage Manager | Laurie Goldfeder |
 | General Manager | Alan Wasser, Allan Williams, Mark D Shacket |
 | General Press Representative | Aperture Public Relations |
@@ -1845,9 +1853,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Dance Captain | Amos Wolff |
 | Book | James Goldman |
-| Dance Captain | Sara Edwards |
 | Elaine Paige is appearing with the permission of | Actors' Equity Association |
 | General Management | Alan Wasser, Allan Williams, Mark Shacket |
 | Lyrics | Stephen Sondheim |

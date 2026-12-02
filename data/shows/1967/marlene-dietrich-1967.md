@@ -50,6 +50,10 @@ people:
       name: "Stan Freeman"
       person_id: "100787"
     - department: "music"
+      role: "Music Arrangements"
+      name: "Burt Bacharach"
+      person_id: "13537"
+    - department: "music"
       role: "Conductor"
       name: "Burt Bacharach"
       person_id: "13537"
@@ -88,9 +92,15 @@ people:
     - role: "advertising"
       name: "Ingram Ash"
       person_id: "48294"
+    - role: "production supervisor"
+      name: "Jerry Adler"
+      person_id: "54877"
     - role: "general press representative"
       name: "John Springer Associates"
       person_id: "58589"
+    - role: "music contractor"
+      name: "Julius Held"
+      person_id: "61343"
     - role: "house manager"
       name: "Leonard Soloway"
       person_id: "66452"
@@ -106,6 +116,9 @@ people:
     - role: "production stage manager"
       name: "Tony Chardet"
       person_id: "105860"
+    - role: "Production Supervisor"
+      name: "Jerry Adler"
+      person_id: "54877"
     - role: "Production Stage Manager"
       name: "Anthony Chardet"
       person_id: "6144"
@@ -253,6 +266,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Conductor | Burt Bacharach, Stan Freeman |
+| Music Arrangements | Burt Bacharach |
 | conductor | Burt Bacharach |
 
 ## Direction and Choreography
@@ -290,6 +304,7 @@ No direction and choreography credits recorded.
 | Mark Hellinger Theatre General Manager | Arthur Rubin |
 | Press Representative | Louise Weiner |
 | Production Stage Manager | Anthony Chardet, Bennett Thomson, Tony Chardet |
+| Production Supervisor | Jerry Adler |
 | Stage Manager | Daniel Broun |
 | advertising | Ingram Ash |
 | casting | Linda Otto |
@@ -297,8 +312,10 @@ No direction and choreography credits recorded.
 | general manager | Roy A Somlyo |
 | general press representative | John Springer Associates |
 | house manager | Leonard Soloway |
+| music contractor | Julius Held |
 | press representative | Louise Weiner |
 | production stage manager | Tony Chardet |
+| production supervisor | Jerry Adler |
 | stage manager | Daniel Broun |
 
 ## Orchestra
@@ -310,11 +327,7 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Conducted | Burt Bacharach |
-| Music Arrangements | Burt Bacharach |
 | Musical Contractor | Julius Held |
-| Production Supervisor | Jerry Adler |
-| music contractor | Julius Held |
-| production supervisor | Jerry Adler |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

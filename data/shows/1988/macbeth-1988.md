@@ -497,6 +497,9 @@ people:
     - role: "stage manager"
       name: "Amy Pell"
       person_id: "4416"
+    - role: "assistant to the fight captain"
+      name: "Bruce Gooch"
+      person_id: "13172"
     - role: "production stage manager"
       name: "James Harker"
       person_id: "51619"
@@ -506,12 +509,27 @@ people:
     - role: "casting"
       name: "Pat McCorkle"
       person_id: "86830"
+    - role: "production photographer"
+      name: "Robert C Ragsdale"
+      person_id: "93836"
+    - role: "technical supervisor"
+      name: "Inc. Theatre Services"
+      person_id: "103993"
+    - role: "fight captain"
+      name: "Thomas Schall"
+      person_id: "104739"
     - role: "Production Stage Manager"
       name: "James Harker"
       person_id: "51619"
     - role: "Stage Manager"
       name: "Amy Pell"
       person_id: "4416"
+    - role: "Fight Captain"
+      name: "Thomas Schall"
+      person_id: "104739"
+    - role: "Technical Supervisor"
+      name: "Theatrical Services, Inc."
+      person_id: "pbp-theatricalservicesinc"
     - role: "Casting"
       name: "Pat McCorkle"
       person_id: "86830"
@@ -821,17 +839,23 @@ No direction and choreography credits recorded.
 | Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
 | Casting | Pat McCorkle |
 | Company Manager | Michael Gill |
+| Fight Captain | Thomas Schall |
 | General Manager | Alecia Parker, Kevmar Productions, Inc. |
 | General Press Representative | Solters / Roskin / Friedman, Inc. |
 | Production Stage Manager | James Harker |
 | Stage Manager | Amy Pell |
+| Technical Supervisor | Theatrical Services, Inc. |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| assistant to the fight captain | Bruce Gooch |
 | casting | Pat McCorkle |
 | company manager | Michael Gill |
+| fight captain | Thomas Schall |
 | general manager | Alecia Parker |
 | general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| production photographer | Robert C Ragsdale |
 | production stage manager | James Harker |
 | stage manager | Amy Pell |
+| technical supervisor | Inc. Theatre Services |
 
 ## Orchestra
 
@@ -842,14 +866,8 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Additional Direction | Zoe Caldwell |
-| Fight Captain | Thomas Schall |
 | Photographer | Henry Grossman, Robert C Ragsdale |
 | Produced by arrangement with | The Baltimore Center for the Performing Arts, Inc. |
-| Technical Supervisor | Theatrical Services, Inc. |
-| assistant to the fight captain | Bruce Gooch |
-| fight captain | Thomas Schall |
-| production photographer | Robert C Ragsdale |
-| technical supervisor | Inc. Theatre Services |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

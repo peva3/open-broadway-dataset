@@ -638,6 +638,10 @@ people:
       name: "Ralph Beaumont"
       person_id: "90999"
     - department: "design"
+      role: "settings/costumes"
+      name: "Cecil Beaton"
+      person_id: "15567"
+    - department: "design"
       role: "Scenic Design"
       name: "Cecil Beaton"
       person_id: "15567"
@@ -685,6 +689,21 @@ people:
     - role: "production stage manager"
       name: "Edward Padula"
       person_id: "28192"
+    - role: "assistant to mr. beaumont"
+      name: "Merritt Thompson"
+      person_id: "78300"
+    - role: "orchestra personnel manager"
+      name: "Nat Brown"
+      person_id: "83705"
+    - role: "assistant to mr. beaton"
+      name: "Richard Randolph"
+      person_id: "93071"
+    - role: "assistant to mr. dacosta"
+      name: "Robert Merriman"
+      person_id: "94536"
+    - role: "Orchestra Personnel Manager"
+      name: "Nat Brown"
+      person_id: "83705"
     - role: "Production Stage Manager"
       name: "Edward Padula"
       person_id: "28192"
@@ -965,6 +984,7 @@ No guest appearances recorded.
 | Lighting Designer | Jean Rosenthal |
 | Scenic Design | Cecil Beaton |
 | Scenic Designer | Cecil Beaton |
+| settings/costumes | Cecil Beaton |
 
 ## Producing and Management
 
@@ -980,11 +1000,16 @@ No guest appearances recorded.
 | Company Manager | Arthur Klein, David Lawlor |
 | General Manager | Ben F Stein |
 | General Press Representative | Arthur Cantor |
+| Orchestra Personnel Manager | Nat Brown |
 | Production Stage Manager | Edward Padula |
 | Stage Manager | Duane Camp |
+| assistant to mr. beaton | Richard Randolph |
+| assistant to mr. beaumont | Merritt Thompson |
+| assistant to mr. dacosta | Robert Merriman |
 | company manager | Arthur Klein |
 | general manager | Ben F Stein |
 | general press representative | Arthur Cantor |
+| orchestra personnel manager | Nat Brown |
 | production stage manager | Edward Padula |
 | stage manager | Duane Camp |
 
@@ -1002,13 +1027,7 @@ No orchestra credits recorded.
 | Dramatized by | Morton DaCosta |
 | Lyrics | Johnny Mercer |
 | Music | Harold Arlen |
-| Orchestra Personnel Manager | Nat Brown |
-| assistant to mr. beaton | Richard Randolph |
-| assistant to mr. beaumont | Merritt Thompson |
-| assistant to mr. dacosta | Robert Merriman |
 | costume coordinator | "ii" Robert Mackintosh |
-| orchestra personnel manager | Nat Brown |
-| settings/costumes | Cecil Beaton |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

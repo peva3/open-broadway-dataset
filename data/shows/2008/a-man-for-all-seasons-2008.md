@@ -422,6 +422,9 @@ people:
     - role: "Stage Manager"
       name: "Bryce McDonald"
       person_id: "13334"
+    - role: "Roundabout Technical Supervisor"
+      name: "Steve Beers"
+      person_id: "101481"
     - role: "Casting"
       name: "Carrie Gardner"
       person_id: "15107"
@@ -767,6 +770,7 @@ No guest appearances recorded.
 | Production Stage Manager | James FitzSimmons |
 | Properties Coordinator | Kathy FabianPropstar |
 | Roundabout General Manager | Sydney Beers |
+| Roundabout Technical Supervisor | Steve Beers |
 | Stage Manager | Bryce McDonald |
 | general manager | Sydney Beers |
 
@@ -780,7 +784,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Original Music | David Van+Tieghem |
 | Photographer | Joan Marcus |
-| Roundabout Technical Supervisor | Steve Beers |
 
 ## Box Office
 

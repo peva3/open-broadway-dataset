@@ -212,6 +212,9 @@ people:
     - role: "Additional Casting"
       name: "Adam Caldwell"
       person_id: "760"
+    - role: "Dialect Coach"
+      name: "Stephen Gabis"
+      person_id: "101270"
     - role: "Company Manager"
       name: "Ryan Conway"
       person_id: "pbp-ryanconway"
@@ -413,6 +416,7 @@ No guest appearances recorded.
 | Additional Casting | Adam Caldwell, Cindy Tolan |
 | Advertising | AKA |
 | Company Manager | Ryan Conway |
+| Dialect Coach | Stephen Gabis |
 | General Press Representative | The Publicity Office |
 | Marketing and Interactive | DTE Agency |
 | Press Representative | Jeremy Shaffer, Marc Thibodeau, Michael S Borowski |
@@ -429,7 +433,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Dialect Coach | Stephen Gabis |
 | General Management | Bespoke Theatricals |
 | Movement | Christine Devaney |
 | Music | Max Richter |

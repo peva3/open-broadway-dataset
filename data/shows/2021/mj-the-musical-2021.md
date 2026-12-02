@@ -536,6 +536,12 @@ people:
     - role: "Casting"
       name: "Rachel Hoffman"
       person_id: "90846"
+    - role: "Dance Captain"
+      name: "Raymond Baynard"
+      person_id: "91669"
+    - role: "Dance Captain"
+      name: "Kamille Upshaw-Darrington"
+      person_id: "pbp-kamilleupshawdarrington"
     - role: "Production Stage Manager"
       name: "Julia P Jones"
       person_id: "61008"
@@ -554,6 +560,12 @@ people:
     - role: "Production Properties"
       name: "Buist Bickley"
       person_id: "13458"
+    - role: "Fight Captain"
+      name: "Ryan VanDenBoom"
+      person_id: "97568"
+    - role: "Dialect Coach"
+      name: "Kate Wilson"
+      person_id: "62142"
     - role: "General Manager"
       name: "Bespoke Theatricals"
       person_id: "10137"
@@ -602,10 +614,40 @@ people:
     - role: "Multicultural Marketing/Outreach"
       name: "REALEMN Productions"
       person_id: "pbp-realemnproductions"
+    - role: "Production Photographer"
+      name: "Matthew Murphy"
+      person_id: "pbp-matthewmurphy"
     - role: "Casting"
       name: "Lindsay Levine"
       person_id: "pbp-lindsaylevine"
+    - role: "Dance Captain"
+      name: "Kali May Grinder"
+      person_id: "pbp-kalimaygrinder"
+    - role: "Assistant Dance Captain"
+      name: "Kali May Grinder"
+      person_id: "pbp-kalimaygrinder"
+    - role: "Dance Captain"
+      name: "Kyle DuPree"
+      person_id: "pbp-kyledupree"
+    - role: "Assistant Dance Captain"
+      name: "Kyle DuPree"
+      person_id: "pbp-kyledupree"
+    - role: "Fight Captain"
+      name: "Kyle DuPree"
+      person_id: "pbp-kyledupree"
+    - role: "Dance Captain"
+      name: "Michael Harmon"
+      person_id: "pbp-michaelharmon"
+    - role: "Assistant Dance Captain"
+      name: "Michael Harmon"
+      person_id: "pbp-michaelharmon"
+    - role: "Assistant Dance Captain"
+      name: "Dasia Amos"
+      person_id: "pbp-dasiaamos"
     - role: "Production Stage Manager"
+      name: "Gregory T. Livoti"
+      person_id: "pbp-gregorytlivoti"
+    - role: "Production Supervisor"
       name: "Gregory T. Livoti"
       person_id: "pbp-gregorytlivoti"
     - role: "Production Stage Manager"
@@ -620,6 +662,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Jereme Kyle Lewis"
       person_id: "pbp-jeremekylelewis"
+    - role: "Fight Captain"
+      name: "Henry Julián Gendron"
+      person_id: "pbp-henryjuliangendron"
     - role: "Stage Manager"
       name: "Libby Unsworth"
       person_id: "pbp-libbyunsworth"
@@ -702,6 +747,126 @@ people:
       name: "Hector Guillen"
       person_id: "pbp-hectorguillen"
   orchestra:
+    - instrument: "Musician"
+      performer: "Ilario Grant"
+      person_id: "pbp-ilariogrant"
+      chair: null
+    - instrument: "Musician"
+      performer: "Matte Martinez"
+      person_id: "pbp-mattemartinez"
+      chair: null
+    - instrument: "Musician"
+      performer: "Elijah Rhea Johnson"
+      person_id: "pbp-elijahrheajohnson"
+      chair: null
+    - instrument: "Musician"
+      performer: "Antoine L Smith"
+      person_id: "6292"
+      chair: null
+    - instrument: "Musician"
+      performer: "Apollo Levine"
+      person_id: "6411"
+      chair: null
+    - instrument: "Musician"
+      performer: "Rebecca Faulkenberry"
+      person_id: "91864"
+      chair: null
+    - instrument: "Musician"
+      performer: "Carole Denise Jones"
+      person_id: "pbp-caroledenisejones"
+      chair: null
+    - instrument: "Musician"
+      performer: "Bailey McCall"
+      person_id: "pbp-baileymccall"
+      chair: null
+    - instrument: "Musician"
+      performer: "Nyla Sostre"
+      person_id: "pbp-nylasostre"
+      chair: null
+    - instrument: "Musician"
+      performer: "Christopher Sean Cooper Jr."
+      person_id: "pbp-christopherseancooperjr"
+      chair: null
+    - instrument: "Musician"
+      performer: "Cree-Silver Corley"
+      person_id: "pbp-creesilvercorley"
+      chair: null
+    - instrument: "Musician"
+      performer: "Jackson Robert Vann"
+      person_id: "pbp-jacksonrobertvann"
+      chair: null
+    - instrument: "Musician"
+      performer: "Emjay Roa"
+      person_id: "pbp-emjayroa"
+      chair: null
+    - instrument: "Musician"
+      performer: "Austin Rankin"
+      person_id: "pbp-austinrankin"
+      chair: null
+    - instrument: "Musician"
+      performer: "Eric Williams"
+      person_id: "pbp-ericwilliams"
+      chair: null
+    - instrument: "Musician"
+      performer: "Jackson Hayes"
+      person_id: "pbp-jacksonhayes"
+      chair: null
+    - instrument: "Musician"
+      performer: "Max Chambers"
+      person_id: "pbp-maxchambers"
+      chair: null
+    - instrument: "Musician"
+      performer: "Bane Griffith"
+      person_id: "pbp-banegriffith"
+      chair: null
+    - instrument: "Musician"
+      performer: "Corey J."
+      person_id: "pbp-coreyj"
+      chair: null
+    - instrument: "Musician"
+      performer: "Melvin Gray Jr."
+      person_id: "pbp-melvingrayjr"
+      chair: null
+    - instrument: "Musician"
+      performer: "Samuel Nelson III"
+      person_id: "pbp-samuelnelsoniii"
+      chair: null
+    - instrument: "Musician"
+      performer: "Jayden K. White"
+      person_id: "pbp-jaydenkwhite"
+      chair: null
+    - instrument: "Musician"
+      performer: "Brandon Lee Harris"
+      person_id: "pbp-brandonleeharris"
+      chair: null
+    - instrument: "Musician"
+      performer: "Blake Channing Taylor"
+      person_id: "pbp-blakechanningtaylor"
+      chair: null
+    - instrument: "Musician"
+      performer: "Lincoln Alejandro Collier"
+      person_id: "pbp-lincolnalejandrocollier"
+      chair: null
+    - instrument: "Musician"
+      performer: "Julius-Raymond Weems IV"
+      person_id: "pbp-juliusraymondweemsiv"
+      chair: null
+    - instrument: "Musician"
+      performer: "Jace Bently"
+      person_id: "pbp-jacebently"
+      chair: null
+    - instrument: "Musician"
+      performer: "Walter Russell III"
+      person_id: "pbp-walterrusselliii"
+      chair: null
+    - instrument: "Musician"
+      performer: "Michael Andreaus"
+      person_id: "78418"
+      chair: null
+    - instrument: "Musician"
+      performer: "Sasha Allen"
+      person_id: "98848"
+      chair: null
     - instrument: "Keyboards"
       performer: "Jason Michael Webb"
       person_id: "53163"
@@ -3005,20 +3170,26 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising & Marketing | SpotCo |
 | Assistant Company Manager | Hector Guillen, Joshua Grace, Kalen Sakima, Kenya Anthony-Moore |
+| Assistant Dance Captain | Dasia Amos, Kali May Grinder, Kyle DuPree, Michael Harmon |
 | Assistant General Manager | AJ Orth, Caroline Knapp, Kerrick Dougherty, Kiana Alexander, Liam Bierley, Meghan Gunther, Taylor Courtney |
 | Assistant Stage Manager | Adriana Guerrero, Ayisha Hunt, Bailey Saxe, Cheyney Coles, Jereme Kyle Lewis, Liz Beatty, Sheryl Polancos, Stormy Weather Lambert, Tiffany N. Robinson |
 | Associate Company Manager | Ben Otten, Elizabeth Rublein, Joshua Grace, Kenya Anthony-Moore, Shayla Pierce |
 | Associate General Manager | AJ Orth, Kate Egan, Lisa Jaeger, Mattea Cogliano-Benedict, Michael Demniak, Taylor Courtney |
 | Casting | Lindsay Levine, Rachel Hoffman, The Telsey Office |
 | Company Manager | Carol M. Oune, Mike McLinden |
+| Dance Captain | Kali May Grinder, Kamille Upshaw-Darrington, Kyle DuPree, Michael Harmon, Raymond Baynard |
+| Dialect Coach | Kate Wilson |
 | Digital Marketing | Situation Interactive |
+| Fight Captain | Henry Julián Gendron, Kyle DuPree, Ryan VanDenBoom |
 | General Manager | Bespoke Theatricals, Kate Egan |
 | General Press Representative | DKC/O&amp;M |
 | Influencer Marketing | Relay Influence |
 | Multicultural Marketing/Outreach | REALEMN Productions, Walk Tall Girl Productions |
 | Press Representative | Bailey Everett, Ellie Detweiler, Evie Freeman, Kendall Edwards, Marie Bshara, Rick Miramontez |
+| Production Photographer | Matthew Murphy |
 | Production Properties | Buist Bickley |
 | Production Stage Manager | Gregory T. Livoti, Julia P Jones, Thomas Recktenwald |
+| Production Supervisor | Gregory T. Livoti |
 | Stage Manager | Libby Unsworth, Mary Macleod, Matthew Lacey |
 
 ## Orchestra
@@ -3030,6 +3201,7 @@ No guest appearances recorded.
 | Drums | Andrew Atkinson |
 | Guitars | Alex Nolan, Jeffrey Lee Campbell |
 | Keyboards | Jason Michael Webb, Michael O. Mitchell |
+| Musician | Antoine L Smith, Apollo Levine, Austin Rankin, Bailey McCall, Bane Griffith, Blake Channing Taylor, Brandon Lee Harris, Carole Denise Jones, Christopher Sean Cooper Jr., Corey J., Cree-Silver Corley, Elijah Rhea Johnson, Emjay Roa, Eric Williams, Ilario Grant, Jace Bently, Jackson Hayes, Jackson Robert Vann, Jayden K. White, Julius-Raymond Weems IV, Lincoln Alejandro Collier, Matte Martinez, Max Chambers, Melvin Gray Jr., Michael Andreaus, Nyla Sostre, Rebecca Faulkenberry, Samuel Nelson III, Sasha Allen, Walter Russell III |
 | Percussion | Wilson Torres |
 | Reeds | Brandon Wright, Jason Curry |
 | Trombone | Danny Hall |
@@ -3041,18 +3213,14 @@ No guest appearances recorded.
 | --- | --- |
 | Alejandro | Gabriel Ruiz |
 | Arrangements | David Holcenberg, Jason Michael Webb |
-| Assistant Dance Captain | Dasia Amos, Kali May Grinder, Kyle DuPree, Michael Harmon |
 | Berry Gordy | Antoine L Smith |
 | Bob Fosse | Ryan VanDenBoom |
 | Book | Lynn Nottage |
-| Dance Captain | Kali May Grinder, Kamille Upshaw-Darrington, Kyle DuPree, Michael Harmon, Raymond Baynard |
 | Dance Supervisor | Kali May Grinder |
 | Dave | Joey Sorge |
-| Dialect Coach | Kate Wilson |
 | Doctor | Antoine L Smith |
 | Don Cornelius | Antoine L Smith |
 | Electronic Music Design | Billy Jay Stein, Hiro Iida, Strange Cranium |
-| Fight Captain | Henry Julián Gendron, Kyle DuPree, Ryan VanDenBoom |
 | Fred Astaire | Kyle R. Robinson |
 | Intimacy Coordinator | Teniece Divya Johnson |
 | Isley Brother (dancer) | Carina-Kay Louchiey, Michelle Mercedes, Tavon Olds-Sample |
@@ -3077,13 +3245,10 @@ No guest appearances recorded.
 | Music Copying | Matt Meckes |
 | Music Direction | Jason Michael Webb |
 | Music Supervision | David Holcenberg |
-| Musician | Antoine L Smith, Apollo Levine, Austin Rankin, Bailey McCall, Bane Griffith, Blake Channing Taylor, Brandon Lee Harris, Carole Denise Jones, Christopher Sean Cooper Jr., Corey J., Cree-Silver Corley, Elijah Rhea Johnson, Emjay Roa, Eric Williams, Ilario Grant, Jace Bently, Jackson Hayes, Jackson Robert Vann, Jayden K. White, Julius-Raymond Weems IV, Lincoln Alejandro Collier, Matte Martinez, Max Chambers, Melvin Gray Jr., Michael Andreaus, Nyla Sostre, Rebecca Faulkenberry, Samuel Nelson III, Sasha Allen, Walter Russell III |
 | Newscaster | Ryan VanDenBoom |
 | Nicholas Brother | Michelle Mercedes, Zelig Williams |
 | Nick | Antoine L Smith |
 | Production Management | Juniper Street Productions |
-| Production Photographer | Matthew Murphy |
-| Production Supervisor | Gregory T. Livoti |
 | Quincy Jones | Apollo Levine |
 | Rachel | Whitney Bashor |
 | Randy Jackson | Raymond Baynard |

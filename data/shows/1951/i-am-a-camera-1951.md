@@ -163,12 +163,18 @@ people:
     - role: "stage manager"
       name: "Jose Véga"
       person_id: "59334"
+    - role: "assistant to mr. aronson"
+      name: "Lisa Jalowetz"
+      person_id: "68001"
     - role: "company manager"
       name: "Manning Gurian"
       person_id: "71876"
     - role: "assistant press representative"
       name: "Martin Shwartz"
       person_id: "75364"
+    - role: "production assistant"
+      name: "Paul Bigelow"
+      person_id: "87461"
     - role: "assistant stage manager"
       name: "Roy Monsell"
       person_id: "96588"
@@ -509,8 +515,10 @@ No guest appearances recorded.
 | Stage Manager | Howard Whitfield, Jose Véga |
 | assistant press representative | Martin Shwartz |
 | assistant stage manager | Roy Monsell |
+| assistant to mr. aronson | Lisa Jalowetz |
 | company manager | Manning Gurian |
 | press representative | Barry Hyams |
+| production assistant | Paul Bigelow |
 | stage manager | Jose Véga |
 
 ## Orchestra
@@ -523,8 +531,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Based on "The Berlin Stories" | Christopher Isherwood |
 | Produced in Association with | Walter Starke |
-| assistant to mr. aronson | Lisa Jalowetz |
-| production assistant | Paul Bigelow |
 
 ## Box Office
 

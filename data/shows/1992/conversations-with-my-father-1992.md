@@ -410,21 +410,36 @@ people:
     - role: "casting"
       name: "Meg Simon"
       person_id: "77948"
+    - role: "dialect coach"
+      name: "Randi Weiser"
+      person_id: "91315"
     - role: "advertising"
       name: "Inc. Serino Coyne"
       person_id: "99323"
     - role: "production stage manager"
       name: "Warren Crane"
       person_id: "109491"
+    - role: "Dancing Coach"
+      name: "Felix Fibich"
+      person_id: "33612"
     - role: "Production Stage Manager"
       name: "Warren Crane"
       person_id: "109491"
     - role: "Assistant Stage Manager"
       name: "Anna Jo Gender"
       person_id: "5580"
+    - role: "Boxing Coach"
+      name: "Tommy Gallagher"
+      person_id: "pbp-tommygallagher"
     - role: "Casting"
       name: "Meg Simon"
       person_id: "77948"
+    - role: "Dialect Coach"
+      name: "Sam Chwat"
+      person_id: "98056"
+    - role: "Dialect Coach"
+      name: "Randi Weiser"
+      person_id: "91315"
     - role: "General Manager"
       name: "James Walsh"
       person_id: "52272"
@@ -1029,8 +1044,11 @@ No music credits recorded.
 | --- | --- |
 | Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Stage Manager | Anna Jo Gender, Deborah Clelland, Ruth E Rinklin |
+| Boxing Coach | Tommy Gallagher |
 | Casting | Meg Simon |
 | Company Manager | Florie Seery |
+| Dancing Coach | Felix Fibich |
+| Dialect Coach | Randi Weiser, Sam Chwat |
 | General Manager | James Walsh |
 | General Press Representative | Jeffrey Richards Associates |
 | Production Stage Manager | Warren Crane |
@@ -1038,6 +1056,7 @@ No music credits recorded.
 | assistant stage manager | Anna Jo Gender |
 | casting | Meg Simon |
 | company manager | Florie Seery |
+| dialect coach | Randi Weiser |
 | general manager | James Walsh |
 | general press representative | Jeffrey Richards Associates |
 | production stage manager | Warren Crane |
@@ -1050,10 +1069,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Boxing Coach | Tommy Gallagher |
-| Dancing Coach | Felix Fibich |
-| Dialect Coach | Randi Weiser, Sam Chwat |
-| dialect coach | Randi Weiser |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

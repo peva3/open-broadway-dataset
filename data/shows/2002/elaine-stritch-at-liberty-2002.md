@@ -219,21 +219,39 @@ people:
     - role: "company manager"
       name: "David Jannone"
       person_id: "21884"
+    - role: "production photographer"
+      name: "Denise Winters"
+      person_id: "22986"
+    - role: "music copyist"
+      name: "Emily Grishman Music Preparation"
+      person_id: "30709"
     - role: "assistant stage manager"
       name: "James D Latus"
       person_id: "51382"
+    - role: "creative consultant"
+      name: "Larry Grossman"
+      person_id: "64709"
+    - role: "technical supervisor"
+      name: "O'Donovan  Bradford"
+      person_id: "85592"
     - role: "production stage manager"
       name: "Rick Steiger"
       person_id: "93363"
     - role: "advertising"
       name: "Inc. Spotco"
       person_id: "97728"
+    - role: "music contractor"
+      name: "\"Red\" Seymour Press"
+      person_id: "99366"
     - role: "general manager"
       name: "Snug Harbor Productions"
       person_id: "100443"
     - role: "marketing"
       name: "The Walton Group"
       person_id: "103955"
+    - role: "Musical Coordinator"
+      name: "Seymour Red Press"
+      person_id: "99389"
     - role: "Production Stage Manager"
       name: "Rick Steiger"
       person_id: "93363"
@@ -243,6 +261,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "Richard A. Borutta"
       person_id: "pbp-richardaborutta"
+    - role: "Technical Supervisor"
+      name: "O'Donovan &amp; Bradford"
+      person_id: "pbp-odonovanampbradford"
+    - role: "Creative Consultant"
+      name: "Larry Grossman"
+      person_id: "64709"
     - role: "General Manager"
       name: "Steven Chaikelson"
       person_id: "101637"
@@ -710,17 +734,25 @@ No guest appearances recorded.
 | Advertising | SPOTCo, Inc., SpotCo |
 | Assistant Stage Manager | James D Latus, James Latus, Richard A. Borutta |
 | Company Manager | David Jannone |
+| Creative Consultant | Larry Grossman |
 | General Manager | Snug Harbor Productions, Steven Chaikelson |
 | Marketing | The Walton Group |
+| Musical Coordinator | Seymour Red Press |
 | Press Representative | Carol R Fineman |
 | Production Stage Manager | Rick Steiger |
+| Technical Supervisor | O'Donovan &amp; Bradford |
 | advertising | Inc. Spotco |
 | assistant stage manager | James D Latus |
 | company manager | David Jannone |
+| creative consultant | Larry Grossman |
 | general manager | Snug Harbor Productions |
 | marketing | The Walton Group |
+| music contractor | "Red" Seymour Press |
+| music copyist | Emily Grishman Music Preparation |
 | press representative | Carol R Fineman |
+| production photographer | Denise Winters |
 | production stage manager | Rick Steiger |
+| technical supervisor | O'Donovan  Bradford |
 
 ## Orchestra
 
@@ -745,22 +777,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Creative Consultant | Larry Grossman |
 | Featured Songs | Albert Hague, Carl Sigman, George Gershwin, Irving Berlin, Jerome Kern, Jule Styne, Noel Coward, Porter Grainger, Richard A Whiting, Richard Rodgers, Stephen Sondheim |
 | Featured Songs with Lyrics | Adolph Green, Arnold B Horwitt, Betty Comden, Bob Hilliard, Ira Gershwin, Johnny Mercer, Lorenz Hart, Oscar Hammerstein II |
 | In Association with | Cheryl Wiesenfeld, Dede Harris, Morton Swinsky, The Joseph Papp Public Theater / New York Shakespeare Festival |
 | Movement Consultant | Graciela Daniele |
 | Music Copying | Emily Grishman Music Preparation |
-| Musical Coordinator | Seymour Red Press |
 | Photographer | Denise Winters |
 | Script Construction | John Lahr |
 | Script Reconstruction | Elaine Stritch |
-| Technical Supervisor | O'Donovan &amp; Bradford |
-| creative consultant | Larry Grossman |
-| music contractor | "Red" Seymour Press |
-| music copyist | Emily Grishman Music Preparation |
-| production photographer | Denise Winters |
-| technical supervisor | O'Donovan  Bradford |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

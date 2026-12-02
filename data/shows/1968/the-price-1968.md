@@ -200,6 +200,12 @@ people:
     - role: "production stage manager"
       name: "Del Hughes"
       person_id: "22821"
+    - role: "production assistant"
+      name: "Doris Blum"
+      person_id: "24626"
+    - role: "production assistant to mr. miller"
+      name: "Eda Zahl"
+      person_id: "26675"
     - role: "stage manager"
       name: "Howard Fischer"
       person_id: "47406"
@@ -470,6 +476,8 @@ No music credits recorded.
 | general manager | Oscar E Olesen |
 | general press representative | James D Proctor |
 | press representative | David Roggensack |
+| production assistant | Doris Blum |
+| production assistant to mr. miller | Eda Zahl |
 | production stage manager | Del Hughes |
 | stage manager | Howard Fischer |
 
@@ -482,8 +490,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced in association with | Robert W Dowling |
-| production assistant | Doris Blum |
-| production assistant to mr. miller | Eda Zahl |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

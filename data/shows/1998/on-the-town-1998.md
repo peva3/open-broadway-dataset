@@ -868,6 +868,15 @@ people:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "technical supervisor"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "production supervisor"
+      name: "Bonnie Panson"
+      person_id: "12441"
+    - role: "music copyist"
+      name: "Emily Grishman Music Preparation"
+      person_id: "30709"
     - role: "marketing"
       name: "Inc. Fourfront"
       person_id: "34472"
@@ -892,12 +901,24 @@ people:
     - role: "advertising"
       name: "Inc. Serino Coyne"
       person_id: "99323"
+    - role: "musical coordinator"
+      name: "\"Red\" Seymour Press"
+      person_id: "99366"
     - role: "nysf press representative"
       name: "Thomas V Naro"
       person_id: "104787"
+    - role: "Musical Coordinator"
+      name: "Seymour Red Press"
+      person_id: "99389"
+    - role: "Synthesizer Programmer"
+      name: "Bruce Samuels"
+      person_id: "13243"
     - role: "Production Manager"
       name: "Peter Fulbright"
       person_id: "89162"
+    - role: "Production Supervisor"
+      name: "Bonnie Panson"
+      person_id: "12441"
     - role: "Stage Manager"
       name: "Karen Armstrong"
       person_id: "61756"
@@ -907,6 +928,9 @@ people:
     - role: "Stage Manager"
       name: "Donna A Drake"
       person_id: "24428"
+    - role: "Technical Supervisor"
+      name: "Tech Production Services, Inc."
+      person_id: "pbp-techproductionservicesinc"
     - role: "Casting"
       name: "Jordan Thaler"
       person_id: "59268"
@@ -1479,22 +1503,30 @@ No guest appearances recorded.
 | General Manager | 101 Productions, Ltd. |
 | General Press Representative | Carol R Fineman, Thomas V Naro |
 | Marketing | FourFront, Inc. |
+| Musical Coordinator | Seymour Red Press |
 | NYSF Casting | Heidi Griffiths, C.S.A., Jordan Thaler |
 | NYSF General Manager | Michael Hurst |
 | NYSF Press Associate | Bill Coyle, Thomas V Naro |
 | NYSF Press Representative | Carol R Fineman |
 | Production Manager | Peter Fulbright |
+| Production Supervisor | Bonnie Panson |
 | Stage Manager | Donna A Drake, Karen Armstrong, Kenneth J McGee, Kenneth McGee |
+| Synthesizer Programmer | Bruce Samuels |
+| Technical Supervisor | Tech Production Services, Inc. |
 | advertising | Inc. Serino Coyne |
 | associate company manager | Percy Gibson |
 | company manager | Julie Crosby |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | marketing | Inc. Fourfront |
+| music copyist | Emily Grishman Music Preparation |
+| musical coordinator | "Red" Seymour Press |
 | nysf casting | Jordan Thaler |
 | nysf general manager | Michael Hurst |
 | nysf press representative | Thomas V Naro |
 | production manager | Peter Fulbright |
+| production supervisor | Bonnie Panson |
 | stage manager | Kenneth J McGee |
+| technical supervisor | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Orchestra
 
@@ -1527,17 +1559,9 @@ No guest appearances recorded.
 | Literary Manager | Mervin Antonio |
 | Lyrics | Adolph Green, Betty Comden |
 | Music Copying | Emily Grishman Music Preparation |
-| Musical Coordinator | Seymour Red Press |
 | Photographer | Carol Rosegg, Lois Greenfield, Michal Daniel |
-| Production Supervisor | Bonnie Panson |
-| Synthesizer Programmer | Bruce Samuels |
-| Technical Supervisor | Tech Production Services, Inc. |
 | music | Leonard Bernstein |
-| music copyist | Emily Grishman Music Preparation |
-| musical coordinator | "Red" Seymour Press |
-| production supervisor | Bonnie Panson |
 | rehearsal pianist | Matthew Sklar |
-| technical supervisor | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

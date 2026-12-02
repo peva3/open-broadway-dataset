@@ -598,21 +598,42 @@ people:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "synthesizer programmer"
+      name: "Andrew Barrett"
+      person_id: "4643"
     - role: "press representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
+    - role: "dance captain"
+      name: "David Eggers"
+      person_id: "21695"
     - role: "production stage manager"
       name: "David John O'Brien"
       person_id: "21889"
     - role: "company manager"
       name: "Denys Baker"
       person_id: "23102"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "assistant stage manager"
       name: "Leslie C Lyter"
       person_id: "66664"
+    - role: "musical coordinator"
+      name: "\"Red\" Seymour Press"
+      person_id: "99366"
+    - role: "roundabout technical supervisor"
+      name: "Steve Beers"
+      person_id: "101481"
     - role: "roundabout general manager"
       name: "Sydney Beers"
       person_id: "102516"
+    - role: "Synthesizer Programmer"
+      name: "Andrew Barrett"
+      person_id: "4643"
+    - role: "Music Copyist"
+      name: "Anixter Rice Music Services"
+      person_id: "pbp-anixterricemusicservices"
     - role: "Production Stage Manager"
       name: "David O'Brien"
       person_id: "22110"
@@ -622,6 +643,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "Leslie C Lyter"
       person_id: "66664"
+    - role: "Roundabout Technical Supervisor"
+      name: "Steve Beers"
+      person_id: "101481"
+    - role: "Assistant Technical Supervisor"
+      name: "Elisa Kuhar"
+      person_id: "29384"
+    - role: "Dance Captain"
+      name: "David Eggers"
+      person_id: "21695"
     - role: "Roundabout General Manager"
       name: "Sydney Beers"
       person_id: "102516"
@@ -1514,17 +1544,27 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Eliran Murphy Group, The Eliran Murphy Group, Ltd. |
 | Assistant Stage Manager | Leslie C Lyter, Stephen Gruse, Stephen R Gruse |
+| Assistant Technical Supervisor | Elisa Kuhar |
 | Company Manager | Denys Baker |
+| Dance Captain | David Eggers |
 | General Press Representative | Aperture Public Relations |
+| Music Copyist | Anixter Rice Music Services |
 | Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Jessica Johnson, Matt Polk, Shanna Marcus |
 | Production Stage Manager | David John O'Brien, David O'Brien |
 | Roundabout General Manager | Sydney Beers |
+| Roundabout Technical Supervisor | Steve Beers |
+| Synthesizer Programmer | Andrew Barrett |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Leslie C Lyter |
 | company manager | Denys Baker |
+| dance captain | David Eggers |
+| musical coordinator | "Red" Seymour Press |
 | press representative | Boneau  Bryan Brown |
+| production photographer | Joan Marcus |
 | production stage manager | David John O'Brien |
 | roundabout general manager | Sydney Beers |
+| roundabout technical supervisor | Steve Beers |
+| synthesizer programmer | Andrew Barrett |
 
 ## Orchestra
 
@@ -1554,25 +1594,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Technical Supervisor | Elisa Kuhar |
 | Based on the Novel <i>7-1/2 Cents</i> by | Richard Bissell |
 | Book | George Abbott, Richard Bissell |
 | Book Adaptor | Peter Ackerman |
-| Dance Captain | David Eggers |
 | Lyrics | Jerry Ross, Richard Adler |
 | Music | Jerry Ross, Richard Adler |
 | Music Coordinator | Seymour Red Press |
-| Music Copyist | Anixter Rice Music Services |
 | Photographer | Joan Marcus |
-| Roundabout Technical Supervisor | Steve Beers |
 | Set Design | Derek McLane |
-| Synthesizer Programmer | Andrew Barrett |
 | book revisions | Peter Ackerman |
-| dance captain | David Eggers |
-| musical coordinator | "Red" Seymour Press |
-| production photographer | Joan Marcus |
-| roundabout technical supervisor | Steve Beers |
-| synthesizer programmer | Andrew Barrett |
 
 ## Box Office
 

@@ -113,6 +113,10 @@ people:
       role: "Staging"
       name: "Owen Davis"
       person_id: "86400"
+    - department: "direction"
+      role: "Director"
+      name: "Owen Davis"
+      person_id: "86400"
   producers:
     - role: "producer"
       name: "A H Woods"
@@ -252,6 +256,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Owen Davis |
 | Staging | Owen Davis |
 | director (staging) | Owen Davis |
 
@@ -317,3 +322,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Ninth Guest](https://en.wikipedia.org/wiki/The_Ninth_Guest) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-ninth-guest-11139): opening-night credits, orchestra and understudies.

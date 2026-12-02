@@ -211,6 +211,9 @@ people:
     - role: "general manager"
       name: "Oscar Olesen"
       person_id: "86252"
+    - role: "assistant to ben edwards"
+      name: "Richard Burns"
+      person_id: "92565"
     - role: "casting"
       name: "Terry Fay"
       person_id: "103537"
@@ -516,6 +519,7 @@ No guest appearances recorded.
 | Production Stage Manager | Frederic de Wilde |
 | advertising | Lawrence Weiner |
 | assistant stage manager | Jonathan Anderson |
+| assistant to ben edwards | Richard Burns |
 | casting | Terry Fay |
 | company manager | Harold Kussell |
 | general manager | Oscar Olesen |
@@ -532,7 +536,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | English Version | Lucienne Hill |
-| assistant to ben edwards | Richard Burns |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

@@ -292,6 +292,9 @@ people:
       name: "Veronika Vorel"
       person_id: "pbp-veronikavorel"
   producers:
+    - role: "presenter (original)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "producer"
       name: "Maberry Theatricals"
       person_id: "71156"
@@ -347,6 +350,18 @@ people:
     - role: "Stage Manager"
       name: "Allison Sommers"
       person_id: "3884"
+    - role: "Voice Coach"
+      name: "Kate Wilson"
+      person_id: "62142"
+    - role: "Italian Coach"
+      name: "Corradina Caporello"
+      person_id: "pbp-corradinacaporello"
+    - role: "Opera Style Coach"
+      name: "Robert Morrison"
+      person_id: "pbp-robertmorrison"
+    - role: "Opera Voice Coach"
+      name: "Marlena Malas"
+      person_id: "pbp-marlenamalas"
     - role: "Kennedy Center Casting"
       name: "Laura Stanczyk"
       person_id: "65013"
@@ -671,6 +686,7 @@ No guest appearances recorded.
 | MTC Executive Producer | Barry Grove |
 | Producer | Maberry Theatricals, Manhattan+Theatre+Club |
 | artistic producer | Mandy Greenfield |
+| presenter (original) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Maberry Theatricals |
 
 ## Stage Crew
@@ -680,16 +696,20 @@ No guest appearances recorded.
 | Advertising | SPOTCo, Inc., SpotCo |
 | Company Manager | Erin Moeller, Seth Shepsle |
 | General Press Representative | Aperture Public Relations |
+| Italian Coach | Corradina Caporello |
 | Kennedy Center Casting | Laura Stanczyk |
 | MTC Associate General Manager | Lindsey Brooks Sag, Lindsey Sag |
 | MTC Associate Production Manager | Bethany Weinstein Stewert |
 | MTC General Manager | Florie Seery |
 | MTC Production Manager | Joshua Helman |
+| Opera Style Coach | Robert Morrison |
+| Opera Voice Coach | Marlena Malas |
 | Press Associate | Christine Olver |
 | Press Representative | Aaron Meier, Boneau  Bryan Brown, Chris Boneau, Christine Olver, Emily Meagher |
 | Production Manager | Joshua Helman |
 | Production Stage Manager | Susie Cordon |
 | Stage Manager | Allison Sommers |
+| Voice Coach | Kate Wilson |
 | company manager | Seth Shepsle |
 | general manager | Florie Seery |
 | general press representative | Boneau  Bryan Brown |
@@ -702,14 +722,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Italian Coach | Corradina Caporello |
-| Opera Style Coach | Robert Morrison |
-| Opera Voice Coach | Marlena Malas |
 | Originally Commissioned by | The Circle Repertory Company |
 | Photographer | Joan Marcus |
 | Produced by the Kennedy Center from March 25 - April 18, 2010 | The John F. Kennedy Center for the Performing Arts |
-| Voice Coach | Kate Wilson |
-| presenter (original) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

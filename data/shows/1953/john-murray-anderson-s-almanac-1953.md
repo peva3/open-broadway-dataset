@@ -775,24 +775,51 @@ people:
       name: "Harry Rigby"
       person_id: "44342"
   crew:
+    - role: "assistant to mr. saddler"
+      name: "Albia Kavan"
+      person_id: "2341"
     - role: "production stage manager"
       name: "Arthur Barkow"
       person_id: "6840"
+    - role: "assistant to mr. davis"
+      name: "David Sackson"
+      person_id: "22244"
     - role: "stage manager"
       name: "Dennis Murray"
       person_id: "23058"
+    - role: "production assistant"
+      name: "Frank Bradley"
+      person_id: "35241"
     - role: "advertising"
       name: "Fred Golden"
       person_id: "36413"
+    - role: "assistant to mr. gilkey"
+      name: "Gertrude Appelbaum"
+      person_id: "40158"
+    - role: "assistant to mr. rigby"
+      name: "Herbert Jacoby"
+      person_id: "46636"
     - role: "company manager"
       name: "Manning Gurian"
       person_id: "71876"
+    - role: "assistant to mr. du bois"
+      name: "Mason Arvold"
+      person_id: "76426"
+    - role: "assistant to mr. grace"
+      name: "Sheila Devlin"
+      person_id: "99625"
+    - role: "orchestra personnel manager"
+      name: "Sol Gusikoff"
+      person_id: "100468"
     - role: "press representative"
       name: "Sol Jacobson"
       person_id: "100469"
     - role: "assistant stage manager"
       name: "Wayne Brown"
       person_id: "109589"
+    - role: "Orchestra Personnel Manager"
+      name: "Sol Gusikoff"
+      person_id: "100468"
     - role: "Production Stage Manager"
       name: "Arthur Barkow"
       person_id: "6840"
@@ -1214,13 +1241,22 @@ No guest appearances recorded.
 | Advertising | Fred Golden |
 | Assistant Stage Manager | Wayne Brown |
 | Company Manager | Manning Gurian |
+| Orchestra Personnel Manager | Sol Gusikoff |
 | Press Representative | Lewis Harmon, Sol Jacobson |
 | Production Stage Manager | Arthur Barkow |
 | Stage Manager | Dennis Murray, Perry Bruskin |
 | advertising | Fred Golden |
 | assistant stage manager | Wayne Brown |
+| assistant to mr. davis | David Sackson |
+| assistant to mr. du bois | Mason Arvold |
+| assistant to mr. gilkey | Gertrude Appelbaum |
+| assistant to mr. grace | Sheila Devlin |
+| assistant to mr. rigby | Herbert Jacoby |
+| assistant to mr. saddler | Albia Kavan |
 | company manager | Manning Gurian |
+| orchestra personnel manager | Sol Gusikoff |
 | press representative | Sol Jacobson |
+| production assistant | Frank Bradley |
 | production stage manager | Arthur Barkow |
 | stage manager | Dennis Murray |
 
@@ -1241,15 +1277,6 @@ No orchestra credits recorded.
 | Featured Songs with Lyrics | Manny Curtis |
 | Lyrics | Jerry Ross, Richard Adler |
 | Music | Jerry Ross, Richard Adler |
-| Orchestra Personnel Manager | Sol Gusikoff |
-| assistant to mr. davis | David Sackson |
-| assistant to mr. du bois | Mason Arvold |
-| assistant to mr. gilkey | Gertrude Appelbaum |
-| assistant to mr. grace | Sheila Devlin |
-| assistant to mr. rigby | Herbert Jacoby |
-| assistant to mr. saddler | Albia Kavan |
-| orchestra personnel manager | Sol Gusikoff |
-| production assistant | Frank Bradley |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

@@ -193,6 +193,10 @@ people:
       role: "Musical Supervisor"
       name: "Vincent Rifici"
       person_id: "107461"
+    - department: "music"
+      role: "Music Arrangements"
+      name: "Leslie Bridgewater"
+      person_id: "66658"
     - department: "writing"
       role: "playwright"
       name: "Richard Brinsley Sheridan"
@@ -258,6 +262,9 @@ people:
       name: "Tennent Productions Ltd"
       person_id: "103404"
   crew:
+    - role: "production associate"
+      name: "Andre Goulston"
+      person_id: "4534"
     - role: "production stage manager"
       name: "Anthony Chardet"
       person_id: "6144"
@@ -291,6 +298,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Christina Warburg"
       person_id: "17881"
+    - role: "Production Associate"
+      name: "Andre Goulston"
+      person_id: "4534"
     - role: "General Manager"
       name: "Roy A Somlyo"
       person_id: "96474"
@@ -489,6 +499,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Music Arrangements | Leslie Bridgewater |
 | Musical Supervisor | Vincent Rifici |
 | music arranger | Leslie Bridgewater |
 | musical supervisor | Vincent Rifici |
@@ -534,6 +545,7 @@ No guest appearances recorded.
 | General Manager | Roy A Somlyo |
 | General Press Representative | David P Rothenberg, David Rothenberg |
 | Press Assistant | Michael Alpert |
+| Production Associate | Andre Goulston |
 | Production Stage Manager | Anthony Chardet |
 | advertising | Ingram Ash |
 | assistant stage manager | Christina Warburg |
@@ -542,6 +554,7 @@ No guest appearances recorded.
 | general manager | Roy A Somlyo |
 | general press representative | David Rothenberg |
 | press assistant | Michael Alpert |
+| production associate | Andre Goulston |
 | production stage manager | Anthony Chardet |
 
 ## Orchestra
@@ -552,10 +565,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Music Arrangements | Leslie Bridgewater |
 | Produced in Association with | Gabriel Katzka |
-| Production Associate | Andre Goulston |
-| production associate | Andre Goulston |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

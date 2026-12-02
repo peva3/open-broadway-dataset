@@ -124,6 +124,9 @@ people:
     - role: "assistant stage manager"
       name: "Janyce Ann Wagner"
       person_id: "53047"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
     - role: "company manager"
       name: "Norman E Rothstein"
       person_id: "85396"
@@ -310,6 +313,7 @@ No music credits recorded.
 | general manager | Inc. Theatre Now |
 | general press representative | Seymour Krawitz |
 | press representative | Patricia McLean Krawitz |
+| production photographer | Martha Swope |
 | production stage manager | David Clive |
 
 ## Orchestra
@@ -323,7 +327,6 @@ No orchestra credits recorded.
 | Lighting Executed | Barry Arnold |
 | Originally Presented | American Conservatory Theatre |
 | Photographer | Martha Swope |
-| production photographer | Martha Swope |
 | theatre owner / operator | Inc. Nancy Enterprises |
 
 ## Box Office

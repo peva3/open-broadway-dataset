@@ -307,6 +307,12 @@ people:
     - role: "general press representative"
       name: "Lee Solters"
       person_id: "65735"
+    - role: "production assistant to miss rosenthal"
+      name: "Marian Kinsella"
+      person_id: "73216"
+    - role: "assistant to miss rosenthal"
+      name: "William H Batchelder"
+      person_id: "110724"
     - role: "production stage manager"
       name: "William Ross"
       person_id: "111418"
@@ -533,9 +539,11 @@ No music credits recorded.
 | Production Stage Manager | Bill Ross, William Ross |
 | Stage Manager | Bernard Pollock |
 | advertising | Ingram Ash |
+| assistant to miss rosenthal | William H Batchelder |
 | company manager | Helen Richards |
 | general manager | C Edwin Knill |
 | general press representative | Lee Solters |
+| production assistant to miss rosenthal | Marian Kinsella |
 | production stage manager | William Ross |
 | stage manager | Bernard Pollock |
 
@@ -545,10 +553,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| assistant to miss rosenthal | William H Batchelder |
-| production assistant to miss rosenthal | Marian Kinsella |
+No other credits credits recorded.
 
 ## Box Office
 

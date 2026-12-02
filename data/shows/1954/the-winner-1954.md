@@ -167,6 +167,9 @@ people:
     - role: "associate press representative"
       name: "John L Toohey"
       person_id: "57932"
+    - role: "production assistant"
+      name: "Malcolm Wells"
+      person_id: "71793"
     - role: "assistant stage manager"
       name: "Phillip Pruneau"
       person_id: "89930"
@@ -349,6 +352,7 @@ No music credits recorded.
 | company manager | George Oshrin |
 | general manager | Victor Samrock |
 | press representative | William Fields |
+| production assistant | Malcolm Wells |
 | stage manager | David Clive |
 
 ## Orchestra
@@ -357,9 +361,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| production assistant | Malcolm Wells |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -291,6 +291,9 @@ people:
     - role: "mtc general manager"
       name: "Florie Seery"
       person_id: "34349"
+    - role: "dialect coach"
+      name: "Stephen Gabis"
+      person_id: "101270"
     - role: "MTC Production Manager"
       name: "Joshua Helman"
       person_id: "60357"
@@ -300,6 +303,9 @@ people:
     - role: "Stage Manager"
       name: "Carlos Maisonet"
       person_id: "14519"
+    - role: "Dialect Coach"
+      name: "Stephen Gabis"
+      person_id: "101270"
     - role: "MTC General Manager"
       name: "Florie Seery"
       person_id: "34349"
@@ -327,6 +333,9 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "Production Manager"
       name: "Joshua Helman"
       person_id: "60357"
@@ -653,14 +662,17 @@ No music credits recorded.
 | --- | --- |
 | Advertising | SPOTCo, Inc., SpotCo |
 | Company Manager | Erin Moeller |
+| Dialect Coach | Stephen Gabis |
 | General Press Representative | Aperture Public Relations |
 | MTC Associate General Manager | Lindsey Sag |
 | MTC General Manager | Florie Seery |
 | MTC Production Manager | Joshua Helman |
 | Press Representative | Aaron Meier, Boneau  Bryan Brown, Chris Boneau, Emily Meagher, Michelle Farabaugh |
 | Production Manager | Joshua Helman |
+| Production Photographer | Joan Marcus |
 | Production Stage Manager | Winnie Y Lok |
 | Stage Manager | Carlos Maisonet |
+| dialect coach | Stephen Gabis |
 | mtc general manager | Florie Seery |
 | press representative | Boneau  Bryan Brown |
 
@@ -672,9 +684,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Dialect Coach | Stephen Gabis |
-| Production Photographer | Joan Marcus |
-| dialect coach | Stephen Gabis |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

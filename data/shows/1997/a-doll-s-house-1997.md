@@ -266,6 +266,9 @@ people:
     - role: "associate company manager"
       name: "Eric Muratalla"
       person_id: "31212"
+    - role: "production supervisor"
+      name: "Gene O'Donovan"
+      person_id: "38003"
     - role: "advertising"
       name: "Grey Entertainment & Media"
       person_id: "42110"
@@ -293,6 +296,12 @@ people:
     - role: "Casting"
       name: "Tim Sutton"
       person_id: "105003"
+    - role: "Dialect Coach"
+      name: "Stephen Gabis"
+      person_id: "101270"
+    - role: "Dialect Coach"
+      name: "Elizabeth Smith"
+      person_id: "29754"
     - role: "General Manager"
       name: "Stuart Thompson Productions"
       person_id: "101875"
@@ -789,6 +798,7 @@ No guest appearances recorded.
 | Advertising | Grey Entertainment, Inc., Jon Bierman |
 | Associate Company Manager | Eric Muratalla |
 | Casting | Tim Sutton |
+| Dialect Coach | Elizabeth Smith, Stephen Gabis |
 | General Manager | Stuart Thompson Productions |
 | General Press Representative | Philip+Rinaldi+Publicity |
 | Production Stage Manager | Sally J Jacobs, Sally Jacobs |
@@ -799,6 +809,7 @@ No guest appearances recorded.
 | general manager | Stuart Thompson Productions |
 | general press representative | Philip+Rinaldi+Publicity |
 | production stage manager | Sally J Jacobs |
+| production supervisor | Gene O'Donovan |
 | stage manager | Tom Santopietro |
 
 ## Orchestra
@@ -809,13 +820,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Dialect Coach | Elizabeth Smith, Stephen Gabis |
 | From a Literal Translation | Charlotte Barslund |
 | New Version | Frank McGuinness |
 | Photographer | Joan Marcus |
 | Photographer (London) | Alistair Muir |
 | Technical Supervision | Aurora Productions, Gene O'Donovan |
-| production supervisor | Gene O'Donovan |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

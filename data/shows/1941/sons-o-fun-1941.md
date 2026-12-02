@@ -1006,18 +1006,33 @@ people:
     - role: "company manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "assistant to mr. kaufman"
+      name: "Archie Thomson"
+      person_id: "6488"
     - role: "general press representative"
       name: "C P Greneker"
       person_id: "13812"
     - role: "assistant stage manager"
       name: "Donald Irving Green"
       person_id: "24279"
+    - role: "production supervisor"
+      name: "Harry Kaufman"
+      person_id: "44110"
     - role: "assistant press representative"
       name: "Joe Flynn"
       person_id: "56318"
+    - role: "assistant to mr. du bois"
+      name: "Joseph Fretwell III"
+      person_id: "59602"
     - role: "stage manager"
       name: "Milton Stern"
       person_id: "80149"
+    - role: "assistant to mr. alton"
+      name: "Roy Dodge"
+      person_id: "96516"
+    - role: "Production Supervisor"
+      name: "Harry Kaufman"
+      person_id: "44110"
     - role: "Stage Manager"
       name: "Milton Stern"
       person_id: "80149"
@@ -1340,11 +1355,16 @@ No guest appearances recorded.
 | Company Manager | Lawrence Shubert Lawrence, Jr. |
 | General Press Representative | CP Greneker |
 | Press Representative | Claude Greneker |
+| Production Supervisor | Harry Kaufman |
 | Stage Manager | Betty Arnold, Milton Stern |
 | assistant press representative | Joe Flynn |
 | assistant stage manager | Donald Irving Green |
+| assistant to mr. alton | Roy Dodge |
+| assistant to mr. du bois | Joseph Fretwell III |
+| assistant to mr. kaufman | Archie Thomson |
 | company manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | C P Greneker |
+| production supervisor | Harry Kaufman |
 | stage manager | Milton Stern |
 
 ## Orchestra
@@ -1361,12 +1381,7 @@ No orchestra credits recorded.
 | Lyrics | Jack Yellen, Sammy Fain |
 | Music | Jack Yellen, Sammy Fain |
 | Musical Arrangements | Charles C Cooke, Domenico Savino |
-| Production Supervisor | Harry Kaufman |
 | Technical Advisor to Mr. du Bois | Albert A Ostrander |
-| assistant to mr. alton | Roy Dodge |
-| assistant to mr. du bois | Joseph Fretwell III |
-| assistant to mr. kaufman | Archie Thomson |
-| production supervisor | Harry Kaufman |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

@@ -613,6 +613,9 @@ people:
     - role: "assistant stage manager"
       name: "Fred Small"
       person_id: "36638"
+    - role: "assistant to hassard short"
+      name: "Jerome Whyte"
+      person_id: "54862"
     - role: "general manager"
       name: "John Shubert"
       person_id: "58555"
@@ -622,6 +625,9 @@ people:
     - role: "company manager"
       name: "Sam Lamberg"
       person_id: "98129"
+    - role: "Assistant to Hassard Short"
+      name: "Jerome Whyte"
+      person_id: "90515"
     - role: "Stage Manager"
       name: "Robert Calley"
       person_id: "93844"
@@ -849,10 +855,12 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Fred Small |
+| Assistant to Hassard Short | Jerome Whyte |
 | Company Manager | Sam Lamberg |
 | General Manager | John Shubert |
 | Stage Manager | Robert Calley |
 | assistant stage manager | Fred Small |
+| assistant to hassard short | Jerome Whyte |
 | company manager | Sam Lamberg |
 | general manager | John Shubert |
 | stage manager | Robert Calley |
@@ -865,12 +873,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant to Hassard Short | Jerome Whyte |
 | Based on Music by | Johann Strauss Jr., Johann Strauss, Sr., Oscar Strauss |
 | Book | Clare Kummer, Rowland Leigh |
 | Dances Staged | Chester Hale |
 | From the Play | Armin Robinson, Paul Knepler |
-| assistant to hassard short | Jerome Whyte |
 | theatre owner / operator | Select Operating Corporation |
 
 ## Box Office

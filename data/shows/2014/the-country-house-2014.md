@@ -352,6 +352,9 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "Production Manager"
       name: "Joshua Helman"
       person_id: "60357"
@@ -602,6 +605,7 @@ No music credits recorded.
 | MTC Production Manager | Joshua Helman |
 | Press Representative | Aaron Meier, Boneau  Bryan Brown, Chris Boneau, Emily Meagher, Michelle Farabaugh |
 | Production Manager | Joshua Helman |
+| Production Photographer | Joan Marcus |
 | Production Stage Manager | James FitzSimmons |
 | Stage Manager | Danny Maly |
 | casting | Phyllis Schuringa |
@@ -618,7 +622,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Original Music | Peter Golub |
 | Produced in Association with | Geffen Playhouse |
-| Production Photographer | Joan Marcus |
 | Website Design | AKA |
 | author | Donald Margulies |
 | original music | Peter Golub |

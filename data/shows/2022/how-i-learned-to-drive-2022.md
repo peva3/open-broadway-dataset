@@ -234,6 +234,9 @@ people:
     - role: "Properties Supervisor"
       name: "Jessica Zivny"
       person_id: "pbp-jessicazivny"
+    - role: "Dialect Coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
     - role: "General Manager"
       name: "Lindsay Sag"
       person_id: "pbp-lindsaysag"
@@ -261,6 +264,9 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Production Photographer"
+      name: "Jeremy Daniel"
+      person_id: "pbp-jeremydaniel"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -632,10 +638,12 @@ No guest appearances recorded.
 | Associate General Manager | Robert Carroll |
 | Casting | Caparelliotis Casting, Kelly Gillespie, Nancy Piccione |
 | Company Manager | James Ogden II |
+| Dialect Coach | Deborah Hecht |
 | General Manager | Lindsay Sag |
 | General Press Representative | Aperture Public Relations |
 | Press Representative | Amy Kass, Chris Boneau, Kenya Williams, Michelle Farabaugh |
 | Production Manager | Celeste Lagrotteria |
+| Production Photographer | Jeremy Daniel |
 | Production Stage Manager | James FitzSimmons |
 | Properties Supervisor | Jessica Zivny |
 | Stage Manager | Katherine Wallace |
@@ -649,9 +657,7 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Artistic Advisor, Manhattan Theatre Club | Ruben Santiago Hudson |
-| Dialect Coach | Deborah Hecht |
 | Produced in Association with | Vineyard Theatre |
-| Production Photographer | Jeremy Daniel |
 | Video Design | Lucy Mackinnon |
 
 ## Box Office

@@ -184,6 +184,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Malashkin"
+      performer: "Edwin Philips"
+      person_id: "28561"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -204,6 +211,10 @@ people:
       role: "Staging"
       name: "George Abbott"
       person_id: "38274"
+    - department: "direction"
+      role: "Director"
+      name: "George Abbott"
+      person_id: "38274"
     - department: "design"
       role: "scenic designer"
       name: "Boris Aronson"
@@ -212,11 +223,21 @@ people:
       role: "Scenic Design"
       name: "Boris Aronson"
       person_id: "12475"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Boris Aronson"
+      person_id: "12475"
   producers:
     - role: "Producer"
       name: "George Abbott"
       person_id: "38274"
-  crew: []
+  crew:
+    - role: "Stage Manager"
+      name: "George Smith"
+      person_id: "39414"
+    - role: "Assistant Stage Manager"
+      name: "Virginia Dunning"
+      person_id: "107856"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -259,7 +280,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -324,6 +344,7 @@ No pre-Broadway engagement recorded.
 | Karp Morozov | Howard Freeman |
 | Kira Argounova | Helen Craig |
 | Leo Kovalensky | John Emery |
+| Malashkin | Edwin Philips |
 | Malashkin | Edwin Phillips |
 | Neighbor | Ludmilla Toretzka |
 | Older Examiner | J Ascher Smith |
@@ -355,6 +376,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | George Abbott |
 | Staging | George Abbott |
 | director (staging) | George Abbott |
 
@@ -363,6 +385,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Boris Aronson |
+| Scenic Designer | Boris Aronson |
 | scenic designer | Boris Aronson |
 
 ## Producing and Management
@@ -373,7 +396,10 @@ No music credits recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | Virginia Dunning |
+| Stage Manager | George Smith |
 
 ## Orchestra
 
@@ -412,7 +438,6 @@ Andrei commits suicide, and afterwards Kira admits to Leo that she was Andrei's 
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
@@ -424,3 +449,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Unconquered (1940 play)](https://en.wikipedia.org/wiki/The_Unconquered_%281940_play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-unconquered-13231): opening-night credits, orchestra and understudies.

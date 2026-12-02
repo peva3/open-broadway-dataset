@@ -152,9 +152,17 @@ people:
       name: "Matthew Barber"
       person_id: "76659"
     - department: "writing"
+      role: "Dramaturg"
+      name: "Eric Amburg"
+      person_id: "pbp-ericamburg"
+    - department: "writing"
       role: "Writer"
       name: "Matthew Barber"
       person_id: "76659"
+    - department: "writing"
+      role: "Assistant Director/Dramaturg"
+      name: "Eric Amburg"
+      person_id: "pbp-ericamburg"
     - department: "direction"
       role: "assistant director"
       name: "Max Williams"
@@ -175,10 +183,6 @@ people:
       role: "Assistant Director"
       name: "Max Williams"
       person_id: "77441"
-    - department: "direction"
-      role: "Assistant Director/Dramaturg"
-      name: "Eric Amburg"
-      person_id: "pbp-ericamburg"
     - department: "design"
       role: "associate costume designer"
       name: "Alejo Vietti"
@@ -367,6 +371,9 @@ people:
     - role: "casting"
       name: "Inc. Bernard Telsey Casting"
       person_id: "9698"
+    - role: "dialect coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
     - role: "press representative"
       name: "Irene Gandy"
       person_id: "48451"
@@ -403,6 +410,9 @@ people:
     - role: "Casting"
       name: "Bernard Telsey"
       person_id: "9697"
+    - role: "Dialect Coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
     - role: "General Manager"
       name: "Laura Heller"
       person_id: "64926"
@@ -419,6 +429,9 @@ people:
       name: "Michael Dressel"
       person_id: "pbp-michaeldressel"
     - role: "Marketing"
+      name: "The Nancy Richards Group"
+      person_id: "pbp-thenancyrichardsgroup"
+    - role: "Promotions"
       name: "The Nancy Richards Group"
       person_id: "pbp-thenancyrichardsgroup"
     - role: "Advertising"
@@ -898,7 +911,6 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Director | Eric Amburg, Max Williams |
-| Assistant Director/Dramaturg | Eric Amburg |
 | Director | Michael Wilson |
 | assistant director | Max Williams |
 | director | Michael Wilson |
@@ -951,16 +963,19 @@ No music credits recorded.
 | Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Casting | Bernard Telsey, Bernard Telsey Casting, Inc. |
 | Company Manager | A Scott Falk, Michael Lonergan |
+| Dialect Coach | Deborah Hecht |
 | General Manager | Laura Heller |
 | General Press Representative | Irene Gandy |
 | Marketing | The Nancy Richards Group |
 | Press Representative | Irene Gandy, Michael Dressel, Michelle Patrick |
 | Production Manager | Colleen Houlehen, John Kontogiannis, Peter Fulbright, Tech Production Services, Inc. |
 | Production Stage Manager | Katherine Lee Boyer |
+| Promotions | The Nancy Richards Group |
 | Stage Manager | Matthew Aaron Stern |
 | advertising | Inc. Serino Coyne |
 | casting | Inc. Bernard Telsey Casting |
 | company manager | Michael Lonergan |
+| dialect coach | Deborah Hecht |
 | general manager | Laura Heller |
 | marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press representative | Irene Gandy |
@@ -977,12 +992,8 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Based on the novel | Elizabeth von Arnim |
-| Dialect Coach | Deborah Hecht |
-| Dramaturg | Eric Amburg |
 | Original Music | John Gromada |
 | Photographer | Carol Rosegg |
-| Promotions | The Nancy Richards Group |
-| dialect coach | Deborah Hecht |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

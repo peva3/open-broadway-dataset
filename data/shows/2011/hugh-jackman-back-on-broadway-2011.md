@@ -328,6 +328,9 @@ people:
       name: "The Shubert Organization"
       person_id: "103908"
   crew:
+    - role: "Synthesizer Programmer"
+      name: "Jim Abbott"
+      person_id: "55429"
     - role: "Production Stage Manager"
       name: "Kim Vernace"
       person_id: "63829"
@@ -374,6 +377,10 @@ people:
     - instrument: "Piano/Synth"
       performer: "Jim Laev"
       person_id: "55503"
+      chair: null
+    - instrument: "Concert Master"
+      performer: "Martin Agee"
+      person_id: "75206"
       chair: null
     - instrument: "Bass"
       performer: "Paul Nowinski"
@@ -714,6 +721,7 @@ No guest appearances recorded.
 | Press Representative | Adrian Bryan Brown, Jackie Green, Kelly Guiod |
 | Production Stage Manager | Kim Vernace |
 | Stage Manager | Charles Underhill |
+| Synthesizer Programmer | Jim Abbott |
 
 ## Orchestra
 
@@ -721,6 +729,7 @@ No guest appearances recorded.
 | --- | --- |
 | Bass | Paul Nowinski |
 | Cello | Peter Prosser, Vivian Israel |
+| Concert Master | Martin Agee |
 | Drums | Brian Brake |
 | Guitars | JJ McGeehan |
 | Piano Vocal Score Preparation | Tim Brown |
@@ -737,13 +746,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Concert Master | Martin Agee |
 | General Management | Bespoke Theatricals |
 | Music Copying | Kaye Houston Music |
 | Musical Direction | Patrick Vaccariello |
 | Photographer | Joan Marcus |
 | Scenic Consultant | John Lee Beatty |
-| Synthesizer Programmer | Jim Abbott |
 | Technical Supervision | Hudson Theatrical Associates, Neil A Mazzella |
 
 ## Box Office

@@ -713,12 +713,24 @@ people:
       name: "Jule Styne"
       person_id: "60836"
   crew:
+    - role: "assistant to mr. martin"
+      name: "Buster Davis"
+      person_id: "13598"
+    - role: "assistant to mr. white"
+      name: "Elinor Robbins"
+      person_id: "29358"
     - role: "stage manager"
       name: "Freddie Nay"
       person_id: "36758"
+    - role: "production assistant"
+      name: "George Gilbert"
+      person_id: "38784"
     - role: "press assistant"
       name: "Harriette Gelb"
       person_id: "43628"
+    - role: "technical supervisor"
+      name: "Jack Landau"
+      person_id: "50402"
     - role: "press representative"
       name: "John L Toohey"
       person_id: "57932"
@@ -731,15 +743,36 @@ people:
     - role: "production stage manager"
       name: "Neil Hartley"
       person_id: "84128"
+    - role: "music contractor"
+      name: "Phil Palmer"
+      person_id: "89609"
+    - role: "production supervisor"
+      name: "\"i\" Robert Alton"
+      person_id: "93689"
     - role: "general manager"
       name: "Rose Goldstein"
       person_id: "96117"
+    - role: "assistant to mr. alton"
+      name: "Svetlana McLee"
+      person_id: "102432"
+    - role: "Music Contractor"
+      name: "Philip Palmer"
+      person_id: "89810"
+    - role: "Production Supervisor"
+      name: "Robert Alton"
+      person_id: "93688"
+    - role: "Production Assistant"
+      name: "George Gilbert"
+      person_id: "38784"
     - role: "Production Stage Manager"
       name: "Neil C Hartley"
       person_id: "84107"
     - role: "Stage Manager"
       name: "Fred Nay"
       person_id: "36568"
+    - role: "Technical Supervisor"
+      name: "Jack Landau"
+      person_id: "50402"
     - role: "General Manager"
       name: "Rose Goldstein"
       person_id: "96117"
@@ -1070,17 +1103,28 @@ No guest appearances recorded.
 | Advertising | Lawrence Weiner |
 | Company Manager | Michael Goldreyer |
 | General Manager | Rose Goldstein |
+| Music Contractor | Philip Palmer |
 | Press Assistant | Harriette Gelb |
 | Press Representative | Arthur Cantor, John L Toohey |
+| Production Assistant | George Gilbert |
 | Production Stage Manager | Neil C Hartley, Neil Hartley |
+| Production Supervisor | Robert Alton |
 | Stage Manager | Fred Nay, Freddie Nay |
+| Technical Supervisor | Jack Landau |
 | advertising | Lawrence Weiner |
+| assistant to mr. alton | Svetlana McLee |
+| assistant to mr. martin | Buster Davis |
+| assistant to mr. white | Elinor Robbins |
 | company manager | Michael Goldreyer |
 | general manager | Rose Goldstein |
+| music contractor | Phil Palmer |
 | press assistant | Harriette Gelb |
 | press representative | John L Toohey |
+| production assistant | George Gilbert |
 | production stage manager | Neil Hartley |
+| production supervisor | "i" Robert Alton |
 | stage manager | Freddie Nay |
+| technical supervisor | Jack Landau |
 
 ## Orchestra
 
@@ -1098,19 +1142,8 @@ No orchestra credits recorded.
 | Lighting Supervisor | James Orr |
 | Lyrics | Bob Hilliard |
 | Music | Jule Styne |
-| Music Contractor | Philip Palmer |
 | Produced In Association with | Anthony B Farrell |
-| Production Assistant | George Gilbert |
-| Production Supervisor | Robert Alton |
-| Technical Supervisor | Jack Landau |
-| assistant to mr. alton | Svetlana McLee |
-| assistant to mr. martin | Buster Davis |
-| assistant to mr. white | Elinor Robbins |
 | lighting supervisor | James Orr |
-| music contractor | Phil Palmer |
-| production assistant | George Gilbert |
-| production supervisor | "i" Robert Alton |
-| technical supervisor | Jack Landau |
 | theatre owner / operator | Anthony Brady Farrell |
 
 ## Box Office

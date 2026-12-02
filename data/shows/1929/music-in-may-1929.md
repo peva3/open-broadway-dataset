@@ -720,7 +720,11 @@ people:
       name: "Messrs. Shubert (Lee and J. J.)"
       person_id: "ibdbp-messrsshubertleeandjj"
   crew: []
-  orchestra: []
+  orchestra:
+    - instrument: "Musician"
+      performer: "Marie Dayne"
+      person_id: "73411"
+      chair: null
   replacements: []
   guest_appearances: []
 box_office:
@@ -762,7 +766,6 @@ flags:
 gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -947,7 +950,9 @@ No stage crew credits recorded.
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Musician | Marie Dayne |
 
 ## Other Credits
 
@@ -971,7 +976,6 @@ No orchestra credits recorded.
 | Lisa | Edith Scott |
 | Loibner | Francis Lyman |
 | Music | Emile Berte, Maurice Rubens |
-| Musician | Marie Dayne |
 | Officer | Charles Chesney, Francis Lyman, Frazer McMahon, James Norris, Peter Petraitis |
 | Popkin | Charles Lawrence |
 | Prince Stephan | Bartlett Simmons |
@@ -1000,7 +1004,6 @@ No plot summary recorded.
 
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
 - No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.

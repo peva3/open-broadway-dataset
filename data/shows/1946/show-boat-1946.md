@@ -1362,21 +1362,39 @@ people:
       name: "Jerome Kern"
       person_id: "54814"
   crew:
+    - role: "assistant to lucinda ballard"
+      name: "Anna Hill Johnstone"
+      person_id: "5570"
+    - role: "assistant to helen tamiris"
+      name: "Daniel Nagrin"
+      person_id: "21019"
     - role: "advertising"
       name: "Lawrence Weiner"
       person_id: "65400"
+    - role: "assistant to oscar hammerstein"
+      name: "Leighton K Brill"
+      person_id: "65821"
     - role: "press representative"
       name: "Mary Ward"
       person_id: "76325"
     - role: "general press representative"
       name: "Michel Mok"
       person_id: "79358"
+    - role: "dance captain"
+      name: "Paula Kaye"
+      person_id: "88141"
     - role: "general manager"
       name: "Robert Milford"
       person_id: "94544"
+    - role: "assistant to howard bay"
+      name: "Steven Tichacek"
+      person_id: "101721"
     - role: "stage manager"
       name: "William Hammerstein"
       person_id: "110796"
+    - role: "assistant to hassard short"
+      name: "William Strahlman"
+      person_id: "111546"
     - role: "assistant stage manager"
       name: "William Torpey"
       person_id: "111612"
@@ -1389,6 +1407,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Paul Shiers"
       person_id: "87982"
+    - role: "Dance Captain"
+      name: "Paula Kaye"
+      person_id: "88141"
     - role: "General Manager"
       name: "Robert Milford"
       person_id: "94544"
@@ -1809,12 +1830,19 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Lawrence Weiner |
 | Assistant Stage Manager | Paul Shiers, William Torpey |
+| Dance Captain | Paula Kaye |
 | General Manager | Robert Milford |
 | General Press Representative | Michel Mok |
 | Press Representative | Mary Ward |
 | Stage Manager | William Hammerstein |
 | advertising | Lawrence Weiner |
 | assistant stage manager | William Torpey |
+| assistant to hassard short | William Strahlman |
+| assistant to helen tamiris | Daniel Nagrin |
+| assistant to howard bay | Steven Tichacek |
+| assistant to lucinda ballard | Anna Hill Johnstone |
+| assistant to oscar hammerstein | Leighton K Brill |
+| dance captain | Paula Kaye |
 | general manager | Robert Milford |
 | general press representative | Michel Mok |
 | press representative | Mary Ward |
@@ -1830,7 +1858,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Based on the Novel | Edna Ferber |
 | Book | Oscar Hammerstein II |
-| Dance Captain | Paula Kaye |
 | Direction of Book | Oscar Hammerstein II |
 | Lyrics | Oscar Hammerstein II |
 | Lyrics for "Bill" | P G Wodehouse |
@@ -1838,13 +1865,7 @@ No orchestra credits recorded.
 | Music and Lyrics for "After the Ball" | Charles K. Harris |
 | Music and Lyrics for "Goodbye, My Lady Love" | Joseph E Howard |
 | Orchestra Manager | Morris Stonzek |
-| assistant to hassard short | William Strahlman |
-| assistant to helen tamiris | Daniel Nagrin |
-| assistant to howard bay | Steven Tichacek |
-| assistant to lucinda ballard | Anna Hill Johnstone |
-| assistant to oscar hammerstein | Leighton K Brill |
 | book revisions | Oscar Hammerstein II |
-| dance captain | Paula Kaye |
 | orchestra manager | Morris Stonzek |
 | theatre owner / operator | Florenz Ziegfeld Jr. |
 

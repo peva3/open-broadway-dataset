@@ -663,6 +663,9 @@ people:
       name: "George Gilbert"
       person_id: "38784"
   crew:
+    - role: "assistant to robert mackintosh"
+      name: "Florence Klotz"
+      person_id: "34110"
     - role: "production stage manager"
       name: "John Barry Ryan"
       person_id: "56855"
@@ -678,6 +681,9 @@ people:
     - role: "assistant stage manager"
       name: "Michael Wettach"
       person_id: "79287"
+    - role: "music contractor"
+      name: "Phil Palmer"
+      person_id: "89609"
     - role: "Production Stage Manager"
       name: "John Barry Ryan"
       person_id: "56855"
@@ -1003,7 +1009,9 @@ No guest appearances recorded.
 | Production Stage Manager | John Barry Ryan |
 | Stage Manager | Bernard Gersten, Michael Wettach |
 | assistant stage manager | Michael Wettach |
+| assistant to robert mackintosh | Florence Klotz |
 | business manager | Michael Goldreyer |
+| music contractor | Phil Palmer |
 | press representative | John L Toohey |
 | production stage manager | John Barry Ryan |
 | stage manager | Leon Gersten |
@@ -1023,8 +1031,6 @@ No orchestra credits recorded.
 | Musical and Vocal Supervision | Oscar Kosarin |
 | Produced in Association with | Lester Osterman Jr. |
 | Production Conception | Jule Styne |
-| assistant to robert mackintosh | Florence Klotz |
-| music contractor | Phil Palmer |
 
 ## Box Office
 

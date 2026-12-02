@@ -240,6 +240,10 @@ people:
       role: "Composer"
       name: "Barrington Pheloung"
       person_id: "pbp-barringtonpheloung"
+    - department: "music"
+      role: "Music Arrangements"
+      name: "Barrington Pheloung"
+      person_id: "pbp-barringtonpheloung"
     - department: "writing"
       role: "source material (based on screenplay)"
       name: "Calder Willingham"
@@ -390,21 +394,42 @@ people:
     - role: "press representative"
       name: "Barlow Hartman Public Relations"
       person_id: "8447"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "stage manager"
       name: "Karen Moore"
       person_id: "61815"
+    - role: "vocal coach"
+      name: "Kate Wilson"
+      person_id: "62142"
+    - role: "technical supervisor"
+      name: "O'Donovan  Bradford"
+      person_id: "85592"
+    - role: "production supervisor"
+      name: "Peter Lawrence"
+      person_id: "89290"
     - role: "advertising"
       name: "Inc. Serino Coyne"
       person_id: "99323"
     - role: "company manager"
       name: "Susan Sampliner"
       person_id: "102179"
+    - role: "Production Supervisor"
+      name: "Peter Lawrence"
+      person_id: "89290"
     - role: "Stage Manager"
       name: "Karen Moore"
       person_id: "61815"
     - role: "Assistant Company Manager"
       name: "Amy Merlino"
       person_id: "4406"
+    - role: "Vocal Coach"
+      name: "Kate Wilson"
+      person_id: "62142"
+    - role: "Technical Supervisor"
+      name: "O'Donovan &amp; Bradford"
+      person_id: "pbp-odonovanampbradford"
     - role: "Casting"
       name: "Stuart Howard"
       person_id: "101838"
@@ -435,6 +460,9 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "General Manager"
       name: "EGS"
       person_id: "ibdbp-egs"
@@ -862,6 +890,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Composer | Barrington Pheloung |
+| Music Arrangements | Barrington Pheloung |
 
 ## Direction and Choreography
 
@@ -923,12 +952,20 @@ No guest appearances recorded.
 | Press Assistant | Joe Perrotta |
 | Press Associate | Bill Coyle |
 | Press Representative | Barlow Hartman Public Relations, Bill Coyle, John Barlow, Michael Hartman |
+| Production Photographer | Joan Marcus |
+| Production Supervisor | Peter Lawrence |
 | Stage Manager | Karen Moore |
+| Technical Supervisor | O'Donovan &amp; Bradford |
+| Vocal Coach | Kate Wilson |
 | advertising | Inc. Serino Coyne |
 | casting | Amy Schecter |
 | company manager | Susan Sampliner |
 | press representative | Barlow Hartman Public Relations |
+| production photographer | Joan Marcus |
+| production supervisor | Peter Lawrence |
 | stage manager | Karen Moore |
+| technical supervisor | O'Donovan  Bradford |
+| vocal coach | Kate Wilson |
 
 ## Orchestra
 
@@ -943,16 +980,7 @@ No orchestra credits recorded.
 | Featured Songs | Paul Simon |
 | General Management | 321 Theatrical Management |
 | Movement Consultant | Karma Camp |
-| Music Arrangements | Barrington Pheloung |
-| Production Photographer | Joan Marcus |
-| Production Supervisor | Peter Lawrence |
-| Technical Supervisor | O'Donovan &amp; Bradford |
-| Vocal Coach | Kate Wilson |
-| production photographer | Joan Marcus |
-| production supervisor | Peter Lawrence |
-| technical supervisor | O'Donovan  Bradford |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| vocal coach | Kate Wilson |
 
 ## Box Office
 

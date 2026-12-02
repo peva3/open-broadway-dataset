@@ -719,6 +719,9 @@ people:
     - role: "casting"
       name: "Amy Schecter"
       person_id: "4431"
+    - role: "technical supervisor"
+      name: "Arthur Siccardi"
+      person_id: "7303"
     - role: "general manager"
       name: "Charlotte W Wilcox"
       person_id: "17391"
@@ -731,15 +734,24 @@ people:
     - role: "assistant stage manager"
       name: "Gwendolyn M Gilliam"
       person_id: "42443"
+    - role: "musical coordinator"
+      name: "John Monaco"
+      person_id: "58182"
     - role: "production stage manager"
       name: "Martin Gold"
       person_id: "75259"
+    - role: "dance captain"
+      name: "Newton Cole"
+      person_id: "84499"
     - role: "advertising"
       name: "Inc. Serino Coyne"
       person_id: "99323"
     - role: "general press representative"
       name: "Shirley+Herz+Associates"
       person_id: "99919"
+    - role: "Musical Coordinator"
+      name: "John Monaco"
+      person_id: "58182"
     - role: "Production Stage Manager"
       name: "Martin Gold"
       person_id: "75259"
@@ -749,12 +761,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Gwendolyn M Gilliam"
       person_id: "42443"
+    - role: "Technical Supervisor"
+      name: "Arthur P Siccardi"
+      person_id: "7224"
     - role: "Casting"
       name: "Stuart Howard"
       person_id: "101838"
     - role: "Casting"
       name: "Amy Schecter"
       person_id: "4431"
+    - role: "Dance Captain"
+      name: "Newton Cole"
+      person_id: "84499"
     - role: "General Manager"
       name: "Charlotte W Wilcox"
       person_id: "17391"
@@ -1332,18 +1350,24 @@ No guest appearances recorded.
 | Assistant Stage Manager | Gwendolyn M Gilliam |
 | Casting | Amy Schecter, Stuart Howard |
 | Company Manager | Constance Weinstein |
+| Dance Captain | Newton Cole |
 | General Manager | Charlotte W Wilcox, Charlotte Wilcox, Connie Weinstein, Constance Weinstein |
 | General Press Representative | Miller Wright, Shirley+Herz+Associates |
+| Musical Coordinator | John Monaco |
 | Production Stage Manager | Martin Gold |
 | Stage Manager | David John O'Brien, David O'Brien |
+| Technical Supervisor | Arthur P Siccardi |
 | advertising | Inc. Serino Coyne |
 | assistant stage manager | Gwendolyn M Gilliam |
 | casting | Amy Schecter |
 | company manager | Constance Weinstein |
+| dance captain | Newton Cole |
 | general manager | Charlotte W Wilcox |
 | general press representative | Shirley+Herz+Associates |
+| musical coordinator | John Monaco |
 | production stage manager | Martin Gold |
 | stage manager | David John O'Brien |
+| technical supervisor | Arthur Siccardi |
 
 ## Orchestra
 
@@ -1367,17 +1391,11 @@ No guest appearances recorded.
 | Based on stories by | Sholom Aleichem |
 | Book | Joseph Stein |
 | Costumes Based on Original Designs by | Patricia Zipprodt |
-| Dance Captain | Newton Cole |
 | Direction Reproduced | Ruth Mitchell |
 | Lyrics | Sheldon Harnick |
 | Music | Jerry Bock |
-| Musical Coordinator | John Monaco |
 | Produced in Association with | A. Deshe, C. Itoh &amp; Co. Ltd, Tokyo Broadcasting System Intl., Inc. |
 | Sholom Aleichem's stories used by special permission of | Arnold Perl |
-| Technical Supervisor | Arthur P Siccardi |
-| dance captain | Newton Cole |
-| musical coordinator | John Monaco |
-| technical supervisor | Arthur Siccardi |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

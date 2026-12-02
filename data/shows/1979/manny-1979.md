@@ -223,12 +223,18 @@ people:
     - role: "production stage manager"
       name: "Gary Stein"
       person_id: "37772"
+    - role: "production associate"
+      name: "Joseph Peck"
+      person_id: "59911"
     - role: "general press representative"
       name: "Max Eisen"
       person_id: "77319"
     - role: "assistant stage manager"
       name: "Paul Guskin"
       person_id: "87657"
+    - role: "Production Associate"
+      name: "Joseph Peck"
+      person_id: "59911"
     - role: "Production Stage Manager"
       name: "Gary Stein"
       person_id: "37772"
@@ -399,11 +405,13 @@ No music credits recorded.
 | Assistant Stage Manager | Paul Guskin |
 | General Manager | Theatreworks |
 | General Press Representative | Max Eisen |
+| Production Associate | Joseph Peck |
 | Production Stage Manager | Gary Stein |
 | advertising | Ash  LeDonne |
 | assistant stage manager | Paul Guskin |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Max Eisen |
+| production associate | Joseph Peck |
 | production stage manager | Gary Stein |
 
 ## Orchestra
@@ -417,8 +425,6 @@ No orchestra credits recorded.
 | Art Consultant | John Panos |
 | Art Direction | Sam Harte |
 | Multi-Media | John Annunziato, Nunzi Productions, Inc |
-| Production Associate | Joseph Peck |
-| production associate | Joseph Peck |
 
 ## Box Office
 

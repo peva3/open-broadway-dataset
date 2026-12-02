@@ -80,6 +80,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Conceiver"
+      name: "Tina Satter"
+      person_id: "pbp-tinasatter"
     - department: "direction"
       role: "Director"
       name: "Tina Satter"
@@ -264,6 +268,9 @@ people:
     - role: "Marketing"
       name: "The Pekoe Group"
       person_id: "103860"
+    - role: "Production Photographer"
+      name: "Chad Batka"
+      person_id: "pbp-chadbatka"
     - role: "Company Manager"
       name: "Spencer Smith"
       person_id: "pbp-spencersmith"
@@ -469,6 +476,7 @@ No music credits recorded.
 | General Press Representative | Print Shop PR |
 | Marketing | The Pekoe Group |
 | Press Representative | Claire Wojciechowski, Liz Lombardi, Nicole Capatasto |
+| Production Photographer | Chad Batka |
 | Production Stage Manager | Lisa Iacucci |
 
 ## Orchestra
@@ -479,11 +487,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Conceiver | Tina Satter |
 | General Management | 321 Theatrical Management |
 | Original Music | Sanae Yamada |
 | Production Management | Aurora Productions |
-| Production Photographer | Chad Batka |
 | Puppetry Design | Amanda Villalobos |
 
 ## Box Office

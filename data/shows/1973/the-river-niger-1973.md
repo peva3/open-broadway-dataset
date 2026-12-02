@@ -265,6 +265,9 @@ people:
       name: "The Negro Ensemble Company (Douglas Turner Ward, Robert Hooks and Gerald S. Krone, Founders)"
       person_id: "ibdbp-thenegroensemblecompanydouglasturnerwardroberthooksandgerald"
   crew:
+    - role: "costume supervisor"
+      name: "Edward Burbridge"
+      person_id: "27734"
     - role: "production stage manager"
       name: "Garland Lee Thompson"
       person_id: "37613"
@@ -526,6 +529,7 @@ No guest appearances recorded.
 | Press Associate | Clarence Allsopp |
 | Press Representative | Charles E. House, Chuck Artesona, Clarence Alsopp, Howard Atlee |
 | Production Stage Manager | Garland Lee Thompson |
+| costume supervisor | Edward Burbridge |
 | press representative | Howard Atlee |
 | production stage manager | Garland Lee Thompson |
 
@@ -540,7 +544,6 @@ No orchestra credits recorded.
 | Costume Supervision | Edward Burbridge |
 | Johnny Williams | Douglas Turner Ward |
 | Scenery Supervision | Edward Burbridge |
-| costume supervisor | Edward Burbridge |
 
 ## Box Office
 

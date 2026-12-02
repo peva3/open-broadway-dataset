@@ -219,9 +219,27 @@ people:
     - role: "press representative"
       name: "Gerald Goode"
       person_id: "39879"
+    - role: "technical supervisor"
+      name: "Jehudah Rubinstein"
+      person_id: "54379"
+    - role: "music contractor"
+      name: "Maurice Nitke"
+      person_id: "77205"
+    - role: "Music Contractor"
+      name: "Maurice Nitke"
+      person_id: "77205"
     - role: "Production Manager"
       name: "Robert Woods"
       person_id: "95014"
+    - role: "Technical Supervisor"
+      name: "Jehudah Rubinstein"
+      person_id: "54379"
+    - role: "American Production Supervisor"
+      name: "Martin Ritt"
+      person_id: "89529"
+    - role: "American Technical Supervisor"
+      name: "Samuel Leve"
+      person_id: "98375"
     - role: "Casting"
       name: "Alan Schneider"
       person_id: "1926"
@@ -390,13 +408,19 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| American Production Supervisor | Martin Ritt |
+| American Technical Supervisor | Samuel Leve |
 | Casting | Alan Schneider |
 | Company Manager | Chandos Sweet |
 | Jewish Press | William Mercur |
+| Music Contractor | Maurice Nitke |
 | Press Representative | Gerald Goode, William Fields |
 | Production Manager | Robert Woods |
+| Technical Supervisor | Jehudah Rubinstein |
 | company manager | Chandos Sweet |
+| music contractor | Maurice Nitke |
 | press representative | Gerald Goode |
+| technical supervisor | Jehudah Rubinstein |
 
 ## Orchestra
 
@@ -406,14 +430,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| American Production Supervisor | Martin Ritt |
-| American Technical Supervisor | Samuel Leve |
 | Music | Shlomo Rosovsky |
-| Music Contractor | Maurice Nitke |
-| Technical Supervisor | Jehudah Rubinstein |
 | Translation | I. Lamdan |
-| music contractor | Maurice Nitke |
-| technical supervisor | Jehudah Rubinstein |
 
 ## Box Office
 

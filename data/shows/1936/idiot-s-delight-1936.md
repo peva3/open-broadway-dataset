@@ -298,6 +298,9 @@ people:
       name: "The Theatre Guild"
       person_id: "pbp-thetheatreguild"
   crew:
+    - role: "production supervisor"
+      name: "Alfred Lunt"
+      person_id: "3008"
     - role: "stage manager"
       name: "George Greenberg"
       person_id: "38809"
@@ -307,6 +310,12 @@ people:
     - role: "assistant stage manager"
       name: "Tomasso Tittoni"
       person_id: "105694"
+    - role: "Production Supervisor"
+      name: "Alfred Lunt"
+      person_id: "3008"
+    - role: "Production Supervisor"
+      name: "Lynn Fontanne"
+      person_id: "70432"
     - role: "Stage Manager"
       name: "George Greenberg"
       person_id: "38809"
@@ -319,7 +328,23 @@ people:
     - role: "Company Manager"
       name: "Lawrence Farrell"
       person_id: "65290"
-  orchestra: []
+  orchestra:
+    - instrument: "musician"
+      performer: "Max Rich"
+      person_id: "77389"
+      chair: null
+    - instrument: "Musician"
+      performer: "Joseph Knopf"
+      person_id: "pbp-josephknopf"
+      chair: null
+    - instrument: "Musician"
+      performer: "Gerald Kunz"
+      person_id: "pbp-geraldkunz"
+      chair: null
+    - instrument: "Musician"
+      performer: "Max Rich"
+      person_id: "77389"
+      chair: null
   replacements:
     - role: "Replacement Performer"
       name: "Georgio Monteverdi"
@@ -398,7 +423,6 @@ flags:
 gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -533,23 +557,24 @@ No music credits recorded.
 | --- | --- |
 | Assistant Stage Manager | LeRoi Operti, Tomasso Tittoni |
 | Company Manager | Lawrence Farrell |
+| Production Supervisor | Alfred Lunt, Lynn Fontanne |
 | Stage Manager | George Greenberg |
 | assistant stage manager | Tomasso Tittoni |
 | company manager | Lawrence Farrell |
+| production supervisor | Alfred Lunt |
 | stage manager | George Greenberg |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Musician | Gerald Kunz, Joseph Knopf, Max Rich |
+| musician | Max Rich |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
-| Musician | Gerald Kunz, Joseph Knopf, Max Rich |
-| Production Supervisor | Alfred Lunt, Lynn Fontanne |
-| musician | Max Rich |
-| production supervisor | Alfred Lunt |
 | theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner | The Shubert Organization |
 
@@ -580,7 +605,6 @@ The play takes place in the Hotel Monte Gabriel in the Italian Alps during 24 ho
 
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.

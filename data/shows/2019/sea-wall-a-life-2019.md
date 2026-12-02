@@ -325,6 +325,9 @@ people:
     - role: "Advertising"
       name: "AKA"
       person_id: "pbp-aka"
+    - role: "Production Photographer"
+      name: "Richard Hubert Smith"
+      person_id: "pbp-richardhubertsmith"
     - role: "General Manager"
       name: "Foresight Theatrical"
       person_id: "34423"
@@ -674,6 +677,7 @@ No music credits recorded.
 | General Press Representative | DKC/O&amp;M |
 | Press Representative | Aaron Meier, Alana Karpoff, Briana Sanchez, DKC/O&M, Rick Miramontez |
 | Production Manager | Aurora Productions |
+| Production Photographer | Richard Hubert Smith |
 | Production Stage Manager | Peter Lawrence |
 | Stage Manager | Kate Croasdale |
 
@@ -688,7 +692,6 @@ No orchestra credits recorded.
 | General Management | Aaron Lustbader, Foresight Theatrical |
 | Original Music | Stuart Earl |
 | Production Management | Aurora Productions |
-| Production Photographer | Richard Hubert Smith |
 | original music | Stuart Earl |
 
 ## Box Office

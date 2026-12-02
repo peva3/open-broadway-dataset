@@ -1140,18 +1140,45 @@ people:
     - role: "casting"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "technical supervisor"
+      name: "Aurora Productions"
+      person_id: "7773"
     - role: "press representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
+    - role: "synthesizer programmer"
+      name: "Bruce Samuels"
+      person_id: "13243"
+    - role: "dialect coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
     - role: "production stage manager"
       name: "Jane Grey"
       person_id: "52593"
+    - role: "musical coordinator"
+      name: "John Miller"
+      person_id: "58164"
     - role: "marketing consultant"
       name: "Margery Singer"
       person_id: "72795"
     - role: "assistant company manager"
       name: "Matthew Shepherd"
       person_id: "76772"
+    - role: "assistant to mr. gallo"
+      name: "Maura Sheridan"
+      person_id: "77053"
+    - role: "assistant to mr. laing"
+      name: "Michael Zecker"
+      person_id: "79311"
+    - role: "moving light programmer"
+      name: "Paul J Sonnleitner"
+      person_id: "87715"
+    - role: "dance captain"
+      name: "Peter Kapetan"
+      person_id: "89261"
+    - role: "music preparation"
+      name: "Peter R Miller"
+      person_id: "89390"
     - role: "substitute stage manager"
       name: "R Wade Jackson"
       person_id: "90763"
@@ -1173,6 +1200,36 @@ people:
     - role: "press associate"
       name: "Susanne Tighe"
       person_id: "102256"
+    - role: "Musical Coordinator"
+      name: "John Miller"
+      person_id: "58164"
+    - role: "Synthesizer Programmer"
+      name: "Bruce Samuels"
+      person_id: "13243"
+    - role: "Music Preparation Supervisor"
+      name: "Miller Music Services"
+      person_id: "79963"
+    - role: "Assistant to Mr. Laing"
+      name: "Beth Levine"
+      person_id: "pbp-bethlevine"
+    - role: "Assistant to Mr. Laing"
+      name: "Alan Smith"
+      person_id: "1935"
+    - role: "Assistant to Mr. Laing"
+      name: "Michael Zecker"
+      person_id: "79311"
+    - role: "Assistant to Mr. Gallo"
+      name: "Maura Sheridan"
+      person_id: "77053"
+    - role: "Moving Light Programmer"
+      name: "Paul J Sonnleitner"
+      person_id: "87715"
+    - role: "Production Supervisor"
+      name: "Gene O'Donovan"
+      person_id: "38003"
+    - role: "Production Supervisor"
+      name: "Aurora Productions"
+      person_id: "7773"
     - role: "Production Stage Manager"
       name: "Susan Green"
       person_id: "102097"
@@ -1191,6 +1248,12 @@ people:
     - role: "Casting"
       name: "Barry Moss"
       person_id: "8577"
+    - role: "Dance Captain"
+      name: "Mindy Cooper"
+      person_id: "80227"
+    - role: "Dialect Coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
     - role: "General Manager"
       name: "Dodger Management Group"
       person_id: "23691"
@@ -1245,6 +1308,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Amy Marsico"
       person_id: "4401"
+    - role: "Dance Captain"
+      name: "Peter Kapetan"
+      person_id: "89261"
     - role: "Assistant Company Manager"
       name: "Matt Olin"
       person_id: "pbp-mattolin"
@@ -1274,6 +1340,10 @@ people:
     - instrument: "bass"
       performer: "Gregg August"
       person_id: "41928"
+      chair: null
+    - instrument: "concert master"
+      performer: "Joel Pitchon"
+      person_id: "56600"
       chair: null
     - instrument: "woodwinds"
       performer: "Les Scott"
@@ -2708,30 +2778,48 @@ No guest appearances recorded.
 | Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Company Manager | Matt Olin, Matthew Shepard |
 | Assistant Stage Manager | Amy Marsico, Heather Cousens, Leigh Catlett, Richard Rauscher |
+| Assistant to Mr. Gallo | Maura Sheridan |
+| Assistant to Mr. Laing | Alan Smith, Beth Levine, Michael Zecker |
 | Associate General Manager | Robert C Strickstein |
 | Casting | Barry Moss, Hughes / Moss Casting, Julie Hughes |
 | Company Manager | Steven H David |
+| Dance Captain | Mindy Cooper, Peter Kapetan |
+| Dialect Coach | Deborah Hecht |
 | General Manager | Dodger Management Group, Dodger Management Group (Sally Campbell Morse, Robert C. Strickstein) |
 | General Press Representative | Aperture Public Relations |
 | Marketing Consultant | Margery Singer |
+| Moving Light Programmer | Paul J Sonnleitner |
+| Music Preparation Supervisor | Miller Music Services |
+| Musical Coordinator | John Miller |
 | Press Associate | Amy Jacobs, Susanne Tighe |
 | Press Representative | Adrian Bryan Brown, Amy Jacobs, Boneau  Bryan Brown, Susanne Tighe |
 | Production Stage Manager | Jane Grey-Jones, Susan Green |
+| Production Supervisor | Aurora Productions, Gene O'Donovan |
 | Stage Manager | J P Elins, Richard Hester, Rick Steiger |
 | Substitute Stage Manager | Lynda J. Fox, R Wade Jackson, Tracy Crum |
+| Synthesizer Programmer | Bruce Samuels |
 | advertising | Inc. Serino Coyne |
 | assistant company manager | Matthew Shepherd |
 | assistant stage manager | Richard Rauscher |
+| assistant to mr. gallo | Maura Sheridan |
+| assistant to mr. laing | Michael Zecker |
 | associate general manager | Robert C Strickstein |
 | casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Steven H David |
+| dance captain | Peter Kapetan |
+| dialect coach | Deborah Hecht |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | marketing consultant | Margery Singer |
+| moving light programmer | Paul J Sonnleitner |
+| music preparation | Peter R Miller |
+| musical coordinator | John Miller |
 | press associate | Susanne Tighe |
 | press representative | Boneau  Bryan Brown |
 | production stage manager | Jane Grey |
 | stage manager | Rick Steiger |
 | substitute stage manager | R Wade Jackson |
+| synthesizer programmer | Bruce Samuels |
+| technical supervisor | Aurora Productions |
 
 ## Orchestra
 
@@ -2753,6 +2841,7 @@ No guest appearances recorded.
 | Woodwinds | Barry Nudelman, David Kossoff, John Campo, John J Moses, Les Scott, Melanie Bradford, Steven Kenyon |
 | bass | Gregg August |
 | cello | Sarah J Seiver |
+| concert master | Joel Pitchon |
 | french horn | Theresa MacDonnell |
 | percussion | Dave Ratajczak |
 | trombone | Timothy Sessions |
@@ -2766,33 +2855,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Action Movement Coordinator | Rick Sordelet |
-| Assistant to Mr. Gallo | Maura Sheridan |
-| Assistant to Mr. Laing | Alan Smith, Beth Levine, Michael Zecker |
 | Dance Assistant | Scott Fowler |
-| Dance Captain | Mindy Cooper, Peter Kapetan |
-| Dialect Coach | Deborah Hecht |
 | Lyrics | Maury Yeston |
-| Moving Light Programmer | Paul J Sonnleitner |
 | Music | Maury Yeston |
-| Music Preparation Supervisor | Miller Music Services |
-| Musical Coordinator | John Miller |
 | On-Stage Trio | David Rossmer, Drew McVety, Matthew R. Jones |
 | Photographer | Joan Marcus |
-| Production Supervisor | Aurora Productions, Gene O'Donovan |
 | Rehearsal Pianist | Matthew Sklar, Nicholas Archer |
 | Story and Book | Peter Stone |
-| Synthesizer Programmer | Bruce Samuels |
-| assistant to mr. gallo | Maura Sheridan |
-| assistant to mr. laing | Michael Zecker |
-| concert master | Joel Pitchon |
-| dance captain | Peter Kapetan |
-| dialect coach | Deborah Hecht |
-| moving light programmer | Paul J Sonnleitner |
-| music preparation | Peter R Miller |
-| musical coordinator | John Miller |
 | on-stage trio | David Rossmer |
-| synthesizer programmer | Bruce Samuels |
-| technical supervisor | Aurora Productions |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

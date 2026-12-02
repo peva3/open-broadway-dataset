@@ -394,6 +394,10 @@ people:
       name: "Heiss"
       person_id: "pbp-heiss"
     - department: "music"
+      role: "Music Arrangements"
+      name: "David Heiss"
+      person_id: "21834"
+    - department: "music"
       role: "Incidental music by"
       name: "J S Bach"
       person_id: "49746"
@@ -501,9 +505,15 @@ people:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "sound consultant"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "press representative"
       name: "Becky Flora"
       person_id: "8977"
+    - role: "production supervisor"
+      name: "Brent Peek"
+      person_id: "12761"
     - role: "press associate"
       name: "David LeShay"
       person_id: "21971"
@@ -522,6 +532,12 @@ people:
     - role: "production stage manager"
       name: "William Dodds"
       person_id: "110504"
+    - role: "Sound Consultant"
+      name: "Erskine-Shapiro Theatre Technology, Inc."
+      person_id: "pbp-erskineshapirotheatretechnologyinc"
+    - role: "Production Supervisor"
+      name: "Brent Peek"
+      person_id: "12761"
     - role: "Production Stage Manager"
       name: "Pat DeRousie"
       person_id: "86784"
@@ -1069,6 +1085,7 @@ No guest appearances recorded.
 | --- | --- |
 | Incidental Music | Camille Saint Saëns, Gabriel Fauré, Heiss, Johann Sebastian Bach, Sammartini, Sir Edward Elgar |
 | Incidental music by | Camille Saint Saëns, J S Bach, Sammartini |
+| Music Arrangements | David Heiss |
 | composer (incidental music) | Camille Saint Saëns |
 | music arranger | David Heiss |
 
@@ -1118,6 +1135,8 @@ No guest appearances recorded.
 | Press Associate | David LeShay |
 | Press Representative | Becky Flora |
 | Production Stage Manager | Pat DeRousie, William Dodds |
+| Production Supervisor | Brent Peek |
+| Sound Consultant | Erskine-Shapiro Theatre Technology, Inc. |
 | Stage Manager | William Chance |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting consultant | Johnson Liff Associates |
@@ -1126,6 +1145,8 @@ No guest appearances recorded.
 | press associate | David LeShay |
 | press representative | Becky Flora |
 | production stage manager | William Dodds |
+| production supervisor | Brent Peek |
+| sound consultant | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | stage manager | William Chance |
 
 ## Orchestra
@@ -1137,14 +1158,9 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Graphics | Gilbert Lesser |
-| Music Arrangements | David Heiss |
 | Originally Produced In London | Foco Novo Productions |
 | Originally Produced In New York By ANTA | St. Peter's Church |
 | Originally produced in London | The Hampstead Theatre |
-| Production Supervisor | Brent Peek |
-| Sound Consultant | Erskine-Shapiro Theatre Technology, Inc. |
-| production supervisor | Brent Peek |
-| sound consultant | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

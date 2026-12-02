@@ -249,6 +249,18 @@ people:
       role: "Lighting Design"
       name: "Jean Rosenthal"
       person_id: "53730"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Harry Horner"
+      person_id: "99427"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Beverly Woodner"
+      person_id: "10978"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jean Rosenthal"
+      person_id: "53730"
   producers:
     - role: "producer"
       name: "William R Katzell"
@@ -287,6 +299,12 @@ people:
     - role: "Publicity Assistant"
       name: "Harvey B Sabinson"
       person_id: "44551"
+    - role: "Publicity"
+      name: "Theodore Goldsmith"
+      person_id: "104138"
+    - role: "Publicity Assistant"
+      name: "Harvey Sabinson"
+      person_id: "ibdbp-harveysabinson"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -486,8 +504,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Beverly Woodner |
+| Costume Designer | Beverly Woodner |
 | Lighting Design | Jean Rosenthal |
+| Lighting Designer | Jean Rosenthal |
 | Scenic Design | Harry Horner |
+| Scenic Designer | Harry Horner |
 | costume designer | Beverly Woodner |
 | lighting designer | Jean Rosenthal |
 | scenic designer | Harry Horner |
@@ -506,8 +527,8 @@ No music credits recorded.
 | Assistant Stage Manager | Hal Resner |
 | Company Manager | Michael Goldreyer |
 | Production Stage Manager | Ben Ross Berenberg |
-| Publicity | Samuel J Friedman, Ted Goldsmith |
-| Publicity Assistant | Harvey B Sabinson |
+| Publicity | Samuel J Friedman, Ted Goldsmith, Theodore Goldsmith |
+| Publicity Assistant | Harvey B Sabinson, Harvey Sabinson |
 | assistant stage manager | Hal Resner |
 | company manager | Michael Goldreyer |
 | production stage manager | Ben Ross Berenberg |
@@ -571,5 +592,6 @@ Flags: `no-understudies`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/joy-to-the-world-1989): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

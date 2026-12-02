@@ -361,9 +361,15 @@ people:
     - role: "press representative"
       name: "Ben Washer"
       person_id: "9332"
+    - role: "production supervisor"
+      name: "John Boyt"
+      person_id: "56949"
     - role: "stage manager"
       name: "Meshack Mosia"
       person_id: "78332"
+    - role: "Production Supervisor"
+      name: "John Boyt"
+      person_id: "56949"
     - role: "Stage Manager"
       name: "Ben Janney"
       person_id: "9220"
@@ -544,8 +550,10 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Press Representative | Ben Washer |
+| Production Supervisor | John Boyt |
 | Stage Manager | Ben Janney, Meshack Mosia |
 | press representative | Ben Washer |
+| production supervisor | John Boyt |
 | stage manager | Meshack Mosia |
 
 ## Orchestra
@@ -557,9 +565,7 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Additional Chants | Fela Sowande, Gideon Nxumalo, J.P. Mohapeloa, John Knox Bokwe |
-| Production Supervisor | John Boyt |
 | Traditional Chant Arrangements | Gideon Nxumalo |
-| production supervisor | John Boyt |
 
 ## Box Office
 

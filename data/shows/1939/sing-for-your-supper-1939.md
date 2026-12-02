@@ -860,10 +860,42 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Composer"
+      name: "Lee Wainer"
+      person_id: "65759"
+    - department: "music"
+      role: "Composer"
+      name: "Ned Lehac"
+      person_id: "ibdbp-nedlehac"
+    - department: "music"
+      role: "Lyricist"
+      name: "Robert Sour"
+      person_id: "pbp-robertsour"
     - department: "writing"
       role: "bookwriter"
       name: "John La Touche"
       person_id: "57937"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Harold Hecht"
+      person_id: "43309"
+    - department: "writing"
+      role: "Book Writer"
+      name: "David Lesan"
+      person_id: "21985"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Turner Bullock"
+      person_id: "106318"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Charlotte Kent"
+      person_id: "17325"
+    - department: "writing"
+      role: "Book Writer"
+      name: "John Latouche"
+      person_id: "57953"
     - department: "direction"
       role: "choreographer"
       name: "Anna Sokolow"
@@ -910,6 +942,18 @@ people:
       person_id: "76110"
     - department: "design"
       role: "Lighting Design"
+      name: "Feder"
+      person_id: "pbp-feder"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Herbert Andrews"
+      person_id: "46516"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Mary Merrill"
+      person_id: "76110"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Feder"
       person_id: "pbp-feder"
   producers:
@@ -1148,7 +1192,10 @@ No guest appearances recorded.
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Composer | Lee Wainer, Ned Lehac |
+| Lyricist | Robert Sour |
 
 ## Direction and Choreography
 
@@ -1164,8 +1211,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Mary Merrill |
+| Costume Designer | Mary Merrill |
 | Lighting Design | Feder |
+| Lighting Designer | Feder |
 | Scenic Design | Herbert Andrews |
+| Scenic Designer | Herbert Andrews |
 | costume designer | Mary Merrill |
 | scenic designer | Herbert Andrews |
 
@@ -1226,3 +1276,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Sing for Your Supper (musical)](https://en.wikipedia.org/wiki/Sing_for_Your_Supper_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/sing-for-your-supper-12464): opening-night credits, orchestra and understudies.

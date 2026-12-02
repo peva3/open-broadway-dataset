@@ -672,15 +672,27 @@ people:
       name: "Dome Productions (Steve Herman, Jon Cutler)"
       person_id: "ibdbp-domeproductionsstevehermanjoncutler"
   crew:
+    - role: "production coordinator"
+      name: "Arthur Anagnostou"
+      person_id: "6820"
     - role: "casting"
       name: "Barry Moss"
       person_id: "8577"
     - role: "stage manager"
       name: "Jim Woolley"
       person_id: "55595"
+    - role: "music contractor"
+      name: "John Monaco"
+      person_id: "58182"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
     - role: "company manager"
       name: "Martin Cohen"
       person_id: "75233"
+    - role: "dance captain"
+      name: "Missy Whitchurch"
+      person_id: "81157"
     - role: "advertising"
       name: "Norman Weiner"
       person_id: "85517"
@@ -696,6 +708,12 @@ people:
     - role: "general press representative"
       name: "Seymour Krawitz"
       person_id: "99379"
+    - role: "Music Contractor"
+      name: "John Monaco"
+      person_id: "58182"
+    - role: "Production Coordinator"
+      name: "Arthur Anagnostou"
+      person_id: "6820"
     - role: "Production Stage Manager"
       name: "Peter Lawrence"
       person_id: "89290"
@@ -714,6 +732,9 @@ people:
     - role: "Casting"
       name: "Barry Moss"
       person_id: "8577"
+    - role: "Dance Captain"
+      name: "Missy Whitchurch"
+      person_id: "81157"
     - role: "Company Manager"
       name: "Martin Cohen"
       person_id: "75233"
@@ -990,16 +1011,23 @@ No guest appearances recorded.
 | Assistant Stage Manager | Edward Isser, Sarah Whitham, Sarah Whitman |
 | Casting | Barry Moss, Julie Hughes |
 | Company Manager | Martin Cohen |
+| Dance Captain | Missy Whitchurch |
 | General Press Representative | Seymour Krawitz |
+| Music Contractor | John Monaco |
 | Press Representative | Patricia Krawitz, Warren Knowlton |
+| Production Coordinator | Arthur Anagnostou |
 | Production Stage Manager | Peter Lawrence |
 | Stage Manager | Jim Woolley |
 | advertising | Norman Weiner |
 | assistant stage manager | Sarah Whitham |
 | casting | Barry Moss |
 | company manager | Martin Cohen |
+| dance captain | Missy Whitchurch |
 | general press representative | Seymour Krawitz |
+| music contractor | John Monaco |
 | press representative | Patricia Krawitz |
+| production coordinator | Arthur Anagnostou |
+| production photographer | Martha Swope |
 | production stage manager | Peter Lawrence |
 | stage manager | Jim Woolley |
 
@@ -1014,16 +1042,9 @@ No orchestra credits recorded.
 | Based on the book <i>David Copperfield</i> | Charles Dickens |
 | Book | Al Kasha, Joel Hirschhorn |
 | Dance Arrangements | Donald Johnston |
-| Dance Captain | Missy Whitchurch |
 | Lyrics | Al Kasha, Joel Hirschhorn |
 | Music | Al Kasha, Joel Hirschhorn |
-| Music Contractor | John Monaco |
 | Photographer | Martha Swope |
-| Production Coordinator | Arthur Anagnostou |
-| dance captain | Missy Whitchurch |
-| music contractor | John Monaco |
-| production coordinator | Arthur Anagnostou |
-| production photographer | Martha Swope |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

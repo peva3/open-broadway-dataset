@@ -434,12 +434,24 @@ people:
     - role: "press representative"
       name: "Mary Bryant"
       person_id: "75633"
+    - role: "dance captain"
+      name: "Mimi B Wallace"
+      person_id: "80165"
+    - role: "production supervisor"
+      name: "Mitch Miller"
+      person_id: "81172"
     - role: "company manager"
       name: "Robert H Wallner"
       person_id: "94194"
     - role: "general manager"
       name: "Inc. Theatre Now"
       person_id: "103987"
+    - role: "Captain"
+      name: "Paul Michael"
+      person_id: "87844"
+    - role: "Production Supervisor"
+      name: "Mitch Miller"
+      person_id: "81172"
     - role: "Production Stage Manager"
       name: "Bob D Bernard"
       person_id: "11969"
@@ -449,6 +461,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Christopher Adler"
       person_id: "18001"
+    - role: "Dance Captain"
+      name: "Mimi B Wallace"
+      person_id: "80165"
     - role: "General Manager"
       name: "Theatre Now, Inc."
       person_id: "pbp-theatrenowinc"
@@ -772,17 +787,22 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Ash  LeDonne |
 | Assistant Stage Manager | Christopher Adler |
+| Captain | Paul Michael |
 | Company Manager | Rob Wallner, Robert H Wallner |
+| Dance Captain | Mimi B Wallace |
 | General Manager | Theatre Now, Inc. |
 | Press Representative | Mary Bryant, Richard Kagey |
 | Production Stage Manager | Bob D Bernard |
+| Production Supervisor | Mitch Miller |
 | Stage Manager | Elise Warner |
 | advertising | Ash  LeDonne |
 | assistant stage manager | Christopher Adler |
 | company manager | Robert H Wallner |
+| dance captain | Mimi B Wallace |
 | general manager | Inc. Theatre Now |
 | press representative | Mary Bryant |
 | production stage manager | Bob D Bernard |
+| production supervisor | Mitch Miller |
 | stage manager | Elise Warner |
 
 ## Orchestra
@@ -804,11 +824,9 @@ No guest appearances recorded.
 | Antonio | Marc Jordan |
 | Based on "Twelfth Night" | William Shakespeare |
 | Book | George Abbott |
-| Captain | Paul Michael |
 | Cupid | Ann Crowley, Helena Andreyko |
 | Curio | David Brummel |
 | Dance Arrangements | William Cox |
-| Dance Captain | Mimi B Wallace |
 | Duke Orsino | David Holliday |
 | Feste | Daniel Ben Zali |
 | Lyrics | Will Holt |
@@ -821,14 +839,11 @@ No guest appearances recorded.
 | Olivia | Sherry Mathis |
 | Originally Premiered | Seattle Repertory Theatre |
 | Production Soundman | Jack Mann |
-| Production Supervisor | Mitch Miller |
 | Sebastian | Joel Higgins |
 | Sir Andrew Aguecheek | Joe Ponazecki |
 | Sir Toby Belch | David Sabin |
 | Valentine | William McClary |
 | William Shakespeare | Daniel Ben Zali |
-| dance captain | Mimi B Wallace |
-| production supervisor | Mitch Miller |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

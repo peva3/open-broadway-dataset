@@ -142,6 +142,9 @@ people:
       name: "Fitz Patton"
       person_id: "33792"
   producers:
+    - role: "presenter"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "associate producer"
       name: "Grant Niman"
       person_id: "41819"
@@ -170,12 +173,27 @@ people:
     - role: "production stage manager"
       name: "Jay Adler"
       person_id: "53230"
+    - role: "creative consultant"
+      name: "Jeffrey Sweet"
+      person_id: "54359"
     - role: "roundabout general manager"
       name: "Sydney Davolos"
       person_id: "102532"
+    - role: "Creative Consultant"
+      name: "Jeffrey Sweet"
+      person_id: "54359"
+    - role: "Creative Consultant"
+      name: "Jimmy Brogan"
+      person_id: "pbp-jimmybrogan"
+    - role: "Creative Consultant"
+      name: "Buzz Nutley"
+      person_id: "pbp-buzznutley"
     - role: "Production Stage Manager"
       name: "Jay Adler"
       person_id: "53230"
+    - role: "Acting Coach"
+      name: "Ivana Chubbuck"
+      person_id: "pbp-ivanachubbuck"
     - role: "General Manager"
       name: "Catharine Guiher"
       person_id: "15303"
@@ -429,12 +447,15 @@ No music credits recorded.
 | Creative Producer | David Hirschi |
 | Producer | Roundabout Theatre Company |
 | associate producer | Grant Niman |
+| presenter | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Acting Coach | Ivana Chubbuck |
 | Advertising | Eliran Murphy Group |
+| Creative Consultant | Buzz Nutley, Jeffrey Sweet, Jimmy Brogan |
 | General Manager | Catharine Guiher |
 | General Press Representative | Aperture Public Relations, Boneau  Bryan Brown |
 | Marketing Consultant | HHC Marketing, Hugh Hysell Communications |
@@ -442,6 +463,7 @@ No music credits recorded.
 | Press Representative | Adrian Bryan Brown, Dennis Crowley, Kara Greenberg, Matt Polk |
 | Production Stage Manager | Jay Adler |
 | Roundabout General Manager | Sydney Beers, Sydney Davolos |
+| creative consultant | Jeffrey Sweet |
 | general manager | Catharine Guiher |
 | general press representative | Boneau  Bryan Brown |
 | marketing consultant | Hugh Hysell Communications |
@@ -456,12 +478,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Acting Coach | Ivana Chubbuck |
-| Creative Consultant | Buzz Nutley, Jeffrey Sweet, Jimmy Brogan |
 | Production Consultant | BT McNicholl |
 | Scenic Consultant | Eric Renschler |
-| creative consultant | Jeffrey Sweet |
-| presenter | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production consultant | BT McNicholl |
 | scenic consultant | Eric Renschler |
 

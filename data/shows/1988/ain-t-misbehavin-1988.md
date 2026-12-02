@@ -185,6 +185,10 @@ people:
       name: "Luther Henderson"
       person_id: "70250"
     - department: "music"
+      role: "Music Arrangements"
+      name: "Luther Henderson"
+      person_id: "70250"
+    - department: "music"
       role: "Vocal Arrangements"
       name: "William Elliott"
       person_id: "110566"
@@ -204,6 +208,10 @@ people:
       role: "Associate Conductor"
       name: "Leonard Oxley"
       person_id: "66430"
+    - department: "writing"
+      role: "conceiver"
+      name: "Richard Maltby Jr."
+      person_id: "92949"
     - department: "direction"
       role: "choreographer"
       name: "Arthur Faria"
@@ -303,6 +311,9 @@ people:
       name: "Manhattan+Theatre+Club"
       person_id: "71863"
   crew:
+    - role: "production photographer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "general manager"
       name: "Berg  Birkenhead"
       person_id: "9534"
@@ -321,6 +332,15 @@ people:
     - role: "advertising"
       name: "Inc. Serino Coyne"
       person_id: "99323"
+    - role: "musical coordinator"
+      name: "\"Red\" Seymour Press"
+      person_id: "99366"
+    - role: "technical supervisor"
+      name: "Inc. Theatrical Services"
+      person_id: "104001"
+    - role: "Musical Coordinator"
+      name: "Seymour Red Press"
+      person_id: "99389"
     - role: "Production Stage Manager"
       name: "Scott Glenn"
       person_id: "98979"
@@ -330,6 +350,9 @@ people:
     - role: "Stage Manager"
       name: "Peter Lawrence"
       person_id: "89290"
+    - role: "Technical Supervisor"
+      name: "Theatrical Services, Inc."
+      person_id: "pbp-theatricalservicesinc"
     - role: "Casting"
       name: "Johnson Liff Associates"
       person_id: "58990"
@@ -625,6 +648,7 @@ No guest appearances recorded.
 | Associate Conductor | J Leonard Oxley, Leonard Oxley, William Foster McDaniel |
 | Conductor | Luther Henderson |
 | Conductor and Pianist | Luther Henderson |
+| Music Arrangements | Luther Henderson |
 | Music Supervisor | Luther Henderson |
 | Vocal Arrangements | Jeffrey Gutcheon, William Elliott |
 | Vocal arrangements by | Jeffrey Gutcheon, William Elliott |
@@ -681,15 +705,20 @@ No guest appearances recorded.
 | Casting | Johnson Liff  Zerman, Johnson Liff Associates |
 | General Manager | Berg  Birkenhead |
 | General Press Representative | Bill Evans &amp; Associates, Bill Evans +Associates |
+| Musical Coordinator | Seymour Red Press |
 | Press Representative | Jim Randolph, Sandra Manley, Sandy Manley |
 | Production Stage Manager | Scott Glenn |
 | Stage Manager | Linnea Sundsten, Peter Lawrence, Tracy Crum |
+| Technical Supervisor | Theatrical Services, Inc. |
 | advertising | Inc. Serino Coyne |
 | casting | Johnson Liff  Zerman |
 | general manager | Berg  Birkenhead |
 | general press representative | Bill Evans +Associates |
+| musical coordinator | "Red" Seymour Press |
+| production photographer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Scott Glenn |
 | stage manager | Linnea Sundsten |
+| technical supervisor | Inc. Theatrical Services |
 
 ## Orchestra
 
@@ -706,16 +735,9 @@ No orchestra credits recorded.
 | Featured Songs with Lyrics | Ada Benson, Andy Razaf, Billy Mayhew, Billy Rose, Charlie Johnson, Clarence Williams, Dorothy Fields, Ed Kirkeby, Everett Robbins, Frank Loesser, Fred E. Ahlert, Fred Fisher, George Marion Jr., J C Johnson, Joe Young, Lester A. Santly, Marty Grosz, Nat "King" Cole, Porter Grainger, Roy Turk, Ted Koehler |
 | Music | Thomas "Fats" Waller |
 | Music (with Waller) | Harry Brooks, Harry Link, Herman Autry |
-| Music Arrangements | Luther Henderson |
-| Musical Coordinator | Seymour Red Press |
 | Photographer | Martha Swope and Associates |
 | Pianist | Luther Henderson |
-| Technical Supervisor | Theatrical Services, Inc. |
 | Vocal and Musical Concepts | Jeffrey Gutcheon |
-| conceiver | Richard Maltby Jr. |
-| musical coordinator | "Red" Seymour Press |
-| production photographer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| technical supervisor | Inc. Theatrical Services |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

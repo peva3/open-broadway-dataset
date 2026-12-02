@@ -86,9 +86,17 @@ people:
       name: "Dennis Buck"
       person_id: "23008"
     - department: "music"
+      role: "music arrangements"
+      name: "Rene Wiegert"
+      person_id: "92169"
+    - department: "music"
       role: "Musical Director"
       name: "Dennis Buck"
       person_id: "23008"
+    - department: "music"
+      role: "Music Arrangements"
+      name: "Rene Wiegert"
+      person_id: "92169"
     - department: "direction"
       role: "director"
       name: "Roderick Cook"
@@ -182,6 +190,9 @@ people:
     - role: "casting"
       name: "Myers  Teschner"
       person_id: "83096"
+    - role: "production photographer"
+      name: "Peter Cunningham"
+      person_id: "89088"
     - role: "general manager"
       name: "Sylrich Management"
       person_id: "102590"
@@ -415,7 +426,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Music Arrangements | Rene Wiegert |
 | Musical Director | Dennis Buck |
+| music arrangements | Rene Wiegert |
 | musical director | Dennis Buck |
 
 ## Direction and Choreography
@@ -465,6 +478,7 @@ No guest appearances recorded.
 | casting | Myers  Teschner |
 | general manager | Sylrich Management |
 | general press representative | Jeffrey Richards Associates |
+| production photographer | Peter Cunningham |
 | production stage manager | Andrew Burgreen |
 | stage manager | Jim Woolley |
 
@@ -482,10 +496,7 @@ No guest appearances recorded.
 | Devised by | Roderick Cook |
 | Lyrics | Noel Coward |
 | Music | Noel Coward |
-| Music Arrangements | Rene Wiegert |
 | Photographer | Peter Cunningham |
-| music arrangements | Rene Wiegert |
-| production photographer | Peter Cunningham |
 | text | Noel Coward |
 | theatre owner / operator | Donald Tick |
 

@@ -482,9 +482,21 @@ people:
     - role: "general manager"
       name: "Florie Seery"
       person_id: "34349"
+    - role: "creative consultant"
+      name: "Jeffrey Seller"
+      person_id: "54348"
     - role: "casting"
       name: "Tara Rubin"
       person_id: "103088"
+    - role: "Music Copyist"
+      name: "John Blane"
+      person_id: "pbp-johnblane"
+    - role: "Creative Consultant"
+      name: "Jeffrey Seller"
+      person_id: "54348"
+    - role: "Dance Captain"
+      name: "Eric Santagata"
+      person_id: "31242"
     - role: "Production Stage Manager"
       name: "Gregory T. Livoti"
       person_id: "pbp-gregorytlivoti"
@@ -518,6 +530,9 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Production Photographer"
+      name: "Matthew Murphy"
+      person_id: "pbp-matthewmurphy"
     - role: "Press Representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
@@ -979,12 +994,17 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Serino Coyne |
 | Company Manager | Robert Carroll |
+| Creative Consultant | Jeffrey Seller |
+| Dance Captain | Eric Santagata |
 | General Manager | Florie Seery |
 | General Press Representative | Aperture Public Relations |
+| Music Copyist | John Blane |
 | Press Representative | Amy Kass, Boneau  Bryan Brown, Chris Boneau, Melissa Cohen, Michelle Farabaugh |
+| Production Photographer | Matthew Murphy |
 | Production Stage Manager | Gregory T. Livoti |
 | Stage Manager | David H Lurie, Libby Unsworth |
 | casting | Tara Rubin |
+| creative consultant | Jeffrey Seller |
 | general manager | Florie Seery |
 
 ## Orchestra
@@ -1013,20 +1033,15 @@ No guest appearances recorded.
 | --- | --- |
 | Arrangements | Jason Robert Brown |
 | Book | David Thompson |
-| Creative Consultant | Jeffrey Seller |
-| Dance Captain | Eric Santagata |
 | Featuring material by | Adolph Green, Alfred Uhry, Andrew Lloyd+Webber, Arthur Laurents, Betty Comden, Charles Hart, Charles Strouse, Cy Coleman, David Newman, Douglass Wallop, Fred Ebb, George Abbott, George Furth, Hugh Wheeler, James Goldman, Jason Robert Brown, Jerome Kern, Jerry Bock, Jerry Ross, Joe Masteroff, John Kander, Joseph Stein, Lee Adams, Leonard Bernstein, Mike Batt, Oscar Hammerstein II, Richard Adler, Richard Bissell, Richard Stilgoe, Robert Benton, Robert Russell, Sheldon Harnick, Stephen Sondheim, Terrence McNally, Tim Rice |
 | Music Coordinator | Michael Aarons, Michael Keller |
-| Music Copyist | John Blane |
 | Music Supervision | Jason Robert Brown |
 | New Songs | Jason Robert Brown |
 | Produced by special arrangement with | Gorgeous Entertainment |
 | Producing Fund Partner | James L Nederlander, John Gore Organization, Kumiko Yoshii, The Shubert Organization |
-| Production Photographer | Matthew Murphy |
 | Reed 1 | Dustyn Richardson |
 | Reed 2 | Neil Johnson |
 | Reed 3 | Alex Hamlin |
-| creative consultant | Jeffrey Seller |
 
 ## Box Office
 

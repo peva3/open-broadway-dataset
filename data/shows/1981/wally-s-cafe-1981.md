@@ -172,12 +172,18 @@ people:
     - role: "casting"
       name: "Amos Abrams"
       person_id: "4319"
+    - role: "production assistant"
+      name: "Charles Suisman"
+      person_id: "17022"
     - role: "production stage manager"
       name: "James Pentecost"
       person_id: "52023"
     - role: "advertising"
       name: "Jon Wilner"
       person_id: "59077"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
     - role: "press associate"
       name: "Sam Rudy"
       person_id: "98184"
@@ -363,6 +369,8 @@ No music credits recorded.
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press associate | Sam Rudy |
 | press representative | Shirley+Herz+Associates |
+| production assistant | Charles Suisman |
+| production photographer | Martha Swope |
 | production stage manager | James Pentecost |
 
 ## Orchestra
@@ -374,8 +382,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Photographer | Martha Swope |
-| production assistant | Charles Suisman |
-| production photographer | Martha Swope |
 | theatre owner / operator | The Messrs Nederlander |
 
 ## Box Office

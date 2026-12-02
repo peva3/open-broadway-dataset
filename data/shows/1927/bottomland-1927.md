@@ -234,8 +234,20 @@ people:
       role: "Musical Director"
       name: "Clarence Williams"
       person_id: "18665"
+    - department: "music"
+      role: "Composer"
+      name: "Clarence Williams"
+      person_id: "18665"
+    - department: "music"
+      role: "Lyricist"
+      name: "Clarence Williams"
+      person_id: "18665"
     - department: "writing"
       role: "bookwriter"
+      name: "Clarence Williams"
+      person_id: "18665"
+    - department: "writing"
+      role: "Book Writer"
       name: "Clarence Williams"
       person_id: "18665"
     - department: "direction"
@@ -269,6 +281,9 @@ people:
     - role: "Producer"
       name: "Clarence Williams"
       person_id: "18665"
+    - role: "Producer"
+      name: "Clarence Williams, Inc."
+      person_id: "ibdbp-clarencewilliamsinc"
   crew: []
   orchestra: []
   replacements: []
@@ -402,6 +417,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Clarence Williams |
+| Lyricist | Clarence Williams |
 | Musical Director | Clarence Williams |
 
 ## Direction and Choreography
@@ -423,7 +440,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Clarence Williams |
+| Producer | Clarence Williams, Clarence Williams, Inc. |
 | producer | Inc. Clarence Williams |
 
 ## Stage Crew
@@ -478,3 +495,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/bottomland-10336): opening-night credits, orchestra and understudies.

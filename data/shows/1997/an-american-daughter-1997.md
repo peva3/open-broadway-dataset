@@ -295,6 +295,10 @@ people:
   standbys: []
   creative:
     - department: "writing"
+      role: "lct dramaturg"
+      name: "Anne Cattaneo"
+      person_id: "5791"
+    - department: "writing"
       role: "playwright"
       name: "Wendy Wasserstein"
       person_id: "109717"
@@ -302,6 +306,10 @@ people:
       role: "Playwright"
       name: "Wendy Wasserstein"
       person_id: "109717"
+    - department: "writing"
+      role: "LCT Dramaturg"
+      name: "Anne Cattaneo"
+      person_id: "5791"
     - department: "writing"
       role: "Writer"
       name: "Wendy Wasserstein"
@@ -464,6 +472,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "Mary Fran Loftus"
       person_id: "75779"
+    - role: "Vocal Coach"
+      name: "Robert Williams"
+      person_id: "95003"
+    - role: "Dialect Coach"
+      name: "Robert Williams"
+      person_id: "95003"
     - role: "LCT General Manager"
       name: "Steven C Callahan"
       person_id: "101633"
@@ -827,11 +841,13 @@ No music credits recorded.
 | Advertising | Russek Advertising |
 | Assistant Stage Manager | Mary Fran Loftus |
 | Company Manager | Mala Yee, Mala Yee Mosher |
+| Dialect Coach | Robert Williams |
 | LCT General Manager | Steven C Callahan |
 | LCT General Press Agent | Philip Rinaldi |
 | LCT Production Manager | Jeff Hamlin |
 | Production Stage Manager | Roy Harris |
 | Stage Manager | Roy Harris |
+| Vocal Coach | Robert Williams |
 | advertising | Russek Advertising |
 | assistant stage manager | Mary Fran Loftus |
 | company manager | Mala Yee |
@@ -847,11 +863,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Dialect Coach | Robert Williams |
-| LCT Dramaturg | Anne Cattaneo |
 | Photographer | Joan Marcus |
-| Vocal Coach | Robert Williams |
-| lct dramaturg | Anne Cattaneo |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

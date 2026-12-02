@@ -160,6 +160,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Special Music Arrangements"
+      name: "Eugene Goosens"
+      person_id: "32361"
     - department: "writing"
       role: "Writer"
       name: "Dodie Smith"
@@ -352,7 +356,9 @@ No guest appearances recorded.
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Special Music Arrangements | Eugene Goosens |
 
 ## Direction and Choreography
 
@@ -393,9 +399,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Special Music Arrangements | Eugene Goosens |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -409,6 +409,10 @@ people:
       role: "Writer"
       name: "William Shakespeare"
       person_id: "111483"
+    - department: "writing"
+      role: "Dramaturgy"
+      name: "Barry Edelstein"
+      person_id: "8527"
     - department: "direction"
       role: "director"
       name: "Daniel Sullivan"
@@ -719,6 +723,9 @@ people:
     - role: "stage manager"
       name: "David Sugarman"
       person_id: "22327"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "casting"
       name: "Jordan Thaler"
       person_id: "59268"
@@ -743,6 +750,9 @@ people:
     - role: "Casting"
       name: "Heidi Griffiths"
       person_id: "pbp-heidigriffiths"
+    - role: "Dialect Coach"
+      name: "Kate Wilson"
+      person_id: "62142"
     - role: "Company Manager"
       name: "Kim Sellon"
       person_id: "63820"
@@ -1378,6 +1388,7 @@ No guest appearances recorded.
 | Assistant Stage Manager | Vanessa M. Coakley |
 | Casting | Heidi Griffiths, Heidi Griffiths, C.S.A., Jordan Thaler |
 | Company Manager | Kim Sellon |
+| Dialect Coach | Kate Wilson |
 | Press Representative | Candi Adams, Josh Ferri, Julie Danni |
 | Production Stage Manager | Stephen M Kaus |
 | Second Assistant Stage Manager | Sean M Thorne |
@@ -1388,6 +1399,7 @@ No guest appearances recorded.
 | casting | Jordan Thaler |
 | company manager | Kim Sellon |
 | press representative | Candi Adams |
+| production photographer | Joan Marcus |
 | production stage manager | Stephen M Kaus |
 | stage manager | David Sugarman |
 
@@ -1399,12 +1411,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Dialect Coach | Kate Wilson |
-| Dramaturgy | Barry Edelstein |
 | General Management | Joey Parnes, John Johnson, Sue Wagner |
 | Photographer | Joan Marcus |
 | music | Michael Torke |
-| production photographer | Joan Marcus |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

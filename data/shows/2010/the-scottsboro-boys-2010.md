@@ -299,6 +299,10 @@ people:
       name: "Larry Hochman"
       person_id: "64720"
     - department: "music"
+      role: "Music Arrangements"
+      name: "Glen Kelly"
+      person_id: "40925"
+    - department: "music"
       role: "Vocal Arrangements"
       name: "David Loud"
       person_id: "22008"
@@ -642,9 +646,21 @@ people:
     - role: "general press representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
+    - role: "production photographer"
+      name: "CSILance+Castellana"
+      person_id: "13954"
+    - role: "musical coordinator"
+      name: "John Monaco"
+      person_id: "58182"
+    - role: "dance captain"
+      name: "Josh Breckenridge"
+      person_id: "60290"
     - role: "production stage manager"
       name: "Joshua Halperin"
       person_id: "60355"
+    - role: "music copyist"
+      name: "Kaye Houston Music"
+      person_id: "62914"
     - role: "general manager"
       name: "Inc. Richards / Climan"
       person_id: "93288"
@@ -678,6 +694,9 @@ people:
     - role: "Casting"
       name: "Stephen Kopel"
       person_id: "101315"
+    - role: "Dance Captain"
+      name: "Josh Breckenridge"
+      person_id: "60290"
     - role: "General Manager"
       name: "RichardsCliman Inc"
       person_id: "93289"
@@ -708,6 +727,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Robin S Walker"
       person_id: "95176"
+    - role: "Fight Captain"
+      name: "Rodney Hicks"
+      person_id: "95312"
     - role: "Advertising"
       name: "SPOTCo, Inc."
       person_id: "ibdbp-spotcoinc"
@@ -1240,6 +1262,7 @@ No guest appearances recorded.
 | Composer | Fred Ebb, John Kander |
 | Conductor | Paul Masse |
 | Lyricist | Fred Ebb, John Kander |
+| Music Arrangements | Glen Kelly |
 | Music Direction & Vocal Arrangements | David Loud |
 | Music Director | David Loud |
 | Music orchestrated by | Larry Hochman |
@@ -1325,6 +1348,8 @@ No guest appearances recorded.
 | Associate Company Manager | Elizabeth M Talmadge |
 | Casting | Jim Carnahan, Jim Carnahan C.S.A., Stephen Kopel |
 | Company Manager | Kathy Lowe |
+| Dance Captain | Josh Breckenridge |
+| Fight Captain | Rodney Hicks |
 | General Manager | RichardsCliman Inc |
 | General Press Representative | Aperture Public Relations, Boneau  Bryan Brown |
 | Press Associate | Jim Byk, Michael Strassheim |
@@ -1336,10 +1361,14 @@ No guest appearances recorded.
 | advertising | Inc. Spotco |
 | assistant stage manager | Robin S Walker |
 | casting | Stephen Kopel |
+| dance captain | Josh Breckenridge |
 | general manager | Inc. Richards / Climan |
 | general manager richards / climan, inc. | Tamar Climan |
 | general press representative | Boneau  Bryan Brown |
+| music copyist | Kaye Houston Music |
+| musical coordinator | John Monaco |
 | production manager | Aurora Productions |
+| production photographer | CSILance+Castellana |
 | production stage manager | Joshua Halperin |
 | stage manager | Alex Lyu Volckhausen |
 
@@ -1373,23 +1402,16 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Book | David Thompson |
-| Dance Captain | Josh Breckenridge |
-| Fight Captain | Rodney Hicks |
 | Lyrics | Fred Ebb |
 | Music | John Kander |
-| Music Arrangements | Glen Kelly |
 | Music Coordinator | John Monaco |
 | Music Copying | Kaye Houston Music |
 | Orchestra Contractor | Charles Gordon |
 | Originally Produced in New York City in February 2010 | Vineyard Theatre |
 | Photographer | Paul Kolnik |
 | This production was further developed at | Guthrie Theater |
-| dance captain | Josh Breckenridge |
 | harmonium | Paul Masse |
-| music copyist | Kaye Houston Music |
-| musical coordinator | John Monaco |
 | orchestra contractor | Charles Gordon |
-| production photographer | CSILance+Castellana |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

@@ -539,9 +539,21 @@ people:
       name: "The National Yiddish Theatre – Folksbiene"
       person_id: "pbp-thenationalyiddishtheatrefolksbiene"
   crew:
+    - role: "Music Programmer"
+      name: "JJ McGeehan"
+      person_id: "49935"
+    - role: "Music Preparation"
+      name: "Howard Begun"
+      person_id: "pbp-howardbegun"
     - role: "Casting"
       name: "Jamibeth Margolis"
       person_id: "52333"
+    - role: "Dance Captain"
+      name: "Kate Wesler"
+      person_id: "pbp-katewesler"
+    - role: "Assistant Dance Captain"
+      name: "Dan Hoy"
+      person_id: "pbp-danhoy"
     - role: "Production Stage Manager"
       name: "Scott Taylor Rollison"
       person_id: "99072"
@@ -554,6 +566,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Kayla Uribe"
       person_id: "pbp-kaylauribe"
+    - role: "Fight Captain"
+      name: "Matthew Mucha"
+      person_id: "pbp-matthewmucha"
     - role: "General Manager"
       name: "Beverly Edwards"
       person_id: "10930"
@@ -587,6 +602,9 @@ people:
     - role: "Digital Marketing"
       name: "Situation Interactive"
       person_id: "100362"
+    - role: "Production Photographer"
+      name: "Julieta Cervantes"
+      person_id: "pbp-julietacervantes"
   orchestra:
     - instrument: "Keyboard"
       performer: "John O'Neill"
@@ -924,14 +942,20 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising & Marketing | AKA |
 | Assistant Company Manager | Weiyi Liang |
+| Assistant Dance Captain | Dan Hoy |
 | Assistant General Manager | Justin Black |
 | Assistant Stage Manager | Amanda M. Stuart, Kayla Uribe |
 | Casting | Jamibeth Margolis |
 | Company Manager | Mike McLinden |
+| Dance Captain | Kate Wesler |
 | Digital Marketing | Situation Interactive |
+| Fight Captain | Matthew Mucha |
 | General Manager | Beverly Edwards |
 | General Press Representative | DKC/O&amp;M |
+| Music Preparation | Howard Begun |
+| Music Programmer | JJ McGeehan |
 | Press Representative | Ellie Detweiler, Gerilyn Shur, Pete Sanders, Rick Miramontez |
+| Production Photographer | Julieta Cervantes |
 | Production Stage Manager | Scott Taylor Rollison |
 | Stage Manager | Christopher Kee Anaya-Gorman |
 
@@ -953,11 +977,8 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Arrangements | Barry Manilow |
-| Assistant Dance Captain | Dan Hoy |
 | Book | Bruce Sussman |
 | Co-Production Property Supervisor | Christopher M. Pantuso, Lauren Page Russell |
-| Dance Captain | Kate Wesler |
-| Fight Captain | Matthew Mucha |
 | Fight Consultant | Christian Kelly Sordelet, Rick Sordelet, Sordelet, Inc. |
 | General Management | RCI Theatricals |
 | HR-People and Culture | K+K Reset |
@@ -966,11 +987,8 @@ No guest appearances recorded.
 | Media Design | Adam Casini, Linda Batwin O'Donovan, batwin + robin productions |
 | Music | Barry Manilow |
 | Music Coordinator | Michael Aarons, M² Music |
-| Music Preparation | Howard Begun |
-| Music Programmer | JJ McGeehan |
 | Produced in Association with | Stiletto Entertainment, Wilfried Rimensberger |
 | Production Management | Juniper Street Productions |
-| Production Photographer | Julieta Cervantes |
 | Synthesizer Programming | Randy Cohen, Randy Cohen Keyboards |
 | Ticketing & Revenue Strategy | Tanna |
 

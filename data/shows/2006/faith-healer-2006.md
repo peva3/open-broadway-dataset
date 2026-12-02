@@ -239,6 +239,9 @@ people:
     - role: "casting (us)"
       name: "Jim Carnahan"
       person_id: "55454"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "advertising"
       name: "Inc. Spotco"
       person_id: "97728"
@@ -248,6 +251,9 @@ people:
     - role: "stage manager"
       name: "Sid King"
       person_id: "100029"
+    - role: "dialect coach (for ms. jones)"
+      name: "Stephen Gabis"
+      person_id: "101270"
     - role: "Production Stage Manager"
       name: "Jane Grey-Jones"
       person_id: "pbp-janegreyjones"
@@ -257,6 +263,9 @@ people:
     - role: "U.S. Casting"
       name: "Jim Carnahan"
       person_id: "55454"
+    - role: "Dialect Coach for Ms. Jones"
+      name: "Stephen Gabis"
+      person_id: "101270"
     - role: "Company Manager"
       name: "Shawn M Fertitta"
       person_id: "99590"
@@ -278,6 +287,9 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "General Manager"
       name: "Stuart Thompson Productions"
       person_id: "101875"
@@ -670,19 +682,23 @@ No music credits recorded.
 | --- | --- |
 | Advertising | SPOTCo, Inc., SpotCo |
 | Company Manager | Shawn M Fertitta |
+| Dialect Coach for Ms. Jones | Stephen Gabis |
 | General Manager | James Triner, Stuart Thompson Productions |
 | General Press Representative | Barlow Hartman |
 | Press Representative | Barlow Hartman Public Relations, Dennis Crowley, John Barlow, Michael Hartman, Ryan Ratelle |
 | Production Manager | Aurora Productions |
+| Production Photographer | Joan Marcus |
 | Production Stage Manager | Jane Grey, Jane Grey-Jones |
 | Stage Manager | Sid King |
 | U.S. Casting | Jim Carnahan |
 | advertising | Inc. Spotco |
 | casting (us) | Jim Carnahan |
 | company manager | Shawn M Fertitta |
+| dialect coach (for ms. jones) | Stephen Gabis |
 | general manager | James Triner |
 | press representative | Barlow Hartman Public Relations |
 | production manager | Aurora Productions |
+| production photographer | Joan Marcus |
 | stage manager | Sid King |
 
 ## Orchestra
@@ -693,15 +709,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Dialect Coach for Ms. Jones | Stephen Gabis |
 | General Management | James Triner, Stuart Thompson Productions |
 | Original Production | The Dublin Gate Theatre |
 | Production Management | Aurora Productions |
-| Production Photographer | Joan Marcus |
 | Ralph Fiennes and Ian McDiarmid appeared with the permission of | Actors' Equity Association |
-| dialect coach (for ms. jones) | Stephen Gabis |
 | general management associate | Caroline Prugh |
-| production photographer | Joan Marcus |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

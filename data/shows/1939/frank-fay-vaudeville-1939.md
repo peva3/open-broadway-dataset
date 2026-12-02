@@ -104,6 +104,18 @@ people:
       role: "Costume Design"
       name: "Billy Livingston"
       person_id: "11564"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Hjalmer Hermanson"
+      person_id: "47097"
+    - department: "design"
+      role: "Costume Designer"
+      name: "John Booth Jr."
+      person_id: "56931"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Billy Livingston"
+      person_id: "11564"
   producers:
     - role: "producer"
       name: "Frank Fay"
@@ -234,7 +246,9 @@ No direction and choreography credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Billy Livingston, John Booth Jr. |
+| Costume Designer | Billy Livingston, John Booth Jr. |
 | Scenic Design | Hjalmer Hermanson |
+| Scenic Designer | Hjalmer Hermanson |
 | costume designer | Billy Livingston |
 | scenic designer | Hjalmer Hermanson |
 
@@ -292,3 +306,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/frank-fay-vaudeville-479101): opening-night credits, orchestra and understudies.

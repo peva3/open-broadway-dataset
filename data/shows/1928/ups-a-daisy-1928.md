@@ -576,10 +576,34 @@ people:
       role: "Orchestration"
       name: "Frank Black"
       person_id: "35229"
+    - department: "music"
+      role: "Composer"
+      name: "Lewis E Gensler"
+      person_id: "67013"
+    - department: "music"
+      role: "Lyricist"
+      name: "Clifford Grey"
+      person_id: "19079"
+    - department: "music"
+      role: "Lyricist"
+      name: "Robert A Simon"
+      person_id: "93670"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Frank Black"
+      person_id: "35229"
     - department: "writing"
       role: "Source Material (from the play)"
       name: "Curt Kraatz"
       person_id: "pbp-curtkraatz"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Clifford Grey"
+      person_id: "19079"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Robert A Simon"
+      person_id: "93670"
     - department: "direction"
       role: "choreographer"
       name: "Earl Lindsay"
@@ -596,6 +620,10 @@ people:
       role: "Choreography"
       name: "Earl Lindsey"
       person_id: "26406"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Earl Lindsay"
+      person_id: "26405"
     - department: "design"
       role: "costume designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -610,6 +638,14 @@ people:
       person_id: "58811"
     - department: "design"
       role: "Costume Design"
+      name: "Kiviette"
+      person_id: "pbp-kiviette"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Wenger"
+      person_id: "58811"
+    - department: "design"
+      role: "Costume Designer"
       name: "Kiviette"
       person_id: "pbp-kiviette"
   producers:
@@ -628,6 +664,14 @@ people:
     - instrument: "Piano"
       performer: "Muriel Pollock"
       person_id: "82978"
+      chair: null
+    - instrument: "At the Pianos"
+      performer: "Muriel Pollock"
+      person_id: "82978"
+      chair: null
+    - instrument: "At the Pianos"
+      performer: "Constance Mering"
+      person_id: "pbp-constancemering"
       chair: null
   replacements: []
   guest_appearances: []
@@ -805,8 +849,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Lewis E Gensler |
+| Lyricist | Clifford Grey, Robert A Simon |
 | Musical Director | Gene Salzer |
 | Orchestration | Frank Black |
+| Orchestrator | Frank Black |
 | composer | Lewis E Gensler |
 | lyricist | Robert A Simon |
 | musical director | Gene Salzer |
@@ -816,6 +863,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Earl Lindsay |
 | Choreography | Earl Lindsey |
 | Director | Edgar MacGregor |
 | choreographer | Earl Lindsay |
@@ -826,7 +874,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Kiviette |
+| Costume Designer | Kiviette |
 | Scenic Design | John Wenger |
+| Scenic Designer | John Wenger |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | John Wenger |
 
@@ -845,6 +895,7 @@ No stage crew credits recorded.
 
 | Role | Person |
 | --- | --- |
+| At the Pianos | Constance Mering, Muriel Pollock |
 | Piano | Constance Mering, Muriel Pollock |
 
 ## Other Credits
@@ -887,3 +938,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/ups-a-daisy-10740): opening-night credits, orchestra and understudies.

@@ -963,12 +963,18 @@ people:
     - role: "production stage manager"
       name: "Frank Hartenstein"
       person_id: "35543"
+    - role: "dance captain"
+      name: "James Walski"
+      person_id: "52273"
     - role: "casting"
       name: "Johnson Liff Associates"
       person_id: "58990"
     - role: "stage manager"
       name: "Perry Cline"
       person_id: "88933"
+    - role: "technical supervisor"
+      name: "Peter Fulbright"
+      person_id: "89162"
     - role: "assistant stage manager"
       name: "Randall Whitescarver"
       person_id: "91308"
@@ -990,9 +996,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "Michael J Passaro"
       person_id: "78797"
+    - role: "Technical Supervisor"
+      name: "Peter Fulbright"
+      person_id: "89162"
     - role: "Casting"
       name: "Johnson Liff Associates"
       person_id: "58990"
+    - role: "Dance Captain"
+      name: "Denny Shearer"
+      person_id: "23098"
     - role: "General Manager"
       name: "Gatchell &amp; Neufeld, Ltd."
       person_id: "pbp-gatchellampneufeldltd"
@@ -1005,6 +1017,9 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
+    - role: "Dance Captain"
+      name: "James Walski"
+      person_id: "52273"
     - role: "General Manager"
       name: "Gatchell & Neufeld, Ltd."
       person_id: "ibdbp-gatchellneufeldltd"
@@ -2039,18 +2054,22 @@ No guest appearances recorded.
 | Assistant Stage Manager | Janet Friedman, Michael J Passaro, Randall Whitescarver |
 | Casting | Johnson Liff Associates |
 | Company Manager | Roger Alan Gindi, Roger Gindi |
+| Dance Captain | Denny Shearer, James Walski |
 | General Manager | Gatchell & Neufeld, Ltd., Gatchell &amp; Neufeld, Ltd. |
 | General Press Representative | Bill Evans, Bill Evans +Associates |
 | Production Stage Manager | Frank Hartenstein |
 | Stage Manager | Perry Cline |
+| Technical Supervisor | Peter Fulbright |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Randall Whitescarver |
 | casting | Johnson Liff Associates |
 | company manager | Roger Gindi |
+| dance captain | James Walski |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Bill Evans +Associates |
 | production stage manager | Frank Hartenstein |
 | stage manager | Perry Cline |
+| technical supervisor | Peter Fulbright |
 
 ## Orchestra
 
@@ -2062,15 +2081,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Dance Captain | Denny Shearer, James Walski |
 | Featuring songs with lyrics ("Engine of Love") | Peter Reeves |
 | Lyrics | Richard Stilgoe |
 | Music | Andrew Lloyd+Webber |
 | Originally produced in London | LW Entertainment |
 | Produced in association with | MCA Music Entertainment Group, Stage Promotions Ltd. &amp; Co., Weintraub Entertainment Group |
-| Technical Supervisor | Peter Fulbright |
-| dance captain | James Walski |
-| technical supervisor | Peter Fulbright |
 | theatre owner / operator | Gerald Oestreicher |
 
 ## Box Office

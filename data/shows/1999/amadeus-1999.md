@@ -462,6 +462,9 @@ people:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "technical supervisor"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "stage manager"
       name: "Allison Sommers"
       person_id: "3884"
@@ -492,6 +495,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Brian Rardin"
       person_id: "12934"
+    - role: "Technical Supervisor"
+      name: "Tech Production Services, Inc."
+      person_id: "pbp-techproductionservicesinc"
     - role: "UK Casting"
       name: "Gillian Diamond"
       person_id: "40555"
@@ -1015,6 +1021,7 @@ No music credits recorded.
 | Production Manager | Peter Fulbright |
 | Production Stage Manager | Susie Cordon |
 | Stage Manager | Allison Sommers |
+| Technical Supervisor | Tech Production Services, Inc. |
 | UK Casting | Gillian Diamond |
 | UK Marketing | A. K. A. Ltd. |
 | US Casting | Pat McCorkle |
@@ -1026,6 +1033,7 @@ No music credits recorded.
 | production manager | Peter Fulbright |
 | production stage manager | Susie Cordon |
 | stage manager | Allison Sommers |
+| technical supervisor | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Orchestra
 
@@ -1036,8 +1044,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Photographer | Joan Marcus |
-| Technical Supervisor | Tech Production Services, Inc. |
-| technical supervisor | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner / operator | Irving Berlin |
 
 ## Box Office

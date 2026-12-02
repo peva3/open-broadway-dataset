@@ -722,6 +722,10 @@ people:
       name: "Albert Marre"
       person_id: "2158"
     - department: "design"
+      role: "settings/lighting"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
       role: "costume designer"
       name: "Miles White"
       person_id: "79944"
@@ -783,9 +787,18 @@ people:
     - role: "advertising"
       name: "Brownstone Associates"
       person_id: "13110"
+    - role: "assistant to mr. white"
+      name: "Connie Ross"
+      person_id: "19469"
     - role: "press"
       name: "Dick Weaver"
       person_id: "23542"
+    - role: "production assistant"
+      name: "Eugene Secunda"
+      person_id: "32445"
+    - role: "assistant to mr. bay"
+      name: "Joe Weishar"
+      person_id: "56540"
     - role: "casting"
       name: "Louis Criss"
       person_id: "69028"
@@ -795,9 +808,21 @@ people:
     - role: "general manager"
       name: "Philip Adler"
       person_id: "89649"
+    - role: "production associate"
+      name: "Rose Kovner"
+      person_id: "96144"
     - role: "company manager"
       name: "SM Handelsman"
       person_id: "97709"
+    - role: "orchestra personnel manager"
+      name: "Sol Gusikoff"
+      person_id: "100468"
+    - role: "assistant to mr. saddler"
+      name: "Stuart Hodes"
+      person_id: "101836"
+    - role: "Orchestra Personnel Manager"
+      name: "Sol Gusikoff"
+      person_id: "100468"
     - role: "Production Stage Manager"
       name: "James S Gelb"
       person_id: "52116"
@@ -1266,6 +1291,7 @@ No guest appearances recorded.
 | Sound Designer | Jack Mann |
 | costume designer | Miles White |
 | hair designer | Samye Van |
+| settings/lighting | Howard Bay |
 
 ## Producing and Management
 
@@ -1284,13 +1310,20 @@ No guest appearances recorded.
 | Company Manager | SM Handelsman, Sam Handelsman |
 | General Manager | Philip Adler |
 | General Press Representative | Dick Weaver, Reuben Rabinovitch |
+| Orchestra Personnel Manager | Sol Gusikoff |
 | Production Stage Manager | James S Gelb |
 | Stage Manager | Burry Fredrik |
 | advertising | Brownstone Associates |
+| assistant to mr. bay | Joe Weishar |
+| assistant to mr. saddler | Stuart Hodes |
+| assistant to mr. white | Connie Ross |
 | casting | Louis Criss |
 | company manager | SM Handelsman |
 | general manager | Philip Adler |
+| orchestra personnel manager | Sol Gusikoff |
 | press | Dick Weaver |
+| production assistant | Eugene Secunda |
+| production associate | Rose Kovner |
 | stage manager | Marnel Sumner |
 
 ## Orchestra
@@ -1306,15 +1339,7 @@ No orchestra credits recorded.
 | Ethnic Dance Advisor | Juki Arkin |
 | Lyrics | Jerry Herman |
 | Music | Jerry Herman |
-| Orchestra Personnel Manager | Sol Gusikoff |
 | Supervisor Copyist | Lilette Hindin |
-| assistant to mr. bay | Joe Weishar |
-| assistant to mr. saddler | Stuart Hodes |
-| assistant to mr. white | Connie Ross |
-| orchestra personnel manager | Sol Gusikoff |
-| production assistant | Eugene Secunda |
-| production associate | Rose Kovner |
-| settings/lighting | Howard Bay |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

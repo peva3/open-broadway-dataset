@@ -291,6 +291,9 @@ people:
     - role: "stage manager"
       name: "Charles Roden"
       person_id: "16908"
+    - role: "production associate"
+      name: "EJ Oshins"
+      person_id: "26292"
     - role: "press representative"
       name: "Leo Stern"
       person_id: "66144"
@@ -303,6 +306,9 @@ people:
     - role: "company manager"
       name: "William Conn"
       person_id: "110412"
+    - role: "Production Associate"
+      name: "EJ Oshins"
+      person_id: "26292"
     - role: "Production Stage Manager"
       name: "Randall Brooks"
       person_id: "91286"
@@ -502,12 +508,14 @@ No guest appearances recorded.
 | Company Manager | William Conn |
 | General Press Representative | Merle Debuskey |
 | Press Representative | Leo Stern |
+| Production Associate | EJ Oshins |
 | Production Stage Manager | Randall Brooks |
 | Stage Manager | Charles Roden |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | William Conn |
 | general press representative | Merle Debuskey |
 | press representative | Leo Stern |
+| production associate | EJ Oshins |
 | production stage manager | Randall Brooks |
 | stage manager | Charles Roden |
 
@@ -521,8 +529,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Book Adaptor | Minos Volanakis |
 | Electronic environment | Tempi |
-| Production Associate | EJ Oshins |
-| production associate | EJ Oshins |
 
 ## Box Office
 

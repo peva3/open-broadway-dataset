@@ -642,6 +642,9 @@ people:
     - role: "press representative"
       name: "Bill Evans +Associates"
       person_id: "11121"
+    - role: "dance captain"
+      name: "Cynthia Onrubia"
+      person_id: "20226"
     - role: "company manager"
       name: "Dana Sherman"
       person_id: "20810"
@@ -654,6 +657,12 @@ people:
     - role: "general manager"
       name: "Leonard Soloway"
       person_id: "66452"
+    - role: "technical supervisor"
+      name: "Peter Feller Sr."
+      person_id: "89138"
+    - role: "production supervisor"
+      name: "Peter Lawrence"
+      person_id: "89290"
     - role: "associate company manager"
       name: "Sammy Ledbetter"
       person_id: "98281"
@@ -663,6 +672,12 @@ people:
     - role: "stage manager"
       name: "Thomas A Bartlett"
       person_id: "104319"
+    - role: "Musical Coordinator"
+      name: "Michael Keller"
+      person_id: "78841"
+    - role: "Production Supervisor"
+      name: "Peter Lawrence"
+      person_id: "89290"
     - role: "Stage Manager"
       name: "Thomas A Bartlett"
       person_id: "104319"
@@ -672,6 +687,9 @@ people:
     - role: "Casting"
       name: "Jay Binder"
       person_id: "53242"
+    - role: "Dance Captain"
+      name: "Cynthia Onrubia"
+      person_id: "20226"
     - role: "General Manager"
       name: "Leonard Soloway"
       person_id: "66452"
@@ -746,6 +764,10 @@ people:
     - instrument: "Drums"
       performer: "Michael Keller"
       person_id: "78841"
+      chair: null
+    - instrument: "Concert Master"
+      performer: "Ron Oakland"
+      person_id: "95665"
       chair: null
     - instrument: "Violin"
       performer: "Ron Oakland"
@@ -1400,17 +1422,23 @@ No guest appearances recorded.
 | Assistant Stage Manager | Greta Minsky |
 | Casting | Jay Binder |
 | Company Manager | Dana Sherman |
+| Dance Captain | Cynthia Onrubia |
 | General Manager | Leonard Soloway |
+| Musical Coordinator | Michael Keller |
 | Press Representative | Bill Evans, Bill Evans +Associates |
+| Production Supervisor | Peter Lawrence |
 | Stage Manager | Thomas A Bartlett |
 | advertising | Inc. Serino Coyne |
 | assistant stage manager | Greta Minsky |
 | associate company manager | Sammy Ledbetter |
 | casting | Jay Binder |
 | company manager | Dana Sherman |
+| dance captain | Cynthia Onrubia |
 | general manager | Leonard Soloway |
 | press representative | Bill Evans +Associates |
+| production supervisor | Peter Lawrence |
 | stage manager | Thomas A Bartlett |
+| technical supervisor | Peter Feller Sr. |
 
 ## Orchestra
 
@@ -1419,6 +1447,7 @@ No guest appearances recorded.
 | Bass | Bill Sloat, William Sloat |
 | Bass Trombone | George Flynn |
 | Cello | Alvin McCall, Ellen Westerman, Mark Shuman |
+| Concert Master | Ron Oakland |
 | Drums | Michael Keller |
 | French Horn | John Clark |
 | Harp | Lise Nadeau |
@@ -1448,18 +1477,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Book | Neil Simon |
-| Concert Master | Ron Oakland |
 | Conducted | Jack Everly |
 | Dance Arrangements | Mark Hummel |
-| Dance Captain | Cynthia Onrubia |
 | Lyrics | David Zippel |
 | Music | Marvin Hamlisch |
-| Musical Coordinator | Michael Keller |
-| Production Supervisor | Peter Lawrence |
 | Technical | Arthur P Siccardi, Pete Feller |
-| dance captain | Cynthia Onrubia |
-| production supervisor | Peter Lawrence |
-| technical supervisor | Peter Feller Sr. |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

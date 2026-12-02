@@ -382,6 +382,9 @@ people:
     - role: "casting (us)"
       name: "Jim Carnahan"
       person_id: "55454"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "casting (uk)"
       name: "Lisa Makin"
       person_id: "68023"
@@ -421,6 +424,9 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -723,6 +729,7 @@ No guest appearances recorded.
 | Company Manager | Adam J Miller |
 | Press Representative | Adrian Bryan Brown, Aperture Public Relations, Jim Byk, Matt Ross |
 | Production Manager | Aurora Productions |
+| Production Photographer | Joan Marcus |
 | Production Stage Manager | Arthur Gaffin |
 | Stage Manager | Jamie Greathouse |
 | U.K. Casting | Lisa Makin |
@@ -734,6 +741,7 @@ No guest appearances recorded.
 | general manager | "ii" David Turner |
 | press representative | Boneau  Bryan Brown |
 | production manager | Aurora Productions |
+| production photographer | Joan Marcus |
 | production stage manager | Arthur Gaffin |
 | stage manager | Jamie Greathouse |
 
@@ -747,11 +755,9 @@ No orchestra credits recorded.
 | --- | --- |
 | General Management | Stuart Thompson Productions |
 | New Version | Christopher Hampton |
-| Production Photographer | Joan Marcus |
 | Production Staff | Actors' Equity Association |
 | U.K. General Management | Sonia Friedman Productions |
 | general management (uk) | Sonia Friedman Productions |
-| production photographer | Joan Marcus |
 | translation | Christopher Hampton |
 
 ## Box Office

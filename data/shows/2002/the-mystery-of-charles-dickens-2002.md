@@ -96,6 +96,9 @@ people:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "production supervisor"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "press representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
@@ -111,6 +114,9 @@ people:
     - role: "advertising"
       name: "Inc. Serino Coyne"
       person_id: "99323"
+    - role: "Production Supervisor"
+      name: "Tech Production Services, Inc."
+      person_id: "pbp-techproductionservicesinc"
     - role: "Production Stage Manager"
       name: "Frank Hartenstein"
       person_id: "35543"
@@ -343,12 +349,14 @@ No music credits recorded.
 | Marketing | Dodger Marketing |
 | Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Karalee Dawn, Susanne Tighe |
 | Production Stage Manager | Frank Hartenstein |
+| Production Supervisor | Tech Production Services, Inc. |
 | advertising | Inc. Serino Coyne |
 | company manager | Mark D Shacket |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | marketing | Dodger Marketing |
 | press representative | Boneau  Bryan Brown |
 | production stage manager | Frank Hartenstein |
+| production supervisor | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Orchestra
 
@@ -361,8 +369,6 @@ No orchestra credits recorded.
 | Based on Characters from Novels by | Charles Dickens |
 | Commissioned by | ACT Productions, ATG Entertainment |
 | Design | Christopher Woods |
-| Production Supervisor | Tech Production Services, Inc. |
-| production supervisor | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

@@ -373,9 +373,15 @@ people:
     - role: "Stage Manager"
       name: "Michael P Zaleski"
       person_id: "79040"
+    - role: "Fight Captain"
+      name: "Jason Dirden"
+      person_id: "53116"
     - role: "Casting"
       name: "Heidi Griffiths"
       person_id: "pbp-heidigriffiths"
+    - role: "Dialect Coach"
+      name: "Kate Wilson"
+      person_id: "62142"
     - role: "Company Manager"
       name: "Penelope Daulton"
       person_id: "88750"
@@ -400,6 +406,9 @@ people:
     - role: "Marketing"
       name: "Walker International Communications Group"
       person_id: "pbp-walkerinternationalcommunicationsgroup"
+    - role: "Production Photographer"
+      name: "Brigitte Lacombe"
+      person_id: "13003"
     - role: "Production Stage Manager"
       name: "Narda E Alcorn"
       person_id: "83700"
@@ -843,10 +852,13 @@ No music credits recorded.
 | Casting | Heidi Griffiths, Heidi Griffiths, C.S.A. |
 | Company Manager | Penelope Daulton |
 | Creative Advertising Design & Website | BLT Communications, BLT Communications, Inc. |
+| Dialect Coach | Kate Wilson |
+| Fight Captain | Jason Dirden |
 | General Press Representative | Philip+Rinaldi+Publicity |
 | Marketing | Walker Communications, Walker International Communications Group |
 | Press Representative | Amanda Kaus, Emily McGill, Philip Rinaldi |
 | Production Manager | Aurora Productions |
+| Production Photographer | Brigitte Lacombe |
 | Production Stage Manager | Narda Alcorn, Narda E Alcorn |
 | Stage Manager | Michael P Zaleski |
 
@@ -858,12 +870,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Dialect Coach | Kate Wilson |
-| Fight Captain | Jason Dirden |
 | Fight Direction | Rick Sordelet |
 | General Management | Joey Parnes |
 | Music Curation | Branford Marsalis |
-| Production Photographer | Brigitte Lacombe |
 | Set Design | Mark Thompson |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

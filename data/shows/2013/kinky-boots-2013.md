@@ -949,9 +949,18 @@ people:
       name: "Amuse Inc"
       person_id: "4329"
   crew:
+    - role: "dialect coach"
+      name: "Amy Jo Jackson"
+      person_id: "4381"
     - role: "associate company manager"
       name: "Ashley Berman"
       person_id: "7467"
+    - role: "technical supervisor"
+      name: "Christopher C Smith"
+      person_id: "18031"
+    - role: "music preparation"
+      name: "Katharine Edmonds Emily Grishman Music Preparation/emily G"
+      person_id: "30711"
     - role: "general manager"
       name: "Foresight Theatrical"
       person_id: "34423"
@@ -967,12 +976,27 @@ people:
     - role: "company manager"
       name: "Marc Borsak"
       person_id: "71983"
+    - role: "production photographer"
+      name: "\"ii\" Matthew Murphy"
+      person_id: "76743"
+    - role: "musical coordinator"
+      name: "Michael Keller"
+      person_id: "78841"
+    - role: "dance captain"
+      name: "Nathan Peck"
+      person_id: "83941"
     - role: "press representative"
       name: "OM Co"
       person_id: "85590"
+    - role: "assistant dance captain"
+      name: "Paul Canaan"
+      person_id: "87499"
     - role: "stage manager"
       name: "Rachel A Wolff"
       person_id: "90822"
+    - role: "synthesizer programmer"
+      name: "Randy Cohen"
+      person_id: "91355"
     - role: "production stage manager"
       name: "Rolt Smith"
       person_id: "95559"
@@ -982,6 +1006,12 @@ people:
     - role: "website & interactive marketing"
       name: "Inc. Spotco"
       person_id: "97728"
+    - role: "Electronic Drum Programmer"
+      name: "Sammy Merendino"
+      person_id: "98283"
+    - role: "Synthesizer Programmer"
+      name: "Randy Cohen"
+      person_id: "91355"
     - role: "Properties Coordinator"
       name: "Kathy FabianPropstar"
       person_id: "62716"
@@ -994,12 +1024,24 @@ people:
     - role: "Assistant Stage Manager"
       name: "Kenneth J McGee"
       person_id: "63364"
+    - role: "Dialect Coach"
+      name: "Amy Jo Jackson"
+      person_id: "4381"
+    - role: "Technical Supervisor"
+      name: "Smitty/Theatersmith, Inc."
+      person_id: "pbp-smittytheatersmithinc"
     - role: "Casting"
       name: "Telsey + Company"
       person_id: "103384"
     - role: "Casting"
       name: "Justin Huff"
       person_id: "61572"
+    - role: "Dance Captain"
+      name: "Nathan Peck"
+      person_id: "83941"
+    - role: "Assistant Dance Captain"
+      name: "Paul Canaan"
+      person_id: "87499"
     - role: "General Manager"
       name: "Foresight Theatrical"
       person_id: "34423"
@@ -1033,6 +1075,9 @@ people:
     - role: "Website & Interactive Marketing"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Production Photographer"
+      name: "Matthew Murphy"
+      person_id: "pbp-matthewmurphy"
     - role: "Production Stage Manager"
       name: "Kristen Harris"
       person_id: "64135"
@@ -1078,6 +1123,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Cody Renard Richard"
       person_id: "19253"
+    - role: "Dance Captain"
+      name: "Michael Milkanin"
+      person_id: "pbp-michaelmilkanin"
+    - role: "Assistant Dance Captain"
+      name: "Michael Milkanin"
+      person_id: "pbp-michaelmilkanin"
+    - role: "Assistant Dance Captain"
+      name: "Joshua Buscher"
+      person_id: "60343"
+    - role: "Assistant Dance Captain"
+      name: "Robert Pendilla"
+      person_id: "94655"
     - role: "Company Manager"
       name: "Ashley Berman"
       person_id: "7467"
@@ -1121,6 +1178,10 @@ people:
     - instrument: "violin/viola"
       performer: "Denise Stillwell"
       person_id: "22983"
+      chair: null
+    - instrument: "concert master"
+      performer: "Hiroko Taguchi"
+      person_id: "47090"
       chair: null
     - instrument: "trumpet"
       performer: "James de+la+Garza"
@@ -3860,28 +3921,43 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | SpotCo |
+| Assistant Dance Captain | Joshua Buscher, Michael Milkanin, Paul Canaan, Robert Pendilla |
 | Assistant Stage Manager | Cody Renard Richard, Dawn Fenton, Derek Michael DiGregorio, Johnny Milani, Kenneth J McGee, Luke Anderson, Rachel Wolff |
 | Associate Company Manager | Ashley Berman, Brent McCreary, Susan Cody |
 | Casting | Justin Huff, Telsey + Company |
 | Company Manager | Ashley Berman, Jason Haft, Marc Borsak, Susan Cody |
+| Dance Captain | Michael Milkanin, Nathan Peck |
+| Dialect Coach | Amy Jo Jackson |
+| Electronic Drum Programmer | Sammy Merendino |
 | General Manager | Aaron Lustbader, Foresight Theatrical |
 | General Press Representative | DKC/O&amp;M |
 | Marketing | Type A Marketing |
 | Press Representative | Alana Karpoff, Chelsea Nachman, Molly Barnett, Perry Jones, Rick Miramontez, Ryan Ratelle, Sammy Wolfin |
+| Production Photographer | Matthew Murphy |
 | Production Stage Manager | Glynn David Turner, Kristen Harris, Lois Griffing, Rolt Smith |
 | Properties Coordinator | Kathy FabianPropstar |
 | Stage Manager | Dawn Fenton, Derek Michael DiGregorio, Glynn David Turner, Johnny Milani, Mary McLeod, Rachel Wolff, Thomas Recktenwald |
+| Synthesizer Programmer | Randy Cohen |
+| Technical Supervisor | Smitty/Theatersmith, Inc. |
 | Website & Interactive Marketing | SpotCo |
+| assistant dance captain | Paul Canaan |
 | assistant stage manager | Johnny Milani |
 | associate company manager | Ashley Berman |
 | casting | Justin Huff |
 | company manager | Marc Borsak |
+| dance captain | Nathan Peck |
+| dialect coach | Amy Jo Jackson |
 | general manager | Foresight Theatrical |
 | marketing | Inc. Spotco |
+| music preparation | Katharine Edmonds Emily Grishman Music Preparation/emily G |
+| musical coordinator | Michael Keller |
 | press representative | OM Co |
+| production photographer | "ii" Matthew Murphy |
 | production stage manager | Rolt Smith |
 | properties supervisor | Kathy FabianPropstar |
 | stage manager | Rachel A Wolff |
+| synthesizer programmer | Randy Cohen |
+| technical supervisor | Christopher C Smith |
 | website & interactive marketing | Inc. Spotco |
 
 ## Orchestra
@@ -3902,6 +3978,7 @@ No guest appearances recorded.
 | Violin/Viola | Denise Stillwell |
 | bass | Michael Visceglia |
 | cello | Allison Seidner |
+| concert master | Hiroko Taguchi |
 | concertmaster | Antoine Silverman |
 | drums | Sammy Merendino |
 | guitar | John Putnam |
@@ -3917,30 +3994,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Additional Arrangements | Brian Usifer |
-| Assistant Dance Captain | Joshua Buscher, Michael Milkanin, Paul Canaan, Robert Pendilla |
 | Based on the Miramax motion picture <i>Kinky Boots</i> written by | Geoff Deane, Tim Firth |
 | Book | Harvey Fierstein |
-| Dance Captain | Michael Milkanin, Nathan Peck |
-| Dialect Coach | Amy Jo Jackson |
-| Electronic Drum Programmer | Sammy Merendino |
 | Lyrics | Cyndi Lauper |
 | Music | Cyndi Lauper |
 | Music Coordinator | Michael Keller |
 | Music Copying | Emily Grishman Music Preparation |
 | Music Supervision | Stephen Oremus |
-| Production Photographer | Matthew Murphy |
-| Synthesizer Programmer | Randy Cohen |
-| Technical Supervisor | Smitty/Theatersmith, Inc. |
-| assistant dance captain | Paul Canaan |
-| concert master | Hiroko Taguchi |
-| dance captain | Nathan Peck |
-| dialect coach | Amy Jo Jackson |
 | music and lyrics | Cyndi Lauper |
-| music preparation | Katharine Edmonds Emily Grishman Music Preparation/emily G |
-| musical coordinator | Michael Keller |
-| production photographer | "ii" Matthew Murphy |
-| synthesizer programmer | Randy Cohen |
-| technical supervisor | Christopher C Smith |
 | theatre owner / operator | Jujamcyn Theaters (jordan Roth President; Rocco L Emeri |
 
 ## Box Office

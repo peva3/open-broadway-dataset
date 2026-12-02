@@ -190,6 +190,12 @@ people:
     - role: "general manager"
       name: "Ben Rosenberg"
       person_id: "9282"
+    - role: "production photographer"
+      name: "Bert Andrews"
+      person_id: "9814"
+    - role: "production assistant"
+      name: "EJ Oshins"
+      person_id: "26292"
     - role: "assistant stage manager"
       name: "Henry Raymond"
       person_id: "46337"
@@ -208,6 +214,9 @@ people:
     - role: "production stage manager"
       name: "Warren Crane"
       person_id: "109491"
+    - role: "Production Assistant"
+      name: "EJ Oshins"
+      person_id: "26292"
     - role: "Production Stage Manager"
       name: "Warren Crane"
       person_id: "109491"
@@ -546,6 +555,7 @@ No music credits recorded.
 | Company Manager | Martin Cohen |
 | General Manager | Ben Rosenberg |
 | Press Representative | Dorothy Ross, Herb Striesfield |
+| Production Assistant | EJ Oshins |
 | Production Stage Manager | Warren Crane |
 | Stage Manager | Felicity Spring, John Stephen |
 | advertising | Matthew Serino |
@@ -553,6 +563,8 @@ No music credits recorded.
 | company manager | Martin Cohen |
 | general manager | Ben Rosenberg |
 | press representative | Herb Striesfield |
+| production assistant | EJ Oshins |
+| production photographer | Bert Andrews |
 | production stage manager | Warren Crane |
 | stage manager | John Stephen |
 
@@ -565,10 +577,7 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Photographer | Bert Andrews |
-| Production Assistant | EJ Oshins |
 | Scenery Supervisor | William Ritman |
-| production assistant | EJ Oshins |
-| production photographer | Bert Andrews |
 | theatre owner / operator | Select Theatres Corporation |
 
 ## Box Office

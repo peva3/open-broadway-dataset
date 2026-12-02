@@ -409,6 +409,9 @@ people:
     - role: "casting"
       name: "Jim Carnahan C.S.A."
       person_id: "55455"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "stage manager"
       name: "Kelly Beaulieu"
       person_id: "63071"
@@ -691,6 +694,7 @@ No guest appearances recorded.
 | marketing | Inc. Spotco |
 | press representative | Boneau  Bryan Brown |
 | production manager | Aurora Productions |
+| production photographer | Joan Marcus |
 | production stage manager | Barclay Stiff |
 | stage manager | Kelly Beaulieu |
 
@@ -708,7 +712,6 @@ No orchestra credits recorded.
 | Produced by Howard Panter for ATG | ATG Entertainment |
 | Produced in Association with | Bob Boyett |
 | Production Management | Aurora Productions |
-| production photographer | Joan Marcus |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

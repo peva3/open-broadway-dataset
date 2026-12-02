@@ -932,6 +932,9 @@ people:
     - role: "national press representative"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "production supervisor"
+      name: "Arthur Siccardi"
+      person_id: "7303"
     - role: "production stage manager"
       name: "Arturo E Porazzi"
       person_id: "7435"
@@ -944,15 +947,33 @@ people:
     - role: "assistant company manager"
       name: "Carl Pasbjerg"
       person_id: "14356"
+    - role: "production photographer"
+      name: "Carol Rosegg"
+      person_id: "14815"
+    - role: "musical coordinator"
+      name: "John Miller"
+      person_id: "58164"
     - role: "casting"
       name: "Johnson Liff Associates"
       person_id: "58990"
+    - role: "dance captain"
+      name: "Mark S Hoebee"
+      person_id: "74784"
     - role: "advertising"
       name: "Inc. Serino Coyne"
       person_id: "99323"
     - role: "assistant stage manager"
       name: "Terrence J Witter"
       person_id: "103490"
+    - role: "Musical Coordinator"
+      name: "John Miller"
+      person_id: "58164"
+    - role: "Creative Assistant to Ms. Kim"
+      name: "Richard Schurkamp"
+      person_id: "93127"
+    - role: "Production Supervisor"
+      name: "Arthur P Siccardi"
+      person_id: "7224"
     - role: "Production Stage Manager"
       name: "Arturo E Porazzi"
       person_id: "7435"
@@ -965,6 +986,9 @@ people:
     - role: "Casting"
       name: "Johnson Liff Associates"
       person_id: "58990"
+    - role: "Dance Captain"
+      name: "Mark S Hoebee"
+      person_id: "74784"
     - role: "General Manager"
       name: "Niko Companies, Ltd."
       person_id: "pbp-nikocompaniesltd"
@@ -992,6 +1016,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Terrence J Witter"
       person_id: "103490"
+    - role: "Dance Captain"
+      name: "Rob Ashford"
+      person_id: "93578"
     - role: "Production Company Manager"
       name: "Alexander Holt"
       person_id: "2640"
@@ -2101,21 +2128,29 @@ No guest appearances recorded.
 | Assistant Stage Manager | Kimberly Russell, Mireya Hepner, Terrence J Witter |
 | Casting | Johnson Liff Associates |
 | Company Manager | Bruce Klinger, Erich Hamner |
+| Creative Assistant to Ms. Kim | Richard Schurkamp |
+| Dance Captain | Mark S Hoebee, Rob Ashford |
 | General Manager | Niko Associates, Inc. (Manny Kladitis, Founder and President), Niko Companies, Ltd. |
+| Musical Coordinator | John Miller |
 | National Press Representative | Cromarty and Company, Peter Cromarty & Company |
 | Press Account Representative | Bill Klemm, Hugh Hayes |
 | Press Representative | Bill Klemm, Hugh Hayes |
 | Production Company Manager | Alexander Holt |
 | Production Stage Manager | Arturo E Porazzi |
+| Production Supervisor | Arthur P Siccardi |
 | Stage Manager | Bonnie L Becker |
 | advertising | Inc. Serino Coyne |
 | assistant company manager | Carl Pasbjerg |
 | assistant stage manager | Terrence J Witter |
 | casting | Johnson Liff Associates |
 | company manager | Bruce Klinger |
+| dance captain | Mark S Hoebee |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| musical coordinator | John Miller |
 | national press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| production photographer | Carol Rosegg |
 | production stage manager | Arturo E Porazzi |
+| production supervisor | Arthur Siccardi |
 | stage manager | Bonnie L Becker |
 
 ## Orchestra
@@ -2143,21 +2178,13 @@ No guest appearances recorded.
 | Accordian | Charlie Giordano |
 | Additional Songs | Frank Wildhorn |
 | Book | Blake Edwards |
-| Creative Assistant to Ms. Kim | Richard Schurkamp |
 | Creative Associate to Mr. Marshall | Kathleen Marshall |
-| Dance Captain | Mark S Hoebee, Rob Ashford |
 | Lyrics | Leslie Bricusse |
 | Music | Henry Mancini |
 | Music Copying Services | Larry H. Abel |
-| Musical Coordinator | John Miller |
 | Photographer | Carol Rosegg, Joan Marcus |
-| Production Supervisor | Arthur P Siccardi |
 | Special Effects | JC Brotherhood |
 | creative associate to mr. marshall | Kathleen Marshall |
-| dance captain | Mark S Hoebee |
-| musical coordinator | John Miller |
-| production photographer | Carol Rosegg |
-| production supervisor | Arthur Siccardi |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

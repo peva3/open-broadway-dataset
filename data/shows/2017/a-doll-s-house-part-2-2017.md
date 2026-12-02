@@ -439,6 +439,9 @@ people:
     - role: "Advertising"
       name: "BLT Communications"
       person_id: "pbp-bltcommunications"
+    - role: "Production Photographer"
+      name: "Brigitte Lacombe"
+      person_id: "13003"
     - role: "Stage Manager"
       name: "Lisa Buxbaum"
       person_id: "67966"
@@ -1006,6 +1009,7 @@ No music credits recorded.
 | General Press Representative | DKC/O&amp;M |
 | Press Representative | Aaron Meier, Andy Snyder, DKC/O&M, Matthew Troillett, Rick Miramontez, Scott Braun |
 | Production Manager | Aurora Productions |
+| Production Photographer | Brigitte Lacombe |
 | Production Stage Manager | J. Jason Daunter |
 | Stage Manager | Lisa Buxbaum, Sherry Cohen |
 
@@ -1018,7 +1022,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | General Management | Joey+Parnes+Productions |
-| Production Photographer | Brigitte Lacombe |
 
 ## Box Office
 

@@ -583,9 +583,18 @@ people:
     - role: "production stage manager"
       name: "Bill Ross"
       person_id: "11259"
+    - role: "assistant to mr. kay"
+      name: "Bill Stegmeyer"
+      person_id: "11291"
+    - role: "music copyist"
+      name: "Bob Haring Jr."
+      person_id: "12018"
     - role: "stage manager"
       name: "Charles Blackwell"
       person_id: "15985"
+    - role: "assistant to mr. schlissel"
+      name: "David Payne"
+      person_id: "22129"
     - role: "press representative"
       name: "David Powers"
       person_id: "22154"
@@ -604,6 +613,24 @@ people:
     - role: "assistant stage manager"
       name: "May Muth"
       person_id: "77741"
+    - role: "music contractor"
+      name: "Morris Stonzek"
+      person_id: "81885"
+    - role: "production supervisor"
+      name: "Neil Hartley"
+      person_id: "84128"
+    - role: "assistant to mr. smith"
+      name: "Robin Wagner"
+      person_id: "95189"
+    - role: "dance captain"
+      name: "Vernon Lusby"
+      person_id: "107011"
+    - role: "Music Contractor"
+      name: "Morris Stonzek"
+      person_id: "81885"
+    - role: "Music Copyist"
+      name: "Bob Haring Jr."
+      person_id: "12018"
     - role: "Production Stage Manager"
       name: "Bill Ross"
       person_id: "11259"
@@ -613,6 +640,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "May Muth"
       person_id: "77741"
+    - role: "Dance Captain"
+      name: "Vernon Lusby"
+      person_id: "107011"
     - role: "General Manager"
       name: "Jack Schlissel"
       person_id: "50635"
@@ -949,18 +979,28 @@ No guest appearances recorded.
 | Advertising | Fred Golden |
 | Assistant Stage Manager | May Muth, Seth Riggs |
 | Company Manager | Ethel Davis |
+| Dance Captain | Vernon Lusby |
 | General Manager | Jack Schlissel |
 | General Press Representative | Harvey B Sabinson, Lee Solters |
+| Music Contractor | Morris Stonzek |
+| Music Copyist | Bob Haring Jr. |
 | Press Representative | David Powers |
 | Production Stage Manager | Bill Ross |
 | Stage Manager | Charles Blackwell, May Muth |
 | advertising | Fred Golden |
 | assistant stage manager | May Muth |
+| assistant to mr. kay | Bill Stegmeyer |
+| assistant to mr. schlissel | David Payne |
+| assistant to mr. smith | Robin Wagner |
 | company manager | Ethel Davis |
+| dance captain | Vernon Lusby |
 | general manager | Jack Schlissel |
 | general press representative | Lee Solters |
+| music contractor | Morris Stonzek |
+| music copyist | Bob Haring Jr. |
 | press representative | David Powers |
 | production stage manager | Bill Ross |
+| production supervisor | Neil Hartley |
 | stage manager | Charles Blackwell |
 
 ## Orchestra
@@ -974,20 +1014,10 @@ No orchestra credits recorded.
 | Based on the play "The Rainmaker" | N Richard Nash |
 | Book | N Richard Nash |
 | Dance Arrangements | Billy Goldenberg |
-| Dance Captain | Vernon Lusby |
 | Lyrics | Tom Jones |
-| Music Contractor | Morris Stonzek |
-| Music Copyist | Bob Haring Jr. |
 | Produced With the Cooperation | Rainbow Ventures, Inc. |
 | Production Crew | Sylvia Schwartz |
 | Staff Associate | Carol Capelletti, Warren Lyons |
-| assistant to mr. kay | Bill Stegmeyer |
-| assistant to mr. schlissel | David Payne |
-| assistant to mr. smith | Robin Wagner |
-| dance captain | Vernon Lusby |
-| music contractor | Morris Stonzek |
-| music copyist | Bob Haring Jr. |
-| production supervisor | Neil Hartley |
 | staff associate | Sylvia Schwartz |
 | theatre owner / operator | The Shubert Organization |
 

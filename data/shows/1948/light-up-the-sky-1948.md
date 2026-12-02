@@ -190,6 +190,9 @@ people:
     - role: "general manager"
       name: "Al Goldin"
       person_id: "1585"
+    - role: "production assistant"
+      name: "Ann Brooks Oakman"
+      person_id: "5202"
     - role: "general press representative"
       name: "Bill Doll"
       person_id: "11105"
@@ -485,6 +488,7 @@ No music credits recorded.
 | general manager | Al Goldin |
 | general press representative | Bill Doll |
 | general stage manager | Don Hershey |
+| production assistant | Ann Brooks Oakman |
 | stage manager | Terence Little |
 
 ## Orchestra
@@ -495,7 +499,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| production assistant | Ann Brooks Oakman |
 | theatre owner / operator | Magoro Operating Corporation |
 
 ## Box Office

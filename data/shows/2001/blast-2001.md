@@ -494,9 +494,49 @@ people:
       name: "James Prime"
       person_id: "52036"
     - department: "music"
+      role: "Music Arrangements"
+      name: "Jonathan Vanderkolff"
+      person_id: "59212"
+    - department: "music"
       role: "Music Orchestrations"
       name: "James Prime"
       person_id: "52036"
+    - department: "music"
+      role: "Music Arrangements"
+      name: "James Prime"
+      person_id: "52036"
+    - department: "music"
+      role: "Music Arrangements"
+      name: "Thom Hannum"
+      person_id: "pbp-thomhannum"
+    - department: "music"
+      role: "Music Arrangements"
+      name: "Wayne Downey"
+      person_id: "pbp-waynedowney"
+    - department: "music"
+      role: "Music Arrangements"
+      name: "Josh Talbott"
+      person_id: "pbp-joshtalbott"
+    - department: "music"
+      role: "Music Arrangements"
+      name: "Michael Spiro"
+      person_id: "pbp-michaelspiro"
+    - department: "music"
+      role: "Music Arrangements"
+      name: "James Ancona"
+      person_id: "pbp-jamesancona"
+    - department: "music"
+      role: "Music Arrangements"
+      name: "Jeff Lee"
+      person_id: "54195"
+    - department: "music"
+      role: "Music Arrangements"
+      name: "Chris Rasmussen"
+      person_id: "17762"
+    - department: "music"
+      role: "Music Arrangements"
+      name: "Paul Rennick"
+      person_id: "pbp-paulrennick"
     - department: "music"
       role: "Music orchestrated by"
       name: "James Prime"
@@ -637,6 +677,9 @@ people:
       name: "Dodger Theatricals"
       person_id: "23694"
   crew:
+    - role: "production supervisor"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "press associate"
       name: "Amy Jacobs"
       person_id: "4379"
@@ -661,6 +704,9 @@ people:
     - role: "company manager"
       name: "William Schaeffer"
       person_id: "111456"
+    - role: "Dance Captain"
+      name: "Jim Moore"
+      person_id: "55521"
     - role: "Production Manager"
       name: "Tech Production Services, Inc."
       person_id: "pbp-techproductionservicesinc"
@@ -1045,6 +1091,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Music Arrangements | Chris Rasmussen, James Ancona, James Prime, Jeff Lee, Jonathan Vanderkolff, Josh Talbott, Michael Spiro, Paul Rennick, Thom Hannum, Wayne Downey |
 | Music Orchestrations | James Prime |
 | Music orchestrated by | James Prime |
 | orchestrator | James Prime |
@@ -1097,6 +1144,7 @@ No guest appearances recorded.
 | Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Stage Manager | Janine Pangburn |
 | Company Manager | Bill Schaeffer, William Schaeffer |
+| Dance Captain | Jim Moore |
 | General Manager | Dodger Management Group |
 | General Press Representative | Aperture Public Relations |
 | Marketing | Dodger Marketing |
@@ -1113,6 +1161,7 @@ No guest appearances recorded.
 | press associate | Amy Jacobs |
 | press representative | Boneau  Bryan Brown |
 | production stage manager | William Coiner |
+| production supervisor | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | stage manager | Victor Lukas |
 
 ## Orchestra
@@ -1123,12 +1172,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Dance Captain | Jim Moore |
-| Music Arrangements | Chris Rasmussen, James Ancona, James Prime, Jeff Lee, Jonathan Vanderkolff, Josh Talbott, Michael Spiro, Paul Rennick, Thom Hannum, Wayne Downey |
 | Special Effects | Flying by Foy |
 | Technical Supervision | Tech Production Services, Inc. |
 | Tour Direction | Big League Theatricals, Dodger Touring Limited |
-| production supervisor | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

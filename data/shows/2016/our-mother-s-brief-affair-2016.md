@@ -269,6 +269,9 @@ people:
     - role: "Stage Manager"
       name: "Jenna Woods"
       person_id: "54422"
+    - role: "Vocal Coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
     - role: "Casting"
       name: "Caparelliotis Casting"
       person_id: "14156"
@@ -287,6 +290,9 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "Production Stage Manager"
       name: "Jenna Woods"
       person_id: "54422"
@@ -537,8 +543,10 @@ No music credits recorded.
 | Marketing Manager, Sales and Promotions | Tony Lance |
 | Press Representative | Boneau  Bryan Brown, Chris Boneau, Melissa Cohen |
 | Production Manager | Bethany Weinstein, Bethany Weinstein Stewert |
+| Production Photographer | Joan Marcus |
 | Production Stage Manager | Diane DiVita, Jenna Woods |
 | Stage Manager | Garrett Rollins, Jenna Woods |
+| Vocal Coach | Deborah Hecht |
 | casting | Caparelliotis Casting |
 | production stage manager | Diane DiVita |
 | stage manager | Jenna Woods |
@@ -552,8 +560,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Dance Consultant | Nathan Peck |
-| Production Photographer | Joan Marcus |
-| Vocal Coach | Deborah Hecht |
 | author | Richard Greenberg |
 
 ## Box Office

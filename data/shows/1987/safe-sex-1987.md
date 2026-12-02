@@ -272,18 +272,27 @@ people:
     - role: "general manager"
       name: "Leonard Soloway"
       person_id: "66452"
+    - role: "production photographer"
+      name: "Peter Cunningham"
+      person_id: "89088"
     - role: "assistant company manager"
       name: "Sammy Ledbetter"
       person_id: "98281"
     - role: "advertising"
       name: "Spier  BBDO"
       person_id: "100699"
+    - role: "technical supervisor"
+      name: "Inc. Theatre Services"
+      person_id: "103993"
     - role: "Production Stage Manager"
       name: "Robert L Borod"
       person_id: "94362"
     - role: "Stage Manager"
       name: "Glen Gardali"
       person_id: "40919"
+    - role: "Technical Supervisor"
+      name: "Theatrical Services, Inc."
+      person_id: "pbp-theatricalservicesinc"
     - role: "Casting"
       name: "Jimmy Bohr"
       person_id: "55642"
@@ -487,14 +496,17 @@ No guest appearances recorded.
 | General Press Representative | Jim Baldassare |
 | Production Stage Manager | Bob Borod, Robert L Borod |
 | Stage Manager | Glen Gardali |
+| Technical Supervisor | Theatrical Services, Inc. |
 | advertising | Spier  BBDO |
 | assistant company manager | Sammy Ledbetter |
 | assistant general manager | Brian Dunbar |
 | casting | Jimmy Bohr |
 | general manager | Leonard Soloway |
 | general press representative | Jim Baldassare |
+| production photographer | Peter Cunningham |
 | production stage manager | Bob Borod |
 | stage manager | Glen Gardali |
+| technical supervisor | Inc. Theatre Services |
 
 ## Orchestra
 
@@ -507,9 +519,6 @@ No orchestra credits recorded.
 | MTM Entertainment Ltd | MTM Enterprises, Inc. |
 | Originally presented | La+Mama Experimental+Theatre+Club |
 | Photographer | Peter Cunningham |
-| Technical Supervisor | Theatrical Services, Inc. |
-| production photographer | Peter Cunningham |
-| technical supervisor | Inc. Theatre Services |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

@@ -333,6 +333,10 @@ people:
       role: "director"
       name: "Robert Lewis"
       person_id: "94419"
+    - department: "design"
+      role: "settings/costumes/lighting"
+      name: "Jean Eckart"
+      person_id: "53529"
   producers:
     - role: "producer"
       name: "Cheryl Crawford"
@@ -507,7 +511,9 @@ No guest appearances recorded.
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| settings/costumes/lighting | Jean Eckart |
 
 ## Producing and Management
 
@@ -525,9 +531,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| settings/costumes/lighting | Jean Eckart |
+No other credits credits recorded.
 
 ## Box Office
 

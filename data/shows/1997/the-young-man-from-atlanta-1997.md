@@ -243,6 +243,9 @@ people:
     - role: "marketing"
       name: "Inc. Fourfront"
       person_id: "34472"
+    - role: "technical supervisor"
+      name: "Gene O'Donovan"
+      person_id: "38003"
     - role: "advertising"
       name: "Grey Entertainment & Media"
       person_id: "42110"
@@ -264,6 +267,9 @@ people:
     - role: "Stage Manager"
       name: "John Handy"
       person_id: "57653"
+    - role: "Technical Supervisor"
+      name: "Gene O'Donovan"
+      person_id: "38003"
     - role: "Casting"
       name: "Telsey + Company"
       person_id: "103384"
@@ -621,6 +627,7 @@ No guest appearances recorded.
 | Press Representative | Irene Gandy, Roger Bean |
 | Production Stage Manager | Susie Cordon |
 | Stage Manager | John Handy |
+| Technical Supervisor | Gene O'Donovan |
 | advertising | Grey Entertainment & Media |
 | casting | Inc. Bernard Telsey Casting |
 | company manager | Steven Chaikelson |
@@ -629,6 +636,7 @@ No guest appearances recorded.
 | press representative | Jeffrey Richards Associates |
 | production stage manager | Susie Cordon |
 | stage manager | John Handy |
+| technical supervisor | Gene O'Donovan |
 
 ## Orchestra
 
@@ -641,9 +649,7 @@ No orchestra credits recorded.
 | Photographer | Liz Lauren |
 | Produced in Chicago in January 1997 | The Goodman Theatre |
 | Second Production in October 1995 | Huntington Theatre Company |
-| Technical Supervisor | Gene O'Donovan |
 | World Premiere Originally Produced by | Signature Theatre Company |
-| technical supervisor | Gene O'Donovan |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

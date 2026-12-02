@@ -485,6 +485,9 @@ people:
     - role: "press representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
+    - role: "dialect coach"
+      name: "Charmian Hoare"
+      person_id: "17413"
     - role: "press associate"
       name: "Christine Olver"
       person_id: "17961"
@@ -500,6 +503,9 @@ people:
     - role: "casting"
       name: "Jim Carnahan C.S.A."
       person_id: "55455"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "stage manager"
       name: "Kenneth J McGee"
       person_id: "63364"
@@ -518,6 +524,12 @@ people:
     - role: "UK Casting"
       name: "Amy Ball"
       person_id: "4335"
+    - role: "Voice and Dialect Coach"
+      name: "Charmian Hoare"
+      person_id: "17413"
+    - role: "Vocal Coach"
+      name: "Andrew Wade"
+      person_id: "4817"
     - role: "General Manager"
       name: "David Turner"
       person_id: "22366"
@@ -1039,14 +1051,18 @@ No guest appearances recorded.
 | Production Stage Manager | Jill Cordle |
 | Stage Manager | Kenneth J McGee, Kenneth McGee |
 | UK Casting | Amy Ball |
+| Vocal Coach | Andrew Wade |
+| Voice and Dialect Coach | Charmian Hoare |
 | casting | Jim Carnahan C.S.A. |
 | casting (uk) | Amy Ball |
 | company manager | Christopher D'Angelo |
+| dialect coach | Charmian Hoare |
 | general manager | "ii" David Turner |
 | general manager (uk) | Sonia Friedman Productions |
 | press associate | Christine Olver |
 | press representative | Boneau  Bryan Brown |
 | production manager | Aurora Productions |
+| production photographer | Joan Marcus |
 | production stage manager | Jill Cordle |
 | stage manager | Kenneth J McGee |
 
@@ -1064,10 +1080,6 @@ No orchestra credits recorded.
 | Production Management | Aurora Productions |
 | Set Design | Ultz |
 | U.K. General Management | Sonia Friedman Productions |
-| Vocal Coach | Andrew Wade |
-| Voice and Dialect Coach | Charmian Hoare |
-| dialect coach | Charmian Hoare |
-| production photographer | Joan Marcus |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

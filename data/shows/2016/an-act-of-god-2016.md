@@ -279,6 +279,9 @@ people:
       name: "Jay & Cindy Gutterman"
       person_id: "ibdbp-jaycindygutterman"
   crew:
+    - role: "Technical Supervisor"
+      name: "Aurora Productions"
+      person_id: "7773"
     - role: "Production Stage Manager"
       name: "Barclay Stiff"
       person_id: "8440"
@@ -309,6 +312,18 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Production Photographer"
+      name: "Jeremy Daniel Photography"
+      person_id: "pbp-jeremydanielphotography"
+    - role: "Production Photographer"
+      name: "Ryan Miller"
+      person_id: "pbp-ryanmiller"
+    - role: "Production Photographer"
+      name: "Capture Imaging"
+      person_id: "pbp-captureimaging"
+    - role: "Production Photographer"
+      name: "Jim Cox"
+      person_id: "pbp-jimcox"
     - role: "Press Representative"
       name: "Polk  Co"
       person_id: "90270"
@@ -575,8 +590,10 @@ No guest appearances recorded.
 | Digital Marketing | Serino Coyne |
 | General Press Representative | Polk &amp; Co. |
 | Press Representative | Colgan McNeil, Jessica Johnson, Matt Polk, Polk  Co |
+| Production Photographer | Capture Imaging, Jeremy Daniel Photography, Jim Cox, Ryan Miller |
 | Production Stage Manager | Barclay Stiff |
 | Stage Manager | Kelly Levy |
+| Technical Supervisor | Aurora Productions |
 
 ## Orchestra
 
@@ -592,9 +609,7 @@ No guest appearances recorded.
 | General Management | 101 Productions, Ltd. |
 | Illusion Consultant | Paul Kieve |
 | Music | Adam Schlesinger |
-| Production Photographer | Capture Imaging, Jeremy Daniel Photography, Jim Cox, Ryan Miller |
 | Special Effects | Gregory Meeh |
-| Technical Supervisor | Aurora Productions |
 
 ## Box Office
 

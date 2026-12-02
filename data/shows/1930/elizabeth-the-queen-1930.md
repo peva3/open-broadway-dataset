@@ -307,6 +307,14 @@ people:
       role: "Costume Design"
       name: "Lee Simonson"
       person_id: "65733"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Lee Simonson"
+      person_id: "65733"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Lee Simonson"
+      person_id: "65733"
   producers:
     - role: "producer"
       name: "Guild"
@@ -489,7 +497,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Lee Simonson |
+| Costume Designer | Lee Simonson |
 | Scenic Design | Lee Simonson |
+| Scenic Designer | Lee Simonson |
 | scenic designer | Lee Simonson |
 
 ## Producing and Management
@@ -548,3 +558,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Elizabeth the Queen (play)](https://en.wikipedia.org/wiki/Elizabeth_the_Queen_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/elizabeth-the-queen-11252): opening-night credits, orchestra and understudies.

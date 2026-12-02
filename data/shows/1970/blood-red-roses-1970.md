@@ -350,6 +350,15 @@ people:
     - role: "press representative"
       name: "Ellen Rosenberg"
       person_id: "29997"
+    - role: "music preparation"
+      name: "Jack Hansen"
+      person_id: "50306"
+    - role: "assistant to mr. wittstein"
+      name: "Joel Cook"
+      person_id: "56569"
+    - role: "assistant to mr. musser"
+      name: "Ken Billington"
+      person_id: "63139"
     - role: "assistant stage manager"
       name: "Louis Pulvino"
       person_id: "69231"
@@ -362,6 +371,9 @@ people:
     - role: "production stage manager"
       name: "Richard Thayer"
       person_id: "93193"
+    - role: "Music Preparation"
+      name: "Jack Hansen"
+      person_id: "50306"
     - role: "Production Stage Manager"
       name: "Richard Thayer"
       person_id: "93193"
@@ -569,13 +581,17 @@ No guest appearances recorded.
 | Company Manager | Paul Groll |
 | General Manager | Diana Shumlin |
 | General Press Representative | Abby Hirsch, Abby Quinn Hirsch |
+| Music Preparation | Jack Hansen |
 | Press Representative | Ellen Rosenberg |
 | Production Stage Manager | Richard Thayer |
 | advertising | Mike Mones |
 | assistant stage manager | Louis Pulvino |
+| assistant to mr. musser | Ken Billington |
+| assistant to mr. wittstein | Joel Cook |
 | company manager | Paul Groll |
 | general manager | Diana Shumlin |
 | general press representative | Abby Hirsch |
+| music preparation | Jack Hansen |
 | press representative | Ellen Rosenberg |
 | production stage manager | Richard Thayer |
 
@@ -590,11 +606,7 @@ No orchestra credits recorded.
 | Book | John Lewin |
 | Lyrics | John Lewin |
 | Music | Michael Valenti |
-| Music Preparation | Jack Hansen |
 | Produced in Association with | Bjorn I Swanstrom, Rick Mandell |
-| assistant to mr. musser | Ken Billington |
-| assistant to mr. wittstein | Joel Cook |
-| music preparation | Jack Hansen |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

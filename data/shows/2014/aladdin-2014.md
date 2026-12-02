@@ -1286,15 +1286,30 @@ people:
       name: "Disney Theatrical Productions (under the direction of Thomas Schumacher)"
       person_id: "ibdbp-disneytheatricalproductionsunderthedirectionofthomasschumach"
   crew:
+    - role: "dance captain"
+      name: "Michael Mindlin"
+      person_id: "78992"
     - role: "casting"
       name: "Tara Rubin Casting"
       person_id: "103089"
+    - role: "Music Preparation"
+      name: "Anixter Rice Music Services"
+      person_id: "pbp-anixterricemusicservices"
+    - role: "Music Preparation"
+      name: "Russ Anixter"
+      person_id: "pbp-russanixter"
+    - role: "Music Preparation"
+      name: "Don Rice"
+      person_id: "pbp-donrice"
     - role: "Production Manager"
       name: "Myriah Bash"
       person_id: "pbp-myriahbash"
     - role: "Production Manager"
       name: "Eduardo Castro"
       person_id: "27618"
+    - role: "Production Supervisor"
+      name: "Clifford Schwartz"
+      person_id: "19112"
     - role: "Stage Manager"
       name: "Jimmie Lee Smith"
       person_id: "55618"
@@ -1307,12 +1322,27 @@ people:
     - role: "Assistant Stage Manager"
       name: "Matthew Kurtis Lutz"
       person_id: "pbp-matthewkurtislutz"
+    - role: "Fight Captain"
+      name: "Michael Mindlin"
+      person_id: "78992"
+    - role: "Dance Captain"
+      name: "Michael Mindlin"
+      person_id: "78992"
+    - role: "Associate Technical Supervisor"
+      name: "Gerald Frentz"
+      person_id: "pbp-geraldfrentz"
+    - role: "Associate Technical Supervisor"
+      name: "Rose Palombo"
+      person_id: "96204"
     - role: "Casting"
       name: "The TRC Company"
       person_id: "pbp-thetrccompany"
     - role: "Casting"
       name: "Eric Woodall"
       person_id: "31289"
+    - role: "Dance Captain"
+      name: "Nikki Long"
+      person_id: "84846"
     - role: "Company Manager"
       name: "Michael Bolgar"
       person_id: "78479"
@@ -1322,6 +1352,18 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Dance Captain"
+      name: "Ariel Reid"
+      person_id: "6540"
+    - role: "Fight Captain"
+      name: "Ariel Reid"
+      person_id: "6540"
+    - role: "Associate Production Supervisor"
+      name: "Jason Trubitt"
+      person_id: "53204"
+    - role: "Production Supervisor"
+      name: "Jason Trubitt"
+      person_id: "53204"
     - role: "Production Stage Manager"
       name: "Jason Trubitt"
       person_id: "53204"
@@ -1334,9 +1376,15 @@ people:
     - role: "Production Stage Manager"
       name: "Jimmie Lee Smith"
       person_id: "55618"
+    - role: "Production Supervisor"
+      name: "Holly R. Coombs"
+      person_id: "pbp-hollyrcoombs"
     - role: "Stage Manager"
       name: "Holly R. Coombs"
       person_id: "pbp-hollyrcoombs"
+    - role: "Production Supervisor"
+      name: "Lisa Dawn Cave"
+      person_id: "67973"
     - role: "Production Stage Manager"
       name: "Kim Vernace"
       person_id: "63829"
@@ -1373,16 +1421,73 @@ people:
     - role: "Assistant Stage Manager"
       name: "Bernadette Schoenborn"
       person_id: "pbp-bernadetteschoenborn"
+    - role: "Fight Captain"
+      name: "Mathew de Guzman"
+      person_id: "76521"
+    - role: "Dance Captain"
+      name: "Mathew de Guzman"
+      person_id: "76521"
+    - role: "Fight Captain"
+      name: "Michael Callahan"
+      person_id: "pbp-michaelcallahan"
+    - role: "Dance Captain"
+      name: "Michael Callahan"
+      person_id: "pbp-michaelcallahan"
+    - role: "Fight Captain"
+      name: "Mike Cannon"
+      person_id: "79575"
+    - role: "Dance Captain"
+      name: "Mike Cannon"
+      person_id: "79575"
+    - role: "Assistant Dance Captain"
+      name: "Mike Cannon"
+      person_id: "79575"
+    - role: "Fight Captain"
+      name: "Michael Bullard"
+      person_id: "pbp-michaelbullard"
+    - role: "Fight Captain"
+      name: "Angelo Soriano"
+      person_id: "pbp-angelosoriano"
+    - role: "Dance Captain"
+      name: "Angelo Soriano"
+      person_id: "pbp-angelosoriano"
+    - role: "Fight Captain"
+      name: "Jaz Sealey"
+      person_id: "53397"
+    - role: "Fight Captain"
+      name: "Trent Saunders"
+      person_id: "106120"
+    - role: "Associate Technical Supervisor"
+      name: "John McPherson"
+      person_id: "pbp-johnmcpherson"
     - role: "Casting"
       name: "Felcia Rudolph"
       person_id: "pbp-felciarudolph"
     - role: "Casting"
       name: "Kevin Metzger-Timson"
       person_id: "pbp-kevinmetzgertimson"
+    - role: "Dance Captain"
+      name: "Orianna Hilliard"
+      person_id: "pbp-oriannahilliard"
+    - role: "Dance Captain"
+      name: "Jennifer Rias"
+      person_id: "54590"
+    - role: "Assistant Dance Captain"
+      name: "Jennifer Rias"
+      person_id: "54590"
     - role: "Assistant Stage Manager"
       name: "Amy Steinman"
       person_id: "pbp-amysteinman"
+    - role: "Production Supervisor"
+      name: "Charles Underhill"
+      person_id: "17069"
+    - role: "Production Supervisor"
+      name: "Steve \"Doc\" Zorthian"
+      person_id: "pbp-stevedoczorthian"
     - role: "Production Stage Manager"
+      name: "Kathleen E Purvis"
+      person_id: "62470"
+    - role: "Senior Production Supervisor"
       name: "Kathleen E Purvis"
       person_id: "62470"
     - role: "General Manager"
@@ -5767,18 +5872,27 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Serino Coyne, Situation Interactive |
 | Assistant Company Manager | Alex Reyes |
+| Assistant Dance Captain | Jennifer Rias, Mike Cannon |
 | Assistant Stage Manager | Alexis Shorter, Amy Steinman, Ana M Garcia, Bernadette Schoenborn, Holly R. Coombs, Jason Trubitt, Joshua Pilote, Kalen Sierra Hughes, Matthew Kurtis Lutz, Monica Cuoco, Terrence J Witter, Vanessa Dodgson-Thomas |
 | Associate Company Manager | Alex Reyes, Alyssa Gomez, Amy Gahm, Christopher Taggart, Kristin Stewart |
 | Associate General Manager | Alex Reyes |
+| Associate Production Supervisor | Jason Trubitt |
+| Associate Technical Supervisor | Gerald Frentz, John McPherson, Rose Palombo |
 | Casting | Eric Woodall, Eric Woodall, CSA, Felcia Rudolph, Kevin Metzger-Timson, Tara Rubin Casting, The TRC Company |
 | Company Manager | Andrew Hollenbeck, Michael Bolgar |
+| Dance Captain | Angelo Soriano, Ariel Reid, Jennifer Rias, Mathew de Guzman, Michael Callahan, Michael Mindlin, Mike Cannon, Nikki Long, Orianna Hilliard |
+| Fight Captain | Angelo Soriano, Ariel Reid, Jaz Sealey, Mathew de Guzman, Michael Bullard, Michael Callahan, Michael Mindlin, Mike Cannon, Trent Saunders |
 | General Manager | Eduardo Castro, Myriah Bash |
+| Music Preparation | Anixter Rice Music Services, Don Rice, Russ Anixter |
 | Press Representative | Disney on Broadway Publicity |
 | Production Manager | Eduardo Castro, Myriah Bash |
 | Production Stage Manager | Alexis Shorter, Clifford Schwartz, Jason Trubitt, Jimmie Lee Smith, Kathleen E Purvis, Kim Vernace |
+| Production Supervisor | Charles Underhill, Clifford Schwartz, Holly R. Coombs, Jason Trubitt, Lisa Dawn Cave, Steve "Doc" Zorthian |
 | Resident Stage Manager | Jimmie Lee Smith |
+| Senior Production Supervisor | Kathleen E Purvis |
 | Stage Manager | Alexis Shorter, Holly R. Coombs, Jason Trubitt, Jimmie Lee Smith, Monica Cuoco |
 | casting | Tara Rubin Casting |
+| dance captain | Michael Mindlin |
 
 ## Orchestra
 
@@ -5805,29 +5919,21 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Additional Lyrics | Chad Beguelin |
-| Assistant Dance Captain | Jennifer Rias, Mike Cannon |
-| Associate Production Supervisor | Jason Trubitt |
 | Associate Publicist | Emily McGill, Michael Strassheim |
-| Associate Technical Supervisor | Gerald Frentz, John McPherson, Rose Palombo |
 | Based on the Disney film directed and produced by | John Musker, Ron Clements |
 | Based on the Disney film written by | John Musker, Ron Clements, Ted Elliott, Terry Rossio |
 | Book | Chad Beguelin |
-| Dance Captain | Angelo Soriano, Ariel Reid, Jennifer Rias, Mathew de Guzman, Michael Callahan, Michael Mindlin, Mike Cannon, Nikki Long, Orianna Hilliard |
 | Dance Supervisor | Michael Mindlin |
 | Education, Diversity & Inclusion Advisor | Philip Dorian McAdoo |
 | Electronic Music Programming | Jeff Marder |
-| Fight Captain | Angelo Soriano, Ariel Reid, Jaz Sealey, Mathew de Guzman, Michael Bullard, Michael Callahan, Michael Mindlin, Mike Cannon, Trent Saunders |
 | Fight Direction | J Allen Suddeth |
 | Illusion Design | Jim Steinmeyer |
 | Lyrics | Howard Ashman, Tim Rice |
 | Music | Alan Menken |
 | Music Coordinator | Howard Joines, Michael Aarons |
-| Music Preparation | Anixter Rice Music Services, Don Rice, Russ Anixter |
 | Music Supervision | Michael Kosarin |
 | Production Photography | Cylla von+Tiedemann, Deen Van+Meer |
-| Production Supervisor | Charles Underhill, Clifford Schwartz, Holly R. Coombs, Jason Trubitt, Lisa Dawn Cave, Steve "Doc" Zorthian |
 | Publicist | Michael Strassheim |
-| Senior Production Supervisor | Kathleen E Purvis |
 | Senior Publicist | Dennis Crowley |
 | Special Effects Assistant | Ben Hagen |
 | Special Effects Design | Jeremy Chernick |
@@ -5837,7 +5943,6 @@ No guest appearances recorded.
 | UK Scenic Assistant | Adam Wiltshire, Charles Quiggin, Jaimie Todd, Justin Nardella |
 | Vocal Consultant | Liz Caplan |
 | book and lyrics | Chad Beguelin |
-| dance captain | Michael Mindlin |
 | fight direction | J Allen Suddeth |
 | lyrics | Tim Rice |
 | music | Alan Menken |

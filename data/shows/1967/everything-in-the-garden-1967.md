@@ -233,6 +233,9 @@ people:
     - role: "production stage manager"
       name: "Gerald O'Brien"
       person_id: "39920"
+    - role: "production assistant"
+      name: "James Prideaux"
+      person_id: "52035"
     - role: "stage manager"
       name: "Joseph Cali"
       person_id: "59462"
@@ -420,6 +423,7 @@ No music credits recorded.
 | Stage Manager | Joseph Cali |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press representative | Dorothy Ross |
+| production assistant | James Prideaux |
 | production stage manager | Gerald O'Brien |
 | stage manager | Joseph Cali |
 
@@ -432,7 +436,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Based on the play by | Giles Cooper |
-| production assistant | James Prideaux |
 
 ## Box Office
 

@@ -293,6 +293,10 @@ people:
       name: "Ray Kavanaugh"
       person_id: "91551"
     - department: "music"
+      role: "Music Arrangements"
+      name: "Hans Spialek"
+      person_id: "43127"
+    - department: "music"
       role: "Vocal Arrangements"
       name: "Hugh Martin"
       person_id: "47705"
@@ -504,6 +508,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Conductor | Ray Kavanaugh |
+| Music Arrangements | Hans Spialek |
 | Vocal Arrangements | Hugh Martin |
 | conductor | Ray Kavanaugh |
 | lyricist | Nancy Hamilton |
@@ -557,7 +562,6 @@ No orchestra credits recorded.
 | Conception | John Murray Anderson |
 | Lyrics | Nancy Hamilton |
 | Music | Morgan Lewis |
-| Music Arrangements | Hans Spialek |
 | Produced by Arrangement with | Robert F Cutler |
 | Technical Staff | William H Roberts |
 | theatre owner / operator | The Shubert Organization |

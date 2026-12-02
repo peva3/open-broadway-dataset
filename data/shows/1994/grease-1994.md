@@ -875,6 +875,10 @@ people:
       role: "Vocal Arrangements"
       name: "John McDaniel"
       person_id: "58107"
+    - department: "writing"
+      role: "additional material (additional songs - 2007 broadway revival)"
+      name: "Scott J Simon"
+      person_id: "98997"
     - department: "direction"
       role: "director/choreographer"
       name: "Jeff Calhoun"
@@ -972,12 +976,27 @@ people:
     - role: "national press representative"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "music preparation"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "casting"
       name: "Amy Schecter"
       person_id: "4431"
+    - role: "technical supervisor"
+      name: "Arthur Siccardi"
+      person_id: "7303"
+    - role: "dance captain"
+      name: "Brian Loeffler"
+      person_id: "12896"
+    - role: "production photographer"
+      name: "Carol Rosegg"
+      person_id: "14815"
     - role: "general manager"
       name: "Charlotte W Wilcox"
       person_id: "17391"
+    - role: "musical coordinator"
+      name: "John Monaco"
+      person_id: "58182"
     - role: "production stage manager"
       name: "Paul J Smith"
       person_id: "87714"
@@ -996,6 +1015,21 @@ people:
     - role: "assistant stage manager"
       name: "Terrence J Witter"
       person_id: "103490"
+    - role: "production supervisor"
+      name: "Tommy Tune"
+      person_id: "105772"
+    - role: "Musical Coordinator"
+      name: "John Monaco"
+      person_id: "58182"
+    - role: "Music Preparation"
+      name: "Chelsea Music Services, Inc."
+      person_id: "pbp-chelseamusicservicesinc"
+    - role: "Dance Captain"
+      name: "Patti D'Beck"
+      person_id: "87343"
+    - role: "Production Supervisor"
+      name: "Tommy Tune"
+      person_id: "105772"
     - role: "Production Stage Manager"
       name: "Craig Jacobs"
       person_id: "19971"
@@ -1005,6 +1039,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Scott Mohon"
       person_id: "pbp-scottmohon"
+    - role: "Technical Supervisor"
+      name: "Arthur P Siccardi"
+      person_id: "7224"
     - role: "Casting"
       name: "Stuart Howard"
       person_id: "101838"
@@ -1032,6 +1069,9 @@ people:
     - role: "Press Associate"
       name: "Glenna Freedman"
       person_id: "41009"
+    - role: "Production Supervisor"
+      name: "Scott Faris"
+      person_id: "98964"
     - role: "Production Stage Manager"
       name: "Paul J Smith"
       person_id: "87714"
@@ -1059,6 +1099,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Terrence J Witter"
       person_id: "103490"
+    - role: "Dance Captain"
+      name: "Brian Loeffler"
+      person_id: "12896"
     - role: "Company Manager"
       name: "Diana L Fairbanks"
       person_id: "23290"
@@ -2588,21 +2631,32 @@ No guest appearances recorded.
 | Associate General Manager | Susan Sampliner |
 | Casting | Amy Schecter, Stuart Howard |
 | Company Manager | Diana L Fairbanks, Scott A Moore |
+| Dance Captain | Brian Loeffler, Patti D'Beck |
 | General Manager | Charlotte W Wilcox |
+| Music Preparation | Chelsea Music Services, Inc. |
+| Musical Coordinator | John Monaco |
 | National Press Representative | The Pete Sanders Group |
 | Press Associate | Glenna Freedman |
 | Press Representative | Pete Sanders |
 | Production Stage Manager | Craig Jacobs, Paul J Smith |
+| Production Supervisor | Scott Faris, Tommy Tune |
 | Stage Manager | Clifford Schwartz, Dale Kaufman, David Hyslop, Peter Wolf, Rick Steiger, Thomas A Bartlett, Valerie Lau Kee |
+| Technical Supervisor | Arthur P Siccardi |
 | advertising | Inc. Serino Coyne |
 | assistant stage manager | Terrence J Witter |
 | associate general manager | Susan Sampliner |
 | casting | Amy Schecter |
 | company manager | Scott A Moore |
+| dance captain | Brian Loeffler |
 | general manager | Charlotte W Wilcox |
+| music preparation | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| musical coordinator | John Monaco |
 | national press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| production photographer | Carol Rosegg |
 | production stage manager | Paul J Smith |
+| production supervisor | Tommy Tune |
 | stage manager | Peter Wolf |
+| technical supervisor | Arthur Siccardi |
 
 ## Orchestra
 
@@ -2633,23 +2687,11 @@ No guest appearances recorded.
 | --- | --- |
 | Book | Jim Jacobs, Warren Casey |
 | Dance Arrangements | John McDaniel |
-| Dance Captain | Brian Loeffler, Patti D'Beck |
 | Lyrics | Jim Jacobs, Warren Casey |
 | Music | Jim Jacobs, Warren Casey |
-| Music Preparation | Chelsea Music Services, Inc. |
-| Musical Coordinator | John Monaco |
 | Photographer | Carol Rosegg |
 | Produced in Association with | PACE Theatrical Group, Inc., TV Asahi |
-| Production Supervisor | Scott Faris, Tommy Tune |
-| Technical Supervisor | Arthur P Siccardi |
-| additional material (additional songs - 2007 broadway revival) | Scott J Simon |
 | dance arrangements | John McDaniel |
-| dance captain | Brian Loeffler |
-| music preparation | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| musical coordinator | John Monaco |
-| production photographer | Carol Rosegg |
-| production supervisor | Tommy Tune |
-| technical supervisor | Arthur Siccardi |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

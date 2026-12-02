@@ -240,6 +240,9 @@ people:
     - role: "Production Properties Supervisor"
       name: "Buist Bickley"
       person_id: "13458"
+    - role: "Technical Supervisor"
+      name: "Hudson Theatrical Associates"
+      person_id: "47629"
     - role: "Production Stage Manager"
       name: "James FitzSimmons"
       person_id: "51515"
@@ -285,6 +288,9 @@ people:
     - role: "Marketing"
       name: "Type A Marketing"
       person_id: "106356"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -538,8 +544,10 @@ No music credits recorded.
 | General Press Representative | Jeffrey Richards Associates |
 | Marketing | Type A Marketing |
 | Press Representative | Alana Karpoff, Bill Coyle, Dan Fortune, Hayley Hall, Irene Gandy, Rachael Singer |
+| Production Photographer | Joan Marcus |
 | Production Properties Supervisor | Buist Bickley |
 | Production Stage Manager | James FitzSimmons |
+| Technical Supervisor | Hudson Theatrical Associates |
 | casting | William Cantler CSA |
 | general manager | Ltd. 101 Productions |
 
@@ -554,8 +562,6 @@ No orchestra credits recorded.
 | Music | Greg Pliska |
 | Physicality Consultant | Nathan Peck |
 | Production Management | Hudson Theatrical Associates |
-| Production Photographer | Joan Marcus |
-| Technical Supervisor | Hudson Theatrical Associates |
 
 ## Box Office
 

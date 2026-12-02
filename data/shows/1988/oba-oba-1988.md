@@ -488,6 +488,12 @@ people:
     - role: "company manager"
       name: "Kathryn Frawley"
       person_id: "62618"
+    - role: "production coordinator"
+      name: "Randall Buck"
+      person_id: "91287"
+    - role: "Production Coordinator"
+      name: "Randall Buck"
+      person_id: "91287"
     - role: "General Manager"
       name: "Marvin A Krauss"
       person_id: "75455"
@@ -736,10 +742,12 @@ No guest appearances recorded.
 | Company Manager | Kathryn Frawley |
 | General Manager | Irving Siders, Marvin A Krauss |
 | General Press Representative | Mark Goldstaub, Mark Goldstaub Public Relations |
+| Production Coordinator | Randall Buck |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Kathryn Frawley |
 | general manager | Irving Siders |
 | general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| production coordinator | Randall Buck |
 
 ## Orchestra
 
@@ -749,8 +757,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Production Coordinator | Randall Buck |
-| production coordinator | Randall Buck |
 | technical consultant | Mario Ruffa |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

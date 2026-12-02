@@ -374,6 +374,12 @@ people:
     - role: "general manager"
       name: "James Janek"
       person_id: "51712"
+    - role: "production photographer"
+      name: "Jay Thompson"
+      person_id: "53360"
+    - role: "production supervisor"
+      name: "Jerry R Moore"
+      person_id: "55007"
     - role: "general press representative"
       name: "Max Eisen"
       person_id: "77319"
@@ -389,7 +395,19 @@ people:
     - role: "company manager"
       name: "Sheila R Phillips"
       person_id: "99651"
+    - role: "Production Supervisor"
+      name: "Jerry R Moore"
+      person_id: "55007"
+    - role: "Production Supervisor"
+      name: "Richard Martini"
+      person_id: "92962"
+    - role: "Artistic Production Coordinator"
+      name: "Ralph Farrington"
+      person_id: "91057"
     - role: "Assistant Stage Manager"
+      name: "Ralph Farrington"
+      person_id: "91057"
+    - role: "Dance Captain"
       name: "Ralph Farrington"
       person_id: "91057"
     - role: "Production Stage Manager"
@@ -699,19 +717,24 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Artistic Production Coordinator | Ralph Farrington |
 | Assistant Stage Manager | Ralph Farrington |
 | Company Manager | Sheila R Phillips |
+| Dance Captain | Ralph Farrington |
 | General Manager | James Janek |
 | General Press Representative | Max Eisen |
 | Press Representative | Barbara Glenn, Francine L Trevens, Irene Gandy |
 | Production Stage Manager | Robert Borod, Robert L Borod |
+| Production Supervisor | Jerry R Moore, Richard Martini |
 | Stage Manager | Robert Charles |
 | assistant stage manager | Ralph Farrington |
 | company manager | Sheila R Phillips |
 | general manager | James Janek |
 | general press representative | Max Eisen |
 | press representative | Barbara Glenn |
+| production photographer | Jay Thompson |
 | production stage manager | Robert Borod |
+| production supervisor | Jerry R Moore |
 | stage manager | Robert Charles |
 
 ## Orchestra
@@ -741,17 +764,12 @@ No guest appearances recorded.
 | --- | --- |
 | Additional Lyrics | Micki Grant |
 | Additional Music | Micki Grant |
-| Artistic Production Coordinator | Ralph Farrington |
 | Conception from the Book of St. Matthew by | Vinnette Carroll |
-| Dance Captain | Ralph Farrington |
 | Lyrics | Alex Bradford |
 | Music | Alex Bradford |
 | Photographer | Jay Thompson, Martha Swope |
 | Produced in Association with | James Janek |
-| Production Supervisor | Jerry R Moore, Richard Martini |
 | Technical Consultant | Bob Hungerford |
-| production photographer | Jay Thompson |
-| production supervisor | Jerry R Moore |
 | technical consultant | Bob Hungerford |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

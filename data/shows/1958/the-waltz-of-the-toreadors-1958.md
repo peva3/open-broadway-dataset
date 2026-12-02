@@ -190,6 +190,9 @@ people:
     - role: "production stage manager"
       name: "Paul A Foley"
       person_id: "87405"
+    - role: "assistant to ben edwards"
+      name: "Richard Burns"
+      person_id: "92565"
     - role: "casting"
       name: "Terry Fay"
       person_id: "103537"
@@ -375,6 +378,7 @@ No guest appearances recorded.
 | General Press Representative | Barry Hyams |
 | Production Stage Manager | Paul A Foley, Paul Foley |
 | Stage Manager | Norman Kean |
+| assistant to ben edwards | Richard Burns |
 | casting | Terry Fay |
 | company manager | Harold Kusell |
 | general manager | Oscar Olesen |
@@ -391,7 +395,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Translator | Lucienne Hill |
-| assistant to ben edwards | Richard Burns |
 
 ## Box Office
 

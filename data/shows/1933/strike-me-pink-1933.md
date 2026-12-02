@@ -823,7 +823,13 @@ people:
     - role: "Producer"
       name: "Waxey Gordon"
       person_id: "pbp-waxeygordon"
-  crew: []
+  crew:
+    - role: "Production Supervisor"
+      name: "Lew Brown"
+      person_id: "66922"
+    - role: "Production Supervisor"
+      name: "Ray Henderson"
+      person_id: "91535"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -867,7 +873,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -1059,7 +1064,9 @@ No guest appearances recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Supervisor | Lew Brown, Ray Henderson |
 
 ## Orchestra
 
@@ -1072,7 +1079,6 @@ No orchestra credits recorded.
 | Additional dialogue | John McGowan, Mack Gordon, Richard Jerome |
 | Lyrics | Lew Brown |
 | Music | Ray Henderson |
-| Production Supervisor | Lew Brown, Ray Henderson |
 
 ## Box Office
 
@@ -1095,7 +1101,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.

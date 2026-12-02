@@ -293,6 +293,9 @@ people:
     - role: "assistant stage manager"
       name: "Abe Newborn"
       person_id: "568"
+    - role: "production supervisor"
+      name: "Cheryl Crawford"
+      person_id: "17495"
     - role: "advertising representative"
       name: "Fred Golden"
       person_id: "36413"
@@ -302,12 +305,21 @@ people:
     - role: "stage manager"
       name: "Harry Davis"
       person_id: "43893"
+    - role: "costume supervisor"
+      name: "Paul Du+Pont"
+      person_id: "87569"
     - role: "general manager"
       name: "Theron Bamberger"
       person_id: "104292"
+    - role: "Costume Supervisor"
+      name: "Paul Du+Pont"
+      person_id: "87569"
     - role: "Assistant Stage Manager"
       name: "Abe Newborn"
       person_id: "568"
+    - role: "Production Supervisor"
+      name: "Cheryl Crawford"
+      person_id: "17495"
     - role: "Stage Manager"
       name: "Harry Davis"
       person_id: "43893"
@@ -506,13 +518,17 @@ No music credits recorded.
 | Assistant Stage Manager | Abe Newborn, Sally Dwight |
 | Company Manager | Harold Kusell |
 | Company Press Agent | Dick Williams |
+| Costume Supervisor | Paul Du+Pont |
 | General Manager | Theron Bamberger |
 | General Press Agent | Bill Doll |
+| Production Supervisor | Cheryl Crawford |
 | Stage Manager | Harry Davis |
 | advertising representative | Fred Golden |
 | assistant stage manager | Abe Newborn |
 | company manager | Harold Kusell |
+| costume supervisor | Paul Du+Pont |
 | general manager | Theron Bamberger |
+| production supervisor | Cheryl Crawford |
 | stage manager | Harry Davis |
 
 ## Orchestra
@@ -524,10 +540,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Chants And Cantoral Selections | Abe Newborn |
-| Costume Supervisor | Paul Du+Pont |
-| Production Supervisor | Cheryl Crawford |
-| costume supervisor | Paul Du+Pont |
-| production supervisor | Cheryl Crawford |
 
 ## Box Office
 

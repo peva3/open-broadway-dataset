@@ -518,24 +518,45 @@ people:
     - role: "production stage manager"
       name: "Alan Hall"
       person_id: "1834"
+    - role: "music contractor"
+      name: "Barbara Strouse"
+      person_id: "8397"
+    - role: "dance captain"
+      name: "Candy Cook"
+      person_id: "14143"
     - role: "assistant stage manager"
       name: "Dianne Trulock"
       person_id: "23429"
     - role: "general press representative"
       name: "Jeffrey Richards Associates"
       person_id: "54339"
+    - role: "technical supervisor"
+      name: "Jeremiah Harris"
+      person_id: "54702"
     - role: "company manager"
       name: "Mitzi Harder"
       person_id: "81233"
     - role: "associate to the general manager"
       name: "Nancy Simmons"
       person_id: "83590"
+    - role: "production photographer"
+      name: "Peter Cunningham"
+      person_id: "89088"
     - role: "general manager"
       name: "Peter T Kulok"
       person_id: "89444"
     - role: "stage manager"
       name: "Steven Adler"
       person_id: "101615"
+    - role: "production supervisor"
+      name: "Stone Widney"
+      person_id: "101784"
+    - role: "Music Contractor"
+      name: "Barbara Strouse"
+      person_id: "8397"
+    - role: "Production Supervisor"
+      name: "Stone Widney"
+      person_id: "101784"
     - role: "Production Stage Manager"
       name: "Alan Hall"
       person_id: "1834"
@@ -545,6 +566,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "Dianne Trulock"
       person_id: "23429"
+    - role: "Skating Coached and Staged"
+      name: "Blair Hammond"
+      person_id: "11697"
+    - role: "Technical Supervisor"
+      name: "Jeremiah J Harris"
+      person_id: "54704"
+    - role: "Dance Captain"
+      name: "Candy Cook"
+      person_id: "14143"
     - role: "General Manager"
       name: "Joseph P. Harris Associates"
       person_id: "pbp-josephpharrisassociates"
@@ -790,18 +820,28 @@ No guest appearances recorded.
 | Assistant Stage Manager | Dianne Trulock |
 | Associate to the General Manager | Nancy Simmons |
 | Company Manager | Mitzi C Harder, Mitzi Harder |
+| Dance Captain | Candy Cook |
 | General Manager | Joseph P. Harris Associates, Peter T Kulok, Steven E Goldstein |
 | General Press Representative | Jeffrey Richards Associates |
+| Music Contractor | Barbara Strouse |
 | Production Stage Manager | Alan Hall |
+| Production Supervisor | Stone Widney |
+| Skating Coached and Staged | Blair Hammond |
 | Stage Manager | Steven Adler |
+| Technical Supervisor | Jeremiah J Harris |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Dianne Trulock |
 | associate to the general manager | Nancy Simmons |
 | company manager | Mitzi Harder |
+| dance captain | Candy Cook |
 | general manager | Peter T Kulok |
 | general press representative | Jeffrey Richards Associates |
+| music contractor | Barbara Strouse |
+| production photographer | Peter Cunningham |
 | production stage manager | Alan Hall |
+| production supervisor | Stone Widney |
 | stage manager | Steven Adler |
+| technical supervisor | Jeremiah Harris |
 
 ## Orchestra
 
@@ -813,19 +853,9 @@ No orchestra credits recorded.
 | --- | --- |
 | Based on <i>Idiot's Delight</i> by | Robert E Sherwood |
 | Book | Alan Jay Lerner |
-| Dance Captain | Candy Cook |
 | Lyrics | Alan Jay Lerner |
 | Music | Charles Strouse |
-| Music Contractor | Barbara Strouse |
 | Photographer | Peter Cunningham |
-| Production Supervisor | Stone Widney |
-| Skating Coached and Staged | Blair Hammond |
-| Technical Supervisor | Jeremiah J Harris |
-| dance captain | Candy Cook |
-| music contractor | Barbara Strouse |
-| production photographer | Peter Cunningham |
-| production supervisor | Stone Widney |
-| technical supervisor | Jeremiah Harris |
 
 ## Box Office
 

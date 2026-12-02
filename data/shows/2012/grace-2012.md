@@ -252,6 +252,12 @@ people:
     - role: "Stage Manager"
       name: "Bethany Russell"
       person_id: "10363"
+    - role: "Technical Supervisor"
+      name: "Neil A Mazzella"
+      person_id: "84093"
+    - role: "Technical Supervisor"
+      name: "Hudson Theatrical Associates"
+      person_id: "47629"
     - role: "Casting"
       name: "Caparelliotis Casting"
       person_id: "14156"
@@ -282,6 +288,9 @@ people:
     - role: "Marketing"
       name: "Above+The+Title+Entertainment"
       person_id: "607"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -554,8 +563,10 @@ No music credits recorded.
 | General Press Representative | DKC/O&amp;M |
 | Marketing | Above+The+Title+Entertainment |
 | Press Representative | Molly Barnett, Rick Miramontez, Sarah Babin, Scott Braun |
+| Production Photographer | Joan Marcus |
 | Production Stage Manager | James Harker |
 | Stage Manager | Bethany Russell |
+| Technical Supervisor | Hudson Theatrical Associates, Neil A Mazzella |
 | Website Design & Online Marketing | SpotCo |
 | casting | Caparelliotis Casting |
 | general manager | Ltd. 101 Productions |
@@ -570,8 +581,6 @@ No orchestra credits recorded.
 | --- | --- |
 | General Management | 101 Productions, Ltd. |
 | Produced in Association with | Alex DiClaudio, Amanda Dubois, Bruce Bendell, Dr. Ron Noy, Miles Marek, Scott Prisand, Stella La Rue, William Berlind |
-| Production Photographer | Joan Marcus |
-| Technical Supervisor | Hudson Theatrical Associates, Neil A Mazzella |
 
 ## Box Office
 

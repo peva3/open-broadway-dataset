@@ -140,6 +140,9 @@ people:
     - role: "production manager"
       name: "Aurora Productions"
       person_id: "7773"
+    - role: "production photographer"
+      name: "Carol Rosegg"
+      person_id: "14815"
     - role: "general manager"
       name: "Foster Entertainment"
       person_id: "34464"
@@ -176,6 +179,9 @@ people:
     - role: "Advertising"
       name: "Eliran Murphy Group"
       person_id: "pbp-eliranmurphygroup"
+    - role: "Production Photographer"
+      name: "Carol Rosegg"
+      person_id: "14815"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -362,11 +368,13 @@ No direction and choreography credits recorded.
 | General Manager | Foster Entertainment |
 | General Press Representative | Billy Zavelson, Bridget Klapinski, The Karpel Group |
 | Production Manager | Aurora Productions |
+| Production Photographer | Carol Rosegg |
 | Production Stage Manager | Peter Hanson |
 | Publicity and Marketing | The Karpel Group |
 | company manager | Josh Lowenthal |
 | general manager | Foster Entertainment |
 | production manager | Aurora Productions |
+| production photographer | Carol Rosegg |
 | publicity | The Karpel Group |
 
 ## Orchestra
@@ -378,11 +386,9 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Creator | Justin Vivian Bond, Kenny Mellman |
-| Production Photographer | Carol Rosegg |
 | Set Design | Scott Pask |
 | creator | Kenny Mellman |
 | poster art | Billy J Mitchell |
-| production photographer | Carol Rosegg |
 | theatre owner / operator | Donald Tick |
 
 ## Box Office

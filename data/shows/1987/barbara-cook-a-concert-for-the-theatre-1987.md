@@ -62,6 +62,10 @@ people:
       name: "Wally Harper"
       person_id: "108876"
     - department: "music"
+      role: "Music Arrangements"
+      name: "Wally Harper"
+      person_id: "108876"
+    - department: "music"
       role: "Conductor"
       name: "Wally Harper"
       person_id: "108876"
@@ -146,18 +150,27 @@ people:
     - role: "stage manager"
       name: "Jane E Cooper"
       person_id: "52546"
+    - role: "music contractor"
+      name: "John Beal"
+      person_id: "56869"
     - role: "general manager"
       name: "Leonard Soloway"
       person_id: "66452"
     - role: "production stage manager"
       name: "Martin Herzer"
       person_id: "75273"
+    - role: "technical supervisor"
+      name: "Inc. Theatrical Services"
+      person_id: "104001"
     - role: "Production Stage Manager"
       name: "Martin Herzer"
       person_id: "75273"
     - role: "Stage Manager"
       name: "Jane E Cooper"
       person_id: "52546"
+    - role: "Technical Supervisor"
+      name: "Theatrical Services, Inc."
+      person_id: "pbp-theatricalservicesinc"
     - role: "General Manager"
       name: "Leonard Soloway"
       person_id: "66452"
@@ -334,6 +347,7 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Conductor | Mack Schlefer |
 | Conductor | Wally Harper |
+| Music Arrangements | Wally Harper |
 | assistant conductor | Mack Schlefer |
 | composer | Paul Zakrzewski |
 | composer (original music) | Wally Harper |
@@ -379,12 +393,15 @@ No direction and choreography credits recorded.
 | General Press Representative | Bill Evans &amp; Associates, Bill Evans +Associates |
 | Production Stage Manager | Martin Herzer |
 | Stage Manager | Jane E Cooper |
+| Technical Supervisor | Theatrical Services, Inc. |
 | advertising | Inc. Attisano Levine |
 | company manager | Bruce Birkenhead |
 | general manager | Leonard Soloway |
 | general press representative | Bill Evans +Associates |
+| music contractor | John Beal |
 | production stage manager | Martin Herzer |
 | stage manager | Jane E Cooper |
+| technical supervisor | Inc. Theatrical Services |
 
 ## Orchestra
 
@@ -400,12 +417,8 @@ No direction and choreography credits recorded.
 | Featured Songs | Arthur Schwartz, Ben Bernie, Doris Tauber, Harold Arlen, Harry Nilsson, Irving Berlin, Janis Ian, Jerry Bock, Ken Casey, Laura Nyro, Leonard Bernstein, Maceo Pinkard, Melissa Manchester, Michael Leonard, Noel Coward, Paul Zakrzewski, Richard Rodgers, Rupert Holmes, Stephen Sondheim, Walter Donaldson, William Tracy |
 | Featured Songs with Lyrics | Adolph Green, Betty Comden, Carole Bayer Sager, Gus Kahn, Herbert Martin, Howard Dietz, Johnny Mercer, Lorenz Hart, Oscar Hammerstein II, Sheldon Harnick |
 | Lyrics for original songs | David Zippel |
-| Music Arrangements | Wally Harper |
 | Original songs composed | Wally Harper |
 | Produced in association with | Perry B Granoff |
-| Technical Supervisor | Theatrical Services, Inc. |
-| music contractor | John Beal |
-| technical supervisor | Inc. Theatrical Services |
 
 ## Box Office
 

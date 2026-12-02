@@ -574,6 +574,18 @@ people:
     - role: "press representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
+    - role: "synthesizer programmer"
+      name: "Bruce Samuels"
+      person_id: "13243"
+    - role: "production assistant"
+      name: "David Solomon"
+      person_id: "22299"
+    - role: "music copyist"
+      name: "Emily Grishman Music Preparation"
+      person_id: "30709"
+    - role: "italian language coach"
+      name: "Franco D'Allesandro"
+      person_id: "35130"
     - role: "associate general manager"
       name: "Greg Backstrom"
       person_id: "41875"
@@ -586,18 +598,30 @@ people:
     - role: "company manager"
       name: "Nichole Larson"
       person_id: "84633"
+    - role: "roundabout technical supervisor"
+      name: "Steve Beers"
+      person_id: "101481"
     - role: "roundabout general manager"
       name: "Sydney Davolos"
       person_id: "102532"
     - role: "production stage manager"
       name: "William Joseph Barnes"
       person_id: "110967"
+    - role: "Synthesizer Programmer"
+      name: "Bruce Samuels"
+      person_id: "13243"
     - role: "Production Stage Manager"
       name: "William Joseph Barnes"
       person_id: "110967"
     - role: "Stage Manager"
       name: "Jon Krause"
       person_id: "59039"
+    - role: "Roundabout Technical Supervisor"
+      name: "Steve Beers"
+      person_id: "101481"
+    - role: "Dance Captain"
+      name: "Brandon Sean Wardell"
+      person_id: "12671"
     - role: "Roundabout General Manager"
       name: "Sydney Beers"
       person_id: "102516"
@@ -1360,19 +1384,27 @@ No guest appearances recorded.
 | Advertising | Eliran Murphy Group |
 | Associate General Manager | Greg Backstrom |
 | Company Manager | Nichole Larson |
+| Dance Captain | Brandon Sean Wardell |
 | General Press Representative | Aperture Public Relations |
 | House Manager | LaConya Robinson |
 | Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Jessica Johnson, Matt Polk |
 | Production Stage Manager | William Joseph Barnes |
 | Roundabout General Manager | Sydney Beers, Sydney Davolos |
+| Roundabout Technical Supervisor | Steve Beers |
 | Stage Manager | Jon Krause |
+| Synthesizer Programmer | Bruce Samuels |
 | associate general manager | Greg Backstrom |
 | company manager | Nichole Larson |
 | house manager | LaConya Robinson |
+| italian language coach | Franco D'Allesandro |
+| music copyist | Emily Grishman Music Preparation |
 | press representative | Boneau  Bryan Brown |
+| production assistant | David Solomon |
 | production stage manager | William Joseph Barnes |
 | roundabout general manager | Sydney Davolos |
+| roundabout technical supervisor | Steve Beers |
 | stage manager | Jon Krause |
+| synthesizer programmer | Bruce Samuels |
 
 ## Orchestra
 
@@ -1408,21 +1440,13 @@ No guest appearances recorded.
 | --- | --- |
 | Based on an idea by | Charles Gilbert, Jr. |
 | Book | John Weidman |
-| Dance Captain | Brandon Sean Wardell |
 | Lyrics | Stephen Sondheim |
 | Music | Stephen Sondheim |
 | Music Copying | Emily Grishman Music Preparation |
 | Photographer | Joan Marcus |
 | Produced Off-Broadway in 1990 | Playwrights Horizons |
 | Rehearsal Pianist | Nicholas Archer, Paul Ford |
-| Roundabout Technical Supervisor | Steve Beers |
-| Synthesizer Programmer | Bruce Samuels |
-| italian language coach | Franco D'Allesandro |
-| music copyist | Emily Grishman Music Preparation |
-| production assistant | David Solomon |
 | rehearsal pianist | Paul Ford |
-| roundabout technical supervisor | Steve Beers |
-| synthesizer programmer | Bruce Samuels |
 | theatre manager | Matthew Mundinger |
 
 ## Box Office

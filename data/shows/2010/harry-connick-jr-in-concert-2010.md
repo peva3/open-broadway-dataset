@@ -56,6 +56,10 @@ people:
       role: "Music Orchestrations"
       name: "Harry Connick Jr."
       person_id: "43851"
+    - department: "music"
+      role: "Music Arrangements"
+      name: "Harry Connick Jr."
+      person_id: "43851"
     - department: "design"
       role: "Lighting Designer"
       name: "Ted Wells"
@@ -64,6 +68,12 @@ people:
     - role: "producer"
       name: "James L Nederlander"
       person_id: "51770"
+    - role: "Presenter"
+      name: "James L Nederlander"
+      person_id: "51770"
+    - role: "Presenter"
+      name: "Broadway+Across+America"
+      person_id: "13039"
   crew:
     - role: "stage manager"
       name: "Adam Parks"
@@ -349,6 +359,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Music Arrangements | Harry Connick Jr. |
 | Music Orchestrations | Harry Connick Jr. |
 | music arranger | Harry Connick Jr. |
 
@@ -366,6 +377,7 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Presenter | Broadway+Across+America, James L Nederlander |
 | producer | James L Nederlander |
 
 ## Stage Crew
@@ -419,8 +431,6 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Music Arrangements | Harry Connick Jr. |
-| Presenter | Broadway+Across+America, James L Nederlander |
 | Publicist | PMK-BNC |
 | Technical Supervision | Juniper Street Productions |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

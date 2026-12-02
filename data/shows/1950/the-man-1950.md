@@ -142,12 +142,18 @@ people:
     - role: "assistant press representative"
       name: "Anne Sloper"
       person_id: "5916"
+    - role: "production supervisor"
+      name: "Del Hughes"
+      person_id: "22821"
     - role: "company manager"
       name: "Jack Schlissel"
       person_id: "50635"
     - role: "press representative"
       name: "James D Proctor"
       person_id: "51383"
+    - role: "assistant to mr. mielziner"
+      name: "John Harvey"
+      person_id: "57667"
     - role: "general manager"
       name: "Max Allentuck"
       person_id: "77291"
@@ -157,6 +163,9 @@ people:
     - role: "stage manager"
       name: "Robert Caldwell"
       person_id: "93843"
+    - role: "Production Supervisor"
+      name: "Del Hughes"
+      person_id: "22821"
     - role: "Stage Manager"
       name: "Robert Caldwell"
       person_id: "93843"
@@ -372,12 +381,15 @@ No music credits recorded.
 | Company Manager | Jack Schlissel |
 | General Manager | Max Allentuck |
 | Press Representative | Ben Kornzweig, James D Proctor |
+| Production Supervisor | Del Hughes |
 | Stage Manager | Robert Caldwell |
 | assistant press representative | Anne Sloper |
 | assistant stage manager | Richard Boone |
+| assistant to mr. mielziner | John Harvey |
 | company manager | Jack Schlissel |
 | general manager | Max Allentuck |
 | press representative | James D Proctor |
+| production supervisor | Del Hughes |
 | stage manager | Robert Caldwell |
 
 ## Orchestra
@@ -388,9 +400,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Production Supervisor | Del Hughes |
-| assistant to mr. mielziner | John Harvey |
-| production supervisor | Del Hughes |
 | theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

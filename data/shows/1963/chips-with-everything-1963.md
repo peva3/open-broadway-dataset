@@ -297,6 +297,9 @@ people:
     - role: "press representative"
       name: "Dorothy Ross"
       person_id: "25361"
+    - role: "production supervisor"
+      name: "Ed Wittstein"
+      person_id: "26647"
     - role: "assistant stage manager"
       name: "Gill Sutherland"
       person_id: "40549"
@@ -312,6 +315,9 @@ people:
     - role: "press associate"
       name: "Tom Trenkle"
       person_id: "105650"
+    - role: "Production Supervisor"
+      name: "Ed Wittstein"
+      person_id: "26647"
     - role: "Stage Manager"
       name: "Julian Oldfield"
       person_id: "61097"
@@ -532,12 +538,14 @@ No music credits recorded.
 | Press Assistant | Richard O'Brien |
 | Press Associate | Tom Trenkle |
 | Press Representative | Dorothy Ross |
+| Production Supervisor | Ed Wittstein |
 | Stage Manager | Julian Oldfield |
 | assistant stage manager | Gill Sutherland |
 | general manager | Richard Seader |
 | press assistant | Richard O'Brien |
 | press associate | Tom Trenkle |
 | press representative | Dorothy Ross |
+| production supervisor | Ed Wittstein |
 | stage manager | Julian Oldfield |
 
 ## Orchestra
@@ -550,8 +558,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Drill Instruction | R. Brittain, M.B.E. |
 | Production Design | Jocelyn Herbert |
-| Production Supervisor | Ed Wittstein |
-| production supervisor | Ed Wittstein |
 
 ## Box Office
 

@@ -227,6 +227,9 @@ people:
     - role: "Casting"
       name: "Hughes / Moss Casting"
       person_id: "pbp-hughesmosscasting"
+    - role: "Voice and Speech Coach"
+      name: "Cindia Huppeler"
+      person_id: "18261"
     - role: "Company Manager"
       name: "William Conn"
       person_id: "110412"
@@ -469,6 +472,7 @@ No guest appearances recorded.
 | Senior Press Agent | Merle Debuskey |
 | Special Props | Abby Okin |
 | Stage Manager | Ted William Sowa |
+| Voice and Speech Coach | Cindia Huppeler |
 | casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | circle in the square press representative | William Schelble |
 | circle in the square senior press agent | Merle Debuskey |
@@ -484,7 +488,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Voice and Speech Coach | Cindia Huppeler |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

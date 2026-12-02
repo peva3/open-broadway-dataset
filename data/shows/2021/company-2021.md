@@ -543,12 +543,27 @@ people:
       name: "Jujamcyn Theaters"
       person_id: "pbp-jujamcyntheaters"
   crew:
+    - role: "Music Preparation"
+      name: "Kaye Houston Music"
+      person_id: "62914"
+    - role: "Music Preparation"
+      name: "Anne Kaye"
+      person_id: "5846"
+    - role: "Music Preparation"
+      name: "Doug Houston"
+      person_id: "pbp-doughouston"
+    - role: "Music Preparation U.K."
+      name: "James Humphreys"
+      person_id: "pbp-jameshumphreys"
     - role: "Casting"
       name: "Cindy Tolan"
       person_id: "18270"
     - role: "Casting"
       name: "Nicholas Petrovich"
       person_id: "pbp-nicholaspetrovich"
+    - role: "Dance Captain"
+      name: "Matt Wall"
+      person_id: "76639"
     - role: "Production Stage Manager"
       name: "Timothy R Semon"
       person_id: "105093"
@@ -558,6 +573,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "Emily Hayes"
       person_id: "pbp-emilyhayes"
+    - role: "Fight Captain"
+      name: "Rashidra Scott"
+      person_id: "91437"
+    - role: "Voice Coach"
+      name: "Julie Congress"
+      person_id: "pbp-juliecongress"
     - role: "Company Manager"
       name: "Brittany Weber"
       person_id: "pbp-brittanyweber"
@@ -582,6 +603,12 @@ people:
     - role: "Content & Social Marketing"
       name: "Super Awesome Friends"
       person_id: "pbp-superawesomefriends"
+    - role: "Production Photographers"
+      name: "Birgit and Ralf Brinkhoff"
+      person_id: "pbp-birgitandralfbrinkhoff"
+    - role: "Production Photographer"
+      name: "Matthew Murphy"
+      person_id: "pbp-matthewmurphy"
     - role: "Assistant Stage Manager"
       name: "Holly R. Coombs"
       person_id: "pbp-hollyrcoombs"
@@ -1447,10 +1474,17 @@ No guest appearances recorded.
 | Casting | Cindy Tolan, Nicholas Petrovich |
 | Company Manager | Brittany Weber, Justin Gleiberman |
 | Content & Social Marketing | Super Awesome Friends |
+| Dance Captain | Matt Wall |
+| Fight Captain | Rashidra Scott |
 | General Press Representative | DKC/O&amp;M |
+| Music Preparation | Anne Kaye, Doug Houston, Kaye Houston Music |
+| Music Preparation U.K. | James Humphreys |
 | Press Representative | Aaron Meier, Briana Sanchez, Kendall Edwards, Rick Miramontez, Timmy Boyko |
+| Production Photographer | Matthew Murphy |
+| Production Photographers | Birgit and Ralf Brinkhoff |
 | Production Stage Manager | Timothy R Semon |
 | Stage Manager | Holly R. Coombs, Megan Schneid |
+| Voice Coach | Julie Congress |
 
 ## Orchestra
 
@@ -1473,28 +1507,21 @@ No guest appearances recorded.
 | Associate Synthesizer Technician | Sam Starobin, Tim Crook |
 | Book | George Furth |
 | Dance Arrangements | Sam Davis |
-| Dance Captain | Matt Wall |
-| Fight Captain | Rashidra Scott |
 | General Management | Adam J Miller, Rebecca Habel, Thompson Turner Productions |
 | Illusions | Chris Fisher |
 | Illusions Associate | Nate Dendy |
 | Lyrics | Stephen Sondheim |
 | Music | Stephen Sondheim |
 | Music Coordinator | Howard Joines |
-| Music Preparation | Anne Kaye, Doug Houston, Kaye Houston Music |
-| Music Preparation U.K. | James Humphreys |
 | Music Technology | Phij Adams |
 | Music Technology Associate | Lucy Baker |
 | Originally Produced and Directed on Broadway by | Harold Prince |
 | Production Management | Aurora Productions |
-| Production Photographer | Matthew Murphy |
-| Production Photographers | Birgit and Ralf Brinkhoff |
 | Reed 1 | Dave Noland, Justin Vance, Vito Chiavuzzo |
 | Reed 2 | Keve Wilson |
 | Reed 3 | Greg Thymius |
 | Reed 4 | Jonathan Levine |
 | Synthesizer Technician | Randy Cohen, Randy Cohen Keyboards |
-| Voice Coach | Julie Congress |
 | illusions | Chris Fisher |
 
 ## Box Office

@@ -154,6 +154,12 @@ people:
     - role: "company manager"
       name: "Joseph Moss"
       person_id: "59869"
+    - role: "production assistant"
+      name: "Richard Heimann"
+      person_id: "92808"
+    - role: "assistant to mr. hammond"
+      name: "Ruth Popiel"
+      person_id: "97362"
     - role: "general manager"
       name: "Thomas Hammond"
       person_id: "104516"
@@ -322,9 +328,11 @@ No music credits recorded.
 | Press Representative | Ben Washer |
 | Stage Manager | William Watts |
 | assistant stage manager | Frank J Perry |
+| assistant to mr. hammond | Ruth Popiel |
 | company manager | Joseph Moss |
 | general manager | Thomas Hammond |
 | press representative | Ben Washer |
+| production assistant | Richard Heimann |
 | stage manager | William Watts |
 
 ## Orchestra
@@ -336,8 +344,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced In Association with | Hope Abelson |
-| assistant to mr. hammond | Ruth Popiel |
-| production assistant | Richard Heimann |
 
 ## Box Office
 

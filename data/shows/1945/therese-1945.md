@@ -120,6 +120,10 @@ people:
       role: "Staging"
       name: "Margaret Webster"
       person_id: "72713"
+    - department: "direction"
+      role: "Director"
+      name: "Margaret Webster"
+      person_id: "72713"
     - department: "design"
       role: "costume designer"
       name: "Raymond Sovey"
@@ -132,6 +136,14 @@ people:
       role: "Costume Design"
       name: "Raymond Sovey"
       person_id: "91802"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Raymond Sovey"
+      person_id: "91802"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Raymond Sovey"
+      person_id: "91802"
   producers:
     - role: "producer"
       name: "Victor Payne Jennings"
@@ -142,7 +154,22 @@ people:
     - role: "Producer"
       name: "Bernard Klawans"
       person_id: "9630"
-  crew: []
+  crew:
+    - role: "Company Manager"
+      name: "Charles G. Strakosch"
+      person_id: "ibdbp-charlesgstrakosch"
+    - role: "Stage Manager"
+      name: "John Lynds"
+      person_id: "58012"
+    - role: "Assistant Stage Manager"
+      name: "Cavada Humphrey"
+      person_id: "15536"
+    - role: "Press Representative"
+      name: "Richard Maney"
+      person_id: "92951"
+    - role: "Press Representative"
+      name: "Anne Woll"
+      person_id: "5946"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -186,7 +213,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -261,6 +287,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Margaret Webster |
 | Staging | Margaret Webster |
 | director (staging) | Margaret Webster |
 
@@ -269,7 +296,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Raymond Sovey |
+| Costume Designer | Raymond Sovey |
 | Scenic Design | Raymond Sovey |
+| Scenic Designer | Raymond Sovey |
 | costume designer | Raymond Sovey |
 
 ## Producing and Management
@@ -281,7 +310,12 @@ No music credits recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | Cavada Humphrey |
+| Company Manager | Charles G. Strakosch |
+| Press Representative | Anne Woll, Richard Maney |
+| Stage Manager | John Lynds |
 
 ## Orchestra
 
@@ -315,7 +349,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
@@ -327,3 +360,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/therese-1731): opening-night credits, orchestra and understudies.

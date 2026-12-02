@@ -165,6 +165,10 @@ people:
       name: "Howard A Roberts"
       person_id: "47344"
     - department: "music"
+      role: "Music Arrangements"
+      name: "Howard A Roberts"
+      person_id: "47344"
+    - department: "music"
       role: "Musical Director"
       name: "Howard Roberts"
       person_id: "47522"
@@ -382,6 +386,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Music Arrangements | Howard A Roberts |
 | Musical Director | Howard A Roberts, Howard Roberts |
 | music arranger | Howard Roberts |
 
@@ -436,7 +441,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Book | Vinnette Carroll |
-| Music Arrangements | Howard A Roberts |
 
 ## Box Office
 

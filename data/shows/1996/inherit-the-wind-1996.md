@@ -629,6 +629,9 @@ people:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "technical supervisor"
+      name: "Arthur Siccardi"
+      person_id: "7303"
     - role: "company manager"
       name: "David R Richards"
       person_id: "22170"
@@ -638,18 +641,30 @@ people:
     - role: "stage manager"
       name: "Jill Rendall"
       person_id: "55404"
+    - role: "production supervisor"
+      name: "Maureen F Gibson"
+      person_id: "77067"
     - role: "general press representative"
       name: "Inc. Springer Associates"
       person_id: "100713"
     - role: "production stage manager"
       name: "Hare"
       person_id: "112063"
+    - role: "Assistant to Mr. Billington"
+      name: "Benjamin Pearcy"
+      person_id: "9435"
+    - role: "Production Supervisor"
+      name: "Maureen F Gibson"
+      person_id: "77067"
     - role: "Production Stage Manager"
       name: "Wm. Hare"
       person_id: "pbp-wmhare"
     - role: "Stage Manager"
       name: "Jill Rendall"
       person_id: "55404"
+    - role: "Technical Supervisor"
+      name: "Arthur P Siccardi"
+      person_id: "7224"
     - role: "Casting"
       name: "Deborah Brown"
       person_id: "22665"
@@ -1038,18 +1053,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Mr. Billington | Benjamin Pearcy |
 | Casting | Deborah Brown |
 | Company Manager | David R Richards, David Richards |
 | General Manager | Niko Associates, Inc. (Manny Kladitis, Founder and President) |
 | General Press Representative | Ann Guzzi, Candi Adams, Gary Springer, John Springer, Springer Associates PR, Springer Associates, Inc. |
 | Production Stage Manager | Wm. Hare |
+| Production Supervisor | Maureen F Gibson |
 | Stage Manager | Jill Rendall |
+| Technical Supervisor | Arthur P Siccardi |
 | casting | Deborah Brown |
 | company manager | David R Richards |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Inc. Springer Associates |
 | production stage manager | Hare |
+| production supervisor | Maureen F Gibson |
 | stage manager | Jill Rendall |
+| technical supervisor | Arthur Siccardi |
 
 ## Orchestra
 
@@ -1059,12 +1079,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant to Mr. Billington | Benjamin Pearcy |
 | General Management | Niko Companies, Ltd. |
-| Production Supervisor | Maureen F Gibson |
-| Technical Supervisor | Arthur P Siccardi |
-| production supervisor | Maureen F Gibson |
-| technical supervisor | Arthur Siccardi |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

@@ -294,6 +294,9 @@ people:
     - role: "general press representative"
       name: "Becky Flora"
       person_id: "8977"
+    - role: "production coordinator"
+      name: "Brent Peek"
+      person_id: "12761"
     - role: "company manager"
       name: "Carolyne A Jones"
       person_id: "15073"
@@ -303,6 +306,9 @@ people:
     - role: "production stage manager"
       name: "Steve Beckler"
       person_id: "101480"
+    - role: "Production Coordinator"
+      name: "Brent Peek"
+      person_id: "12761"
     - role: "Production Stage Manager"
       name: "Steven Beckler"
       person_id: "101619"
@@ -595,6 +601,7 @@ No music credits recorded.
 | Company Manager | Carolyne A Jones |
 | General Manager | McCann & Nugent Productions, Inc., McCann &amp; Nugent Productions, Inc. |
 | General Press Representative | Becky Flora, Joshua Ellis, Solters / Roskin / Friedman, Inc. |
+| Production Coordinator | Brent Peek |
 | Production Stage Manager | Steve Beckler, Steven Beckler |
 | Stage Manager | Arlene Grayson |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -602,6 +609,7 @@ No music credits recorded.
 | company manager | Carolyne A Jones |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Becky Flora |
+| production coordinator | Brent Peek |
 | production stage manager | Steve Beckler |
 | stage manager | Arlene Grayson |
 
@@ -616,12 +624,10 @@ No orchestra credits recorded.
 | Costumes Supervision | Jeanne Button |
 | First Produced on March 6, 1980 at | The Royal Exchange Theatre |
 | Produced on April 30, 1980 by Michael Codron at | Queen's Theatre |
-| Production Coordinator | Brent Peek |
 | Sets Supervision | Karen Schulz |
 | Sound Supervision | T Richard Fitzgerald |
 | Special Effects | Chic Silber |
 | costumes supervisor | Jeanne Button |
-| production coordinator | Brent Peek |
 | theatre owner / operator | The Nederlander Organization |
 
 ## Box Office

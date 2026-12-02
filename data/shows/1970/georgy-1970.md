@@ -550,6 +550,10 @@ people:
       name: "Ernest Adler"
       person_id: "31438"
     - department: "design"
+      role: "settings/lighting"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
       role: "associate designer"
       name: "John H Doepp"
       person_id: "57618"
@@ -596,6 +600,9 @@ people:
       name: "Fred Coe"
       person_id: "36352"
   crew:
+    - role: "music preparation"
+      name: "Arthur De Cenzo"
+      person_id: "6949"
     - role: "press assistant"
       name: "Dan Langan"
       person_id: "20680"
@@ -614,15 +621,33 @@ people:
     - role: "casting"
       name: "Marion Dougherty Associates"
       person_id: "74026"
+    - role: "assistant to peter hunt"
+      name: "Marjorie Suisman"
+      person_id: "74504"
+    - role: "assistant to howard jeffrey"
+      name: "Michael Shawn"
+      person_id: "79168"
     - role: "stage manager"
       name: "Philip Mandelker"
       person_id: "89785"
     - role: "production manager"
       name: "Porter Van Zandt"
       person_id: "90351"
+    - role: "production assistant"
+      name: "Regina Lynn"
+      person_id: "91997"
     - role: "company manager"
       name: "Sam Pagliaro"
       person_id: "98168"
+    - role: "assistant to miss zipprodt"
+      name: "Sarah Gifft"
+      person_id: "98723"
+    - role: "dance captain"
+      name: "Tony Stevens"
+      person_id: "105971"
+    - role: "Music Preparation"
+      name: "Arthur De Cenzo"
+      person_id: "6949"
     - role: "Production Manager"
       name: "Porter Van Zandt"
       person_id: "90351"
@@ -638,6 +663,9 @@ people:
     - role: "Casting"
       name: "Marion Dougherty Associates"
       person_id: "74026"
+    - role: "Dance Captain"
+      name: "Tony Stevens"
+      person_id: "105971"
     - role: "General Manager"
       name: "Joseph Harris"
       person_id: "59656"
@@ -890,6 +918,7 @@ No guest appearances recorded.
 | associate designer | John H Doepp |
 | costume designer | Patricia Zipprodt |
 | hair designer | Ernest Adler |
+| settings/lighting | Jo Mielziner |
 
 ## Producing and Management
 
@@ -907,17 +936,25 @@ No guest appearances recorded.
 | Assistant Stage Manager | James Haire, Lynn Montgomery |
 | Casting | Marion Dougherty Associates |
 | Company Manager | Sam Pagliaro |
+| Dance Captain | Tony Stevens |
 | General Manager | Ira Bernstein, Joseph Harris |
 | General Press Representative | Karl N Bernstein |
+| Music Preparation | Arthur De Cenzo |
 | Production Manager | Porter Van Zandt |
 | Stage Manager | Philip Mandelker |
 | advertising | Ingram Ash |
 | assistant stage manager | Lynn Montgomery |
+| assistant to howard jeffrey | Michael Shawn |
+| assistant to miss zipprodt | Sarah Gifft |
+| assistant to peter hunt | Marjorie Suisman |
 | casting | Marion Dougherty Associates |
 | company manager | Sam Pagliaro |
+| dance captain | Tony Stevens |
 | general manager | Joseph P Harris |
 | general press representative | Karl Bernstein |
+| music preparation | Arthur De Cenzo |
 | press assistant | Dan Langan |
+| production assistant | Regina Lynn |
 | production manager | Porter Van Zandt |
 | stage manager | Philip Mandelker |
 
@@ -934,18 +971,9 @@ No orchestra credits recorded.
 | Based on the screenplay | Peter Nichols |
 | Book | Tom Mankiewicz |
 | Dance Arrangements | Marvin Laird |
-| Dance Captain | Tony Stevens |
 | Lyricis | Carole Bayer Sager |
 | Music | George Fischoff |
-| Music Preparation | Arthur De Cenzo |
 | Produced in association with | Ira Bernstein, Joseph Harris |
-| assistant to howard jeffrey | Michael Shawn |
-| assistant to miss zipprodt | Sarah Gifft |
-| assistant to peter hunt | Marjorie Suisman |
-| dance captain | Tony Stevens |
-| music preparation | Arthur De Cenzo |
-| production assistant | Regina Lynn |
-| settings/lighting | Jo Mielziner |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

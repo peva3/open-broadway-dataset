@@ -168,6 +168,9 @@ people:
     - role: "general manager"
       name: "Leonard Soloway"
       person_id: "66452"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
     - role: "assistant stage manager"
       name: "Robin Klein"
       person_id: "95147"
@@ -363,6 +366,7 @@ No music credits recorded.
 | assistant stage manager | Robin Klein |
 | general manager | Leonard Soloway |
 | general press representative | David LeShay |
+| production photographer | Martha Swope |
 | production stage manager | James Bernardi |
 | stage manager | Laura deBuys |
 
@@ -379,7 +383,6 @@ No orchestra credits recorded.
 | Photographer | Martha Swope |
 | Subsequently Produced | The Goodman Theatre |
 | Visual Effects | Chuck London Media |
-| production photographer | Martha Swope |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

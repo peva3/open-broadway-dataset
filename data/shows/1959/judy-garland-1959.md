@@ -366,6 +366,9 @@ people:
       name: "Jean Rosenthal"
       person_id: "53730"
   producers:
+    - role: "presenter"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "associate to the producer"
       name: "Jack McClendon"
       person_id: "50479"
@@ -391,6 +394,9 @@ people:
     - role: "stage manager"
       name: "Herman Shapiro"
       person_id: "46844"
+    - role: "assistant to mr. barstow"
+      name: "John Ira Moore"
+      person_id: "57781"
     - role: "press representative"
       name: "Richard Maney"
       person_id: "92951"
@@ -589,6 +595,7 @@ No guest appearances recorded.
 | Associate to the Producer | Jack McClendon |
 | Producer | Sid Luft, Sidney Luft, The Children's Asthma Research Institute and Hospital |
 | associate to the producer | Jack McClendon |
+| presenter | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Sidney Luft |
 
 ## Stage Crew
@@ -598,6 +605,7 @@ No guest appearances recorded.
 | Business Manager | Emmett R Callahan |
 | Press Representative | Richard Maney |
 | Stage Manager | Herman Shapiro |
+| assistant to mr. barstow | John Ira Moore |
 | business manager | Emmett R Callahan |
 | press representative | Richard Maney |
 | stage manager | Herman Shapiro |
@@ -612,8 +620,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Presented | The Children's Asthma Research Institute and Hospital |
 | Special music and lyrics | Roger Edens |
-| assistant to mr. barstow | John Ira Moore |
-| presenter | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

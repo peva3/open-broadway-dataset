@@ -151,6 +151,10 @@ people:
       name: "Paul Bowles"
       person_id: "87470"
     - department: "music"
+      role: "Music Arrangements"
+      name: "Michael Dansicker"
+      person_id: "78581"
+    - department: "music"
       role: "Incidental music by"
       name: "Paul Bowles"
       person_id: "87470"
@@ -288,6 +292,9 @@ people:
     - role: "stage manager"
       name: "Bonnie Panson"
       person_id: "12441"
+    - role: "production coordinator"
+      name: "Mary Nealon"
+      person_id: "76141"
     - role: "general manager"
       name: "McCann  Nugent"
       person_id: "77903"
@@ -300,6 +307,9 @@ people:
     - role: "production stage manager"
       name: "William Chance"
       person_id: "110379"
+    - role: "Production Coordinator"
+      name: "Mary T Nealon"
+      person_id: "76285"
     - role: "Production Stage Manager"
       name: "William Chance"
       person_id: "110379"
@@ -460,6 +470,7 @@ No guest appearances recorded.
 | --- | --- |
 | Incidental Music | Paul Bowles |
 | Incidental music by | Paul Bowles |
+| Music Arrangements | Michael Dansicker |
 | composer (incidental music) | Paul Bowles |
 
 ## Direction and Choreography
@@ -510,12 +521,14 @@ No guest appearances recorded.
 | Company Manager | Susan Gustafson |
 | General Manager | McCann & Nugent Productions, Inc., McCann &amp; Nugent Productions, Inc. |
 | General Press Representative | Joshua Ellis, Louise Ment, Louise Weiner Ment, Solters / Roskin / Friedman, Inc. |
+| Production Coordinator | Mary T Nealon |
 | Production Stage Manager | William Chance |
 | Stage Manager | Bonnie Panson |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Susan Gustafson |
 | general manager | McCann  Nugent |
 | general press representative | Solters  Roskin |
+| production coordinator | Mary Nealon |
 | production stage manager | William Chance |
 | stage manager | Bonnie Panson |
 
@@ -527,13 +540,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Music Arrangements | Michael Dansicker |
 | Photographer | Ken Howard |
 | Poster Design | Gilbert Lesser |
-| Production Coordinator | Mary T Nealon |
 | Voice and Dialect Consultant | Cindia Huppeler |
 | glass figurines | The Glass Garden |
-| production coordinator | Mary Nealon |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | voice and dialect consultant | Cindia Huppeler |
 

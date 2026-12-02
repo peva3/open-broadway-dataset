@@ -394,12 +394,21 @@ people:
     - role: "casting"
       name: "Telsey + Company"
       person_id: "103384"
+    - role: "Synthesizer Programmer"
+      name: "Randy Cohen"
+      person_id: "91355"
     - role: "Casting"
       name: "The Telsey Office"
       person_id: "pbp-thetelseyoffice"
     - role: "Casting"
       name: "Craig Burns"
       person_id: "pbp-craigburns"
+    - role: "Dance Captain"
+      name: "Danny Gardner"
+      person_id: "21169"
+    - role: "Fight Captain"
+      name: "Danny Gardner"
+      person_id: "21169"
     - role: "Production Manager"
       name: "Paul Smithyman"
       person_id: "87999"
@@ -412,6 +421,9 @@ people:
     - role: "2nd Assistant Stage Manager"
       name: "Andrea Cibelli"
       person_id: "pbp-andreacibelli"
+    - role: "Vocal & Dialect Coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
     - role: "General Manager"
       name: "Jessica Niebanck"
       person_id: "55188"
@@ -436,6 +448,9 @@ people:
     - role: "Advertising, Marketing, Digital"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
   orchestra:
     - instrument: "Keyboard 2"
       performer: "Kimberly Grigsby"
@@ -932,12 +947,17 @@ No guest appearances recorded.
 | Associate General Manager | Laura Stuart |
 | Casting | Craig Burns, The Telsey Office |
 | Company Manager | Matthew Markoff |
+| Dance Captain | Danny Gardner |
+| Fight Captain | Danny Gardner |
 | General Manager | Jessica Niebanck |
 | General Press Agent | Philip Rinaldi |
 | Press Assistant | Nicholas Buchholz |
 | Press Associate | Amanda Kaus |
 | Production Manager | Paul Smithyman |
+| Production Photographer | Joan Marcus |
 | Production Stage Manager | Rick Steiger |
+| Synthesizer Programmer | Randy Cohen |
+| Vocal & Dialect Coach | Deborah Hecht |
 | casting | Telsey + Company |
 | stage manager | Rick Steiger |
 
@@ -962,19 +982,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Book | James Lapine |
-| Dance Captain | Danny Gardner |
-| Fight Captain | Danny Gardner |
 | Lyrics | Michael Korie |
 | Music | Tom Kitt |
 | Music Coordinator | Michael Aarons |
 | Music Copying | Emily Grishman Music Preparation |
 | Produced in association with | Jack Shear |
-| Production Photographer | Joan Marcus |
 | Prosthetic Design and Fabrication | Christina Grant, Josh Turi |
 | Reed 1 | Edward Joffe |
 | Reed 2 | Steve Lyon |
-| Synthesizer Programmer | Randy Cohen |
-| Vocal & Dialect Coach | Deborah Hecht |
 | book | James Lapine |
 | costumes | Toni Leslie James |
 | lighting | Bradley King |

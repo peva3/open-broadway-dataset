@@ -360,6 +360,12 @@ people:
     - role: "Casting"
       name: "Peter Van Dam"
       person_id: "pbp-petervandam"
+    - role: "Dance Captain"
+      name: "Lael Van+Keuren"
+      person_id: "64506"
+    - role: "Assistant Dance Captain"
+      name: "Taylor Sage Evans"
+      person_id: "pbp-taylorsageevans"
     - role: "Production Stage Manager"
       name: "Mary Macleod"
       person_id: "76042"
@@ -405,6 +411,9 @@ people:
     - role: "Creative Marketing, Digital Strategy & Social"
       name: "Super Awesome Friends"
       person_id: "pbp-superawesomefriends"
+    - role: "Production Photographer"
+      name: "Mark Franklin"
+      person_id: "pbp-markfranklin"
   orchestra:
     - instrument: "Keyboard"
       performer: "Paul Staroba"
@@ -770,14 +779,17 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | AKA |
 | Assistant Company Manager | Lily Miller |
+| Assistant Dance Captain | Taylor Sage Evans |
 | Assistant Stage Manager | Angela Dogani |
 | Casting | Peter Van Dam, The TRC Company |
 | Company Manager | Dave Ehle |
 | Creative Marketing, Digital Strategy & Social | Super Awesome Friends |
+| Dance Captain | Lael Van+Keuren |
 | General Manager | Alchemy Production Group LLC |
 | General Press Representative | Vivacity Media Group |
 | Marketing | AKA |
 | Press Representative | Juliana Hannett, Leslie Papa, Shea McGovern, Whitney Holden Gore |
+| Production Photographer | Mark Franklin |
 | Production Props Supervisor | Kathy FabianPropstar |
 | Production Stage Manager | Mary Macleod |
 | Stage Manager | Derek Michael DiGregorio |
@@ -808,13 +820,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Arrangements | Joseph Thalken |
-| Assistant Dance Captain | Taylor Sage Evans |
 | Associate Music Coordinator | Anja Wood |
 | Based on the novel by | Iris Rainer Dart |
 | Bertie White | Kelli Barrett |
 | Book | Iris Rainer Dart, Thom Thomas |
 | Cee Cee Bloom | Jessica Vosk |
-| Dance Captain | Lael Van+Keuren |
 | Developed in collaboration with | David Austin |
 | Developmental Theatre | Drury Lane Theatre, Signature Theatre, Theatre Calgary |
 | Electronic Music Programming | Randy Cohen, Randy Cohen Keyboards, Sam Starobin |
@@ -831,7 +841,6 @@ No guest appearances recorded.
 | Music Copying | Anixter Rice Music Services, Danielle Gimbal, Richard Rockage, Russ Anixter |
 | Nina & others | Harper Burns |
 | Production Management | Juniper Street Productions |
-| Production Photographer | Mark Franklin |
 | Rose White & others | Lael Van+Keuren |
 | Teen Bertie & others | Emma Ogea |
 | Teen Cee Cee & others | Bailey Ryon |

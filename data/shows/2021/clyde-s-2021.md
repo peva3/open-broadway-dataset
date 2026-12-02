@@ -229,6 +229,9 @@ people:
     - role: "Props Supervisor"
       name: "Kathy FabianPropstar"
       person_id: "62716"
+    - role: "Vocal Coach"
+      name: "Gigi Buffington"
+      person_id: "pbp-gigibuffington"
     - role: "General Manager, Second Stage Theater"
       name: "Reed Wilkerson"
       person_id: "pbp-reedwilkerson"
@@ -259,6 +262,9 @@ people:
     - role: "Press & Marketing Outreach"
       name: "Linda J. Stewart"
       person_id: "pbp-lindajstewart"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -738,9 +744,11 @@ No music credits recorded.
 | General Manager, Second Stage Theater | Reed Wilkerson |
 | General Press Representative | Emma Bird, Lauren Duffy, Matt Polk, Polk &amp; Co., Tom D'Ambrosio |
 | Press & Marketing Outreach | Linda J. Stewart |
+| Production Photographer | Joan Marcus |
 | Production Stage Manager | Donald Fried |
 | Props Supervisor | Kathy FabianPropstar |
 | Stage Manager | Alexandra Hall |
+| Vocal Coach | Gigi Buffington |
 
 ## Orchestra
 
@@ -753,8 +761,6 @@ No orchestra credits recorded.
 | Fight Consultant | Dan O'Driscoll |
 | Movement Consultant | Christopher Bayes |
 | Original Music | Justin Hicks |
-| Production Photographer | Joan Marcus |
-| Vocal Coach | Gigi Buffington |
 
 ## Box Office
 

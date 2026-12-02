@@ -181,9 +181,15 @@ people:
     - role: "general press representative"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "production photographer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "stage manager"
       name: "Charles Kindl"
       person_id: "16567"
+    - role: "assistant to mr. tilton"
+      name: "Elizabeth Holloway"
+      person_id: "29607"
     - role: "press associate"
       name: "Maria Cristina Pucci"
       person_id: "73072"
@@ -520,9 +526,11 @@ No music credits recorded.
 | Stage Manager | Charles Kindl |
 | advertising | Mike Mones |
 | assistant general manager | Michael O'Rand |
+| assistant to mr. tilton | Elizabeth Holloway |
 | general manager | Michael Kasdan |
 | general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press associate | Maria Cristina Pucci |
+| production photographer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Mark Wright |
 | stage manager | Charles Kindl |
 
@@ -535,8 +543,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Photographer | Friedman-Abeles |
-| assistant to mr. tilton | Elizabeth Holloway |
-| production photographer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

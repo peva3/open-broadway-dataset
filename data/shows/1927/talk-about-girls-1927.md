@@ -380,6 +380,10 @@ people:
       name: "Stephen Jones"
       person_id: "101302"
     - department: "music"
+      role: "Music Arrangements"
+      name: "Stephen Jones"
+      person_id: "101302"
+    - department: "music"
       role: "Composer"
       name: "Harold Orlob"
       person_id: "43392"
@@ -621,6 +625,7 @@ No guest appearances recorded.
 | --- | --- |
 | Composer | Harold Orlob, Stephen Jones |
 | Lyricist | Irving Caesar |
+| Music Arrangements | Stephen Jones |
 | Music Orchestrations | Stephen Jones |
 | Musical Director | Louis Gress |
 | Orchestrator | Stephen Jones |
@@ -674,7 +679,6 @@ No orchestra credits recorded.
 | From A Play | John Hunter Booth |
 | Lyrics | Irving Caesar |
 | Music | Harold Orlob, Stephen Jones |
-| Music Arrangements | Stephen Jones |
 
 ## Box Office
 

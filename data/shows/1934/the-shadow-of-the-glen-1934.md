@@ -74,9 +74,15 @@ people:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "presenter"
+      name: "Elbert A Wickes"
+      person_id: "28947"
     - role: "Producer"
       name: "The Abbey Theatre of Dublin"
       person_id: "pbp-theabbeytheatreofdublin"
+    - role: "Presenter"
+      name: "Elbert A Wickes"
+      person_id: "28947"
     - role: "Producer"
       name: "The Abbey Theatre Irish Players"
       person_id: "ibdbp-theabbeytheatreirishplayers"
@@ -201,7 +207,9 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Presenter | Elbert A Wickes |
 | Producer | The Abbey Theatre Irish Players, The Abbey Theatre of Dublin |
+| presenter | Elbert A Wickes |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -214,10 +222,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Presenter | Elbert A Wickes |
-| presenter | Elbert A Wickes |
+No other credits credits recorded.
 
 ## Box Office
 

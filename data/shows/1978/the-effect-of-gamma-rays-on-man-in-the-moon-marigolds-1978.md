@@ -171,6 +171,9 @@ people:
     - role: "press representative"
       name: "Barbara Glenn"
       person_id: "8231"
+    - role: "production associate"
+      name: "Blossom Horowitz"
+      person_id: "11899"
     - role: "general manager"
       name: "Jerry Arrow"
       person_id: "54882"
@@ -378,6 +381,7 @@ No guest appearances recorded.
 | general manager | Jerry Arrow |
 | general press representative | Max Eisen |
 | press representative | Barbara Glenn |
+| production associate | Blossom Horowitz |
 | production stage manager | Murray Gitlin |
 
 ## Orchestra
@@ -389,7 +393,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Production Crew | Blossom Horowitz |
-| production associate | Blossom Horowitz |
 | theatre owner / operator | David J Cogan |
 
 ## Box Office

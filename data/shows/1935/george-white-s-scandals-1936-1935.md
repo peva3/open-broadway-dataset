@@ -891,6 +891,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "\"Selassie and His Army\" Performer"
+      performer: "Sam, Ted & Ray"
+      person_id: "ibdbp-samtedray"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -919,6 +926,22 @@ people:
       role: "Orchestration"
       name: "Robert Russell Bennett"
       person_id: "94763"
+    - department: "music"
+      role: "Composer"
+      name: "Ray Henderson"
+      person_id: "91535"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Conrad Salinger"
+      person_id: "19510"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Russell Bennett"
+      person_id: "96925"
+    - department: "music"
+      role: "Lyricist"
+      name: "Jack Yellen"
+      person_id: "50770"
     - department: "writing"
       role: "Sketches"
       name: "Howard A. Shiebler"
@@ -931,6 +954,18 @@ people:
       role: "Sketches"
       name: "George White"
       person_id: "39604"
+    - department: "writing"
+      role: "Sketches by"
+      name: "George White"
+      person_id: "39604"
+    - department: "writing"
+      role: "Sketches by"
+      name: "William K Wells"
+      person_id: "110976"
+    - department: "writing"
+      role: "Sketches by"
+      name: "Howard A. Shiebler"
+      person_id: "pbp-howardashiebler"
     - department: "direction"
       role: "choreographer"
       name: "Russell Markert"
@@ -941,6 +976,10 @@ people:
       person_id: "39604"
     - department: "direction"
       role: "Choreography"
+      name: "Russell Markert"
+      person_id: "96977"
+    - department: "direction"
+      role: "Choreographer"
       name: "Russell Markert"
       person_id: "96977"
     - department: "design"
@@ -961,6 +1000,18 @@ people:
       person_id: "96987"
     - department: "design"
       role: "Costume Design"
+      name: "Charles LeMaire"
+      person_id: "16631"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Russell Patterson"
+      person_id: "96987"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Walter Jagemann"
+      person_id: "109134"
+    - department: "design"
+      role: "Costume Designer"
       name: "Charles LeMaire"
       person_id: "16631"
   producers:
@@ -1076,6 +1127,7 @@ No pre-Broadway engagement recorded.
 | "Rigoletto" Assistant; Pedestrian | Alice Carleton |
 | "Rigoletto" Performer | Eugene Howard |
 | "Selassie and His Army" Performer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| "Selassie and His Army" Performer | Sam, Ted & Ray |
 | "Selassie and His Army" Performer | Sam, Ted &amp; Ray |
 | "The Buxom Mrs. Bascom" Performer | Cliff Edwards |
 | "Truckin' in My Tails" Performer; Pedestrian | Jane Cooper |
@@ -1207,8 +1259,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Ray Henderson |
+| Lyricist | Jack Yellen |
 | Musical Director | Tom Jones |
 | Orchestration | Conrad Salinger, Robert Russell Bennett |
+| Orchestrator | Conrad Salinger, Russell Bennett |
 | lyricist | Jack Yellen |
 | musical director | "ii" Tom Jones |
 | orchestrator | Conrad Salinger |
@@ -1217,6 +1272,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Russell Markert |
 | Choreography | Russell Markert |
 | Director | George White |
 | choreographer | Russell Markert |
@@ -1226,7 +1282,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Charles LeMaire |
+| Costume Designer | Charles LeMaire |
 | Scenic Design | Russell Patterson, Walter Jagemann |
+| Scenic Designer | Russell Patterson, Walter Jagemann |
 | costume designer | Charles Le Maire |
 | scenic designer | Russell Patterson |
 
@@ -1291,3 +1349,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [George White's Scandals](https://en.wikipedia.org/wiki/George_White%27s_Scandals) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/george-whites-scandals-1936-12048): opening-night credits, orchestra and understudies.

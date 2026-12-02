@@ -382,18 +382,30 @@ people:
       name: "Roy A Somlyo"
       person_id: "96474"
   crew:
+    - role: "production associate"
+      name: "Hildy Parks"
+      person_id: "47057"
     - role: "advertising"
       name: "Jeff Ash"
       person_id: "54137"
     - role: "company manager"
       name: "Joel Wyman"
       person_id: "56634"
+    - role: "assistant to mr. weiss"
+      name: "Judith Binus"
+      person_id: "60673"
     - role: "production stage manager"
       name: "Murray Gitlin"
       person_id: "83035"
     - role: "stage manager"
       name: "Robert O'Rourke"
       person_id: "94616"
+    - role: "Assistant to Mr. Weiss"
+      name: "Judith Binus"
+      person_id: "60673"
+    - role: "Production Associate"
+      name: "Hildy Parks"
+      person_id: "47057"
     - role: "Production Stage Manager"
       name: "Murray Gitlin"
       person_id: "83035"
@@ -595,12 +607,16 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Jeffrey Ash |
+| Assistant to Mr. Weiss | Judith Binus |
 | Company Manager | Joel Wyman |
 | Press Consultant | David Powers |
+| Production Associate | Hildy Parks |
 | Production Stage Manager | Murray Gitlin |
 | Stage Manager | Robert O'Rourke |
 | advertising | Jeff Ash |
+| assistant to mr. weiss | Judith Binus |
 | company manager | Joel Wyman |
+| production associate | Hildy Parks |
 | production stage manager | Murray Gitlin |
 | stage manager | Robert O'Rourke |
 
@@ -612,14 +628,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant to Mr. Weiss | Judith Binus |
 | Associate Manager | Seymour Herscher |
 | Audio Production | Dan Aron |
 | Produced in association with | ABC Entertainment |
-| Production Associate | Hildy Parks |
 | Project Development | Richard Hummler |
-| assistant to mr. weiss | Judith Binus |
-| production associate | Hildy Parks |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

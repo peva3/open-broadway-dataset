@@ -627,6 +627,26 @@ people:
       role: "Musical Director"
       name: "William Daly"
       person_id: "110464"
+    - department: "music"
+      role: "Composer"
+      name: "Ray Henderson"
+      person_id: "91535"
+    - department: "music"
+      role: "Lyricist"
+      name: "BG DeSylva"
+      person_id: "7993"
+    - department: "music"
+      role: "Lyricist"
+      name: "Lew Brown"
+      person_id: "66922"
+    - department: "writing"
+      role: "Book Writer"
+      name: "George White"
+      person_id: "39604"
+    - department: "writing"
+      role: "Book Writer"
+      name: "William K Wells"
+      person_id: "110976"
     - department: "direction"
       role: "art director"
       name: "Gustave Weidhaus"
@@ -651,6 +671,10 @@ people:
       role: "Assistant Art Director"
       name: "William Oden Waller"
       person_id: "111263"
+    - department: "direction"
+      role: "Director"
+      name: "George White"
+      person_id: "39604"
     - department: "design"
       role: "costume designer"
       name: "Charles Le Maire"
@@ -661,6 +685,14 @@ people:
       person_id: "pbp-erte"
     - department: "design"
       role: "Costume Design"
+      name: "Charles LeMaire"
+      person_id: "16631"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Erté"
+      person_id: "pbp-erte"
+    - department: "design"
+      role: "Costume Designer"
       name: "Charles LeMaire"
       person_id: "16631"
   producers:
@@ -867,6 +899,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Ray Henderson |
+| Lyricist | BG DeSylva, Lew Brown |
 | Musical Director | William Daly |
 | lyricist | B G DeSylva |
 | musical director | William Daly |
@@ -877,6 +911,7 @@ No guest appearances recorded.
 | --- | --- |
 | Art Director | Gustave Weidhaus |
 | Assistant Art Director | William Oden Waller |
+| Director | George White |
 | Musical Staging | George White, Russell Markert |
 | Staging | George White |
 | art director | Gustave Weidhaus |
@@ -886,6 +921,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Charles LeMaire, Erté |
+| Costume Designer | Charles LeMaire, Erté |
 | costume designer | Charles Le Maire |
 
 ## Producing and Management
@@ -947,3 +983,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [George White's Scandals](https://en.wikipedia.org/wiki/George_White%27s_Scandals) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/george-whites-scandals-1928-10397): opening-night credits, orchestra and understudies.

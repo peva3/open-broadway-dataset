@@ -189,6 +189,12 @@ people:
       name: "Joseph Birbiglia"
       person_id: "pbp-josephbirbiglia"
   crew:
+    - role: "Creative Consultant"
+      name: "Mabel Lewis"
+      person_id: "pbp-mabellewis"
+    - role: "Creative Consultant"
+      name: "Peter Salomone"
+      person_id: "pbp-petersalomone"
     - role: "Production Stage Manager"
       name: "Laurie Goldfeder"
       person_id: "65188"
@@ -454,6 +460,7 @@ No music credits recorded.
 | Advertising & Marketing | SpotCo |
 | Assistant Company Manager | Uriel Trepman Attie |
 | Company Manager | Celina Lam |
+| Creative Consultant | Mabel Lewis, Peter Salomone |
 | General Manager | Megan Curren |
 | General Press Representative | Vivacity Media Group |
 | Press Representative | Leslie Papa, Macy Sullivan, Maura Consedine, Whitney Holden Gore |
@@ -469,7 +476,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Creative Consultant | Mabel Lewis, Peter Salomone |
 | General Management | Wagner Johnson Productions |
 | Music Consultant | Ahmir "Questlove" Thompson |
 | Photography | Emilio Madrid |

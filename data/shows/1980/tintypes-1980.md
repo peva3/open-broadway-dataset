@@ -130,6 +130,10 @@ people:
       name: "Clay Fullum"
       person_id: "18899"
     - department: "music"
+      role: "Music Arrangements"
+      name: "Mel Marvin"
+      person_id: "78018"
+    - department: "music"
       role: "Vocal Arrangements"
       name: "Mel Marvin"
       person_id: "78018"
@@ -237,9 +241,18 @@ people:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "assistant to mr. lynch"
+      name: "Adrianne Lobel"
+      person_id: "1193"
     - role: "stage manager"
       name: "Bonnie Panson"
       person_id: "12441"
+    - role: "production coordinator"
+      name: "Brent Peek"
+      person_id: "12761"
+    - role: "music contractor"
+      name: "Dean Plank"
+      person_id: "22588"
     - role: "casting"
       name: "Deborah Brown"
       person_id: "22665"
@@ -249,9 +262,21 @@ people:
     - role: "assistant stage manager"
       name: "Marie King"
       person_id: "73547"
+    - role: "production photographer"
+      name: "Roger Greenawalt"
+      person_id: "95388"
     - role: "production stage manager"
       name: "Steve Beckler"
       person_id: "101480"
+    - role: "dance captain"
+      name: "Wayne Bryan"
+      person_id: "109590"
+    - role: "Music Contractor"
+      name: "Dean Plank"
+      person_id: "22588"
+    - role: "Production Coordinator"
+      name: "Brent Peek"
+      person_id: "12761"
     - role: "Production Stage Manager"
       name: "Steven Beckler"
       person_id: "101619"
@@ -264,6 +289,9 @@ people:
     - role: "Casting"
       name: "Deborah Brown"
       person_id: "22665"
+    - role: "Dance Captain"
+      name: "Wayne Bryan"
+      person_id: "109590"
     - role: "General Manager"
       name: "McCann &amp; Nugent Productions, Inc."
       person_id: "pbp-mccannampnugentproductionsinc"
@@ -579,6 +607,7 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Conductor | Clay Fullum |
 | Conductor | Mel Marvin |
+| Music Arrangements | Mel Marvin |
 | Music Orchestrations | John McKinney |
 | Vocal Arrangements | John McKinney, Mel Marvin |
 | assistant conductor | Clay Fullum |
@@ -627,16 +656,24 @@ No guest appearances recorded.
 | Assistant Stage Manager | Marie King |
 | Casting | Deborah Brown |
 | Company Manager | James A Gerald |
+| Dance Captain | Wayne Bryan |
 | General Manager | McCann &amp; Nugent Productions, Inc. |
 | General Press Representative | Hunt / Pucci Associates |
+| Music Contractor | Dean Plank |
+| Production Coordinator | Brent Peek |
 | Production Stage Manager | Steven Beckler |
 | Stage Manager | Bonnie Panson |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Marie King |
+| assistant to mr. lynch | Adrianne Lobel |
 | casting | Deborah Brown |
 | company manager | James A Gerald |
+| dance captain | Wayne Bryan |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| music contractor | Dean Plank |
+| production coordinator | Brent Peek |
+| production photographer | Roger Greenawalt |
 | production stage manager | Steve Beckler |
 | stage manager | Bonnie Panson |
 
@@ -660,19 +697,10 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Conception | Gary Pearle, Mary Kyte, Mel Marvin |
-| Dance Captain | Wayne Bryan |
 | Featured Songs | Adam Geibel, Alex Rogers, Andrew Sterling, Anna Held, Arthur J Lamb, Artie Matthews, Bert Williams, Chris Smith, Ed Moran, Ethelbert Nevin, George Evans, George M Cohan, George W Walker, Glen MacDonough, Gus Edwards, Harry B Smith, Harry C. Sutton, Harry Von Tilzer, Henry Blossom, Henry J. Sayers, Hughie Cannon, Ida Emerson, J. Fred Helf, J. Will Callahan, James Burris, James Reese Europe, James Weldon Johnson, Jean Lenox, Joe Hayden, John Philip Sousa, Joseph E Howard, Joseph Lamb, Karl Hoschna, Katherine Lee Bates, Kerry Mills, Lee S. Roberts, Reese 'Pree, Ren Shields, Richard H. Buck, Robert Cole, Samuel Ward, Scott Joplin, Shepard N. Edmonds, Theo A. Metz, Theodore M Metz, Thomas P. Westendorf, Victor Herbert, Vincent Bryan, Vincent Scotto, Will D Cobb |
-| Music Arrangements | Mel Marvin |
-| Music Contractor | Dean Plank |
 | Photographer | Roger Greenawalt, Susan Cook |
 | Produced in Association with | Joan F Tobin |
-| Production Coordinator | Brent Peek |
 | Special Effects | Chic Silber |
-| assistant to mr. lynch | Adrianne Lobel |
-| dance captain | Wayne Bryan |
-| music contractor | Dean Plank |
-| production coordinator | Brent Peek |
-| production photographer | Roger Greenawalt |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

@@ -165,9 +165,15 @@ people:
     - role: "press representative"
       name: "Joshua Ellis"
       person_id: "60351"
+    - role: "production coordinator"
+      name: "Rick Gross"
+      person_id: "93324"
     - role: "advertising"
       name: "Tract Advertising"
       person_id: "106059"
+    - role: "Production Coordinator"
+      name: "Rick Gross"
+      person_id: "93324"
     - role: "Company Manager"
       name: "David Lawlor"
       person_id: "21963"
@@ -327,10 +333,12 @@ No guest appearances recorded.
 | Company Manager | David Lawlor |
 | General Press Representative | Solters & Roskin, Inc., Solters &amp; Roskin, Inc. |
 | Press Representative | Joshua Ellis |
+| Production Coordinator | Rick Gross |
 | advertising | Tract Advertising |
 | company manager | David Lawlor |
 | general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press representative | Joshua Ellis |
+| production coordinator | Rick Gross |
 
 ## Orchestra
 
@@ -344,11 +352,9 @@ No orchestra credits recorded.
 | Lady Flash's Clothes | Arthur Boccia |
 | Lighting Supervisor | Spencer Mosse |
 | Mr. Manilow's Clothes | Patrick Elliott |
-| Production Coordinator | Rick Gross |
 | Sound Engineer | John Venable |
 | Special Material | Bruce Sussman |
 | lighting supervisor | Spencer Mosse |
-| production coordinator | Rick Gross |
 | theatre owner / operator | Gerald Oestreicher |
 
 ## Box Office

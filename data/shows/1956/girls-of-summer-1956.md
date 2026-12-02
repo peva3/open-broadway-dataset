@@ -170,12 +170,18 @@ people:
     - role: "stage manager"
       name: "Irving Buchman"
       person_id: "48726"
+    - role: "assistant to mr. aronson"
+      name: "Lisa Jalowetz"
+      person_id: "68001"
     - role: "assistant stage manager"
       name: "Lou Antonio"
       person_id: "68867"
     - role: "general manager"
       name: "Samuel H Schwartz"
       person_id: "98347"
+    - role: "production assistant"
+      name: "Sylvia Drulie"
+      person_id: "102641"
     - role: "Stage Manager"
       name: "Irving Buchman"
       person_id: "48726"
@@ -359,10 +365,12 @@ No guest appearances recorded.
 | Press Representative | Howard Newman |
 | Stage Manager | Irving Buchman |
 | assistant stage manager | Lou Antonio |
+| assistant to mr. aronson | Lisa Jalowetz |
 | company manager | Arthur Waxman |
 | general manager | Samuel H Schwartz |
 | general press representative | Ben Washer |
 | press representative | Howard Newman |
+| production assistant | Sylvia Drulie |
 | stage manager | Irving Buchman |
 
 ## Orchestra
@@ -376,8 +384,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Featured Music for the song "Girls of Summer" | Stephen Sondheim |
-| assistant to mr. aronson | Lisa Jalowetz |
-| production assistant | Sylvia Drulie |
 
 ## Box Office
 

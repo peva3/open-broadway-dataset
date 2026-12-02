@@ -87,6 +87,9 @@ people:
       person_id: "86389"
   producers: []
   crew:
+    - role: "production coordinator"
+      name: "Staci Levine"
+      person_id: "100754"
     - role: "General Manager"
       name: "Dodger Management Group (Sally Campbell Morse, Robert C. Strickstein)"
       person_id: "ibdbp-dodgermanagementgroupsallycampbellmorserobertcstrickstein"
@@ -237,6 +240,7 @@ No producing and management credits recorded.
 | General Manager | Dodger Management Group (Sally Campbell Morse, Robert C. Strickstein) |
 | General Press Representative | Boneau  Bryan Brown |
 | Marketing | Dodger Marketing |
+| production coordinator | Staci Levine |
 
 ## Orchestra
 
@@ -244,9 +248,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| production coordinator | Staci Levine |
+No other credits credits recorded.
 
 ## Box Office
 

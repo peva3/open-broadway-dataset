@@ -493,7 +493,15 @@ people:
       name: "Luther Henderson"
       person_id: "70250"
     - department: "music"
+      role: "Music Arrangements"
+      name: "Luther Henderson"
+      person_id: "70250"
+    - department: "music"
       role: "Music Orchestrations"
+      name: "Ralph Burns"
+      person_id: "91023"
+    - department: "music"
+      role: "Music Arrangements"
       name: "Ralph Burns"
       person_id: "91023"
     - department: "music"
@@ -742,6 +750,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Dance Music and Vocal Arrangements | John Morris, Trude Rittman |
+| Music Arrangements | Luther Henderson, Ralph Burns |
 | Music Orchestrations | Luther Henderson, Ralph Burns |
 | Musical Director | Milton Rosenstock |
 | composer | Mary Rodgers |
@@ -794,7 +803,6 @@ No orchestra credits recorded.
 | Book | Jack Weinstock, Willie Gilbert |
 | Lyrics | Martin Charnin |
 | Music | Mary Rodgers |
-| Music Arrangements | Luther Henderson, Ralph Burns |
 
 ## Box Office
 

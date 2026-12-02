@@ -592,6 +592,9 @@ people:
     - role: "2nd assistant stage manager"
       name: "John Hillner"
       person_id: "57727"
+    - role: "music contractor"
+      name: "John Miller"
+      person_id: "58164"
     - role: "general manager"
       name: "Jose Véga"
       person_id: "59334"
@@ -601,12 +604,24 @@ people:
     - role: "casting"
       name: "Marilyn Szatmary"
       person_id: "73884"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
     - role: "production manager"
       name: "Martin Herzer"
       person_id: "75273"
+    - role: "dance captain"
+      name: "Meredith Murray"
+      person_id: "78239"
     - role: "stage manager"
       name: "Robert LoBianco"
       person_id: "94434"
+    - role: "technical supervisor"
+      name: "Inc. Theatrical Services"
+      person_id: "104001"
+    - role: "Music Contractor"
+      name: "John Miller"
+      person_id: "58164"
     - role: "Production Manager"
       name: "Martin Herzer"
       person_id: "75273"
@@ -619,9 +634,15 @@ people:
     - role: "2nd Assistant Stage Manager"
       name: "John Hillner"
       person_id: "57727"
+    - role: "Technical Supervisor"
+      name: "Theatrical Services, Inc."
+      person_id: "pbp-theatricalservicesinc"
     - role: "Casting"
       name: "Marilyn Szatmary"
       person_id: "73884"
+    - role: "Dance Captain"
+      name: "Meredith Murray"
+      person_id: "78239"
     - role: "General Manager"
       name: "Jose Véga"
       person_id: "59334"
@@ -949,18 +970,25 @@ No guest appearances recorded.
 | Assistant Stage Manager | John Hillner, Lani Sundsten |
 | Casting | Marilyn Szatmary |
 | Company Manager | Bruce Birkenhead |
+| Dance Captain | Meredith Murray |
 | General Manager | Jose Véga |
 | General Press Representative | Bill Evans &amp; Associates, Bill Evans +Associates |
+| Music Contractor | John Miller |
 | Production Manager | Martin Herzer |
 | Stage Manager | Robert LoBianco |
+| Technical Supervisor | Theatrical Services, Inc. |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Lani Sundsten |
 | casting | Marilyn Szatmary |
 | company manager | Bruce Birkenhead |
+| dance captain | Meredith Murray |
 | general manager | Jose Véga |
 | general press representative | Bill Evans +Associates |
+| music contractor | John Miller |
 | production manager | Martin Herzer |
+| production photographer | Martha Swope |
 | stage manager | Robert LoBianco |
+| technical supervisor | Inc. Theatrical Services |
 
 ## Orchestra
 
@@ -981,17 +1009,10 @@ No guest appearances recorded.
 | Based on the novel by | Patrick Dennis |
 | Book | Neil Simon |
 | Dance Arrangements | Cy Coleman |
-| Dance Captain | Meredith Murray |
 | Instrumentalist Consultant | Earl Shendell |
 | Lyrics | Carolyn Leigh |
 | Music | Cy Coleman |
-| Music Contractor | John Miller |
 | Photographer | Martha Swope |
-| Technical Supervisor | Theatrical Services, Inc. |
-| dance captain | Meredith Murray |
-| music contractor | John Miller |
-| production photographer | Martha Swope |
-| technical supervisor | Inc. Theatrical Services |
 | theatre owner / operator | Inc. Nancy Enterprises |
 
 ## Box Office

@@ -368,6 +368,9 @@ people:
     - role: "production stage manager"
       name: "Patrick Horrigan"
       person_id: "87201"
+    - role: "Creative Consultant"
+      name: "Billy Jackson"
+      person_id: "pbp-billyjackson"
     - role: "Production Stage Manager"
       name: "Patrick Horrigan"
       person_id: "87201"
@@ -637,6 +640,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | The Blaine Thompson Agency, The Blaine Thompson Company |
+| Creative Consultant | Billy Jackson |
 | General Manager | Laurel Ann Wilson |
 | General Press Representative | Max Eisen |
 | Press Representative | Barbara Glenn, Judy Jacksina |
@@ -657,7 +661,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Creative Consultant | Billy Jackson |
 | Poster Design | Gilbert Lesser |
 | Special Consultant for Music and Sound | Peter Judd |
 | Technical Coordinator | Arthur P Siccardi |

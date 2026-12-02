@@ -321,7 +321,10 @@ people:
     - role: "Producer"
       name: "Laurence Schwab"
       person_id: "65142"
-  crew: []
+  crew:
+    - role: "Production Supervisor"
+      name: "Bobby Connolly"
+      person_id: "12262"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -364,7 +367,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -498,7 +500,9 @@ No guest appearances recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Supervisor | Bobby Connolly |
 
 ## Orchestra
 
@@ -511,7 +515,6 @@ No orchestra credits recorded.
 | Book | Herbert Fields |
 | Lyrics | Lorenz Hart |
 | Music | Richard Rodgers |
-| Production Supervisor | Bobby Connolly |
 
 ## Box Office
 
@@ -534,7 +537,6 @@ The show is a Hollywood satire, and is mainly set in Los Angeles but with some s
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.

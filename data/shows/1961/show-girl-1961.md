@@ -217,6 +217,9 @@ people:
     - role: "production stage manager"
       name: "Frank Coletti"
       person_id: "35308"
+    - role: "assistant to oliver smith"
+      name: "Jack Brown"
+      person_id: "50103"
     - role: "assistant stage manager"
       name: "Jeff Warren"
       person_id: "54238"
@@ -226,9 +229,15 @@ people:
     - role: "general manager"
       name: "Michael Goldreyer"
       person_id: "78708"
+    - role: "production supervisor"
+      name: "Oliver Smith"
+      person_id: "85993"
     - role: "company manager"
       name: "Paul Groll"
       person_id: "87651"
+    - role: "Production Supervisor"
+      name: "Oliver Smith"
+      person_id: "85993"
     - role: "Production Stage Manager"
       name: "Frank Coletti"
       person_id: "35308"
@@ -431,12 +440,15 @@ No guest appearances recorded.
 | General Manager | Michael Goldreyer |
 | Press Representative | Martin Shwartz, Richard Maney |
 | Production Stage Manager | Frank Coletti |
+| Production Supervisor | Oliver Smith |
 | Stage Manager | Ed Loessin |
 | assistant stage manager | Jeff Warren |
+| assistant to oliver smith | Jack Brown |
 | company manager | Paul Groll |
 | general manager | Michael Goldreyer |
 | press representative | Martin Shwartz |
 | production stage manager | Frank Coletti |
+| production supervisor | Oliver Smith |
 | stage manager | Ed Loessin |
 
 ## Orchestra
@@ -452,9 +464,6 @@ No orchestra credits recorded.
 | Music | Charles Gaynor |
 | Music Consultant | Milton Rosenstock |
 | Musical Numbers Staged | Richard D'Arcy |
-| Production Supervisor | Oliver Smith |
-| assistant to oliver smith | Jack Brown |
-| production supervisor | Oliver Smith |
 
 ## Box Office
 

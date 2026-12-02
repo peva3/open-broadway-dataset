@@ -992,6 +992,10 @@ people:
       name: "Charles Gross"
       person_id: "16376"
     - department: "music"
+      role: "Music Arrangements"
+      name: "Charles Gross"
+      person_id: "16376"
+    - department: "music"
       role: "Choral Leader"
       name: "Jerry Laws"
       person_id: "54963"
@@ -1587,6 +1591,7 @@ No guest appearances recorded.
 | Choral Leader | Jerry Laws |
 | Choral Supervision and Arrangements | Howard A Roberts |
 | Choral Supervision and Arrangements by | Howard A Roberts |
+| Music Arrangements | Charles Gross |
 | music arranger | Charles Gross |
 
 ## Direction and Choreography
@@ -1647,7 +1652,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Music Arrangements | Charles Gross |
 | theatre owner / operator | Herman Bernstein |
 
 ## Box Office

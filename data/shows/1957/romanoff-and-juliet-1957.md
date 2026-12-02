@@ -174,6 +174,10 @@ people:
       name: "Helene Pons"
       person_id: "45824"
     - department: "design"
+      role: "Settings and Lighting Supervisor"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
       role: "Scenic Designer"
       name: "Denis Malclés"
       person_id: "22944"
@@ -471,6 +475,7 @@ No guest appearances recorded.
 | Costume Designer | Helene Pons |
 | Scenic Design | Jean Denis Malclés |
 | Scenic Designer | Denis Malclés |
+| Settings and Lighting Supervisor | Howard Bay |
 | costume designer | Helene Pons |
 | scenic designer | Denis Malclés |
 
@@ -509,7 +514,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Ballads by | Anthony Hopkins, Peter Ustinov |
-| Settings and Lighting Supervisor | Howard Bay |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

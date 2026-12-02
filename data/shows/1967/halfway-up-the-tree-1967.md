@@ -208,6 +208,18 @@ people:
       role: "Costume Design"
       name: "James Hart Stearns"
       person_id: "51626"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Costume Designer"
+      name: "James Hart Stearns"
+      person_id: "51626"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ralph Alswang"
+      person_id: "90994"
   producers:
     - role: "producer"
       name: "Alexander H Cohen"
@@ -219,6 +231,9 @@ people:
       name: "Alexander H Cohen"
       person_id: "2633"
     - role: "Producer"
+      name: "Hildy Parks"
+      person_id: "47057"
+    - role: "Associate Producer"
       name: "Hildy Parks"
       person_id: "47057"
   crew:
@@ -246,6 +261,9 @@ people:
     - role: "Press Representative"
       name: "Ruth Cage"
       person_id: "97082"
+    - role: "Stage Manager"
+      name: "Charles Austin"
+      person_id: "15915"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -389,14 +407,18 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | James Hart Stearns |
+| Costume Designer | James Hart Stearns |
 | Lighting Design | Ralph Hart Stearns |
+| Lighting Designer | Ralph Alswang |
 | Scenic Design | Ralph Hart Stearns |
+| Scenic Designer | Ralph Alswang |
 | scenic designer | Ralph Hart Stearns |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Hildy Parks |
 | Producer | Alexander H Cohen, Hildy Parks |
 | associate producer | Hildy Parks |
 | producer | Alexander H Cohen |
@@ -408,6 +430,7 @@ No music credits recorded.
 | General Manager | Roy A Somlyo |
 | Press Representative | David Roggensack, James D Proctor, Ruth Cage |
 | Production Stage Manager | Jake Hamilton |
+| Stage Manager | Charles Austin |
 | general manager | Roy A Somlyo |
 | press representative | David Roggensack |
 | production stage manager | Jake Hamilton |
@@ -451,3 +474,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Halfway Up the Tree](https://en.wikipedia.org/wiki/Halfway_Up_the_Tree) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/halfway-up-the-tree-3376): opening-night credits, orchestra and understudies.

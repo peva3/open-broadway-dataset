@@ -227,9 +227,15 @@ people:
     - role: "press representative"
       name: "Harvey B Sabinson"
       person_id: "44551"
+    - role: "production coordinator"
+      name: "Pat Fowler"
+      person_id: "86794"
     - role: "production stage manager"
       name: "Richard Blofson"
       person_id: "92533"
+    - role: "Production Coordinator"
+      name: "Pat Fowler"
+      person_id: "86794"
     - role: "Production Stage Manager"
       name: "Richard Blofson"
       person_id: "92533"
@@ -394,9 +400,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Press Representative | Harvey B Sabinson |
+| Production Coordinator | Pat Fowler |
 | Production Stage Manager | Richard Blofson |
 | Stage Manager | William Woodman |
 | press representative | Harvey B Sabinson |
+| production coordinator | Pat Fowler |
 | production stage manager | Richard Blofson |
 
 ## Orchestra
@@ -408,8 +416,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Music | John Balamos |
-| Production Coordinator | Pat Fowler |
-| production coordinator | Pat Fowler |
 
 ## Box Office
 

@@ -864,7 +864,19 @@ people:
       name: "Charles Dillingham"
       person_id: "16177"
   crew: []
-  orchestra: []
+  orchestra:
+    - instrument: "musician"
+      performer: "Paul Whiteman's Orchestra"
+      person_id: "88087"
+      chair: null
+    - instrument: "Musician"
+      performer: "Paul Whiteman's Orchestra"
+      person_id: "88087"
+      chair: null
+    - instrument: "Musician"
+      performer: "Jerome Kern"
+      person_id: "54814"
+      chair: null
   replacements: []
   guest_appearances: []
 box_office:
@@ -906,7 +918,6 @@ flags:
 gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -1115,7 +1126,10 @@ No stage crew credits recorded.
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Musician | Jerome Kern, Paul Whiteman's Orchestra |
+| musician | Paul Whiteman's Orchestra |
 
 ## Other Credits
 
@@ -1127,8 +1141,6 @@ No orchestra credits recorded.
 | Ballet Arrangement | Albertina Rasch |
 | Book | Otto Harbach |
 | Lyrics | Otto Harbach |
-| Musician | Jerome Kern, Paul Whiteman's Orchestra |
-| musician | Paul Whiteman's Orchestra |
 
 ## Box Office
 
@@ -1150,7 +1162,6 @@ No plot summary recorded.
 
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
 - No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.

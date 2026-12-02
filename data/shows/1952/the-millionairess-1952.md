@@ -146,6 +146,9 @@ people:
     - role: "stage manager"
       name: "Judith Spearman"
       person_id: "60740"
+    - role: "production assistant"
+      name: "Karl Nielsen"
+      person_id: "61921"
     - role: "press representative"
       name: "Nat Dorfman"
       person_id: "83717"
@@ -155,6 +158,15 @@ people:
     - role: "company manager"
       name: "Peter Davis"
       person_id: "89097"
+    - role: "orchestra personnel manager"
+      name: "Sol Gusikoff"
+      person_id: "100468"
+    - role: "Orchestra Personnel Manager"
+      name: "Sol Gusikoff"
+      person_id: "100468"
+    - role: "Production Assistant"
+      name: "Karl Nielsen"
+      person_id: "61921"
     - role: "Production Stage Manager"
       name: "Osmund Willson"
       person_id: "86288"
@@ -366,12 +378,16 @@ No music credits recorded.
 | Assistant Stage Manager | Andrew Broughton |
 | Casting Representative | Bettina Cerf |
 | Company Manager | Peter Davis |
+| Orchestra Personnel Manager | Sol Gusikoff |
 | Press Representative | Irvin Dorfman, Nat Dorfman, Nat N Dorfman |
+| Production Assistant | Karl Nielsen |
 | Production Stage Manager | Osmund Willson |
 | Stage Manager | Judith Spearman |
 | assistant stage manager | Andrew Broughton |
 | company manager | Peter Davis |
+| orchestra personnel manager | Sol Gusikoff |
 | press representative | Nat Dorfman |
+| production assistant | Karl Nielsen |
 | production stage manager | Osmund Willson |
 | stage manager | Judith Spearman |
 
@@ -384,11 +400,7 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Miss Katherine Hepburn's Dresses | Pierre Balmain |
-| Orchestra Personnel Manager | Sol Gusikoff |
 | Produced In Association With | H.M. Tennent, Ltd. |
-| Production Assistant | Karl Nielsen |
-| orchestra personnel manager | Sol Gusikoff |
-| production assistant | Karl Nielsen |
 | theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner | The Shuberts |
 

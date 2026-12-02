@@ -1023,6 +1023,12 @@ people:
       name: "Patrick Bywalski"
       person_id: "87153"
   crew:
+    - role: "fight captain"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "production supervisor"
+      name: "Arthur Siccardi"
+      person_id: "7303"
     - role: "casting"
       name: "Inc. Bernard Telsey Casting"
       person_id: "9698"
@@ -1035,6 +1041,9 @@ people:
     - role: "general manager"
       name: "Jeffrey Chrzczon"
       person_id: "54282"
+    - role: "dance captain"
+      name: "Marcia Urani"
+      person_id: "72191"
     - role: "stage manager"
       name: "Maximo Torres"
       person_id: "77462"
@@ -1044,9 +1053,27 @@ people:
     - role: "assistant stage manager"
       name: "Rebecca C Monroe"
       person_id: "91855"
+    - role: "dialect coach"
+      name: "Robert Blumenfeld"
+      person_id: "93781"
     - role: "marketing"
       name: "The Karpel Group"
       person_id: "103808"
+    - role: "musical coordinator"
+      name: "William Meade"
+      person_id: "111167"
+    - role: "Musical Coordinator"
+      name: "William Meade"
+      person_id: "111167"
+    - role: "Music Preparation"
+      name: "Music Preparation International"
+      person_id: "pbp-musicpreparationinternational"
+    - role: "Music Preparation"
+      name: "Larry H. Abel"
+      person_id: "pbp-larryhabel"
+    - role: "Production Supervisor"
+      name: "Arthur P Siccardi"
+      person_id: "7224"
     - role: "Production Stage Manager"
       name: "Perry Cline"
       person_id: "88933"
@@ -1056,6 +1083,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Rebecca C Monroe"
       person_id: "91855"
+    - role: "Fight Captain"
+      name: "Ottavio"
+      person_id: "pbp-ottavio"
     - role: "Casting"
       name: "Telsey + Company"
       person_id: "103384"
@@ -1074,6 +1104,12 @@ people:
     - role: "Casting"
       name: "Lori Saposnick"
       person_id: "pbp-lorisaposnick"
+    - role: "Dance Captain"
+      name: "Marcia Urani"
+      person_id: "72191"
+    - role: "Dialect Coach"
+      name: "Robert Blumenfeld"
+      person_id: "93781"
     - role: "General Manager"
       name: "Niko Companies, Ltd."
       person_id: "pbp-nikocompaniesltd"
@@ -2052,19 +2088,30 @@ No guest appearances recorded.
 | Assistant Stage Manager | Dana Williams, Eric Insko, Jill Gounder, Rebecca C Monroe |
 | Casting | Bernard Telsey, Bernard Telsey Casting, Inc., David Vaccari, Heidi Marshall, Lori Saposnick, Telsey + Company, William Cantler |
 | Company Manager | Dan Swartz, James Lawson |
+| Dance Captain | Marcia Urani |
+| Dialect Coach | Robert Blumenfeld |
+| Fight Captain | Ottavio |
 | General Manager | Carl Pasbjerg, Erich Hamner, Jeffrey Chrzczon, Keith Lepan, Niko Associates, Inc. (Manny Kladitis, Founder and President), Niko Companies, Ltd. |
 | General Press Representative | Bill Evans &amp; Associates |
 | Marketing | Craig Karpel, Evan James Schapiro, Kristin Kopp, Scott B. Rosen, The Karpel Group |
+| Music Preparation | Larry H. Abel, Music Preparation International |
+| Musical Coordinator | William Meade |
 | Press Representative | Bill Evans, Bill Evans +Associates, Jim Randolph, Jonathan Schwartz, Terry Lilly |
 | Production Stage Manager | David Lober, Jimmie Lee Smith, Perry Cline |
+| Production Supervisor | Arthur P Siccardi |
 | Stage Manager | Jimmie Lee Smith, Maximo Torres |
 | assistant stage manager | Rebecca C Monroe |
 | casting | Inc. Bernard Telsey Casting |
 | company manager | Dan Swartz |
+| dance captain | Marcia Urani |
+| dialect coach | Robert Blumenfeld |
+| fight captain | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general manager | Jeffrey Chrzczon |
 | marketing | The Karpel Group |
+| musical coordinator | William Meade |
 | press representative | Bill Evans +Associates |
 | production stage manager | Perry Cline |
+| production supervisor | Arthur Siccardi |
 | stage manager | Maximo Torres |
 
 ## Orchestra
@@ -2105,8 +2152,6 @@ No guest appearances recorded.
 | Based on the Picture Owned by | Paramount Pictures Corporation |
 | Based on the Screenplay by | Norman Wexler |
 | Broadway Costumes | Suzy Benzinger |
-| Dance Captain | Marcia Urani |
-| Dialect Coach | Robert Blumenfeld |
 | Featured Songs ["A Fifth of Beethoven"] | Walter Murphy |
 | Featured Songs ["Also Sprach Zarathustra"] | Richard Strauss |
 | Featured Songs ["Boogie Shoes"] | Harry Casey, Richard Finch |
@@ -2115,22 +2160,13 @@ No guest appearances recorded.
 | Featured Songs ["Night on Disco Mountain" and "Salsation"] | David Shire |
 | Featured Songs ["Open Sesame"] | R. Bell/Kool and the Gang |
 | Featured Songs ["What Kind of Fool"] | Albhy Galuten, Barry Gibb |
-| Fight Captain | Ottavio |
 | Flying Effects | ZFX, Inc. |
 | Music | The Bee Gees |
-| Music Preparation | Larry H. Abel, Music Preparation International |
-| Musical Coordinator | William Meade |
 | Originally produced in London's West End | David Ian, Paul Nicholas, Robert Stigwood |
 | Photographer | Joan Marcus |
-| Production Supervisor | Arthur P Siccardi |
 | Public Relations | Chuck Mirarchi, Howard Rubenstein, Marcia Horowitz, Rubenstein Associates |
 | Rehearsal Pianist | Eddie Rabin, Lon Hoyt |
 | ZFX Flying Supervisor | Paul Rubin |
-| dance captain | Marcia Urani |
-| dialect coach | Robert Blumenfeld |
-| fight captain | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| musical coordinator | William Meade |
-| production supervisor | Arthur Siccardi |
 | public relations | Rubenstein Associates |
 | theatre owner / operator | James M Nederlander |
 

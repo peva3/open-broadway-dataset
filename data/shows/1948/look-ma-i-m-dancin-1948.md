@@ -585,21 +585,33 @@ people:
       name: "George Abbott"
       person_id: "38274"
   crew:
+    - role: "assistant to hugh martin"
+      name: "Bus Davis"
+      person_id: "13590"
     - role: "general manager"
       name: "Charles Harris"
       person_id: "16448"
     - role: "assistant company manager"
       name: "Joseph Harris"
       person_id: "59656"
+    - role: "assistant to oliver smith"
+      name: "Peggy Clark"
+      person_id: "88510"
     - role: "press representative"
       name: "Richard Maney"
       person_id: "92951"
     - role: "production stage manager"
       name: "Robert Griffith"
       person_id: "94178"
+    - role: "music contractor"
+      name: "Sol Gusikoff"
+      person_id: "100468"
     - role: "stage manager"
       name: "Walter Stane"
       person_id: "109318"
+    - role: "Music Contractor"
+      name: "Sol Gusikoff"
+      person_id: "100468"
     - role: "Production Stage Manager"
       name: "Robert E Griffith"
       person_id: "94023"
@@ -887,11 +899,15 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Company Manager | Joseph Harris |
 | General Manager | Charles Harris |
+| Music Contractor | Sol Gusikoff |
 | Press Representative | Frank Goodman, Richard Maney |
 | Production Stage Manager | Robert E Griffith, Robert Griffith |
 | Stage Manager | Dan Sattler, Walter Stane |
 | assistant company manager | Joseph Harris |
+| assistant to hugh martin | Bus Davis |
+| assistant to oliver smith | Peggy Clark |
 | general manager | Charles Harris |
+| music contractor | Sol Gusikoff |
 | press representative | Richard Maney |
 | production stage manager | Robert Griffith |
 | stage manager | Walter Stane |
@@ -909,10 +925,6 @@ No orchestra credits recorded.
 | Conception | Jerome Robbins |
 | Lyrics | Hugh Martin |
 | Music | Hugh Martin |
-| Music Contractor | Sol Gusikoff |
-| assistant to hugh martin | Bus Davis |
-| assistant to oliver smith | Peggy Clark |
-| music contractor | Sol Gusikoff |
 
 ## Box Office
 

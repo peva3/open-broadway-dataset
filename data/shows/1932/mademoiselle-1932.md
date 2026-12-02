@@ -142,12 +142,24 @@ people:
       role: "Staging"
       name: "Clarence Derwent"
       person_id: "18605"
+    - department: "direction"
+      role: "Director"
+      name: "Clarence Derwent"
+      person_id: "18605"
+    - department: "direction"
+      role: "Director"
+      name: "Jacques Deval"
+      person_id: "51016"
     - department: "design"
       role: "scenic designer"
       name: "Livingston Platt"
       person_id: "68124"
     - department: "design"
       role: "Scenic Design"
+      name: "Livingston Platt"
+      person_id: "68124"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Livingston Platt"
       person_id: "68124"
   producers:
@@ -284,6 +296,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Clarence Derwent, Jacques Deval |
 | Staging | Clarence Derwent, Jacques Deval |
 | director (staging) | Jacques Deval |
 
@@ -292,6 +305,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Livingston Platt |
+| Scenic Designer | Livingston Platt |
 | scenic designer | Livingston Platt |
 
 ## Producing and Management
@@ -351,3 +365,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/mademoiselle-11651): opening-night credits, orchestra and understudies.

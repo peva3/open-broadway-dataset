@@ -443,6 +443,10 @@ people:
       name: "Walter Paul"
       person_id: "pbp-walterpaul"
     - department: "music"
+      role: "Music Arrangements"
+      name: "H Clay Warnick"
+      person_id: "42547"
+    - department: "music"
       role: "Composer"
       name: "Harry Revel"
       person_id: "44337"
@@ -560,6 +564,9 @@ people:
     - role: "general manager"
       name: "Leo Rose"
       person_id: "66135"
+    - role: "music contractor"
+      name: "Murray Shusterman"
+      person_id: "83063"
     - role: "General Stage Manager"
       name: "Frank Coletti"
       person_id: "35308"
@@ -754,6 +761,7 @@ No guest appearances recorded.
 | --- | --- |
 | Composer | Harry Revel |
 | Lyricist | Arnold B Horwitt |
+| Music Arrangements | H Clay Warnick |
 | Music Orchestrator | Don Walker, Hans Spialek, Joe Glover, Ted Royal, Walter Paul |
 | Musical Director | Will Irwin |
 | Orchestrator | Don Walker, Hans Spialek, Joe Glover, Ted Royal, Walter Paul |
@@ -804,6 +812,7 @@ No guest appearances recorded.
 | assistant stage manager | Jimmy Allen |
 | general manager | Leo Rose |
 | general stage manager | Frank Coletti |
+| music contractor | Murray Shusterman |
 | press representative | Bernard Simon |
 | stage manager | George Hunter |
 
@@ -819,9 +828,7 @@ No orchestra credits recorded.
 | Book | George Balzer, Sam Perrin |
 | Lyrics | Arnold B Horwitt |
 | Music | Harry Revel |
-| Music Arrangements | H Clay Warnick |
 | Musical Contractor | Murray Shusterman |
-| music contractor | Murray Shusterman |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

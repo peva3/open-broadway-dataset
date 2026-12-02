@@ -416,6 +416,15 @@ people:
     - role: "general manager"
       name: "Don Scott Cooper"
       person_id: "24145"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
+    - role: "moving light programmer"
+      name: "Josh Weitzman"
+      person_id: "60331"
+    - role: "technical supervisor"
+      name: "Larry Morley"
+      person_id: "64758"
     - role: "stage manager"
       name: "Leslie C Lyter"
       person_id: "66664"
@@ -431,6 +440,9 @@ people:
     - role: "Stage Manager"
       name: "Leslie C Lyter"
       person_id: "66664"
+    - role: "Technical Supervisor"
+      name: "Larry Morley"
+      person_id: "64758"
     - role: "Casting"
       name: "Mele Nagler"
       person_id: "78071"
@@ -806,12 +818,16 @@ No music credits recorded.
 | Production Stage Manager | James Harker |
 | Roundabout General Manager | Sydney Beers, Sydney Davolos |
 | Stage Manager | Leslie C Lyter |
+| Technical Supervisor | Larry Morley |
 | casting | Mele Nagler |
 | company manager | Denys Baker |
 | general manager | Don Scott Cooper |
+| moving light programmer | Josh Weitzman |
 | press representative | Boneau  Bryan Brown |
+| production photographer | Joan Marcus |
 | roundabout general manager | Sydney Davolos |
 | stage manager | Leslie C Lyter |
+| technical supervisor | Larry Morley |
 
 ## Orchestra
 
@@ -824,11 +840,7 @@ No orchestra credits recorded.
 | Assistant Set Design | Eric Renschler |
 | Photographer | Joan Marcus |
 | Set Design | John Lee Beatty |
-| Technical Supervisor | Larry Morley |
 | logo artwork | Frank Verlizzo |
-| moving light programmer | Josh Weitzman |
-| production photographer | Joan Marcus |
-| technical supervisor | Larry Morley |
 
 ## Box Office
 

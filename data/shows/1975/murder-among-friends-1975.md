@@ -238,6 +238,12 @@ people:
     - role: "company manager"
       name: "James Mennen"
       person_id: "51914"
+    - role: "production supervisor"
+      name: "Pat Tolson"
+      person_id: "86875"
+    - role: "Production Supervisor"
+      name: "Pat Tolson"
+      person_id: "86875"
     - role: "Assistant Stage Manager"
       name: "Andrew Bloch"
       person_id: "4649"
@@ -422,11 +428,13 @@ No music credits recorded.
 | Company Manager | James Mennen |
 | General Manager | Gatchell & Neufeld, Ltd., Gatchell &amp; Neufeld, Ltd. |
 | General Press Representative | Betty Lee Hunt, Betty Lee Hunt Associates, Inc. |
+| Production Supervisor | Pat Tolson |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Andrew Bloch |
 | company manager | James Mennen |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| production supervisor | Pat Tolson |
 
 ## Orchestra
 
@@ -438,8 +446,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Poster Design | David Edward Byrd |
 | Produced in Association with | Barnard S Straus |
-| Production Supervisor | Pat Tolson |
-| production supervisor | Pat Tolson |
 | theatre owner / operator | David J Cogan |
 
 ## Box Office

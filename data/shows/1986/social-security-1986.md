@@ -270,6 +270,9 @@ people:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "production photographer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "general press representative"
       name: "Bill Evans +Associates"
       person_id: "11121"
@@ -291,12 +294,18 @@ people:
     - role: "general manager"
       name: "Robert Kamlot"
       person_id: "94327"
+    - role: "technical supervisor"
+      name: "Inc. Theatre Services"
+      person_id: "103993"
     - role: "Production Stage Manager"
       name: "Peter Lawrence"
       person_id: "89290"
     - role: "Stage Manager"
       name: "Jim Woolley"
       person_id: "55595"
+    - role: "Technical Supervisor"
+      name: "Theatrical Services, Inc."
+      person_id: "pbp-theatricalservicesinc"
     - role: "Casting"
       name: "Ellen Lewis"
       person_id: "29960"
@@ -798,14 +807,17 @@ No music credits recorded.
 | General Press Representative | Bill Evans &amp; Associates, Bill Evans +Associates |
 | Production Stage Manager | Peter Lawrence |
 | Stage Manager | Jim Woolley |
+| Technical Supervisor | Theatrical Services, Inc. |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant company manager | Brian Dunbar |
 | casting | Ellen Lewis |
 | company manager | Leonard Soloway |
 | general manager | Robert Kamlot |
 | general press representative | Bill Evans +Associates |
+| production photographer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Peter Lawrence |
 | stage manager | Jim Woolley |
+| technical supervisor | Inc. Theatre Services |
 
 ## Orchestra
 
@@ -816,9 +828,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Photographer | Martha Swope and Associates |
-| Technical Supervisor | Theatrical Services, Inc. |
-| production photographer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| technical supervisor | Inc. Theatre Services |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

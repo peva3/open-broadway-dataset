@@ -377,9 +377,15 @@ people:
     - role: "roundabout general manager"
       name: "Ellen Richard"
       person_id: "29995"
+    - role: "production supervisor"
+      name: "Jay Adler"
+      person_id: "53230"
     - role: "production stage manager"
       name: "Kathy J Faul"
       person_id: "62721"
+    - role: "dialect coach"
+      name: "Mary Lowry"
+      person_id: "76023"
     - role: "assistant stage manager"
       name: "Matthew T Mundinger"
       person_id: "76783"
@@ -389,15 +395,27 @@ people:
     - role: "advertising"
       name: "Renée Mandis"
       person_id: "92271"
+    - role: "fight captain"
+      name: "Thomas Schall"
+      person_id: "104739"
+    - role: "Production Supervisor"
+      name: "Jay Adler"
+      person_id: "53230"
     - role: "Production Stage Manager"
       name: "Kathy J Faul"
       person_id: "62721"
     - role: "Assistant Stage Manager"
       name: "Matthew T Mundinger"
       person_id: "76783"
+    - role: "Fight Captain"
+      name: "Thomas Schall"
+      person_id: "104739"
     - role: "Casting"
       name: "McCorkleCole Casting"
       person_id: "77910"
+    - role: "Dialect Coach"
+      name: "Mary Lowry"
+      person_id: "76023"
     - role: "Roundabout General Manager"
       name: "Ellen Richard"
       person_id: "29995"
@@ -640,12 +658,18 @@ No music credits recorded.
 | Advertising | Renée Mandis |
 | Assistant Stage Manager | Matthew T Mundinger |
 | Casting | McCorkleCole Casting |
+| Dialect Coach | Mary Lowry |
+| Fight Captain | Thomas Schall |
 | Production Stage Manager | Kathy J Faul |
+| Production Supervisor | Jay Adler |
 | Roundabout General Manager | Ellen Richard |
 | advertising | Renée Mandis |
 | assistant stage manager | Matthew T Mundinger |
 | casting | McCorkleCole Casting |
+| dialect coach | Mary Lowry |
+| fight captain | Thomas Schall |
 | production stage manager | Kathy J Faul |
+| production supervisor | Jay Adler |
 | roundabout general manager | Ellen Richard |
 
 ## Orchestra
@@ -656,14 +680,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Dialect Coach | Mary Lowry |
-| Fight Captain | Thomas Schall |
 | Literary Advisor | Isiah Sheffer |
-| Production Supervisor | Jay Adler |
 | Roundabout Artistic Associate | Gloria Muzio |
-| dialect coach | Mary Lowry |
-| fight captain | Thomas Schall |
-| production supervisor | Jay Adler |
 | roundabout artistic associate | Gloria Muzio |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

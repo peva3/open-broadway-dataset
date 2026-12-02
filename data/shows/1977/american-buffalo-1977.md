@@ -169,6 +169,9 @@ people:
     - role: "general manager"
       name: "Marvin A Krauss"
       person_id: "75455"
+    - role: "production photographer"
+      name: "Roger Greenawalt"
+      person_id: "95388"
     - role: "Production Stage Manager"
       name: "Herb Vogler"
       person_id: "46505"
@@ -494,6 +497,7 @@ No music credits recorded.
 | company manager | Al J Isaac |
 | general manager | Marvin A Krauss |
 | press representative | Inc. Gifford / Wallace |
+| production photographer | Roger Greenawalt |
 | production stage manager | Herb Vogler |
 | stage manager | Joel Tropper |
 
@@ -507,7 +511,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Logo Art | Frank Verlizzo |
 | Photographer | Roger Greenawalt |
-| production photographer | Roger Greenawalt |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

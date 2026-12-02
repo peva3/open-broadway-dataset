@@ -433,6 +433,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Chris De+Camillis"
       person_id: "17695"
+    - role: "Technical Supervisor"
+      name: "Hudson Theatrical Associates"
+      person_id: "47629"
     - role: "Casting"
       name: "Caparelliotis Casting"
       person_id: "14156"
@@ -463,6 +466,9 @@ people:
     - role: "Marketing"
       name: "DTE Agency"
       person_id: "pbp-dteagency"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "Company Manager"
       name: "Alexandra Agosta"
       person_id: "pbp-alexandraagosta"
@@ -942,8 +948,10 @@ No music credits recorded.
 | General Press Representative | DKC/O&amp;M |
 | Marketing | AKA, DTE Agency |
 | Press Representative | Lily Robinson, Michael Jorgensen, O+M Co, Rick Miramontez, Scott Braun |
+| Production Photographer | Joan Marcus |
 | Production Stage Manager | Jane Grey, Jane Grey-Jones |
 | Props Supervisor | Buist Bickley |
+| Technical Supervisor | Hudson Theatrical Associates |
 | general manager | RichardsCliman Inc |
 | general manager richards / climan, inc. | Tamar Climan |
 
@@ -958,10 +966,8 @@ No orchestra credits recorded.
 | Animal Trainer | Lydia DesRoche |
 | Author's Assistant | Logan Reed |
 | Originally produced in 1985 by | Manhattan+Theatre+Club |
-| Production Photographer | Joan Marcus |
 | Rupert Grint is appearing with the permission of | Actors' Equity Association |
 | Subsequently produced by | Center Theatre Group |
-| Technical Supervisor | Hudson Theatrical Associates |
 | plawright | Terrence McNally |
 
 ## Box Office

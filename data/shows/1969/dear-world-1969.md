@@ -641,15 +641,36 @@ people:
       name: "Hildy Parks"
       person_id: "47057"
   crew:
+    - role: "production assistant"
+      name: "Ann Levack"
+      person_id: "5333"
+    - role: "production assistant to mr. smith"
+      name: "David Guthrie"
+      person_id: "21804"
+    - role: "assistant to mr. wittop"
+      name: "Harry Curtis"
+      person_id: "43876"
     - role: "advertising"
       name: "Ingram Ash"
       person_id: "48294"
     - role: "general press representative"
       name: "James D Proctor"
       person_id: "51383"
+    - role: "production supervisor"
+      name: "Jerry Adler"
+      person_id: "54877"
     - role: "casting"
       name: "Linda Otto"
       person_id: "67805"
+    - role: "production assistant to miss rosenthal"
+      name: "Marian Kinsella"
+      person_id: "73216"
+    - role: "music contractor"
+      name: "Morris Stonzek"
+      person_id: "81885"
+    - role: "dance captain"
+      name: "Nicole Barth"
+      person_id: "84768"
     - role: "stage manager"
       name: "Robert L Borod"
       person_id: "94362"
@@ -665,6 +686,21 @@ people:
     - role: "press representative"
       name: "Ted Goldsmith"
       person_id: "103209"
+    - role: "assistant to mr. layton"
+      name: "Wakefield Poole"
+      person_id: "108766"
+    - role: "assistant to miss rosenthal"
+      name: "William H Batchelder"
+      person_id: "110724"
+    - role: "Music Contractor"
+      name: "Morris Stonzek"
+      person_id: "81885"
+    - role: "Assistant to Mr. Layton"
+      name: "Jay Norman"
+      person_id: "53328"
+    - role: "Production Supervisor"
+      name: "Jerry Adler"
+      person_id: "54877"
     - role: "Stage Manager"
       name: "Robert L Borod"
       person_id: "94362"
@@ -674,7 +710,19 @@ people:
     - role: "Casting"
       name: "Linda Otto"
       person_id: "67805"
+    - role: "Dance Captain"
+      name: "Nicole Barth"
+      person_id: "84768"
+    - role: "Production Assistant"
+      name: "Ann Levack"
+      person_id: "5333"
+    - role: "Production Assistant"
+      name: "Sally Black"
+      person_id: "pbp-sallyblack"
     - role: "General Manager"
+      name: "Roy A Somlyo"
+      person_id: "96474"
+    - role: "Production Associate"
       name: "Roy A Somlyo"
       person_id: "96474"
     - role: "Company Manager"
@@ -973,20 +1021,35 @@ No guest appearances recorded.
 | Advertising | Ingram Ash |
 | Advertising Representative | Ingram Ash |
 | Assistant Stage Manager | Sal Pernice |
+| Assistant to Mr. Layton | Jay Norman |
 | Casting | Linda Otto |
 | Company Manager | Seymour Herscher |
+| Dance Captain | Nicole Barth |
 | General Manager | Roy A Somlyo |
 | General Press Representative | James D Proctor |
 | Mark Hellinger Theatre General Manager | Arthur Rubin |
+| Music Contractor | Morris Stonzek |
 | Press Representative | Ted Goldsmith |
+| Production Assistant | Ann Levack, Sally Black |
+| Production Associate | Roy A Somlyo |
+| Production Supervisor | Jerry Adler |
 | Stage Manager | Robert L Borod |
 | advertising | Ingram Ash |
 | assistant stage manager | Sal Pernice |
+| assistant to miss rosenthal | William H Batchelder |
+| assistant to mr. layton | Wakefield Poole |
+| assistant to mr. wittop | Harry Curtis |
 | casting | Linda Otto |
 | company manager | Seymour Herscher |
+| dance captain | Nicole Barth |
 | general manager | Roy A Somlyo |
 | general press representative | James D Proctor |
+| music contractor | Morris Stonzek |
 | press representative | Ted Goldsmith |
+| production assistant | Ann Levack |
+| production assistant to miss rosenthal | Marian Kinsella |
+| production assistant to mr. smith | David Guthrie |
+| production supervisor | Jerry Adler |
 | stage manager | Robert L Borod |
 
 ## Orchestra
@@ -997,28 +1060,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant to Mr. Layton | Jay Norman |
 | Based on <i>The Madwoman of Chaillot</i> | Jean Giraudoux |
 | Book | Jerome Lawrence, Robert E Lee |
 | Dance Arrangements | John Morris |
-| Dance Captain | Nicole Barth |
 | Incidental Arrangements | Dorothea Freitag |
 | Lyrics | Jerry Herman |
 | Music | Jerry Herman |
-| Music Contractor | Morris Stonzek |
 | Music Copying Services | Thomas Brown |
-| Production Assistant | Ann Levack, Sally Black |
-| Production Associate | Roy A Somlyo |
-| Production Supervisor | Jerry Adler |
-| assistant to miss rosenthal | William H Batchelder |
-| assistant to mr. layton | Wakefield Poole |
-| assistant to mr. wittop | Harry Curtis |
-| dance captain | Nicole Barth |
-| music contractor | Morris Stonzek |
-| production assistant | Ann Levack |
-| production assistant to miss rosenthal | Marian Kinsella |
-| production assistant to mr. smith | David Guthrie |
-| production supervisor | Jerry Adler |
 | theatre owner / operator | Max Stahl |
 
 ## Box Office

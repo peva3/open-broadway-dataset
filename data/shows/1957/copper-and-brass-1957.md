@@ -641,6 +641,10 @@ people:
       name: "Alvin Colt"
       person_id: "4089"
     - department: "design"
+      role: "settings/lighting"
+      name: "Jean Eckart"
+      person_id: "53529"
+    - department: "design"
       role: "Costume Design"
       name: "Alvin Colt"
       person_id: "4089"
@@ -905,6 +909,7 @@ No guest appearances recorded.
 | Scenic Designer | William and Jean Eckart |
 | costume designer | Alvin Colt |
 | scenic designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| settings/lighting | Jean Eckart |
 
 ## Producing and Management
 
@@ -940,7 +945,6 @@ No orchestra credits recorded.
 | Lyrics | David Craig |
 | Music | David Baker |
 | Produced In Association with | Anderson Lawler |
-| settings/lighting | Jean Eckart |
 
 ## Box Office
 

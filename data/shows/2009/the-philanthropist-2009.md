@@ -321,9 +321,15 @@ people:
     - role: "casting"
       name: "Carrie Gardner"
       person_id: "15107"
+    - role: "dialect coach"
+      name: "Gillian Lane Plescia"
+      person_id: "40559"
     - role: "stage manager"
       name: "Jamie Greathouse"
       person_id: "52342"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "general manager"
       name: "Rebecca Habel"
       person_id: "91870"
@@ -345,6 +351,9 @@ people:
     - role: "Casting"
       name: "Carrie Gardner"
       person_id: "15107"
+    - role: "Dialect Coach"
+      name: "Gillian Lane Plescia"
+      person_id: "40559"
     - role: "General Manager"
       name: "Rebecca Habel"
       person_id: "91870"
@@ -375,6 +384,9 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "Roundabout General Manager"
       name: "Sydney Beers"
       person_id: "102516"
@@ -634,11 +646,13 @@ No music credits recorded.
 | Advertising | SPOTCo, Inc., SpotCo |
 | Casting | Carrie Gardner |
 | Company Manager | Carly DiFulvio, Carly DiFulvio Allen |
+| Dialect Coach | Gillian Lane Plescia |
 | General Manager | Rebecca Habel, Sydney Beers |
 | General Press Representative | Boneau  Bryan Brown |
 | Interactive Marketing | Situation Interactive |
 | Press Representative | Adrian Bryan Brown, Amy Kass, Aperture Public Relations, Jessica Johnson, Matt Polk |
 | Production Manager | Aurora Productions |
+| Production Photographer | Joan Marcus |
 | Production Stage Manager | Arthur Gaffin |
 | Properties Coordinator | Denise J. Grillo |
 | Roundabout General Manager | Sydney Beers |
@@ -646,9 +660,11 @@ No music credits recorded.
 | advertising | Inc. Spotco |
 | casting | Carrie Gardner |
 | company manager | Carly DiFulvio |
+| dialect coach | Gillian Lane Plescia |
 | general manager | Rebecca Habel |
 | general press representative | Boneau  Bryan Brown |
 | production manager | Aurora Productions |
+| production photographer | Joan Marcus |
 | production stage manager | Arthur Gaffin |
 | stage manager | Jamie Greathouse |
 
@@ -660,12 +676,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Dialect Coach | Gillian Lane Plescia |
 | Produced in 2005 | The Donmar Warehouse |
-| Production Photographer | Joan Marcus |
 | Set Design | Tim Shortall |
-| dialect coach | Gillian Lane Plescia |
-| production photographer | Joan Marcus |
 
 ## Box Office
 

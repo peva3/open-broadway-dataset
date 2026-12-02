@@ -352,6 +352,26 @@ people:
       role: "Orchestrations"
       name: "Milton Greene"
       person_id: "80080"
+    - department: "music"
+      role: "Composer"
+      name: "Sammy Fain"
+      person_id: "98276"
+    - department: "music"
+      role: "Composer"
+      name: "Phil Charig"
+      person_id: "ibdbp-philcharig"
+    - department: "music"
+      role: "Lyricist"
+      name: "Paul Webster"
+      person_id: "88079"
+    - department: "music"
+      role: "Lyricist"
+      name: "Ray Golden"
+      person_id: "91521"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Milton Greene"
+      person_id: "80080"
     - department: "writing"
       role: "director (sketches director)"
       name: "Danny Simon"
@@ -376,6 +396,22 @@ people:
       role: "Sketches Writer"
       name: "Neil Simon"
       person_id: "84165"
+    - department: "writing"
+      role: "Additional Material"
+      name: "Lee Adams"
+      person_id: "65547"
+    - department: "writing"
+      role: "Sketches by"
+      name: "Danny Simon"
+      person_id: "21206"
+    - department: "writing"
+      role: "Sketches by"
+      name: "Neil Simon"
+      person_id: "84165"
+    - department: "writing"
+      role: "Sketches directed by"
+      name: "Danny Simon"
+      person_id: "21206"
     - department: "direction"
       role: "choreographer"
       name: "Lee Sherman"
@@ -400,6 +436,10 @@ people:
       role: "Costume Design"
       name: "Thomas Becher"
       person_id: "104357"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Thomas Becher"
+      person_id: "104357"
   producers:
     - role: "producer"
       name: "Sy Kleinman"
@@ -417,6 +457,9 @@ people:
     - role: "press representative"
       name: "Harvey B Sabinson"
       person_id: "44551"
+    - role: "production supervisor"
+      name: "Ray Golden"
+      person_id: "91521"
     - role: "Production Stage Manager"
       name: "Gene Perlowin"
       person_id: "38015"
@@ -435,6 +478,9 @@ people:
     - role: "Press Representative"
       name: "Karl N Bernstein"
       person_id: "61920"
+    - role: "Press Representative"
+      name: "Karl Bernstein"
+      person_id: "61881"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -597,8 +643,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Phil Charig, Sammy Fain |
+| Lyricist | Paul Webster, Ray Golden |
 | Musical Director | Milton Greene |
 | Orchestrations | Milton Greene |
+| Orchestrator | Milton Greene |
 | composer | Herb Schutz |
 | composer (additional) | Bernie Wayne |
 | dance music (ballet) | Herb Schutz |
@@ -616,6 +665,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Thomas Becher |
+| Costume Designer | Thomas Becher |
 | Scenic Design | Ralph Alswang |
 | costume designer | Thomas Becher |
 | scenic designer | Ralph Alswang |
@@ -632,11 +682,12 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | General Manager | Arthur Klein |
-| Press Representative | Harvey B Sabinson, Karl N Bernstein |
+| Press Representative | Harvey B Sabinson, Karl Bernstein, Karl N Bernstein |
 | Production Stage Manager | Gene Perlowin |
 | Stage Manager | Bill Smillie, John Foster |
 | press representative | Harvey B Sabinson |
 | production stage manager | Gene Perlowin |
+| production supervisor | Ray Golden |
 | stage manager | Bill Smillie |
 
 ## Orchestra
@@ -647,12 +698,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Additional Material | Lee Adams |
 | Ballet Music | Herb Schutz |
 | Entire Production Conception and Supervision | Ray Golden |
 | Lyrics | Paul Francis Webster, Ray Golden |
 | Music | Philip Charig, Sammy Fain |
-| production supervisor | Ray Golden |
 
 ## Box Office
 
@@ -691,4 +740,5 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/catch-a-star-2522): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

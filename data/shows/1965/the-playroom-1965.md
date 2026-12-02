@@ -251,6 +251,9 @@ people:
     - role: "press representative"
       name: "Louise Weiner"
       person_id: "69655"
+    - role: "Production Supervisor"
+      name: "Bill Ross"
+      person_id: "11259"
     - role: "Production Stage Manager"
       name: "Don Doherty"
       person_id: "23946"
@@ -424,6 +427,7 @@ No music credits recorded.
 | General Manager | Max Allentuck |
 | Press Representative | James D Proctor, Louise Weiner |
 | Production Stage Manager | Don Doherty |
+| Production Supervisor | Bill Ross |
 | Stage Manager | Jon De Hart |
 | press representative | Louise Weiner |
 | production stage manager | Don Doherty |
@@ -437,7 +441,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced in association with | David Karr, Max Youngstein |
-| Production Supervisor | Bill Ross |
 | Songs | George Goehring, Linda Lauri, Mary Drayton |
 
 ## Box Office

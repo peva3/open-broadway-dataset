@@ -276,15 +276,24 @@ people:
     - role: "casting"
       name: "Marsha Kleinman"
       person_id: "74948"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
     - role: "general press representative"
       name: "The Jacksina Company"
       person_id: "103802"
+    - role: "fight captain"
+      name: "Wendell Pierce"
+      person_id: "109677"
     - role: "Production Stage Manager"
       name: "Herb Vogler"
       person_id: "46505"
     - role: "Stage Manager"
       name: "Jay B Jacobson"
       person_id: "53237"
+    - role: "Fight Captain"
+      name: "Wendell Pierce"
+      person_id: "109677"
     - role: "Casting"
       name: "Howard Feuer"
       person_id: "47405"
@@ -496,14 +505,17 @@ No music credits recorded.
 | --- | --- |
 | Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
 | Casting | Howard Feuer, Marsha Kleinman |
+| Fight Captain | Wendell Pierce |
 | General Manager | Kingwill & Goossen, Inc., Kingwill &amp; Goossen, Inc. |
 | General Press Representative | The Jacksina Company, The Jacksina Company, Inc. |
 | Production Stage Manager | Herb Vogler |
 | Stage Manager | Jay B Jacobson |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Marsha Kleinman |
+| fight captain | Wendell Pierce |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | The Jacksina Company |
+| production photographer | Martha Swope |
 | production stage manager | Herb Vogler |
 | stage manager | Jay B Jacobson |
 
@@ -516,7 +528,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Dance Movement | Lynne Taylor Corbett |
-| Fight Captain | Wendell Pierce |
 | Fight Direction | BH Barry |
 | Photographer | Martha Swope, Nelson Bakerman, Stephan Lupino |
 | Produced in association with | Elle Shushan |
@@ -524,8 +535,6 @@ No orchestra credits recorded.
 | Special Effects | Carrie F Robbins |
 | associate to mr. bloch | Mary Fisher |
 | associate to the production | Deborah D Mathews |
-| fight captain | Wendell Pierce |
-| production photographer | Martha Swope |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

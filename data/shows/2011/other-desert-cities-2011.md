@@ -387,6 +387,9 @@ people:
     - role: "lct general manager"
       name: "Jessica Niebanck"
       person_id: "55188"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "company manager"
       name: "Matthew Markoff"
       person_id: "76734"
@@ -976,6 +979,7 @@ No guest appearances recorded.
 | general press representative | Philip Rinaldi |
 | lct general manager | Jessica Niebanck |
 | production manager | Jeff Hamlin |
+| production photographer | Joan Marcus |
 | production stage manager | James FitzSimmons |
 
 ## Orchestra
@@ -992,7 +996,6 @@ No orchestra credits recorded.
 | Rachel Griffiths is appearing with the permission of | Actors' Equity Association |
 | Set Design | John Lee Beatty |
 | Technical Supervision | Patrick Merryman, William Nagle |
-| production photographer | Joan Marcus |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

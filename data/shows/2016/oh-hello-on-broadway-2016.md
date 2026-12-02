@@ -219,6 +219,9 @@ people:
     - role: "Marketing"
       name: "The Pekoe Group"
       person_id: "103860"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "Stage Manager"
       name: "Ashley Rodbro"
       person_id: "pbp-ashleyrodbro"
@@ -466,6 +469,7 @@ No music credits recorded.
 | General Press Representative | Aperture Public Relations |
 | Marketing | The Pekoe Group |
 | Press Representative | Adrian Bryan Brown, Jackie Green, Juliana Hannett |
+| Production Photographer | Joan Marcus |
 | Production Properties Supervisor | Mike Pilipski |
 | Production Stage Manager | Arthur Gaffin |
 | Stage Manager | Ashley Rodbro, Lee Micklin |
@@ -485,7 +489,6 @@ No orchestra credits recorded.
 | Movement Consultant | Patrick McCollum |
 | Nightmare Effect Design | Basil Twist |
 | Production Management | Juniper Street Productions |
-| Production Photographer | Joan Marcus |
 | Project Associate | JoEllen Redlingshafer, Richard Carl |
 | Vocal Supervisor | Liz Caplan Vocal Studios, LLC |
 

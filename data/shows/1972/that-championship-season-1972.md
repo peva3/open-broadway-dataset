@@ -213,6 +213,12 @@ people:
     - role: "press representative"
       name: "Faith Geer"
       person_id: "33381"
+    - role: "production photographer"
+      name: "George E Joseph"
+      person_id: "38647"
+    - role: "musical coordinator"
+      name: "Herbert Harris"
+      person_id: "46623"
     - role: "assistant stage manager"
       name: "Joseph Kavanaugh"
       person_id: "59718"
@@ -228,6 +234,12 @@ people:
     - role: "production stage manager"
       name: "Ron Abbott"
       person_id: "95595"
+    - role: "assistant to mr. loquasto"
+      name: "William Mickley"
+      person_id: "111182"
+    - role: "Musical Coordinator"
+      name: "Herbert Harris"
+      person_id: "46623"
     - role: "NYSF Production Manager"
       name: "Andrew Mihok"
       person_id: "4766"
@@ -712,6 +724,7 @@ No music credits recorded.
 | Casting | Otto &amp; Windsor, Vincent Gugleotti Jr. |
 | Company Manager | Edmonstone F. Thompson, Jr. |
 | General Manager | Emanuel Azenberg, Eugene V Wolsk |
+| Musical Coordinator | Herbert Harris |
 | NYSF General Manager | David Black |
 | NYSF General Press Representative | Merle Debuskey |
 | NYSF Production Manager | Andrew Mihok |
@@ -720,14 +733,17 @@ No music credits recorded.
 | Production Stage Manager | Ron Abbott |
 | advertising | Don Josephson |
 | assistant stage manager | Joseph Kavanaugh |
+| assistant to mr. loquasto | William Mickley |
 | casting | Otto  Windsor |
 | company manager | Edmonstone Thompson Jr. |
 | general manager | Eugene Wolsk |
+| musical coordinator | Herbert Harris |
 | nysf general manager | David Black |
 | nysf general press representative | Merle Debuskey |
 | nysf production manager | Andrew Mihok |
 | nysf resident press representative | Robert Ullman |
 | press representative | Faith Geer |
+| production photographer | George E Joseph |
 | production stage manager | Ron Abbott |
 
 ## Orchestra
@@ -738,11 +754,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Musical Coordinator | Herbert Harris |
 | Photographer | George E Joseph |
-| assistant to mr. loquasto | William Mickley |
-| musical coordinator | Herbert Harris |
-| production photographer | George E Joseph |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

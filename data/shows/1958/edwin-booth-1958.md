@@ -257,6 +257,9 @@ people:
     - role: "stage manager"
       name: "Thomas Toner"
       person_id: "104776"
+    - role: "assistant to mr. ferrer"
+      name: "Vincent Donahue"
+      person_id: "107412"
     - role: "Production Stage Manager"
       name: "Bernard Gersten"
       person_id: "9601"
@@ -449,6 +452,7 @@ No guest appearances recorded.
 | Production Stage Manager | Bernard Gersten |
 | Stage Manager | Thomas Toner |
 | assistant stage manager | Dale Duffy |
+| assistant to mr. ferrer | Vincent Donahue |
 | press assistant | Mae Lyons |
 | press associate | Reginald Denenholz |
 | production stage manager | Bernard Gersten |
@@ -460,9 +464,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| assistant to mr. ferrer | Vincent Donahue |
+No other credits credits recorded.
 
 ## Box Office
 

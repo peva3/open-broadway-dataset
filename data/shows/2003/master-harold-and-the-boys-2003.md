@@ -232,6 +232,12 @@ people:
     - role: "general manager"
       name: "Inc. Richards / Climan"
       person_id: "93288"
+    - role: "dialect coach"
+      name: "Stephen Gabis"
+      person_id: "101270"
+    - role: "roundabout technical supervisor"
+      name: "Steve Beers"
+      person_id: "101481"
     - role: "roundabout general manager"
       name: "Sydney Davolos"
       person_id: "102532"
@@ -244,6 +250,12 @@ people:
     - role: "Stage Manager"
       name: "Debra A Acquavella"
       person_id: "22721"
+    - role: "Roundabout Technical Supervisor"
+      name: "Steve Beers"
+      person_id: "101481"
+    - role: "Dialect Coach"
+      name: "Stephen Gabis"
+      person_id: "101270"
     - role: "General Manager"
       name: "RichardsCliman Inc"
       person_id: "93289"
@@ -479,18 +491,22 @@ No music credits recorded.
 | --- | --- |
 | Advertising | Eliran Murphy Group |
 | Company Manager | David Calhoun |
+| Dialect Coach | Stephen Gabis |
 | General Manager | RichardsCliman Inc |
 | General Press Representative | Aperture Public Relations |
 | Press Representative | Adrian Bryan Brown, Amy Dinnerman, Matt Polk |
 | Production Stage Manager | Jay Adler |
 | Roundabout General Manager | Sydney Beers |
+| Roundabout Technical Supervisor | Steve Beers |
 | Stage Manager | Debra A Acquavella |
 | company manager | David R Calhoun |
+| dialect coach | Stephen Gabis |
 | general manager | Inc. Richards / Climan |
 | general manager richards / climan, inc. | Tamar Climan |
 | press representative | Boneau  Bryan Brown |
 | production stage manager | Jay Adler |
 | roundabout general manager | Sydney Davolos |
+| roundabout technical supervisor | Steve Beers |
 | stage manager | Debra A Acquavella |
 
 ## Orchestra
@@ -502,12 +518,8 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Dance Consultant | Melinda Roy |
-| Dialect Coach | Stephen Gabis |
-| Roundabout Technical Supervisor | Steve Beers |
 | Set Design | John Lee Beatty |
 | dance assistant | Chad Schiro |
-| dialect coach | Stephen Gabis |
-| roundabout technical supervisor | Steve Beers |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

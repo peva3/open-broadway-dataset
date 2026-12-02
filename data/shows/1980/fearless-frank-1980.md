@@ -309,12 +309,18 @@ people:
     - role: "assistant stage manager"
       name: "Ralph Bruneau"
       person_id: "91019"
+    - role: "production photographer"
+      name: "Roger Greenawalt"
+      person_id: "95388"
     - role: "stage manager"
       name: "Steven Beckler"
       person_id: "101619"
     - role: "general manager"
       name: "Inc. Theatre Now"
       person_id: "103987"
+    - role: "dance captain"
+      name: "Valerie Beaman"
+      person_id: "106577"
     - role: "Production Stage Manager"
       name: "Larry Forde"
       person_id: "64695"
@@ -327,6 +333,9 @@ people:
     - role: "Casting"
       name: "Mary Jo Slater"
       person_id: "75926"
+    - role: "Dance Captain"
+      name: "Valerie Beaman"
+      person_id: "106577"
     - role: "General Manager"
       name: "Theatre Now, Inc."
       person_id: "pbp-theatrenowinc"
@@ -516,6 +525,7 @@ No guest appearances recorded.
 | Advertising | Interart |
 | Assistant Stage Manager | Ralph Bruneau |
 | Casting | Mary Jo Slater |
+| Dance Captain | Valerie Beaman |
 | General Manager | Theatre Now, Inc. |
 | Press Representative | Hunt / Pucci Associates, James Sapp |
 | Production Stage Manager | Larry Forde |
@@ -523,8 +533,10 @@ No guest appearances recorded.
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Ralph Bruneau |
 | casting | Mary Jo Slater |
+| dance captain | Valerie Beaman |
 | general manager | Inc. Theatre Now |
 | press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| production photographer | Roger Greenawalt |
 | production stage manager | Larry Forde |
 | stage manager | Steven Beckler |
 
@@ -539,15 +551,12 @@ No orchestra credits recorded.
 | Additional Arrangements | Michael Rose |
 | Book | Andrew Davies |
 | Costumes Supervisor | Carrie F Robbins |
-| Dance Captain | Valerie Beaman |
 | Lyrics | Andrew Davies |
 | Music | Dave Brown |
 | Originally Presented at | King's Head Theatre Club |
 | Photographer | Roger Greenawalt |
 | Produced in Association with | Oscar Lewenstein, Theodore P. Donahue Jr. |
 | costumes supervisor | Carrie F Robbins |
-| dance captain | Valerie Beaman |
-| production photographer | Roger Greenawalt |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

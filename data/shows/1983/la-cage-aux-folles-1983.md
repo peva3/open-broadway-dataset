@@ -783,18 +783,48 @@ people:
     - role: "assistant stage manager"
       name: "David Caine"
       person_id: "21590"
+    - role: "dance captain"
+      name: "Dennis Callahan"
+      person_id: "23010"
     - role: "general manager"
       name: "Gary Gunas"
       person_id: "37708"
+    - role: "musical coordinator"
+      name: "John Monaco"
+      person_id: "58182"
     - role: "advertising"
       name: "Jon Wilner"
       person_id: "59077"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
+    - role: "assistant to mr. pippin"
+      name: "Nick Archer"
+      person_id: "84638"
     - role: "company manager"
       name: "Nina Skriloff"
       person_id: "84980"
+    - role: "assistant to mr. laurents"
+      name: "Robert Schear"
+      person_id: "94783"
     - role: "press associate"
       name: "Sam Rudy"
       person_id: "98184"
+    - role: "production assistant"
+      name: "Trey Hunt"
+      person_id: "106155"
+    - role: "Musical Coordinator"
+      name: "John Monaco"
+      person_id: "58182"
+    - role: "Music Preparation"
+      name: "Chelsea Music Services, Inc."
+      person_id: "pbp-chelseamusicservicesinc"
+    - role: "Music Preparation"
+      name: "Mathilde Pincus"
+      person_id: "76532"
+    - role: "Music Preparation"
+      name: "Evan Morris"
+      person_id: "pbp-evanmorris"
     - role: "Production Stage Manager"
       name: "Fritz Holt"
       person_id: "37199"
@@ -807,6 +837,9 @@ people:
     - role: "Casting"
       name: "Pulvino &amp; Howard, Ltd."
       person_id: "pbp-pulvinoamphowardltd"
+    - role: "Dance Captain"
+      name: "Robert Brubach"
+      person_id: "93810"
     - role: "General Manager"
       name: "Marvin A. Krauss Associates"
       person_id: "pbp-marvinakraussassociates"
@@ -840,12 +873,18 @@ people:
     - role: "Advertising"
       name: "Jon Wilner"
       person_id: "59077"
+    - role: "Production Photographer"
+      name: "Martha Swope"
+      person_id: "75168"
     - role: "Stage Manager"
       name: "Robert Schear"
       person_id: "94783"
     - role: "Assistant Stage Manager"
       name: "Jay Adler"
       person_id: "53230"
+    - role: "Dance Captain"
+      name: "Dennis Callahan"
+      person_id: "23010"
     - role: "General Manager"
       name: "Marvin A. Krauss Associates, Inc."
       person_id: "ibdbp-marvinakraussassociatesinc"
@@ -2160,18 +2199,28 @@ No guest appearances recorded.
 | Assistant Stage Manager | David Caine, Jay Adler |
 | Casting | Pulvino & Howard, Ltd., Pulvino &amp; Howard, Ltd. |
 | Company Manager | Nina Skriloff |
+| Dance Captain | Dennis Callahan, Robert Brubach |
 | General Manager | Gary Gunas, Marvin A. Krauss Associates, Marvin A. Krauss Associates, Inc., Steven C Callahan |
 | General Press Representative | Peter Cromarty, Sam Rudy, Shirley Herz, Shirley+Herz+Associates |
+| Music Preparation | Chelsea Music Services, Inc., Evan Morris, Mathilde Pincus |
+| Musical Coordinator | John Monaco |
 | Press Associate | Peter Cromarty, Sam Rudy |
+| Production Photographer | Martha Swope |
 | Production Stage Manager | Fritz Holt |
 | Stage Manager | James Pentecost, Robert Schear |
 | advertising | Jon Wilner |
 | assistant company manager | Allan Williams |
 | assistant stage manager | David Caine |
+| assistant to mr. laurents | Robert Schear |
+| assistant to mr. pippin | Nick Archer |
 | casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Nina Skriloff |
+| dance captain | Dennis Callahan |
 | general manager | Gary Gunas |
+| musical coordinator | John Monaco |
 | press associate | Sam Rudy |
+| production assistant | Trey Hunt |
+| production photographer | Martha Swope |
 
 ## Orchestra
 
@@ -2183,23 +2232,13 @@ No orchestra credits recorded.
 | --- | --- |
 | Based on the play <i>La Cage aux Folles</i> | Jean Poiret |
 | Book | Harvey Fierstein |
-| Dance Captain | Dennis Callahan, Robert Brubach |
 | Lyrics | Jerry Herman |
 | Management Assistant | Jeff Capitola |
 | Management Associate | Joey Parnes, Sue Frost |
 | Music | Jerry Herman |
-| Music Preparation | Chelsea Music Services, Inc., Evan Morris, Mathilde Pincus |
-| Musical Coordinator | John Monaco |
-| Production Photographer | Martha Swope |
 | Rehearsal Pianist | Patrick Holland |
-| assistant to mr. laurents | Robert Schear |
-| assistant to mr. pippin | Nick Archer |
-| dance captain | Dennis Callahan |
 | management assistant | Jeff Capitola |
 | management associate | Joey Parnes |
-| musical coordinator | John Monaco |
-| production assistant | Trey Hunt |
-| production photographer | Martha Swope |
 | rehearsal pianist | Patrick Holland |
 | theatre owner / operator | The Messrs Nederlander |
 

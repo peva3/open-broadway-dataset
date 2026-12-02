@@ -170,9 +170,15 @@ people:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "presenter"
+      name: "Tecate Imported Beer"
+      person_id: "103155"
     - role: "Producer"
       name: "Asher / Krost Management"
       person_id: "pbp-asherkrostmanagement"
+    - role: "Presenter"
+      name: "Tecate Imported Beer"
+      person_id: "103155"
     - role: "Producer"
       name: "Asher / Krost Management (Ira Koslow)"
       person_id: "ibdbp-asherkrostmanagementirakoslow"
@@ -394,7 +400,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Presenter | Tecate Imported Beer |
 | Producer | Asher / Krost Management, Asher / Krost Management (Ira Koslow) |
+| presenter | Tecate Imported Beer |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -424,11 +432,9 @@ No music credits recorded.
 | Arpa | Arturo Mendoza |
 | Maestro | Ruben Fuentes |
 | Manager | Peter Asher |
-| Presenter | Tecate Imported Beer |
 | Tour Manager for Asher / Krost Management | José Delgado |
 | Trompeta | Federico Torres, Rigoberto Mercado |
 | Vihuela | Victor Cardenas |
-| presenter | Tecate Imported Beer |
 
 ## Box Office
 

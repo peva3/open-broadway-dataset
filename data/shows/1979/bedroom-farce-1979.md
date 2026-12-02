@@ -275,6 +275,9 @@ people:
     - role: "general manager"
       name: "Oscar E Olesen"
       person_id: "86216"
+    - role: "production photographer"
+      name: "Richard Braaten Photography"
+      person_id: "92548"
     - role: "casting"
       name: "Terry Fay"
       person_id: "103537"
@@ -644,6 +647,7 @@ No music credits recorded.
 | company manager | Marshall Young |
 | general manager | Oscar E Olesen |
 | general press representative | Jeffrey Richards Associates |
+| production photographer | Richard Braaten Photography |
 | production stage manager | Frederic de Wilde |
 | stage manager | Wayne Carson |
 
@@ -658,7 +662,6 @@ No orchestra credits recorded.
 | Photographer | Anthony Crickmay, John Haynes, Richard Braaten Photography |
 | Production Design | Tazeena Firth, Timothy O'Brien |
 | Scenery and Lighting Supervisor | Marc B Weiss |
-| production photographer | Richard Braaten Photography |
 | theatre owner / operator | The Nederlander Organization |
 
 ## Box Office

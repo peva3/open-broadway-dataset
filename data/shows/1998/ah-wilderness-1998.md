@@ -222,9 +222,17 @@ people:
       name: "Stanley Silverman"
       person_id: "100953"
     - department: "music"
+      role: "Music Arrangements"
+      name: "Stanley Silverman"
+      person_id: "100953"
+    - department: "music"
       role: "Incidental music by"
       name: "Stanley Silverman"
       person_id: "100953"
+    - department: "writing"
+      role: "lct dramaturg"
+      name: "Anne Cattaneo"
+      person_id: "5791"
     - department: "writing"
       role: "playwright"
       name: "Eugene O'Neill"
@@ -233,6 +241,10 @@ people:
       role: "Playwright"
       name: "Eugene O'Neill"
       person_id: "32404"
+    - department: "writing"
+      role: "LCT Dramaturg"
+      name: "Anne Cattaneo"
+      person_id: "5791"
     - department: "writing"
       role: "Writer"
       name: "Eugene O'Neill"
@@ -365,6 +377,9 @@ people:
       name: "Bernard Gersten"
       person_id: "9601"
   crew:
+    - role: "vocal coach"
+      name: "Charlotte Fleck"
+      person_id: "17304"
     - role: "lct production manager"
       name: "Jeff Hamlin"
       person_id: "54180"
@@ -395,6 +410,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Lisa Iacucci"
       person_id: "67999"
+    - role: "Vocal Coach"
+      name: "Charlotte Fleck"
+      person_id: "17304"
     - role: "Casting Associate"
       name: "Cindy Tolan"
       person_id: "18270"
@@ -705,6 +723,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental music by | Stanley Silverman |
+| Music Arrangements | Stanley Silverman |
 | music arranger | Stanley Silverman |
 
 ## Direction and Choreography
@@ -766,6 +785,7 @@ No guest appearances recorded.
 | LCT Production Manager | Jeff Hamlin |
 | Press Representative | Philip Rinaldi |
 | Stage Manager | Roy Harris |
+| Vocal Coach | Charlotte Fleck |
 | advertising | Russek Advertising |
 | assistant stage manager | Lisa Iacucci |
 | company manager | Mala Mosher |
@@ -773,6 +793,7 @@ No guest appearances recorded.
 | lct production manager | Jeff Hamlin |
 | press representative | Philip Rinaldi |
 | stage manager | Roy Harris |
+| vocal coach | Charlotte Fleck |
 
 ## Orchestra
 
@@ -782,15 +803,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| LCT Dramaturg | Anne Cattaneo |
-| Music Arrangements | Stanley Silverman |
 | Original Music | Stanley Silverman |
 | Photographer | Joan Marcus |
 | Set Design | Thomas Lynch |
-| Vocal Coach | Charlotte Fleck |
-| lct dramaturg | Anne Cattaneo |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| vocal coach | Charlotte Fleck |
 
 ## Box Office
 

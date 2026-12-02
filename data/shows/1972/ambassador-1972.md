@@ -589,6 +589,10 @@ people:
       name: "Martin Aronstein"
       person_id: "75210"
     - department: "design"
+      role: "settings/costumes"
+      name: "Peter Rice"
+      person_id: "89399"
+    - department: "design"
       role: "Scenic Design"
       name: "Peter Rice"
       person_id: "89399"
@@ -865,6 +869,7 @@ No guest appearances recorded.
 | Scenic Design | Peter Rice |
 | Scenic Designer | Peter Rice |
 | lighting designer | Martin Aronstein |
+| settings/costumes | Peter Rice |
 
 ## Producing and Management
 
@@ -901,7 +906,6 @@ No orchestra credits recorded.
 | Dance Arrangements | Trude Rittman |
 | Lyrics | Hal Hackady |
 | costumes supervisor | Sara Brook |
-| settings/costumes | Peter Rice |
 
 ## Box Office
 

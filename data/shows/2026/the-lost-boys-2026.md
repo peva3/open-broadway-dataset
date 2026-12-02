@@ -291,6 +291,10 @@ people:
       role: "Orchestrations & Musical Arrangements"
       name: "Ethan Popp"
       person_id: "31920"
+    - department: "writing"
+      role: "Dramaturgy"
+      name: "Jenna Clark Embrey"
+      person_id: "pbp-jennaclarkembrey"
     - department: "direction"
       role: "Director"
       name: "Michael Arden"
@@ -569,6 +573,12 @@ people:
     - role: "Casting"
       name: "Kristian Charbonier"
       person_id: "pbp-kristiancharbonier"
+    - role: "Dance & Fight Captain"
+      name: "Hank Santos"
+      person_id: "pbp-hanksantos"
+    - role: "Assistant Dance Captain"
+      name: "Grace Capeless"
+      person_id: "pbp-gracecapeless"
     - role: "Production Stage Manager"
       name: "Adam John Hunter"
       person_id: "794"
@@ -587,6 +597,12 @@ people:
     - role: "Production Props Supervisor"
       name: "JR Goodman"
       person_id: "pbp-jrgoodman"
+    - role: "Vocal Coach"
+      name: "Deric Rosenblatt"
+      person_id: "pbp-dericrosenblatt"
+    - role: "Vocal Coach"
+      name: "Chris York"
+      person_id: "pbp-chrisyork"
     - role: "General Manager"
       name: "Michael Demniak"
       person_id: "pbp-michaeldemniak"
@@ -620,6 +636,15 @@ people:
     - role: "Advertising & Marketing"
       name: "RPM"
       person_id: "pbp-rpm"
+    - role: "Production Photographer"
+      name: "Matthew Murphy"
+      person_id: "pbp-matthewmurphy"
+    - role: "Creative Consultant for Warner Bros. Theatre Ventures"
+      name: "Mark Kaufman"
+      person_id: "74684"
+    - role: "Dance Captain"
+      name: "Grace Capeless"
+      person_id: "pbp-gracecapeless"
     - role: "Production Stage Manager"
       name: "Christine D'Amore"
       person_id: "pbp-christinedamore"
@@ -632,6 +657,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Lauren Goldman"
       person_id: "pbp-laurengoldman"
+    - role: "Fight Captain"
+      name: "Dominic Dorset"
+      person_id: "pbp-dominicdorset"
   orchestra:
     - instrument: "Keyboard"
       performer: "Julie McBride"
@@ -1668,17 +1696,24 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising & Marketing | RPM |
 | Assistant Company Manager | James Winer |
+| Assistant Dance Captain | Grace Capeless |
 | Assistant General Manager | Liam Bierley |
 | Assistant Stage Manager | Amy Castro, Lauren Goldman, Lee Micklin, Sarah G. Harris |
 | Associate General Manager | AJ Orth |
 | Casting | Kristian Charbonier, The Telsey Office |
 | Company Manager | Eduardo Castro |
+| Creative Consultant for Warner Bros. Theatre Ventures | Mark Kaufman |
+| Dance & Fight Captain | Hank Santos |
+| Dance Captain | Grace Capeless |
+| Fight Captain | Dominic Dorset |
 | General Manager | Michael Demniak |
 | General Press Representative | Polk &amp; Co. |
 | Press Representative | Hannah Wallace, Matt Polk, Nicolette Carcaldi, Wayne Wolfe |
+| Production Photographer | Matthew Murphy |
 | Production Props Supervisor | JR Goodman, More Good Productions |
 | Production Stage Manager | Adam John Hunter, Christine D'Amore |
 | Stage Manager | Christine D'Amore, Lee Micklin |
+| Vocal Coach | Chris York, Deric Rosenblatt |
 
 ## Orchestra
 
@@ -1699,16 +1734,10 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Aerial Design | Billy Mulholland, Gwyneth Larsen |
-| Assistant Dance Captain | Grace Capeless |
 | Based on the Warner Bros. film "The Lost Boys", story by | James Jeremias, Janice Roberta Fischer |
 | Book | Chris Hoch, David Hornsby |
-| Creative Consultant for Warner Bros. Theatre Ventures | Mark Kaufman |
-| Dance & Fight Captain | Hank Santos |
-| Dance Captain | Grace Capeless |
-| Dramaturgy | Jenna Clark Embrey |
 | Electronic Drum Programming | Sammy Merendino |
 | Electronic Music Design | Billy Jay Stein, Hiro Iida, Strange Cranium |
-| Fight Captain | Dominic Dorset |
 | Fight Direction | Sordelet, Inc. |
 | Flying | Flying by Foy |
 | General Management | Bespoke Theatricals |
@@ -1719,9 +1748,7 @@ No guest appearances recorded.
 | Music Direction | Julie McBride |
 | Music Supervision | Ethan Popp |
 | Production Management | Juniper Street Productions |
-| Production Photographer | Matthew Murphy |
 | Special Effects Design | Markus Maurette |
-| Vocal Coach | Chris York, Deric Rosenblatt |
 
 ## Box Office
 

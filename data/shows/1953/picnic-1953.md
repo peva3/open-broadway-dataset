@@ -190,9 +190,18 @@ people:
     - role: "master electrician"
       name: "John Davis"
       person_id: "57236"
+    - role: "assistant to mr. mielziner"
+      name: "John Harvey"
+      person_id: "57667"
+    - role: "assistant to mr. logan"
+      name: "Joseph Curtis"
+      person_id: "59518"
     - role: "stage manager"
       name: "Scott Jackson"
       person_id: "98998"
+    - role: "production photographer"
+      name: "Zinn Arthur"
+      person_id: "112600"
     - role: "Master Electrician"
       name: "John Davis"
       person_id: "57237"
@@ -482,10 +491,13 @@ No music credits recorded.
 | Press Representative | Abner D Klipstein, Leo Freedman |
 | Production Stage Manager | Alan Anderson |
 | Stage Manager | Scott Jackson |
+| assistant to mr. logan | Joseph Curtis |
+| assistant to mr. mielziner | John Harvey |
 | company manager | James Miller |
 | master electrician | John Davis |
 | press assistant | Betty Lee Hunt |
 | press representative | Abner D Klipstein |
+| production photographer | Zinn Arthur |
 | production stage manager | Alan Anderson |
 | stage manager | Scott Jackson |
 
@@ -498,9 +510,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Photographer | Zinn Arthur |
-| assistant to mr. logan | Joseph Curtis |
-| assistant to mr. mielziner | John Harvey |
-| production photographer | Zinn Arthur |
 | theatre owner / operator | Lee Shubert |
 
 ## Box Office

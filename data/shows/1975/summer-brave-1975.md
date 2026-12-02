@@ -279,6 +279,9 @@ people:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "assistant to messrs. brown & holt"
+      name: "Amos Abrams"
+      person_id: "4319"
     - role: "assistant stage manager"
       name: "Bill Barrett"
       person_id: "11033"
@@ -514,6 +517,7 @@ No music credits recorded.
 | Stage Manager | Dyanne Hochman, Jason La Padura |
 | advertising | Matthew Serino |
 | assistant stage manager | Bill Barrett |
+| assistant to messrs. brown & holt | Amos Abrams |
 | casting | Terry Fay |
 | company manager | David Wyler |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -533,7 +537,6 @@ No orchestra credits recorded.
 | Produced for the Kennedy Center & Xerox Corporation | Richmond Crinkley, Roger L Stevens |
 | Produced in Association with | Robert V Straus |
 | The Revised Version of the Pulitzer-Prize Winning Comedy "Picnic" By | William Inge |
-| assistant to messrs. brown & holt | Amos Abrams |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

@@ -576,6 +576,9 @@ people:
     - role: "Casting"
       name: "Jason Thinger"
       person_id: "pbp-jasonthinger"
+    - role: "Dance Captain"
+      name: "Michael Milkanin"
+      person_id: "pbp-michaelmilkanin"
     - role: "Production Manager"
       name: "Juniper Street Productions"
       person_id: "61541"
@@ -594,6 +597,9 @@ people:
     - role: "Production Properties"
       name: "JR Goodman"
       person_id: "pbp-jrgoodman"
+    - role: "Dialect Coach"
+      name: "Kate Wilson"
+      person_id: "62142"
     - role: "Associate General Manager"
       name: "Marty McGuire"
       person_id: "pbp-martymcguire"
@@ -1344,6 +1350,8 @@ No guest appearances recorded.
 | Associate General Manager | Marty McGuire |
 | Casting | Jason Thinger, Jim Carnahan |
 | Company Manager | Michael Leibring |
+| Dance Captain | Michael Milkanin |
+| Dialect Coach | Kate Wilson |
 | Digital Marketing | SpotCo |
 | General Press Representative | Polk &amp; Co. |
 | Press Representative | Alex Hudome, Colgan McNeil, Matt Polk, Nina Chae-Gordon |
@@ -1377,8 +1385,6 @@ No guest appearances recorded.
 | Additional Arrangements | Brian Usifer |
 | Assistant Dance Cpatain | Sarah Michele Lindsey |
 | Based on an idea by | Tim Rice |
-| Dance Captain | Michael Milkanin |
-| Dialect Coach | Kate Wilson |
 | General Management | TT Partners |
 | Lyrics | Benny Andersson, Björn Ulvaeus, Tim Rice |
 | Music | Benny Andersson, Björn Ulvaeus, Tim Rice |

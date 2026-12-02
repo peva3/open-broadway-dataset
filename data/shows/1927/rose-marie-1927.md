@@ -550,7 +550,13 @@ people:
     - role: "Producer"
       name: "Arthur Hammerstein"
       person_id: "7048"
-  crew: []
+  crew:
+    - role: "production supervisor"
+      name: "Arthur Hammerstein"
+      person_id: "7048"
+    - role: "Production Supervisor"
+      name: "Arthur Hammerstein"
+      person_id: "7048"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -593,7 +599,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -755,7 +760,10 @@ No design credits recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Supervisor | Arthur Hammerstein |
+| production supervisor | Arthur Hammerstein |
 
 ## Orchestra
 
@@ -768,8 +776,6 @@ No orchestra credits recorded.
 | Book | Oscar Hammerstein II, Otto Harbach |
 | Lyrics | Oscar Hammerstein II, Otto Harbach |
 | Music | Herbert P Stothart, Rudolf Friml |
-| Production Supervisor | Arthur Hammerstein |
-| production supervisor | Arthur Hammerstein |
 
 ## Box Office
 
@@ -799,7 +805,6 @@ Many months have passed.  Rose-Marie is about to marry Hawley in Quebec, believi
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.

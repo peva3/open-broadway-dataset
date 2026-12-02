@@ -485,6 +485,10 @@ people:
       name: "Frederick Vogelgesang"
       person_id: "37079"
     - department: "music"
+      role: "music arrangements (additional)"
+      name: "John Morris"
+      person_id: "58197"
+    - department: "music"
       role: "musical director"
       name: "Maurice Levine"
       person_id: "77183"
@@ -600,9 +604,15 @@ people:
       name: "Peter Lawrence"
       person_id: "89290"
   crew:
+    - role: "assistant to eldon elder"
+      name: "Betty Coe Armstrong"
+      person_id: "10540"
     - role: "general manager"
       name: "Elias Goldin"
       person_id: "29311"
+    - role: "production assistant"
+      name: "Frances Lewis"
+      person_id: "34722"
     - role: "press representative"
       name: "George Ross"
       person_id: "39330"
@@ -612,12 +622,27 @@ people:
     - role: "advertising"
       name: "Ingram Ash"
       person_id: "48294"
+    - role: "production associate"
+      name: "Jerry Leider"
+      person_id: "54964"
     - role: "press associate"
       name: "Madi Blitzstein"
       person_id: "71472"
+    - role: "assistant to motley"
+      name: "Michael Travis"
+      person_id: "79240"
     - role: "production stage manager"
       name: "Morty Halpern"
       person_id: "81961"
+    - role: "Production Supervisor"
+      name: "Sawyer Falk"
+      person_id: "98892"
+    - role: "Assistant to Eldon Elder"
+      name: "Betty Coe Armstrong"
+      person_id: "10540"
+    - role: "Assistant to Eldon Elder"
+      name: "Jesse F. Beers, Jr."
+      person_id: "ibdbp-jessefbeersjr"
     - role: "Production Stage Manager"
       name: "Mortimer V Halpern"
       person_id: "81921"
@@ -854,6 +879,7 @@ No guest appearances recorded.
 | Music and Choral Direction by | Maurice Levine |
 | Music orchestrated by | George Kleinsinger |
 | assistant conductor | Frederick Vogelgesang |
+| music arrangements (additional) | John Morris |
 | musical director | Maurice Levine |
 
 ## Direction and Choreography
@@ -891,15 +917,21 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Ingram Ash |
+| Assistant to Eldon Elder | Betty Coe Armstrong, Jesse F. Beers, Jr. |
 | General Manager | Elias Goldin |
 | Press Associate | Madelin Blitzstein, Madi Blitzstein |
 | Press Representative | George Ross |
 | Production Stage Manager | Mortimer V Halpern, Morty Halpern |
+| Production Supervisor | Sawyer Falk |
 | Stage Manager | Gilbert Cates, Julian Barry |
 | advertising | Ingram Ash |
+| assistant to eldon elder | Betty Coe Armstrong |
+| assistant to motley | Michael Travis |
 | general manager | Elias Goldin |
 | press associate | Madi Blitzstein |
 | press representative | George Ross |
+| production assistant | Frances Lewis |
+| production associate | Jerry Leider |
 | production stage manager | Morty Halpern |
 | stage manager | Gilbert Cates |
 
@@ -912,7 +944,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Additional Musical Routines | John Morris |
-| Assistant to Eldon Elder | Betty Coe Armstrong, Jesse F. Beers, Jr. |
 | Based on the "archie and mehitabel" stories | Don Marquis |
 | Book | Joe Darion, Mel Brooks |
 | Lyrics | Joe Darion |
@@ -921,13 +952,7 @@ No orchestra credits recorded.
 | Orchestra Manager | Morris Stonzek |
 | Production Crew | Frances Lewis |
 | Production Design | Eldon Elder |
-| Production Supervisor | Sawyer Falk |
-| assistant to eldon elder | Betty Coe Armstrong |
-| assistant to motley | Michael Travis |
-| music arrangements (additional) | John Morris |
 | orchestra manager | Morris Stonzek |
-| production assistant | Frances Lewis |
-| production associate | Jerry Leider |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

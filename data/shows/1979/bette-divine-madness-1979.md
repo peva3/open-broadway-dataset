@@ -202,12 +202,30 @@ people:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "production associate"
+      name: "Bonnie Bruckheimer"
+      person_id: "12403"
     - role: "advertising"
       name: "Concerts on the Green Advertising"
       person_id: "19419"
     - role: "stage manager"
       name: "David Baca"
       person_id: "21514"
+    - role: "music contractor"
+      name: "Earl Shendell"
+      person_id: "26438"
+    - role: "production coordinator"
+      name: "Janet Beroza"
+      person_id: "52833"
+    - role: "Music Contractor"
+      name: "Earl Shendell"
+      person_id: "26438"
+    - role: "Production Associate"
+      name: "Bonnie Bruckheimer"
+      person_id: "12403"
+    - role: "Production Coordinator"
+      name: "Janet Beroza"
+      person_id: "52833"
     - role: "Stage Manager"
       name: "David Baca"
       person_id: "21514"
@@ -445,9 +463,15 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Concerts on the Green Advertising |
 | General Manager | Marvin A. Krauss Associates, Marvin A. Krauss Associates, Inc. |
+| Music Contractor | Earl Shendell |
+| Production Associate | Bonnie Bruckheimer |
+| Production Coordinator | Janet Beroza |
 | Stage Manager | David Baca |
 | advertising | Concerts on the Green Advertising |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| music contractor | Earl Shendell |
+| production associate | Bonnie Bruckheimer |
+| production coordinator | Janet Beroza |
 | stage manager | David Baca |
 
 ## Orchestra
@@ -477,17 +501,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Background Vocals | Carl Hall |
-| Music Contractor | Earl Shendell |
-| Production Associate | Bonnie Bruckheimer |
-| Production Coordinator | Janet Beroza |
 | Public Relations | Rogers &amp; Cowan, Inc. |
 | Sound Engineer | William R. Darlington |
 | Special Material Written by | Bette Midler |
 | Special material written | Bruce Vilanch, Jerry Blatt |
 | Tour Manager | Steve Schulman |
-| music contractor | Earl Shendell |
-| production associate | Bonnie Bruckheimer |
-| production coordinator | Janet Beroza |
 | public relations | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

@@ -191,6 +191,9 @@ people:
     - role: "general manager"
       name: "Alan Wasser"
       person_id: "1953"
+    - role: "production coordinator"
+      name: "Chic Silber"
+      person_id: "17592"
     - role: "stage manager"
       name: "John Handy"
       person_id: "57653"
@@ -206,6 +209,9 @@ people:
     - role: "coordinator for cbs broadcasting group"
       name: "Richard Horner"
       person_id: "92828"
+    - role: "Production Coordinator"
+      name: "Chic Silber"
+      person_id: "17592"
     - role: "Production Stage Manager"
       name: "Mitchell Erickson"
       person_id: "81190"
@@ -400,6 +406,7 @@ No music credits recorded.
 | General Press Representative | John Springer, John Springer Associates |
 | John F. Kennedy Center Press Representative | Tiki Davies |
 | Press Representative | Meg Gordean |
+| Production Coordinator | Chic Silber |
 | Production Stage Manager | Mitchell Erickson |
 | Stage Manager | John Handy |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -407,6 +414,7 @@ No music credits recorded.
 | general manager | Alan Wasser |
 | general press representative | John Springer Associates |
 | press representative | Meg Gordean |
+| production coordinator | Chic Silber |
 | production stage manager | Mitchell Erickson |
 | stage manager | John Handy |
 
@@ -420,8 +428,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Book Adaptor | Arthur Kopit |
 | Produced for the John F. Kennedy Center | Ralph G. Allen, Roger L Stevens |
-| Production Coordinator | Chic Silber |
-| production coordinator | Chic Silber |
 | theatre owner / operator | The Messrs Nederlander |
 
 ## Box Office

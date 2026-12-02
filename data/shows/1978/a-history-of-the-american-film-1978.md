@@ -291,6 +291,9 @@ people:
     - role: "Casting"
       name: "Feuer &amp; Ritzer"
       person_id: "pbp-feuerampritzer"
+    - role: "Dance Captain"
+      name: "Eric Weitz"
+      person_id: "pbp-ericweitz"
     - role: "General Manager"
       name: "Dorothy Olim Associates, Inc."
       person_id: "pbp-dorothyolimassociatesinc"
@@ -531,6 +534,7 @@ No guest appearances recorded.
 | Advertising | Matthew Serino & Associates, Matthew Serino &amp; Associates |
 | Casting | Feuer  Ritzer, Feuer &amp; Ritzer |
 | Company Manager | Gail Bell |
+| Dance Captain | Eric Weitz |
 | General Manager | Dorothy Olim Associates, Inc. |
 | General Press Representative | David Powers |
 | Production Stage Manager | Ron Abbott |
@@ -547,7 +551,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Book | Christopher Durang |
-| Dance Captain | Eric Weitz |
 | Lyrics | Christopher Durang |
 | Music | Mel Marvin |
 | Photographer | Martha Swope |

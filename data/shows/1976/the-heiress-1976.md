@@ -257,12 +257,18 @@ people:
     - role: "stage manager"
       name: "Joe Lorden"
       person_id: "56387"
+    - role: "technical supervisor"
+      name: "Mitch Miller"
+      person_id: "81172"
     - role: "general manager"
       name: "Inc. Theatre Now"
       person_id: "103987"
     - role: "Stage Manager"
       name: "Joe Lorden"
       person_id: "56387"
+    - role: "Technical Supervisor"
+      name: "Mitch Miller"
+      person_id: "81172"
     - role: "General Manager"
       name: "Theatre Now, Inc."
       person_id: "pbp-theatrenowinc"
@@ -480,10 +486,12 @@ No music credits recorded.
 | General Manager | Theatre Now, Inc. |
 | General Press Representative | Betty Lee Hunt, Betty Lee Hunt Associates, Inc. |
 | Stage Manager | Joe Lorden |
+| Technical Supervisor | Mitch Miller |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general manager | Inc. Theatre Now |
 | general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | stage manager | Joe Lorden |
+| technical supervisor | Mitch Miller |
 
 ## Orchestra
 
@@ -494,8 +502,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Based on the novel "Washington Square" | Henry James |
-| Technical Supervisor | Mitch Miller |
-| technical supervisor | Mitch Miller |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

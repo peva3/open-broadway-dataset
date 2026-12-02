@@ -201,6 +201,10 @@ people:
       name: "Anton Chekhov"
       person_id: "pbp-antonchekhov"
     - department: "writing"
+      role: "Dramaturg"
+      name: "Jill Rachel Morris"
+      person_id: "pbp-jillrachelmorris"
+    - department: "writing"
       role: "Writer"
       name: "Anton Chekhov"
       person_id: "pbp-antonchekhov"
@@ -423,6 +427,9 @@ people:
     - role: "general manager"
       name: "Ellen Richard"
       person_id: "29995"
+    - role: "assistant to mr. walton"
+      name: "Joanie Schlafer"
+      person_id: "56071"
     - role: "production stage manager"
       name: "Lori M Doyle"
       person_id: "68648"
@@ -432,6 +439,9 @@ people:
     - role: "company manager"
       name: "Sydney Davolos"
       person_id: "102532"
+    - role: "technical supervisor"
+      name: "Unitech"
+      person_id: "106378"
     - role: "Associate Production Manager"
       name: "Christine Dotterweich Bial"
       person_id: "pbp-christinedotterweichbial"
@@ -441,6 +451,9 @@ people:
     - role: "Stage Manager"
       name: "Andrea J Testani"
       person_id: "4585"
+    - role: "Technical Supervisor"
+      name: "Unitech II, Corp"
+      person_id: "pbp-unitechiicorp"
     - role: "Company Manager"
       name: "Sydney Beers"
       person_id: "102516"
@@ -909,13 +922,16 @@ No music credits recorded.
 | Production Manager | Nancy Harrington |
 | Production Stage Manager | Lori M Doyle |
 | Stage Manager | Andrea J Testani |
+| Technical Supervisor | Unitech II, Corp |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| assistant to mr. walton | Joanie Schlafer |
 | company manager | Sydney Davolos |
 | general manager | Ellen Richard |
 | press representative | Boneau  Bryan Brown |
 | production manager | Nancy Harrington |
 | production stage manager | Lori M Doyle |
 | stage manager | Andrea J Testani |
+| technical supervisor | Unitech |
 
 ## Orchestra
 
@@ -925,14 +941,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Dramaturg | Jill Rachel Morris |
 | Original music | David Van+Tieghem |
 | Photographer | Joan Marcus |
-| Technical Supervisor | Unitech II, Corp |
 | Translation | Mike Poulton |
 | Vocal Consultant | Elizabeth Smith |
-| assistant to mr. walton | Joanie Schlafer |
-| technical supervisor | Unitech |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

@@ -156,6 +156,10 @@ people:
       role: "Writer"
       name: "Edward Albee"
       person_id: "27657"
+    - department: "writing"
+      role: "LCT Dramaturg"
+      name: "Anne Cattaneo"
+      person_id: "5791"
     - department: "direction"
       role: "director"
       name: "Gerald Gutierrez"
@@ -367,6 +371,9 @@ people:
     - role: "assistant stage manager"
       name: "Richard Hester"
       person_id: "92816"
+    - role: "production assistant"
+      name: "Shelley Bernstein"
+      person_id: "99709"
     - role: "lct general manager"
       name: "Steven C Callahan"
       person_id: "101633"
@@ -963,6 +970,7 @@ No music credits recorded.
 | lct production manager | Jeff Hamlin |
 | press assistant | Brian Rubin |
 | press representative | Philip Rinaldi |
+| production assistant | Shelley Bernstein |
 | stage manager | Michael Brunner |
 
 ## Orchestra
@@ -973,9 +981,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| LCT Dramaturg | Anne Cattaneo |
 | Photographer | Joan Marcus |
-| production assistant | Shelley Bernstein |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

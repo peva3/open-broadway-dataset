@@ -574,6 +574,9 @@ people:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "technical supervisor"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "company manager"
       name: "Brig Berney"
       person_id: "12997"
@@ -589,15 +592,24 @@ people:
     - role: "general press representative"
       name: "Inc. Springer Associates"
       person_id: "100713"
+    - role: "production supervisor"
+      name: "Suzanne Prueter"
+      person_id: "102372"
     - role: "Production Manager"
       name: "John H. Paull, III"
       person_id: "pbp-johnhpaulliii"
     - role: "Production Manager"
       name: "Rhys Williams"
       person_id: "92400"
+    - role: "Production Supervisor"
+      name: "Suzanne Prueter"
+      person_id: "102372"
     - role: "Production Stage Manager"
       name: "Michael Ritchie"
       person_id: "79112"
+    - role: "Technical Supervisor"
+      name: "Technical Theater Services, Ltd."
+      person_id: "pbp-technicaltheaterservicesltd"
     - role: "Casting"
       name: "Elizabeth R Woodman"
       person_id: "29720"
@@ -990,12 +1002,16 @@ No guest appearances recorded.
 | General Press Representative | Springer Associates PR, Springer Associates, Inc. |
 | Production Manager | John H. Paull, III, Rhys Williams |
 | Production Stage Manager | Michael Ritchie |
+| Production Supervisor | Suzanne Prueter |
+| Technical Supervisor | Technical Theater Services, Ltd. |
 | casting | Elizabeth R Woodman |
 | company manager | Brig Berney |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Inc. Springer Associates |
 | production manager | Rhys Williams |
 | production stage manager | Michael Ritchie |
+| production supervisor | Suzanne Prueter |
+| technical supervisor | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Orchestra
 
@@ -1009,11 +1025,7 @@ No orchestra credits recorded.
 | Essence of this production originated and nurtured at | The Stratford Festival of Canada |
 | Founder and Artistic Advisor | Tony Randall |
 | Music Adapted | Stanley Silverman |
-| Production Supervisor | Suzanne Prueter |
 | Special Effects | Gregory Meeh |
-| Technical Supervisor | Technical Theater Services, Ltd. |
-| production supervisor | Suzanne Prueter |
-| technical supervisor | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

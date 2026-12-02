@@ -199,9 +199,15 @@ people:
       name: "Marilyn Strauss"
       person_id: "73883"
   crew:
+    - role: "production photographer"
+      name: "Clifford Moore"
+      person_id: "19098"
     - role: "company manager"
       name: "David Lawlor"
       person_id: "21963"
+    - role: "production supervisor"
+      name: "Frank C Prince"
+      person_id: "35270"
     - role: "general manager"
       name: "Helen L Nickerson"
       person_id: "45340"
@@ -217,12 +223,21 @@ people:
     - role: "production stage manager"
       name: "Suzanne Egan"
       person_id: "102331"
+    - role: "vocal coach"
+      name: "Timothy Monich"
+      person_id: "105085"
+    - role: "Production Supervisor"
+      name: "Frank C Prince"
+      person_id: "35270"
     - role: "Production Stage Manager"
       name: "Suzanne Egan"
       person_id: "102331"
     - role: "Stage Manager"
       name: "Richard Humphrey"
       person_id: "92837"
+    - role: "Vocal Coach"
+      name: "Tim Monich"
+      person_id: "104975"
     - role: "General Manager"
       name: "David Lawlor"
       person_id: "21963"
@@ -415,13 +430,18 @@ No music credits recorded.
 | Press | Louise Weiner Ment |
 | Press Representative | Louise Weiner Ment |
 | Production Stage Manager | Suzanne Egan |
+| Production Supervisor | Frank C Prince |
 | Stage Manager | Richard Humphrey |
+| Vocal Coach | Tim Monich |
 | company manager | David Lawlor |
 | general manager | Helen L Nickerson |
 | general press representative | Shirley Herz |
 | press representative | Louise Weiner Ment |
+| production photographer | Clifford Moore |
 | production stage manager | Suzanne Egan |
+| production supervisor | Frank C Prince |
 | stage manager | Richard Humphrey |
+| vocal coach | Timothy Monich |
 
 ## Orchestra
 
@@ -435,13 +455,8 @@ No orchestra credits recorded.
 | Photographer | Clifford Moore |
 | Poster Design | Dennis Luczak |
 | Produced in Association with | William Donnell |
-| Production Supervisor | Frank C Prince |
 | Translator | Ross Shideler |
-| Vocal Coach | Tim Monich |
-| production photographer | Clifford Moore |
-| production supervisor | Frank C Prince |
 | theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| vocal coach | Timothy Monich |
 
 ## Box Office
 

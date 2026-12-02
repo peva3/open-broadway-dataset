@@ -217,6 +217,9 @@ people:
     - role: "company manager"
       name: "Jerry Livengood"
       person_id: "54967"
+    - role: "music contractor"
+      name: "Mitchell Jellen"
+      person_id: "81199"
     - role: "advertising"
       name: "Norman Weiner"
       person_id: "85517"
@@ -460,6 +463,7 @@ No guest appearances recorded.
 | Production Manager | TAG Foundation, Ltd. |
 | advertising | Norman Weiner |
 | company manager | Jerry Livengood |
+| music contractor | Mitchell Jellen |
 | press representative | Sheila Porter |
 | production manager | Ltd. Tag Foundation |
 
@@ -498,7 +502,6 @@ No guest appearances recorded.
 | Set Decorator | Bernard Dayde |
 | Special Project Manager | Lee Walter |
 | costumes supervisor | Rouben Ter Arutunian |
-| music contractor | Mitchell Jellen |
 | theatre owner / operator | Gerard Oestreicher |
 
 ## Box Office

@@ -445,15 +445,30 @@ people:
     - role: "nysf general manager"
       name: "David Black"
       person_id: "21550"
+    - role: "nysf production supervisor"
+      name: "David Eidenberg"
+      person_id: "21696"
     - role: "advertising"
       name: "Don Josephson"
       person_id: "24001"
+    - role: "costume supervisor"
+      name: "Edward Burbridge"
+      person_id: "27734"
+    - role: "assistant to mr. loquasto"
+      name: "Edward Pisoni"
+      person_id: "28210"
+    - role: "assistant to miss dearing"
+      name: "Eugene Davis Caron"
+      person_id: "32336"
     - role: "press representative"
       name: "Faith Geer"
       person_id: "33381"
     - role: "stage manager"
       name: "Fred Seagraves"
       person_id: "36631"
+    - role: "production photographer"
+      name: "George E Joseph"
+      person_id: "38647"
     - role: "nysf general press representative"
       name: "Merle Debuskey"
       person_id: "78261"
@@ -466,6 +481,12 @@ people:
     - role: "nysf at lincoln center production manager"
       name: "Ron Abbott"
       person_id: "95595"
+    - role: "Costume Supervisor"
+      name: "Edward Burbridge"
+      person_id: "27734"
+    - role: "NYSF Production Supervisor"
+      name: "David Eidenberg"
+      person_id: "21696"
     - role: "NYSF at Lincoln Center Production Manager"
       name: "Ron Abbott"
       person_id: "95595"
@@ -743,22 +764,29 @@ No music credits recorded.
 | --- | --- |
 | Advertising | Blaine Thompson, Don Josephson, The Blaine Thompson Agency |
 | Company Manager | Patricia Carney |
+| Costume Supervisor | Edward Burbridge |
 | NYSF General Manager | David Black |
 | NYSF General Press Representative | Merle Debuskey |
 | NYSF Production Manager | Andrew Mihok |
+| NYSF Production Supervisor | David Eidenberg |
 | NYSF at Lincoln Center General Manager | Robert Kamlot |
 | NYSF at Lincoln Center Production Manager | Ron Abbott |
 | Press Representative | Faith Geer |
 | Production Stage Manager | D W Koehler |
 | Stage Manager | Fred Seagraves |
 | advertising | Don Josephson |
+| assistant to miss dearing | Eugene Davis Caron |
+| assistant to mr. loquasto | Edward Pisoni |
 | company manager | Patricia Carney |
+| costume supervisor | Edward Burbridge |
 | nysf at lincoln center general manager | Robert Kamlot |
 | nysf at lincoln center production manager | Ron Abbott |
 | nysf general manager | David Black |
 | nysf general press representative | Merle Debuskey |
 | nysf production manager | Andrew Mihok |
+| nysf production supervisor | David Eidenberg |
 | press representative | Faith Geer |
+| production photographer | George E Joseph |
 | production stage manager | D W Koehler |
 | stage manager | Fred Seagraves |
 
@@ -770,17 +798,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Costume Supervisor | Edward Burbridge |
 | Music Consultant | Herbert Harris |
-| NYSF Production Supervisor | David Eidenberg |
 | Photographer | George E Joseph |
 | Produced in association with | Woodie King |
-| assistant to miss dearing | Eugene Davis Caron |
-| assistant to mr. loquasto | Edward Pisoni |
 | associate to mr. aronstein | Lawrence Metzler |
-| costume supervisor | Edward Burbridge |
-| nysf production supervisor | David Eidenberg |
-| production photographer | George E Joseph |
 | staff assistant | Roger Gindi |
 
 ## Box Office

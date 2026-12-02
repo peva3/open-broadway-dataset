@@ -224,6 +224,9 @@ people:
       name: "Lyn Austin"
       person_id: "70353"
   crew:
+    - role: "production assistant to oliver smith"
+      name: "Adrian Moore"
+      person_id: "1167"
     - role: "company manager"
       name: "Charles Strakosch"
       person_id: "17013"
@@ -425,6 +428,7 @@ No guest appearances recorded.
 | business manager | Victor Samrock |
 | company manager | Charles Strakosch |
 | press representative | Richard Maney |
+| production assistant to oliver smith | Adrian Moore |
 | stage manager | Elliot Martin |
 
 ## Orchestra
@@ -436,7 +440,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Music | Paul Bowles |
-| production assistant to oliver smith | Adrian Moore |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

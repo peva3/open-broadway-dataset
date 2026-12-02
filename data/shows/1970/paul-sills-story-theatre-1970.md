@@ -255,6 +255,9 @@ people:
     - role: "production stage manager"
       name: "David Barber"
       person_id: "21519"
+    - role: "production assistant"
+      name: "Gladys Simmons"
+      person_id: "40871"
     - role: "advertising"
       name: "Jeff Ash"
       person_id: "54137"
@@ -264,6 +267,9 @@ people:
     - role: "press representative"
       name: "Inc. Springer Associates"
       person_id: "100713"
+    - role: "Production Assistant"
+      name: "Gladys Simmons"
+      person_id: "40871"
     - role: "Production Stage Manager"
       name: "David Barber"
       person_id: "21519"
@@ -609,10 +615,12 @@ No guest appearances recorded.
 | Advertising | Blaine Thompson, Jeff Ash, Jeffrey Ash, The Blaine Thompson Agency |
 | General Manager | Robert Kamlot |
 | Press Representative | Springer Associates PR, Springer Associates, Inc. |
+| Production Assistant | Gladys Simmons |
 | Production Stage Manager | David Barber |
 | advertising | Jeff Ash |
 | general manager | Robert Kamlot |
 | press representative | Inc. Springer Associates |
+| production assistant | Gladys Simmons |
 | production stage manager | David Barber |
 
 ## Orchestra
@@ -630,10 +638,8 @@ No orchestra credits recorded.
 | Music Performed by | The True Brethren |
 | Produced in Association with | The Shubert Organization |
 | Produced in association with | City Center of Music &amp; Drama, TDF |
-| Production Assistant | Gladys Simmons |
 | Production Crew | Lesly Horn |
 | consultant | Viola Spolin |
-| production assistant | Gladys Simmons |
 
 ## Box Office
 

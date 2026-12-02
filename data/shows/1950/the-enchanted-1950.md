@@ -236,6 +236,9 @@ people:
     - role: "press representative"
       name: "Harvey B Sabinson"
       person_id: "44551"
+    - role: "production associate"
+      name: "Sue Davidson"
+      person_id: "101915"
     - role: "Stage Manager"
       name: "Alfred Boylen"
       person_id: "2879"
@@ -428,6 +431,7 @@ No guest appearances recorded.
 | Press Representative | Harvey B Sabinson |
 | Stage Manager | Alfred Boylen |
 | press representative | Harvey B Sabinson |
+| production associate | Sue Davidson |
 | stage manager | Alfred Boylen |
 
 ## Orchestra
@@ -440,7 +444,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Musical Supervision | Albert Hague |
 | Production Design | Robert Edmond Jones |
-| production associate | Sue Davidson |
 
 ## Box Office
 

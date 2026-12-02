@@ -237,6 +237,9 @@ people:
       name: "Kermit Bloomgarden"
       person_id: "63551"
   crew:
+    - role: "assistant to mr. mielziner"
+      name: "Arthur H Ross"
+      person_id: "7041"
     - role: "stage manager"
       name: "Del Hughes"
       person_id: "22821"
@@ -525,6 +528,7 @@ No music credits recorded.
 | Press Representative | Frank Goodman, Richard Maney |
 | Stage Manager | Del Hughes |
 | assistant stage manager | Leonard Patrick |
+| assistant to mr. mielziner | Arthur H Ross |
 | casting | Jane Broder |
 | general manager | Max Allentuck |
 | press representative | Richard Maney |
@@ -538,7 +542,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| assistant to mr. mielziner | Arthur H Ross |
 | theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

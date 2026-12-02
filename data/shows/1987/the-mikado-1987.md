@@ -471,6 +471,10 @@ people:
       name: "Anne Wooten"
       person_id: "5948"
     - department: "design"
+      role: "settings"
+      name: "Douglas McLean"
+      person_id: "25713"
+    - department: "design"
       role: "assistant costume designer"
       name: "Lisa Hughes"
       person_id: "67998"
@@ -848,6 +852,7 @@ No guest appearances recorded.
 | assistant lighting designer | Robert Bosworth |
 | lighting designer | Michael J Whitfield |
 | scenic designer | Susan Benson |
+| settings | Douglas McLean |
 
 ## Producing and Management
 
@@ -885,7 +890,6 @@ No orchestra credits recorded.
 | Additional Lyrics | John Banks |
 | Additional musical arrangements | Berthold Carrière |
 | Music | Sir Arthur Sullivan |
-| settings | Douglas McLean |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

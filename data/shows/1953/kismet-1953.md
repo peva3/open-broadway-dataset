@@ -974,6 +974,9 @@ people:
       name: "Edwin Lester"
       person_id: "28526"
   crew:
+    - role: "assistant to mr. ayers"
+      name: "Frank Thompson"
+      person_id: "36014"
     - role: "company manager"
       name: "Harry Essex"
       person_id: "43945"
@@ -992,6 +995,12 @@ people:
     - role: "assistant stage manager"
       name: "Richard Vine"
       person_id: "93223"
+    - role: "Assistant to Mr. Ayers"
+      name: "Robert O'Hearn"
+      person_id: "94613"
+    - role: "Assistant to Mr. Ayers"
+      name: "Frank Thompson"
+      person_id: "36014"
     - role: "Production Manager"
       name: "Peter Bronte"
       person_id: "89047"
@@ -1527,12 +1536,14 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Lawrence Weiner |
 | Assistant Stage Manager | Richard Vine |
+| Assistant to Mr. Ayers | Frank Thompson, Robert O'Hearn |
 | Company Manager | Harry Essex |
 | Press Representative | Barry Hyams, Martin Shwartz |
 | Production Manager | Peter Bronte |
 | Stage Manager | James Wicker, Phil Friedman |
 | advertising | Lawrence Weiner |
 | assistant stage manager | Richard Vine |
+| assistant to mr. ayers | Frank Thompson |
 | company manager | Harry Essex |
 | press representative | Martin Shwartz |
 | production manager | Peter Bronte |
@@ -1546,7 +1557,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant to Mr. Ayers | Frank Thompson, Robert O'Hearn |
 | Book | Charles Lederer, Luther Davis |
 | Dances and Musical Numbers Staged | Jack Cole |
 | From the play | Edward Knoblock |
@@ -1554,7 +1564,6 @@ No orchestra credits recorded.
 | Music | Aleksandr Borodin |
 | Orchestra Manager | Morris Stonzek |
 | Scenic Artist | Phil Raiguel |
-| assistant to mr. ayers | Frank Thompson |
 | orchestra manager | Morris Stonzek |
 
 ## Box Office

@@ -142,7 +142,13 @@ people:
     - role: "Producer"
       name: "The American Repertory Theatre"
       person_id: "ibdbp-theamericanrepertorytheatre"
-  crew: []
+  crew:
+    - role: "production supervisor"
+      name: "Margaret Webster"
+      person_id: "72713"
+    - role: "Production Supervisor"
+      name: "Margaret Webster"
+      person_id: "72713"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -185,7 +191,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -289,7 +294,10 @@ No direction and choreography credits recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Supervisor | Margaret Webster |
+| production supervisor | Margaret Webster |
 
 ## Orchestra
 
@@ -299,9 +307,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Production Supervisor | Margaret Webster |
 | Translation | Eva LeGallienne |
-| production supervisor | Margaret Webster |
 
 ## Box Office
 
@@ -328,7 +334,6 @@ Almost immediately the news comes that Eilert has killed himself after the party
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.

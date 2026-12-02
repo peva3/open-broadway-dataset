@@ -661,12 +661,24 @@ people:
     - role: "press representative"
       name: "Barlow Hartman Public Relations"
       person_id: "8447"
+    - role: "fight captain"
+      name: "Carman Lacivita"
+      person_id: "14593"
+    - role: "production photographer"
+      name: "Carol Rosegg"
+      person_id: "14815"
+    - role: "dialect and voice coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
     - role: "casting"
       name: "JV Mercanti"
       person_id: "50004"
     - role: "production stage manager"
       name: "Marybeth Abel"
       person_id: "76381"
+    - role: "technical supervisor"
+      name: "Neil A Mazzella"
+      person_id: "84093"
     - role: "advertising"
       name: "Inc. Spotco"
       person_id: "97728"
@@ -676,6 +688,21 @@ people:
     - role: "Stage Manager"
       name: "Andrew Neal"
       person_id: "4769"
+    - role: "Fight Captain"
+      name: "Carman Lacivita"
+      person_id: "14593"
+    - role: "Vocal Coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
+    - role: "Dialect and Voice Coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
+    - role: "Technical Supervisor"
+      name: "Hudson Theatrical Associates"
+      person_id: "47629"
+    - role: "Technical Supervisor"
+      name: "Neil A Mazzella"
+      person_id: "84093"
     - role: "Casting"
       name: "JV Mercanti"
       person_id: "50004"
@@ -1094,18 +1121,26 @@ No guest appearances recorded.
 | Advertising | SPOTCo, Inc., SpotCo |
 | Casting | JV Mercanti |
 | Company Manager | Alexandra Gushin |
+| Dialect and Voice Coach | Deborah Hecht |
+| Fight Captain | Carman Lacivita |
 | General Manager | The Charlotte Wilcox Company |
 | General Press Representative | Barlow Hartman |
 | Press Representative | Barlow Hartman Public Relations, John Barlow, Kevin Robak, Leslie Papa, Michael Hartman |
 | Production Stage Manager | Marybeth Abel |
 | Stage Manager | Andrew Neal |
+| Technical Supervisor | Hudson Theatrical Associates, Neil A Mazzella |
+| Vocal Coach | Deborah Hecht |
 | advertising | Inc. Spotco |
 | casting | JV Mercanti |
 | company manager | Alexandra Gushin |
+| dialect and voice coach | Deborah Hecht |
+| fight captain | Carman Lacivita |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press representative | Barlow Hartman Public Relations |
+| production photographer | Carol Rosegg |
 | production stage manager | Marybeth Abel |
 | stage manager | Andrew Neal |
+| technical supervisor | Neil A Mazzella |
 
 ## Orchestra
 
@@ -1124,19 +1159,11 @@ No guest appearances recorded.
 | --- | --- |
 | Additional Musical Arrangements | Fred Rose |
 | Cellist | Fred Rose |
-| Dialect and Voice Coach | Deborah Hecht |
-| Fight Captain | Carman Lacivita |
 | Make Up & Prosthetics Design | Todd Kleitsch |
 | Photographer | Carol Rosegg |
-| Technical Supervisor | Hudson Theatrical Associates, Neil A Mazzella |
 | Translator | Anthony Burgess |
-| Vocal Coach | Deborah Hecht |
 | cellist | Fred Rose |
-| dialect and voice coach | Deborah Hecht |
-| fight captain | Carman Lacivita |
 | management associate | Abigail Rose Solomon |
-| production photographer | Carol Rosegg |
-| technical supervisor | Neil A Mazzella |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

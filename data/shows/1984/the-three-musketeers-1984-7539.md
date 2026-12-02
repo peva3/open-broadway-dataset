@@ -518,6 +518,10 @@ people:
       name: "Kirk Nurock"
       person_id: "63931"
     - department: "music"
+      role: "Music arrangements"
+      name: "Kirk Nurock"
+      person_id: "63931"
+    - department: "music"
       role: "Vocal arrangements"
       name: "Kirk Nurock"
       person_id: "63931"
@@ -632,21 +636,48 @@ people:
     - role: "casting"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "assistant to ms. winters"
+      name: "\"ii\" Alan Muraoka"
+      person_id: "1893"
     - role: "assistant stage manager"
       name: "Amy Pell"
       person_id: "4416"
     - role: "stage manager"
       name: "Arturo E Porazzi"
       person_id: "7435"
+    - role: "dance captain"
+      name: "De Dwight Baxter"
+      person_id: "22514"
+    - role: "assistant to mr. wittop"
+      name: "Elizabeth Shelton"
+      person_id: "29751"
     - role: "general press representative"
       name: "Jacksina and Freedman"
       person_id: "50842"
+    - role: "technical supervisor"
+      name: "Jeremiah Harris"
+      person_id: "54702"
+    - role: "production assistant"
+      name: "Jonathan Stuart Cerullo"
+      person_id: "59206"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
+    - role: "assistant to joseph harris"
+      name: "Nancy Simmons"
+      person_id: "83590"
+    - role: "music contractor"
+      name: "\"Red\" Seymour Press"
+      person_id: "99366"
     - role: "company manager"
       name: "Steven H David"
       person_id: "101655"
     - role: "production stage manager"
       name: "Steven Zweigbaum"
       person_id: "101734"
+    - role: "Dance Captain"
+      name: "De Dwight Baxter"
+      person_id: "22514"
     - role: "Production Stage Manager"
       name: "Steven Zweigbaum"
       person_id: "101734"
@@ -659,6 +690,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Todd Lester"
       person_id: "105241"
+    - role: "Technical Supervisor"
+      name: "Jeremiah J Harris"
+      person_id: "54704"
     - role: "Casting"
       name: "Slater-Wilson"
       person_id: "pbp-slaterwilson"
@@ -867,6 +901,7 @@ No guest appearances recorded.
 | Additional Orchestrations | Danny Troob, Harold Wheeler |
 | Additional orchestrations | William David Brohn |
 | Music Orchestrations | Larry Wilcox |
+| Music arrangements | Kirk Nurock |
 | Musical Supervisor | Kirk Nurock |
 | Vocal arrangements | Kirk Nurock |
 | associate conductor | Peter Phillips |
@@ -915,17 +950,27 @@ No guest appearances recorded.
 | Assistant Stage Manager | Amy Pell, Todd Lester |
 | Casting | Slater-Wilson |
 | Company Manager | Steven H David |
+| Dance Captain | De Dwight Baxter |
 | General Manager | Joseph P. Harris Associates |
 | General Press Representative | Jacksina and Freedman |
 | Production Stage Manager | Steven Zweigbaum |
 | Stage Manager | Arturo E Porazzi |
+| Technical Supervisor | Jeremiah J Harris |
 | assistant stage manager | Amy Pell |
+| assistant to joseph harris | Nancy Simmons |
+| assistant to mr. wittop | Elizabeth Shelton |
+| assistant to ms. winters | "ii" Alan Muraoka |
 | casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Steven H David |
+| dance captain | De Dwight Baxter |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Jacksina and Freedman |
+| music contractor | "Red" Seymour Press |
+| production assistant | Jonathan Stuart Cerullo |
+| production photographer | Martha Swope |
 | production stage manager | Steven Zweigbaum |
 | stage manager | Arturo E Porazzi |
+| technical supervisor | Jeremiah Harris |
 
 ## Orchestra
 
@@ -939,24 +984,13 @@ No orchestra credits recorded.
 | Book | William Anthony McGuire |
 | Conducted | Gordon Lowry Harrell |
 | Dance Arrangements | Mark Hummel, Wally Harper |
-| Dance Captain | De Dwight Baxter |
 | Fight Arrangements | Kirk Nurock |
 | Fight Direction | Steve Dunnington |
 | Lyrics | Clifford Grey, P G Wodehouse |
 | Music | Rudolf Friml |
-| Music arrangements | Kirk Nurock |
 | New book | Mark Bramble |
 | Photographer | Martha Swope |
-| Technical Supervisor | Jeremiah J Harris |
-| assistant to joseph harris | Nancy Simmons |
-| assistant to mr. wittop | Elizabeth Shelton |
-| assistant to ms. winters | "ii" Alan Muraoka |
 | book revisions | Mark Bramble |
-| dance captain | De Dwight Baxter |
-| music contractor | "Red" Seymour Press |
-| production assistant | Jonathan Stuart Cerullo |
-| production photographer | Martha Swope |
-| technical supervisor | Jeremiah Harris |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

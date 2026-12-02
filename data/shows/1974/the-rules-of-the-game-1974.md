@@ -272,12 +272,18 @@ people:
     - role: "stage manager"
       name: "Elisabeth Seley"
       person_id: "29400"
+    - role: "assistant to mr. billington"
+      name: "Judith Binus"
+      person_id: "60673"
     - role: "general manager"
       name: "Marilyn S Miller"
       person_id: "73876"
     - role: "press representative"
       name: "Mary Bryant"
       person_id: "75633"
+    - role: "assistant to miss potts"
+      name: "Patricia Schwartz"
+      person_id: "87112"
     - role: "production stage manager"
       name: "Robert Beard"
       person_id: "93751"
@@ -496,6 +502,8 @@ No music credits recorded.
 | Production Stage Manager | Robert Beard |
 | Stage Manager | Elisabeth Seley, Jonathan Penzner |
 | assistant press representative | Bill Evans |
+| assistant to miss potts | Patricia Schwartz |
+| assistant to mr. billington | Judith Binus |
 | casting | Donna Sontheimer |
 | general manager | Marilyn S Miller |
 | press representative | Mary Bryant |
@@ -508,10 +516,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| assistant to miss potts | Patricia Schwartz |
-| assistant to mr. billington | Judith Binus |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -135,12 +135,24 @@ people:
       role: "Staging"
       name: "Philip Dunning"
       person_id: "89708"
+    - department: "direction"
+      role: "Director"
+      name: "George Abbott"
+      person_id: "38274"
+    - department: "direction"
+      role: "Director"
+      name: "Philip Dunning"
+      person_id: "89708"
     - department: "design"
       role: "scenic designer"
       name: "Livingston Platt"
       person_id: "68124"
     - department: "design"
       role: "Scenic Design"
+      name: "Livingston Platt"
+      person_id: "68124"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Livingston Platt"
       person_id: "68124"
   producers:
@@ -278,6 +290,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | George Abbott, Philip Dunning |
 | Staging | George Abbott, Philip Dunning |
 | director (staging) | Philip Dunning |
 
@@ -286,6 +299,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Livingston Platt |
+| Scenic Designer | Livingston Platt |
 | scenic designer | Livingston Platt |
 
 ## Producing and Management
@@ -343,3 +357,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Lilly Turner](https://en.wikipedia.org/wiki/Lilly_Turner) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/lilly-turner-11625): opening-night credits, orchestra and understudies.

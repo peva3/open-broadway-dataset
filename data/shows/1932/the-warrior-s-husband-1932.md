@@ -351,6 +351,9 @@ people:
     - role: "company manager"
       name: "4Leaf+Music+Productions"
       person_id: "90"
+    - role: "music contractor"
+      name: "Allen Robbins"
+      person_id: "3809"
     - role: "production manager"
       name: "Brewster Morgan"
       person_id: "12791"
@@ -563,6 +566,7 @@ No guest appearances recorded.
 | Stage Manager | Phyllis Loughton |
 | assistant stage manager | Thaddeus Clancy |
 | company manager | 4Leaf+Music+Productions |
+| music contractor | Allen Robbins |
 | press representative | Milton Raison |
 | production manager | Brewster Morgan |
 | stage manager | Phyllis Loughton |
@@ -577,7 +581,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Lighting effects | Louis Hartman |
 | Musical Contractor | Allen Robbins |
-| music contractor | Allen Robbins |
 
 ## Box Office
 

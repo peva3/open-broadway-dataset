@@ -175,6 +175,12 @@ people:
     - role: "press representative"
       name: "Barbara Glenn"
       person_id: "8231"
+    - role: "production supervisor"
+      name: "Carol Luiken"
+      person_id: "14772"
+    - role: "production associate"
+      name: "David Silberg"
+      person_id: "22289"
     - role: "production stage manager"
       name: "Gary Stein"
       person_id: "37772"
@@ -190,6 +196,9 @@ people:
     - role: "general press representative"
       name: "Max Eisen"
       person_id: "77319"
+    - role: "production photographer"
+      name: "Ronald Reagan"
+      person_id: "95800"
     - role: "advertising"
       name: "Wesson and Warhaftig"
       person_id: "109765"
@@ -199,12 +208,21 @@ people:
     - role: "Mr. Aiello's wardrobe designed exclusively"
       name: "Jacques Bellini"
       person_id: "pbp-jacquesbellini"
+    - role: "Production Associate"
+      name: "David Silberg"
+      person_id: "22289"
+    - role: "Production Associate"
+      name: "Diane Matthews"
+      person_id: "pbp-dianematthews"
     - role: "Production Stage Manager"
       name: "Gary Stein"
       person_id: "37772"
     - role: "Assistant Stage Manager"
       name: "Jane Barish"
       person_id: "52472"
+    - role: "Production Supervisor"
+      name: "Carol Luiken"
+      person_id: "14772"
     - role: "Company Manager"
       name: "Jerry Arrow"
       person_id: "54882"
@@ -384,14 +402,19 @@ No music credits recorded.
 | Mr. Aiello's wardrobe designed exclusively by | Jacques Bellini |
 | Press Assistant | Judy Jacksina |
 | Press Representative | Barbara Glenn, Irene Gandy |
+| Production Associate | David Silberg, Diane Matthews |
 | Production Stage Manager | Gary Stein |
+| Production Supervisor | Carol Luiken |
 | advertising | Wesson and Warhaftig |
 | assistant stage manager | Jane Barish |
 | company manager | Jerry Arrow |
 | general press representative | Max Eisen |
 | press assistant | Judy Jacksina |
 | press representative | Barbara Glenn |
+| production associate | David Silberg |
+| production photographer | Ronald Reagan |
 | production stage manager | Gary Stein |
+| production supervisor | Carol Luiken |
 
 ## Orchestra
 
@@ -403,12 +426,7 @@ No orchestra credits recorded.
 | --- | --- |
 | Photographer | Ronald Reagan |
 | Produced in Association with | George Tunick, Howard P. Effron |
-| Production Associate | David Silberg, Diane Matthews |
-| Production Supervisor | Carol Luiken |
 | Supervisor | Ken Billington |
-| production associate | David Silberg |
-| production photographer | Ronald Reagan |
-| production supervisor | Carol Luiken |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

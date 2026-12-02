@@ -598,9 +598,24 @@ people:
     - role: "stage manager"
       name: "Michael Krug"
       person_id: "78865"
+    - role: "New York Music Copyist"
+      name: "Emily Grishman Music Preparation"
+      person_id: "30709"
+    - role: "New York Music Copyist"
+      name: "Adriana Grace"
+      person_id: "pbp-adrianagrace"
+    - role: "New York Music Copyist"
+      name: "Emily Grishman"
+      person_id: "30708"
     - role: "Casting"
       name: "Jim Carnahan"
       person_id: "55454"
+    - role: "Dance Captain"
+      name: "Camden Gonzales"
+      person_id: "14032"
+    - role: "Assistant Dance Captain"
+      name: "Michael Fatica"
+      person_id: "78651"
     - role: "Production Stage Manager"
       name: "David Lober"
       person_id: "22000"
@@ -610,6 +625,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "Melissa M Spengler"
       person_id: "78105"
+    - role: "Fight Captain"
+      name: "Joseph Medeiros"
+      person_id: "59844"
+    - role: "Vocal Coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
     - role: "Company Manager"
       name: "Kate Egan"
       person_id: "pbp-kateegan"
@@ -1313,14 +1334,19 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising/Marketing/Digital | AKA |
 | Assistant Company Manager | Susan Cody |
+| Assistant Dance Captain | Michael Fatica |
 | Assistant Stage Manager | Emily Hayes, Melissa M Spengler |
 | Associate Company Manager | Susan Cody |
 | Casting | Jim Carnahan |
 | Company Manager | Kate Egan |
+| Dance Captain | Camden Gonzales |
+| Fight Captain | Joseph Medeiros |
 | General Press Representative | Aperture Public Relations |
+| New York Music Copyist | Adriana Grace, Emily Grishman, Emily Grishman Music Preparation |
 | Press Representative | Adrian Bryan Brown, Jackie Green, Michelle Farabaugh |
 | Production Stage Manager | David Lober |
 | Stage Manager | Michael Krug |
+| Vocal Coach | Deborah Hecht |
 | assistant stage manager | Melissa M Spengler |
 | casting | Jim Carnahan |
 | production stage manager | David Lober |
@@ -1344,27 +1370,22 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Dance Captain | Michael Fatica |
 | Assistant Music Technology | Andy Grobengieser |
 | Book | Danny Rubin |
 | Car Chase Movement | Finn Caldwell |
 | Dance Arrangements | Chris Nightingale |
-| Dance Captain | Camden Gonzales |
-| Fight Captain | Joseph Medeiros |
 | General Management | Bespoke Theatricals |
 | Illusions | Paul Kieve |
 | Lyrics | Tim Minchin |
 | Music | Tim Minchin |
 | Music Coordinator | Howard Joines |
 | Music Technology | Phij Adams |
-| New York Music Copyist | Adriana Grace, Emily Grishman, Emily Grishman Music Preparation |
 | Produced for Columbia Live Stage by | Lia Vollack |
 | Produced for The Dodgers by | Michael David |
 | Produced for Whistle Pig by | André Ptaszynski, Matthew Warchus |
 | Production Management | Aurora Productions |
 | Production Photography | Joan Marcus |
 | Video Design | Andrzej Goulding |
-| Vocal Coach | Deborah Hecht |
 | additional movement | Finn Caldwell |
 | book | Danny Rubin |
 | illusions | Paul Kieve |

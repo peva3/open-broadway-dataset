@@ -747,6 +747,12 @@ people:
     - role: "stage manager"
       name: "Lo Hardin"
       person_id: "68270"
+    - role: "production associate"
+      name: "Michael Mindlin Jr."
+      person_id: "78993"
+    - role: "music contractor"
+      name: "Morris Stonzek"
+      person_id: "81885"
     - role: "production stage manager"
       name: "Ruth Mitchell"
       person_id: "97326"
@@ -756,6 +762,12 @@ people:
     - role: "company manager"
       name: "Vince McKnight"
       person_id: "107382"
+    - role: "assistant to mr. du bois"
+      name: "Willa Kim"
+      person_id: "110069"
+    - role: "Music Contractor"
+      name: "Morris Stonzek"
+      person_id: "81885"
     - role: "Production Stage Manager"
       name: "Ruth Mitchell"
       person_id: "97326"
@@ -1263,14 +1275,18 @@ No guest appearances recorded.
 | Assistant Stage Manager | James Bronson |
 | Company Manager | Roy A Somlyo, Vince McKnight |
 | General Manager | Jack Schlissel |
+| Music Contractor | Morris Stonzek |
 | Press Representative | Frank Goodman, Seymour Krawitz |
 | Production Stage Manager | Lo Hardin, Ruth Mitchell |
 | Stage Manager | Edward P Dimond, Lo Hardin |
 | advertising | Fred Golden |
 | assistant stage manager | James Bronson |
+| assistant to mr. du bois | Willa Kim |
 | company manager | Vince McKnight |
 | general manager | Jack Schlissel |
+| music contractor | Morris Stonzek |
 | press representative | Seymour Krawitz |
+| production associate | Michael Mindlin Jr. |
 | production stage manager | Ruth Mitchell |
 | stage manager | Lo Hardin |
 
@@ -1287,12 +1303,8 @@ No orchestra credits recorded.
 | Dance Arrangements | Betty Walberg, John Kander |
 | Lyrics | Stephen Sondheim |
 | Music | Jule Styne |
-| Music Contractor | Morris Stonzek |
 | Rehearsal Pianist | John Kander |
-| assistant to mr. du bois | Willa Kim |
 | associate to mr. mielziner | John Harvey |
-| music contractor | Morris Stonzek |
-| production associate | Michael Mindlin Jr. |
 | rehearsal pianist | John Kander |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

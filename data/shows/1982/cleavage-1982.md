@@ -206,12 +206,18 @@ people:
     - role: "production stage manager"
       name: "Gary Ware"
       person_id: "37782"
+    - role: "technical supervisor"
+      name: "Jeremiah Harris"
+      person_id: "54702"
     - role: "advertising"
       name: "Jon Wilner"
       person_id: "59077"
     - role: "assistant company manager"
       name: "Kathryn Frawley"
       person_id: "62618"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
     - role: "general manager"
       name: "Norman E Rothstein"
       person_id: "85396"
@@ -224,6 +230,9 @@ people:
     - role: "Stage Manager"
       name: "Arlene Grayson"
       person_id: "6573"
+    - role: "Technical Supervisor"
+      name: "Jeremiah J Harris"
+      person_id: "54704"
     - role: "General Manager"
       name: "Theatre Now, Inc."
       person_id: "pbp-theatrenowinc"
@@ -430,13 +439,16 @@ No guest appearances recorded.
 | General Press Representative | Susan L Schulman |
 | Production Stage Manager | Gary Ware |
 | Stage Manager | Arlene Grayson |
+| Technical Supervisor | Jeremiah J Harris |
 | advertising | Jon Wilner |
 | assistant company manager | Kathryn Frawley |
 | associate general manager | Charlotte W Wilcox |
 | general manager | Norman E Rothstein |
 | general press representative | Susan L Schulman |
+| production photographer | Martha Swope |
 | production stage manager | Gary Ware |
 | stage manager | Arlene Grayson |
+| technical supervisor | Jeremiah Harris |
 
 ## Orchestra
 
@@ -457,9 +469,6 @@ No guest appearances recorded.
 | Musical Arrangements | Keith Thompson |
 | Musical Numbers Staged | Alton Geno |
 | Photographer | Martha Swope |
-| Technical Supervisor | Jeremiah J Harris |
-| production photographer | Martha Swope |
-| technical supervisor | Jeremiah Harris |
 
 ## Box Office
 

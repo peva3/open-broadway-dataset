@@ -361,6 +361,10 @@ people:
       role: "Music Adaptation"
       name: "Jimmy Vivino"
       person_id: "55716"
+    - department: "writing"
+      role: "Additional Material"
+      name: "Jack Heifner"
+      person_id: "50324"
     - department: "direction"
       role: "assistant to the director"
       name: "Geneva Burke"
@@ -453,6 +457,9 @@ people:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "production associate"
+      name: "Alan Palmer"
+      person_id: "1903"
     - role: "casting"
       name: "Barry Moss"
       person_id: "8577"
@@ -465,15 +472,36 @@ people:
     - role: "business manager"
       name: "Daniel Kearns"
       person_id: "20964"
+    - role: "dance captain"
+      name: "Keith McDaniel"
+      person_id: "63001"
     - role: "stage manager"
       name: "Kenneth Hanson"
       person_id: "63352"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
+    - role: "production coordinator"
+      name: "Mary T Nealon"
+      person_id: "76285"
+    - role: "musical coordinator"
+      name: "Mel Rodnon"
+      person_id: "78022"
     - role: "company manager"
       name: "Susan Gustafson"
       person_id: "102100"
     - role: "production stage manager"
       name: "William Dodds"
       person_id: "110504"
+    - role: "Musical Coordinator"
+      name: "Mel Rodnon"
+      person_id: "78022"
+    - role: "Assistant to Mr. Peters"
+      name: "Karen Burke"
+      person_id: "61762"
+    - role: "Production Coordinator"
+      name: "Mary T Nealon"
+      person_id: "76285"
     - role: "Production Stage Manager"
       name: "William Dodds"
       person_id: "110504"
@@ -489,6 +517,9 @@ people:
     - role: "Casting"
       name: "Barry Moss"
       person_id: "8577"
+    - role: "Dance Captain"
+      name: "Keith McDaniel"
+      person_id: "63001"
     - role: "General Manager"
       name: "McCann &amp; Nugent Productions, Inc."
       person_id: "pbp-mccannampnugentproductionsinc"
@@ -774,11 +805,15 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Ash / LeDonne / Fisher |
 | Assistant Stage Manager | Christopher Gregory |
+| Assistant to Mr. Peters | Karen Burke |
 | Business Manager | Daniel F Kearns |
 | Casting | Barry Moss, Julie Hughes |
 | Company Manager | Susan Gustafson |
+| Dance Captain | Keith McDaniel |
 | General Manager | McCann &amp; Nugent Productions, Inc. |
 | General Press Representative | Adrian Bryan Brown, Cindy Valk, Joshua Ellis, Keith Sherman, Solters / Roskin / Friedman, Inc. |
+| Musical Coordinator | Mel Rodnon |
+| Production Coordinator | Mary T Nealon |
 | Production Stage Manager | William Dodds |
 | Stage Manager | Kenneth Hanson |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -786,8 +821,13 @@ No guest appearances recorded.
 | business manager | Daniel Kearns |
 | casting | Barry Moss |
 | company manager | Susan Gustafson |
+| dance captain | Keith McDaniel |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Cindy Valk |
+| musical coordinator | Mel Rodnon |
+| production associate | Alan Palmer |
+| production coordinator | Mary T Nealon |
+| production photographer | Martha Swope |
 | production stage manager | William Dodds |
 | stage manager | Kenneth Hanson |
 
@@ -799,24 +839,14 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Additional Material | Jack Heifner |
-| Assistant to Mr. Peters | Karen Burke |
 | Based on an Original Concept | Melanie Mintz |
 | Dance Arrangements | Timothy Graphenreed |
-| Dance Captain | Keith McDaniel |
 | Featured Songs | Ellen Foley, Ellie Greenwich, George "Shadow" Morton, Jeff Barry, Jeff Kent, Phil Spector, Tony Powers |
 | Liner Notes | Anne Beatts |
-| Musical Coordinator | Mel Rodnon |
 | Opening Dance Sequence Composed | Harold Wheeler |
 | Photographer | Martha Swope |
-| Production Coordinator | Mary T Nealon |
 | Production Logo and Playbill Cover Design | Tony Walton |
 | Special Effects | Chic Silber |
-| dance captain | Keith McDaniel |
-| musical coordinator | Mel Rodnon |
-| production associate | Alan Palmer |
-| production coordinator | Mary T Nealon |
-| production photographer | Martha Swope |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

@@ -200,6 +200,10 @@ people:
       name: "Paddy Chayefsky"
       person_id: "86543"
     - department: "writing"
+      role: "lct dramaturg"
+      name: "Steven C Callahan"
+      person_id: "101633"
+    - department: "writing"
       role: "Writer"
       name: "Paddy Chayefsky"
       person_id: "86543"
@@ -598,7 +602,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Dance Consultant | Gwen Verdon |
 | Religion Advisor | Rabbi Michael Berger, Sonny Sklar |
-| lct dramaturg | Steven C Callahan |
 
 ## Box Office
 

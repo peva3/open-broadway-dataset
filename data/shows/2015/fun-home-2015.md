@@ -545,6 +545,9 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "General Manager, Circle in the Square"
       name: "Susan Frankel"
       person_id: "pbp-susanfrankel"
@@ -1773,6 +1776,7 @@ No guest appearances recorded.
 | Original Casting | Heidi Griffiths, Heidi Griffiths, C.S.A., Jordan Thaler, Jordan Thaler, C.S.A. |
 | Press Representative | Alexandra Kirshner, Chelsea Nachman, Molly Barnett, O+M Co, Rick Miramontez |
 | Production Manager | Juniper Street Productions |
+| Production Photographer | Joan Marcus |
 | Production Stage Manager | Lisa Dawn Cave |
 | Props and Set Dressing | Faye Armon-Troncoso |
 | Stage Manager | Kevin Bertolacci |
@@ -1805,7 +1809,6 @@ No guest appearances recorded.
 | Music Copying | Anne Kaye, Doug Houston, Kaye Houston Music |
 | President of Circle in the Square Theatre and Theatre School | Paul Libin |
 | Production Management | Juniper Street Productions |
-| Production Photographer | Joan Marcus |
 | Production Staff | Circle in the Square Theatre School |
 | Video Content | Lucy Mackinnon |
 | book and lyrics | Lisa Kron |

@@ -211,6 +211,10 @@ people:
       name: "Charles Gross"
       person_id: "16376"
     - department: "music"
+      role: "Music Arrangements"
+      name: "Charles Gross"
+      person_id: "16376"
+    - department: "music"
       role: "Orchestrator"
       name: "Charles Gross"
       person_id: "16376"
@@ -336,12 +340,18 @@ people:
     - role: "advertising"
       name: "Matthew Serino"
       person_id: "76770"
+    - role: "production supervisor"
+      name: "Michael Thoma"
+      person_id: "79226"
     - role: "assistant stage manager"
       name: "Victor Straus"
       person_id: "107248"
     - role: "Assistant Stage Manager"
       name: "Victor Straus"
       person_id: "107248"
+    - role: "Production Supervisor"
+      name: "Michael Thoma"
+      person_id: "79226"
     - role: "Stage Manager"
       name: "John Actman"
       person_id: "56735"
@@ -506,6 +516,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Music Arrangements | Charles Gross |
 | Music Orchestrations | Charles Gross |
 | Orchestrator | Charles Gross |
 | orchestrator | Charles Gross |
@@ -560,11 +571,13 @@ No guest appearances recorded.
 | Company Manager | G Warren McClane |
 | General Manager | Bill Liberman |
 | Press Representative | Samuel J Friedman |
+| Production Supervisor | Michael Thoma |
 | Stage Manager | John Actman |
 | advertising | Matthew Serino |
 | assistant stage manager | Victor Straus |
 | company manager | G Warren McClane |
 | general manager | Bill Liberman |
+| production supervisor | Michael Thoma |
 | stage manager | John Actman |
 
 ## Orchestra
@@ -576,10 +589,7 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Mask Design | Jane Stein |
-| Music Arrangements | Charles Gross |
-| Production Supervisor | Michael Thoma |
 | Visuals | Marjorie Morris |
-| production supervisor | Michael Thoma |
 
 ## Box Office
 

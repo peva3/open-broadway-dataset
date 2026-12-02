@@ -242,6 +242,9 @@ people:
     - role: "production stage manager"
       name: "Michael F Ritchie"
       person_id: "78646"
+    - role: "vocal coach"
+      name: "Nora Dunfee"
+      person_id: "85184"
     - role: "company manager"
       name: "Susan Elrod"
       person_id: "102082"
@@ -257,6 +260,9 @@ people:
     - role: "Stage Manager"
       name: "Wm. Hare"
       person_id: "pbp-wmhare"
+    - role: "Vocal Coach"
+      name: "Nora Dunfee"
+      person_id: "85184"
     - role: "Casting"
       name: "Hughes / Moss Casting"
       person_id: "pbp-hughesmosscasting"
@@ -500,6 +506,7 @@ No music credits recorded.
 | Production Stage Manager | Michael Ritchie |
 | Senior Press Agent | Merle Debuskey |
 | Stage Manager | Wm. Hare |
+| Vocal Coach | Nora Dunfee |
 | advertising | The Golden Group |
 | casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | circle in the square press representative | Leo Stern |
@@ -507,6 +514,7 @@ No music credits recorded.
 | company manager | Susan Elrod |
 | production stage manager | Michael F Ritchie |
 | stage manager | Hare |
+| vocal coach | Nora Dunfee |
 
 ## Orchestra
 
@@ -516,9 +524,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Vocal Coach | Nora Dunfee |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| vocal coach | Nora Dunfee |
 
 ## Box Office
 

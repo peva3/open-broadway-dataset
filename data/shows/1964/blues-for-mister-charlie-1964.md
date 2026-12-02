@@ -421,6 +421,9 @@ people:
     - role: "advertising"
       name: "Fred Golden"
       person_id: "36413"
+    - role: "creative consultant"
+      name: "Jerome Smith"
+      person_id: "54845"
     - role: "production stage manager"
       name: "John Strasberg"
       person_id: "58617"
@@ -433,6 +436,9 @@ people:
     - role: "assistant stage manager"
       name: "Otis Young"
       person_id: "86329"
+    - role: "musical coordinator"
+      name: "Robert Cordier"
+      person_id: "93912"
     - role: "assistant company manager"
       name: "Ronald Bruguiere"
       person_id: "95730"
@@ -442,6 +448,9 @@ people:
     - role: "press assistant"
       name: "Stanley F Kamkinsky"
       person_id: "100866"
+    - role: "Musical Coordinator"
+      name: "Robert Cordier"
+      person_id: "93912"
     - role: "Production Stage Manager"
       name: "John Strasberg"
       person_id: "58617"
@@ -454,6 +463,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Wayne Grice"
       person_id: "109602"
+    - role: "Creative Consultant"
+      name: "Jerome Smith"
+      person_id: "54845"
     - role: "General Manager"
       name: "Arthur Waxman"
       person_id: "7382"
@@ -687,8 +699,10 @@ No music credits recorded.
 | Assistant Company Manager | Ronald Bruguiere |
 | Assistant Stage Manager | Otis Young, Wayne Grice |
 | Company Manager | Eugene V Wolsk |
+| Creative Consultant | Jerome Smith |
 | General Manager | Arthur Waxman |
 | General Press Representative | Samuel Lurie |
+| Musical Coordinator | Robert Cordier |
 | Press Assistant | Stanley F Kamkinsky, Stanley F. Kaminsky |
 | Press Representative | Judith S Davidson |
 | Production Stage Manager | John Strasberg |
@@ -697,8 +711,10 @@ No music credits recorded.
 | assistant company manager | Ronald Bruguiere |
 | assistant stage manager | Otis Young |
 | company manager | Eugene V Wolsk |
+| creative consultant | Jerome Smith |
 | general manager | Arthur Waxman |
 | general press representative | Samuel Lurie |
+| musical coordinator | Robert Cordier |
 | press assistant | Stanley F Kamkinsky |
 | press representative | Judith S Davidson |
 | production stage manager | John Strasberg |
@@ -712,11 +728,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Creative Consultant | Jerome Smith |
-| Musical Coordinator | Robert Cordier |
 | Production Design | Feder |
-| creative consultant | Jerome Smith |
-| musical coordinator | Robert Cordier |
 | theatre owner / operator | Inc. Anta |
 
 ## Box Office

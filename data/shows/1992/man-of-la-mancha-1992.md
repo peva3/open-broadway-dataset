@@ -431,6 +431,9 @@ people:
     - role: "stage manager"
       name: "Betsy Nicholson"
       person_id: "10400"
+    - role: "musical coordinator"
+      name: "Bill Meade"
+      person_id: "11209"
     - role: "general press representative"
       name: "Dennis Crowley"
       person_id: "23021"
@@ -446,6 +449,9 @@ people:
     - role: "casting"
       name: "Richard Shulman"
       person_id: "93146"
+    - role: "Musical Coordinator"
+      name: "Bill Meade"
+      person_id: "11209"
     - role: "Production Stage Manager"
       name: "Patrick Horrigan"
       person_id: "87201"
@@ -809,6 +815,7 @@ No guest appearances recorded.
 | Company Manager | Lynn Landis |
 | General Manager | Niko Associates, Inc. (Manny Kladitis, Founder and President), Niko Companies, Ltd. |
 | General Press Representative | Dennis Crowley |
+| Musical Coordinator | Bill Meade |
 | Production Stage Manager | Patrick Horrigan |
 | Stage Manager | Betsy Nicholson |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -817,6 +824,7 @@ No guest appearances recorded.
 | company manager | Lynn Landis |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Dennis Crowley |
+| musical coordinator | Bill Meade |
 | production stage manager | Patrick Horrigan |
 | stage manager | Betsy Nicholson |
 
@@ -836,9 +844,7 @@ No guest appearances recorded.
 | Dance Arrangements | Neil Warner |
 | Lyrics | Joe Darion |
 | Music | Mitch Leigh |
-| Musical Coordinator | Bill Meade |
 | Suggested by the life and works of | Miguel de Cervantes |
-| musical coordinator | Bill Meade |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

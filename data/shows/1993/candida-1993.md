@@ -230,15 +230,27 @@ people:
     - role: "casting"
       name: "McCorkleCole Casting"
       person_id: "77910"
+    - role: "technical supervisor"
+      name: "Sam Gossard"
+      person_id: "98090"
+    - role: "dialect coach"
+      name: "Tim Monich"
+      person_id: "104975"
     - role: "Production Stage Manager"
       name: "Jay Adler"
       person_id: "53230"
     - role: "Assistant Stage Manager"
       name: "Kathy J Faul"
       person_id: "62721"
+    - role: "Technical Supervisor"
+      name: "Sam Gossard"
+      person_id: "98090"
     - role: "Casting"
       name: "McCorkleCole Casting"
       person_id: "77910"
+    - role: "Dialect Coach"
+      name: "Tim Monich"
+      person_id: "104975"
     - role: "Roundabout General Manager"
       name: "Ellen Richard"
       person_id: "29995"
@@ -480,15 +492,19 @@ No music credits recorded.
 | Advertising | Nappi / Eliran Advertising, Ltd. |
 | Assistant Stage Manager | Kathy J Faul |
 | Casting | McCorkleCole Casting |
+| Dialect Coach | Tim Monich |
 | General Press Representative | Aperture Public Relations, Boneau  Bryan Brown |
 | Production Stage Manager | Jay Adler |
 | Roundabout General Manager | Ellen Richard |
+| Technical Supervisor | Sam Gossard |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Kathy J Faul |
 | casting | McCorkleCole Casting |
+| dialect coach | Tim Monich |
 | general press representative | Boneau  Bryan Brown |
 | production stage manager | Jay Adler |
 | roundabout general manager | Ellen Richard |
+| technical supervisor | Sam Gossard |
 
 ## Orchestra
 
@@ -498,11 +514,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Dialect Coach | Tim Monich |
 | Roundabout Artistic Associate | Gloria Muzio |
-| Technical Supervisor | Sam Gossard |
-| dialect coach | Tim Monich |
-| technical supervisor | Sam Gossard |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

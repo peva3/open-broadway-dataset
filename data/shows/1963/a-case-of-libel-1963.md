@@ -278,6 +278,9 @@ people:
       name: "Joel W Schenker"
       person_id: "56628"
   crew:
+    - role: "assistant to miss roth"
+      name: "Albert Wolsky"
+      person_id: "2293"
     - role: "production stage manager"
       name: "Henri Caubisens"
       person_id: "45897"
@@ -290,6 +293,9 @@ people:
     - role: "company manager"
       name: "John Larson"
       person_id: "57950"
+    - role: "assistant to donald oenslager"
+      name: "Klaus Holm"
+      person_id: "64071"
     - role: "casting"
       name: "Terry Fay"
       person_id: "103537"
@@ -516,6 +522,8 @@ No music credits recorded.
 | Press Representative | Irvin Dorfman, Nat Dorfman, Nat N Dorfman |
 | Production Stage Manager | Henri Caubisens |
 | Stage Manager | Jack Woods |
+| assistant to donald oenslager | Klaus Holm |
+| assistant to miss roth | Albert Wolsky |
 | casting | Terry Fay |
 | company manager | John Larson |
 | general manager | Victor Samrock |
@@ -532,8 +540,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Based On The Book "My Life in Court" | Louis Nizer |
-| assistant to donald oenslager | Klaus Holm |
-| assistant to miss roth | Albert Wolsky |
 
 ## Box Office
 

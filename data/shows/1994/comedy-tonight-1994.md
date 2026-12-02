@@ -168,6 +168,9 @@ people:
     - role: "advertising"
       name: "Grey Entertainment & Media"
       person_id: "42110"
+    - role: "musical coordinator"
+      name: "John Monaco"
+      person_id: "58182"
     - role: "company manager"
       name: "Ken Silverman"
       person_id: "63232"
@@ -177,6 +180,9 @@ people:
     - role: "general manager"
       name: "Marvin A Krauss"
       person_id: "75455"
+    - role: "Musical Coordinator"
+      name: "John Monaco"
+      person_id: "58182"
     - role: "Production Stage Manager"
       name: "Robert L Borod"
       person_id: "94362"
@@ -402,11 +408,13 @@ No guest appearances recorded.
 | General Manager | Marvin A Krauss |
 | General Press Agent | Merle Debuskey |
 | Marketing | Leanne Schanzer Promotions |
+| Musical Coordinator | John Monaco |
 | Production Stage Manager | Bob Borod, Robert L Borod |
 | advertising | Grey Entertainment & Media |
 | company manager | Ken Silverman |
 | general manager | Marvin A Krauss |
 | marketing | Leanne Schanzer Promotions |
+| musical coordinator | John Monaco |
 | production stage manager | Bob Borod |
 
 ## Orchestra
@@ -427,10 +435,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Musical Coordinator | John Monaco |
 | Originally Presented at Rich Forum | Stamford Center for the Arts |
 | Special Material for Ms. Loudon | Bruce Vilanch |
-| musical coordinator | John Monaco |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

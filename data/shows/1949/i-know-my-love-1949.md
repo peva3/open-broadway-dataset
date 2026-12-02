@@ -311,6 +311,9 @@ people:
     - role: "casting"
       name: "Sherlee Weingarten"
       person_id: "99779"
+    - role: "assistant to mr. chaney"
+      name: "Tricia Broham"
+      person_id: "106163"
     - role: "Stage Manager"
       name: "Charva Chester"
       person_id: "17421"
@@ -580,6 +583,7 @@ No music credits recorded.
 | General Manager for John C. Wilson | C Edwin Knill |
 | Press Representative | Carlton Miles |
 | Stage Manager | Charva Chester |
+| assistant to mr. chaney | Tricia Broham |
 | associate stage manager | Roy Johnson |
 | casting | Sherlee Weingarten |
 | company manager | Lawrence Farrell |
@@ -595,7 +599,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Adapted From "Auprès de Ma Blonde" | Marcel Achard |
-| assistant to mr. chaney | Tricia Broham |
 | theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner | The Shubert Organization |
 

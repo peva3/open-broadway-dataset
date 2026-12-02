@@ -152,12 +152,24 @@ people:
     - role: "stage manager"
       name: "John Handy"
       person_id: "57653"
+    - role: "production supervisor"
+      name: "Mitchell Erickson"
+      person_id: "81190"
+    - role: "technical supervisor"
+      name: "Peter Fulbright"
+      person_id: "89162"
     - role: "advertising"
       name: "The Golden Group"
       person_id: "103779"
+    - role: "Production Supervisor"
+      name: "Mitchell Erickson"
+      person_id: "81190"
     - role: "Stage Manager"
       name: "John Handy"
       person_id: "57653"
+    - role: "Technical Supervisor"
+      name: "Peter Fulbright"
+      person_id: "89162"
     - role: "General Manager"
       name: "Alexander Fraser"
       person_id: "2620"
@@ -350,11 +362,15 @@ No guest appearances recorded.
 | General Manager | Alexander Fraser |
 | Press Consultant | Jeffrey Richards Associates |
 | Press Representative | Arthur Cantor Associates |
+| Production Supervisor | Mitchell Erickson |
 | Stage Manager | John Handy |
+| Technical Supervisor | Peter Fulbright |
 | advertising | The Golden Group |
 | general manager | Alexander Fraser |
 | press representative | Arthur Cantor Associates |
+| production supervisor | Mitchell Erickson |
 | stage manager | John Handy |
+| technical supervisor | Peter Fulbright |
 
 ## Orchestra
 
@@ -370,11 +386,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Produced in association with | Caroline Hirsch, Peter Wilson, Tony Aljoe |
-| Production Supervisor | Mitchell Erickson |
-| Technical Supervisor | Peter Fulbright |
 | The "Schoolmaster" monologue was written by | Richard Sparks |
-| production supervisor | Mitchell Erickson |
-| technical supervisor | Peter Fulbright |
 | theatre owner / operator | The Messrs Nederlander |
 
 ## Box Office

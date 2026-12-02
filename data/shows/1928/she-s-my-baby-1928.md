@@ -475,6 +475,22 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Composer"
+      name: "Richard Rodgers"
+      person_id: "93093"
+    - department: "music"
+      role: "Lyricist"
+      name: "Lorenz Hart"
+      person_id: "68556"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Bert Kalmar"
+      person_id: "9878"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Harry Ruby"
+      person_id: "44357"
     - department: "direction"
       role: "choreographer"
       name: "Mary Read"
@@ -501,6 +517,18 @@ people:
       person_id: "91802"
     - department: "design"
       role: "Costume Design"
+      name: "Raymond Sovey"
+      person_id: "91802"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Francillon, Inc."
+      person_id: "pbp-francilloninc"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Raymond Sovey"
+      person_id: "91802"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Raymond Sovey"
       person_id: "91802"
   producers:
@@ -533,6 +561,9 @@ people:
       name: "John H Potter"
       person_id: "57625"
     - role: "Press"
+      name: "Marc Lachmann"
+      person_id: "72021"
+    - role: "Press Representative"
       name: "Marc Lachmann"
       person_id: "72021"
   orchestra: []
@@ -699,7 +730,10 @@ No guest appearances recorded.
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Composer | Richard Rodgers |
+| Lyricist | Lorenz Hart |
 
 ## Direction and Choreography
 
@@ -715,7 +749,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Raymond Sovey |
+| Costume Designer | Francillon, Inc., Raymond Sovey |
 | Scenic Design | Raymond Sovey |
+| Scenic Designer | Raymond Sovey |
 | costume designer | Raymond Sovey |
 
 ## Producing and Management
@@ -732,6 +768,7 @@ No music credits recorded.
 | Assistant Stage Manager | Robert Spencer |
 | Company Manager | John H Potter |
 | Press | Marc Lachmann |
+| Press Representative | Marc Lachmann |
 | Stage Manager | Dan O'Neil |
 | assistant stage manager | Robert Spencer |
 | company manager | John H Potter |
@@ -784,3 +821,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/shes-my-baby-10546): opening-night credits, orchestra and understudies.

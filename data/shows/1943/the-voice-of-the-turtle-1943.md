@@ -91,6 +91,10 @@ people:
       role: "Conductor"
       name: "Alexander Haas"
       person_id: "2634"
+    - department: "music"
+      role: "Music Arrangements"
+      name: "Alexander Haas"
+      person_id: "2634"
     - department: "writing"
       role: "playwright"
       name: "John Van+Druten"
@@ -146,6 +150,9 @@ people:
     - role: "associate press representative"
       name: "Anthony Buttitta"
       person_id: "6139"
+    - role: "costume supervisor"
+      name: "Bianca Stroock"
+      person_id: "10996"
     - role: "press representative"
       name: "Jean Dalrymple"
       person_id: "53503"
@@ -155,6 +162,9 @@ people:
     - role: "general manager"
       name: "Samuel H Schwartz"
       person_id: "98347"
+    - role: "Costume Supervisor"
+      name: "Bianca Stroock"
+      person_id: "10996"
     - role: "Stage Manager"
       name: "William Richardson"
       person_id: "111392"
@@ -304,6 +314,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Conductor | Alexander Haas |
+| Music Arrangements | Alexander Haas |
 | conductor | Alexander Haas |
 
 ## Direction and Choreography
@@ -338,11 +349,13 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Stage Manager | Eileen Heckart, Mary Dickson |
 | Associate Press Representative | Anthony Buttitta |
+| Costume Supervisor | Bianca Stroock |
 | General Manager | Samuel H Schwartz |
 | Press Representative | Jean Dalrymple, Phillip Bloom |
 | Stage Manager | Edwin Gordon, William Richardson |
 | assistant stage manager | Mary Dickson |
 | associate press representative | Anthony Buttitta |
+| costume supervisor | Bianca Stroock |
 | general manager | Samuel H Schwartz |
 | press representative | Jean Dalrymple |
 
@@ -354,9 +367,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Costume Supervisor | Bianca Stroock |
-| Music Arrangements | Alexander Haas |
-| costume supervisor | Bianca Stroock |
 | theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

@@ -476,6 +476,9 @@ people:
       name: "James M Nederlander"
       person_id: "51839"
   crew:
+    - role: "costume supervisor"
+      name: "Emzari Gabeliya"
+      person_id: "31002"
     - role: "assistant company manager"
       name: "Mark Napoletano"
       person_id: "74746"
@@ -492,6 +495,46 @@ people:
       name: "Cromarty and Company"
       person_id: "20059"
   orchestra:
+    - instrument: "musician"
+      performer: "Bakhsho Yagutov"
+      person_id: "8084"
+      chair: null
+    - instrument: "Musician"
+      performer: "Revaz Nachkebiya"
+      person_id: "pbp-revaznachkebiya"
+      chair: null
+    - instrument: "Musician"
+      performer: "Koba Papiashvili"
+      person_id: "pbp-kobapapiashvili"
+      chair: null
+    - instrument: "Musician"
+      performer: "Georgiy Shengeliya"
+      person_id: "pbp-georgiyshengeliya"
+      chair: null
+    - instrument: "Musician"
+      performer: "Tristan Tandiashvili"
+      person_id: "pbp-tristantandiashvili"
+      chair: null
+    - instrument: "Musician"
+      performer: "Tamaz Talakhadze"
+      person_id: "pbp-tamaztalakhadze"
+      chair: null
+    - instrument: "Musician"
+      performer: "Ushangi Filauri"
+      person_id: "pbp-ushangifilauri"
+      chair: null
+    - instrument: "Musician"
+      performer: "Bakhsho Yagutov"
+      person_id: "8084"
+      chair: null
+    - instrument: "Musician"
+      performer: "Dzhumber Aslamazashvili"
+      person_id: "pbp-dzhumberaslamazashvili"
+      chair: null
+    - instrument: "Musician"
+      performer: "Anzor Aslanishvili"
+      person_id: "pbp-anzoraslanishvili"
+      chair: null
     - instrument: "Executive Producer for the Nederlander Organization"
       performer: "Peter H Russell"
       person_id: "89199"
@@ -688,6 +731,7 @@ No music credits recorded.
 | New York Press Representative | Cromarty and Company |
 | Production Stage Manager | Roger Franklin |
 | assistant company manager | Mark Napoletano |
+| costume supervisor | Emzari Gabeliya |
 | production stage manager | Roger Franklin |
 
 ## Orchestra
@@ -695,6 +739,8 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Executive Producer for the Nederlander Organization | Peter H Russell |
+| Musician | Anzor Aslanishvili, Bakhsho Yagutov, Dzhumber Aslamazashvili, Georgiy Shengeliya, Koba Papiashvili, Revaz Nachkebiya, Tamaz Talakhadze, Tristan Tandiashvili, Ushangi Filauri |
+| musician | Bakhsho Yagutov |
 
 ## Other Credits
 
@@ -704,11 +750,8 @@ No music credits recorded.
 | Founder of The Georgian State Dance Company | Iliko Sukhishvili, Nina Ramishvili |
 | Head of Production | Pyotr Dgvepadze |
 | Interpreter | Natasha Ivanova, Zakhariy Megreshvili |
-| Musician | Anzor Aslanishvili, Bakhsho Yagutov, Dzhumber Aslamazashvili, Georgiy Shengeliya, Koba Papiashvili, Revaz Nachkebiya, Tamaz Talakhadze, Tristan Tandiashvili, Ushangi Filauri |
 | Produced in Association with | Classical Artists International |
 | Tour Manager | Natasha Ivanova |
-| costume supervisor | Emzari Gabeliya |
-| musician | Bakhsho Yagutov |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

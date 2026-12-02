@@ -254,6 +254,9 @@ people:
       name: "National Theatre"
       person_id: "pbp-nationaltheatre"
   crew:
+    - role: "technical supervisor"
+      name: "Aurora Productions"
+      person_id: "7773"
     - role: "general press representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
@@ -275,6 +278,9 @@ people:
     - role: "Stage Manager"
       name: "Thom Widmann"
       person_id: "104316"
+    - role: "Technical Supervisor"
+      name: "Aurora Productions"
+      person_id: "7773"
     - role: "U.S. Casting"
       name: "Daniel Swee"
       person_id: "21074"
@@ -700,6 +706,7 @@ No guest appearances recorded.
 | Press Representative | Adrian Bryan Brown, Colleen Hughes, John Barlow |
 | Production Stage Manager | Susie Cordon |
 | Stage Manager | Thom Widmann |
+| Technical Supervisor | Aurora Productions |
 | U. S. Casting by | Daniel Swee |
 | U.S. Casting | Daniel Swee |
 | company manager | James Triner |
@@ -707,6 +714,7 @@ No guest appearances recorded.
 | general press representative | Boneau  Bryan Brown |
 | production stage manager | Susie Cordon |
 | stage manager | Thom Widmann |
+| technical supervisor | Aurora Productions |
 
 ## Orchestra
 
@@ -720,8 +728,6 @@ No orchestra credits recorded.
 | Music | Richard Hartley |
 | Original Production | National Theatre |
 | Set Design | Bob Crowley |
-| Technical Supervisor | Aurora Productions |
-| technical supervisor | Aurora Productions |
 
 ## Box Office
 

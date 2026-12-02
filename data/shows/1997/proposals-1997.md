@@ -347,6 +347,9 @@ people:
     - role: "advertising"
       name: "Inc. Serino Coyne"
       person_id: "99323"
+    - role: "technical supervisor"
+      name: "Unitech"
+      person_id: "106378"
     - role: "production stage manager"
       name: "William Joseph Barnes"
       person_id: "110967"
@@ -642,6 +645,7 @@ No guest appearances recorded.
 | general manager | Abbie M Strassler |
 | press representative | Bill Evans +Associates |
 | production stage manager | William Joseph Barnes |
+| technical supervisor | Unitech |
 
 ## Orchestra
 
@@ -655,7 +659,6 @@ No orchestra credits recorded.
 | Photographer | Carol Rosegg |
 | Set Design | John Lee Beatty |
 | Technical Supervision | Unitech II, Corp |
-| technical supervisor | Unitech |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

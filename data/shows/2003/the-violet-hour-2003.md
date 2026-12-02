@@ -339,15 +339,24 @@ people:
     - role: "stage manager"
       name: "James FitzSimmons"
       person_id: "51515"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "casting"
       name: "Nancy Piccione"
       person_id: "83565"
+    - role: "vocal coach"
+      name: "Walton Wilson"
+      person_id: "109384"
     - role: "Production Stage Manager"
       name: "Ed Fitzgerald"
       person_id: "26559"
     - role: "Stage Manager"
       name: "James FitzSimmons"
       person_id: "51515"
+    - role: "Vocal Coach"
+      name: "Walton Wilson"
+      person_id: "109384"
     - role: "MTC General Manager"
       name: "Harold Wolpert"
       person_id: "43485"
@@ -655,13 +664,16 @@ No music credits recorded.
 | Press Representative | Aaron Meier, Boneau  Bryan Brown, Chris Boneau, Jim Byk, Karalee Dawn |
 | Production Stage Manager | Ed Fitzgerald |
 | Stage Manager | James FitzSimmons |
+| Vocal Coach | Walton Wilson |
 | casting | Nancy Piccione |
 | company manager | Denise Cooper |
 | mtc general manager | Harold Wolpert |
 | press associate | Aaron Meier |
 | press representative | Boneau  Bryan Brown |
+| production photographer | Joan Marcus |
 | production stage manager | Ed Fitzgerald |
 | stage manager | James FitzSimmons |
+| vocal coach | Walton Wilson |
 
 ## Orchestra
 
@@ -677,12 +689,9 @@ No orchestra credits recorded.
 | Photographer | Joan Marcus |
 | Set Design | Chris Barreca |
 | Special Effects | Gregory Meeh |
-| Vocal Coach | Walton Wilson |
 | associate special effects | Patrick M Boyd |
 | playbill cover photography | Hugh Kretschmer |
-| production photographer | Joan Marcus |
 | special effects | Gregory Meeh |
-| vocal coach | Walton Wilson |
 
 ## Box Office
 

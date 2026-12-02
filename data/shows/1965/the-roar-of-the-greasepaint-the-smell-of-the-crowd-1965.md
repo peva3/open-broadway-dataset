@@ -291,6 +291,10 @@ people:
       name: "Robert Maybaum"
       person_id: "94508"
     - department: "design"
+      role: "settings/lighting"
+      name: "Sean Kenny"
+      person_id: "99145"
+    - department: "design"
       role: "Scenic Designer"
       name: "Sean Kenny"
       person_id: "99145"
@@ -329,6 +333,9 @@ people:
     - role: "press representative"
       name: "David Powers"
       person_id: "22154"
+    - role: "assistant to mr. schlissel"
+      name: "David W Payne"
+      person_id: "22389"
     - role: "advertising"
       name: "Fred Golden"
       person_id: "36413"
@@ -341,12 +348,30 @@ people:
     - role: "general press representative"
       name: "Lee Solters"
       person_id: "65735"
+    - role: "assistant to mr. liff"
+      name: "Linda Otto"
+      person_id: "67805"
     - role: "assistant stage manager"
       name: "Linda Rae Hager"
       person_id: "67810"
+    - role: "music contractor"
+      name: "Morris Stonzek"
+      person_id: "81885"
+    - role: "dance captain"
+      name: "Rawley Bates"
+      person_id: "91456"
+    - role: "music copyist"
+      name: "Thomas Brown"
+      person_id: "104372"
     - role: "company manager"
       name: "Vince McKnight"
       person_id: "107382"
+    - role: "Music Contractor"
+      name: "Morris Stonzek"
+      person_id: "81885"
+    - role: "Music Copyist"
+      name: "Thomas Brown"
+      person_id: "104372"
     - role: "Production Stage Manager"
       name: "Gene Perlowin"
       person_id: "38015"
@@ -356,6 +381,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Linda Rae Hager"
       person_id: "67810"
+    - role: "Dance Captain"
+      name: "Rawley Bates"
+      person_id: "91456"
     - role: "General Manager"
       name: "Jack Schlissel"
       person_id: "50635"
@@ -696,6 +724,7 @@ No guest appearances recorded.
 | Scenic Designer | Sean Kenny |
 | Sound Designer | Robert Maybaum |
 | costume designer | Freddy Wittop |
+| settings/lighting | Sean Kenny |
 | sound designer | Robert Maybaum |
 
 ## Producing and Management
@@ -715,16 +744,24 @@ No guest appearances recorded.
 | Advertising | Fred Golden |
 | Assistant Stage Manager | Linda Rae Hager |
 | Company Manager | Vince McKnight |
+| Dance Captain | Rawley Bates |
 | General Manager | Jack Schlissel |
 | General Press Representative | Harvey B Sabinson, Lee Solters |
+| Music Contractor | Morris Stonzek |
+| Music Copyist | Thomas Brown |
 | Press Representative | David Powers |
 | Production Stage Manager | Gene Perlowin |
 | Stage Manager | Bob Broadway |
 | advertising | Fred Golden |
 | assistant stage manager | Linda Rae Hager |
+| assistant to mr. liff | Linda Otto |
+| assistant to mr. schlissel | David W Payne |
 | company manager | Vince McKnight |
+| dance captain | Rawley Bates |
 | general manager | Jack Schlissel |
 | general press representative | Lee Solters |
+| music contractor | Morris Stonzek |
+| music copyist | Thomas Brown |
 | press representative | David Powers |
 | production stage manager | Gene Perlowin |
 | stage manager | Bob Broadway |
@@ -739,20 +776,11 @@ No orchestra credits recorded.
 | --- | --- |
 | Book | Anthony Newley, Leslie Bricusse |
 | Dance Arrangements | Peter Howard |
-| Dance Captain | Rawley Bates |
 | Lyrics | Anthony Newley, Leslie Bricusse |
 | Music | Anthony Newley, Leslie Bricusse |
-| Music Contractor | Morris Stonzek |
-| Music Copyist | Thomas Brown |
 | Produced In Association With | Bernard Delfont |
 | Rehearsal Pianist | Edwin Judd Woldin |
-| assistant to mr. liff | Linda Otto |
-| assistant to mr. schlissel | David W Payne |
-| dance captain | Rawley Bates |
-| music contractor | Morris Stonzek |
-| music copyist | Thomas Brown |
 | rehearsal pianist | Judd Woldin |
-| settings/lighting | Sean Kenny |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

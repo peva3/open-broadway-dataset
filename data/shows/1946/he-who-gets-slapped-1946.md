@@ -344,6 +344,15 @@ people:
       name: "The Theatre Guild"
       person_id: "pbp-thetheatreguild"
   crew:
+    - role: "production supervisor"
+      name: "Lawrence Langner"
+      person_id: "65337"
+    - role: "Production Supervisor"
+      name: "Theresa Helburn"
+      person_id: "104241"
+    - role: "Production Supervisor"
+      name: "Lawrence Langner"
+      person_id: "65337"
     - role: "Stage Manager"
       name: "Pvt. Juss Addiss"
       person_id: "pbp-pvtjussaddiss"
@@ -538,7 +547,9 @@ No music credits recorded.
 | --- | --- |
 | Assistant Stage Manager | June Webster, Stephen Alexander |
 | Company Manager | John Yorke |
+| Production Supervisor | Lawrence Langner, Theresa Helburn |
 | Stage Manager | Jus Addiss, Pvt. Juss Addiss |
+| production supervisor | Lawrence Langner |
 
 ## Orchestra
 
@@ -548,9 +559,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Production Supervisor | Lawrence Langner, Theresa Helburn |
 | Translation | Judith Guthrie |
-| production supervisor | Lawrence Langner |
 
 ## Box Office
 

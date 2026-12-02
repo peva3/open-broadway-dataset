@@ -75,12 +75,18 @@ people:
     - role: "general press representative"
       name: "Bill Evans"
       person_id: "11120"
+    - role: "production assistant"
+      name: "Bill Russell"
+      person_id: "11261"
     - role: "production stage manager"
       name: "Charlie Gray"
       person_id: "17214"
     - role: "advertising"
       name: "Eugene Secunda"
       person_id: "32445"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
     - role: "general manager"
       name: "Max Allentuck"
       person_id: "77291"
@@ -240,6 +246,8 @@ No direction and choreography credits recorded.
 | advertising | Eugene Secunda |
 | general manager | Max Allentuck |
 | general press representative | Bill Evans |
+| production assistant | Bill Russell |
+| production photographer | Martha Swope |
 | production stage manager | Charlie Gray |
 
 ## Orchestra
@@ -253,9 +261,7 @@ No orchestra credits recorded.
 | Monteith and Rand Assisted by | Bill Russell |
 | Photographer | Martha Swope |
 | Production Consultant | Arthur P Siccardi |
-| production assistant | Bill Russell |
 | production consultant | Arthur Siccardi |
-| production photographer | Martha Swope |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

@@ -286,12 +286,18 @@ people:
     - role: "advertising"
       name: "Fred Golden"
       person_id: "36413"
+    - role: "production supervisor"
+      name: "Jose Véga"
+      person_id: "59334"
     - role: "general manager"
       name: "Max Allentuck"
       person_id: "77291"
     - role: "company manager"
       name: "Peter Neufeld"
       person_id: "89354"
+    - role: "Production Supervisor"
+      name: "Jose Véga"
+      person_id: "59334"
     - role: "Stage Manager"
       name: "Charles Gray"
       person_id: "16370"
@@ -486,11 +492,13 @@ No music credits recorded.
 | Company Manager | Peter Neufeld |
 | General Manager | Max Allentuck |
 | General Press Representative | The Mike Merrick Company |
+| Production Supervisor | Jose Véga |
 | Stage Manager | Charles Gray |
 | advertising | Fred Golden |
 | company manager | Peter Neufeld |
 | general manager | Max Allentuck |
 | general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| production supervisor | Jose Véga |
 | stage manager | Charlie Gray |
 
 ## Orchestra
@@ -501,8 +509,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Production Supervisor | Jose Véga |
-| production supervisor | Jose Véga |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

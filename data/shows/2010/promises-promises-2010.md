@@ -773,21 +773,39 @@ people:
     - role: "internet marketing"
       name: "Art Meets Commerce"
       person_id: "6792"
+    - role: "synthesizer programmer"
+      name: "Bruce Samuels"
+      person_id: "13243"
     - role: "assistant company manager"
       name: "Cathy Kwon"
       person_id: "15521"
+    - role: "music copyist"
+      name: "Emily Grishman Emily Grishman Music Preparation/kathari"
+      person_id: "30712"
+    - role: "musical coordinator"
+      name: "Howard Joines"
+      person_id: "47447"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "production manager"
       name: "Juniper Street Productions"
       person_id: "61541"
     - role: "company manager"
       name: "Laura Kirspel"
       person_id: "64947"
+    - role: "assistant dance captain"
+      name: "Matt Wall"
+      person_id: "76639"
     - role: "production stage manager"
       name: "Michael J Passaro"
       person_id: "78797"
     - role: "stage manager"
       name: "Pat Sosnow"
       person_id: "86869"
+    - role: "dance captain"
+      name: "Sarah O'Gleby"
+      person_id: "98778"
     - role: "advertising"
       name: "Inc. Serino Coyne"
       person_id: "99323"
@@ -797,6 +815,9 @@ people:
     - role: "general press representative"
       name: "The Hartman Group"
       person_id: "103794"
+    - role: "Synthesizer Programmer"
+      name: "Bruce Samuels"
+      person_id: "13243"
     - role: "Production Manager"
       name: "Juniper Street Productions"
       person_id: "61541"
@@ -812,6 +833,12 @@ people:
     - role: "Casting"
       name: "The TRC Company"
       person_id: "pbp-thetrccompany"
+    - role: "Dance Captain"
+      name: "Sarah O’Gleby"
+      person_id: "98781"
+    - role: "Assistant Dance Captain"
+      name: "Matt Wall"
+      person_id: "76639"
     - role: "Company Manager"
       name: "Laura Kirspel"
       person_id: "64947"
@@ -914,6 +941,10 @@ people:
     - instrument: "drums"
       performer: "Perry Cavari"
       person_id: "88932"
+      chair: null
+    - instrument: "concert master"
+      performer: "Rick Dolan"
+      person_id: "93315"
       chair: null
     - instrument: "Keyboard 2"
       performer: "Mat Eisenstein"
@@ -1715,9 +1746,11 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Company Manager | Cathy Kwon |
+| Assistant Dance Captain | Matt Wall |
 | Assistant Stage Manager | Alex Lyu Volckhausen |
 | Casting | Tara Rubin Casting, The TRC Company |
 | Company Manager | Laura Kirspel, Penelope Daulton |
+| Dance Captain | Sarah O’Gleby |
 | General Manager | Alan Wasser Associates, Allan Williams, Mark D Shacket |
 | General Press Representative | The Hartman Group |
 | Interactive Marketing | Art Meets Commerce |
@@ -1726,19 +1759,26 @@ No guest appearances recorded.
 | Production Manager | Juniper Street Productions |
 | Production Stage Manager | Michael J Passaro |
 | Stage Manager | Pat Sosnow |
+| Synthesizer Programmer | Bruce Samuels |
 | Website Design & Internet Marketing | Art Meets Commerce |
 | advertising | Inc. Serino Coyne |
 | assistant company manager | Cathy Kwon |
+| assistant dance captain | Matt Wall |
 | assistant stage manager | Alex Lyu Volckhausen |
 | casting | Tara Rubin Casting |
 | company manager | Laura Kirspel |
+| dance captain | Sarah O'Gleby |
 | general manager | Allan Williams |
 | general press representative | The Hartman Group |
 | internet marketing | Art Meets Commerce |
 | marketing | Allied Live |
+| music copyist | Emily Grishman Emily Grishman Music Preparation/kathari |
+| musical coordinator | Howard Joines |
 | production manager | Juniper Street Productions |
+| production photographer | Joan Marcus |
 | production stage manager | Michael J Passaro |
 | stage manager | Pat Sosnow |
+| synthesizer programmer | Bruce Samuels |
 
 ## Orchestra
 
@@ -1760,6 +1800,7 @@ No guest appearances recorded.
 | Violin | Elizabeth Lim Dutton |
 | bass | Michael Kuennen |
 | cello | Laura Bontrager |
+| concert master | Rick Dolan |
 | drums | Perry Cavari |
 | guitar | Ed Hamilton |
 | keyboard 1 | Matthew Perri |
@@ -1775,25 +1816,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Dance Captain | Matt Wall |
 | Based on the screenplay <i>The Apartment</i> by | Billy Wilder, I.A.L. Diamond |
 | Book | Neil Simon |
 | By Arrangement with | MGM On Stage |
-| Dance Captain | Sarah O’Gleby |
 | General Management | Alan Wasser, Allan Williams, Mark Shacket |
 | Lyrics | Hal David |
 | Music | Burt Bacharach |
 | Music Coordinator | Howard Joines |
 | Music Copying | Emily Grishman Music Preparation |
 | Photographer | Joan Marcus |
-| Synthesizer Programmer | Bruce Samuels |
-| assistant dance captain | Matt Wall |
-| concert master | Rick Dolan |
-| dance captain | Sarah O'Gleby |
-| music copyist | Emily Grishman Emily Grishman Music Preparation/kathari |
-| musical coordinator | Howard Joines |
-| production photographer | Joan Marcus |
-| synthesizer programmer | Bruce Samuels |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

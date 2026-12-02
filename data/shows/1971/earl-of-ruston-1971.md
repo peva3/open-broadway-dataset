@@ -242,6 +242,9 @@ people:
     - role: "general manager"
       name: "Jose Véga"
       person_id: "59334"
+    - role: "production assistant"
+      name: "Lilli Afan"
+      person_id: "67259"
     - role: "production manager"
       name: "Martin Herzer"
       person_id: "75273"
@@ -447,6 +450,7 @@ No guest appearances recorded.
 | company manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general manager | Jose Véga |
 | press representative | Harriett Trachtenberg |
+| production assistant | Lilli Afan |
 | production manager | Martin Herzer |
 | production stage manager | Alvarez Kelly |
 | stage manager | Errol Courtney |
@@ -463,7 +467,6 @@ No orchestra credits recorded.
 | Lyrics | CC Courtney, Ragan Courtney |
 | Music | Peter Link |
 | Music played by | Goatleg |
-| production assistant | Lilli Afan |
 
 ## Box Office
 

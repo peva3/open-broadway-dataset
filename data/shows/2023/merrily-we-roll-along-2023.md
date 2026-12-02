@@ -523,6 +523,9 @@ people:
     - role: "Casting"
       name: "Jason Thinger"
       person_id: "pbp-jasonthinger"
+    - role: "Dance Captain"
+      name: "Morgan Kirner"
+      person_id: "pbp-morgankirner"
     - role: "Production Stage Manager"
       name: "Jhanaë K-C Bonnick"
       person_id: "pbp-jhanaekcbonnick"
@@ -1296,6 +1299,7 @@ No guest appearances recorded.
 | Associate General Manager | Jessie Douglas |
 | Casting | Jason Thinger, Jim Carnahan |
 | Company Manager | Brittany Weber |
+| Dance Captain | Morgan Kirner |
 | Digital Marketing | SINE Digital |
 | General Press Representative | Polk &amp; Co. |
 | Press Representative | Alex Seeley, Colgan McNeil, Matt Polk, Nicolette Carcaldi |
@@ -1324,7 +1328,6 @@ No guest appearances recorded.
 | --- | --- |
 | Based on the Original Play by | George S Kaufman, Moss Hart |
 | Book | George Furth |
-| Dance Captain | Morgan Kirner |
 | Fight & Intimacy Direction | Unkledave's Fight House |
 | General Management | Adam J Miller, TT Partners |
 | Music & Lyrics | Stephen Sondheim |

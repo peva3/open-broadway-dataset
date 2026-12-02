@@ -360,6 +360,9 @@ people:
     - role: "casting"
       name: "Jim Carnahan C.S.A."
       person_id: "55455"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "production stage manager"
       name: "Nevin Hedley"
       person_id: "84482"
@@ -369,6 +372,9 @@ people:
     - role: "interactive marketing"
       name: "Situation Interactive"
       person_id: "100362"
+    - role: "dialect coach"
+      name: "Stephen Gabis"
+      person_id: "101270"
     - role: "roundabout general manager"
       name: "Sydney Beers"
       person_id: "102516"
@@ -384,6 +390,9 @@ people:
     - role: "Casting"
       name: "Kate Boka"
       person_id: "61994"
+    - role: "Dialect Coach"
+      name: "Stephen Gabis"
+      person_id: "101270"
     - role: "General Manager"
       name: "Denise Cooper"
       person_id: "22954"
@@ -707,6 +716,7 @@ No music credits recorded.
 | Advertising | SPOTCo, Inc., SpotCo |
 | Casting | Jim Carnahan, Jim Carnahan C.S.A., Kate Boka, Kate Boka, CSA |
 | Company Manager | Carly DiFulvio, Carly DiFulvio Allen |
+| Dialect Coach | Stephen Gabis |
 | General Manager | Denise Cooper |
 | General Manager, American Airlines Theatre | Denise Cooper |
 | General Press Representative | Aperture Public Relations |
@@ -719,10 +729,12 @@ No music credits recorded.
 | advertising | Inc. Spotco |
 | casting | Jim Carnahan C.S.A. |
 | company manager | Carly DiFulvio |
+| dialect coach | Stephen Gabis |
 | general manager (american airlines theatre) | Denise Cooper |
 | interactive marketing | Situation Interactive |
 | press representative | Boneau  Bryan Brown |
 | production manager | Aurora Productions |
+| production photographer | Joan Marcus |
 | production stage manager | Nevin Hedley |
 | roundabout general manager | Sydney Beers |
 | stage manager | Bryce McDonald |
@@ -735,14 +747,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Dialect Coach | Stephen Gabis |
 | Original Music | John Gromada |
 | Photographer | Joan Marcus |
 | Production Management | Aurora Productions |
 | Production Prop Coordinator | Peter Sarafin |
 | Set Design | Derek McLane |
-| dialect coach | Stephen Gabis |
-| production photographer | Joan Marcus |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

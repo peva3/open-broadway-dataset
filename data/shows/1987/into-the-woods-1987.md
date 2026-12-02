@@ -745,9 +745,36 @@ people:
     - role: "advertising"
       name: "Jon Wilner"
       person_id: "59077"
+    - role: "vocal coach"
+      name: "Kristin Linklater"
+      person_id: "64157"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
+    - role: "music preparation supervisor"
+      name: "Mathilde Pincus"
+      person_id: "76532"
+    - role: "production supervisor"
+      name: "Peter Feller Sr."
+      person_id: "89138"
     - role: "company manager"
       name: "Sandra Carlson"
       person_id: "98469"
+    - role: "Music Contractor"
+      name: "Ronald Sell"
+      person_id: "95810"
+    - role: "Music Preparation Supervisor"
+      name: "Mathilde Pincus"
+      person_id: "76532"
+    - role: "Music Preparation Supervisor"
+      name: "Evan Morris"
+      person_id: "pbp-evanmorris"
+    - role: "Music Preparation Supervisor"
+      name: "Chelsea Music Services, Inc."
+      person_id: "pbp-chelseamusicservicesinc"
+    - role: "Production Supervisor"
+      name: "Pete Feller"
+      person_id: "88970"
     - role: "Production Stage Manager"
       name: "Frank Hartenstein"
       person_id: "35543"
@@ -760,6 +787,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "James Dawson"
       person_id: "51399"
+    - role: "Vocal Coach"
+      name: "Kristin Linklater"
+      person_id: "64157"
     - role: "Casting"
       name: "Joanna Merlin"
       person_id: "56093"
@@ -2146,8 +2176,12 @@ No guest appearances recorded.
 | Company Manager | Sandra Carlson |
 | General Manager | David, Strong, Warner, Inc. |
 | General Press Representative | The Joshua Ellis Office |
+| Music Contractor | Ronald Sell |
+| Music Preparation Supervisor | Chelsea Music Services, Inc., Evan Morris, Mathilde Pincus |
 | Production Stage Manager | Frank Hartenstein |
+| Production Supervisor | Pete Feller |
 | Stage Manager | Johnna Murray, Marianne Cane |
+| Vocal Coach | Kristin Linklater |
 | advertising | Jon Wilner |
 | assistant stage manager | James Dawson |
 | casting | Joanna Merlin |
@@ -2155,8 +2189,12 @@ No guest appearances recorded.
 | company manager | Sandra Carlson |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| music preparation supervisor | Mathilde Pincus |
+| production photographer | Martha Swope |
 | production stage manager | Frank Hartenstein |
+| production supervisor | Peter Feller Sr. |
 | stage manager | Johnna Murray |
+| vocal coach | Kristin Linklater |
 
 ## Orchestra
 
@@ -2201,17 +2239,9 @@ No guest appearances recorded.
 | Lyrics | Stephen Sondheim |
 | Magic Consultant | Charles Reynolds |
 | Music | Stephen Sondheim |
-| Music Contractor | Ronald Sell |
-| Music Preparation Supervisor | Chelsea Music Services, Inc., Evan Morris, Mathilde Pincus |
 | Photographer | Martha Swope |
-| Production Supervisor | Pete Feller |
 | Synthesizers | Jeffrey Saver |
-| Vocal Coach | Kristin Linklater |
-| music preparation supervisor | Mathilde Pincus |
-| production photographer | Martha Swope |
-| production supervisor | Peter Feller Sr. |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| vocal coach | Kristin Linklater |
 
 ## Box Office
 

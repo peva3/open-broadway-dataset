@@ -126,6 +126,10 @@ people:
       role: "music arranger"
       name: "Arthur Norris"
       person_id: "7206"
+    - department: "music"
+      role: "Music Arrangements"
+      name: "Arthur Norris"
+      person_id: "7206"
     - department: "writing"
       role: "playwright"
       name: "Philip Barry"
@@ -171,12 +175,21 @@ people:
     - role: "assistant stage manager"
       name: "Frances Harison"
       person_id: "34654"
+    - role: "assistant to mr. mielziner"
+      name: "John Harvey"
+      person_id: "57667"
     - role: "general stage manager"
       name: "Karl Nielsen"
       person_id: "61921"
+    - role: "assistant to mr. wilson"
+      name: "Lisa Jalowetz"
+      person_id: "68001"
     - role: "company manager"
       name: "Peter Davis"
       person_id: "89097"
+    - role: "Production Supervisor"
+      name: "Armina Marshall"
+      person_id: "6666"
     - role: "General Stage Manager"
       name: "Karl Nielsen"
       person_id: "61921"
@@ -316,6 +329,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Music Arrangements | Arthur Norris |
 | composer | Arthur Norris |
 | music arranger | Arthur Norris |
 
@@ -352,7 +366,10 @@ No guest appearances recorded.
 | General Press Representative | Alfred H Tamarin |
 | General Stage Manager | Karl Nielsen |
 | Press Representative | Anne Woll, Richard Maney |
+| Production Supervisor | Armina Marshall |
 | assistant stage manager | Frances Harison |
+| assistant to mr. mielziner | John Harvey |
+| assistant to mr. wilson | Lisa Jalowetz |
 | company manager | Peter Davis |
 | general press representative | Alfred H Tamarin |
 | general stage manager | Karl Nielsen |
@@ -368,10 +385,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Miss Bankhead's Costumes | Mainbocher |
 | Music | Arthur Norris |
-| Music Arrangements | Arthur Norris |
-| Production Supervisor | Armina Marshall |
-| assistant to mr. mielziner | John Harvey |
-| assistant to mr. wilson | Lisa Jalowetz |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

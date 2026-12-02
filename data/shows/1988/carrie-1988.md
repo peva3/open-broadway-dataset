@@ -594,6 +594,9 @@ people:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "music contractor"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "casting"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
@@ -615,9 +618,27 @@ people:
     - role: "general press representative"
       name: "PMK Public Relations"
       person_id: "86526"
+    - role: "production photographer"
+      name: "Peter Cunningham"
+      person_id: "89088"
     - role: "production manager"
       name: "Simon Opie"
       person_id: "100296"
+    - role: "Music Contractor"
+      name: "Mel Rodnon Music Management, Inc."
+      person_id: "pbp-melrodnonmusicmanagementinc"
+    - role: "Assistant to Miss Allen"
+      name: "Bronwyn Thomas"
+      person_id: "pbp-bronwynthomas"
+    - role: "Assistant to Mr. Koltai"
+      name: "Mark Bailey"
+      person_id: "pbp-markbailey"
+    - role: "Assistant to Mr. Levan"
+      name: "Graham Carmichael"
+      person_id: "41768"
+    - role: "Assistant to Mr. Levan"
+      name: "James M. Bay"
+      person_id: "pbp-jamesmbay"
     - role: "Production Manager"
       name: "Simon Opie"
       person_id: "100296"
@@ -654,6 +675,9 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
+    - role: "Production Photographer"
+      name: "Peter Cunningham"
+      person_id: "89088"
     - role: "General Press Representative"
       name: "PMK Public Relations"
       person_id: "86526"
@@ -1015,12 +1039,17 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
 | Assistant Stage Manager | Ed Fitzgerald |
+| Assistant to Miss Allen | Bronwyn Thomas |
+| Assistant to Mr. Koltai | Mark Bailey |
+| Assistant to Mr. Levan | Graham Carmichael, James M. Bay |
 | Casting | Lyons/ Isaacson |
 | Company Manager | Michael Lonergan |
 | General Manager | Waissman and Buckley Associates |
 | General Press Representative | PMK Public Relations, PMK-BNC |
+| Music Contractor | Mel Rodnon Music Management, Inc. |
 | Press Representative | Jim Baldassare, Leslee Dart |
 | Production Manager | Simon Opie |
+| Production Photographer | Peter Cunningham |
 | Production Stage Manager | Joe Lorden |
 | Stage Manager | Jack Gianino, Jeremy Sturt |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -1029,7 +1058,9 @@ No guest appearances recorded.
 | company manager | Michael Lonergan |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | PMK Public Relations |
+| music contractor | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production manager | Simon Opie |
+| production photographer | Peter Cunningham |
 | production stage manager | Joe Lorden |
 | stage manager | Jeremy Sturt |
 
@@ -1056,22 +1087,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Alto Sax | William Kerr |
-| Assistant to Miss Allen | Bronwyn Thomas |
-| Assistant to Mr. Koltai | Mark Bailey |
-| Assistant to Mr. Levan | Graham Carmichael, James M. Bay |
 | Based on the Novel by | Stephen King |
 | Book | Lawrence D Cohen |
 | Lyrics | Dean Pitchford |
 | Magic Consultant | Ali Bongo |
 | Music | Michael Gore |
-| Music Contractor | Mel Rodnon Music Management, Inc. |
 | Musical Electronic Consultant | Lionella Music LLC |
 | Produced in Association with | Martin Barandes, Whitecap Productions, Inc. |
-| Production Photographer | Peter Cunningham |
 | Pyrotechnician | Sebastian Schulherr |
 | Tenor Sax | Kenneth Dybisz, Robert Steen |
-| music contractor | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| production photographer | Peter Cunningham |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

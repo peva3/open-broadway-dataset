@@ -290,6 +290,9 @@ people:
     - role: "assistant stage manager"
       name: "Fai Walker Davis"
       person_id: "33362"
+    - role: "nysf production supervisor"
+      name: "Jason Steven Cohen"
+      person_id: "53192"
     - role: "production stage manager"
       name: "John Beven"
       person_id: "56904"
@@ -308,6 +311,9 @@ people:
     - role: "company manager"
       name: "Roger Alan Gindi"
       person_id: "95340"
+    - role: "NYSF Production Supervisor"
+      name: "Jason Steven Cohen"
+      person_id: "53192"
     - role: "Production Stage Manager"
       name: "John Beven"
       person_id: "56904"
@@ -676,6 +682,7 @@ No guest appearances recorded.
 | Company Manager | Robert Frissell, Roger Alan Gindi, Sally Campbell Morse |
 | General Press Representative | Merle Debuskey |
 | NYSF General Manager | Robert Kamlot |
+| NYSF Production Supervisor | Jason Steven Cohen |
 | Press Representative | Leo Stern |
 | Production Stage Manager | John Beven |
 | Stage Manager | Robert Kellogg |
@@ -683,6 +690,7 @@ No guest appearances recorded.
 | company manager | Roger Alan Gindi |
 | general press representative | Merle Debuskey |
 | nysf general manager | Robert Kamlot |
+| nysf production supervisor | Jason Steven Cohen |
 | press representative | Leo Stern |
 | production stage manager | John Beven |
 | stage manager | Robert Kellogg |
@@ -697,9 +705,7 @@ No orchestra credits recorded.
 | --- | --- |
 | Arranged and Directed | Oz Scott |
 | Music for "I Found God in Myself" | Diana Wharton |
-| NYSF Production Supervisor | Jason Steven Cohen |
 | Produced in Association with | The New Federal Theatre of New York |
-| nysf production supervisor | Jason Steven Cohen |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

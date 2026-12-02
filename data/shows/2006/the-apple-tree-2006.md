@@ -312,6 +312,10 @@ people:
       name: "Jonathan Tunick"
       person_id: "59210"
     - department: "writing"
+      role: "additional material (additional book material)"
+      name: "Jerome Coopersmith"
+      person_id: "54789"
+    - department: "writing"
       role: "source material (based on story)"
       name: "Mark Twain"
       person_id: "74829"
@@ -553,27 +557,63 @@ people:
     - role: "press representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
+    - role: "synthesizer programmer"
+      name: "Bruce Samuels"
+      person_id: "13243"
+    - role: "music copyist"
+      name: "Emily Grishman Music Preparation"
+      person_id: "30709"
+    - role: "moving light programmer"
+      name: "Eric Norris"
+      person_id: "31218"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "assistant stage manager"
       name: "Jon Krause"
       person_id: "59039"
     - role: "assistant company manager"
       name: "Katie McKee"
       person_id: "62769"
+    - role: "dance captain"
+      name: "Lorin Latarro"
+      person_id: "68668"
     - role: "company manager"
       name: "Nancy Mulliner"
       person_id: "83546"
     - role: "production stage manager"
       name: "Peter Hanson"
       person_id: "89208"
+    - role: "musical coordinator"
+      name: "\"Red\" Seymour Press"
+      person_id: "99366"
+    - role: "roundabout technical supervisor"
+      name: "Steve Beers"
+      person_id: "101481"
     - role: "roundabout general manager"
       name: "Sydney Beers"
       person_id: "102516"
+    - role: "Musical Coordinator"
+      name: "Seymour Red Press"
+      person_id: "99389"
+    - role: "Synthesizer Programmer"
+      name: "Bruce Samuels"
+      person_id: "13243"
     - role: "Production Stage Manager"
       name: "Peter Hanson"
       person_id: "89208"
     - role: "Assistant Stage Manager"
       name: "Jon Krause"
       person_id: "59039"
+    - role: "Roundabout Technical Supervisor"
+      name: "Steve Beers"
+      person_id: "101481"
+    - role: "Assistant Technical Supervisor"
+      name: "Elisa Kuhar"
+      person_id: "29384"
+    - role: "Dance Captain"
+      name: "Lorin Latarro"
+      person_id: "68668"
     - role: "Roundabout General Manager"
       name: "Sydney Beers"
       person_id: "102516"
@@ -598,6 +638,12 @@ people:
     - role: "Advertising"
       name: "Eliran Murphy Group"
       person_id: "pbp-eliranmurphygroup"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
+    - role: "Dance Captain"
+      name: "Eric Santagata"
+      person_id: "31242"
     - role: "Press Representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
@@ -1126,18 +1172,31 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Eliran Murphy Group, The Eliran Murphy Group, Ltd. |
 | Assistant Stage Manager | Jon Krause |
+| Assistant Technical Supervisor | Elisa Kuhar |
 | Company Manager | Nancy Mulliner |
+| Dance Captain | Eric Santagata, Lorin Latarro |
 | General Press Representative | Adrian Bryan Brown, Amy Kass, Aperture Public Relations, Jessica Johnson, Matt Polk |
+| Musical Coordinator | Seymour Red Press |
 | Press Representative | Boneau  Bryan Brown |
+| Production Photographer | Joan Marcus |
 | Production Stage Manager | Peter Hanson |
 | Roundabout General Manager | Sydney Beers |
+| Roundabout Technical Supervisor | Steve Beers |
+| Synthesizer Programmer | Bruce Samuels |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant company manager | Katie McKee |
 | assistant stage manager | Jon Krause |
 | company manager | Nancy Mulliner |
+| dance captain | Lorin Latarro |
+| moving light programmer | Eric Norris |
+| music copyist | Emily Grishman Music Preparation |
+| musical coordinator | "Red" Seymour Press |
 | press representative | Boneau  Bryan Brown |
+| production photographer | Joan Marcus |
 | production stage manager | Peter Hanson |
 | roundabout general manager | Sydney Beers |
+| roundabout technical supervisor | Steve Beers |
+| synthesizer programmer | Bruce Samuels |
 
 ## Orchestra
 
@@ -1171,29 +1230,15 @@ No guest appearances recorded.
 | --- | --- |
 | Additional Book Material | Jerome Coopersmith |
 | Assistant Set Design | Yoshinori Tanokura |
-| Assistant Technical Supervisor | Elisa Kuhar |
 | Associate Set Design | Matthew Myhrum |
 | Based on Stories by | Frank R. Stockton, Jules Feiffer, Mark Twain |
 | Based on the 2005 Concert Revival | New York City Center Encores! |
 | Book | Jerry Bock, Sheldon Harnick |
-| Dance Captain | Eric Santagata, Lorin Latarro |
 | Lyrics | Jerry Bock, Sheldon Harnick |
 | Music | Jerry Bock, Sheldon Harnick |
 | Music Copying | Emily Grishman Music Preparation |
-| Musical Coordinator | Seymour Red Press |
 | Originally Produced on the Broadway Stage by | Stuart Ostrow |
-| Production Photographer | Joan Marcus |
-| Roundabout Technical Supervisor | Steve Beers |
 | Set Design | John Lee Beatty |
-| Synthesizer Programmer | Bruce Samuels |
-| additional material (additional book material) | Jerome Coopersmith |
-| dance captain | Lorin Latarro |
-| moving light programmer | Eric Norris |
-| music copyist | Emily Grishman Music Preparation |
-| musical coordinator | "Red" Seymour Press |
-| production photographer | Joan Marcus |
-| roundabout technical supervisor | Steve Beers |
-| synthesizer programmer | Bruce Samuels |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | trumbone | Clint Sharman |
 

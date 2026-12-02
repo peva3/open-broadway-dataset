@@ -627,6 +627,10 @@ people:
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
     - department: "design"
+      role: "settings/lighting"
+      name: "Jean Eckart"
+      person_id: "53529"
+    - department: "design"
       role: "Scenic Design"
       name: "William and Jean Eckart"
       person_id: "pbp-williamandjeaneckart"
@@ -905,6 +909,7 @@ No guest appearances recorded.
 | Scenic Design | William and Jean Eckart |
 | Scenic Designer | Jean and William Eckart |
 | scenic designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| settings/lighting | Jean Eckart |
 
 ## Producing and Management
 
@@ -937,7 +942,6 @@ No orchestra credits recorded.
 | Dance Arrangements | Genevieve Pitot |
 | Lyrics | Sheldon Harnick |
 | Music | Jerry Bock |
-| settings/lighting | Jean Eckart |
 
 ## Box Office
 

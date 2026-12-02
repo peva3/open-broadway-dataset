@@ -285,6 +285,9 @@ people:
       name: "Hollie Sanford"
       person_id: "47130"
   crew:
+    - role: "lighting programmer"
+      name: "Christopher Boon Casey"
+      person_id: "18022"
     - role: "Production Manager"
       name: "David Simpson"
       person_id: "pbp-davidsimpson"
@@ -321,6 +324,9 @@ people:
     - role: "Advertising/Marketing"
       name: "AKA"
       person_id: "pbp-aka"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
   orchestra:
     - instrument: "Additional Guitars"
       performer: "Luis Almau"
@@ -535,7 +541,9 @@ No guest appearances recorded.
 | National Publicity | DKC |
 | Press Representative | Adrian Bryan Brown, Jackie Green, Michelle Farabaugh |
 | Production Manager | David Simpson, Mike Martin |
+| Production Photographer | Joan Marcus |
 | Production Stage Manager | Arturo E Porazzi |
+| lighting programmer | Christopher Boon Casey |
 
 ## Orchestra
 
@@ -552,9 +560,7 @@ No guest appearances recorded.
 | Band | Z |
 | Conceived by | Simon Painter |
 | Engagement Management | Alchemy Production Group LLC |
-| Production Photographer | Joan Marcus |
 | illusion design | Don Wayne |
-| lighting programmer | Christopher Boon Casey |
 | video design | Darrel Maloney |
 
 ## Box Office

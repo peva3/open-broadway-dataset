@@ -711,6 +711,15 @@ people:
     - role: "stage manager"
       name: "Barry Ryan"
       person_id: "8590"
+    - role: "production associate"
+      name: "Emil Katzka"
+      person_id: "30592"
+    - role: "assistant to mr. white"
+      name: "Frank Spencer"
+      person_id: "35974"
+    - role: "assistant to mr. alton"
+      name: "George Martin"
+      person_id: "39096"
     - role: "casting"
       name: "Howard Hoyt"
       person_id: "47435"
@@ -726,15 +735,42 @@ people:
     - role: "production stage manager"
       name: "Neil Hartley"
       person_id: "84128"
+    - role: "technical supervisor"
+      name: "Peggy Clark"
+      person_id: "88510"
     - role: "assistant stage manager"
       name: "Reed Allyn"
       person_id: "91939"
+    - role: "production supervisor"
+      name: "\"i\" Robert Alton"
+      person_id: "93689"
     - role: "production manager"
       name: "Rose Goldstein"
       person_id: "96117"
+    - role: "music contractor"
+      name: "Sol Gusikoff"
+      person_id: "100468"
+    - role: "Music Contractor"
+      name: "Sol Gusikoff"
+      person_id: "100468"
+    - role: "Production Supervisor"
+      name: "Robert Alton"
+      person_id: "93688"
     - role: "Production Stage Manager"
       name: "Neil C Hartley"
       person_id: "84107"
+    - role: "Technical Supervisor"
+      name: "Peggy Clark"
+      person_id: "88510"
+    - role: "Assistant to Mr. Alton"
+      name: "George Martin"
+      person_id: "39096"
+    - role: "Assistant to Mr. White"
+      name: "Frank Spencer"
+      person_id: "35974"
+    - role: "Assistant to Mr. White"
+      name: "Florence Klotz"
+      person_id: "34110"
     - role: "Production Manager"
       name: "Rose Goldstein"
       person_id: "96117"
@@ -1413,20 +1449,31 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Lawrence Weiner |
 | Assistant Stage Manager | Reed Allyn |
+| Assistant to Mr. Alton | George Martin |
+| Assistant to Mr. White | Florence Klotz, Frank Spencer |
 | Casting | Howard Hoyt |
 | Company Manager | Michael Goldreyer |
+| Music Contractor | Sol Gusikoff |
 | Press Representative | John L Toohey |
 | Production Manager | Rose Goldstein |
 | Production Stage Manager | Neil C Hartley, Neil Hartley |
+| Production Supervisor | Robert Alton |
 | Stage Manager | Barry Ryan, John Kheun |
+| Technical Supervisor | Peggy Clark |
 | advertising | Lawrence Weiner |
 | assistant stage manager | Reed Allyn |
+| assistant to mr. alton | George Martin |
+| assistant to mr. white | Frank Spencer |
 | casting | Howard Hoyt |
 | company manager | Michael Goldreyer |
+| music contractor | Sol Gusikoff |
 | press representative | John L Toohey |
+| production associate | Emil Katzka |
 | production manager | Rose Goldstein |
 | production stage manager | Neil Hartley |
+| production supervisor | "i" Robert Alton |
 | stage manager | Barry Ryan |
+| technical supervisor | Peggy Clark |
 
 ## Orchestra
 
@@ -1436,24 +1483,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant to Mr. Alton | George Martin |
-| Assistant to Mr. White | Florence Klotz, Frank Spencer |
 | Ballet Arrangements | Oscar Kosarin |
 | Book | John O'Hara |
 | Dances and Musical Numbers Staged by | Robert Alton |
 | Lyrics | Lorenz Hart |
 | Music | Richard Rodgers |
-| Music Contractor | Sol Gusikoff |
 | Produced in Association with | Anthony B Farrell |
 | Production Crew | Emil Katzka |
-| Production Supervisor | Robert Alton |
-| Technical Supervisor | Peggy Clark |
-| assistant to mr. alton | George Martin |
-| assistant to mr. white | Frank Spencer |
-| music contractor | Sol Gusikoff |
-| production associate | Emil Katzka |
-| production supervisor | "i" Robert Alton |
-| technical supervisor | Peggy Clark |
 | theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner | The Shubert Organization |
 

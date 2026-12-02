@@ -129,6 +129,9 @@ people:
     - role: "advertising"
       name: "Grey Entertainment & Media"
       person_id: "42110"
+    - role: "production associate"
+      name: "Nancy Harrington"
+      person_id: "83494"
     - role: "general manager"
       name: "Robert Kamlot"
       person_id: "94327"
@@ -328,6 +331,7 @@ No direction and choreography credits recorded.
 | associate company manager | Steven Chaikelson |
 | general manager | Robert Kamlot |
 | general press representative | Boneau  Bryan Brown |
+| production associate | Nancy Harrington |
 | stage manager | Tami Toon |
 
 ## Orchestra
@@ -340,7 +344,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Creator | Bill Irwin, David Shiner |
 | Flying Effects | Flying by Foy |
-| production associate | Nancy Harrington |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

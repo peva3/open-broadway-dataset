@@ -653,9 +653,21 @@ people:
     - role: "casting"
       name: "Amy Schecter"
       person_id: "4431"
+    - role: "technical supervisor"
+      name: "Arthur Siccardi"
+      person_id: "7303"
     - role: "general manager"
       name: "Charlotte W Wilcox"
       person_id: "17391"
+    - role: "production supervisor"
+      name: "Craig Jacobs"
+      person_id: "19971"
+    - role: "assistant to mr. davies"
+      name: "Eleanor Reissa"
+      person_id: "29144"
+    - role: "dialect coach"
+      name: "Elizabeth Smith"
+      person_id: "29754"
     - role: "company manager"
       name: "Frank Lott"
       person_id: "35692"
@@ -665,6 +677,9 @@ people:
     - role: "assistant stage manager"
       name: "James Bernardi"
       person_id: "51218"
+    - role: "musical coordinator"
+      name: "John Monaco"
+      person_id: "58182"
     - role: "production stage manager"
       name: "Maureen F Gibson"
       person_id: "77067"
@@ -677,6 +692,15 @@ people:
     - role: "advertising"
       name: "Inc. Serino Coyne"
       person_id: "99323"
+    - role: "Musical Coordinator"
+      name: "John Monaco"
+      person_id: "58182"
+    - role: "Dance Captain"
+      name: "Newton Cole"
+      person_id: "84499"
+    - role: "Production Supervisor"
+      name: "Craig Jacobs"
+      person_id: "19971"
     - role: "Production Stage Manager"
       name: "Maureen F Gibson"
       person_id: "77067"
@@ -686,12 +710,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "James Bernardi"
       person_id: "51218"
+    - role: "Technical Supervisor"
+      name: "Arthur P Siccardi"
+      person_id: "7224"
     - role: "Casting"
       name: "Stuart Howard"
       person_id: "101838"
     - role: "Casting"
       name: "Amy Schecter"
       person_id: "4431"
+    - role: "Dialect Coach"
+      name: "Elizabeth Smith"
+      person_id: "29754"
     - role: "General Manager"
       name: "Charlotte W Wilcox"
       person_id: "17391"
@@ -1130,20 +1160,30 @@ No guest appearances recorded.
 | Associate Company Manager | Hilary Kieserman |
 | Casting | Amy Schecter, Stuart Howard |
 | Company Manager | Frank Lott |
+| Dance Captain | Newton Cole |
+| Dialect Coach | Elizabeth Smith |
 | General Manager | Charlotte W Wilcox |
+| Musical Coordinator | John Monaco |
 | Press Representative | Richard Kornberg &amp; Associates, Richard Kornberg +Associates |
 | Production Properties Coordinator | Carol Silverman |
 | Production Stage Manager | Maureen F Gibson |
+| Production Supervisor | Craig Jacobs |
 | Stage Manager | David Hyslop, Peter Wolf |
+| Technical Supervisor | Arthur P Siccardi |
 | advertising | Inc. Serino Coyne |
 | assistant stage manager | James Bernardi |
+| assistant to mr. davies | Eleanor Reissa |
 | associate company manager | Hilary Kieserman |
 | casting | Amy Schecter |
 | company manager | Frank Lott |
+| dialect coach | Elizabeth Smith |
 | general manager | Charlotte W Wilcox |
+| musical coordinator | John Monaco |
 | press representative | Richard Kornberg +Associates |
 | production stage manager | Maureen F Gibson |
+| production supervisor | Craig Jacobs |
 | stage manager | Peter Wolf |
+| technical supervisor | Arthur Siccardi |
 
 ## Orchestra
 
@@ -1155,21 +1195,11 @@ No orchestra credits recorded.
 | --- | --- |
 | Based on the play <i>Pygmalion</i> by | George Bernard Shaw |
 | Book | Alan Jay Lerner |
-| Dance Captain | Newton Cole |
-| Dialect Coach | Elizabeth Smith |
 | Lyrics | Alan Jay Lerner |
 | Music | Frederick Loewe |
-| Musical Coordinator | John Monaco |
 | Musical and Vocal Direction | Jack Lee |
 | Produced in Association with | Martin Rabbett, PACE Theatrical Group, Inc., Tokyo Broadcasting System Intl., Inc. |
-| Production Supervisor | Craig Jacobs |
 | Sound Effects | Dan Tramon |
-| Technical Supervisor | Arthur P Siccardi |
-| assistant to mr. davies | Eleanor Reissa |
-| dialect coach | Elizabeth Smith |
-| musical coordinator | John Monaco |
-| production supervisor | Craig Jacobs |
-| technical supervisor | Arthur Siccardi |
 
 ## Box Office
 

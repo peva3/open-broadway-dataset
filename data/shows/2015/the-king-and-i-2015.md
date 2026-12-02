@@ -1266,6 +1266,12 @@ people:
     - role: "casting"
       name: "Telsey + Company"
       person_id: "103384"
+    - role: "Dance Captain"
+      name: "Yuki Ozeki"
+      person_id: "112338"
+    - role: "Assistant Dance Captain"
+      name: "Aaron J Albano"
+      person_id: "481"
     - role: "Props Supervisor"
       name: "Kathy FabianPropstar"
       person_id: "62716"
@@ -1290,6 +1296,12 @@ people:
     - role: "2nd Assistant Stage Manager"
       name: "Katie Stevens"
       person_id: "pbp-katiestevens"
+    - role: "Fight Captain"
+      name: "Brian Rivera"
+      person_id: "12937"
+    - role: "Vocal & Dialect Coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
     - role: "Casting"
       name: "Telsey + Company"
       person_id: "103384"
@@ -1320,6 +1332,9 @@ people:
     - role: "Advertising, Marketing, Digital"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Assistant Dance Captain"
+      name: "Christopher Vo"
+      person_id: "18168"
     - role: "2nd Assistant Stage Manager"
       name: "Howard Tilkin"
       person_id: "pbp-howardtilkin"
@@ -2656,11 +2671,14 @@ No guest appearances recorded.
 | Advertising | SPOTCo, Inc. |
 | Advertising, Marketing, Digital | SpotCo |
 | Assistant Company Manager | Jessica Fried |
+| Assistant Dance Captain | Aaron J Albano, Christopher Vo |
 | Assistant Props Supervisor | Eric Reynolds |
 | Associate General Manager | Meghan Lantzy |
 | Associate Props Supervisor | John Estep |
 | Casting | Abbie Brady-Dalton, Abbie Brady-Dalton, CSA, Telsey + Company |
 | Company Manager | Matthew Markoff |
+| Dance Captain | Yuki Ozeki |
+| Fight Captain | Brian Rivera |
 | General Manager | Jessica Niebanck |
 | General Press Agent | Philip Rinaldi |
 | General Press Representative | Philip Rinaldi |
@@ -2670,6 +2688,7 @@ No guest appearances recorded.
 | Production Manager | Paul Smithyman |
 | Production Stage Manager | Jennifer Rae Moore |
 | Props Supervisor | Kathy FabianPropstar |
+| Vocal & Dialect Coach | Deborah Hecht |
 | casting | Telsey + Company |
 | general manager | Jessica Niebanck |
 | production stage manager | Jennifer Rae Moore |
@@ -2701,12 +2720,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Asian Movement Consultant | Jamie H. J. Guan |
-| Assistant Dance Captain | Aaron J Albano, Christopher Vo |
 | Based on the novel <i>Anna and the King of Siam</i> by | Margaret Landon |
 | Book | Oscar Hammerstein II |
 | Costumes | Catherine Zuber |
-| Dance Captain | Yuki Ozeki |
-| Fight Captain | Brian Rivera |
 | Lighting | Donald Holder |
 | Lyrics | Oscar Hammerstein II |
 | Music | Richard Rodgers |
@@ -2716,7 +2732,6 @@ No guest appearances recorded.
 | Produced in association with | ATG Entertainment |
 | Sets | Michael Yeargan |
 | Sound | Scott Lehrer |
-| Vocal & Dialect Coach | Deborah Hecht |
 | book and lyrics | Oscar Hammerstein II |
 | music | Richard Rodgers |
 | music direction | Ted Sperling |

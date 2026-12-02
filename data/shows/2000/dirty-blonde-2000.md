@@ -127,6 +127,10 @@ people:
       role: "Musical Director"
       name: "Bob Stillman"
       person_id: "12160"
+    - department: "music"
+      role: "Music Arrangements"
+      name: "Bob Stillman"
+      person_id: "12160"
     - department: "writing"
       role: "bookwriter"
       name: "Claudia Shear"
@@ -191,6 +195,10 @@ people:
       role: "lighting designer"
       name: "\"iii\" David Lander"
       person_id: "21955"
+    - department: "design"
+      role: "settings"
+      name: "Douglas Stein"
+      person_id: "25750"
     - department: "design"
       role: "assistant costume designer"
       name: "Linda Ross"
@@ -301,6 +309,12 @@ people:
     - role: "company manager"
       name: "Bruce Klinger"
       person_id: "13200"
+    - role: "vocal coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
+    - role: "technical supervisor"
+      name: "Gene O'Donovan"
+      person_id: "38003"
     - role: "casting (additional casting)"
       name: "Ilene Starger"
       person_id: "48133"
@@ -319,6 +333,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "Anthony Detrano"
       person_id: "pbp-anthonydetrano"
+    - role: "Vocal Coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
+    - role: "Technical Supervisor"
+      name: "Gene O'Donovan"
+      person_id: "38003"
     - role: "Additional Casting"
       name: "Ilene Starger"
       person_id: "48133"
@@ -887,6 +907,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Music Arrangements | Bob Stillman |
 | Musical Director | Bob Stillman |
 | composer/lyricist (additional) | Bob Stillman |
 | music arranger | Bob Stillman |
@@ -932,6 +953,7 @@ No guest appearances recorded.
 | assistant sound designer | Catherine D Mardis |
 | costume designer | Susan Hilferty |
 | lighting designer | "iii" David Lander |
+| settings | Douglas Stein |
 | sound designer | Dan Moses Schreier |
 | wig designer | Tom Watson |
 
@@ -956,12 +978,16 @@ No guest appearances recorded.
 | Marketing | Ari David Ackerman, Nancy Richards |
 | Press Representative | Don Summa, Jim Byk, John Wimbs, Richard Kornberg, Tom D'Ambrosio |
 | Production Stage Manager | Leila Knox |
+| Technical Supervisor | Gene O'Donovan |
+| Vocal Coach | Deborah Hecht |
 | advertising | Inc. Spotco |
 | casting (additional casting) | Ilene Starger |
 | company manager | Bruce Klinger |
 | general manager | Albert Poland |
 | press representative | John Wimbs |
 | production stage manager | Leila Knox |
+| technical supervisor | Gene O'Donovan |
+| vocal coach | Deborah Hecht |
 
 ## Orchestra
 
@@ -988,15 +1014,9 @@ No guest appearances recorded.
 | Featured Song ["A Guy What Takes His Time"] | Ralph Rainger |
 | Featured Song ["I Wonder Where My Easy Rider's Gone"] | Shelton Brooks |
 | Featured Song ["Perfect Love"] | Garret Frerichs, Oezlem Cetin |
-| Music Arrangements | Bob Stillman |
 | Original Song ["Dirty Blonde"] | Bob Stillman |
 | Produced In Association with | New York Theatre Workshop |
-| Technical Supervisor | Gene O'Donovan |
-| Vocal Coach | Deborah Hecht |
-| settings | Douglas Stein |
-| technical supervisor | Gene O'Donovan |
 | theatre owner / operator | Donald Tick |
-| vocal coach | Deborah Hecht |
 
 ## Box Office
 

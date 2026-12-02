@@ -264,6 +264,10 @@ people:
       name: "Larry Blank"
       person_id: "64649"
     - department: "music"
+      role: "music arrangements"
+      name: "Russell Warner"
+      person_id: "97010"
+    - department: "music"
       role: "lyricist"
       name: "Schuyler Green"
       person_id: "98913"
@@ -275,6 +279,10 @@ people:
       role: "Lyricist"
       name: "Schuyler Green"
       person_id: "98913"
+    - department: "music"
+      role: "Music Arrangements"
+      name: "Russell Warner"
+      person_id: "97010"
     - department: "music"
       role: "Composer"
       name: "Jerome Kern"
@@ -372,6 +380,9 @@ people:
     - role: "production stage manager"
       name: "Don Judge"
       person_id: "24002"
+    - role: "music contractor"
+      name: "Felix Giglio"
+      person_id: "33616"
     - role: "advertising"
       name: "Fred Golden"
       person_id: "36413"
@@ -710,10 +721,12 @@ No guest appearances recorded.
 | --- | --- |
 | Composer | Jerome Kern |
 | Lyricist | Schuyler Green, Schuyler Greene |
+| Music Arrangements | Russell Warner |
 | Musical Director | Russell Warner |
 | composer | Jerome Kern |
 | conductor | Larry Blank |
 | lyricist | Schuyler Green |
+| music arrangements | Russell Warner |
 
 ## Direction and Choreography
 
@@ -764,6 +777,7 @@ No guest appearances recorded.
 | company manager | G Warren McClane |
 | general manager | Helen L Nickerson |
 | general press representative | Max Eisen |
+| music contractor | Felix Giglio |
 | press representative | Warren Pincus |
 | production stage manager | Don Judge |
 | stage manager | Pat Trott |
@@ -789,14 +803,11 @@ No orchestra credits recorded.
 | Conducted | Larry Blank |
 | Dances and musical numbers staged | Dan Siretta |
 | Music | Jerome Kern |
-| Music Arrangements | Russell Warner |
 | Musical Contractor | Felix Giglio |
 | Produced by Arrangement with | Tams-Witmark Music Library, Inc. |
 | Special Consultant | Alfred Simon |
 | by arrangement with_rights | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | lyrics (additional) | P G Wodehouse |
-| music arrangements | Russell Warner |
-| music contractor | Felix Giglio |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

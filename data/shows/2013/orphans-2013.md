@@ -232,6 +232,9 @@ people:
     - role: "casting"
       name: "Caparelliotis Casting"
       person_id: "14156"
+    - role: "dialect coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
     - role: "general manager"
       name: "Lisa M Poyer"
       person_id: "68022"
@@ -247,6 +250,9 @@ people:
     - role: "Stage Manager"
       name: "Trisha Henson"
       person_id: "106192"
+    - role: "Dialect Coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
     - role: "Casting"
       name: "Caparelliotis Casting"
       person_id: "14156"
@@ -268,6 +274,9 @@ people:
     - role: "Advertising & Marketing"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "General Manager"
       name: "Lisa M Poyer"
       person_id: "68022"
@@ -571,14 +580,17 @@ No guest appearances recorded.
 | Advertising & Marketing | Serino Coyne |
 | Casting | Caparelliotis Casting |
 | Company Manager | Bruce Klinger |
+| Dialect Coach | Deborah Hecht |
 | General Manager | Lisa M Poyer |
 | General Press Representative | Aperture Public Relations |
 | Marketing | Serino Coyne |
 | Press Representative | Boneau  Bryan Brown, Chris Boneau, Emily Meagher, Jackie Green |
 | Production Manager | Aurora Productions |
+| Production Photographer | Joan Marcus |
 | Production Stage Manager | Roy Harris |
 | Stage Manager | Trisha Henson |
 | casting | Caparelliotis Casting |
+| dialect coach | Deborah Hecht |
 | general manager | Lisa M Poyer |
 | production stage manager | Roy Harris |
 | stage manager | Trisha Henson |
@@ -594,14 +606,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Dialect Coach | Deborah Hecht |
 | Digital Outreach and Website | Serino Coyne |
 | Fight Direction | Thomas Schall |
 | General Management | Lisa M Poyer, Robert Cole Productions, Inc. |
 | Production Management | Aurora Productions |
-| Production Photographer | Joan Marcus |
 | Tom Sturridge is appearing with the support of | Actors' Equity Association |
-| dialect coach | Deborah Hecht |
 
 ## Box Office
 

@@ -611,6 +611,10 @@ people:
       name: "Angela Gari"
       person_id: "4952"
     - department: "design"
+      role: "settings"
+      name: "Douglas W Schmidt"
+      person_id: "25760"
+    - department: "design"
       role: "poster designer"
       name: "Jeffrey Adams"
       person_id: "54266"
@@ -709,15 +713,24 @@ people:
     - role: "assistant stage manager"
       name: "Betsy Nicholson"
       person_id: "10400"
+    - role: "music contractor"
+      name: "Mike Berkowitz"
+      person_id: "79569"
     - role: "company manager"
       name: "Roger Gindi"
       person_id: "95384"
     - role: "stage manager"
       name: "Ruth E Rinklin"
       person_id: "97133"
+    - role: "technical supervisor"
+      name: "Inc. Theatrical Services"
+      person_id: "104001"
     - role: "Casting"
       name: "Albert Tavares"
       person_id: "2260"
+    - role: "Dance Captain"
+      name: "Liza Gennaro"
+      person_id: "68152"
     - role: "Production Stage Manager"
       name: "Alan Hall"
       person_id: "1834"
@@ -730,6 +743,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Betsy Nicholson"
       person_id: "10400"
+    - role: "Technical Supervisor"
+      name: "Theatrical Services, Inc."
+      person_id: "pbp-theatricalservicesinc"
     - role: "General Manager"
       name: "Gatchell &amp; Neufeld, Ltd."
       person_id: "pbp-gatchellampneufeldltd"
@@ -1061,6 +1077,7 @@ No guest appearances recorded.
 | costume designer | William Ivey Long |
 | hair designer | Angela Gari |
 | poster designer | Jeffrey Adams |
+| settings | Douglas W Schmidt |
 | sound designer | Otts Munderloh |
 
 ## Producing and Management
@@ -1080,18 +1097,22 @@ No guest appearances recorded.
 | Assistant Stage Manager | Betsy Nicholson, Paul Mills Holmes |
 | Casting | Albert Tavares |
 | Company Manager | Roger Alan Gindi, Roger Gindi |
+| Dance Captain | Liza Gennaro |
 | General Manager | Gatchell & Neufeld, Ltd., Gatchell &amp; Neufeld, Ltd. |
 | General Press Representative | Fred Nathan &amp; Associates, The Fred Nathan Company, Inc. |
 | Production Stage Manager | Alan Hall |
 | Stage Manager | Ruth E Rinklin |
+| Technical Supervisor | Theatrical Services, Inc. |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Betsy Nicholson |
 | casting | Albert Tavares |
 | company manager | Roger Gindi |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| music contractor | Mike Berkowitz |
 | production stage manager | Alan Hall |
 | stage manager | Ruth E Rinklin |
+| technical supervisor | Inc. Theatrical Services |
 
 ## Orchestra
 
@@ -1103,14 +1124,9 @@ No orchestra credits recorded.
 | --- | --- |
 | Based on the screenplay | Jerry Belson |
 | Book | Howard Ashman |
-| Dance Captain | Liza Gennaro |
 | Lyrics | Howard Ashman |
 | Music | Marvin Hamlisch |
 | Orchestra | Al Hunt, Andy Drelles, Ann Yarbrough, Anthony Cecere, Brian O'Flaherty, Caryl Paisner, Clarissa Howell, Dean Plank, Dennis Elliott, Eileen Folson, Eugene Scholtens, Francis Bonny, Jack Gale, John Beal, John J Moses, Les Scott, Lorraine Wolf, Marilyn Reynolds, Michael Berkowitz, Nicholas Cerrato, Ron Melrose, Ronald Sell, Steve Marzullo, Steve Uscher |
-| Technical Supervisor | Theatrical Services, Inc. |
-| music contractor | Mike Berkowitz |
-| settings | Douglas W Schmidt |
-| technical supervisor | Inc. Theatrical Services |
 | theatre owner / operator | The Messrs Nederlander |
 
 ## Box Office

@@ -612,21 +612,42 @@ people:
     - role: "casting"
       name: "Jeremy Ritzer"
       person_id: "54749"
+    - role: "dance captain"
+      name: "Jim Litten"
+      person_id: "55506"
     - role: "stage manager"
       name: "Jim Woolley"
       person_id: "55595"
+    - role: "music contractor"
+      name: "John Monaco"
+      person_id: "58182"
     - role: "assistant company manager"
       name: "Kathryn Frawley"
       person_id: "62618"
     - role: "advertising"
       name: "Lawrence Weiner And Associates"
       person_id: "65401"
+    - role: "music preparation supervisor"
+      name: "Mathilde Pincus"
+      person_id: "76532"
     - role: "production stage manager"
       name: "Peter Lawrence"
       person_id: "89290"
     - role: "company manager"
       name: "Robert H Wallner"
       person_id: "94194"
+    - role: "assistant to miss daniele"
+      name: "Tina Paul"
+      person_id: "105142"
+    - role: "Music Contractor"
+      name: "John Monaco"
+      person_id: "58182"
+    - role: "Music Preparation Supervisor"
+      name: "Mathilde Pincus"
+      person_id: "76532"
+    - role: "Music Preparation Supervisor"
+      name: "Victor Jaroway"
+      person_id: "pbp-victorjaroway"
     - role: "Production Stage Manager"
       name: "Peter Lawrence"
       person_id: "89290"
@@ -642,6 +663,9 @@ people:
     - role: "Casting"
       name: "Jeremy Ritzer"
       person_id: "54749"
+    - role: "Dance Captain"
+      name: "Jim Litten"
+      person_id: "55506"
     - role: "General Manager"
       name: "National Artists Management Company"
       person_id: "pbp-nationalartistsmanagementcompany"
@@ -969,17 +993,24 @@ No guest appearances recorded.
 | Assistant Stage Manager | James Lockhart |
 | Casting | Howard Feuer, Jeremy Ritzer |
 | Company Manager | Rob Wallner, Robert H Wallner |
+| Dance Captain | Jim Litten |
 | General Manager | National Artists Management Company |
 | General Press Representative | Fred Nathan & Associates, Fred Nathan &amp; Associates |
+| Music Contractor | John Monaco |
+| Music Preparation Supervisor | Mathilde Pincus, Victor Jaroway |
 | Production Stage Manager | Peter Lawrence |
 | Stage Manager | Jim Woolley |
 | advertising | Lawrence Weiner And Associates |
 | assistant company manager | Kathryn Frawley |
 | assistant stage manager | James Lockhart |
+| assistant to miss daniele | Tina Paul |
 | casting | Jeremy Ritzer |
 | company manager | Robert H Wallner |
+| dance captain | Jim Litten |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| music contractor | John Monaco |
+| music preparation supervisor | Mathilde Pincus |
 | production stage manager | Peter Lawrence |
 | stage manager | Jim Woolley |
 
@@ -997,15 +1028,8 @@ No guest appearances recorded.
 | Based on the novel | Nikos Kazantzakis |
 | Book | Joseph Stein |
 | Dance Arrangements | Tom Fay |
-| Dance Captain | Jim Litten |
 | Lyrics | Fred Ebb |
 | Music | John Kander |
-| Music Contractor | John Monaco |
-| Music Preparation Supervisor | Mathilde Pincus, Victor Jaroway |
-| assistant to miss daniele | Tina Paul |
-| dance captain | Jim Litten |
-| music contractor | John Monaco |
-| music preparation supervisor | Mathilde Pincus |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

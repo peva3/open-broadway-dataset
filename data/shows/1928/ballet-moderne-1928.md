@@ -318,6 +318,10 @@ people:
       role: "Orchestrator"
       name: "Eugene Fuerst"
       person_id: "32355"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Arthur Gutman"
+      person_id: "7037"
     - department: "direction"
       role: "choreographer"
       name: "Alexandre Gavrilov"
@@ -375,22 +379,41 @@ people:
       name: "Alexis Vasilchikov"
       person_id: "2823"
     - department: "design"
-      role: "Costume Designer"
-      name: "Fishbach Atelier"
-      person_id: "pbp-fishbachatelier"
-    - department: "design"
-      role: "Costume Designer"
+      role: "Scenic Designer"
       name: "Eugene Dunkel"
-      person_id: "bww-eugenedunkel"
+      person_id: "ibdbp-eugenedunkel"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Hugo Rumbold"
+      person_id: "47778"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Dunkel Saulter Studio"
+      person_id: "25943"
     - department: "design"
       role: "Costume Designer"
       name: "Hugo Rumbold"
       person_id: "47778"
     - department: "design"
       role: "Costume Designer"
+      name: "Eugene Dunkel"
+      person_id: "ibdbp-eugenedunkel"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Alexis Vasilchikov"
+      person_id: "2823"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Fishbach Atelier"
+      person_id: "pbp-fishbachatelier"
+    - department: "design"
+      role: "Costume Designer"
       name: "Mme. Bertha Studio"
       person_id: "pbp-mmeberthastudio"
-  producers: []
+  producers:
+    - role: "Presenter"
+      name: "Alexandre Gavrilov"
+      person_id: "2779"
   crew: []
   orchestra: []
   replacements: []
@@ -535,7 +558,7 @@ No guest appearances recorded.
 | Conductor | Eugene Fuerst |
 | Guest Conductor | Sir Paul Dukes |
 | Music Orchestrations | Arthur Gutman, Eugene Fuerst, Sir Paul Dukes |
-| Orchestrator | Eugene Fuerst, Sir Paul Dukes |
+| Orchestrator | Arthur Gutman, Eugene Fuerst, Sir Paul Dukes |
 | orchestrator | Arthur Gutman |
 
 ## Direction and Choreography
@@ -552,14 +575,17 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Alexis Vasilchikov, Eugene B Dunkel, Fishbach Atelier, Hugo Rumbold, Mme. Bertha Studio |
-| Costume Designer | Eugene Dunkel, Fishbach Atelier, Hugo Rumbold, Mme. Bertha Studio |
+| Costume Designer | Alexis Vasilchikov, Eugene Dunkel, Fishbach Atelier, Hugo Rumbold, Mme. Bertha Studio |
 | Scenic Design | Dunkel Saulter Studio, Eugene B Dunkel, Hugo Rumbold |
+| Scenic Designer | Dunkel Saulter Studio, Eugene Dunkel, Hugo Rumbold |
 | costume designer | Alexis Vasilchikov |
 | scenic designer | Dunkel Saulter Studio |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Presenter | Alexandre Gavrilov |
 
 ## Stage Crew
 
@@ -571,9 +597,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Presenter | Alexandre Gavrilov |
+No other credits credits recorded.
 
 ## Box Office
 
@@ -608,3 +632,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/ballet-moderne-456671): opening-night credits, orchestra and understudies.

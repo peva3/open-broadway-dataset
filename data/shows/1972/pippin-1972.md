@@ -535,6 +535,9 @@ people:
     - role: "press representative"
       name: "Cheryl Sue Dolby"
       person_id: "17516"
+    - role: "assistant to mr. jacob"
+      name: "Dennis Purcell"
+      person_id: "23073"
     - role: "advertising"
       name: "Ingram Ash"
       person_id: "48294"
@@ -544,6 +547,15 @@ people:
     - role: "stage manager"
       name: "Lola Shumlin"
       person_id: "68439"
+    - role: "assistant to mr. fosse"
+      name: "Louise Quick"
+      person_id: "69585"
+    - role: "music preparation supervisor"
+      name: "Mathilde Pincus"
+      person_id: "76532"
+    - role: "music contractor"
+      name: "Mel Rodnon"
+      person_id: "78022"
     - role: "casting consultant"
       name: "Michael Shurtleff"
       person_id: "79177"
@@ -553,6 +565,39 @@ people:
     - role: "production stage manager"
       name: "Phil Friedman"
       person_id: "89573"
+    - role: "assistant to mr. adler"
+      name: "Romaine Green"
+      person_id: "95573"
+    - role: "assistant to ms. zipprodt"
+      name: "Whitney Blausen"
+      person_id: "109802"
+    - role: "Music Preparation Supervisor"
+      name: "Mathilde Pincus"
+      person_id: "76532"
+    - role: "Music Preparation Supervisor"
+      name: "Al Miller"
+      person_id: "pbp-almiller"
+    - role: "Music Contractor"
+      name: "Mel Rodnon"
+      person_id: "78022"
+    - role: "Assistant to Mr. Fosse"
+      name: "Louise Quick"
+      person_id: "69585"
+    - role: "Assistant to Mr. Fosse"
+      name: "Kathryn Doby"
+      person_id: "62608"
+    - role: "Dance Captain"
+      name: "Kathryn Doby"
+      person_id: "62608"
+    - role: "Assistant to Ms. Zipprodt"
+      name: "Whitney Blausen"
+      person_id: "109802"
+    - role: "Assistant to Mr. Jacob"
+      name: "Dennis Purcell"
+      person_id: "23073"
+    - role: "Assistant to Mr. Adler"
+      name: "Romaine Green"
+      person_id: "95573"
     - role: "Production Stage Manager"
       name: "Phil Friedman"
       person_id: "89573"
@@ -1373,18 +1418,31 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Ingram Ash, Jeff Ash, Jeffrey Ash, The Blaine Thompson Agency, The Blaine Thompson Company |
+| Assistant to Mr. Adler | Romaine Green |
+| Assistant to Mr. Fosse | Kathryn Doby, Louise Quick |
+| Assistant to Mr. Jacob | Dennis Purcell |
+| Assistant to Ms. Zipprodt | Whitney Blausen |
 | Assistant to the General Managers | Nancy Simmons |
 | Casting Consultant | Michael Shurtleff |
+| Dance Captain | Kathryn Doby |
 | General Manager | Ira Bernstein, Joseph Harris |
 | General Press Representative | Solters / Sabinson / Roskin Inc. |
+| Music Contractor | Mel Rodnon |
+| Music Preparation Supervisor | Al Miller, Mathilde Pincus |
 | Press Representative | Cheryl Sue Dolby, Milly Schoenbaum |
 | Production Stage Manager | Edward Preston, Phil Friedman |
 | Stage Manager | Herman Magidson, Lola Shumlin, Paul Phillips |
 | advertising | Ingram Ash |
+| assistant to mr. adler | Romaine Green |
+| assistant to mr. fosse | Louise Quick |
+| assistant to mr. jacob | Dennis Purcell |
+| assistant to ms. zipprodt | Whitney Blausen |
 | assistant to the general managers | Nancy Simmons |
 | casting consultant | Michael Shurtleff |
 | general manager | Joseph Harris |
 | general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| music contractor | Mel Rodnon |
+| music preparation supervisor | Mathilde Pincus |
 | press representative | Cheryl Sue Dolby |
 | production stage manager | Phil Friedman |
 | stage manager | Lola Shumlin |
@@ -1414,23 +1472,10 @@ No guest appearances recorded.
 | --- | --- |
 | (Uncredited) Book | Bob Fosse |
 | Artwork logo | Tony Walton |
-| Assistant to Mr. Adler | Romaine Green |
-| Assistant to Mr. Fosse | Kathryn Doby, Louise Quick |
-| Assistant to Mr. Jacob | Dennis Purcell |
-| Assistant to Ms. Zipprodt | Whitney Blausen |
 | Book | Roger O Hirson |
 | Dance Arrangements | John Berkman |
-| Dance Captain | Kathryn Doby |
 | Lyrics | Stephen Schwartz |
 | Music | Stephen Schwartz |
-| Music Contractor | Mel Rodnon |
-| Music Preparation Supervisor | Al Miller, Mathilde Pincus |
-| assistant to mr. adler | Romaine Green |
-| assistant to mr. fosse | Louise Quick |
-| assistant to mr. jacob | Dennis Purcell |
-| assistant to ms. zipprodt | Whitney Blausen |
-| music contractor | Mel Rodnon |
-| music preparation supervisor | Mathilde Pincus |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

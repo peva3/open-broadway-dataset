@@ -217,6 +217,9 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -573,6 +576,7 @@ No music credits recorded.
 | General Manager | Denise Cooper |
 | General Press Representative | Polk &amp; Co. |
 | Press Representative | Alana Karpoff, Ashlyn Fitch, Chaliece Dillon, Matt Polk |
+| Production Photographer | Joan Marcus |
 | Production Properties Supervisor | Andrew Diaz |
 | Production Stage Manager | Alex H. Hajjar |
 
@@ -590,7 +594,6 @@ No orchestra credits recorded.
 | Equity, Diversity, Inclusion and Anti-Racism Consultants | The TLB Collective |
 | President/CEO, Roundabout Theatre Company, in memoriam | Todd Haimes |
 | Production Management | Aurora Productions |
-| Production Photographer | Joan Marcus |
 | Production Videographer | DominiRican Productions, Super Awesome Friends |
 | Set Design | Marsha Ginsberg |
 

@@ -692,12 +692,18 @@ people:
     - role: "general manager"
       name: "Jack Schlissel"
       person_id: "50635"
+    - role: "music contractor"
+      name: "Morris Stonzek"
+      person_id: "81885"
     - role: "production stage manager"
       name: "Neil Hartley"
       person_id: "84128"
     - role: "press representative"
       name: "Seymour Krawitz"
       person_id: "99379"
+    - role: "Music Contractor"
+      name: "Morris Stonzek"
+      person_id: "81885"
     - role: "Production Stage Manager"
       name: "Neil C Hartley"
       person_id: "84107"
@@ -1099,12 +1105,14 @@ No guest appearances recorded.
 | Assistant Stage Manager | Hal Halvorsen |
 | Company Manager | Ben A Boyar, Ben Boyar |
 | General Manager | Jack Schlissel |
+| Music Contractor | Morris Stonzek |
 | Press Representative | Frank Goodman, Ruth Cage, Seymour Krawitz |
 | Production Stage Manager | Neil C Hartley, Neil Hartley |
 | Stage Manager | Hal Halvorsen, Howard Stone |
 | assistant stage manager | Hal Halvorsen |
 | company manager | Ben Boyar |
 | general manager | Jack Schlissel |
+| music contractor | Morris Stonzek |
 | press representative | Seymour Krawitz |
 | production stage manager | Neil Hartley |
 | stage manager | Howard Stone |
@@ -1133,7 +1141,6 @@ No guest appearances recorded.
 | English lyrics by | Ross Parker |
 | French Lyrics by | Francis Blanche |
 | Music | Gerard Calvi |
-| Music Contractor | Morris Stonzek |
 | Orchestra | Domingo Blazes and his Latin-American Orchestra |
 | Originally Produced By | Jack Hylton |
 | Scenery Supervisor | Charles Elson |
@@ -1141,7 +1148,6 @@ No guest appearances recorded.
 | Written and Devised by | Robert Dhéry |
 | costumes (gowns) | Jacques Estérel |
 | lyrics (english) | Ross Parker |
-| music contractor | Morris Stonzek |
 | speech consultant | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner / operator | The Shubert Organization |
 

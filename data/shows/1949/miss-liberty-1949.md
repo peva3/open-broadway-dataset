@@ -932,12 +932,24 @@ people:
     - role: "company manager"
       name: "Milton Baron"
       person_id: "80052"
+    - role: "technical supervisor"
+      name: "Peggy Clark"
+      person_id: "88510"
+    - role: "orchestra personnel manager"
+      name: "Sol Gusikoff"
+      person_id: "100468"
     - role: "general manager"
       name: "Victor Samrock"
       person_id: "107230"
     - role: "press representative"
       name: "William Fields"
       person_id: "110608"
+    - role: "Orchestra Personnel Manager"
+      name: "Sol Gusikoff"
+      person_id: "100468"
+    - role: "Technical Supervisor"
+      name: "Peggy Clark"
+      person_id: "88510"
     - role: "Production Stage Manager"
       name: "Don Hershey"
       person_id: "23990"
@@ -947,6 +959,9 @@ people:
     - role: "Stage Manager"
       name: "Francis Spencer"
       person_id: "35084"
+    - role: "Dance Captain"
+      name: "Fred Hearn"
+      person_id: "36440"
     - role: "General Manager"
       name: "Victor Samrock"
       person_id: "107230"
@@ -1421,17 +1436,22 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Company Manager | Milton Baron |
+| Dance Captain | Fred Hearn |
 | General Manager | Victor Samrock |
+| Orchestra Personnel Manager | Sol Gusikoff |
 | Press Assistant | Arthur Cantor, Walter Alford |
 | Press Representative | William Fields |
 | Production Stage Manager | Don Hershey |
 | Stage Manager | Francis Spencer, Terence J. Little |
+| Technical Supervisor | Peggy Clark |
 | company manager | Milton Baron |
 | general manager | Victor Samrock |
+| orchestra personnel manager | Sol Gusikoff |
 | press assistant | Arthur Cantor |
 | press representative | William Fields |
 | production stage manager | Don Hershey |
 | stage manager | Francis Spencer |
+| technical supervisor | Peggy Clark |
 
 ## Orchestra
 
@@ -1448,15 +1468,10 @@ No guest appearances recorded.
 | "Train" Dance Arrangement | Trude Rittman |
 | Book | Robert E Sherwood |
 | Dance Arrangements | Genevieve Pitot |
-| Dance Captain | Fred Hearn |
 | Lyrics | Irving Berlin |
 | Master Propertyman | Joe Lynn |
 | Music | Irving Berlin |
-| Orchestra Personnel Manager | Sol Gusikoff |
-| Technical Supervisor | Peggy Clark |
 | dance arrangements (additional) | Trude Rittman |
-| orchestra personnel manager | Sol Gusikoff |
-| technical supervisor | Peggy Clark |
 | theatre operator | Select Operating Corporation |
 | theatre owner | The Shubert Organization |
 

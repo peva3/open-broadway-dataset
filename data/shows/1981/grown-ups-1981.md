@@ -231,6 +231,12 @@ people:
     - role: "casting"
       name: "Marilyn Szatmary"
       person_id: "73884"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
+    - role: "technical supervisor"
+      name: "Inc. Theatrical Services"
+      person_id: "104001"
     - role: "stage manager"
       name: "Wayne Carson"
       person_id: "109591"
@@ -240,6 +246,9 @@ people:
     - role: "Stage Manager"
       name: "Wayne Carson"
       person_id: "109591"
+    - role: "Technical Supervisor"
+      name: "Theatrical Services, Inc."
+      person_id: "pbp-theatricalservicesinc"
     - role: "Casting"
       name: "Marilyn Szatmary"
       person_id: "73884"
@@ -452,13 +461,16 @@ No music credits recorded.
 | General Press Representative | Bill Evans &amp; Associates, Bill Evans +Associates |
 | Production Stage Manager | Craig Jacobs |
 | Stage Manager | Wayne Carson |
+| Technical Supervisor | Theatrical Services, Inc. |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Marilyn Szatmary |
 | company manager | Linda Cohen |
 | general manager | Jose Véga |
 | general press representative | Bill Evans +Associates |
+| production photographer | Martha Swope |
 | production stage manager | Craig Jacobs |
 | stage manager | Wayne Carson |
+| technical supervisor | Inc. Theatrical Services |
 
 ## Orchestra
 
@@ -471,9 +483,6 @@ No orchestra credits recorded.
 | Photographer | Martha Swope |
 | Produced in Association with | The Shubert Organization, Wayne M Rogers |
 | Property Master | Laura Koch |
-| Technical Supervisor | Theatrical Services, Inc. |
-| production photographer | Martha Swope |
-| technical supervisor | Inc. Theatrical Services |
 
 ## Box Office
 

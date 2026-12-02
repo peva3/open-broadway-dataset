@@ -345,6 +345,15 @@ people:
     - role: "production stage manager"
       name: "Mortimer Halpern"
       person_id: "81912"
+    - role: "assistant to ann roth"
+      name: "Oliver Olsen"
+      person_id: "85984"
+    - role: "assistant to ben edwards"
+      name: "Richard Mason"
+      person_id: "92963"
+    - role: "production assistant"
+      name: "Shirley Farmer"
+      person_id: "99908"
     - role: "Production Stage Manager"
       name: "Mortimer V Halpern"
       person_id: "81921"
@@ -609,9 +618,12 @@ No guest appearances recorded.
 | Press Representative | Arthur Cantor, Howard Newman |
 | Production Stage Manager | Mortimer Halpern, Mortimer V Halpern |
 | Stage Manager | Julian Barry |
+| assistant to ann roth | Oliver Olsen |
+| assistant to ben edwards | Richard Mason |
 | associate press representative | Gertrude Kirschner |
 | general manager | Irving Cooper |
 | press representative | Howard Newman |
+| production assistant | Shirley Farmer |
 | production stage manager | Mortimer Halpern |
 | stage manager | Julian Barry |
 
@@ -625,9 +637,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Based on the novel by | Budd Schulberg |
 | Dances by | Alexandra Gregory |
-| assistant to ann roth | Oliver Olsen |
-| assistant to ben edwards | Richard Mason |
-| production assistant | Shirley Farmer |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

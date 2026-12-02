@@ -356,6 +356,10 @@ people:
       role: "Book Adaptation"
       name: "Lillian Hellman"
       person_id: "67412"
+    - department: "writing"
+      role: "Dramaturg"
+      name: "Anne Gordon"
+      person_id: "5827"
     - department: "direction"
       role: "director"
       name: "Joseph Anthony"
@@ -415,9 +419,15 @@ people:
     - role: "production stage manager"
       name: "Bill Ross"
       person_id: "11259"
+    - role: "assistant to mr. colt"
+      name: "Frank Spencer"
+      person_id: "35974"
     - role: "assistant stage manager"
       name: "Joe Bernard"
       person_id: "56232"
+    - role: "assistant to mr. mielziner"
+      name: "John Harvey"
+      person_id: "57667"
     - role: "press representative"
       name: "Martin Schwartz"
       person_id: "75354"
@@ -743,6 +753,8 @@ No guest appearances recorded.
 | Production Stage Manager | Bill Ross |
 | Stage Manager | Perry Bruskin |
 | assistant stage manager | Joe Bernard |
+| assistant to mr. colt | Frank Spencer |
+| assistant to mr. mielziner | John Harvey |
 | company manager | Richard Skinner |
 | general manager | Max Allentuck |
 | press representative | Martin Schwartz |
@@ -757,9 +769,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Dramaturg | Anne Gordon |
-| assistant to mr. colt | Frank Spencer |
-| assistant to mr. mielziner | John Harvey |
 | theatre owner / operator | Select Theatres Corporation |
 
 ## Box Office

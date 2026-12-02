@@ -244,12 +244,24 @@ people:
     - role: "stage manager"
       name: "Pat Fowler"
       person_id: "86794"
+    - role: "costume supervisor"
+      name: "Patricia Zipprodt"
+      person_id: "87134"
+    - role: "assistant to oliver smith"
+      name: "Robert O'Hearn"
+      person_id: "94613"
     - role: "general manager"
       name: "Sylvia Herscher"
       person_id: "102660"
     - role: "press representative"
       name: "William Fields"
       person_id: "110608"
+    - role: "Costume Supervisor"
+      name: "Patricia Zipprodt"
+      person_id: "87134"
+    - role: "Assistant to Oliver Smith"
+      name: "Robert O'Hearn"
+      person_id: "94613"
     - role: "Production Stage Manager"
       name: "Pat Chandler"
       person_id: "86773"
@@ -479,12 +491,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Oliver Smith | Robert O'Hearn |
 | Business Manager | Michael Goldreyer |
+| Costume Supervisor | Patricia Zipprodt |
 | General Manager | Sylvia Herscher |
 | Press Representative | Walter Alford, William Fields |
 | Production Stage Manager | Pat Chandler |
 | Stage Manager | Pat Fowler |
+| assistant to oliver smith | Robert O'Hearn |
 | business manager | Michael Goldreyer |
+| costume supervisor | Patricia Zipprodt |
 | general manager | Sylvia Herscher |
 | press representative | William Fields |
 | production stage manager | Pat Chandler |
@@ -498,11 +514,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant to Oliver Smith | Robert O'Hearn |
-| Costume Supervisor | Patricia Zipprodt |
 | The Emotional and Rather Alarming Vibrations Electronically Created | Bebe Barron, Louis Barron |
-| assistant to oliver smith | Robert O'Hearn |
-| costume supervisor | Patricia Zipprodt |
 | theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner | The Shubert Organization |
 

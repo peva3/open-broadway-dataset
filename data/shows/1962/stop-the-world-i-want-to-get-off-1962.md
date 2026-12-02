@@ -386,9 +386,15 @@ people:
     - role: "stage manager"
       name: "May Muth"
       person_id: "77741"
+    - role: "production supervisor"
+      name: "Neil Hartley"
+      person_id: "84128"
     - role: "company manager"
       name: "Vince McKnight"
       person_id: "107382"
+    - role: "Production Supervisor"
+      name: "Neil C Hartley"
+      person_id: "84107"
     - role: "Stage Manager"
       name: "Ben Strobach"
       person_id: "9311"
@@ -704,12 +710,14 @@ No guest appearances recorded.
 | General Manager | Jack Schlissel |
 | General Stage Manager | Ben Strobach |
 | Press Representative | David Powers, Harvey B Sabinson, Lee Solters |
+| Production Supervisor | Neil C Hartley |
 | Stage Manager | Ben Strobach, May Muth |
 | advertising | Fred Golden |
 | company manager | Vince McKnight |
 | general manager | Jack Schlissel |
 | general stage manager | Ben Strobach |
 | press representative | Lee Solters |
+| production supervisor | Neil Hartley |
 | stage manager | May Muth |
 
 ## Orchestra
@@ -724,8 +732,6 @@ No orchestra credits recorded.
 | Lyrics | Anthony Newley, Leslie Bricusse |
 | Music | Anthony Newley, Leslie Bricusse |
 | Produced in Association with | Bernard Delfont |
-| Production Supervisor | Neil C Hartley |
-| production supervisor | Neil Hartley |
 
 ## Box Office
 

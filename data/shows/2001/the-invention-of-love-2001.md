@@ -463,6 +463,9 @@ people:
     - role: "lct casting"
       name: "Daniel Swee"
       person_id: "21074"
+    - role: "dialect coach"
+      name: "Elizabeth A Smith"
+      person_id: "29475"
     - role: "advertising"
       name: "Frank Verlizzo"
       person_id: "36044"
@@ -499,6 +502,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Jennifer N Rogers"
       person_id: "54574"
+    - role: "Dialect Coach"
+      name: "Elizabeth Smith"
+      person_id: "29754"
     - role: "LCT General Manager"
       name: "Steven C Callahan"
       person_id: "101633"
@@ -1099,6 +1105,7 @@ No guest appearances recorded.
 | Assistant Company Manager | Anthony LaTorella |
 | Assistant Stage Manager | Jennifer N Rogers, John J Harmon |
 | Company Manager | Gillian Roth |
+| Dialect Coach | Elizabeth Smith |
 | LCT Assistant Production Manager | Paul Smithyman |
 | LCT Associate General Manager | Mala Yee Mosher |
 | LCT Casting | Daniel Swee |
@@ -1109,6 +1116,7 @@ No guest appearances recorded.
 | advertising | Frank Verlizzo |
 | assistant stage manager | Jennifer N Rogers |
 | company manager | Gillian Roth |
+| dialect coach | Elizabeth A Smith |
 | lct casting | Daniel Swee |
 | lct general manager | Steven C Callahan |
 | lct general press agent | Philip Rinaldi |
@@ -1123,11 +1131,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Dialect Coach | Elizabeth Smith |
 | Original Music | Bob James |
 | Photographer | Paul Kolnik |
 | Set Design | Bob Crowley |
-| dialect coach | Elizabeth A Smith |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

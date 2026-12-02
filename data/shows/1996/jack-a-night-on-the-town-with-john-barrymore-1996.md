@@ -99,6 +99,9 @@ people:
     - role: "press representative"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "technical supervisor"
+      name: "Christopher C Smith"
+      person_id: "18031"
     - role: "company manager"
       name: "Joann Swanson"
       person_id: "56074"
@@ -114,12 +117,18 @@ people:
     - role: "production stage manager"
       name: "Thomas P Carr"
       person_id: "104687"
+    - role: "Assistant to Mr. Winkler"
+      name: "Alexandra Pontone"
+      person_id: "2762"
     - role: "Production Stage Manager"
       name: "Thomas P Carr"
       person_id: "104687"
     - role: "Stage Manager"
       name: "Newton Cole"
       person_id: "84499"
+    - role: "Technical Supervisor"
+      name: "Christopher C Smith"
+      person_id: "18031"
     - role: "General Manager"
       name: "Richard Martini"
       person_id: "92962"
@@ -291,18 +300,21 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Russek Advertising |
+| Assistant to Mr. Winkler | Alexandra Pontone |
 | Company Manager | Joann Swanson |
 | General Manager | Richard Martini |
 | General Press Representative | Cromarty and Company, Peter Cromarty |
 | Press Representative | Peter Cromarty & Company |
 | Production Stage Manager | Thomas P Carr |
 | Stage Manager | Newton Cole |
+| Technical Supervisor | Christopher C Smith |
 | advertising | Russek Advertising |
 | company manager | Joann Swanson |
 | general manager | Richard Martini |
 | press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Thomas P Carr |
 | stage manager | Newton Cole |
+| technical supervisor | Christopher C Smith |
 
 ## Orchestra
 
@@ -312,12 +324,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant to Mr. Winkler | Alexandra Pontone |
 | Devised by | Leslie Megahey, Nicol Williamson |
 | Photographer | Craig Schwartz, Michael Tighe |
 | Produced in Association with | Freddie Hancock, Geffen Playhouse, Meridian Theatrical, Inc |
-| Technical Supervisor | Christopher C Smith |
-| technical supervisor | Christopher C Smith |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

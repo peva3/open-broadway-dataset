@@ -301,12 +301,21 @@ people:
     - role: "stage manager"
       name: "Leonard Auerbach"
       person_id: "66337"
+    - role: "orchestra personnel manager"
+      name: "Meyer Davis"
+      person_id: "78364"
     - role: "production stage manager"
       name: "Mortimer Halpern"
       person_id: "81912"
     - role: "associate press representative"
       name: "Robert Ullman"
       person_id: "94916"
+    - role: "assistant to mr. du bois"
+      name: "Willa Kim"
+      person_id: "110069"
+    - role: "Orchestra Personnel Manager"
+      name: "Meyer Davis"
+      person_id: "78364"
     - role: "Production Stage Manager"
       name: "Mortimer V Halpern"
       person_id: "81921"
@@ -499,11 +508,14 @@ No guest appearances recorded.
 | Associate Press Representative | Bob Ullman, Merle Debuskey, Robert Ullman |
 | General Manager | Leon Spachner |
 | National Press Representative | Bill Doll |
+| Orchestra Personnel Manager | Meyer Davis |
 | Production Stage Manager | Mortimer Halpern, Mortimer V Halpern |
 | Stage Manager | Leonard Auerbach |
+| assistant to mr. du bois | Willa Kim |
 | associate press representative | Robert Ullman |
 | general manager | Leon Spachner |
 | national press representative | Bill Doll |
+| orchestra personnel manager | Meyer Davis |
 | production stage manager | Mortimer Halpern |
 | stage manager | Leonard Auerbach |
 
@@ -516,9 +528,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Featured Lyrics | Charles Sebree, Greer Johnson |
-| Orchestra Personnel Manager | Meyer Davis |
-| assistant to mr. du bois | Willa Kim |
-| orchestra personnel manager | Meyer Davis |
 
 ## Box Office
 

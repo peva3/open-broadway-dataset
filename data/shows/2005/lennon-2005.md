@@ -226,6 +226,10 @@ people:
       name: "Dave Keyes"
       person_id: "21413"
     - department: "writing"
+      role: "book/conceiver"
+      name: "Don Scardino"
+      person_id: "24099"
+    - department: "writing"
       role: "Book Writer"
       name: "Don Scardino"
       person_id: "24099"
@@ -481,12 +485,21 @@ people:
     - role: "press representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
+    - role: "creative consultant"
+      name: "Brian Hendel"
+      person_id: "12870"
     - role: "company manager"
       name: "Chris Morey"
       person_id: "17745"
     - role: "casting"
       name: "Janet Foster"
       person_id: "52858"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
+    - role: "synthesizer programmer"
+      name: "Justin A Malakhow"
+      person_id: "61555"
     - role: "assistant stage manager"
       name: "Justin Scribner"
       person_id: "61599"
@@ -496,6 +509,12 @@ people:
     - role: "general manager"
       name: "Maggie Edelman"
       person_id: "71623"
+    - role: "dance captain"
+      name: "Marcy Harriell"
+      person_id: "72241"
+    - role: "production assistant"
+      name: "Roseanna M Sharrow"
+      person_id: "96254"
     - role: "advertising"
       name: "Inc. Spotco"
       person_id: "97728"
@@ -505,6 +524,12 @@ people:
     - role: "web design/online marketing strategy"
       name: "Situation Marketing"
       person_id: "100363"
+    - role: "dialect coach"
+      name: "Stephen Gabis"
+      person_id: "101270"
+    - role: "Synthesizer Programmer"
+      name: "Justin A Malakhow"
+      person_id: "61555"
     - role: "Production Manager"
       name: "Arthur P Siccardi"
       person_id: "7224"
@@ -517,9 +542,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "Justin Scribner"
       person_id: "61599"
+    - role: "Creative Consultant"
+      name: "Bob Eaton"
+      person_id: "pbp-bobeaton"
+    - role: "Creative Consultant"
+      name: "Brian Hendel"
+      person_id: "12870"
     - role: "Casting"
       name: "Janet Foster"
       person_id: "52858"
+    - role: "Dance Captain"
+      name: "Marcy Harriell"
+      person_id: "72241"
+    - role: "Dialect Coach"
+      name: "Stephen Gabis"
+      person_id: "101270"
     - role: "Company Manager"
       name: "Chris Morey"
       person_id: "17745"
@@ -926,6 +963,9 @@ No guest appearances recorded.
 | Associate Company Manager | Shaun Moorman |
 | Casting | Janet Foster |
 | Company Manager | Chris Morey |
+| Creative Consultant | Bob Eaton, Brian Hendel |
+| Dance Captain | Marcy Harriell |
+| Dialect Coach | Stephen Gabis |
 | General Manager | Maggie Edelman |
 | General Press Representative | Aperture Public Relations |
 | Marketing | TMG - The Marketing Group |
@@ -933,18 +973,25 @@ No guest appearances recorded.
 | Production Manager | Arthur P Siccardi, Arthur Siccardi |
 | Production Stage Manager | Arthur Gaffin |
 | Stage Manager | Laurie Goldfeder |
+| Synthesizer Programmer | Justin A Malakhow |
 | Web Design and Online Marketing Strategy | Damian Bazadona, Ian Bennett, Sara Fitzpatrick, Situation Interactive, Situation Marketing |
 | advertising | Inc. Spotco |
 | assistant stage manager | Justin Scribner |
 | associate company manager | Shaun W Moorman |
 | casting | Janet Foster |
 | company manager | Chris Morey |
+| creative consultant | Brian Hendel |
+| dance captain | Marcy Harriell |
+| dialect coach | Stephen Gabis |
 | general manager | Maggie Edelman |
 | marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press representative | Boneau  Bryan Brown |
+| production assistant | Roseanna M Sharrow |
 | production manager | Arthur Siccardi |
+| production photographer | Joan Marcus |
 | production stage manager | Arthur Gaffin |
 | stage manager | Laurie Goldfeder |
+| synthesizer programmer | Justin A Malakhow |
 | web design/online marketing strategy | Situation Marketing |
 
 ## Orchestra
@@ -972,9 +1019,6 @@ No guest appearances recorded.
 | --- | --- |
 | Book | Don Scardino |
 | Conception | Don Scardino |
-| Creative Consultant | Bob Eaton, Brian Hendel |
-| Dance Captain | Marcy Harriell |
-| Dialect Coach | Stephen Gabis |
 | General Management | Maggie Edelman, Nina Lannan Associates |
 | Lyrics | John Lennon |
 | Music | John Lennon |
@@ -985,17 +1029,9 @@ No guest appearances recorded.
 | Special Effects | Chic Silber |
 | Special Effects Associate | Aaron Waitz |
 | Special Thanks to | Yoko Ono Lennon |
-| Synthesizer Programmer | Justin A Malakhow |
 | assistant special effects | Aaron Waitz |
-| book/conceiver | Don Scardino |
-| creative consultant | Brian Hendel |
-| dance captain | Marcy Harriell |
-| dialect coach | Stephen Gabis |
 | music copying | Emily Grishman Music Preparation |
-| production assistant | Roseanna M Sharrow |
-| production photographer | Joan Marcus |
 | special effects | Chic Silber |
-| synthesizer programmer | Justin A Malakhow |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

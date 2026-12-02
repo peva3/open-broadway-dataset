@@ -183,11 +183,23 @@ people:
       name: "Fred Thaler"
       person_id: "36664"
     - department: "music"
+      role: "Music Arrangements"
+      name: "Gary William Friedman"
+      person_id: "37785"
+    - department: "music"
+      role: "Music Arrangements"
+      name: "Jimmie Haskell"
+      person_id: "55615"
+    - department: "music"
       role: "Music Orchestrations"
       name: "Jimmie Haskell"
       person_id: "55615"
     - department: "music"
       role: "Music Orchestrations"
+      name: "Fred Thaler"
+      person_id: "36664"
+    - department: "music"
+      role: "Music Arrangements"
       name: "Fred Thaler"
       person_id: "36664"
     - department: "music"
@@ -335,12 +347,18 @@ people:
     - role: "casting"
       name: "Amos Abrams"
       person_id: "4319"
+    - role: "dance captain"
+      name: "Bonnie Walker"
+      person_id: "12453"
     - role: "stage manager"
       name: "Charles Collins"
       person_id: "16101"
     - role: "production stage manager"
       name: "Frank Hartenstein"
       person_id: "35543"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
     - role: "company manager"
       name: "Sam Pagliaro"
       person_id: "98168"
@@ -357,6 +375,9 @@ people:
       name: "Charles Collins"
       person_id: "16101"
     - role: "Assistant Stage Manager"
+      name: "Bonnie Walker"
+      person_id: "12453"
+    - role: "Dance Captain"
       name: "Bonnie Walker"
       person_id: "12453"
     - role: "General Manager"
@@ -578,6 +599,7 @@ No guest appearances recorded.
 | --- | --- |
 | Composer | Gary William Friedman |
 | Lyricist | Will Holt |
+| Music Arrangements | Fred Thaler, Gary William Friedman, Jimmie Haskell |
 | Music Orchestrations | Fred Thaler, Jimmie Haskell |
 | Music orchestrated by | Fred Thaler, Jimmie Haskell |
 | Musical Director | Fred Thaler |
@@ -630,6 +652,7 @@ No guest appearances recorded.
 | Assistant Stage Manager | Bonnie Walker |
 | Casting | Amos Abrams |
 | Company Manager | Sam Pagliaro |
+| Dance Captain | Bonnie Walker |
 | General Manager | Marvin A. Krauss Associates, Marvin A. Krauss Associates, Inc. |
 | General Press Representative | Jan Greenberg, Shirley Herz |
 | Production Stage Manager | Frank Hartenstein |
@@ -637,8 +660,10 @@ No guest appearances recorded.
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Amos Abrams |
 | company manager | Sam Pagliaro |
+| dance captain | Bonnie Walker |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Shirley Herz |
+| production photographer | Martha Swope |
 | production stage manager | Frank Hartenstein |
 | stage manager | Charles Collins |
 
@@ -652,16 +677,12 @@ No orchestra credits recorded.
 | --- | --- |
 | Based On An Original Idea | Will Holt |
 | Book | Bruce Vilanch, Will Holt |
-| Dance Captain | Bonnie Walker |
 | Lyrics | Will Holt |
 | Multi-Media Design | Sheppard Kerman |
 | Music | Gary William Friedman |
-| Music Arrangements | Fred Thaler, Gary William Friedman, Jimmie Haskell |
 | Note: earlier script | Louis LaRusso II |
 | Originally Titled "Sunset" And Performed At | The Studio Arena Theatre |
 | Photographer | Martha Swope |
-| dance captain | Bonnie Walker |
-| production photographer | Martha Swope |
 | theatre owner / operator | The Messrs Nederlander |
 
 ## Box Office

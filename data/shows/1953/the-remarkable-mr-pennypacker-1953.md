@@ -245,6 +245,9 @@ people:
     - role: "assistant stage manager"
       name: "Howard Fischer"
       person_id: "47406"
+    - role: "assistant to mr. schneider"
+      name: "Joy Small"
+      person_id: "60469"
     - role: "press representative"
       name: "Martin Shwartz"
       person_id: "75364"
@@ -254,6 +257,12 @@ people:
     - role: "casting"
       name: "Terry Fay"
       person_id: "103537"
+    - role: "production associate"
+      name: "Virginia Bolen"
+      person_id: "107802"
+    - role: "Assistant to Mr. Schneider"
+      name: "Joy Small"
+      person_id: "60469"
     - role: "Stage Manager"
       name: "Frederic de Wilde"
       person_id: "36846"
@@ -452,14 +461,17 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Howard Fischer |
+| Assistant to Mr. Schneider | Joy Small |
 | Casting | Terry Fay |
 | Company Manager | Oscar E Olesen |
 | Press Representative | Barry Hyams, Martin Shwartz |
 | Stage Manager | Frederic de Wilde |
 | assistant stage manager | Howard Fischer |
+| assistant to mr. schneider | Joy Small |
 | casting | Terry Fay |
 | company manager | Oscar E Olesen |
 | press representative | Martin Shwartz |
+| production associate | Virginia Bolen |
 | stage manager | Frederic de Wilde |
 
 ## Orchestra
@@ -470,11 +482,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant to Mr. Schneider | Joy Small |
 | Music | Jack Kelly's Ensemble |
 | Radio-TV Representative | Maxine Keith |
-| assistant to mr. schneider | Joy Small |
-| production associate | Virginia Bolen |
 
 ## Box Office
 

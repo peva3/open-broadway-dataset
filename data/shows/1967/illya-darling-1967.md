@@ -703,9 +703,15 @@ people:
       name: "Kermit Bloomgarden"
       person_id: "63551"
   crew:
+    - role: "assistant to theoni aldredge"
+      name: "Albert Wolsky"
+      person_id: "2293"
     - role: "stage manager"
       name: "Bert Wood"
       person_id: "9941"
+    - role: "production assistant to mr. smith"
+      name: "David Guthrie"
+      person_id: "21804"
     - role: "production stage manager"
       name: "Don Doherty"
       person_id: "23946"
@@ -718,15 +724,27 @@ people:
     - role: "assistant stage manager"
       name: "Jon De Hart"
       person_id: "59023"
+    - role: "dance captain"
+      name: "Martin Allen"
+      person_id: "75207"
     - role: "general manager"
       name: "Max Allentuck"
       person_id: "77291"
     - role: "associate press representative"
       name: "Max Gendel"
       person_id: "77334"
+    - role: "assistant to jean rosenthal"
+      name: "Maxine Glorsky"
+      person_id: "77482"
+    - role: "orchestra personnel manager"
+      name: "Morris Stonzek"
+      person_id: "81885"
     - role: "company manager"
       name: "Peter Neufeld"
       person_id: "89354"
+    - role: "Orchestra Personnel Manager"
+      name: "Morris Stonzek"
+      person_id: "81885"
     - role: "Production Stage Manager"
       name: "Don Doherty"
       person_id: "23946"
@@ -739,6 +757,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Joseph Alfasa"
       person_id: "59383"
+    - role: "Dance Captain"
+      name: "Martin Allen"
+      person_id: "75207"
     - role: "General Manager"
       name: "Max Allentuck"
       person_id: "77291"
@@ -1129,16 +1150,23 @@ No guest appearances recorded.
 | Assistant Stage Manager | Joe Alfasa, Jon De Hart, Joseph Alfasa |
 | Associate Press Representative | Lawrence Belling, Max Gendel |
 | Company Manager | Peter Neufeld |
+| Dance Captain | Martin Allen |
 | General Manager | Max Allentuck |
 | General Press Representative | James D Proctor |
+| Orchestra Personnel Manager | Morris Stonzek |
 | Production Stage Manager | Don Doherty |
 | Stage Manager | Bert Wood |
 | advertising | Ingram Ash |
 | assistant stage manager | Jon De Hart |
+| assistant to jean rosenthal | Maxine Glorsky |
+| assistant to theoni aldredge | Albert Wolsky |
 | associate press representative | Max Gendel |
 | company manager | Peter Neufeld |
+| dance captain | Martin Allen |
 | general manager | Max Allentuck |
 | general press representative | James D Proctor |
+| orchestra personnel manager | Morris Stonzek |
+| production assistant to mr. smith | David Guthrie |
 | production stage manager | Don Doherty |
 | stage manager | Bert Wood |
 
@@ -1154,17 +1182,10 @@ No orchestra credits recorded.
 | Book | Jules Dassin |
 | Bouzouki soloist | Harry Lemonopoulos |
 | Dance Arrangements | Roger Adams |
-| Dance Captain | Martin Allen |
 | Lyrics | Joe Darion |
 | Music | Manos Hadjidakis |
-| Orchestra Personnel Manager | Morris Stonzek |
 | Produced in association with | United Artists |
 | Supervising Copyist | Mathilde Pincus |
-| assistant to jean rosenthal | Maxine Glorsky |
-| assistant to theoni aldredge | Albert Wolsky |
-| dance captain | Martin Allen |
-| orchestra personnel manager | Morris Stonzek |
-| production assistant to mr. smith | David Guthrie |
 | theatre owner / operator | Max Stahl |
 
 ## Box Office

@@ -2072,36 +2072,111 @@ people:
     - role: "general manager"
       name: "Alan Levey"
       person_id: "1865"
+    - role: "automated lighting programmer"
+      name: "Aland Henderson"
+      person_id: "1974"
     - role: "press associate"
       name: "Amy Jacobs"
       person_id: "4379"
+    - role: "assistant to mr. meyer"
+      name: "Bill Sturrock"
+      person_id: "11297"
     - role: "press representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
+    - role: "dance captain"
+      name: "Dan Mojica"
+      person_id: "20707"
+    - role: "production coordinator"
+      name: "Elisa Padula"
+      person_id: "29386"
+    - role: "assistant to ms. hould-ward"
+      name: "Fabio Toblini"
+      person_id: "33355"
+    - role: "production assistant"
+      name: "G Eric Muratalla"
+      person_id: "37297"
+    - role: "technical supervisor"
+      name: "Harris Production Services"
+      person_id: "43656"
     - role: "production stage manager"
       name: "James Harker"
       person_id: "51619"
     - role: "casting"
       name: "Jay Binder"
       person_id: "53242"
+    - role: "production supervisor"
+      name: "Jeremiah J Harris"
+      person_id: "54704"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
+    - role: "musical coordinator"
+      name: "John Miller"
+      person_id: "58164"
+    - role: "fight captain"
+      name: "Joseph Savant"
+      person_id: "59995"
     - role: "company manager"
       name: "Kim Sellon"
       person_id: "63820"
     - role: "stage manager"
       name: "Kim Vernace"
       person_id: "63829"
+    - role: "assistant to mr. lawrence"
+      name: "Linda Rice"
+      person_id: "67813"
     - role: "marketing consultant"
       name: "Margery Singer"
       person_id: "72795"
     - role: "assistant company manager"
       name: "Mark Rozzano"
       person_id: "74778"
+    - role: "music preparation"
+      name: "Miller Music Services"
+      person_id: "79963"
     - role: "associate general manager"
       name: "Robert C Strickstein"
       person_id: "93838"
     - role: "advertising"
       name: "Inc. Serino Coyne"
       person_id: "99323"
+    - role: "Musical Coordinator"
+      name: "John Miller"
+      person_id: "58164"
+    - role: "Music Preparation"
+      name: "Miller Music Services"
+      person_id: "79963"
+    - role: "Automated Lighting Programmer"
+      name: "Aland Henderson"
+      person_id: "1974"
+    - role: "Assistant to Ms. Hould-Ward"
+      name: "Tracy Christensen"
+      person_id: "106065"
+    - role: "Dance Captain"
+      name: "Dan Mojica"
+      person_id: "20707"
+    - role: "Assistant to Ms. Hould-Ward"
+      name: "Markas Henry"
+      person_id: "74854"
+    - role: "Assistant to Ms. Hould-Ward"
+      name: "Fabio Toblini"
+      person_id: "33355"
+    - role: "Assistant to Mr. Lawrence"
+      name: "Linda Rice"
+      person_id: "67813"
+    - role: "Production Coordinator"
+      name: "Elisa Padula"
+      person_id: "29386"
+    - role: "Production Supervisor"
+      name: "Jeremiah J Harris"
+      person_id: "54704"
+    - role: "Associate Production Supervisor"
+      name: "Tom Shane Bussey"
+      person_id: "105611"
+    - role: "Assistant Production Supervisor"
+      name: "Beth Riedmann"
+      person_id: "10337"
     - role: "Production Stage Manager"
       name: "James Harker"
       person_id: "51619"
@@ -2114,9 +2189,18 @@ people:
     - role: "Stage Manager"
       name: "Kim Vernace"
       person_id: "63829"
+    - role: "Technical Supervisor"
+      name: "Harris Production Services"
+      person_id: "43656"
     - role: "Casting"
       name: "Jay Binder"
       person_id: "53242"
+    - role: "Dance Captain Supervisor"
+      name: "Bill Burns"
+      person_id: "11061"
+    - role: "Production Assistant"
+      name: "Eric Muratalla"
+      person_id: "31212"
     - role: "General Manager"
       name: "David, Strong, Warner, Inc."
       person_id: "pbp-davidstrongwarnerinc"
@@ -2144,6 +2228,18 @@ people:
     - role: "Stage Manager"
       name: "Jill Larmett"
       person_id: "pbp-jilllarmett"
+    - role: "Fight Captain"
+      name: "Joseph Savant"
+      person_id: "59995"
+    - role: "Dance Captain"
+      name: "Carol Lee Meadows"
+      person_id: "14763"
+    - role: "Dance Captain"
+      name: "David E. Liddell"
+      person_id: "pbp-davideliddell"
+    - role: "Dance Captain"
+      name: "Cheryl Swift"
+      person_id: "pbp-cherylswift"
     - role: "General Manager"
       name: "Alan Levey"
       person_id: "1865"
@@ -2183,6 +2279,10 @@ people:
     - instrument: "violins"
       performer: "Ann Labin"
       person_id: "5321"
+      chair: null
+    - instrument: "concert master"
+      performer: "Belinda Whitney"
+      person_id: "9025"
       chair: null
     - instrument: "cello"
       performer: "Caryl Paisner"
@@ -2235,6 +2335,10 @@ people:
     - instrument: "Percussion"
       performer: "Joe Passaro"
       person_id: "56456"
+      chair: null
+    - instrument: "Concert Master"
+      performer: "Belinda Whitney"
+      person_id: "9025"
       chair: null
     - instrument: "Bass"
       performer: "Jeffrey Carney"
@@ -2319,6 +2423,10 @@ people:
     - instrument: "Violin"
       performer: "Cenovia Cummins"
       person_id: "15747"
+      chair: null
+    - instrument: "Concert Master"
+      performer: "Suzanne Ornstein"
+      person_id: "102367"
       chair: null
     - instrument: "Violins"
       performer: "Ann Labin"
@@ -7109,26 +7217,53 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Serino Coyne |
 | Assistant Company Manager | Mark Rozzano |
+| Assistant Production Supervisor | Beth Riedmann |
+| Assistant to Mr. Lawrence | Linda Rice |
+| Assistant to Ms. Hould-Ward | Fabio Toblini, Markas Henry, Tracy Christensen |
 | Associate General Manager | Robert C Strickstein |
+| Associate Production Supervisor | Tom Shane Bussey |
+| Automated Lighting Programmer | Aland Henderson |
 | Casting | Jay Binder |
 | Company Manager | Kim Sellon, Mark Rozzano |
+| Dance Captain | Carol Lee Meadows, Cheryl Swift, Dan Mojica, David E. Liddell |
+| Dance Captain Supervisor | Bill Burns |
+| Fight Captain | Joseph Savant |
 | General Manager | Alan Levey, David, Strong, Warner, Inc., Dodger Productions |
 | Marketing Consultant | Margery Singer |
+| Music Preparation | Miller Music Services |
+| Musical Coordinator | John Miller |
 | Press Associate | Amy Jacobs, Jim Byk, Juliana Hannett, Matt Ross |
 | Press Representative | Aperture Public Relations, Boneau  Bryan Brown |
+| Production Assistant | Eric Muratalla |
+| Production Coordinator | Elisa Padula |
 | Production Stage Manager | James Harker, John Brigleb |
+| Production Supervisor | Jeremiah J Harris |
 | Stage Manager | Jill Larmett, John M Atherlay, Kim Vernace, M A Howard, Pat Sosnow |
+| Technical Supervisor | Harris Production Services |
 | advertising | Inc. Serino Coyne |
 | assistant company manager | Mark Rozzano |
+| assistant to mr. lawrence | Linda Rice |
+| assistant to mr. meyer | Bill Sturrock |
+| assistant to ms. hould-ward | Fabio Toblini |
 | associate general manager | Robert C Strickstein |
+| automated lighting programmer | Aland Henderson |
 | casting | Jay Binder |
 | company manager | Kim Sellon |
+| dance captain | Dan Mojica |
+| fight captain | Joseph Savant |
 | general manager | Alan Levey |
 | marketing consultant | Margery Singer |
+| music preparation | Miller Music Services |
+| musical coordinator | John Miller |
 | press associate | Amy Jacobs |
 | press representative | Boneau  Bryan Brown |
+| production assistant | G Eric Muratalla |
+| production coordinator | Elisa Padula |
+| production photographer | Joan Marcus |
 | production stage manager | James Harker |
+| production supervisor | Jeremiah J Harris |
 | stage manager | Kim Vernace |
+| technical supervisor | Harris Production Services |
 
 ## Orchestra
 
@@ -7139,6 +7274,7 @@ No guest appearances recorded.
 | Bassoon | Marc Goldberg |
 | Cello | Caryl Paisner, Joseph Kimura |
 | Clarinet/Flute | KeriAnn Kathryn Di Bari |
+| Concert Master | Belinda Whitney, Suzanne Ornstein |
 | Contrabassoon | Charles McCracken |
 | Drums | John Redsecker |
 | Flute | Katherine Fink |
@@ -7156,6 +7292,7 @@ No guest appearances recorded.
 | bassoon | Marc Goldberg |
 | cello | Caryl Paisner |
 | clarinet/flute | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| concert master | Belinda Whitney |
 | drums | John Redsecker |
 | flute | Katherine Fink |
 | flute/clarinet | Alva Hunt |
@@ -7170,50 +7307,21 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Production Supervisor | Beth Riedmann |
-| Assistant to Mr. Lawrence | Linda Rice |
-| Assistant to Ms. Hould-Ward | Fabio Toblini, Markas Henry, Tracy Christensen |
-| Associate Production Supervisor | Tom Shane Bussey |
 | Audio Design | Bill Platt |
-| Automated Lighting Programmer | Aland Henderson |
 | Book | Linda Woolverton |
-| Concert Master | Belinda Whitney, Suzanne Ornstein |
 | Dance Arrangements | Glen Kelly |
-| Dance Captain | Carol Lee Meadows, Cheryl Swift, Dan Mojica, David E. Liddell |
-| Dance Captain Supervisor | Bill Burns |
-| Fight Captain | Joseph Savant |
 | Illusions | Jim Steinmeyer, John Gaughan |
 | Lyrics | Howard Ashman, Tim Rice |
 | Music | Alan Menken |
-| Music Preparation | Miller Music Services |
-| Musical Coordinator | John Miller |
 | Photographer | Joan Marcus, Marc Bryan Brown |
 | President, Walt Disney Theatrical Productions | Ron Logan |
 | Principal Set Design Assistant | Brian Webb, Ted LeFevre |
-| Production Assistant | Eric Muratalla |
-| Production Coordinator | Elisa Padula |
-| Production Supervisor | Jeremiah J Harris |
 | Prosthetics | John Dods |
 | Pyrotechnic Design | Tyler Wymer |
 | Rehearsal Pianist | Brian Besterman |
 | Special Events Photographer | TL Boston |
-| Technical Supervisor | Harris Production Services |
-| assistant to mr. lawrence | Linda Rice |
-| assistant to mr. meyer | Bill Sturrock |
-| assistant to ms. hould-ward | Fabio Toblini |
-| automated lighting programmer | Aland Henderson |
-| concert master | Belinda Whitney |
-| dance captain | Dan Mojica |
-| fight captain | Joseph Savant |
-| music preparation | Miller Music Services |
-| musical coordinator | John Miller |
 | principal set design assistant | Edmund A. Lefevre Jr. |
-| production assistant | G Eric Muratalla |
-| production coordinator | Elisa Padula |
-| production photographer | Joan Marcus |
-| production supervisor | Jeremiah J Harris |
 | rehearsal pianist | Brian Besterman |
-| technical supervisor | Harris Production Services |
 | theatre owner / operator | Stewart F Lane |
 
 ## Box Office

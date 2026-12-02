@@ -255,6 +255,12 @@ people:
       name: "Oscar Hammerstein II"
       person_id: "86224"
   crew:
+    - role: "assistant to lucinda ballard"
+      name: "Anna Hill Johnstone"
+      person_id: "5570"
+    - role: "assistant to george jenkins"
+      name: "Chase Adams"
+      person_id: "17427"
     - role: "stage manager"
       name: "Edward Mendelsohn"
       person_id: "28137"
@@ -467,6 +473,8 @@ No direction and choreography credits recorded.
 | Stage Manager | Edward Mendelsohn |
 | advertising | Lawrence Weiner |
 | assistant stage manager | Herbert Kenwith |
+| assistant to george jenkins | Chase Adams |
+| assistant to lucinda ballard | Anna Hill Johnstone |
 | associate press representative | Mary Ward |
 | company manager | Maurice Winters |
 | general manager | Morris Jacobs |
@@ -482,8 +490,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Adapted from "Mama's Bank Account" | Kathryn Forbes |
-| assistant to george jenkins | Chase Adams |
-| assistant to lucinda ballard | Anna Hill Johnstone |
 | theatre owner / operator | Irving Berlin |
 
 ## Box Office

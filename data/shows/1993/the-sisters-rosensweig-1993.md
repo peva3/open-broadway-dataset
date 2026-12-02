@@ -238,6 +238,10 @@ people:
   standbys: []
   creative:
     - department: "writing"
+      role: "lct dramaturg"
+      name: "Anne Cattaneo"
+      person_id: "5791"
+    - department: "writing"
       role: "playwright"
       name: "Wendy Wasserstein"
       person_id: "109717"
@@ -245,6 +249,10 @@ people:
       role: "Playwright"
       name: "Wendy Wasserstein"
       person_id: "109717"
+    - department: "writing"
+      role: "LCT Dramaturg"
+      name: "Anne Cattaneo"
+      person_id: "5791"
     - department: "writing"
       role: "Writer"
       name: "Wendy Wasserstein"
@@ -392,6 +400,9 @@ people:
     - role: "lct production manager"
       name: "Jeff Hamlin"
       person_id: "54180"
+    - role: "dialect coach"
+      name: "Lilene Mansell"
+      person_id: "67214"
     - role: "lct general press agent"
       name: "Merle Debuskey"
       person_id: "78261"
@@ -416,6 +427,9 @@ people:
     - role: "LCT Casting"
       name: "Daniel Swee"
       person_id: "21074"
+    - role: "Dialect Coach"
+      name: "Lilene Mansell"
+      person_id: "67214"
     - role: "LCT General Manager"
       name: "Steven C Callahan"
       person_id: "101633"
@@ -1221,6 +1235,7 @@ No music credits recorded.
 | --- | --- |
 | Advertising | Russek Advertising |
 | Company Manager | Edward J Nelson, Florie Seery |
+| Dialect Coach | Lilene Mansell |
 | LCT Casting | Daniel Swee |
 | LCT General Manager | Steven C Callahan |
 | LCT General Press Agent | Merle Debuskey |
@@ -1229,6 +1244,7 @@ No music credits recorded.
 | Stage Manager | Elise Ann Konstantin, Rick Steiger |
 | advertising | Russek Advertising |
 | company manager | Florie Seery |
+| dialect coach | Lilene Mansell |
 | lct casting | Daniel Swee |
 | lct general manager | Steven C Callahan |
 | lct general press agent | Merle Debuskey |
@@ -1245,11 +1261,7 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | "Scarlet Pimpernel" song | William Finn |
-| Dialect Coach | Lilene Mansell |
 | First performed in workshop in association with Lincoln Center | Seattle Repertory Theatre |
-| LCT Dramaturg | Anne Cattaneo |
-| dialect coach | Lilene Mansell |
-| lct dramaturg | Anne Cattaneo |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

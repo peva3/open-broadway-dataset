@@ -126,12 +126,20 @@ people:
       role: "Musical Director"
       name: "Emanuel Balaban"
       person_id: "30526"
+    - department: "music"
+      role: "Composer"
+      name: "Gian Carlo Menotti"
+      person_id: "40410"
     - department: "writing"
       role: "bookwriter"
       name: "Gian Carlo Menotti"
       person_id: "40410"
     - department: "writing"
       role: "Libretto"
+      name: "Gian Carlo Menotti"
+      person_id: "40410"
+    - department: "writing"
+      role: "Libretto by"
       name: "Gian Carlo Menotti"
       person_id: "40410"
     - department: "design"
@@ -144,6 +152,14 @@ people:
       person_id: "47264"
     - department: "design"
       role: "Costume Design"
+      name: "Horace Armistead"
+      person_id: "47264"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Horace Armistead"
+      person_id: "47264"
+    - department: "design"
+      role: "Costume Designer"
       name: "Horace Armistead"
       person_id: "47264"
   producers:
@@ -305,6 +321,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Gian Carlo Menotti |
 | Musical Director | Emanuel Balaban |
 | musical director | Emanuel Balaban |
 
@@ -317,7 +334,9 @@ No direction and choreography credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Horace Armistead |
+| Costume Designer | Horace Armistead |
 | Scenic Design | Horace Armistead |
+| Scenic Designer | Horace Armistead |
 | costume designer | Horace Armistead |
 
 ## Producing and Management
@@ -385,4 +404,5 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Medium](https://en.wikipedia.org/wiki/The_Medium) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-medium-475860): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

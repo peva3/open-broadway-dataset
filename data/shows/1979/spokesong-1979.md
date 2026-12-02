@@ -178,6 +178,9 @@ people:
     - role: "press representative"
       name: "Leo Stern"
       person_id: "66144"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
     - role: "company manager"
       name: "William Conn"
       person_id: "110412"
@@ -193,6 +196,9 @@ people:
     - role: "Casting Consultant"
       name: "Feuer &amp; Ritzer"
       person_id: "pbp-feuerampritzer"
+    - role: "Cycle Coach"
+      name: "John Jenack"
+      person_id: "pbp-johnjenack"
     - role: "Company Manager"
       name: "William Conn"
       person_id: "110412"
@@ -377,6 +383,7 @@ No guest appearances recorded.
 | Casting | Lynn Kressel |
 | Casting Consultant | Feuer &amp; Ritzer |
 | Company Manager | William Conn |
+| Cycle Coach | John Jenack |
 | Press Representative | Leo Stern |
 | Production Stage Manager | Anne Keefe |
 | Stage Manager | James Bernardi |
@@ -384,6 +391,7 @@ No guest appearances recorded.
 | casting consultant | Feuer  Ritzer |
 | company manager | William Conn |
 | press representative | Leo Stern |
+| production photographer | Martha Swope |
 | production stage manager | Anne Keefe |
 | stage manager | James Bernardi |
 
@@ -395,12 +403,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Cycle Coach | John Jenack |
 | Lyrics | Stewart Parker |
 | Music | Jimmy Kennedy |
 | Photographer | Martha Swope |
 | Pianist | Tom Fay |
-| production photographer | Martha Swope |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

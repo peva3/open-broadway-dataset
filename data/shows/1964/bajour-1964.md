@@ -642,6 +642,9 @@ people:
     - role: "advertising"
       name: "Ingram Ash"
       person_id: "48294"
+    - role: "music contractor"
+      name: "Morris Stonzek"
+      person_id: "81885"
     - role: "assistant stage manager"
       name: "Ralph Farnworth"
       person_id: "91056"
@@ -654,6 +657,9 @@ people:
     - role: "stage manager"
       name: "Tony Manzi"
       person_id: "105924"
+    - role: "Music Contractor"
+      name: "Morris Stonzek"
+      person_id: "81885"
     - role: "Production Manager"
       name: "Duane Camp"
       person_id: "25859"
@@ -961,6 +967,7 @@ No guest appearances recorded.
 | Company Manager | Frank Hopkins |
 | General Manager | Frank Hopkins, Sherman Gross |
 | General Press Representative | Merle Debuskey, Seymour Krawitz |
+| Music Contractor | Morris Stonzek |
 | Press Representative | Ted Goldsmith |
 | Production Manager | Duane Camp |
 | Stage Manager | Tony Manzi |
@@ -968,6 +975,7 @@ No guest appearances recorded.
 | assistant stage manager | Ralph Farnworth |
 | general manager | Frank Hopkins |
 | general press representative | Seymour Krawitz |
+| music contractor | Morris Stonzek |
 | press representative | Ted Goldsmith |
 | production manager | Duane Camp |
 | stage manager | Tony Manzi |
@@ -985,9 +993,7 @@ No orchestra credits recorded.
 | Dance Arrangements | Richard De+Benidictis |
 | Lyrics | Walter Marks |
 | Music | Walter Marks |
-| Music Contractor | Morris Stonzek |
 | Musical Numbers Staged | Peter Gennaro |
-| music contractor | Morris Stonzek |
 
 ## Box Office
 

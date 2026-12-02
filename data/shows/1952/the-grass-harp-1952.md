@@ -259,6 +259,12 @@ people:
     - role: "press associate"
       name: "Madelin Blitzstein"
       person_id: "71285"
+    - role: "assistant to cecil beaton"
+      name: "Stephen Tichacek"
+      person_id: "101417"
+    - role: "Assistant to Cecil Beaton"
+      name: "Edith Lutyens"
+      person_id: "27129"
     - role: "Production Stage Manager"
       name: "Ben Kranz"
       person_id: "9237"
@@ -449,11 +455,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Jules Racine |
+| Assistant to Cecil Beaton | Edith Lutyens |
 | General Manager | Warren P. Munsell, Jr. |
 | Press Associate | Madelin Blitzstein |
 | Press Representative | Dorothy Ross, George Ross |
 | Production Stage Manager | BD Kranz, Ben Kranz |
 | assistant stage manager | Jules Racine |
+| assistant to cecil beaton | Stephen Tichacek |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press associate | Madelin Blitzstein |
 | press representative | Dorothy Ross |
@@ -467,11 +475,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant to Cecil Beaton | Edith Lutyens |
 | From the Novel | Truman Capote |
 | Produced in Association with | Rita Allen |
 | Production Crew | Ellen Newald |
-| assistant to cecil beaton | Stephen Tichacek |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

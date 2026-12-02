@@ -120,6 +120,10 @@ people:
       role: "Staging"
       name: "Jessie Bonstelle"
       person_id: "55228"
+    - department: "direction"
+      role: "Director"
+      name: "Jessie Bonstelle"
+      person_id: "55228"
   producers:
     - role: "producer"
       name: "William A Brady"
@@ -246,6 +250,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Jessie Bonstelle |
 | Staging | Jessie Bonstelle |
 | director (staging) | Jessie Bonstelle |
 
@@ -305,3 +310,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/now-a-days-10914): opening-night credits, orchestra and understudies.

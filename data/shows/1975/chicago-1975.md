@@ -525,9 +525,18 @@ people:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "dance captain"
+      name: "Graciela Daniele"
+      person_id: "41747"
     - role: "general manager"
       name: "Joseph Harris"
       person_id: "59656"
+    - role: "music preparation"
+      name: "Mathilde Pincus"
+      person_id: "76532"
+    - role: "music contractor"
+      name: "Mel Rodnon"
+      person_id: "78022"
     - role: "casting consultant"
       name: "Michael Shurtleff"
       person_id: "79177"
@@ -543,6 +552,15 @@ people:
     - role: "production stage manager"
       name: "Phil Friedman"
       person_id: "89573"
+    - role: "Music Contractor"
+      name: "Mel Rodnon"
+      person_id: "78022"
+    - role: "Music Preparation"
+      name: "Mathilde Pincus"
+      person_id: "76532"
+    - role: "Music Preparation"
+      name: "Al Miller"
+      person_id: "pbp-almiller"
     - role: "Production Stage Manager"
       name: "Phil Friedman"
       person_id: "89573"
@@ -558,6 +576,9 @@ people:
     - role: "Casting Consultant"
       name: "Michael Shurtleff"
       person_id: "79177"
+    - role: "Dance Captain"
+      name: "Graciela Daniele"
+      person_id: "41747"
     - role: "General Manager"
       name: "Joseph Harris"
       person_id: "59656"
@@ -1055,16 +1076,22 @@ No guest appearances recorded.
 | Assistant Stage Manager | Nick Malekos |
 | Associate to General Managers | Nancy Simmons |
 | Casting Consultant | Michael Shurtleff |
+| Dance Captain | Graciela Daniele |
 | General Manager | Ira Bernstein, Joseph Harris |
 | General Press Representative | The Merlin Group, Ltd. |
+| Music Contractor | Mel Rodnon |
+| Music Preparation | Al Miller, Mathilde Pincus |
 | Production Stage Manager | Phil Friedman |
 | Stage Manager | Craig Jacobs, Paul Phillips, Robert Corpora |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Nick Malekos |
 | associate to general managers | Nancy Simmons |
 | casting consultant | Michael Shurtleff |
+| dance captain | Graciela Daniele |
 | general manager | Joseph Harris |
 | general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| music contractor | Mel Rodnon |
+| music preparation | Mathilde Pincus |
 | production stage manager | Phil Friedman |
 | stage manager | Paul Phillips |
 
@@ -1080,16 +1107,10 @@ No orchestra credits recorded.
 | Based on the play "Chicago" | Maurine Dallas Watkins |
 | Book | Bob Fosse, Fred Ebb |
 | Dance Arrangements | Peter Howard |
-| Dance Captain | Graciela Daniele |
 | Lyrics | Fred Ebb |
 | Managerial Associate | Frank Scardino |
 | Music | John Kander |
-| Music Contractor | Mel Rodnon |
-| Music Preparation | Al Miller, Mathilde Pincus |
 | Produced in Association with | Ira Bernstein, Joseph Harris, Martin Richards |
-| dance captain | Graciela Daniele |
-| music contractor | Mel Rodnon |
-| music preparation | Mathilde Pincus |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

@@ -756,15 +756,30 @@ people:
     - role: "general stage manager"
       name: "Charles Atkin"
       person_id: "15912"
+    - role: "assistant to mr. alton"
+      name: "Ernest Flatt"
+      person_id: "31490"
     - role: "assistant stage manager"
       name: "James Hammerstein"
       person_id: "51616"
+    - role: "production supervisor"
+      name: "Jerome Whyte"
+      person_id: "54862"
     - role: "casting"
       name: "John Fearnley"
       person_id: "57436"
     - role: "advertising"
       name: "Lawrence Weiner"
       person_id: "65400"
+    - role: "assistant to mr. rodgers"
+      name: "Margot Hopkins"
+      person_id: "72880"
+    - role: "assistant to mr. hammerstein"
+      name: "Mary Steele"
+      person_id: "76267"
+    - role: "music copyist"
+      name: "Mathilde Pincus"
+      person_id: "76532"
     - role: "company manager"
       name: "Maurice Winters"
       person_id: "77252"
@@ -777,6 +792,21 @@ people:
     - role: "press representative"
       name: "Peggy Phillips"
       person_id: "88661"
+    - role: "assistant to mr. dell'isola"
+      name: "Robert Stanley"
+      person_id: "94835"
+    - role: "orchestra personnel manager"
+      name: "Sol Gusikoff"
+      person_id: "100468"
+    - role: "Orchestra Personnel Manager"
+      name: "Sol Gusikoff"
+      person_id: "100468"
+    - role: "Music Copyist"
+      name: "Mathilde Pincus"
+      person_id: "76532"
+    - role: "Production Supervisor"
+      name: "Jerome Whyte"
+      person_id: "90515"
     - role: "General Stage Manager"
       name: "Charles Atkin"
       person_id: "99413"
@@ -1066,16 +1096,26 @@ No guest appearances recorded.
 | General Manager | Morris Jacobs |
 | General Press Representative | Michel Mok |
 | General Stage Manager | Charles Atkin |
+| Music Copyist | Mathilde Pincus |
+| Orchestra Personnel Manager | Sol Gusikoff |
 | Press Representative | Frank Goodman, Peggy Phillips |
+| Production Supervisor | Jerome Whyte |
 | Stage Manager | Beau Tilden |
 | advertising | Lawrence Weiner |
 | assistant stage manager | James Hammerstein |
+| assistant to mr. alton | Ernest Flatt |
+| assistant to mr. dell'isola | Robert Stanley |
+| assistant to mr. hammerstein | Mary Steele |
+| assistant to mr. rodgers | Margot Hopkins |
 | casting | John Fearnley |
 | company manager | Maurice Winters |
 | general manager | Morris Jacobs |
 | general press representative | Michel Mok |
 | general stage manager | Charles Atkin |
+| music copyist | Mathilde Pincus |
+| orchestra personnel manager | Sol Gusikoff |
 | press representative | Peggy Phillips |
+| production supervisor | Jerome Whyte |
 | stage manager | Beau Tilden |
 
 ## Orchestra
@@ -1092,18 +1132,8 @@ No orchestra credits recorded.
 | Lyrics | Oscar Hammerstein II |
 | Manager | Maurice Winters |
 | Music | Richard Rodgers |
-| Music Copyist | Mathilde Pincus |
-| Orchestra Personnel Manager | Sol Gusikoff |
-| Production Supervisor | Jerome Whyte |
-| assistant to mr. alton | Ernest Flatt |
-| assistant to mr. dell'isola | Robert Stanley |
-| assistant to mr. hammerstein | Mary Steele |
-| assistant to mr. rodgers | Margot Hopkins |
 | costumes | Irene Sharaff |
 | dance arrangements (ballet) | Roger Adams |
-| music copyist | Mathilde Pincus |
-| orchestra personnel manager | Sol Gusikoff |
-| production supervisor | Jerome Whyte |
 | theatre operator | Magoro Operating Corporation |
 | theatre owner | The Shubert Organization |
 

@@ -332,6 +332,10 @@ people:
       name: "James Joyce"
       person_id: "51723"
     - department: "writing"
+      role: "conceiver"
+      name: "Richard Nelson"
+      person_id: "93005"
+    - department: "writing"
       role: "Lyrics Conception and Adaptation"
       name: "Richard Nelson"
       person_id: "93005"
@@ -359,6 +363,10 @@ people:
       role: "Choreographer"
       name: "Seán Curran"
       person_id: "99396"
+    - department: "design"
+      role: "settings"
+      name: "David Jenkins"
+      person_id: "21887"
     - department: "design"
       role: "costume designer"
       name: "Jane Greenwood"
@@ -439,9 +447,15 @@ people:
     - role: "stage manager"
       name: "Daniel Da Silva"
       person_id: "20892"
+    - role: "technical supervisor"
+      name: "Drew Siccardi"
+      person_id: "25834"
     - role: "company manager"
       name: "Edward J Nelson"
       person_id: "28009"
+    - role: "music copyist"
+      name: "Emily Grishman"
+      person_id: "30708"
     - role: "casting"
       name: "James Calleri"
       person_id: "51304"
@@ -451,12 +465,21 @@ people:
     - role: "production stage manager"
       name: "Matthew Silver"
       person_id: "76773"
+    - role: "dialect coach"
+      name: "Stephen Gabis"
+      person_id: "101270"
     - role: "marketing"
       name: "The Karpel Group"
       person_id: "103808"
     - role: "press representative"
       name: "The Publicity Office"
       person_id: "103886"
+    - role: "Music Copyist"
+      name: "Sarah M. Burns"
+      person_id: "pbp-sarahmburns"
+    - role: "Music Copyist"
+      name: "Emily Grishman"
+      person_id: "30708"
     - role: "Production Stage Manager"
       name: "Matthew Silver"
       person_id: "76773"
@@ -466,12 +489,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Henry Meiman"
       person_id: "pbp-henrymeiman"
+    - role: "Technical Supervisor"
+      name: "Drew Siccardi"
+      person_id: "25834"
     - role: "Casting"
       name: "James Calleri"
       person_id: "51304"
     - role: "Casting"
       name: "Mark Bennett"
       person_id: "74580"
+    - role: "Dialect Coach"
+      name: "Stephen Gabis"
+      person_id: "101270"
     - role: "General Manager"
       name: "Lynn Landis"
       person_id: "70447"
@@ -1090,6 +1119,7 @@ No guest appearances recorded.
 | Wig Designer | Paul Huntley |
 | costume designer | Jane Greenwood |
 | lighting designer | Jennifer Tipton |
+| settings | David Jenkins |
 | sound designer | Scott Lehrer |
 | wig designer | Paul Huntley |
 
@@ -1110,19 +1140,25 @@ No guest appearances recorded.
 | Assistant Stage Manager | Henry Meiman |
 | Casting | James Calleri, Mark Bennett |
 | Company Manager | Edward J Nelson |
+| Dialect Coach | Stephen Gabis |
 | General Manager | Edward J Nelson, Lynn Landis |
 | General Press Representative | The Publicity Office |
 | Marketing | The Karpel Group |
+| Music Copyist | Emily Grishman, Sarah M. Burns |
 | Press Representative | Bob Fennell, Brett Oberman, Marc Thibodeau, Michael S Borowski, The Publicity Office |
 | Production Stage Manager | Matthew Silver |
 | Stage Manager | Daniel Da Silva |
+| Technical Supervisor | Drew Siccardi |
 | casting | James Calleri |
 | company manager | Edward J Nelson |
+| dialect coach | Stephen Gabis |
 | general manager | Lynn Landis |
 | marketing | The Karpel Group |
+| music copyist | Emily Grishman |
 | press representative | The Publicity Office |
 | production stage manager | Matthew Silver |
 | stage manager | Daniel Da Silva |
+| technical supervisor | Drew Siccardi |
 
 ## Orchestra
 
@@ -1148,20 +1184,12 @@ No guest appearances recorded.
 | --- | --- |
 | Based on "The Dead" | James Joyce |
 | Book | Richard Nelson |
-| Dialect Coach | Stephen Gabis |
 | Music | Shaun Davey |
-| Music Copyist | Emily Grishman, Sarah M. Burns |
 | Photographer | Joan Marcus |
 | Set Design | David Jenkins |
 | Synthesizer/Harmonium | Virginia Pike |
-| Technical Supervisor | Drew Siccardi |
 | cellist | Daniel Barrett |
-| conceiver | Richard Nelson |
-| dialect coach | Stephen Gabis |
-| music copyist | Emily Grishman |
-| settings | David Jenkins |
 | synthesizer/harmonium | Virginia Pike |
-| technical supervisor | Drew Siccardi |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

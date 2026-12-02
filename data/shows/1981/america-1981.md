@@ -38,6 +38,10 @@ people:
       name: "Nan Mason"
       person_id: "83368"
     - department: "writing"
+      role: "conceiver"
+      name: "Robert F Jani"
+      person_id: "94078"
+    - department: "writing"
       role: "bookwriter (dialogue)"
       name: "Stan Hart"
       person_id: "100791"
@@ -172,9 +176,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| conceiver | Robert F Jani |
+No other credits credits recorded.
 
 ## Box Office
 

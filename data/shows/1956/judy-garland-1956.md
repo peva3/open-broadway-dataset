@@ -230,7 +230,13 @@ people:
       name: "Ernest Adler"
       person_id: "31438"
   producers: []
-  crew: []
+  crew:
+    - role: "production supervisor"
+      name: "Sidney Luft"
+      person_id: "100124"
+    - role: "Production Supervisor"
+      name: "Sid Luft"
+      person_id: "100033"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -273,7 +279,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -394,7 +399,10 @@ No producing and management credits recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Supervisor | Sid Luft |
+| production supervisor | Sidney Luft |
 
 ## Orchestra
 
@@ -406,9 +414,7 @@ No orchestra credits recorded.
 | --- | --- |
 | Clown Costume | J Michael Travis |
 | Musical Arrangements | Roger Edens |
-| Production Supervisor | Sid Luft |
 | Special Lyrics | Kay Thompson, Roger Edens |
-| production supervisor | Sidney Luft |
 
 ## Box Office
 
@@ -431,7 +437,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.

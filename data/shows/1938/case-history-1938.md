@@ -106,12 +106,20 @@ people:
       role: "Staging"
       name: "Adelyn Bushell"
       person_id: "1083"
+    - department: "direction"
+      role: "Director"
+      name: "Adelyn Bushell"
+      person_id: "1083"
     - department: "design"
       role: "scenic designer"
       name: "James Morcom"
       person_id: "51935"
     - department: "design"
       role: "Scenic Design"
+      name: "James Morcom"
+      person_id: "51935"
+    - department: "design"
+      role: "Scenic Designer"
       name: "James Morcom"
       person_id: "51935"
   producers:
@@ -238,6 +246,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Adelyn Bushell |
 | Staging | Adelyn Bushell |
 | director (staging) | Adelyn Bushell |
 
@@ -246,6 +255,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | James Morcom |
+| Scenic Designer | James Morcom |
 | scenic designer | James Morcom |
 
 ## Producing and Management
@@ -300,3 +310,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/case-history-11588): opening-night credits, orchestra and understudies.

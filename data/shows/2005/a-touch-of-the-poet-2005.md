@@ -164,9 +164,17 @@ people:
       name: "Eugene O'Neill"
       person_id: "32404"
     - department: "writing"
+      role: "consulting dramaturg"
+      name: "Robert Scanlan"
+      person_id: "94781"
+    - department: "writing"
       role: "Playwright"
       name: "Eugene O'Neill"
       person_id: "32404"
+    - department: "writing"
+      role: "Consulting Dramaturg"
+      name: "Robert Scanlan"
+      person_id: "94781"
     - department: "writing"
       role: "Writer"
       name: "Eugene O'Neill"
@@ -361,12 +369,21 @@ people:
     - role: "press representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "company manager"
       name: "Nichole Larson"
       person_id: "84633"
     - role: "stage manager"
       name: "Rachel McCutchen"
       person_id: "90857"
+    - role: "dialect coach"
+      name: "Stephen Gabis"
+      person_id: "101270"
+    - role: "roundabout technical supervisor"
+      name: "Steve Beers"
+      person_id: "101481"
     - role: "roundabout general manager"
       name: "Sydney Beers"
       person_id: "102516"
@@ -376,6 +393,15 @@ people:
     - role: "Stage Manager"
       name: "Rachel S McCutchen"
       person_id: "90873"
+    - role: "Roundabout Technical Supervisor"
+      name: "Steve Beers"
+      person_id: "101481"
+    - role: "Assistant Technical Supervisor"
+      name: "Elisa Kuhar"
+      person_id: "29384"
+    - role: "Dialect Coach"
+      name: "Stephen Gabis"
+      person_id: "101270"
     - role: "Roundabout General Manager"
       name: "Sydney Beers"
       person_id: "102516"
@@ -699,16 +725,22 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Eliran Murphy Group, The Eliran Murphy Group, Ltd. |
+| Assistant Technical Supervisor | Elisa Kuhar |
 | Company Manager | Nichole Larson |
+| Dialect Coach | Stephen Gabis |
 | General Press Representative | Aperture Public Relations |
 | Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Jessica Johnson, Joe Perrotta, Matt Polk |
 | Production Stage Manager | Peter Hanson |
 | Roundabout General Manager | Sydney Beers |
+| Roundabout Technical Supervisor | Steve Beers |
 | Stage Manager | Rachel S McCutchen |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Nichole Larson |
+| dialect coach | Stephen Gabis |
 | press representative | Boneau  Bryan Brown |
+| production photographer | Joan Marcus |
 | roundabout general manager | Sydney Beers |
+| roundabout technical supervisor | Steve Beers |
 | stage manager | Rachel McCutchen |
 
 ## Orchestra
@@ -719,19 +751,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Technical Supervisor | Elisa Kuhar |
-| Consulting Dramaturg | Robert Scanlan |
-| Dialect Coach | Stephen Gabis |
 | Fight Direction | Rick Sordelet |
 | Movement Consultant | Barry McNabb |
 | Photographer | Joan Marcus |
-| Roundabout Technical Supervisor | Steve Beers |
 | Set Design | Santo Loquasto |
 | Uilleann Pipes | David Power |
-| consulting dramaturg | Robert Scanlan |
-| dialect coach | Stephen Gabis |
-| production photographer | Joan Marcus |
-| roundabout technical supervisor | Steve Beers |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | uilleann pipes | David Powers |
 

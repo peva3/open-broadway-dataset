@@ -246,6 +246,9 @@ people:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "sound consultant"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "stage manager"
       name: "Jay Adler"
       person_id: "53230"
@@ -264,6 +267,12 @@ people:
     - role: "production stage manager"
       name: "William Dodds"
       person_id: "110504"
+    - role: "production photographer"
+      name: "Zoë Dominic"
+      person_id: "112643"
+    - role: "Sound Consultant"
+      name: "Erskine-Shapiro Theatre Technology, Inc."
+      person_id: "pbp-erskineshapirotheatretechnologyinc"
     - role: "Production Stage Manager"
       name: "William Dodds"
       person_id: "110504"
@@ -518,13 +527,16 @@ No music credits recorded.
 | Company Manager | Susan Gustafson |
 | General Press Representative | Joshua Ellis, Solters & Roskin, Inc., Solters &amp; Roskin, Inc., Tom Trenkle |
 | Production Stage Manager | William Dodds |
+| Sound Consultant | Erskine-Shapiro Theatre Technology, Inc. |
 | Stage Manager | Jay Adler |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Leslie Lyles |
 | casting | Johnson Liff Associates |
 | company manager | Susan Gustafson |
 | general press representative | Joshua Ellis |
+| production photographer | Zoë Dominic |
 | production stage manager | William Dodds |
+| sound consultant | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | stage manager | Jay Adler |
 
 ## Orchestra
@@ -538,10 +550,7 @@ No orchestra credits recorded.
 | Featuring "Night and Day" | Cole Porter |
 | Lighting of original London production designed | Robert Bryan |
 | Photographer | Zoë Dominic |
-| Sound Consultant | Erskine-Shapiro Theatre Technology, Inc. |
 | Special Effects | Chic Silber |
-| production photographer | Zoë Dominic |
-| sound consultant | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

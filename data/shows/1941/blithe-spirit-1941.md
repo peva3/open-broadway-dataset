@@ -147,6 +147,9 @@ people:
     - role: "general manager"
       name: "C W Hobbs"
       person_id: "13858"
+    - role: "production assistant"
+      name: "Martin Manulis"
+      person_id: "75312"
     - role: "assistant stage manager"
       name: "Robert Calley"
       person_id: "93844"
@@ -156,6 +159,9 @@ people:
     - role: "press representative"
       name: "Willard Keefe"
       person_id: "110103"
+    - role: "Production Assistant"
+      name: "Martin Manulis"
+      person_id: "75312"
     - role: "Stage Manager"
       name: "Ward Bishop"
       person_id: "109429"
@@ -340,11 +346,13 @@ No music credits recorded.
 | Company Manager | C Edwin Knill |
 | General Manager | C W Hobbs |
 | Press Representative | Willard Keefe |
+| Production Assistant | Martin Manulis |
 | Stage Manager | Ward Bishop |
 | assistant stage manager | Robert Calley |
 | company manager | C Edwin Knill |
 | general manager | C W Hobbs |
 | press representative | Willard Keefe |
+| production assistant | Martin Manulis |
 | stage manager | Ward Bishop |
 
 ## Orchestra
@@ -357,8 +365,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Dresses for Miss Wood and Miss Corbett | Mainbocher |
 | Mr. Webb's clothes | Tony Williams |
-| Production Assistant | Martin Manulis |
-| production assistant | Martin Manulis |
 | theatre owner / operator | Select Operating Corporation |
 
 ## Box Office

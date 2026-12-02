@@ -316,6 +316,9 @@ people:
     - role: "casting"
       name: "James Calleri"
       person_id: "51304"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "production manager"
       name: "Joshua Helman"
       person_id: "60357"
@@ -337,6 +340,9 @@ people:
     - role: "Stage Manager"
       name: "Carlos Maisonet"
       person_id: "14519"
+    - role: "Vocal Coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
     - role: "Casting"
       name: "Nancy Piccione"
       person_id: "83565"
@@ -370,6 +376,9 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Fight Captain"
+      name: "Winnie Y Lok"
+      person_id: "112024"
     - role: "Marketing"
       name: "SpotCo"
       person_id: "pbp-spotco"
@@ -649,6 +658,7 @@ No music credits recorded.
 | Advertising | SPOTCo, Inc., SpotCo |
 | Casting | James Calleri, Nancy Piccione |
 | Company Manager | Erin Moeller |
+| Fight Captain | Winnie Y Lok |
 | General Press Representative | Aperture Public Relations |
 | MTC Associate General Manager | Lindsey Sag |
 | MTC Associate Production Manager | Bethany Weinstein Stewert |
@@ -660,6 +670,7 @@ No music credits recorded.
 | Production Manager | Joshua Helman |
 | Production Stage Manager | Winnie Y Lok |
 | Stage Manager | Carlos Maisonet |
+| Vocal Coach | Deborah Hecht |
 | advertising | Inc. Spotco |
 | associate production manager | Bethany Weinstein |
 | casting | James Calleri |
@@ -667,6 +678,7 @@ No music credits recorded.
 | mtc general manager | Florie Seery |
 | press representative | Boneau  Bryan Brown |
 | production manager | Joshua Helman |
+| production photographer | Joan Marcus |
 | production stage manager | Winnie Y Lok |
 | stage manager | Carlos Maisonet |
 
@@ -678,7 +690,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Fight Captain | Winnie Y Lok |
 | Fight Direction | Thomas Schall |
 | General Management | Bespoke Theatricals |
 | Hugh Dancy is appearing with the permission of | Actors' Equity Association |
@@ -686,8 +697,6 @@ No orchestra credits recorded.
 | Photographer | Joan Marcus |
 | Produced by Special Arrangement with | Classic Stage Company, Jon B Platt, Scott Landis |
 | Technical Supervision | Hudson Theatrical Associates |
-| Vocal Coach | Deborah Hecht |
-| production photographer | Joan Marcus |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

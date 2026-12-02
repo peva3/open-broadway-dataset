@@ -258,9 +258,15 @@ people:
     - role: "production stage manager"
       name: "John Haggott"
       person_id: "57634"
+    - role: "production supervisor"
+      name: "Maxwell Anderson"
+      person_id: "77521"
     - role: "press representative"
       name: "William Fields"
       person_id: "110608"
+    - role: "Production Supervisor"
+      name: "Maxwell Anderson"
+      person_id: "77521"
     - role: "Production Stage Manager"
       name: "John Haggott"
       person_id: "57634"
@@ -446,10 +452,12 @@ No music credits recorded.
 | Company Manager | Harry Essex |
 | Press Representative | William Fields |
 | Production Stage Manager | John Haggott |
+| Production Supervisor | Maxwell Anderson |
 | assistant stage manager | Jacqueline Paige |
 | company manager | Harry Essex |
 | press representative | William Fields |
 | production stage manager | John Haggott |
+| production supervisor | Maxwell Anderson |
 
 ## Orchestra
 
@@ -459,8 +467,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Production Supervisor | Maxwell Anderson |
-| production supervisor | Maxwell Anderson |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

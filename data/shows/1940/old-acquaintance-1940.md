@@ -138,6 +138,9 @@ people:
     - role: "stage manager"
       name: "John E Sola"
       person_id: "57357"
+    - role: "assistant to miss lee"
+      name: "Kermit Love"
+      person_id: "63555"
     - role: "press representative"
       name: "Tom Weatherly"
       person_id: "105669"
@@ -315,6 +318,7 @@ No music credits recorded.
 | Stage Manager | John E Sola |
 | assistant press representative | Howard Newman |
 | assistant stage manager | Andy Anderson |
+| assistant to miss lee | Kermit Love |
 | business manager | JH Del Bondio |
 | general manager | Forrest C Haring |
 | press representative | Tom Weatherly |
@@ -328,7 +332,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| assistant to miss lee | Kermit Love |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

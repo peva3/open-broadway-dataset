@@ -244,6 +244,9 @@ people:
     - role: "Advertising"
       name: "AKA"
       person_id: "pbp-aka"
+    - role: "Production Photographer"
+      name: "Emilio Madrid"
+      person_id: "pbp-emiliomadrid"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -442,6 +445,7 @@ No music credits recorded.
 | Assistant Stage Manager | Brant Sennett |
 | Company Manager | Susan Keappock |
 | Press Representative | Leslie Papa, Macy Sullivan, Madison Greene, RCI Theatricals, Vivacity Media Group, Whitney Holden Gore |
+| Production Photographer | Emilio Madrid |
 
 ## Orchestra
 
@@ -453,7 +457,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Diversity Consultant | REALEMN Productions |
 | Original Music | Michael O. Mitchell |
-| Production Photographer | Emilio Madrid |
 | Production Stage Management | lark hackshaw |
 | Technical Supervision | Hudson Theatrical Associates |
 

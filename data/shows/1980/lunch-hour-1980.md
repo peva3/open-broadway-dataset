@@ -184,6 +184,9 @@ people:
     - role: "advertising"
       name: "Ash  LeDonne"
       person_id: "7455"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
     - role: "production stage manager"
       name: "Nina Seely"
       person_id: "84976"
@@ -410,6 +413,7 @@ No music credits recorded.
 | general manager | Oscar E Olesen |
 | general press representative | Seymour Krawitz |
 | press representative | Patricia Krawitz |
+| production photographer | Martha Swope |
 | production stage manager | Nina Seely |
 | stage manager | Wayne Carson |
 
@@ -422,7 +426,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Photographer | Martha Swope |
-| production photographer | Martha Swope |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

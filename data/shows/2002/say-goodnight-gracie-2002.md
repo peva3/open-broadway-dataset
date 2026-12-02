@@ -224,6 +224,12 @@ people:
     - role: "casting (additional casting)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "production photographer"
+      name: "Carol Rosegg"
+      person_id: "14815"
+    - role: "technical supervisor"
+      name: "Larry Morley"
+      person_id: "64758"
     - role: "marketing"
       name: "Leanne Schanzer Promotions"
       person_id: "65526"
@@ -242,6 +248,9 @@ people:
     - role: "Production Stage Manager"
       name: "Tina M Newhauser"
       person_id: "105135"
+    - role: "Technical Supervisor"
+      name: "Larry Morley"
+      person_id: "64758"
     - role: "Casting"
       name: "Rush and Super Casting, Ltd"
       person_id: "pbp-rushandsupercastingltd"
@@ -252,6 +261,9 @@ people:
       name: "Peter Cromarty"
       person_id: "89086"
     - role: "Marketing"
+      name: "Leanne Schanzer Promotions"
+      person_id: "65526"
+    - role: "Promotions"
       name: "Leanne Schanzer Promotions"
       person_id: "65526"
     - role: "Advertising"
@@ -733,13 +745,17 @@ No guest appearances recorded.
 | Marketing | Leanne Schanzer Promotions |
 | Press Representative | Peter Cromarty & Company |
 | Production Stage Manager | Tina M Newhauser |
+| Promotions | Leanne Schanzer Promotions |
+| Technical Supervisor | Larry Morley |
 | advertising | Triton Advertising |
 | casting (additional casting) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general manager | Inc. Richards / Climan |
 | general manager richards / climan, inc. | Tamar Climan |
 | marketing | Leanne Schanzer Promotions |
 | press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| production photographer | Carol Rosegg |
 | production stage manager | Tina M Newhauser |
+| technical supervisor | Larry Morley |
 
 ## Orchestra
 
@@ -755,12 +771,8 @@ No orchestra credits recorded.
 | Originally Produced at | Broward Center for the Performing Arts |
 | Photographer | Carol Rosegg |
 | Portions of the play adapted from the reminiscences | George Burns |
-| Promotions | Leanne Schanzer Promotions |
 | Scenic Consultant | John Lee Beatty |
-| Technical Supervisor | Larry Morley |
-| production photographer | Carol Rosegg |
 | scenic consultant | John Lee Beatty |
-| technical supervisor | Larry Morley |
 | theatre owner / operator | Donald Tick |
 
 ## Box Office

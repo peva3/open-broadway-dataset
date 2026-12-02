@@ -353,9 +353,15 @@ people:
     - role: "press representative"
       name: "Dorothy Ross"
       person_id: "25361"
+    - role: "production supervisor"
+      name: "Lawrence Langner"
+      person_id: "65337"
     - role: "press associate"
       name: "Madelin Blitzstein"
       person_id: "71285"
+    - role: "music contractor"
+      name: "Morris Stonzek"
+      person_id: "81885"
     - role: "business manager"
       name: "Peter Davis"
       person_id: "89097"
@@ -365,6 +371,18 @@ people:
     - role: "assistant stage manager"
       name: "Tom Hughes Sand"
       person_id: "105450"
+    - role: "production assistant"
+      name: "Virginia Pemberton"
+      person_id: "107992"
+    - role: "Music Contractor"
+      name: "Morris Stonzek"
+      person_id: "81885"
+    - role: "Production Supervisor"
+      name: "Lawrence Langner"
+      person_id: "65337"
+    - role: "Production Supervisor"
+      name: "Theresa Helburn"
+      person_id: "104241"
     - role: "Stage Manager"
       name: "Thelma Chandler"
       person_id: "104016"
@@ -629,14 +647,19 @@ No guest appearances recorded.
 | Assistant Stage Manager | Tom Hughes Sand |
 | Business Manager | Edward Choate, Peter Davis |
 | Casting | Bettina Cerf |
+| Music Contractor | Morris Stonzek |
 | Press Associate | Madelin Blitzstein |
 | Press Representative | Dorothy Ross, George Ross |
+| Production Supervisor | Lawrence Langner, Theresa Helburn |
 | Stage Manager | Thelma Chandler |
 | assistant stage manager | Tom Hughes Sand |
 | business manager | Peter Davis |
 | casting | Bettina Cerf |
+| music contractor | Morris Stonzek |
 | press associate | Madelin Blitzstein |
 | press representative | Dorothy Ross |
+| production assistant | Virginia Pemberton |
+| production supervisor | Lawrence Langner |
 | stage manager | Thelma Chandler |
 
 ## Orchestra
@@ -647,11 +670,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Music Contractor | Morris Stonzek |
-| Production Supervisor | Lawrence Langner, Theresa Helburn |
-| music contractor | Morris Stonzek |
-| production assistant | Virginia Pemberton |
-| production supervisor | Lawrence Langner |
 | theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

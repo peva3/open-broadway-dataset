@@ -117,6 +117,22 @@ people:
       role: "Incidental Music"
       name: "Clifford Lang"
       person_id: "19090"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Clifford Lang"
+      person_id: "19090"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Jack Hyman"
+      person_id: "pbp-jackhyman"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Hazel Chisolm"
+      person_id: "pbp-hazelchisolm"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Helen Kaminsky"
+      person_id: "pbp-helenkaminsky"
     - department: "writing"
       role: "playwright"
       name: "Jo Milward"
@@ -133,6 +149,10 @@ people:
       role: "Staging"
       name: "Paul E Martin"
       person_id: "87576"
+    - department: "direction"
+      role: "Director"
+      name: "Paul Edouard Martin"
+      person_id: "87579"
   producers:
     - role: "producer"
       name: "Curtis W Emery"
@@ -256,12 +276,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Clifford Lang, Hazel Chisolm, Helen Kaminsky, Jack Hyman |
+| Incidental music by | Clifford Lang, Hazel Chisolm, Helen Kaminsky, Jack Hyman |
 | composer (incidental music) | Clifford Lang |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Paul Edouard Martin |
 | Staging | Paul E Martin |
 | director (staging) | Paul Edouard Martin |
 
@@ -322,3 +344,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/life-is-like-that-11285): opening-night credits, orchestra and understudies.

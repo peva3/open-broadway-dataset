@@ -512,6 +512,10 @@ people:
       name: "Dick Hyman"
       person_id: "23479"
     - department: "writing"
+      role: "conceiver"
+      name: "Harry Rigby"
+      person_id: "44342"
+    - department: "writing"
       role: "director (sketches director)"
       name: "Rudy Tronto"
       person_id: "96830"
@@ -622,15 +626,24 @@ people:
     - role: "general press representative"
       name: "Henry Luhrman Associates"
       person_id: "46249"
+    - role: "assistant to mr. hemsley"
+      name: "James Sprading"
+      person_id: "52169"
     - role: "assistant stage manager"
       name: "Jay B Jacobson"
       person_id: "53237"
     - role: "production stage manager"
       name: "Kay Vance"
       person_id: "62898"
+    - role: "dance captain"
+      name: "Laurie Sloan"
+      person_id: "65202"
     - role: "assistant to the general managers"
       name: "Susan Sampliner"
       person_id: "102179"
+    - role: "Entire Production Supervisor"
+      name: "Ernest O Flatt"
+      person_id: "31552"
     - role: "Production Stage Manager"
       name: "Thomas A Kelly"
       person_id: "104325"
@@ -646,6 +659,12 @@ people:
     - role: "Casting"
       name: "Elizabeth R Woodman"
       person_id: "29720"
+    - role: "Dance Captain"
+      name: "Hank Brunjes"
+      person_id: "43044"
+    - role: "Dance Captain"
+      name: "Laurie Sloan"
+      person_id: "65202"
     - role: "General Manager"
       name: "Jack Schlissel"
       person_id: "50635"
@@ -667,6 +686,9 @@ people:
     - role: "Production Stage Manager"
       name: "Kay Vance"
       person_id: "62898"
+    - role: "Dance Captain"
+      name: "Bob Heath"
+      person_id: "12023"
     - role: "General Manager:"
       name: "Larry Goossen"
       person_id: "64707"
@@ -1133,6 +1155,8 @@ No guest appearances recorded.
 | Assistant Stage Manager | David Campbell, Jay B Jacobson |
 | Casting | Elizabeth R Woodman |
 | Company Manager | Alan Wasser |
+| Dance Captain | Bob Heath, Hank Brunjes, Laurie Sloan |
+| Entire Production Supervisor | Ernest O Flatt |
 | General Manager | Jack Schlissel, Jay Kingwill, The Kingwill Office |
 | General Manager: | Larry Goossen |
 | General Press Representative | Henry Luhrman Associates, Kevin P McAnarney |
@@ -1141,9 +1165,11 @@ No guest appearances recorded.
 | Props Assistant to Mr. du Bois | Suri Bieler |
 | Stage Manager | Bob Burland |
 | assistant stage manager | Jay B Jacobson |
+| assistant to mr. hemsley | James Sprading |
 | assistant to the general managers | Susan Sampliner |
 | casting | Elizabeth R Woodman |
 | company manager | Alan Wasser |
+| dance captain | Laurie Sloan |
 | general press representative | Henry Luhrman Associates |
 | production stage manager | Kay Vance |
 | stage manager | Bob Burland |
@@ -1161,16 +1187,11 @@ No orchestra credits recorded.
 | Conception | Harry Rigby, Ralph G. Allen |
 | Conducted | Larry Blank |
 | Dance Arrangements | Arnold Gross |
-| Dance Captain | Bob Heath, Hank Brunjes, Laurie Sloan |
 | Doves Trainer | Ed Krieg |
-| Entire Production Supervisor | Ernest O Flatt |
 | Lyrics | Al Dubin, Dorothy Fields |
 | Music | Jimmy McHugh |
 | Poster Art | Hilary Knight |
 | Produced In Association With | Columbia Pictures |
-| assistant to mr. hemsley | James Sprading |
-| conceiver | Harry Rigby |
-| dance captain | Laurie Sloan |
 | theatre owner / operator | The Messrs Nederlander |
 
 ## Box Office

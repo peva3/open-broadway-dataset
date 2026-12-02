@@ -898,15 +898,42 @@ people:
       name: "Thomas Viertel"
       person_id: "104792"
   crew:
+    - role: "Synthesizer Programmer"
+      name: "Jeff Marder"
+      person_id: "54201"
+    - role: "Assistant to William Ivey Long"
+      name: "Brian K. Mear"
+      person_id: "ibdbp-briankmear"
+    - role: "Assistant to William Ivey Long"
+      name: "Donald Sanders"
+      person_id: "24366"
+    - role: "Assistant to William Ivey Long"
+      name: "Jennifer Raskopf"
+      person_id: "pbp-jenniferraskopf"
+    - role: "Production Supervisor"
+      name: "Steven Zweigbaum"
+      person_id: "101734"
     - role: "Stage Manager"
       name: "Joseph Sheridan"
       person_id: "pbp-josephsheridan"
     - role: "Assistant Stage Manager"
       name: "Marisha Ploski"
       person_id: "74269"
+    - role: "Technical Supervisor"
+      name: "Hudson Theatrical Associates"
+      person_id: "47629"
+    - role: "Technical Supervisor"
+      name: "Sam Ellis"
+      person_id: "98076"
     - role: "Casting"
       name: "Telsey + Company"
       person_id: "103384"
+    - role: "Dance Captain"
+      name: "Ian Paget"
+      person_id: "47950"
+    - role: "Assistant Dance Captain"
+      name: "Manoly Farrell"
+      person_id: "71892"
     - role: "Associate General Manager"
       name: "Joshua A. Saletnik"
       person_id: "pbp-joshuaasaletnik"
@@ -1526,15 +1553,21 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Serino Coyne |
+| Assistant Dance Captain | Manoly Farrell |
 | Assistant Stage Manager | Marisha Ploski |
+| Assistant to William Ivey Long | Brian K. Mear, Donald Sanders, Jennifer Raskopf |
 | Associate Company Manager | Sammy Ledbetter |
 | Associate General Manager | Joshua A. Saletnik |
 | Casting | Telsey + Company |
 | Company Manager | Kathy Lowe |
+| Dance Captain | Ian Paget |
 | General Manager | Frankel Green Theatrical Management |
 | General Press Representative | Aperture Public Relations |
 | Press Representative | Boneau  Bryan Brown, Chris Boneau, Jackie Green, Kelly Guiod |
+| Production Supervisor | Steven Zweigbaum |
 | Stage Manager | Joseph Sheridan |
+| Synthesizer Programmer | Jeff Marder |
+| Technical Supervisor | Hudson Theatrical Associates, Sam Ellis |
 
 ## Orchestra
 
@@ -1558,12 +1591,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Dance Captain | Manoly Farrell |
-| Assistant to William Ivey Long | Brian K. Mear, Donald Sanders, Jennifer Raskopf |
 | Based on the motion picture produced by | Paramount Pictures Corporation |
 | Based on the motion picture written by | Janus Cercone |
 | Book | Janus Cercone, Warren Leight |
-| Dance Captain | Ian Paget |
 | Digital Outreach & Website | Serino Coyne |
 | General Management | Frankel Green Theatrical Management |
 | Hammond B3/Synthesizer | Jeff Marder |
@@ -1575,9 +1605,6 @@ No guest appearances recorded.
 | Music Supervision | Michael Kosarin |
 | Produced in Association with | Christina Papagjika, Diana Buckhantz, Independent Presenters Network, Jujamcyn Theaters, Leading Investment Co., Ltd., Melissa Pinsly/Celine Rosenthal, Michael Palitz, Pamela Cooper, Richard J. Stern, Semlitz/Glaser Productions, Vera Guerin, Victor Syrmis |
 | Production Photography | Joan Marcus |
-| Production Supervisor | Steven Zweigbaum |
-| Synthesizer Programmer | Jeff Marder |
-| Technical Supervisor | Hudson Theatrical Associates, Sam Ellis |
 | Video Coordinator | Shawn Sagady |
 
 ## Box Office

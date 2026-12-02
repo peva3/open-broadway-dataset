@@ -829,7 +829,13 @@ people:
     - role: "Producer"
       name: "Florenz Ziegfeld Jr."
       person_id: "82703"
-  crew: []
+  crew:
+    - role: "production supervisor"
+      name: "Florenz Ziegfeld Jr."
+      person_id: "34331"
+    - role: "Production Supervisor"
+      name: "Florenz Ziegfeld Jr."
+      person_id: "82703"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -876,7 +882,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -1088,7 +1093,10 @@ No guest appearances recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Supervisor | Florenz Ziegfeld Jr. |
+| production supervisor | Florenz Ziegfeld Jr. |
 
 ## Orchestra
 
@@ -1106,8 +1114,6 @@ No orchestra credits recorded.
 | From the Novel by | JP McEvoy |
 | Lyrics | Gus Kahn, Ira Gershwin |
 | Music | George Gershwin |
-| Production Supervisor | Florenz Ziegfeld Jr. |
-| production supervisor | Florenz Ziegfeld Jr. |
 
 ## Box Office
 
@@ -1130,7 +1136,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.

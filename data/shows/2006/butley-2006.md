@@ -392,6 +392,9 @@ people:
     - role: "casting"
       name: "Jack Bowdan"
       person_id: "50097"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "company manager"
       name: "Kim Sellon"
       person_id: "63820"
@@ -404,6 +407,9 @@ people:
     - role: "advertising"
       name: "Inc. Spotco"
       person_id: "97728"
+    - role: "dialect coach"
+      name: "Stephen Gabis"
+      person_id: "101270"
     - role: "Production Stage Manager"
       name: "Michael McGoff"
       person_id: "78968"
@@ -416,6 +422,9 @@ people:
     - role: "Casting"
       name: "Jack Bowdan"
       person_id: "50097"
+    - role: "Dialect Coach"
+      name: "Stephen Gabis"
+      person_id: "101270"
     - role: "General Manager"
       name: "Joey Parnes"
       person_id: "56665"
@@ -446,6 +455,9 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "Stage Manager"
       name: "Elizabeth Miller"
       person_id: "29680"
@@ -742,17 +754,21 @@ No music credits recorded.
 | Assistant Stage Manager | Elizabeth Miller |
 | Casting | Jack Bowdan, Jay Binder |
 | Company Manager | Kim Sellon |
+| Dialect Coach | Stephen Gabis |
 | General Manager | Joey Parnes |
 | General Press Representative | Aperture Public Relations, Boneau  Bryan Brown, Chris Boneau, Jackie Green, Matt Ross |
 | Marketing | TMG - The Marketing Group |
+| Production Photographer | Joan Marcus |
 | Production Stage Manager | Michael McGoff |
 | Stage Manager | Elizabeth Miller |
 | advertising | Inc. Spotco |
 | assistant company manager | Kit Ingui |
 | casting | Jack Bowdan |
 | company manager | Kim Sellon |
+| dialect coach | Stephen Gabis |
 | general press representative | Boneau  Bryan Brown |
 | marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| production photographer | Joan Marcus |
 | production stage manager | Michael McGoff |
 | stage manager | Elizabeth Miller |
 
@@ -764,11 +780,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Dialect Coach | Stephen Gabis |
-| Production Photographer | Joan Marcus |
 | Production Staff | Actors' Equity Association |
-| dialect coach | Stephen Gabis |
-| production photographer | Joan Marcus |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

@@ -616,24 +616,45 @@ people:
     - role: "casting"
       name: "Jeremy Ritzer"
       person_id: "54749"
+    - role: "music contractor"
+      name: "John Miller"
+      person_id: "58164"
     - role: "stage manager"
       name: "Marc Schlackman"
       person_id: "72054"
+    - role: "production supervisor"
+      name: "Mary Porter Hall"
+      person_id: "76188"
     - role: "assistant stage manager"
       name: "Michael Mann"
       person_id: "78934"
+    - role: "technical supervisor"
+      name: "Peter Feller Sr."
+      person_id: "89138"
     - role: "advertising"
       name: "Scott Mauro"
       person_id: "99021"
     - role: "company manager"
       name: "Susan Bell"
       person_id: "102029"
+    - role: "Music Contractor"
+      name: "John Miller"
+      person_id: "58164"
+    - role: "Production Supervisor"
+      name: "Mary Porter Hall"
+      person_id: "76188"
     - role: "Stage Manager"
       name: "Marc Schlackman"
       person_id: "72054"
     - role: "Assistant Stage Manager"
       name: "Michael Mann"
       person_id: "78934"
+    - role: "Dance Captain"
+      name: "Michael Mann"
+      person_id: "78934"
+    - role: "Technical Supervisor"
+      name: "Pete Feller"
+      person_id: "88970"
     - role: "Casting"
       name: "Howard Feuer"
       person_id: "47405"
@@ -1248,16 +1269,23 @@ No guest appearances recorded.
 | Assistant Stage Manager | Michael Mann |
 | Casting | Howard Feuer, Jeremy Ritzer |
 | Company Manager | Susan Bell |
+| Dance Captain | Michael Mann |
 | General Manager | James Walsh |
+| Music Contractor | John Miller |
 | Press Representative | Barbara Carroll, David Powers |
+| Production Supervisor | Mary Porter Hall |
 | Stage Manager | Marc Schlackman |
+| Technical Supervisor | Pete Feller |
 | advertising | Scott Mauro |
 | assistant stage manager | Michael Mann |
 | casting | Jeremy Ritzer |
 | company manager | Susan Bell |
 | general manager | James Walsh |
+| music contractor | John Miller |
 | press representative | David Powers |
+| production supervisor | Mary Porter Hall |
 | stage manager | Marc Schlackman |
+| technical supervisor | Peter Feller Sr. |
 
 ## Orchestra
 
@@ -1270,17 +1298,10 @@ No orchestra credits recorded.
 | Assistant Propertyperson | Laura Koch |
 | Book | Mark Bramble |
 | Circus Trainer | The Big Apple Circus, The New York School for Circus Arts |
-| Dance Captain | Michael Mann |
 | Lyrics | Michael Stewart |
 | Music | Cy Coleman |
-| Music Contractor | John Miller |
 | Produced in Association With | Irvin Feld, Kenneth Feld, Michael Scharf |
 | Produced in Association with | Steven A. Greenberg |
-| Production Supervisor | Mary Porter Hall |
-| Technical Supervisor | Pete Feller |
-| music contractor | John Miller |
-| production supervisor | Mary Porter Hall |
-| technical supervisor | Peter Feller Sr. |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

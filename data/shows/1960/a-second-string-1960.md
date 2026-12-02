@@ -144,6 +144,9 @@ people:
     - role: "stage manager"
       name: "Bruce Laffey"
       person_id: "13201"
+    - role: "production associate"
+      name: "Jacqueline Adams"
+      person_id: "50921"
     - role: "production stage manager"
       name: "Peter Pell"
       person_id: "89377"
@@ -300,6 +303,7 @@ No music credits recorded.
 | Production Stage Manager | Peter Pell |
 | Stage Manager | Bruce Laffey |
 | press representative | Betty Lee Hunt |
+| production associate | Jacqueline Adams |
 | production stage manager | Peter Pell |
 | stage manager | Bruce Laffey |
 
@@ -312,7 +316,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Adapted from a novel by | Colette |
-| production associate | Jacqueline Adams |
 
 ## Box Office
 

@@ -327,6 +327,10 @@ people:
       name: "Alexander Haas"
       person_id: "2634"
     - department: "music"
+      role: "Music Arrangements"
+      name: "Alexander Haas"
+      person_id: "2634"
+    - department: "music"
       role: "Incidental Music"
       name: "Albert Hague"
       person_id: "2098"
@@ -703,6 +707,7 @@ No guest appearances recorded.
 | Conductor | Alexander Haas |
 | Incidental Music | Albert Hague, Alexander Haas |
 | Incidental music by | Albert Hague, Alexander Haas |
+| Music Arrangements | Alexander Haas |
 | composer (incidental music) | Albert Hague |
 
 ## Direction and Choreography
@@ -755,7 +760,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Book Adaptor | Maurice Valency |
-| Music Arrangements | Alexander Haas |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

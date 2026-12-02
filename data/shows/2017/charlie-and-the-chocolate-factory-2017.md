@@ -786,6 +786,12 @@ people:
     - role: "Casting"
       name: "Rachel Hoffman"
       person_id: "90846"
+    - role: "Dance Captain"
+      name: "Kristin Piro"
+      person_id: "64166"
+    - role: "Assistant Dance Captain"
+      name: "Mikey Winslow"
+      person_id: "79660"
     - role: "Production Stage Manager"
       name: "Michael J Passaro"
       person_id: "78797"
@@ -801,6 +807,9 @@ people:
     - role: "Production Properties Supervisor"
       name: "Buist Bickley"
       person_id: "13458"
+    - role: "Dialect Coach"
+      name: "Kate Wilson"
+      person_id: "62142"
     - role: "General Manager"
       name: "Foresight Theatrical"
       person_id: "34423"
@@ -840,6 +849,9 @@ people:
     - role: "Digital Marketing"
       name: "Situation Interactive"
       person_id: "100362"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "Assistant Stage Manager"
       name: "Hollace Jeffords"
       person_id: "pbp-hollacejeffords"
@@ -1510,17 +1522,21 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | AKA |
 | Assistant Company Manager | Allison Dufford, Jason Haft |
+| Assistant Dance Captain | Mikey Winslow |
 | Assistant Stage Manager | Derek Michael DiGregorio, Hollace Jeffords, Julie Baldauff |
 | Associate Company Manager | Jason Haft |
 | Associate General Manager | Jalaina Ross |
 | Casting | Rachel Hoffman, Rachel Hoffman CSA, Telsey + Company |
 | Company Manager | Jason Haft, Marc Borsak |
+| Dance Captain | Kristin Piro |
+| Dialect Coach | Kate Wilson |
 | Digital Marketing | Situation Interactive |
 | General Manager | Foresight Theatrical, Mark Shacket |
 | General Press Representative | Polk &amp; Co. |
 | Marketing Direction | On the Rialto, The GROner Group |
 | Press Representative | Colgan McNeil, Matt Polk, Molly Wyatt, Polk  Co, Wayne Wolfe |
 | Production Manager | Juniper Street Productions |
+| Production Photographer | Joan Marcus |
 | Production Properties Supervisor | Buist Bickley |
 | Production Stage Manager | Michael J Passaro |
 | Stage Manager | Pat Sosnow |
@@ -1550,11 +1566,8 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Arrangements | Marc Shaiman |
-| Assistant Dance Captain | Mikey Winslow |
 | Based on the novel by | Roald Dahl |
 | Book | David Greig |
-| Dance Captain | Kristin Piro |
-| Dialect Coach | Kate Wilson |
 | Lyrics | Marc Shaiman, Scott Wittman |
 | Music | Marc Shaiman |
 | Music Coordinator | John Miller |
@@ -1563,7 +1576,6 @@ No guest appearances recorded.
 | Music Supervision | Nicholas Skilbeck |
 | Music Technology | Phij Adams |
 | Production Management | Juniper Street Productions |
-| Production Photographer | Joan Marcus |
 | Puppetry | Basil Twist |
 | Songs from the Motion Picture by | Anthony Newley, Leslie Bricusse |
 | Special Effects Design Consultant | Jeremy Chernick |

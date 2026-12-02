@@ -531,10 +531,34 @@ people:
       role: "Choral Director"
       name: "Irving Landau"
       person_id: "48774"
+    - department: "music"
+      role: "Composer"
+      name: "Jacques Offenbach"
+      person_id: "51033"
+    - department: "music"
+      role: "Lyricist"
+      name: "Herbert Baker"
+      person_id: "46522"
     - department: "writing"
       role: "bookwriter"
       name: "Gottfried Reinhardt"
       person_id: "41382"
+    - department: "writing"
+      role: "Writer"
+      name: "Gottfried Reinhardt"
+      person_id: "41382"
+    - department: "writing"
+      role: "Writer"
+      name: "John Meehan, Jr."
+      person_id: "pbp-johnmeehanjr"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Gottfried Reinhardt"
+      person_id: "41382"
+    - department: "writing"
+      role: "Book Writer"
+      name: "John Meehan, Jr."
+      person_id: "pbp-johnmeehanjr"
     - department: "direction"
       role: "director"
       name: "Herbert Graf"
@@ -579,6 +603,18 @@ people:
       role: "Costume Design"
       name: "Ladislas Czettel"
       person_id: "64494"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Robert Edmond Jones"
+      person_id: "94044"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ladislas Czettel"
+      person_id: "64494"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Robert Edmond Jones"
+      person_id: "94044"
   producers:
     - role: "producer"
       name: "Yolanda Mero Irian"
@@ -763,6 +799,8 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choral Director | Irving Landau |
+| Composer | Jacques Offenbach |
+| Lyricist | Herbert Baker |
 | choral director | Irving Landau |
 | composer | Jacques Offenbach |
 | lyricist | Herbert Baker |
@@ -783,8 +821,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Ladislas Czettel |
+| Costume Designer | Ladislas Czettel |
 | Lighting Design | Robert Edmond Jones |
+| Lighting Designer | Robert Edmond Jones |
 | Scenic Design | Robert Edmond Jones |
+| Scenic Designer | Robert Edmond Jones |
 | costume designer | Ladislas Czettel |
 | lighting designer | Robert Edmond Jones |
 
@@ -844,3 +885,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/helen-goes-to-troy-1416): opening-night credits, orchestra and understudies.

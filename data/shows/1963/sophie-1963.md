@@ -453,7 +453,15 @@ people:
       name: "Sid Ramin"
       person_id: "100038"
     - department: "music"
+      role: "Music Arrangements"
+      name: "Sid Ramin"
+      person_id: "100038"
+    - department: "music"
       role: "Music Orchestrations"
+      name: "Arthur Beck"
+      person_id: "pbp-arthurbeck"
+    - department: "music"
+      role: "Music Arrangements"
       name: "Arthur Beck"
       person_id: "pbp-arthurbeck"
     - department: "music"
@@ -757,6 +765,7 @@ No guest appearances recorded.
 | --- | --- |
 | Composer | Steve Allen |
 | Lyricist | Steve Allen |
+| Music Arrangements | Arthur Beck, Sid Ramin |
 | Music Orchestrations | Arthur Beck, Sid Ramin |
 | Music orchestrated by | Arthur Beck, Sid Ramin |
 | Musical Director | Liza Redfield |
@@ -827,7 +836,6 @@ No orchestra credits recorded.
 | Dance Arrangements | Genevieve Pitot |
 | Lyrics | Steve Allen |
 | Music | Steve Allen |
-| Music Arrangements | Arthur Beck, Sid Ramin |
 | Produced in Association with | Max Flalkov, Michael Pollack |
 
 ## Box Office

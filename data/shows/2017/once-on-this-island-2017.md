@@ -712,12 +712,18 @@ people:
     - role: "general manager"
       name: "DTE Management"
       person_id: "20407"
+    - role: "Synth Programmer"
+      name: "Randy Cohen"
+      person_id: "91355"
     - role: "Casting"
       name: "Telsey + Company"
       person_id: "103384"
     - role: "Casting"
       name: "Craig Burns"
       person_id: "pbp-craigburns"
+    - role: "Dance Captain"
+      name: "T+Oliver Reid"
+      person_id: "102823"
     - role: "Production Manager"
       name: "Juniper Street Productions"
       person_id: "61541"
@@ -730,6 +736,9 @@ people:
     - role: "Stage Manager"
       name: "Kenneth J McGee"
       person_id: "63364"
+    - role: "Dialect Coach"
+      name: "Dawn-Elin Fraser"
+      person_id: "pbp-dawnelinfraser"
     - role: "General Manager"
       name: "DTE Management"
       person_id: "20407"
@@ -1904,6 +1913,8 @@ No guest appearances recorded.
 | Associate General Manager | Robert E. Schneider |
 | Casting | Craig Burns, Craig Burns CSA, Telsey + Company |
 | Company Manager | Jesse White, Margaret Skoglund |
+| Dance Captain | T+Oliver Reid |
+| Dialect Coach | Dawn-Elin Fraser |
 | General Manager | DTE Management, Ryan Conway |
 | General Press Representative | Aperture Public Relations |
 | Marketing | AKA, Walker International Communications Group |
@@ -1912,6 +1923,7 @@ No guest appearances recorded.
 | Production Manager | Juniper Street Productions |
 | Production Stage Manager | Justin Scribner |
 | Stage Manager | Anne McPherson, Kenneth J McGee, Mary Kathryn Flynt |
+| Synth Programmer | Randy Cohen |
 | casting agent | Craig Burns CSA |
 | general manager | DTE Management |
 
@@ -1934,14 +1946,11 @@ No guest appearances recorded.
 | Associate Special Effects | Bohdan Bushel |
 | Based on the novel "My Love, My Love" by | Rosa Guy |
 | Book | Lynn Ahrens |
-| Dance Captain | T+Oliver Reid |
-| Dialect Coach | Dawn-Elin Fraser |
 | Lyrics | Lynn Ahrens |
 | Maketing | Walker International Communications Group |
 | Music | Stephen Flaherty |
 | Music Coordinator | John Miller |
 | Music Copying | Adriana Grace, Emily Grishman Music Preparation |
-| Synth Programmer | Randy Cohen |
 
 ## Box Office
 

@@ -320,6 +320,9 @@ people:
     - role: "production stage manager"
       name: "Joe Calvan"
       person_id: "56263"
+    - role: "production associate"
+      name: "Lee Beltzer"
+      person_id: "65563"
     - role: "press representative"
       name: "Violet Welles"
       person_id: "107733"
@@ -596,6 +599,7 @@ No music credits recorded.
 | assistant stage manager | William Lazarus |
 | company manager | G Warren McClane |
 | press representative | Violet Welles |
+| production associate | Lee Beltzer |
 | production stage manager | Joe Calvan |
 | stage manager | Hal Halvorsen |
 
@@ -608,7 +612,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced in association with | Gordon Crowe |
-| production associate | Lee Beltzer |
 
 ## Box Office
 

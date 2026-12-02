@@ -910,8 +910,28 @@ people:
       role: "Orchestrations"
       name: "Ted Royal"
       person_id: "103270"
+    - department: "music"
+      role: "Music Arrangements"
+      name: "Hugh Martin"
+      person_id: "47705"
+    - department: "music"
+      role: "Composer"
+      name: "Jimmy McHugh"
+      person_id: "55682"
+    - department: "music"
+      role: "Lyricist"
+      name: "Harold Adamson"
+      person_id: "43200"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Ted Royal"
+      person_id: "103270"
     - department: "writing"
       role: "bookwriter"
+      name: "William Roos"
+      person_id: "111413"
+    - department: "writing"
+      role: "Book Writer"
       name: "William Roos"
       person_id: "111413"
     - department: "direction"
@@ -934,12 +954,20 @@ people:
       role: "Choreographer"
       name: "Hermes Pan"
       person_id: "46870"
+    - department: "direction"
+      role: "Director"
+      name: "Howard Bay"
+      person_id: "47356"
     - department: "design"
       role: "costume designer"
       name: "Oleg Cassini"
       person_id: "85710"
     - department: "design"
       role: "Costume Design"
+      name: "Oleg Cassini"
+      person_id: "85710"
+    - department: "design"
+      role: "Costume Designer"
       name: "Oleg Cassini"
       person_id: "85710"
   producers:
@@ -971,9 +999,18 @@ people:
     - role: "assistant stage manager"
       name: "Freddie Nay"
       person_id: "36758"
+    - role: "music contractor"
+      name: "Jack Saunders"
+      person_id: "50629"
     - role: "advertising"
       name: "Lawrence Weiner"
       person_id: "65400"
+    - role: "Music Contractor"
+      name: "Jack Saunders"
+      person_id: "50629"
+    - role: "Design Assistant to Mr. Bay"
+      name: "Horace Armistead"
+      person_id: "47264"
     - role: "Production Manager"
       name: "Frank Hall"
       person_id: "35527"
@@ -1004,6 +1041,12 @@ people:
     - role: "Advertising"
       name: "Lawrence Weiner"
       person_id: "65400"
+    - role: "Production Stage Manager"
+      name: "David Jones"
+      person_id: "21893"
+    - role: "Assistant Stage Manager"
+      name: "Freddie Nay"
+      person_id: "36758"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1366,8 +1409,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Jimmy McHugh |
 | Conductor | Max Meth |
+| Lyricist | Harold Adamson |
+| Music Arrangements | Hugh Martin |
 | Orchestrations | Ted Royal |
+| Orchestrator | Ted Royal |
 | conductor | Max Meth |
 | lyricist | Harold Adamson |
 | musical director | Hugh Martin |
@@ -1378,6 +1425,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | Hermes Pan |
+| Director | Howard Bay |
 | Staging | Howard Bay |
 | Vocal Director | Hugh Martin |
 | choreographer | Hermes Pan |
@@ -1388,6 +1436,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Oleg Cassini |
+| Costume Designer | Oleg Cassini |
 | costume designer | Oleg Cassini |
 
 ## Producing and Management
@@ -1402,18 +1451,22 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Lawrence Weiner |
-| Assistant Stage Manager | Fred Nay |
+| Assistant Stage Manager | Fred Nay, Freddie Nay |
 | Associate Stage Manager | Frank Coletti |
+| Design Assistant to Mr. Bay | Horace Armistead |
 | General Manager | Ben F Stein |
 | General Press Representative | Bill Doll |
+| Music Contractor | Jack Saunders |
 | Press Representative | Byron Bentley, Dick Williams, Michael O'Shea |
 | Prodiction Stage Manager | David Jones |
 | Production Manager | Frank Hall |
+| Production Stage Manager | David Jones |
 | advertising | Lawrence Weiner |
 | assistant stage manager | Freddie Nay |
 | associate stage manager | Frank Coletti |
 | general manager | Ben F Stein |
 | general press representative | Bill Doll |
+| music contractor | Jack Saunders |
 | press representative | Dick Williams |
 | production manager | Frank Hall |
 | production stage manager | David Jones |
@@ -1427,13 +1480,9 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Book | William Roos |
-| Design Assistant to Mr. Bay | Horace Armistead |
 | Lyrics | Harold Adamson |
 | Music | Jimmy McHugh |
-| Music Arrangements | Hugh Martin |
-| Music Contractor | Jack Saunders |
 | Production Design | Howard Bay |
-| music contractor | Jack Saunders |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office
@@ -1482,5 +1531,6 @@ In 1953 (four years ahead), a woman (Lucille Thompson Wellington) is elected Pre
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [As the Girls Go](https://en.wikipedia.org/wiki/As_the_Girls_Go) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/as-the-girls-go-2037): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

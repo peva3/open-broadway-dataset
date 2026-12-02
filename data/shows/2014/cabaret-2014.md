@@ -701,6 +701,18 @@ people:
       name: "Roundabout Theatre Company"
       person_id: "96436"
   crew:
+    - role: "dialect coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
+    - role: "Original Musical Coordinator"
+      name: "John Monaco"
+      person_id: "58182"
+    - role: "Music Copyist"
+      name: "Anne Kaye"
+      person_id: "5846"
+    - role: "Music Copyist"
+      name: "Doug Houston"
+      person_id: "pbp-doughouston"
     - role: "Production Stage Manager"
       name: "Arthur Gaffin"
       person_id: "7008"
@@ -710,9 +722,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "Jeff Siebert"
       person_id: "54224"
+    - role: "Dance Captain"
+      name: "Jeff Siebert"
+      person_id: "54224"
+    - role: "Roundabout Technical Supervisor"
+      name: "Steve Beers"
+      person_id: "101481"
     - role: "Casting"
       name: "Jillian Cimini"
       person_id: "55422"
+    - role: "Assistant Dance Captain"
+      name: "Stacey Sipowicz"
+      person_id: "100749"
+    - role: "Dialect Coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
     - role: "Roundabout General Manager"
       name: "Sydney Beers"
       person_id: "102516"
@@ -740,6 +764,9 @@ people:
     - role: "Interactive Marketing"
       name: "Situation Interactive"
       person_id: "100362"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "Press Representative"
       name: "Jeffrey Fauver"
       person_id: "pbp-jeffreyfauver"
@@ -1575,15 +1602,23 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | SPOTCo, Inc., SpotCo |
+| Assistant Dance Captain | Stacey Sipowicz |
 | Assistant Stage Manager | Jeff Siebert |
 | Casting | Jillian Cimini, Jillian Cimini, C.S.A., Jim Carnahan C.S.A. |
 | Company Manager | Roseanna M Sharrow, Roseanna Sharrow |
+| Dance Captain | Jeff Siebert |
+| Dialect Coach | Deborah Hecht |
 | General Press Representative | Polk &amp; Co. |
 | Interactive Marketing | Situation Interactive |
+| Music Copyist | Anne Kaye, Doug Houston |
+| Original Musical Coordinator | John Monaco |
 | Press Representative | Alexandra Cutler, Jeffrey Fauver, Jessica Johnson, Layne McNish, Matt Polk, Michelle Bergmann, Polk  Co |
+| Production Photographer | Joan Marcus |
 | Production Stage Manager | Arthur Gaffin |
 | Roundabout General Manager | Sydney Beers |
+| Roundabout Technical Supervisor | Steve Beers |
 | Stage Manager | Lee Micklin |
+| dialect coach | Deborah Hecht |
 
 ## Orchestra
 
@@ -1628,22 +1663,14 @@ No guest appearances recorded.
 | --- | --- |
 | Alto & Tenor Sax | Evan D. Siegel |
 | Alto Sax | Kaleigh Cronin |
-| Assistant Dance Captain | Stacey Sipowicz |
 | Based on stories by | Christopher Isherwood |
 | Based on the play by | John Van+Druten |
 | Book | Joe Masteroff |
-| Dance Captain | Jeff Siebert |
-| Dialect Coach | Deborah Hecht |
 | Inspired by the 1993 production of <i>Cabaret</i> at | The Donmar Warehouse |
 | Lyrics | Fred Ebb |
 | Music | John Kander |
-| Music Copyist | Anne Kaye, Doug Houston |
-| Original Musical Coordinator | John Monaco |
-| Production Photographer | Joan Marcus |
-| Roundabout Technical Supervisor | Steve Beers |
 | Set and Club Design | Robert Brill |
 | book | Joe Masteroff |
-| dialect coach | Deborah Hecht |
 | music and lyrics | John Kander |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

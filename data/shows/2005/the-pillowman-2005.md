@@ -372,12 +372,18 @@ people:
     - role: "press representative"
       name: "Barlow Hartman Public Relations"
       person_id: "8447"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "company manager"
       name: "Leslie A Glassburn"
       person_id: "66634"
     - role: "associate general manager"
       name: "Maggie Edelman"
       person_id: "71623"
+    - role: "fight captain"
+      name: "Rick Holmes"
+      person_id: "93331"
     - role: "advertising"
       name: "Inc. Spotco"
       person_id: "97728"
@@ -387,12 +393,18 @@ people:
     - role: "Production Manager"
       name: "Arthur P Siccardi"
       person_id: "7224"
+    - role: "Technical Supervisor"
+      name: "Arthur P Siccardi"
+      person_id: "7224"
     - role: "Production Stage Manager"
       name: "James Harker"
       person_id: "51619"
     - role: "Assistant Stage Manager"
       name: "Thea Bradshaw Scott"
       person_id: "103965"
+    - role: "Fight Captain"
+      name: "Rick Holmes"
+      person_id: "93331"
     - role: "Casting"
       name: "Jim Carnahan"
       person_id: "55454"
@@ -1024,19 +1036,23 @@ No guest appearances recorded.
 | Assistant Stage Manager | Thea Bradshaw Gillies, Thea Bradshaw Scott |
 | Casting | Jim Carnahan |
 | Company Manager | Leslie A Glassburn |
+| Fight Captain | Rick Holmes |
 | General Manager | Nina Lannan, Nina Lannan Associates |
 | General Press Representative | Barlow Hartman |
 | Marketing | HHC Marketing |
 | Press Representative | Barlow Hartman Public Relations, Dennis Crowley |
 | Production Manager | Arthur P Siccardi, Arthur Siccardi |
 | Production Stage Manager | James Harker |
+| Technical Supervisor | Arthur P Siccardi |
 | advertising | Inc. Spotco |
 | assistant stage manager | Thea Bradshaw Gillies |
 | associate general manager | Maggie Edelman |
 | company manager | Leslie A Glassburn |
+| fight captain | Rick Holmes |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press representative | Barlow Hartman Public Relations |
 | production manager | Arthur Siccardi |
+| production photographer | Joan Marcus |
 
 ## Orchestra
 
@@ -1046,12 +1062,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Fight Captain | Rick Holmes |
 | Fight Direction | J Steven White |
 | Photographer | Joan Marcus |
-| Technical Supervisor | Arthur P Siccardi |
-| fight captain | Rick Holmes |
-| production photographer | Joan Marcus |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

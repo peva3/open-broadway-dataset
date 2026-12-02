@@ -250,9 +250,15 @@ people:
       name: "The Old Globe Theatre"
       person_id: "pbp-theoldglobetheatre"
   crew:
+    - role: "technical supervisor"
+      name: "Arthur Siccardi"
+      person_id: "7303"
     - role: "production stage manager"
       name: "Dianne Trulock"
       person_id: "23429"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "casting consultant (for elliot martin productions)"
       name: "Marjorie Martin"
       person_id: "74444"
@@ -271,6 +277,9 @@ people:
     - role: "Stage Manager"
       name: "Matthew Aaron Stern"
       person_id: "76652"
+    - role: "Technical Supervisor"
+      name: "Arthur P Siccardi"
+      person_id: "7224"
     - role: "Casting"
       name: "Pat McCorkle"
       person_id: "86830"
@@ -498,11 +507,14 @@ No music credits recorded.
 | Press Representative | Carrie Friedman, Don Summa, Richard Kornberg +Associates, Rick Miramontez, Tom D'Ambrosio |
 | Production Stage Manager | Dianne Trulock |
 | Stage Manager | Matthew Aaron Stern |
+| Technical Supervisor | Arthur P Siccardi |
 | casting | Pat McCorkle |
 | casting consultant (for elliot martin productions) | Marjorie Martin |
 | general manager | Soloway  Levy |
+| production photographer | Joan Marcus |
 | production stage manager | Dianne Trulock |
 | stage manager | Matthew Aaron Stern |
+| technical supervisor | Arthur Siccardi |
 
 ## Orchestra
 
@@ -514,9 +526,6 @@ No orchestra credits recorded.
 | --- | --- |
 | General Management | Soloway/Levy Productions, Inc. |
 | Photographer | Joan Marcus |
-| Technical Supervisor | Arthur P Siccardi |
-| production photographer | Joan Marcus |
-| technical supervisor | Arthur Siccardi |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

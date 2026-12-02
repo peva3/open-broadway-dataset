@@ -219,6 +219,9 @@ people:
     - role: "production manager"
       name: "Selma Tamber"
       person_id: "99254"
+    - role: "production photographer"
+      name: "Werner Kuhn"
+      person_id: "109730"
     - role: "Production Manager"
       name: "Selma Tamber"
       person_id: "99254"
@@ -427,6 +430,7 @@ No music credits recorded.
 | general manager | C Edwin Knill |
 | press representative | Dorothy Ross |
 | production manager | Selma Tamber |
+| production photographer | Werner Kuhn |
 | stage manager | John Maxtone Graham |
 
 ## Orchestra
@@ -440,7 +444,6 @@ No orchestra credits recorded.
 | Associate to Mr. Mielziner | John Harvey |
 | Photographer | Werner Kuhn |
 | associate to mr. mielziner | John Harvey |
-| production photographer | Werner Kuhn |
 
 ## Box Office
 

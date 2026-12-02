@@ -208,6 +208,9 @@ people:
     - role: "general manager"
       name: "Richard Horner"
       person_id: "92828"
+    - role: "assistant to mr. edwards"
+      name: "Robin Wagner"
+      person_id: "95189"
     - role: "press representative"
       name: "Sol Jacobson"
       person_id: "100469"
@@ -396,6 +399,7 @@ No music credits recorded.
 | advertising | Fred Golden |
 | assistant press representative | Mary Bryant |
 | assistant stage manager | Doreen Richards |
+| assistant to mr. edwards | Robin Wagner |
 | company manager | Herb Cherin |
 | general manager | Richard Horner |
 | press representative | Sol Jacobson |
@@ -412,7 +416,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Based on a story by | Henry James |
 | Produced by Arrangement with | F. E. S. Plays, Ltd., Michael Redgrave Productions, Peter Daubeny |
-| assistant to mr. edwards | Robin Wagner |
 
 ## Box Office
 

@@ -87,6 +87,14 @@ people:
       name: "Mark Lawrence"
       person_id: "74701"
     - department: "music"
+      role: "Music Arrangements"
+      name: "Norman Paris"
+      person_id: "pbp-normanparis"
+    - department: "music"
+      role: "Music Arrangements"
+      name: "Mark L. Enterprises"
+      person_id: "pbp-marklenterprises"
+    - department: "music"
       role: "Incidental music by"
       name: "Mark Lawrence"
       person_id: "74701"
@@ -343,6 +351,7 @@ No guest appearances recorded.
 | --- | --- |
 | Incidental Music | Mark Lawrence |
 | Incidental music by | Mark Lawrence |
+| Music Arrangements | Mark L. Enterprises, Norman Paris |
 | composer (incidental music) | Mark Lawrence |
 | music arranger | Mark L Productions |
 
@@ -401,7 +410,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Music Arrangements | Mark L. Enterprises, Norman Paris |
 | theatre owner / operator | Inc. Anta |
 
 ## Box Office

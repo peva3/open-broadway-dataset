@@ -447,6 +447,9 @@ people:
     - role: "production stage manager"
       name: "Charles Means"
       person_id: "16737"
+    - role: "dialect coach"
+      name: "Charlotte Fleck"
+      person_id: "17304"
     - role: "casting"
       name: "David Caparelliotis"
       person_id: "21599"
@@ -456,6 +459,9 @@ people:
     - role: "mtc general manager"
       name: "Florie Seery"
       person_id: "34349"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "production manager"
       name: "Kurt Gardner"
       person_id: "64216"
@@ -483,6 +489,9 @@ people:
     - role: "Casting"
       name: "David Caparelliotis"
       person_id: "21599"
+    - role: "Dialect Coach"
+      name: "Charlotte Fleck"
+      person_id: "17304"
     - role: "MTC General Manager"
       name: "Florie Seery"
       person_id: "34349"
@@ -507,6 +516,9 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "MTC Production Manager"
       name: "Kurt Gardner"
       person_id: "64216"
@@ -775,20 +787,24 @@ No music credits recorded.
 | Associate Production Manager | Philip Naudé |
 | Casting | David Caparelliotis |
 | Company Manager | Seth Shepsle |
+| Dialect Coach | Charlotte Fleck |
 | MTC General Manager | Florie Seery |
 | MTC Production Manager | Kurt Gardner |
 | Press Associate | Christine Olver |
 | Press Representative | Aaron Meier, Aperture Public Relations, Boneau  Bryan Brown, Chris Boneau, Christine Olver, Matt Ross |
 | Production Manager | Kurt Gardner |
+| Production Photographer | Joan Marcus |
 | Production Stage Manager | Charles Means |
 | Stage Manager | Elizabeth Moloney |
 | advertising | Inc. Spotco |
 | casting | David Caparelliotis |
 | company manager | Seth Shepsle |
+| dialect coach | Charlotte Fleck |
 | mtc general manager | Florie Seery |
 | press associate | Aaron Meier |
 | press representative | Boneau  Bryan Brown |
 | production manager | Kurt Gardner |
+| production photographer | Joan Marcus |
 | production stage manager | Charles Means |
 | stage manager | Elizabeth Moloney |
 
@@ -801,12 +817,8 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Based on the Motion Picture | To Be or Not to Be |
-| Dialect Coach | Charlotte Fleck |
 | Fight Consultant | Thomas Schall |
 | Literary Manager | Raphael Martin |
-| Production Photographer | Joan Marcus |
-| dialect coach | Charlotte Fleck |
-| production photographer | Joan Marcus |
 
 ## Box Office
 

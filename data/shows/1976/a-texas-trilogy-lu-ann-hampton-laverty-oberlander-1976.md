@@ -267,6 +267,12 @@ people:
       name: "The John F. Kennedy Center for the Performing Arts"
       person_id: "pbp-thejohnfkennedycenterfortheperformingarts"
   crew:
+    - role: "assistant to mr. whitehead"
+      name: "Doris Blum"
+      person_id: "24626"
+    - role: "assistant to mr. stevens"
+      name: "Jean Bankier"
+      person_id: "53425"
     - role: "advertising"
       name: "Norman Weiner"
       person_id: "85517"
@@ -531,6 +537,8 @@ No music credits recorded.
 | Production Stage Manager | William Dodds |
 | Stage Manager | Charles Kindl, Stephen Nasuta |
 | advertising | Norman Weiner |
+| assistant to mr. stevens | Jean Bankier |
+| assistant to mr. whitehead | Doris Blum |
 | production stage manager | William Dodds |
 
 ## Orchestra
@@ -542,8 +550,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Speech Consultant | Robert Williams |
-| assistant to mr. stevens | Jean Bankier |
-| assistant to mr. whitehead | Doris Blum |
 | speech consultant | Robert Williams |
 
 ## Box Office

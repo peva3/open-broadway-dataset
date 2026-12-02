@@ -248,6 +248,10 @@ people:
       role: "composer"
       name: "Gleb Yellin"
       person_id: "40906"
+    - department: "music"
+      role: "Composer"
+      name: "Gleb Yellin"
+      person_id: "40906"
     - department: "direction"
       role: "director"
       name: "Michael Michon"
@@ -268,6 +272,26 @@ people:
       role: "Choreography"
       name: "Vecheslav Swoboda"
       person_id: "106771"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Vecheslav Swoboda"
+      person_id: "106771"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Boris Romanoff"
+      person_id: "12501"
+    - department: "direction"
+      role: "Comedy Director"
+      name: "Michael Dalamatoff"
+      person_id: "78576"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Sergei Soudeikine"
+      person_id: "99304"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Sergei Soudeikine"
+      person_id: "99304"
   producers:
     - role: "producer"
       name: "Leon Greanin"
@@ -416,20 +440,26 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Gleb Yellin |
 | composer | Gleb Yellin |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Boris Romanoff, Vecheslav Swoboda |
 | Choreography | Boris Romanoff, Vecheslav Swoboda |
+| Comedy Director | Michael Dalamatoff |
 | Director | Michael Michon |
 | choreographer | Vecheslav Swoboda |
 | director | Michael Michon |
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Costume Designer | Sergei Soudeikine |
+| Scenic Designer | Sergei Soudeikine |
 
 ## Producing and Management
 
@@ -488,3 +518,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/chauve-souris-1943-1304): opening-night credits, orchestra and understudies.

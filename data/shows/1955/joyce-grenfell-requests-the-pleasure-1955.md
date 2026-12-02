@@ -135,6 +135,10 @@ people:
       name: "Laurier Lister"
       person_id: "65211"
     - department: "design"
+      role: "settings (decor)"
+      name: "Joan De Bethel"
+      person_id: "55882"
+    - department: "design"
       role: "scenic designer"
       name: "Victor Stiebel"
       person_id: "107246"
@@ -316,6 +320,7 @@ No guest appearances recorded.
 | Lighting Design | Paul Morrison |
 | Lighting Designer | Paul Morrison |
 | scenic designer | Victor Stiebel |
+| settings (decor) | Joan De Bethel |
 
 ## Producing and Management
 
@@ -349,7 +354,6 @@ No orchestra credits recorded.
 | Lyrics | Joyce Grenfell |
 | Music | Richard Addinsell |
 | Scenic Supervision | Paul Morrison |
-| settings (decor) | Joan De Bethel |
 
 ## Box Office
 

@@ -482,6 +482,9 @@ people:
     - role: "general manager"
       name: "James Walsh"
       person_id: "52272"
+    - role: "assistant to mr. fisher"
+      name: "Marc B Weiss"
+      person_id: "71979"
     - role: "stage manager"
       name: "Marker Bloomst"
       person_id: "74856"
@@ -491,6 +494,12 @@ people:
     - role: "production manager"
       name: "Richard Scanga"
       person_id: "93122"
+    - role: "assistant to mr. wagner"
+      name: "Robert Yodice"
+      person_id: "95025"
+    - role: "production assistant"
+      name: "Robyn Watson"
+      person_id: "95221"
     - role: "assistant stage manager"
       name: "Victor Lipari"
       person_id: "107199"
@@ -917,9 +926,12 @@ No guest appearances recorded.
 | Stage Manager | Marker Bloomst |
 | advertising | Fred Golden |
 | assistant stage manager | Victor Lipari |
+| assistant to mr. fisher | Marc B Weiss |
+| assistant to mr. wagner | Robert Yodice |
 | first assistant stage manager | Frank Marino |
 | general manager | James Walsh |
 | general press representative | Inc. Gifford / Wallace |
+| production assistant | Robyn Watson |
 | production manager | Richard Scanga |
 | production stage manager | Nicholas Russiyan |
 | stage manager | Marker Bloomst |
@@ -936,9 +948,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Based on the life and works of | Lenny Bruce |
-| assistant to mr. fisher | Marc B Weiss |
-| assistant to mr. wagner | Robert Yodice |
-| production assistant | Robyn Watson |
 | theatre owner / operator | The Nederlander Organization |
 
 ## Box Office

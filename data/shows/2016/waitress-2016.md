@@ -984,12 +984,27 @@ people:
     - role: "production stage manager"
       name: "Thomas J Gates"
       person_id: "104552"
+    - role: "Music Copyist"
+      name: "Emily Grishman Music Preparation"
+      person_id: "30709"
+    - role: "Music Copyist/Assistant"
+      name: "Madeline Smith"
+      person_id: "71364"
+    - role: "Dance Captain"
+      name: "Max Kumangai"
+      person_id: "77359"
     - role: "Stage Manager"
       name: "Matthew Lacey"
       person_id: "76722"
     - role: "Assistant Stage Manager"
       name: "Becky Fleming"
       person_id: "8976"
+    - role: "Fight Captain"
+      name: "Stephanie Torns"
+      person_id: "101177"
+    - role: "Dialect Coach"
+      name: "Dawn-Elin Fraser"
+      person_id: "pbp-dawnelinfraser"
     - role: "Casting"
       name: "Patrick Goodwin"
       person_id: "87184"
@@ -1020,6 +1035,15 @@ people:
     - role: "Interactive Marketing"
       name: "ARTHOUSE"
       person_id: "pbp-arthouse"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
+    - role: "Dance Captain"
+      name: "Andrew Fitch"
+      person_id: "4697"
+    - role: "Production Supervisor"
+      name: "Thomas J Gates"
+      person_id: "104552"
     - role: "Production Stage Manager"
       name: "Becky Fleming"
       person_id: "8976"
@@ -2897,12 +2921,19 @@ No guest appearances recorded.
 | Associate General Manager | Amanda Murray |
 | Casting | Patrick Goodwin, Patrick Goodwin C.S.A., Telsey + Company |
 | Company Manager | Dave Harris, Eduardo Castro, Eduardo M. Castro, Katie Pope, Kelly Ann Gray, Marion Taylor |
+| Dance Captain | Andrew Fitch, Max Kumangai |
+| Dialect Coach | Dawn-Elin Fraser |
+| Fight Captain | Stephanie Torns |
 | General Manager | BJ Holt |
 | General Press Representative | Aperture Public Relations |
 | Interactive Marketing | ARTHOUSE |
+| Music Copyist | Emily Grishman Music Preparation |
+| Music Copyist/Assistant | Madeline Smith |
 | Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Jackie Green, Kelly Guiod, Lana Picciano |
 | Production Manager | Juniper Street Productions |
+| Production Photographer | Joan Marcus |
 | Production Stage Manager | Becky Fleming, Thomas J Gates |
+| Production Supervisor | Thomas J Gates |
 | Stage Manager | Becky Fleming, Matthew Lacey, Rebecca Azenberg, Sherry Cohen |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Telsey + Company |
@@ -2930,17 +2961,10 @@ No guest appearances recorded.
 | Arrangements | Nadia DiGiallonardo |
 | Based upon the motion picture written by | Adrienne Shelly |
 | Book | Jessie Nelson |
-| Dance Captain | Andrew Fitch, Max Kumangai |
-| Dialect Coach | Dawn-Elin Fraser |
-| Fight Captain | Stephanie Torns |
 | Fight Consultant | Thomas Schall |
 | Music & Lyrics | Sara Bareilles |
 | Music Coordinator | John Miller |
-| Music Copyist | Emily Grishman Music Preparation |
-| Music Copyist/Assistant | Madeline Smith |
 | Music Supervision | Nadia DiGiallonardo |
-| Production Photographer | Joan Marcus |
-| Production Supervisor | Thomas J Gates |
 | Set Design | Scott Pask |
 | book | Jessie Nelson |
 | music and lyrics | Sara Bareilles |

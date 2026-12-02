@@ -151,6 +151,9 @@ people:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "presenter"
+      name: "Cates Brothers"
+      person_id: "15297"
     - role: "producer"
       name: "Joseph Cates"
       person_id: "59481"
@@ -170,12 +173,18 @@ people:
     - role: "assistant stage manager"
       name: "Robert Doyle"
       person_id: "93999"
+    - role: "production supervisor"
+      name: "Robert Weiner"
+      person_id: "94979"
     - role: "company manager"
       name: "Sam Pagliaro"
       person_id: "98168"
     - role: "press representative"
       name: "Violet Welles"
       person_id: "107733"
+    - role: "Production Supervisor"
+      name: "Robert Weiner"
+      person_id: "94979"
     - role: "Stage Manager"
       name: "Robert Darnell"
       person_id: "93960"
@@ -332,6 +341,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Joseph Cates, The Theatre Group, University Extension, UCLA |
+| presenter | Cates Brothers |
 | producer | Joseph Cates |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -343,11 +353,13 @@ No guest appearances recorded.
 | Company Manager | Sam Pagliaro |
 | General Manager | Marshall Young |
 | Press Representative | Gertrude Kirschner, Violet Welles |
+| Production Supervisor | Robert Weiner |
 | Stage Manager | Robert Darnell |
 | assistant stage manager | Robert Doyle |
 | company manager | Sam Pagliaro |
 | general manager | Marshall Young |
 | press representative | Violet Welles |
+| production supervisor | Robert Weiner |
 | stage manager | Robert Darnell |
 
 ## Orchestra
@@ -363,10 +375,7 @@ No orchestra credits recorded.
 | Lyrics | Charles Aidman |
 | Music | Naomi Caryl Hirshhorn |
 | Presented | Cates Brothers |
-| Production Supervisor | Robert Weiner |
 | music | Naomi Caryl Hirshhorn |
-| presenter | Cates Brothers |
-| production supervisor | Robert Weiner |
 
 ## Box Office
 

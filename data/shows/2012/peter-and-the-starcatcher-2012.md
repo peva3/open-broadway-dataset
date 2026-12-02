@@ -289,6 +289,10 @@ people:
       name: "Rick Elice"
       person_id: "93317"
     - department: "writing"
+      role: "Dramaturg"
+      name: "Ken Cerniglia"
+      person_id: "63147"
+    - department: "writing"
       role: "Writer"
       name: "Rick Elice"
       person_id: "93317"
@@ -562,9 +566,15 @@ people:
     - role: "company manager"
       name: "Tracy Geltman"
       person_id: "106071"
+    - role: "Production Supervisor"
+      name: "Clifford Schwartz"
+      person_id: "19112"
     - role: "Production Stage Manager"
       name: "Clifford Schwartz"
       person_id: "19112"
+    - role: "Technical Supervisor"
+      name: "David Benken"
+      person_id: "21536"
     - role: "Assistant Stage Manager"
       name: "Katherine Wallace"
       person_id: "pbp-katherinewallace"
@@ -577,6 +587,9 @@ people:
     - role: "Casting"
       name: "The TRC Company"
       person_id: "pbp-thetrccompany"
+    - role: "Movement Captain/Fight Captain"
+      name: "Teddy Bergman"
+      person_id: "103326"
     - role: "Company Manager"
       name: "Tracy Geltman"
       person_id: "106071"
@@ -604,6 +617,9 @@ people:
     - role: "Marketing"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Special Promotions"
+      name: "Jeffrey Solis"
+      person_id: "54353"
     - role: "Production Stage Manager"
       name: "Kristen Harris"
       person_id: "64135"
@@ -1234,9 +1250,13 @@ No guest appearances recorded.
 | General Manager | 321 Theatrical Management |
 | General Press Representative | DKC/O&amp;M |
 | Marketing | Leanne Schanzer Promotions, Serino Coyne |
+| Movement Captain/Fight Captain | Teddy Bergman |
 | Press Representative | Chelsea Nachman, Molly Barnett, O+M Co, Rick Miramontez, Ryan Ratelle |
 | Production Manager | David Benken, Rose Palombo |
 | Production Stage Manager | Clifford Schwartz, Kristen Harris |
+| Production Supervisor | Clifford Schwartz |
+| Special Promotions | Jeffrey Solis |
+| Technical Supervisor | David Benken |
 | company manager | Tracy Geltman |
 | general manager | 321 Theatrical Management |
 
@@ -1254,19 +1274,14 @@ No guest appearances recorded.
 | Additional Arrangements | Marco Paguia |
 | Arrangements | Wayne Barker |
 | Digital Outreach & Website | Serino Coyne |
-| Dramaturg | Ken Cerniglia |
 | General Management | 321 Theatrical Management |
 | Movement | Steven Hoggett |
 | Movement Associate | Patrick McCollum, Stephen Brotebeck |
-| Movement Captain/Fight Captain | Teddy Bergman |
 | Music | Wayne Barker |
 | Music Direction | Marco Paguia |
 | Original Novel | Dave Barry, Ridley Pearson |
 | Originally Presented as a "Page to Stage" Workshop Production by | LaJolla Playhouse |
 | Production Management | David Benken, Rose Palombo |
-| Production Supervisor | Clifford Schwartz |
-| Special Promotions | Jeffrey Solis |
-| Technical Supervisor | David Benken |
 
 ## Box Office
 

@@ -143,6 +143,10 @@ people:
       role: "Playwright"
       name: "Ferenc Molnár"
       person_id: "33674"
+    - department: "writing"
+      role: "Dramaturg"
+      name: "Jonathan Bernstein"
+      person_id: "59097"
     - department: "direction"
       role: "roundabout director of marketing"
       name: "David B Steffen"
@@ -238,9 +242,15 @@ people:
     - role: "roundabout general manager"
       name: "Ellen Richard"
       person_id: "29995"
+    - role: "production supervisor"
+      name: "Jay Adler"
+      person_id: "53230"
     - role: "casting"
       name: "Pat McCorkle"
       person_id: "86830"
+    - role: "Roundabout Production Supervisor"
+      name: "Jay Adler"
+      person_id: "53230"
     - role: "Production Stage Manager"
       name: "Denise Yaney"
       person_id: "22988"
@@ -505,11 +515,13 @@ No music credits recorded.
 | Production Stage Manager | Denise Yaney |
 | Roundabout Assistant General Manager | Kelly Welch |
 | Roundabout General Manager | Ellen Richard |
+| Roundabout Production Supervisor | Jay Adler |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Pat McCorkle |
 | company manager | Denys Baker |
 | press representative | Boneau  Bryan Brown |
 | production stage manager | Denise Yaney |
+| production supervisor | Jay Adler |
 | roundabout general manager | Ellen Richard |
 
 ## Orchestra
@@ -521,11 +533,8 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Adaptor | P G Wodehouse |
-| Dramaturg | Jonathan Bernstein |
 | Photographer | Carol Rosegg |
 | Roundabout Artistic Associate | Jim Carnahan |
-| Roundabout Production Supervisor | Jay Adler |
-| production supervisor | Jay Adler |
 | roundabout artistic associate | Jim Carnahan |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

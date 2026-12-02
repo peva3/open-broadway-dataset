@@ -244,9 +244,15 @@ people:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "production photographer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "general press representative"
       name: "Bill Evans +Associates"
       person_id: "11121"
+    - role: "sound consultant"
+      name: "Brian Lynch"
+      person_id: "12898"
     - role: "stage manager"
       name: "John Vivian"
       person_id: "58740"
@@ -262,12 +268,18 @@ people:
     - role: "press representative"
       name: "Sandra Manley"
       person_id: "98497"
+    - role: "technical supervisor"
+      name: "Inc. Theatrical Services"
+      person_id: "104001"
     - role: "Production Stage Manager"
       name: "Martin Gold"
       person_id: "75259"
     - role: "Stage Manager"
       name: "John Vivian"
       person_id: "58740"
+    - role: "Technical Supervisor"
+      name: "Theatrical Services, Inc."
+      person_id: "pbp-theatricalservicesinc"
     - role: "Casting"
       name: "Meg Simon"
       person_id: "77948"
@@ -598,13 +610,17 @@ No music credits recorded.
 | Press Representative | Jim Baldassare, Sandra Manley |
 | Production Stage Manager | Martin Gold |
 | Stage Manager | John Vivian |
+| Technical Supervisor | Theatrical Services, Inc. |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant company manager | Sammy Ledbetter |
 | casting | Meg Simon |
 | general press representative | Bill Evans +Associates |
 | press representative | Sandra Manley |
+| production photographer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Martin Gold |
+| sound consultant | Brian Lynch |
 | stage manager | John Vivian |
+| technical supervisor | Inc. Theatrical Services |
 
 ## Orchestra
 
@@ -617,10 +633,6 @@ No orchestra credits recorded.
 | "No, My Heart" | Fred Ebb, John Kander |
 | Photographer | Martha Swope and Associates |
 | Produced in association with | MBS Company |
-| Technical Supervisor | Theatrical Services, Inc. |
-| production photographer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| sound consultant | Brian Lynch |
-| technical supervisor | Inc. Theatrical Services |
 | theatre owner / operator | Irving Berlin |
 
 ## Box Office

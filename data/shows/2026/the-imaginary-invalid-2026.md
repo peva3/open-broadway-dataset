@@ -233,6 +233,9 @@ people:
       name: "Sydney Beers"
       person_id: "102516"
   crew:
+    - role: "Creative Consultant"
+      name: "David Bruin"
+      person_id: "pbp-davidbruin"
     - role: "Casting"
       name: "Carrie Gardner"
       person_id: "15107"
@@ -251,6 +254,12 @@ people:
     - role: "Production Properties Supervisor"
       name: "Lauren Page Russell"
       person_id: "pbp-laurenpagerussell"
+    - role: "Fight Captain"
+      name: "Brandon Dial"
+      person_id: "pbp-brandondial"
+    - role: "Vocal Coach"
+      name: "Liz Hayes"
+      person_id: "pbp-lizhayes"
     - role: "General Manager"
       name: "Nicholas J. Caccavo"
       person_id: "pbp-nicholasjcaccavo"
@@ -287,6 +296,9 @@ people:
     - role: "Press Representative"
       name: "Niamh McCarthy"
       person_id: "pbp-niamhmccarthy"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "Chief Marketing and Experience Officer, Roundabout Theatre Company"
       name: "Kent Davidson"
       person_id: "pbp-kentdavidson"
@@ -509,11 +521,15 @@ No music credits recorded.
 | Casting | Carrie Gardner, Jillian Cimini, Stephen Kopel |
 | Chief Marketing and Experience Officer, Roundabout Theatre Company | Kent Davidson |
 | Company Manager | Ryan Buchholz |
+| Creative Consultant | David Bruin |
+| Fight Captain | Brandon Dial |
 | General Manager | Michael Sheehan, Nicholas J. Caccavo |
 | General Press Representative | Polk &amp; Co. |
 | Press Representative | Alana Karpoff, Chaliece Dillon, Jessica Johnson, Matt Polk, Niamh McCarthy |
+| Production Photographer | Joan Marcus |
 | Production Properties Supervisor | Lauren Page Russell |
 | Production Stage Manager | James Latus |
+| Vocal Coach | Liz Hayes |
 
 ## Orchestra
 
@@ -524,17 +540,13 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Chief Advancement Officer, Roundabout Theatre Company | Christopher Nave |
-| Creative Consultant | David Bruin |
-| Fight Captain | Brandon Dial |
 | Movement Direction | Lorenzo Pisoni |
 | Production Management | Aurora Productions |
-| Production Photographer | Joan Marcus |
 | Production Videographers | Super Awesome Friends |
 | Sensitivity Specialist | Ann James |
 | Set Design | Beowulf Boritt |
 | Social Media & Web Manager | Jenna Craig |
 | Translation | Doug Skinner |
-| Vocal Coach | Liz Hayes |
 
 ## Box Office
 

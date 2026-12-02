@@ -207,6 +207,10 @@ people:
       name: "Chapman Roberts"
       person_id: "15817"
     - department: "music"
+      role: "music arrangements"
+      name: "Danny Holgate"
+      person_id: "21177"
+    - department: "music"
       role: "composer"
       name: "Ken Hirsch"
       person_id: "63165"
@@ -403,6 +407,7 @@ No guest appearances recorded.
 | --- | --- |
 | composer | Ken Hirsch |
 | lyricist | Ron Miller |
+| music arrangements | Danny Holgate |
 | musical director | Lea Richardson |
 | orchestrator | Robert M Freedman |
 | vocal music arranger | Chapman Roberts |
@@ -440,9 +445,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| music arrangements | Danny Holgate |
+No other credits credits recorded.
 
 ## Box Office
 

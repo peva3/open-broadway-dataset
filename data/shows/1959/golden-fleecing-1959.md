@@ -210,6 +210,9 @@ people:
     - role: "stage manager"
       name: "Charles Durand"
       person_id: "16204"
+    - role: "assistant to mr. burrows"
+      name: "Evelyn Greene"
+      person_id: "32893"
     - role: "general manager"
       name: "George Banyai"
       person_id: "38339"
@@ -395,6 +398,7 @@ No guest appearances recorded.
 | General Manager | George Banyai |
 | Press Representative | Martin Shwartz, Richard Maney, Tom Trenkle |
 | Stage Manager | Charles Durand, Richard Bender |
+| assistant to mr. burrows | Evelyn Greene |
 | company manager | Jack Potter |
 | general manager | George Banyai |
 | press representative | Tom Trenkle |
@@ -408,7 +412,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| assistant to mr. burrows | Evelyn Greene |
 | theatre owner / operator | Gilbert Miller |
 
 ## Box Office

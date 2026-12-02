@@ -393,6 +393,10 @@ people:
       name: "Kirk Nurock"
       person_id: "63931"
     - department: "music"
+      role: "Music arrangements"
+      name: "Kirk Nurock"
+      person_id: "63931"
+    - department: "music"
       role: "Vocal arrangements"
       name: "Kirk Nurock"
       person_id: "63931"
@@ -470,6 +474,9 @@ people:
       name: "Jerome Minskoff"
       person_id: "54828"
   crew:
+    - role: "Dance Captain"
+      name: "De Dwight Baxter"
+      person_id: "22514"
     - role: "Production Stage Manager"
       name: "Steven Zweigbaum"
       person_id: "101734"
@@ -482,6 +489,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Todd Lester"
       person_id: "105241"
+    - role: "Technical Supervisor"
+      name: "Jeremiah J Harris"
+      person_id: "54704"
     - role: "Casting"
       name: "Slater-Wilson"
       person_id: "pbp-slaterwilson"
@@ -675,6 +685,7 @@ No guest appearances recorded.
 | Additional Orchestrations | Danny Troob, Harold Wheeler |
 | Additional orchestrations | William David Brohn |
 | Music Orchestrations | Larry Wilcox |
+| Music arrangements | Kirk Nurock |
 | Musical Supervisor | Kirk Nurock |
 | Vocal arrangements | Kirk Nurock |
 | composer | Rudolf Friml |
@@ -710,10 +721,12 @@ No guest appearances recorded.
 | Assistant Stage Manager | Amy Pell, Todd Lester |
 | Casting | Slater-Wilson |
 | Company Manager | Steven H David |
+| Dance Captain | De Dwight Baxter |
 | General Manager | Joseph P. Harris Associates |
 | General Press Representative | Jacksina and Freedman |
 | Production Stage Manager | Steven Zweigbaum |
 | Stage Manager | Arturo E Porazzi |
+| Technical Supervisor | Jeremiah J Harris |
 
 ## Orchestra
 
@@ -727,15 +740,12 @@ No orchestra credits recorded.
 | Book | William Anthony McGuire |
 | Conducted | Gordon Lowry Harrell |
 | Dance Arrangements | Mark Hummel, Wally Harper |
-| Dance Captain | De Dwight Baxter |
 | Fight Arrangements | Kirk Nurock |
 | Fight Direction | Steve Dunnington |
 | Lyrics | Clifford Grey, P G Wodehouse |
 | Music | Rudolf Friml |
-| Music arrangements | Kirk Nurock |
 | New book | Mark Bramble |
 | Photographer | Martha Swope |
-| Technical Supervisor | Jeremiah J Harris |
 
 ## Box Office
 

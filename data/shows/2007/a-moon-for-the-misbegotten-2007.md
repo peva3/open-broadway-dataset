@@ -271,6 +271,9 @@ people:
     - role: "Producer"
       name: "The Old Vic Theatre"
       person_id: "pbp-theoldvictheatre"
+    - role: "Original Presenter"
+      name: "The Old Vic Theatre"
+      person_id: "pbp-theoldvictheatre"
     - role: "Producer"
       name: "Spring Sirkin"
       person_id: "100712"
@@ -308,6 +311,9 @@ people:
     - role: "production stage manager"
       name: "Bruce A Hoover"
       person_id: "13111"
+    - role: "production photographer"
+      name: "Lorenzo Agius"
+      person_id: "68559"
     - role: "casting"
       name: "Maggie Lunn"
       person_id: "71638"
@@ -371,6 +377,9 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Production Photographer"
+      name: "Lorenzo Agius"
+      person_id: "68559"
     - role: "Production Manager"
       name: "Theatretech, Inc."
       person_id: "pbp-theatretechinc"
@@ -690,6 +699,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Original Presenter | The Old Vic Theatre |
 | Producer | Ben Sprecher, Elliot Martin, Ian Osborne, James L Nederlander, Louise Forlenza, Max Cooper, Max Weitzenhoffer, Nica Burns, Spring Sirkin, The Old Vic Company, The Old Vic Theatre, Thomas S. Perakos, Thomas Steven Perakos, Wendy Federman |
 | producer | Max Weitzenhoffer |
 
@@ -706,6 +716,7 @@ No guest appearances recorded.
 | General Press Representative | Barlow Hartman, Dennis Crowley, John Barlow, Michael Hartman, Michelle Bergmann |
 | Press Representative | Barlow Hartman Public Relations, Dennis Crowley |
 | Production Manager | Brian Lynch, Theatretech, Inc. |
+| Production Photographer | Lorenzo Agius |
 | Production Stage Manager | Bruce A Hoover |
 | Stage Manager | Bernita Robinson |
 | advertising | Inc. Spotco |
@@ -715,6 +726,7 @@ No guest appearances recorded.
 | general manager | Peter Bogyo |
 | press representative | Barlow Hartman Public Relations |
 | production manager | Brian Lynch |
+| production photographer | Lorenzo Agius |
 | production stage manager | Bruce A Hoover |
 | stage manager | Bernita Robinson |
 
@@ -727,13 +739,10 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Original Music | Dominic Muldowney |
-| Original Presenter | The Old Vic Theatre |
 | Originally Produced in London | The Old Vic Theatre |
-| Production Photographer | Lorenzo Agius |
 | Production Staff | Actors' Equity Association |
 | Sound System Design | Carl Casella, T Richard Fitzgerald |
 | Technical Manager | Brian Lynch, Theatretech, Inc. |
-| production photographer | Lorenzo Agius |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

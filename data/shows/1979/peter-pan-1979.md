@@ -706,6 +706,9 @@ people:
     - role: "production stage manager"
       name: "Barbara Mae Phillips"
       person_id: "8431"
+    - role: "dance captain"
+      name: "Bonnie Walker"
+      person_id: "12453"
     - role: "company manager"
       name: "Camille Ranson"
       person_id: "14091"
@@ -715,18 +718,33 @@ people:
     - role: "stage manager"
       name: "David Rubinstein"
       person_id: "22225"
+    - role: "orchestra personnel manager"
+      name: "Earl Shendell"
+      person_id: "26438"
+    - role: "production photographer"
+      name: "Jay Thompson"
+      person_id: "53360"
     - role: "general press representative"
       name: "Joshua Ellis"
       person_id: "60351"
+    - role: "technical supervisor"
+      name: "Mitch Miller"
+      person_id: "81172"
     - role: "assistant stage manager"
       name: "Nelson K Wilson"
       person_id: "84393"
+    - role: "assistant to mr. iscove"
+      name: "Penny Peters McGuire"
+      person_id: "88786"
     - role: "casting"
       name: "TNI Casting"
       person_id: "102898"
     - role: "general manager"
       name: "Inc. Theatre Now"
       person_id: "103987"
+    - role: "Orchestra Personnel Manager"
+      name: "Earl Shendell"
+      person_id: "26438"
     - role: "Production Stage Manager"
       name: "Barbara Mae Phillips"
       person_id: "8431"
@@ -736,9 +754,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "Nelson K Wilson"
       person_id: "84393"
+    - role: "Technical Supervisor"
+      name: "Mitch Miller"
+      person_id: "81172"
     - role: "Casting"
       name: "TNI Casting"
       person_id: "102898"
+    - role: "Dance Captain"
+      name: "Reed Jones"
+      person_id: "91948"
     - role: "General Manager"
       name: "Theatre Now, Inc."
       person_id: "pbp-theatrenowinc"
@@ -757,6 +781,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Sherry Cohen"
       person_id: "99814"
+    - role: "Dance Captain"
+      name: "Bonnie Walker"
+      person_id: "12453"
     - role: "Company Manager"
       name: "Robb Lady"
       person_id: "93637"
@@ -1158,19 +1185,27 @@ No guest appearances recorded.
 | Assistant Stage Manager | Nelson K Wilson, Sherry Cohen |
 | Casting | TNI Casting |
 | Company Manager | Camille Ranson, Robb Lady |
+| Dance Captain | Bonnie Walker, Reed Jones |
 | General Manager | Theatre Now, Inc. |
 | General Press Representative | David LeShay, Joshua Ellis, Solters & Roskin, Inc., Solters &amp; Roskin, Inc. |
+| Orchestra Personnel Manager | Earl Shendell |
 | Production Stage Manager | Barbara Mae Phillips |
 | Stage Manager | David Rubinstein |
+| Technical Supervisor | Mitch Miller |
 | advertising | Ash  LeDonne |
 | assistant general manager | Charlotte W Wilcox |
 | assistant stage manager | Nelson K Wilson |
+| assistant to mr. iscove | Penny Peters McGuire |
 | casting | TNI Casting |
 | company manager | Camille Ranson |
+| dance captain | Bonnie Walker |
 | general manager | Inc. Theatre Now |
 | general press representative | Joshua Ellis |
+| orchestra personnel manager | Earl Shendell |
+| production photographer | Jay Thompson |
 | production stage manager | Barbara Mae Phillips |
 | stage manager | David Rubinstein |
+| technical supervisor | Mitch Miller |
 
 ## Orchestra
 
@@ -1186,24 +1221,16 @@ No orchestra credits recorded.
 | Additional lyrics | Adolph Green, Betty Comden |
 | Artistic Supervisor | Bonnie Walker |
 | Dance Arrangements | Wally Harper |
-| Dance Captain | Bonnie Walker, Reed Jones |
 | Flying | Flying by Foy |
 | Lyrics | Carolyn Leigh |
 | Music | Mark Charlap |
 | Music and Vocal Direction | Jack Lee |
-| Orchestra Personnel Manager | Earl Shendell |
 | Original Production Conception | Jerome Robbins |
 | Photographer | Jay Thompson, Martha Swope, Richard Braaten |
 | Produced in Association With | J. Ronald Horowitz, Jack Molthen, Spencer Tandy |
 | Production Design | Peter Wolf |
 | Special Laser Effects | Laser Media, Inc. |
-| Technical Supervisor | Mitch Miller |
-| assistant to mr. iscove | Penny Peters McGuire |
 | dance arrangements (additional) | David Krane |
-| dance captain | Bonnie Walker |
-| orchestra personnel manager | Earl Shendell |
-| production photographer | Jay Thompson |
-| technical supervisor | Mitch Miller |
 | theatre owner / operator | The Messrs Nederlander |
 
 ## Box Office

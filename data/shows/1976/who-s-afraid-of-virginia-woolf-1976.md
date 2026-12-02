@@ -182,9 +182,15 @@ people:
     - role: "general press representative"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "assistant to ms. greenwood"
+      name: "David Charles"
+      person_id: "21614"
     - role: "advertising"
       name: "Don Josephson"
       person_id: "24001"
+    - role: "assistant to mr. ritman"
+      name: "Jeffrey Schissler"
+      person_id: "54346"
     - role: "general manager"
       name: "Leonard Soloway"
       person_id: "66452"
@@ -484,6 +490,8 @@ No music credits recorded.
 | Production Stage Manager | Mark Wright |
 | Stage Manager | Wayne Carson |
 | advertising | Don Josephson |
+| assistant to mr. ritman | Jeffrey Schissler |
+| assistant to ms. greenwood | David Charles |
 | company manager | Terry Grossman |
 | general manager | Leonard Soloway |
 | general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -501,8 +509,6 @@ No orchestra credits recorded.
 | Manager | Terry Grossman |
 | Produced by Arrangement with | Clinton Wilder, Richard Barr |
 | Produced in Association with | MPL Communications, Inc. |
-| assistant to mr. ritman | Jeffrey Schissler |
-| assistant to ms. greenwood | David Charles |
 | theatre owner / operator | Select Theatres Corporation |
 
 ## Box Office

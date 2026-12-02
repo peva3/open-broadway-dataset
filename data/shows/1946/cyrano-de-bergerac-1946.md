@@ -598,6 +598,9 @@ people:
       name: "José Ferrer"
       person_id: "60417"
   crew:
+    - role: "production supervisor"
+      name: "Arthur S Friend"
+      person_id: "7278"
     - role: "press representative"
       name: "David Lipsky"
       person_id: "21997"
@@ -610,6 +613,9 @@ people:
     - role: "company manager"
       name: "Vince McKnight"
       person_id: "107382"
+    - role: "Production Supervisor"
+      name: "Arthur S Friend"
+      person_id: "7278"
     - role: "Stage Manager"
       name: "Jess Kimmel"
       person_id: "55080"
@@ -907,11 +913,13 @@ No guest appearances recorded.
 | Company Manager | Charles Mulligan, Vince McKnight |
 | General Manager | Jules J Leventhal |
 | Press Representative | David Lipsky |
+| Production Supervisor | Arthur S Friend |
 | Stage Manager | Jess Kimmel, Ralph Meeker |
 | assistant stage manager | Robinson Stone |
 | company manager | Vince McKnight |
 | general manager | Jules J Leventhal |
 | press representative | David Lipsky |
+| production supervisor | Arthur S Friend |
 
 ## Orchestra
 
@@ -919,10 +927,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Production Supervisor | Arthur S Friend |
-| production supervisor | Arthur S Friend |
+No other credits credits recorded.
 
 ## Box Office
 

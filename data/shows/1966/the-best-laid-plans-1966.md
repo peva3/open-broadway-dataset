@@ -204,9 +204,15 @@ people:
       name: "George Platt"
       person_id: "39251"
   crew:
+    - role: "production supervisor"
+      name: "Michael Thoma"
+      person_id: "79226"
     - role: "production stage manager"
       name: "Vincent Lynne"
       person_id: "107443"
+    - role: "Production Supervisor"
+      name: "Michael Thoma"
+      person_id: "79226"
     - role: "Production Stage Manager"
       name: "Vincent Lynne"
       person_id: "107443"
@@ -372,7 +378,9 @@ No music credits recorded.
 | --- | --- |
 | Press Representative | Harry Nigro, Harvey B Sabinson, Lee Solters |
 | Production Stage Manager | Vincent Lynne |
+| Production Supervisor | Michael Thoma |
 | production stage manager | Vincent Lynne |
+| production supervisor | Michael Thoma |
 
 ## Orchestra
 
@@ -383,8 +391,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced in association with | Donald J Mitchell |
-| Production Supervisor | Michael Thoma |
-| production supervisor | Michael Thoma |
 
 ## Box Office
 

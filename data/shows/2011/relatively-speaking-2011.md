@@ -342,6 +342,9 @@ people:
     - role: "production stage manager"
       name: "Ira Mont"
       person_id: "48368"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "stage manager"
       name: "Matthew Lacey"
       person_id: "76722"
@@ -675,6 +678,7 @@ No music credits recorded.
 | marketing | Type A Marketing |
 | press representative | Boneau  Bryan Brown |
 | production manager | Aurora Productions |
+| production photographer | Joan Marcus |
 | production stage manager | Ira Mont |
 | stage manager | Matthew Lacey |
 
@@ -686,7 +690,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| production photographer | Joan Marcus |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

@@ -732,6 +732,12 @@ people:
     - role: "stage manager"
       name: "Beverley Randolph"
       person_id: "10917"
+    - role: "assistant to mr. o'brien and ms. firth"
+      name: "Donna Thomas"
+      person_id: "24485"
+    - role: "assistant to mr. allen"
+      name: "Esther Teller"
+      person_id: "31897"
     - role: "production stage manager"
       name: "George Martin"
       person_id: "39096"
@@ -750,12 +756,48 @@ people:
     - role: "advertising"
       name: "Jon Wilner"
       person_id: "59077"
+    - role: "dance captain"
+      name: "Kenneth W Urmston"
+      person_id: "63469"
+    - role: "assistant to mr. jacob"
+      name: "Larry Spurgeon"
+      person_id: "64805"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
     - role: "general press representative"
       name: "Mary Bryant"
       person_id: "75633"
+    - role: "music preparation"
+      name: "Mathilde Pincus"
+      person_id: "76532"
+    - role: "assistant to mr. haines"
+      name: "Nina Skriloff"
+      person_id: "84980"
+    - role: "music contractor"
+      name: "Paul Gemignani"
+      person_id: "87628"
     - role: "press assistant"
       name: "Philip Rinaldi"
       person_id: "89826"
+    - role: "production assistant"
+      name: "Wiley Hausam"
+      person_id: "109858"
+    - role: "Music Contractor"
+      name: "Paul Gemignani"
+      person_id: "87628"
+    - role: "Music Preparation"
+      name: "Chelsea Music Services, Inc."
+      person_id: "pbp-chelseamusicservicesinc"
+    - role: "Music Preparation"
+      name: "Mathilde Pincus"
+      person_id: "76532"
+    - role: "Music Preparation"
+      name: "Al Miller"
+      person_id: "pbp-almiller"
+    - role: "Production Assistant"
+      name: "Wiley Hausam"
+      person_id: "109858"
     - role: "Production Stage Manager"
       name: "George Martin"
       person_id: "39096"
@@ -763,6 +805,9 @@ people:
       name: "John Grigas"
       person_id: "57594"
     - role: "Assistant Stage Manager"
+      name: "Carlos Gorbea"
+      person_id: "14511"
+    - role: "Dance Captain"
       name: "Carlos Gorbea"
       person_id: "14511"
     - role: "Assistant Stage Manager"
@@ -799,6 +844,9 @@ people:
       name: "Beverley Randolph"
       person_id: "10917"
     - role: "Assistant Stage Manager"
+      name: "Kenneth Urmston"
+      person_id: "63466"
+    - role: "Dance Captain"
       name: "Kenneth Urmston"
       person_id: "63466"
     - role: "Assistant Stage Manager"
@@ -1600,19 +1648,32 @@ No guest appearances recorded.
 | Assistant Stage Manager | Andrew Cadiff, Andy Cadiff, Carlos Gorbea, John David Wilder, Kenneth Urmston |
 | Casting | Joanna Merlin |
 | Company Manager | John Caruso |
+| Dance Captain | Carlos Gorbea, Kenneth Urmston |
 | General Manager | Howard Haines |
 | General Press Representative | Mary Bryant, Patt Dale |
+| Music Contractor | Paul Gemignani |
+| Music Preparation | Al Miller, Chelsea Music Services, Inc., Mathilde Pincus |
 | Press Assistant | Philip Rinaldi |
 | Press Representative | Patt Dale |
+| Production Assistant | Wiley Hausam |
 | Production Stage Manager | George Martin, John Grigas |
 | Stage Manager | Beverley Randolph, Brenna Krupa, John Grigas |
 | advertising | Jon Wilner |
 | assistant stage manager | John David Wilder |
+| assistant to mr. allen | Esther Teller |
+| assistant to mr. haines | Nina Skriloff |
+| assistant to mr. jacob | Larry Spurgeon |
+| assistant to mr. o'brien and ms. firth | Donna Thomas |
 | casting | Joanna Merlin |
 | company manager | John Caruso |
+| dance captain | Kenneth W Urmston |
 | general manager | Howard Haines |
 | general press representative | Mary Bryant |
+| music contractor | Paul Gemignani |
+| music preparation | Mathilde Pincus |
 | press assistant | Philip Rinaldi |
+| production assistant | Wiley Hausam |
+| production photographer | Martha Swope |
 | production stage manager | George Martin |
 | stage manager | Beverley Randolph |
 
@@ -1625,24 +1686,11 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Book | Tim Rice |
-| Dance Captain | Carlos Gorbea, Kenneth Urmston |
 | Furs | Ben Kahn Furs |
 | Lyrics | Tim Rice |
 | Music | Andrew Lloyd+Webber |
-| Music Contractor | Paul Gemignani |
-| Music Preparation | Al Miller, Chelsea Music Services, Inc., Mathilde Pincus |
 | Photographer | Martha Swope |
 | Produced in Association With | David Land |
-| Production Assistant | Wiley Hausam |
-| assistant to mr. allen | Esther Teller |
-| assistant to mr. haines | Nina Skriloff |
-| assistant to mr. jacob | Larry Spurgeon |
-| assistant to mr. o'brien and ms. firth | Donna Thomas |
-| dance captain | Kenneth W Urmston |
-| music contractor | Paul Gemignani |
-| music preparation | Mathilde Pincus |
-| production assistant | Wiley Hausam |
-| production photographer | Martha Swope |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

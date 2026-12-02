@@ -196,9 +196,17 @@ people:
       name: "Allen Toussaint"
       person_id: "3825"
     - department: "music"
+      role: "Music Arrangements"
+      name: "Allen Toussaint"
+      person_id: "3825"
+    - department: "music"
       role: "Orchestrator"
       name: "Allen Toussaint"
       person_id: "3825"
+    - department: "writing"
+      role: "conceiver"
+      name: "Judy Gordon"
+      person_id: "60786"
     - department: "direction"
       role: "director"
       name: "Alan Weeks"
@@ -332,24 +340,45 @@ people:
     - role: "general manager"
       name: "Brent Peek Productions"
       person_id: "12762"
+    - role: "dance captain"
+      name: "Bruce Anthony Davis"
+      person_id: "13117"
     - role: "stage manager"
       name: "David H Bosboom"
       person_id: "21807"
     - role: "advertising"
       name: "Grey Entertainment & Media"
       person_id: "42110"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
+    - role: "musical coordinator"
+      name: "John Miller"
+      person_id: "58164"
     - role: "company manager"
       name: "Kip Makkonen"
       person_id: "63897"
+    - role: "production supervisor"
+      name: "Mary Porter Hall"
+      person_id: "76188"
     - role: "press representative"
       name: "Inc. Springer Associates"
       person_id: "100713"
+    - role: "Musical Coordinator"
+      name: "John Miller"
+      person_id: "58164"
+    - role: "Production Supervisor"
+      name: "Mary Porter Hall"
+      person_id: "76188"
     - role: "Stage Manager"
       name: "David Bosboom"
       person_id: "21558"
     - role: "Casting"
       name: "Alan Filderman"
       person_id: "1812"
+    - role: "Dance Captain"
+      name: "Bruce Anthony Davis"
+      person_id: "13117"
     - role: "General Manager"
       name: "Brent Peek Productions"
       person_id: "12762"
@@ -535,6 +564,7 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Conductor | Carl Maultsby |
 | Conductor | Allen Toussaint |
+| Music Arrangements | Allen Toussaint |
 | Music Orchestrations | Allen Toussaint |
 | Musical Director | Allen Toussaint |
 | Orchestrator | Allen Toussaint |
@@ -590,14 +620,21 @@ No guest appearances recorded.
 | Advertising | Grey Entertainment & Media, Grey Entertainment, Inc. |
 | Casting | Alan Filderman |
 | Company Manager | Kip Makkonen |
+| Dance Captain | Bruce Anthony Davis |
 | General Manager | Brent Peek Productions |
+| Musical Coordinator | John Miller |
 | Press Representative | Springer Associates PR, Springer Associates, Inc. |
+| Production Supervisor | Mary Porter Hall |
 | Stage Manager | David Bosboom, David H Bosboom |
 | advertising | Grey Entertainment & Media |
 | casting | Alan Filderman |
 | company manager | Kip Makkonen |
+| dance captain | Bruce Anthony Davis |
 | general manager | Brent Peek Productions |
+| musical coordinator | John Miller |
 | press representative | Inc. Springer Associates |
+| production photographer | Joan Marcus |
+| production supervisor | Mary Porter Hall |
 | stage manager | David H Bosboom |
 
 ## Orchestra
@@ -609,22 +646,13 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Conception | Judy Gordon |
-| Dance Captain | Bruce Anthony Davis |
 | Featured Songs | Adolph Smith, Allen Toussaint, Amos Milburn, Arthur Neville, Jr., Baxter Taylor, III, Blue Lu Barker, Boyd Atkins, C Lewis, Chris Kenner, Clarence Lewis, Cosmo Matassa, Cyril Neville, Danny Barker, Doc Pomus, Donny Kees, Dorothy Labostrie, George Davis, George Porter, Jr., Hank Williams, Huey P. Smith, James Crawford, Jr., Jesse Hill, Joseph Modliste, Kenny Nolan, Lee Diamond, Lee Dorsey, Leo Nocentelli, Lola Ann Callum, Mac Rebennack, Morgan Robinson, Naomi Neville, Norman Johnson, Paul Barbarin, Roy Montrell, The Wild Magnolias, Theodore Dollis, Wilson Turbinton |
 | Magic Consultant | R. J. Lewis |
 | Music Advisor | Charles Neville, Jerry Wexler |
-| Music Arrangements | Allen Toussaint |
-| Musical Coordinator | John Miller |
 | Photographer | Joan Marcus |
 | Production Pianist | Carl Maultsby |
-| Production Supervisor | Mary Porter Hall |
 | Special Costume Assistant | Mitchell Bloom, Robert Jackson |
 | Traditional song arranged by | The Wild Magnolias |
-| conceiver | Judy Gordon |
-| dance captain | Bruce Anthony Davis |
-| musical coordinator | John Miller |
-| production photographer | Joan Marcus |
-| production supervisor | Mary Porter Hall |
 | theatre owner / operator | Donald Tick |
 
 ## Box Office

@@ -1096,12 +1096,24 @@ people:
     - role: "press representative"
       name: "Barlow Hartman Public Relations"
       person_id: "8447"
+    - role: "synthesizer programmer"
+      name: "Bruce Samuels"
+      person_id: "13243"
+    - role: "dialect coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
     - role: "assistant company manager"
       name: "Doug Gaeta"
       person_id: "25579"
     - role: "stage manager"
       name: "Glynn David Turner"
       person_id: "41180"
+    - role: "fight captain"
+      name: "James Brown III"
+      person_id: "51260"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "assistant stage manager"
       name: "Kelly Stillwell"
       person_id: "63109"
@@ -1120,9 +1132,21 @@ people:
     - role: "advertising"
       name: "Inc. Spotco"
       person_id: "97728"
+    - role: "musical coordinator"
+      name: "\"Red\" Seymour Press"
+      person_id: "99366"
     - role: "web design/online marketing strategy"
       name: "Situation Marketing"
       person_id: "100363"
+    - role: "dance captain"
+      name: "Stephanie Guiland Brown"
+      person_id: "101139"
+    - role: "Synthesizer Programmer"
+      name: "Bruce Samuels"
+      person_id: "13243"
+    - role: "Music Copyist"
+      name: "Emily Grishman Music Preparation"
+      person_id: "30709"
     - role: "Production Manager"
       name: "Arthur P Siccardi"
       person_id: "7224"
@@ -1138,9 +1162,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "Neveen Mahmoud"
       person_id: "84467"
+    - role: "Fight Captain"
+      name: "James Brown III"
+      person_id: "51260"
     - role: "Casting"
       name: "Bernard Telsey"
       person_id: "9697"
+    - role: "Dance Captain"
+      name: "Stephanie Guiland Brown"
+      person_id: "101139"
+    - role: "Assistant Dance Captain"
+      name: "Jamal Story"
+      person_id: "51118"
+    - role: "Dialect Coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
     - role: "General Manager"
       name: "Nina Lannan Associates"
       person_id: "pbp-ninalannanassociates"
@@ -1183,6 +1219,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "Kelly Stillwell"
       person_id: "63109"
+    - role: "Dance Captain"
+      name: "Jamal Story"
+      person_id: "51118"
+    - role: "Assistant Dance Captain"
+      name: "Kemba Shannon"
+      person_id: "pbp-kembashannon"
     - role: "Company Manager"
       name: "Tony Magner"
       person_id: "pbp-tonymagner"
@@ -2791,27 +2833,39 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | SPOTCo, Inc., SpotCo |
 | Assistant Company Manager | Doug Gaeta, Elizabeth M Talmadge |
+| Assistant Dance Captain | Jamal Story, Kemba Shannon |
 | Assistant Stage Manager | Kelly Stillwell, Neveen Mahmoud |
 | Casting | Bernard Telsey, Bernard Telsey Casting, Inc. |
 | Company Manager | Kimberly Kelley, Tony Magner |
+| Dance Captain | Jamal Story, Stephanie Guiland Brown |
+| Dialect Coach | Deborah Hecht |
+| Fight Captain | James Brown III |
 | General Manager | Amy Beth Jacobs, Amy Jacobs, Nina Lannan Associates |
 | General Press Representative | Barlow Hartman |
 | Marketing | TMG - The Marketing Group |
+| Music Copyist | Emily Grishman Music Preparation |
 | Press Representative | Barlow Hartman Public Relations, Carol R Fineman, John Barlow, Kevin Robak, Leslie Papa, Michael Hartman, Wayne Wolfe |
 | Production Manager | Arthur P Siccardi, Arthur Siccardi, Patrick Sullivan |
 | Production Stage Manager | Kristen Harris, Lisa Dawn Cave |
 | Stage Manager | Glynn David Turner |
+| Synthesizer Programmer | Bruce Samuels |
 | Website Design & Online Marketing Strategy | Damian Bazadona, Ian Bennett, Sara Fitzpatrick, Situation Interactive, Situation Marketing |
 | advertising | Inc. Spotco |
 | assistant company manager | Doug Gaeta |
 | assistant stage manager | Kelly Stillwell |
 | company manager | Kimberly Kelley |
+| dance captain | Stephanie Guiland Brown |
+| dialect coach | Deborah Hecht |
+| fight captain | James Brown III |
 | general manager | Neveen Mahmoud |
 | marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| musical coordinator | "Red" Seymour Press |
 | press representative | Barlow Hartman Public Relations |
 | production manager | Patrick Sullivan |
+| production photographer | Joan Marcus |
 | production stage manager | Kristen Harris |
 | stage manager | Glynn David Turner |
+| synthesizer programmer | Bruce Samuels |
 | web design/online marketing strategy | Situation Marketing |
 
 ## Orchestra
@@ -2847,28 +2901,16 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Additional Arrangements | Joseph Joubert |
-| Assistant Dance Captain | Jamal Story, Kemba Shannon |
 | Based on the Motion Picture by | Amblin Entertainment Inc, Warner Brothers Theatre Ventures |
 | Book | Marsha Norman |
-| Dance Captain | Jamal Story, Stephanie Guiland Brown |
-| Dialect Coach | Deborah Hecht |
-| Fight Captain | James Brown III |
 | Lyrics | Allee Willis, Brenda Russell, Stephen Bray |
 | Music | Allee Willis, Brenda Russell, Stephen Bray |
 | Music Coordinator | Seymour Red Press |
-| Music Copyist | Emily Grishman Music Preparation |
 | Original Author | Alice Walker |
 | Original Production | Alliance Theatre |
 | Photographer | Joan Marcus, Paul Kolnik |
-| Synthesizer Programmer | Bruce Samuels |
 | copyist | Emily Grishman Music Preparation |
-| dance captain | Stephanie Guiland Brown |
-| dialect coach | Deborah Hecht |
-| fight captain | James Brown III |
-| musical coordinator | "Red" Seymour Press |
 | original author | Alice Walker |
-| production photographer | Joan Marcus |
-| synthesizer programmer | Bruce Samuels |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

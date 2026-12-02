@@ -150,6 +150,9 @@ people:
     - role: "assistant stage manager"
       name: "Jeffrey Potter"
       person_id: "54335"
+    - role: "assistant to mr. mielziner"
+      name: "John Harvey"
+      person_id: "57667"
     - role: "general manager"
       name: "Robert Rapport"
       person_id: "94706"
@@ -385,6 +388,7 @@ No guest appearances recorded.
 | Press Representative | Harry Forwood |
 | Stage Manager | Stanley Gould |
 | assistant stage manager | Jeffrey Potter |
+| assistant to mr. mielziner | John Harvey |
 | general manager | Robert Rapport |
 | press representative | Harry Forwood |
 | stage manager | Stanley Gould |
@@ -399,7 +403,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Based on "The Turn of the Screw" | Henry James |
 | Original Ballads | Alex North, William Archibald |
-| assistant to mr. mielziner | John Harvey |
 | theatre operator | Inc. Playhouse Enterprises |
 
 ## Box Office

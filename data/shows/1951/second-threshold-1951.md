@@ -97,6 +97,14 @@ people:
       role: "Music Orchestrator"
       name: "Alexander Haas"
       person_id: "2634"
+    - department: "music"
+      role: "Music Arrangements"
+      name: "Alexander Haas"
+      person_id: "2634"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Alexander Haas"
+      person_id: "2634"
     - department: "writing"
       role: "playwright"
       name: "Philip Barry"
@@ -111,6 +119,10 @@ people:
       person_id: "80"
     - department: "direction"
       role: "Staging"
+      name: "Alfred De Liagre, Jr."
+      person_id: "pbp-alfreddeliagrejr"
+    - department: "direction"
+      role: "Director"
       name: "Alfred De Liagre, Jr."
       person_id: "pbp-alfreddeliagrejr"
     - department: "design"
@@ -137,6 +149,18 @@ people:
       role: "Ladies' Gowns designer"
       name: "John Derro"
       person_id: "57264"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Hattie Carnegie"
+      person_id: "44626"
   producers:
     - role: "Producer"
       name: "Alfred De Liagre, Jr."
@@ -145,6 +169,9 @@ people:
     - role: "press representative"
       name: "Bernard Simon"
       person_id: "9686"
+    - role: "assistant to mr. oenslager"
+      name: "Eldon Elder"
+      person_id: "28962"
     - role: "stage manager"
       name: "Jack Luchsinger"
       person_id: "50436"
@@ -169,6 +196,9 @@ people:
     - role: "Press Representative"
       name: "Bernard Simon"
       person_id: "9686"
+    - role: "Press Assistant"
+      name: "Robert Ganshaw"
+      person_id: "94139"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -320,13 +350,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Music Arrangements | Alexander Haas |
 | Music Orchestrator | Alexander Haas |
+| Orchestrator | Alexander Haas |
 | music arranger | Alexander Haas |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Alfred De Liagre, Jr. |
 | Staging | Alfred De Liagre, Jr. |
 | director (staging) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -335,9 +368,12 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Hattie Carnegie |
+| Costume Designer | Hattie Carnegie |
 | Ladies' Gowns designer | John Derro |
 | Lighting Design | Donald Oenslager |
+| Lighting Designer | Donald Oenslager |
 | Scenic Design | Donald Oenslager |
+| Scenic Designer | Donald Oenslager |
 | costume designer | Hattie Carnegie |
 | lighting designer | Donald Oenslager |
 
@@ -352,9 +388,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | General Manager | Samuel H Schwartz |
+| Press Assistant | Robert Ganshaw |
 | Press Representative | Bernard Simon |
 | Production Stage Manager | Philip Barry Jr. |
 | Stage Manager | Jack Luchsinger |
+| assistant to mr. oenslager | Eldon Elder |
 | general manager | Samuel H Schwartz |
 | press assistant | Robert Ganshaw |
 | press representative | Bernard Simon |
@@ -367,10 +405,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Music Arrangements | Alexander Haas |
-| assistant to mr. oenslager | Eldon Elder |
+No other credits credits recorded.
 
 ## Box Office
 
@@ -415,4 +450,5 @@ Flags: `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/second-threshold-1902): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.

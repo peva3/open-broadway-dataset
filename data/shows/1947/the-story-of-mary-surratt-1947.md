@@ -352,6 +352,9 @@ people:
     - role: "company manager"
       name: "Louis Lissner"
       person_id: "69174"
+    - role: "production assistant"
+      name: "Phil Friedman"
+      person_id: "89573"
     - role: "Stage Manager"
       name: "Glen Jordan"
       person_id: "40924"
@@ -552,6 +555,7 @@ No music credits recorded.
 | general manager | Emmett Callahan |
 | general press representative | Helen Hoerle |
 | press representative | Bert Stern |
+| production assistant | Phil Friedman |
 | stage manager | Glen Jordan |
 
 ## Orchestra
@@ -560,9 +564,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| production assistant | Phil Friedman |
+No other credits credits recorded.
 
 ## Box Office
 

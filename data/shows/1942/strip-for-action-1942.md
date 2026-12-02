@@ -455,6 +455,12 @@ people:
       name: "Oscar Serlin"
       person_id: "86268"
   crew:
+    - role: "production assistant"
+      name: "Anna Erskine"
+      person_id: "5542"
+    - role: "assistant to mr. sovey"
+      name: "Anna Hill Johnstone"
+      person_id: "5570"
     - role: "assistant stage manager"
       name: "Edward Downes"
       person_id: "27823"
@@ -479,6 +485,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Milton Bronson"
       person_id: "80057"
+    - role: "Production Assistant"
+      name: "Anna Crouse"
+      person_id: "pbp-annacrouse"
     - role: "General Manager"
       name: "Walter Fried"
       person_id: "109066"
@@ -686,11 +695,14 @@ No music credits recorded.
 | General Stage Manager | Walter Wagner |
 | Press | Harry Forwood, John L Toohey |
 | Press Representative | Harry Forwood, John L Toohey |
+| Production Assistant | Anna Crouse |
 | assistant stage manager | Edward Downes |
+| assistant to mr. sovey | Anna Hill Johnstone |
 | company manager | Leo Rose |
 | general manager | Walter Fried |
 | general stage manager | Walter Wagner |
 | press representative | John L Toohey |
+| production assistant | Anna Erskine |
 
 ## Orchestra
 
@@ -698,11 +710,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Production Assistant | Anna Crouse |
-| assistant to mr. sovey | Anna Hill Johnstone |
-| production assistant | Anna Erskine |
+No other credits credits recorded.
 
 ## Box Office
 

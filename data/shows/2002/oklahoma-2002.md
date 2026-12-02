@@ -780,15 +780,36 @@ people:
       name: "Matthew Dalco"
       person_id: "76678"
   crew:
+    - role: "production photographer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "general manager"
       name: "Alan Wasser Associates"
       person_id: "1954"
     - role: "stage manager"
       name: "Beverly Jenkins"
       person_id: "10941"
+    - role: "promotions"
+      name: "Hugh Hysell Communications"
+      person_id: "47681"
+    - role: "musical coordinator"
+      name: "John Miller"
+      person_id: "58164"
+    - role: "dialect coach"
+      name: "Kate Wilson"
+      person_id: "62142"
     - role: "production stage manager"
       name: "Mahlon Kruse"
       person_id: "71668"
+    - role: "music preparation"
+      name: "Miller Music Services"
+      person_id: "79963"
+    - role: "production supervisor"
+      name: "Mitchell Lemsky"
+      person_id: "81201"
+    - role: "fight captain"
+      name: "Rommy Sandhu"
+      person_id: "95588"
     - role: "advertising"
       name: "Inc. Serino Coyne"
       person_id: "99323"
@@ -804,6 +825,18 @@ people:
     - role: "associate company manager"
       name: "Thomas Schlenk"
       person_id: "104743"
+    - role: "Musical Coordinator"
+      name: "John Miller"
+      person_id: "58164"
+    - role: "Synthesizer Programmer"
+      name: "Music Arts Technologies"
+      person_id: "pbp-musicartstechnologies"
+    - role: "Music Preparation"
+      name: "Miller Music Services"
+      person_id: "79963"
+    - role: "Production Supervisor"
+      name: "Mitchell Lemsky"
+      person_id: "81201"
     - role: "Production Manager"
       name: "Jake Bell"
       person_id: "51083"
@@ -819,12 +852,24 @@ people:
     - role: "Stage Manager"
       name: "Stephen R Gruse"
       person_id: "101378"
+    - role: "Fight Captain"
+      name: "Rommy Sandhu"
+      person_id: "95588"
+    - role: "Dance Captain"
+      name: "Rommy Sandhu"
+      person_id: "95588"
     - role: "Casting"
       name: "The TRC Company"
       person_id: "pbp-thetrccompany"
     - role: "Casting"
       name: "Johnson Liff Associates"
       person_id: "58990"
+    - role: "Dance Captain"
+      name: "Dylis Croman"
+      person_id: "26009"
+    - role: "Dialect Coach"
+      name: "Kate Wilson"
+      person_id: "62142"
     - role: "General Manager"
       name: "Alan Wasser Associates"
       person_id: "1954"
@@ -852,12 +897,18 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Production Supervisor"
+      name: "Fred Hanson"
+      person_id: "36433"
     - role: "Production Stage Manager"
       name: "Beverly Jenkins"
       person_id: "10941"
     - role: "Stage Manager"
       name: "Kimberly Russell"
       person_id: "63860"
+    - role: "Promotions"
+      name: "HHC Marketing"
+      person_id: "pbp-hhcmarketing"
     - role: "Technical Production Manager"
       name: "Jake Bell"
       person_id: "51083"
@@ -887,6 +938,10 @@ people:
     - instrument: "viola"
       performer: "Kenneth Burward Hoy"
       person_id: "63303"
+      chair: null
+    - instrument: "concert master"
+      performer: "Martin Agee"
+      person_id: "75206"
       chair: null
     - instrument: "drums"
       performer: "Perry Cavari"
@@ -2040,20 +2095,35 @@ No guest appearances recorded.
 | Associate Production Manager | Jim Badrak |
 | Casting | Johnson Liff Associates, Tara Rubin Casting, The TRC Company |
 | Company Manager | Susan Bell |
+| Dance Captain | Dylis Croman, Rommy Sandhu |
+| Dialect Coach | Kate Wilson |
+| Fight Captain | Rommy Sandhu |
 | General Manager | Alan Wasser Associates |
 | General Press Representative | The Publicity Office |
+| Music Preparation | Miller Music Services |
+| Musical Coordinator | John Miller |
 | Press Representative | Bob Fennell, Candi Adams, Marc Thibodeau, Michael S Borowski |
 | Production Manager | Jake Bell |
 | Production Stage Manager | Beverly Jenkins, Mahlon Kruse |
+| Production Supervisor | Fred Hanson, Mitchell Lemsky |
+| Promotions | HHC Marketing |
 | Stage Manager | Beverly Jenkins, Kimberly Russell, Stephen R Gruse |
+| Synthesizer Programmer | Music Arts Technologies |
 | Technical Production Manager | Jake Bell |
 | advertising | Inc. Serino Coyne |
 | associate company manager | Thomas Schlenk |
 | casting | Tara Rubin Casting |
 | company manager | Susan Bell |
+| dialect coach | Kate Wilson |
+| fight captain | Rommy Sandhu |
 | general manager | Alan Wasser Associates |
 | general press representative | The Publicity Office |
+| music preparation | Miller Music Services |
+| musical coordinator | John Miller |
+| production photographer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Mahlon Kruse |
+| production supervisor | Mitchell Lemsky |
+| promotions | Hugh Hysell Communications |
 | stage manager | Beverly Jenkins |
 
 ## Orchestra
@@ -2076,6 +2146,7 @@ No guest appearances recorded.
 | Viola | Kenneth Burward Hoy |
 | Violin | Cenovia Cummins, James Tsao, Jim Tsao, Martin Agee, Xin Zhao |
 | bass | Peter Donovan |
+| concert master | Martin Agee |
 | drums | Perry Cavari |
 | french horn | Peter Schoettler |
 | guitar/banjo | Greg Utzig |
@@ -2095,33 +2166,17 @@ No guest appearances recorded.
 | Associate Photographer | Joan Marcus |
 | Based on the play <i>Green Grow The Lilacs</i> by | Lynn Riggs |
 | Book | Oscar Hammerstein II |
-| Dance Captain | Dylis Croman, Rommy Sandhu |
 | Dances for the original Theatre Guild production by | Agnes de+Mille |
-| Dialect Coach | Kate Wilson |
-| Fight Captain | Rommy Sandhu |
 | General Management Associate | Mark Andrews |
 | Lyrics | Oscar Hammerstein II |
 | Music | Richard Rodgers |
-| Music Preparation | Miller Music Services |
-| Musical Coordinator | John Miller |
 | Photographer | Michael Le Poer Trench |
 | Produced by Arrangement with | The Rodgers &amp; Hammerstein Organization |
-| Production Supervisor | Fred Hanson, Mitchell Lemsky |
-| Promotions | HHC Marketing |
 | Rehearsal Drummer | Perry Cavari |
 | Rehearsal Pianist | Matthew Sklar |
 | Rope Instructor (U.K.) | Rex Roper |
 | Rope Instructor (U.S.) | Angelo Iodice |
 | Set Design | Anthony Ward |
-| Synthesizer Programmer | Music Arts Technologies |
-| concert master | Martin Agee |
-| dialect coach | Kate Wilson |
-| fight captain | Rommy Sandhu |
-| music preparation | Miller Music Services |
-| musical coordinator | John Miller |
-| production photographer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| production supervisor | Mitchell Lemsky |
-| promotions | Hugh Hysell Communications |
 | rehearsal pianist | Matthew Sklar |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

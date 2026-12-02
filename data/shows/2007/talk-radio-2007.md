@@ -429,6 +429,9 @@ people:
     - role: "general manager"
       name: "Albert Poland"
       person_id: "2197"
+    - role: "production assistant"
+      name: "Ben West"
+      person_id: "9337"
     - role: "casting"
       name: "Bernard Telsey"
       person_id: "9697"
@@ -441,9 +444,18 @@ people:
     - role: "production stage manager"
       name: "Jane Grey"
       person_id: "52593"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
+    - role: "dialect coach"
+      name: "Kate Maré"
+      person_id: "62080"
     - role: "stage manager"
       name: "Matthew Farrell"
       person_id: "76688"
+    - role: "technical supervisor"
+      name: "Neil A Mazzella"
+      person_id: "84093"
     - role: "advertising"
       name: "Inc. Serino Coyne"
       person_id: "99323"
@@ -459,9 +471,18 @@ people:
     - role: "Stage Manager"
       name: "Matthew Farrell"
       person_id: "76688"
+    - role: "Technical Supervisor"
+      name: "Neil A Mazzella"
+      person_id: "84093"
+    - role: "Associate Technical Supervisor"
+      name: "Sam Ellis"
+      person_id: "98076"
     - role: "Casting"
       name: "Telsey + Company"
       person_id: "103384"
+    - role: "Dialect Coach"
+      name: "Kate Wilson"
+      person_id: "62142"
     - role: "General Manager"
       name: "Albert Poland"
       person_id: "2197"
@@ -492,6 +513,9 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "Production Stage Manager"
       name: "Jane Grey"
       person_id: "52593"
@@ -929,23 +953,31 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Serino Coyne, Serino Coyne, Inc. |
+| Associate Technical Supervisor | Sam Ellis |
 | Casting | Telsey + Company |
 | Company Manager | Daniel Kuney |
+| Dialect Coach | Kate Wilson |
 | General Manager | Albert Poland |
 | General Press Representative | Elon Rutberg, Irene Gandy, Jeffrey Richards Associates, Mark Barber, Matt Greenstein, Nicole Lee |
 | Press Associate | Elon Rutberg, Mark Barber, Matt Greenstein, Nicole Lee |
+| Production Photographer | Joan Marcus |
 | Production Stage Manager | Jane Grey, Jane Grey-Jones |
 | Properties Coordinator | Kathy FabianPropstar |
 | Stage Manager | Matthew Farrell |
+| Technical Supervisor | Neil A Mazzella |
 | Web Design/Web Marketing | Situation Interactive |
 | Website Design/Marketing | Damian Bazadona, Situation Marketing, Steve Tate |
 | advertising | Inc. Serino Coyne |
 | casting | Bernard Telsey |
 | company manager | Daniel Kuney |
+| dialect coach | Kate Maré |
 | general manager | Albert Poland |
 | press representative | Irene Gandy |
+| production assistant | Ben West |
+| production photographer | Joan Marcus |
 | production stage manager | Jane Grey |
 | stage manager | Matthew Farrell |
+| technical supervisor | Neil A Mazzella |
 | web design/web marketing | Steve Tate |
 
 ## Orchestra
@@ -956,18 +988,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Technical Supervisor | Sam Ellis |
 | Co-Creator | Eric Bogosian, Tad Savinar |
-| Dialect Coach | Kate Wilson |
 | Original New York Production by | New York Shakespeare Festival |
 | Presented in Association with | Atlantic Theater Company |
-| Production Photographer | Joan Marcus |
-| Technical Supervisor | Neil A Mazzella |
 | creator | Tad Savinar |
-| dialect coach | Kate Maré |
-| production assistant | Ben West |
-| production photographer | Joan Marcus |
-| technical supervisor | Neil A Mazzella |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

@@ -313,6 +313,9 @@ people:
     - role: "stage manager"
       name: "\"i\" Mary Macleod"
       person_id: "76036"
+    - role: "production photographer"
+      name: "Michal Daniel"
+      person_id: "79325"
     - role: "advertising"
       name: "Inc. Spotco"
       person_id: "97728"
@@ -320,6 +323,9 @@ people:
       name: "Steve Beckler"
       person_id: "101480"
     - role: "Production Manager"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "Technical Supervisor"
       name: "Aurora Productions"
       person_id: "7773"
     - role: "Production Stage Manager"
@@ -358,6 +364,9 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Production Photographer"
+      name: "Michal Daniel"
+      person_id: "79325"
     - role: "Production Stage Manager"
       name: "Steve Beckler"
       person_id: "101480"
@@ -668,8 +677,10 @@ No music credits recorded.
 | Press Associate | Danielle Crinnion, Jim Byk |
 | Press Representative | Aperture Public Relations, Boneau  Bryan Brown, Chris Boneau, Danielle Crinnion, Jim Byk |
 | Production Manager | Aurora Productions |
+| Production Photographer | Michal Daniel |
 | Production Stage Manager | Steve Beckler, Steven Beckler |
 | Stage Manager | Mary Macleod |
+| Technical Supervisor | Aurora Productions |
 | advertising | Inc. Spotco |
 | casting | Bernard Telsey |
 | company manager | Brig Berney |
@@ -678,6 +689,7 @@ No music credits recorded.
 | press associate | Danielle Crinnion |
 | press representative | Boneau  Bryan Brown |
 | production manager | Aurora Productions |
+| production photographer | Michal Daniel |
 | production stage manager | Steve Beckler |
 | stage manager | "i" Mary Macleod |
 
@@ -689,9 +701,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Production Photographer | Michal Daniel |
-| Technical Supervisor | Aurora Productions |
-| production photographer | Michal Daniel |
 | theatre owner / operator | Irving Berlin |
 
 ## Box Office

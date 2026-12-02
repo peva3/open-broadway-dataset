@@ -253,6 +253,10 @@ people:
       name: "Ben Bonus"
       person_id: "9146"
     - department: "writing"
+      role: "additional material"
+      name: "M Gershenson"
+      person_id: "70659"
+    - department: "writing"
       role: "Book Adaptation"
       name: "Ben Bonus"
       person_id: "9146"
@@ -276,6 +280,10 @@ people:
       role: "Musical Staging and Choreography by"
       name: "Felix Fibich"
       person_id: "33612"
+    - department: "design"
+      role: "settings"
+      name: "Josef Ijaky"
+      person_id: "59344"
     - department: "design"
       role: "costume designer"
       name: "Sylvia Friedlander"
@@ -482,6 +490,7 @@ No guest appearances recorded.
 | Scenic Design | Josef Ijaky |
 | Scenic Designer | Josef Ijaky |
 | costume designer | Sylvia Friedlander |
+| settings | Josef Ijaky |
 
 ## Producing and Management
 
@@ -513,8 +522,6 @@ No orchestra credits recorded.
 | Conducted | Renee Solomon |
 | Lyrics | A. Shulman, Sylvia Younin, Wolf Younin |
 | Text | A. Shulman, Sylvia Younin, Wolf Younin |
-| additional material | M Gershenson |
-| settings | Josef Ijaky |
 
 ## Box Office
 

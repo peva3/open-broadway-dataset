@@ -140,6 +140,10 @@ people:
       role: "Conductor"
       name: "John Marino"
       person_id: "pbp-johnmarino"
+    - department: "music"
+      role: "Music Arrangements"
+      name: "John Marino"
+      person_id: "pbp-johnmarino"
     - department: "writing"
       role: "playwright"
       name: "David Cohen"
@@ -316,6 +320,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Conductor | John Marino |
+| Music Arrangements | John Marino |
 
 ## Direction and Choreography
 
@@ -358,7 +363,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Conception | Milli Janz |
-| Music Arrangements | John Marino |
 
 ## Box Office
 

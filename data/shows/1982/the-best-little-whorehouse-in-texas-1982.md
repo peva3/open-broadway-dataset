@@ -481,6 +481,10 @@ people:
       role: "Musical Supervisor"
       name: "Robert Billig"
       person_id: "93771"
+    - department: "music"
+      role: "Music Arrangements"
+      name: "Robert Billig"
+      person_id: "93771"
     - department: "writing"
       role: "bookwriter"
       name: "Peter Masterson"
@@ -578,6 +582,9 @@ people:
     - role: "assistant stage manager"
       name: "Louise Quick"
       person_id: "69585"
+    - role: "dance captain"
+      name: "Patti D'Beck"
+      person_id: "87343"
     - role: "production stage manager"
       name: "Paul Phillips"
       person_id: "87907"
@@ -590,6 +597,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Louise Quick"
       person_id: "69585"
+    - role: "Dance Captain"
+      name: "Patti D'Beck"
+      person_id: "87343"
     - role: "General Manager"
       name: "Schlissel &amp; Kingwill, Inc."
       person_id: "pbp-schlisselampkingwillinc"
@@ -792,6 +802,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Music Arrangements | Robert Billig |
 | Musical Supervisor | Robert Billig |
 | conductor | Pete Blue |
 | lyricist | Carol Hall |
@@ -836,6 +847,7 @@ No guest appearances recorded.
 | Advertising | Ash  LeDonne |
 | Assistant Stage Manager | Louise Quick |
 | Company Manager | Leonard A Mulhern |
+| Dance Captain | Patti D'Beck |
 | General Manager | Schlissel &amp; Kingwill, Inc. |
 | General Press Representative | Jeffrey Richards Associates |
 | Production Stage Manager | Paul Phillips |
@@ -844,6 +856,7 @@ No guest appearances recorded.
 | assistant stage manager | Louise Quick |
 | assistant to the general manager | John Traub |
 | company manager | Leonard A Mulhern |
+| dance captain | Patti D'Beck |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Jeffrey Richards Associates |
 | production stage manager | Paul Phillips |
@@ -865,14 +878,11 @@ No guest appearances recorded.
 | --- | --- |
 | Book | Larry L King, Peter Masterson |
 | Conducted | Pete Blue |
-| Dance Captain | Patti D'Beck |
 | Lyrics | Carol Hall |
 | Music | Carol Hall |
-| Music Arrangements | Robert Billig |
 | Produced in Association with | Universal Theatrical Group |
 | Rio Grande Band - The Fiddler | Marty Laster |
 | Set Dressing | Suri Bieler |
-| dance captain | Patti D'Beck |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

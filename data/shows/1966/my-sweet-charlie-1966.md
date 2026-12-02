@@ -176,6 +176,12 @@ people:
     - role: "advertising"
       name: "Fred Golden"
       person_id: "36413"
+    - role: "production supervisor"
+      name: "H R Poindexter"
+      person_id: "42697"
+    - role: "assistant to mr. mielziner"
+      name: "Leor C Warner"
+      person_id: "66574"
     - role: "general manager"
       name: "Marshall Young"
       person_id: "75011"
@@ -188,6 +194,9 @@ people:
     - role: "press representative"
       name: "Seymour Krawitz"
       person_id: "99379"
+    - role: "Production Supervisor"
+      name: "H R Poindexter"
+      person_id: "42697"
     - role: "Production Stage Manager"
       name: "Norman Grogan"
       person_id: "85413"
@@ -379,11 +388,14 @@ No music credits recorded.
 | General Manager | Marshall Young |
 | Press Representative | Seymour Krawitz |
 | Production Stage Manager | Norman Grogan |
+| Production Supervisor | H R Poindexter |
 | Stage Manager | Maxine S Taylor, Maxine Taylor |
 | advertising | Fred Golden |
+| assistant to mr. mielziner | Leor C Warner |
 | general manager | Marshall Young |
 | press representative | Seymour Krawitz |
 | production stage manager | Norman Grogan |
+| production supervisor | H R Poindexter |
 | stage manager | Maxine Taylor |
 
 ## Orchestra
@@ -392,11 +404,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Production Supervisor | H R Poindexter |
-| assistant to mr. mielziner | Leor C Warner |
-| production supervisor | H R Poindexter |
+No other credits credits recorded.
 
 ## Box Office
 

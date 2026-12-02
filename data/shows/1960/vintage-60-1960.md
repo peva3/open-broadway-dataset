@@ -280,10 +280,114 @@ people:
       role: "Musical Director"
       name: "Gershon Kingsley"
       person_id: "40131"
+    - department: "music"
+      role: "Music Arrangements"
+      name: "Allyn Fergusen"
+      person_id: "pbp-allynfergusen"
+    - department: "music"
+      role: "Music Arrangements"
+      name: "Sid Ramin"
+      person_id: "100038"
+    - department: "music"
+      role: "Music Arrangements"
+      name: "Robert Ginzler"
+      person_id: "94155"
+    - department: "music"
+      role: "Music Arrangements"
+      name: "Peter Matz"
+      person_id: "89326"
+    - department: "music"
+      role: "Music Arrangements"
+      name: "Johnny Mandel"
+      person_id: "pbp-johnnymandel"
+    - department: "music"
+      role: "Music Arrangements"
+      name: "John Lesko"
+      person_id: "57977"
+    - department: "music"
+      role: "Music Arrangements"
+      name: "Gershon Kingsley"
+      person_id: "40131"
     - department: "writing"
       role: "sketches"
       name: "Jack Wilson"
       person_id: "50759"
+    - department: "writing"
+      role: "Additional Material"
+      name: "David Rogers"
+      person_id: "22205"
+    - department: "writing"
+      role: "Additional Material"
+      name: "Mickey Deems"
+      person_id: "79480"
+    - department: "writing"
+      role: "Additional Material"
+      name: "Mark Bucci"
+      person_id: "pbp-markbucci"
+    - department: "writing"
+      role: "Additional Material"
+      name: "Sheldon Harnick"
+      person_id: "99680"
+    - department: "writing"
+      role: "Additional Material"
+      name: "David Baker"
+      person_id: "21516"
+    - department: "writing"
+      role: "Additional Material"
+      name: "Phil Green"
+      person_id: "pbp-philgreen"
+    - department: "writing"
+      role: "Additional Material"
+      name: "Tommy Garlock"
+      person_id: "pbp-tommygarlock"
+    - department: "writing"
+      role: "Additional Material"
+      name: "Fred Ebb"
+      person_id: "36386"
+    - department: "writing"
+      role: "Additional Material"
+      name: "Paul Klein"
+      person_id: "pbp-paulklein"
+    - department: "writing"
+      role: "Additional Material"
+      name: "William Lanteau"
+      person_id: "111040"
+    - department: "writing"
+      role: "Additional Material"
+      name: "Alice Clark"
+      person_id: "pbp-aliceclark"
+    - department: "writing"
+      role: "Additional Material"
+      name: "David Morton"
+      person_id: "22081"
+    - department: "writing"
+      role: "Additional Material"
+      name: "Lee Goldsmith"
+      person_id: "65615"
+    - department: "writing"
+      role: "Additional Material"
+      name: "Michael Ross"
+      person_id: "79126"
+    - department: "writing"
+      role: "Additional Material"
+      name: "Barbara Heller"
+      person_id: "8251"
+    - department: "writing"
+      role: "Additional Material"
+      name: "Fay DeWitt"
+      person_id: "33510"
+    - department: "writing"
+      role: "Additional Material"
+      name: "Ronald Axe"
+      person_id: "pbp-ronaldaxe"
+    - department: "writing"
+      role: "Additional Material"
+      name: "William Link"
+      person_id: "111080"
+    - department: "writing"
+      role: "Additional Material"
+      name: "Richard Levinson"
+      person_id: "pbp-richardlevinson"
     - department: "writing"
       role: "Book Writer"
       name: "Jack Wilson"
@@ -355,6 +459,9 @@ people:
     - role: "production stage manager"
       name: "Howard Stone"
       person_id: "47546"
+    - role: "Production Supervisor"
+      name: "Michael Ross"
+      person_id: "79126"
     - role: "Production Stage Manager"
       name: "Howard Stone"
       person_id: "47546"
@@ -501,6 +608,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Music Arrangements | Allyn Fergusen, Gershon Kingsley, John Lesko, Johnny Mandel, Peter Matz, Robert Ginzler, Sid Ramin |
 | Musical Director | Gershon Kingsley |
 | music arranger | Sid Ramin |
 
@@ -536,6 +644,7 @@ No guest appearances recorded.
 | --- | --- |
 | Press Representative | Bill Doll |
 | Production Stage Manager | Howard Stone |
+| Production Supervisor | Michael Ross |
 | Stage Manager | Allen Kramer |
 | press representative | Bill Doll |
 | production stage manager | Howard Stone |
@@ -549,13 +658,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Additional Material | Alice Clark, Barbara Heller, David Baker, David Morton, David Rogers, Fay DeWitt, Fred Ebb, Lee Goldsmith, Mark Bucci, Michael Ross, Mickey Deems, Paul Klein, Phil Green, Richard Levinson, Ronald Axe, Sheldon Harnick, Tommy Garlock, William Lanteau, William Link |
 | Book | Alan Jeffreys, Jack Wilson, Maxwell Grant |
 | Comedy Direction | Michael Ross |
-| Music Arrangements | Allyn Fergusen, Gershon Kingsley, John Lesko, Johnny Mandel, Peter Matz, Robert Ginzler, Sid Ramin |
 | Original Costumes | Ray Aghayan, Ret Turner |
 | Produced in Association with | Zev Buffman |
-| Production Supervisor | Michael Ross |
 
 ## Box Office
 

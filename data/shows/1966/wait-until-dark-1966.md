@@ -225,6 +225,9 @@ people:
     - role: "casting"
       name: "Alixe Gordon"
       person_id: "3633"
+    - role: "assistant to mr. jenkins"
+      name: "Beeb Salzer"
+      person_id: "9009"
     - role: "stage manager"
       name: "Ellen Wittman"
       person_id: "30026"
@@ -246,6 +249,12 @@ people:
     - role: "assistant to general managers"
       name: "Nancy Simmons"
       person_id: "83590"
+    - role: "production supervisor"
+      name: "Porter Van Zandt"
+      person_id: "90351"
+    - role: "Production Supervisor"
+      name: "Porter Van Zandt"
+      person_id: "90351"
     - role: "Stage Manager"
       name: "Ellen Wittman"
       person_id: "30026"
@@ -464,14 +473,17 @@ No music credits recorded.
 | General Manager | Ira Bernstein, Joseph Harris |
 | General Press Representative | Karl N Bernstein |
 | Press Representative | Michael Bruno |
+| Production Supervisor | Porter Van Zandt |
 | Stage Manager | Ellen Wittman |
 | advertising | Ingram Ash |
 | assistant to general managers | Nancy Simmons |
+| assistant to mr. jenkins | Beeb Salzer |
 | business manager | Harold Kussell |
 | casting | Alixe Gordon |
 | general manager | Joseph Harris |
 | general press representative | Karl Bernstein |
 | press assistant | Michael Bruno |
+| production supervisor | Porter Van Zandt |
 | stage manager | Ellen Wittman |
 
 ## Orchestra
@@ -483,9 +495,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced in association with | Hiller Productions Ltd. |
-| Production Supervisor | Porter Van Zandt |
-| assistant to mr. jenkins | Beeb Salzer |
-| production supervisor | Porter Van Zandt |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

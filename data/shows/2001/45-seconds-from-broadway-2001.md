@@ -390,6 +390,9 @@ people:
     - role: "press representative"
       name: "Bill Evans +Associates"
       person_id: "11121"
+    - role: "production photographer"
+      name: "Carol Rosegg"
+      person_id: "14815"
     - role: "company manager"
       name: "Edward J Nelson"
       person_id: "28009"
@@ -399,12 +402,27 @@ people:
     - role: "casting"
       name: "Jay Binder"
       person_id: "53242"
+    - role: "technical supervisor"
+      name: "Neil A Mazzella"
+      person_id: "84093"
     - role: "advertising"
       name: "Inc. Serino Coyne"
       person_id: "99323"
+    - role: "production supervisor"
+      name: "Steven Beckler"
+      person_id: "101619"
+    - role: "Production Supervisor"
+      name: "Steven Beckler"
+      person_id: "101619"
     - role: "Stage Manager"
       name: "J Philip Bassett"
       person_id: "49691"
+    - role: "Technical Supervisor"
+      name: "Brian Lynch"
+      person_id: "12898"
+    - role: "Technical Supervisor"
+      name: "Neil A Mazzella"
+      person_id: "84093"
     - role: "Casting"
       name: "Jay Binder"
       person_id: "53242"
@@ -692,13 +710,18 @@ No music credits recorded.
 | General Manager | Abbie M Strassler |
 | General Press Representative | Bill Evans &amp; Associates |
 | Press Representative | Bill Evans +Associates, Jim Randolph, Terry M. Lilly |
+| Production Supervisor | Steven Beckler |
 | Stage Manager | J Philip Bassett |
+| Technical Supervisor | Brian Lynch, Neil A Mazzella |
 | advertising | Inc. Serino Coyne |
 | casting | Jay Binder |
 | company manager | Edward J Nelson |
 | general manager | Abbie M Strassler |
 | press representative | Bill Evans +Associates |
+| production photographer | Carol Rosegg |
+| production supervisor | Steven Beckler |
 | stage manager | J Philip Bassett |
+| technical supervisor | Neil A Mazzella |
 
 ## Orchestra
 
@@ -711,12 +734,7 @@ No orchestra credits recorded.
 | Associate Set Design | Eric Renschler |
 | Media Advisor | Alan Bernhard |
 | Photographer | Carol Rosegg |
-| Production Supervisor | Steven Beckler |
 | Special Effects | Gregory Meeh |
-| Technical Supervisor | Brian Lynch, Neil A Mazzella |
-| production photographer | Carol Rosegg |
-| production supervisor | Steven Beckler |
-| technical supervisor | Neil A Mazzella |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

@@ -42,6 +42,10 @@ people:
   standbys: []
   creative:
     - department: "writing"
+      role: "dramaturg"
+      name: "Aaron Leichter"
+      person_id: "488"
+    - department: "writing"
       role: "playwright"
       name: "William Gibson"
       person_id: "110676"
@@ -49,6 +53,10 @@ people:
       role: "Playwright"
       name: "William Gibson"
       person_id: "110677"
+    - department: "writing"
+      role: "Dramaturg"
+      name: "Aaron Leichter"
+      person_id: "488"
     - department: "writing"
       role: "Writer"
       name: "William Gibson"
@@ -302,6 +310,12 @@ people:
       name: "Manhattan Ensemble Theatre (David Fishelson, Producer)"
       person_id: "ibdbp-manhattanensembletheatredavidfishelsonproducer"
   crew:
+    - role: "production photographer"
+      name: "Aaron Epstein"
+      person_id: "467"
+    - role: "production supervisor"
+      name: "Aurora Productions"
+      person_id: "7773"
     - role: "production stage manager"
       name: "Charles M. Turner III"
       person_id: "16671"
@@ -311,6 +325,9 @@ people:
     - role: "press representative"
       name: "Don Summa"
       person_id: "24116"
+    - role: "production associate"
+      name: "Francesca Channing Secco"
+      person_id: "34898"
     - role: "production manager"
       name: "Gene O'Donovan"
       person_id: "38003"
@@ -338,6 +355,9 @@ people:
     - role: "Properties Artisan"
       name: "Kathy FabianPropstar"
       person_id: "62716"
+    - role: "Production Associate"
+      name: "Francesca Channing Secco"
+      person_id: "34898"
     - role: "Production Stage Manager"
       name: "Charles M. Turner III"
       person_id: "16671"
@@ -992,6 +1012,7 @@ No music credits recorded.
 | Manhattan Ensemble Theater General Manager | Laura K. von Holt |
 | Manhattan Ensemble Theater Marketing Associate | Perrie Samotin |
 | Press Representative | Carrie Friedman, Don Summa, Richard Kornberg &amp; Associates, Richard Kornberg +Associates, Rick Miramontez, Tom D'Ambrosio |
+| Production Associate | Francesca Channing Secco |
 | Production Manager | Gene O'Donovan |
 | Production Stage Manager | Charles M. Turner III |
 | Properties Artisan | Kathy Fabian, Kathy FabianPropstar |
@@ -1002,8 +1023,11 @@ No music credits recorded.
 | manhattan ensemble theater general manager | Laura K von |
 | manhattan ensemble theater marketing associate | Perrie Samotin |
 | press representative | Don Summa |
+| production associate | Francesca Channing Secco |
 | production manager | Gene O'Donovan |
+| production photographer | Aaron Epstein |
 | production stage manager | Charles M. Turner III |
+| production supervisor | Aurora Productions |
 | properties artisan | Kathy Fabian |
 | wardrobe supervisor | Trevor McGinness |
 
@@ -1016,15 +1040,9 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Additional Music | Mark Bennett |
-| Dramaturg | Aaron Leichter |
 | Photographer | Aaron Epstein |
-| Production Associate | Francesca Channing Secco |
 | Production Management | Aurora Productions, Gene O'Donovan |
 | Set Design | Anna Louizos |
-| dramaturg | Aaron Leichter |
-| production associate | Francesca Channing Secco |
-| production photographer | Aaron Epstein |
-| production supervisor | Aurora Productions |
 | theatre owner / operator | Donald Tick |
 
 ## Box Office

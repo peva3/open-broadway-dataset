@@ -706,18 +706,39 @@ people:
     - role: "stage manager"
       name: "Bonnie Panson"
       person_id: "12441"
+    - role: "production supervisor"
+      name: "Clayton Phillips"
+      person_id: "18938"
+    - role: "dance captain"
+      name: "Deanna Dys"
+      person_id: "22616"
+    - role: "production assistant"
+      name: "Erica Schwartz"
+      person_id: "31308"
     - role: "general manager"
       name: "Frank P Scardino"
       person_id: "35829"
     - role: "company manager"
       name: "Jim Brandeberry"
       person_id: "55446"
+    - role: "musical coordinator"
+      name: "John Miller"
+      person_id: "58164"
     - role: "general press representative"
       name: "Mary Bryant"
       person_id: "75633"
     - role: "assistant stage manager"
       name: "Robbie Young"
       person_id: "93648"
+    - role: "Musical Coordinator"
+      name: "John Miller"
+      person_id: "58164"
+    - role: "Assistant to Mr. Prince"
+      name: "Arthur Masella"
+      person_id: "7174"
+    - role: "Production Supervisor"
+      name: "Clayton Phillips"
+      person_id: "18938"
     - role: "Stage Manager"
       name: "Bonnie Panson"
       person_id: "12441"
@@ -733,6 +754,9 @@ people:
     - role: "Casting"
       name: "Arnold J. Mungioli"
       person_id: "pbp-arnoldjmungioli"
+    - role: "Dance Captain"
+      name: "Deanna Dys"
+      person_id: "22616"
     - role: "General Manager"
       name: "Frank Scardino"
       person_id: "35938"
@@ -771,6 +795,10 @@ people:
     - instrument: "violin"
       performer: "Elizabeth Lim Dutton"
       person_id: "29655"
+      chair: null
+    - instrument: "concert master"
+      performer: "Erica Kiesewetter"
+      person_id: "31300"
       chair: null
     - instrument: "harp"
       performer: "Grace Paradise"
@@ -1417,19 +1445,27 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | LeDonne, Wilner &amp; Weiner, Inc., LeDonne, Wilner, & Weiner, Inc. |
 | Assistant Stage Manager | Matthew Aibel, Robbie Young |
+| Assistant to Mr. Prince | Arthur Masella |
 | Associate Company Manager | Ken Davenport |
 | Associate Press Representative | Wayne Wolfe |
 | Casting | Arnold J. Mungioli, Arnold Mungioli, Beth Russell |
 | Company Manager | Jim Brandeberry |
+| Dance Captain | Deanna Dys |
 | General Manager | Frank P Scardino, Frank Scardino |
 | General Press Representative | Mary Bryant |
+| Musical Coordinator | John Miller |
+| Production Supervisor | Clayton Phillips |
 | Stage Manager | Andrew Fenton, Bonnie Panson |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Robbie Young |
 | casting | Beth Russell |
 | company manager | Jim Brandeberry |
+| dance captain | Deanna Dys |
 | general manager | Frank P Scardino |
 | general press representative | Mary Bryant |
+| musical coordinator | John Miller |
+| production assistant | Erica Schwartz |
+| production supervisor | Clayton Phillips |
 | stage manager | Bonnie Panson |
 
 ## Orchestra
@@ -1455,6 +1491,7 @@ No guest appearances recorded.
 | bassoon | Jeffrey Marchand |
 | cello | Roger Shell |
 | clarinet | Steven Hartman |
+| concert master | Erica Kiesewetter |
 | flute | Brian Miller |
 | french horn | Leise Anschuetz Paer |
 | harp | Grace Paradise |
@@ -1470,21 +1507,12 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Additional Lyrics | John Latouche, Stephen Sondheim |
-| Assistant to Mr. Prince | Arthur Masella |
 | Book | Hugh Wheeler |
 | Book Adapted from Voltaire | Hugh Wheeler |
-| Dance Captain | Deanna Dys |
 | Lyrics | Richard Wilbur |
-| Musical Coordinator | John Miller |
 | Photographer | Catherine Ashmore, Michael Cooper |
-| Production Supervisor | Clayton Phillips |
 | Provided Acrobatic Dancers | Antigravity, Inc. |
 | Set Design | Clarke Dunham |
-| concert master | Erica Kiesewetter |
-| dance captain | Deanna Dys |
-| musical coordinator | John Miller |
-| production assistant | Erica Schwartz |
-| production supervisor | Clayton Phillips |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

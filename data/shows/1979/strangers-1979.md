@@ -242,6 +242,9 @@ people:
     - role: "general press representative"
       name: "Seymour Krawitz"
       person_id: "99379"
+    - role: "dialect coach"
+      name: "Tim Monich"
+      person_id: "104975"
     - role: "Production Stage Manager"
       name: "Franklin Keysar"
       person_id: "36179"
@@ -251,6 +254,9 @@ people:
     - role: "Casting"
       name: "Deborah Brown"
       person_id: "22665"
+    - role: "Dialect Coach"
+      name: "Tim Monich"
+      person_id: "104975"
     - role: "General Manager"
       name: "Joseph Harris"
       person_id: "59656"
@@ -435,6 +441,7 @@ No music credits recorded.
 | Advertising | Lawrence Weiner And Associates |
 | Business Manager | Peter T Kulok |
 | Casting | Deborah Brown |
+| Dialect Coach | Tim Monich |
 | General Manager | Ira Bernstein, Joseph Harris |
 | General Press Representative | Seymour Krawitz |
 | Press | Louise Weiner Ment |
@@ -444,6 +451,7 @@ No music credits recorded.
 | advertising | Lawrence Weiner And Associates |
 | business manager | Peter T Kulok |
 | casting | Deborah Brown |
+| dialect coach | Tim Monich |
 | general manager | Joseph Harris |
 | general press representative | Seymour Krawitz |
 | press representative | Louise Weiner Ment |
@@ -458,12 +466,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Dialect Coach | Tim Monich |
 | Produced in Association with | Peter Owens |
 | The Role of Dorothy Based On | Dorothy Thompson |
 | The Role of Sinclair Based On | Sinclair Lewis |
 | associate to messrs. harris and bernstein | Nancy Simmons |
-| dialect coach | Tim Monich |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

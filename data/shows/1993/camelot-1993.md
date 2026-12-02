@@ -540,24 +540,39 @@ people:
     - role: "stage manager"
       name: "John McNamara"
       person_id: "58131"
+    - role: "musical coordinator"
+      name: "John Monaco"
+      person_id: "58182"
     - role: "company manager"
       name: "Ken Myers"
       person_id: "63203"
     - role: "assistant company manager"
       name: "LA Glassburn"
       person_id: "64413"
+    - role: "dance captain"
+      name: "Lisa Guignard"
+      person_id: "67989"
     - role: "production stage manager"
       name: "Martin Gold"
       person_id: "75259"
     - role: "casting"
       name: "Sherie L Seff"
       person_id: "99771"
+    - role: "fight captain"
+      name: "Steve Asciolla"
+      person_id: "101471"
     - role: "advertising"
       name: "Triton Advertising"
       person_id: "106200"
     - role: "assistant stage manager"
       name: "William James"
       person_id: "110947"
+    - role: "Musical Coordinator"
+      name: "John Monaco"
+      person_id: "58182"
+    - role: "Production Supervisor"
+      name: "Neil Peter Jampolis"
+      person_id: "84161"
     - role: "Production Stage Manager"
       name: "Martin Gold"
       person_id: "75259"
@@ -567,9 +582,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "William James"
       person_id: "110947"
+    - role: "Fight Captain"
+      name: "Steve Asciolla"
+      person_id: "101471"
     - role: "Casting"
       name: "Sherie L Seff"
       person_id: "99771"
+    - role: "Dance Captain"
+      name: "Lisa Guignard"
+      person_id: "67989"
     - role: "General Manager"
       name: "Marvin A. Krauss Associates"
       person_id: "pbp-marvinakraussassociates"
@@ -665,6 +686,14 @@ people:
     - instrument: "clarinet"
       performer: "William Shadel"
       person_id: "111482"
+      chair: null
+    - instrument: "concert master"
+      performer: "Yuval Waldman"
+      person_id: "112358"
+      chair: null
+    - instrument: "Concert Master"
+      performer: "Yuval Waldman"
+      person_id: "112358"
       chair: null
     - instrument: "B-Flat Clarinet / E-Flat Clarinet"
       performer: "Mitchell Estrin"
@@ -1009,16 +1038,23 @@ No guest appearances recorded.
 | Assistant Stage Manager | William James |
 | Casting | Sherie L Seff |
 | Company Manager | Ken Myers |
+| Dance Captain | Lisa Guignard |
+| Fight Captain | Steve Asciolla |
 | General Manager | Joey Parnes, Marvin A. Krauss Associates |
+| Musical Coordinator | John Monaco |
 | Press Representative | Jeffrey Richards Associates |
 | Production Stage Manager | Martin Gold |
+| Production Supervisor | Neil Peter Jampolis |
 | Stage Manager | John C McNamara |
 | advertising | Triton Advertising |
 | assistant company manager | LA Glassburn |
 | assistant stage manager | William James |
 | casting | Sherie L Seff |
 | company manager | Ken Myers |
+| dance captain | Lisa Guignard |
+| fight captain | Steve Asciolla |
 | general manager | Joey Parnes |
+| musical coordinator | John Monaco |
 | press representative | Jeffrey Richards Associates |
 | production stage manager | Martin Gold |
 | stage manager | John McNamara |
@@ -1034,6 +1070,7 @@ No guest appearances recorded.
 | Cello 1 | Jennifer Langham |
 | Cello 2 | Marisol Espada |
 | Clarinet | William Shadel |
+| Concert Master | Yuval Waldman |
 | Flute / Piccolo | Helen Campo |
 | French Horn 1 | Glen Estrin |
 | French Horn 2 | Kathy Canfield |
@@ -1054,6 +1091,7 @@ No guest appearances recorded.
 | cello 1 | Jennifer Langham |
 | cello 2 | Marisol Espada |
 | clarinet | William Shadel |
+| concert master | Yuval Waldman |
 | flute / piccolo | Helen Campo |
 | french horn 1 | Glen Estrin |
 | french horn 2 | Kathy Canfield |
@@ -1075,18 +1113,9 @@ No guest appearances recorded.
 | --- | --- |
 | Based on "The Once and Future King" | T H White |
 | Book | Alan Jay Lerner |
-| Concert Master | Yuval Waldman |
-| Dance Captain | Lisa Guignard |
-| Fight Captain | Steve Asciolla |
 | Lyrics | Alan Jay Lerner |
 | Music | Frederick Loewe |
-| Musical Coordinator | John Monaco |
-| Production Supervisor | Neil Peter Jampolis |
 | Synthesizer | Milton Granger |
-| concert master | Yuval Waldman |
-| dance captain | Lisa Guignard |
-| fight captain | Steve Asciolla |
-| musical coordinator | John Monaco |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

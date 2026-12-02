@@ -156,6 +156,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Mr. Washington"
+      performer: "Geo. \"Ooppee\" McCurn"
+      person_id: "ibdbp-geoooppeemccurn"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Earnestine; Miss Maybell; Mrs. Bowser; Mrs. Washington"
       performer: "Jozella Reed"
@@ -178,6 +185,18 @@ people:
       role: "Musical Supervisor"
       name: "Harold Wheeler"
       person_id: "43476"
+    - department: "music"
+      role: "Composer"
+      name: "Melvin Van Peebles"
+      person_id: "78184"
+    - department: "music"
+      role: "Lyricist"
+      name: "Melvin Van Peebles"
+      person_id: "78184"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Melvin Van Peebles"
+      person_id: "78184"
     - department: "direction"
       role: "Director"
       name: "Melvin Van Peebles"
@@ -200,6 +219,18 @@ people:
       person_id: "9623"
     - department: "design"
       role: "Lighting Design"
+      name: "Martin Aronstein"
+      person_id: "75210"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Kert F Lundell"
+      person_id: "63570"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Bernard Johnson"
+      person_id: "9623"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Martin Aronstein"
       person_id: "75210"
   producers:
@@ -369,6 +400,7 @@ No pre-Broadway engagement recorded.
 | Mr. Percy | Thomas Anderson |
 | Mr. Washington | "Oopee" Geo. Mccurn |
 | Mr. Washington | "Oopee" George Mccurn |
+| Mr. Washington | Geo. "Ooppee" McCurn |
 | Mr. Washington | George "Ooppee" McCurn McCurn |
 | Mrs. Bowser | Jozella Reed |
 | Mrs. Bowser | Mabel King |
@@ -397,6 +429,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Melvin Van Peebles |
+| Lyricist | Melvin Van Peebles |
 | Musical Supervisor | Harold Wheeler |
 | lyricist | Melvin Van Peebles |
 | musical supervisor | Harold Wheeler |
@@ -412,8 +446,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Bernard Johnson |
+| Costume Designer | Bernard Johnson |
 | Lighting Design | Martin Aronstein |
+| Lighting Designer | Martin Aronstein |
 | Scenic Design | Kert F Lundell |
+| Scenic Designer | Kert F Lundell |
 | lighting designer | Martin Aronstein |
 | scenic designer | Kert F Lundell |
 
@@ -486,4 +523,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Don't Play Us Cheap](https://en.wikipedia.org/wiki/Don%27t_Play_Us_Cheap) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/dont-play-us-cheap-3544): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

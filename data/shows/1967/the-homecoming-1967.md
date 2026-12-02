@@ -261,6 +261,12 @@ people:
     - role: "general press representative"
       name: "James D Proctor"
       person_id: "51383"
+    - role: "production assistant"
+      name: "Jan Monkhouse"
+      person_id: "52418"
+    - role: "production supervisor"
+      name: "Jerry Adler"
+      person_id: "54877"
     - role: "casting"
       name: "Linda Otto"
       person_id: "67805"
@@ -276,6 +282,9 @@ people:
     - role: "general manager"
       name: "Victor Samrock"
       person_id: "107230"
+    - role: "Production Supervisor"
+      name: "Jerry Adler"
+      person_id: "54877"
     - role: "Stage Manager"
       name: "Jake Hamilton"
       person_id: "51093"
@@ -610,6 +619,7 @@ No music credits recorded.
 | General Press Representative | James D Proctor |
 | Press Representative | Lawrence Belling, Max Gendel |
 | Production Stage Manager | Jake Hamilton, John Drew Devereaux |
+| Production Supervisor | Jerry Adler |
 | Stage Manager | Jake Hamilton, Robert Hewitt |
 | advertising | Ingram Ash |
 | associate press representative | David Roggensack |
@@ -618,7 +628,9 @@ No music credits recorded.
 | general manager for alexander h. cohen | Roy A Somlyo |
 | general press representative | James D Proctor |
 | press representative | Max Gendel |
+| production assistant | Jan Monkhouse |
 | production stage manager | Jake Hamilton |
+| production supervisor | Jerry Adler |
 | stage manager | Robert Hewitt |
 
 ## Orchestra
@@ -633,11 +645,8 @@ No orchestra credits recorded.
 | Original production | Peter Hall |
 | Produced by arrangement with | The Theatre Guild |
 | Produced in association with | Gerry Geraldo |
-| Production Supervisor | Jerry Adler |
 | Re-staged | Rosemary Beattie |
 | comptroller | Seymour Herscher |
-| production assistant | Jan Monkhouse |
-| production supervisor | Jerry Adler |
 | theatre owner / operator | J J Shubert |
 
 ## Box Office

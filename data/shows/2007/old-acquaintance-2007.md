@@ -134,9 +134,17 @@ people:
       name: "John Van+Druten"
       person_id: "58724"
     - department: "writing"
+      role: "Dramaturg"
+      name: "Ben West"
+      person_id: "9337"
+    - department: "writing"
       role: "Writer"
       name: "John Van+Druten"
       person_id: "58724"
+    - department: "writing"
+      role: "Assistant Director/Dramaturg"
+      name: "Ben West"
+      person_id: "9337"
     - department: "direction"
       role: "roundabout director of marketing & sales promotion"
       name: "David B Steffen"
@@ -209,10 +217,6 @@ people:
       role: "Roundabout Founding Director"
       name: "Gene Feist"
       person_id: "37932"
-    - department: "direction"
-      role: "Assistant Director/Dramaturg"
-      name: "Ben West"
-      person_id: "9337"
     - department: "direction"
       role: "Roundabout Director of Artistic Development/Casting"
       name: "Jim Carnahan"
@@ -351,15 +355,27 @@ people:
     - role: "press representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
+    - role: "dialect coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
     - role: "stage manager"
       name: "Denise Yaney"
       person_id: "22988"
+    - role: "assistant technical supervisor"
+      name: "Elisa Kuhar"
+      person_id: "29384"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "company manager"
       name: "Nichole Jennino"
       person_id: "84632"
     - role: "production stage manager"
       name: "Roy Harris"
       person_id: "96547"
+    - role: "roundabout technical supervisor"
+      name: "Steve Beers"
+      person_id: "101481"
     - role: "roundabout general manager"
       name: "Sydney Beers"
       person_id: "102516"
@@ -372,6 +388,12 @@ people:
     - role: "Stage Manager"
       name: "Denise Yaney"
       person_id: "22988"
+    - role: "Roundabout Technical Supervisor"
+      name: "Steve Beers"
+      person_id: "101481"
+    - role: "Dialect Coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
     - role: "Roundabout General Manager"
       name: "Sydney Beers"
       person_id: "102516"
@@ -399,6 +421,9 @@ people:
     - role: "Advertising"
       name: "Eliran Murphy Group"
       person_id: "pbp-eliranmurphygroup"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "Press Representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
@@ -595,7 +620,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Director | Ben West, Max Williams |
-| Assistant Director/Dramaturg | Ben West |
 | Director | Michael Wilson |
 | Roundabout Artistic Director | Todd Haimes |
 | Roundabout Associate Artistic Director | Scott Ellis |
@@ -660,18 +684,25 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Eliran Murphy Group, The Eliran Murphy Group, Ltd. |
 | Company Manager | Nichole Jennino |
+| Dialect Coach | Deborah Hecht |
 | General Press Representative | Aperture Public Relations |
 | Marketing/Publications Manager | Margaret Casagrande |
 | Press Representative | Adrian Bryan Brown, Amy Kass, Boneau  Bryan Brown, Jessica Johnson, Matt Polk |
+| Production Photographer | Joan Marcus |
 | Production Stage Manager | Roy Harris |
 | Properties Coordinator | Kathy FabianPropstar |
 | Roundabout General Manager | Sydney Beers |
+| Roundabout Technical Supervisor | Steve Beers |
 | Stage Manager | Denise Yaney |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| assistant technical supervisor | Elisa Kuhar |
 | company manager | Nichole Jennino |
+| dialect coach | Deborah Hecht |
 | press representative | Boneau  Bryan Brown |
+| production photographer | Joan Marcus |
 | production stage manager | Roy Harris |
 | roundabout general manager | Sydney Beers |
+| roundabout technical supervisor | Steve Beers |
 | stage manager | Denise Yaney |
 
 ## Orchestra
@@ -682,19 +713,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Dialect Coach | Deborah Hecht |
-| Dramaturg | Ben West |
 | Events Photography | Anita Shevett, Steve Shevett |
 | Fight Coordinator | Mark Olsen |
 | Original Music | John Gromada |
-| Production Photographer | Joan Marcus |
-| Roundabout Technical Supervisor | Steve Beers |
 | Set Design | Alexander Dodge |
-| assistant technical supervisor | Elisa Kuhar |
-| dialect coach | Deborah Hecht |
 | fight coordinator | Mark Olsen |
-| production photographer | Joan Marcus |
-| roundabout technical supervisor | Steve Beers |
 
 ## Box Office
 

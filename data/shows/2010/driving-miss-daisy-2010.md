@@ -334,12 +334,21 @@ people:
     - role: "company manager"
       name: "Bruce Klinger"
       person_id: "13200"
+    - role: "production photographer"
+      name: "Carol Rosegg"
+      person_id: "14815"
     - role: "casting"
       name: "Dave Clemmons Casting"
       person_id: "21396"
     - role: "production stage manager"
       name: "Karen Armstrong"
       person_id: "61756"
+    - role: "dialect coach"
+      name: "Kate Wilson"
+      person_id: "62142"
+    - role: "technical supervisor"
+      name: "Larry Morley"
+      person_id: "64758"
     - role: "stage manager"
       name: "Matthew Farrell"
       person_id: "76688"
@@ -361,9 +370,18 @@ people:
     - role: "Stage Manager"
       name: "Matthew Farrell"
       person_id: "76688"
+    - role: "Technical Supervisor"
+      name: "Larry Morley"
+      person_id: "64758"
     - role: "Casting"
       name: "Dave Clemmons"
       person_id: "21395"
+    - role: "Dialect Coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
+    - role: "Dialect Coach"
+      name: "Kate Wilson"
+      person_id: "62142"
     - role: "General Manager"
       name: "RichardsCliman Inc"
       person_id: "93289"
@@ -736,6 +754,7 @@ No guest appearances recorded.
 | Advertising | SPOTCo, Inc., SpotCo |
 | Casting | Dave Clemmons, Dave Clemmons, C.S.A. |
 | Company Manager | Bruce Klinger |
+| Dialect Coach | Deborah Hecht, Kate Wilson |
 | General Manager | RichardsCliman Inc |
 | General Press Representative | DKC/O&amp;M |
 | Marketing | Above+The+Title+Entertainment |
@@ -743,16 +762,20 @@ No guest appearances recorded.
 | Press Representative | Elizabeth Wagner, Molly Barnett, O+M Co, Rick Miramontez |
 | Production Stage Manager | Karen Armstrong |
 | Stage Manager | Matthew Farrell |
+| Technical Supervisor | Larry Morley |
 | Website/Interactive Marketing | SpotCo |
 | advertising | Inc. Spotco |
 | casting | Dave Clemmons Casting |
 | company manager | Bruce Klinger |
+| dialect coach | Kate Wilson |
 | general manager | Inc. Richards / Climan |
 | general manager richards / climan, inc. | Tamar Climan |
 | marketing | Above+The+Title+Entertainment |
 | press representative | OM Co |
+| production photographer | Carol Rosegg |
 | production stage manager | Karen Armstrong |
 | stage manager | Matthew Farrell |
+| technical supervisor | Larry Morley |
 
 ## Orchestra
 
@@ -762,15 +785,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Dialect Coach | Deborah Hecht, Kate Wilson |
 | First Produced off-Broadway in 1987 | Playwrights Horizons |
 | Music | Mark Bennett |
 | Photographer | Carol Rosegg |
 | Produced in Association with | Michael Filerman |
-| Technical Supervisor | Larry Morley |
-| dialect coach | Kate Wilson |
-| production photographer | Carol Rosegg |
-| technical supervisor | Larry Morley |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

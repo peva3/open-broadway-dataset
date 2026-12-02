@@ -166,6 +166,9 @@ people:
       name: "George Heller"
       person_id: "38881"
   crew:
+    - role: "production assistant"
+      name: "Coby Ruskin"
+      person_id: "19244"
     - role: "stage manager"
       name: "Esther Snowden"
       person_id: "31889"
@@ -181,6 +184,9 @@ people:
     - role: "company manager"
       name: "Max Allentuck"
       person_id: "77291"
+    - role: "Production Assistant"
+      name: "Coby Ruskin"
+      person_id: "19244"
     - role: "Stage Manager"
       name: "Esther Snowden"
       person_id: "31889"
@@ -386,11 +392,13 @@ No music credits recorded.
 | Casting Consultant | Jane Broder |
 | Company Manager | Max Allentuck |
 | Press Representative | James D Proctor, Lewis Harmon |
+| Production Assistant | Coby Ruskin |
 | Stage Manager | Esther Snowden |
 | assistant stage manager | Joel Fluellen |
 | casting consultant | Jane Broder |
 | company manager | Max Allentuck |
 | press representative | James D Proctor |
+| production assistant | Coby Ruskin |
 | stage manager | Esther Snowden |
 
 ## Orchestra
@@ -399,10 +407,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Production Assistant | Coby Ruskin |
-| production assistant | Coby Ruskin |
+No other credits credits recorded.
 
 ## Box Office
 

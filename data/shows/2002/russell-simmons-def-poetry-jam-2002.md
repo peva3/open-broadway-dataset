@@ -258,9 +258,15 @@ people:
     - role: "production stage manager"
       name: "Alise Elliott Smith"
       person_id: "3578"
+    - role: "production photographer"
+      name: "Carol Rosegg"
+      person_id: "14815"
     - role: "company manager"
       name: "Cheryl Dennis"
       person_id: "17497"
+    - role: "production supervisor"
+      name: "Christopher C Smith"
+      person_id: "18031"
     - role: "stage manager"
       name: "Darcy Stephens"
       person_id: "21258"
@@ -273,6 +279,9 @@ people:
     - role: "marketing"
       name: "Tracey Mendelsohn"
       person_id: "106049"
+    - role: "Poetry Captain"
+      name: "Suheir Hammad"
+      person_id: "101964"
     - role: "Production Manager"
       name: "Full Stage Productions, LLC"
       person_id: "pbp-fullstageproductionsllc"
@@ -659,6 +668,7 @@ No music credits recorded.
 | General Press Representative | The Pete Sanders Group |
 | Marketing | Monique Martin, Tracey Mendelsohn |
 | Marketing & Promotions | Monique Martin, Tracey Mendelsohn |
+| Poetry Captain | Suheir Hammad |
 | Press Associate | Glenna Freedman |
 | Press Representative | Glenna Freedman, Pete Sanders, Terence Womble, The Pete Sanders Group |
 | Production Manager | Full Stage Productions, LLC, Theatersmith, Inc. |
@@ -669,7 +679,9 @@ No music credits recorded.
 | marketing | Tracey Mendelsohn |
 | press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production manager | Inc. Theatersmith |
+| production photographer | Carol Rosegg |
 | production stage manager | Alise Elliott Smith |
+| production supervisor | Christopher C Smith |
 | stage manager | Darcy Stephens |
 
 ## Orchestra
@@ -687,11 +699,8 @@ No orchestra credits recorded.
 | Originally co-produced on the stage at Theatre on the Square | Allen Spivak, Jonathan Reinis, Richard Martini |
 | Photographer | Carol Rosegg |
 | Poetry | Beau Sia, Georgia Me, Mayda del Valle, Staceyann Chin, Steve Colman, Suheir Hammad |
-| Poetry Captain | Suheir Hammad |
 | Production Supervision | Christopher C Smith |
 | poet | Beau Sia |
-| production photographer | Carol Rosegg |
-| production supervisor | Christopher C Smith |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

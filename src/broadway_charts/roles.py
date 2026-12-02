@@ -18,7 +18,7 @@ ORCHESTRA_INSTRUMENTS = (
     "oboe", "english horn", "clarinet", "bassoon", "saxophone", "horn", "trumpet",
     "trombone", "tuba", "piano", "keyboard", "organ", "guitar", "banjo", "mandolin",
     "drums", "percussion", "timpani", "accordion", "harmonica", "concertmaster",
-    "woodwind", "brass", "string", "reeds",
+    "woodwind", "brass", "string", "reeds", "concert master", "musician",
 )
 
 _ORDERED_RULES: tuple[tuple[str, tuple[str, ...]], ...] = (
@@ -29,26 +29,34 @@ _ORDERED_RULES: tuple[tuple[str, tuple[str, ...]], ...] = (
         "composer", "lyricist", "orchestrat", "arranger", "musical director",
         "music director", "music supervisor", "conductor", "incidental music",
         "dance music", "vocal arrangement", "choral", "musical supervisor",
-        "songwriter",
+        "songwriter", "music arrangement",
     )),
     ("writing", (
         "playwright", "bookwriter", "book writer", "librettist", "libretto",
         "book adaptation", "play adaptation", "adaptation", "original story",
         "source material", "sketch writer", "sketch", "writer", "dramatist",
+        "conceiver", "additional material", "dramaturg",
     )),
     ("direction", ("director", "choreograph", "staging")),
     ("design", (
         "designer", "scenic design", "costume design", "lighting design",
         "sound design", "projection", "wig", "hair", "make-up", "makeup",
+        "settings",
     )),
-    ("production", ("producer",)),
+    ("production", ("producer", "presenter")),
     ("crew", (
         "stage manager", "technical director", "stagehand", "carpenter", "electrician",
         "wardrobe", "dresser", "props", "properties", "flyman", "automation",
         "house manager", "production manager", "assistant stage manager",
         "superintendent", "general manager", "company manager", "press",
         "publicity", "casting", "marketing", "advertising", "managing director",
-        "business",
+        "business", "captain", "production supervisor", "technical supervisor",
+        "production assistant", "production associate", "production coordinator",
+        "production photographer", "music contractor", "musical coordinator",
+        "music preparation", "music copyist", "synthesizer programmer",
+        "moving light programmer", "costume supervisor", "sound consultant",
+        "promotions", "coach", "creative consultant", "personnel manager",
+        "programmer", "assistant to",
     )),
 )
 

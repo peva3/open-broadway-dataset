@@ -359,6 +359,10 @@ people:
       name: "Robert Schenkkan"
       person_id: "94784"
     - department: "writing"
+      role: "Dramaturg"
+      name: "Tom Bryant"
+      person_id: "105314"
+    - department: "writing"
       role: "Writer"
       name: "Robert Schenkkan"
       person_id: "94784"
@@ -591,6 +595,9 @@ people:
     - role: "general manager richards / climan, inc."
       name: "Tamar Climan"
       person_id: "102973"
+    - role: "Sound Consultant"
+      name: "Peter Fitzgerald"
+      person_id: "89144"
     - role: "Production Stage Manager"
       name: "Matthew Farrell"
       person_id: "76688"
@@ -603,6 +610,9 @@ people:
     - role: "Casting"
       name: "William Cantler"
       person_id: "110356"
+    - role: "Dialect Coach"
+      name: "Rebecca Clark Carey"
+      person_id: "pbp-rebeccaclarkcarey"
     - role: "Company Manager"
       name: "Alexandra Agosta"
       person_id: "pbp-alexandraagosta"
@@ -633,6 +643,9 @@ people:
     - role: "Interactive Marketing Service"
       name: "Broadway's+Best+Shows"
       person_id: "13043"
+    - role: "Production Photographer"
+      name: "Evgenia Eliseeva"
+      person_id: "pbp-evgeniaeliseeva"
     - role: "General Manager"
       name: "RichardsCliman Inc"
       person_id: "93289"
@@ -1184,13 +1197,16 @@ No guest appearances recorded.
 | Assistant Company Manager | Kendall Booher |
 | Casting | Telsey + Company, Will Cantler, CSA, William Cantler |
 | Company Manager | Alexandra Agosta |
+| Dialect Coach | Rebecca Clark Carey |
 | General Manager | RichardsCliman Inc |
 | General Press Representative | Jeffrey Richards Associates |
 | Interactive Marketing | Andy Drachenberg, Broadway's+Best+Shows |
 | Interactive Marketing Service | Broadway's+Best+Shows |
 | Press Associate | Christopher Pineda |
 | Press Representative | Alana Karpoff, Christopher Pineda, Irene Gandy, Steven Strauss, Thomas Raynor |
+| Production Photographer | Evgenia Eliseeva |
 | Production Stage Manager | Matthew Farrell |
+| Sound Consultant | Peter Fitzgerald |
 | Stage Manager | James Latus |
 | Website/Design/Online Marketing Strategy | AKA |
 | general manager | RichardsCliman Inc |
@@ -1205,12 +1221,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Dialect Coach | Rebecca Clark Carey |
-| Dramaturg | Tom Bryant |
 | First performed at | Oregon+Shakespeare+Festival |
 | General Management | RichardsCliman Inc |
-| Production Photographer | Evgenia Eliseeva |
-| Sound Consultant | Peter Fitzgerald |
 | Subsequently performed at | American Repertory Theater |
 | Technical Supervision | Hudson Theatrical Associates |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

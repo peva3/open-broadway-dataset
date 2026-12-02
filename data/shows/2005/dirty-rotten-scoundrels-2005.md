@@ -541,6 +541,10 @@ people:
       name: "Ted Sperling"
       person_id: "103286"
     - department: "music"
+      role: "Drum Music Arrangements"
+      name: "Dean Sharenow"
+      person_id: "22593"
+    - department: "music"
       role: "Composer"
       name: "David Yazbek"
       person_id: "22440"
@@ -837,6 +841,12 @@ people:
     - role: "casting"
       name: "Inc. Bernard Telsey Casting"
       person_id: "9698"
+    - role: "production photographer"
+      name: "Carol Rosegg"
+      person_id: "14815"
+    - role: "technical supervisor"
+      name: "Christopher C Smith"
+      person_id: "18031"
     - role: "assistant stage manager"
       name: "Dana Williams"
       person_id: "20823"
@@ -846,6 +856,9 @@ people:
     - role: "assistant company manager"
       name: "Dina Steinberg"
       person_id: "23597"
+    - role: "dance captain"
+      name: "Greg Graham"
+      person_id: "41883"
     - role: "marketing"
       name: "Margery Singer Company"
       person_id: "72796"
@@ -858,6 +871,18 @@ people:
     - role: "advertising"
       name: "Spot Design"
       person_id: "100707"
+    - role: "moving lights programmer"
+      name: "Timothy F Rogers"
+      person_id: "105052"
+    - role: "Musical Coordinator"
+      name: "Howard Joines"
+      person_id: "47447"
+    - role: "Synthesizer Programmer"
+      name: "Jim Abbott"
+      person_id: "55429"
+    - role: "Music Preparation"
+      name: "Emily Grishman Music Preparation"
+      person_id: "30709"
     - role: "Production Manager"
       name: "Full Stage Productions, LLC"
       person_id: "pbp-fullstageproductionsllc"
@@ -870,9 +895,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "Dana Williams"
       person_id: "20823"
+    - role: "Technical Supervisor"
+      name: "Christopher C Smith"
+      person_id: "18031"
     - role: "Casting"
       name: "Bernard Telsey"
       person_id: "9697"
+    - role: "Dance Captain"
+      name: "Greg Graham"
+      person_id: "41883"
     - role: "General Manager"
       name: "The Charlotte Wilcox Company"
       person_id: "pbp-thecharlottewilcoxcompany"
@@ -903,6 +934,9 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Dance Captain"
+      name: "Roxane Barlow"
+      person_id: "96457"
     - role: "Casting"
       name: "Bernard Telsey Casting, Inc."
       person_id: "ibdbp-bernardtelseycastinginc"
@@ -916,6 +950,10 @@ people:
     - instrument: "cello"
       performer: "Anja Wood"
       person_id: "5173"
+      chair: null
+    - instrument: "concert master"
+      performer: "Antoine Silverman"
+      person_id: "6293"
       chair: null
     - instrument: "woodwinds"
       performer: "Dan Willis"
@@ -960,6 +998,10 @@ people:
     - instrument: "Keyboards"
       performer: "Jan Rosenberg"
       person_id: "52429"
+      chair: null
+    - instrument: "Concert Master"
+      performer: "Antoine Silverman"
+      person_id: "6293"
       chair: null
     - instrument: "Bass"
       performer: "Mike DuClos"
@@ -2145,6 +2187,7 @@ No guest appearances recorded.
 | Associate Conductor | Jan Rosenberg |
 | Composer | David Yazbek |
 | Conductor | Fred Lassen, Timothy J Alex |
+| Drum Music Arrangements | Dean Sharenow |
 | Incidental Music Arrangements | Ted Sperling |
 | Incidental Music Arrangements by | Ted Sperling |
 | Lyricist | David Yazbek |
@@ -2222,23 +2265,32 @@ No guest appearances recorded.
 | Assistant Stage Manager | Dana Williams |
 | Casting | Bernard Telsey, Bernard Telsey Casting, Inc. |
 | Company Manager | Dina Steinberg, Matthew Lambert |
+| Dance Captain | Greg Graham, Roxane Barlow |
 | General Manager | The Charlotte Wilcox Company |
 | General Press Representative | Barlow Hartman |
 | Marketing | Margery Singer Company |
+| Music Preparation | Emily Grishman Music Preparation |
+| Musical Coordinator | Howard Joines |
 | Press Representative | Barlow Hartman Public Relations, John Barlow, Jon Dimond, Michael Hartman, Rick Miramontez |
 | Production Manager | Full Stage Productions, LLC |
 | Production Stage Manager | Michael Brunner |
 | Stage Manager | Daniel S Rosokoff |
+| Synthesizer Programmer | Jim Abbott |
+| Technical Supervisor | Christopher C Smith |
 | advertising | Spot Design |
 | assistant company manager | Dina Steinberg |
 | assistant stage manager | Dana Williams |
 | casting | Inc. Bernard Telsey Casting |
 | company manager | Matthew Lambert |
+| dance captain | Greg Graham |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | marketing | Margery Singer Company |
+| moving lights programmer | Timothy F Rogers |
 | press representative | Barlow Hartman Public Relations |
+| production photographer | Carol Rosegg |
 | production stage manager | Michael Brunner |
 | stage manager | Daniel S Rosokoff |
+| technical supervisor | Christopher C Smith |
 
 ## Orchestra
 
@@ -2246,6 +2298,7 @@ No guest appearances recorded.
 | --- | --- |
 | Bass | Mike DuClos |
 | Cello | Anja Wood |
+| Concert Master | Antoine Silverman |
 | Drums | Dean Sharenow |
 | Guitar | Erik Della Penna |
 | Horn | Theresa MacDonnell |
@@ -2257,6 +2310,7 @@ No guest appearances recorded.
 | Woodwinds | Andrew Sterman, Dan Willis, Mark Thrasher |
 | bass | Mike DuClos |
 | cello | Anja Wood |
+| concert master | Antoine Silverman |
 | drums | Dean Sharenow |
 | guitar | Erik Della Penna |
 | horn | Theresa MacDonnell |
@@ -2273,26 +2327,14 @@ No guest appearances recorded.
 | Additional Arrangements | Dan Lipton |
 | Based on the film "Dirty Rotten Scoundrels" written by | Dale Launer, Paul Henning, Stanley Shapiro |
 | Book | Jeffrey Lane |
-| Concert Master | Antoine Silverman |
 | Dance Arrangements | Zane Mark |
-| Dance Captain | Greg Graham, Roxane Barlow |
-| Drum Music Arrangements | Dean Sharenow |
 | In Association with | Darcie Denkert, Dean Stolber, MGM On Stage |
 | Lyrics | David Yazbek |
 | Music | David Yazbek |
-| Music Preparation | Emily Grishman Music Preparation |
-| Musical Coordinator | Howard Joines |
 | Photographer | Carol Rosegg |
 | Rehearsal Pianist | Dan Lipton |
-| Synthesizer Programmer | Jim Abbott |
-| Technical Supervisor | Christopher C Smith |
 | World Premiere | The Old Globe Theatre |
-| concert master | Antoine Silverman |
-| dance captain | Greg Graham |
-| moving lights programmer | Timothy F Rogers |
 | music copying | Emily Grishman Music Preparation |
-| production photographer | Carol Rosegg |
-| technical supervisor | Christopher C Smith |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

@@ -533,6 +533,10 @@ people:
       name: "John C Wilson"
       person_id: "57054"
     - department: "design"
+      role: "settings/costumes"
+      name: "Raoul Pène+Du+Bois"
+      person_id: "91409"
+    - department: "design"
       role: "Scenic Design"
       name: "Raoul Pène+Du+Bois"
       person_id: "91409"
@@ -569,6 +573,9 @@ people:
     - role: "company manager"
       name: "Paul Groll"
       person_id: "87651"
+    - role: "production assistant"
+      name: "Rose Goldstein"
+      person_id: "96117"
     - role: "Production Stage Manager"
       name: "Archie Thomson"
       person_id: "6488"
@@ -837,6 +844,7 @@ No guest appearances recorded.
 | --- | --- |
 | Costume Design | Raoul Pène+Du+Bois |
 | Scenic Design | Raoul Pène+Du+Bois |
+| settings/costumes | Raoul Pène+Du+Bois |
 
 ## Producing and Management
 
@@ -858,6 +866,7 @@ No guest appearances recorded.
 | assistant stage manager | John Barry Ryan |
 | company manager | Paul Groll |
 | press representative | David Tebet |
+| production assistant | Rose Goldstein |
 | production stage manager | Archie Thomson |
 | stage manager | Neil Hartley |
 
@@ -874,8 +883,6 @@ No orchestra credits recorded.
 | Book | Preston Sturges |
 | Lyrics | Hugh Martin |
 | Music | Hugh Martin |
-| production assistant | Rose Goldstein |
-| settings/costumes | Raoul Pène+Du+Bois |
 
 ## Box Office
 

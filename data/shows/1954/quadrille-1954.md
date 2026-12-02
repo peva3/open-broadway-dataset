@@ -244,6 +244,9 @@ people:
     - role: "stage manager"
       name: "William Chambers"
       person_id: "110378"
+    - role: "Costume Supervisor"
+      name: "Stanley Simmons"
+      person_id: "100957"
     - role: "Casting Assistant"
       name: "Byron Mitchell"
       person_id: "13647"
@@ -461,6 +464,7 @@ No music credits recorded.
 | Assistant Stage Manager | Rhoderick Walker |
 | Casting Assistant | Byron Mitchell |
 | Company Manager | Lawrence Farrell |
+| Costume Supervisor | Stanley Simmons |
 | General Manager | C Edwin Knill |
 | General Press Representative | Willard Keefe |
 | Press Representative | David Tebet |
@@ -480,7 +484,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Costume Supervisor | Stanley Simmons |
 | Orchestra Supervisor | Jack Eaton |
 | Setting Supervisor | Charles Elson |
 | costumes supervisor | Stanley Simmons |

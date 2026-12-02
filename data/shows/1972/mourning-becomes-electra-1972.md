@@ -234,6 +234,9 @@ people:
       name: "Circle in the Square"
       person_id: "pbp-circleinthesquare"
   crew:
+    - role: "assistant to mr. taylor"
+      name: "Charles Gelatt"
+      person_id: "16340"
     - role: "stage manager"
       name: "Charles Roden"
       person_id: "16908"
@@ -243,15 +246,33 @@ people:
     - role: "press representative"
       name: "Leo Stern"
       person_id: "66144"
+    - role: "production associate"
+      name: "Linda Howes"
+      person_id: "67766"
+    - role: "assistant to mr. fisher"
+      name: "Marc B Weiss"
+      person_id: "71979"
     - role: "general press representative"
       name: "Merle Debuskey"
       person_id: "78261"
     - role: "production stage manager"
       name: "Randall Brooks"
       person_id: "91286"
+    - role: "production assistant"
+      name: "Randy Warren"
+      person_id: "91393"
     - role: "company manager"
       name: "William Conn"
       person_id: "110412"
+    - role: "Production Associate"
+      name: "Linda Howes"
+      person_id: "67766"
+    - role: "Production Assistant"
+      name: "Jonathan Sand"
+      person_id: "pbp-jonathansand"
+    - role: "Production Assistant"
+      name: "Randy Warren"
+      person_id: "91393"
     - role: "Production Stage Manager"
       name: "Randall Brooks"
       person_id: "91286"
@@ -491,12 +512,18 @@ No music credits recorded.
 | Company Manager | William Conn |
 | General Press Representative | Merle Debuskey |
 | Press Representative | Leo Stern |
+| Production Assistant | Jonathan Sand, Randy Warren |
+| Production Associate | Linda Howes |
 | Production Stage Manager | Randall Brooks |
 | Stage Manager | Charles Roden |
 | advertising | Don Josephson |
+| assistant to mr. fisher | Marc B Weiss |
+| assistant to mr. taylor | Charles Gelatt |
 | company manager | William Conn |
 | general press representative | Merle Debuskey |
 | press representative | Leo Stern |
+| production assistant | Randy Warren |
+| production associate | Linda Howes |
 | production stage manager | Randall Brooks |
 | stage manager | Charles Roden |
 
@@ -508,12 +535,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Production Assistant | Jonathan Sand, Randy Warren |
-| Production Associate | Linda Howes |
-| assistant to mr. fisher | Marc B Weiss |
-| assistant to mr. taylor | Charles Gelatt |
-| production assistant | Randy Warren |
-| production associate | Linda Howes |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

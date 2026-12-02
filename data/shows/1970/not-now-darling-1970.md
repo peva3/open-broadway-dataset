@@ -201,12 +201,18 @@ people:
       name: "George M. Steinbrenner III"
       person_id: "39070"
   crew:
+    - role: "production supervisor"
+      name: "Ben Janney"
+      person_id: "9220"
     - role: "stage manager"
       name: "Pamela Gruen"
       person_id: "86637"
     - role: "press representative"
       name: "Sol Jacobson"
       person_id: "100469"
+    - role: "Production Supervisor"
+      name: "Ben Janney"
+      person_id: "9220"
     - role: "Stage Manager"
       name: "Hugh Alexander"
       person_id: "47634"
@@ -373,8 +379,10 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Press Representative | Lewis Harmon, Sol Jacobson |
+| Production Supervisor | Ben Janney |
 | Stage Manager | Hugh Alexander, Pamela Gruen |
 | press representative | Sol Jacobson |
+| production supervisor | Ben Janney |
 | stage manager | Pamela Gruen |
 
 ## Orchestra
@@ -389,8 +397,6 @@ No orchestra credits recorded.
 | Produced By Arrangement with | Michael Codron |
 | Produced by | George M. Steinbrenner III |
 | Production Design | Lloyd Burlingame |
-| Production Supervisor | Ben Janney |
-| production supervisor | Ben Janney |
 
 ## Box Office
 

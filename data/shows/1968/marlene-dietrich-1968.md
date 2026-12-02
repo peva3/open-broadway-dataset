@@ -53,6 +53,10 @@ people:
       role: "Conductor"
       name: "Stan Freeman"
       person_id: "100787"
+    - department: "music"
+      role: "Music Arrangements"
+      name: "Burt Bacharach"
+      person_id: "13537"
     - department: "design"
       role: "lighting designer"
       name: "Joe Davis"
@@ -79,6 +83,9 @@ people:
       name: "Nine O'Clock Theatre"
       person_id: "84997"
   crew:
+    - role: "production associate"
+      name: "Ann Levack"
+      person_id: "5333"
     - role: "production stage manager"
       name: "Bennett Thomson"
       person_id: "9482"
@@ -88,15 +95,24 @@ people:
     - role: "advertising"
       name: "Ingram Ash"
       person_id: "48294"
+    - role: "production supervisor"
+      name: "Jerry Adler"
+      person_id: "54877"
     - role: "general press representative"
       name: "John Springer Associates"
       person_id: "58589"
+    - role: "music contractor"
+      name: "Julius Held"
+      person_id: "61343"
     - role: "press representative"
       name: "Louise Weiner"
       person_id: "69655"
     - role: "general manager"
       name: "Roy A Somlyo"
       person_id: "96474"
+    - role: "Production Supervisor"
+      name: "Jerry Adler"
+      person_id: "54877"
     - role: "Production Stage Manager"
       name: "Bennett Thomson"
       person_id: "9482"
@@ -229,6 +245,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Conductor | Stan Freeman |
+| Music Arrangements | Burt Bacharach |
 | conductor | Stan Freeman |
 | music arranger | Burt Bacharach |
 
@@ -265,12 +282,16 @@ No direction and choreography credits recorded.
 | Press | John Springer Associates, Louise Weiner |
 | Press Representative | Louise Weiner |
 | Production Stage Manager | Bennett Thomson |
+| Production Supervisor | Jerry Adler |
 | advertising | Ingram Ash |
 | company manager | Clayton Coots |
 | general manager | Roy A Somlyo |
 | general press representative | John Springer Associates |
+| music contractor | Julius Held |
 | press representative | Louise Weiner |
+| production associate | Ann Levack |
 | production stage manager | Bennett Thomson |
+| production supervisor | Jerry Adler |
 
 ## Orchestra
 
@@ -281,13 +302,8 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Comptroller | Seymour Herscher |
-| Music Arrangements | Burt Bacharach |
 | Musical Contractor | Julius Held |
 | Production Crew | Ann Levack, Sally Black |
-| Production Supervisor | Jerry Adler |
-| music contractor | Julius Held |
-| production associate | Ann Levack |
-| production supervisor | Jerry Adler |
 | theatre owner / operator | Stanley Stahl |
 
 ## Box Office

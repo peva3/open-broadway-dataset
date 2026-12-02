@@ -359,6 +359,10 @@ people:
       name: "John Murray Anderson"
       person_id: "58216"
     - department: "design"
+      role: "settings/costumes"
+      name: "Raoul Pène+Du+Bois"
+      person_id: "91409"
+    - department: "design"
       role: "Lighting Design"
       name: "John Murray Anderson"
       person_id: "58216"
@@ -391,6 +395,12 @@ people:
     - role: "stage manager"
       name: "Kurt Steinbart"
       person_id: "64237"
+    - role: "assistant to mr. anderson"
+      name: "Lauretta Jefferson"
+      person_id: "65158"
+    - role: "assistant to mr. du bois"
+      name: "Mary Grant"
+      person_id: "75818"
     - role: "Stage Manager"
       name: "Kurt Steinbart"
       person_id: "64237"
@@ -572,6 +582,7 @@ No guest appearances recorded.
 | Lighting Design | John Murray Anderson |
 | Lighting Designer | John Murray Anderson |
 | Scenic Design | Raoul Pène+Du+Bois |
+| settings/costumes | Raoul Pène+Du+Bois |
 
 ## Producing and Management
 
@@ -587,6 +598,8 @@ No guest appearances recorded.
 | Press Representative | Fred Spooner |
 | Stage Manager | Kurt Steinbart |
 | assistant stage manager | Frank Spencer |
+| assistant to mr. anderson | Lauretta Jefferson |
+| assistant to mr. du bois | Mary Grant |
 | press representative | Fred Spooner |
 | stage manager | Kurt Steinbart |
 
@@ -601,9 +614,6 @@ No orchestra credits recorded.
 | "The Age of Innocence" and "Cookery" | Richard Haydn |
 | Music | Morgan Lewis |
 | Orchestra Supervisor | Ray Kavanaugh |
-| assistant to mr. anderson | Lauretta Jefferson |
-| assistant to mr. du bois | Mary Grant |
-| settings/costumes | Raoul Pène+Du+Bois |
 
 ## Box Office
 

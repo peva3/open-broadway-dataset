@@ -224,12 +224,21 @@ people:
     - role: "assistant stage manager"
       name: "Chase Soltez"
       person_id: "17435"
+    - role: "production supervisor"
+      name: "Lawrence Langner"
+      person_id: "65337"
     - role: "stage manager"
       name: "Philip S Barry"
       person_id: "89836"
     - role: "company manager"
       name: "Richard Skinner"
       person_id: "93155"
+    - role: "Production Supervisor"
+      name: "Lawrence Langner"
+      person_id: "65337"
+    - role: "Production Supervisor"
+      name: "Theresa Helburn"
+      person_id: "104241"
     - role: "Stage Manager"
       name: "Philip S Barry"
       person_id: "89836"
@@ -493,9 +502,11 @@ No music credits recorded.
 | --- | --- |
 | Assistant Stage Manager | Chase Soltez |
 | Company Manager | Richard Skinner |
+| Production Supervisor | Lawrence Langner, Theresa Helburn |
 | Stage Manager | Philip S Barry |
 | assistant stage manager | Chase Soltez |
 | company manager | Richard Skinner |
+| production supervisor | Lawrence Langner |
 | stage manager | Philip S Barry |
 
 ## Orchestra
@@ -504,10 +515,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Production Supervisor | Lawrence Langner, Theresa Helburn |
-| production supervisor | Lawrence Langner |
+No other credits credits recorded.
 
 ## Box Office
 

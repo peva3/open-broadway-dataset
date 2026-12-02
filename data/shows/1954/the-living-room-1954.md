@@ -106,6 +106,10 @@ people:
       role: "Staging"
       name: "Hugh Hunt"
       person_id: "47678"
+    - department: "direction"
+      role: "Director"
+      name: "Hugh Hunt"
+      person_id: "47678"
     - department: "design"
       role: "costume designer"
       name: "Kathryn B Miller"
@@ -120,6 +124,14 @@ people:
       person_id: "91802"
     - department: "design"
       role: "Costume Design"
+      name: "Kathryn B Miller"
+      person_id: "62580"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Raymond Sovey"
+      person_id: "91802"
+    - department: "design"
+      role: "Costume Designer"
       name: "Kathryn B Miller"
       person_id: "62580"
   producers:
@@ -145,6 +157,9 @@ people:
     - role: "Stage Manager"
       name: "Daniel Broun"
       person_id: "20871"
+    - role: "Stage Manager"
+      name: "Daniel S Broun"
+      person_id: "21054"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -267,6 +282,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Hugh Hunt |
 | Staging | Hugh Hunt |
 | director (staging) | Hugh Hunt |
 
@@ -275,7 +291,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Kathryn B Miller |
+| Costume Designer | Kathryn B Miller |
 | Scenic Design | Raymond Sovey |
+| Scenic Designer | Raymond Sovey |
 | costume designer | Kathryn B Miller |
 | scenic designer | Raymond Sovey |
 
@@ -291,7 +309,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Production Stage Manager | Richard Bender |
-| Stage Manager | Daniel Broun |
+| Stage Manager | Daniel Broun, Daniel S Broun |
 | production stage manager | Richard Bender |
 | stage manager | Daniel S Broun |
 
@@ -335,3 +353,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Living Room (play)](https://en.wikipedia.org/wiki/The_Living_Room_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-living-room-2476): opening-night credits, orchestra and understudies.

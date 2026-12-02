@@ -563,6 +563,15 @@ people:
     - role: "Casting"
       name: "Cindy Tolan"
       person_id: "18270"
+    - role: "Dance Captain"
+      name: "Tim Wright"
+      person_id: "105013"
+    - role: "Fight Captain"
+      name: "Tom Stephens"
+      person_id: "pbp-tomstephens"
+    - role: "Voice and Dialect Coach"
+      name: "Ben Furey"
+      person_id: "9184"
     - role: "General Manager"
       name: "Bespoke Theatricals"
       person_id: "10137"
@@ -1757,6 +1766,8 @@ No guest appearances recorded.
 | Assistant Stage Manager | Emily Hayes, Glynn David Turner, Luke Anderson |
 | Casting | Cindy Tolan, Cindy Tolan, C.S.A., Daniel Swee, Daniel Swee, C.S.A. |
 | Company Manager | Elizabeth M Talmadge, Lisa Jaeger, Lizbeth Cone |
+| Dance Captain | Tim Wright |
+| Fight Captain | Tom Stephens |
 | General Manager | Bespoke Theatricals |
 | General Press Representative | Aperture Public Relations |
 | Marketing | SPOTCo, Inc. |
@@ -1765,6 +1776,7 @@ No guest appearances recorded.
 | Production Manager | Aurora Productions |
 | Production Stage Manager | Kristen Harris |
 | Stage Manager | Glynn David Turner |
+| Voice and Dialect Coach | Ben Furey |
 | casting | Cindy Tolan |
 | general manager | Bespoke Theatricals |
 
@@ -1781,15 +1793,12 @@ No guest appearances recorded.
 | --- | --- |
 | Animal Trainer | Lydia DesRoche |
 | Based on the novel by | Mark Haddon |
-| Dance Captain | Tim Wright |
-| Fight Captain | Tom Stephens |
 | Music | Adrian Sutton |
 | NT Productions | Ros Brooke-Taylor, Stephen Rebbeck |
 | Original Production | National Theatre |
 | Production Management | Aurora Productions |
 | Support for the work of the National Theatre in the United States is led by | American Associates of the National Theatre |
 | Video Design | Finn Ross |
-| Voice and Dialect Coach | Ben Furey |
 | adaptor | Simon Stephens |
 | movement | Steven Hoggett |
 | music | Adrian Sutton |

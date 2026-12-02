@@ -920,9 +920,18 @@ people:
     - role: "company manager"
       name: "Alex Cohen"
       person_id: "2468"
+    - role: "assistant to mr. wilson"
+      name: "Bob Ingham"
+      person_id: "12037"
+    - role: "assistant to miss demille"
+      name: "Dania Krupska"
+      person_id: "20848"
     - role: "general stage manager"
       name: "Frank Coletti"
       person_id: "35308"
+    - role: "assistant to mr. white"
+      name: "Frank Thompson"
+      person_id: "36014"
     - role: "press representative"
       name: "Peggy Phillips"
       person_id: "88661"
@@ -935,6 +944,15 @@ people:
     - role: "stage manager"
       name: "Samuel Liff"
       person_id: "98381"
+    - role: "Assistant to Mr. Wilson"
+      name: "Bob Ingham"
+      person_id: "12037"
+    - role: "Assistant to Miss De Mille"
+      name: "Dania Krupska"
+      person_id: "20848"
+    - role: "Assistant to Mr. White"
+      name: "Frank Thompson"
+      person_id: "36014"
     - role: "General Stage Manager"
       name: "Frank Coletti"
       person_id: "35308"
@@ -1512,11 +1530,17 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Richard Smith |
+| Assistant to Miss De Mille | Dania Krupska |
+| Assistant to Mr. White | Frank Thompson |
+| Assistant to Mr. Wilson | Bob Ingham |
 | General Manager | Philip Adler |
 | General Stage Manager | Frank Coletti |
 | Press Representative | Frank Goodman, Peggy Phillips, Richard Maney |
 | Stage Manager | Samuel Liff |
 | assistant stage manager | Richard Smith |
+| assistant to miss demille | Dania Krupska |
+| assistant to mr. white | Frank Thompson |
+| assistant to mr. wilson | Bob Ingham |
 | company manager | Alex Cohen |
 | general manager | Philip Adler |
 | general stage manager | Frank Coletti |
@@ -1532,9 +1556,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Adapted from the Novel | Anita Loos |
-| Assistant to Miss De Mille | Dania Krupska |
-| Assistant to Mr. White | Frank Thompson |
-| Assistant to Mr. Wilson | Bob Ingham |
 | Book | Anita Loos, Joseph A Fields |
 | Dance Arrangements | Trude Rittman |
 | Lyrics | Leo Robin |
@@ -1544,9 +1565,6 @@ No orchestra credits recorded.
 | Orchestra Manager | Morris Stonzek |
 | Production Design | Oliver Smith |
 | Vocal Direction and Arrangements | Hugh Martin |
-| assistant to miss demille | Dania Krupska |
-| assistant to mr. white | Frank Thompson |
-| assistant to mr. wilson | Bob Ingham |
 | orchestra manager | Morris Stonzek |
 
 ## Box Office

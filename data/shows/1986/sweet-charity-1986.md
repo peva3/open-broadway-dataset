@@ -510,6 +510,10 @@ people:
       name: "Don Rebic"
       person_id: "24078"
     - department: "writing"
+      role: "conceiver"
+      name: "Bob Fosse"
+      person_id: "11992"
+    - department: "writing"
       role: "bookwriter"
       name: "Neil Simon"
       person_id: "84165"
@@ -626,18 +630,30 @@ people:
     - role: "advertising"
       name: "Fisher  Co"
       person_id: "33787"
+    - role: "assistant to mr. fosse"
+      name: "Gwen Verdon"
+      person_id: "42421"
     - role: "casting"
       name: "Howard Feuer"
       person_id: "47405"
     - role: "general press representative"
       name: "Jeffrey Richards Associates"
       person_id: "54339"
+    - role: "technical supervisor"
+      name: "Jeremiah Harris Associates"
+      person_id: "54703"
+    - role: "music contractor"
+      name: "John Miller"
+      person_id: "58164"
     - role: "company manager"
       name: "Kathleen Lowe"
       person_id: "62509"
     - role: "stage manager"
       name: "Lani Ball"
       person_id: "64594"
+    - role: "dance captain"
+      name: "Mimi Quillin"
+      person_id: "80189"
     - role: "production manager"
       name: "Phil Friedman"
       person_id: "89573"
@@ -653,9 +669,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "David Blackwell"
       person_id: "21552"
+    - role: "Technical Supervisor"
+      name: "Jeremiah Harris Associates"
+      person_id: "54703"
     - role: "Casting"
       name: "Howard Feuer"
       person_id: "47405"
+    - role: "Dance Captain"
+      name: "Mimi Quillin"
+      person_id: "80189"
     - role: "General Manager"
       name: "Joseph P. Harris Associates"
       person_id: "pbp-josephpharrisassociates"
@@ -681,6 +703,10 @@ people:
     - instrument: "trombone"
       performer: "Bob Hankle"
       person_id: "12017"
+      chair: null
+    - instrument: "musician"
+      performer: "Craig Snyder"
+      person_id: "19996"
       chair: null
     - instrument: "bass"
       performer: "David Finck"
@@ -729,6 +755,10 @@ people:
     - instrument: "Keyboards"
       performer: "Donald Rebic"
       person_id: "24357"
+      chair: null
+    - instrument: "Musician"
+      performer: "Craig Snyder"
+      person_id: "19996"
       chair: null
     - instrument: "Percussion"
       performer: "Joe Passaro"
@@ -1477,20 +1507,26 @@ No guest appearances recorded.
 | Assistant Stage Manager | David Blackwell |
 | Casting | Howard Feuer |
 | Company Manager | Kathleen Lowe, Kathy Lowe |
+| Dance Captain | Mimi Quillin |
 | General Manager | Joseph Harris Associates, Inc., Joseph P. Harris Associates |
 | General Press Representative | Jeffrey Richards Associates |
 | Production Manager | Phil Friedman |
 | Production Stage Manager | Craig Jacobs |
 | Stage Manager | Lani Ball |
+| Technical Supervisor | Jeremiah Harris Associates |
 | advertising | Fisher  Co |
 | assistant stage manager | David Blackwell |
+| assistant to mr. fosse | Gwen Verdon |
 | casting | Howard Feuer |
 | company manager | Kathleen Lowe |
+| dance captain | Mimi Quillin |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Jeffrey Richards Associates |
+| music contractor | John Miller |
 | production manager | Phil Friedman |
 | production stage manager | Craig Jacobs |
 | stage manager | Lani Ball |
+| technical supervisor | Jeremiah Harris Associates |
 
 ## Orchestra
 
@@ -1500,6 +1536,7 @@ No guest appearances recorded.
 | Cello | Avron Coleman, Eileen Folson |
 | Drums | Jimmie Young |
 | Keyboards | Don Rebic, Donald Rebic |
+| Musician | Craig Snyder |
 | Percussion | Joe Passaro, Joseph Passaro |
 | Reeds | Alva Hunt, Eddie Salkin, Edward Salkin, Jerry Dodgion, John Campo, Ken Hitchcock |
 | Trombone | Bob Hankle, Garfield Fobbs, Sy Berger |
@@ -1508,6 +1545,7 @@ No guest appearances recorded.
 | bass | David Finck |
 | cello | Eileen Folson |
 | drums | Jimmie Young |
+| musician | Craig Snyder |
 | percussion | Joseph Passaro |
 | reeds | Eddie Salkin |
 | trombone | Bob Hankle |
@@ -1520,17 +1558,8 @@ No guest appearances recorded.
 | --- | --- |
 | Based upon an original screenplay | Ennio Flaiano, Federico Fellini, Tullio Pinelli |
 | Book | Neil Simon |
-| Dance Captain | Mimi Quillin |
 | Lyrics | Dorothy Fields |
 | Music | Cy Coleman |
-| Musician | Craig Snyder |
-| Technical Supervisor | Jeremiah Harris Associates |
-| assistant to mr. fosse | Gwen Verdon |
-| conceiver | Bob Fosse |
-| dance captain | Mimi Quillin |
-| music contractor | John Miller |
-| musician | Craig Snyder |
-| technical supervisor | Jeremiah Harris Associates |
 | theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner / operator | Minskoff Organization |
 

@@ -302,6 +302,10 @@ people:
       role: "Staging"
       name: "Jo Graham"
       person_id: "55758"
+    - department: "direction"
+      role: "Director"
+      name: "Jo Graham"
+      person_id: "55758"
     - department: "design"
       role: "scenic designer"
       name: "Cirker  Robbins"
@@ -310,6 +314,10 @@ people:
       role: "Scenic Design"
       name: "Cirker &amp; Robbins"
       person_id: "pbp-cirkeramprobbins"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Cirker  Robbins"
+      person_id: "18277"
   producers:
     - role: "producer"
       name: "Lew Cantor"
@@ -462,6 +470,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Jo Graham |
 | Staging | Jo Graham |
 | director (staging) | Jo Graham |
 
@@ -470,6 +479,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Cirker &amp; Robbins |
+| Scenic Designer | Cirker  Robbins |
 | scenic designer | Cirker  Robbins |
 
 ## Producing and Management
@@ -524,3 +534,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/play-genius-play-12015): opening-night credits, orchestra and understudies.

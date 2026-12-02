@@ -99,6 +99,10 @@ people:
       role: "Staging"
       name: "Robert B Sinclair"
       person_id: "93721"
+    - department: "direction"
+      role: "Director"
+      name: "Robert B Sinclair"
+      person_id: "93721"
     - department: "design"
       role: "costume designer"
       name: "Alice Gibson"
@@ -115,6 +119,14 @@ people:
       role: "Costume Design"
       name: "Alice Gibson"
       person_id: "3279"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Frederick Fox"
+      person_id: "36919"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Alice Gibson"
+      person_id: "3279"
   producers:
     - role: "producer"
       name: "Albert H Rosen"
@@ -126,6 +138,9 @@ people:
       name: "Lester Meyer"
       person_id: "66850"
   crew:
+    - role: "production associate"
+      name: "Gilda Dahlberg"
+      person_id: "40526"
     - role: "stage manager"
       name: "Karl Nielsen"
       person_id: "61921"
@@ -246,6 +261,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Robert B Sinclair |
 | Staging | Robert B Sinclair |
 | director (staging) | Robert B Sinclair |
 
@@ -254,7 +270,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Alice Gibson |
+| Costume Designer | Alice Gibson |
 | Scenic Design | Frederick Fox |
+| Scenic Designer | Frederick Fox |
 | costume designer | Alice Gibson |
 | scenic designer | Frederick Fox |
 
@@ -270,6 +288,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Stage Manager | Karl Nielsen |
+| production associate | Gilda Dahlberg |
 | stage manager | Karl Nielsen |
 
 ## Orchestra
@@ -278,9 +297,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| production associate | Gilda Dahlberg |
+No other credits credits recorded.
 
 ## Box Office
 
@@ -314,3 +331,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/never-say-never-1976): opening-night credits, orchestra and understudies.

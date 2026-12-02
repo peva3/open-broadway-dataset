@@ -271,6 +271,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Stephen Milosevich"
       person_id: "101349"
+    - role: "Fight Captain"
+      name: "Stephen Milosevich"
+      person_id: "101349"
     - role: "Production Properties Supervisor"
       name: "Kathy FabianPropstar"
       person_id: "62716"
@@ -295,6 +298,9 @@ people:
     - role: "Press Representative"
       name: "Matt Polk"
       person_id: "76618"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "General Manager, Roundabout Theatre Company"
       name: "Sydney Beers"
       person_id: "102516"
@@ -577,11 +583,13 @@ No music credits recorded.
 | Assistant Stage Manager | Rachel A. Zucker, Stephen Milosevich |
 | Casting | Jim Carnahan, Jim Carnahan C.S.A. |
 | Company Manager | Lee Poulin |
+| Fight Captain | Stephen Milosevich |
 | General Manager | Denise Cooper |
 | General Manager, Roundabout Theatre Company | Sydney Beers |
 | General Press Representative | Polk &amp; Co. |
 | Press Representative | Jeffrey Fauver, Jessica Johnson, Maral Chouljian, Matt Polk, Polk  Co |
 | Production Manager | Aurora Productions |
+| Production Photographer | Joan Marcus |
 | Production Properties Supervisor | Kathy FabianPropstar |
 | Production Stage Manager | James Latus, Stephen Milosevich |
 
@@ -596,9 +604,7 @@ No orchestra credits recorded.
 | Associate Prop Supervisor | John Estep |
 | Chief Administrative Officer, Roundabout Theatre Company | Steve Dow |
 | Dialect Consultant | Kate Wilson |
-| Fight Captain | Stephen Milosevich |
 | Production Management | Aurora Productions |
-| Production Photographer | Joan Marcus |
 | set design | Mimi Lien |
 
 ## Box Office

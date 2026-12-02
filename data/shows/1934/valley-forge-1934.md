@@ -394,12 +394,24 @@ people:
       role: "Minuet Staging"
       name: "Martha Graham"
       person_id: "75091"
+    - department: "direction"
+      role: "Director"
+      name: "Herbert J Biberman"
+      person_id: "46633"
+    - department: "direction"
+      role: "Director"
+      name: "John Houseman"
+      person_id: "57753"
     - department: "design"
       role: "scenic designer"
       name: "Kate Drain Lawson"
       person_id: "62023"
     - department: "design"
       role: "Scenic Design"
+      name: "Kate Drain Lawson"
+      person_id: "62023"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Kate Drain Lawson"
       person_id: "62023"
   producers:
@@ -574,6 +586,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Herbert J Biberman, John Houseman |
 | Minuet Staging | Martha Graham |
 | Staging | Herbert Biberman, John Houseman |
 | director (staging) | John Houseman |
@@ -583,6 +596,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Kate Drain Lawson |
+| Scenic Designer | Kate Drain Lawson |
 | scenic designer | Kate Drain Lawson |
 
 ## Producing and Management
@@ -640,3 +654,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Valley Forge (play)](https://en.wikipedia.org/wiki/Valley_Forge_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/valley-forge-10432): opening-night credits, orchestra and understudies.

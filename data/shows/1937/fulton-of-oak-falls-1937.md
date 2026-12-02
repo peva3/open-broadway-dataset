@@ -188,6 +188,10 @@ people:
       role: "Scenic Design"
       name: "William Oden Waller"
       person_id: "111263"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "W Oden Waller"
+      person_id: "108560"
   producers:
     - role: "producer"
       name: "Sam H Harris"
@@ -211,6 +215,9 @@ people:
     - role: "company manager"
       name: "William G Norton"
       person_id: "110652"
+    - role: "Costume Supervisor"
+      name: "John Hambleton"
+      person_id: "57643"
     - role: "Stage Manager"
       name: "Harold Woolf"
       person_id: "43488"
@@ -356,6 +363,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | William Oden Waller |
+| Scenic Designer | W Oden Waller |
 | scenic designer | W Oden Waller |
 
 ## Producing and Management
@@ -371,6 +379,7 @@ No music credits recorded.
 | --- | --- |
 | Assistant Press Representative | Ben Kornzweig |
 | Company Manager | William G Norton |
+| Costume Supervisor | John Hambleton |
 | General Press Representative | John Peter Toohey |
 | Stage Manager | Harold Woolf |
 | assistant press representative | Ben Kornzweig |
@@ -384,9 +393,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Costume Supervisor | John Hambleton |
+No other credits credits recorded.
 
 ## Box Office
 
@@ -420,3 +427,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/fulton-of-oak-falls-12196): opening-night credits, orchestra and understudies.

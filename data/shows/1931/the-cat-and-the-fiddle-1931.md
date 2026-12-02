@@ -355,6 +355,9 @@ people:
       name: "Erlanger Productions, Inc."
       person_id: "pbp-erlangerproductionsinc"
   crew:
+    - role: "music contractor"
+      name: "Al Goodman"
+      person_id: "1586"
     - role: "general manager"
       name: "Ben A Boyar"
       person_id: "9125"
@@ -367,6 +370,9 @@ people:
     - role: "assistant stage manager"
       name: "William Torpey"
       person_id: "111612"
+    - role: "Music Contractor"
+      name: "Al Goodman"
+      person_id: "1586"
     - role: "Stage Manager"
       name: "Edwin Saulpaugh"
       person_id: "28575"
@@ -391,6 +397,10 @@ people:
     - instrument: "2nd trumpet"
       performer: "Frank Witriol"
       person_id: "36100"
+      chair: null
+    - instrument: "concert master"
+      performer: "Fredric Fradkin"
+      person_id: "37118"
       chair: null
     - instrument: "bass - tuba"
       performer: "Henry Cocozza"
@@ -439,6 +449,10 @@ people:
     - instrument: "2nd piano"
       performer: "Wendell Keeney"
       person_id: "109672"
+      chair: null
+    - instrument: "Concert Master"
+      performer: "Fredric Fradkin"
+      person_id: "37118"
       chair: null
     - instrument: "Oboe - Saxophone"
       performer: "Milton Cassel"
@@ -698,10 +712,12 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Stage Manager | William Torpey |
 | General Manager | Ben A Boyar |
+| Music Contractor | Al Goodman |
 | Press Representative | Howard S Benedict |
 | Stage Manager | Edwin Saulpaugh |
 | assistant stage manager | William Torpey |
 | general manager | Ben A Boyar |
+| music contractor | Al Goodman |
 | press representative | Howard S Benedict |
 | stage manager | Edwin Saulpaugh |
 
@@ -729,6 +745,7 @@ No guest appearances recorded.
 | Bass - Tuba | Henry Cocozza |
 | Cello | Julian Kahn |
 | Clarinet - Bass Clarinet - Saxophone | Joseph Colon |
+| Concert Master | Fredric Fradkin |
 | Flute - Saxophone | Ben Gaskins |
 | Oboe - Saxophone | Milton Cassel |
 | Trombone | Vincent Grande |
@@ -738,6 +755,7 @@ No guest appearances recorded.
 | bass - tuba | Henry Cocozza |
 | cello | Julian Kahn |
 | clarinet - bass clarinet - saxophone | Joseph Colon |
+| concert master | Fredric Fradkin |
 | flute - saxophone | Ben Gaskins |
 | oboe - saxophone | Milton Cassel |
 | trombone | Vincent Grande |
@@ -748,14 +766,10 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Book | Jerome Kern, Otto Harbach |
-| Concert Master | Fredric Fradkin |
 | Lyrics | Jerome Kern, Otto Harbach |
 | Marimba - Xylophone - Glockenspiel, etc. | Lee Perrin |
 | Music | Jerome Kern, Otto Harbach |
-| Music Contractor | Al Goodman |
 | Scoring | Robert Russell Bennett |
-| concert master | Fredric Fradkin |
-| music contractor | Al Goodman |
 
 ## Box Office
 

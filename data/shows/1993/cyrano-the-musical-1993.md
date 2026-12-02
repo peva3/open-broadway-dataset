@@ -549,12 +549,30 @@ people:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "fight captain"
+      name: "Bjorn Johnson"
+      person_id: "11675"
     - role: "production stage manager"
       name: "Bob Borod"
       person_id: "11940"
     - role: "stage manager"
       name: "David John O'Brien"
       person_id: "21889"
+    - role: "musical coordinator"
+      name: "John Miller"
+      person_id: "58164"
+    - role: "technical supervisor"
+      name: "Roy Sears"
+      person_id: "96627"
+    - role: "dance captain"
+      name: "Tom Polum"
+      person_id: "105565"
+    - role: "Captain De Castel Jaloux"
+      name: "Geoffrey Blaisdell"
+      person_id: "38182"
+    - role: "Musical Coordinator"
+      name: "John Miller"
+      person_id: "58164"
     - role: "Production Stage Manager"
       name: "Robert L Borod"
       person_id: "94362"
@@ -564,9 +582,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Jon Krause"
       person_id: "59039"
+    - role: "Fight Captain"
+      name: "Bjorn Johnson"
+      person_id: "11675"
+    - role: "Technical Supervisor"
+      name: "Roy Sears"
+      person_id: "96627"
     - role: "Casting"
       name: "Hughes / Moss Casting"
       person_id: "pbp-hughesmosscasting"
+    - role: "Dance Captain"
+      name: "Tom Polum"
+      person_id: "105565"
     - role: "General Manager"
       name: "Peter T Kulok"
       person_id: "89444"
@@ -638,6 +665,22 @@ people:
     - instrument: "guitar"
       performer: "Scott Kuney"
       person_id: "99009"
+      chair: null
+    - instrument: "Musician"
+      performer: "Robert Guillaume"
+      person_id: "94181"
+      chair: null
+    - instrument: "Musician"
+      performer: "Jordan Bennett"
+      person_id: "59245"
+      chair: null
+    - instrument: "Musician"
+      performer: "Timothy Nolen"
+      person_id: "105086"
+      chair: null
+    - instrument: "Musician"
+      performer: "Geoffrey Blaisdell"
+      person_id: "38182"
       chair: null
     - instrument: "Keyboard"
       performer: "Ethyl Will"
@@ -1131,17 +1174,26 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | LeDonne, Wilner &amp; Weiner, Inc., LeDonne, Wilner, & Weiner, Inc. |
 | Assistant Stage Manager | Ira Mont, Jon Krause |
+| Captain De Castel Jaloux | Geoffrey Blaisdell |
 | Casting | Hughes / Moss Casting |
+| Dance Captain | Tom Polum |
+| Fight Captain | Bjorn Johnson |
 | General Manager | Peter T Kulok, Peter T. Kulok Enterprises, Inc. |
+| Musical Coordinator | John Miller |
 | Press Representative | Frimark & Thibodeau Associates, Frimark &amp; Thibodeau Associates |
 | Production Stage Manager | Bob Borod, Robert L Borod |
 | Stage Manager | David John O'Brien, David O'Brien |
+| Technical Supervisor | Roy Sears |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| dance captain | Tom Polum |
+| fight captain | Bjorn Johnson |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| musical coordinator | John Miller |
 | press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Bob Borod |
 | stage manager | David John O'Brien |
+| technical supervisor | Roy Sears |
 
 ## Orchestra
 
@@ -1153,6 +1205,7 @@ No guest appearances recorded.
 | Guitar | Scott Kuney |
 | Keyboard | Ethyl Will, Milton Granger |
 | Keyboards | Ethyl Will, Milton Granger |
+| Musician | Geoffrey Blaisdell, Jordan Bennett, Robert Guillaume, Timothy Nolen |
 | Percussion | Dean Witten, Louis Oddo |
 | Trombone | Dick Clark, Nathan Durham, Richard Clark |
 | Trumpet | Neil Balm |
@@ -1178,16 +1231,13 @@ No guest appearances recorded.
 | Additional Lyrics | Sheldon Harnick |
 | Based on the play | Edmond Rostand |
 | Book | Koen Van+Dijk |
-| Captain De Castel Jaloux | Geoffrey Blaisdell |
 | Chaperone | Joy Hermalyn |
 | Christian | Paul Anthony Stewart |
 | Concert Mistress | Belinda Whitney |
 | Cyrano | Bill Van Dijk, Jordan Bennett |
-| Dance Captain | Tom Polum |
 | De Guiche | Timothy Nolen |
 | English Lyrics | Peter Reeves |
 | Ensemble | Adam Pelty, Ann Van Cleave, Bjorn Johnson, Carina Andersson, Charles West, Christopher Eaton Bailey, Daniel Guzman, Elizabeth Acosta, Geoffrey Blaisdell, James Barbour, Jeff Gardner, Joy Hermalyn, Kerry O'Malley, Mark Agnes, Michele Ragusa, Michelle Dawson, Peter Lockyer, Robin Skye, Sam Scalamoni, Stuart Marland, Tami Tappan, Tom Polum |
-| Fight Captain | Bjorn Johnson |
 | In Association with | Peter T Kulok |
 | Le Bret | Paul Schoeffler |
 | Lyrics | Koen Van+Dijk |
@@ -1195,19 +1245,12 @@ No guest appearances recorded.
 | Montfleury | Mark Agnes |
 | Mother Superior | Elizabeth Acosta |
 | Music | Ad Van+Dijk |
-| Musical Coordinator | John Miller |
-| Musician | Geoffrey Blaisdell, Jordan Bennett, Robert Guillaume, Timothy Nolen |
 | Novice | Michele Ragusa |
 | Ragueneau | Ed Dixon |
 | Roxane | Anne Runolfsson |
 | Special Effects | Gregory Meeh |
-| Technical Supervisor | Roy Sears |
 | Valvert | Adam Pelty |
 | concert mistress | Belinda Whitney |
-| dance captain | Tom Polum |
-| fight captain | Bjorn Johnson |
-| musical coordinator | John Miller |
-| technical supervisor | Roy Sears |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

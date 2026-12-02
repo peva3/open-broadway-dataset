@@ -1173,9 +1173,15 @@ people:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "production supervisor"
+      name: "Aurora Productions"
+      person_id: "7773"
     - role: "press representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
+    - role: "dialect coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
     - role: "marketing"
       name: "Dodger Marketing"
       person_id: "23692"
@@ -1185,6 +1191,9 @@ people:
     - role: "casting"
       name: "Jay Binder"
       person_id: "53242"
+    - role: "musical coordinator"
+      name: "John Miller"
+      person_id: "58164"
     - role: "stage manager"
       name: "Karen Armstrong"
       person_id: "61756"
@@ -1197,6 +1206,9 @@ people:
     - role: "assistant company manager"
       name: "Matthew Shepherd"
       person_id: "76772"
+    - role: "music preparation"
+      name: "Miller Music Services"
+      person_id: "79963"
     - role: "associate general manager"
       name: "Robert C Strickstein"
       person_id: "93838"
@@ -1206,9 +1218,36 @@ people:
     - role: "advertising"
       name: "Inc. Serino Coyne"
       person_id: "99323"
+    - role: "assistant dance captain"
+      name: "Shawn Ku"
+      person_id: "99589"
+    - role: "dance captain"
+      name: "Susan Kikuchi"
+      person_id: "102120"
     - role: "press associate"
       name: "Susanne Tighe"
       person_id: "102256"
+    - role: "Musical Coordinator"
+      name: "John Miller"
+      person_id: "58164"
+    - role: "Music Preparation"
+      name: "Miller Music Services"
+      person_id: "79963"
+    - role: "Dance Captain"
+      name: "Susan Kikuchi"
+      person_id: "102120"
+    - role: "Assistant to Mr. Lubovitch"
+      name: "Scott Rink"
+      person_id: "99044"
+    - role: "Assistant to Mr. Lubovitch"
+      name: "Rebecca Rigert"
+      person_id: "pbp-rebeccarigert"
+    - role: "Production Supervisor"
+      name: "Gene O'Donovan"
+      person_id: "38003"
+    - role: "Production Supervisor"
+      name: "Aurora Productions"
+      person_id: "7773"
     - role: "Production Stage Manager"
       name: "Frank Hartenstein"
       person_id: "35543"
@@ -1227,6 +1266,12 @@ people:
     - role: "Hong Kong Casting"
       name: "Patricia Kelly Pao"
       person_id: "pbp-patriciakellypao"
+    - role: "Assistant Dance Captain"
+      name: "Shawn Ku"
+      person_id: "99589"
+    - role: "Dialect Coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
     - role: "General Manager"
       name: "David, Strong, Warner, Inc."
       person_id: "pbp-davidstrongwarnerinc"
@@ -1316,6 +1361,10 @@ people:
       performer: "Kim Laskowski"
       person_id: "63802"
       chair: null
+    - instrument: "concert master"
+      performer: "Martin Agee"
+      person_id: "75206"
+      chair: null
     - instrument: "oboe"
       performer: "Rich Dallessio"
       person_id: "92436"
@@ -1335,6 +1384,10 @@ people:
     - instrument: "Keyboard"
       performer: "Cherie Rosen"
       person_id: "17477"
+      chair: null
+    - instrument: "Concert Master"
+      performer: "Martin Agee"
+      person_id: "75206"
       chair: null
     - instrument: "Bass"
       performer: "Bill Ellison"
@@ -2796,30 +2849,43 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Company Manager | Matthew Shepard |
+| Assistant Dance Captain | Shawn Ku |
 | Assistant Stage Manager | Donna A Drake, Kelly A Martindale, Kelly Martindale, Tripp Phillips |
+| Assistant to Mr. Lubovitch | Rebecca Rigert, Scott Rink |
 | Associate General Manager | Robert C Strickstein |
 | Casting | Jay Binder |
 | Company Manager | Sandra Carlson |
+| Dance Captain | Susan Kikuchi |
+| Dialect Coach | Deborah Hecht |
 | General Manager | David, Strong, Warner, Inc. |
 | General Press Representative | Aperture Public Relations |
 | Hong Kong Casting | Patricia Kelly Pao |
 | Marketing | Dodger Marketing |
 | Marketing Consultant | Margery Singer |
+| Music Preparation | Miller Music Services |
+| Musical Coordinator | John Miller |
 | Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Cindy Valk, Susanne Tighe |
 | Production Stage Manager | Frank Hartenstein, Karen Armstrong |
+| Production Supervisor | Aurora Productions, Gene O'Donovan |
 | Stage Manager | Karen Armstrong |
 | advertising | Inc. Serino Coyne |
 | assistant company manager | Matthew Shepherd |
+| assistant dance captain | Shawn Ku |
 | assistant stage manager | Kelly Martindale |
 | associate general manager | Robert C Strickstein |
 | casting | Jay Binder |
 | company manager | Sandra Carlson |
+| dance captain | Susan Kikuchi |
+| dialect coach | Deborah Hecht |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | marketing | Dodger Marketing |
 | marketing consultant | Margery Singer |
+| music preparation | Miller Music Services |
+| musical coordinator | John Miller |
 | press associate | Susanne Tighe |
 | press representative | Boneau  Bryan Brown |
 | production stage manager | Frank Hartenstein |
+| production supervisor | Aurora Productions |
 | stage manager | Karen Armstrong |
 
 ## Orchestra
@@ -2830,6 +2896,7 @@ No guest appearances recorded.
 | Bassoon | Kim Laskowski |
 | Cello | Sarah Carter, Stephanie Cummins |
 | Clarinet | Anthony Bracket, Jon Manasse, Larry Guy |
+| Concert Master | Martin Agee |
 | Flute | Helen Campo |
 | French Horn | Alexandra Cook, Kaitilin Mahoney |
 | Harp | Victoria Drake |
@@ -2845,6 +2912,7 @@ No guest appearances recorded.
 | bassoon | Kim Laskowski |
 | cello | Stephanie Cummins |
 | clarinet | Jon Manasse |
+| concert master | Martin Agee |
 | flute | Helen Campo |
 | french horn | Kaitilin Mahoney |
 | harp | Victoria Drake |
@@ -2860,28 +2928,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Dance Captain | Shawn Ku |
-| Assistant to Mr. Lubovitch | Rebecca Rigert, Scott Rink |
 | Based upon the novel "Anna and the King of Siam" by | Margaret Landon |
 | Book | Oscar Hammerstein II, Richard Rodgers |
-| Concert Master | Martin Agee |
-| Dance Captain | Susan Kikuchi |
-| Dialect Coach | Deborah Hecht |
 | Lyrics | Oscar Hammerstein II, Richard Rodgers |
 | Music | Oscar Hammerstein II, Richard Rodgers |
-| Music Preparation | Miller Music Services |
-| Musical Coordinator | John Miller |
 | Produced in Association with | The Rodgers and Hammerstein Theatre Library |
-| Production Supervisor | Aurora Productions, Gene O'Donovan |
 | Rehearsal Pianist | Antony Geralis, Cherie Rosen |
 | Synthesizer Programming | Dan Tramon |
-| assistant dance captain | Shawn Ku |
-| concert master | Martin Agee |
-| dance captain | Susan Kikuchi |
-| dialect coach | Deborah Hecht |
-| music preparation | Miller Music Services |
-| musical coordinator | John Miller |
-| production supervisor | Aurora Productions |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

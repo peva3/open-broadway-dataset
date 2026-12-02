@@ -498,6 +498,10 @@ people:
       name: "Ralph Burns"
       person_id: "91023"
     - department: "writing"
+      role: "conceiver"
+      name: "Bob Fosse"
+      person_id: "11992"
+    - department: "writing"
       role: "bookwriter"
       name: "Neil Simon"
       person_id: "84165"
@@ -612,6 +616,9 @@ people:
     - role: "stage manager"
       name: "Michael Sinclair"
       person_id: "79182"
+    - role: "dance captain"
+      name: "Ray Chabeau"
+      person_id: "91479"
     - role: "production manager"
       name: "Robert Linden"
       person_id: "94425"
@@ -645,6 +652,9 @@ people:
     - role: "Advertising"
       name: "Fred Golden"
       person_id: "36413"
+    - role: "Dance Captain"
+      name: "Ray Chabeau"
+      person_id: "91479"
     - role: "General Manager"
       name: "Joseph P Harris"
       person_id: "59899"
@@ -1114,6 +1124,7 @@ No guest appearances recorded.
 | Advertising | Fred Golden |
 | Associate Press Representative | Fred Weterick |
 | Company Manager | Sam Pagliaro |
+| Dance Captain | Ray Chabeau |
 | General Manager | Joseph Harris, Joseph P Harris |
 | Press Assistant | Henry Luhrman |
 | Press Representative | Betty Lee Hunt |
@@ -1122,6 +1133,7 @@ No guest appearances recorded.
 | advertising | Fred Golden |
 | associate press representative | Fred Weterick |
 | company manager | Sam Pagliaro |
+| dance captain | Ray Chabeau |
 | general manager | Joseph P Harris |
 | press assistant | Henry Luhrman |
 | press representative | Betty Lee Hunt |
@@ -1140,12 +1152,9 @@ No orchestra credits recorded.
 | Book | Neil Simon |
 | Conception | Bob Fosse |
 | Dance Arrangements | Fred Werner |
-| Dance Captain | Ray Chabeau |
 | Lyrics | Dorothy Fields |
 | Music | Cy Coleman |
-| conceiver | Bob Fosse |
 | costumes | Irene Sharaff |
-| dance captain | Ray Chabeau |
 | theatre owner / operator | The Nederlander Organization |
 
 ## Box Office

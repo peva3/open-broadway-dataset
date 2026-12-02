@@ -716,6 +716,10 @@ people:
       name: "Terry Fay"
       person_id: "103537"
     - department: "design"
+      role: "settings (supervision)"
+      name: "Kert Lundell"
+      person_id: "63571"
+    - department: "design"
       role: "lighting designer"
       name: "Tharon Musser"
       person_id: "103653"
@@ -773,6 +777,9 @@ people:
       name: "Alan Jay Lerner Productions, Inc."
       person_id: "ibdbp-alanjaylernerproductionsinc"
   crew:
+    - role: "dance captain"
+      name: "Al Perryman"
+      person_id: "1654"
     - role: "casting"
       name: "Doris Blum"
       person_id: "24626"
@@ -791,12 +798,18 @@ people:
     - role: "general press representative"
       name: "Seymour Krawitz"
       person_id: "99379"
+    - role: "production photographer"
+      name: "Sy Friedman"
+      person_id: "102445"
     - role: "production stage manager"
       name: "William Dodds"
       person_id: "110504"
     - role: "Casting"
       name: "Terry Fay"
       person_id: "103537"
+    - role: "Production Coordinator"
+      name: "Doris Blum"
+      person_id: "24626"
     - role: "Casting"
       name: "Doris Blum"
       person_id: "24626"
@@ -809,6 +822,9 @@ people:
     - role: "Stage Manager"
       name: "Michael Turque"
       person_id: "79245"
+    - role: "Dance Captain"
+      name: "Al Perryman"
+      person_id: "1654"
     - role: "General Manager"
       name: "Oscar E Olesen"
       person_id: "86216"
@@ -1077,6 +1093,7 @@ No guest appearances recorded.
 | Sound Designer | John McClure |
 | hair designer | Werner Sherer |
 | lighting designer | Tharon Musser |
+| settings (supervision) | Kert Lundell |
 
 ## Producing and Management
 
@@ -1095,15 +1112,19 @@ No guest appearances recorded.
 | Advertising | Blaine Thompson, Mike Mones, The Blaine Thompson Agency |
 | Casting | Doris Blum, Terry Fay |
 | Company Manager | James Walsh |
+| Dance Captain | Al Perryman |
 | General Manager | Oscar E Olesen |
 | General Press Representative | Seymour Krawitz |
+| Production Coordinator | Doris Blum |
 | Production Stage Manager | William Dodds |
 | Stage Manager | Marnel Sumner, Michael Turque, William Dodds |
 | advertising | Mike Mones |
 | casting | Doris Blum |
 | company manager | James Walsh |
+| dance captain | Al Perryman |
 | general manager | Oscar E Olesen |
 | general press representative | Seymour Krawitz |
+| production photographer | Sy Friedman |
 | production stage manager | William Dodds |
 | stage manager | Michael Turque |
 
@@ -1118,18 +1139,13 @@ No orchestra credits recorded.
 | Book | Alan Jay Lerner |
 | Costumes Supervised | Dona Granata |
 | Costumes Supervisor | Whitney Blausen |
-| Dance Captain | Al Perryman |
 | Lyrics | Alan Jay Lerner |
 | Music | Leonard Bernstein |
 | Photographer | Sy Friedman |
 | Produced by Arrangement with | Arnold Saint Subber |
-| Production Coordinator | Doris Blum |
 | Rehearsal Pianist | David Krane |
 | Scenery Supervisor | Kert F Lundell |
 | costumes (supervision) | Dona Granata |
-| dance captain | Al Perryman |
-| production photographer | Sy Friedman |
-| settings (supervision) | Kert Lundell |
 | theatre owner / operator | The Messrs Nederlander |
 
 ## Box Office

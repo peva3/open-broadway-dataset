@@ -255,7 +255,10 @@ people:
     - role: "producer (as m. lerner/d. bisno/k.seidel/r. gold)"
       name: "Myla Lerner"
       person_id: "83100"
-  crew: []
+  crew:
+    - role: "production assistant"
+      name: "Carly J Price"
+      person_id: "14578"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -328,7 +331,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -454,7 +456,9 @@ No guest appearances recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| production assistant | Carly J Price |
 
 ## Orchestra
 
@@ -462,9 +466,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| production assistant | Carly J Price |
+No other credits credits recorded.
 
 ## Box Office
 
@@ -496,7 +498,6 @@ The second act opens with a group of bogans singing ("Thank God I'm A Country Bo
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.

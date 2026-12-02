@@ -253,6 +253,9 @@ people:
     - role: "Associate Producer"
       name: "Esther Shaw"
       person_id: "31885"
+    - role: "Original Presenter"
+      name: "The Jewish Repertory Theatre"
+      person_id: "pbp-thejewishrepertorytheatre"
     - role: "Associate Producer"
       name: "Elsa Daspin Haft"
       person_id: "ibdbp-elsadaspinhaft"
@@ -281,6 +284,9 @@ people:
     - role: "general manager"
       name: "Roger Alan Gindi"
       person_id: "95340"
+    - role: "promotions"
+      name: "The Walton Group"
+      person_id: "103955"
     - role: "Production Manager"
       name: "Juniper Street Productions"
       person_id: "61541"
@@ -311,6 +317,9 @@ people:
     - role: "Advertising"
       name: "Eliran Murphy Group"
       person_id: "pbp-eliranmurphygroup"
+    - role: "Promotions"
+      name: "The Walton Group"
+      person_id: "103955"
     - role: "Stage Manager"
       name: "Robert Kellogg"
       person_id: "94342"
@@ -501,6 +510,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Elsa Daspin Haft, Elsa Daspin Suisman, Esther Shaw, Michael H. Goldsmith |
+| Original Presenter | The Jewish Repertory Theatre |
 | Producer | Bruce Lazarus, Daniel S Wise, Lawrence S Toppall, Martha R. Gasparian, Martin Markinson, Robert Massimi, Steve Alpert |
 | associate producer | Esther Shaw |
 | producer | Daniel S Wise |
@@ -518,6 +528,7 @@ No guest appearances recorded.
 | Press Representative | Keith Sherman Associates, Miller Wright |
 | Production Manager | Hillary Blanken, John H. Paull, III, Juniper Street Productions |
 | Production Stage Manager | Dom Ruggerio |
+| Promotions | The Walton Group |
 | Stage Manager | Betsy Herst, Robert Kellogg |
 | advertising | Jon Bierman |
 | casting | Laurie Smith |
@@ -526,6 +537,7 @@ No guest appearances recorded.
 | press representative | Keith Sherman +Associates |
 | production manager | Juniper Street Productions |
 | production stage manager | Dom Ruggerio |
+| promotions | The Walton Group |
 | stage manager | Robert Kellogg |
 
 ## Orchestra
@@ -536,12 +548,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Original Presenter | The Jewish Repertory Theatre |
 | Photographer | Carol Rosegg |
 | Produced in Association with | Diaspora Productions |
-| Promotions | The Walton Group |
 | Sound Effects Design | Jeremy Posner |
-| promotions | The Walton Group |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

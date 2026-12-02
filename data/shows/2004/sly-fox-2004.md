@@ -477,6 +477,9 @@ people:
     - role: "stage manager"
       name: "Andrew Neal"
       person_id: "4769"
+    - role: "production photographer"
+      name: "Carol Rosegg"
+      person_id: "14815"
     - role: "company manager"
       name: "Chris Morey"
       person_id: "17745"
@@ -489,6 +492,9 @@ people:
     - role: "advertising"
       name: "Inc. Serino Coyne"
       person_id: "99323"
+    - role: "technical supervisor"
+      name: "Inc. Teckeneally"
+      person_id: "103157"
     - role: "press representative"
       name: "The Publicity Office"
       person_id: "103886"
@@ -498,6 +504,15 @@ people:
     - role: "Stage Manager"
       name: "Bryan Landrine"
       person_id: "13303"
+    - role: "Fight Captain"
+      name: "Gordon Joseph Weiss"
+      person_id: "41302"
+    - role: "Technical Supervisor"
+      name: "Teckeneally, Inc."
+      person_id: "pbp-teckeneallyinc"
+    - role: "Technical Supervisor"
+      name: "Kenneth G Keneally"
+      person_id: "63343"
     - role: "Casting"
       name: "Stuart Howard"
       person_id: "101838"
@@ -894,20 +909,24 @@ No music credits recorded.
 | Advertising | Serino Coyne |
 | Casting | Amy Schecter, Stuart Howard |
 | Company Manager | Chris Morey, Laura Heller |
+| Fight Captain | Gordon Joseph Weiss |
 | General Manager | Peter Bogyo |
 | General Press Representative | The Publicity Office |
 | Marketing | TMG - The Marketing Group |
 | Press Representative | Bob Fennell, Marc Thibodeau, Michael S Borowski |
 | Production Stage Manager | Marybeth Abel |
 | Stage Manager | Andrew Neal, Bryan Landrine |
+| Technical Supervisor | Kenneth G Keneally, Teckeneally, Inc. |
 | advertising | Inc. Serino Coyne |
 | casting | Amy Schecter |
 | company manager | Chris Morey |
 | general manager | Peter Bogyo |
 | marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press representative | The Publicity Office |
+| production photographer | Carol Rosegg |
 | production stage manager | Marybeth Abel |
 | stage manager | Andrew Neal |
+| technical supervisor | Inc. Teckeneally |
 
 ## Orchestra
 
@@ -919,13 +938,9 @@ No orchestra credits recorded.
 | --- | --- |
 | Based on "Volpone" | Ben Jonson |
 | By Arrangement with | Andrew Braunsberg |
-| Fight Captain | Gordon Joseph Weiss |
 | Photographer | Carol Rosegg |
-| Technical Supervisor | Kenneth G Keneally, Teckeneally, Inc. |
 | logo artwork | Chava Ben Amos |
 | pre-show announcement | Don LaFontaine |
-| production photographer | Carol Rosegg |
-| technical supervisor | Inc. Teckeneally |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

@@ -222,6 +222,10 @@ people:
       name: "Peter Howard"
       person_id: "89231"
     - department: "music"
+      role: "Music Arrangements"
+      name: "Mickey Leonard"
+      person_id: "79491"
+    - department: "music"
       role: "Incidental music by"
       name: "Peter Howard"
       person_id: "89231"
@@ -457,6 +461,7 @@ No guest appearances recorded.
 | --- | --- |
 | Incidental Music | Peter Howard |
 | Incidental music by | Peter Howard |
+| Music Arrangements | Mickey Leonard |
 | composer (incidental music) | Peter Howard |
 | music arranger | Mickey Leonard |
 
@@ -508,7 +513,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Music Arrangements | Mickey Leonard |
 | Produced in Association with | Morris Feld |
 
 ## Box Office

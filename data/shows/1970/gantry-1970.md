@@ -530,6 +530,12 @@ people:
     - role: "press representative"
       name: "David Powers"
       person_id: "22154"
+    - role: "assistant to ms. roth"
+      name: "Robert Pusilo"
+      person_id: "94686"
+    - role: "Production Supervisor"
+      name: "Robert Weiner"
+      person_id: "94979"
     - role: "Production Stage Manager"
       name: "Ben Janney"
       person_id: "9220"
@@ -774,7 +780,9 @@ No guest appearances recorded.
 | General Manager | Nelle Nugent, Robert Weiner |
 | Press Representative | David Powers |
 | Production Stage Manager | Ben Janney |
+| Production Supervisor | Robert Weiner |
 | Stage Manager | Will Letters, William Letters |
+| assistant to ms. roth | Robert Pusilo |
 | press representative | David Powers |
 | production stage manager | Ben Janney |
 
@@ -791,8 +799,6 @@ No orchestra credits recorded.
 | Dance Arrangements | Dorothea Freitag |
 | Lyrics | Frederick K. Tobias |
 | Music | Stanley Lebowsky |
-| Production Supervisor | Robert Weiner |
-| assistant to ms. roth | Robert Pusilo |
 
 ## Box Office
 

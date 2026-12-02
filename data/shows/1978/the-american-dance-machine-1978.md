@@ -242,6 +242,10 @@ people:
       role: "Musical Director"
       name: "David Krane"
       person_id: "21932"
+    - department: "writing"
+      role: "conceiver"
+      name: "Lee Theodore"
+      person_id: "65748"
     - department: "direction"
       role: "Featuring choreography from Gentlemen Prefer Blondes, Carousel and Brigadoon"
       name: "Agnes de+Mille"
@@ -545,9 +549,18 @@ people:
     - role: "general manager"
       name: "James Walsh"
       person_id: "52272"
+    - role: "dance captain"
+      name: "Nancy Chismar"
+      person_id: "83443"
+    - role: "production photographer"
+      name: "Sy Friedman"
+      person_id: "102445"
     - role: "Production Stage Manager"
       name: "Robert Tucker"
       person_id: "94909"
+    - role: "Dance Captain"
+      name: "Nancy Louise Chismar"
+      person_id: "83532"
     - role: "General Manager"
       name: "James Walsh"
       person_id: "52272"
@@ -852,12 +865,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Ash  LeDonne |
+| Dance Captain | Nancy Louise Chismar |
 | General Manager | James Walsh |
 | General Press Representative | Alpert  LeVine |
 | Production Stage Manager | Bob Tucker, Murray Gitlin, Robert Tucker |
 | advertising | Ash  LeDonne |
+| dance captain | Nancy Chismar |
 | general manager | James Walsh |
 | general press representative | Alpert  LeVine |
+| production photographer | Sy Friedman |
 | production stage manager | Bob Tucker |
 
 ## Orchestra
@@ -879,16 +895,12 @@ No guest appearances recorded.
 | --- | --- |
 | Additional photography | Kenn Duncan, Martha Swope, Roger Greenawalt |
 | Dance Arrangements | David Baker, Edward Scott, Genevieve Pitot, John Heawood, Laurence Rosenthal, Luther Henderson, Peter Matz, Robert Prince, Robert Wagner, Russell Warner, Sol Berkowitz, Trude Rittman |
-| Dance Captain | Nancy Louise Chismar |
 | Entire Production Directed and Supervised | Lee Theodore |
 | Featured Songs | Cole Porter, Cy Coleman, David Heneker, Duke Ellington, Frederick Loewe, Gary Geld, George M Cohan, Harold J Rome, James Van+Heusen, Jerry Jeff Walker, John Kander, Jule Styne, Meredith Willson, Richard Rodgers, Sandy Wilson, Vincent Youmans |
 | Featured Songs with Lyrics | Alan Jay Lerner, Billy Strayhorn, Carolyn Leigh, Fred Ebb, Frederick Loewe, Irving Caesar, Johnny Mercer, Leo Robin, Oscar Hammerstein II, Sammy Cahn |
 | Historical Material Arrangements | Albert Murray, Harold Cromer |
 | Photographer | Sy Friedman |
 | Special Arrangements | Danny Hurd |
-| conceiver | Lee Theodore |
-| dance captain | Nancy Chismar |
-| production photographer | Sy Friedman |
 
 ## Box Office
 

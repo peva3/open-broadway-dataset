@@ -345,6 +345,10 @@ people:
       name: "Rahn Coleman"
       person_id: "90966"
     - department: "music"
+      role: "Music Arrangements"
+      name: "Rahn Coleman"
+      person_id: "90966"
+    - department: "music"
       role: "Musical Director"
       name: "Shelton Becton"
       person_id: "99739"
@@ -356,6 +360,14 @@ people:
       role: "Musical Supervisor"
       name: "Rahn Coleman"
       person_id: "90966"
+    - department: "writing"
+      role: "conceiver"
+      name: "Floyd Mutrux"
+      person_id: "34392"
+    - department: "writing"
+      role: "Conceiver"
+      name: "Floyd Mutrux"
+      person_id: "34392"
     - department: "writing"
       role: "Book Writer"
       name: "Floyd Mutrux"
@@ -664,12 +676,33 @@ people:
     - role: "general manager"
       name: "Alan Williams"
       person_id: "1963"
+    - role: "production photographer"
+      name: "Ari Mintz"
+      person_id: "6516"
+    - role: "automated lighting programmer"
+      name: "David Arch"
+      person_id: "21499"
+    - role: "music copyist"
+      name: "Emily Grishman"
+      person_id: "30708"
+    - role: "music preparation"
+      name: "Emily+GrishmanKatharine+Edmonds"
+      person_id: "30713"
+    - role: "dance captain"
+      name: "Erica Dorfler"
+      person_id: "31294"
     - role: "assistant stage manager"
       name: "Jason Brouillard"
       person_id: "53109"
+    - role: "musical coordinator"
+      name: "John Miller"
+      person_id: "58164"
     - role: "production stage manager"
       name: "Joshua Halperin"
       person_id: "60355"
+    - role: "synthesizer programmer"
+      name: "Karl Mansfield"
+      person_id: "61917"
     - role: "assistant company manager"
       name: "Maia Sutton"
       person_id: "71681"
@@ -688,6 +721,18 @@ people:
     - role: "press representative"
       name: "The Hartman Group"
       person_id: "103794"
+    - role: "Synthesizer Programmer"
+      name: "Karl Mansfield"
+      person_id: "61917"
+    - role: "Music Preparation"
+      name: "Emily Grishman Music Preparation"
+      person_id: "30709"
+    - role: "Production/Technical Supervisor"
+      name: "Brian Lynch"
+      person_id: "12898"
+    - role: "Production/Technical Supervisor"
+      name: "Theatretech, Inc."
+      person_id: "pbp-theatretechinc"
     - role: "Production Stage Manager"
       name: "Joshua Halperin"
       person_id: "60355"
@@ -700,6 +745,9 @@ people:
     - role: "Casting"
       name: "Telsey + Company"
       person_id: "103384"
+    - role: "Dance Captain"
+      name: "Erica Dorfler"
+      person_id: "31294"
     - role: "General Manager"
       name: "Alan Wasser"
       person_id: "1953"
@@ -1149,6 +1197,7 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Conductor | Joel Scott |
 | Conductor | Shelton Becton |
+| Music Arrangements | Rahn Coleman |
 | Music Director | Shelton Becton |
 | Music Supervisor | Rahn Coleman |
 | Music orchestrated by | Don Sebesky |
@@ -1249,23 +1298,34 @@ No guest appearances recorded.
 | Assistant Stage Manager | Jason Brouillard |
 | Casting | Telsey + Company |
 | Company Manager | Mathew Sherr, Matthew Sherr |
+| Dance Captain | Erica Dorfler |
 | General Manager | Aaron Lustbader, Alan Wasser, Allan Williams |
 | General Press Representative | The Hartman Group |
 | Marketing | Anne Rippey, Type A Marketing |
 | Marketing Direction | Anne Rippey, Type A Marketing |
+| Music Preparation | Emily Grishman Music Preparation |
 | Press Representative | Michael Hartman, Nicole Capatasto, The Hartman Group, Wayne Wolfe |
 | Production Stage Manager | Joshua Halperin |
+| Production/Technical Supervisor | Brian Lynch, Theatretech, Inc. |
 | Stage Manager | Matthew Aaron Stern |
+| Synthesizer Programmer | Karl Mansfield |
 | Website Design & Internet Marketing | SpotCo |
 | advertising | Inc. Spotco |
 | assistant company manager | Maia Sutton |
 | assistant stage manager | Jason Brouillard |
+| automated lighting programmer | David Arch |
 | casting | Telsey + Company |
 | company manager | Mathew Sherr |
+| dance captain | Erica Dorfler |
 | general manager | Alan Williams |
+| music copyist | Emily Grishman |
+| music preparation | Emily+GrishmanKatharine+Edmonds |
+| musical coordinator | John Miller |
 | press representative | The Hartman Group |
+| production photographer | Ari Mintz |
 | production stage manager | Joshua Halperin |
 | stage manager | Matthew Aaron Stern |
+| synthesizer programmer | Karl Mansfield |
 
 ## Orchestra
 
@@ -1289,26 +1349,12 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Book | Colin Escott, Floyd Mutrux |
-| Conceiver | Floyd Mutrux |
-| Dance Captain | Erica Dorfler |
-| Music Arrangements | Rahn Coleman |
 | Music Coordinator | John Miller |
 | Music Copying | Emily Grishman |
-| Music Preparation | Emily Grishman Music Preparation |
 | Photographer | Ari Mintz |
-| Production/Technical Supervisor | Brian Lynch, Theatretech, Inc. |
 | Rehearsal Pianist | Seth Farber |
 | Synth 1 | Shelton Becton |
 | Synth 2 | Joel Scott |
-| Synthesizer Programmer | Karl Mansfield |
-| automated lighting programmer | David Arch |
-| conceiver | Floyd Mutrux |
-| dance captain | Erica Dorfler |
-| music copyist | Emily Grishman |
-| music preparation | Emily+GrishmanKatharine+Edmonds |
-| musical coordinator | John Miller |
-| production photographer | Ari Mintz |
-| synthesizer programmer | Karl Mansfield |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

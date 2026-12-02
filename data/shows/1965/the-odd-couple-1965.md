@@ -236,6 +236,9 @@ people:
       name: "Saint Subber"
       person_id: "ibdbp-saintsubber"
   crew:
+    - role: "assistant to ann roth"
+      name: "Albert Wolsky"
+      person_id: "2293"
     - role: "stage manager"
       name: "Bernard Pollock"
       person_id: "9667"
@@ -251,9 +254,15 @@ people:
     - role: "advertising"
       name: "Ingram Ash"
       person_id: "48294"
+    - role: "assistant to oliver smith"
+      name: "Jack Brown"
+      person_id: "50103"
     - role: "general press representative"
       name: "Lee Solters"
       person_id: "65735"
+    - role: "production assistant to jean rosenthal"
+      name: "Maxine Taylor"
+      person_id: "77515"
     - role: "company manager"
       name: "William Craver"
       person_id: "110440"
@@ -560,10 +569,13 @@ No music credits recorded.
 | Production Stage Manager | Harvey Medlinsky |
 | Stage Manager | Bernard Pollack, Bernard Pollock |
 | advertising | Ingram Ash |
+| assistant to ann roth | Albert Wolsky |
+| assistant to oliver smith | Jack Brown |
 | company manager | William Craver |
 | general manager | C Edwin Knill |
 | general press representative | Lee Solters |
 | press representative | Harry Nigro |
+| production assistant to jean rosenthal | Maxine Taylor |
 | production stage manager | Harvey Medlinsky |
 | stage manager | Bernard Pollock |
 
@@ -575,9 +587,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| assistant to ann roth | Albert Wolsky |
-| assistant to oliver smith | Jack Brown |
-| production assistant to jean rosenthal | Maxine Taylor |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

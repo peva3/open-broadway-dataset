@@ -545,6 +545,10 @@ people:
       name: "Evelyn Greene"
       person_id: "32893"
     - department: "design"
+      role: "settings/lighting"
+      name: "Herbert Senn"
+      person_id: "46718"
+    - department: "design"
       role: "Scenic Design"
       name: "Herbert Senn"
       person_id: "46718"
@@ -601,24 +605,39 @@ people:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "assistant to mr. senn and miss pond"
+      name: "David Reppa"
+      person_id: "22196"
     - role: "production manager"
       name: "George Thorn"
       person_id: "39476"
     - role: "company manager"
       name: "Leonard Mulhern"
       person_id: "66424"
+    - role: "music contractor"
+      name: "Morris Stonzek"
+      person_id: "81885"
     - role: "assistant stage manager"
       name: "Richard Via"
       person_id: "93220"
     - role: "stage manager"
       name: "Robert Maxwell"
       person_id: "94507"
+    - role: "production supervisor"
+      name: "Robert Weiner"
+      person_id: "94979"
     - role: "press representative"
       name: "Violet Welles"
       person_id: "107733"
+    - role: "Music Contractor"
+      name: "Morris Stonzek"
+      person_id: "81885"
     - role: "Production Manager"
       name: "George Thorn"
       person_id: "39476"
+    - role: "Production Supervisor"
+      name: "Robert Weiner"
+      person_id: "94979"
     - role: "Stage Manager"
       name: "Robert Maxwell"
       person_id: "94507"
@@ -938,6 +957,7 @@ No guest appearances recorded.
 | Lighting Designer | Helen Pond, Herbert Senn |
 | Scenic Design | Helen Pond, Herbert Senn |
 | Scenic Designer | Helen Pond, Herbert Senn |
+| settings/lighting | Herbert Senn |
 
 ## Producing and Management
 
@@ -954,14 +974,19 @@ No guest appearances recorded.
 | Advertising | Blaine Thompson, The Blaine Thompson Agency |
 | Assistant Stage Manager | Richard Via |
 | Company Manager | Leonard A Mulhern, Leonard Mulhern |
+| Music Contractor | Morris Stonzek |
 | Press Representative | Gertrude Kirschner, Violet Welles |
 | Production Manager | George Thorn |
+| Production Supervisor | Robert Weiner |
 | Stage Manager | Robert Maxwell |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Richard Via |
+| assistant to mr. senn and miss pond | David Reppa |
 | company manager | Leonard Mulhern |
+| music contractor | Morris Stonzek |
 | press representative | Violet Welles |
 | production manager | George Thorn |
+| production supervisor | Robert Weiner |
 | stage manager | Robert Maxwell |
 
 ## Orchestra
@@ -977,14 +1002,8 @@ No orchestra credits recorded.
 | Dance Arrangements | Arnold Goland |
 | Lyrics | Ervin Drake |
 | Music | Ervin Drake |
-| Music Contractor | Morris Stonzek |
 | Produced in Association with | Beresford Productions, Ltd. |
-| Production Supervisor | Robert Weiner |
 | Supervising Copyist | Mathilde Pincus |
-| assistant to mr. senn and miss pond | David Reppa |
-| music contractor | Morris Stonzek |
-| production supervisor | Robert Weiner |
-| settings/lighting | Herbert Senn |
 
 ## Box Office
 

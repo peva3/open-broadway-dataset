@@ -355,6 +355,9 @@ people:
     - role: "Stage Manager"
       name: "Lisa Buxbaum"
       person_id: "67966"
+    - role: "Dialect Coach"
+      name: "Kate Wilson"
+      person_id: "62142"
     - role: "Company Manager"
       name: "Christopher Taggart"
       person_id: "18160"
@@ -379,6 +382,9 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Production Photographer"
+      name: "Julieta Cervantes"
+      person_id: "pbp-julietacervantes"
     - role: "General Manager"
       name: "Joey+Parnes+Productions"
       person_id: "56666"
@@ -689,11 +695,13 @@ No music credits recorded.
 | Assistant Company Manager | Tyler Siems |
 | Casting | Caparelliotis Casting |
 | Company Manager | Christopher Taggart |
+| Dialect Coach | Kate Wilson |
 | General Manager | Joey+Parnes+Productions |
 | General Press Representive | DKC/O&amp;M |
 | Press Representative | DKC/O&M |
 | Press Representive | Andy Snyder, Brendan Charles, Rick Miramontez, Scott Braun |
 | Production Manager | Aurora Productions |
+| Production Photographer | Julieta Cervantes |
 | Production Stage Manager | Martha Donaldson |
 | Stage Manager | Lisa Buxbaum |
 | company manager | Christopher Taggart |
@@ -707,9 +715,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Dialect Coach | Kate Wilson |
 | General Management | Joey+Parnes+Productions |
-| Production Photographer | Julieta Cervantes |
 
 ## Box Office
 

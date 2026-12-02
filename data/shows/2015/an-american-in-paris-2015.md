@@ -919,6 +919,9 @@ people:
     - role: "assistant stage manager"
       name: "Christopher R Munnell"
       person_id: "18137"
+    - role: "production supervisor"
+      name: "Jake Bell"
+      person_id: "51083"
     - role: "production props"
       name: "Kathy Fabian"
       person_id: "62715"
@@ -931,6 +934,18 @@ people:
     - role: "production stage manager"
       name: "Rick Steiger"
       person_id: "93363"
+    - role: "Music Preparation"
+      name: "Emily Grishman"
+      person_id: "30708"
+    - role: "Music Preparation"
+      name: "Katharine Edmonds"
+      person_id: "62160"
+    - role: "Dance Captain"
+      name: "Kurt Froman"
+      person_id: "64215"
+    - role: "Assistant Dance Captain"
+      name: "Allison Walsh"
+      person_id: "3889"
     - role: "Production Props Supervisor"
       name: "Kathy FabianPropstar"
       person_id: "62716"
@@ -940,6 +955,12 @@ people:
     - role: "Associate Props Supervisor"
       name: "John Estep"
       person_id: "pbp-johnestep"
+    - role: "Production Supervisor"
+      name: "Jake Bell"
+      person_id: "51083"
+    - role: "Technical Supervisor"
+      name: "Jake Bell"
+      person_id: "51083"
     - role: "Production Stage Manager"
       name: "Rick Steiger"
       person_id: "93363"
@@ -979,6 +1000,18 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Dance Captain"
+      name: "Dustin Layton"
+      person_id: "25954"
+    - role: "Assistant Dance Captain"
+      name: "Dustin Layton"
+      person_id: "25954"
+    - role: "Dance Captain"
+      name: "Allison Walsh"
+      person_id: "3889"
+    - role: "Assistant Dance Captain"
+      name: "Gia Mongell"
+      person_id: "40405"
     - role: "Stage Manager"
       name: "Kim Vernace"
       person_id: "63829"
@@ -2558,6 +2591,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Serino Coyne |
+| Assistant Dance Captain | Allison Walsh, Dustin Layton, Gia Mongell |
 | Assistant Stage Manager | Christopher Munnell, Christopher R Munnell |
 | Associate Company Manager | Katie Pope, Michael Altbaum |
 | Associate General Manager | Chris Morey |
@@ -2565,18 +2599,23 @@ No guest appearances recorded.
 | Ballet Casting Consultant | Laurie Kanyok |
 | Casting | Rachel Hoffman, Rachel Hoffman CSA, Telsey + Company |
 | Company Manager | Katie Pope, Rina L Saltzman |
+| Dance Captain | Allison Walsh, Dustin Layton, Kurt Froman |
 | General Manager | 101 Productions, Ltd. |
 | General Press Representative | Aperture Public Relations |
 | Marketing and Insights | Serino Coyne |
+| Music Preparation | Emily Grishman, Katharine Edmonds |
 | Press Representative | Boneau  Bryan Brown, Chris Boneau, Emily Meagher, Jennie Mamary, Melissa Cohen, Susanne Tighe |
 | Production Props Supervisor | Kathy FabianPropstar |
 | Production Stage Manager | Rick Steiger |
+| Production Supervisor | Jake Bell |
 | Stage Manager | Julia P Jones, Kenneth J McGee, Kim Vernace |
+| Technical Supervisor | Jake Bell |
 | assistant stage manager | Christopher R Munnell |
 | casting | Rachel Hoffman |
 | general manager | Ltd. 101 Productions |
 | production props | Kathy Fabian |
 | production stage manager | Rick Steiger |
+| production supervisor | Jake Bell |
 | stage manager | Kenneth J McGee |
 
 ## Orchestra
@@ -2602,24 +2641,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Dance Captain | Allison Walsh, Dustin Layton, Gia Mongell |
 | Book | Craig Lucas |
 | Dance Arrangements | Sam Davis |
-| Dance Captain | Allison Walsh, Dustin Layton, Kurt Froman |
 | Lyrics | Ira Gershwin |
 | Music | George Gershwin |
 | Music Coordinator | Seymour Red Press |
 | Music Copying | Emily Grishman |
-| Music Preparation | Emily Grishman, Katharine Edmonds |
 | Musical Score Adapted, Arranged, and Supervised by | Rob Fisher |
 | Produced by Special Arrangement with | Elephant Eye Theatrical, Pittsburgh CLO, Théâtre du Châtelet |
-| Production Supervisor | Jake Bell |
-| Technical Supervisor | Jake Bell |
 | book | Craig Lucas |
 | music and lyrics | Ira Gershwin |
 | music coordinator | Seymour Red Press |
 | musical direction | Brad Haak |
-| production supervisor | Jake Bell |
 
 ## Box Office
 

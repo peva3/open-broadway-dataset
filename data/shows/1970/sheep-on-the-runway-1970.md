@@ -252,6 +252,9 @@ people:
     - role: "company manager"
       name: "David Hedges"
       person_id: "21831"
+    - role: "production assistant"
+      name: "Doris Blum"
+      person_id: "24626"
     - role: "advertising"
       name: "Fred Golden"
       person_id: "36413"
@@ -264,6 +267,9 @@ people:
     - role: "stage manager"
       name: "Howard Fischer"
       person_id: "47406"
+    - role: "production photographer"
+      name: "Leo Friedman"
+      person_id: "66073"
     - role: "general manager"
       name: "Oscar E Olesen"
       person_id: "86216"
@@ -474,6 +480,8 @@ No music credits recorded.
 | general manager | Oscar E Olesen |
 | general press representative | Seymour Krawitz |
 | press representative | Fred Weterick |
+| production assistant | Doris Blum |
+| production photographer | Leo Friedman |
 | production stage manager | Frederic de Wilde |
 | stage manager | Howard Fischer |
 
@@ -483,10 +491,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| production assistant | Doris Blum |
-| production photographer | Leo Friedman |
+No other credits credits recorded.
 
 ## Box Office
 

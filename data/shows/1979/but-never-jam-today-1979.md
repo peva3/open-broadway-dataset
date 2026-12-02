@@ -438,10 +438,16 @@ people:
     - role: "company manager"
       name: "James Kimo Gerald"
       person_id: "51753"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
     - role: "stage manager"
       name: "Robert Charles"
       person_id: "93870"
     - role: "production stage manager"
+      name: "Robert L Borod"
+      person_id: "94362"
+    - role: "Production Supervisor"
       name: "Robert L Borod"
       person_id: "94362"
     - role: "Production Stage Manager"
@@ -668,11 +674,13 @@ No guest appearances recorded.
 | General Manager | McCann & Nugent Productions, Inc., McCann &amp; Nugent Productions, Inc. |
 | Press Representative | Alpert  LeVine, Mark Goldstaub |
 | Production Stage Manager | Robert L Borod |
+| Production Supervisor | Robert L Borod |
 | Stage Manager | Robert Charles |
 | assistant stage manager | Gerard Campbell |
 | company manager | James Kimo Gerald |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press representative | Alpert  LeVine |
+| production photographer | Martha Swope |
 | production stage manager | Robert L Borod |
 | stage manager | Robert Charles |
 
@@ -690,9 +698,7 @@ No orchestra credits recorded.
 | Lyrics | Bob Larimer |
 | Music | Bert Keyes, Bob Larimer |
 | Photographer | Martha Swope |
-| Production Supervisor | Robert L Borod |
 | Special Effects | Chic Silber |
-| production photographer | Martha Swope |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

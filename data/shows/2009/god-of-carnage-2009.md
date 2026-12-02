@@ -294,6 +294,9 @@ people:
     - role: "Stage Manager"
       name: "Kenneth J McGee"
       person_id: "63364"
+    - role: "Vocal Coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
     - role: "Casting"
       name: "Daniel Swee"
       person_id: "21074"
@@ -327,6 +330,9 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "Stage Manager"
       name: "Justin Scribner"
       person_id: "61599"
@@ -987,8 +993,10 @@ No guest appearances recorded.
 | Interactive Marketing | Situation Interactive |
 | Press Representative | Aperture Public Relations, Chris Boneau, Christine Olver, Kelly Guiod, Susanne Tighe |
 | Production Manager | Aurora Productions |
+| Production Photographer | Joan Marcus |
 | Production Stage Manager | Jill Cordle |
 | Stage Manager | Justin Scribner, Kenneth J McGee |
+| Vocal Coach | Deborah Hecht |
 | advertising | Inc. Serino Coyne |
 | casting | Daniel Swee |
 | company manager | Chris Morey |
@@ -1007,9 +1015,7 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Music | Gary Yershon |
-| Production Photographer | Joan Marcus |
 | Translator | Christopher Hampton |
-| Vocal Coach | Deborah Hecht |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | translation | Christopher Hampton |
 

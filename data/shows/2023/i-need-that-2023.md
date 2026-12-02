@@ -205,6 +205,9 @@ people:
     - role: "Digital Marketing"
       name: "Situation Interactive"
       person_id: "100362"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -435,6 +438,7 @@ No music credits recorded.
 | General Press Representative | Polk &amp; Co. |
 | Press Representative | Alana Karpoff, Chaliece Dillon, Jeffrey Fauver, Jessica Johnson, Matt Polk |
 | Production Manager | Aurora Productions |
+| Production Photographer | Joan Marcus |
 | Production Properties Supervisor | Kathy FabianPropstar |
 | Production Stage Manager | Jereme Kyle Lewis |
 
@@ -452,7 +456,6 @@ No orchestra credits recorded.
 | Movement Consultant | Robert Westley |
 | Original Music | Fitz Patton |
 | President/CEO, Roundabout Theatre Company, in memorium | Todd Haimes |
-| Production Photographer | Joan Marcus |
 | Production Videographer | DominiRican Productions, Super Awesome Friends |
 | Set Design | Alexander Dodge |
 

@@ -255,9 +255,15 @@ people:
       name: "The John F. Kennedy Center for the Performing Arts"
       person_id: "pbp-thejohnfkennedycenterfortheperformingarts"
   crew:
+    - role: "assistant to mr. whitehead"
+      name: "Doris Blum"
+      person_id: "24626"
     - role: "company manager"
       name: "James Walsh"
       person_id: "52272"
+    - role: "assistant to mr. stevens"
+      name: "Jean Bankier"
+      person_id: "53425"
     - role: "press representative"
       name: "Louise Ment"
       person_id: "69553"
@@ -507,6 +513,8 @@ No music credits recorded.
 | Production Stage Manager | William Dodds |
 | Stage Manager | Charles Kindl, Stephen Nasuta |
 | advertising | Norman Weiner |
+| assistant to mr. stevens | Jean Bankier |
+| assistant to mr. whitehead | Doris Blum |
 | casting | Terry Fay |
 | company manager | James Walsh |
 | general manager | Oscar E Olesen |
@@ -524,8 +532,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Speech Consultant | Robert Williams |
-| assistant to mr. stevens | Jean Bankier |
-| assistant to mr. whitehead | Doris Blum |
 | speech consultant | Robert Williams |
 | theatre owner / operator | The Shubert Organization |
 

@@ -646,9 +646,15 @@ people:
     - role: "company manager"
       name: "Daryl T Dodson"
       person_id: "21370"
+    - role: "music contractor"
+      name: "Jack Jeffers"
+      person_id: "50357"
     - role: "production stage manager"
       name: "Jack Welles"
       person_id: "50740"
+    - role: "production photographer"
+      name: "Kenn Duncan"
+      person_id: "63273"
     - role: "stage manager"
       name: "Luis Montero"
       person_id: "70135"
@@ -661,6 +667,12 @@ people:
     - role: "assistant stage manager"
       name: "Nate Barnett"
       person_id: "83883"
+    - role: "dance captain"
+      name: "Sharon Brooks"
+      person_id: "99515"
+    - role: "Music Contractor"
+      name: "Jack Jeffers"
+      person_id: "50357"
     - role: "Production Stage Manager"
       name: "Jack Welles"
       person_id: "50740"
@@ -670,6 +682,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Nate Barnett"
       person_id: "83883"
+    - role: "Dance Captain"
+      name: "Sharon K Brooks"
+      person_id: "99529"
     - role: "General Manager"
       name: "American Theatre Productions, Inc."
       person_id: "pbp-americantheatreproductionsinc"
@@ -919,16 +934,21 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Stage Manager | Nate Barnett |
 | Company Manager | Daryl T Dodson |
+| Dance Captain | Sharon K Brooks |
 | General Manager | American Theatre Productions, Inc. |
 | General Press Representative | Max Eisen |
+| Music Contractor | Jack Jeffers |
 | Press Representative | Barbara Glenn, Maria Somma |
 | Production Stage Manager | Jack Welles |
 | Stage Manager | Luis Montero |
 | assistant stage manager | Nate Barnett |
 | company manager | Daryl T Dodson |
+| dance captain | Sharon Brooks |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Max Eisen |
+| music contractor | Jack Jeffers |
 | press representative | Maria Somma |
+| production photographer | Kenn Duncan |
 | production stage manager | Jack Welles |
 | stage manager | Luis Montero |
 
@@ -945,16 +965,11 @@ No orchestra credits recorded.
 | "Everybody Rejoice" music and lyrics | Luther Vandross |
 | Book | William F Brown |
 | Dance Arrangements | Timothy Graphenreed |
-| Dance Captain | Sharon K Brooks |
 | Dogs Trainer and Handler | Dawn Animal Agency, Inc. |
 | Lyrics | Charlie Smalls |
 | Music | Charlie Smalls |
-| Music Contractor | Jack Jeffers |
 | Photographer | Kenn Duncan |
-| dance captain | Sharon Brooks |
 | dog training and handling | Inc. Dawn Animal Agency |
-| music contractor | Jack Jeffers |
-| production photographer | Kenn Duncan |
 | theatre owner / operator | The Messrs Nederlander |
 
 ## Box Office

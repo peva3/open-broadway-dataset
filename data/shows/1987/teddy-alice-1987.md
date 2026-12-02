@@ -565,9 +565,15 @@ people:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "creative consultant"
+      name: "Alan Jay Lerner"
+      person_id: "1849"
     - role: "company manager"
       name: "G Warren McClane"
       person_id: "37392"
+    - role: "music contractor"
+      name: "George Berg"
+      person_id: "38371"
     - role: "general press representative"
       name: "Jeffrey Richards Associates"
       person_id: "54339"
@@ -586,6 +592,12 @@ people:
     - role: "general manager"
       name: "Sylrich Management"
       person_id: "102590"
+    - role: "technical supervisor"
+      name: "Inc. Theatrical Services"
+      person_id: "104001"
+    - role: "Music Contractor"
+      name: "George Berg"
+      person_id: "38371"
     - role: "Production Stage Manager"
       name: "Mary Porter Hall"
       person_id: "76188"
@@ -595,6 +607,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "John C McNamara"
       person_id: "57037"
+    - role: "Technical Supervisor"
+      name: "Theatrical Services, Inc."
+      person_id: "pbp-theatricalservicesinc"
     - role: "Casting"
       name: "Myers  Teschner"
       person_id: "83096"
@@ -846,16 +861,21 @@ No guest appearances recorded.
 | Company Manager | G Warren McClane |
 | General Manager | Sylrich Management |
 | General Press Representative | Jeffrey Richards Associates |
+| Music Contractor | George Berg |
 | Production Stage Manager | Mary Porter Hall |
 | Stage Manager | Marc Schlackman |
+| Technical Supervisor | Theatrical Services, Inc. |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | John C McNamara |
 | casting | Myers  Teschner |
 | company manager | G Warren McClane |
+| creative consultant | Alan Jay Lerner |
 | general manager | Sylrich Management |
 | general press representative | Jeffrey Richards Associates |
+| music contractor | George Berg |
 | production stage manager | Mary Porter Hall |
 | stage manager | Marc Schlackman |
+| technical supervisor | Inc. Theatrical Services |
 
 ## Orchestra
 
@@ -872,15 +892,10 @@ No guest appearances recorded.
 | Lyrics | Hal Hackady |
 | Music | John Philip Sousa |
 | Music Adapted | Richard Kapp |
-| Music Contractor | George Berg |
 | Original Music | Richard Kapp |
 | Originally Produced at | The Tampa Bay Performing Arts Center |
 | Produced in Association with | Jon Cutler |
-| Technical Supervisor | Theatrical Services, Inc. |
-| creative consultant | Alan Jay Lerner |
 | music (original) | Richard Kapp |
-| music contractor | George Berg |
-| technical supervisor | Inc. Theatrical Services |
 | theatre owner / operator | Minskoff Organization |
 
 ## Box Office

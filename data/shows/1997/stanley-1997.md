@@ -163,6 +163,10 @@ people:
       role: "composer (incidental music)"
       name: "J S Bach"
       person_id: "49746"
+    - department: "music"
+      role: "Music Arrangements"
+      name: "Ilona Sekacz"
+      person_id: "48151"
     - department: "writing"
       role: "playwright"
       name: "Pam Gems"
@@ -271,12 +275,21 @@ people:
     - role: "press representative"
       name: "Bill Evans +Associates"
       person_id: "11121"
+    - role: "production photographer"
+      name: "Brigitte Lacombe"
+      person_id: "13003"
+    - role: "production coordinator"
+      name: "Claudia Park Cruz"
+      person_id: "18856"
     - role: "stage manager"
       name: "Deirdre McCrane"
       person_id: "22803"
     - role: "marketing"
       name: "Evan Shapiro"
       person_id: "32726"
+    - role: "production supervisor"
+      name: "Gene O'Donovan"
+      person_id: "38003"
     - role: "casting"
       name: "Pat DiStefano"
       person_id: "86785"
@@ -286,6 +299,15 @@ people:
     - role: "advertising"
       name: "Inc. Serino Coyne"
       person_id: "99323"
+    - role: "Production Supervisor"
+      name: "Gene O'Donovan"
+      person_id: "38003"
+    - role: "Circle in the Square Production Coordinator"
+      name: "Claudia Park Cruz"
+      person_id: "18856"
+    - role: "Production Supervisor - UK"
+      name: "Jason Barnes"
+      person_id: "53106"
     - role: "Production Stage Manager"
       name: "R Wade Jackson"
       person_id: "90763"
@@ -635,6 +657,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Music Arrangements | Ilona Sekacz |
 | composer (incidental music) | J S Bach |
 | music arranger | Ilona Sekacz |
 
@@ -684,16 +707,22 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Serino Coyne |
 | Casting | Hopkins, Smith &amp; Barden |
+| Circle in the Square Production Coordinator | Claudia Park Cruz |
 | General Press Representative | Bill Evans &amp; Associates |
 | Marketing | Evan Shapiro, FourFront, Inc., Liz Barhydt |
 | Press Representative | Jim Randolph, Michael S Borowski, Terry M. Lilly |
 | Production Stage Manager | R Wade Jackson |
+| Production Supervisor | Gene O'Donovan |
+| Production Supervisor - UK | Jason Barnes |
 | Stage Manager | Deirdre McCrane |
 | advertising | Inc. Serino Coyne |
 | casting | Pat DiStefano |
 | marketing | Evan Shapiro |
 | press representative | Bill Evans +Associates |
+| production coordinator | Claudia Park Cruz |
+| production photographer | Brigitte Lacombe |
 | production stage manager | R Wade Jackson |
+| production supervisor | Gene O'Donovan |
 | stage manager | Deirdre McCrane |
 
 ## Orchestra
@@ -706,16 +735,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Circle in the Square Production Coordinator | Claudia Park Cruz |
 | Dance Consultant | David Marques |
 | Music | Johann Sebastian Bach |
-| Music Arrangements | Ilona Sekacz |
 | Photographer | Brigitte Lacombe, Joan Marcus |
-| Production Supervisor | Gene O'Donovan |
-| Production Supervisor - UK | Jason Barnes |
-| production coordinator | Claudia Park Cruz |
-| production photographer | Brigitte Lacombe |
-| production supervisor | Gene O'Donovan |
 
 ## Box Office
 

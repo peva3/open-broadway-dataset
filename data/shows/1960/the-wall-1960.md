@@ -424,6 +424,9 @@ people:
     - role: "stage manager"
       name: "Don Doherty"
       person_id: "23946"
+    - role: "assistant to mr. taylor"
+      name: "George Sullivan"
+      person_id: "39451"
     - role: "production stage manager"
       name: "Kermit Kegley"
       person_id: "63554"
@@ -442,6 +445,12 @@ people:
     - role: "assistant stage manager"
       name: "Robert Burr"
       person_id: "93825"
+    - role: "assistant to mr. da costa"
+      name: "Robert Merriman"
+      person_id: "94536"
+    - role: "assistant to mr. bay"
+      name: "Robert Randolph"
+      person_id: "94704"
     - role: "Production Stage Manager"
       name: "Kermit Kegley"
       person_id: "63554"
@@ -660,6 +669,9 @@ No guest appearances recorded.
 | Production Stage Manager | Kermit Kegley |
 | Stage Manager | Don Doherty |
 | assistant stage manager | Robert Burr |
+| assistant to mr. bay | Robert Randolph |
+| assistant to mr. da costa | Robert Merriman |
+| assistant to mr. taylor | George Sullivan |
 | casting | Lillian Stein |
 | company manager | Richard Seader |
 | general manager | Max Allentuck |
@@ -679,9 +691,6 @@ No orchestra credits recorded.
 | Based on the novel by | John Hersey |
 | Featured Songs | Robert DeCormier |
 | Featured Songs with Lyrics | Millard Lampell |
-| assistant to mr. bay | Robert Randolph |
-| assistant to mr. da costa | Robert Merriman |
-| assistant to mr. taylor | George Sullivan |
 
 ## Box Office
 

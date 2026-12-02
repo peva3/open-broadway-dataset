@@ -382,21 +382,51 @@ people:
     - role: "general manager"
       name: "Joey Parnes"
       person_id: "56665"
+    - role: "musical coordinator"
+      name: "John Monaco"
+      person_id: "58182"
     - role: "casting"
       name: "Johnson Liff Associates"
       person_id: "58990"
+    - role: "production photographer"
+      name: "Ken Howard"
+      person_id: "63167"
+    - role: "assistant to mr. munderloh"
+      name: "Kurt Fischer"
+      person_id: "64212"
+    - role: "music preparation"
+      name: "Mathilde Pincus"
+      person_id: "76532"
     - role: "general press representative"
       name: "Merle Debuskey"
       person_id: "78261"
+    - role: "dance captain"
+      name: "Rob Marshall"
+      person_id: "93609"
     - role: "company manager"
       name: "Sue Frost"
       person_id: "101922"
+    - role: "assistant to mr. weiss"
+      name: "Susan A White"
+      person_id: "102020"
     - role: "assistant stage manager"
       name: "Tom Capps"
       person_id: "105321"
+    - role: "assistant to mr. larkin"
+      name: "William Barclay"
+      person_id: "110223"
     - role: "press representative"
       name: "William Schelble"
       person_id: "111459"
+    - role: "Musical Coordinator"
+      name: "John Monaco"
+      person_id: "58182"
+    - role: "Music Preparation"
+      name: "Mathilde Pincus"
+      person_id: "76532"
+    - role: "Music Preparation"
+      name: "Victor Jaroway"
+      person_id: "pbp-victorjaroway"
     - role: "Production Stage Manager"
       name: "Edwin Aldridge"
       person_id: "28422"
@@ -412,6 +442,9 @@ people:
     - role: "Casting Associate"
       name: "Andrew M. Zerman"
       person_id: "pbp-andrewmzerman"
+    - role: "Dance Captain"
+      name: "Rob Marshall"
+      person_id: "93609"
     - role: "General Manager"
       name: "Marvin A. Krauss Associates"
       person_id: "pbp-marvinakraussassociates"
@@ -830,18 +863,28 @@ No guest appearances recorded.
 | Casting | Johnson Liff Associates |
 | Casting Associate | Andrew M. Zerman |
 | Company Manager | Sue Frost |
+| Dance Captain | Rob Marshall |
 | General Manager | Gary Gunas, Joey Parnes, Marvin A. Krauss Associates, Steven C Callahan |
 | General Press Representative | Merle Debuskey |
+| Music Preparation | Mathilde Pincus, Victor Jaroway |
+| Musical Coordinator | John Monaco |
 | Press Representative | William Schelble |
 | Production Stage Manager | Edwin Aldridge |
 | Stage Manager | Craig Jacobs |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Tom Capps |
+| assistant to mr. larkin | William Barclay |
+| assistant to mr. munderloh | Kurt Fischer |
+| assistant to mr. weiss | Susan A White |
 | casting | Johnson Liff Associates |
 | company manager | Sue Frost |
+| dance captain | Rob Marshall |
 | general manager | Joey Parnes |
 | general press representative | Merle Debuskey |
+| music preparation | Mathilde Pincus |
+| musical coordinator | John Monaco |
 | press representative | William Schelble |
+| production photographer | Ken Howard |
 | production stage manager | Ed Aldridge |
 | stage manager | Craig Jacobs |
 
@@ -855,27 +898,17 @@ No orchestra credits recorded.
 | --- | --- |
 | Book | Terrence McNally |
 | Dance Arrangements | Tom Fay |
-| Dance Captain | Rob Marshall |
 | Lyrics | Fred Ebb |
 | Magic Consultant | William Schmeelk |
 | Management Associate | Allan Williams, Jeff Capitola |
 | Music | John Kander |
-| Music Preparation | Mathilde Pincus, Victor Jaroway |
-| Musical Coordinator | John Monaco |
 | Photographer | Ken Howard |
 | Produced in Association with | Jonathan Farkas, Jujamcyn Theaters |
 | Rehearsal Drummer | Neil Capolongo |
 | Rehearsal Pianist | Paul Ford |
 | Skating Instructor | April Allen |
 | Special Effects | Justin Zizes |
-| assistant to mr. larkin | William Barclay |
-| assistant to mr. munderloh | Kurt Fischer |
-| assistant to mr. weiss | Susan A White |
-| dance captain | Rob Marshall |
 | management associate | Allan Williams |
-| music preparation | Mathilde Pincus |
-| musical coordinator | John Monaco |
-| production photographer | Ken Howard |
 | rehearsal drummer | Neil Capolongo |
 | rehearsal pianist | Paul Ford |
 

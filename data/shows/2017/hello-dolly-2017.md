@@ -929,6 +929,12 @@ people:
     - role: "Casting"
       name: "Telsey + Company"
       person_id: "103384"
+    - role: "Dance Captain"
+      name: "Michaeljon Slinger"
+      person_id: "79322"
+    - role: "Dance Captain"
+      name: "Elizabeth Earley"
+      person_id: "29552"
     - role: "Production Manager"
       name: "Aurora Productions"
       person_id: "7773"
@@ -968,6 +974,12 @@ people:
     - role: "Advertising"
       name: "BLT Communications"
       person_id: "pbp-bltcommunications"
+    - role: "Production Photographer"
+      name: "Julieta Cervantes"
+      person_id: "pbp-julietacervantes"
+    - role: "Assistant Dance Captain"
+      name: "Ian Liberto"
+      person_id: "47932"
     - role: "Production Stage Manager"
       name: "Laurie Goldfeder"
       person_id: "65188"
@@ -2430,14 +2442,17 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | BLT Communications, BLT Communications, Inc., SPOTCo, Inc., SpotCo |
 | Assistant Company Manager | Brad Broman, Celina Lam |
+| Assistant Dance Captain | Ian Liberto |
 | Assistant Stage Manager | Danny Maly, Kathryn L McKee, Pamela Remler |
 | Associate Company Manager | Mike McLinden |
 | Casting | Craig Burns CSA, Telsey + Company |
 | Company Manager | Megan Curren |
+| Dance Captain | Elizabeth Earley, Michaeljon Slinger |
 | General Manager | Joey+Parnes+Productions |
 | General Press Representative | DKC/O&amp;M |
 | Press Representative | Aaron Meier, Andy Snyder, Bill Coyle, DKC/O&M, Marie Bshara, Matthew Troillett, Rick Miramontez, Scott Braun |
 | Production Manager | Aurora Productions |
+| Production Photographer | Julieta Cervantes |
 | Production Stage Manager | Laurie Goldfeder, William Joseph Barnes |
 | Stage Manager | Chris Zaccardi |
 | casting | Telsey + Company |
@@ -2464,12 +2479,10 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Archival Consultant | Steven Suskin |
-| Assistant Dance Captain | Ian Liberto |
 | Associate Music Coordinator | Kimberlee Wertz |
 | Based on the play "The Matchmaker" | Thornton Wilder |
 | Book | Michael Stewart |
 | Dance Arrangements | David Chase |
-| Dance Captain | Elizabeth Earley, Michaeljon Slinger |
 | General Management | Joey+Parnes+Productions |
 | Lyrics | Jerry Herman |
 | Music | Jerry Herman |
@@ -2477,7 +2490,6 @@ No guest appearances recorded.
 | Music Copying | Emily Grishman Music Preparation |
 | Music Supervision and Direction | Andy Einhorn |
 | Originally produced on the New York stage by | David Merrick |
-| Production Photographer | Julieta Cervantes |
 | Vocal Arranegements | Donald Pippin |
 
 ## Box Office

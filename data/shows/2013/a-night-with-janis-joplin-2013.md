@@ -368,6 +368,9 @@ people:
     - role: "producer (original 2012 production)"
       name: "Artistic Director; Edgar Dobie Arena Stage (molly Smith Executive"
       person_id: "6506"
+    - role: "presenter (in association with)"
+      name: "Inc. Jam"
+      person_id: "50022"
     - role: "producer"
       name: "Laurie Wolfe"
       person_id: "65208"
@@ -489,27 +492,42 @@ people:
     - role: "marketing"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "moving light programmer"
+      name: "Alex Fogel"
+      person_id: "2486"
     - role: "general manager"
       name: "Bespoke Theatricals"
       person_id: "10137"
     - role: "press representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
+    - role: "music contractor"
+      name: "Howard Joines"
+      person_id: "47447"
     - role: "production manager"
       name: "Hudson Theatrical Associates"
       person_id: "47629"
     - role: "production stage manager"
       name: "J Philip Bassett"
       person_id: "49691"
+    - role: "creative consultant"
+      name: "Jack Viertel"
+      person_id: "50719"
     - role: "stage manager"
       name: "Jamie Greathouse"
       person_id: "52342"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "casting"
       name: "Laura Stanczyk C.S.A."
       person_id: "65014"
     - role: "company manager"
       name: "Roseanna M Sharrow"
       person_id: "96254"
+    - role: "dance captain"
+      name: "Taprena Michelle Augustine"
+      person_id: "103074"
     - role: "Production Stage Manager"
       name: "J Philip Bassett"
       person_id: "49691"
@@ -519,6 +537,18 @@ people:
     - role: "Casting"
       name: "Laura Stanczyk"
       person_id: "65013"
+    - role: "Dance Captain"
+      name: "Taprena Michelle Augustine"
+      person_id: "103074"
+    - role: "Creative Consultant"
+      name: "Jack Viertel"
+      person_id: "50719"
+    - role: "Vocal Coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
+    - role: "Creative Consultant"
+      name: "Red Awning"
+      person_id: "91923"
     - role: "Associate General Manager"
       name: "Steve Dow"
       person_id: "101508"
@@ -543,6 +573,9 @@ people:
     - role: "Advertising & Marketing"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "Stage Manager"
       name: "Amber White"
       person_id: "pbp-amberwhite"
@@ -985,6 +1018,7 @@ No guest appearances recorded.
 | Executive Producer | Nicole Kastrinos, Red Awning |
 | Producer | AJ Michaels, Bill Ham, Bob &amp; Laurie Wolfe, Bob and Laurie Wolfe/Neil Kahanovitz, Brisa Trinchero, Claudio Loureiro, Corey Brunish, Corky Hale Stoller, Daniel Chilewich, Darren P. Deverna, Ginger Productions, Herb Spivak, Jeffrey Jampol, Jeremiah H. Harris, Jeremiah J Harris, Jerry Rosenberg, Jerry Rosenberg/AJ Michaels, Keith Mardak, Michael Cohl, Michael J. Moritz Jr./Brunish & Trinchero, Michael J. Moritz, Jr., Mike Stoller, Mike Stoller & Corky Hale Stoller, Neil Kahanovitz, Ragovoy Entertainment, Ragovoy Entertainment LLC, Red Tail Entertainment, Richard Winkler, Stephen Tenenbaum, Susan DuBow, TCG Entertainment, TCG Entertainment, LLC, Tanya Grubich, Todd Gershwin |
 | executive producer | Red Awning |
+| presenter (in association with) | Inc. Jam |
 | producer | Laurie Wolfe |
 | producer (original 2012 production) | Artistic Director; Edgar Dobie Arena Stage (molly Smith Executive |
 
@@ -997,21 +1031,30 @@ No guest appearances recorded.
 | Associate General Manager | Steve Dow |
 | Casting | Laura Stanczyk, Laura Stanczyk C.S.A. |
 | Company Manager | Carol M. Oune, Roseanna M Sharrow, Roseanna Sharrow |
+| Creative Consultant | Jack Viertel, Red Awning |
+| Dance Captain | Taprena Michelle Augustine |
 | Digital Marketing | Situation Interactive |
 | General Manager | Bespoke Theatricals |
 | General Press Representative | Aperture Public Relations |
 | Marketing | Serino Coyne |
 | Press Representative | Aaron Meier, Amy Kass, Boneau  Bryan Brown, Chris Boneau, Michelle Farabaugh |
 | Production Manager | Hudson Theatrical Associates |
+| Production Photographer | Joan Marcus |
 | Production Stage Manager | J Philip Bassett |
 | Stage Manager | Amber White, Jamie Greathouse |
+| Vocal Coach | Deborah Hecht |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Laura Stanczyk C.S.A. |
 | company manager | Roseanna M Sharrow |
+| creative consultant | Jack Viertel |
+| dance captain | Taprena Michelle Augustine |
 | general manager | Bespoke Theatricals |
 | marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| moving light programmer | Alex Fogel |
+| music contractor | Howard Joines |
 | press representative | Boneau  Bryan Brown |
 | production manager | Hudson Theatrical Associates |
+| production photographer | Joan Marcus |
 | production stage manager | J Philip Bassett |
 | stage manager | Jamie Greathouse |
 
@@ -1037,8 +1080,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Creative Consultant | Jack Viertel, Red Awning |
-| Dance Captain | Taprena Michelle Augustine |
 | Digital Outreach/Website/Video | Serino Coyne |
 | Featuring the songs of | Janis Joplin |
 | General Management | Bespoke Theatricals |
@@ -1046,15 +1087,7 @@ No guest appearances recorded.
 | Originating Theatre | Arena Stage, Cleveland Play House |
 | Presented in Association with | Jeffrey Jampol, The Estate of Janis Joplin |
 | Production Management | Hudson Theatrical Associates |
-| Production Photographer | Joan Marcus |
-| Vocal Coach | Deborah Hecht |
-| creative consultant | Jack Viertel |
-| dance captain | Taprena Michelle Augustine |
 | digital outreach/website/video | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| moving light programmer | Alex Fogel |
-| music contractor | Howard Joines |
-| presenter (in association with) | Inc. Jam |
-| production photographer | Joan Marcus |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

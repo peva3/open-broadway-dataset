@@ -363,6 +363,10 @@ people:
       name: "Anthony Walker"
       person_id: "6277"
     - department: "music"
+      role: "Music Arrangements"
+      name: "Ronald Winans"
+      person_id: "95824"
+    - department: "music"
       role: "Vocal Arrangements"
       name: "Ronald Winans"
       person_id: "95824"
@@ -492,12 +496,18 @@ people:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "production associate"
+      name: "Alan N Lichtenstein"
+      person_id: "1895"
     - role: "general press representative"
       name: "Jeffrey Richards Associates"
       person_id: "54339"
     - role: "general manager"
       name: "Joey Parnes"
       person_id: "56665"
+    - role: "music contractor"
+      name: "John Monaco"
+      person_id: "58182"
     - role: "company manager"
       name: "Kathryn Frawley"
       person_id: "62618"
@@ -507,6 +517,9 @@ people:
     - role: "assistant stage manager"
       name: "Louis Mellini"
       person_id: "69194"
+    - role: "Music Contractor"
+      name: "John Monaco"
+      person_id: "58182"
     - role: "Production Stage Manager"
       name: "Keeth Wallace"
       person_id: "62946"
@@ -694,6 +707,7 @@ No guest appearances recorded.
 | Assistant Conductor | Anthony Walker |
 | Composer | Marvin Winans |
 | Lyricist | Marvin Winans |
+| Music Arrangements | Ronald Winans |
 | Musical Director | Steven Ford |
 | Vocal Arrangements | Ronald Winans |
 | Vocal arrangements by | Ronald Winans |
@@ -751,6 +765,7 @@ No guest appearances recorded.
 | Company Manager | Kathryn Frawley |
 | General Manager | Gary Gunas, Joey Parnes, Marvin A Krauss, Marvin A. Krauss Associates, Inc. |
 | General Press Representative | Jeffrey Richards Associates |
+| Music Contractor | John Monaco |
 | Production Stage Manager | Keeth Wallace |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Louis Mellini |
@@ -758,6 +773,8 @@ No guest appearances recorded.
 | company manager | Kathryn Frawley |
 | general manager | Joey Parnes |
 | general press representative | Jeffrey Richards Associates |
+| music contractor | John Monaco |
+| production associate | Alan N Lichtenstein |
 | production stage manager | Keeth Wallace |
 
 ## Orchestra
@@ -771,12 +788,8 @@ No orchestra credits recorded.
 | Book | Ron Milner |
 | Lyrics | Marvin Winans |
 | Music | Marvin Winans |
-| Music Arrangements | Ronald Winans |
-| Music Contractor | John Monaco |
 | Story and Idea Development | Barry Hankerson, Ron Milner |
 | artistic consultant | Woodie King Jr. |
-| music contractor | John Monaco |
-| production associate | Alan N Lichtenstein |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

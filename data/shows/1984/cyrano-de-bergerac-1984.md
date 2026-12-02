@@ -641,6 +641,12 @@ people:
     - role: "company stage manager"
       name: "Jane Tamlyn"
       person_id: "52773"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
+    - role: "music contractor"
+      name: "Mel Rodnon"
+      person_id: "78022"
     - role: "stage manager"
       name: "Michael Dembowicz"
       person_id: "78601"
@@ -1071,7 +1077,9 @@ No guest appearances recorded.
 | company stage manager | Jane Tamlyn |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Cindy Valk |
+| music contractor | Mel Rodnon |
 | production manager | Simon Opie |
+| production photographer | Martha Swope |
 | production stage manager | Alan Hall |
 | stage manager | Michael Dembowicz |
 
@@ -1110,8 +1118,6 @@ No guest appearances recorded.
 | Photographer | Chris Davies, John Brown, Martha Swope, Nobby Clark |
 | Produced by arrangement with | The Royal Shakespeare Company |
 | Sound Associate | John Leonard |
-| music contractor | Mel Rodnon |
-| production photographer | Martha Swope |
 | theatre owner / operator | The Nederlander Organization |
 
 ## Box Office

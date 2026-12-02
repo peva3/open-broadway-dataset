@@ -597,6 +597,10 @@ people:
       name: "Freddy Wittop"
       person_id: "36774"
     - department: "design"
+      role: "settings/lighting"
+      name: "Will Steven Armstrong"
+      person_id: "110050"
+    - department: "design"
       role: "Scenic Design"
       name: "Will Steven Armstrong"
       person_id: "110050"
@@ -632,6 +636,9 @@ people:
       name: "David Merrick"
       person_id: "22057"
   crew:
+    - role: "dance captain"
+      name: "Buff Shurr"
+      person_id: "13455"
     - role: "stage manager"
       name: "Charles Blackwell"
       person_id: "15985"
@@ -647,15 +654,36 @@ people:
     - role: "general manager"
       name: "Jack Schlissel"
       person_id: "50635"
+    - role: "assistant to mr. armstrong"
+      name: "Lloyd Burlingame"
+      person_id: "68218"
+    - role: "assistant to mr. wittop"
+      name: "Mary McKinley"
+      person_id: "76093"
     - role: "casting"
       name: "Michael Shurtleff"
       person_id: "79177"
+    - role: "music contractor"
+      name: "Morris Stonzek"
+      person_id: "81885"
+    - role: "production supervisor"
+      name: "Neil Hartley"
+      person_id: "84128"
     - role: "assistant stage manager"
       name: "Pat Tolson"
       person_id: "86875"
     - role: "company manager"
       name: "Richard Grayson"
       person_id: "92775"
+    - role: "production associate"
+      name: "Robert Schear"
+      person_id: "94783"
+    - role: "Music Contractor"
+      name: "Morris Stonzek"
+      person_id: "81885"
+    - role: "Production Supervisor"
+      name: "Neil C Hartley"
+      person_id: "84107"
     - role: "Stage Manager"
       name: "Charles Blackwell"
       person_id: "15985"
@@ -686,6 +714,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "C K Alexander"
       person_id: "13772"
+    - role: "Dance Captain"
+      name: "Buff Shurr"
+      person_id: "13455"
     - role: "Advertising"
       name: "The Blaine Thompson Company"
       person_id: "ibdbp-theblainethompsoncompany"
@@ -1089,6 +1120,7 @@ No guest appearances recorded.
 | Scenic Design | Will Steven Armstrong |
 | Scenic Designer | Will Steven Armstrong |
 | costume designer | Freddy Wittop |
+| settings/lighting | Will Steven Armstrong |
 
 ## Producing and Management
 
@@ -1105,17 +1137,26 @@ No guest appearances recorded.
 | Assistant Stage Manager | C K Alexander, Pat Tolson |
 | Casting | Michael Shurtleff |
 | Company Manager | Richard Grayson |
+| Dance Captain | Buff Shurr |
 | General Manager | Jack Schlissel |
 | General Press Representative | Harvey B Sabinson |
+| Music Contractor | Morris Stonzek |
 | Press Representative | David Powers |
+| Production Supervisor | Neil C Hartley |
 | Stage Manager | Charles Blackwell |
 | advertising | Fred Golden |
 | assistant stage manager | Pat Tolson |
+| assistant to mr. armstrong | Lloyd Burlingame |
+| assistant to mr. wittop | Mary McKinley |
 | casting | Michael Shurtleff |
 | company manager | Richard Grayson |
+| dance captain | Buff Shurr |
 | general manager | Jack Schlissel |
 | general press representative | Harvey B Sabinson |
+| music contractor | Morris Stonzek |
 | press representative | David Powers |
+| production associate | Robert Schear |
+| production supervisor | Neil Hartley |
 | stage manager | Charles Blackwell |
 
 ## Orchestra
@@ -1130,20 +1171,10 @@ No orchestra credits recorded.
 | Book | Michael Stewart |
 | Coiffures | Michel Kazan |
 | Dance Arrangements | Peter Howard |
-| Dance Captain | Buff Shurr |
 | Lyrics | Bob Merrill |
 | Music | Bob Merrill |
-| Music Contractor | Morris Stonzek |
 | Originally based upon a story entitled "The Seven Souls of Clement O'Reilly" by | Paul Gallico |
-| Production Supervisor | Neil C Hartley |
 | Puppets Created and Supervised | Tom Tichenor |
-| assistant to mr. armstrong | Lloyd Burlingame |
-| assistant to mr. wittop | Mary McKinley |
-| dance captain | Buff Shurr |
-| music contractor | Morris Stonzek |
-| production associate | Robert Schear |
-| production supervisor | Neil Hartley |
-| settings/lighting | Will Steven Armstrong |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

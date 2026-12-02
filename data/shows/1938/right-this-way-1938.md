@@ -446,7 +446,13 @@ people:
     - role: "Producer"
       name: "Alice Alexander"
       person_id: "3121"
-  crew: []
+  crew:
+    - role: "production supervisor"
+      name: "Alice Alexander"
+      person_id: "3121"
+    - role: "Production Supervisor"
+      name: "Alice Alexander"
+      person_id: "3121"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -489,7 +495,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -642,7 +647,10 @@ No guest appearances recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Supervisor | Alice Alexander |
+| production supervisor | Alice Alexander |
 
 ## Orchestra
 
@@ -659,8 +667,6 @@ No orchestra credits recorded.
 | Book | Marianne Brown Waters |
 | Lyrics | Marianne Brown Waters |
 | Music | Brad Greene |
-| Production Supervisor | Alice Alexander |
-| production supervisor | Alice Alexander |
 
 ## Box Office
 
@@ -683,7 +689,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.

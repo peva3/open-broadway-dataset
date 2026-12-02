@@ -425,6 +425,9 @@ people:
     - role: "stage manager"
       name: "Bryce McDonald"
       person_id: "13334"
+    - role: "dialect coach"
+      name: "Charlotte Fleck"
+      person_id: "17304"
     - role: "company manager"
       name: "Erin Moeller"
       person_id: "31384"
@@ -434,6 +437,12 @@ people:
     - role: "production stage manager"
       name: "James FitzSimmons"
       person_id: "51515"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
+    - role: "lighting programmer"
+      name: "John Wilson"
+      person_id: "58843"
     - role: "production manager"
       name: "Joshua Helman"
       person_id: "60357"
@@ -443,6 +452,9 @@ people:
     - role: "casting"
       name: "Telsey + Company"
       person_id: "103384"
+    - role: "dance captain"
+      name: "Victoria Clark"
+      person_id: "107276"
     - role: "MTC Production Manager"
       name: "Joshua Helman"
       person_id: "60357"
@@ -458,6 +470,12 @@ people:
     - role: "Casting"
       name: "Telsey + Company"
       person_id: "103384"
+    - role: "Dance Captain"
+      name: "Victoria Clark"
+      person_id: "107276"
+    - role: "Dialect Coach"
+      name: "Charlotte Fleck"
+      person_id: "17304"
     - role: "MTC General Manager"
       name: "Florie Seery"
       person_id: "34349"
@@ -485,6 +503,9 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "Production Manager"
       name: "Joshua Helman"
       person_id: "60357"
@@ -755,20 +776,27 @@ No music credits recorded.
 | Advertising | SPOTCo, Inc., SpotCo |
 | Casting | Caparelliotis Casting, Telsey + Company |
 | Company Manager | Erin Moeller |
+| Dance Captain | Victoria Clark |
+| Dialect Coach | Charlotte Fleck |
 | General Press Representative | Aperture Public Relations |
 | MTC Associate General Manager | Lindsey Sag |
 | MTC General Manager | Florie Seery |
 | MTC Production Manager | Joshua Helman |
 | Press Representative | Aaron Meier, Boneau  Bryan Brown, Chris Boneau, Christine Olver, Emily Meagher |
 | Production Manager | Joshua Helman |
+| Production Photographer | Joan Marcus |
 | Production Stage Manager | James FitzSimmons |
 | Stage Manager | Bryce McDonald |
 | advertising | Inc. Spotco |
 | casting | Telsey + Company |
 | company manager | Erin Moeller |
+| dance captain | Victoria Clark |
+| dialect coach | Charlotte Fleck |
+| lighting programmer | John Wilson |
 | mtc general manager | Florie Seery |
 | press representative | Boneau  Bryan Brown |
 | production manager | Joshua Helman |
+| production photographer | Joan Marcus |
 | production stage manager | James FitzSimmons |
 | stage manager | Bryce McDonald |
 
@@ -780,14 +808,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Dance Captain | Victoria Clark |
 | Dances | Mimi Lieber |
-| Dialect Coach | Charlotte Fleck |
-| Production Photographer | Joan Marcus |
-| dance captain | Victoria Clark |
-| dialect coach | Charlotte Fleck |
-| lighting programmer | John Wilson |
-| production photographer | Joan Marcus |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

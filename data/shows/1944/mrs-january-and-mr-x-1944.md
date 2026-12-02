@@ -159,6 +159,14 @@ people:
       role: "Staging"
       name: "Arthur Sircom"
       person_id: "7309"
+    - department: "direction"
+      role: "Director"
+      name: "Elliott Nugent"
+      person_id: "30081"
+    - department: "direction"
+      role: "Director"
+      name: "Arthur Sircom"
+      person_id: "7309"
     - department: "design"
       role: "costume designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -175,6 +183,14 @@ people:
       role: "Costume Design"
       name: "Adrian"
       person_id: "pbp-adrian"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Paul Morrison"
+      person_id: "87854"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Adrian"
+      person_id: "pbp-adrian"
   producers:
     - role: "producer"
       name: "Richard Meyers"
@@ -182,6 +198,9 @@ people:
     - role: "Producer"
       name: "Richard Meyers"
       person_id: "92984"
+    - role: "Producer"
+      name: "Richard Myers"
+      person_id: "92998"
   crew:
     - role: "stage manager"
       name: "John Holden"
@@ -326,6 +345,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Arthur Sircom, Elliott Nugent |
 | Staging | Arthur Sircom, Elliott Nugent |
 | director (staging) | Arthur Sircom |
 
@@ -334,7 +354,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Adrian |
+| Costume Designer | Adrian |
 | Scenic Design | Paul Morrison |
+| Scenic Designer | Paul Morrison |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Paul Morrison |
 
@@ -342,7 +364,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Richard Meyers |
+| Producer | Richard Meyers, Richard Myers |
 | producer | Richard Meyers |
 
 ## Stage Crew
@@ -396,3 +418,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/mrs-january-and-mr-x-1406): opening-night credits, orchestra and understudies.

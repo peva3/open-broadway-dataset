@@ -363,6 +363,9 @@ people:
     - role: "Stage Manager"
       name: "Joe Lorden"
       person_id: "56387"
+    - role: "Vocal Coach"
+      name: "Andrea Haring"
+      person_id: "4584"
     - role: "Casting"
       name: "Judy Henderson"
       person_id: "60791"
@@ -565,6 +568,7 @@ No guest appearances recorded.
 | Press Agent | Maria Somma |
 | Production Stage Manager | Wm. Hare |
 | Stage Manager | Jack Gianino, Joe Lorden |
+| Vocal Coach | Andrea Haring |
 | advertising | The Golden Group |
 | casting | Judy Henderson |
 | company manager | Susan Elrod |
@@ -577,9 +581,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Vocal Coach | Andrea Haring |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -231,6 +231,9 @@ people:
     - role: "casting"
       name: "Daniel Swee"
       person_id: "21074"
+    - role: "dialect coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
     - role: "marketing"
       name: "Eric Schnall"
       person_id: "31247"
@@ -243,6 +246,9 @@ people:
     - role: "stage manager"
       name: "Martha Donaldson"
       person_id: "75062"
+    - role: "production photographer"
+      name: "Michal Daniel"
+      person_id: "79325"
     - role: "advertising"
       name: "Inc. Spotco"
       person_id: "97728"
@@ -258,6 +264,9 @@ people:
     - role: "Casting"
       name: "Daniel Swee"
       person_id: "21074"
+    - role: "Dialect Coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
     - role: "General Manager"
       name: "Stuart Thompson Productions"
       person_id: "101875"
@@ -285,6 +294,9 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Production Photographer"
+      name: "Brigitte Lacombe"
+      person_id: "13003"
     - role: "Press Representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
@@ -632,21 +644,25 @@ No music credits recorded.
 | Advertising | SPOTCo, Inc., SpotCo |
 | Casting | Daniel Swee |
 | Company Manager | Cassidy J Briggs |
+| Dialect Coach | Deborah Hecht |
 | General Manager | James Triner, Stuart Thompson Productions |
 | General Press Representative | Aperture Public Relations, Chris Boneau, Heath Schwartz, Steven Padla |
 | Marketing | Eric Schnall |
 | Press Associate | Heath Schwartz |
 | Press Representative | Boneau  Bryan Brown |
 | Production Manager | Aurora Productions |
+| Production Photographer | Brigitte Lacombe |
 | Production Stage Manager | Karen Armstrong |
 | Stage Manager | Martha Donaldson |
 | advertising | Inc. Spotco |
 | casting | Daniel Swee |
 | company manager | Cassidy J Briggs |
+| dialect coach | Deborah Hecht |
 | general manager | James Triner |
 | marketing | Eric Schnall |
 | press representative | Boneau  Bryan Brown |
 | production manager | Aurora Productions |
+| production photographer | Michal Daniel |
 | production stage manager | Karen Armstrong |
 | stage manager | Martha Donaldson |
 
@@ -658,13 +674,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Dialect Coach | Deborah Hecht |
 | General Management Assistant | Megan Curren |
-| Production Photographer | Brigitte Lacombe |
 | cover photo | Brigitte Lacombe |
-| dialect coach | Deborah Hecht |
 | general management associate | Caroline Prugh |
-| production photographer | Michal Daniel |
 
 ## Box Office
 

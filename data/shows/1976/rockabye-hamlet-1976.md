@@ -369,6 +369,10 @@ people:
       name: "Doug Katsaros"
       person_id: "25589"
     - department: "music"
+      role: "music arrangements (additional)"
+      name: "Jim Tyler"
+      person_id: "55579"
+    - department: "music"
       role: "Musical Director"
       name: "Gordon Lowry Harrell"
       person_id: "41310"
@@ -538,21 +542,45 @@ people:
     - role: "stage manager"
       name: "Bethe Ward"
       person_id: "10365"
+    - role: "assistant to mr. jacob"
+      name: "David Congdon"
+      person_id: "21632"
     - role: "production stage manager"
       name: "David Taylor"
       person_id: "22335"
+    - role: "musical coordinator"
+      name: "Eron Tabor"
+      person_id: "31675"
     - role: "casting"
       name: "Feuer  Ritzer"
       person_id: "33737"
+    - role: "assistant to mr. aulisi"
+      name: "Gloria Gresham"
+      person_id: "41073"
     - role: "general manager"
       name: "Leonard Soloway"
       person_id: "66452"
+    - role: "music contractor"
+      name: "Marty Grupp"
+      person_id: "75413"
+    - role: "dance captain"
+      name: "Mary Jane Houdina"
+      person_id: "75904"
     - role: "advertising"
       name: "Matthew Serino"
       person_id: "76770"
+    - role: "assistant to mr. lundell"
+      name: "Patricia Woodbridge"
+      person_id: "87131"
     - role: "assistant stage manager"
       name: "Tony Manzi"
       person_id: "105924"
+    - role: "Musical Coordinator"
+      name: "Eron Tabor"
+      person_id: "31675"
+    - role: "Music Contractor"
+      name: "Martin Grupp"
+      person_id: "75266"
     - role: "Production Stage Manager"
       name: "David Taylor"
       person_id: "22335"
@@ -565,6 +593,9 @@ people:
     - role: "Casting"
       name: "Feuer &amp; Ritzer"
       person_id: "pbp-feuerampritzer"
+    - role: "Dance Captain"
+      name: "Mary Jane Houdina"
+      person_id: "75904"
     - role: "General Manager"
       name: "Leonard Soloway"
       person_id: "66452"
@@ -751,6 +782,7 @@ No guest appearances recorded.
 | associate conductor | Bill Schneider |
 | dance music arranger | Doug Katsaros |
 | lyricist | Cliff Jones |
+| music arrangements (additional) | Jim Tyler |
 
 ## Direction and Choreography
 
@@ -806,15 +838,24 @@ No guest appearances recorded.
 | Advertising | Blaine Thompson, Matthew Serino, The Blaine Thompson Agency |
 | Assistant Stage Manager | Tony Manzi |
 | Casting | Feuer  Ritzer, Feuer &amp; Ritzer |
+| Dance Captain | Mary Jane Houdina |
 | General Manager | Leonard Soloway |
 | General Press Representative | Betty Lee Hunt, Betty Lee Hunt Associates, Inc. |
+| Music Contractor | Martin Grupp |
+| Musical Coordinator | Eron Tabor |
 | Production Stage Manager | David Taylor |
 | Stage Manager | Bethe Ward |
 | advertising | Matthew Serino |
 | assistant stage manager | Tony Manzi |
+| assistant to mr. aulisi | Gloria Gresham |
+| assistant to mr. jacob | David Congdon |
+| assistant to mr. lundell | Patricia Woodbridge |
 | casting | Feuer  Ritzer |
+| dance captain | Mary Jane Houdina |
 | general manager | Leonard Soloway |
 | general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| music contractor | Marty Grupp |
+| musical coordinator | Eron Tabor |
 | production stage manager | David Taylor |
 | stage manager | Bethe Ward |
 
@@ -829,23 +870,13 @@ No orchestra credits recorded.
 | Additional Arrangements | Alan Raph, Horace Ott, Jim Tyler, Thomas Pierson, William David Brohn |
 | Book | Cliff Jones |
 | Dance Arrangements | Doug Katsaros |
-| Dance Captain | Mary Jane Houdina |
 | Graphic Artist | Doug Johnson |
 | Lyrics | Cliff Jones |
 | Music | Cliff Jones |
-| Music Contractor | Martin Grupp |
-| Musical Coordinator | Eron Tabor |
 | Produced by Arrangement with | Champlain Productions, Ltd. |
 | Produced in Association with | Marilyn Strauss, Martin Richards, Victor D'Arc |
 | Special Effects | Robert Joyce |
 | Swordplay | Larry Carpenter |
-| assistant to mr. aulisi | Gloria Gresham |
-| assistant to mr. jacob | David Congdon |
-| assistant to mr. lundell | Patricia Woodbridge |
-| dance captain | Mary Jane Houdina |
-| music arrangements (additional) | Jim Tyler |
-| music contractor | Marty Grupp |
-| musical coordinator | Eron Tabor |
 | theatre owner / operator | Inc. Theatre Now |
 
 ## Box Office

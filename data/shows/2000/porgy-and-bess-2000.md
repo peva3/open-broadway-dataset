@@ -476,6 +476,10 @@ people:
       name: "Tazewell Thompson"
       person_id: "103148"
     - department: "design"
+      role: "settings"
+      name: "Douglas W Schmidt"
+      person_id: "25760"
+    - department: "design"
       role: "costume designer"
       name: "Nancy Potts"
       person_id: "83569"
@@ -679,6 +683,7 @@ No guest appearances recorded.
 | --- | --- |
 | costume designer | Nancy Potts |
 | lighting designer | Robert Wierzel |
+| settings | Douglas W Schmidt |
 
 ## Producing and Management
 
@@ -699,7 +704,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | chorus master | Gary Thor Wedow |
-| settings | Douglas W Schmidt |
 
 ## Box Office
 

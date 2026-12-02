@@ -181,6 +181,12 @@ people:
       name: "Eddie Kulukundis"
       person_id: "26769"
   crew:
+    - role: "production supervisor"
+      name: "Charles Vaughan III"
+      person_id: "17078"
+    - role: "assistant to roger l. stevens"
+      name: "Jean Bankier"
+      person_id: "53425"
     - role: "advertising"
       name: "Norman Weiner"
       person_id: "85517"
@@ -199,6 +205,9 @@ people:
     - role: "production stage manager"
       name: "Wayne Carson"
       person_id: "109591"
+    - role: "Production Supervisor"
+      name: "Charles Vaughan III"
+      person_id: "17078"
     - role: "Production Stage Manager"
       name: "Wayne Carson"
       person_id: "109591"
@@ -376,12 +385,15 @@ No music credits recorded.
 | General Manager | Ralph Roseman |
 | General Press Representative | Bruce Lynn, Jeffrey Richards Associates, Warren Knowlton |
 | Production Stage Manager | Wayne Carson |
+| Production Supervisor | Charles Vaughan III |
 | Stage Manager | Peter Lombard |
 | advertising | Norman Weiner |
+| assistant to roger l. stevens | Jean Bankier |
 | casting | Terry Fay |
 | general manager | Ralph Roseman |
 | general press representative | Warren Knowlton |
 | production stage manager | Wayne Carson |
+| production supervisor | Charles Vaughan III |
 | stage manager | Peter Lombard |
 
 ## Orchestra
@@ -393,9 +405,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced for the Kennedy Center | Roger L Stevens |
-| Production Supervisor | Charles Vaughan III |
-| assistant to roger l. stevens | Jean Bankier |
-| production supervisor | Charles Vaughan III |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

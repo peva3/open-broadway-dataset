@@ -281,6 +281,14 @@ people:
       name: "Jack Plotnik"
       person_id: "50565"
     - department: "writing"
+      role: "conceiver"
+      name: "Seth Rudetsky"
+      person_id: "99346"
+    - department: "writing"
+      role: "Additional Material"
+      name: "Drew Geraci"
+      person_id: "25820"
+    - department: "writing"
       role: "Book Writer"
       name: "Seth Rudetsky"
       person_id: "99346"
@@ -483,6 +491,12 @@ people:
       name: "Gary & Jaime Rubenstein/Sherry Wehner"
       person_id: "ibdbp-garyjaimerubensteinsherrywehner"
   crew:
+    - role: "music contractor"
+      name: "Charles Gordon"
+      person_id: "16364"
+    - role: "Dance Captain"
+      name: "Casey Garvin"
+      person_id: "15236"
     - role: "Production Stage Manager"
       name: "Paul J Smith"
       person_id: "87714"
@@ -528,6 +542,9 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Fight Captain"
+      name: "Megan Schneid"
+      person_id: "77973"
     - role: "Production Manager"
       name: "Brian Lynch"
       person_id: "12898"
@@ -963,6 +980,8 @@ No guest appearances recorded.
 | Assistant Stage Manager | Samantha Preiss |
 | Casting | Eric Woodall, Eric Woodall, CSA, Kaitlin Shaw, Kaitlin Shaw, CSA, Tara Rubin Casting, The TRC Company |
 | Company Manager | Jim Brady |
+| Dance Captain | Casey Garvin |
+| Fight Captain | Megan Schneid |
 | General Manager | Chris Aniello, Robert Ahrens |
 | General Press Representative | Polk &amp; Co. |
 | Marketing | Serino Coyne |
@@ -970,6 +989,7 @@ No guest appearances recorded.
 | Production Manager | Brian Lynch |
 | Production Stage Manager | Paul J Smith |
 | Stage Manager | Megan Schneid |
+| music contractor | Charles Gordon |
 
 ## Orchestra
 
@@ -988,14 +1008,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Additional Material | Drew Geraci |
 | Book | Jack Plotnick, Seth Rudetsky |
 | Concept Created by | Drew Geraci, Seth Rudetsky |
 | Consultant | Manny Kladitis |
 | Dance Arrangements | David Dabbon |
-| Dance Captain | Casey Garvin |
 | Electronic Music Design | Andrew Barrett, Lionella Music LLC |
-| Fight Captain | Megan Schneid |
 | Fight Direction | Christian Kelly Sordelet, Rick Sordelet |
 | House Contractor | Charles Gordon |
 | Music Clearance Services | Janet Billig Rich |
@@ -1010,10 +1027,8 @@ No guest appearances recorded.
 | Production Video | David Kane Productions |
 | Social Media Manager | Marathon Digital |
 | Song Arrangements | Seth Rudetsky |
-| conceiver | Seth Rudetsky |
 | consultant | Manny Kladitis |
 | general management | Chris Aniello |
-| music contractor | Charles Gordon |
 
 ## Box Office
 

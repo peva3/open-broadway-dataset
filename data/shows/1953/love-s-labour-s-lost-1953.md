@@ -247,6 +247,9 @@ people:
       name: "New York City Drama Company"
       person_id: "ibdbp-newyorkcitydramacompany"
   crew:
+    - role: "production supervisor"
+      name: "Lemuel Ayers"
+      person_id: "65915"
     - role: "Company Manager"
       name: "Gilman Haskell"
       person_id: "40570"
@@ -419,6 +422,7 @@ No guest appearances recorded.
 | Company Manager | Gilman Haskell |
 | Press Representative | Philip Bloom |
 | Stage Manager | Burry Fredrik, Richard Baldridge |
+| production supervisor | Lemuel Ayers |
 
 ## Orchestra
 
@@ -426,9 +430,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| production supervisor | Lemuel Ayers |
+No other credits credits recorded.
 
 ## Box Office
 

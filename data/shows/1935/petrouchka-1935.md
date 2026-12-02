@@ -38,6 +38,10 @@ people:
       role: "composer"
       name: "Igor Stravinsky"
       person_id: "48111"
+    - department: "music"
+      role: "Composer"
+      name: "Igor Stravinsky"
+      person_id: "48111"
     - department: "direction"
       role: "choreographer"
       name: "Léonide Massine"
@@ -176,6 +180,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Igor Stravinsky |
 | composer | Igor Stravinsky |
 
 ## Direction and Choreography
@@ -249,3 +254,4 @@ Flags: `no-cast`, `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/petrouchka-9718): opening-night credits, orchestra and understudies.

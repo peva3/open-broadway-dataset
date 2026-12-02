@@ -418,6 +418,9 @@ people:
     - role: "associate company manager"
       name: "Elizabeth M Blitzer"
       person_id: "29662"
+    - role: "technical supervisor"
+      name: "Fred Gallo Jr."
+      person_id: "36409"
     - role: "company manager"
       name: "Nina Skriloff"
       person_id: "84980"
@@ -430,6 +433,12 @@ people:
     - role: "casting"
       name: "Wendy Ettinger"
       person_id: "109691"
+    - role: "Music Preparation"
+      name: "Chelsea Music Services, Inc."
+      person_id: "pbp-chelseamusicservicesinc"
+    - role: "Assistant to Mr. Lapine"
+      name: "BT McNicholl"
+      person_id: "8013"
     - role: "Production Stage Manager"
       name: "Beverley Randolph"
       person_id: "10917"
@@ -439,9 +448,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "Frank Lombardi"
       person_id: "35687"
+    - role: "Technical Supervisor"
+      name: "Fred Gallo Jr."
+      person_id: "36409"
     - role: "Casting"
       name: "Wendy Ettinger"
       person_id: "109691"
+    - role: "Dialect Coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
     - role: "General Manager"
       name: "Marvin A. Krauss Associates"
       person_id: "pbp-marvinakraussassociates"
@@ -466,6 +481,9 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
   orchestra:
     - instrument: "bass"
       performer: "Judith Sugarman"
@@ -1359,13 +1377,18 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Serino Coyne |
 | Assistant Stage Manager | Frank Lombardi |
+| Assistant to Mr. Lapine | BT McNicholl |
 | Associate Company Manager | Elizabeth M Blitzer |
 | Casting | Wendy Ettinger |
 | Company Manager | Nina Skriloff |
+| Dialect Coach | Deborah Hecht |
 | General Manager | Joey Parnes, Marvin A. Krauss Associates |
+| Music Preparation | Chelsea Music Services, Inc. |
 | Press Representative | James LL Morrison, Philip Rinaldi, Philip+Rinaldi+Publicity |
+| Production Photographer | Joan Marcus |
 | Production Stage Manager | Beverley Randolph |
 | Stage Manager | Mireya Hepner |
+| Technical Supervisor | Fred Gallo Jr. |
 | advertising | Inc. Serino Coyne |
 | associate company manager | Elizabeth M Blitzer |
 | casting | Wendy Ettinger |
@@ -1373,6 +1396,7 @@ No guest appearances recorded.
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press representative | Philip+Rinaldi+Publicity |
 | production stage manager | Beverley Randolph |
+| technical supervisor | Fred Gallo Jr. |
 
 ## Orchestra
 
@@ -1403,20 +1427,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Artistic Associate | Ira Weitzman |
-| Assistant to Mr. Lapine | BT McNicholl |
 | Based on the film <i>Passione d'Amore</i> directed by | Ettore Scola |
 | Book | James Lapine |
 | Concertmistress | Suzanne Ornstein |
-| Dialect Coach | Deborah Hecht |
 | Lyrics | Stephen Sondheim |
 | Music | Stephen Sondheim |
-| Music Preparation | Chelsea Music Services, Inc. |
 | Orchestra Contractor | Ronald Sell |
 | Produced by Arrangement with | Lincoln Center Theater |
-| Production Photographer | Joan Marcus |
-| Technical Supervisor | Fred Gallo Jr. |
 | lct artistic associate | Ira Weitzman |
-| technical supervisor | Fred Gallo Jr. |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

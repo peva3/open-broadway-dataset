@@ -702,15 +702,30 @@ people:
     - role: "stage manager"
       name: "Brian Bogin"
       person_id: "12805"
+    - role: "music contractor"
+      name: "Bruce Eidem"
+      person_id: "13161"
+    - role: "moving light programmer"
+      name: "Gregory Bloxham"
+      person_id: "41950"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "company manager"
       name: "Karl Baudendistel"
       person_id: "61878"
+    - role: "music copyist"
+      name: "Katharine Edmonds"
+      person_id: "62160"
     - role: "assistant company manager"
       name: "Laura Stuart"
       person_id: "65023"
     - role: "production stage manager"
       name: "Peter Wolf"
       person_id: "89484"
+    - role: "dance captain"
+      name: "Rachel Bress"
+      person_id: "90831"
     - role: "general manager"
       name: "Rebecca Habel"
       person_id: "91870"
@@ -723,6 +738,12 @@ people:
     - role: "casting"
       name: "Stephen Kopel"
       person_id: "101315"
+    - role: "Synthesizer Programmer"
+      name: "Randy Cohen"
+      person_id: "91355"
+    - role: "Dance Captain"
+      name: "Rachel Bress"
+      person_id: "90831"
     - role: "Production Properties Supervisor"
       name: "Peter Sarafin"
       person_id: "pbp-petersarafin"
@@ -732,9 +753,15 @@ people:
     - role: "Stage Manager"
       name: "Brian Bogin"
       person_id: "12805"
+    - role: "Fight Captain"
+      name: "Brad Bradley"
+      person_id: "12560"
     - role: "Casting"
       name: "Stephen Kopel"
       person_id: "101315"
+    - role: "Dialect Coach"
+      name: "Kate Wilson"
+      person_id: "62142"
     - role: "General Manager"
       name: "Rebecca Habel"
       person_id: "91870"
@@ -777,6 +804,9 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Dance Captain"
+      name: "Brad Bradley"
+      person_id: "12560"
     - role: "Production Manager"
       name: "Aurora Productions"
       person_id: "7773"
@@ -828,6 +858,10 @@ people:
     - instrument: "oboe, eh, fl, clarinet, tenor"
       performer: "Steven Lyons"
       person_id: "101678"
+      chair: null
+    - instrument: "concert master"
+      performer: "Sylvia D'Avanzo"
+      person_id: "102628"
       chair: null
     - instrument: "Drummer, Small Percussion"
       performer: "Larry Lelli"
@@ -1338,6 +1372,9 @@ No guest appearances recorded.
 | Assistant Company Manager | Laura Wilson |
 | Casting | Jim Carnahan C.S.A., Stephen Kopel |
 | Company Manager | Karl Baudendistel |
+| Dance Captain | Brad Bradley, Rachel Bress |
+| Dialect Coach | Kate Wilson |
+| Fight Captain | Brad Bradley |
 | General Manager | Rebecca Habel |
 | General Press Representative | Aperture Public Relations |
 | Interactive Marketing | Situation Interactive |
@@ -1348,14 +1385,20 @@ No guest appearances recorded.
 | Production Stage Manager | Peter Wolf |
 | Roundabout General Manager | Sydney Beers |
 | Stage Manager | Brian Bogin |
+| Synthesizer Programmer | Randy Cohen |
 | advertising | Inc. Spotco |
 | assistant company manager | Laura Stuart |
 | casting | Stephen Kopel |
 | company manager | Karl Baudendistel |
+| dance captain | Rachel Bress |
 | general manager | Rebecca Habel |
 | marketing | Situation Interactive |
+| moving light programmer | Gregory Bloxham |
+| music contractor | Bruce Eidem |
+| music copyist | Katharine Edmonds |
 | press representative | Boneau  Bryan Brown |
 | production manager | Aurora Productions |
+| production photographer | Joan Marcus |
 | production stage manager | Peter Wolf |
 | stage manager | Brian Bogin |
 
@@ -1383,6 +1426,7 @@ No guest appearances recorded.
 | bass | John Beal |
 | cello | Deborah Assael |
 | clarinet, bass clarinet, bassoon, baritone | Don McGeen |
+| concert master | Sylvia D'Avanzo |
 | drummer, small percussion | Larry Lelli |
 | flute, piccolo, alto sax, soprano sax | Greg Thymius |
 | oboe, eh, fl, clarinet, tenor | Steven Lyons |
@@ -1396,9 +1440,6 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Musical Stager | Rachel Bress |
 | Book & Lyrics | Iris Rainer Dart |
-| Dance Captain | Brad Bradley, Rachel Bress |
-| Dialect Coach | Kate Wilson |
-| Fight Captain | Brad Bradley |
 | Flying | Flying by Foy |
 | House Contractor | Bruce Eidem |
 | Librarian | Phil Granger |
@@ -1412,13 +1453,6 @@ No guest appearances recorded.
 | Rehearsal Pianist | Deborah Abramson |
 | Set Design | Riccardo Hernandez |
 | Synth | Mark Mitchell |
-| Synthesizer Programmer | Randy Cohen |
-| concert master | Sylvia D'Avanzo |
-| dance captain | Rachel Bress |
-| moving light programmer | Gregory Bloxham |
-| music contractor | Bruce Eidem |
-| music copyist | Katharine Edmonds |
-| production photographer | Joan Marcus |
 | synthesizer | Mark Mitchell |
 
 ## Box Office

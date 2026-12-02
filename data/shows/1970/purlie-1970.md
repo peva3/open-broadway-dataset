@@ -570,6 +570,12 @@ people:
     - role: "press representative"
       name: "Faith Geer"
       person_id: "33381"
+    - role: "music contractor"
+      name: "Gary Chester"
+      person_id: "37681"
+    - role: "dance captain"
+      name: "Harold Pierson"
+      person_id: "43397"
     - role: "general manager"
       name: "Helen Stern Richards"
       person_id: "45618"
@@ -582,6 +588,12 @@ people:
     - role: "stage manager"
       name: "Mortimer Halpern"
       person_id: "81912"
+    - role: "assistant to ann roth"
+      name: "Robert Pusilo"
+      person_id: "94686"
+    - role: "assistant to thomas skelton"
+      name: "Shirley Prendergast"
+      person_id: "99946"
     - role: "Production Stage Manager"
       name: "Leonard Auerbach"
       person_id: "66337"
@@ -594,6 +606,9 @@ people:
     - role: "Casting [also credited as Linda Watson]"
       name: "Lynda Watson"
       person_id: "70383"
+    - role: "Dance Captain"
+      name: "Harold Pierson"
+      person_id: "43397"
     - role: "General Manager"
       name: "Helen Richards"
       person_id: "45551"
@@ -984,14 +999,19 @@ No guest appearances recorded.
 | Assistant Stage Manager | Charles Briggs, Jerry Laws |
 | Casting | Lynda Watson |
 | Casting [also credited as Linda Watson] | Lynda Watson |
+| Dance Captain | Harold Pierson |
 | General Manager | Helen Richards, Helen Stern Richards |
 | Press Representative | Faith Geer, Merle Debuskey |
 | Production Stage Manager | Leonard Auerbach |
 | Stage Manager | Mortimer Halpern, Mortimer V Halpern |
 | advertising | Blaine Thompson |
 | assistant stage manager | Charles Briggs |
+| assistant to ann roth | Robert Pusilo |
+| assistant to thomas skelton | Shirley Prendergast |
 | casting | Linda Watson |
+| dance captain | Harold Pierson |
 | general manager | Helen Stern Richards |
+| music contractor | Gary Chester |
 | press representative | Faith Geer |
 | production stage manager | Leonard Auerbach |
 | stage manager | Mortimer Halpern |
@@ -1009,14 +1029,9 @@ No orchestra credits recorded.
 | Book | Ossie Davis, Peter Udell, Philip Rose |
 | Conducted | Joyce Brown |
 | Dance Arrangements | Luther Henderson |
-| Dance Captain | Harold Pierson |
 | Lyrics | Peter Udell |
 | Music | Gary Geld |
 | Musical Contractor | Gary Chester |
-| assistant to ann roth | Robert Pusilo |
-| assistant to thomas skelton | Shirley Prendergast |
-| dance captain | Harold Pierson |
-| music contractor | Gary Chester |
 | rehearsal pianist | Patty Brown |
 | theatre owner / operator | The Shubert Organization |
 

@@ -291,6 +291,9 @@ people:
       name: "Bud Fillippo"
       person_id: "pbp-budfillippo"
   crew:
+    - role: "production photographer"
+      name: "Bert Andrews"
+      person_id: "9814"
     - role: "assistant stage manager"
       name: "Kant"
       person_id: "25904"
@@ -502,6 +505,7 @@ No music credits recorded.
 | advertising | Lawrence Weiner |
 | assistant stage manager | Kant |
 | general manager | Helen Richards |
+| production photographer | Bert Andrews |
 | production stage manager | Wade Miller |
 
 ## Orchestra
@@ -514,7 +518,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Photographer | Bert Andrews |
 | Produced in association with | Henry R Stern |
-| production photographer | Bert Andrews |
 
 ## Box Office
 

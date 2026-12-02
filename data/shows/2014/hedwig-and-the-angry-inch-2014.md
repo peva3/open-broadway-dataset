@@ -469,6 +469,9 @@ people:
     - role: "Casting"
       name: "James Calleri"
       person_id: "51304"
+    - role: "Dialect Coach"
+      name: "Stephen Gabis"
+      person_id: "101270"
     - role: "Company Manager"
       name: "Barbara Crompton"
       person_id: "8189"
@@ -490,6 +493,9 @@ people:
     - role: "Interactive Marketing"
       name: "Situation Interactive"
       person_id: "100362"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "Production Stage Manager"
       name: "Rachel Wolff"
       person_id: "90886"
@@ -1416,9 +1422,11 @@ No guest appearances recorded.
 | Assistant Company Manager | Mike McLinden |
 | Casting | Calleri Casting, James Calleri, Paul Davis |
 | Company Manager | Ashley Berman, Barbara Crompton |
+| Dialect Coach | Stephen Gabis |
 | General Press Representative | Aperture Public Relations |
 | Interactive Marketing | Situation Interactive |
 | Press Representative | Aaron Meier, Adrian Bryan Brown, Amy Kass, Boneau  Bryan Brown |
+| Production Photographer | Joan Marcus |
 | Production Stage Manager | Lisa Iacucci, Rachel Wolff |
 | Rehearsal Stage Manager | Jeff Siebert, Megan Schneid, Shelley Miles |
 | Stage Manager | Megan Schneid, Rachel A Wolff, Rachel Wolff |
@@ -1445,7 +1453,6 @@ No guest appearances recorded.
 | --- | --- |
 | Audio Consultant | Kai Harada |
 | Book | John Cameron Mitchell |
-| Dialect Coach | Stephen Gabis |
 | General Management | 101 Productions, Ltd. |
 | Lyrics | Stephen Trask |
 | Movement Associate | Charlie Williams, Paul McGill |
@@ -1453,7 +1460,6 @@ No guest appearances recorded.
 | Originally produced in New York City by | David Binder |
 | Produced off-Broadway by | James B Freydberg, Peter Askin, Susann Brinkley |
 | Production Management | Aurora Productions |
-| Production Photographer | Joan Marcus |
 | Vocal Supervisor | Liz Caplan |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | vocal supervisor | Liz Caplan |

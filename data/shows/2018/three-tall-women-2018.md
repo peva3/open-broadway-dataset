@@ -388,6 +388,9 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Production Photographer"
+      name: "Brigitte Lacombe"
+      person_id: "13003"
     - role: "General Manager"
       name: "Joey+Parnes+Productions"
       person_id: "56666"
@@ -910,6 +913,7 @@ No music credits recorded.
 | General Press Representative | Sam+Rudy+Media+Relations |
 | Press Representative | Jim Byk, Sam+Rudy+Media+Relations |
 | Production Manager | Aurora Productions |
+| Production Photographer | Brigitte Lacombe |
 | Production Stage Manager | William Joseph Barnes |
 | Stage Manager | Lisa Buxbaum |
 | general manager | Joey+Parnes+Productions |
@@ -923,7 +927,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | General Management | Joey+Parnes+Productions |
-| Production Photographer | Brigitte Lacombe |
 
 ## Box Office
 

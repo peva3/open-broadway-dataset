@@ -341,6 +341,12 @@ people:
     - role: "press representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
+    - role: "technical supervisor"
+      name: "Gene O'Donovan"
+      person_id: "38003"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "stage manager"
       name: "Laurie Goldfeder"
       person_id: "65188"
@@ -365,6 +371,12 @@ people:
     - role: "Stage Manager"
       name: "Laurie Goldfeder"
       person_id: "65188"
+    - role: "Technical Supervisor"
+      name: "Gene O'Donovan"
+      person_id: "38003"
+    - role: "Assistant Technical Supervisor"
+      name: "Erica Norgaard"
+      person_id: "pbp-ericanorgaard"
     - role: "Casting"
       name: "Nancy Piccione"
       person_id: "83565"
@@ -1189,6 +1201,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | SPOTCo, Inc., SpotCo |
+| Assistant Technical Supervisor | Erica Norgaard |
 | Casting | David Caparelliotis, Nancy Piccione |
 | Company Manager | Sean Free |
 | General Manager | Stuart Thompson Productions |
@@ -1196,13 +1209,16 @@ No music credits recorded.
 | Press Representative | Aperture Public Relations, Boneau  Bryan Brown |
 | Production Stage Manager | William Joseph Barnes |
 | Stage Manager | Laurie Goldfeder |
+| Technical Supervisor | Gene O'Donovan |
 | advertising | Inc. Spotco |
 | casting | Nancy Piccione |
 | company manager | Sean Free |
 | general manager | Stuart Thompson Productions |
 | press representative | Boneau  Bryan Brown |
+| production photographer | Joan Marcus |
 | production stage manager | William Joseph Barnes |
 | stage manager | Laurie Goldfeder |
+| technical supervisor | Gene O'Donovan |
 
 ## Orchestra
 
@@ -1212,13 +1228,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Technical Supervisor | Erica Norgaard |
 | Cover Art | Roz Chast |
 | General Management Assistant | Caroline Prugh |
 | Photographer | Joan Marcus |
-| Technical Supervisor | Gene O'Donovan |
-| production photographer | Joan Marcus |
-| technical supervisor | Gene O'Donovan |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

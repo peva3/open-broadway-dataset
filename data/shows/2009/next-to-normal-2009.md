@@ -492,15 +492,33 @@ people:
     - role: "press representative"
       name: "Barlow Hartman Public Relations"
       person_id: "8447"
+    - role: "associate technical supervisor"
+      name: "Bradley Thompson"
+      person_id: "12622"
+    - role: "music copyist"
+      name: "Emily Grishman Music Preparation"
+      person_id: "30709"
+    - role: "dance captain"
+      name: "Jessica Phillips"
+      person_id: "55196"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "production stage manager"
       name: "Judith Schoenfeld"
       person_id: "60736"
+    - role: "technical supervisor"
+      name: "Larry Morley"
+      person_id: "64758"
     - role: "company manager"
       name: "Lisa Koch Rao"
       person_id: "68008"
     - role: "stage manager"
       name: "Martha Donaldson"
       person_id: "75062"
+    - role: "musical coordinator"
+      name: "Michael Keller"
+      person_id: "78841"
     - role: "assistant stage manager"
       name: "Sally Sibson"
       person_id: "97986"
@@ -510,6 +528,9 @@ people:
     - role: "casting"
       name: "Telsey + Company"
       person_id: "103384"
+    - role: "Music Copyist"
+      name: "Emily Grishman Music Preparation"
+      person_id: "30709"
     - role: "Production Stage Manager"
       name: "Judith Schoenfeld"
       person_id: "60736"
@@ -519,9 +540,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Sally Sibson"
       person_id: "97986"
+    - role: "Technical Supervisor"
+      name: "Larry Morley"
+      person_id: "64758"
+    - role: "Associate Technical Supervisor"
+      name: "Bradley Thompson"
+      person_id: "12622"
     - role: "Casting"
       name: "Telsey + Company"
       person_id: "103384"
+    - role: "Dance Captain"
+      name: "Jessica Phillips"
+      person_id: "55196"
     - role: "Company Manager"
       name: "Marc Borsak"
       person_id: "71983"
@@ -546,6 +576,12 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
+    - role: "Dance Captain"
+      name: "Brian Crum"
+      person_id: "pbp-briancrum"
     - role: "Stage Manager"
       name: "Shawn Pennington"
       person_id: "99593"
@@ -1590,22 +1626,33 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Stage Manager | Sally Sibson |
+| Associate Technical Supervisor | Bradley Thompson |
 | Casting | Telsey + Company |
 | Company Manager | Eric Cornell, Lisa Koch Rao, Marc Borsak |
+| Dance Captain | Brian Crum, Jessica Phillips |
 | General Manager | 321 Theatrical Management |
 | General Press Representative | Barlow Hartman, John Barlow, Michael Hartman, Michelle Bergmann, Tom D'Ambrosio |
 | Interactive Marketing | Situation Interactive, Situation Marketing |
+| Music Copyist | Emily Grishman Music Preparation |
 | Press Representative | Barlow Hartman Public Relations |
+| Production Photographer | Joan Marcus |
 | Production Stage Manager | Judith Schoenfeld |
 | Stage Manager | Martha Donaldson, Shawn Pennington |
+| Technical Supervisor | Larry Morley |
 | advertising | Inc. Serino Coyne |
 | assistant stage manager | Sally Sibson |
+| associate technical supervisor | Bradley Thompson |
 | casting | Telsey + Company |
 | company manager | Lisa Koch Rao |
+| dance captain | Jessica Phillips |
 | general manager | 321 Theatrical Management |
+| music copyist | Emily Grishman Music Preparation |
+| musical coordinator | Michael Keller |
 | press representative | Barlow Hartman Public Relations |
+| production photographer | Joan Marcus |
 | production stage manager | Judith Schoenfeld |
 | stage manager | Martha Donaldson |
+| technical supervisor | Larry Morley |
 
 ## Orchestra
 
@@ -1633,25 +1680,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Technical Supervisor | Bradley Thompson |
 | Book | Brian Yorkey |
-| Dance Captain | Brian Crum, Jessica Phillips |
 | General Management | 321 Theatrical Management |
 | Lyrics | Brian Yorkey |
 | Music | Tom Kitt |
 | Music Coordinator | Michael Keller |
-| Music Copyist | Emily Grishman Music Preparation |
-| Production Photographer | Joan Marcus |
 | Set Design | Mark Wendland |
 | Subsequently Produced | Arena Stage |
-| Technical Supervisor | Larry Morley |
-| associate technical supervisor | Bradley Thompson |
-| dance captain | Jessica Phillips |
 | interactive | Situation Marketing |
-| music copyist | Emily Grishman Music Preparation |
-| musical coordinator | Michael Keller |
-| production photographer | Joan Marcus |
-| technical supervisor | Larry Morley |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

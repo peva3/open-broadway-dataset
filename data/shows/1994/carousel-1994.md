@@ -729,6 +729,10 @@ people:
       name: "William David Brohn"
       person_id: "110475"
     - department: "writing"
+      role: "lct dramaturg"
+      name: "Anne Cattaneo"
+      person_id: "5791"
+    - department: "writing"
       role: "source material (translation)"
       name: "Benjamin F Glazer"
       person_id: "9389"
@@ -736,6 +740,10 @@ people:
       role: "source material (based on play)"
       name: "Ferenc Molnár"
       person_id: "33674"
+    - department: "writing"
+      role: "LCT Dramaturg"
+      name: "Anne Cattaneo"
+      person_id: "5791"
     - department: "direction"
       role: "lct casting director"
       name: "Daniel Swee"
@@ -943,6 +951,9 @@ people:
       name: "National Theatre"
       person_id: "pbp-nationaltheatre"
   crew:
+    - role: "assistant dance captain"
+      name: "Donna Rubin"
+      person_id: "24478"
     - role: "company manager"
       name: "Edward J Nelson"
       person_id: "28009"
@@ -961,12 +972,21 @@ people:
     - role: "assistant stage manager"
       name: "Robert Kellogg"
       person_id: "94342"
+    - role: "dance captain"
+      name: "Rocker Verastique"
+      person_id: "95244"
     - role: "advertising"
       name: "Russek Advertising"
       person_id: "96911"
+    - role: "musical coordinator"
+      name: "\"Red\" Seymour Press"
+      person_id: "99366"
     - role: "lct general manager"
       name: "Steven C Callahan"
       person_id: "101633"
+    - role: "Musical Coordinator"
+      name: "Seymour Red Press"
+      person_id: "99389"
     - role: "LCT Production Manager"
       name: "Jeff Hamlin"
       person_id: "54180"
@@ -976,6 +996,12 @@ people:
     - role: "Stage Manager"
       name: "Michael J Passaro"
       person_id: "78797"
+    - role: "Dance Captain"
+      name: "Rocker Verastique"
+      person_id: "95244"
+    - role: "Assistant Dance Captain"
+      name: "Donna Rubin"
+      person_id: "24478"
     - role: "LCT General Manager"
       name: "Steven C Callahan"
       person_id: "101633"
@@ -2040,19 +2066,25 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Russek Advertising |
+| Assistant Dance Captain | Donna Rubin |
 | Assistant Stage Manager | Paul J Smith, Robert Kellogg |
 | Company Manager | Edward J Nelson |
+| Dance Captain | Rocker Verastique |
 | LCT General Manager | Steven C Callahan |
 | LCT General Press Representative | Merle Debuskey |
 | LCT Production Manager | Jeff Hamlin |
+| Musical Coordinator | Seymour Red Press |
 | Production Stage Manager | Michael J Passaro, Peter von+Mayrhauser |
 | Stage Manager | Michael J Passaro, Valerie Lau Kee |
 | advertising | Russek Advertising |
+| assistant dance captain | Donna Rubin |
 | assistant stage manager | Robert Kellogg |
 | company manager | Edward J Nelson |
+| dance captain | Rocker Verastique |
 | lct general manager | Steven C Callahan |
 | lct general press representative | Merle Debuskey |
 | lct production manager | Jeff Hamlin |
+| musical coordinator | "Red" Seymour Press |
 | production stage manager | Peter Von Mayrhauser |
 | stage manager | Michael J Passaro |
 
@@ -2086,20 +2118,12 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Adapted from <i>Liliom</i> | Benjamin F Glazer |
-| Assistant Dance Captain | Donna Rubin |
 | Based on the play <i>Liliom</i> | Ferenc Molnár |
 | Book | Oscar Hammerstein II |
-| Dance Captain | Rocker Verastique |
 | Dances for the Original Theatre Guild Production | Agnes de+Mille |
-| LCT Dramaturg | Anne Cattaneo |
 | Lyrics | Oscar Hammerstein II |
 | Music | Richard Rodgers |
-| Musical Coordinator | Seymour Red Press |
 | Produced by Arrangement with | Cameron Mackintosh, National Theatre, The Rodgers &amp; Hammerstein Organization |
-| assistant dance captain | Donna Rubin |
-| dance captain | Rocker Verastique |
-| lct dramaturg | Anne Cattaneo |
-| musical coordinator | "Red" Seymour Press |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

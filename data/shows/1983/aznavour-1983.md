@@ -113,6 +113,9 @@ people:
       name: "Lévon Sayan"
       person_id: "70544"
   crew:
+    - role: "musical coordinator"
+      name: "Bob Cranshaw"
+      person_id: "11965"
     - role: "advertising"
       name: "Concerts on the Green Advertising"
       person_id: "19419"
@@ -122,6 +125,12 @@ people:
     - role: "general press representative"
       name: "Milly Schoenbaum"
       person_id: "80027"
+    - role: "Music Contractor"
+      name: "Aldo Frank"
+      person_id: "2369"
+    - role: "Musical Coordinator"
+      name: "Bob Cranshaw"
+      person_id: "11965"
     - role: "General Manager"
       name: "Marvin A. Krauss Associates"
       person_id: "pbp-marvinakraussassociates"
@@ -294,9 +303,12 @@ No direction and choreography credits recorded.
 | General Manager | Eric M. Angelson, Gary Gunas, Marvin A. Krauss Associates, Marvin A. Krauss Associates, Inc., Steven C Callahan |
 | General Press Representative | Milly Schoenbaum, Solters / Roskin / Friedman, Inc., Warren Knowlton |
 | Mr. Aznavour's Wardrobe by | Ted Lapidus Boutiques Haute Couture, Paris |
+| Music Contractor | Aldo Frank |
+| Musical Coordinator | Bob Cranshaw |
 | advertising | Concerts on the Green Advertising |
 | general manager | Gary Gunas |
 | general press representative | Milly Schoenbaum |
+| musical coordinator | Bob Cranshaw |
 
 ## Orchestra
 
@@ -306,10 +318,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Music Contractor | Aldo Frank |
-| Musical Coordinator | Bob Cranshaw |
 | Poster Design | Joe Eula |
-| musical coordinator | Bob Cranshaw |
 | theatre owner / operator | The Messrs Nederlander |
 
 ## Box Office

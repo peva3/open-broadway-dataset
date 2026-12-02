@@ -277,9 +277,24 @@ people:
     - role: "stage manager"
       name: "Karen Winer"
       person_id: "61853"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
     - role: "general press representative"
       name: "Max Eisen"
       person_id: "77319"
+    - role: "musical coordinator"
+      name: "Michael Tschudin"
+      person_id: "79242"
+    - role: "production supervisor"
+      name: "Sam Stickler"
+      person_id: "98209"
+    - role: "Musical Coordinator"
+      name: "Michael Tschudin"
+      person_id: "79242"
+    - role: "Production Supervisor"
+      name: "Sam Stickler"
+      person_id: "98209"
     - role: "Production Stage Manager"
       name: "Daniel E Early"
       person_id: "20904"
@@ -478,14 +493,19 @@ No guest appearances recorded.
 | Advertising | The Blaine Thompson Agency, The Blaine Thompson Company |
 | General Manager | Charles Artesona |
 | General Press Representative | Max Eisen |
+| Musical Coordinator | Michael Tschudin |
 | Press Representative | Barbara Eisen, Irene Gandy |
 | Production Stage Manager | Daniel E Early |
+| Production Supervisor | Sam Stickler |
 | Stage Manager | Karen Winer |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general manager | Charles Artesona |
 | general press representative | Max Eisen |
+| musical coordinator | Michael Tschudin |
 | press representative | Irene Gandy |
+| production photographer | Martha Swope |
 | production stage manager | Daniel E Early |
+| production supervisor | Sam Stickler |
 | stage manager | Karen Winer |
 
 ## Orchestra
@@ -500,12 +520,7 @@ No orchestra credits recorded.
 | Conception | Jonathan Karmon |
 | Lyrics | Ron Eliran |
 | Music | Ron Eliran |
-| Musical Coordinator | Michael Tschudin |
 | Photographer | Martha Swope |
-| Production Supervisor | Sam Stickler |
-| musical coordinator | Michael Tschudin |
-| production photographer | Martha Swope |
-| production supervisor | Sam Stickler |
 
 ## Box Office
 

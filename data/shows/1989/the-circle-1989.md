@@ -217,6 +217,9 @@ people:
     - role: "production stage manager"
       name: "Mitchell Erickson"
       person_id: "81190"
+    - role: "production photographer"
+      name: "Peter Cunningham"
+      person_id: "89088"
     - role: "general manager"
       name: "Ralph Roseman"
       person_id: "91170"
@@ -438,6 +441,7 @@ No music credits recorded.
 | casting | Marjorie Martin |
 | general manager | Ralph Roseman |
 | general press representative | Jeffrey Richards Associates |
+| production photographer | Peter Cunningham |
 | production stage manager | Mitchell Erickson |
 | stage manager | Wally Peterson |
 
@@ -451,7 +455,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Photographer | Peter Cunningham |
 | Production Staff | Angela Thornton |
-| production photographer | Peter Cunningham |
 
 ## Box Office
 

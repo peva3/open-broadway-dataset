@@ -328,15 +328,24 @@ people:
     - role: "company manager"
       name: "Richard Biederman"
       person_id: "92525"
+    - role: "promotions"
+      name: "Scott Walton"
+      person_id: "99078"
     - role: "advertising"
       name: "Inc. Serino Coyne"
       person_id: "99323"
+    - role: "production supervisor"
+      name: "Steven Beckler"
+      person_id: "101619"
     - role: "stage manager"
       name: "Tom Capps"
       person_id: "105321"
     - role: "Production Properties"
       name: "Laura Koch"
       person_id: "64949"
+    - role: "Production Supervisor"
+      name: "Steven Beckler"
+      person_id: "101619"
     - role: "Production Manager"
       name: "Peter Fulbright"
       person_id: "89162"
@@ -353,6 +362,9 @@ people:
       name: "Richard Biederman"
       person_id: "92525"
     - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Promotions"
       name: "Aperture Public Relations"
       person_id: "pbp-aperturepublicrelations"
     - role: "Press Representative"
@@ -373,6 +385,9 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Promotions"
+      name: "Scott Walton"
+      person_id: "99078"
     - role: "Casting by"
       name: "Johnson Liff Associates"
       person_id: "58990"
@@ -830,12 +845,16 @@ No guest appearances recorded.
 | Press Representative | Adrian Bryan Brown, Bob Fennell, Boneau  Bryan Brown, Jackie Green, James Sapp |
 | Production Manager | Peter Fulbright |
 | Production Properties | Laura Koch |
+| Production Supervisor | Steven Beckler |
+| Promotions | Aperture Public Relations, Scott Walton |
 | Stage Manager | Tom Capps |
 | advertising | Inc. Serino Coyne |
 | company manager | Richard Biederman |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | marketing consultant | Margery Singer |
 | production manager | Peter Fulbright |
+| production supervisor | Steven Beckler |
+| promotions | Scott Walton |
 | stage manager | Tom Capps |
 
 ## Orchestra
@@ -847,10 +866,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Photographer | Joan Marcus |
-| Production Supervisor | Steven Beckler |
-| Promotions | Aperture Public Relations, Scott Walton |
-| production supervisor | Steven Beckler |
-| promotions | Scott Walton |
 
 ## Box Office
 

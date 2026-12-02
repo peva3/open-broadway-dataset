@@ -398,9 +398,15 @@ people:
     - role: "production stage manager"
       name: "Lucia Victor"
       person_id: "69772"
+    - role: "production supervisor"
+      name: "Neil Hartley"
+      person_id: "84128"
     - role: "assistant stage manager"
       name: "Val Wrenne"
       person_id: "106543"
+    - role: "Production Supervisor"
+      name: "Neil C Hartley"
+      person_id: "84107"
     - role: "Production Stage Manager"
       name: "Lucia Victor"
       person_id: "69772"
@@ -625,6 +631,7 @@ No guest appearances recorded.
 | Press Assistant | Judith S Davidson |
 | Press Representative | James D Proctor |
 | Production Stage Manager | Lucia Victor |
+| Production Supervisor | Neil C Hartley |
 | Stage Manager | Alan Shayne |
 | advertising | Fred Golden |
 | assistant stage manager | Val Wrenne |
@@ -632,6 +639,7 @@ No guest appearances recorded.
 | press assistant | Judith S Davidson |
 | press representative | James D Proctor |
 | production stage manager | Lucia Victor |
+| production supervisor | Neil Hartley |
 | stage manager | Alan Shayne |
 
 ## Orchestra
@@ -642,9 +650,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Production Supervisor | Neil C Hartley |
 | Translator | Lucienne Hill |
-| production supervisor | Neil Hartley |
 
 ## Box Office
 

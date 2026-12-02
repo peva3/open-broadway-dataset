@@ -696,12 +696,21 @@ people:
     - role: "general press representative"
       name: "Lee Solters"
       person_id: "65735"
+    - role: "assistant dance captain"
+      name: "Lowell Purvis"
+      person_id: "69696"
     - role: "casting"
       name: "Michael Shurtleff"
       person_id: "79177"
     - role: "production manager"
       name: "Michael Thoma"
       person_id: "79226"
+    - role: "dance captain"
+      name: "Nicole Barth"
+      person_id: "84768"
+    - role: "assistant to miss. rosenthal"
+      name: "William H Batchelder"
+      person_id: "110724"
     - role: "Production Manager"
       name: "Michael Thoma"
       person_id: "79226"
@@ -714,6 +723,12 @@ people:
     - role: "Casting"
       name: "Michael Shurtleff"
       person_id: "79177"
+    - role: "Dance Captain"
+      name: "Nicole Barth"
+      person_id: "84768"
+    - role: "Assistant Dance Captain"
+      name: "Lowell Purvis"
+      person_id: "69696"
     - role: "General Manager"
       name: "Jack Schlissel"
       person_id: "50635"
@@ -1167,8 +1182,10 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Blaine Thompson, Fred Golden, The Blaine Thompson Agency |
+| Assistant Dance Captain | Lowell Purvis |
 | Casting | Michael Shurtleff |
 | Company Manager | Fred Cuneo |
+| Dance Captain | Nicole Barth |
 | General Manager | Jack Schlissel |
 | General Press Representative | Harvey B Sabinson, Lee Solters |
 | Press Representative | David Powers |
@@ -1176,8 +1193,11 @@ No guest appearances recorded.
 | Production Stage Manager | Bob Bernard, Bob D Bernard |
 | Stage Manager | Jeff Chambers |
 | advertising | Fred Golden |
+| assistant dance captain | Lowell Purvis |
+| assistant to miss. rosenthal | William H Batchelder |
 | casting | Michael Shurtleff |
 | company manager | Fred Cuneo |
+| dance captain | Nicole Barth |
 | general manager | Jack Schlissel |
 | general press representative | Lee Solters |
 | press representative | David Powers |
@@ -1193,19 +1213,14 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Dance Captain | Lowell Purvis |
 | Based on the book by | Robert Fontaine |
 | Based on the play by | Samuel Taylor |
 | Book | N Richard Nash |
-| Dance Captain | Nicole Barth |
 | Directed and filmed | Gower Champion |
 | Film Sequences created | Christopher Chapman |
 | Film Technical Direction | Barry O. Gordon |
 | Lyrics | Fred Ebb |
 | Music | John Kander |
-| assistant dance captain | Lowell Purvis |
-| assistant to miss. rosenthal | William H Batchelder |
-| dance captain | Nicole Barth |
 | film sequences | Christopher Chapman |
 | theatre owner / operator | The Shubert Organization |
 

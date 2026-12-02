@@ -898,6 +898,12 @@ people:
     - role: "Casting"
       name: "Jack Bowdan"
       person_id: "50097"
+    - role: "Dance Captain"
+      name: "Jason DePinto"
+      person_id: "53115"
+    - role: "Assistant Dance Captain"
+      name: "Kaitlyn Davidson"
+      person_id: "61703"
     - role: "Company Manager"
       name: "Thom Clay"
       person_id: "104303"
@@ -919,6 +925,9 @@ people:
     - role: "Advertising & Marketing"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "Company Manager"
       name: "Katrina Elliott"
       person_id: "pbp-katrinaelliott"
@@ -2220,14 +2229,17 @@ No guest appearances recorded.
 | Advertising | Serino Coyne |
 | Advertising & Marketing | Serino Coyne |
 | Assistant Company Manager | Jim Brady |
+| Assistant Dance Captain | Kaitlyn Davidson |
 | Assistant Stage Manager | Scott Rowen |
 | Associate Company Manager | Katrina Elliott, Kevin Beebee, Michelle Tamagawa |
 | Casting | Binder Casting, Jack Bowdan, Jay Binder |
 | Company Manager | Katrina Elliott, Thom Clay |
+| Dance Captain | Jason DePinto |
 | General Manager | 101 Productions, Ltd. |
 | General Press Representative | Aperture Public Relations, Boneau  Bryan Brown |
 | Marketing | Serino Coyne |
 | Press Representative | Chris Boneau, Heath Schwartz, Michael Strassheim |
+| Production Photographer | Joan Marcus |
 | Production Stage Manager | Bonnie L Becker |
 | Properties Coordinator | Kathy FabianPropstar |
 | Stage Manager | Charles Underhill |
@@ -2257,9 +2269,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | "Do It Again" lyrics by | Buddy DeSylva |
-| Assistant Dance Captain | Kaitlyn Davidson |
 | Book | Joe DiPietro |
-| Dance Captain | Jason DePinto |
 | Digital Outreach & Website | Serino Coyne |
 | General Management | 101 Productions, Ltd. |
 | Inspired by material by | Guy Bolton, P G Wodehouse |
@@ -2268,7 +2278,6 @@ No guest appearances recorded.
 | Music Coordinator | Seymour Red Press |
 | Music Copying | Emily Grishman Music Preparation |
 | Music Supervision and Arrangements | David Chase |
-| Production Photographer | Joan Marcus |
 | Tech Production Services | James Kolpin, Mary Duffe, Peter Fulbright |
 | Technical Supervision | Hudson Theatrical Associates |
 

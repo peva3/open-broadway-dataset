@@ -93,6 +93,10 @@ people:
       name: "Mort Shuman"
       person_id: "81906"
     - department: "music"
+      role: "Music Arrangements"
+      name: "Wolfgang Knittel"
+      person_id: "112082"
+    - department: "music"
       role: "Composer"
       name: "Jacques Brel"
       person_id: "51005"
@@ -100,6 +104,18 @@ people:
       role: "Conductor"
       name: "Wolfgang Knittel"
       person_id: "112082"
+    - department: "writing"
+      role: "additional material"
+      name: "Mort Shuman"
+      person_id: "81906"
+    - department: "writing"
+      role: "Additional material"
+      name: "Eric Blau"
+      person_id: "pbp-ericblau"
+    - department: "writing"
+      role: "Additional material"
+      name: "Mort Shuman"
+      person_id: "81906"
     - department: "direction"
       role: "director"
       name: "Moni Yakim"
@@ -251,6 +267,7 @@ No guest appearances recorded.
 | --- | --- |
 | Composer | Jacques Brel |
 | Conductor | Wolfgang Knittel |
+| Music Arrangements | Wolfgang Knittel |
 | Musical Director | Mort Shuman |
 | composer | Jacques Brel |
 | conductor | Wolfgang Knittel |
@@ -291,14 +308,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Additional material | Eric Blau, Mort Shuman |
 | Based on lyrics and commentary | Jacques Brel |
 | Conception | Eric Blau, Mort Shuman |
 | Conducted | Wolfgang Knittel |
 | English lyrics | Eric Blau, Mort Shuman |
 | Music | Jacques Brel |
-| Music Arrangements | Wolfgang Knittel |
-| additional material | Mort Shuman |
 | music | Francois Rauber |
 
 ## Box Office

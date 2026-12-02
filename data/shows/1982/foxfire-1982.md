@@ -240,21 +240,36 @@ people:
     - role: "stage manager"
       name: "James M Arnemann"
       person_id: "51832"
+    - role: "dialect coach"
+      name: "Katherine Lenel"
+      person_id: "62315"
     - role: "press representative"
       name: "Leo Stern"
       person_id: "66144"
     - role: "production stage manager"
       name: "Martha Knight"
       person_id: "75109"
+    - role: "assistant to mr. mitchell"
+      name: "Raymond Kluga"
+      person_id: "91745"
+    - role: "assistant to ms. fisher"
+      name: "Sam Fleming"
+      person_id: "98081"
     - role: "company manager"
       name: "Thomas Shovestull"
       person_id: "104754"
+    - role: "production photographer"
+      name: "Zoë Dominic"
+      person_id: "112643"
     - role: "Production Stage Manager"
       name: "Martha Knight"
       person_id: "75109"
     - role: "Stage Manager"
       name: "James M Arnemann"
       person_id: "51832"
+    - role: "Dialect Coach"
+      name: "Katherine Lenel"
+      person_id: "62315"
     - role: "General Manager"
       name: "Belbrook Management"
       person_id: "9021"
@@ -555,16 +570,21 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Ash  LeDonne, Don Josephson |
 | Company Manager | Thomas Shovestull |
+| Dialect Coach | Katherine Lenel |
 | General Manager | Belbrook Management |
 | General Press Representative | David Powers |
 | Press Representative | Leo Stern |
 | Production Stage Manager | Martha Knight |
 | Stage Manager | James M Arnemann |
 | advertising | Ash  LeDonne |
+| assistant to mr. mitchell | Raymond Kluga |
+| assistant to ms. fisher | Sam Fleming |
 | company manager | Thomas Shovestull |
+| dialect coach | Katherine Lenel |
 | general manager | Belbrook Management |
 | general press representative | David Powers |
 | press representative | Leo Stern |
+| production photographer | Zoë Dominic |
 | production stage manager | Martha Knight |
 | stage manager | James M Arnemann |
 
@@ -582,18 +602,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Based on materials from the Foxfire books edited by | Elliott Wigginton and his students |
-| Dialect Coach | Katherine Lenel |
 | Fiddle | Kenny Kosek |
 | Lyrics | Hume Cronyn, Jonathan Holtzman, Susan Cooper |
 | Management Assistant | Ron Gubin |
 | Music | Jonathan Holtzman |
 | Photographer | Albert N. Bray, Zoë Dominic |
-| assistant to mr. mitchell | Raymond Kluga |
-| assistant to ms. fisher | Sam Fleming |
-| dialect coach | Katherine Lenel |
 | fiddle | Ken Kosek |
 | management assistant | Ron Gubin |
-| production photographer | Zoë Dominic |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

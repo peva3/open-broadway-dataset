@@ -343,6 +343,9 @@ people:
     - role: "circle in the square senior press agent"
       name: "Merle Debuskey"
       person_id: "78261"
+    - role: "vocal coach"
+      name: "Nora Dunfee"
+      person_id: "85184"
     - role: "company manager"
       name: "Susan Elrod"
       person_id: "102082"
@@ -358,6 +361,9 @@ people:
     - role: "Stage Manager"
       name: "Bill Braden"
       person_id: "11049"
+    - role: "Vocal Coach"
+      name: "Nora Dunfee"
+      person_id: "85184"
     - role: "Casting"
       name: "Hughes / Moss Casting"
       person_id: "pbp-hughesmosscasting"
@@ -643,6 +649,7 @@ No music credits recorded.
 | Production Stage Manager | Wm. Hare |
 | Senior Press Agent | Merle Debuskey |
 | Stage Manager | Bill Braden |
+| Vocal Coach | Nora Dunfee |
 | advertising | The Golden Group |
 | casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | circle in the square press representative | Leo Stern |
@@ -650,6 +657,7 @@ No music credits recorded.
 | company manager | Susan Elrod |
 | production stage manager | Hare |
 | stage manager | Bill Braden |
+| vocal coach | Nora Dunfee |
 
 ## Orchestra
 
@@ -659,9 +667,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Vocal Coach | Nora Dunfee |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| vocal coach | Nora Dunfee |
 
 ## Box Office
 

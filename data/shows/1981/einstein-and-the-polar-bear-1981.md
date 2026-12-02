@@ -236,6 +236,9 @@ people:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "technical supervisor"
+      name: "Arthur Siccardi"
+      person_id: "7303"
     - role: "general press representative"
       name: "Bill Evans +Associates"
       person_id: "11121"
@@ -248,6 +251,9 @@ people:
     - role: "casting"
       name: "Marilyn Szatmary"
       person_id: "73884"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
     - role: "general manager"
       name: "Max Allentuck"
       person_id: "77291"
@@ -257,6 +263,9 @@ people:
     - role: "Stage Manager"
       name: "Bill McIntyre"
       person_id: "11208"
+    - role: "Technical Supervisor"
+      name: "Arthur P Siccardi"
+      person_id: "7224"
     - role: "Casting"
       name: "Marilyn Szatmary"
       person_id: "73884"
@@ -442,12 +451,15 @@ No music credits recorded.
 | Press Representative | Jim Baldassare, Leslie Anderson |
 | Production Stage Manager | Frank Marino |
 | Stage Manager | Bill McIntyre |
+| Technical Supervisor | Arthur P Siccardi |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Marilyn Szatmary |
 | general manager | Max Allentuck |
 | general press representative | Bill Evans +Associates |
+| production photographer | Martha Swope |
 | production stage manager | Frank Marino |
 | stage manager | Bill McIntyre |
+| technical supervisor | Arthur Siccardi |
 
 ## Orchestra
 
@@ -459,9 +471,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Initially presented as a staged reading at | The Eugene O'Neill Memorial Theatre Center |
 | Photographer | Martha Swope |
-| Technical Supervisor | Arthur P Siccardi |
-| production photographer | Martha Swope |
-| technical supervisor | Arthur Siccardi |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

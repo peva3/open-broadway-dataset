@@ -479,10 +479,46 @@ people:
       role: "Vocal Arrangements"
       name: "H Clay Warnick"
       person_id: "42547"
+    - department: "music"
+      role: "Composer"
+      name: "Gerald Marks"
+      person_id: "39906"
+    - department: "music"
+      role: "Lyricist"
+      name: "Samuel M Lerner"
+      person_id: "98386"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Clay Warnick"
+      person_id: "18917"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Hans Spialek"
+      person_id: "43127"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Ted Royal"
+      person_id: "103270"
+    - department: "music"
+      role: "Musical Director"
+      name: "Clay Warnick"
+      person_id: "18917"
+    - department: "music"
+      role: "Conductor"
+      name: "Clay Warnick"
+      person_id: "18917"
     - department: "writing"
       role: "bookwriter"
       name: "Matt Brooks"
       person_id: "76556"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Matt Brooks"
+      person_id: "76556"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Art Arthur"
+      person_id: "pbp-artarthur"
     - department: "direction"
       role: "choreographer"
       name: "Michael Kidd"
@@ -499,6 +535,10 @@ people:
       role: "Choreographer"
       name: "Michael Kidd"
       person_id: "78848"
+    - department: "direction"
+      role: "Director"
+      name: "Robert E Perry"
+      person_id: "94032"
     - department: "design"
       role: "scenic designer"
       name: "Edward Gilbert"
@@ -515,6 +555,14 @@ people:
       role: "Costume Design"
       name: "Julia Sze"
       person_id: "61037"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Edward Gilbert"
+      person_id: "27913"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Julia Sze"
+      person_id: "61037"
   producers:
     - role: "producer"
       name: "Sammy Lambert"
@@ -522,7 +570,13 @@ people:
     - role: "Producer"
       name: "Sammy Lambert"
       person_id: "98280"
-  crew: []
+  crew:
+    - role: "dance captain"
+      name: "Onna White"
+      person_id: "86080"
+    - role: "Dance Captain"
+      name: "Onna White"
+      person_id: "86080"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -595,7 +649,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -719,9 +772,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Musical Director | H Clay Warnick |
+| Composer | Gerald Marks |
+| Conductor | Clay Warnick |
+| Lyricist | Samuel M Lerner |
+| Musical Director | Clay Warnick, H Clay Warnick |
 | Orchestrations | Hans Spialek, Ted Royal |
+| Orchestrator | Hans Spialek, Ted Royal |
 | Vocal Arrangements | H Clay Warnick |
+| Vocal arrangements by | Clay Warnick |
 | composer | Gerald Marks |
 | lyricist | Samuel M Lerner |
 | orchestrator | Hans Spialek |
@@ -732,6 +790,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | Michael Kidd |
+| Director | Robert E Perry |
 | Staging | Robert E Perry |
 | choreographer | Michael Kidd |
 | director (staging) | Robert E Perry |
@@ -741,7 +800,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Julia Sze |
+| Costume Designer | Julia Sze |
 | Scenic Design | Edward Gilbert |
+| Scenic Designer | Edward Gilbert |
 | costume designer | Julia Sze |
 | scenic designer | Edward Gilbert |
 
@@ -754,7 +815,10 @@ No guest appearances recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Dance Captain | Onna White |
+| dance captain | Onna White |
 
 ## Orchestra
 
@@ -766,10 +830,8 @@ No orchestra credits recorded.
 | --- | --- |
 | Ballet Arrangements | Irma Jurist |
 | Book | Art Arthur, Matt Brooks |
-| Dance Captain | Onna White |
 | Lyrics | Samuel M Lerner |
 | Music | Gerald Marks |
-| dance captain | Onna White |
 
 ## Box Office
 
@@ -811,7 +873,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
@@ -821,5 +882,6 @@ Flags: `no-understudies`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/hold-it-2001): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

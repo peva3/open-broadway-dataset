@@ -119,6 +119,9 @@ people:
     - role: "general manager"
       name: "Herbert Bonis"
       person_id: "46534"
+    - role: "Ziegfeld Theatre Orchestra Personnel Manager"
+      name: "Morris Stonzek"
+      person_id: "81885"
     - role: "General Manager"
       name: "Herbert Bonis"
       person_id: "46534"
@@ -280,6 +283,7 @@ No producing and management credits recorded.
 | --- | --- |
 | General Manager | Herbert Bonis |
 | Press Representative | Ben Washer, Frank Goodman |
+| Ziegfeld Theatre Orchestra Personnel Manager | Morris Stonzek |
 | general manager | Herbert Bonis |
 | press representative | Ben Washer |
 
@@ -298,7 +302,6 @@ No producing and management credits recorded.
 | --- | --- |
 | Girls' Fashions | Mr. Mort |
 | Public Relations | Rogers &amp; Cowan, Inc. |
-| Ziegfeld Theatre Orchestra Personnel Manager | Morris Stonzek |
 | public relations | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

@@ -134,6 +134,12 @@ people:
     - role: "company manager"
       name: "Thom Clay"
       person_id: "104303"
+    - role: "Music Preparation"
+      name: "Evan Barker"
+      person_id: "pbp-evanbarker"
+    - role: "Music Preparation"
+      name: "Peter Miller"
+      person_id: "pbp-petermiller"
     - role: "Production Manager/Sound Engineer"
       name: "Jeffery Osborne"
       person_id: "pbp-jefferyosborne"
@@ -379,6 +385,7 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Production Manager | Paul Monahan |
 | Company Manager | Thom Clay |
+| Music Preparation | Evan Barker, Peter Miller |
 | Production Manager / Sound Engineer | Jeffery Osborne |
 | Production Manager/Sound Engineer | Jeffery Osborne |
 | company manager | Thom Clay |
@@ -413,7 +420,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Music Preparation | Evan Barker, Peter Miller |
 | Produced in Association with | David Hart |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

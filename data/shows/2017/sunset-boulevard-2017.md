@@ -686,6 +686,9 @@ people:
     - role: "company manager"
       name: "Penny Daulton"
       person_id: "88773"
+    - role: "Synthesizer Programmer"
+      name: "Stuart Andrews"
+      person_id: "101804"
     - role: "Casting"
       name: "David Grindrod"
       person_id: "21798"
@@ -695,6 +698,12 @@ people:
     - role: "Casting"
       name: "Eric Woodall"
       person_id: "31289"
+    - role: "Dance Captain"
+      name: "Barry Busby"
+      person_id: "8515"
+    - role: "Music Preparation Services"
+      name: "Emily Grishman Music Preparation"
+      person_id: "30709"
     - role: "Production Stage Manager"
       name: "Timothy R Semon"
       person_id: "105093"
@@ -731,6 +740,9 @@ people:
     - role: "Advertising, Marketing, Insights and Content and Community"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "Company Manager"
       name: "Penny Daulton"
       person_id: "88773"
@@ -1372,12 +1384,16 @@ No guest appearances recorded.
 | Assistant Stage Manager | McKenzie Murphy |
 | Casting | David Grindrod, David Grindrod CDG, Eric Woodall, Eric Woodall, CSA, Tara Rubin, Tara Rubin, C.S.A. |
 | Company Manager | Penelope Daulton, Penny Daulton |
+| Dance Captain | Barry Busby |
 | General Manager | Matthew W Krawiec, The Charlotte Wilcox Company |
 | General Press Representative | DKC/O&amp;M |
+| Music Preparation Services | Emily Grishman Music Preparation |
 | Press Representative | Brendan Charles, DKC/O&M, Rick Miramontez, Ryan Ratelle |
 | Production Manager | Juniper Street Productions |
+| Production Photographer | Joan Marcus |
 | Production Stage Manager | Timothy R Semon |
 | Stage Manager | Matthew Lacey |
+| Synthesizer Programmer | Stuart Andrews |
 | company manager | Penny Daulton |
 | general manager | Matthew W Krawiec |
 
@@ -1419,20 +1435,16 @@ No guest appearances recorded.
 | --- | --- |
 | Based on the film by | Billy Wilder |
 | Book | Christopher Hampton, Don Black |
-| Dance Captain | Barry Busby |
 | Fight Manager | Christian Kelly Sordelet, Rick Sordelet |
 | Lyrics | Christopher Hampton, Don Black |
 | Music | Andrew Lloyd+Webber |
 | Music Coordinator | David Lai |
 | Music Copying | Adriana Grace |
 | Music Direction | Kristen Allen Blodgette |
-| Music Preparation Services | Emily Grishman Music Preparation |
 | Music Supervision | Kristen Allen Blodgette |
 | Produced by special arrangement with | LW Entertainment |
 | Production Management | Juniper Street Productions |
-| Production Photographer | Joan Marcus |
 | Set Design | James Noone |
-| Synthesizer Programmer | Stuart Andrews |
 
 ## Box Office
 

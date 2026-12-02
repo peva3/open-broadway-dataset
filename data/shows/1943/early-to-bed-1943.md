@@ -321,7 +321,13 @@ people:
     - role: "Producer"
       name: "Richard Kollmar"
       person_id: "92886"
-  crew: []
+  crew:
+    - role: "production supervisor"
+      name: "Alfred Bloomingdale"
+      person_id: "2876"
+    - role: "Production Supervisor"
+      name: "Alfred Bloomingdale"
+      person_id: "2876"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -364,7 +370,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -500,7 +505,10 @@ No guest appearances recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Supervisor | Alfred Bloomingdale |
+| production supervisor | Alfred Bloomingdale |
 
 ## Orchestra
 
@@ -513,8 +521,6 @@ No orchestra credits recorded.
 | Book | George Marion Jr. |
 | Lyrics | George Marion Jr. |
 | Music | Thomas "Fats" Waller |
-| Production Supervisor | Alfred Bloomingdale |
-| production supervisor | Alfred Bloomingdale |
 
 ## Box Office
 
@@ -538,7 +544,6 @@ At the Angry Pigeon is a newly hired prostitute named Eileen – of all the newc
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.

@@ -228,12 +228,21 @@ people:
     - role: "stage manager"
       name: "Bill Becker"
       person_id: "11037"
+    - role: "assistant to mr. edwards"
+      name: "Christina Weppner"
+      person_id: "17882"
     - role: "company manager"
       name: "David Hedges"
       person_id: "21831"
+    - role: "assistant to miss greenwood"
+      name: "James Corry"
+      person_id: "51362"
     - role: "advertising"
       name: "Lawrence Weiner And Associates"
       person_id: "65401"
+    - role: "production assistant"
+      name: "Mark Potter"
+      person_id: "74763"
     - role: "general manager"
       name: "Oscar E Olesen"
       person_id: "86216"
@@ -243,6 +252,21 @@ people:
     - role: "general press representative"
       name: "Seymour Krawitz"
       person_id: "99379"
+    - role: "assistant to mr. skelton"
+      name: "Shirley Prendergast"
+      person_id: "99946"
+    - role: "production photographer"
+      name: "Sy Freedman"
+      person_id: "102444"
+    - role: "Assistant to Mr. Skelton"
+      name: "Shirley Prendergast"
+      person_id: "99946"
+    - role: "Production Assistant"
+      name: "Mark Potter"
+      person_id: "74763"
+    - role: "Production Assistant"
+      name: "Katharine Allentuck"
+      person_id: "pbp-katharineallentuck"
     - role: "Production Stage Manager"
       name: "Ben Strobach"
       person_id: "9311"
@@ -450,18 +474,25 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Lawrence Weiner And Associates |
+| Assistant to Mr. Skelton | Shirley Prendergast |
 | Casting | Terry Fay |
 | Company Manager | David Hedges |
 | General Manager | Oscar E Olesen |
 | General Press Representative | Seymour Krawitz |
 | Press Associate | Patricia Krawitz, Patricia McLean Krawitz |
+| Production Assistant | Katharine Allentuck, Mark Potter |
 | Production Stage Manager | Ben Strobach |
 | Stage Manager | Bill Becker |
 | advertising | Lawrence Weiner And Associates |
+| assistant to miss greenwood | James Corry |
+| assistant to mr. edwards | Christina Weppner |
+| assistant to mr. skelton | Shirley Prendergast |
 | company manager | David Hedges |
 | general manager | Oscar E Olesen |
 | general press representative | Seymour Krawitz |
 | press associate | Patricia McLean Krawitz |
+| production assistant | Mark Potter |
+| production photographer | Sy Freedman |
 | production stage manager | Ben Strobach |
 | stage manager | Bill Becker |
 
@@ -473,14 +504,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant to Mr. Skelton | Shirley Prendergast |
 | Photographer | Sy Freedman |
-| Production Assistant | Katharine Allentuck, Mark Potter |
-| assistant to miss greenwood | James Corry |
-| assistant to mr. edwards | Christina Weppner |
-| assistant to mr. skelton | Shirley Prendergast |
-| production assistant | Mark Potter |
-| production photographer | Sy Freedman |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

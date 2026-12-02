@@ -436,6 +436,10 @@ people:
       name: "Alan Janes"
       person_id: "1848"
     - department: "writing"
+      role: "Additional Material"
+      name: "Rob Bettinson"
+      person_id: "93586"
+    - department: "writing"
       role: "Book Writer"
       name: "Alan Janes"
       person_id: "1848"
@@ -619,6 +623,9 @@ people:
     - role: "Casting"
       name: "Pierce Casting, Inc."
       person_id: "pbp-piercecastinginc"
+    - role: "Movement Coach"
+      name: "Trudy Moffatt"
+      person_id: "pbp-trudymoffatt"
     - role: "General Manager"
       name: "Dowling Entertainment Corporation"
       person_id: "25785"
@@ -950,6 +957,7 @@ No guest appearances recorded.
 | Company Manager | Mark Johnson |
 | General Manager | Dowling Entertainment Corporation |
 | General Press Representative | Adrian Bryan Brown |
+| Movement Coach | Trudy Moffatt |
 | Production Manager | Patrick Molony |
 | Production Stage Manager | Peter B Mumford |
 | Stage Manager | Gary M Zabinski, Shirley Third |
@@ -976,13 +984,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Additional Material | Rob Bettinson |
 | All jingles composed by | Paul Jury |
 | Based on an original idea by | Laurie Mansfield |
 | Book | Alan Janes |
 | Featured Songs | Ben Hall, Bill Tilghman, Bob Montgomery, J. Denny, Joe Maudlin, John Marascolo, Norman Petty, Robert Blackwell |
 | Lyrics | Buddy Holly |
-| Movement Coach | Trudy Moffatt |
 | Music | Buddy Holly |
 | Musical Consultant | Bruce Welch |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

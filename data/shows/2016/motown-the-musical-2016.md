@@ -618,12 +618,21 @@ people:
     - role: "general manager"
       name: "Bespoke Theatricals"
       person_id: "10137"
+    - role: "Creative Consultant"
+      name: "Christie Burton"
+      person_id: "17847"
     - role: "Casting"
       name: "Telsey + Company"
       person_id: "103384"
     - role: "Casting"
       name: "Bethany Knox"
       person_id: "10359"
+    - role: "Dance Captain"
+      name: "Rod Harrelson"
+      person_id: "95256"
+    - role: "Technical Supervisor"
+      name: "David Benken"
+      person_id: "21536"
     - role: "Production Stage Manager"
       name: "Anna R. Kaltenbach"
       person_id: "pbp-annarkaltenbach"
@@ -657,6 +666,9 @@ people:
     - role: "Marketing Outreach"
       name: "Walk Tall Girl Productions"
       person_id: "108793"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "General Manager"
       name: "Bespoke Theatricals"
       person_id: "10137"
@@ -983,13 +995,17 @@ No guest appearances recorded.
 | Associate Company Manager | Jim Harrison |
 | Casting | Bethany Knox, Bethany Knox C.S.A., Telsey + Company |
 | Company Manager | Miguel Ortiz |
+| Creative Consultant | Christie Burton |
+| Dance Captain | Rod Harrelson |
 | General Manager | Bespoke Theatricals |
 | General Press Representative | Aperture Public Relations |
 | Marketing | SPOTCo, Inc. |
 | Marketing Outreach | Walk Tall Girl Productions |
 | Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Joe Perrotta, Michelle Farabaugh |
+| Production Photographer | Joan Marcus |
 | Production Stage Manager | Anna R. Kaltenbach |
 | Stage Manager | Tiffany N. Robinson |
+| Technical Supervisor | David Benken |
 | general manager | Bespoke Theatricals |
 
 ## Orchestra
@@ -1026,8 +1042,6 @@ No guest appearances recorded.
 | Claudette Robinson | Olivia Puckett |
 | Commodore | Joey Stone, Julius Thomas III, Marq Moss, Nik Alexander, Ramone Owens |
 | Contour | Jarvis B. Manning Jr., Lynorris Evans, Marq Moss, Rashad Naylor, Robert Hartwell |
-| Creative Consultant | Christie Burton |
-| Dance Captain | Rod Harrelson |
 | David Ruffin | Julius Thomas III |
 | Dennis Edwards | Nik Alexander |
 | Diana Ross | Allison Semmes |
@@ -1071,7 +1085,6 @@ No guest appearances recorded.
 | Pirate DJ | Jamison Scott |
 | Pop Gordy | Nik Walker |
 | Production Management | David Benken, Rose Palombo |
-| Production Photographer | Joan Marcus |
 | Reed 1 | Michael Migliore |
 | Reed 2 | Robert Magnuson |
 | Reed 3 | Alden Banta |
@@ -1084,7 +1097,6 @@ No guest appearances recorded.
 | Stevie Wonder | Elijah Ahmad Lewis |
 | Studio Head | Erick Buckley |
 | Suzanne de Passe | Krisha Marcano |
-| Technical Supervisor | David Benken |
 | Teena Marie | Olivia Puckett |
 | Temptation | Lynorris Evans, Marq Moss, Robert Hartwell |
 | Tom Clay | Jamison Scott |

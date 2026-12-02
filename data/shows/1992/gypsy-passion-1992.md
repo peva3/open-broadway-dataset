@@ -255,6 +255,9 @@ people:
       name: "Roy A Somlyo"
       person_id: "96474"
   crew:
+    - role: "production supervisor"
+      name: "Carlos Gorbea"
+      person_id: "14511"
     - role: "advertising"
       name: "Don Josephson"
       person_id: "24001"
@@ -267,6 +270,9 @@ people:
     - role: "general press representative"
       name: "Max Eisen"
       person_id: "77319"
+    - role: "Production Supervisor"
+      name: "Carlos Gorbea"
+      person_id: "14511"
     - role: "General Manager for Andalucia Productions"
       name: "Luis Perez"
       person_id: "70137"
@@ -498,10 +504,12 @@ No guest appearances recorded.
 | General Manager for Andalucia Productions | Luis Perez |
 | General Press Representative | Max Eisen |
 | Press Representative | Madelon Rosen, Madelon Rosen Solomon |
+| Production Supervisor | Carlos Gorbea |
 | advertising | Don Josephson |
 | company manager | Lisa M Poyer |
 | general press representative | Max Eisen |
 | press representative | Madelon Rosen |
+| production supervisor | Carlos Gorbea |
 
 ## Orchestra
 
@@ -511,8 +519,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Production Supervisor | Carlos Gorbea |
-| production supervisor | Carlos Gorbea |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

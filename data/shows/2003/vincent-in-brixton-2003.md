@@ -117,6 +117,10 @@ people:
       name: "Dominic Muldowney"
       person_id: "23875"
     - department: "writing"
+      role: "lct dramaturg"
+      name: "Anne Cattaneo"
+      person_id: "5791"
+    - department: "writing"
       role: "playwright"
       name: "Nicholas Wright"
       person_id: "84629"
@@ -124,6 +128,10 @@ people:
       role: "Playwright"
       name: "Nicholas Wright"
       person_id: "84629"
+    - department: "writing"
+      role: "LCT Dramaturg"
+      name: "Anne Cattaneo"
+      person_id: "5791"
     - department: "writing"
       role: "Writer"
       name: "Nicholas Wright"
@@ -279,6 +287,9 @@ people:
     - role: "lct production manager"
       name: "Jeff Hamlin"
       person_id: "54180"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "company manager"
       name: "LA Glassburn"
       person_id: "64413"
@@ -288,6 +299,9 @@ people:
     - role: "production stage manager"
       name: "Michael Brunner"
       person_id: "78496"
+    - role: "technical supervisor"
+      name: "Neil Mazzella"
+      person_id: "84144"
     - role: "press representative"
       name: "Philip+Rinaldi+Publicity"
       person_id: "89827"
@@ -303,6 +317,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "Megan Barry"
       person_id: "77953"
+    - role: "Vocal Coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
+    - role: "Dialect Coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
+    - role: "Technical Supervisor"
+      name: "Neil A Mazzella"
+      person_id: "84093"
     - role: "LCT General Manager"
       name: "Adam Siegel"
       person_id: "824"
@@ -727,6 +750,7 @@ No guest appearances recorded.
 | Advertising | Rave Advertising, rave! |
 | Assistant Stage Manager | Megan Barry |
 | Company Manager | LA Glassburn |
+| Dialect Coach | Deborah Hecht |
 | LCT Assistant General Manager | Melanie Weinraub |
 | LCT Assistant Production Manager | Paul Smithyman |
 | LCT General Manager | Adam Siegel |
@@ -735,12 +759,16 @@ No guest appearances recorded.
 | Press Representative | Philip+Rinaldi+Publicity |
 | Production Stage Manager | Michael Brunner |
 | Stage Manager | Michael Brunner |
+| Technical Supervisor | Neil A Mazzella |
+| Vocal Coach | Deborah Hecht |
 | assistant stage manager | Megan Barry |
 | company manager | LA Glassburn |
 | lct general manager | Adam Siegel |
 | lct production manager | Jeff Hamlin |
 | press representative | Philip+Rinaldi+Publicity |
+| production photographer | Joan Marcus |
 | production stage manager | Michael Brunner |
+| technical supervisor | Neil Mazzella |
 
 ## Orchestra
 
@@ -751,16 +779,9 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | By Arrangement with | ATG Entertainment, Elliott F. Kulick, Incidental Colman Tod, Maidstone Productions, National Theatre, Norman Tulchin, Robert Fox Ltd, Ted Tulchin, The Shubert Organization |
-| Dialect Coach | Deborah Hecht |
-| LCT Dramaturg | Anne Cattaneo |
 | Music | Dominic Muldowney |
 | Photographer | Joan Marcus |
 | Production Staff | Actors' Equity Association |
-| Technical Supervisor | Neil A Mazzella |
-| Vocal Coach | Deborah Hecht |
-| lct dramaturg | Anne Cattaneo |
-| production photographer | Joan Marcus |
-| technical supervisor | Neil Mazzella |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

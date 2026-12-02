@@ -296,21 +296,48 @@ people:
     - role: "stage manager"
       name: "David Sugarman"
       person_id: "22327"
+    - role: "fight captain"
+      name: "John Behlmann"
+      person_id: "56881"
+    - role: "technical supervisor"
+      name: "Larry Morley"
+      person_id: "64758"
+    - role: "dialect coach"
+      name: "Majella Hurley"
+      person_id: "71721"
+    - role: "production photographer"
+      name: "Paul Kolnik"
+      person_id: "87759"
     - role: "company manager"
       name: "Penelope Daulton"
       person_id: "88750"
+    - role: "uk technical supervisor"
+      name: "The Production Desk,"
+      person_id: "103882"
     - role: "Production Stage Manager"
       name: "Arthur Gaffin"
       person_id: "7008"
     - role: "Stage Manager"
       name: "David Sugarman"
       person_id: "22327"
+    - role: "Fight Captain"
+      name: "John Behlmann"
+      person_id: "56881"
+    - role: "Technical Supervisor"
+      name: "Larry Morley"
+      person_id: "64758"
+    - role: "U.K. Technical Supervisor"
+      name: "The Production Desk, Ltd."
+      person_id: "pbp-theproductiondeskltd"
     - role: "Casting"
       name: "Jay Binder"
       person_id: "53242"
     - role: "Casting"
       name: "Jack Bowdan"
       person_id: "50097"
+    - role: "Dialect Coach"
+      name: "Majella Hurley"
+      person_id: "71721"
     - role: "General Manager"
       name: "Alan Wasser Associates"
       person_id: "1954"
@@ -335,6 +362,9 @@ people:
     - role: "Advertising"
       name: "Eliran Murphy Group"
       person_id: "pbp-eliranmurphygroup"
+    - role: "Production Photographer"
+      name: "Paul Kolnik"
+      person_id: "87759"
     - role: "General Manager"
       name: "Alan Wasser"
       person_id: "1953"
@@ -848,18 +878,28 @@ No music credits recorded.
 | Advertising | Eliran Murphy Group, Frank Verlizzo, Jon Bierman, The Eliran Murphy Group, Ltd. |
 | Casting | Jack Bowdan, Jay Binder |
 | Company Manager | Penelope Daulton |
+| Dialect Coach | Majella Hurley |
+| Fight Captain | John Behlmann |
 | General Manager | Alan Wasser, Alan Wasser Associates, Allan Williams |
 | General Press Representative | Glenna Freedman, Pete Sanders, The Pete Sanders Group |
 | Marketing | HHC Marketing |
 | Press Associate | Glenna Freedman |
 | Press Representative | Pete Sanders, The Pete Sanders Group |
+| Production Photographer | Paul Kolnik |
 | Production Stage Manager | Arthur Gaffin |
 | Stage Manager | David Sugarman |
+| Technical Supervisor | Larry Morley |
+| U.K. Technical Supervisor | The Production Desk, Ltd. |
 | company manager | Penelope Daulton |
+| dialect coach | Majella Hurley |
+| fight captain | John Behlmann |
 | general manager | Allan Williams |
 | press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| production photographer | Paul Kolnik |
 | production stage manager | Arthur Gaffin |
 | stage manager | David Sugarman |
+| technical supervisor | Larry Morley |
+| uk technical supervisor | The Production Desk, |
 
 ## Orchestra
 
@@ -869,20 +909,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Dialect Coach | Majella Hurley |
-| Fight Captain | John Behlmann |
 | Originally Produced in London | Background Productions |
-| Production Photographer | Paul Kolnik |
 | Production Staff | Actors' Equity Association |
-| Technical Supervisor | Larry Morley |
-| U.K. Technical Supervisor | The Production Desk, Ltd. |
-| dialect coach | Majella Hurley |
-| fight captain | John Behlmann |
 | logo and artwork design | Frank Verlizzo |
-| production photographer | Paul Kolnik |
-| technical supervisor | Larry Morley |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| uk technical supervisor | The Production Desk, |
 
 ## Box Office
 

@@ -209,6 +209,9 @@ people:
     - role: "casting consultant"
       name: "Elizabeth R Woodman"
       person_id: "29720"
+    - role: "production photographer"
+      name: "Joe Abeles Studio"
+      person_id: "56213"
     - role: "production stage manager"
       name: "Larry Forde"
       person_id: "64695"
@@ -221,6 +224,9 @@ people:
     - role: "stage manager"
       name: "Steve Scott"
       person_id: "101590"
+    - role: "Production Supervisor"
+      name: "Larry Forde"
+      person_id: "64695"
     - role: "Production Stage Manager"
       name: "Larry Forde"
       person_id: "64695"
@@ -405,11 +411,13 @@ No music credits recorded.
 | Company Manager | Rob Wallner, Robert H Wallner |
 | General Press Representative | Betty Lee Hunt, Maria Cristina Pucci |
 | Production Stage Manager | Larry Forde |
+| Production Supervisor | Larry Forde |
 | Stage Manager | Arlene Grayson, Steve Scott |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting consultant | Elizabeth R Woodman |
 | company manager | Robert H Wallner |
 | general press representative | Maria Cristina Pucci |
+| production photographer | Joe Abeles Studio |
 | production stage manager | Larry Forde |
 | stage manager | Steve Scott |
 
@@ -423,8 +431,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Logo Art | Frank Verlizzo |
 | Photographer | Joe Abeles Studio |
-| Production Supervisor | Larry Forde |
-| production photographer | Joe Abeles Studio |
 | theatre operator | Arthur Rubin |
 | theatre owner | David J Cogan |
 

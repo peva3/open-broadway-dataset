@@ -418,6 +418,9 @@ people:
     - role: "advertising"
       name: "Ash  LeDonne"
       person_id: "7455"
+    - role: "technical supervisor"
+      name: "Jeremiah J Harris"
+      person_id: "54704"
     - role: "general press representative"
       name: "John Springer Associates"
       person_id: "58589"
@@ -427,6 +430,12 @@ people:
     - role: "general manager"
       name: "Joseph Harris"
       person_id: "59656"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
+    - role: "dance captain"
+      name: "Maureen Moore"
+      person_id: "77080"
     - role: "stage manager"
       name: "Perry Cline"
       person_id: "88933"
@@ -448,9 +457,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "Philip Hoffman"
       person_id: "89746"
+    - role: "Technical Supervisor"
+      name: "Jeremiah J Harris"
+      person_id: "54704"
     - role: "Casting"
       name: "Johnson Liff Associates"
       person_id: "58990"
+    - role: "Dance Captain"
+      name: "Maureen Moore"
+      person_id: "77080"
     - role: "General Manager"
       name: "Joseph Harris"
       person_id: "59656"
@@ -678,18 +693,23 @@ No guest appearances recorded.
 | Assistant Stage Manager | Philip Hoffman |
 | Associate General Manager | Peter T Kulok |
 | Casting | Johnson Liff Associates |
+| Dance Captain | Maureen Moore |
 | General Manager | Ira Bernstein, Joseph Harris |
 | General Press Representative | John Springer, John Springer Associates |
 | Production Stage Manager | Phil Friedman |
 | Stage Manager | Perry Cline |
+| Technical Supervisor | Jeremiah J Harris |
 | advertising | Ash  LeDonne |
 | assistant stage manager | Philip Hoffman |
 | associate general manager | Peter T Kulok |
 | casting | Johnson Liff Associates |
+| dance captain | Maureen Moore |
 | general manager | Joseph Harris |
 | general press representative | John Springer Associates |
+| production photographer | Martha Swope |
 | production stage manager | Phil Friedman |
 | stage manager | Perry Cline |
+| technical supervisor | Jeremiah J Harris |
 
 ## Orchestra
 
@@ -702,18 +722,13 @@ No orchestra credits recorded.
 | Book | Julian More, Monty Norman |
 | By arrangement with | The Cambridge Theatre Company, Ltd. |
 | Dance Arrangements | Timothy Graphenreed |
-| Dance Captain | Maureen Moore |
 | Lyrics | Julian More |
 | Music | Monty Norman |
 | Orchestra Consultant | Mel Rodnon |
 | Originally produced in London for Stoll Productions, Ltd. | Jack Gill |
 | Photographer | Martha Swope |
 | Produced in association with | TAT Communications Company |
-| Technical Supervisor | Jeremiah J Harris |
 | associate to messrs. harris / bernstein | Nancy Simmons |
-| dance captain | Maureen Moore |
-| production photographer | Martha Swope |
-| technical supervisor | Jeremiah J Harris |
 
 ## Box Office
 

@@ -416,15 +416,24 @@ people:
     - role: "stage manager"
       name: "Jim Woolley"
       person_id: "55595"
+    - role: "music contractor"
+      name: "John Monaco"
+      person_id: "58182"
     - role: "company manager"
       name: "Mark Andrews"
       person_id: "74564"
+    - role: "production photographer"
+      name: "Peter Cunningham"
+      person_id: "89088"
     - role: "production stage manager"
       name: "Peter Lawrence"
       person_id: "89290"
     - role: "assistant stage manager"
       name: "Sarah Whitham"
       person_id: "98824"
+    - role: "Music Contractor"
+      name: "John Monaco"
+      person_id: "58182"
     - role: "Production Stage Manager"
       name: "Peter Lawrence"
       person_id: "89290"
@@ -461,7 +470,19 @@ people:
     - role: "General Manager"
       name: "Gatchell & Neufeld, Ltd."
       person_id: "ibdbp-gatchellneufeldltd"
-  orchestra: []
+  orchestra:
+    - instrument: "musician"
+      performer: "Andy Seligson"
+      person_id: "4903"
+      chair: null
+    - instrument: "Musician"
+      performer: "Bill Moersch"
+      person_id: "11215"
+      chair: null
+    - instrument: "Musician"
+      performer: "Andy Seligson"
+      person_id: "4903"
+      chair: null
   replacements: []
   guest_appearances: []
 box_office:
@@ -529,7 +550,6 @@ recordings: []
 flags:
   - "no-box-office"
 gaps:
-  - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -695,6 +715,7 @@ No guest appearances recorded.
 | Company Manager | Mark Andrews |
 | General Manager | Gatchell & Neufeld, Ltd., Gatchell &amp; Neufeld, Ltd. |
 | General Press Representative | Jeffrey Richards Associates |
+| Music Contractor | John Monaco |
 | Production Stage Manager | Peter Lawrence |
 | Stage Manager | Jim Woolley |
 | advertising | Ash  LeDonne |
@@ -704,12 +725,17 @@ No guest appearances recorded.
 | company manager | Mark Andrews |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Jeffrey Richards Associates |
+| music contractor | John Monaco |
+| production photographer | Peter Cunningham |
 | production stage manager | Peter Lawrence |
 | stage manager | Jim Woolley |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Musician | Andy Seligson, Bill Moersch |
+| musician | Andy Seligson |
 
 ## Other Credits
 
@@ -719,16 +745,11 @@ No orchestra credits recorded.
 | Featured Songs with Lyrics | Bill Dyer |
 | Literary Consultant | Michael Henry Heim |
 | Movement | Ara Fitzgerald |
-| Music Contractor | John Monaco |
 | Musical Consultant | Roman Romanov |
-| Musician | Andy Seligson, Bill Moersch |
 | Photographer | Peter Cunningham |
 | Poster Design | Gilbert Lesser |
 | Technical Coordinator | Arthur P Siccardi |
 | Translator | George Genereux, Jr., Jacob Volkov |
-| music contractor | John Monaco |
-| musician | Andy Seligson |
-| production photographer | Peter Cunningham |
 | technical coordinator | Arthur Siccardi |
 
 ## Box Office
@@ -756,7 +777,6 @@ A young, unemployed man, Semyon, believes the answer to his problems is to learn
 
 ## Data Gaps
 
-- No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.

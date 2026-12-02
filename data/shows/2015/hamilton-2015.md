@@ -1456,6 +1456,24 @@ people:
     - role: "casting"
       name: "Telsey + Company"
       person_id: "103384"
+    - role: "Ableton Programmer"
+      name: "Scott Wasserman"
+      person_id: "pbp-scottwasserman"
+    - role: "Associate Synthesizer Programmer"
+      name: "Taylor Williams"
+      person_id: "103146"
+    - role: "Associate Synthesizer Programmer"
+      name: "Tim Crook"
+      person_id: "pbp-timcrook"
+    - role: "Associate Synthesizer Programmer"
+      name: "Jeremy King"
+      person_id: "pbp-jeremyking"
+    - role: "Dance Captain"
+      name: "Stephanie Klemons"
+      person_id: "101147"
+    - role: "Assistant Dance Captain"
+      name: "Voltaire Wade Greene"
+      person_id: "108290"
     - role: "Production Stage Manager"
       name: "J Philip Bassett"
       person_id: "49691"
@@ -1489,7 +1507,67 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
+    - role: "Dance Captain"
+      name: "Adam Ali-Perez"
+      person_id: "pbp-adamaliperez"
+    - role: "Dance Captain"
+      name: "Desmond Nunn"
+      person_id: "pbp-desmondnunn"
+    - role: "Dance Captain"
+      name: "Lili Froehlich"
+      person_id: "67222"
+    - role: "Dance Captain"
+      name: "Roddy Kennedy"
+      person_id: "pbp-roddykennedy"
+    - role: "Assistant Dance Captain"
+      name: "Roddy Kennedy"
+      person_id: "pbp-roddykennedy"
+    - role: "Dance Captain"
+      name: "Karla Puno Garcia"
+      person_id: "61943"
+    - role: "Assistant Dance Captain"
+      name: "Karla Puno Garcia"
+      person_id: "61943"
+    - role: "Dance Captain"
+      name: "Eliza Ohman"
+      person_id: "29471"
+    - role: "Assistant Dance Captain"
+      name: "Eliza Ohman"
+      person_id: "29471"
+    - role: "Dance Captain"
+      name: "David Guzman"
+      person_id: "pbp-davidguzman"
+    - role: "Assistant Dance Captain"
+      name: "David Guzman"
+      person_id: "pbp-davidguzman"
+    - role: "Dance Captain"
+      name: "Voltaire Wade Greene"
+      person_id: "108290"
+    - role: "Dance Captain"
+      name: "Morgan Marcell"
+      person_id: "81804"
+    - role: "Dance Captain"
+      name: "Chloe Campbell"
+      person_id: "17644"
+    - role: "Dance Captain"
+      name: "Gabriella Sorrentino"
+      person_id: "pbp-gabriellasorrentino"
+    - role: "Assistant Dance Captain"
+      name: "Willie Smith III"
+      person_id: "pbp-williesmithiii"
+    - role: "Production Supervisor"
+      name: "J Philip Bassett"
+      person_id: "49691"
+    - role: "Production Supervisor"
+      name: "Amber White"
+      person_id: "pbp-amberwhite"
     - role: "Production Stage Manager"
+      name: "Amber White"
+      person_id: "pbp-amberwhite"
+    - role: "Associate Production Supervisor"
       name: "Amber White"
       person_id: "pbp-amberwhite"
     - role: "Assistant Stage Manager"
@@ -1534,12 +1612,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "Charlene Speyerer"
       person_id: "15846"
+    - role: "Dance Captain"
+      name: "Kim Taylor"
+      person_id: "pbp-kimtaylor"
+    - role: "Dance Captain"
+      name: "Yossi Chaikin"
+      person_id: "pbp-yossichaikin"
     - role: "Stage Manager"
       name: "Deanna Weiner"
       person_id: "pbp-deannaweiner"
     - role: "Production Manager"
       name: "Bridget Van Dyke"
       person_id: "pbp-bridgetvandyke"
+    - role: "Dialect Coach"
+      name: "Dawn-Elin Fraser"
+      person_id: "pbp-dawnelinfraser"
     - role: "Associate General Manager"
       name: "Beth Renoni"
       person_id: "pbp-bethrenoni"
@@ -6052,19 +6139,27 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Ableton Programmer | Scott Wasserman |
 | Advertising | RPM, SPOTCo, Inc., SpotCo |
 | Assistant Company Manager | Kaitlin Fine, Nicole Parlamas |
+| Assistant Dance Captain | David Guzman, Eliza Ohman, Karla Puno Garcia, Roddy Kennedy, Voltaire Wade Greene, Willie Smith III |
 | Assistant General Manager | Dana Li |
 | Assistant Stage Manager | Amber White, Charlene Speyerer, Cody Renard Richard, Deanna Weiner, Janette Braggs, Josh Blye, Raynelle Wright, Tesia Childs, Trisha Henson |
 | Associate Company Manager | Anna Cortabitarte, Celina Lam, Holli Campbell, Joshua Grace, Justin Gleiberman, Nicole Parlamas |
 | Associate General Manager | Beth Renoni, Dana Li |
+| Associate Production Supervisor | Amber White |
+| Associate Synthesizer Programmer | Jeremy King, Taylor Williams, Tim Crook |
 | Casting | Bethany Knox, Bethany Knox C.S.A., Telsey + Company |
 | Company Manager | Brig Berney |
+| Dance Captain | Adam Ali-Perez, Chloe Campbell, David Guzman, Desmond Nunn, Eliza Ohman, Gabriella Sorrentino, Karla Puno Garcia, Kim Taylor, Lili Froehlich, Morgan Marcell, Roddy Kennedy, Stephanie Klemons, Voltaire Wade Greene, Yossi Chaikin |
+| Dialect Coach | Dawn-Elin Fraser |
 | General Press Representative | Sam+Rudy+Media+Relations, The Press Room |
 | House Manager | Timothy Pettolina |
 | Press Representative | Christian Heino, Diane Vadnal, Gerilyn Shur, Jim Byk, Joe Trentacosta, Kelly Guiod, Louisa Pancoast, Maddie Greenberg, Miguel Mendiola, Nathan Souza, Nina Ward, Sam Rudy, Sam+Rudy+Media+Relations, Shane Marshall Brown |
 | Production Manager | Bridget Van Dyke |
+| Production Photographer | Joan Marcus |
 | Production Stage Manager | Amber White, E. Cameron Holsinger, J Philip Bassett, Saori Yokoo |
+| Production Supervisor | Amber White, J Philip Bassett |
 | Stage Manager | Deanna Weiner, E. Cameron Holsinger, Raynelle Wright, Sara Gammage, Scott Rowen, Tesia Childs |
 | casting | Telsey + Company |
 
@@ -6087,15 +6182,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Ableton Programmer | Scott Wasserman |
 | Arrangements | Alex Lacamoire, Lin Manuel Miranda |
-| Assistant Dance Captain | David Guzman, Eliza Ohman, Karla Puno Garcia, Roddy Kennedy, Voltaire Wade Greene, Willie Smith III |
-| Associate Production Supervisor | Amber White |
-| Associate Synthesizer Programmer | Jeremy King, Taylor Williams, Tim Crook |
 | Book | Lin Manuel Miranda |
-| Dance Captain | Adam Ali-Perez, Chloe Campbell, David Guzman, Desmond Nunn, Eliza Ohman, Gabriella Sorrentino, Karla Puno Garcia, Kim Taylor, Lili Froehlich, Morgan Marcell, Roddy Kennedy, Stephanie Klemons, Voltaire Wade Greene, Yossi Chaikin |
 | Dance Supervisor | Jennifer Jancuska, Michael Mindlin |
-| Dialect Coach | Dawn-Elin Fraser |
 | General Management | Andy Jones, Baseline Theatrical |
 | Inspired by the book <i>Alexander Hamilton</i> by | Ron Chernow |
 | Intimacy Coordinator | Ann James |
@@ -6105,8 +6194,6 @@ No guest appearances recorded.
 | Music Coordinator | Michael Aarons, Michael Keller |
 | Music Copying | Emily Grishman, Emily Grishman Music Preparation, Katharine Edmonds |
 | Music Direction | Alex Lacamoire, Ian Weinberger, Kurt Crowley, Mike Moise, Roberto Sinha |
-| Production Photographer | Joan Marcus |
-| Production Supervisor | Amber White, J Philip Bassett |
 | Social Media | Marathon Digital |
 | Synthesizer and Drum Programming | Randy Cohen |
 | Technical Supervision | Hudson Theatrical Associates |

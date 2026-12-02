@@ -227,6 +227,10 @@ people:
       name: "Philip Glass"
       person_id: "89724"
     - department: "writing"
+      role: "lct dramaturg"
+      name: "Anne Cattaneo"
+      person_id: "5791"
+    - department: "writing"
       role: "playwright"
       name: "Jane Bowles"
       person_id: "52487"
@@ -234,6 +238,10 @@ people:
       role: "Writer"
       name: "Jane Bowles"
       person_id: "52487"
+    - department: "writing"
+      role: "LCT Dramaturg"
+      name: "Anne Cattaneo"
+      person_id: "5791"
     - department: "direction"
       role: "lct casting director"
       name: "Daniel Swee"
@@ -703,8 +711,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| LCT Dramaturg | Anne Cattaneo |
-| lct dramaturg | Anne Cattaneo |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

@@ -259,6 +259,9 @@ people:
     - role: "company manager"
       name: "Elizabeth M Talmadge"
       person_id: "29663"
+    - role: "technical supervisor"
+      name: "Hudson Theatrical Associates"
+      person_id: "47629"
     - role: "production stage manager"
       name: "Matthew Farrell"
       person_id: "76688"
@@ -274,6 +277,9 @@ people:
     - role: "Stage Manager"
       name: "Karen Armstrong"
       person_id: "61756"
+    - role: "Technical Supervisor"
+      name: "Hudson Theatrical Associates"
+      person_id: "47629"
     - role: "Casting"
       name: "Telsey + Company"
       person_id: "103384"
@@ -304,6 +310,9 @@ people:
     - role: "Advertising/Marketing/Digital"
       name: "AKA"
       person_id: "pbp-aka"
+    - role: "Special Promotions"
+      name: "Jeffrey Solis"
+      person_id: "54353"
     - role: "Marketing/Promotions"
       name: "Leanne Schanzer Promotions"
       person_id: "65526"
@@ -570,11 +579,14 @@ No music credits recorded.
 | Marketing/Promotions | Leanne Schanzer Promotions |
 | Press Representative | Colgan McNeil, Matt Polk, Wayne Wolfe |
 | Production Stage Manager | Matthew Farrell |
+| Special Promotions | Jeffrey Solis |
 | Stage Manager | Karen Armstrong |
+| Technical Supervisor | Hudson Theatrical Associates |
 | casting | Telsey + Company |
 | company manager | Elizabeth M Talmadge |
 | general manager | Peter Bogyo |
 | production stage manager | Matthew Farrell |
+| technical supervisor | Hudson Theatrical Associates |
 
 ## Orchestra
 
@@ -585,9 +597,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Production Photography | Carol Rosegg |
-| Special Promotions | Jeffrey Solis |
-| Technical Supervisor | Hudson Theatrical Associates |
-| technical supervisor | Hudson Theatrical Associates |
 
 ## Box Office
 

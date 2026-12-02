@@ -710,18 +710,45 @@ people:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "technical supervisor"
+      name: "Arthur Siccardi"
+      person_id: "7303"
     - role: "assistant stage manager"
       name: "Betty Lynd"
       person_id: "10712"
     - role: "general press representative"
       name: "Jacksina and Freedman"
       person_id: "50842"
+    - role: "production photographer"
+      name: "Kenn Duncan"
+      person_id: "63273"
+    - role: "music preparation"
+      name: "Mathilde Pincus"
+      person_id: "76532"
+    - role: "music contractor"
+      name: "Mel Rodnon"
+      person_id: "78022"
+    - role: "dance captain"
+      name: "Niki Harris"
+      person_id: "84835"
+    - role: "assistant dance captain"
+      name: "Patti D'Beck"
+      person_id: "87343"
     - role: "production stage manager"
       name: "Peter Von Mayrhauser"
       person_id: "89459"
     - role: "stage manager"
       name: "Robert Kellogg"
       person_id: "94342"
+    - role: "Music Contractor"
+      name: "Mel Rodnon"
+      person_id: "78022"
+    - role: "Music Preparation"
+      name: "Mathilde Pincus"
+      person_id: "76532"
+    - role: "Music Preparation"
+      name: "Katharine Edmonds"
+      person_id: "62160"
     - role: "Production Stage Manager"
       name: "Peter von+Mayrhauser"
       person_id: "89497"
@@ -731,9 +758,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Betty Lynd"
       person_id: "10712"
+    - role: "Technical Supervisor"
+      name: "Arthur P Siccardi"
+      person_id: "7224"
     - role: "Casting"
       name: "Hughes / Moss Casting"
       person_id: "pbp-hughesmosscasting"
+    - role: "Dance Captain"
+      name: "Niki Harris"
+      person_id: "84835"
+    - role: "Assistant Dance Captain"
+      name: "Patti D'Beck"
+      person_id: "87343"
     - role: "General Manager"
       name: "Joseph P. Harris Associates"
       person_id: "pbp-josephpharrisassociates"
@@ -1386,19 +1422,30 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
+| Assistant Dance Captain | Patti D'Beck |
 | Assistant Stage Manager | Betty Lynd |
 | Casting | Hughes / Moss Casting |
+| Dance Captain | Niki Harris |
 | General Manager | Joseph P. Harris Associates |
 | General Press Representative | Jacksina and Freedman |
+| Music Contractor | Mel Rodnon |
+| Music Preparation | Katharine Edmonds, Mathilde Pincus |
 | Production Stage Manager | Peter von+Mayrhauser |
 | Stage Manager | Robert Kellogg |
+| Technical Supervisor | Arthur P Siccardi |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| assistant dance captain | Patti D'Beck |
 | assistant stage manager | Betty Lynd |
 | casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| dance captain | Niki Harris |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Jacksina and Freedman |
+| music contractor | Mel Rodnon |
+| music preparation | Mathilde Pincus |
+| production photographer | Kenn Duncan |
 | production stage manager | Peter Von Mayrhauser |
 | stage manager | Robert Kellogg |
+| technical supervisor | Arthur Siccardi |
 
 ## Orchestra
 
@@ -1408,36 +1455,25 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Dance Captain | Patti D'Beck |
 | Book | Peter Stone, Timothy S. Mayer |
 | Dance Arrangements | Peter Larson, Wally Harper |
-| Dance Captain | Niki Harris |
 | Logo Art | Frank Verlizzo |
 | Lyrics | Ira Gershwin |
 | Movie Sequence Photographs Produced | Kenneth Leigh Hunter |
 | Music | George Gershwin |
 | Music Consultant | Michael Feinstein |
-| Music Contractor | Mel Rodnon |
-| Music Preparation | Katharine Edmonds, Mathilde Pincus |
 | Musical Concept | Wally Harper |
 | Musical and Vocal Direction | Jack Lee |
 | Photographer | Kenn Duncan |
 | Produced by Arrangement with | Tams-Witmark Music Library, Inc. |
 | Produced in Association with | Jujamcyn Theaters |
 | Special Material | Charles "Honi" Coles |
-| Technical Supervisor | Arthur P Siccardi |
 | The score includes music from <i>Funny Face</i> with book by | Frederick A. Thompson, Paul Gerard Smith |
 | The score includes music from <i>Funny Face</i> with lyrics by | Ira Gershwin |
 | The score includes music from <i>Funny Face</i> with music by | George Gershwin |
-| assistant dance captain | Patti D'Beck |
 | dance arrangements (additional) | Peter Howard |
-| dance captain | Niki Harris |
 | dance/incidental arrangements | Wally Harper |
-| music contractor | Mel Rodnon |
-| music preparation | Mathilde Pincus |
 | musical consultant | Michael Feinstein |
-| production photographer | Kenn Duncan |
-| technical supervisor | Arthur Siccardi |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

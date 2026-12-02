@@ -511,6 +511,12 @@ people:
     - role: "company manager"
       name: "Steven Lukens"
       person_id: "101676"
+    - role: "dialect coach"
+      name: "Tim Monich"
+      person_id: "104975"
+    - role: "Assistant to Scott Pask"
+      name: "Warren Stiles"
+      person_id: "109553"
     - role: "Production Manager"
       name: "Juniper Street Productions"
       person_id: "61541"
@@ -523,6 +529,9 @@ people:
     - role: "Casting"
       name: "Laura Stanczyk"
       person_id: "65013"
+    - role: "Dialect Coach"
+      name: "Tim Monich"
+      person_id: "104975"
     - role: "General Manager"
       name: "101 Productions, Ltd."
       person_id: "pbp-101productionsltd"
@@ -547,6 +556,9 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "Advertising"
       name: "Serino Coyne, Inc."
       person_id: "ibdbp-serinocoyneinc"
@@ -803,18 +815,22 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Serino Coyne, Serino Coyne, Inc. |
+| Assistant to Scott Pask | Warren Stiles |
 | Casting | Laura Stanczyk |
 | Company Manager | Steven Lukens |
+| Dialect Coach | Tim Monich |
 | General Manager | 101 Productions, Ltd. |
 | General Press Representative | Boneau  Bryan Brown |
 | Marketing | HHC Marketing |
 | Press Representative | Adrian Bryan Brown, Aperture Public Relations, Jackie Green, Kelly Guiod |
 | Production Manager | Juniper Street Productions |
+| Production Photographer | Joan Marcus |
 | Production Stage Manager | Michael J Passaro |
 | Stage Manager | Diane DiVita |
 | advertising | Inc. Serino Coyne |
 | casting | Laura Stanczyk |
 | company manager | Steven Lukens |
+| dialect coach | Tim Monich |
 | general manager | Ltd. 101 Productions |
 | general press representative | Boneau  Bryan Brown |
 | production manager | Juniper Street Productions |
@@ -829,11 +845,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant to Scott Pask | Warren Stiles |
-| Dialect Coach | Tim Monich |
 | Original Music | Bob James |
-| Production Photographer | Joan Marcus |
-| dialect coach | Tim Monich |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

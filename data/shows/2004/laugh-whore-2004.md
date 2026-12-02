@@ -66,7 +66,15 @@ people:
       name: "Jerry Dixon"
       person_id: "54916"
     - department: "music"
+      role: "Music Arrangements"
+      name: "Jerry Dixon"
+      person_id: "54916"
+    - department: "music"
       role: "Orchestrator"
+      name: "Tom Kitt"
+      person_id: "105470"
+    - department: "music"
+      role: "Music Arrangements"
       name: "Tom Kitt"
       person_id: "105470"
     - department: "music"
@@ -220,6 +228,15 @@ people:
     - role: "company manager"
       name: "Bruce Klinger"
       person_id: "13200"
+    - role: "production assistant"
+      name: "Dave Solomon"
+      person_id: "21449"
+    - role: "assistant to mr. brill"
+      name: "Dustin O'Neill"
+      person_id: "25955"
+    - role: "assistant to mr. mantello"
+      name: "Jeffery Self"
+      person_id: "54262"
     - role: "stage manager"
       name: "Jon Krause"
       person_id: "59039"
@@ -488,6 +505,7 @@ No guest appearances recorded.
 | Composer | Jerry Dixon |
 | Conductor | Tom Kitt |
 | Lyricist | Harold Lubin, Jerry Dixon, Mario Cantone |
+| Music Arrangements | Jerry Dixon, Tom Kitt |
 | Music Supervisor | Jerry Dixon |
 | Music orchestrated by | Tom Kitt |
 | Musical Director | Tom Kitt |
@@ -550,8 +568,11 @@ No guest appearances recorded.
 | Production Stage Manager | William Joseph Barnes |
 | Stage Manager | Jon Krause |
 | advertising | Inc. Spotco |
+| assistant to mr. brill | Dustin O'Neill |
+| assistant to mr. mantello | Jeffery Self |
 | company manager | Bruce Klinger |
 | press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| production assistant | Dave Solomon |
 | production manager | Aurora Productions |
 | production stage manager | William Joseph Barnes |
 | stage manager | Jon Krause |
@@ -576,12 +597,8 @@ No guest appearances recorded.
 | Additional Music | Harold Lubin, Mario Cantone |
 | In Association with | Jonathan Burkhart |
 | Lyrics | Harold Lubin, Jerry Dixon, Mario Cantone |
-| Music Arrangements | Jerry Dixon, Tom Kitt |
 | Set Design | Robert Brill |
 | Stylist | Rochelle Joseph |
-| assistant to mr. brill | Dustin O'Neill |
-| assistant to mr. mantello | Jeffery Self |
-| production assistant | Dave Solomon |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

@@ -341,6 +341,9 @@ people:
     - role: "general manager"
       name: "\"ii\" David Turner"
       person_id: "22367"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "production manager"
       name: "Juniper Street Productions"
       person_id: "61541"
@@ -356,6 +359,9 @@ people:
     - role: "advertising"
       name: "Inc. Serino Coyne"
       person_id: "99323"
+    - role: "dialect coach"
+      name: "Stephen Gabis"
+      person_id: "101270"
     - role: "internet marketing"
       name: "The Araca Group"
       person_id: "103674"
@@ -374,6 +380,9 @@ people:
     - role: "Casting"
       name: "David Caparelliotis"
       person_id: "21599"
+    - role: "Dialect Coach"
+      name: "Stephen Gabis"
+      person_id: "101270"
     - role: "Associate General Manager"
       name: "David Turner"
       person_id: "22366"
@@ -855,6 +864,7 @@ No guest appearances recorded.
 | Associate General Manager | David Turner |
 | Casting | David Caparelliotis, Melcap Casting |
 | Company Manager | Adam J Miller |
+| Dialect Coach | Stephen Gabis |
 | General Manager | David Turner, Stuart Thompson Productions |
 | General Press Representative | Boneau  Bryan Brown |
 | Interactive Marketing | The Araca Group |
@@ -868,11 +878,13 @@ No guest appearances recorded.
 | advertising | Inc. Serino Coyne |
 | casting | Melcap Casting |
 | company manager | Adam J Miller |
+| dialect coach | Stephen Gabis |
 | general manager | "ii" David Turner |
 | general press representative | Boneau  Bryan Brown |
 | internet marketing | The Araca Group |
 | marketing | Type A Marketing |
 | production manager | Juniper Street Productions |
+| production photographer | Joan Marcus |
 | production stage manager | David O'Brien |
 | stage manager | Rachel Wolff |
 | stage manager (substitute) | Kelly Glasgow |
@@ -886,13 +898,10 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Author | Ken Ludwig |
-| Dialect Coach | Stephen Gabis |
 | General Management | Stuart Thompson Productions |
 | Photographer | Joan Marcus |
 | Produced in Association with | Jamie deRoy, Lisa Cartwright, Richard Winkler, Spring Sirkin, Wendy Federman, Zeilinger Productions |
 | Production Management | Juniper Street Productions, Kevin Broomell |
-| dialect coach | Stephen Gabis |
-| production photographer | Joan Marcus |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

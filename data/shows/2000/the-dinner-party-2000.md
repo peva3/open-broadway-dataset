@@ -286,6 +286,12 @@ people:
     - role: "advertising"
       name: "Inc. Serino Coyne"
       person_id: "99323"
+    - role: "technical supervisor"
+      name: "Inc. Unitech Productions"
+      person_id: "106429"
+    - role: "Production Supervisor"
+      name: "David O'Brien"
+      person_id: "22110"
     - role: "Production Stage Manager"
       name: "Lisa J Snodgrass"
       person_id: "68000"
@@ -755,6 +761,7 @@ No music credits recorded.
 | Press Representative | Bill Evans +Associates, Jim Randolph |
 | Production Properties | Laura Koch |
 | Production Stage Manager | David O'Brien, Lisa J Snodgrass |
+| Production Supervisor | David O'Brien |
 | Stage Manager | Jenny Dewar, Lisa J Snodgrass |
 | advertising | Inc. Serino Coyne |
 | casting | Amy Lieberman |
@@ -764,6 +771,7 @@ No music credits recorded.
 | press representative | Bill Evans +Associates |
 | production stage manager | David O'Brien |
 | stage manager | Lisa J Snodgrass |
+| technical supervisor | Inc. Unitech Productions |
 
 ## Orchestra
 
@@ -776,10 +784,8 @@ No orchestra credits recorded.
 | Associate Set Design | Edward E. Haynes, Jr., Eric Renschler |
 | Media Advisor | Alan Bernhard |
 | Photographer | Carol Rosegg |
-| Production Supervisor | David O'Brien |
 | Set Design | John Lee Beatty |
 | Technical Supervision | Unitech II, Corp |
-| technical supervisor | Inc. Unitech Productions |
 | theatre owner / operator | Irving Berlin |
 
 ## Box Office

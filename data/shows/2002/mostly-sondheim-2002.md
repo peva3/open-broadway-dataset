@@ -53,6 +53,14 @@ people:
       role: "Musical Director"
       name: "Wally Harper"
       person_id: "108876"
+    - department: "music"
+      role: "Music Arrangements"
+      name: "Wally Harper"
+      person_id: "108876"
+    - department: "writing"
+      role: "Dramaturg"
+      name: "Anne Cattaneo"
+      person_id: "5791"
     - department: "direction"
       role: "lct director of development"
       name: "Hattie K Jutagir"
@@ -357,6 +365,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Music Arrangements | Wally Harper |
 | Musical Director | Wally Harper |
 | lyricist | Jack Yellen |
 | music arranger | Wally Harper |
@@ -416,10 +425,8 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Dramaturg | Anne Cattaneo |
 | Featured Songs | Cy Coleman, Harold Arlen, Hugh Martin, Irving Berlin, Jerry Bock, Lewis F Muir, Milton Ager, Stephen Sondheim, Walter Jurmann |
 | Featured Songs with Lyrics | Bob Bigelow, Carolyn Leigh, Charles Bates, EY Harburg, Gus Kahn, Irving Berlin, Jack Yellen, Johnny Mercer, L Wolfe Gilbert, Ralph Blane, Sheldon Harnick, Stephen Sondheim |
-| Music Arrangements | Wally Harper |
 | Production Consultant | Mahlon Kruse |
 | production consultant | Mahlon Kruse |
 

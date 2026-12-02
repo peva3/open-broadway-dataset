@@ -462,6 +462,9 @@ people:
     - role: "casting consultant"
       name: "Lynn Kressel"
       person_id: "70446"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
     - role: "circle in the square general press representative"
       name: "Merle Debuskey"
       person_id: "78261"
@@ -724,6 +727,7 @@ No guest appearances recorded.
 | circle in the square general press representative | Merle Debuskey |
 | company manager | William Conn |
 | press representative | Susan L Schulman |
+| production photographer | Martha Swope |
 | production stage manager | Randall Brooks |
 | stage manager | James Bernardi |
 
@@ -741,7 +745,6 @@ No guest appearances recorded.
 | Photographer | Martha Swope |
 | Textual Advisor | Diana Maddox |
 | music | Jonathan Sanborn |
-| production photographer | Martha Swope |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

@@ -487,12 +487,18 @@ people:
       name: "Ralph Nelson"
       person_id: "91139"
   crew:
+    - role: "dance captain"
+      name: "Maria Di Dia"
+      person_id: "73078"
     - role: "Production Stage Manager"
       name: "Wade Miller"
       person_id: "108754"
     - role: "Stage Manager"
       name: "Gigi Cascio"
       person_id: "40430"
+    - role: "Dance Captain"
+      name: "Maria Di Dia"
+      person_id: "73078"
     - role: "General Press Representative"
       name: "Max Eisen"
       person_id: "77319"
@@ -702,9 +708,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Dance Captain | Maria Di Dia |
 | General Press Representative | Max Eisen, Warren Pincus |
 | Production Stage Manager | Wade Miller |
 | Stage Manager | Gigi Cascio |
+| dance captain | Maria Di Dia |
 
 ## Orchestra
 
@@ -717,10 +725,8 @@ No orchestra credits recorded.
 | Based on "Lilies of the Field" | William E Barrett |
 | Book | Leonard Spigelgass |
 | Dance Arrangements | John Morris |
-| Dance Captain | Maria Di Dia |
 | Lyrics | Sammy Cahn |
 | Music | Jule Styne |
-| dance captain | Maria Di Dia |
 
 ## Box Office
 

@@ -453,6 +453,14 @@ people:
       name: "Steve Sidwell"
       person_id: "101594"
     - department: "music"
+      role: "Vocal and Music Arrangements"
+      name: "Steve Sidwell"
+      person_id: "101594"
+    - department: "music"
+      role: "Additional Music Arrangements"
+      name: "Jason Howland"
+      person_id: "53134"
+    - department: "music"
       role: "Composer"
       name: "Gerry Goffin"
       person_id: "pbp-gerrygoffin"
@@ -861,12 +869,21 @@ people:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "music preparation"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "marketing"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
     - role: "assistant company manager"
       name: "Claire Trempe"
       person_id: "18418"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
+    - role: "musical coordinator"
+      name: "John Miller"
+      person_id: "58164"
     - role: "stage manager"
       name: "Jon Krause"
       person_id: "59039"
@@ -879,6 +896,9 @@ people:
     - role: "production stage manager"
       name: "Peter Hanson"
       person_id: "89208"
+    - role: "dance captain"
+      name: "Sara Sheperd"
+      person_id: "98665"
     - role: "company manager"
       name: "Scott M Ellis"
       person_id: "99016"
@@ -894,6 +914,12 @@ people:
     - role: "Stage Manager"
       name: "Douglas Lyons"
       person_id: "25706"
+    - role: "Music Preparation Services"
+      name: "JoAnn Kane Music Service"
+      person_id: "pbp-joannkanemusicservice"
+    - role: "Assistant to John Miller"
+      name: "Jennifer Coolbaugh"
+      person_id: "pbp-jennifercoolbaugh"
     - role: "Production Manager"
       name: "Juniper Street Productions"
       person_id: "61541"
@@ -909,6 +935,9 @@ people:
     - role: "Casting"
       name: "Stephen Kopel"
       person_id: "101315"
+    - role: "Dance Captain"
+      name: "Sara Sheperd"
+      person_id: "98665"
     - role: "General Manager"
       name: "The Charlotte Wilcox Company"
       person_id: "pbp-thecharlottewilcoxcompany"
@@ -936,6 +965,9 @@ people:
     - role: "Marketing"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "Production Stage Manager"
       name: "Jon Krause"
       person_id: "59039"
@@ -945,6 +977,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Lisa Buxbaum"
       person_id: "67966"
+    - role: "Dance Captain"
+      name: "Gabrielle Reid"
+      person_id: "37472"
     - role: "Company Manager"
       name: "Claire Trempe"
       person_id: "18418"
@@ -1013,6 +1048,94 @@ people:
     - instrument: "bass"
       performer: "Zev Katz"
       person_id: "112586"
+      chair: null
+    - instrument: "Musician"
+      performer: "Sarah Bockel"
+      person_id: "pbp-sarahbockel"
+      chair: null
+    - instrument: "Musician"
+      performer: "Vanessa Carlton"
+      person_id: "pbp-vanessacarlton"
+      chair: null
+    - instrument: "Musician"
+      performer: "Melissa Benoist"
+      person_id: "pbp-melissabenoist"
+      chair: null
+    - instrument: "Musician"
+      performer: "Abby Mueller"
+      person_id: "540"
+      chair: null
+    - instrument: "Musician"
+      performer: "Chilina Kennedy"
+      person_id: "17618"
+      chair: null
+    - instrument: "Musician"
+      performer: "Cory Jeacoma"
+      person_id: "pbp-coryjeacoma"
+      chair: null
+    - instrument: "Musician"
+      performer: "Evan Todd"
+      person_id: "pbp-evantodd"
+      chair: null
+    - instrument: "Musician"
+      performer: "Scott J. Campbell"
+      person_id: "pbp-scottjcampbell"
+      chair: null
+    - instrument: "Musician"
+      performer: "Jessica Keenan Wynn"
+      person_id: "pbp-jessicakeenanwynn"
+      chair: null
+    - instrument: "Musician"
+      performer: "Kate Reinders"
+      person_id: "62115"
+      chair: null
+    - instrument: "Musician"
+      performer: "Kara Lindsay"
+      person_id: "61742"
+      chair: null
+    - instrument: "Musician"
+      performer: "Sara King"
+      person_id: "98638"
+      chair: null
+    - instrument: "Musician"
+      performer: "Ben Jacoby"
+      person_id: "pbp-benjacoby"
+      chair: null
+    - instrument: "Musician"
+      performer: "Jacob Heimer"
+      person_id: "pbp-jacobheimer"
+      chair: null
+    - instrument: "Musician"
+      performer: "Daniel Torres"
+      person_id: "21079"
+      chair: null
+    - instrument: "Musician"
+      performer: "Paul Anthony Stewart"
+      person_id: "87426"
+      chair: null
+    - instrument: "Musician"
+      performer: "Andrew Kober"
+      person_id: "4740"
+      chair: null
+    - instrument: "Musician"
+      performer: "Curt Bouril"
+      person_id: "20102"
+      chair: null
+    - instrument: "Musician"
+      performer: "Michele Pawk"
+      person_id: "79390"
+      chair: null
+    - instrument: "Musician"
+      performer: "Suzanne Grodner"
+      person_id: "102339"
+      chair: null
+    - instrument: "Musician"
+      performer: "Nancy Opel"
+      person_id: "83558"
+      chair: null
+    - instrument: "Musician"
+      performer: "Linda Mugleston"
+      person_id: "67801"
       chair: null
     - instrument: "Keyboards"
       performer: "Jason Howland"
@@ -3386,6 +3509,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Music Arrangements | Jason Howland |
 | Associate Conductor | Jeff Tanski, Nick Williams |
 | Composer | Barry Mann, Carole King, Cynthia Weil, Gerry Goffin |
 | Conductor | Jason Howland |
@@ -3393,6 +3517,7 @@ No guest appearances recorded.
 | Music orchestrated by | Steve Sidwell |
 | Musical Supervisor | Jason Howland |
 | Orchestrations | Steve Sidwell |
+| Vocal and Music Arrangements | Steve Sidwell |
 | Vocal arrangements by | Steve Sidwell |
 | composer (additional music) | Gerald Wexler |
 | lyricist | Cynthia Weil |
@@ -3475,15 +3600,19 @@ No guest appearances recorded.
 | Advertising | Serino Coyne |
 | Assistant Company Manager | Allison Dufford, Todd Piskin |
 | Assistant Stage Manager | Lisa Buxbaum, Stacey Zaloga |
+| Assistant to John Miller | Jennifer Coolbaugh |
 | Associate Company Manager | Andrew Lieberman, Claire Trempe, Heather Losey, Todd Piskin |
 | Casting | Stephen Kopel, Stephen Kopel C.S.A. |
 | Company Manager | Claire Trempe, Scott M Ellis |
+| Dance Captain | Gabrielle Reid, Sara Sheperd |
 | General Manager | The Charlotte Wilcox Company |
 | General Press Representative | DKC/O&amp;M |
 | Interactive Marketing | Situation Interactive |
 | Marketing | Serino Coyne |
+| Music Preparation Services | JoAnn Kane Music Service |
 | Press Representative | Aaron Meier, Chelsea Nachman, Molly Barnett, O+M Co, Pete Sanders, Rick Miramontez, Sammy Wolfin |
 | Production Manager | Juniper Street Productions |
+| Production Photographer | Joan Marcus |
 | Production Stage Manager | Jon Krause, Peter Hanson |
 | Stage Manager | Douglas Lyons, Jon Krause, Stacey Zaloga |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -3491,11 +3620,15 @@ No guest appearances recorded.
 | assistant stage manager | Stacey Zaloga |
 | casting | Stephen Kopel C.S.A. |
 | company manager | Scott M Ellis |
+| dance captain | Sara Sheperd |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | interactive marketing | Situation Interactive |
 | marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| music preparation | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| musical coordinator | John Miller |
 | press representative | OM Co |
 | production manager | Juniper Street Productions |
+| production photographer | Joan Marcus |
 | production stage manager | Peter Hanson |
 | stage manager | Jon Krause |
 
@@ -3509,6 +3642,7 @@ No guest appearances recorded.
 | Guitars | Dillon Kondor, Freddy Hall, John Benthal, Kevin Ramessar, Matt Beck, Paul Livant, ira Siegel |
 | Keyboard Programmer | Billy Jay Stein |
 | Keyboards | Jason Howland, Jeff Tanski, Nick Cheng, Nick Williams |
+| Musician | Abby Mueller, Andrew Kober, Ben Jacoby, Chilina Kennedy, Cory Jeacoma, Curt Bouril, Daniel Torres, Evan Todd, Jacob Heimer, Jessica Keenan Wynn, Kara Lindsay, Kate Reinders, Linda Mugleston, Melissa Benoist, Michele Pawk, Nancy Opel, Paul Anthony Stewart, Sara King, Sarah Bockel, Scott J. Campbell, Suzanne Grodner, Vanessa Carlton |
 | Percussion | Joe Passaro |
 | Reeds | Dave Riekenberg, David Mann |
 | Trombone/Bass Trombone | Jennifer Wharton, Nick Grinder |
@@ -3526,14 +3660,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Additional Music Arrangements | Jason Howland |
-| Assistant to John Miller | Jennifer Coolbaugh |
 | Barry Mann | Jarrod Spector |
 | Betty | Rebecca LaChance |
 | Book | Douglas McGrath |
 | Carole King | Jessie Mueller |
 | Cynthia Weil | Anika Larsen |
-| Dance Captain | Gabrielle Reid, Sara Sheperd |
 | Don Kirshner | Jeb Brown |
 | Drifter | Arbender J Robinson, Douglas Lyons, E Clayton Cornelious, James Harkness |
 | Electronic Music Design | Billy Jay Stein, Hiro Iida |
@@ -3545,22 +3676,14 @@ No guest appearances recorded.
 | Lucille | Carly Hughes |
 | Marilyn Wald | Sara King |
 | Music Coordinator | John Miller |
-| Music Preparation Services | JoAnn Kane Music Service |
 | Music Supervision | Jason Howland |
 | Music by arrangement with | SonyATV+Music+Publishing |
-| Musician | Abby Mueller, Andrew Kober, Ben Jacoby, Chilina Kennedy, Cory Jeacoma, Curt Bouril, Daniel Torres, Evan Todd, Jacob Heimer, Jessica Keenan Wynn, Kara Lindsay, Kate Reinders, Linda Mugleston, Melissa Benoist, Michele Pawk, Nancy Opel, Paul Anthony Stewart, Sara King, Sarah Bockel, Scott J. Campbell, Suzanne Grodner, Vanessa Carlton |
 | Neil Sedaka | Kevin Duda |
 | Nick | Josh Davis |
-| Production Photographer | Joan Marcus |
 | Righteous Brother | Josh Davis, Kevin Duda |
 | Shirelle | Alysha Deslorieux, Ashley Blanchet, Carly Hughes, Rashidra Scott |
-| Vocal and Music Arrangements | Steve Sidwell |
 | Words and Music | Barry Mann, Carole King, Cynthia Weil, Gerry Goffin |
-| dance captain | Sara Sheperd |
 | music licensing (by arrangement with) | SonyATV+Music+Publishing |
-| music preparation | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| musical coordinator | John Miller |
-| production photographer | Joan Marcus |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

@@ -265,6 +265,15 @@ people:
     - role: "stage manager"
       name: "Mo Donley"
       person_id: "81446"
+    - role: "production coordinator"
+      name: "Sherman Warner"
+      person_id: "99801"
+    - role: "production photographer"
+      name: "Susan Cook"
+      person_id: "102060"
+    - role: "Production Coordinator"
+      name: "Sherman Warner"
+      person_id: "99801"
     - role: "Stage Manager"
       name: "Mo Donley"
       person_id: "81446"
@@ -529,11 +538,14 @@ No direction and choreography credits recorded.
 | Assistant Stage Manager | Lucia Schliessmann |
 | General Manager | David, Strong, Warner, Inc., Dodger Productions |
 | General Press Representative | Hunt / Pucci Associates |
+| Production Coordinator | Sherman Warner |
 | Stage Manager | Mo Donley |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Lucia Schliessmann |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| production coordinator | Sherman Warner |
+| production photographer | Susan Cook |
 | stage manager | Mo Donley |
 
 ## Orchestra
@@ -549,9 +561,6 @@ No orchestra credits recorded.
 | Lyrics | Pump Boys and Dinettes |
 | Music | Pump Boys and Dinettes |
 | Photographer | Susan Cook |
-| Production Coordinator | Sherman Warner |
-| production coordinator | Sherman Warner |
-| production photographer | Susan Cook |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

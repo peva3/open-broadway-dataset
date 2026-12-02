@@ -488,6 +488,10 @@ people:
       name: "John L McManus"
       person_id: "57928"
     - department: "music"
+      role: "Music Arrangements"
+      name: "Hans Spialek"
+      person_id: "43127"
+    - department: "music"
       role: "Vocal Arrangements"
       name: "Hugh Martin"
       person_id: "47705"
@@ -745,6 +749,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Conductor | John L McManus |
+| Music Arrangements | Hans Spialek |
 | Vocal Arrangements | Hugh Martin |
 | composer | Jimmy McHugh |
 | lyricist | Al Dubin |
@@ -791,7 +796,6 @@ No orchestra credits recorded.
 | Additional Numbers | Harold J Rome |
 | Lyrics | Al Dubin |
 | Music | Jimmy McHugh |
-| Music Arrangements | Hans Spialek |
 | Produced in Association with | Olsen &amp; Johnson |
 | Production Consultant | Jean Le Seyeux |
 

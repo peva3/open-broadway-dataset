@@ -230,6 +230,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "conceiver"
+      name: "Claudio Segovia"
+      person_id: "18880"
     - department: "direction"
       role: "director/designer"
       name: "Claudio Segovia"
@@ -271,6 +275,12 @@ people:
     - role: "general press representative"
       name: "PR Partners"
       person_id: "86519"
+    - role: "production photographer"
+      name: "Ray Fisher"
+      person_id: "91510"
+    - role: "sound consultant"
+      name: "Inc. Sound Associates"
+      person_id: "100647"
     - role: "Stage Manager"
       name: "Demetrio"
       person_id: "pbp-demetrio"
@@ -490,7 +500,9 @@ No design credits recorded.
 | company manager | Mary T Nealon |
 | general manager | Elizabeth Ireland McCann |
 | general press representative | PR Partners |
+| production photographer | Ray Fisher |
 | production stage manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| sound consultant | Inc. Sound Associates |
 
 ## Orchestra
 
@@ -505,9 +517,6 @@ No design credits recorded.
 | Conception | Claudio Segovia, Hector Orezzoli |
 | Photographer | Ray Fisher |
 | Production Design | Claudio Segovia, Hector Orezzoli |
-| conceiver | Claudio Segovia |
-| production photographer | Ray Fisher |
-| sound consultant | Inc. Sound Associates |
 | theatre owner / operator | The Messrs Nederlander |
 
 ## Box Office

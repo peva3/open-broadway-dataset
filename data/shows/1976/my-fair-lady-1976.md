@@ -640,6 +640,14 @@ people:
       role: "Musical Director"
       name: "Theodore Saidenberg"
       person_id: "104191"
+    - department: "music"
+      role: "Music Arrangements"
+      name: "Robert Russell Bennett"
+      person_id: "94763"
+    - department: "music"
+      role: "Music Arrangements"
+      name: "Philip J Lang"
+      person_id: "89751"
     - department: "writing"
       role: "source material (based on play)"
       name: "George Bernard Shaw"
@@ -706,6 +714,9 @@ people:
     - role: "stage manager"
       name: "Alisa Jill Adler"
       person_id: "3575"
+    - role: "dance captain"
+      name: "Bonnie Walker"
+      person_id: "12453"
     - role: "advertising"
       name: "Lawrence Weiner And Associates"
       person_id: "65401"
@@ -724,6 +735,9 @@ people:
     - role: "general press representative"
       name: "Seymour Krawitz"
       person_id: "99379"
+    - role: "production photographer"
+      name: "Sy Friedman"
+      person_id: "102445"
     - role: "Production Stage Manager"
       name: "Nicholas Russiyan"
       person_id: "84610"
@@ -736,6 +750,9 @@ people:
     - role: "Casting"
       name: "Geri Windsor and Associates"
       person_id: "ibdbp-geriwindsorandassociates"
+    - role: "Dance Captain"
+      name: "Bonnie Walker"
+      person_id: "12453"
     - role: "General Manager"
       name: "Philip Adler"
       person_id: "89649"
@@ -1107,6 +1124,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Music Arrangements | Philip J Lang, Robert Russell Bennett |
 | Musical Director | Theodore Saidenberg |
 | composer | Frederick Loewe |
 | dance music arranger | Trude Rittman |
@@ -1152,6 +1170,7 @@ No guest appearances recorded.
 | Assistant Stage Manager | Robert O'Rourke |
 | Casting | Geri Windsor and Associates |
 | Company Manager | Malcolm Allen |
+| Dance Captain | Bonnie Walker |
 | General Manager | Philip Adler |
 | General Press Representative | Seymour Krawitz |
 | Production Stage Manager | Nicholas Russiyan |
@@ -1160,8 +1179,10 @@ No guest appearances recorded.
 | assistant stage manager | Robert O'Rourke |
 | casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Malcolm Allen |
+| dance captain | Bonnie Walker |
 | general manager | Philip Adler |
 | general press representative | Seymour Krawitz |
+| production photographer | Sy Friedman |
 | production stage manager | Nicholas Russiyan |
 | stage manager | Alisa Jill Adler |
 
@@ -1176,18 +1197,14 @@ No orchestra credits recorded.
 | Adapted from "Pygmalion" by | George Bernard Shaw |
 | Book | Alan Jay Lerner |
 | Dance Arrangements | Trude Rittman |
-| Dance Captain | Bonnie Walker |
 | Direction based on the original | Moss Hart |
 | Lyrics | Alan Jay Lerner |
 | Millinery | Lucy Buonavista |
 | Music | Frederick Loewe |
-| Music Arrangements | Philip J Lang, Robert Russell Bennett |
 | Photographer | Sy Friedman |
 | Produced On The Screen | Gabriel Pascal |
 | Production Design | Oliver Smith |
 | Special Costume Assistant | W Robert LaVine |
-| dance captain | Bonnie Walker |
-| production photographer | Sy Friedman |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

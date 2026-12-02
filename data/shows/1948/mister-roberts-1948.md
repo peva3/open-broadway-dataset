@@ -367,6 +367,9 @@ people:
     - role: "general manager"
       name: "Herman Bernstein"
       person_id: "46776"
+    - role: "production photographer"
+      name: "John Swope"
+      person_id: "58630"
     - role: "assistant stage manager"
       name: "Len Smith Jr."
       person_id: "65934"
@@ -1134,6 +1137,7 @@ No music credits recorded.
 | casting | Maynard Morris |
 | general manager | Herman Bernstein |
 | press representative | Abner D Klipstein |
+| production photographer | John Swope |
 | production stage manager | William Hammerstein |
 | stage manager | Elbert Gruver |
 
@@ -1147,7 +1151,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Based On The Novel | Thomas Heggen |
 | Photographer | John Swope |
-| production photographer | John Swope |
 | theatre owner / operator | Vinton Freedley |
 
 ## Box Office

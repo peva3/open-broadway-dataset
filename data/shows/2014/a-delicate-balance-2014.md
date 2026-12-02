@@ -337,6 +337,9 @@ people:
     - role: "Stage Manager"
       name: "Denise Yaney"
       person_id: "22988"
+    - role: "Dialect Coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
     - role: "Casting"
       name: "Heidi Griffiths"
       person_id: "pbp-heidigriffiths"
@@ -361,6 +364,9 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Production Photographer"
+      name: "Brigitte Lacombe"
+      person_id: "13003"
     - role: "Production Manager"
       name: "Aurora Productions"
       person_id: "7773"
@@ -650,9 +656,11 @@ No music credits recorded.
 | Casting | Heidi Griffiths, Heidi Griffiths, C.S.A. |
 | Casting Associate | Kate Murray |
 | Company Manager | Penelope Daulton |
+| Dialect Coach | Deborah Hecht |
 | General Press Representative | Philip+Rinaldi+Publicity |
 | Press Representative | Amanda Kaus, Philip Rinaldi |
 | Production Manager | Aurora Productions |
+| Production Photographer | Brigitte Lacombe |
 | Production Stage Manager | Roy Harris |
 | Stage Manager | Denise Yaney |
 
@@ -667,10 +675,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Dialect Coach | Deborah Hecht |
 | Fight Consultant | Thomas Schall |
 | Production Management | Aurora Productions |
-| Production Photographer | Brigitte Lacombe |
 
 ## Box Office
 

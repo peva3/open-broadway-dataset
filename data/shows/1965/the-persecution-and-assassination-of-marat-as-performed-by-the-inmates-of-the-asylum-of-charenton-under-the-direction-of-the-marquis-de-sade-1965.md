@@ -441,6 +441,9 @@ people:
     - role: "assistant stage manager"
       name: "Lynne Holmes"
       person_id: "70501"
+    - role: "production supervisor"
+      name: "Samuel Liff"
+      person_id: "98381"
     - role: "General Manager"
       name: "Jack Schlissel"
       person_id: "50635"
@@ -708,6 +711,7 @@ No guest appearances recorded.
 | general press representative | Lee Solters |
 | press representative | David Powers |
 | production stage manager | Christine Staley |
+| production supervisor | Samuel Liff |
 
 ## Orchestra
 
@@ -727,7 +731,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| production supervisor | Samuel Liff |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

@@ -271,6 +271,9 @@ people:
     - role: "Casting"
       name: "Caparelliotis Casting"
       person_id: "14156"
+    - role: "Technical Supervisor"
+      name: "Larry Morley"
+      person_id: "64758"
     - role: "Production Stage Manager"
       name: "J. Jason Daunter"
       person_id: "pbp-jjasondaunter"
@@ -631,6 +634,7 @@ No music credits recorded.
 | Press Representative | Marie Bshara, Matthew Troillett, Rick Miramontez |
 | Production Stage Manager | J. Jason Daunter |
 | Stage Manager | Matthew Matulewicz |
+| Technical Supervisor | Larry Morley |
 | casting | David Caparelliotis |
 | general manager | Joey+Parnes+Productions |
 
@@ -646,7 +650,6 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | General Management | Joey+Parnes+Productions |
-| Technical Supervisor | Larry Morley |
 
 ## Box Office
 

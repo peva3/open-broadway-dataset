@@ -515,6 +515,12 @@ people:
       name: "The Theatre Guild"
       person_id: "pbp-thetheatreguild"
   crew:
+    - role: "Production Supervisor"
+      name: "Lawrence Langner"
+      person_id: "65337"
+    - role: "Production Supervisor"
+      name: "Theresa Helburn"
+      person_id: "104241"
     - role: "Stage Manager"
       name: "John Cornell"
       person_id: "57168"
@@ -780,6 +786,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Supervisor | Lawrence Langner, Theresa Helburn |
 | Stage Manager | Herman Magidson, John Cornell |
 
 ## Orchestra
@@ -796,7 +803,6 @@ No orchestra credits recorded.
 | Lyrics | Dorothy Fields |
 | Music | Morton Gould |
 | Produced In Association with | Anthony B Farrell |
-| Production Supervisor | Lawrence Langner, Theresa Helburn |
 
 ## Box Office
 

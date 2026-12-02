@@ -134,6 +134,10 @@ people:
       name: "Young Jean Lee"
       person_id: "pbp-youngjeanlee"
     - department: "writing"
+      role: "Dramaturg"
+      name: "Mike Farry"
+      person_id: "pbp-mikefarry"
+    - department: "writing"
       role: "Writer"
       name: "Young Jean Lee"
       person_id: "pbp-youngjeanlee"
@@ -339,6 +343,9 @@ people:
     - role: "Stage Manager"
       name: "Brian Bogin"
       person_id: "12805"
+    - role: "Vocal Coach"
+      name: "Gigi Buffington"
+      person_id: "pbp-gigibuffington"
     - role: "General Manager"
       name: "Sara Danielsen"
       person_id: "pbp-saradanielsen"
@@ -363,6 +370,9 @@ people:
     - role: "Advertising"
       name: "RPM"
       person_id: "pbp-rpm"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "2ST General Manager"
       name: "Sara Danielsen"
       person_id: "pbp-saradanielsen"
@@ -656,8 +666,10 @@ No music credits recorded.
 | General Press Representative | Polk &amp; Co. |
 | Press Representative | Kelly Stotmeister, Lauren Murphy, Matt Polk, Polk  Co, Tom D'Ambrosio |
 | Production Manager | Bethany Weinstein Stewert |
+| Production Photographer | Joan Marcus |
 | Production Stage Manager | Jane Grey, Jane Grey-Jones |
 | Stage Manager | Brian Bogin |
+| Vocal Coach | Gigi Buffington |
 | casting | Telsey + Company |
 
 ## Orchestra
@@ -666,11 +678,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Dramaturg | Mike Farry |
-| Production Photographer | Joan Marcus |
-| Vocal Coach | Gigi Buffington |
+No other credits credits recorded.
 
 ## Box Office
 

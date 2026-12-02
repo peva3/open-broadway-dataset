@@ -218,6 +218,15 @@ people:
     - role: "general press representative"
       name: "Marilynn LeVine"
       person_id: "73889"
+    - role: "production supervisor"
+      name: "Richard Scanga"
+      person_id: "93122"
+    - role: "production photographer"
+      name: "Thomas Victor"
+      person_id: "104790"
+    - role: "Production Supervisor"
+      name: "Richard Scanga"
+      person_id: "93122"
     - role: "Production Stage Manager"
       name: "John Brigleb"
       person_id: "56967"
@@ -395,12 +404,15 @@ No music credits recorded.
 | General Press Representative | Marilynn LeVine, Michael Alpert |
 | House Manager | Ashton Springer |
 | Production Stage Manager | John Brigleb |
+| Production Supervisor | Richard Scanga |
 | Stage Manager | Ellsworth Wright |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | John Corkill |
 | general press representative | Marilynn LeVine |
 | house manager | Ashton Springer |
+| production photographer | Thomas Victor |
 | production stage manager | John Brigleb |
+| production supervisor | Richard Scanga |
 | stage manager | Ellsworth Wright |
 
 ## Orchestra
@@ -412,9 +424,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Photographer | Thomas Victor |
-| Production Supervisor | Richard Scanga |
-| production photographer | Thomas Victor |
-| production supervisor | Richard Scanga |
 
 ## Box Office
 

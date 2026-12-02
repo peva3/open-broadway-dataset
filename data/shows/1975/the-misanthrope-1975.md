@@ -227,6 +227,10 @@ people:
       role: "music arranger"
       name: "Marc Wilkinson"
       person_id: "72069"
+    - department: "music"
+      role: "Music Arrangements"
+      name: "Marc Wilkinson"
+      person_id: "72069"
     - department: "writing"
       role: "playwright"
       name: "Molière"
@@ -298,6 +302,9 @@ people:
     - role: "production stage manager"
       name: "Alan Hall"
       person_id: "1834"
+    - role: "production photographer"
+      name: "Carl Samrock"
+      person_id: "14373"
     - role: "stage manager"
       name: "Claudia Wilkens"
       person_id: "18868"
@@ -307,6 +314,15 @@ people:
     - role: "general manager"
       name: "Helen L Nickerson"
       person_id: "45340"
+    - role: "production supervisor"
+      name: "Lucia Victor"
+      person_id: "69772"
+    - role: "production assistant"
+      name: "Sandra Mandel"
+      person_id: "98496"
+    - role: "Production Supervisor"
+      name: "Lucia Victor"
+      person_id: "69772"
     - role: "Production Stage Manager"
       name: "Alan Hall"
       person_id: "1834"
@@ -549,6 +565,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Music Arrangements | Marc Wilkinson |
 | music arranger | Marc Wilkinson |
 
 ## Direction and Choreography
@@ -589,12 +606,16 @@ No guest appearances recorded.
 | General Press Representative | Solters & Roskin, Inc., Solters &amp; Roskin, Inc. |
 | Press Representative | Bud Westman |
 | Production Stage Manager | Alan Hall |
+| Production Supervisor | Lucia Victor |
 | Stage Manager | Claudia Wilkens |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Gino Giglio |
 | general manager | Helen L Nickerson |
 | general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| production assistant | Sandra Mandel |
+| production photographer | Carl Samrock |
 | production stage manager | Alan Hall |
+| production supervisor | Lucia Victor |
 | stage manager | Claudia Wilkens |
 
 ## Orchestra
@@ -607,13 +628,8 @@ No orchestra credits recorded.
 | --- | --- |
 | Book Adaptor | Tony Harrison |
 | Lighting Supervisor | Jennifer Tipton |
-| Music Arrangements | Marc Wilkinson |
 | Photographer | Carl Samrock |
-| Production Supervisor | Lucia Victor |
 | lighting supervisor | Jennifer Tipton |
-| production assistant | Sandra Mandel |
-| production photographer | Carl Samrock |
-| production supervisor | Lucia Victor |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

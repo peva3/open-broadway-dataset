@@ -917,6 +917,9 @@ people:
       name: "Olsen  Johnson"
       person_id: "86048"
   crew:
+    - role: "assistant to mr. kaufman"
+      name: "Archie Thomson"
+      person_id: "6488"
     - role: "general press representative"
       name: "C P Greneker"
       person_id: "13812"
@@ -926,9 +929,18 @@ people:
     - role: "company manager"
       name: "Frank L Smith"
       person_id: "35652"
+    - role: "production supervisor"
+      name: "Harry Kaufman"
+      person_id: "44110"
     - role: "associate press representative"
       name: "Howard Newman"
       person_id: "47494"
+    - role: "assistant to mr. alton"
+      name: "Lauretta Jefferson"
+      person_id: "65158"
+    - role: "Production Supervisor"
+      name: "Harry Kaufman"
+      person_id: "44110"
     - role: "Stage Manager"
       name: "Archie Thomson"
       person_id: "6488"
@@ -1212,11 +1224,15 @@ No guest appearances recorded.
 | Associate Press Representative | Howard Newman |
 | Company Manager | Frank L Smith |
 | General Press Representative | CP Greneker, Claude Greneker |
+| Production Supervisor | Harry Kaufman |
 | Stage Manager | Archie Thomson |
 | assistant stage manager | Dave Weinstein |
+| assistant to mr. alton | Lauretta Jefferson |
+| assistant to mr. kaufman | Archie Thomson |
 | associate press representative | Howard Newman |
 | company manager | Frank L Smith |
 | general press representative | C P Greneker |
+| production supervisor | Harry Kaufman |
 
 ## Orchestra
 
@@ -1229,11 +1245,7 @@ No orchestra credits recorded.
 | Book | Leo Brady, Walter Kerr |
 | Lyrics | Ann Ronell |
 | Music | Ann Ronell |
-| Production Supervisor | Harry Kaufman |
 | Special Orchestral Arrangements | Don Walker, Hans Spialek |
-| assistant to mr. alton | Lauretta Jefferson |
-| assistant to mr. kaufman | Archie Thomson |
-| production supervisor | Harry Kaufman |
 | theatre owner / operator | Barrymore Theatre Corporation |
 
 ## Box Office

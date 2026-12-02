@@ -582,21 +582,39 @@ people:
     - role: "general press representative"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "dance captain"
+      name: "Bonnie Walker"
+      person_id: "12453"
     - role: "company manager"
       name: "Charles Willard"
       person_id: "17160"
+    - role: "assistant to mr. du bois"
+      name: "David Toser"
+      person_id: "22355"
+    - role: "musical coordinator"
+      name: "Earl Shendell"
+      person_id: "26438"
     - role: "production stage manager"
       name: "Kathleen A Sullivan"
       person_id: "62431"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
     - role: "advertising"
       name: "Matthew Serino"
       person_id: "76770"
     - role: "stage manager"
       name: "Moose Peting"
       person_id: "81770"
+    - role: "assistant to mr. laurents"
+      name: "Robert W Pitman"
+      person_id: "94947"
     - role: "assistant stage manager"
       name: "Serhij Bohdan"
       person_id: "99322"
+    - role: "Musical Coordinator"
+      name: "Earl Shendell"
+      person_id: "26438"
     - role: "Production Stage Manager"
       name: "Kathleen A Sullivan"
       person_id: "62431"
@@ -609,6 +627,9 @@ people:
     - role: "Casting"
       name: "Amos Abrams"
       person_id: "4319"
+    - role: "Dance Captain"
+      name: "Bonnie Walker"
+      person_id: "12453"
     - role: "General Manager"
       name: "Marvin A Krauss"
       person_id: "75455"
@@ -977,15 +998,22 @@ No guest appearances recorded.
 | Assistant Stage Manager | Serhij Bohdan |
 | Casting | Amos Abrams |
 | Company Manager | Charles Willard |
+| Dance Captain | Bonnie Walker |
 | General Manager | Marvin A Krauss, Marvin A. Krauss Associates, Inc. |
 | General Press Representative | The Merlin Group, Ltd. |
+| Musical Coordinator | Earl Shendell |
 | Production Stage Manager | Kathleen A Sullivan |
 | Stage Manager | Moose Peting |
 | advertising | Matthew Serino |
 | assistant stage manager | Serhij Bohdan |
+| assistant to mr. du bois | David Toser |
+| assistant to mr. laurents | Robert W Pitman |
 | company manager | Charles Willard |
+| dance captain | Bonnie Walker |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| musical coordinator | Earl Shendell |
+| production photographer | Martha Swope |
 | production stage manager | Kathleen A Sullivan |
 | stage manager | Moose Peting |
 
@@ -999,20 +1027,13 @@ No orchestra credits recorded.
 | --- | --- |
 | Book | Arthur Laurents |
 | Dance Arrangements | John Kander |
-| Dance Captain | Bonnie Walker |
 | Lyrics | Stephen Sondheim |
 | Miss Lansbury's costumes designed | Robert Mackintosh |
 | Music | Jule Styne |
-| Musical Coordinator | Earl Shendell |
 | Photographer | Martha Swope |
 | Poster Design | Hilary Knight |
 | Suggested By The Memoirs | Gypsy Rose Lee |
-| assistant to mr. du bois | David Toser |
-| assistant to mr. laurents | Robert W Pitman |
 | associate to barry m. brown and fritz holt | Amos Abrams |
-| dance captain | Bonnie Walker |
-| musical coordinator | Earl Shendell |
-| production photographer | Martha Swope |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

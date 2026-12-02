@@ -157,6 +157,18 @@ people:
       role: "Costume Design"
       name: "Motley"
       person_id: "pbp-motley"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Motley"
+      person_id: "pbp-motley"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Howard Bay"
+      person_id: "47356"
   producers:
     - role: "producer"
       name: "Frank J Hale"
@@ -168,6 +180,9 @@ people:
       name: "Frank J Hale"
       person_id: "35597"
   crew:
+    - role: "assistant to mr. bay"
+      name: "Ralph Holmes"
+      person_id: "91084"
     - role: "press representative"
       name: "Saul Richman"
       person_id: "98874"
@@ -336,8 +351,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Motley |
+| Costume Designer | Motley |
 | Lighting Design | Howard Bay |
+| Lighting Designer | Howard Bay |
 | Scenic Design | Howard Bay |
+| Scenic Designer | Howard Bay |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | lighting designer | Howard Bay |
 
@@ -355,6 +373,7 @@ No music credits recorded.
 | Assistant Stage Manager | Douglas Conway |
 | Press Representative | Saul Richman |
 | Stage Manager | Eddie Rissien |
+| assistant to mr. bay | Ralph Holmes |
 | press representative | Saul Richman |
 
 ## Orchestra
@@ -365,7 +384,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| assistant to mr. bay | Ralph Holmes |
 | theatre owner / operator | Irving Maidman |
 
 ## Box Office
@@ -417,5 +435,6 @@ Flags: `no-understudies`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/mid-summer-2210): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

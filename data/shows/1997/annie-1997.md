@@ -617,6 +617,9 @@ people:
     - role: "general press representative"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "music preparation"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "casting"
       name: "Amy Schecter"
       person_id: "4431"
@@ -626,6 +629,9 @@ people:
     - role: "assistant stage manager"
       name: "Jeffrey M Markowitz"
       person_id: "54326"
+    - role: "musical coordinator"
+      name: "John Monaco"
+      person_id: "58182"
     - role: "production company manager"
       name: "\"ii\" Kathleen Turner"
       person_id: "62559"
@@ -638,6 +644,15 @@ people:
     - role: "advertising"
       name: "Inc. Serino Coyne"
       person_id: "99323"
+    - role: "Synthesizer Programmer"
+      name: "Keith Levenson"
+      person_id: "62997"
+    - role: "Musical Coordinator"
+      name: "John Monaco"
+      person_id: "58182"
+    - role: "Dance Captain"
+      name: "Jennifer L Neuland"
+      person_id: "54555"
     - role: "Production Stage Manager"
       name: "Bryan Young"
       person_id: "13320"
@@ -647,6 +662,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Becky Garrett"
       person_id: "8979"
+    - role: "Children's Vocal Coach"
+      name: "Christine Cadarette"
+      person_id: "pbp-christinecadarette"
     - role: "Casting"
       name: "Stuart Howard"
       person_id: "101838"
@@ -1201,14 +1219,18 @@ No guest appearances recorded.
 | Assistant Company Manager | Mary K Witte |
 | Assistant Stage Manager | Becky Garrett, Jeffrey M Markowitz |
 | Casting | Amy Schecter, Howard Meltzer, Stuart Howard |
+| Children's Vocal Coach | Christine Cadarette |
 | Company Manager | Kim Sellon |
+| Dance Captain | Jennifer L Neuland |
 | General Manager | Marvin A Krauss, Marvin A. Krauss Associates, Inc. |
 | General Press Representative | Peter Cromarty & Company |
+| Musical Coordinator | John Monaco |
 | National Press Representative | Peter Cromarty |
 | National Tour Press Representative | TMG - The Marketing Group, TMG Marketing & Publicity |
 | Production Company Manager | Kathleen Turner |
 | Production Stage Manager | Bryan Young |
 | Stage Manager | Jeffrey M Markowitz |
+| Synthesizer Programmer | Keith Levenson |
 | advertising | Inc. Serino Coyne |
 | assistant company manager | Mary K Witte |
 | assistant stage manager | Jeffrey M Markowitz |
@@ -1216,6 +1238,8 @@ No guest appearances recorded.
 | company manager | Kim Sellon |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| music preparation | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| musical coordinator | John Monaco |
 | production company manager | "ii" Kathleen Turner |
 | production stage manager | Bryan Young |
 
@@ -1243,16 +1267,10 @@ No guest appearances recorded.
 | Animal Trainer | Bill Berloni |
 | Assistant Set Design | Stephen Cowles |
 | Book | Thomas Meehan |
-| Children's Vocal Coach | Christine Cadarette |
-| Dance Captain | Jennifer L Neuland |
 | Lyrics | Martin Charnin |
 | Music Copying | Chelsea Music Services, Inc. |
-| Musical Coordinator | John Monaco |
 | Photographer | Carol Rosegg |
 | Set Design | Kenneth Foy |
-| Synthesizer Programmer | Keith Levenson |
-| music preparation | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| musical coordinator | John Monaco |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

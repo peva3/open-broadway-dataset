@@ -273,6 +273,10 @@ people:
       role: "Incidental Music"
       name: "Lehman Engel"
       person_id: "65787"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Lehman Engel"
+      person_id: "65787"
     - department: "writing"
       role: "playwright"
       name: "Thomas Dekker"
@@ -293,6 +297,10 @@ people:
       role: "Director"
       name: "Orson Welles"
       person_id: "86176"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Hiram Sherman"
+      person_id: "47087"
     - department: "design"
       role: "costume designer"
       name: "Millia Davenport"
@@ -307,6 +315,14 @@ people:
       person_id: "98375"
     - department: "design"
       role: "Costume Design"
+      name: "Millia Davenport"
+      person_id: "79970"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Samuel Leve"
+      person_id: "98375"
+    - department: "design"
+      role: "Costume Designer"
       name: "Millia Davenport"
       person_id: "79970"
   producers:
@@ -350,6 +366,9 @@ people:
     - role: "Press Representative"
       name: "Henry Senber"
       person_id: "46372"
+    - role: "Stage Manager"
+      name: "Walter Ash"
+      person_id: "108920"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -493,12 +512,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Lehman Engel |
+| Incidental music by | Lehman Engel |
 | composer (incidental music) | Lehman Engel |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Hiram Sherman |
 | Director | Orson Welles |
 | assistant director | Hiram Sherman |
 | director | Orson Welles |
@@ -508,7 +529,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Millia Davenport |
+| Costume Designer | Millia Davenport |
 | Scenic Design | Samuel Leve |
+| Scenic Designer | Samuel Leve |
 | costume designer | Millia Davenport |
 | scenic designer | Samuel Leve |
 
@@ -527,6 +550,7 @@ No guest appearances recorded.
 | General Manager | George Zorn |
 | Press Representative | Henry Senber |
 | Production Manager | Jean Rosenthal |
+| Stage Manager | Walter Ash |
 | assistant stage manager | William Alland |
 | company manager | Harry Kaufman |
 | general manager | George Zorn |
@@ -576,3 +600,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-shoemakers-holiday-12339): opening-night credits, orchestra and understudies.

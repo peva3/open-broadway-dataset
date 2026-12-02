@@ -345,6 +345,12 @@ people:
     - role: "Production Props"
       name: "Buist Bickley"
       person_id: "13458"
+    - role: "Fight Captain"
+      name: "Joe Joseph"
+      person_id: "pbp-joejoseph"
+    - role: "Voice, Text and Dialect Coach"
+      name: "Gigi Buffington"
+      person_id: "pbp-gigibuffington"
     - role: "Company Manager"
       name: "James Viggiano"
       person_id: "52246"
@@ -372,6 +378,9 @@ people:
     - role: "Marketing"
       name: "AKA"
       person_id: "pbp-aka"
+    - role: "Production Photographer"
+      name: "Emilio Madrid"
+      person_id: "pbp-emiliomadrid"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -673,12 +682,15 @@ No guest appearances recorded.
 | Assistant Company Manager | Ziyue Yang |
 | Casting | Caparelliotis Casting |
 | Company Manager | James Viggiano |
+| Fight Captain | Joe Joseph |
 | General Press Representative | DKC/O&amp;M |
 | Marketing | AKA |
 | Press Representative | Evie Freeman, Maddy Regrut, Marie Bshara, Rick Miramontez |
+| Production Photographer | Emilio Madrid |
 | Production Props | Buist Bickley |
 | Production Stage Manager | Richard A. Hodge |
 | Stage Manager | Vanessa M. Coakley |
+| Voice, Text and Dialect Coach | Gigi Buffington |
 
 ## Orchestra
 
@@ -689,15 +701,12 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Based on the documentary directed by | David Sington |
-| Fight Captain | Joe Joseph |
 | General Management | 101 Productions, Ltd., Christopher Taggart |
 | Music Copying | J&amp;J Music Preparation, Jacob Fjeldheim, Josephine Bearden |
 | Produced in Association with | The Donmar Warehouse |
 | Production Management | Juniper Street Productions |
-| Production Photographer | Emilio Madrid |
 | Social Media | Marathon Digital |
 | Story Consultant | Nick Yarris |
-| Voice, Text and Dialect Coach | Gigi Buffington |
 
 ## Box Office
 

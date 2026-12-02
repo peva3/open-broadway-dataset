@@ -422,12 +422,30 @@ people:
     - role: "production manager"
       name: "Bruce A Hoover"
       person_id: "13111"
+    - role: "production supervisor"
+      name: "Frank Bayer"
+      person_id: "35210"
     - role: "advertising"
       name: "Hy Jacobs"
       person_id: "47829"
+    - role: "production assistant to mr. gleason"
+      name: "Judy Binus"
+      person_id: "60762"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
     - role: "stage manager"
       name: "Patrick Horrigan"
       person_id: "87201"
+    - role: "assistant to mr. schmidt"
+      name: "Paul Zalon"
+      person_id: "88106"
+    - role: "assistant to ms. potts"
+      name: "Steve Atha"
+      person_id: "101472"
+    - role: "Production Supervisor"
+      name: "Frank Bayer"
+      person_id: "35210"
     - role: "Production Manager"
       name: "Bruce A Hoover"
       person_id: "13111"
@@ -705,11 +723,17 @@ No guest appearances recorded.
 | General Manager | Alan Mandell |
 | Production Manager | Bruce A Hoover, Bruce Hoover |
 | Production Stage Manager | Barbara Mae Phillips |
+| Production Supervisor | Frank Bayer |
 | Stage Manager | Patrick Horrigan |
 | advertising | Hy Jacobs |
+| assistant to mr. schmidt | Paul Zalon |
+| assistant to ms. potts | Steve Atha |
 | general manager | Alan Mandell |
+| production assistant to mr. gleason | Judy Binus |
 | production manager | Bruce A Hoover |
+| production photographer | Martha Swope |
 | production stage manager | Barbara Mae Phillips |
+| production supervisor | Frank Bayer |
 | stage manager | Patrick Horrigan |
 
 ## Orchestra
@@ -721,15 +745,9 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Photographer | Martha Swope |
-| Production Supervisor | Frank Bayer |
 | Speech Consultant | Edith Skinner |
-| assistant to mr. schmidt | Paul Zalon |
-| assistant to ms. potts | Steve Atha |
 | lincoln center public relations assistant | Norman J F Lombino |
 | lincoln center public relations associate | William Schelble |
-| production assistant to mr. gleason | Judy Binus |
-| production photographer | Martha Swope |
-| production supervisor | Frank Bayer |
 | speech consultant | Edith Skinner |
 
 ## Box Office

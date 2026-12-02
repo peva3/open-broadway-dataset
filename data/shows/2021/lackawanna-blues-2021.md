@@ -162,6 +162,9 @@ people:
     - role: "Stage Manager"
       name: "Mandisa Reed"
       person_id: "pbp-mandisareed"
+    - role: "Vocal Coach"
+      name: "Kate Wilson"
+      person_id: "62142"
     - role: "General Manager"
       name: "Lindsay Sag"
       person_id: "pbp-lindsaysag"
@@ -186,6 +189,9 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Production Photographer"
+      name: "Marc J. Franklin"
+      person_id: "pbp-marcjfranklin"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -494,8 +500,10 @@ No guest appearances recorded.
 | General Manager | Lindsay Sag |
 | Press Representative | Amy Kass, Aperture Public Relations, Chris Boneau, Kenya Williams, Michelle Farabaugh |
 | Production Manager | Celeste Lagrotteria |
+| Production Photographer | Marc J. Franklin |
 | Production Stage Manager | Kamra A. Jacobs |
 | Stage Manager | Mandisa Reed |
+| Vocal Coach | Kate Wilson |
 
 ## Orchestra
 
@@ -507,8 +515,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Artistic Advisor | Ruben Santiago Hudson |
 | Original Music | Bill Sims, Jr. |
-| Production Photographer | Marc J. Franklin |
-| Vocal Coach | Kate Wilson |
 
 ## Box Office
 

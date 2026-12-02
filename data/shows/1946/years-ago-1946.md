@@ -143,6 +143,9 @@ people:
     - role: "general manager"
       name: "Ben A Boyar"
       person_id: "9125"
+    - role: "assistant to mr. oenslager"
+      name: "Charles Elson"
+      person_id: "16252"
     - role: "company manager"
       name: "Charles Williams"
       person_id: "17161"
@@ -152,6 +155,12 @@ people:
     - role: "press representative"
       name: "Joe Phillips"
       person_id: "56467"
+    - role: "assistant to mr. kanin"
+      name: "Kip Good"
+      person_id: "63896"
+    - role: "Assistant to Mr. Oenslager"
+      name: "Charles Elson"
+      person_id: "16252"
     - role: "Production Stage Manager"
       name: "George Greenberg"
       person_id: "38809"
@@ -338,10 +347,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Mr. Oenslager | Charles Elson |
 | Company Manager | Charles Williams |
 | General Manager | Ben A Boyar |
 | Press Representative | Joe Phillips, Nat N Dorfman |
 | Production Stage Manager | George Greenberg |
+| assistant to mr. kanin | Kip Good |
+| assistant to mr. oenslager | Charles Elson |
 | company manager | Charles Williams |
 | general manager | Ben A Boyar |
 | press representative | Joe Phillips |
@@ -353,11 +365,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Assistant to Mr. Oenslager | Charles Elson |
-| assistant to mr. kanin | Kip Good |
-| assistant to mr. oenslager | Charles Elson |
+No other credits credits recorded.
 
 ## Box Office
 

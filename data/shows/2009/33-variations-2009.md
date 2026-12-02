@@ -159,6 +159,10 @@ people:
       name: "Ludwig van+Beethoven"
       person_id: "70097"
     - department: "writing"
+      role: "dramaturg"
+      name: "Mark Bly"
+      person_id: "74588"
+    - department: "writing"
       role: "playwright"
       name: "Moisés Kaufman"
       person_id: "81481"
@@ -166,6 +170,10 @@ people:
       role: "Playwright"
       name: "Moisés Kaufman"
       person_id: "81481"
+    - department: "writing"
+      role: "Dramaturg"
+      name: "Mark Bly"
+      person_id: "74588"
     - department: "writing"
       role: "Writer"
       name: "Moisés Kaufman"
@@ -453,6 +461,9 @@ people:
     - role: "casting"
       name: "James Calleri"
       person_id: "51304"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "production manager"
       name: "Juniper Street Productions"
       person_id: "61541"
@@ -504,6 +515,9 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "Tectonic Theater Project General Manager"
       name: "Dominick Balletta"
       person_id: "pbp-dominickballetta"
@@ -1032,6 +1046,7 @@ No guest appearances recorded.
 | General Manager | 101 Productions, Ltd. |
 | Press Representative | Amy Kass, Aperture Public Relations, Boneau  Bryan Brown, Chris Boneau, Matt Polk |
 | Production Manager | Juniper Street Productions |
+| Production Photographer | Joan Marcus |
 | Production Stage Manager | Linda Marvel |
 | Stage Manager | Pat Sosnow |
 | Tectonic Theater Project General Manager | Dominick Balletta |
@@ -1042,6 +1057,7 @@ No guest appearances recorded.
 | general manager | Ltd. 101 Productions |
 | press representative | Boneau  Bryan Brown |
 | production manager | Juniper Street Productions |
+| production photographer | Joan Marcus |
 | production stage manager | Linda Marvel |
 | stage manager | Pat Sosnow |
 
@@ -1055,14 +1071,10 @@ No orchestra credits recorded.
 | --- | --- |
 | Additional Costumes | David C Woolard |
 | Developed with Assistance from | The Davis Performing Arts Center and Theater and Performance Studies at Georgetown University, The Krannert Center for the Performing Arts and the University of Illinois, Urbana-Champaign, The Orchard Project Theatre Residency Program, The Sundance Institute Theatre Program |
-| Dramaturg | Mark Bly |
 | Music | Ludwig van+Beethoven |
 | Music Consultant | Michael Friedman |
 | Produced in 2008 by | LaJolla Playhouse |
-| Production Photographer | Joan Marcus |
-| dramaturg | Mark Bly |
 | music consultant | Michael Friedman |
-| production photographer | Joan Marcus |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

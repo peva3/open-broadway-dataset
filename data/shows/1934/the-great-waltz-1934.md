@@ -1338,7 +1338,15 @@ people:
       name: "EW Korngold"
       person_id: "26325"
     - department: "music"
+      role: "Music Arrangements"
+      name: "EW Korngold"
+      person_id: "26325"
+    - department: "music"
       role: "Music Orchestrations"
+      name: "Julius Bittner"
+      person_id: "pbp-juliusbittner"
+    - department: "music"
+      role: "Music Arrangements"
       name: "Julius Bittner"
       person_id: "pbp-juliusbittner"
     - department: "music"
@@ -1346,7 +1354,15 @@ people:
       name: "G.H. Clutsam"
       person_id: "pbp-ghclutsam"
     - department: "music"
+      role: "Music Arrangements"
+      name: "G.H. Clutsam"
+      person_id: "pbp-ghclutsam"
+    - department: "music"
       role: "Music Orchestrations"
+      name: "Herbert Griffiths"
+      person_id: "pbp-herbertgriffiths"
+    - department: "music"
+      role: "Music Arrangements"
       name: "Herbert Griffiths"
       person_id: "pbp-herbertgriffiths"
     - department: "music"
@@ -1354,7 +1370,15 @@ people:
       name: "Frank Tours"
       person_id: "36025"
     - department: "music"
+      role: "Music Arrangements"
+      name: "Frank Tours"
+      person_id: "36025"
+    - department: "music"
       role: "Music Orchestrations"
+      name: "Robert Russell Bennett"
+      person_id: "94763"
+    - department: "music"
+      role: "Music Arrangements"
       name: "Robert Russell Bennett"
       person_id: "94763"
     - department: "music"
@@ -1397,6 +1421,10 @@ people:
       role: "source material (based on original)"
       name: "AM Willner"
       person_id: "425"
+    - department: "writing"
+      role: "conceiver"
+      name: "Hassard Short"
+      person_id: "44615"
     - department: "writing"
       role: "Book based on the libretto"
       name: "Ernst Marischka"
@@ -1545,7 +1573,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "Ward Tallman"
       person_id: "109442"
-  orchestra: []
+  orchestra:
+    - instrument: "concert master"
+      performer: "Fredric Fradkin"
+      person_id: "37118"
+      chair: null
+    - instrument: "Concert Master"
+      performer: "Fredric Fradkin"
+      person_id: "37118"
+      chair: null
   replacements: []
   guest_appearances: []
 box_office:
@@ -1586,7 +1622,6 @@ flags:
 gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -1845,6 +1880,7 @@ No guest appearances recorded.
 | --- | --- |
 | Composer | Johann Strauss Jr., Johann Strauss, Sr. |
 | Lyricist | Desmond Carter |
+| Music Arrangements | EW Korngold, Frank Tours, G.H. Clutsam, Herbert Griffiths, Julius Bittner, Robert Russell Bennett |
 | Music Orchestrations | EW Korngold, Frank Tours, G.H. Clutsam, Herbert Griffiths, Julius Bittner, Robert Russell Bennett |
 | Orchestrator | EW Korngold, Frank Tours, G.H. Clutsam, Herbert Griffiths, Julius Bittner, Russell Bennett |
 | music arranger | Frank Tours |
@@ -1896,7 +1932,10 @@ No guest appearances recorded.
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Concert Master | Fredric Fradkin |
+| concert master | Fredric Fradkin |
 
 ## Other Credits
 
@@ -1904,16 +1943,12 @@ No orchestra credits recorded.
 | --- | --- |
 | Book | Caswell Garth, Dr. A. M. Willner, Ernst Marischka, Heinz Reichert, Moss Hart |
 | Conception | Hassard Short |
-| Concert Master | Fredric Fradkin |
 | Dances and Ballet | Albertina Rasch |
 | Lyrics | Desmond Carter |
 | Mechanical Effects | Hassard Short |
 | Music | Johann Strauss Jr., Johann Strauss, Sr. |
-| Music Arrangements | EW Korngold, Frank Tours, G.H. Clutsam, Herbert Griffiths, Julius Bittner, Robert Russell Bennett |
 | Orchestra under the direction of | Frank Tours |
 | Scenic Effects | Hassard Short |
-| conceiver | Hassard Short |
-| concert master | Fredric Fradkin |
 | costumes (original) | Irene Sharaff |
 | theatre owner / operator | The Rockefellers |
 
@@ -1937,7 +1972,6 @@ No plot summary recorded.
 
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.

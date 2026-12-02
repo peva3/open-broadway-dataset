@@ -142,6 +142,10 @@ people:
       role: "Playwright"
       name: "Doug Wright"
       person_id: "25624"
+    - department: "writing"
+      role: "Dramaturg"
+      name: "Jacqueline E. Lawton"
+      person_id: "pbp-jacquelineelawton"
     - department: "direction"
       role: "Director"
       name: "Lisa Peterson"
@@ -265,6 +269,9 @@ people:
       name: "The Goodman Theatre"
       person_id: "pbp-thegoodmantheatre"
   crew:
+    - role: "Creative Consultant"
+      name: "Tramell Tillman"
+      person_id: "106095"
     - role: "Casting"
       name: "Stephen Kopel"
       person_id: "101315"
@@ -277,6 +284,9 @@ people:
     - role: "Production Props Supervisor"
       name: "Ray Wetmore"
       person_id: "pbp-raywetmore"
+    - role: "Vocal Coach"
+      name: "Stan Brown"
+      person_id: "pbp-stanbrown"
     - role: "Company Manager"
       name: "Penelope Daulton"
       person_id: "88750"
@@ -298,6 +308,9 @@ people:
     - role: "Marketing"
       name: "AKA"
       person_id: "pbp-aka"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "Assistant Company Manager"
       name: "Nia Arrington-Seward"
       person_id: "pbp-niaarringtonseward"
@@ -733,12 +746,15 @@ No guest appearances recorded.
 | Assistant Company Manager | Nia Arrington-Seward |
 | Casting | Stephen Kopel |
 | Company Manager | Penelope Daulton |
+| Creative Consultant | Tramell Tillman |
 | General Press Representative | Aperture Public Relations |
 | Marketing | AKA |
 | Press Representative | Adrian Bryan Brown, Faith Maciolek, Jackie Green |
+| Production Photographer | Joan Marcus |
 | Production Props Supervisor | Ray Wetmore |
 | Production Stage Manager | David Lurie-Perret |
 | Stage Manager | Jillian M Oliver |
+| Vocal Coach | Stan Brown |
 
 ## Orchestra
 
@@ -753,14 +769,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Creative Consultant | Tramell Tillman |
-| Dramaturg | Jacqueline E. Lawton |
 | General Management | Allan Williams, Andrew Joy, Foresight Theatrical |
 | Production Management | Juniper Street Productions |
-| Production Photographer | Joan Marcus |
 | Set Design | Rachel Hauck |
 | Social Media | Marathon Digital |
-| Vocal Coach | Stan Brown |
 
 ## Box Office
 

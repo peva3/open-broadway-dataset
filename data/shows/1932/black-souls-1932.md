@@ -114,6 +114,34 @@ people:
       start: null
       end: null
       note: null
+    - character: "Colored Singer"
+      performer: "Henry Davis"
+      person_id: "46076"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Colored Singer"
+      performer: "James Davis"
+      person_id: "51398"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Colored Singer"
+      performer: "Van Jackson"
+      person_id: "pbp-vanjackson"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Colored Singer"
+      performer: "William Winters"
+      person_id: "ibdbp-williamwinters"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -132,6 +160,10 @@ people:
       person_id: "51810"
     - department: "direction"
       role: "Staging"
+      name: "James Light"
+      person_id: "51810"
+    - department: "direction"
+      role: "Director"
       name: "James Light"
       person_id: "51810"
   producers:
@@ -235,6 +267,10 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Andrew Morgan | Morris McKenney |
+| Colored Singer | Henry Davis |
+| Colored Singer | James Davis |
+| Colored Singer | William Winters |
+| Colored Singer | Van Jackson |
 | Corinne Thompson | Serena Mason |
 | David Lewis | Juano Hernandez |
 | Ettie Boy | Leonia Dawson |
@@ -269,6 +305,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | James Light |
 | Staging | James Light |
 | director (staging) | James Light |
 
@@ -331,3 +368,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Black Souls (play)](https://en.wikipedia.org/wiki/Black_Souls_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/black-souls-11519): opening-night credits, orchestra and understudies.

@@ -324,6 +324,9 @@ people:
     - role: "company manager"
       name: "Carly DiFulvio"
       person_id: "14574"
+    - role: "vocal coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
     - role: "production stage manager"
       name: "James FitzSimmons"
       person_id: "51515"
@@ -336,6 +339,9 @@ people:
     - role: "casting"
       name: "Stephen Kopel"
       person_id: "101315"
+    - role: "roundabout technical supervisor"
+      name: "Steve Beers"
+      person_id: "101481"
     - role: "Production Properties"
       name: "Denise J. Grillo"
       person_id: "pbp-denisejgrillo"
@@ -345,6 +351,12 @@ people:
     - role: "Stage Manager"
       name: "Bryce McDonald"
       person_id: "13334"
+    - role: "Vocal Coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
+    - role: "Roundabout Technical Supervisor"
+      name: "Steve Beers"
+      person_id: "101481"
     - role: "Casting"
       name: "Stephen Kopel"
       person_id: "101315"
@@ -648,14 +660,18 @@ No guest appearances recorded.
 | Production Properties | Denise J. Grillo |
 | Production Stage Manager | James FitzSimmons |
 | Roundabout General Manager | Sydney Beers |
+| Roundabout Technical Supervisor | Steve Beers |
 | Stage Manager | Bryce McDonald |
+| Vocal Coach | Deborah Hecht |
 | advertising | Inc. Spotco |
 | casting | Stephen Kopel |
 | company manager | Carly DiFulvio |
 | general manager | Rebecca Habel |
 | press representative | Boneau  Bryan Brown |
 | production stage manager | James FitzSimmons |
+| roundabout technical supervisor | Steve Beers |
 | stage manager | Bryce McDonald |
+| vocal coach | Deborah Hecht |
 
 ## Orchestra
 
@@ -669,11 +685,7 @@ No orchestra credits recorded.
 | Literal Translation | Anne Charlotte Hanes Harvey |
 | Original Music | PJ Harvey |
 | Photographer | Joan Marcus |
-| Roundabout Technical Supervisor | Steve Beers |
-| Vocal Coach | Deborah Hecht |
-| roundabout technical supervisor | Steve Beers |
 | translation (literal) | Anne Charlotte Hanes Harvey |
-| vocal coach | Deborah Hecht |
 
 ## Box Office
 

@@ -302,6 +302,9 @@ people:
     - role: "advertising"
       name: "Lawrence Weiner And Associates"
       person_id: "65401"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
     - role: "general manager"
       name: "Oscar Olesen"
       person_id: "86252"
@@ -581,6 +584,7 @@ No music credits recorded.
 | associate press representative | Patricia McLean Krawitz |
 | general manager | Oscar Olesen |
 | general press representative | Seymour Krawitz |
+| production photographer | Martha Swope |
 | production stage manager | Edward P Dimond |
 | stage manager | Robert Horen |
 
@@ -593,7 +597,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Photographer | Martha Swope |
-| production photographer | Martha Swope |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

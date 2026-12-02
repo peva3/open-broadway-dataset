@@ -353,6 +353,42 @@ people:
       role: "Orchestration"
       name: "Joe Weiss"
       person_id: "56541"
+    - department: "music"
+      role: "Composer"
+      name: "Monte Carlo"
+      person_id: "81734"
+    - department: "music"
+      role: "Composer"
+      name: "Alma M Sanders"
+      person_id: "3948"
+    - department: "music"
+      role: "Lyricist"
+      name: "Monte Carlo"
+      person_id: "81734"
+    - department: "music"
+      role: "Lyricist"
+      name: "Alma M Sanders"
+      person_id: "3948"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Hilding Anderson"
+      person_id: "47050"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Maurice DePackh"
+      person_id: "77127"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Hans Spialek"
+      person_id: "43127"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Joe Weiss"
+      person_id: "56541"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Fred Herendeen"
+      person_id: "ibdbp-fredherendeen"
     - department: "direction"
       role: "choreographer"
       name: "Bunny Weldon"
@@ -373,6 +409,14 @@ people:
       role: "Choreography"
       name: "Bunny Weldon"
       person_id: "13479"
+    - department: "direction"
+      role: "Director"
+      name: "Victor Morley"
+      person_id: "107212"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Bunny Weldon"
+      person_id: "13479"
     - department: "design"
       role: "costume designer"
       name: "Brooks Costume Company"
@@ -389,6 +433,14 @@ people:
       role: "Costume Design"
       name: "Brooks Costume Company"
       person_id: "13092"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Theatrical Art Studios"
+      person_id: "104000"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Brooks Costume Company"
+      person_id: "13092"
   producers:
     - role: "producer"
       name: "James M Graf"
@@ -402,7 +454,10 @@ people:
     - role: "Producer"
       name: "James M Graf"
       person_id: "51835"
-  crew: []
+  crew:
+    - role: "Production Supervisor"
+      name: "Paul M Trebitsch"
+      person_id: "87801"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -446,7 +501,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -548,8 +602,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Alma M Sanders, Monte Carlo |
+| Lyricist | Alma M Sanders, Monte Carlo |
 | Musical Director | Ernie Valle |
 | Orchestration | Hans Spialek, Hilding Anderson, Joe Weiss, Maurice DePackh |
+| Orchestrator | Hans Spialek, Hilding Anderson, Joe Weiss, Maurice DePackh |
 | lyricist | Alma M Sanders |
 | musical director | Ernie Valle |
 | orchestrator | Joe Weiss |
@@ -558,7 +615,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Bunny Weldon |
 | Choreography | Bunny Weldon |
+| Director | Victor Morley |
 | Juliana's Routines Staging | Bert Angeles |
 | Staging | Victor Morley |
 | choreographer | Bunny Weldon |
@@ -569,7 +628,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Brooks Costume Company |
+| Costume Designer | Brooks Costume Company |
 | Scenic Design | Theatrical Art Studios |
+| Scenic Designer | Theatrical Art Studios |
 | costume designer | Brooks Costume Company |
 | scenic designer | Theatrical Art Studios |
 
@@ -584,7 +645,9 @@ No guest appearances recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Supervisor | Paul M Trebitsch |
 
 ## Orchestra
 
@@ -597,7 +660,6 @@ No orchestra credits recorded.
 | Book | Frederick Herendeen |
 | Lyrics | Alma M Sanders, Monte Carlo |
 | Music | Alma M Sanders, Monte Carlo |
-| Production Supervisor | Paul M Trebitsch |
 
 ## Box Office
 
@@ -620,7 +682,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
@@ -632,3 +693,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/mystery-moon-11130): opening-night credits, orchestra and understudies.

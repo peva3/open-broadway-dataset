@@ -691,6 +691,18 @@ people:
     - role: "general manager"
       name: "Roy Gabay Productions"
       person_id: "96534"
+    - role: "Music Preparation"
+      name: "Donald Oliver"
+      person_id: "24345"
+    - role: "Music Preparation"
+      name: "Paul Holderbaum"
+      person_id: "pbp-paulholderbaum"
+    - role: "Music Preparation"
+      name: "Chelsea Music Services, Inc."
+      person_id: "pbp-chelseamusicservicesinc"
+    - role: "Dance Captain"
+      name: "Barry Busby"
+      person_id: "8515"
     - role: "Props"
       name: "Kathy FabianPropstar"
       person_id: "62716"
@@ -1352,10 +1364,12 @@ No guest appearances recorded.
 | Assistant Stage Manager | Andrea Cibelli |
 | Casting | Justin Huff, Justin Huff, C.S.A., Telsey + Company |
 | Company Manager | Chris Aniello |
+| Dance Captain | Barry Busby |
 | General Manager | Roy Gabay Productions |
 | General Press Representative | Aperture Public Relations, DKC/O&amp;M |
 | Interactive Marketing | Damian Bazadona, Eric Bornemann, Katryn Geane, Serino Coyne, Situation Interactive |
 | Marketing | SPOTCo, Inc. |
+| Music Preparation | Chelsea Music Services, Inc., Donald Oliver, Paul Holderbaum |
 | Press Representative | Aaron Meier, Adrian Bryan Brown, Amy Kass, Boneau  Bryan Brown, Matthew Troillett, Rick Miramontez, Ryan Ratelle |
 | Production Manager | Aurora Productions |
 | Production Stage Manager | Matt DiCarlo, Matthew Dicarlo |
@@ -1388,12 +1402,10 @@ No guest appearances recorded.
 | Associate Prop Supervisor | John Estep, Michael Billings |
 | Based on the Motion Picture | Castle Rock Entertainment |
 | Book | Andrew Bergman |
-| Dance Captain | Barry Busby |
 | Flight Effects | Flying by Foy |
 | Lyrics | Jason Robert Brown |
 | Music | Jason Robert Brown |
 | Music Coordinator | Michael Keller |
-| Music Preparation | Chelsea Music Services, Inc., Donald Oliver, Paul Holderbaum |
 | Produced in Association with | Ken Greiner/Ruth Hendel, Krauss Freitag/Boyle Koenigsberg, Pam Pariseau, Paper Mill Playhouse, Rick Steiner/Bell-Staton Group |
 | Production Management | Aurora Productions |
 | Production Photography | Joan Marcus |

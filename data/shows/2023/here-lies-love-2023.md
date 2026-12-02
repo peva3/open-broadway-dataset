@@ -542,6 +542,12 @@ people:
       name: "Craig Balsam/Joseph Longthorne"
       person_id: "pbp-craigbalsamjosephlongthorne"
   crew:
+    - role: "Creative Consultant"
+      name: "Clint Ramos"
+      person_id: "19145"
+    - role: "Creative Consultant"
+      name: "Jose Antonio Vargas"
+      person_id: "59299"
     - role: "Casting"
       name: "Tara Rubin"
       person_id: "103088"
@@ -554,6 +560,18 @@ people:
     - role: "Casting Consultant/Philippines"
       name: "Bobby Garcia"
       person_id: "pbp-bobbygarcia"
+    - role: "Production Photographer"
+      name: "Billy Bustamante"
+      person_id: "11474"
+    - role: "Dance Captain"
+      name: "Renée Albulario"
+      person_id: "pbp-reneealbulario"
+    - role: "Assistant Dance Captain"
+      name: "AJ Mercado"
+      person_id: "pbp-ajmercado"
+    - role: "Technical Supervisor"
+      name: "Fred Gallo Jr."
+      person_id: "36409"
     - role: "Production Stage Manager"
       name: "Gregory T. Livoti"
       person_id: "pbp-gregorytlivoti"
@@ -566,6 +584,9 @@ people:
     - role: "Production Props"
       name: "Ray Wetmore"
       person_id: "pbp-raywetmore"
+    - role: "Fight Captain"
+      name: "Moses Villarama"
+      person_id: "pbp-mosesvillarama"
     - role: "General Manager"
       name: "Aaron Lustbader"
       person_id: "490"
@@ -596,6 +617,12 @@ people:
     - role: "Advertising"
       name: "RPM"
       person_id: "pbp-rpm"
+    - role: "Production Photographer"
+      name: "Matthew Murphy"
+      person_id: "pbp-matthewmurphy"
+    - role: "Diction Coach"
+      name: "Dawn-Elin Fraser"
+      person_id: "pbp-dawnelinfraser"
   orchestra:
     - instrument: "Director of Percussion"
       performer: "Jacquelene Acevedo"
@@ -1128,18 +1155,25 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | RPM |
+| Assistant Dance Captain | AJ Mercado |
 | Assistant Stage Manager | Ryan Gohsman, Sheryl Polancos |
 | Associate Company Manager | Ariana Z. Garcia |
 | Associate General Manager | Alexandra Wolfe |
 | Casting | Gail Quintos, Tara Rubin, Xavier Rubiano |
 | Casting Consultant/Philippines | Bobby Garcia |
 | Company Manager | Steve Greer |
+| Creative Consultant | Clint Ramos, Jose Antonio Vargas |
+| Dance Captain | Renée Albulario |
+| Diction Coach | Dawn-Elin Fraser |
+| Fight Captain | Moses Villarama |
 | General Manager | Aaron Lustbader |
 | General Press Representative | Aperture Public Relations |
 | Philippine-Based Press Representative | Girlie Rodis |
 | Press Representative | Adrian Bryan Brown, Angela Yamarone, Michelle Farabaugh |
+| Production Photographer | Billy Bustamante, Matthew Murphy |
 | Production Props | Ray Wetmore |
 | Production Stage Manager | Gregory T. Livoti |
+| Technical Supervisor | Fred Gallo Jr. |
 
 ## Orchestra
 
@@ -1156,25 +1190,18 @@ No guest appearances recorded.
 | --- | --- |
 | Additional Arrangements | Justin Levine, Matt Stine |
 | Additional Music | José Luis Pardo, Tom Gandey |
-| Assistant Dance Captain | AJ Mercado |
 | Concept | David Byrne |
-| Creative Consultant | Clint Ramos, Jose Antonio Vargas |
 | Cultural & Community Liaison | The 7107 Media Group |
 | Cultural Advocate & Facilitator | Sophia Skiles |
 | Cultural and Community Liaison | Giselle “G” Töngi, Marcie Taylor |
-| Dance Captain | Renée Albulario |
-| Diction Coach | Dawn-Elin Fraser |
-| Fight Captain | Moses Villarama |
 | General Management | Foresight Theatrical |
 | Lyrics | David Byrne |
 | Music | David Byrne, Fatboy Slim |
 | Music Coordinator | Tomoko Akaboshi |
 | Music Copying | Scotty Arnold |
 | Production Management | Juniper Street Productions |
-| Production Photographer | Billy Bustamante, Matthew Murphy |
 | Production Photorapher | Evan Zimmerman |
 | Social Media | Marathon Digital |
-| Technical Supervisor | Fred Gallo Jr. |
 
 ## Box Office
 

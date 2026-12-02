@@ -323,6 +323,9 @@ people:
     - role: "general press representative"
       name: "PR Partners"
       person_id: "86519"
+    - role: "production photographer"
+      name: "Peter Cunningham"
+      person_id: "89088"
     - role: "stage manager"
       name: "Hare"
       person_id: "112063"
@@ -677,6 +680,7 @@ No guest appearances recorded.
 | company manager | Leonard A Mulhern |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | PR Partners |
+| production photographer | Peter Cunningham |
 | production stage manager | Jane E Neufeld |
 | stage manager | Hare |
 
@@ -690,7 +694,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Photographer | Peter Cunningham |
 | Produced in association with | Duncan C Weldon, Jerome Minskoff, Lionel Becker, Paul Gregg |
-| production photographer | Peter Cunningham |
 | theatre owner / operator | The Nederlander Organization |
 
 ## Box Office

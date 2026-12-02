@@ -114,6 +114,14 @@ people:
       role: "Musical Director"
       name: "Hanna Hakohen"
       person_id: "43058"
+    - department: "music"
+      role: "Music Arrangements"
+      name: "Yohanan Zarai"
+      person_id: "112281"
+    - department: "music"
+      role: "Music Arrangements"
+      name: "Gil Aldema"
+      person_id: "pbp-gilaldema"
     - department: "writing"
       role: "bookwriter"
       name: "Dan Almagor"
@@ -317,6 +325,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Music Arrangements | Gil Aldema, Yohanan Zarai |
 | Musical Director | Hanna Hakohen |
 | music arranger | Yohanan Zarai |
 | musical director | Hanna Hakohen |
@@ -372,7 +381,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Book | Dan Almagor |
 | Lyrics translated | Robert Friend |
-| Music Arrangements | Gil Aldema, Yohanan Zarai |
 | Produced under the patronage of the prime minister of Israel | Golda Meir |
 | Translator | Shimon Wincelberg, Valerie Arnon |
 

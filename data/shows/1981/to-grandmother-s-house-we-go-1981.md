@@ -241,6 +241,12 @@ people:
     - role: "general manager"
       name: "Frank Scardino"
       person_id: "35938"
+    - role: "technical supervisor"
+      name: "Jeremiah Harris"
+      person_id: "54702"
+    - role: "production photographer"
+      name: "Meryl Joseph"
+      person_id: "78326"
     - role: "production stage manager"
       name: "Robert Corpora"
       person_id: "93913"
@@ -259,6 +265,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Edward Earle"
       person_id: "27837"
+    - role: "Technical Supervisor"
+      name: "Jeremiah J Harris"
+      person_id: "54704"
     - role: "General Manager"
       name: "Frank Scardino"
       person_id: "35938"
@@ -495,13 +504,16 @@ No music credits recorded.
 | Press Intern | Peter Cromarty |
 | Production Stage Manager | Robert Corpora |
 | Stage Manager | Audrey Koran |
+| Technical Supervisor | Jeremiah J Harris |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Edward Earle |
 | general manager | Frank Scardino |
 | general press representative | Shirley+Herz+Associates |
 | press assistant | Sam Rudy |
+| production photographer | Meryl Joseph |
 | production stage manager | Robert Corpora |
 | stage manager | Audrey Koran |
+| technical supervisor | Jeremiah Harris |
 
 ## Orchestra
 
@@ -515,9 +527,6 @@ No orchestra credits recorded.
 | Photographer | Meryl Joseph |
 | Produced in Association with | Leon Becker |
 | Set Decoration | Michael Sharp |
-| Technical Supervisor | Jeremiah J Harris |
-| production photographer | Meryl Joseph |
-| technical supervisor | Jeremiah Harris |
 | theatre operator | The Messrs Nederlander |
 | theatre owner | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

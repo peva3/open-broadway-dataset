@@ -115,6 +115,9 @@ people:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "production supervisor"
+      name: "Anne Marie Paolucci"
+      person_id: "5865"
     - role: "company manager"
       name: "Bob Reilly"
       person_id: "12125"
@@ -307,6 +310,7 @@ No music credits recorded.
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Inc. Fourfront |
 | marketing | Inc. Fourfront |
+| production supervisor | Anne Marie Paolucci |
 
 ## Orchestra
 
@@ -317,7 +321,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Originally Produced at | The Irish Arts Theater |
-| production supervisor | Anne Marie Paolucci |
 | theatre owner / operator | Donald Tick |
 
 ## Box Office

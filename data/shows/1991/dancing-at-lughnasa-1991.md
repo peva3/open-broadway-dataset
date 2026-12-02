@@ -318,9 +318,15 @@ people:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "technical supervisor"
+      name: "Harris Production Services"
+      person_id: "43656"
     - role: "stage manager"
       name: "Hillary Blanken"
       person_id: "47063"
+    - role: "production supervisor"
+      name: "Jeremiah J Harris"
+      person_id: "54704"
     - role: "general manager"
       name: "Joseph Harris"
       person_id: "59656"
@@ -333,12 +339,18 @@ people:
     - role: "general press representative"
       name: "Shirley+Herz+Associates"
       person_id: "99919"
+    - role: "Production Supervisor"
+      name: "Jeremiah J Harris"
+      person_id: "54704"
     - role: "Production Stage Manager"
       name: "Sally Jacobs"
       person_id: "97939"
     - role: "Stage Manager"
       name: "Hillary Blanken"
       person_id: "47063"
+    - role: "Technical Supervisor"
+      name: "Harris Production Services"
+      person_id: "43656"
     - role: "General Manager"
       name: "Joseph Harris"
       person_id: "59656"
@@ -351,6 +363,9 @@ people:
     - role: "Advertising"
       name: "LeDonne, Wilner &amp; Weiner, Inc."
       person_id: "pbp-ledonnewilnerampweinerinc"
+    - role: "Production Photographer"
+      name: "Tom Lawlor"
+      person_id: "105479"
     - role: "Production Stage Manager"
       name: "Sally J Jacobs"
       person_id: "97938"
@@ -1132,14 +1147,19 @@ No music credits recorded.
 | Company Manager | Nancy Simmons |
 | General Manager | Joseph Harris |
 | General Press Representative | Miller Wright, Shirley Herz, Shirley+Herz+Associates |
+| Production Photographer | Tom Lawlor |
 | Production Stage Manager | Sally J Jacobs, Sally Jacobs |
+| Production Supervisor | Jeremiah J Harris |
 | Stage Manager | Hillary Blanken |
+| Technical Supervisor | Harris Production Services |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Nancy Simmons |
 | general manager | Joseph Harris |
 | general press representative | Shirley+Herz+Associates |
 | production stage manager | Sally J Jacobs |
+| production supervisor | Jeremiah J Harris |
 | stage manager | Hillary Blanken |
+| technical supervisor | Harris Production Services |
 
 ## Orchestra
 
@@ -1150,11 +1170,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced in Association with | Bill Kenwright, Joseph Harris |
-| Production Photographer | Tom Lawlor |
-| Production Supervisor | Jeremiah J Harris |
-| Technical Supervisor | Harris Production Services |
-| production supervisor | Jeremiah J Harris |
-| technical supervisor | Harris Production Services |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

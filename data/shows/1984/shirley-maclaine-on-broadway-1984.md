@@ -185,6 +185,15 @@ people:
     - role: "advertising"
       name: "Bill Hofstetter"
       person_id: "11158"
+    - role: "music contractor"
+      name: "Earl Shendell"
+      person_id: "26438"
+    - role: "production photographer"
+      name: "Jay Thompson"
+      person_id: "53360"
+    - role: "dance captain"
+      name: "Mark Reina"
+      person_id: "74771"
     - role: "press associate"
       name: "Patt Dale"
       person_id: "87326"
@@ -194,6 +203,12 @@ people:
     - role: "press assistant"
       name: "Will Pharls"
       person_id: "110027"
+    - role: "Music Contractor"
+      name: "Earl Shendell"
+      person_id: "26438"
+    - role: "Dance Captain"
+      name: "Mark Reina"
+      person_id: "74771"
     - role: "Company Manager for Shirley MacLaine"
       name: "Michael Flowers"
       person_id: "pbp-michaelflowers"
@@ -413,14 +428,19 @@ No guest appearances recorded.
 | Advertising | Bill Hofstetter, Triton Advertising |
 | Company Manager | Steve Marquard |
 | Company Manager for Shirley MacLaine | Michael Flowers |
+| Dance Captain | Mark Reina |
 | General Press Representative | Mark Goldstaub Public Relations |
+| Music Contractor | Earl Shendell |
 | Press Assistant | Phil Butler, Will Pharls |
 | Press Associate | Patt Dale |
 | advertising | Bill Hofstetter |
 | company manager | Steve Marquard |
+| dance captain | Mark Reina |
 | general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| music contractor | Earl Shendell |
 | press assistant | Will Pharls |
 | press associate | Patt Dale |
+| production photographer | Jay Thompson |
 
 ## Orchestra
 
@@ -439,16 +459,11 @@ No guest appearances recorded.
 | --- | --- |
 | Additional Lyrics | Buz Kohan |
 | Additional Numbers | Larry Grossman |
-| Dance Captain | Mark Reina |
 | Lyrics | Christopher Adler |
 | Music | Marvin Hamlisch |
-| Music Contractor | Earl Shendell |
 | Personal Management | Mort Viner |
 | Photographer | Jay Thompson, Martha Swope |
 | Technical Consultant | Peter Mavoides |
-| dance captain | Mark Reina |
-| music contractor | Earl Shendell |
-| production photographer | Jay Thompson |
 | technical consultant | Peter Mavoides |
 | theatre owner / operator | The Nederlander Organization |
 

@@ -344,6 +344,10 @@ people:
       role: "Musical Director"
       name: "Peter Phillips"
       person_id: "89381"
+    - department: "music"
+      role: "Music Arrangements"
+      name: "Peter Link"
+      person_id: "89299"
     - department: "direction"
       role: "director"
       name: "Meredith"
@@ -442,9 +446,24 @@ people:
     - role: "press representative"
       name: "David Powers"
       person_id: "22154"
+    - role: "production supervisor"
+      name: "Donald Christy"
+      person_id: "24202"
+    - role: "production associate"
+      name: "Hildy Parks"
+      person_id: "47057"
     - role: "advertising"
       name: "Jeff Ash"
       person_id: "54137"
+    - role: "Production Associate"
+      name: "Hildy Parks"
+      person_id: "47057"
+    - role: "Production Supervisor"
+      name: "Jerry Adler"
+      person_id: "54877"
+    - role: "Production Supervisor"
+      name: "Donald Christy"
+      person_id: "24202"
     - role: "Stage Manager"
       name: "Alisa Adler"
       person_id: "3572"
@@ -499,6 +518,10 @@ people:
     - instrument: "Guitar and Banjo"
       performer: "Howard Collins"
       person_id: "47381"
+      chair: null
+    - instrument: "Musician"
+      performer: "Irwin Cooper"
+      person_id: "48825"
       chair: null
     - instrument: "Violinist"
       performer: "Leo Kahn"
@@ -776,6 +799,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Music Arrangements | Peter Link |
 | Musical Director | Peter Phillips |
 | music arranger | Peter Link |
 
@@ -823,10 +847,14 @@ No guest appearances recorded.
 | Advertising | Jeff Ash, Jeffrey Ash |
 | Assistant Stage Manager | Danny Ruvolo |
 | Press Representative | David Powers |
+| Production Associate | Hildy Parks |
+| Production Supervisor | Donald Christy, Jerry Adler |
 | Stage Manager | Alisa Adler, Alisa Jill Adler |
 | advertising | Jeff Ash |
 | assistant stage manager | Danny Ruvolo |
 | press representative | David Powers |
+| production associate | Hildy Parks |
+| production supervisor | Donald Christy |
 | stage manager | Alisa Jill Adler |
 
 ## Orchestra
@@ -836,6 +864,7 @@ No guest appearances recorded.
 | Bass & Tuba | Austin Wallace |
 | Guitar and Banjo | Howard Collins |
 | Keyboards | Peter Phillips |
+| Musician | Irwin Cooper |
 | Percussionist | Irwin Cooper |
 | Violinist | Leo Kahn |
 | Woodwinds | Wallace Kane |
@@ -854,13 +883,7 @@ No guest appearances recorded.
 | Dance Movement | Swen Swenson |
 | Dramatized | Marjorie Barkentin |
 | From "Ulysses" | James Joyce |
-| Music Arrangements | Peter Link |
-| Musician | Irwin Cooper |
-| Production Associate | Hildy Parks |
-| Production Supervisor | Donald Christy, Jerry Adler |
 | Score | Peter Link |
-| production associate | Hildy Parks |
-| production supervisor | Donald Christy |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

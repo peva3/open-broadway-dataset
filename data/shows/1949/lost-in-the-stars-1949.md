@@ -597,6 +597,10 @@ people:
       name: "Kurt Weill"
       person_id: "64241"
     - department: "music"
+      role: "Music Arrangements"
+      name: "Kurt Weill"
+      person_id: "64241"
+    - department: "music"
       role: "Lyricist"
       name: "Maxwell Anderson"
       person_id: "77521"
@@ -668,6 +672,9 @@ people:
       name: "The Playwrights' Company"
       person_id: "103876"
   crew:
+    - role: "production coordinator"
+      name: "Alan Anderson"
+      person_id: "1747"
     - role: "general stage manager"
       name: "Andy Anderson"
       person_id: "4854"
@@ -677,6 +684,9 @@ people:
     - role: "assistant to mr. mamoulian on casting"
       name: "Edward Brinkmann"
       person_id: "27724"
+    - role: "assistant to mr. jenkins"
+      name: "Leo Kerz"
+      person_id: "66098"
     - role: "assistant stage manager"
       name: "Roy Allen"
       person_id: "96479"
@@ -686,6 +696,12 @@ people:
     - role: "press representative"
       name: "William Fields"
       person_id: "110608"
+    - role: "Production Supervisor"
+      name: "Rouben Mamoulian"
+      person_id: "96432"
+    - role: "Production Coordinator"
+      name: "Alan Anderson"
+      person_id: "1747"
     - role: "General Stage Manager"
       name: "Andy Anderson"
       person_id: "4854"
@@ -1092,6 +1108,7 @@ No guest appearances recorded.
 | Composer | Kurt Weill |
 | Conductor | Maurice Levine |
 | Lyricist | Maxwell Anderson |
+| Music Arrangements | Kurt Weill |
 | Orchestrations | Kurt Weill |
 | Orchestrator | Kurt Weill |
 | composer | Kurt Weill |
@@ -1136,13 +1153,17 @@ No guest appearances recorded.
 | Business Manager | Victor Samrock |
 | General Stage Manager | Andy Anderson |
 | Press Representative | William Fields |
+| Production Coordinator | Alan Anderson |
+| Production Supervisor | Rouben Mamoulian |
 | Stage Manager | Edward Brinkmann |
 | assistant press representative | Arthur Cantor |
 | assistant stage manager | Roy Allen |
+| assistant to mr. jenkins | Leo Kerz |
 | assistant to mr. mamoulian on casting | Edward Brinkmann |
 | business manager | Victor Samrock |
 | general stage manager | Andy Anderson |
 | press representative | William Fields |
+| production coordinator | Alan Anderson |
 
 ## Orchestra
 
@@ -1178,13 +1199,8 @@ No guest appearances recorded.
 | Johannesburg Backdrop | Horace Armistead |
 | Lyrics | Maxwell Anderson |
 | Music | Kurt Weill |
-| Music Arrangements | Kurt Weill |
 | Orchestra Manager | Morris Stonzek |
-| Production Coordinator | Alan Anderson |
-| Production Supervisor | Rouben Mamoulian |
-| assistant to mr. jenkins | Leo Kerz |
 | orchestra manager | Morris Stonzek |
-| production coordinator | Alan Anderson |
 | theatre owner / operator | Irving Berlin |
 
 ## Box Office

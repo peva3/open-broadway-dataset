@@ -308,9 +308,27 @@ people:
     - role: "general press representative"
       name: "Barlow Hartman Public Relations"
       person_id: "8447"
+    - role: "assistant to mr. thompson"
+      name: "Caroline Prugh"
+      person_id: "14952"
+    - role: "assistant to mr. rudin"
+      name: "Chris Cussen"
+      person_id: "17690"
+    - role: "assistant to ms. roth"
+      name: "Greg Raby"
+      person_id: "41901"
     - role: "general manager"
       name: "James Triner"
       person_id: "52228"
+    - role: "assistant to mr. berlind"
+      name: "Jeffrey Hillock"
+      person_id: "54303"
+    - role: "technical supervisor"
+      name: "Juniper Street Productions"
+      person_id: "61541"
+    - role: "production photographer"
+      name: "Neil Libbert"
+      person_id: "84140"
     - role: "production stage manager"
       name: "Nevin Hedley"
       person_id: "84482"
@@ -326,6 +344,9 @@ people:
     - role: "Stage Manager"
       name: "Patricia McGregor"
       person_id: "87052"
+    - role: "Technical Supervisor"
+      name: "Juniper Street Productions"
+      person_id: "61541"
     - role: "Additional U.S. Casting"
       name: "Cindy Tolan"
       person_id: "18270"
@@ -715,12 +736,19 @@ No music credits recorded.
 | Press Representative | Barlow Hartman, John Barlow, Michael Hartman, Wayne Wolfe |
 | Production Stage Manager | Nevin Hedley |
 | Stage Manager | Patricia McGregor |
+| Technical Supervisor | Juniper Street Productions |
 | advertising | Inc. Spotco |
+| assistant to mr. berlind | Jeffrey Hillock |
+| assistant to mr. rudin | Chris Cussen |
+| assistant to mr. thompson | Caroline Prugh |
+| assistant to ms. roth | Greg Raby |
 | company manager | Barbara Crompton |
 | general manager | James Triner |
 | general press representative | Barlow Hartman Public Relations |
+| production photographer | Neil Libbert |
 | production stage manager | Nevin Hedley |
 | stage manager | Patricia McGregor |
+| technical supervisor | Juniper Street Productions |
 
 ## Orchestra
 
@@ -737,14 +765,7 @@ No orchestra credits recorded.
 | Photographer | Neil Libbert |
 | Production Staff | Actors' Equity Association, Brooklyn Academy of Music |
 | Soundscape | Mel Mercier |
-| Technical Supervisor | Juniper Street Productions |
 | Translator | Frederic Raphael, Kenneth McLeish |
-| assistant to mr. berlind | Jeffrey Hillock |
-| assistant to mr. rudin | Chris Cussen |
-| assistant to mr. thompson | Caroline Prugh |
-| assistant to ms. roth | Greg Raby |
-| production photographer | Neil Libbert |
-| technical supervisor | Juniper Street Productions |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

@@ -519,9 +519,17 @@ people:
       name: "Damon Runyon"
       person_id: "20593"
     - department: "writing"
+      role: "dramaturg"
+      name: "James Magruder"
+      person_id: "51855"
+    - department: "writing"
       role: "bookwriter"
       name: "Jo Swerling"
       person_id: "55783"
+    - department: "writing"
+      role: "Dramaturg"
+      name: "James Magruder"
+      person_id: "51855"
     - department: "writing"
       role: "Book Writer"
       name: "Abe Burrows"
@@ -890,27 +898,45 @@ people:
     - role: "press representative"
       name: "Barlow Hartman Public Relations"
       person_id: "8447"
+    - role: "production photographer"
+      name: "Carol Rosegg"
+      person_id: "14815"
     - role: "associate general manager"
       name: "Chris Morey"
       person_id: "17745"
+    - role: "technical supervisor"
+      name: "Don S Gilmore"
+      person_id: "24097"
     - role: "production stage manager"
       name: "Frank Hartenstein"
       person_id: "35543"
     - role: "general manager"
       name: "Frank Scardino"
       person_id: "35938"
+    - role: "fight captain"
+      name: "Graham Rowat"
+      person_id: "41786"
     - role: "company manager"
       name: "Jim Brandeberry"
       person_id: "55446"
     - role: "stage manager"
       name: "Kelly Martindale"
       person_id: "63094"
+    - role: "dance captain"
+      name: "Marcos Santana"
+      person_id: "72215"
+    - role: "musical coordinator"
+      name: "Michael Keller"
+      person_id: "78841"
     - role: "advertising"
       name: "Inc. Spotco"
       person_id: "97728"
     - role: "assistant company manager"
       name: "Sherra Johnston"
       person_id: "99804"
+    - role: "dialect coach"
+      name: "Stephen Gabis"
+      person_id: "101270"
     - role: "casting"
       name: "Tara Rubin Casting"
       person_id: "103089"
@@ -923,9 +949,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "Alex Lyu Volckhausen"
       person_id: "2514"
+    - role: "Fight Captain"
+      name: "Graham Rowat"
+      person_id: "41786"
+    - role: "Technical Supervisor"
+      name: "Don S Gilmore"
+      person_id: "24097"
     - role: "Casting"
       name: "The TRC Company"
       person_id: "pbp-thetrccompany"
+    - role: "Dance Captain"
+      name: "Marcos Santana"
+      person_id: "72215"
+    - role: "Dialect Coach"
+      name: "Stephen Gabis"
+      person_id: "101270"
     - role: "General Manager"
       name: "Carl Pasbjerg"
       person_id: "14356"
@@ -968,6 +1006,9 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Production Photographer"
+      name: "Carol Rosegg"
+      person_id: "14815"
     - role: "Assistant Stage Manager"
       name: "Jennifer Slattery"
       person_id: "pbp-jenniferslattery"
@@ -993,6 +1034,10 @@ people:
     - instrument: "trumpet"
       performer: "CJ Camerieri"
       person_id: "13950"
+      chair: null
+    - instrument: "concert master"
+      performer: "Cenovia Cummins"
+      person_id: "15747"
       chair: null
     - instrument: "lead trumpet"
       performer: "Don Downs"
@@ -1545,22 +1590,33 @@ No guest appearances recorded.
 | Associate General Manager | Chris Morey |
 | Casting | Tara Rubin Casting, The TRC Company |
 | Company Manager | Jim Brandeberry |
+| Dance Captain | Marcos Santana |
+| Dialect Coach | Stephen Gabis |
+| Fight Captain | Graham Rowat |
 | General Manager | Alchemy Production Group LLC, Carl Pasbjerg, Frank Scardino |
 | Marketing | Anne Rippey, Type A Marketing |
 | Press Representative | Barlow Hartman, Barlow Hartman Public Relations, John Barlow, Juliana Hannett, Michael Hartman, Michelle Bergmann |
+| Production Photographer | Carol Rosegg |
 | Production Stage Manager | Frank Hartenstein |
 | Stage Manager | Kelly A Martindale, Kelly Martindale |
+| Technical Supervisor | Don S Gilmore |
 | advertising | Inc. Spotco |
 | assistant company manager | Sherra Johnston |
 | assistant stage manager | Alex Lyu Volckhausen |
 | associate general manager | Chris Morey |
 | casting | Tara Rubin Casting |
 | company manager | Jim Brandeberry |
+| dance captain | Marcos Santana |
+| dialect coach | Stephen Gabis |
+| fight captain | Graham Rowat |
 | general manager | Frank Scardino |
 | marketing | Anne Rippey |
+| musical coordinator | Michael Keller |
 | press representative | Barlow Hartman Public Relations |
+| production photographer | Carol Rosegg |
 | production stage manager | Frank Hartenstein |
 | stage manager | Kelly Martindale |
+| technical supervisor | Don S Gilmore |
 
 ## Orchestra
 
@@ -1588,6 +1644,7 @@ No guest appearances recorded.
 | bass trombone/tuba | Matthew Ingman |
 | cello 1 | Mairi Dorman Phaneuf |
 | cello 2 | Sarah Hewitt Roth |
+| concert master | Cenovia Cummins |
 | drums | Steve Bartosik |
 | guitar/banjo | Greg Utzig |
 | keyboard | Jeff Marder |
@@ -1604,34 +1661,20 @@ No guest appearances recorded.
 | Based on a Story and Characters by | Damon Runyon |
 | Book | Abe Burrows, Jo Swerling |
 | Dance Arrangements | Jim Abbott |
-| Dance Captain | Marcos Santana |
-| Dialect Coach | Stephen Gabis |
-| Dramaturg | James Magruder |
-| Fight Captain | Graham Rowat |
 | General Management | Alchemy Production Group LLC |
 | Lyrics | Frank Loesser |
 | Music | Frank Loesser |
 | Music Coordinator | Michael Keller |
 | Music Copying | Emily Grishman Music Preparation |
-| Production Photographer | Carol Rosegg |
 | Reed 1 | Tom Murray |
 | Reed 2 | Ken Dubisz |
 | Reed 3 | Mark Thrasher |
-| Technical Supervisor | Don S Gilmore |
 | Video Design | Dustin O'Neill |
-| concert master | Cenovia Cummins |
-| dance captain | Marcos Santana |
-| dialect coach | Stephen Gabis |
-| dramaturg | James Magruder |
-| fight captain | Graham Rowat |
-| musical coordinator | Michael Keller |
 | percrussion | Javier Diaz |
-| production photographer | Carol Rosegg |
 | reed 1 | Tom Murray |
 | reed 2 | Ken Dubisz |
 | reed 3 | Mark Thrasher |
 | sound associate | Stephanie Celustka |
-| technical supervisor | Don S Gilmore |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

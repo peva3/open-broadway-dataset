@@ -478,6 +478,21 @@ people:
       name: "Johnnie Raines"
       person_id: "pbp-johnnieraines"
   crew:
+    - role: "Ableton Programmer"
+      name: "Scott Wasserman"
+      person_id: "pbp-scottwasserman"
+    - role: "Music Copyist"
+      name: "J&amp;J Music Preparation"
+      person_id: "pbp-jampjmusicpreparation"
+    - role: "Music Copyist"
+      name: "Megan Sperger"
+      person_id: "pbp-megansperger"
+    - role: "Music Copyist"
+      name: "Jacob Fjeldheim"
+      person_id: "pbp-jacobfjeldheim"
+    - role: "Music Copyist"
+      name: "Josephine Bearden"
+      person_id: "pbp-josephinebearden"
     - role: "Casting"
       name: "Stephen Kopel"
       person_id: "101315"
@@ -487,6 +502,9 @@ people:
     - role: "Casting"
       name: "C12 Casting"
       person_id: "pbp-c12casting"
+    - role: "Dance Captain"
+      name: "Jesse Kovarsky"
+      person_id: "55112"
     - role: "Production Stage Manager"
       name: "Clarissa Marie Ligon"
       person_id: "pbp-clarissamarieligon"
@@ -538,6 +556,9 @@ people:
     - role: "Marketing Strategy"
       name: "On the Rialto"
       person_id: "86069"
+    - role: "Production Photographer"
+      name: "Julieta Cervantes"
+      person_id: "pbp-julietacervantes"
     - role: "Stage Manager"
       name: "Jessica R. Aguilar"
       person_id: "pbp-jessicaraguilar"
@@ -839,6 +860,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Ableton Programmer | Scott Wasserman |
 | Advertising | RPM |
 | Assistant General Manager | Charlie Sirmaian |
 | Assistant Stage Manager | Alden Kennedy, Jessica R. Aguilar, Thomas Dieter |
@@ -846,9 +868,12 @@ No guest appearances recorded.
 | Associate General Manager | Beth Renoni |
 | Casting | C12 Casting, Carrie Gardner, Stephen Kopel |
 | Company Manager | James Viggiano |
+| Dance Captain | Jesse Kovarsky |
 | General Press Representative | DKC/O&amp;M |
 | Marketing Strategy | On the Rialto |
+| Music Copyist | J&amp;J Music Preparation, Jacob Fjeldheim, Josephine Bearden, Megan Sperger |
 | Press Representative | Evie Freeman, Maddy Regrut, Marie Bshara, Rick Miramontez |
+| Production Photographer | Julieta Cervantes |
 | Production Stage Manager | Clarissa Marie Ligon |
 | Props | JR Goodman, Ray Wetmore |
 | Stage Manager | Jessica R. Aguilar, Jillian M Oliver |
@@ -877,19 +902,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Ableton Programmer | Scott Wasserman |
 | Animal Trainer | Lydia DesRoche |
 | Based on the documentary film "The Queen of Versailles" directed by | Lauren Greenfield |
 | Based on the documentary film "The Queen of Versailles" produced by | Francis Evers |
 | Book | Lindsey Ferrentino |
-| Dance Captain | Jesse Kovarsky |
 | Electronic Music Design | Billy Jay Stein, Hiro Iida, Strange Cranium |
 | General Management | Andy Jones, Baseline Theatrical |
 | Music Coordinator | Kristy Norter |
-| Music Copyist | J&amp;J Music Preparation, Jacob Fjeldheim, Josephine Bearden, Megan Sperger |
 | Music and Lyrics | Stephen Schwartz |
 | Production Management | Juniper Street Productions |
-| Production Photographer | Julieta Cervantes |
 | Reed 1 | Justin Vance |
 | Reed 2 | Chris Smucker |
 | Research & Script Assistant | Frances Timberlake |

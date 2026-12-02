@@ -128,6 +128,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Peter"
+      performer: "Harold Desverney"
+      person_id: "43252"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -136,8 +143,16 @@ people:
       role: "playwright"
       name: "Emjo Basshe"
       person_id: "30815"
+    - department: "writing"
+      role: "Writer"
+      name: "Emjo Basshe"
+      person_id: "30815"
     - department: "direction"
       role: "director"
+      name: "Russell Wright"
+      person_id: "97013"
+    - department: "direction"
+      role: "Director"
       name: "Russell Wright"
       person_id: "97013"
     - department: "direction"
@@ -146,6 +161,9 @@ people:
       person_id: "45871"
   producers:
     - role: "producer"
+      name: "New Playwrights Theatre"
+      person_id: "84485"
+    - role: "Producer"
       name: "New Playwrights Theatre"
       person_id: "84485"
   crew: []
@@ -246,6 +264,7 @@ No pre-Broadway engagement recorded.
 | Moses | H Webster Elkins |
 | Naomi | Elsie Winslow |
 | Peter | Harold Des Verney |
+| Peter | Harold Desverney |
 | Senon | William Townsend |
 | Sera | Ruth Carr |
 | Suzanna | Geraldine Evans |
@@ -272,7 +291,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Director | Hemsley Winfield |
+| Director | Hemsley Winfield, Russell Wright |
 | director | Russell Wright |
 
 ## Design
@@ -283,6 +302,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | New Playwrights Theatre |
 | producer | New Playwrights Theatre |
 
 ## Stage Crew
@@ -331,3 +351,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/earth-10253): opening-night credits, orchestra and understudies.

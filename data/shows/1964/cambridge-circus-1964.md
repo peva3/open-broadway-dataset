@@ -90,6 +90,10 @@ people:
   standbys: []
   creative:
     - department: "music"
+      role: "Music Arrangements"
+      name: "David Palmer"
+      person_id: "22120"
+    - department: "music"
       role: "Composer"
       name: "Bill Oddie"
       person_id: "11235"
@@ -324,6 +328,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Composer | Bill Oddie, David Palmer, Hugh MacDonald |
+| Music Arrangements | David Palmer |
 
 ## Direction and Choreography
 
@@ -373,7 +378,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Additional text | Anthony Buffery, Chris Stuart-Clark, David Lewis, David Lipscomb, John Cameron, John Cassels, Richard Eyre, Terry Jones, Tony Hendra |
 | Music | Bill Oddie, David Palmer, Hugh MacDonald |
-| Music Arrangements | David Palmer |
 | Produced in association with | André Gouldston, Jay Julien |
 
 ## Box Office

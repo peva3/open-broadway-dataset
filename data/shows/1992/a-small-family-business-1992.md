@@ -360,6 +360,9 @@ people:
     - role: "casting"
       name: "Donna Isaacson"
       person_id: "24451"
+    - role: "technical supervisor"
+      name: "Fred Gallo Jr."
+      person_id: "36409"
     - role: "general manager"
       name: "Gindi Theatrical Management"
       person_id: "40609"
@@ -393,6 +396,9 @@ people:
     - role: "Stage Manager"
       name: "John M Atherlay"
       person_id: "58015"
+    - role: "Technical Supervisor"
+      name: "Fred Gallo Jr."
+      person_id: "36409"
     - role: "Casting"
       name: "Donna Isaacson"
       person_id: "24451"
@@ -719,6 +725,7 @@ No guest appearances recorded.
 | Production Manager | Michael R Moody |
 | Production Stage Manager | James Harker |
 | Stage Manager | John M Atherlay |
+| Technical Supervisor | Fred Gallo Jr. |
 | advertising | Grey Entertainment & Media |
 | casting | Donna Isaacson |
 | company manager | Peter Bogyo |
@@ -728,6 +735,7 @@ No guest appearances recorded.
 | production manager | Michael R Moody |
 | production stage manager | James Harker |
 | stage manager | John M Atherlay |
+| technical supervisor | Fred Gallo Jr. |
 
 ## Orchestra
 
@@ -739,9 +747,7 @@ No orchestra credits recorded.
 | --- | --- |
 | Dialect Consultant | Elizabeth Smith |
 | Italian Consultant | Emma Marciano, Joseph Siravo |
-| Technical Supervisor | Fred Gallo Jr. |
 | dialect consultant | Elizabeth Smith |
-| technical supervisor | Fred Gallo Jr. |
 | theatre owner / operator | Irving Berlin |
 
 ## Box Office

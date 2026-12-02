@@ -237,9 +237,15 @@ people:
     - role: "production stage manager"
       name: "Ben Kranz"
       person_id: "9237"
+    - role: "assistant to miss ballard"
+      name: "Florence Klotz"
+      person_id: "34110"
     - role: "press representative"
       name: "George Ross"
       person_id: "39330"
+    - role: "assistant to mr. aronson"
+      name: "Lisa Jalowetz"
+      person_id: "68001"
     - role: "business manager"
       name: "Milton Baron"
       person_id: "80052"
@@ -428,6 +434,8 @@ No music credits recorded.
 | Press Representative | George Ross |
 | Production Stage Manager | Ben Kranz |
 | Stage Manager | Larry Buchanan, Thomas J King |
+| assistant to miss ballard | Florence Klotz |
+| assistant to mr. aronson | Lisa Jalowetz |
 | business manager | Milton Baron |
 | general manager | Alexander H Cohen |
 | press representative | George Ross |
@@ -443,8 +451,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Based on "La Cuisine des Anges" | Albert Husson |
-| assistant to miss ballard | Florence Klotz |
-| assistant to mr. aronson | Lisa Jalowetz |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

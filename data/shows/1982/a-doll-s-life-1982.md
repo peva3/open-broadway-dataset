@@ -568,15 +568,24 @@ people:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "production coordinator"
+      name: "Arthur Masella"
+      person_id: "7174"
     - role: "production stage manager"
       name: "Beverley Randolph"
       person_id: "10917"
+    - role: "dance captain"
+      name: "\"ii\" David Evans"
+      person_id: "21714"
     - role: "general manager"
       name: "Howard Haines"
       person_id: "47424"
     - role: "casting"
       name: "Joanna Merlin"
       person_id: "56093"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
     - role: "press representative"
       name: "Mary Bryant"
       person_id: "75633"
@@ -586,6 +595,9 @@ people:
     - role: "assistant stage manager"
       name: "Steven Kelley"
       person_id: "101666"
+    - role: "Production Coordinator"
+      name: "Arthur Masella"
+      person_id: "7174"
     - role: "Production Stage Manager"
       name: "Beverley Randolph"
       person_id: "10917"
@@ -598,6 +610,9 @@ people:
     - role: "Casting"
       name: "Joanna Merlin"
       person_id: "56093"
+    - role: "Dance Captain"
+      name: "David Evans"
+      person_id: "21713"
     - role: "General Manager"
       name: "Howard Haines"
       person_id: "47424"
@@ -916,16 +931,21 @@ No guest appearances recorded.
 | Apprentice Company Manager | Nina Skriloff |
 | Assistant Stage Manager | Steven Kelley |
 | Casting | Joanna Merlin |
+| Dance Captain | David Evans |
 | General Manager | Howard Haines |
 | Press Associate | Becky Flora |
 | Press Representative | Mary Bryant |
+| Production Coordinator | Arthur Masella |
 | Production Stage Manager | Beverley Randolph |
 | Stage Manager | Richard Evans |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Steven Kelley |
 | casting | Joanna Merlin |
+| dance captain | "ii" David Evans |
 | general manager | Howard Haines |
 | press representative | Mary Bryant |
+| production coordinator | Arthur Masella |
+| production photographer | Martha Swope |
 | production stage manager | Beverley Randolph |
 | stage manager | Richard Evans |
 
@@ -938,15 +958,10 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Book | Adolph Green, Betty Comden |
-| Dance Captain | David Evans |
 | Lyrics | Adolph Green, Betty Comden |
 | Music | Larry Grossman |
 | Photographer | Martha Swope |
 | Produced in Association with | Harold Prince |
-| Production Coordinator | Arthur Masella |
-| dance captain | "ii" David Evans |
-| production coordinator | Arthur Masella |
-| production photographer | Martha Swope |
 | theatre owner / operator | The Messrs Nederlander |
 
 ## Box Office

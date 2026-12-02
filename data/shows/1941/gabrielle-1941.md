@@ -140,6 +140,10 @@ people:
       role: "Incidental Music"
       name: "Rudi Revil"
       person_id: "96769"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Rudi Revil"
+      person_id: "96769"
     - department: "writing"
       role: "playwright"
       name: "Leonardo Bercovici"
@@ -170,6 +174,14 @@ people:
       person_id: "88510"
     - department: "design"
       role: "Costume Design"
+      name: "Kenn Barr"
+      person_id: "63272"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Peggy Clark"
+      person_id: "88510"
+    - department: "design"
+      role: "Costume Designer"
       name: "Kenn Barr"
       person_id: "63272"
   producers:
@@ -299,6 +311,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Rudi Revil |
+| Incidental music by | Rudi Revil |
 | composer (incidental music) | Rudi Revil |
 
 ## Direction and Choreography
@@ -313,7 +326,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Kenn Barr |
+| Costume Designer | Kenn Barr |
 | Scenic Design | Peggy Clark |
+| Scenic Designer | Peggy Clark |
 | costume designer | Kenn Barr |
 | scenic designer | Peggy Clark |
 
@@ -371,3 +386,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/gabrielle-1090): opening-night credits, orchestra and understudies.

@@ -452,6 +452,10 @@ people:
       name: "Stephen Oremus"
       person_id: "101358"
     - department: "music"
+      role: "Music Arrangements"
+      name: "Stephen Oremus"
+      person_id: "101358"
+    - department: "music"
       role: "Dance Music Arrangements"
       name: "Zane Mark"
       person_id: "112516"
@@ -785,6 +789,9 @@ people:
     - role: "general manager"
       name: "Allan Williams"
       person_id: "3730"
+    - role: "synthesizer programmer"
+      name: "Andrew Barrett"
+      person_id: "4643"
     - role: "press representative"
       name: "Barlow Hartman Public Relations"
       person_id: "8447"
@@ -797,6 +804,18 @@ people:
     - role: "press representation"
       name: "Media"
       person_id: "41223"
+    - role: "dance captain"
+      name: "Jennie Ford"
+      person_id: "54457"
+    - role: "assistant dance captain"
+      name: "Jenny Lynn Suckling"
+      person_id: "54682"
+    - role: "technical supervisor"
+      name: "Juniper Street Productions"
+      person_id: "61541"
+    - role: "music preparation"
+      name: "Kaye Houston Music"
+      person_id: "62914"
     - role: "production stage manager"
       name: "Lois Griffing"
       person_id: "68329"
@@ -806,13 +825,28 @@ people:
     - role: "company manager"
       name: "Mark D Shacket"
       person_id: "74606"
+    - role: "musical coordinator"
+      name: "Michael Keller"
+      person_id: "78841"
     - role: "stage manager"
       name: "Paul J Smith"
       person_id: "87714"
+    - role: "automated lighting programmer"
+      name: "Richard Tyndall"
+      person_id: "93215"
     - role: "advertising"
       name: "Inc. Spotco"
       person_id: "97728"
+    - role: "Musical Coordinator"
+      name: "Michael Keller"
+      person_id: "78841"
+    - role: "Synthesizer Programmer"
+      name: "Andrew Barrett"
+      person_id: "4643"
     - role: "Production Manager"
+      name: "Juniper Street Productions"
+      person_id: "61541"
+    - role: "Technical Supervisor"
       name: "Juniper Street Productions"
       person_id: "61541"
     - role: "Production Stage Manager"
@@ -830,6 +864,15 @@ people:
     - role: "Casting"
       name: "Bernard Telsey"
       person_id: "9697"
+    - role: "Dance Captain"
+      name: "Randy A Davis"
+      person_id: "91345"
+    - role: "Dance Captain"
+      name: "Jennie Ford"
+      person_id: "54457"
+    - role: "Assistant Dance Captain"
+      name: "Jenny Lynn Suckling"
+      person_id: "54682"
     - role: "General Manager"
       name: "Alan Wasser"
       person_id: "1953"
@@ -1424,6 +1467,7 @@ No guest appearances recorded.
 | Associate Conductor | August Eriksmoen, Jason DeBord |
 | Conductor | August Eriksmoen, Stephen Oremus |
 | Dance Music Arrangements | Zane Mark |
+| Music Arrangements | Stephen Oremus |
 | Music Orchestrations | Stephen Oremus |
 | Musical Supervisor | Stephen Oremus |
 | Orchestrations | Michael Gibson |
@@ -1505,28 +1549,40 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | SPOTCo, Inc., SpotCo |
+| Assistant Dance Captain | Jenny Lynn Suckling |
 | Assistant Stage Manager | Chris Zaccardi, Megan J. Schneid, Megan Schneid |
 | Casting | Bernard Telsey |
 | Company Manager | Mark D Shacket, Mark Shacket |
+| Dance Captain | Jennie Ford, Randy A Davis |
 | General Manager | Alan Wasser, Alan Wasser Associates, Allan Williams |
 | General Press Representative | Barlow Hartman |
 | Marketing | TMG - The Marketing Group |
+| Musical Coordinator | Michael Keller |
 | Press Representation | Goodman Media |
 | Press Representative | Andy Snyder, Barlow Hartman Public Relations, Goodman Media, John Barlow, Michael Hartman, Wayne Wolfe |
 | Production Manager | Juniper Street Productions |
 | Production Stage Manager | Lois Griffing, Lois L Griffing |
 | Stage Manager | Paul J Smith |
+| Synthesizer Programmer | Andrew Barrett |
+| Technical Supervisor | Juniper Street Productions |
 | advertising | Inc. Spotco |
+| assistant dance captain | Jenny Lynn Suckling |
 | assistant stage manager | Chris Zaccardi |
 | associate company manager | Maria Mazza |
+| automated lighting programmer | Richard Tyndall |
 | casting | Bernard Telsey |
 | company manager | Mark D Shacket |
+| dance captain | Jennie Ford |
 | general manager | Allan Williams |
 | marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| music preparation | Kaye Houston Music |
+| musical coordinator | Michael Keller |
 | press representation | Media |
 | press representative | Barlow Hartman Public Relations |
 | production stage manager | Lois Griffing |
 | stage manager | Paul J Smith |
+| synthesizer programmer | Andrew Barrett |
+| technical supervisor | Juniper Street Productions |
 
 ## Orchestra
 
@@ -1559,28 +1615,15 @@ No guest appearances recorded.
 | --- | --- |
 | Additional Lyrics | Fred Wise, Janice Torre |
 | Additional Music | Aaron Schroeder, Arthur Crudup, Ben Weisman, Bernie Baum, Bernie Lowe, Bill Giant, Billy Strange, Carl Perkins, Charles Daniels, Dave Bartholomew, Dennis Linde, Don Robertson, Florence Kaye, Fred Spielman, Hugo Peretti, Jerry Leiber, Joy Byers, Kal Mann, Luigi Creatore, Mac Davis, Mae Boren Axton, Mike Stoller, Otis Blackwell, Pearl King, Tommy Durden, Vera Matson, W. Earl Brown, Wally Gold |
-| Assistant Dance Captain | Jenny Lynn Suckling |
 | Book | Joe DiPietro |
-| Dance Captain | Jennie Ford, Randy A Davis |
 | Inspired by and featuring the songs of | Elvis Presley |
-| Music Arrangements | Stephen Oremus |
 | Music Copying | Kaye Houston Music |
-| Musical Coordinator | Michael Keller |
 | Originally Produced for | The Goodspeed Opera House |
 | Photographer | Joan Marcus |
 | Rehearsal Pianist | Jason DeBord |
 | Set Design | David Rockwell |
-| Synthesizer Programmer | Andrew Barrett |
-| Technical Supervisor | Juniper Street Productions |
-| assistant dance captain | Jenny Lynn Suckling |
-| automated lighting programmer | Richard Tyndall |
-| dance captain | Jennie Ford |
 | music department assistant | Alan Schmuckler |
-| music preparation | Kaye Houston Music |
-| musical coordinator | Michael Keller |
 | photographer | Joan Marcus |
-| synthesizer programmer | Andrew Barrett |
-| technical supervisor | Juniper Street Productions |
 | theatre owner / operator | James L Nederlander |
 
 ## Box Office

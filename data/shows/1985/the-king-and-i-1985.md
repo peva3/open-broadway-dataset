@@ -804,6 +804,9 @@ people:
     - role: "stage manager"
       name: "Charles Reif"
       person_id: "16889"
+    - role: "production supervisor"
+      name: "Conwell Worthington II"
+      person_id: "19661"
     - role: "press representative"
       name: "Joshua Ellis"
       person_id: "60351"
@@ -816,6 +819,18 @@ people:
     - role: "casting"
       name: "Mark Reiner"
       person_id: "74772"
+    - role: "musical coordinator"
+      name: "Martin Grupp"
+      person_id: "75266"
+    - role: "assistant to mr. leigh"
+      name: "Shelley Nadell"
+      person_id: "99717"
+    - role: "Musical Coordinator"
+      name: "Martin Grupp"
+      person_id: "75266"
+    - role: "Production Supervisor"
+      name: "Conwell S. Worthington II"
+      person_id: "19659"
     - role: "Production Stage Manager"
       name: "Kenneth L Peck"
       person_id: "63380"
@@ -1166,16 +1181,21 @@ No guest appearances recorded.
 | General Manager | Manny Kladitis |
 | General Press Representative | Solters / Roskin / Friedman, Inc. |
 | Marketing | SHOBIZADS |
+| Musical Coordinator | Martin Grupp |
 | Press Representative | Joshua Ellis |
 | Production Stage Manager | Kenneth L Peck |
+| Production Supervisor | Conwell S. Worthington II |
 | Stage Manager | Charles Reif, John M Galo |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| assistant to mr. leigh | Shelley Nadell |
 | casting | Mark Reiner |
 | company manager | Abbie M Strassler |
 | general manager | Manny Kladitis |
 | general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| musical coordinator | Martin Grupp |
 | press representative | Joshua Ellis |
 | production stage manager | Kenneth L Peck |
+| production supervisor | Conwell Worthington II |
 | stage manager | Charles Reif |
 
 ## Orchestra
@@ -1190,11 +1210,6 @@ No orchestra credits recorded.
 | Book | Oscar Hammerstein II |
 | Lyrics | Oscar Hammerstein II |
 | Music | Richard Rodgers |
-| Musical Coordinator | Martin Grupp |
-| Production Supervisor | Conwell S. Worthington II |
-| assistant to mr. leigh | Shelley Nadell |
-| musical coordinator | Martin Grupp |
-| production supervisor | Conwell Worthington II |
 | the king of siam | Yul Brynner |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

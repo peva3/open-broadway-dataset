@@ -552,6 +552,9 @@ people:
     - role: "general press representative"
       name: "Shirley+Herz+Associates"
       person_id: "99919"
+    - role: "dance captain"
+      name: "Steve Owsley"
+      person_id: "101565"
     - role: "Production Stage Manager"
       name: "Peggy Peterson"
       person_id: "88659"
@@ -567,6 +570,9 @@ people:
     - role: "Casting"
       name: "Albert Tavares"
       person_id: "2260"
+    - role: "Dance Captain"
+      name: "Steve Owsley"
+      person_id: "101565"
     - role: "General Manager"
       name: "Ralph Roseman"
       person_id: "91170"
@@ -834,6 +840,7 @@ No guest appearances recorded.
 | Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
 | Casting | Albert Tavares, Johnson Liff Associates |
 | Company Manager | Marion Finkler |
+| Dance Captain | Steve Owsley |
 | General Manager | Ralph Roseman |
 | General Press Representative | Shirley Herz, Shirley+Herz+Associates |
 | Press Associate | David Roggensack, Glenna Freedman, Pete Sanders, Peter Cromarty |
@@ -842,6 +849,7 @@ No guest appearances recorded.
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Albert Tavares |
 | company manager | Marion Finkler |
+| dance captain | Steve Owsley |
 | general manager | Ralph Roseman |
 | general press representative | Shirley+Herz+Associates |
 | press associate | Pete Sanders |
@@ -860,14 +868,12 @@ No guest appearances recorded.
 | --- | --- |
 | Book | William Gibson |
 | Dance Arrangements | Louis St Louis |
-| Dance Captain | Steve Owsley |
 | Lyrics | Joe Raposo |
 | Music | Joe Raposo |
 | Originally produced for the stage | Empire State Institute for the Performing Arts |
 | Produced in association with | CBS |
 | Rehearsal Pianist | Lawrence Yurman |
 | Special Effects | Joseph Lynch |
-| dance captain | Steve Owsley |
 | theatre owner / operator | The Messrs Nederlander |
 
 ## Box Office

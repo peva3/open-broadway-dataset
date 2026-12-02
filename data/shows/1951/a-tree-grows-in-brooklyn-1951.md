@@ -565,6 +565,18 @@ people:
       name: "Jay Blackton"
       person_id: "53245"
     - department: "music"
+      role: "Music Arrangements"
+      name: "Joe Glover"
+      person_id: "56331"
+    - department: "music"
+      role: "Music Arrangements"
+      name: "Robert Russell Bennett"
+      person_id: "94763"
+    - department: "music"
+      role: "Ballet Music Arrangements"
+      name: "Oscar Kosarin"
+      person_id: "86235"
+    - department: "music"
       role: "Composer"
       name: "Arthur Schwartz"
       person_id: "7290"
@@ -576,6 +588,10 @@ people:
       role: "source material (based on novel)"
       name: "Betty Smith"
       person_id: "10815"
+    - department: "writing"
+      role: "additional material"
+      name: "Elinor Renfield"
+      person_id: "29356"
     - department: "writing"
       role: "Book Writer"
       name: "Betty Smith"
@@ -655,9 +671,15 @@ people:
     - role: "general manager"
       name: "Charles Harris"
       person_id: "16448"
+    - role: "assistant to miss sharaff"
+      name: "Florence Klotz"
+      person_id: "34110"
     - role: "press representative"
       name: "Henry Senber"
       person_id: "46372"
+    - role: "assistant to mr. mielziner"
+      name: "John Harvey"
+      person_id: "57667"
     - role: "company manager"
       name: "Joseph Harris"
       person_id: "59656"
@@ -670,9 +692,15 @@ people:
     - role: "general stage manager"
       name: "Robert E Griffith"
       person_id: "94023"
+    - role: "music contractor"
+      name: "Sol Gusikoff"
+      person_id: "100468"
     - role: "stage manager"
       name: "Terence Little"
       person_id: "103420"
+    - role: "Music Contractor"
+      name: "Sol Gusikoff"
+      person_id: "100468"
     - role: "General Stage Manager"
       name: "Robert E Griffith"
       person_id: "94023"
@@ -960,8 +988,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Ballet Music Arrangements | Oscar Kosarin |
 | Composer | Arthur Schwartz |
 | Lyricist | Dorothy Fields |
+| Music Arrangements | Joe Glover, Robert Russell Bennett |
 | Musical Director | Max Goberman |
 | Musical Supervisor | Jay Blackton |
 | composer | Arthur Schwartz |
@@ -1011,13 +1041,17 @@ No guest appearances recorded.
 | Company Manager | Joseph Harris |
 | General Manager | Charles Harris |
 | General Stage Manager | Robert E Griffith |
+| Music Contractor | Sol Gusikoff |
 | Press Representative | Frank Goodman, Henry Senber, Richard Maney, Sol Jacobson |
 | Stage Manager | Terence J. Little, Terence Little |
 | assistant stage manager | Kenneth Utt |
+| assistant to miss sharaff | Florence Klotz |
+| assistant to mr. mielziner | John Harvey |
 | casting | Judith Abbott |
 | company manager | Joseph Harris |
 | general manager | Charles Harris |
 | general stage manager | Robert E Griffith |
+| music contractor | Sol Gusikoff |
 | press representative | Henry Senber |
 | stage manager | Terence Little |
 
@@ -1029,20 +1063,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Ballet Music Arrangements | Oscar Kosarin |
 | Based on the novel | Betty Smith |
 | Book | Betty Smith, George Abbott |
 | Lyrics | Dorothy Fields |
 | Music | Arthur Schwartz |
-| Music Arrangements | Joe Glover, Robert Russell Bennett |
-| Music Contractor | Sol Gusikoff |
 | Produced in association with | Robert Fryer |
-| additional material | Elinor Renfield |
-| assistant to miss sharaff | Florence Klotz |
-| assistant to mr. mielziner | John Harvey |
 | costumes | Irene Sharaff |
 | dance arrangements (ballet) | Oscar Kosarin |
-| music contractor | Sol Gusikoff |
 | theatre owner / operator | Herman Bernstein |
 
 ## Box Office

@@ -237,6 +237,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "music arrangements"
+      name: "Lisandro Adrover"
+      person_id: "68071"
+    - department: "writing"
+      role: "conceiver"
+      name: "Luis Bravo"
+      person_id: "70121"
     - department: "direction"
       role: "choreographer"
       name: "Carolina Zokalski"
@@ -379,6 +387,12 @@ people:
     - role: "Producer"
       name: "BACI Worldwide, LLC"
       person_id: "pbp-baciworldwidellc"
+    - role: "Presenter"
+      name: "Nick Litrenta"
+      person_id: "pbp-nicklitrenta"
+    - role: "Presenter"
+      name: "Gregory Young"
+      person_id: "42020"
   crew:
     - role: "production manager"
       name: "Carlos Diaz"
@@ -386,6 +400,9 @@ people:
     - role: "stage manager"
       name: "Jorge González"
       person_id: "59284"
+    - role: "dance captain"
+      name: "Jorge Torres"
+      person_id: "59288"
     - role: "general manager"
       name: "Mary Evelyn Card"
       person_id: "75751"
@@ -398,6 +415,9 @@ people:
     - role: "press representative"
       name: "Rick Miramontez"
       person_id: "93343"
+    - role: "Dance Captain"
+      name: "Jorge Torres"
+      person_id: "59288"
     - role: "Production Manager"
       name: "Carlos Diaz"
       person_id: "14503"
@@ -690,7 +710,9 @@ No guest appearances recorded.
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| music arrangements | Lisandro Adrover |
 
 ## Direction and Choreography
 
@@ -726,6 +748,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Presenter | Gregory Young, Nick Litrenta |
 | Producer | BACI Worldwide, LLC, Jack Utsick Presents |
 | producer | Jack Utsick Presents |
 
@@ -734,6 +757,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Company Manager | Oscar Leguizamón |
+| Dance Captain | Jorge Torres |
 | General Manager | Mary Evelyn Card |
 | General Press Representative | Richard Kornberg &amp; Associates |
 | Marketing | Renee Miller Mutchnik |
@@ -741,6 +765,7 @@ No music credits recorded.
 | Production Manager | Carlos Diaz |
 | Stage Manager | Jorge González |
 | company manager | Oscar Leguizamón |
+| dance captain | Jorge Torres |
 | general manager | Mary Evelyn Card |
 | marketing | Renee Miller Mutchnik |
 | press representative | Rick Miramontez |
@@ -771,11 +796,6 @@ No music credits recorded.
 | --- | --- |
 | Bandoneon | Carlos Niesi, Jorge Trivisonno, Santos Maggi, Victor Lavallén |
 | Creator | Luis Bravo |
-| Dance Captain | Jorge Torres |
-| Presenter | Gregory Young, Nick Litrenta |
-| conceiver | Luis Bravo |
-| dance captain | Jorge Torres |
-| music arrangements | Lisandro Adrover |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

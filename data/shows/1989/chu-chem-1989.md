@@ -412,9 +412,15 @@ people:
     - role: "general manager"
       name: "Abbie M Strassler"
       person_id: "521"
+    - role: "production photographer"
+      name: "Carol Rosegg"
+      person_id: "14815"
     - role: "assistant stage manager"
       name: "David Stoll"
       person_id: "22319"
+    - role: "production supervisor"
+      name: "Dwight Frye"
+      person_id: "25977"
     - role: "assistant company manager"
       name: "Erich Hamner"
       person_id: "31318"
@@ -433,6 +439,15 @@ people:
     - role: "general press representative"
       name: "Sam Rudy"
       person_id: "98184"
+    - role: "music contractor"
+      name: "William Meade"
+      person_id: "111167"
+    - role: "Music Contractor"
+      name: "William Meade"
+      person_id: "111167"
+    - role: "Production Supervisor"
+      name: "Dwight Frye"
+      person_id: "25977"
     - role: "Production Stage Manager"
       name: "Geraldine Teagarden"
       person_id: "40015"
@@ -771,8 +786,10 @@ No guest appearances recorded.
 | Assistant to the General Manager | Richard Shulman |
 | General Manager | Abbie M Strassler, Niko Associates, Inc. (Manny Kladitis, Founder and President), Niko Companies, Ltd. |
 | General Press Representative | Glenna Freedman, Sam Rudy, Shirley+Herz+Associates |
+| Music Contractor | William Meade |
 | Press Representative | Pete Sanders |
 | Production Stage Manager | Geraldine Teagarden |
+| Production Supervisor | Dwight Frye |
 | Stage Manager | Larry Smith |
 | advertising | LeDonne  Wilner |
 | assistant company manager | Erich Hamner |
@@ -780,7 +797,10 @@ No guest appearances recorded.
 | assistant to the general manager | Richard Shulman |
 | general manager | Abbie M Strassler |
 | general press representative | Sam Rudy |
+| music contractor | William Meade |
+| production photographer | Carol Rosegg |
 | production stage manager | Geraldine Teagarden |
+| production supervisor | Dwight Frye |
 | stage manager | Larry Smith |
 
 ## Orchestra
@@ -804,13 +824,8 @@ No guest appearances recorded.
 | First New York Production | The Jewish Repertory Theatre |
 | Lyrics | Jack Wohl, Jim Haines |
 | Music | Mitch Leigh |
-| Music Contractor | William Meade |
 | Photographer | Carol Rosegg, Martha Swope and Associates |
-| Production Supervisor | Dwight Frye |
 | Wind Synthesizer | William Meade |
-| music contractor | William Meade |
-| production photographer | Carol Rosegg |
-| production supervisor | Dwight Frye |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

@@ -574,12 +574,24 @@ people:
     - role: "stage manager"
       name: "Laurie Goldfeder"
       person_id: "65188"
+    - role: "Music Copyist"
+      name: "Emily Grishman Music Preparation"
+      person_id: "30709"
+    - role: "Music Copyist"
+      name: "Adriana Grace"
+      person_id: "pbp-adrianagrace"
+    - role: "Music Copyist"
+      name: "Alden Terry"
+      person_id: "pbp-aldenterry"
     - role: "Casting"
       name: "Jordan Thaler"
       person_id: "59268"
     - role: "Casting"
       name: "Heidi Griffiths"
       person_id: "pbp-heidigriffiths"
+    - role: "Dance Captain"
+      name: "Chiara Trentalange"
+      person_id: "17587"
     - role: "Production Stage Manager"
       name: "Jeff Brancato"
       person_id: "54145"
@@ -592,6 +604,12 @@ people:
     - role: "Production Props"
       name: "Emiliano Pares"
       person_id: "pbp-emilianopares"
+    - role: "Fight Captain"
+      name: "Ben Mayne"
+      person_id: "9255"
+    - role: "Dialect Coach"
+      name: "Susan Finch"
+      person_id: "pbp-susanfinch"
     - role: "Company Manager"
       name: "Ashley Berman"
       person_id: "7467"
@@ -625,6 +643,9 @@ people:
     - role: "Integrated Experience Marketing"
       name: "Super Awesome Friends"
       person_id: "pbp-superawesomefriends"
+    - role: "Production Photographer"
+      name: "Matthew Murphy"
+      person_id: "pbp-matthewmurphy"
     - role: "Assistant Stage Manager"
       name: "David Lurie-Perret"
       person_id: "pbp-davidlurieperret"
@@ -1102,11 +1123,16 @@ No guest appearances recorded.
 | Associate Company Manager | Elizabeth Rublein |
 | Casting | Heidi Griffiths, Jordan Thaler |
 | Company Manager | Alexandra Wolfe, Ashley Berman |
+| Dance Captain | Chiara Trentalange |
+| Dialect Coach | Susan Finch |
 | Digital Marketing and Advertising | ARTHOUSE |
+| Fight Captain | Ben Mayne |
 | General Press Representative | Alexis Reynolds, Amy Jacobs, Juliana Hannett, Nicole Suder, Rubenstein |
 | Integrated Experience Marketing | Super Awesome Friends |
 | Marketing Strategy and Direction | On the Rialto |
+| Music Copyist | Adriana Grace, Alden Terry, Emily Grishman Music Preparation |
 | Press and Marketing Reach | Linda J. Stewart |
+| Production Photographer | Matthew Murphy |
 | Production Props | Emiliano Pares |
 | Production Stage Manager | Jeff Brancato |
 | Stage Manager | David Lurie-Perret, Laurie Goldfeder |
@@ -1132,15 +1158,10 @@ No guest appearances recorded.
 | Additional Arrangements | Conor McPherson |
 | Arrangements | Simon Hale |
 | Book | Conor McPherson |
-| Dance Captain | Chiara Trentalange |
-| Dialect Coach | Susan Finch |
-| Fight Captain | Ben Mayne |
 | General Management | Aaron Lustbader, Foresight Theatrical |
 | Lyrics | Bob Dylan |
 | Music | Bob Dylan |
 | Music Coordinator | Dean Sharenow |
-| Music Copyist | Adriana Grace, Alden Terry, Emily Grishman Music Preparation |
-| Production Photographer | Matthew Murphy |
 | Production Vocal Consultant | Aimée Steele |
 | Rehearsal Pianist/Music Associate | Wiley DeWeese |
 | Technical Supervision | Hudson Theatrical Associates |

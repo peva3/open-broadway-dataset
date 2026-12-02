@@ -387,6 +387,9 @@ people:
     - role: "casting"
       name: "Carrie Gardner"
       person_id: "15107"
+    - role: "vocal coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
     - role: "stage manager"
       name: "Jamie Greathouse"
       person_id: "52342"
@@ -399,6 +402,9 @@ people:
     - role: "advertising"
       name: "Inc. Spotco"
       person_id: "97728"
+    - role: "roundabout technical supervisor"
+      name: "Steve Beers"
+      person_id: "101481"
     - role: "general manager"
       name: "Sydney Beers"
       person_id: "102516"
@@ -411,6 +417,12 @@ people:
     - role: "Stage Manager"
       name: "Jamie Greathouse"
       person_id: "52342"
+    - role: "Voice and Speech Coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
+    - role: "Roundabout Technical Supervisor"
+      name: "Steve Beers"
+      person_id: "101481"
     - role: "Casting"
       name: "Carrie Gardner"
       person_id: "15107"
@@ -441,6 +453,9 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "General Manager"
       name: "Sydney Beers"
       person_id: "102516"
@@ -984,10 +999,13 @@ No music credits recorded.
 | General Press Representative | Aperture Public Relations |
 | Interactive Marketing | Situation Marketing |
 | Press Representative | Adrian Bryan Brown, Amy Kass, Boneau  Bryan Brown, Jessica Johnson, Matt Polk |
+| Production Photographer | Joan Marcus |
 | Production Stage Manager | Arthur Gaffin |
 | Properties Coordinator | Kathy FabianPropstar |
 | Roundabout General Manager | Sydney Beers |
+| Roundabout Technical Supervisor | Steve Beers |
 | Stage Manager | Jamie Greathouse |
+| Voice and Speech Coach | Deborah Hecht |
 | advertising | Inc. Spotco |
 | assistant company manager | Carly DiFulvio |
 | casting | Carrie Gardner |
@@ -995,8 +1013,10 @@ No music credits recorded.
 | general manager | Sydney Beers |
 | press representative | Boneau  Bryan Brown |
 | production stage manager | Arthur Gaffin |
+| roundabout technical supervisor | Steve Beers |
 | stage manager | Jamie Greathouse |
 | stage manager (substitute) | Kelly Glasgow |
+| vocal coach | Deborah Hecht |
 
 ## Orchestra
 
@@ -1008,14 +1028,9 @@ No orchestra credits recorded.
 | --- | --- |
 | Events Photographer | Anita Shevett, Steve Shevett |
 | From the novel by | Choderlos de+Laclos |
-| Production Photographer | Joan Marcus |
 | Production Staff | Actors' Equity Association |
 | Rehearsal Pianist | Chris Fenwick |
-| Roundabout Technical Supervisor | Steve Beers |
 | Set Design | Scott Pask |
-| Voice and Speech Coach | Deborah Hecht |
-| roundabout technical supervisor | Steve Beers |
-| vocal coach | Deborah Hecht |
 
 ## Box Office
 

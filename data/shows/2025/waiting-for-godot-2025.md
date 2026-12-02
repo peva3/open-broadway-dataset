@@ -280,6 +280,9 @@ people:
     - role: "Marketing"
       name: "AKA"
       person_id: "pbp-aka"
+    - role: "Production Photographer"
+      name: "Andy Henderson"
+      person_id: "pbp-andyhenderson"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -566,6 +569,7 @@ No music credits recorded.
 | General Press Representative | DKC/O&amp;M |
 | Marketing | AKA |
 | Press Representative | Aaron Meier, Briana Sanchez, Elda Kahssay, Imani Punch, Rick Miramontez |
+| Production Photographer | Andy Henderson |
 | Production Props | Matthew Frew |
 | Production Stage Manager | Johnny Milani |
 | Stage Manager | Veronica Lee |
@@ -580,7 +584,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Fight Consultant | Thomas Schall |
 | Production Management | Hudson Theatrical Associates |
-| Production Photographer | Andy Henderson |
 
 ## Box Office
 

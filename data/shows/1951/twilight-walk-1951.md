@@ -274,6 +274,12 @@ people:
     - role: "general manager"
       name: "Paul Vroom"
       person_id: "88067"
+    - role: "assistant to mr. morrison"
+      name: "Richard Burns"
+      person_id: "92565"
+    - role: "Assistant to Mr. Morrison"
+      name: "Richard Burns"
+      person_id: "92565"
     - role: "Production Stage Manager"
       name: "Herman Shapiro"
       person_id: "46844"
@@ -473,11 +479,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Mr. Morrison | Richard Burns |
 | Company Manager | Harry Essex |
 | General Manager | Paul Vroom |
 | Press Representative | Harvey B Sabinson, Harvey Sabinson, Karl Bernstein, Karl N Bernstein, Sol Jacobson |
 | Production Stage Manager | Herman Shapiro |
 | Stage Manager | Gene Perlowin |
+| assistant to mr. morrison | Richard Burns |
 | company manager | Harry Essex |
 | general manager | Paul Vroom |
 | press representative | Harvey B Sabinson |
@@ -490,10 +498,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Assistant to Mr. Morrison | Richard Burns |
-| assistant to mr. morrison | Richard Burns |
+No other credits credits recorded.
 
 ## Box Office
 

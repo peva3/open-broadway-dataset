@@ -203,6 +203,10 @@ people:
       name: "Peter Howard"
       person_id: "89231"
     - department: "music"
+      role: "music arrangements (additional)"
+      name: "Ron Drotos"
+      person_id: "95616"
+    - department: "music"
       role: "Musical Director"
       name: "Barry Levitt"
       person_id: "8557"
@@ -435,6 +439,9 @@ people:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "technical supervisor"
+      name: "Aurora Productions"
+      person_id: "7773"
     - role: "assistant stage manager"
       name: "Daniel S Rosokoff"
       person_id: "21055"
@@ -465,6 +472,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Daniel S Rosokoff"
       person_id: "21055"
+    - role: "Technical Supervisor"
+      name: "Aurora Productions"
+      person_id: "7773"
     - role: "Casting"
       name: "Pat McCorkle"
       person_id: "86830"
@@ -852,6 +862,7 @@ No guest appearances recorded.
 | composer | Jimmy Van+Heusen |
 | conductor | Barry Levitt |
 | dance music arranger | Peter Howard |
+| music arrangements (additional) | Ron Drotos |
 
 ## Direction and Choreography
 
@@ -918,6 +929,7 @@ No guest appearances recorded.
 | Press Representative | Jim Byk, Stuart Ginsberg |
 | Production Stage Manager | Mary Porter Hall |
 | Stage Manager | R Wade Jackson |
+| Technical Supervisor | Aurora Productions |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Daniel S Rosokoff |
 | casting | Tim Sutton |
@@ -926,6 +938,7 @@ No guest appearances recorded.
 | press associate | Stuart Ginsberg |
 | production stage manager | Mary Porter Hall |
 | stage manager | R Wade Jackson |
+| technical supervisor | Aurora Productions |
 
 ## Orchestra
 
@@ -953,10 +966,7 @@ No guest appearances recorded.
 | Produced In Association With | Corey Goldstein, Herbert Goldsmith, Howard A Tullman, Sally Sears |
 | Special Advisor for "Road To" Sequence | Dorothy Lamour |
 | Synthesizer | Ron Drotos |
-| Technical Supervisor | Aurora Productions |
 | Video Design | batwin + robin productions |
-| music arrangements (additional) | Ron Drotos |
-| technical supervisor | Aurora Productions |
 | theatre owner / operator | Irving Berlin |
 
 ## Box Office

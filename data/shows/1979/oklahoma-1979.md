@@ -715,6 +715,9 @@ people:
     - role: "company manager"
       name: "James Awe"
       person_id: "51166"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
     - role: "assistant stage manager"
       name: "Philip Rash"
       person_id: "89822"
@@ -1104,6 +1107,7 @@ No guest appearances recorded.
 | company manager | James Awe |
 | general manager | Inc. Theatre Now |
 | general press representative | Fred Nathan |
+| production photographer | Martha Swope |
 | production stage manager | Bob D Bernard |
 | stage manager | Elise Warner |
 
@@ -1125,7 +1129,6 @@ No orchestra credits recorded.
 | Rehearsal Pianist | Mark Goodman, Scott Oakley |
 | Rope Sequences | Montie Montana |
 | Tap Sequences | Miriam Nelson |
-| production photographer | Martha Swope |
 | rehearsal pianist | Scott Oakley |
 | theatre owner / operator | The Messrs Nederlander |
 

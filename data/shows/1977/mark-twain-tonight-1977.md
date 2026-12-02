@@ -69,18 +69,39 @@ people:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "production supervisor"
+      name: "Bennett Thomson"
+      person_id: "9482"
     - role: "press representative"
       name: "Bill Evans"
       person_id: "11120"
+    - role: "production associate"
+      name: "Cathy Blaser"
+      person_id: "15513"
     - role: "company manager"
       name: "Earl Shendell"
       person_id: "26438"
+    - role: "production assistant"
+      name: "Karen Wood"
+      person_id: "61854"
     - role: "press assistant"
       name: "Kevin Ottem"
       person_id: "63695"
     - role: "press associate"
       name: "Susan Bell"
       person_id: "102029"
+    - role: "Production Supervisor"
+      name: "Bennett Thomson"
+      person_id: "9482"
+    - role: "Production Assistant"
+      name: "Mary Jo Slater"
+      person_id: "75926"
+    - role: "Production Assistant"
+      name: "Karen Wood"
+      person_id: "61854"
+    - role: "Production Associate"
+      name: "Cathy B Blaser"
+      person_id: "15512"
     - role: "Company Manager"
       name: "Earl Shendell"
       person_id: "26438"
@@ -238,11 +259,17 @@ No design credits recorded.
 | Press Assistant | Kevin Ottem |
 | Press Associate | Susan Bell |
 | Press Representative | Bill Evans |
+| Production Assistant | Karen Wood, Mary Jo Slater |
+| Production Associate | Cathy B Blaser |
+| Production Supervisor | Bennett Thomson |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Earl Shendell |
 | press assistant | Kevin Ottem |
 | press associate | Susan Bell |
 | press representative | Bill Evans |
+| production assistant | Karen Wood |
+| production associate | Cathy Blaser |
+| production supervisor | Bennett Thomson |
 
 ## Orchestra
 
@@ -254,12 +281,6 @@ No orchestra credits recorded.
 | --- | --- |
 | From the Writings of | Mark Twain |
 | Manager | Jose Véga |
-| Production Assistant | Karen Wood, Mary Jo Slater |
-| Production Associate | Cathy B Blaser |
-| Production Supervisor | Bennett Thomson |
-| production assistant | Karen Wood |
-| production associate | Cathy Blaser |
-| production supervisor | Bennett Thomson |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

@@ -678,7 +678,10 @@ people:
     - role: "Producer"
       name: "Philip Goodman"
       person_id: "89726"
-  crew: []
+  crew:
+    - role: "Entire Production Supervisor"
+      name: "Philip Goodman"
+      person_id: "89726"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -721,7 +724,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -910,7 +912,9 @@ No guest appearances recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Entire Production Supervisor | Philip Goodman |
 
 ## Orchestra
 
@@ -921,7 +925,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Book | Fred Thompson, Guy Bolton |
-| Entire Production Supervisor | Philip Goodman |
 | Lyrics | Bert Kalmar, Harry Ruby |
 | Music | Bert Kalmar, Harry Ruby |
 
@@ -946,7 +949,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.

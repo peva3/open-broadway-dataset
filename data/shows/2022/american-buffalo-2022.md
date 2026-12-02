@@ -249,6 +249,9 @@ people:
     - role: "Casting"
       name: "Karyn Casl"
       person_id: "pbp-karyncasl"
+    - role: "Technical Supervisor"
+      name: "Hudson Theatrical Associates"
+      person_id: "47629"
     - role: "Production Stage Manager"
       name: "Jill Cordle"
       person_id: "55376"
@@ -288,6 +291,9 @@ people:
     - role: "Digital Marketing"
       name: "Situation Interactive"
       person_id: "100362"
+    - role: "Production Photographer"
+      name: "Richard Termine"
+      person_id: "93191"
     - role: "General Manager, Circle in the Square"
       name: "Susan Frankel"
       person_id: "pbp-susanfrankel"
@@ -644,8 +650,10 @@ No music credits recorded.
 | General Manager, Circle in the Square | Susan Frankel |
 | General Press Representative | Polk &amp; Co. |
 | Press Representative | Alana Karpoff, Alex Seeley, Matt Polk, Nicolette Carcaldi |
+| Production Photographer | Richard Termine |
 | Production Properties Supervisor | Kathy FabianPropstar |
 | Production Stage Manager | Jill Cordle |
+| Technical Supervisor | Hudson Theatrical Associates |
 
 ## Orchestra
 
@@ -657,8 +665,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Digital Content & Community | Super Awesome Friends |
 | President of Circle in the Square Theatre and Theatre School | Paul Libin |
-| Production Photographer | Richard Termine |
-| Technical Supervisor | Hudson Theatrical Associates |
 
 ## Box Office
 

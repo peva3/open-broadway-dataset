@@ -329,6 +329,12 @@ people:
     - role: "production stage manager"
       name: "Jeff Lee"
       person_id: "54195"
+    - role: "production assistant"
+      name: "Jenny Dewar"
+      person_id: "54645"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "stage manager"
       name: "Julie Baldauff"
       person_id: "61136"
@@ -338,12 +344,24 @@ people:
     - role: "general manager"
       name: "Marvin A Krauss"
       person_id: "75455"
+    - role: "fight captain"
+      name: "Michelle Hurd"
+      person_id: "79425"
+    - role: "Assistant to Douglas W. Schmidt"
+      name: "Benjamin Jason Edelberg"
+      person_id: "pbp-benjaminjasonedelberg"
+    - role: "Assistant to Kenneth Posner"
+      name: "Philip S Rosenberg"
+      person_id: "89837"
     - role: "Production Stage Manager"
       name: "Jeff Lee"
       person_id: "54195"
     - role: "Stage Manager"
       name: "Julie Baldauff"
       person_id: "61136"
+    - role: "Fight Captain"
+      name: "Michelle Hurd"
+      person_id: "79425"
     - role: "Casting"
       name: "Jay Binder"
       person_id: "53242"
@@ -556,9 +574,12 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Grey Entertainment & Media, Grey Entertainment, Inc. |
+| Assistant to Douglas W. Schmidt | Benjamin Jason Edelberg |
+| Assistant to Kenneth Posner | Philip S Rosenberg |
 | Associate Company Manager | LA Glassburn |
 | Casting | Jay Binder |
 | Company Manager | Kathleen Lowe, Kathy Lowe |
+| Fight Captain | Michelle Hurd |
 | General Manager | Marvin A Krauss |
 | General Press Representative | Bill Evans &amp; Associates |
 | Marketing | Leanne Schanzer Promotions |
@@ -568,8 +589,11 @@ No music credits recorded.
 | advertising | Grey Entertainment & Media |
 | casting | Jay Binder |
 | company manager | Kathleen Lowe |
+| fight captain | Michelle Hurd |
 | general manager | Marvin A Krauss |
 | press representative | Bill Evans +Associates |
+| production assistant | Jenny Dewar |
+| production photographer | Joan Marcus |
 | production stage manager | Jeff Lee |
 | stage manager | Julie Baldauff |
 
@@ -581,16 +605,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant to Douglas W. Schmidt | Benjamin Jason Edelberg |
-| Assistant to Kenneth Posner | Philip S Rosenberg |
-| Fight Captain | Michelle Hurd |
 | Fight Direction | Steve Rankin |
 | Photographer | Joan Marcus |
 | Special Effects | Gregory Meeh |
 | World Premiere | The Old Globe Theatre |
-| fight captain | Michelle Hurd |
-| production assistant | Jenny Dewar |
-| production photographer | Joan Marcus |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

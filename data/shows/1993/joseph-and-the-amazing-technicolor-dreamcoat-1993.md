@@ -572,6 +572,10 @@ people:
       name: "Janet Grant"
       person_id: "52870"
     - department: "design"
+      role: "settings/costumes"
+      name: "Mark Thompson"
+      person_id: "74821"
+    - department: "design"
       role: "sound designer"
       name: "Martin Levan"
       person_id: "75302"
@@ -652,6 +656,9 @@ people:
       name: "Martin Levan"
       person_id: "75302"
   producers:
+    - role: "presenter"
+      name: "James M Nederlander"
+      person_id: "51839"
     - role: "producer (co-producer)"
       name: "Rodger Hess"
       person_id: "95295"
@@ -670,6 +677,12 @@ people:
     - role: "Co-Producer"
       name: "The Shubert Organization"
       person_id: "103908"
+    - role: "Presenter"
+      name: "James M Nederlander"
+      person_id: "51839"
+    - role: "Presenter"
+      name: "Terry Allen Kramer"
+      person_id: "103515"
     - role: "Producer"
       name: "The Really Useful Theatre Company Ltd."
       person_id: "ibdbp-thereallyusefultheatrecompanyltd"
@@ -680,6 +693,9 @@ people:
       name: "The Shubert Organization"
       person_id: "103908"
   crew:
+    - role: "automated lighting programmer"
+      name: "Art Rich"
+      person_id: "6794"
     - role: "general press representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
@@ -704,6 +720,9 @@ people:
     - role: "production manager"
       name: "Peter Fulbright"
       person_id: "89162"
+    - role: "dance captain"
+      name: "Sarah Miles"
+      person_id: "98774"
     - role: "assistant stage manager"
       name: "\"Doc\" Steve Zorthian"
       person_id: "101463"
@@ -728,6 +747,9 @@ people:
     - role: "Casting"
       name: "Johnson Liff Associates"
       person_id: "58990"
+    - role: "Dance Captain"
+      name: "Sarah Miles"
+      person_id: "98774"
     - role: "General Manager"
       name: "Nina Lannan"
       person_id: "84947"
@@ -786,6 +808,10 @@ people:
       performer: "Richard Brice"
       person_id: "92553"
       chair: null
+    - instrument: "concert master"
+      performer: "Sanford Allen"
+      person_id: "98568"
+      chair: null
     - instrument: "french horn"
       performer: "Steve Zimmerman"
       person_id: "101612"
@@ -797,6 +823,10 @@ people:
     - instrument: "Keyboard"
       performer: "Robert Hirschhorn"
       person_id: "94250"
+      chair: null
+    - instrument: "Concert Master"
+      performer: "Sanford Allen"
+      person_id: "98568"
       chair: null
     - instrument: "Bass"
       performer: "Hugh Mason"
@@ -1201,6 +1231,7 @@ No guest appearances recorded.
 | associate lighting designer | Hugh Vanstone |
 | associate scenic designer | Nancy Thun |
 | lighting designer | Andrew Bridge |
+| settings/costumes | Mark Thompson |
 | sound designer | Martin Levan |
 
 ## Producing and Management
@@ -1208,7 +1239,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Co-Producer | Rodger Hess, The Shubert Organization |
+| Presenter | James M Nederlander, Terry Allen Kramer |
 | Producer | Andrew Lloyd+Webber, LW Entertainment, Rodger Hess, The Really Useful Theatre Company Ltd., The Shubert Organization |
+| presenter | James M Nederlander |
 | producer | The Shubert Organization |
 | producer (co-producer) | Rodger Hess |
 
@@ -1221,6 +1254,7 @@ No guest appearances recorded.
 | Assistant Stage Manager | Louise Currie, Patricia F. Feldstein, Steve "Doc" Zorthian |
 | Casting | Johnson Liff Associates |
 | Company Manager | Mark Johnson |
+| Dance Captain | Sarah Miles |
 | General Manager | Nina Lannan, The Really Useful Management Company, Inc. |
 | General Press Representative | Aperture Public Relations, Boneau  Bryan Brown |
 | Production Manager | Peter Fulbright |
@@ -1228,8 +1262,10 @@ No guest appearances recorded.
 | Stage Manager | J P Elins |
 | assistant company manager | Jeff Wild |
 | assistant stage manager | "Doc" Steve Zorthian |
+| automated lighting programmer | Art Rich |
 | casting | Johnson Liff Associates |
 | company manager | Mark Johnson |
+| dance captain | Sarah Miles |
 | general manager | Nina Lannan |
 | general press representative | Boneau  Bryan Brown |
 | production manager | Peter Fulbright |
@@ -1242,6 +1278,7 @@ No guest appearances recorded.
 | --- | --- |
 | Bass | Hugh Mason |
 | Cello | Francesca Vanasco |
+| Concert Master | Sanford Allen |
 | Drums | Gary Tillman |
 | Flute / Clarinet / Sax | Andrew Sterman |
 | French Horn | Steve Zimmerman |
@@ -1253,6 +1290,7 @@ No guest appearances recorded.
 | Violin | Sylvia D'Avanzo |
 | bass | Hugh Mason |
 | cello | Francesca Vanasco |
+| concert master | Sanford Allen |
 | drums | Gary Tillman |
 | flute / clarinet / sax | Andrew Sterman |
 | french horn | Steve Zimmerman |
@@ -1267,18 +1305,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Concert Master | Sanford Allen |
-| Dance Captain | Sarah Miles |
 | Lyrics | Tim Rice |
 | Music | Andrew Lloyd+Webber |
-| Presenter | James M Nederlander, Terry Allen Kramer |
 | Production Administrator | Alexander Fraser |
 | Set Design Assistant | Richard Jaris |
-| automated lighting programmer | Art Rich |
-| concert master | Sanford Allen |
-| dance captain | Sarah Miles |
-| presenter | James M Nederlander |
-| settings/costumes | Mark Thompson |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

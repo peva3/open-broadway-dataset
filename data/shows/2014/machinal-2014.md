@@ -544,6 +544,12 @@ people:
     - role: "Casting"
       name: "Carrie Gardner"
       person_id: "15107"
+    - role: "Dialect Coach"
+      name: "Kate Wilson"
+      person_id: "62142"
+    - role: "Dance Captain"
+      name: "Jason Loughlin"
+      person_id: "53154"
     - role: "Props Supervisor"
       name: "Buist Bickley"
       person_id: "13458"
@@ -580,6 +586,9 @@ people:
     - role: "Interactive Marketing"
       name: "Situation Interactive"
       person_id: "100362"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "\"Machinal\" General Manager"
       name: "Denise Cooper"
       person_id: "22954"
@@ -1051,10 +1060,13 @@ No music credits recorded.
 | Associate General Manager | Maggie Cantrick |
 | Casting | Carrie Gardner, Carrie Gardner C.S.A., Jim Carnahan, Jim Carnahan C.S.A. |
 | Company Manager | Carly DiFulvio Allen |
+| Dance Captain | Jason Loughlin |
+| Dialect Coach | Kate Wilson |
 | General Press Representative | Polk &amp; Co. |
 | Interactive Marketing | Situation Interactive |
 | Press Representative | Jessica Johnson, Layne McNish, Matt Polk, Michelle Bergmann, Polk  Co |
 | Production Manager | Aurora Productions |
+| Production Photographer | Joan Marcus |
 | Production Stage Manager | Beverly Jenkins |
 | Props Supervisor | Buist Bickley |
 | Roundabout General Manager | Sydney Beers |
@@ -1069,11 +1081,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Dance Captain | Jason Loughlin |
-| Dialect Coach | Kate Wilson |
 | Original Music | Matthew Herbert |
 | Production Management | Aurora Productions |
-| Production Photographer | Joan Marcus |
 | Set Design | Es Devlin |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

@@ -495,6 +495,9 @@ people:
     - role: "press representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
+    - role: "technical supervisor"
+      name: "Gene O'Donovan"
+      person_id: "38003"
     - role: "company manager"
       name: "Lisa M Poyer"
       person_id: "68022"
@@ -522,6 +525,12 @@ people:
     - role: "Stage Manager"
       name: "Eric S Osbun"
       person_id: "31240"
+    - role: "Technical Supervisor"
+      name: "Neil A Mazzella"
+      person_id: "84093"
+    - role: "Technical Supervisor"
+      name: "Gene O'Donovan"
+      person_id: "38003"
     - role: "Casting"
       name: "Meg Simon"
       person_id: "77948"
@@ -993,6 +1002,7 @@ No music credits recorded.
 | Press Representative | Aperture Public Relations, Boneau  Bryan Brown |
 | Production Stage Manager | Mary K Klinger |
 | Stage Manager | Eric S Osbun, Maximo Torres, Michael J Passaro, Ruth E Rinklin |
+| Technical Supervisor | Gene O'Donovan, Neil A Mazzella |
 | advertising | Inc. Serino Coyne |
 | casting | Stanley Soble |
 | company manager | Lisa M Poyer |
@@ -1000,6 +1010,7 @@ No music credits recorded.
 | press representative | Boneau  Bryan Brown |
 | production stage manager | Mary K Klinger |
 | stage manager | Maximo Torres |
+| technical supervisor | Gene O'Donovan |
 
 ## Orchestra
 
@@ -1013,8 +1024,6 @@ No orchestra credits recorded.
 | Original Music | Anthony Davis |
 | Produced in Association with | Herb Alpert, The Joseph Papp Public Theater / New York Shakespeare Festival |
 | Special Effects | Gregory Meeh |
-| Technical Supervisor | Gene O'Donovan, Neil A Mazzella |
-| technical supervisor | Gene O'Donovan |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

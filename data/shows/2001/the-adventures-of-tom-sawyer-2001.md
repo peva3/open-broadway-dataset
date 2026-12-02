@@ -679,6 +679,9 @@ people:
     - role: "production manager"
       name: "Arthur Siccardi"
       person_id: "7303"
+    - role: "production supervisor"
+      name: "Beverley Randolph"
+      person_id: "10917"
     - role: "press"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
@@ -688,6 +691,18 @@ people:
     - role: "general manager"
       name: "Devin Keudell"
       person_id: "23202"
+    - role: "dance captain"
+      name: "Elise Santora"
+      person_id: "29440"
+    - role: "dialect coach"
+      name: "Kate Wilson"
+      person_id: "62142"
+    - role: "automated lighting programmer"
+      name: "Paul J Sonnleitner"
+      person_id: "87715"
+    - role: "musical coordinator"
+      name: "Ronald Sell"
+      person_id: "95810"
     - role: "advertising"
       name: "Inc. Spotco"
       person_id: "97728"
@@ -703,21 +718,39 @@ people:
     - role: "marketing"
       name: "Group"
       person_id: "103832"
+    - role: "Musical Coordinator"
+      name: "Ronald Sell"
+      person_id: "95810"
+    - role: "Synthesizer Programmer"
+      name: "Bruce Samuels"
+      person_id: "13243"
     - role: "Production Manager"
       name: "Arthur P Siccardi"
       person_id: "7224"
+    - role: "Production Supervisor"
+      name: "Beverley Randolph"
+      person_id: "10917"
     - role: "Stage Manager"
       name: "David Hyslop"
       person_id: "21874"
     - role: "Assistant Stage Manager"
       name: "Scott Taylor Rollison"
       person_id: "99072"
+    - role: "Technical Supervisor"
+      name: "Theatrical Services, Inc."
+      person_id: "pbp-theatricalservicesinc"
     - role: "Casting"
       name: "Jim Carnahan"
       person_id: "55454"
     - role: "Developmental Casting"
       name: "Bernard Telsey"
       person_id: "9697"
+    - role: "Dance Captain"
+      name: "Elise Santora"
+      person_id: "29440"
+    - role: "Dialect Coach"
+      name: "Kate Wilson"
+      person_id: "62142"
     - role: "General Manager"
       name: "Devin Keudell"
       person_id: "23202"
@@ -1338,23 +1371,34 @@ No guest appearances recorded.
 | Associate Company Manager | Shelley Ott |
 | Casting | Jim Carnahan |
 | Company Manager | Sean Free |
+| Dance Captain | Elise Santora |
 | Developmental Casting | Bernard Telsey, Bernard Telsey Casting, Inc. |
+| Dialect Coach | Kate Wilson |
 | General Manager | Devin Keudell |
 | General Press Representative | Aperture Public Relations |
 | Marketing | TMG - The Marketing Group, The Marketing Group |
+| Musical Coordinator | Ronald Sell |
 | Press Associate | Amy Jacobs |
 | Press Representative | Adrian Bryan Brown, Amy Jacobs, Boneau  Bryan Brown |
 | Production Manager | Arthur P Siccardi, Arthur Siccardi |
+| Production Supervisor | Beverley Randolph |
 | Stage Manager | David Hyslop |
+| Synthesizer Programmer | Bruce Samuels |
+| Technical Supervisor | Theatrical Services, Inc. |
 | advertising | Inc. Spotco |
 | assistant stage manager | Scott Rollison |
 | associate company manager | Shelley Ott |
+| automated lighting programmer | Paul J Sonnleitner |
 | company manager | Sean Free |
+| dance captain | Elise Santora |
+| dialect coach | Kate Wilson |
 | general manager | Devin Keudell |
 | marketing | Group |
+| musical coordinator | Ronald Sell |
 | press | Boneau  Bryan Brown |
 | press associate | Amy Jacobs |
 | production manager | Arthur Siccardi |
+| production supervisor | Beverley Randolph |
 | stage manager | David Hyslop |
 
 ## Orchestra
@@ -1394,8 +1438,6 @@ No guest appearances recorded.
 | Book | Ken Ludwig |
 | Concert Mistress | Marilyn Reynolds |
 | Dance Arrangements | David Krane |
-| Dance Captain | Elise Santora |
-| Dialect Coach | Kate Wilson |
 | Dulcimer | Erik J McCormack |
 | Fiddle | Blake Hackler |
 | Fight Direction | Rick Sordelet |
@@ -1403,20 +1445,11 @@ No guest appearances recorded.
 | Lyrics | Don Schlitz |
 | Music | Don Schlitz |
 | Music Copying | Miller Music Services |
-| Musical Coordinator | Ronald Sell |
 | Photographer | Joan Marcus |
-| Production Supervisor | Beverley Randolph |
 | Special Effects | Chic Silber |
 | Synthesizer | Nicholas Archer |
-| Synthesizer Programmer | Bruce Samuels |
-| Technical Supervisor | Theatrical Services, Inc. |
-| automated lighting programmer | Paul J Sonnleitner |
-| dance captain | Elise Santora |
 | dance/incidental arrangements | David Krane |
-| dialect coach | Kate Wilson |
 | fiddle | Blake Hackler |
-| musical coordinator | Ronald Sell |
-| production supervisor | Beverley Randolph |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

@@ -474,9 +474,15 @@ people:
     - role: "stage manager"
       name: "Charlie Underhill"
       person_id: "17244"
+    - role: "technical supervisor"
+      name: "David Benken"
+      person_id: "21536"
     - role: "company manager"
       name: "Gregg Arst"
       person_id: "41927"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "press associate"
       name: "Juliana Hannett"
       person_id: "61120"
@@ -501,6 +507,12 @@ people:
     - role: "Stage Manager"
       name: "Charles Underhill"
       person_id: "17069"
+    - role: "Technical Supervisor"
+      name: "David Benken"
+      person_id: "21536"
+    - role: "Assistant Technical Supervisor"
+      name: "Rose Palombo"
+      person_id: "96204"
     - role: "U.K. Casting"
       name: "Toby Whale"
       person_id: "105202"
@@ -1246,6 +1258,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | SPOTCo, Inc., SpotCo |
+| Assistant Technical Supervisor | Rose Palombo |
 | Company Manager | Gregg Arst |
 | General Manager | 101 Productions, Ltd. |
 | General Press Representative | Aperture Public Relations |
@@ -1255,6 +1268,7 @@ No guest appearances recorded.
 | Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Jim Byk, Juliana Hannett |
 | Production Stage Manager | Michael J Passaro |
 | Stage Manager | Charles Underhill, Charlie Underhill, David M Beris |
+| Technical Supervisor | David Benken |
 | U.K Casting | Toby Whale |
 | U.K. Associate Production Manager | Andy Ward |
 | U.K. Casting | Toby Whale |
@@ -1267,8 +1281,10 @@ No guest appearances recorded.
 | general manager | Ltd. 101 Productions |
 | press associate | Juliana Hannett |
 | press representative | Boneau  Bryan Brown |
+| production photographer | Joan Marcus |
 | production stage manager | Michael J Passaro |
 | stage manager | Charlie Underhill |
+| technical supervisor | David Benken |
 
 ## Orchestra
 
@@ -1279,13 +1295,9 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Actors appeared with the permission of | Actors' Equity Association |
-| Assistant Technical Supervisor | Rose Palombo |
 | General Management | 101 Productions, Ltd. |
 | Music | Richard Sisson |
 | Photographer | Joan Marcus |
-| Technical Supervisor | David Benken |
-| production photographer | Joan Marcus |
-| technical supervisor | David Benken |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

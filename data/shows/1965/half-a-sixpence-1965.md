@@ -674,6 +674,10 @@ people:
       name: "Jules Fisher"
       person_id: "60857"
     - department: "design"
+      role: "settings/costumes"
+      name: "Loudon Sainthill"
+      person_id: "68960"
+    - department: "design"
       role: "Scenic Designer"
       name: "Loudon Sainthill"
       person_id: "68960"
@@ -718,9 +722,18 @@ people:
     - role: "press representative"
       name: "Bob Ullman"
       person_id: "12171"
+    - role: "dance captain"
+      name: "Eleonore Treiber"
+      person_id: "29276"
     - role: "stage manager"
       name: "Ernest Austin"
       person_id: "31444"
+    - role: "costume supervisor"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - role: "orchestra personnel manager"
+      name: "Morris Stonzek"
+      person_id: "81885"
     - role: "production stage manager"
       name: "Terence Little"
       person_id: "103420"
@@ -733,6 +746,12 @@ people:
     - role: "assistant stage manager"
       name: "William Larsen"
       person_id: "111041"
+    - role: "Orchestra Personnel Manager"
+      name: "Morris Stonzek"
+      person_id: "81885"
+    - role: "Costume Supervisor"
+      name: "Jane Greenwood"
+      person_id: "52592"
     - role: "Production Stage Manager"
       name: "Terence J. Little"
       person_id: "pbp-terencejlittle"
@@ -745,6 +764,9 @@ people:
     - role: "Casting"
       name: "Terry Fay"
       person_id: "103537"
+    - role: "Dance Captain"
+      name: "Eleonore Treiber"
+      person_id: "29276"
     - role: "General Manager"
       name: "Victor Samrock"
       person_id: "107230"
@@ -1389,6 +1411,7 @@ No guest appearances recorded.
 | Lighting Designer | Jules Fisher |
 | Scenic Designer | Loudon Sainthill |
 | lighting designer | Jules Fisher |
+| settings/costumes | Loudon Sainthill |
 
 ## Producing and Management
 
@@ -1406,16 +1429,22 @@ No guest appearances recorded.
 | Assistant Stage Manager | William Larsen |
 | Casting | Terry Fay |
 | Company Manager | Ben Rosenberg |
+| Costume Supervisor | Jane Greenwood |
+| Dance Captain | Eleonore Treiber |
 | General Manager | Victor Samrock |
 | General Press Representative | Bill Doll & Company, Inc., Bill Doll &amp; Company, Inc. |
+| Orchestra Personnel Manager | Morris Stonzek |
 | Press Representative | Bob Ullman, Midori Tsuji, Richard Spittel, Robert Ganshaw |
 | Production Stage Manager | Terence J. Little, Terence Little |
 | Stage Manager | Ernest Austin |
 | assistant stage manager | William Larsen |
 | casting | Terry Fay |
 | company manager | Ben Rosenberg |
+| costume supervisor | Jane Greenwood |
+| dance captain | Eleonore Treiber |
 | general manager | Victor Samrock |
 | general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| orchestra personnel manager | Morris Stonzek |
 | press representative | Bob Ullman |
 | production stage manager | Terence Little |
 | stage manager | Ernest Austin |
@@ -1430,15 +1459,8 @@ No orchestra credits recorded.
 | --- | --- |
 | Based on "Kipps" | HG Wells |
 | Book | Beverley Cross |
-| Costume Supervisor | Jane Greenwood |
-| Dance Captain | Eleonore Treiber |
 | Lyrics | David Heneker |
 | Music | David Heneker |
-| Orchestra Personnel Manager | Morris Stonzek |
-| costume supervisor | Jane Greenwood |
-| dance captain | Eleonore Treiber |
-| orchestra personnel manager | Morris Stonzek |
-| settings/costumes | Loudon Sainthill |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

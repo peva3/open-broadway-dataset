@@ -112,6 +112,10 @@ people:
       name: "William Nicholson"
       person_id: "111239"
     - department: "design"
+      role: "settings/costumes"
+      name: "William Nicholson"
+      person_id: "111240"
+    - department: "design"
       role: "Scenic Designer"
       name: "William Nicholson"
       person_id: "111240"
@@ -251,6 +255,7 @@ No guest appearances recorded.
 | Costume Designer | William Nicholson |
 | Scenic Designer | William Nicholson |
 | scenic designer | William Nicholson |
+| settings/costumes | William Nicholson |
 
 ## Producing and Management
 
@@ -272,7 +277,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Based on the farce "Box and Cox" | John Maddison Morton |
 | Music | Sir Arthur Sullivan |
-| settings/costumes | William Nicholson |
 
 ## Box Office
 

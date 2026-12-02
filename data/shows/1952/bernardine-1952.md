@@ -239,6 +239,9 @@ people:
     - role: "company manager"
       name: "Joseph Harris"
       person_id: "59656"
+    - role: "assistant to mr. lloyd"
+      name: "Kenneth Lloyd Mapes"
+      person_id: "63390"
     - role: "production stage manager"
       name: "Windsor Lewis"
       person_id: "111919"
@@ -501,6 +504,7 @@ No music credits recorded.
 | Press Representative | Arthur Cantor, John L Toohey |
 | Production Stage Manager | Windsor Lewis |
 | Stage Manager | John Trelfall |
+| assistant to mr. lloyd | Kenneth Lloyd Mapes |
 | company manager | Joseph Harris |
 | press representative | John L Toohey |
 | production stage manager | Windsor Lewis |
@@ -512,9 +516,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| assistant to mr. lloyd | Kenneth Lloyd Mapes |
+No other credits credits recorded.
 
 ## Box Office
 

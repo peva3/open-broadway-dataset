@@ -421,6 +421,10 @@ people:
       role: "Orchestrator"
       name: "Hershy Kay"
       person_id: "46901"
+    - department: "music"
+      role: "Music Arrangements"
+      name: "Trude Rittman"
+      person_id: "106238"
     - department: "writing"
       role: "bookwriter"
       name: "James Barrie"
@@ -496,6 +500,9 @@ people:
     - role: "general manager"
       name: "Al Goldin"
       person_id: "1585"
+    - role: "orchestra personnel manager"
+      name: "Gerald Rudy"
+      person_id: "39934"
     - role: "assistant stage manager"
       name: "Kenneth Utt"
       person_id: "63467"
@@ -505,9 +512,15 @@ people:
     - role: "stage manager"
       name: "Phil Stein"
       person_id: "89631"
+    - role: "musical coordinator"
+      name: "Trude Rittman"
+      person_id: "106238"
     - role: "press representative"
       name: "William Fields"
       person_id: "110608"
+    - role: "Musical Coordinator"
+      name: "Trude Rittman"
+      person_id: "106238"
     - role: "Production Stage Manager"
       name: "Mortimer V Halpern"
       person_id: "81921"
@@ -827,6 +840,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Conductor | Ben Steinberg |
+| Music Arrangements | Trude Rittman |
 | Orchestrator | Hershy Kay |
 | composer | Leonard Bernstein |
 | composer (additional) | Trude Rittman |
@@ -868,11 +882,14 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Stage Manager | Kenneth Utt |
 | General Manager | Al Goldin |
+| Musical Coordinator | Trude Rittman |
 | Press Representative | Arthur Cantor, Walter Alford, William Fields |
 | Production Stage Manager | Mortimer Halpern, Mortimer V Halpern |
 | Stage Manager | Phil Stein |
 | assistant stage manager | Kenneth Utt |
 | general manager | Al Goldin |
+| musical coordinator | Trude Rittman |
+| orchestra personnel manager | Gerald Rudy |
 | press representative | William Fields |
 | production stage manager | Mortimer Halpern |
 | stage manager | Phil Stein |
@@ -887,12 +904,8 @@ No orchestra credits recorded.
 | --- | --- |
 | Flying Supervisor | Peter Foy |
 | Music And Lyrics | Leonard Bernstein |
-| Music Arrangements | Trude Rittman |
 | Musical Contractor | Gerald Rudy |
-| Musical Coordinator | Trude Rittman |
 | Produced By Arrangement With | The Hospital for Sick Children, London - "Peter Pan's Hospital" |
-| musical coordinator | Trude Rittman |
-| orchestra personnel manager | Gerald Rudy |
 | theatre operator | Select Operating Corporation |
 | theatre owner | The Shubert Organization |
 

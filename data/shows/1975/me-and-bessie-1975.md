@@ -136,6 +136,10 @@ people:
       name: "Howlett Smith"
       person_id: "47584"
     - department: "writing"
+      role: "conceiver"
+      name: "Linda Hopkins"
+      person_id: "67764"
+    - department: "writing"
       role: "Book Writer"
       name: "Will Holt"
       person_id: "109980"
@@ -207,6 +211,9 @@ people:
     - role: "stage manager"
       name: "Bethe Ward"
       person_id: "10365"
+    - role: "musical coordinator"
+      name: "Earl Shendell"
+      person_id: "26438"
     - role: "general manager"
       name: "Emanuel Azenberg"
       person_id: "30525"
@@ -222,6 +229,9 @@ people:
     - role: "press representative"
       name: "Sandy Manley"
       person_id: "98551"
+    - role: "Musical Coordinator"
+      name: "Earl Shendell"
+      person_id: "26438"
     - role: "Production Stage Manager"
       name: "Martin Herzer"
       person_id: "75273"
@@ -448,6 +458,7 @@ No guest appearances recorded.
 | Company Manager | James Fiore, Jose Véga, Susan Bell |
 | General Manager | Emanuel Azenberg, Maria Di Dia |
 | General Press Representative | Les Schecter Associates, The Merlin Group, Ltd. |
+| Musical Coordinator | Earl Shendell |
 | Press Representative | Sandra Manley, Sandy Manley |
 | Production Stage Manager | Lani Sundsten, Martin Herzer |
 | Stage Manager | Bethe Ward, Sam Stickler |
@@ -455,6 +466,7 @@ No guest appearances recorded.
 | company manager | Jose Véga |
 | general manager | Emanuel Azenberg |
 | general press representative | Les Schecter Associates |
+| musical coordinator | Earl Shendell |
 | press representative | Sandy Manley |
 | production stage manager | Lani Sundsten |
 | stage manager | Bethe Ward |
@@ -470,10 +482,7 @@ No orchestra credits recorded.
 | Book | Linda Hopkins, Will Holt |
 | Conception | Linda Hopkins, Will Holt |
 | Conducted | Howlett Smith |
-| Musical Coordinator | Earl Shendell |
 | Special Dance Sequences | Lester Wilson |
-| conceiver | Linda Hopkins |
-| musical coordinator | Earl Shendell |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

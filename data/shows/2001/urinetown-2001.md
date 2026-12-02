@@ -544,6 +544,15 @@ people:
     - role: "marketing"
       name: "Dodger Marketing"
       person_id: "23692"
+    - role: "music preparation"
+      name: "Emily Grishman Music Preparation"
+      person_id: "30709"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
+    - role: "musical coordinator"
+      name: "John Miller"
+      person_id: "58164"
     - role: "production stage manager"
       name: "Julia P Jones"
       person_id: "61008"
@@ -565,6 +574,9 @@ people:
     - role: "assistant stage manager"
       name: "Peggy A Taphorn"
       person_id: "88465"
+    - role: "fight captain"
+      name: "Peter Reardon"
+      person_id: "89395"
     - role: "advertising"
       name: "Inc. Serino Coyne"
       person_id: "99323"
@@ -574,6 +586,12 @@ people:
     - role: "Billy Boy Bill / Business Man #2"
       name: "Lawrence Street"
       person_id: "65392"
+    - role: "Musical Coordinator"
+      name: "John Miller"
+      person_id: "58164"
+    - role: "Music Preparation Services"
+      name: "Emily Grishman Music Preparation"
+      person_id: "30709"
     - role: "Production Manager"
       name: "Tech Production Services, Inc."
       person_id: "pbp-techproductionservicesinc"
@@ -589,6 +607,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "Joe Bowerman"
       person_id: "56246"
+    - role: "Dance Captain"
+      name: "Joe Bowerman"
+      person_id: "56246"
+    - role: "Fight Captain"
+      name: "Peter Reardon"
+      person_id: "89395"
     - role: "Casting"
       name: "Jay Binder"
       person_id: "53242"
@@ -622,7 +646,13 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "Assistant Stage Manager"
+      name: "Peggy Taphorn"
+      person_id: "pbp-peggytaphorn"
+    - role: "Dance Captain"
       name: "Peggy Taphorn"
       person_id: "pbp-peggytaphorn"
     - role: "Assistant Stage Manager"
@@ -680,6 +710,74 @@ people:
     - instrument: "drums, percussion"
       performer: "Tim McLafferty"
       person_id: "104971"
+      chair: null
+    - instrument: "Musician"
+      performer: "Luther Creek"
+      person_id: "70246"
+      chair: null
+    - instrument: "Musician"
+      performer: "Hunter Foster"
+      person_id: "47803"
+      chair: null
+    - instrument: "Musician"
+      performer: "Thomas Cavanagh"
+      person_id: "104392"
+      chair: null
+    - instrument: "Musician"
+      performer: "Charlie Pollock"
+      person_id: "17229"
+      chair: null
+    - instrument: "Musician"
+      performer: "Charles Shaughnessy"
+      person_id: "pbp-charlesshaughnessy"
+      chair: null
+    - instrument: "Musician"
+      performer: "Don Richard"
+      person_id: "24083"
+      chair: null
+    - instrument: "Musician"
+      performer: "Spencer Kayden"
+      person_id: "100682"
+      chair: null
+    - instrument: "Musician"
+      performer: "Megan Lawrence"
+      person_id: "77963"
+      chair: null
+    - instrument: "Musician"
+      performer: "Daniel Marcus"
+      person_id: "20997"
+      chair: null
+    - instrument: "Musician"
+      performer: "Bill Buell"
+      person_id: "11058"
+      chair: null
+    - instrument: "Musician"
+      performer: "Jeff McCarthy"
+      person_id: "54203"
+      chair: null
+    - instrument: "Musician"
+      performer: "James Barbour"
+      person_id: "51196"
+      chair: null
+    - instrument: "Musician"
+      performer: "Carolee Carmello"
+      person_id: "14884"
+      chair: null
+    - instrument: "Musician"
+      performer: "Victoria Clark"
+      person_id: "107276"
+      chair: null
+    - instrument: "Musician"
+      performer: "Amy Spanger"
+      person_id: "4439"
+      chair: null
+    - instrument: "Musician"
+      performer: "Jennifer Laura Thompson"
+      person_id: "54559"
+      chair: null
+    - instrument: "Musician"
+      performer: "Anastasia Barzee"
+      person_id: "4482"
       chair: null
     - instrument: "Piano"
       performer: "Ed Goldschneider"
@@ -2055,12 +2153,17 @@ No guest appearances recorded.
 | Billy Boy Bill / Business Man #2 | Lawrence Street |
 | Casting | Cindi Rush, Jay Binder, Laura Stanczyk |
 | Company Manager | J Anthony Magner, Marc Borsak |
+| Dance Captain | Joe Bowerman, Peggy Taphorn |
+| Fight Captain | Peter Reardon |
 | General Manager | Dodger Management Group (Sally Campbell Morse, Robert C. Strickstein) |
 | General Press Representative | Aperture Public Relations |
 | Marketing | Dodger Marketing |
+| Music Preparation Services | Emily Grishman Music Preparation |
+| Musical Coordinator | John Miller |
 | Press Associate | Jackie Green, Jim Byk, Martine Sainvil |
 | Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Jackie Green, Jim Byk, Martine Sainvil |
 | Production Manager | Audra Levey, Elliot Bertoni, Kai Brothers, Tech Production Services, Inc. |
+| Production Photographer | Joan Marcus |
 | Production Stage Manager | Julia P Jones |
 | Robbie The Stockfish / Business Man #1 | Victor W Hawks |
 | Stage Manager | Matthew Lacey |
@@ -2068,11 +2171,15 @@ No guest appearances recorded.
 | assistant stage manager | Peggy A Taphorn |
 | casting | Laura Stanczyk |
 | company manager | Marc Borsak |
+| fight captain | Peter Reardon |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | marketing | Dodger Marketing |
+| music preparation | Emily Grishman Music Preparation |
+| musical coordinator | John Miller |
 | press associate | Martine Sainvil |
 | press representative | Boneau  Bryan Brown |
 | production manager | Kai Brothers |
+| production photographer | Joan Marcus |
 | production stage manager | Julia P Jones |
 | stage manager | Matthew Lacey |
 
@@ -2083,6 +2190,7 @@ No guest appearances recorded.
 | Bass | Dick Sarpola, Richard Sarpola |
 | Clarinet, Bass Clarinet, Alto Sax, Soprano Sax | Paul Garment |
 | Drums, Percussion | Tim McLafferty |
+| Musician | Amy Spanger, Anastasia Barzee, Bill Buell, Carolee Carmello, Charles Shaughnessy, Charlie Pollock, Daniel Marcus, Don Richard, Hunter Foster, James Barbour, Jeff McCarthy, Jennifer Laura Thompson, Luther Creek, Megan Lawrence, Spencer Kayden, Thomas Cavanagh, Victoria Clark |
 | Piano | Ed Goldschneider |
 | Tenor Trombone, Euphonium | Ben Herrington |
 | bass | Dick Sarpola |
@@ -2097,8 +2205,6 @@ No guest appearances recorded.
 | Bobby Strong | Hunter Foster |
 | Book | Greg Kotis |
 | Caldwell B. Cladwell | John Cullum |
-| Dance Captain | Joe Bowerman, Peggy Taphorn |
-| Fight Captain | Peter Reardon |
 | General Management | Dodger Management Group |
 | Hope Cladwell | Jennifer Laura Thompson |
 | Little Becky Two Shoes / Mrs. Millennium | Jennifer Cody |
@@ -2106,24 +2212,16 @@ No guest appearances recorded.
 | Lyrics | Greg Kotis, Mark Hollmann |
 | Mr. McQueen | David Beach |
 | Music | Mark Hollmann |
-| Music Preparation Services | Emily Grishman Music Preparation |
-| Musical Coordinator | John Miller |
-| Musician | Amy Spanger, Anastasia Barzee, Bill Buell, Carolee Carmello, Charles Shaughnessy, Charlie Pollock, Daniel Marcus, Don Richard, Hunter Foster, James Barbour, Jeff McCarthy, Jennifer Laura Thompson, Luther Creek, Megan Lawrence, Spencer Kayden, Thomas Cavanagh, Victoria Clark |
 | Officer Barrel | Daniel Marcus |
 | Officer Lockstock | Jeff McCarthy |
 | Old Man Strong / Hot Blades Harry | Ken Jennings |
 | Old Woman / Josephine Strong | Kay Walbye |
 | Penelope Pennywise | Nancy Opel |
 | Production Management | Kai Brothers |
-| Production Photographer | Joan Marcus |
 | Scenic / Environment Design | Scott Pask |
 | Senator Fipp | John Deyle |
 | Soupy Sue / Cladwell's Secretary | Rachel Coloff |
 | Tiny Tom / Dr. Billeaux | Rick Crom |
-| fight captain | Peter Reardon |
-| music preparation | Emily Grishman Music Preparation |
-| musical coordinator | John Miller |
-| production photographer | Joan Marcus |
 | theatre owner / operator | The Durst Organization |
 
 ## Box Office

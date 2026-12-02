@@ -329,6 +329,9 @@ people:
       name: "Roundabout Theatre Company"
       person_id: "96436"
   crew:
+    - role: "dialect coach"
+      name: "Stephen Gabis"
+      person_id: "101270"
     - role: "Production Properties Supervisor"
       name: "Faye Armon-Troncoso"
       person_id: "pbp-fayearmontroncoso"
@@ -338,6 +341,9 @@ people:
     - role: "Stage Manager"
       name: "Stephen Milosevich"
       person_id: "101349"
+    - role: "Dialect Coach"
+      name: "Stephen Gabis"
+      person_id: "101270"
     - role: "Casting"
       name: "Jim Carnahan"
       person_id: "55454"
@@ -371,6 +377,9 @@ people:
     - role: "Interactive Marketing"
       name: "Situation Interactive"
       person_id: "100362"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "General Manager, Roundabout Theatre Company"
       name: "Sydney Beers"
       person_id: "102516"
@@ -912,15 +921,18 @@ No music credits recorded.
 | Advertising | SPOTCo, Inc., SpotCo |
 | Casting | Carrie Gardner, Carrie Gardner C.S.A., Jim Carnahan, Jim Carnahan C.S.A. |
 | Company Manager | Lee Poulin |
+| Dialect Coach | Stephen Gabis |
 | General Manager | Denise Cooper |
 | General Manager, Roundabout Theatre Company | Sydney Beers |
 | General Press Representative | Polk &amp; Co. |
 | Interactive Marketing | Situation Interactive |
 | Press Representative | Alexandra Cutler, Jeffrey Fauver, Jessica Johnson, Matt Polk, Polk  Co |
 | Production Manager | Aurora Productions |
+| Production Photographer | Joan Marcus |
 | Production Properties Supervisor | Faye Armon-Troncoso |
 | Production Stage Manager | Peter Lawrence |
 | Stage Manager | Stephen Milosevich |
+| dialect coach | Stephen Gabis |
 
 ## Orchestra
 
@@ -930,11 +942,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Dialect Coach | Stephen Gabis |
 | Produced in association with | Ryan Murphy |
 | Production Management | Aurora Productions |
-| Production Photographer | Joan Marcus |
-| dialect coach | Stephen Gabis |
 
 ## Box Office
 

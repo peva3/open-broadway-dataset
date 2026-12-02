@@ -311,6 +311,10 @@ people:
       role: "Scenic Design"
       name: "John Root"
       person_id: "58457"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Root"
+      person_id: "58457"
   producers:
     - role: "producer"
       name: "Brock Pemberton"
@@ -352,6 +356,9 @@ people:
     - role: "Press Representative"
       name: "Lewis Harmon"
       person_id: "67025"
+    - role: "Electrician"
+      name: "Albert Ryback"
+      person_id: "ibdbp-albertryback"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -515,6 +522,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | John Root |
+| Scenic Designer | John Root |
 | scenic designer | John Root |
 
 ## Producing and Management
@@ -530,6 +538,7 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Stage Manager | J Franklin Jones |
 | Company Manager | Clarence Taylor |
+| Electrician | Albert Ryback |
 | General Manager | Thomas Kilpatrick |
 | Press Representative | Bill Doll, Lewis Harmon |
 | Stage Manager | Paul Foley |
@@ -583,3 +592,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/janie-1214): opening-night credits, orchestra and understudies.

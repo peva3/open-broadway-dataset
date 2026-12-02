@@ -361,15 +361,27 @@ people:
     - role: "assistant stage manager"
       name: "John Stewart"
       person_id: "58610"
+    - role: "production supervisor"
+      name: "Larry Forde"
+      person_id: "64695"
     - role: "advertising"
       name: "Lawrence Weiner And Associates"
       person_id: "65401"
+    - role: "music contractor"
+      name: "Martin Grupp"
+      person_id: "75266"
     - role: "casting"
       name: "Terry Fay"
       person_id: "103537"
     - role: "stage manager"
       name: "Valentine Mayer"
       person_id: "106562"
+    - role: "Music Contractor"
+      name: "Martin Grupp"
+      person_id: "75266"
+    - role: "Production Supervisor"
+      name: "Larry Forde"
+      person_id: "64695"
     - role: "Stage Manager"
       name: "Val Mayer"
       person_id: "106533"
@@ -601,12 +613,16 @@ No guest appearances recorded.
 | Casting | Terry Fay |
 | General Manager | Gatchell & Neufeld, Ltd., Gatchell &amp; Neufeld, Ltd. |
 | General Press Representative | Betty Lee Hunt Associates, Inc. |
+| Music Contractor | Martin Grupp |
+| Production Supervisor | Larry Forde |
 | Stage Manager | Val Mayer, Valentine Mayer |
 | advertising | Lawrence Weiner And Associates |
 | assistant stage manager | John Stewart |
 | casting | Terry Fay |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| music contractor | Martin Grupp |
+| production supervisor | Larry Forde |
 | stage manager | Valentine Mayer |
 
 ## Orchestra
@@ -617,10 +633,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Music Contractor | Martin Grupp |
-| Production Supervisor | Larry Forde |
-| music contractor | Martin Grupp |
-| production supervisor | Larry Forde |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

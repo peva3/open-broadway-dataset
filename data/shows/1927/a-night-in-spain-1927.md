@@ -685,7 +685,51 @@ people:
       name: "Messrs. Shubert (Lee and J. J.)"
       person_id: "ibdbp-messrsshubertleeandjj"
   crew: []
-  orchestra: []
+  orchestra:
+    - instrument: "musician"
+      performer: "Ted Zapt"
+      person_id: "103316"
+      chair: null
+    - instrument: "Musician"
+      performer: "Ben Goldstein"
+      person_id: "pbp-bengoldstein"
+      chair: null
+    - instrument: "Musician"
+      performer: "Louis Horvath"
+      person_id: "pbp-louishorvath"
+      chair: null
+    - instrument: "Musician"
+      performer: "Jack Kotek"
+      person_id: "pbp-jackkotek"
+      chair: null
+    - instrument: "Musician"
+      performer: "William MacMurray"
+      person_id: "pbp-williammacmurray"
+      chair: null
+    - instrument: "Musician"
+      performer: "Walker O'Neill"
+      person_id: "pbp-walkeroneill"
+      chair: null
+    - instrument: "Musician"
+      performer: "Jack Russell"
+      person_id: "50622"
+      chair: null
+    - instrument: "Musician"
+      performer: "Jack Scherr"
+      person_id: "pbp-jackscherr"
+      chair: null
+    - instrument: "Musician"
+      performer: "Martin Tracy"
+      person_id: "pbp-martintracy"
+      chair: null
+    - instrument: "Musician"
+      performer: "Harold Van Emberg"
+      person_id: "pbp-haroldvanemberg"
+      chair: null
+    - instrument: "Musician"
+      performer: "Ted Zapt"
+      person_id: "103316"
+      chair: null
   replacements: []
   guest_appearances: []
 box_office:
@@ -726,7 +770,6 @@ flags:
 gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -917,7 +960,10 @@ No stage crew credits recorded.
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Musician | Ben Goldstein, Harold Van Emberg, Jack Kotek, Jack Russell, Jack Scherr, Louis Horvath, Martin Tracy, Ted Zapt, Walker O'Neill, William MacMurray |
+| musician | Ted Zapt |
 
 ## Other Credits
 
@@ -928,8 +974,6 @@ No orchestra credits recorded.
 | Book | Harold Atteridge |
 | Lyrics | Alfred Bryan |
 | Music | Jean Schwartz |
-| Musician | Ben Goldstein, Harold Van Emberg, Jack Kotek, Jack Russell, Jack Scherr, Louis Horvath, Martin Tracy, Ted Zapt, Walker O'Neill, William MacMurray |
-| musician | Ted Zapt |
 
 ## Box Office
 
@@ -951,7 +995,6 @@ No plot summary recorded.
 
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
 - No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.

@@ -789,6 +789,9 @@ people:
     - role: "press representative"
       name: "Chuck Mirarchi"
       person_id: "18223"
+    - role: "production photographer"
+      name: "Jay Brady"
+      person_id: "53246"
     - role: "production manager"
       name: "Patrick Weaver"
       person_id: "87273"
@@ -1181,6 +1184,7 @@ No guest appearances recorded.
 | marketing | Adam Jay |
 | press representative | Chuck Mirarchi |
 | production manager | Patrick Weaver |
+| production photographer | Jay Brady |
 | stage manager | Scott Rowen |
 
 ## Orchestra
@@ -1214,7 +1218,6 @@ No guest appearances recorded.
 | Lyrics | Carol Hall |
 | Music | Carol Hall |
 | Photographer | Jay Brady |
-| production photographer | Jay Brady |
 
 ## Box Office
 

@@ -316,6 +316,9 @@ people:
     - role: "production stage manager"
       name: "Michael Brunner"
       person_id: "78496"
+    - role: "technical supervisor"
+      name: "Neil Mazzella"
+      person_id: "84144"
     - role: "casting (additional casting)"
       name: "Samantha Eden Casting"
       person_id: "98247"
@@ -328,6 +331,15 @@ people:
     - role: "Stage Manager"
       name: "Linda Barnes"
       person_id: "pbp-lindabarnes"
+    - role: "First Fight Captain"
+      name: "Ritchie Coster"
+      person_id: "93557"
+    - role: "Second Fight Captain"
+      name: "Danny Mastrogiorgio"
+      person_id: "21191"
+    - role: "Technical Supervisor"
+      name: "Neil A Mazzella"
+      person_id: "84093"
     - role: "Casting"
       name: "Telsey + Company"
       person_id: "103384"
@@ -614,12 +626,15 @@ No music credits recorded.
 | Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Casting | Bernard Telsey Casting, Inc., Telsey + Company |
 | Company Manager | Bruce Klinger |
+| First Fight Captain | Ritchie Coster |
 | General Manager | Albert Poland |
 | General Press Representative | James LL Morrison |
 | Marketing | FourFront, Inc. |
 | Press Representative | Candi Adams, James LL Morrison, Tom D'Ambrosio |
 | Production Stage Manager | Michael Brunner |
+| Second Fight Captain | Danny Mastrogiorgio |
 | Stage Manager | Linda Barnes |
+| Technical Supervisor | Neil A Mazzella |
 | advertising | Inc. Serino Coyne |
 | casting | Inc. Bernard Telsey Casting |
 | casting (additional casting) | Samantha Eden Casting |
@@ -628,6 +643,7 @@ No music credits recorded.
 | marketing | Inc. Fourfront |
 | press representative | James LL Morrison |
 | production stage manager | Michael Brunner |
+| technical supervisor | Neil Mazzella |
 
 ## Orchestra
 
@@ -637,12 +653,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| First Fight Captain | Ritchie Coster |
 | Photographer | Carol Rosegg, Joan Marcus |
-| Second Fight Captain | Danny Mastrogiorgio |
 | Set Design | Michael McGarty |
-| Technical Supervisor | Neil A Mazzella |
-| technical supervisor | Neil Mazzella |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

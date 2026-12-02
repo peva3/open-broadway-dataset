@@ -311,15 +311,24 @@ people:
       name: "Patrick Molony"
       person_id: "87236"
   crew:
+    - role: "music preparation"
+      name: "Emily Grishman"
+      person_id: "30708"
     - role: "press representative"
       name: "Helene Davis"
       person_id: "45776"
+    - role: "musical coordinator"
+      name: "John Miller"
+      person_id: "58164"
     - role: "production stage manager"
       name: "Pat Sosnow"
       person_id: "86869"
     - role: "stage manager"
       name: "Paul J Smith"
       person_id: "87714"
+    - role: "technical supervisor"
+      name: "Peter Fulbright"
+      person_id: "89162"
     - role: "general manager"
       name: "Richard Frankel Productions"
       person_id: "92732"
@@ -338,6 +347,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "Laurie Goldfeder"
       person_id: "65188"
+    - role: "Technical Supervisor"
+      name: "Peter Fulbright"
+      person_id: "89162"
+    - role: "Technical Supervisor"
+      name: "Tech Production Services, Inc."
+      person_id: "pbp-techproductionservicesinc"
     - role: "U.S. Casting"
       name: "Jay Binder"
       person_id: "53242"
@@ -362,6 +377,9 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Promotions"
+      name: "Leanne Schanzer"
+      person_id: "65525"
     - role: "US Casting"
       name: "Jay Binder"
       person_id: "53242"
@@ -805,16 +823,21 @@ No guest appearances recorded.
 | General Press Representative | Helene Davis |
 | Press Representative | Beth Stevens, Helene Davis |
 | Production Stage Manager | Pat Sosnow |
+| Promotions | Leanne Schanzer |
 | Promotions/Marketing | TMG - The Marketing Group |
 | Stage Manager | Paul J Smith |
+| Technical Supervisor | Peter Fulbright, Tech Production Services, Inc. |
 | U.S. Casting | Jay Binder |
 | US Casting | Jay Binder |
 | advertising | Inc. Spotco |
 | company manager | Steven H David |
 | general manager | Richard Frankel Productions |
+| music preparation | Emily Grishman |
+| musical coordinator | John Miller |
 | press representative | Helene Davis |
 | production stage manager | Pat Sosnow |
 | stage manager | Paul J Smith |
+| technical supervisor | Peter Fulbright |
 
 ## Orchestra
 
@@ -849,11 +872,6 @@ No guest appearances recorded.
 | Photographer | Jill Furmanovsky, Johan Wilke |
 | Produced by Special Arrangement with | Lee Menzies, Nick Salmon, Paul Elliott |
 | Produced in Association with | David Kramer, Kardana Productions, Marc Routh, Renaye Kramer, Richard Frankel, Taliep Petersen, Willette Murphy Klausner |
-| Promotions | Leanne Schanzer |
-| Technical Supervisor | Peter Fulbright, Tech Production Services, Inc. |
-| music preparation | Emily Grishman |
-| musical coordinator | John Miller |
-| technical supervisor | Peter Fulbright |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

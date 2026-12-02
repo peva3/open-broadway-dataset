@@ -210,6 +210,14 @@ people:
       name: "Don Sebesky"
       person_id: "24103"
     - department: "music"
+      role: "Music Arrangements"
+      name: "M. Roger Holland, II"
+      person_id: "pbp-mrogerhollandii"
+    - department: "music"
+      role: "Music Arrangements"
+      name: "Robert Sadin"
+      person_id: "94772"
+    - department: "music"
       role: "Music orchestrated by"
       name: "Don Sebesky"
       person_id: "24103"
@@ -321,12 +329,18 @@ people:
     - role: "company manager"
       name: "Leo K Cohen"
       person_id: "66092"
+    - role: "technical supervisor"
+      name: "Willard Shaffer"
+      person_id: "110123"
     - role: "Production Stage Manager"
       name: "Kenneth Hanson"
       person_id: "63352"
     - role: "Stage Manager"
       name: "James Carter"
       person_id: "51319"
+    - role: "Technical Supervisor"
+      name: "Willard Shaffer"
+      person_id: "110123"
     - role: "Company Manager"
       name: "Leo K Cohen"
       person_id: "66092"
@@ -479,6 +493,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Conductor | Jack Jeffers |
+| Music Arrangements | M. Roger Holland, II, Robert Sadin |
 | Music Orchestrations | Don Sebesky |
 | Music orchestrated by | Don Sebesky |
 | Musical Director | Jack Jeffers |
@@ -532,11 +547,13 @@ No guest appearances recorded.
 | Press Representative | Danielides Communications |
 | Production Stage Manager | Kenneth Hanson |
 | Stage Manager | James Carter |
+| Technical Supervisor | Willard Shaffer |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Leo K Cohen |
 | press representative | Danielides Communications |
 | production stage manager | Kenneth Hanson |
 | stage manager | James Carter |
+| technical supervisor | Willard Shaffer |
 
 ## Orchestra
 
@@ -546,9 +563,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Music Arrangements | M. Roger Holland, II, Robert Sadin |
-| Technical Supervisor | Willard Shaffer |
-| technical supervisor | Willard Shaffer |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

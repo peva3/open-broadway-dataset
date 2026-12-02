@@ -185,9 +185,18 @@ people:
     - role: "general manager"
       name: "Jack Schlissel"
       person_id: "50635"
+    - role: "production coordinator"
+      name: "Louis B Ames"
+      person_id: "68989"
     - role: "stage manager"
       name: "Richard Evans"
       person_id: "92697"
+    - role: "Production Supervisor"
+      name: "Samuel Chotzinoff"
+      person_id: "98320"
+    - role: "Production Coordinator"
+      name: "Louis B Ames"
+      person_id: "68989"
     - role: "Production Stage Manager"
       name: "Richard Evans"
       person_id: "92697"
@@ -388,11 +397,14 @@ No guest appearances recorded.
 | Company Manager | Arthur Klein |
 | General Manager | Jack Schlissel |
 | Press Representative | David Powers, Harvey B Sabinson, Harvey Sabinson |
+| Production Coordinator | Louis B Ames |
 | Production Stage Manager | Richard Evans |
+| Production Supervisor | Samuel Chotzinoff |
 | Stage Manager | Tom Brennan |
 | company manager | Arthur Klein |
 | general manager | Jack Schlissel |
 | press representative | Harvey B Sabinson |
+| production coordinator | Louis B Ames |
 | stage manager | Richard Evans |
 
 ## Orchestra
@@ -407,9 +419,6 @@ No orchestra credits recorded.
 | Lyrics | Gian Carlo Menotti |
 | Music | Gian Carlo Menotti |
 | Produced In Association With | Byron Goldman |
-| Production Coordinator | Louis B Ames |
-| Production Supervisor | Samuel Chotzinoff |
-| production coordinator | Louis B Ames |
 
 ## Box Office
 

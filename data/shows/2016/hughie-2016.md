@@ -255,6 +255,9 @@ people:
     - role: "Stage Manager"
       name: "Lisa Buxbaum"
       person_id: "67966"
+    - role: "Voice Coach for Mr. Whitaker"
+      name: "Kate Wilson"
+      person_id: "62142"
     - role: "Casting"
       name: "Calleri Casting"
       person_id: "14007"
@@ -276,6 +279,9 @@ people:
     - role: "Advertising"
       name: "AKA"
       person_id: "pbp-aka"
+    - role: "Production Photographer"
+      name: "Marc Brenner"
+      person_id: "pbp-marcbrenner"
     - role: "Production Manager"
       name: "Aurora Productions"
       person_id: "7773"
@@ -546,9 +552,11 @@ No guest appearances recorded.
 | General Press Representative | Polk &amp; Co. |
 | Press Representative | Colgan McNeil, Matt Polk, Polk  Co, Wayne Wolfe |
 | Production Manager | Aurora Productions |
+| Production Photographer | Marc Brenner |
 | Production Properties Supervisor | Buist Bickley |
 | Production Stage Manager | Peter Wolf |
 | Stage Manager | Lisa Buxbaum |
+| Voice Coach for Mr. Whitaker | Kate Wilson |
 
 ## Orchestra
 
@@ -564,8 +572,6 @@ No guest appearances recorded.
 | General Management | 101 Productions, Ltd. |
 | Movement Consultant | Taaj Jaharah |
 | Production Management | Aurora Productions |
-| Production Photographer | Marc Brenner |
-| Voice Coach for Mr. Whitaker | Kate Wilson |
 
 ## Box Office
 

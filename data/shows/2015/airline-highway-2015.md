@@ -413,6 +413,12 @@ people:
     - role: "Stage Manager"
       name: "Stephen Ravet"
       person_id: "101380"
+    - role: "Dialect Coach"
+      name: "Eva Breneman"
+      person_id: "pbp-evabreneman"
+    - role: "Vocal Coach"
+      name: "Eva Breneman"
+      person_id: "pbp-evabreneman"
     - role: "Original Casting"
       name: "Erica Daniels"
       person_id: "31293"
@@ -446,6 +452,9 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "MTC General Manager"
       name: "Florie Seery"
       person_id: "34349"
@@ -840,6 +849,7 @@ No music credits recorded.
 | Assistant Production Manager | Steven Dalton |
 | Associate General Manager | Lindsey Sag |
 | Company Manager | Erin Moeller |
+| Dialect Coach | Eva Breneman |
 | General Manager | Florie Seery |
 | General Press Representative | Aperture Public Relations |
 | MTC Associate General Manager | Lindsey Sag |
@@ -850,9 +860,11 @@ No music credits recorded.
 | Original Casting | Erica Daniels |
 | Press Representative | Aaron Meier, Boneau  Bryan Brown, Chris Boneau, Emily Meagher, Michelle Farabaugh |
 | Production Manager | Bethany Weinstein, Joshua Helman |
+| Production Photographer | Joan Marcus |
 | Production Stage Manager | Diane DiVita |
 | Properties Supervisor | Scott Laule |
 | Stage Manager | Stephen Ravet |
+| Vocal Coach | Eva Breneman |
 | casting | Caparelliotis Casting |
 | general manager (manhattan theatre club) | Florie Seery |
 | original casting | Erica Daniels |
@@ -867,10 +879,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Dialect Coach | Eva Breneman |
 | Original Music | Fitz Patton |
-| Production Photographer | Joan Marcus |
-| Vocal Coach | Eva Breneman |
 
 ## Box Office
 

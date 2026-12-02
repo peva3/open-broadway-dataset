@@ -413,15 +413,27 @@ people:
     - role: "stage manager"
       name: "David Sugarman"
       person_id: "22327"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
+    - role: "voice coach"
+      name: "Kate Maré"
+      person_id: "62080"
     - role: "properties coordinator"
       name: "Kathy FabianPropstar"
       person_id: "62716"
+    - role: "dialect coach"
+      name: "Majella Hurley"
+      person_id: "71721"
     - role: "company manager"
       name: "Nichole Jennino"
       person_id: "84632"
     - role: "advertising"
       name: "Inc. Spotco"
       person_id: "97728"
+    - role: "roundabout technical supervisor"
+      name: "Steve Beers"
+      person_id: "101481"
     - role: "roundabout general manager"
       name: "Sydney Beers"
       person_id: "102516"
@@ -434,6 +446,15 @@ people:
     - role: "Stage Manager"
       name: "David Sugarman"
       person_id: "22327"
+    - role: "Voice Coach"
+      name: "Kate Wilson"
+      person_id: "62142"
+    - role: "Roundabout Technical Supervisor"
+      name: "Steve Beers"
+      person_id: "101481"
+    - role: "Dialect Coach"
+      name: "Majella Hurley"
+      person_id: "71721"
     - role: "Roundabout General Manager"
       name: "Sydney Beers"
       person_id: "102516"
@@ -723,6 +744,7 @@ No music credits recorded.
 | --- | --- |
 | Advertising | Eliran Murphy Group, The Eliran Murphy Group, Ltd. |
 | Company Manager | Nichole Jennino |
+| Dialect Coach | Majella Hurley |
 | General Press Representative | Aperture Public Relations |
 | Interactive Marketing | Situation Interactive |
 | Marketing | TMG - The Marketing Group |
@@ -730,14 +752,20 @@ No music credits recorded.
 | Production Stage Manager | Arthur Gaffin |
 | Properties Coordinator | Kathy FabianPropstar |
 | Roundabout General Manager | Sydney Beers |
+| Roundabout Technical Supervisor | Steve Beers |
 | Stage Manager | David Sugarman |
+| Voice Coach | Kate Wilson |
 | advertising | Inc. Spotco |
 | company manager | Nichole Jennino |
+| dialect coach | Majella Hurley |
 | press representative | Boneau  Bryan Brown |
+| production photographer | Joan Marcus |
 | production stage manager | Arthur Gaffin |
 | properties coordinator | Kathy FabianPropstar |
 | roundabout general manager | Sydney Beers |
+| roundabout technical supervisor | Steve Beers |
 | stage manager | David Sugarman |
+| voice coach | Kate Maré |
 
 ## Orchestra
 
@@ -747,19 +775,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Dialect Coach | Majella Hurley |
 | Events Photography | Anita Shevett, Steve Shevett |
 | Fight Coordinator | Thomas Schall |
 | Photographer | Joan Marcus |
-| Roundabout Technical Supervisor | Steve Beers |
 | Set Design | Jonathan Fensom |
-| Voice Coach | Kate Wilson |
-| dialect coach | Majella Hurley |
 | fight coordinator | Tom Schall |
-| production photographer | Joan Marcus |
-| roundabout technical supervisor | Steve Beers |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| voice coach | Kate Maré |
 
 ## Box Office
 

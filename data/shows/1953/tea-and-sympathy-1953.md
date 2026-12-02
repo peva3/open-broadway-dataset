@@ -181,6 +181,9 @@ people:
     - role: "casting"
       name: "Karl Malden"
       person_id: "61916"
+    - role: "production assistant"
+      name: "Malcolm Wells"
+      person_id: "71793"
     - role: "production stage manager"
       name: "Seymour Milbert"
       person_id: "99384"
@@ -452,6 +455,7 @@ No music credits recorded.
 | business manager | Victor Samrock |
 | casting | Karl Malden |
 | press representative | William Fields |
+| production assistant | Malcolm Wells |
 | production stage manager | Seymour Milbert |
 
 ## Orchestra
@@ -463,7 +467,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced in association with | Mary K Frank |
-| production assistant | Malcolm Wells |
 | theatre operator | Barrymore Theatre Corporation |
 | theatre owner | The Shubert Organization |
 

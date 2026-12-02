@@ -270,6 +270,9 @@ people:
     - role: "assistant stage manager"
       name: "Candy Darling"
       person_id: "14144"
+    - role: "dialect coach"
+      name: "Elizabeth Smith"
+      person_id: "29754"
     - role: "general press representative"
       name: "Front Page Enterprises"
       person_id: "37232"
@@ -285,12 +288,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Candy Darling"
       person_id: "14144"
+    - role: "Dance Captain"
+      name: "Candy Darling"
+      person_id: "14144"
     - role: "Production Stage Manager"
       name: "Steven Zweigbaum"
       person_id: "101734"
     - role: "Casting"
       name: "Lois Planco"
       person_id: "68372"
+    - role: "Dialect Coach"
+      name: "Elizabeth Smith"
+      person_id: "29754"
     - role: "General Manager"
       name: "Harris Goldman"
       person_id: "43648"
@@ -472,12 +481,15 @@ No guest appearances recorded.
 | Advertising | Ash  LeDonne |
 | Assistant Stage Manager | Candy Darling |
 | Casting | Lois Planco |
+| Dance Captain | Candy Darling |
+| Dialect Coach | Elizabeth Smith |
 | General Manager | Harris Goldman |
 | General Press Representative | Elizabeth Rodman, Front Page Enterprises |
 | Production Stage Manager | Steven Zweigbaum |
 | advertising | Ash  LeDonne |
 | assistant stage manager | Candy Darling |
 | casting | Lois Planco |
+| dialect coach | Elizabeth Smith |
 | general manager | Harris Goldman |
 | general press representative | Front Page Enterprises |
 | production stage manager | Steven Zweigbaum |
@@ -491,12 +503,9 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Book | Howard Schuman |
-| Dance Captain | Candy Darling |
-| Dialect Coach | Elizabeth Smith |
 | Graphic Design | William Ricco |
 | Lyrics | Howard Schuman |
 | Music | Andy Roberts |
-| dialect coach | Elizabeth Smith |
 | graphic design | William Ricco |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

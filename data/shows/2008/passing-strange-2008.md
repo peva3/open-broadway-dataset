@@ -229,6 +229,10 @@ people:
       name: "Heidi Rodewald"
       person_id: "44933"
     - department: "writing"
+      role: "additional material (\"written in collaboration\")"
+      name: "Annie Dorsen"
+      person_id: "6031"
+    - department: "writing"
       role: "bookwriter"
       name: "Stew"
       person_id: "101740"
@@ -478,6 +482,15 @@ people:
     - role: "assistant stage manager"
       name: "Cynthia Cahill"
       person_id: "20184"
+    - role: "dance captain"
+      name: "David Ryan Smith"
+      person_id: "22231"
+    - role: "dialect coach"
+      name: "Elizabeth Smith"
+      person_id: "29754"
+    - role: "music copyist"
+      name: "Emily Grishman Emily Grishman Music Preparation/kathari"
+      person_id: "30712"
     - role: "casting (additional casting)"
       name: "Jack Bowdan"
       person_id: "50097"
@@ -496,9 +509,18 @@ people:
     - role: "advertising"
       name: "Inc. Serino Coyne"
       person_id: "99323"
+    - role: "musical coordinator"
+      name: "\"Red\" Seymour Press"
+      person_id: "99366"
     - role: "production stage manager"
       name: "Tripp Phillips"
       person_id: "106182"
+    - role: "Musical Coordinator"
+      name: "Seymour Red Press"
+      person_id: "99389"
+    - role: "Music Copyist"
+      name: "Emily Grishman Music Preparation"
+      person_id: "30709"
     - role: "Production Stage Manager"
       name: "Tripp Phillips"
       person_id: "106182"
@@ -508,6 +530,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Cynthia Cahill"
       person_id: "20184"
+    - role: "Vocal Coach"
+      name: "Barbara Maier Gustern"
+      person_id: "pbp-barbaramaiergustern"
     - role: "Casting"
       name: "Jordan Thaler"
       person_id: "59268"
@@ -520,6 +545,12 @@ people:
     - role: "Additional Casting"
       name: "Jack Bowdan"
       person_id: "50097"
+    - role: "Dance Captain"
+      name: "David Ryan Smith"
+      person_id: "22231"
+    - role: "Dialect Coach"
+      name: "Elizabeth Smith"
+      person_id: "29754"
     - role: "General Manager"
       name: "Joey Parnes"
       person_id: "56665"
@@ -550,6 +581,12 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Production Photographer"
+      name: "Carol Rosegg"
+      person_id: "14815"
+    - role: "Pre-Production Photographer"
+      name: "Steve Halin"
+      person_id: "pbp-stevehalin"
     - role: "Assistant Stage Manager"
       name: "John Bantay"
       person_id: "56834"
@@ -1270,18 +1307,29 @@ No guest appearances recorded.
 | Assistant Stage Manager | Cynthia Cahill, John Bantay |
 | Casting | Heidi Griffiths, Heidi Griffiths, C.S.A., Jordan Thaler |
 | Company Manager | Kim Sellon |
+| Dance Captain | David Ryan Smith |
+| Dialect Coach | Elizabeth Smith |
 | General Manager | Joey Parnes |
 | General Press Representative | Sam Rudy |
 | Interactive Marketing and Website Design | Situation Interactive |
+| Music Copyist | Emily Grishman Music Preparation |
+| Musical Coordinator | Seymour Red Press |
+| Pre-Production Photographer | Steve Halin |
 | Press Representative | Charles J. Siedenburg, Dale R. Heller, Robert Lasko, Sam Rudy, Sam+Rudy+Media+Relations |
+| Production Photographer | Carol Rosegg |
 | Production Stage Manager | Tripp Phillips |
 | Special Marketing | Walk Tall Girl Productions |
 | Stage Manager | Jason Hindelang |
+| Vocal Coach | Barbara Maier Gustern |
 | advertising | Inc. Serino Coyne |
 | assistant stage manager | Cynthia Cahill |
 | casting | Jordan Thaler |
 | casting (additional casting) | Jack Bowdan |
 | company manager | Kim Sellon |
+| dance captain | David Ryan Smith |
+| dialect coach | Elizabeth Smith |
+| music copyist | Emily Grishman Emily Grishman Music Preparation/kathari |
+| musical coordinator | "Red" Seymour Press |
 | press representative | Sam+Rudy+Media+Relations |
 | production stage manager | Tripp Phillips |
 | stage manager | Jason Hindelang |
@@ -1309,22 +1357,10 @@ No guest appearances recorded.
 | Associate Set Design | Rod Lemmond |
 | Book | Stew |
 | Created in Collaboration with | Annie Dorsen |
-| Dance Captain | David Ryan Smith |
-| Dialect Coach | Elizabeth Smith |
 | Lyrics | Stew |
-| Music Copyist | Emily Grishman Music Preparation |
-| Musical Coordinator | Seymour Red Press |
-| Pre-Production Photographer | Steve Halin |
-| Production Photographer | Carol Rosegg |
 | Transcription and Music Consultant | Matthew Henning |
-| Vocal Coach | Barbara Maier Gustern |
-| additional material ("written in collaboration") | Annie Dorsen |
-| dance captain | David Ryan Smith |
-| dialect coach | Elizabeth Smith |
 | management associate | Kit Ingui |
-| music copyist | Emily Grishman Emily Grishman Music Preparation/kathari |
 | music transcription & consultant | Matthew Henning |
-| musical coordinator | "Red" Seymour Press |
 
 ## Box Office
 

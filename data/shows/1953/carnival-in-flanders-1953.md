@@ -594,15 +594,27 @@ people:
     - role: "stage manager"
       name: "Dennis Murray"
       person_id: "23058"
+    - role: "assistant to miss ballard"
+      name: "Florence Klotz"
+      person_id: "34110"
     - role: "production stage manager"
       name: "Fred Hebert"
       person_id: "36442"
+    - role: "assistant to miss tamaris"
+      name: "George Martin"
+      person_id: "39096"
     - role: "press representative"
       name: "Harvey B Sabinson"
       person_id: "44551"
+    - role: "orchestra personnel manager"
+      name: "Meyer Davis"
+      person_id: "78364"
     - role: "general manager"
       name: "Samuel H Schwartz"
       person_id: "98347"
+    - role: "Orchestra Personnel Manager"
+      name: "Meyer Davis"
+      person_id: "78364"
     - role: "Production Stage Manager"
       name: "Fred Hebert"
       person_id: "36442"
@@ -869,11 +881,15 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Stage Manager | Al Checco |
 | General Manager | Samuel H Schwartz |
+| Orchestra Personnel Manager | Meyer Davis |
 | Press Representative | Harvey B Sabinson, Harvey Sabinson, Karl Bernstein, Karl N Bernstein, Robert Ganshaw |
 | Production Stage Manager | Fred Hebert |
 | Stage Manager | Dennis Murray |
 | assistant stage manager | Al Checco |
+| assistant to miss ballard | Florence Klotz |
+| assistant to miss tamaris | George Martin |
 | general manager | Samuel H Schwartz |
+| orchestra personnel manager | Meyer Davis |
 | press representative | Harvey B Sabinson |
 | production stage manager | Fred Hebert |
 | stage manager | Dennis Murray |
@@ -892,10 +908,6 @@ No orchestra credits recorded.
 | Lyrics | Johnny Burke |
 | Manager | Albert H Rosen |
 | Music | James Van+Heusen |
-| Orchestra Personnel Manager | Meyer Davis |
-| assistant to miss ballard | Florence Klotz |
-| assistant to miss tamaris | George Martin |
-| orchestra personnel manager | Meyer Davis |
 
 ## Box Office
 

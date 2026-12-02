@@ -308,7 +308,23 @@ people:
     - role: "Press Representative"
       name: "Milly Schoenbaum"
       person_id: "80027"
-  orchestra: []
+  orchestra:
+    - instrument: "Musician"
+      performer: "Tom Everett"
+      person_id: "105378"
+      chair: null
+    - instrument: "Musician"
+      performer: "Michael Myers"
+      person_id: "pbp-michaelmyers"
+      chair: null
+    - instrument: "Musician"
+      performer: "Charles Macety"
+      person_id: "pbp-charlesmacety"
+      chair: null
+    - instrument: "Musician"
+      performer: "David Sheridan Spangler"
+      person_id: "22278"
+      chair: null
   replacements: []
   guest_appearances: []
 box_office:
@@ -362,7 +378,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -497,13 +512,13 @@ No guest appearances recorded.
 
 ## Orchestra
 
-No orchestra credits recorded.
-
-## Other Credits
-
 | Role | Person |
 | --- | --- |
 | Musician | Charles Macety, David Sheridan Spangler, Michael Myers, Tom Everett |
+
+## Other Credits
+
+No other credits credits recorded.
 
 ## Box Office
 
@@ -529,7 +544,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.

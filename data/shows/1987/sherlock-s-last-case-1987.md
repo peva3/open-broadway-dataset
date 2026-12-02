@@ -283,12 +283,18 @@ people:
     - role: "stage manager"
       name: "Ruth E Rinklin"
       person_id: "97133"
+    - role: "technical supervisor"
+      name: "Inc. Theatrical Services"
+      person_id: "104001"
     - role: "Production Stage Manager"
       name: "Alan Hall"
       person_id: "1834"
     - role: "Stage Manager"
       name: "Ruth E Rinklin"
       person_id: "97133"
+    - role: "Technical Supervisor"
+      name: "Theatrical Services, Inc."
+      person_id: "pbp-theatricalservicesinc"
     - role: "Casting"
       name: "Hughes / Moss Casting"
       person_id: "pbp-hughesmosscasting"
@@ -565,6 +571,7 @@ No guest appearances recorded.
 | General Press Representative | The Joshua Ellis Office |
 | Production Stage Manager | Alan Hall |
 | Stage Manager | Ruth E Rinklin |
+| Technical Supervisor | Theatrical Services, Inc. |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Jodi Moss |
@@ -572,6 +579,7 @@ No guest appearances recorded.
 | general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Alan Hall |
 | stage manager | Ruth E Rinklin |
+| technical supervisor | Inc. Theatrical Services |
 
 ## Orchestra
 
@@ -582,8 +590,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced by Arrangement with | Gerry Roberts, Herbert Kendall, R. K. Theatres, Inc. |
-| Technical Supervisor | Theatrical Services, Inc. |
-| technical supervisor | Inc. Theatrical Services |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

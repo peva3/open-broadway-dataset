@@ -251,6 +251,12 @@ people:
     - role: "general press representative"
       name: "Glenna Freedman"
       person_id: "41009"
+    - role: "Production Supervisor"
+      name: "Arthur P Siccardi"
+      person_id: "7224"
+    - role: "Production Supervisor"
+      name: "Patrick Sullivan"
+      person_id: "87261"
     - role: "Production Stage Manager"
       name: "Bess Marie Glorioso"
       person_id: "10148"
@@ -290,6 +296,9 @@ people:
     - role: "Advertising"
       name: "Eliran Murphy Group"
       person_id: "pbp-eliranmurphygroup"
+    - role: "Production Photographer"
+      name: "Aaron Epstein"
+      person_id: "467"
     - role: "General Press Representative"
       name: "Keith Sherman Associates"
       person_id: "63023"
@@ -598,7 +607,9 @@ No guest appearances recorded.
 | General Manager | Leonard Soloway |
 | General Press Representative | Brett Oberman, Glenna Freedman, Keith Sherman &amp; Associates, Keith Sherman Associates, Matt Ross, Scott Klein |
 | Marketing | Type A Marketing |
+| Production Photographer | Aaron Epstein |
 | Production Stage Manager | Bess Marie Glorioso |
+| Production Supervisor | Arthur P Siccardi, Patrick Sullivan |
 | Stage Manager | Ana M Garcia |
 | general press representative | Glenna Freedman |
 
@@ -625,8 +636,6 @@ No guest appearances recorded.
 | Music | Neil Bartram |
 | Music Coordinator | John Miller |
 | Music Copying | Emily Grishman Music Preparation |
-| Production Photographer | Aaron Epstein |
-| Production Supervisor | Arthur P Siccardi, Patrick Sullivan |
 | Subsequently Produced | The Goodspeed Opera House |
 | World Premiere | Canadian Stage Company's Berkeley Street Theatre |
 

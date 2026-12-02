@@ -275,6 +275,9 @@ people:
     - role: "production stage manager"
       name: "Lawrence Spiegel"
       person_id: "65387"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
     - role: "circle in the square general press representative"
       name: "Merle Debuskey"
       person_id: "78261"
@@ -610,6 +613,7 @@ No guest appearances recorded.
 | circle in the square general press representative | Merle Debuskey |
 | company manager | William Conn |
 | press representative | Susan L Schulman |
+| production photographer | Martha Swope |
 | production stage manager | Lawrence Spiegel |
 | stage manager | Gordon Monsen |
 
@@ -624,7 +628,6 @@ No orchestra credits recorded.
 | Adapted from the 1671 Commedia dell'Arte play <i>Les Fourberies de Scapin</i> by | Molière |
 | Book Adaptor | Frank Dunlop, Jim Dale |
 | Photographer | Martha Swope |
-| production photographer | Martha Swope |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

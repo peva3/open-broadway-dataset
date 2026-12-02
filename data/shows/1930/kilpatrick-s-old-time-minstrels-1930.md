@@ -220,6 +220,10 @@ people:
       role: "playwright"
       name: "Henry Meyers"
       person_id: "46278"
+    - department: "writing"
+      role: "Source Material Edited by"
+      name: "Henry Myers"
+      person_id: "46296"
     - department: "direction"
       role: "choreographer (musical staging)"
       name: "Donald Heywood"
@@ -240,6 +244,14 @@ people:
       role: "Staging"
       name: "Jesse A Shipp"
       person_id: "55095"
+    - department: "direction"
+      role: "Director"
+      name: "Jesse A Shipp"
+      person_id: "55095"
+    - department: "direction"
+      role: "Technical Director"
+      name: "Walter F Scott"
+      person_id: "109042"
   producers:
     - role: "producer"
       name: "Thomas Kilpatrick"
@@ -382,8 +394,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Jesse A Shipp |
 | Musical Staging | Donald Heywood |
 | Staging | Jesse A Shipp |
+| Technical Director | Walter F Scott |
 | choreographer (musical staging) | Donald Heywood |
 | director (staging) | Jesse A Shipp |
 | technical director | Walter F Scott |
@@ -449,3 +463,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/kilpatricks-old-time-minstrels-422721): opening-night credits, orchestra and understudies.

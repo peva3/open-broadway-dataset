@@ -798,21 +798,42 @@ people:
     - role: "assistant stage manager"
       name: "J Philip Bassett"
       person_id: "49691"
+    - role: "musical coordinator"
+      name: "John Miller"
+      person_id: "58164"
     - role: "marketing consultant"
       name: "Margery Singer"
       person_id: "72795"
     - role: "assistant company manager"
       name: "Marney Andersen"
       person_id: "74912"
+    - role: "technical supervisor"
+      name: "Peter Fulbright"
+      person_id: "89162"
     - role: "company manager"
       name: "Sandra Carlson"
       person_id: "98469"
     - role: "advertising"
       name: "Inc. Serino Coyne"
       person_id: "99323"
+    - role: "production supervisor"
+      name: "Steven Beckler"
+      person_id: "101619"
     - role: "press associate"
       name: "Susanne Tighe"
       person_id: "102256"
+    - role: "Musical Coordinator"
+      name: "John Miller"
+      person_id: "58164"
+    - role: "Music Preparation"
+      name: "Miller Music Services"
+      person_id: "79963"
+    - role: "Automated Light Programmer"
+      name: "Warren Flynn"
+      person_id: "109503"
+    - role: "Production Supervisor"
+      name: "Steven Beckler"
+      person_id: "101619"
     - role: "Production Stage Manager"
       name: "Steven Beckler"
       person_id: "101619"
@@ -822,12 +843,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "J Philip Bassett"
       person_id: "49691"
+    - role: "Technical Supervisor"
+      name: "Tech Production Services, Inc."
+      person_id: "pbp-techproductionservicesinc"
+    - role: "Technical Supervisor"
+      name: "Peter Fulbright"
+      person_id: "89162"
     - role: "Casting"
       name: "Julie Hughes"
       person_id: "61193"
     - role: "Casting"
       name: "Barry Moss"
       person_id: "8577"
+    - role: "Dance Captain"
+      name: "Paige Hinton"
+      person_id: "86567"
     - role: "Company Manager"
       name: "Sandra Carlson"
       person_id: "98469"
@@ -1897,24 +1927,33 @@ No guest appearances recorded.
 | Advertising | Serino Coyne |
 | Assistant Company Manager | Marney Andersen |
 | Assistant Stage Manager | Gregory Victor, J Philip Bassett |
+| Automated Light Programmer | Warren Flynn |
 | Casting | Barry Moss, Julie Hughes |
 | Company Manager | Sandra Carlson |
+| Dance Captain | Paige Hinton |
 | General Press Representative | Aperture Public Relations |
 | Marketing | Dodger Marketing |
 | Marketing Consultant | Margery Singer |
+| Music Preparation | Miller Music Services |
+| Musical Coordinator | John Miller |
 | Press Associate | Amy Jacobs, Jackie Green, Susanne Tighe |
 | Press Representative | Adrian Bryan Brown, Amy Jacobs, Jackie Green, Michael Hartman, Susanne Tighe |
 | Production Stage Manager | Steven Beckler |
+| Production Supervisor | Steven Beckler |
 | Stage Manager | Dale Kaufman |
+| Technical Supervisor | Peter Fulbright, Tech Production Services, Inc. |
 | advertising | Inc. Serino Coyne |
 | assistant company manager | Marney Andersen |
 | assistant stage manager | J Philip Bassett |
 | casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Sandra Carlson |
 | marketing consultant | Margery Singer |
+| musical coordinator | John Miller |
 | press associate | Susanne Tighe |
 | press representative | Boneau  Bryan Brown |
+| production supervisor | Steven Beckler |
 | stage manager | Dale Kaufman |
+| technical supervisor | Peter Fulbright |
 
 ## Orchestra
 
@@ -1944,23 +1983,14 @@ No guest appearances recorded.
 | --- | --- |
 | Additional Numbers | Eric Carmen, Jim Steinman, Kenny Loggins, Sammy Hagar |
 | Additional lyrics | Kenny Loggins |
-| Automated Light Programmer | Warren Flynn |
 | Based on the Original Screenplay | Dean Pitchford |
-| Dance Captain | Paige Hinton |
 | Lyrics | Dean Pitchford |
 | Management Associate | Robert C Strickstein, Robert Pullen, Sally Campbell Morse, Staci Levine, Tim Hawkins |
 | Music | Tom Snow |
-| Music Preparation | Miller Music Services |
-| Musical Coordinator | John Miller |
 | Photographer | Joan Marcus |
-| Production Supervisor | Steven Beckler |
 | Rehearsal Pianist | Lon Hoyt |
 | Synthesizer Programming | Joseph Baker |
-| Technical Supervisor | Peter Fulbright, Tech Production Services, Inc. |
 | management associate | Robert C Strickstein |
-| musical coordinator | John Miller |
-| production supervisor | Steven Beckler |
-| technical supervisor | Peter Fulbright |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

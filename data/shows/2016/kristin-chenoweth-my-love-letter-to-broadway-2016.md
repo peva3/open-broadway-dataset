@@ -53,6 +53,10 @@ people:
       role: "Associate Music Director"
       name: "Damien Bassman"
       person_id: "20582"
+    - department: "writing"
+      role: "Additional Material"
+      name: "Marco Pennette"
+      person_id: "72207"
     - department: "direction"
       role: "director"
       name: "Richard Jay Alexander"
@@ -307,7 +311,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Additional Material | Marco Pennette |
 | Arrangements | Mary Mitchell Campbell |
 | Music Direction | Mary Mitchell Campbell |
 | Photographer | Gian Andrea Di Stefano |

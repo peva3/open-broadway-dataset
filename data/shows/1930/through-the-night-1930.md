@@ -123,6 +123,10 @@ people:
       role: "Writer"
       name: "Samuel R Golding"
       person_id: "98404"
+    - department: "writing"
+      role: "Writer"
+      name: "Samuel Ruskin Golding"
+      person_id: "98411"
     - department: "direction"
       role: "director"
       name: "Paul Martin"
@@ -135,6 +139,10 @@ people:
       role: "Director"
       name: "Paul Martin"
       person_id: "87816"
+    - department: "direction"
+      role: "Director"
+      name: "Samuel Golding"
+      person_id: "98344"
   producers:
     - role: "producer"
       name: "Inc. Pilgrim Productions"
@@ -262,7 +270,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Director | Paul Martin, Samuel R Golding |
+| Director | Paul Martin, Samuel Golding, Samuel R Golding |
 | director | Paul Martin |
 
 ## Design
@@ -321,3 +329,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/through-the-night-11136): opening-night credits, orchestra and understudies.

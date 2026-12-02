@@ -180,6 +180,10 @@ people:
       role: "Staging"
       name: "Ella Gerber"
       person_id: "29842"
+    - department: "direction"
+      role: "Director"
+      name: "Ella Gerber"
+      person_id: "29842"
     - department: "design"
       role: "scenic designer"
       name: "Stewart Chaney"
@@ -194,6 +198,18 @@ people:
       person_id: "101745"
     - department: "design"
       role: "Lighting Design"
+      name: "Stewart Chaney"
+      person_id: "101745"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Stewart Chaney"
+      person_id: "101745"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Stewart Chaney"
+      person_id: "101745"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Stewart Chaney"
       person_id: "101745"
   producers:
@@ -370,6 +386,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Ella Gerber |
 | Staging | Ella Gerber |
 | director (staging) | Ella Gerber |
 
@@ -378,8 +395,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Stewart Chaney |
+| Costume Designer | Stewart Chaney |
 | Lighting Design | Stewart Chaney |
+| Lighting Designer | Stewart Chaney |
 | Scenic Design | Stewart Chaney |
+| Scenic Designer | Stewart Chaney |
 | scenic designer | Stewart Chaney |
 
 ## Producing and Management
@@ -445,4 +465,5 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/design-for-a-stained-glass-window-1857): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

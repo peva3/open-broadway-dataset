@@ -378,12 +378,24 @@ people:
     - role: "general manager"
       name: "Jack Schlissel"
       person_id: "50635"
+    - role: "production assistant"
+      name: "Jocelyn Tawse"
+      person_id: "56172"
     - role: "general press representative"
       name: "Lee Solters"
       person_id: "65735"
     - role: "press representative"
       name: "Mitchell Erickson"
       person_id: "81190"
+    - role: "production supervisor"
+      name: "Thea Neu"
+      person_id: "103970"
+    - role: "Production Supervisor"
+      name: "Thea Neu"
+      person_id: "103970"
+    - role: "Production Assistant"
+      name: "Jocelyn Tawse"
+      person_id: "56172"
     - role: "Production Stage Manager"
       name: "Mitchell Erickson"
       person_id: "81190"
@@ -659,13 +671,17 @@ No guest appearances recorded.
 | General Manager | Jack Schlissel |
 | General Press Representative | David Powers, Harvey B Sabinson, Lee Solters |
 | Press Representative | Mitchell Erickson |
+| Production Assistant | Jocelyn Tawse |
 | Production Stage Manager | Mitchell Erickson |
+| Production Supervisor | Thea Neu |
 | Stage Manager | B Lester |
 | advertising | Fred Golden |
 | company manager | Eugene Wolsk |
 | general manager | Jack Schlissel |
 | general press representative | Lee Solters |
 | press representative | Mitchell Erickson |
+| production assistant | Jocelyn Tawse |
+| production supervisor | Thea Neu |
 | stage manager | B Lester |
 
 ## Orchestra
@@ -680,10 +696,6 @@ No orchestra credits recorded.
 | Music composed and arranged | John Addison |
 | Produced In Arrangement With | Oscar Lewenstein |
 | Produced by Arrangement with | The English Stage Company |
-| Production Assistant | Jocelyn Tawse |
-| Production Supervisor | Thea Neu |
-| production assistant | Jocelyn Tawse |
-| production supervisor | Thea Neu |
 
 ## Box Office
 

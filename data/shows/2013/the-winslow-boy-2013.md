@@ -350,6 +350,9 @@ people:
     - role: "Stage Manager"
       name: "Janet Takami"
       person_id: "52955"
+    - role: "Dialect Coach"
+      name: "Stephen Gabis"
+      person_id: "101270"
     - role: "Casting"
       name: "Jim Carnahan"
       person_id: "55454"
@@ -386,6 +389,9 @@ people:
     - role: "Interactive Marketing"
       name: "Situation Interactive"
       person_id: "100362"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "\"The Winslow Boy\" General Manager"
       name: "Denise Cooper"
       person_id: "22954"
@@ -705,10 +711,12 @@ No music credits recorded.
 | Associate General Manager | Maggie Cantrick |
 | Casting | Jim Carnahan, Jim Carnahan C.S.A., Stephen Kopel, Stephen Kopel C.S.A. |
 | Company Manager | Carly DiFulvio, Carly DiFulvio Allen |
+| Dialect Coach | Stephen Gabis |
 | General Press Representative | Polk &amp; Co. |
 | Interactive Marketing | Situation Interactive |
 | Press Representative | Jessica Johnson, Layne McNish, Matt Polk, Polk  Co |
 | Production Manager | Aurora Productions |
+| Production Photographer | Joan Marcus |
 | Production Stage Manager | Nevin Hedley |
 | Roundabout General Manager | Sydney Beers |
 | Stage Manager | Janet Takami |
@@ -721,11 +729,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Dialect Coach | Stephen Gabis |
 | Original Music | Michael Bruce |
 | Original Production | The Old Vic Theatre |
 | Production Management | Aurora Productions |
-| Production Photographer | Joan Marcus |
 
 ## Box Office
 

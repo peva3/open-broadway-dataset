@@ -131,7 +131,16 @@ people:
     - role: "Producer"
       name: "William Brown Meloney"
       person_id: "110309"
-  crew: []
+  crew:
+    - role: "production associate"
+      name: "Peter Davis"
+      person_id: "89097"
+    - role: "Production Associate"
+      name: "Buford Armitage"
+      person_id: "13456"
+    - role: "Production Associate"
+      name: "Peter Davis"
+      person_id: "89097"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -175,7 +184,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -267,7 +275,10 @@ No direction and choreography credits recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Associate | Buford Armitage, Peter Davis |
+| production associate | Peter Davis |
 
 ## Orchestra
 
@@ -275,10 +286,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Production Associate | Buford Armitage, Peter Davis |
-| production associate | Peter Davis |
+No other credits credits recorded.
 
 ## Box Office
 
@@ -301,7 +309,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.

@@ -273,9 +273,15 @@ people:
     - role: "general manager"
       name: "Herman Bernstein"
       person_id: "46776"
+    - role: "assistant to mr. oenslager"
+      name: "Klaus Holm"
+      person_id: "64071"
     - role: "stage manager"
       name: "Ross Hertz"
       person_id: "96397"
+    - role: "Assistant to Mr. Oenslager"
+      name: "Klaus Holm"
+      person_id: "64071"
     - role: "Production Stage Manager"
       name: "Edmund Baylies"
       person_id: "27278"
@@ -457,11 +463,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Mr. Oenslager | Klaus Holm |
 | General Manager | Herman Bernstein |
 | Press Assistant | Betty Lee Hunt |
 | Press Representative | Abner D Klipstein, Leo Freedman |
 | Production Stage Manager | Edmund Baylies |
 | Stage Manager | Ross Hertz |
+| assistant to mr. oenslager | Klaus Holm |
 | general manager | Herman Bernstein |
 | press assistant | Betty Lee Hunt |
 | press representative | Abner D Klipstein |
@@ -476,9 +484,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant to Mr. Oenslager | Klaus Holm |
 | Photographs from United Nations curtains by | Slim Aarons |
-| assistant to mr. oenslager | Klaus Holm |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

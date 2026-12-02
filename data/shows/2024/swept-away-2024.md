@@ -455,6 +455,15 @@ people:
       name: "Zachary Baer"
       person_id: "pbp-zacharybaer"
   crew:
+    - role: "Synth Programmer"
+      name: "Randy Cohen"
+      person_id: "91355"
+    - role: "Synth Programmer"
+      name: "Randy Cohen Keyboards"
+      person_id: "pbp-randycohenkeyboards"
+    - role: "Dance Captain"
+      name: "Robert Pendilla"
+      person_id: "94655"
     - role: "Production Stage Manager"
       name: "Matthew Leiner"
       person_id: "76726"
@@ -875,12 +884,14 @@ No guest appearances recorded.
 | Assistant Stage Manager | Alexander Allen, Brian Lynn |
 | Associate General Manager | Celina Lam, Dylan Glen |
 | Company Manager | Brian Tucker |
+| Dance Captain | Robert Pendilla |
 | General Manager | Megan Curren |
 | General Press Representative | DKC/O&amp;M |
 | Press Representative | Ellie Detweiler, Rick Miramontez, Shea McGovern |
 | Production Stage Manager | Matthew Leiner |
 | Props Supervisor | JR Goodman, Ray Wetmore |
 | Stage Manager | Alice M. Pollitt |
+| Synth Programmer | Randy Cohen, Randy Cohen Keyboards |
 
 ## Orchestra
 
@@ -901,14 +912,12 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Music Coordinator | Anja Wood |
 | Book | John Logan |
-| Dance Captain | Robert Pendilla |
 | General Management | Wagner Johnson Productions |
 | Music Coordinator | Michael Aarons, M² Music |
 | Music Copying | Emily Grishman Music Preparation, Timothy Hanson |
 | Music and Lyrics | The Avett Brothers |
 | Originating Theatre | Arena Stage, Berkeley Repertory Theatre |
 | Production Management | Juniper Street Productions |
-| Synth Programmer | Randy Cohen, Randy Cohen Keyboards |
 
 ## Box Office
 

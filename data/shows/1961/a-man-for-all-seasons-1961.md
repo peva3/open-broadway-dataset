@@ -251,12 +251,18 @@ people:
       name: "Paul Morrison"
       person_id: "87854"
   producers:
+    - role: "presenter"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "producer (by arrangement with)"
       name: "Ltd. H.m. Tennent"
       person_id: "42811"
     - role: "producer"
       name: "Robert Whitehead"
       person_id: "94992"
+    - role: "Presenter"
+      name: "The American National Theatre and Academy"
+      person_id: "pbp-theamericannationaltheatreandacademy"
     - role: "Producer"
       name: "Robert Whitehead"
       person_id: "94992"
@@ -624,7 +630,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Presenter | The American National Theatre and Academy |
 | Producer | Robert Whitehead, Roger L Stevens |
+| presenter | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Robert Whitehead |
 | producer (by arrangement with) | Ltd. H.m. Tennent |
 
@@ -655,9 +663,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Presenter | The American National Theatre and Academy |
 | Produced by Arrangement with | H.M. Tennent, Ltd. |
-| presenter | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

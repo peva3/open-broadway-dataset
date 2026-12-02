@@ -535,9 +535,15 @@ people:
     - role: "stage manager"
       name: "J Philip Bassett"
       person_id: "49691"
+    - role: "dialect coach"
+      name: "Kate Scelsa"
+      person_id: "62124"
     - role: "props supervisor"
       name: "Kathy Fabian"
       person_id: "62715"
+    - role: "technical supervisor"
+      name: "Neil A. Mazzella/hudson Theatrical Associates"
+      person_id: "84094"
     - role: "Props Supervisor"
       name: "Kathy FabianPropstar"
       person_id: "62716"
@@ -547,6 +553,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "Michelle Heller"
       person_id: "pbp-michelleheller"
+    - role: "Technical Supervisor"
+      name: "Neil A Mazzella"
+      person_id: "84093"
+    - role: "Technical Supervisor"
+      name: "Hudson Theatrical Associates"
+      person_id: "47629"
+    - role: "Dialect Coach"
+      name: "Kate Wilson"
+      person_id: "62142"
     - role: "Associate General Manager"
       name: "Steve Dow"
       person_id: "101508"
@@ -865,6 +880,7 @@ No music credits recorded.
 | Associate General Manager | Steve Dow |
 | Casting | Ilene Starger C.S.A., Zoe E. Rotter, C.S.A. |
 | Company Manager | Kate Egan |
+| Dialect Coach | Kate Wilson |
 | General Manager | Bespoke Theatricals |
 | General Press Representative | DKC/O&amp;M |
 | Integrated Marketing & Sponsorships | Indomitable Entertainment |
@@ -873,11 +889,14 @@ No music credits recorded.
 | Press Representative | Michael Jorgensen, O+M Co, Rick Miramontez, Ryan Ratelle |
 | Props Supervisor | Kathy FabianPropstar |
 | Stage Manager | J Philip Bassett |
+| Technical Supervisor | Hudson Theatrical Associates, Neil A Mazzella |
 | Website and Interactive Marketing | SPOTCo, Inc. |
 | Website/Interactive Marketing | SpotCo |
+| dialect coach | Kate Scelsa |
 | general manager | Bespoke Theatricals |
 | props supervisor | Kathy Fabian |
 | stage manager | J Philip Bassett |
+| technical supervisor | Neil A. Mazzella/hudson Theatrical Associates |
 
 ## Orchestra
 
@@ -889,14 +908,10 @@ No orchestra credits recorded.
 | --- | --- |
 | Cat Trainers | Dawn Animal Agency, Inc. |
 | Costume Assistant | Justin Hall |
-| Dialect Coach | Kate Wilson |
 | General Management | Bespoke Theatricals |
 | Original Novella | Truman Capote |
 | Set Assistant | Nicholas Richardson |
-| Technical Supervisor | Hudson Theatrical Associates, Neil A Mazzella |
 | animal trainers | Inc. Dawn Animal Agency |
-| dialect coach | Kate Scelsa |
-| technical supervisor | Neil A. Mazzella/hudson Theatrical Associates |
 
 ## Box Office
 

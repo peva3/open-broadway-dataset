@@ -526,12 +526,21 @@ people:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "moving light programmer"
+      name: "Alex Fogel"
+      person_id: "2486"
     - role: "company manager"
       name: "Bobby Driggers"
       person_id: "12271"
+    - role: "technical supervisor"
+      name: "Hudson Theatrical Associates"
+      person_id: "47629"
     - role: "production stage manager"
       name: "Kristen Harris"
       person_id: "64135"
+    - role: "voice coach"
+      name: "Patsy Rodenberg"
+      person_id: "87317"
     - role: "stage manager"
       name: "Robert Witherow"
       person_id: "95008"
@@ -544,6 +553,15 @@ people:
     - role: "Stage Manager"
       name: "Robert Witherow"
       person_id: "95008"
+    - role: "Voice Coach"
+      name: "Patsy Rodenburg"
+      person_id: "pbp-patsyrodenburg"
+    - role: "Vocal Coach"
+      name: "Andrew Wade"
+      person_id: "4817"
+    - role: "Technical Supervisor"
+      name: "Hudson Theatrical Associates"
+      person_id: "47629"
     - role: "General Manager"
       name: "101 Productions, Ltd."
       person_id: "pbp-101productionsltd"
@@ -879,12 +897,18 @@ No guest appearances recorded.
 | Press Representative | Michael Hartman, Nicole Capatasto, The Hartman Group, Whitney Holden Gore |
 | Production Stage Manager | Kristen Harris |
 | Stage Manager | Robert Witherow |
+| Technical Supervisor | Hudson Theatrical Associates |
+| Vocal Coach | Andrew Wade |
+| Voice Coach | Patsy Rodenburg |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Bobby Driggers |
 | general manager | Ltd. 101 Productions |
+| moving light programmer | Alex Fogel |
 | press representative | The Hartman Group |
 | production stage manager | Kristen Harris |
 | stage manager | Robert Witherow |
+| technical supervisor | Hudson Theatrical Associates |
+| voice coach | Patsy Rodenberg |
 
 ## Orchestra
 
@@ -904,14 +928,8 @@ No guest appearances recorded.
 | Movement Direction | Nancy Bannon |
 | Produced in Association with | Jonathan M Tisch, Manny Bello, Peter May |
 | Special Effects | J&amp;M Special Effects |
-| Technical Supervisor | Hudson Theatrical Associates |
-| Vocal Coach | Andrew Wade |
-| Voice Coach | Patsy Rodenburg |
-| moving light programmer | Alex Fogel |
 | music | Jonathan Sanborn |
-| technical supervisor | Hudson Theatrical Associates |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| voice coach | Patsy Rodenberg |
 
 ## Box Office
 

@@ -589,6 +589,12 @@ people:
     - role: "press representative"
       name: "Martin Shwartz"
       person_id: "75364"
+    - role: "dance captain"
+      name: "Marty Allen"
+      person_id: "75407"
+    - role: "orchestra personnel manager"
+      name: "Morris Stonzek"
+      person_id: "81885"
     - role: "production stage manager"
       name: "Mortimer Halpern"
       person_id: "81912"
@@ -604,6 +610,9 @@ people:
     - role: "company manager"
       name: "SM Handelsman"
       person_id: "97709"
+    - role: "Orchestra Personnel Manager"
+      name: "Morris Stonzek"
+      person_id: "81885"
     - role: "Production Stage Manager"
       name: "Mortimer V Halpern"
       person_id: "81921"
@@ -613,6 +622,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Bob D Bernard"
       person_id: "11969"
+    - role: "Dance Captain"
+      name: "Marty Allen"
+      person_id: "75407"
     - role: "General Manager"
       name: "Philip Adler"
       person_id: "89649"
@@ -942,8 +954,10 @@ No guest appearances recorded.
 | Assistant Press Representative | Paul Solomon |
 | Assistant Stage Manager | Bob Bernard, Bob D Bernard, Marty Allen |
 | Company Manager | SM Handelsman, Sam Handelsman |
+| Dance Captain | Marty Allen |
 | General Manager | Philip Adler |
 | Martin Beck Theatre General Manager | Louis A Lotito |
+| Orchestra Personnel Manager | Morris Stonzek |
 | Press Representative | Frank Goodman, Martin Shwartz, Robert Ganshaw |
 | Production Stage Manager | Jerry Adler, Mortimer Halpern, Mortimer V Halpern |
 | Stage Manager | Nathan Caldwell Jr. |
@@ -951,7 +965,9 @@ No guest appearances recorded.
 | assistant press representative | Paul Solomon |
 | assistant stage manager | Bob Bernard |
 | company manager | SM Handelsman |
+| dance captain | Marty Allen |
 | general manager | Philip Adler |
+| orchestra personnel manager | Morris Stonzek |
 | press representative | Martin Shwartz |
 | production stage manager | Mortimer Halpern |
 | stage manager | Nathan Caldwell Jr. |
@@ -966,14 +982,10 @@ No orchestra credits recorded.
 | --- | --- |
 | Book | Jerome Chodorov |
 | Dance Arrangements | Luther Henderson |
-| Dance Captain | Marty Allen |
 | Head Copyist | Thomas Brown |
 | Lyrics | Jack Lawrence, Stan Freeman |
 | Music | Jack Lawrence, Stan Freeman |
-| Orchestra Personnel Manager | Morris Stonzek |
 | Technical Consultant | Jules Fischer |
-| dance captain | Marty Allen |
-| orchestra personnel manager | Morris Stonzek |
 | technical consultant | Jules Fischer |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

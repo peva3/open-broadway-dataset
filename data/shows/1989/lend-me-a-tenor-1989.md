@@ -269,12 +269,18 @@ people:
     - role: "stage manager"
       name: "Clifford Schwartz"
       person_id: "19112"
+    - role: "musical coordinator"
+      name: "Edward Strauss"
+      person_id: "28320"
     - role: "casting"
       name: "Johnson Liff  Zerman"
       person_id: "58989"
     - role: "company manager"
       name: "Lisa M Poyer"
       person_id: "68022"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
     - role: "general manager"
       name: "Robert Kamlot"
       person_id: "94327"
@@ -284,12 +290,21 @@ people:
     - role: "production stage manager"
       name: "Steven Beckler"
       person_id: "101619"
+    - role: "technical supervisor"
+      name: "Inc. Theatrical Services"
+      person_id: "104001"
+    - role: "Musical Coordinator"
+      name: "Edward Strauss"
+      person_id: "28320"
     - role: "Production Stage Manager"
       name: "Steven Beckler"
       person_id: "101619"
     - role: "Stage Manager"
       name: "Clifford Schwartz"
       person_id: "19112"
+    - role: "Technical Supervisor"
+      name: "Theatrical Services, Inc."
+      person_id: "pbp-theatricalservicesinc"
     - role: "Casting"
       name: "Johnson Liff Associates"
       person_id: "58990"
@@ -1062,16 +1077,21 @@ No music credits recorded.
 | Company Manager | Lisa M Poyer |
 | General Manager | Robert Kamlot |
 | General Press Representative | The Joshua Ellis Office |
+| Musical Coordinator | Edward Strauss |
 | Press Representative | Adrian Bryan Brown |
 | Production Stage Manager | Steven Beckler |
 | Stage Manager | Clifford Schwartz |
+| Technical Supervisor | Theatrical Services, Inc. |
 | advertising | Inc. Serino Coyne |
 | casting | Johnson Liff  Zerman |
 | company manager | Lisa M Poyer |
 | general manager | Robert Kamlot |
 | general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| musical coordinator | Edward Strauss |
+| production photographer | Martha Swope |
 | production stage manager | Steven Beckler |
 | stage manager | Clifford Schwartz |
+| technical supervisor | Inc. Theatrical Services |
 
 ## Orchestra
 
@@ -1081,12 +1101,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Musical Coordinator | Edward Strauss |
 | Photographer | Martha Swope |
-| Technical Supervisor | Theatrical Services, Inc. |
-| musical coordinator | Edward Strauss |
-| production photographer | Martha Swope |
-| technical supervisor | Inc. Theatrical Services |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

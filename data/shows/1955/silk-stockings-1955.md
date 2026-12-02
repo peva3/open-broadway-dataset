@@ -511,6 +511,10 @@ people:
       name: "Eugene Loring"
       person_id: "32387"
     - department: "design"
+      role: "settings/lighting"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
       role: "assistant lighting designer"
       name: "John Harvey"
       person_id: "57667"
@@ -581,9 +585,15 @@ people:
     - role: "assistant stage manager"
       name: "Arthur Rubin"
       person_id: "7274"
+    - role: "assistant to miss ballard"
+      name: "Florence Klotz"
+      person_id: "34110"
     - role: "press representative"
       name: "Harvey B Sabinson"
       person_id: "44551"
+    - role: "music contractor"
+      name: "Henry Topper"
+      person_id: "46418"
     - role: "production stage manager"
       name: "Herman Magidson"
       person_id: "46818"
@@ -596,9 +606,21 @@ people:
     - role: "general press representative"
       name: "Karl Bernstein"
       person_id: "61881"
+    - role: "music preparation"
+      name: "Mathilde Pincus"
+      person_id: "76532"
     - role: "stage manager"
       name: "Terence Little"
       person_id: "103420"
+    - role: "Music Contractor"
+      name: "Henry Topper"
+      person_id: "46418"
+    - role: "Music Preparation"
+      name: "Mathilde Pincus"
+      person_id: "76532"
+    - role: "Assistant to Miss Ballard"
+      name: "Florence Klotz"
+      person_id: "34110"
     - role: "Production Stage Manager"
       name: "Henri Caubisens"
       person_id: "45897"
@@ -638,7 +660,23 @@ people:
     - role: "General Press Representative"
       name: "Karl Bernstein"
       person_id: "61881"
-  orchestra: []
+  orchestra:
+    - instrument: "musician"
+      performer: "Leon Merian"
+      person_id: "66245"
+      chair: null
+    - instrument: "Musician"
+      performer: "Maurice Kogan"
+      person_id: "77174"
+      chair: null
+    - instrument: "Musician"
+      performer: "Leon Merian"
+      person_id: "66245"
+      chair: null
+    - instrument: "Musician"
+      performer: "Mervin Gold"
+      person_id: "pbp-mervingold"
+      chair: null
   replacements:
     - role: "Replacement Performer"
       name: "Christina Rush"
@@ -776,7 +814,6 @@ flags:
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -963,6 +1000,7 @@ No guest appearances recorded.
 | Scenic Designer | Jo Mielziner |
 | assistant lighting designer | John Harvey |
 | hair designer | Ronald De Mann |
+| settings/lighting | Jo Mielziner |
 
 ## Producing and Management
 
@@ -978,45 +1016,45 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Arthur Rubin, Marvin Goodis |
+| Assistant to Miss Ballard | Florence Klotz |
 | Casting | Ira Bernstein |
 | Company Manager | Joseph Harris |
 | General Press Representative | Karl Bernstein, Karl N Bernstein |
+| Music Contractor | Henry Topper |
+| Music Preparation | Mathilde Pincus |
 | Press Representative | Harvey B Sabinson, Robert Ganshaw |
 | Production Stage Manager | Henri Caubisens, Herman Magidson |
 | Stage Manager | Lawrence Kasha, Terence J. Little, Terence Little |
 | assistant stage manager | Arthur Rubin |
+| assistant to miss ballard | Florence Klotz |
 | casting | Ira Bernstein |
 | company manager | Joseph Harris |
 | general press representative | Karl Bernstein |
+| music contractor | Henry Topper |
+| music preparation | Mathilde Pincus |
 | press representative | Harvey B Sabinson |
 | production stage manager | Herman Magidson |
 | stage manager | Terence Little |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Musician | Leon Merian, Maurice Kogan, Mervin Gold |
+| musician | Leon Merian |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | Additional Costumes | Robert Mackintosh |
-| Assistant to Miss Ballard | Florence Klotz |
 | Book | Abe Burrows, George S Kaufman, Leueen MacGrath |
 | Dance Arrangements | Tommy Goodman |
 | Dance Supervisor | Merritt Thompson |
 | Lyrics | Cole Porter |
 | Music | Cole Porter |
-| Music Contractor | Henry Topper |
-| Music Preparation | Mathilde Pincus |
-| Musician | Leon Merian, Maurice Kogan, Mervin Gold |
 | Suggested by "Ninotchka" by | Melchior Lengyel |
 | Uncredited show doctoring | Jerome Robbins |
-| assistant to miss ballard | Florence Klotz |
-| music contractor | Henry Topper |
-| music preparation | Mathilde Pincus |
-| musician | Leon Merian |
-| settings/lighting | Jo Mielziner |
 | theatre owner / operator | Select Operating Corporation |
 
 ## Box Office
@@ -1044,7 +1082,6 @@ Special envoy Nina Yaschenko (Ninotchka) is dispatched from the Soviet Union to 
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.

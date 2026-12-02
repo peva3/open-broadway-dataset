@@ -200,6 +200,9 @@ people:
       name: "Richard Myers"
       person_id: "92998"
   crew:
+    - role: "assistant to mr. herbert"
+      name: "Betty Dickman"
+      person_id: "10562"
     - role: "general manager"
       name: "Chandos Sweet"
       person_id: "15803"
@@ -380,6 +383,7 @@ No music credits recorded.
 | Press Representative | Frank Goodman, Richard Maney |
 | Production Stage Manager | Nick Mayo |
 | Stage Manager | Charles Vocalis |
+| assistant to mr. herbert | Betty Dickman |
 | general manager | Chandos Sweet |
 | press representative | Richard Maney |
 | production stage manager | "ii" Nick Mayo |
@@ -395,7 +399,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Assistant | Betty Dickman |
 | Produced in association with | Julius Fleischmann |
-| assistant to mr. herbert | Betty Dickman |
 | theatre owner / operator | Magoro Operating Corporation |
 
 ## Box Office

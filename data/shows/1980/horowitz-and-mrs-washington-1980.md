@@ -211,6 +211,9 @@ people:
     - role: "advertising"
       name: "Lawrence Weiner And Associates"
       person_id: "65401"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
     - role: "general press representative"
       name: "Max Eisen"
       person_id: "77319"
@@ -405,6 +408,7 @@ No music credits recorded.
 | general manager | Victor Samrock |
 | general press representative | Max Eisen |
 | press representative | Sol Jacobson |
+| production photographer | Martha Swope |
 | production stage manager | Howard Whitfield |
 | stage manager | Skipp Lynch |
 
@@ -418,7 +422,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Photographer | Martha Swope |
 | Produced in Association With | Alan Silverman, Bernard Schwartz |
-| production photographer | Martha Swope |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

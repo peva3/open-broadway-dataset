@@ -429,6 +429,9 @@ people:
     - role: "general manager"
       name: "Berenice Weiler"
       person_id: "9529"
+    - role: "production assistant"
+      name: "Bill Capobiano"
+      person_id: "11072"
     - role: "press associate"
       name: "Ellen Levene"
       person_id: "29959"
@@ -438,6 +441,9 @@ people:
     - role: "Press Associate"
       name: "Ellen Levene"
       person_id: "29959"
+    - role: "Production Assistant"
+      name: "Bill Capobiano"
+      person_id: "11072"
     - role: "Stage Manager"
       name: "Nikos Kafkalis"
       person_id: "84878"
@@ -646,9 +652,11 @@ No guest appearances recorded.
 | --- | --- |
 | General Manager | Berenice Weiler |
 | Press Associate | Ellen Levene, Reginald Denenholz |
+| Production Assistant | Bill Capobiano |
 | Stage Manager | Lo Hardin, Nikos Kafkalis |
 | general manager | Berenice Weiler |
 | press associate | Ellen Levene |
+| production assistant | Bill Capobiano |
 | stage manager | Nikos Kafkalis |
 
 ## Orchestra
@@ -660,8 +668,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced by Arrangement With | The American National Theatre and Academy |
-| Production Assistant | Bill Capobiano |
-| production assistant | Bill Capobiano |
 
 ## Box Office
 

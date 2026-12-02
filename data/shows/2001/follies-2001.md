@@ -884,15 +884,27 @@ people:
     - role: "company manager"
       name: "Denys Baker"
       person_id: "23102"
+    - role: "music copyist"
+      name: "Emily Grishman Music Preparation"
+      person_id: "30709"
     - role: "assistant stage manager"
       name: "James Marr"
       person_id: "51867"
+    - role: "musical coordinator"
+      name: "John Miller"
+      person_id: "58164"
     - role: "stage manager"
       name: "Karen Moore"
       person_id: "61815"
+    - role: "automated lighting programmer"
+      name: "Laura Frank"
+      person_id: "64907"
     - role: "production stage manager"
       name: "Peter Hanson"
       person_id: "89208"
+    - role: "dance captain"
+      name: "Rod McCune"
+      person_id: "95264"
     - role: "roundabout general manager"
       name: "Sydney Davolos"
       person_id: "102532"
@@ -908,6 +920,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "James Marr"
       person_id: "51867"
+    - role: "Dance Captain"
+      name: "Rod McCune"
+      person_id: "95264"
     - role: "Roundabout General Manager"
       name: "Sydney Beers"
       person_id: "102516"
@@ -972,6 +987,10 @@ people:
     - instrument: "trumpet"
       performer: "Jon Owens"
       person_id: "59053"
+      chair: null
+    - instrument: "concert master"
+      performer: "Martin Agee"
+      person_id: "75206"
       chair: null
     - instrument: "trombone"
       performer: "Randy Andos"
@@ -1648,6 +1667,7 @@ No guest appearances recorded.
 | Assistant Company Manager | Andrea Saraffian |
 | Assistant Stage Manager | James Marr |
 | Company Manager | Denys Baker |
+| Dance Captain | Rod McCune |
 | General Press Representative | The Publicity Office |
 | Press Representative | Bob Fennell, Candi Adams, Marc Thibodeau, Michael S Borowski, The Publicity Office |
 | Production Stage Manager | Peter Hanson |
@@ -1656,7 +1676,11 @@ No guest appearances recorded.
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant company manager | Andrea Saraffian |
 | assistant stage manager | James Marr |
+| automated lighting programmer | Laura Frank |
 | company manager | Denys Baker |
+| dance captain | Rod McCune |
+| music copyist | Emily Grishman Music Preparation |
+| musical coordinator | John Miller |
 | press representative | The Publicity Office |
 | production stage manager | Peter Hanson |
 | roundabout general manager | Sydney Davolos |
@@ -1680,6 +1704,7 @@ No guest appearances recorded.
 | Woodwinds | John Campo, Les Scott, Rick Heckman |
 | bass | Brian Cassier |
 | cello | Roger Shell |
+| concert master | Martin Agee |
 | harp | Beth Robinson |
 | percussion | Billy Miller |
 | piano | Eric Stern |
@@ -1694,19 +1719,13 @@ No guest appearances recorded.
 | --- | --- |
 | Automated Lighting Programming | Laura Frank |
 | Book | James Goldman |
-| Dance Captain | Rod McCune |
 | Lyrics | Stephen Sondheim |
 | Music | Stephen Sondheim |
 | Music Coordinator | John Miller |
 | Music Copying | Emily Grishman Music Preparation |
 | Rehearsal Pianist | Scott Cady |
 | Set Design | Mark Thompson |
-| automated lighting programmer | Laura Frank |
-| concert master | Martin Agee |
 | dance arrangements (additional) | David Chase |
-| dance captain | Rod McCune |
-| music copyist | Emily Grishman Music Preparation |
-| musical coordinator | John Miller |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

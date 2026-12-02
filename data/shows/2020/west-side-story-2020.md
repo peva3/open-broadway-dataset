@@ -966,12 +966,24 @@ people:
       name: "Patricia Delgado"
       person_id: "pbp-patriciadelgado"
   crew:
+    - role: "Music Copyist"
+      name: "Katharine Edmonds"
+      person_id: "62160"
+    - role: "Music Copyist"
+      name: "Emily Grishman Music Preparation"
+      person_id: "30709"
     - role: "Casting"
       name: "Telsey + Company"
       person_id: "103384"
     - role: "Casting"
       name: "Bernard Telsey"
       person_id: "9697"
+    - role: "Dance Captain"
+      name: "Bridget Whitman"
+      person_id: "12993"
+    - role: "Dance Captain"
+      name: "Roman Cruz"
+      person_id: "95580"
     - role: "Production Manager"
       name: "Full Stage Productions, LLC"
       person_id: "pbp-fullstageproductionsllc"
@@ -990,6 +1002,18 @@ people:
     - role: "Production Props Supervisor"
       name: "Ray Wetmore"
       person_id: "pbp-raywetmore"
+    - role: "Fight Captain"
+      name: "Corey John Snide"
+      person_id: "19749"
+    - role: "Fight Captain"
+      name: "Nando Morland"
+      person_id: "pbp-nandomorland"
+    - role: "Dialect Coach"
+      name: "Kate Wilson"
+      person_id: "62142"
+    - role: "Vocal Coach"
+      name: "Aimée Steele"
+      person_id: "pbp-aimeesteele"
     - role: "Company Manager"
       name: "Jessica Fried"
       person_id: "55162"
@@ -1599,14 +1623,19 @@ No guest appearances recorded.
 | Associate Company Manager | Dylan Glen |
 | Casting | Bernard Telsey, Telsey + Company |
 | Company Manager | Jessica Fried |
+| Dance Captain | Bridget Whitman, Roman Cruz |
 | Dance Press Consultant | Billy Zavelson |
+| Dialect Coach | Kate Wilson |
+| Fight Captain | Corey John Snide, Nando Morland |
 | General Manager | Joey+Parnes+Productions |
 | General Press Representative | DKC/O&amp;M |
+| Music Copyist | Emily Grishman Music Preparation, Katharine Edmonds |
 | Press Representative | Caroline Weber, DKC/O&M, Gerilyn Shur, Marie Bshara, Rick Miramontez |
 | Production Manager | Full Stage Productions, LLC |
 | Production Props Supervisor | Ray Wetmore |
 | Production Stage Manager | Kevin Bertolacci |
 | Stage Manager | Matthew Leiner |
+| Vocal Coach | Aimée Steele |
 
 ## Orchestra
 
@@ -1635,19 +1664,14 @@ No guest appearances recorded.
 | Associate Music Coordinator | Kimberlee Wertz |
 | Based on a Conception by | Jerome Robbins |
 | Book | Arthur Laurents |
-| Dance Captain | Bridget Whitman, Roman Cruz |
-| Dialect Coach | Kate Wilson |
 | Digital Consultant | Ian Tarbert, Tyler Fowler |
-| Fight Captain | Corey John Snide, Nando Morland |
 | General Management | Wagner Johnson Productions |
 | Lyrics | Stephen Sondheim |
 | Music | Leonard Bernstein |
 | Music Coordinator | Seymour Red Press |
-| Music Copyist | Emily Grishman Music Preparation, Katharine Edmonds |
 | Rehearsal Photographer | Devin Alberda, Julieta Cervantes |
 | Special Effects Consultant | Jeremy Chernick |
 | Video Design | Luke Halls |
-| Vocal Coach | Aimée Steele |
 | video design | Luke Halls |
 
 ## Box Office

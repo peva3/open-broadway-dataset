@@ -234,6 +234,9 @@ people:
     - role: "casting"
       name: "Daniel Swee"
       person_id: "21074"
+    - role: "technical supervisor"
+      name: "Gene O'Donovan"
+      person_id: "38003"
     - role: "company manager"
       name: "James Triner"
       person_id: "52228"
@@ -255,6 +258,15 @@ people:
     - role: "Stage Manager"
       name: "Laura deBuys"
       person_id: "65041"
+    - role: "Vocal Coach"
+      name: "Joan Washington"
+      person_id: "56055"
+    - role: "Technical Supervisor"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "Technical Supervisor"
+      name: "Gene O'Donovan"
+      person_id: "38003"
     - role: "Casting"
       name: "Daniel Swee"
       person_id: "21074"
@@ -547,6 +559,8 @@ No guest appearances recorded.
 | Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Ellen Levine, John Barlow, Susanne Tighe |
 | Production Stage Manager | Susie Cordon |
 | Stage Manager | Laura deBuys, Tom Santopietro |
+| Technical Supervisor | Aurora Productions, Gene O'Donovan |
+| Vocal Coach | Joan Washington |
 | advertising | Inc. Serino Coyne |
 | casting | Daniel Swee |
 | company manager | James Triner |
@@ -554,6 +568,7 @@ No guest appearances recorded.
 | press representative | Boneau  Bryan Brown |
 | production stage manager | Susie Cordon |
 | stage manager | Laura deBuys |
+| technical supervisor | Gene O'Donovan |
 
 ## Orchestra
 
@@ -566,9 +581,6 @@ No orchestra credits recorded.
 | General Management Associate | Lisa Patterson |
 | Music | George Fenton |
 | Photographer | Ivan Kyncl |
-| Technical Supervisor | Aurora Productions, Gene O'Donovan |
-| Vocal Coach | Joan Washington |
-| technical supervisor | Gene O'Donovan |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

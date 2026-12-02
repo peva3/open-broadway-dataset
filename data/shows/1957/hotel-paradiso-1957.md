@@ -276,6 +276,10 @@ people:
       role: "music arranger"
       name: "Lester Lanin"
       person_id: "66840"
+    - department: "music"
+      role: "Music Arrangements"
+      name: "Lester Lanin"
+      person_id: "66840"
     - department: "writing"
       role: "playwright"
       name: "Maurice Desvallierès"
@@ -562,6 +566,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Music Arrangements | Lester Lanin |
 | music arranger | Lester Lanin |
 
 ## Direction and Choreography
@@ -618,7 +623,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Music Arrangements | Lester Lanin |
 | Produced arrangement with | H.M. Tennent, Ltd., Hardy Smith |
 
 ## Box Office

@@ -347,6 +347,9 @@ people:
     - role: "casting"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "fight captain"
+      name: "Linc Richards"
+      person_id: "67704"
     - role: "circle in the square senior press agent"
       name: "Merle Debuskey"
       person_id: "78261"
@@ -368,6 +371,9 @@ people:
     - role: "Stage Manager"
       name: "Wm. Hare"
       person_id: "pbp-wmhare"
+    - role: "Fight Captain"
+      name: "Linc Richards"
+      person_id: "67704"
     - role: "Casting"
       name: "Hughes / Moss Casting"
       person_id: "pbp-hughesmosscasting"
@@ -722,12 +728,14 @@ No guest appearances recorded.
 | Circle in the Square Company Manager | Susan Elrod |
 | Circle in the Square Press Representative | William Schelble |
 | Circle in the Square Senior Press Agent | Merle Debuskey |
+| Fight Captain | Linc Richards |
 | Production Stage Manager | Michael F Ritchie, Michael Ritchie |
 | Stage Manager | Wm. Hare |
 | casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | circle in the square company manager | Susan Elrod |
 | circle in the square press representative | William Schelble |
 | circle in the square senior press agent | Merle Debuskey |
+| fight captain | Linc Richards |
 | production stage manager | Michael F Ritchie |
 | stage manager | William Hare |
 
@@ -739,9 +747,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Fight Captain | Linc Richards |
 | Fight Direction | BH Barry |
-| fight captain | Linc Richards |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | vocal consultant | "ii" Nancy Lane |
 

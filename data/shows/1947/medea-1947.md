@@ -304,9 +304,15 @@ people:
     - role: "advertising"
       name: "Lawrence Weiner"
       person_id: "65400"
+    - role: "music contractor"
+      name: "Morris Stonzek"
+      person_id: "81885"
     - role: "company manager"
       name: "Thomas V Bodkin"
       person_id: "104784"
+    - role: "production associate"
+      name: "Virginia Bolen"
+      person_id: "107802"
     - role: "Stage Manager"
       name: "Jean Barrere"
       person_id: "53430"
@@ -532,7 +538,9 @@ No guest appearances recorded.
 | assistant stage manager | Ben Morse |
 | business manager | Edward Choate |
 | company manager | Thomas V Bodkin |
+| music contractor | Morris Stonzek |
 | press representative | Barry Hyams |
+| production associate | Virginia Bolen |
 | stage manager | Jean Barrere |
 
 ## Orchestra
@@ -543,8 +551,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| music contractor | Morris Stonzek |
-| production associate | Virginia Bolen |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

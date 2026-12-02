@@ -276,12 +276,21 @@ people:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "sound consultant"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "production supervisor"
+      name: "Ben Janney"
+      person_id: "9220"
     - role: "stage manager"
       name: "Bill Dodds"
       person_id: "11103"
     - role: "production stage manager"
       name: "Charles Kindl"
       person_id: "16567"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
     - role: "general press representative"
       name: "Milly Schoenbaum"
       person_id: "80027"
@@ -294,6 +303,12 @@ people:
     - role: "casting"
       name: "Terry Fay"
       person_id: "103537"
+    - role: "Sound Consultant"
+      name: "Erskine-Shapiro Theatre Technology, Inc."
+      person_id: "pbp-erskineshapirotheatretechnologyinc"
+    - role: "Production Supervisor"
+      name: "Ben Janney"
+      person_id: "9220"
     - role: "Production Stage Manager"
       name: "Charles Kindl"
       person_id: "16567"
@@ -687,13 +702,18 @@ No music credits recorded.
 | Company Manager | Susan Gustafson |
 | General Press Representative | Joshua Ellis, Milly Schoenbaum, Solters &amp; Roskin, Inc. |
 | Production Stage Manager | Charles Kindl |
+| Production Supervisor | Ben Janney |
+| Sound Consultant | Erskine-Shapiro Theatre Technology, Inc. |
 | Stage Manager | William Dodds |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Tandy Cronyn |
 | casting | Terry Fay |
 | company manager | Susan Gustafson |
 | general press representative | Milly Schoenbaum |
+| production photographer | Martha Swope |
 | production stage manager | Charles Kindl |
+| production supervisor | Ben Janney |
+| sound consultant | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | stage manager | Bill Dodds |
 
 ## Orchestra
@@ -716,14 +736,9 @@ No music credits recorded.
 | Photographer | Martha Swope |
 | Playbill Cover illustration | Edward Gorey |
 | Production Crew | Barry-Robert Molitch, Lynn Pecktal |
-| Production Supervisor | Ben Janney |
-| Sound Consultant | Erskine-Shapiro Theatre Technology, Inc. |
 | Special Effects | Chic Silber |
 | costumes supervisor | John David Ridge |
 | management assistant | Victoria Heslin |
-| production photographer | Martha Swope |
-| production supervisor | Ben Janney |
-| sound consultant | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

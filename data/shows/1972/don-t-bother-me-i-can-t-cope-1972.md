@@ -258,6 +258,12 @@ people:
     - role: "stage manager"
       name: "Robert Moeser"
       person_id: "94557"
+    - role: "production supervisor"
+      name: "Sam Ellis"
+      person_id: "98076"
+    - role: "Production Supervisor"
+      name: "Sam Ellis"
+      person_id: "98076"
     - role: "Stage Manager"
       name: "Robert Moeser"
       person_id: "94557"
@@ -618,8 +624,10 @@ No guest appearances recorded.
 | General Press Representative | Betty Lee Hunt Associates, Inc. |
 | Press Associate | Harriett Trachtenberg, Henry Luhrman |
 | Press Representative | Betty Lee Hunt, Harriett Trachtenberg, Henry Luhrman, Maria Cristina Pucci |
+| Production Supervisor | Sam Ellis |
 | Stage Manager | Robert Moeser |
 | press representative | Harriett Trachtenberg |
+| production supervisor | Sam Ellis |
 | stage manager | Robert Moeser |
 
 ## Orchestra
@@ -647,11 +655,9 @@ No guest appearances recorded.
 | Lyrics | Micki Grant |
 | Music | Micki Grant |
 | Presented in association with | Ford's Theatre |
-| Production Supervisor | Sam Ellis |
 | Scenery Supervisor | Neil Peter Jampolis |
 | costumes supervisor | Sara Brook |
 | lighting supervisor | Ken Billington |
-| production supervisor | Sam Ellis |
 
 ## Box Office
 

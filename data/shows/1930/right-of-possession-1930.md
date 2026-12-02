@@ -113,6 +113,10 @@ people:
       role: "Scenic Design"
       name: "F Ray Leimkuehler"
       person_id: "33254"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "F Ray Leimkuehler"
+      person_id: "33254"
   producers:
     - role: "producer (in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -246,6 +250,7 @@ No direction and choreography credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | F Ray Leimkuehler |
+| Scenic Designer | F Ray Leimkuehler |
 | scenic designer | F Ray Leimkuehler |
 
 ## Producing and Management
@@ -303,3 +308,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/right-of-possession-11117): opening-night credits, orchestra and understudies.

@@ -91,6 +91,10 @@ people:
       name: "Julian Stein"
       person_id: "61109"
     - department: "music"
+      role: "Music Arrangements"
+      name: "Julian Stein"
+      person_id: "61109"
+    - department: "music"
       role: "Composer"
       name: "Michael Leonard"
       person_id: "78892"
@@ -98,6 +102,10 @@ people:
       role: "Lyricist"
       name: "Herbert Martin"
       person_id: "46670"
+    - department: "writing"
+      role: "conceiver"
+      name: "Seymour Vall"
+      person_id: "99394"
     - department: "writing"
       role: "Book Writer"
       name: "Seymour Vall"
@@ -298,6 +306,7 @@ No guest appearances recorded.
 | --- | --- |
 | Composer | Michael Leonard |
 | Lyricist | Herbert Martin |
+| Music Arrangements | Julian Stein |
 | Musical Director | Julian Stein |
 | composer | Michael Leonard |
 | lyricist | Herbert Martin |
@@ -356,8 +365,6 @@ No orchestra credits recorded.
 | Book | Seymour Vall |
 | Lyrics | Herbert Martin |
 | Music | Michael Leonard |
-| Music Arrangements | Julian Stein |
-| conceiver | Seymour Vall |
 
 ## Box Office
 

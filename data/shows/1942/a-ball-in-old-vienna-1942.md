@@ -189,6 +189,10 @@ people:
   standbys: []
   creative:
     - department: "music"
+      role: "music arrangements"
+      name: "Frederic Cohen"
+      person_id: "36788"
+    - department: "music"
       role: "composer"
       name: "Joseph Lanner"
       person_id: "59749"
@@ -356,6 +360,7 @@ No guest appearances recorded.
 | --- | --- |
 | Arranger | Frederic Cohen |
 | composer | Joseph Lanner |
+| music arrangements | Frederic Cohen |
 
 ## Direction and Choreography
 
@@ -393,7 +398,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Music | Joseph Lanner |
-| music arrangements | Frederic Cohen |
 
 ## Box Office
 

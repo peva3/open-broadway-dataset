@@ -133,6 +133,12 @@ people:
     - role: "press assistant"
       name: "Carl Samrock"
       person_id: "14373"
+    - role: "music contractor"
+      name: "Herbert Harris"
+      person_id: "46623"
+    - role: "production coordinator"
+      name: "Ivan Englich"
+      person_id: "49104"
     - role: "press representative"
       name: "Max Eisen"
       person_id: "77319"
@@ -142,6 +148,12 @@ people:
     - role: "company manager"
       name: "Virginia Snow"
       person_id: "108031"
+    - role: "Music Contractor"
+      name: "Herbert Harris"
+      person_id: "46623"
+    - role: "Production Coordinator"
+      name: "Ivan Englich"
+      person_id: "49104"
     - role: "General Manager"
       name: "Sherman Gross"
       person_id: "99789"
@@ -293,12 +305,16 @@ No design credits recorded.
 | --- | --- |
 | Company Manager | Virginia Snow |
 | General Manager | Sherman Gross |
+| Music Contractor | Herbert Harris |
 | Press Assistant | Carl Samrock |
 | Press Representative | Max Eisen |
+| Production Coordinator | Ivan Englich |
 | company manager | Virginia Snow |
 | general manager | Sherman Gross |
+| music contractor | Herbert Harris |
 | press assistant | Carl Samrock |
 | press representative | Max Eisen |
+| production coordinator | Ivan Englich |
 
 ## Orchestra
 
@@ -310,10 +326,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Conception | Jiri Srnec |
 | Music | The Jimmy Giuffre Quartet |
-| Music Contractor | Herbert Harris |
-| Production Coordinator | Ivan Englich |
-| music contractor | Herbert Harris |
-| production coordinator | Ivan Englich |
 
 ## Box Office
 

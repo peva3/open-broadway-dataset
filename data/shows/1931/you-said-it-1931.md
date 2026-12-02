@@ -604,6 +604,30 @@ people:
       role: "Vocal Arrangements"
       name: "Charles Henderson"
       person_id: "16465"
+    - department: "music"
+      role: "Composer"
+      name: "Harold Arlen"
+      person_id: "43203"
+    - department: "music"
+      role: "Lyricist"
+      name: "Jack Yellen"
+      person_id: "50770"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Howard Jackson"
+      person_id: "47441"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Charles Henderson"
+      person_id: "16465"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Jack Yellen"
+      person_id: "50770"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Sid Silvers"
+      person_id: "100044"
     - department: "direction"
       role: "choreographer"
       name: "Danny Dare"
@@ -642,6 +666,22 @@ people:
       person_id: "pbp-kiviette"
     - department: "design"
       role: "Costume Design"
+      name: "Ben Rocke"
+      person_id: "9280"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Dale Stetson"
+      person_id: "20545"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Kiviette"
+      person_id: "pbp-kiviette"
+    - department: "design"
+      role: "Costume Designer"
       name: "Ben Rocke"
       person_id: "9280"
   producers:
@@ -846,9 +886,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Harold Arlen |
+| Lyricist | Jack Yellen |
 | Musical Director | Louis Gress |
 | Orchestration | Howard Jackson |
+| Orchestrator | Howard Jackson |
 | Vocal Arrangements | Charles Henderson |
+| Vocal arrangements by | Charles Henderson |
 | musical director | Louis Gress |
 | orchestrator | Howard Jackson |
 | vocal music arranger | Charles Henderson |
@@ -867,7 +911,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Ben Rocke, Kiviette |
+| Costume Designer | Ben Rocke, Kiviette |
 | Scenic Design | Dale Stetson, Donald Oenslager |
+| Scenic Designer | Dale Stetson, Donald Oenslager |
 | costume designer | Ben Rocke |
 | scenic designer | Dale Stetson |
 
@@ -929,3 +975,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [You Said It](https://en.wikipedia.org/wiki/You_Said_It) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/you-said-it-11307): opening-night credits, orchestra and understudies.

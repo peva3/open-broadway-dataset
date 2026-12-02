@@ -385,9 +385,17 @@ people:
       name: "Robert Schenkkan"
       person_id: "94784"
     - department: "writing"
+      role: "dramaturg"
+      name: "Tom Bryant"
+      person_id: "105314"
+    - department: "writing"
       role: "Writer"
       name: "Robert Schenkkan"
       person_id: "94784"
+    - department: "writing"
+      role: "Dramaturg"
+      name: "Tom Bryant"
+      person_id: "105314"
     - department: "direction"
       role: "fight director"
       name: "Randy Kovitz"
@@ -516,12 +524,21 @@ people:
     - role: "company manager"
       name: "Alexander Holt"
       person_id: "2640"
+    - role: "production supervisor"
+      name: "Bonnie Panson"
+      person_id: "12441"
+    - role: "technical supervisor"
+      name: "Christopher C Smith"
+      person_id: "18031"
     - role: "general press representative"
       name: "Jeffrey Richards Associates"
       person_id: "54339"
     - role: "production stage manager"
       name: "Joan Toggenburger"
       person_id: "56041"
+    - role: "dialect coach"
+      name: "Judi Dickerson"
+      person_id: "60655"
     - role: "casting"
       name: "Pat McCorkle"
       person_id: "86830"
@@ -531,15 +548,24 @@ people:
     - role: "stage manager"
       name: "Tracy Crum"
       person_id: "106066"
+    - role: "Production Supervisor"
+      name: "Bonnie Panson"
+      person_id: "12441"
     - role: "Production Stage Manager"
       name: "Joan Toggenburger"
       person_id: "56041"
     - role: "Stage Manager"
       name: "Tracy Crum"
       person_id: "106066"
+    - role: "Technical Supervisor"
+      name: "Christopher C Smith"
+      person_id: "18031"
     - role: "Casting"
       name: "Pat McCorkle"
       person_id: "86830"
+    - role: "Dialect Coach"
+      name: "Judi Dickerson"
+      person_id: "60655"
     - role: "General Manager"
       name: "Niko Companies, Ltd."
       person_id: "pbp-nikocompaniesltd"
@@ -851,17 +877,23 @@ No guest appearances recorded.
 | Assistant Stage Manager | John Lovick |
 | Casting | Pat McCorkle |
 | Company Manager | Alexander Holt |
+| Dialect Coach | Judi Dickerson |
 | General Manager | Niko Associates, Inc. (Manny Kladitis, Founder and President), Niko Companies, Ltd. |
 | General Press Representative | Jeffrey Richards Associates |
 | Production Stage Manager | Joan Toggenburger |
+| Production Supervisor | Bonnie Panson |
 | Stage Manager | Tracy Crum |
+| Technical Supervisor | Christopher C Smith |
 | advertising | Inc. Serino Coyne |
 | casting | Pat McCorkle |
 | company manager | Alexander Holt |
+| dialect coach | Judi Dickerson |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Jeffrey Richards Associates |
 | production stage manager | Joan Toggenburger |
+| production supervisor | Bonnie Panson |
 | stage manager | Tracy Crum |
+| technical supervisor | Christopher C Smith |
 
 ## Orchestra
 
@@ -871,15 +903,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Dialect Coach | Judi Dickerson |
-| Dramaturg | Tom Bryant |
 | In Association with | Benjamin Mordecai |
-| Production Supervisor | Bonnie Panson |
-| Technical Supervisor | Christopher C Smith |
-| dialect coach | Judi Dickerson |
-| dramaturg | Tom Bryant |
-| production supervisor | Bonnie Panson |
-| technical supervisor | Christopher C Smith |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

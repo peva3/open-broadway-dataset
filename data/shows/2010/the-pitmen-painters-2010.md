@@ -346,6 +346,9 @@ people:
     - role: "mtc general manager"
       name: "Florie Seery"
       person_id: "34349"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "production manager"
       name: "Kurt Gardner"
       person_id: "64216"
@@ -671,6 +674,7 @@ No music credits recorded.
 | general press representative | Boneau  Bryan Brown |
 | mtc general manager | Florie Seery |
 | production manager | Kurt Gardner |
+| production photographer | Joan Marcus |
 | production stage manager | Charles Means |
 | stage manager | Elizabeth Moloney |
 
@@ -689,7 +693,6 @@ No orchestra credits recorded.
 | Photographer | Joan Marcus |
 | Produced by Special Arrangement with | Bob Boyett |
 | dialect consultant | Kate Wilson |
-| production photographer | Joan Marcus |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

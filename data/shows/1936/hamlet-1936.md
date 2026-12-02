@@ -408,6 +408,9 @@ people:
     - role: "stage manager"
       name: "William Richardson"
       person_id: "111392"
+    - role: "Technical Assistant to Jo Mielziner"
+      name: "Rose Bogdanoff"
+      person_id: "96060"
     - role: "Stage Manager"
       name: "William Richardson"
       person_id: "111392"
@@ -635,6 +638,7 @@ No music credits recorded.
 | Company Manager | William G Tisdale |
 | General Manager | Stanley Gilkey |
 | Stage Manager | William Richardson |
+| Technical Assistant to Jo Mielziner | Rose Bogdanoff |
 | assistant stage manager | Kurt Steinbart |
 | company manager | William G Tisdale |
 | general manager | Stanley Gilkey |
@@ -648,7 +652,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Technical Assistant to Jo Mielziner | Rose Bogdanoff |
 | Theatre Owned / Operated | Nesca Realty Co., Inc. |
 
 ## Box Office

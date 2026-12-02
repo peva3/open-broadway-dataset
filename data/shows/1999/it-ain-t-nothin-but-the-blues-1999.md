@@ -131,6 +131,14 @@ people:
       name: "Dan Wheetman"
       person_id: "20768"
     - department: "writing"
+      role: "dramaturg"
+      name: "Lenora Inez Brown"
+      person_id: "65991"
+    - department: "writing"
+      role: "Dramaturg"
+      name: "Lenora Inez Brown"
+      person_id: "65991"
+    - department: "writing"
       role: "Book Writer"
       name: "Charles Bevel"
       person_id: "pbp-charlesbevel"
@@ -301,6 +309,9 @@ people:
     - role: "production stage manager"
       name: "Doug Hosney"
       person_id: "25586"
+    - role: "music preparation"
+      name: "Emily Grishman"
+      person_id: "30708"
     - role: "advertising"
       name: "Grey Entertainment & Media"
       person_id: "42110"
@@ -313,6 +324,9 @@ people:
     - role: "stage manager"
       name: "Mark C Sharp"
       person_id: "74596"
+    - role: "production associate"
+      name: "Ron Taylor"
+      person_id: "95698"
     - role: "casting"
       name: "Stephanie Klapper"
       person_id: "101145"
@@ -341,6 +355,9 @@ people:
       name: "Richard Kornberg &amp; Associates"
       person_id: "pbp-richardkornbergampassociates"
     - role: "Marketing"
+      name: "Pro-Marketing"
+      person_id: "pbp-promarketing"
+    - role: "Promotions"
       name: "Pro-Marketing"
       person_id: "pbp-promarketing"
     - role: "Advertising"
@@ -936,13 +953,16 @@ No guest appearances recorded.
 | Marketing | Pro-Marketing |
 | Press Representative | James LL Morrison, Richard Kornberg &amp; Associates, Tom D'Ambrosio |
 | Production Stage Manager | Doug Hosney, Gwendolyn M Gilliam |
+| Promotions | Pro-Marketing |
 | Stage Manager | Mark C Sharp |
 | advertising | Grey Entertainment & Media |
 | casting | Stephanie Klapper |
 | company manager | Bob Reilly |
 | general manager | Jonathan Shulman |
 | marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| music preparation | Emily Grishman |
 | press representative | James LL Morrison |
+| production associate | Ron Taylor |
 | production stage manager | Doug Hosney |
 | stage manager | Mark C Sharp |
 
@@ -969,16 +989,11 @@ No guest appearances recorded.
 | Backup Vocals | Debra Laws |
 | Based on an original idea | Ron Taylor |
 | Co-Author | Charles Bevel, Dan Wheetman, Lita Gaithers, Randal   Myler, Ron Taylor |
-| Dramaturg | Lenora Inez Brown |
 | First Presented | The New 42nd Street Inc. |
 | Musical Direction | Jim Ehinger |
 | Photographer | Joan Marcus |
-| Promotions | Pro-Marketing |
 | Set Design | Robin Sanford Roberts |
 | Vocal Direction | Lita Gaithers |
-| dramaturg | Lenora Inez Brown |
-| music preparation | Emily Grishman |
-| production associate | Ron Taylor |
 
 ## Box Office
 

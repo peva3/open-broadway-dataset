@@ -470,6 +470,9 @@ people:
     - role: "associate general manager"
       name: "Jean Haring"
       person_id: "53582"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "house manager"
       name: "LaConya Robinson"
       person_id: "64466"
@@ -482,6 +485,9 @@ people:
     - role: "production stage manager"
       name: "Roy Harris"
       person_id: "96547"
+    - role: "roundabout technical supervisor"
+      name: "Steve Beers"
+      person_id: "101481"
     - role: "roundabout general manager"
       name: "Sydney Beers"
       person_id: "102516"
@@ -491,6 +497,9 @@ people:
     - role: "Stage Manager"
       name: "Leslie C Lyter"
       person_id: "66664"
+    - role: "Roundabout Technical Supervisor"
+      name: "Steve Beers"
+      person_id: "101481"
     - role: "Casting"
       name: "Mele Nagler"
       person_id: "78071"
@@ -1043,6 +1052,7 @@ No music credits recorded.
 | Production Stage Manager | Leslie C Lyter, Roy Harris |
 | Roundabout Associate General Manager | Jean Haring |
 | Roundabout General Manager | Sydney Beers |
+| Roundabout Technical Supervisor | Steve Beers |
 | Stage Manager | Jonathan Donahue, Leslie C Lyter |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate general manager | Jean Haring |
@@ -1050,8 +1060,10 @@ No music credits recorded.
 | company manager | Denys Baker |
 | house manager | LaConya Robinson |
 | press representative | Boneau  Bryan Brown |
+| production photographer | Joan Marcus |
 | production stage manager | Roy Harris |
 | roundabout general manager | Sydney Beers |
+| roundabout technical supervisor | Steve Beers |
 | stage manager | Leslie C Lyter |
 
 ## Orchestra
@@ -1064,10 +1076,7 @@ No orchestra credits recorded.
 | --- | --- |
 | Original Music | John Gromada |
 | Photographer | Joan Marcus |
-| Roundabout Technical Supervisor | Steve Beers |
 | Set Design | Allen Moyer |
-| production photographer | Joan Marcus |
-| roundabout technical supervisor | Steve Beers |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

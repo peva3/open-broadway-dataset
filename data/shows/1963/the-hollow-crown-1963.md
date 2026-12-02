@@ -153,6 +153,9 @@ people:
     - role: "advertising"
       name: "Ingram Ash"
       person_id: "48294"
+    - role: "production assistant"
+      name: "Iris O'Connor"
+      person_id: "48629"
     - role: "company manager"
       name: "Jack Potter"
       person_id: "50568"
@@ -360,6 +363,7 @@ No design credits recorded.
 | company manager | Jack Potter |
 | general manager | Morton Gottlieb |
 | press representative | Martin Shwartz |
+| production assistant | Iris O'Connor |
 | production stage manager | Warren Crane |
 
 ## Orchestra
@@ -379,7 +383,6 @@ No orchestra credits recorded.
 | Selections from <i>Morte D'Arthur</i> by | Sir Thomas Malory |
 | The Chronicles of Froissart Translated by | Lord Berners |
 | Variations on "God Save the King" by | Ludwig van+Beethoven |
-| production assistant | Iris O'Connor |
 
 ## Box Office
 

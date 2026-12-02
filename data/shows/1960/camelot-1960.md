@@ -1091,6 +1091,9 @@ people:
       name: "Stone Widney"
       person_id: "101784"
   crew:
+    - role: "assistant to mr. smith"
+      name: "Bill Pitkin"
+      person_id: "11240"
     - role: "general manager"
       name: "C Edwin Knill"
       person_id: "13730"
@@ -1109,6 +1112,15 @@ people:
     - role: "production stage manager"
       name: "Robert Downing"
       person_id: "93998"
+    - role: "orchestra personnel manager"
+      name: "Sol Gusikoff"
+      person_id: "100468"
+    - role: "assistant to mr. duquette"
+      name: "Stanley Simmons"
+      person_id: "100956"
+    - role: "Orchestra Personnel Manager"
+      name: "Sol Gusikoff"
+      person_id: "100468"
     - role: "Production Stage Manager"
       name: "Robert Downing"
       person_id: "93998"
@@ -1822,12 +1834,16 @@ No guest appearances recorded.
 | Assistant General Manager | Charles Gnys |
 | Company Manager | Charles Gnys |
 | General Manager | C Edwin Knill |
+| Orchestra Personnel Manager | Sol Gusikoff |
 | Press Representative | Martin Shwartz, Richard Maney |
 | Production Stage Manager | Edmund Baylies, Robert Downing |
 | Stage Manager | Bernard Hart, Edward Preston, Jonathan Anderson |
 | advertising | Lawrence Weiner |
 | assistant general manager | Charles Gnys |
+| assistant to mr. duquette | Stanley Simmons |
+| assistant to mr. smith | Bill Pitkin |
 | general manager | C Edwin Knill |
+| orchestra personnel manager | Sol Gusikoff |
 | press representative | Martin Shwartz |
 | production stage manager | Robert Downing |
 | stage manager | Edward Preston |
@@ -1844,10 +1860,6 @@ No orchestra credits recorded.
 | Book | Alan Jay Lerner |
 | Lyrics | Alan Jay Lerner |
 | Music | Frederick Loewe |
-| Orchestra Personnel Manager | Sol Gusikoff |
-| assistant to mr. duquette | Stanley Simmons |
-| assistant to mr. smith | Bill Pitkin |
-| orchestra personnel manager | Sol Gusikoff |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

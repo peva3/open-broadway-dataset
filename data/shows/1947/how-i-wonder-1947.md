@@ -173,6 +173,12 @@ people:
       name: "William Fields"
       person_id: "110608"
   crew:
+    - role: "assistant to mr. oenslager"
+      name: "Charles Elson"
+      person_id: "16252"
+    - role: "assistant to mr. kanin"
+      name: "Kip Good"
+      person_id: "63896"
     - role: "Assistant Stage Manager"
       name: "Jones Harris"
       person_id: "59227"
@@ -327,6 +333,8 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Jones Harris |
+| assistant to mr. kanin | Kip Good |
+| assistant to mr. oenslager | Charles Elson |
 
 ## Orchestra
 
@@ -337,8 +345,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Producing Executive | George Greenberg |
-| assistant to mr. kanin | Kip Good |
-| assistant to mr. oenslager | Charles Elson |
 
 ## Box Office
 

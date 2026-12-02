@@ -180,18 +180,33 @@ people:
     - role: "production stage manager"
       name: "Ben Janney"
       person_id: "9220"
+    - role: "assistant to mr. ritman"
+      name: "Carole Lee Carroll"
+      person_id: "14870"
     - role: "stage manager"
       name: "George Rondo"
       person_id: "39327"
     - role: "press representative"
       name: "Marilynn LeVine"
       person_id: "73889"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
     - role: "advertising"
       name: "Mike Mones"
       person_id: "79621"
     - role: "general manager"
       name: "Nelle Nugent"
       person_id: "84247"
+    - role: "production associate"
+      name: "Richard Lehmann"
+      person_id: "92914"
+    - role: "assistant to ms. nugent"
+      name: "Susan Gustafson"
+      person_id: "102100"
+    - role: "Production Associate"
+      name: "Richard Lehmann"
+      person_id: "92914"
     - role: "Production Stage Manager"
       name: "Ben Janney"
       person_id: "9220"
@@ -435,13 +450,18 @@ No music credits recorded.
 | General Manager | Nelle Nugent |
 | General Press Representative | Michael Alpert Public Relations |
 | Press Representative | Ellen Levene, Marilynn LeVine |
+| Production Associate | Richard Lehmann |
 | Production Stage Manager | Ben Janney |
 | Stage Manager | George Rondo |
 | advertising | Mike Mones |
 | assistant stage manager | Allen Williams |
+| assistant to mr. ritman | Carole Lee Carroll |
+| assistant to ms. nugent | Susan Gustafson |
 | general manager | Nelle Nugent |
 | general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press representative | Marilynn LeVine |
+| production associate | Richard Lehmann |
+| production photographer | Martha Swope |
 | production stage manager | Ben Janney |
 | stage manager | George Rondo |
 
@@ -456,13 +476,8 @@ No orchestra credits recorded.
 | Fashion Consultant | Tommy DeMaio |
 | Photographer | Martha Swope |
 | Produced by arrangement with | Michael Codron |
-| Production Associate | Richard Lehmann |
 | Production Propertyman | Barry-Robert Molitch |
-| assistant to mr. ritman | Carole Lee Carroll |
-| assistant to ms. nugent | Susan Gustafson |
 | associate to mr. aronstein | Lawrence Metzler |
-| production associate | Richard Lehmann |
-| production photographer | Martha Swope |
 | theatre owner / operator | The Nederlander Organization |
 
 ## Box Office

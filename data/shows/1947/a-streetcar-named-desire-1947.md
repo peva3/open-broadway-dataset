@@ -290,9 +290,18 @@ people:
       name: "Irene M Selznick"
       person_id: "48497"
   crew:
+    - role: "assistant to mr. mielziner"
+      name: "Arthur H Ross"
+      person_id: "7041"
     - role: "press representative"
       name: "Ben Kornzweig"
       person_id: "9235"
+    - role: "assistant to mrs. ballard"
+      name: "Ellen Freeman"
+      person_id: "29928"
+    - role: "production assistant"
+      name: "Ethel Winant"
+      person_id: "32237"
     - role: "advertising"
       name: "Fred Golden"
       person_id: "36413"
@@ -604,8 +613,11 @@ No music credits recorded.
 | Stage Manager | Clinton Wilder, Guy Edward Thomajan, Jean Platt, Joanna Albus, Jose Véga |
 | advertising | Fred Golden |
 | assistant stage manager | Wright King |
+| assistant to mr. mielziner | Arthur H Ross |
+| assistant to mrs. ballard | Ellen Freeman |
 | company manager | Max Siegel |
 | press representative | Ben Kornzweig |
+| production assistant | Ethel Winant |
 | production stage manager | Robert Downing |
 | stage manager | Jose Véga |
 
@@ -618,10 +630,7 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Musical Advisor | Lehman Engel |
-| assistant to mr. mielziner | Arthur H Ross |
-| assistant to mrs. ballard | Ellen Freeman |
 | musical advisor | Lehman Engel |
-| production assistant | Ethel Winant |
 | theatre operator | Barrymore Theatre Corporation |
 | theatre owner / operator | The Shubert Organization |
 

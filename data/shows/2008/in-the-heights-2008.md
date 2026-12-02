@@ -547,7 +547,15 @@ people:
       name: "Alex Lacamoire"
       person_id: "2509"
     - department: "music"
+      role: "Music Arrangements"
+      name: "Alex Lacamoire"
+      person_id: "2509"
+    - department: "music"
       role: "Music Orchestrator"
+      name: "Bill Sherman"
+      person_id: "11274"
+    - department: "music"
+      role: "Music Arrangements"
       name: "Bill Sherman"
       person_id: "11274"
     - department: "writing"
@@ -747,6 +755,9 @@ people:
       name: "Hal Newman"
       person_id: "pbp-halnewman"
   crew:
+    - role: "assistant dance captain"
+      name: "Alejandra Reyes"
+      person_id: "2415"
     - role: "stage manager"
       name: "Amber Wedin"
       person_id: "4228"
@@ -756,15 +767,30 @@ people:
     - role: "production stage manager"
       name: "Beverly Jenkins"
       person_id: "10941"
+    - role: "technical supervisor"
+      name: "Brian Lynch"
+      person_id: "12898"
     - role: "company manager"
       name: "Brig Berney"
       person_id: "12997"
+    - role: "moving light programmer"
+      name: "David Arch"
+      person_id: "21499"
+    - role: "music copyist"
+      name: "Katharine Edmonds Emily Grishman Music Preparation/emily G"
+      person_id: "30711"
     - role: "assistant stage manager"
       name: "Heather Hogan"
       person_id: "44865"
     - role: "general manager"
       name: "John S Corker"
       person_id: "58481"
+    - role: "fight captain"
+      name: "Michael Balderrama"
+      person_id: "78437"
+    - role: "musical coordinator"
+      name: "Michael Keller"
+      person_id: "78841"
     - role: "advertising"
       name: "Inc. Spotco"
       person_id: "97728"
@@ -774,6 +800,9 @@ people:
     - role: "casting"
       name: "Telsey + Company"
       person_id: "103384"
+    - role: "Musical Coordinator"
+      name: "Michael Keller"
+      person_id: "78841"
     - role: "Production Stage Manager"
       name: "J Philip Bassett"
       person_id: "49691"
@@ -783,9 +812,24 @@ people:
     - role: "Assistant Stage Manager"
       name: "Heather Hogan"
       person_id: "44865"
+    - role: "Fight Captain"
+      name: "Michael Balderrama"
+      person_id: "78437"
+    - role: "Dance Captain"
+      name: "Michael Balderrama"
+      person_id: "78437"
+    - role: "Technical Supervisor"
+      name: "Brian Lynch"
+      person_id: "12898"
+    - role: "Technical Supervisor"
+      name: "Theatretech, Inc."
+      person_id: "pbp-theatretechinc"
     - role: "Casting"
       name: "Telsey + Company"
       person_id: "103384"
+    - role: "Assistant Dance Captain"
+      name: "Stephanie Klemons"
+      person_id: "101147"
     - role: "General Manager"
       name: "John S Corker"
       person_id: "58481"
@@ -822,6 +866,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Michael T. Clarkston"
       person_id: "pbp-michaeltclarkston"
+    - role: "Dance Captain"
+      name: "Alejandra Reyes"
+      person_id: "2415"
+    - role: "Assistant Dance Captain"
+      name: "Alejandra Reyes"
+      person_id: "2415"
+    - role: "Dance Captain"
+      name: "Seth Stewart"
+      person_id: "99353"
+    - role: "Assistant Dance Captain"
+      name: "Michael Fielder"
+      person_id: "pbp-michaelfielder"
     - role: "Press Representative"
       name: "Matt Ross"
       person_id: "76622"
@@ -2269,6 +2325,7 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Conductor | Joseph Church, Zachary Dietz |
 | Conductor | Alex Lacamoire |
+| Music Arrangements | Alex Lacamoire, Bill Sherman |
 | Music Orchestrator | Alex Lacamoire, Bill Sherman |
 | Musical Director | Alex Lacamoire |
 | composer | Lin Manuel Miranda |
@@ -2334,23 +2391,34 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | SpotCo |
+| Assistant Dance Captain | Alejandra Reyes, Michael Fielder, Stephanie Klemons |
 | Assistant Stage Manager | Heather Hogan, Michael T. Clarkston |
 | Casting | Telsey + Company |
 | Company Manager | Brig Berney |
+| Dance Captain | Alejandra Reyes, Michael Balderrama, Seth Stewart |
+| Fight Captain | Michael Balderrama |
 | General Manager | John S Corker, Lizbeth Cone |
 | General Press Representative | Barlow Hartman |
+| Musical Coordinator | Michael Keller |
 | Press Representative | John Barlow, Matt Ross, Melissa Bixler, Michael Hartman, Wayne Wolfe |
 | Production Stage Manager | Beverly Jenkins, J Philip Bassett |
 | Stage Manager | Amber White, Kenneth J McGee |
+| Technical Supervisor | Brian Lynch, Theatretech, Inc. |
 | advertising | Inc. Spotco |
+| assistant dance captain | Alejandra Reyes |
 | assistant stage manager | Heather Hogan |
 | casting | Telsey + Company |
 | company manager | Brig Berney |
+| fight captain | Michael Balderrama |
 | general manager | John S Corker |
 | marketing | Scott A Moore |
+| moving light programmer | David Arch |
+| music copyist | Katharine Edmonds Emily Grishman Music Preparation/emily G |
+| musical coordinator | Michael Keller |
 | press representative | Barlow Hartman Public Relations |
 | production stage manager | Beverly Jenkins |
 | stage manager | Amber Wedin |
+| technical supervisor | Brian Lynch |
 
 ## Orchestra
 
@@ -2386,25 +2454,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Dance Captain | Alejandra Reyes, Michael Fielder, Stephanie Klemons |
 | Book | Quiara Alegría Hudes |
 | Copyist | Emily Grishman Music Preparation |
-| Dance Captain | Alejandra Reyes, Michael Balderrama, Seth Stewart |
-| Fight Captain | Michael Balderrama |
 | Lyrics | Lin Manuel Miranda |
 | Music | Lin Manuel Miranda |
-| Music Arrangements | Alex Lacamoire, Bill Sherman |
-| Musical Coordinator | Michael Keller |
 | Original Concept | Lin Manuel Miranda |
 | Photographer | Joan Marcus |
 | Set Design | Anna Louizos |
-| Technical Supervisor | Brian Lynch, Theatretech, Inc. |
-| assistant dance captain | Alejandra Reyes |
-| fight captain | Michael Balderrama |
-| moving light programmer | David Arch |
-| music copyist | Katharine Edmonds Emily Grishman Music Preparation/emily G |
-| musical coordinator | Michael Keller |
-| technical supervisor | Brian Lynch |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

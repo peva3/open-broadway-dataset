@@ -470,9 +470,21 @@ people:
     - role: "general press representative"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "costume supervisor"
+      name: "Barbara Forbes"
+      person_id: "8220"
     - role: "stage manager"
       name: "Charles Kindl"
       person_id: "16567"
+    - role: "technical supervisor"
+      name: "Jeremiah Harris Associates"
+      person_id: "54703"
+    - role: "production photographer"
+      name: "John Haynes"
+      person_id: "57680"
+    - role: "music contractor"
+      name: "John Miller"
+      person_id: "58164"
     - role: "casting consultant"
       name: "Johnson Liff  Zerman"
       person_id: "58989"
@@ -482,12 +494,18 @@ people:
     - role: "production stage manager"
       name: "Thomas A Kelly"
       person_id: "104325"
+    - role: "Music Contractor"
+      name: "John Miller"
+      person_id: "58164"
     - role: "Production Stage Manager"
       name: "Thomas A Kelly"
       person_id: "104325"
     - role: "Stage Manager"
       name: "Charles Kindl"
       person_id: "16567"
+    - role: "Technical Supervisor"
+      name: "Jeremiah Harris Associates"
+      person_id: "54703"
     - role: "Casting Consultant"
       name: "Johnson Liff Associates"
       person_id: "58990"
@@ -903,15 +921,21 @@ No guest appearances recorded.
 | Casting Consultant | Johnson Liff  Zerman, Johnson Liff Associates |
 | General Manager | Joseph Harris Associates, Inc., Joseph P. Harris Associates |
 | General Press Representative | The Joshua Ellis Office |
+| Music Contractor | John Miller |
 | Press Representative | Adrian Bryan Brown |
 | Production Stage Manager | Thomas A Kelly |
 | Stage Manager | Charles Kindl |
+| Technical Supervisor | Jeremiah Harris Associates |
 | advertising | Lawrence Weiner And Associates |
 | casting consultant | Johnson Liff  Zerman |
+| costume supervisor | Barbara Forbes |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| music contractor | John Miller |
+| production photographer | John Haynes |
 | production stage manager | Thomas A Kelly |
 | stage manager | Charles Kindl |
+| technical supervisor | Jeremiah Harris Associates |
 
 ## Orchestra
 
@@ -923,15 +947,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Music Contractor | John Miller |
 | Original Lighting | Mark Henderson |
 | Photographer | John Haynes |
 | Produced in Association with | Punch Productions |
-| Technical Supervisor | Jeremiah Harris Associates |
-| costume supervisor | Barbara Forbes |
-| music contractor | John Miller |
-| production photographer | John Haynes |
-| technical supervisor | Jeremiah Harris Associates |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

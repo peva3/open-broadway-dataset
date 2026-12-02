@@ -627,6 +627,12 @@ people:
     - role: "general press representative"
       name: "The Hartman Group"
       person_id: "103794"
+    - role: "Music Preparation"
+      name: "Emily Grishman"
+      person_id: "30708"
+    - role: "Music Preparation"
+      name: "Katharine Edmonds"
+      person_id: "62160"
     - role: "Production Stage Manager"
       name: "Judith Schoenfeld"
       person_id: "60736"
@@ -642,6 +648,12 @@ people:
     - role: "Casting"
       name: "Craig Burns"
       person_id: "pbp-craigburns"
+    - role: "Dance Captain"
+      name: "Stephanie Klemons"
+      person_id: "101147"
+    - role: "Assistant Dance Captain"
+      name: "Marc delaCruz"
+      person_id: "72071"
     - role: "Associate General Manager"
       name: "Ken Silverman"
       person_id: "63232"
@@ -675,6 +687,9 @@ people:
     - role: "Digital Marketing"
       name: "Situation Interactive"
       person_id: "100362"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "Stage Manager"
       name: "Timothy Eaker"
       person_id: "105049"
@@ -687,6 +702,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Melissa M Spengler"
       person_id: "78105"
+    - role: "Dance Captain"
+      name: "Marc delaCruz"
+      person_id: "72071"
     - role: "Assistant Company Manager"
       name: "Mattea Cogliano-Benedict"
       person_id: "pbp-matteacoglianobenedict"
@@ -1413,16 +1431,20 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Serino Coyne |
 | Assistant Company Manager | Brent McCreary, Mattea Cogliano-Benedict |
+| Assistant Dance Captain | Marc delaCruz |
 | Assistant Stage Manager | McKenzie Murphy, Melissa M Spengler, Monica Cuoco |
 | Associate General Manager | Ken Silverman |
 | Casting | Craig Burns, Telsey + Company |
 | Company Manager | Tracy Geltman |
+| Dance Captain | Marc delaCruz, Stephanie Klemons |
 | Digital Marketing | Situation Interactive |
 | General Manager | 321 Theatrical Management |
 | General Press Representative | Polk &amp; Co. |
 | Marketing | bdb+marketing |
 | Marketing Services | bdb+marketing |
+| Music Preparation | Emily Grishman, Katharine Edmonds |
 | Press Representative | Frances White, Matt Polk, Polk  Co, Sasha Pensanti, Tom D'Ambrosio |
+| Production Photographer | Joan Marcus |
 | Production Stage Manager | Judith Schoenfeld |
 | Stage Manager | Matthew Leiner, Paul J Smith, Timothy Eaker |
 | general manager | 321 Theatrical Management |
@@ -1451,15 +1473,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Dance Captain | Marc delaCruz |
 | Book | Brian Yorkey |
-| Dance Captain | Marc delaCruz, Stephanie Klemons |
 | General Management | 321 Theatrical Management |
 | Lyrics | Brian Yorkey |
 | Music | Tom Kitt |
 | Music Coordinator | Michael Keller |
-| Music Preparation | Emily Grishman, Katharine Edmonds |
-| Production Photographer | Joan Marcus |
 | Prop Supervisor | Kathy FabianPropstar |
 | Set Design | Mark Wendland |
 | Technical Supervision | Jake Bell, Lily Twining |

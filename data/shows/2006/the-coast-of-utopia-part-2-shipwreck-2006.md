@@ -554,6 +554,10 @@ people:
       name: "David Ganon"
       person_id: "21755"
     - department: "writing"
+      role: "lct dramaturg"
+      name: "Anne Cattaneo"
+      person_id: "5791"
+    - department: "writing"
       role: "playwright"
       name: "Tom Stoppard"
       person_id: "105628"
@@ -561,6 +565,10 @@ people:
       role: "Playwright"
       name: "Tom Stoppard"
       person_id: "105628"
+    - department: "writing"
+      role: "LCT Dramaturg"
+      name: "Anne Cattaneo"
+      person_id: "5791"
     - department: "direction"
       role: "associate director"
       name: "Benjamin Endsley Klein"
@@ -758,6 +766,9 @@ people:
     - role: "company manager"
       name: "Matthew Markoff"
       person_id: "76734"
+    - role: "production photographer"
+      name: "Paul Kolnik"
+      person_id: "87759"
     - role: "lct general press agent"
       name: "Philip Rinaldi"
       person_id: "89826"
@@ -1135,6 +1146,7 @@ No guest appearances recorded.
 | lct general manager | Adam Siegel |
 | lct general press agent | Philip Rinaldi |
 | lct production manager | Jeff Hamlin |
+| production photographer | Paul Kolnik |
 
 ## Orchestra
 
@@ -1155,14 +1167,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| LCT Dramaturg | Anne Cattaneo |
 | Original Music & Sound | Mark Bennett |
 | Photographer | Paul Kolnik |
 | Produced in Association with | Bob Boyett |
 | Set Design | Bob Crowley, Scott Pask |
 | Voice, Speech Consultant | Elizabeth Smith |
-| lct dramaturg | Anne Cattaneo |
-| production photographer | Paul Kolnik |
 | videographer | Fresh Produce Productions |
 | voice and speech consultant | Elizabeth Smith |
 

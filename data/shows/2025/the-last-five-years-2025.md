@@ -293,6 +293,12 @@ people:
       name: "ZK and Associates"
       person_id: "pbp-zkandassociates"
   crew:
+    - role: "Music Contractor"
+      name: "Tomoko Akaboshi"
+      person_id: "pbp-tomokoakaboshi"
+    - role: "Music Preparation"
+      name: "John Blane"
+      person_id: "pbp-johnblane"
     - role: "Production Stage Manager"
       name: "Cody Renard Richard"
       person_id: "19253"
@@ -335,6 +341,9 @@ people:
     - role: "Digital Marketing"
       name: "SINE Digital"
       person_id: "pbp-sinedigital"
+    - role: "Production Photographer"
+      name: "Matthew Murphy"
+      person_id: "pbp-matthewmurphy"
   orchestra:
     - instrument: "Piano"
       performer: "Paul Mutzabaugh"
@@ -676,7 +685,10 @@ No guest appearances recorded.
 | Company Manager | Ryan Sweeney |
 | Digital Marketing | SINE Digital |
 | General Press Representative | Polk &amp; Co. |
+| Music Contractor | Tomoko Akaboshi |
+| Music Preparation | John Blane |
 | Press Representative | Alex Seeley, Hannah Wallace, Kelly Stotmeister, Matt Polk |
+| Production Photographer | Matthew Murphy |
 | Production Stage Manager | Cody Renard Richard |
 | Props Supervisor | JR Goodman, Ray Wetmore |
 | Stage Manager | Jhanaë K-C Bonnick |
@@ -708,10 +720,7 @@ No guest appearances recorded.
 | Intimacy Coordinator | Kelsey Rainwater |
 | Lyrics | Jason Robert Brown |
 | Music | Jason Robert Brown |
-| Music Contractor | Tomoko Akaboshi |
-| Music Preparation | John Blane |
 | Production Management | Juniper Street Productions |
-| Production Photographer | Matthew Murphy |
 | Social Media | Marathon Digital |
 
 ## Box Office

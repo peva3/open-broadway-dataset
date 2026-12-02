@@ -45,8 +45,36 @@ people:
       role: "Writer"
       name: "Lewis Black"
       person_id: "66996"
-  producers: []
+    - department: "writing"
+      role: "Additional Material"
+      name: "John Bowman"
+      person_id: "pbp-johnbowman"
+  producers:
+    - role: "Presenter"
+      name: "James L Nederlander"
+      person_id: "51770"
+    - role: "Presenter"
+      name: "Eva Price"
+      person_id: "32660"
+    - role: "Presenter"
+      name: "Jo Anne Astrow"
+      person_id: "pbp-joanneastrow"
+    - role: "Presenter"
+      name: "Mark Lonow"
+      person_id: "pbp-marklonow"
+    - role: "Presenter"
+      name: "James H. Gosnell"
+      person_id: "pbp-jameshgosnell"
   crew:
+    - role: "Sound Consultant"
+      name: "Peter Fitzgerald"
+      person_id: "89144"
+    - role: "Technical Supervisor"
+      name: "Neil A Mazzella"
+      person_id: "84093"
+    - role: "Technical Supervisor"
+      name: "Hudson Theatrical Associates"
+      person_id: "47629"
     - role: "Press Representative"
       name: "Cyberlaff Inc./Glenn Schwartz"
       person_id: "pbp-cyberlaffincglennschwartz"
@@ -178,7 +206,9 @@ No design credits recorded.
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Presenter | Eva Price, James H. Gosnell, James L Nederlander, Jo Anne Astrow, Mark Lonow |
 
 ## Stage Crew
 
@@ -186,6 +216,8 @@ No producing and management credits recorded.
 | --- | --- |
 | Advertising | Serino Coyne |
 | Press Representative | Cyberlaff Inc./Glenn Schwartz |
+| Sound Consultant | Peter Fitzgerald |
+| Technical Supervisor | Hudson Theatrical Associates, Neil A Mazzella |
 
 ## Orchestra
 
@@ -195,11 +227,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Additional Material | John Bowman |
 | Lighting Consultant | Jeffrey S. Koger |
-| Presenter | Eva Price, James H. Gosnell, James L Nederlander, Jo Anne Astrow, Mark Lonow |
-| Sound Consultant | Peter Fitzgerald |
-| Technical Supervisor | Hudson Theatrical Associates, Neil A Mazzella |
 | Tour Manager | Ben Brewer |
 | Visual Consultant | Susan Hilferty |
 | creator | Lewis Black |

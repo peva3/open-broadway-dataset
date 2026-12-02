@@ -341,6 +341,9 @@ people:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "production photographer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "company manager"
       name: "Douglas C Baker"
       person_id: "25641"
@@ -626,6 +629,7 @@ No guest appearances recorded.
 | assistant stage manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Douglas C Baker |
 | general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| production photographer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Peter Glazer |
 | stage manager | Susan Green |
 
@@ -656,7 +660,6 @@ No guest appearances recorded.
 | Production and Set Design | Alison Yerxa |
 | Sophocles' "Oedipus Rex" and "Antigone" adapted by | Dudley Fitts |
 | Sophocles' "Oedipus at Colonus" and "Antigone" adapted by | Robert Fitzgerald |
-| production photographer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

@@ -1184,6 +1184,9 @@ people:
       name: "The Center Theatre (John Kenneth Hyatt, Managing Director)"
       person_id: "ibdbp-thecentertheatrejohnkennethhyattmanagingdirector"
   crew:
+    - role: "assistant to mr. leonidoff"
+      name: "Alfred Stern"
+      person_id: "3059"
     - role: "press associate"
       name: "Lorella Val Mery"
       person_id: "68534"
@@ -1522,6 +1525,7 @@ No guest appearances recorded.
 | Press Representative | Willard Keefe |
 | Stage Manager | Paul Porter |
 | assistant stage manager | Richard Whales |
+| assistant to mr. leonidoff | Alfred Stern |
 | general manager | Louis A Lotito |
 | press associate | Lorella Val Mery |
 | press representative | Willard Keefe |
@@ -1539,7 +1543,6 @@ No orchestra credits recorded.
 | Book Direction | Edward Clarke Lilley |
 | Lyrics | Albert Stillman |
 | Music | Arthur Schwartz |
-| assistant to mr. leonidoff | Alfred Stern |
 | theatre owner | The Rockefellers |
 
 ## Box Office

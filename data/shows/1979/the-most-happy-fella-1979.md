@@ -673,6 +673,15 @@ people:
     - role: "assistant stage manager"
       name: "Philip Jerry"
       person_id: "89754"
+    - role: "music contractor"
+      name: "\"Red\" Seymour Press"
+      person_id: "99366"
+    - role: "dance captain"
+      name: "Tina Paul"
+      person_id: "105142"
+    - role: "Music Contractor"
+      name: "Seymour Red Press"
+      person_id: "99389"
     - role: "Production Stage Manager"
       name: "Herb Vogler"
       person_id: "46505"
@@ -685,6 +694,9 @@ people:
     - role: "Casting"
       name: "Johnson Liff Associates"
       person_id: "58990"
+    - role: "Dance Captain"
+      name: "Tina Paul"
+      person_id: "105142"
     - role: "General Manager"
       name: "Mario De Maria"
       person_id: "73921"
@@ -969,16 +981,20 @@ No guest appearances recorded.
 | Advertising | Lawrence Weiner And Associates |
 | Assistant Stage Manager | Philip Jerry |
 | Casting | Johnson Liff Associates |
+| Dance Captain | Tina Paul |
 | General Manager | Mario De Maria |
 | General Press Representative | The Merlin Group, Ltd. |
+| Music Contractor | Seymour Red Press |
 | Press Representative | Becky Flora, Glen Gary, Marguerite Wolfe |
 | Production Stage Manager | Herb Vogler |
 | Stage Manager | Ben Janney |
 | advertising | Lawrence Weiner And Associates |
 | assistant stage manager | Philip Jerry |
 | casting | Johnson Liff Associates |
+| dance captain | Tina Paul |
 | general manager | Mario De Maria |
 | general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| music contractor | "Red" Seymour Press |
 | press representative | Becky Flora |
 | production stage manager | Herb Vogler |
 | stage manager | Ben Janney |
@@ -994,12 +1010,8 @@ No orchestra credits recorded.
 | Based on "They Knew What They Wanted" by | Sidney Howard |
 | Book | Frank Loesser |
 | Conducted | Eric Stern |
-| Dance Captain | Tina Paul |
 | Lyrics | Frank Loesser |
 | Music | Frank Loesser |
-| Music Contractor | Seymour Red Press |
-| dance captain | Tina Paul |
-| music contractor | "Red" Seymour Press |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

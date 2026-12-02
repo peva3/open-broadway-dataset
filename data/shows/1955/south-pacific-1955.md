@@ -367,9 +367,15 @@ people:
     - role: "production stage manager"
       name: "Bernard Gersten"
       person_id: "9601"
+    - role: "costume supervisor"
+      name: "Frank Spencer"
+      person_id: "35974"
     - role: "stage manager"
       name: "Richard Blofson"
       person_id: "92533"
+    - role: "Costume Supervisor"
+      name: "Frank Spencer"
+      person_id: "35974"
     - role: "Production Stage Manager"
       name: "Bernard Gersten"
       person_id: "9601"
@@ -559,8 +565,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Supervisor | Frank Spencer |
 | Production Stage Manager | Bernard Gersten |
 | Stage Manager | Richard Blofson |
+| costume supervisor | Frank Spencer |
 | production stage manager | Bernard Gersten |
 | stage manager | Richard Blofson |
 
@@ -573,10 +581,8 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Adapted from "Tales of the South Pacific" by | James A Michener |
-| Costume Supervisor | Frank Spencer |
 | Lyrics | Joshua Logan, Oscar Hammerstein II |
 | Music | Richard Rodgers |
-| costume supervisor | Frank Spencer |
 
 ## Box Office
 

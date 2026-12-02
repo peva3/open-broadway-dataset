@@ -555,6 +555,9 @@ people:
     - role: "general manager"
       name: "Richard Horner"
       person_id: "92828"
+    - role: "costume supervisor"
+      name: "Robert Fletcher"
+      person_id: "94108"
     - role: "press representative"
       name: "Stanley F Kamkinsky"
       person_id: "100866"
@@ -1002,6 +1005,7 @@ No music credits recorded.
 | Stage Manager | Bernard Pollock, William G Johnson |
 | advertising | Ingram Ash |
 | company manager | Al Jones |
+| costume supervisor | Robert Fletcher |
 | general manager | Richard Horner |
 | general press representative | Lee Solters |
 | press representative | Stanley F Kamkinsky |
@@ -1022,7 +1026,6 @@ No orchestra credits recorded.
 | Produced in association with | The Abbey Theatre of Dublin |
 | Scenic Supervision | Neil Peter Jampolis |
 | Stunt Coordinator | Peter Hock |
-| costume supervisor | Robert Fletcher |
 | stunt coordinator | Peter Hock |
 | theatre owner / operator | The Shubert Organization |
 

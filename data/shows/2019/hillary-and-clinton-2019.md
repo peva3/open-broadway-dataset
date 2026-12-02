@@ -95,6 +95,10 @@ people:
       name: "Lucas Hnath"
       person_id: "69739"
     - department: "writing"
+      role: "Dramaturg"
+      name: "Sarah Lunnie"
+      person_id: "pbp-sarahlunnie"
+    - department: "writing"
       role: "Writer"
       name: "Lucas Hnath"
       person_id: "69739"
@@ -271,6 +275,9 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Production Photographer"
+      name: "Julieta Cervantes"
+      person_id: "pbp-julietacervantes"
     - role: "Production Manager"
       name: "Aurora Productions"
       person_id: "7773"
@@ -579,6 +586,7 @@ No music credits recorded.
 | General Press Representative | DKC/O&amp;M |
 | Press Representative | DKC/O&M, Marie Bshara, Rick Miramontez |
 | Production Manager | Aurora Productions |
+| Production Photographer | Julieta Cervantes |
 | Production Props Supervisor | Ray Wetmore |
 | Production Stage Manager | James FitzSimmons |
 | Stage Manager | Devin Day |
@@ -591,9 +599,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Dramaturg | Sarah Lunnie |
 | Production Management | Aurora Productions |
-| Production Photographer | Julieta Cervantes |
 | costume desginer | Rita Ryack |
 
 ## Box Office

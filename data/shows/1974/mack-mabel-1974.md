@@ -590,21 +590,48 @@ people:
     - role: "general press representative"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "assistant to miss zipprodt"
+      name: "Ben Benson"
+      person_id: "9138"
     - role: "press representative"
       name: "Bud Westman"
       person_id: "13392"
     - role: "advertising"
       name: "Fred Golden"
       person_id: "36413"
+    - role: "assistant to mr. merrick"
+      name: "Helen Nickerson"
+      person_id: "45489"
+    - role: "production supervisor"
+      name: "Lucia Victor"
+      person_id: "69772"
+    - role: "assistant to mr. wagner"
+      name: "Marjorie Kellogg"
+      person_id: "74422"
+    - role: "assistant to mr. schlissel"
+      name: "Mark Bramble"
+      person_id: "74590"
     - role: "production stage manager"
       name: "Marnel Sumner"
       person_id: "74908"
+    - role: "assistant to mr. champion"
+      name: "Pat Cummings"
+      person_id: "86783"
     - role: "assistant stage manager"
       name: "Pat Trott"
       person_id: "86876"
+    - role: "assistant to miss musser"
+      name: "Richard Winkler"
+      person_id: "93268"
+    - role: "dance captain"
+      name: "Sandra Brewer"
+      person_id: "98466"
     - role: "stage manager"
       name: "Tony Manzi"
       person_id: "105924"
+    - role: "Production Supervisor"
+      name: "Lucia Victor"
+      person_id: "69772"
     - role: "Casting"
       name: "Lucia Victor"
       person_id: "69772"
@@ -620,6 +647,9 @@ people:
     - role: "Casting"
       name: "Howard Feuer"
       person_id: "47405"
+    - role: "Dance Captain"
+      name: "Sandra Brewer"
+      person_id: "98466"
     - role: "Press Representative"
       name: "Joshua Ellis"
       person_id: "60351"
@@ -896,14 +926,24 @@ No guest appearances recorded.
 | Advertising | Fred Golden, The Blaine Thompson Agency |
 | Assistant Stage Manager | Pat Trott |
 | Casting | Howard Feuer, Lucia Victor |
+| Dance Captain | Sandra Brewer |
 | Press Representative | Bud Westman, Joshua Ellis |
 | Production Stage Manager | Marnel Sumner |
+| Production Supervisor | Lucia Victor |
 | Stage Manager | Tony Manzi |
 | advertising | Fred Golden |
 | assistant stage manager | Pat Trott |
+| assistant to miss musser | Richard Winkler |
+| assistant to miss zipprodt | Ben Benson |
+| assistant to mr. champion | Pat Cummings |
+| assistant to mr. merrick | Helen Nickerson |
+| assistant to mr. schlissel | Mark Bramble |
+| assistant to mr. wagner | Marjorie Kellogg |
+| dance captain | Sandra Brewer |
 | general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press representative | Bud Westman |
 | production stage manager | Marnel Sumner |
+| production supervisor | Lucia Victor |
 | stage manager | Tony Manzi |
 
 ## Orchestra
@@ -917,20 +957,10 @@ No orchestra credits recorded.
 | Audio Consultant | Abe Jacob |
 | Based On An Idea | Leonard Spielglass |
 | Book | Michael Stewart |
-| Dance Captain | Sandra Brewer |
 | FIlm Coordinator | Andy Stein |
 | Lyrics | Jerry Herman |
 | Music | Jerry Herman |
 | Produced in Association with | Edwin H Morris |
-| Production Supervisor | Lucia Victor |
-| assistant to miss musser | Richard Winkler |
-| assistant to miss zipprodt | Ben Benson |
-| assistant to mr. champion | Pat Cummings |
-| assistant to mr. merrick | Helen Nickerson |
-| assistant to mr. schlissel | Mark Bramble |
-| assistant to mr. wagner | Marjorie Kellogg |
-| dance captain | Sandra Brewer |
-| production supervisor | Lucia Victor |
 
 ## Box Office
 

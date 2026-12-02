@@ -715,6 +715,12 @@ people:
     - role: "casting"
       name: "Telsey + Company"
       person_id: "103384"
+    - role: "Dance Captain"
+      name: "Owen Johnston"
+      person_id: "86413"
+    - role: "Assistant Dance Captain"
+      name: "Janelle Toyomi Dote"
+      person_id: "pbp-janelletoyomidote"
     - role: "Production Stage Manager"
       name: "Peter Wolf"
       person_id: "89484"
@@ -724,6 +730,9 @@ people:
     - role: "Production Properties Supervisor"
       name: "Peter Sarafin"
       person_id: "pbp-petersarafin"
+    - role: "Fight Captain"
+      name: "Marcus Choi"
+      person_id: "72220"
     - role: "Casting"
       name: "Telsey + Company"
       person_id: "103384"
@@ -757,6 +766,9 @@ people:
     - role: "Branding & Marketing"
       name: "The Social Edge"
       person_id: "pbp-thesocialedge"
+    - role: "Production Photographer"
+      name: "Matthew Murphy"
+      person_id: "pbp-matthewmurphy"
     - role: "Stage Manager"
       name: "Rachel Miller Davis"
       person_id: "90859"
@@ -1189,13 +1201,17 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | AKA |
 | Assistant Company Manager | Deirdre Murphy |
+| Assistant Dance Captain | Janelle Toyomi Dote |
 | Assistant Stage Manager | Lauren Juengel, Rachel Miller Davis |
 | Branding & Marketing | The Social Edge |
 | Casting | Craig Burns, Craig Burns CSA, Telsey + Company |
 | Company Manager | Edward J Nelson, Michelle H Tamagawa, Michelle Tamagawa |
+| Dance Captain | Owen Johnston |
+| Fight Captain | Marcus Choi |
 | General Manager | The Charlotte Wilcox Company |
 | General Press Representative | DKC/O&amp;M |
 | Press Representative | Emily McGill, Marie Bshara, O+M Co, Pete Sanders, Rick Miramontez, Scott Braun |
+| Production Photographer | Matthew Murphy |
 | Production Properties Supervisor | Peter Sarafin |
 | Production Stage Manager | Peter Wolf |
 | Stage Manager | Brian Bogin, Rachel Miller Davis |
@@ -1222,10 +1238,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Arrangements | Lynne Shankel |
-| Assistant Dance Captain | Janelle Toyomi Dote |
 | Book | Jay Kuo, Lorenzo Thione, Marc Acito |
-| Dance Captain | Owen Johnston |
-| Fight Captain | Marcus Choi |
 | Lyrics | Jay Kuo |
 | Music | Jay Kuo |
 | Music Coordinator | Howard Joines |
@@ -1233,7 +1246,6 @@ No guest appearances recorded.
 | Musical Supervision | Lynne Shankel |
 | Produced in association with | Jas Grewal, Peter Landin, Ron Polson |
 | Production Management | Aurora Productions |
-| Production Photographer | Matthew Murphy |
 | Reed 1 | Harry Hassell |
 | Reed 2 | Rick Heckman |
 | Reed 3 | Dan Sullivan |

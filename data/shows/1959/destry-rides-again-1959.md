@@ -661,6 +661,9 @@ people:
     - role: "press representative"
       name: "Bud Westman"
       person_id: "13392"
+    - role: "assistant to mr. kidd"
+      name: "Deedee Wood"
+      person_id: "22781"
     - role: "advertising"
       name: "Fred Golden"
       person_id: "36413"
@@ -673,15 +676,24 @@ people:
     - role: "company manager"
       name: "Joe Roth"
       person_id: "56498"
+    - role: "assistant to mr. rome"
+      name: "Karen Gustafson"
+      person_id: "61786"
     - role: "general stage manager"
       name: "Leonard Patrick"
       person_id: "66432"
+    - role: "music contractor"
+      name: "Morris Stonzek"
+      person_id: "81885"
     - role: "production stage manager"
       name: "Neil Hartley"
       person_id: "84128"
     - role: "assistant stage manager"
       name: "Neil Laurence"
       person_id: "84139"
+    - role: "Music Contractor"
+      name: "Morris Stonzek"
+      person_id: "81885"
     - role: "Production Stage Manager"
       name: "Neil C Hartley"
       person_id: "84107"
@@ -1063,15 +1075,19 @@ No guest appearances recorded.
 | General Manager | Jack Schlissel |
 | General Press Representative | Harvey B Sabinson |
 | General Stage Manager | Leonard Patrick |
+| Music Contractor | Morris Stonzek |
 | Press Representative | Bud Westman, David Powers |
 | Production Stage Manager | Neil C Hartley, Neil Hartley |
 | Stage Manager | Ben Janney |
 | advertising | Fred Golden |
 | assistant stage manager | Neil Laurence |
+| assistant to mr. kidd | Deedee Wood |
+| assistant to mr. rome | Karen Gustafson |
 | company manager | Joe Roth |
 | general manager | Jack Schlissel |
 | general press representative | Harvey B Sabinson |
 | general stage manager | Leonard Patrick |
+| music contractor | Morris Stonzek |
 | press representative | Bud Westman |
 | production stage manager | Neil Hartley |
 | stage manager | Ben Janney |
@@ -1091,13 +1107,9 @@ No guest appearances recorded.
 | Dance Arrangements | Genevieve Pitot |
 | Lyrics | Harold J Rome |
 | Music | Harold J Rome |
-| Music Contractor | Morris Stonzek |
 | Produced by Arrangement with | Universal Theatrical Group |
 | Produced in Association with | Max J. Brown |
 | Production Design | Oliver Smith |
-| assistant to mr. kidd | Deedee Wood |
-| assistant to mr. rome | Karen Gustafson |
-| music contractor | Morris Stonzek |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

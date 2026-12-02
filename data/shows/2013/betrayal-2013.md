@@ -416,6 +416,9 @@ people:
     - role: "press representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
+    - role: "production photographer"
+      name: "Brigitte Lacombe"
+      person_id: "13003"
     - role: "casting (us)"
       name: "Cindy Tolan"
       person_id: "18270"
@@ -428,6 +431,12 @@ people:
     - role: "company manager"
       name: "Penelope Daulton"
       person_id: "88750"
+    - role: "Assistant to Mr. MacDevitt"
+      name: "Jane Chan"
+      person_id: "pbp-janechan"
+    - role: "Assistant to Mr. MacDevitt"
+      name: "Jacob Chasman-Beck"
+      person_id: "pbp-jacobchasmanbeck"
     - role: "Production Stage Manager"
       name: "Jill Cordle"
       person_id: "55376"
@@ -458,6 +467,9 @@ people:
     - role: "Creative Advertising Design & Website"
       name: "BLT Communications"
       person_id: "pbp-bltcommunications"
+    - role: "Production Photographer"
+      name: "Brigitte Lacombe"
+      person_id: "13003"
     - role: "Production Manager"
       name: "Aurora Productions"
       person_id: "7773"
@@ -739,12 +751,14 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Serino Coyne |
 | Assistant Stage Manager | Kathryn L McKee |
+| Assistant to Mr. MacDevitt | Jacob Chasman-Beck, Jane Chan |
 | Company Manager | Penelope Daulton |
 | Creative Advertising Design & Website | BLT Communications, BLT Communications, Inc. |
 | General Press Representative | Aperture Public Relations |
 | Press Associate | Jim Byk |
 | Press Representative | Boneau  Bryan Brown, Chris Boneau, Jim Byk, Kelly Guiod |
 | Production Manager | Aurora Productions |
+| Production Photographer | Brigitte Lacombe |
 | Production Stage Manager | Jill Cordle |
 | Stage Manager | Kathryn L McKee, Morgan R Holbrook |
 | UK Casting | Anne McNulty |
@@ -756,6 +770,7 @@ No guest appearances recorded.
 | creative advertising design & website | Inc. Blt Communications |
 | press representative | Boneau  Bryan Brown |
 | production manager | Aurora Productions |
+| production photographer | Brigitte Lacombe |
 | production stage manager | Jill Cordle |
 | stage manager | Kathryn L McKee |
 
@@ -767,13 +782,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant to Mr. MacDevitt | Jacob Chasman-Beck, Jane Chan |
 | General Management | Joey Parnes |
 | Original Music | James Murphy |
 | Production Management | Aurora Productions |
-| Production Photographer | Brigitte Lacombe |
 | Rafe Spall appears with the support of | Actors' Equity Association |
-| production photographer | Brigitte Lacombe |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

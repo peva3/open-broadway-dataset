@@ -388,6 +388,10 @@ people:
       name: "David Toser"
       person_id: "22355"
     - department: "design"
+      role: "settings"
+      name: "Gary Leonard Bell"
+      person_id: "37732"
+    - department: "design"
       role: "sound designer"
       name: "Jan Nebozenko"
       person_id: "52422"
@@ -447,12 +451,21 @@ people:
     - role: "general press representative"
       name: "David Powers"
       person_id: "22154"
+    - role: "dance captain"
+      name: "Ed Brazo"
+      person_id: "26536"
     - role: "production stage manager"
       name: "John Bonanni"
       person_id: "56926"
+    - role: "music contractor"
+      name: "John Monaco"
+      person_id: "58182"
     - role: "casting"
       name: "Warren Pincus"
       person_id: "109544"
+    - role: "Music Contractor"
+      name: "John Monaco"
+      person_id: "58182"
     - role: "Production Stage Manager"
       name: "John J Bonanni"
       person_id: "57788"
@@ -465,6 +478,9 @@ people:
     - role: "Casting"
       name: "Warren Pincus"
       person_id: "109544"
+    - role: "Dance Captain"
+      name: "Ed Brazo"
+      person_id: "26536"
     - role: "General Manager"
       name: "Alan Wasser"
       person_id: "1953"
@@ -671,6 +687,7 @@ No guest appearances recorded.
 | costume designer | David Toser |
 | hair designer | Stephen LoVullo |
 | lighting designer | Craig Miller |
+| settings | Gary Leonard Bell |
 | sound designer | Jan Nebozenko |
 
 ## Producing and Management
@@ -690,15 +707,19 @@ No guest appearances recorded.
 | Advertising | Attisano Levine, Inc. |
 | Assistant Stage Manager | Andy Hostettler |
 | Casting | Warren Pincus |
+| Dance Captain | Ed Brazo |
 | General Manager | Alan Wasser |
 | General Press Representative | David Powers |
+| Music Contractor | John Monaco |
 | Production Stage Manager | John J Bonanni |
 | Stage Manager | Bryan Harris |
 | advertising | Inc. Attisano Levine |
 | assistant stage manager | Andy Hostettler |
 | casting | Warren Pincus |
+| dance captain | Ed Brazo |
 | general manager | Alan C Wasser |
 | general press representative | David Powers |
+| music contractor | John Monaco |
 | production stage manager | John Bonanni |
 | stage manager | Bryan Harris |
 
@@ -713,14 +734,9 @@ No orchestra credits recorded.
 | Based on "Ah Wilderness" by | Eugene O'Neill |
 | Book | Joseph Stein, Robert Russell |
 | Dance Arrangements | Allen Cohen |
-| Dance Captain | Ed Brazo |
 | Lyrics | Bob Merrill |
 | Music | Bob Merrill |
-| Music Contractor | John Monaco |
 | Produced by Arrangement with | The Shubert Performing Arts Center |
-| dance captain | Ed Brazo |
-| music contractor | John Monaco |
-| settings | Gary Leonard Bell |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

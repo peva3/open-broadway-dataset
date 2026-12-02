@@ -578,6 +578,10 @@ people:
       name: "Robert Alton"
       person_id: "93688"
     - department: "design"
+      role: "settings/costumes"
+      name: "Raoul Pène+Du+Bois"
+      person_id: "91409"
+    - department: "design"
       role: "Scenic Design"
       name: "Raoul Pène+Du+Bois"
       person_id: "91409"
@@ -614,6 +618,9 @@ people:
     - role: "production manager"
       name: "Neil Hartley"
       person_id: "84128"
+    - role: "Production Supervisor"
+      name: "Robert Alton"
+      person_id: "93688"
     - role: "Production Manager"
       name: "Neil C Hartley"
       person_id: "84107"
@@ -891,6 +898,7 @@ No guest appearances recorded.
 | --- | --- |
 | Costume Design | Raoul Pène+Du+Bois |
 | Scenic Design | Raoul Pène+Du+Bois |
+| settings/costumes | Raoul Pène+Du+Bois |
 
 ## Producing and Management
 
@@ -907,6 +915,7 @@ No guest appearances recorded.
 | Company Manager | Emmett Callahan |
 | Press Representative | Frank Goodman |
 | Production Manager | Neil C Hartley, Neil Hartley |
+| Production Supervisor | Robert Alton |
 | Stage Manager | Charles Millang, Clarke Gordon |
 | company manager | Emmett Callahan |
 | press representative | Frank Goodman |
@@ -925,8 +934,6 @@ No orchestra credits recorded.
 | Book | John Latouche, Sam Locke |
 | Lyrics | John Latouche |
 | Music | James Mundy |
-| Production Supervisor | Robert Alton |
-| settings/costumes | Raoul Pène+Du+Bois |
 
 ## Box Office
 

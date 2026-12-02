@@ -215,15 +215,33 @@ people:
     - role: "stage manager"
       name: "Alan Coleridge"
       person_id: "1787"
+    - role: "production associate"
+      name: "Hildy Parks"
+      person_id: "47057"
     - role: "press representative"
       name: "James D Proctor"
       person_id: "51383"
     - role: "advertising"
       name: "Jeff Ash"
       person_id: "54137"
+    - role: "production supervisor"
+      name: "Jerry Adler"
+      person_id: "54877"
+    - role: "assistant to ann roth"
+      name: "Robert Pusilo"
+      person_id: "94686"
     - role: "general manager"
       name: "Roy A Somlyo"
       person_id: "96474"
+    - role: "Assistant to Ann Roth"
+      name: "Robert Pusilo"
+      person_id: "94686"
+    - role: "Production Supervisor"
+      name: "Jerry Adler"
+      person_id: "54877"
+    - role: "Production Associate"
+      name: "Hildy Parks"
+      person_id: "47057"
     - role: "Stage Manager"
       name: "Alan Coleridge"
       person_id: "1787"
@@ -466,12 +484,18 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Jeff Ash, Jeffrey Ash |
+| Assistant to Ann Roth | Robert Pusilo |
 | General Manager | Roy A Somlyo |
 | Press Representative | David Powers, James D Proctor, Louise Weiner Ment |
+| Production Associate | Hildy Parks |
+| Production Supervisor | Jerry Adler |
 | Stage Manager | Alan Coleridge |
 | advertising | Jeff Ash |
+| assistant to ann roth | Robert Pusilo |
 | general manager | Roy A Somlyo |
 | press representative | James D Proctor |
+| production associate | Hildy Parks |
+| production supervisor | Jerry Adler |
 | stage manager | Alan Coleridge |
 
 ## Orchestra
@@ -482,14 +506,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant to Ann Roth | Robert Pusilo |
 | Associate Manager | Seymour Herscher |
-| Production Associate | Hildy Parks |
-| Production Supervisor | Jerry Adler |
 | Public Relations | James D Proctor |
-| assistant to ann roth | Robert Pusilo |
-| production associate | Hildy Parks |
-| production supervisor | Jerry Adler |
 
 ## Box Office
 

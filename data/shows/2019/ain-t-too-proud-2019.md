@@ -758,12 +758,24 @@ people:
     - role: "production stage manager"
       name: "Molly Meg Legal"
       person_id: "81549"
+    - role: "Music Preparation"
+      name: "Steven M Alper"
+      person_id: "101679"
+    - role: "Creative Consultant"
+      name: "Shelly Berger"
+      person_id: "pbp-shellyberger"
     - role: "Casting"
       name: "The TRC Company"
       person_id: "pbp-thetrccompany"
     - role: "Casting"
       name: "Merri Sugarman"
       person_id: "78282"
+    - role: "Dance Captain"
+      name: "Esther Antoine"
+      person_id: "pbp-estherantoine"
+    - role: "Assistant Dance Captain"
+      name: "Shawn Bowers"
+      person_id: "99584"
     - role: "Production Stage Manager"
       name: "Molly Meg Legal"
       person_id: "81549"
@@ -773,6 +785,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "Karen Szpaller"
       person_id: "pbp-karenszpaller"
+    - role: "Fight Captain"
+      name: "Saint Aubyn"
+      person_id: "pbp-saintaubyn"
+    - role: "Dialect Coach"
+      name: "Quentin Moore"
+      person_id: "pbp-quentinmoore"
+    - role: "Dialect Coach"
+      name: "Charley Layton"
+      person_id: "pbp-charleylayton"
     - role: "General Manager"
       name: "Corker Group LLC"
       person_id: "pbp-corkergroupllc"
@@ -803,6 +824,18 @@ people:
     - role: "Press and Marketing Outreach"
       name: "Linda J. Stewart"
       person_id: "pbp-lindajstewart"
+    - role: "Assistant Dance Captain"
+      name: "Drew Wildman Foster"
+      person_id: "pbp-drewwildmanfoster"
+    - role: "Dance Captain"
+      name: "Christian Thompson"
+      person_id: "17838"
+    - role: "Assistant Dance Captain"
+      name: "Christian Thompson"
+      person_id: "17838"
+    - role: "Assistant Dance Captain"
+      name: "Sir Brock Warren"
+      person_id: "pbp-sirbrockwarren"
     - role: "General Manager"
       name: "RCI Theatricals"
       person_id: "90812"
@@ -1584,13 +1617,19 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Serino Coyne |
+| Assistant Dance Captain | Christian Thompson, Drew Wildman Foster, Shawn Bowers, Sir Brock Warren |
 | Assistant Stage Manager | Karen Szpaller |
 | Associate Company Manager | Katie Andrew, Rosa Taylor |
 | Casting | Merri Sugarman, Merri Sugarman, CSA, Tara Rubin Casting, The TRC Company |
 | Company Manager | J Anthony Magner |
+| Creative Consultant | Shelly Berger |
+| Dance Captain | Christian Thompson, Esther Antoine |
+| Dialect Coach | Charley Layton, Quentin Moore |
+| Fight Captain | Saint Aubyn |
 | General Manager | Corker Group LLC, John Corker, John S Corker, RCI Theatricals |
 | General Press Representative | DKC/O&amp;M |
 | Marketing and Press Outreach | Linda J. Stewart |
+| Music Preparation | Steven M Alper |
 | Press Representative | Aaron Meier, Briana Sanchez, DKC/O&M, Gerilyn Shur, Michael Jorgensen, Rick Miramontez, Sammy Wolfin |
 | Press and Marketing Outreach | Linda J. Stewart |
 | Production Stage Manager | Molly Meg Legal |
@@ -1626,18 +1665,12 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Arrangements | Kenny Seymour |
-| Assistant Dance Captain | Christian Thompson, Drew Wildman Foster, Shawn Bowers, Sir Brock Warren |
 | Based on the Book Entitled The Temptations by | Otis Williams |
 | Based on the Book Entitled The Temptations by Otis Williams with | Patricia Romanowski |
 | Book | Dominique Morisseau |
-| Creative Consultant | Shelly Berger |
-| Dance Captain | Christian Thompson, Esther Antoine |
-| Dialect Coach | Charley Layton, Quentin Moore |
-| Fight Captain | Saint Aubyn |
 | Fight Direction | Steve Rankin |
 | Music Coordinator | John Miller |
 | Music Direction | Kenny Seymour |
-| Music Preparation | Steven M Alper |
 | Music by Arrangement with | SonyATV+Music+Publishing |
 | Social Media | Marathon Digital |
 | Vocal Supervisor | Liz Caplan |

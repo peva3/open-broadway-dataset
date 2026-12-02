@@ -210,9 +210,15 @@ people:
     - role: "press representative"
       name: "Louis Sica"
       person_id: "69266"
+    - role: "music contractor"
+      name: "Richard Hurwitz"
+      person_id: "92839"
     - role: "general manager"
       name: "Inc. Theatre Now"
       person_id: "103987"
+    - role: "Music Contractor"
+      name: "Richard Hurwitz"
+      person_id: "92839"
     - role: "Production Stage Manager"
       name: "Joe Lorden"
       person_id: "56387"
@@ -398,11 +404,13 @@ No guest appearances recorded.
 | Advertising | The Blaine Thompson Agency, The Blaine Thompson Company |
 | General Manager | Theatre Now, Inc. |
 | General Press Representative | John Springer Associates |
+| Music Contractor | Richard Hurwitz |
 | Press Representative | Louis Sica |
 | Production Stage Manager | Joe Lorden |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general manager | Inc. Theatre Now |
 | general press representative | John Springer Associates |
+| music contractor | Richard Hurwitz |
 | press representative | Louis Sica |
 | production stage manager | Joe Lorden |
 
@@ -416,8 +424,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Conducted | Tom Nygaard |
 | Costumes and Gowns | Bob Mackie |
-| Music Contractor | Richard Hurwitz |
-| music contractor | Richard Hurwitz |
 
 ## Box Office
 

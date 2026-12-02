@@ -313,6 +313,12 @@ people:
     - role: "advertising"
       name: "Inc. Krone-Olim Advertising"
       person_id: "64194"
+    - role: "production coordinator"
+      name: "Steve Carter"
+      person_id: "101494"
+    - role: "Production Coordinator"
+      name: "Steve Carter"
+      person_id: "101494"
     - role: "Production Stage Manager"
       name: "Horacena J Taylor"
       person_id: "47311"
@@ -530,11 +536,13 @@ No music credits recorded.
 | Assistant Stage Manager | Jerry Cleveland |
 | General Manager | Dorothy Olim Associates, Inc. |
 | General Press Representative | Howard Atlee |
+| Production Coordinator | Steve Carter |
 | Production Stage Manager | Horacena J Taylor |
 | advertising | Inc. Krone-Olim Advertising |
 | assistant stage manager | Jerry Cleveland |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Howard Atlee |
+| production coordinator | Steve Carter |
 | production stage manager | Horacena J Taylor |
 
 ## Orchestra
@@ -547,9 +555,7 @@ No orchestra credits recorded.
 | --- | --- |
 | Premiered on March 2, 1975 | St. Mark's Playhouse |
 | Produced in Association with | Woodie King |
-| Production Coordinator | Steve Carter |
 | Technical Advisor | Mitch Miller |
-| production coordinator | Steve Carter |
 | technical advisor | Mitch Miller |
 | theatre owner / operator | The Messrs Nederlander |
 

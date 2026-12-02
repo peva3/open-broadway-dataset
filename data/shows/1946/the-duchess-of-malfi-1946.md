@@ -240,6 +240,10 @@ people:
       name: "Benjamin Britten"
       person_id: "9378"
     - department: "music"
+      role: "Music Arrangements"
+      name: "Ignatz Strasfogel"
+      person_id: "48101"
+    - department: "music"
       role: "Incidental music by"
       name: "Benjamin Britten"
       person_id: "9378"
@@ -475,6 +479,7 @@ No guest appearances recorded.
 | --- | --- |
 | Incidental Music | Benjamin Britten |
 | Incidental music by | Benjamin Britten |
+| Music Arrangements | Ignatz Strasfogel |
 | composer | Ben Ringham |
 | composer (incidental music) | Benjamin Britten |
 | music arranger | Ignatz Strasfogel |
@@ -527,7 +532,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Music Arrangements | Ignatz Strasfogel |
 | theatre owner / operator | Barrymore Theatre Corporation |
 
 ## Box Office

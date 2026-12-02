@@ -317,6 +317,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Laurie Goldfeder"
       person_id: "65188"
+    - role: "Fight Captain"
+      name: "Karen Pittman"
+      person_id: "61826"
     - role: "Casting"
       name: "Caparelliotis Casting"
       person_id: "14156"
@@ -347,6 +350,9 @@ people:
     - role: "Strategic Marketing"
       name: "On the Rialto"
       person_id: "86069"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "Company Manager"
       name: "Eduardo Castro"
       person_id: "27618"
@@ -708,11 +714,13 @@ No music credits recorded.
 | Assistant Stage Manager | Laurie Goldfeder |
 | Casting | Caparelliotis Casting |
 | Company Manager | Eduardo Castro, Edward J Nelson, Edward Nelson |
+| Fight Captain | Karen Pittman |
 | General Manager | Allan Williams, Foresight Theatrical |
 | General Press Representative | Aperture Public Relations |
 | Interactive Marketing | Hailey Barton, Jeff Miele, Jim Glaub, Kevin Keating, Patrick Mediate |
 | Press Representative | Adrian Bryan Brown, Amy Kass, Boneau  Bryan Brown, Jackie Green |
 | Production Manager | Juniper Street Productions |
+| Production Photographer | Joan Marcus |
 | Production Stage Manager | William Joseph Barnes |
 | Stage Manager | Laurie Goldfeder |
 | Strategic Marketing | On the Rialto |
@@ -730,8 +738,6 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Danny Ashok is appearing with the support of | Actors' Equity Association |
-| Fight Captain | Karen Pittman |
-| Production Photographer | Joan Marcus |
 | author | Ayad Akhtar |
 | set design | John Lee Beatty |
 

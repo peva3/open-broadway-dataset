@@ -667,6 +667,9 @@ people:
     - role: "general manager"
       name: "Brent Peek Productions"
       person_id: "12762"
+    - role: "production photographer"
+      name: "Chris Davies"
+      person_id: "17694"
     - role: "assistant stage manager"
       name: "Ian Barber"
       person_id: "47896"
@@ -691,6 +694,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Ian Barber"
       person_id: "47896"
+    - role: "RSC Technical Supervisor"
+      name: "Geoff Locker"
+      person_id: "38173"
     - role: "General Manager"
       name: "Brent Peek Productions"
       person_id: "12762"
@@ -1041,6 +1047,7 @@ No guest appearances recorded.
 | General Manager | Brent Peek Productions |
 | Press Representative | Fred Nathan &amp; Associates, The Fred Nathan Company, Inc. |
 | RSC General Manager | David Brierley |
+| RSC Technical Supervisor | Geoff Locker |
 | Stage Manager | Michael Townsend |
 | U.S. Production Stage Manager | Zane Weiner |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -1048,6 +1055,7 @@ No guest appearances recorded.
 | company manager | Mario De Maria |
 | general manager | Brent Peek Productions |
 | press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| production photographer | Chris Davies |
 | stage manager | Michael Townsend+ Wright |
 
 ## Orchestra
@@ -1063,8 +1071,6 @@ No orchestra credits recorded.
 | Music | Stephen Oliver |
 | Photographer | Chris Davies |
 | Produced by arrangement with | The Royal Shakespeare Company |
-| RSC Technical Supervisor | Geoff Locker |
-| production photographer | Chris Davies |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

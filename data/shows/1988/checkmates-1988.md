@@ -204,6 +204,12 @@ people:
     - role: "general press representative"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "production photographer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "technical supervisor"
+      name: "Arthur Siccardi"
+      person_id: "7303"
     - role: "stage manager"
       name: "Ed DeShae"
       person_id: "26547"
@@ -213,6 +219,9 @@ people:
     - role: "casting consultant"
       name: "Lynda Watson"
       person_id: "70383"
+    - role: "sound consultant"
+      name: "Otts Munderloh"
+      person_id: "86389"
     - role: "production manager"
       name: "\"i\" Robert Bennett"
       person_id: "93760"
@@ -222,12 +231,18 @@ people:
     - role: "advertising"
       name: "The Golden Group"
       person_id: "103779"
+    - role: "Sound Consultant"
+      name: "Otts Munderloh"
+      person_id: "86389"
     - role: "Production Manager"
       name: "Robert Bennett"
       person_id: "93759"
     - role: "Stage Manager"
       name: "Ed DeShae"
       person_id: "26547"
+    - role: "Technical Supervisor"
+      name: "Arthur P Siccardi"
+      person_id: "7224"
     - role: "Casting Consultant"
       name: "Lynda Watson"
       person_id: "70383"
@@ -532,14 +547,19 @@ No music credits recorded.
 | General Press Representative | The Joshua Ellis Office |
 | Press Representative | Adrian Bryan Brown, Chris Boneau, Jackie Green, Susanne Tighe, Tim Ray |
 | Production Manager | Robert Bennett |
+| Sound Consultant | Otts Munderloh |
 | Stage Manager | Ed DeShae |
+| Technical Supervisor | Arthur P Siccardi |
 | advertising | The Golden Group |
 | casting consultant | Lynda Watson |
 | company manager | Lauren Somlyo |
 | general manager | Roy A Somlyo |
 | general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production manager | "i" Robert Bennett |
+| production photographer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| sound consultant | Otts Munderloh |
 | stage manager | Ed DeShae |
+| technical supervisor | Arthur Siccardi |
 
 ## Orchestra
 
@@ -551,11 +571,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Photographer | Martha Swope and Associates |
 | Produced by Special Arrangement with | The New Federal Theatre of New York |
-| Sound Consultant | Otts Munderloh |
-| Technical Supervisor | Arthur P Siccardi |
-| production photographer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| sound consultant | Otts Munderloh |
-| technical supervisor | Arthur Siccardi |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

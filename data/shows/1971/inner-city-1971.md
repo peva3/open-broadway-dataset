@@ -126,6 +126,10 @@ people:
       name: "Gordon Lowry Harrell"
       person_id: "41310"
     - department: "music"
+      role: "Music arrangements"
+      name: "Gordon Lowry Harrell"
+      person_id: "41310"
+    - department: "music"
       role: "Composer"
       name: "Helen Miller"
       person_id: "45457"
@@ -141,6 +145,10 @@ people:
       role: "Vocal arrangements by"
       name: "Helen Miller"
       person_id: "45457"
+    - department: "writing"
+      role: "conceiver"
+      name: "Tom O'Horgan"
+      person_id: "105542"
     - department: "direction"
       role: "director"
       name: "Tom O'Horgan"
@@ -406,6 +414,7 @@ No guest appearances recorded.
 | --- | --- |
 | Composer | Helen Miller |
 | Lyricist | Eve Merriam |
+| Music arrangements | Gordon Lowry Harrell |
 | Music orchestrated by | Gordon Harrell |
 | Music orchestrations | Gordon Lowry Harrell |
 | Musical Director | Clay Fullum |
@@ -474,9 +483,7 @@ No orchestra credits recorded.
 | Conception | Tom O'Horgan |
 | Lyrics | Eve Merriam |
 | Music | Helen Miller |
-| Music arrangements | Gordon Lowry Harrell |
 | Produced in association with | RCA Records |
-| conceiver | Tom O'Horgan |
 
 ## Box Office
 

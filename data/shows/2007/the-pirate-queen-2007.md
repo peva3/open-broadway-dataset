@@ -790,36 +790,66 @@ people:
     - role: "press representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
+    - role: "electronic music programmer"
+      name: "Brett Alan Sommer"
+      person_id: "12774"
     - role: "production stage manager"
       name: "C Randall White"
       person_id: "13826"
     - role: "web design/internet marketing"
       name: "Chris Powers"
       person_id: "17759"
+    - role: "moving light programmer"
+      name: "David Arch"
+      person_id: "21499"
     - role: "assistant company manager"
       name: "Elizabeth M Talmadge"
       person_id: "29663"
     - role: "company manager"
       name: "Jim Brandeberry"
       person_id: "55446"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "stage manager"
       name: "Kathleen E Purvis"
       person_id: "62470"
     - role: "assistant stage manager"
       name: "Michael Wilhoite"
       person_id: "79293"
+    - role: "assistant dance captain"
+      name: "Padraic Moyles"
+      person_id: "86555"
     - role: "production manager"
       name: "Peter W Lamb"
       person_id: "89463"
+    - role: "dance captain"
+      name: "Rachel Bress"
+      person_id: "90831"
     - role: "advertising"
       name: "Inc. Spotco"
       person_id: "97728"
+    - role: "musical coordinator"
+      name: "Sam Lutfiyya"
+      person_id: "98150"
     - role: "casting"
       name: "Tara Rubin Casting"
       person_id: "103089"
     - role: "general manager"
       name: "Production Group"
       person_id: "103990"
+    - role: "fight captain"
+      name: "Timothy W Bish"
+      person_id: "105109"
+    - role: "Musical Coordinator"
+      name: "Sam Lutfiyya"
+      person_id: "98150"
+    - role: "Musical Coordinator"
+      name: "Music Services International"
+      person_id: "pbp-musicservicesinternational"
+    - role: "Dance Captain"
+      name: "Rachel Bress"
+      person_id: "90831"
     - role: "Production Manager"
       name: "Peter W Lamb"
       person_id: "89463"
@@ -838,9 +868,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Michael Wilhoite"
       person_id: "79293"
+    - role: "Fight Captain"
+      name: "Timothy W Bish"
+      person_id: "105109"
+    - role: "Assistant Dance Captain"
+      name: "Timothy W Bish"
+      person_id: "105109"
     - role: "Casting"
       name: "The TRC Company"
       person_id: "pbp-thetrccompany"
+    - role: "Assistant Dance Captain"
+      name: "Padraic Moyles"
+      person_id: "86555"
     - role: "General Manager"
       name: "Theatre Production Group"
       person_id: "pbp-theatreproductiongroup"
@@ -883,6 +922,9 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "Casting"
       name: "Tara Rubin Casting"
       person_id: "103089"
@@ -1414,27 +1456,39 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | SPOTCo, Inc., SpotCo |
 | Assistant Company Manager | Elizabeth M Talmadge |
+| Assistant Dance Captain | Padraic Moyles, Timothy W Bish |
 | Assistant Stage Manager | Charlene Speyerer, Michael Wilhoite, Sandra M. Franck |
 | Assistant to the General Manager | Tegan Meyer |
 | Casting | Tara Rubin Casting, The TRC Company |
 | Company Manager | Jim Brandeberry |
+| Dance Captain | Rachel Bress |
+| Fight Captain | Timothy W Bish |
 | General Manager | Frank Scardino, Theatre Production Group |
 | General Press Representative | Adrian Bryan Brown, Amy Kass, Aperture Public Relations, Jessica Johnson, Matt Polk, Steven Padla |
 | Marketing | TMG - The Marketing Group |
+| Musical Coordinator | Music Services International, Sam Lutfiyya |
 | Press Representative | Boneau  Bryan Brown |
 | Production Manager | Peter W Lamb |
+| Production Photographer | Joan Marcus |
 | Production Stage Manager | C Randall White |
 | Stage Manager | Kathleen E Purvis |
 | Web Design/Internet Marketing | Chris Powers, Damian Bazadona, Joey Oliva, Situation Interactive, Situation Marketing |
 | advertising | Inc. Spotco |
 | assistant company manager | Elizabeth M Talmadge |
+| assistant dance captain | Padraic Moyles |
 | assistant stage manager | Michael Wilhoite |
 | casting | Tara Rubin Casting |
 | company manager | Jim Brandeberry |
+| dance captain | Rachel Bress |
+| electronic music programmer | Brett Alan Sommer |
+| fight captain | Timothy W Bish |
 | general manager | Production Group |
 | marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| moving light programmer | David Arch |
+| musical coordinator | Sam Lutfiyya |
 | press representative | Boneau  Bryan Brown |
 | production manager | Peter W Lamb |
+| production photographer | Joan Marcus |
 | production stage manager | C Randall White |
 | stage manager | Kathleen E Purvis |
 | web design/internet marketing | Chris Powers |
@@ -1469,32 +1523,20 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Aerial Effects Design | Paul Rubin |
-| Assistant Dance Captain | Padraic Moyles, Timothy W Bish |
 | Based upon the Novel <i>Grania - She King of the Irish Seas</i> by | Morgan Llywelyn |
 | Book | Alain Boublil, Claude Michel Schönberg, Richard Maltby Jr. |
-| Dance Captain | Rachel Bress |
-| Fight Captain | Timothy W Bish |
 | Irish Music Consultant | David Downes |
 | Lyrics | Alain Boublil, Richard Maltby Jr. |
 | Music | Claude Michel Schönberg |
 | Music Copying | Hotstave, Ltd. |
 | Music Copying and Preparation | Mark Cumberland |
-| Musical Coordinator | Music Services International, Sam Lutfiyya |
-| Production Photographer | Joan Marcus |
 | Production Staff | Actors' Equity Association |
 | Special Effects Assistant | Jeremy Chernick |
 | Special Effects Design | Gregory Meeh |
 | Uilleann Pipes/Whistles | Kieran O'Hare |
-| assistant dance captain | Padraic Moyles |
 | assistant special effects | Jeremy Chernick |
-| dance captain | Rachel Bress |
-| electronic music programmer | Brett Alan Sommer |
-| fight captain | Timothy W Bish |
 | flying effects | Paul Rubin |
-| moving light programmer | David Arch |
 | music copying and preparation | Ltd. Hotstave |
-| musical coordinator | Sam Lutfiyya |
-| production photographer | Joan Marcus |
 | uilleann pipes/whistles | Kieran O'Hare |
 
 ## Box Office

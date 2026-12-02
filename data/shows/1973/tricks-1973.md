@@ -375,6 +375,14 @@ people:
       performer: "Tom Owen"
       person_id: "105546"
       chair: null
+    - instrument: "Musician"
+      performer: "Jack Cavari"
+      person_id: "50133"
+      chair: null
+    - instrument: "Musician"
+      performer: "Andrew Gottesman"
+      person_id: "pbp-andrewgottesman"
+      chair: null
     - instrument: "Percussionist"
       performer: "Chuck Spies"
       person_id: "18229"
@@ -595,6 +603,7 @@ No guest appearances recorded.
 | Bass | Art Koenig |
 | Guitarist | Tom Owen |
 | Keyboard | David Frank |
+| Musician | Andrew Gottesman, Jack Cavari |
 | Percussionist | Chuck Spies |
 | Trumpet | James Bossy |
 | Violinist | Avram Weiss, Myron Roman, Stanley Karpienia |
@@ -613,7 +622,6 @@ No guest appearances recorded.
 | Book | Jon Jory |
 | Dance and incidental arrangements | Peter Howard |
 | Music | Jerry Blatt |
-| Musician | Andrew Gottesman, Jack Cavari |
 | Reed | William Morimando |
 | reed | William Morimando |
 

@@ -668,6 +668,10 @@ people:
       name: "Derek Walcott"
       person_id: "23134"
     - department: "music"
+      role: "music arrangements"
+      name: "Paul Simon"
+      person_id: "87990"
+    - department: "music"
       role: "Musical Director"
       name: "Oscar Hernandez"
       person_id: "86226"
@@ -739,6 +743,10 @@ people:
       role: "Assistant Choreographer"
       name: "Megan Williams"
       person_id: "77978"
+    - department: "design"
+      role: "settings/costumes"
+      name: "Bob Crowley"
+      person_id: "11967"
     - department: "design"
       role: "associate scenic designer"
       name: "Bryan Johnson"
@@ -953,9 +961,27 @@ people:
     - role: "production stage manager"
       name: "Malcolm Ewen"
       person_id: "71758"
+    - role: "music contractor"
+      name: "Marc Silag"
+      person_id: "72058"
+    - role: "production assistant"
+      name: "Michael Hicks"
+      person_id: "78762"
+    - role: "dance captain"
+      name: "Raymond Rodriguez"
+      person_id: "91789"
     - role: "advertising"
       name: "Inc. Serino Coyne"
       person_id: "99323"
+    - role: "Synthesizer Programmer"
+      name: "Oriente López"
+      person_id: "86130"
+    - role: "Synthesizer Programmer"
+      name: "Dan Tramon"
+      person_id: "20759"
+    - role: "Music Preparation"
+      name: "Music Preparation, Inc."
+      person_id: "pbp-musicpreparationinc"
     - role: "Production Manager"
       name: "Arthur P Siccardi"
       person_id: "7224"
@@ -971,9 +997,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "Frankie Ocasio"
       person_id: "pbp-frankieocasio"
+    - role: "Fight Captain"
+      name: "Frankie Ocasio"
+      person_id: "pbp-frankieocasio"
     - role: "Casting"
       name: "Bernard Telsey"
       person_id: "9697"
+    - role: "Dance Captain"
+      name: "Raymond Rodriguez"
+      person_id: "91789"
     - role: "General Manager"
       name: "Nina Lannan Associates"
       person_id: "pbp-ninalannanassociates"
@@ -1600,6 +1632,7 @@ No guest appearances recorded.
 | Musical Director | Oscar Hernandez |
 | Orchestrations | Stanley Silverman |
 | bookwriter/lyricist | Derek Walcott |
+| music arrangements | Paul Simon |
 
 ## Direction and Choreography
 
@@ -1654,6 +1687,7 @@ No guest appearances recorded.
 | lighting designer | Natasha Katz |
 | make-up designer | Ruth Pongstaphone |
 | projection designer | Wendall K Harrington |
+| settings/costumes | Bob Crowley |
 | sound designer | Peter J Fitzgerald |
 
 ## Producing and Management
@@ -1676,20 +1710,27 @@ No guest appearances recorded.
 | Associate Company Manager | Amy Jacobs |
 | Casting | Bernard Telsey, Bernard Telsey Casting, Inc. |
 | Company Manager | Devin Keudell, Devin M Keudell |
+| Dance Captain | Raymond Rodriguez |
+| Fight Captain | Frankie Ocasio |
 | General Manager | Nina Lannan Associates |
 | General Press Representative | Aperture Public Relations |
+| Music Preparation | Music Preparation, Inc. |
 | Press Associate | Amy Jacobs, John Barlow |
 | Press Representative | Adrian Bryan Brown, Amy Jacobs, Boneau  Bryan Brown, John Barlow |
 | Production Manager | Arthur P Siccardi, Arthur Siccardi |
 | Production Stage Manager | Malcolm Ewen |
 | Stage Manager | Fredric H Orner, Valerie Lau Kee, Valerie Lau Kee Lai |
+| Synthesizer Programmer | Dan Tramon, Oriente López |
 | advertising | Inc. Serino Coyne |
 | associate company manager | Amy Beth Jacobs |
 | casting | Inc. Bernard Telsey Casting |
 | company manager | Devin M Keudell |
+| dance captain | Raymond Rodriguez |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| music contractor | Marc Silag |
 | press associate | Amy Jacobs |
 | press representative | Boneau  Bryan Brown |
+| production assistant | Michael Hicks |
 | production manager | Arthur Siccardi |
 | production stage manager | Malcolm Ewen |
 | stage manager | Fredric H Orner |
@@ -1739,25 +1780,16 @@ No guest appearances recorded.
 | Audio Consultant | Roy Halee |
 | Book | Derek Walcott, Paul Simon |
 | Conducted | Oscar Hernandez |
-| Dance Captain | Raymond Rodriguez |
 | Dialect Consultant | Pedro Pietri |
-| Fight Captain | Frankie Ocasio |
 | In Association with | DreamWorks, King World Productions, Inc. |
 | Lyrics | Derek Walcott, Paul Simon |
 | Music | Paul Simon |
 | Music Coordinator | Marc Silag |
-| Music Preparation | Music Preparation, Inc. |
 | Musical Arrangements | Oscar Hernandez, Paul Simon, Stanley Silverman |
 | Photographer | Chelsea Pennebaker, Joan Marcus, Peter Cunningham, Sage Marie Carter |
 | Rehearsal Pianist | Hector Martignon |
-| Synthesizer Programmer | Dan Tramon, Oriente López |
 | Tres / Cuatro | Nelson González |
-| dance captain | Raymond Rodriguez |
-| music arrangements | Paul Simon |
-| music contractor | Marc Silag |
-| production assistant | Michael Hicks |
 | saxaphone | Tim Ries |
-| settings/costumes | Bob Crowley |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

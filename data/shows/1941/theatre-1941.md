@@ -176,6 +176,9 @@ people:
     - role: "Stage Manager"
       name: "George Spelvin"
       person_id: "39424"
+    - role: "Technical Assistant to Mr. Oenslager"
+      name: "Isaac Benesch"
+      person_id: "48851"
     - role: "General Manager"
       name: "Richard E French"
       person_id: "92682"
@@ -334,6 +337,7 @@ No music credits recorded.
 | General Stage Manager | Robert Burton |
 | Press Representative | Bernard Simon, Howard Newman |
 | Stage Manager | George Spelvin |
+| Technical Assistant to Mr. Oenslager | Isaac Benesch |
 | company manager | Edward G Cooke |
 | general manager | Richard E French |
 | general stage manager | Robert Burton |
@@ -348,7 +352,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Material Assistance in Direction | Robert Milton |
-| Technical Assistant to Mr. Oenslager | Isaac Benesch |
 | theatre owner / operator | Select Operating Corporation |
 
 ## Box Office

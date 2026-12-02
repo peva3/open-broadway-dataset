@@ -143,6 +143,9 @@ people:
       name: "Messrs. Shubert (Lee and J. J.)"
       person_id: "ibdbp-messrsshubertleeandjj"
   crew:
+    - role: "assistant to mr. gribble"
+      name: "Fred Harris"
+      person_id: "36436"
     - role: "stage manager"
       name: "Isham Keith"
       person_id: "49025"
@@ -288,6 +291,7 @@ No direction and choreography credits recorded.
 | Role | Person |
 | --- | --- |
 | Stage Manager | Isham Keith |
+| assistant to mr. gribble | Fred Harris |
 | stage manager | Isham Keith |
 
 ## Orchestra
@@ -296,9 +300,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| assistant to mr. gribble | Fred Harris |
+No other credits credits recorded.
 
 ## Box Office
 

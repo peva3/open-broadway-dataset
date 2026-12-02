@@ -362,6 +362,15 @@ people:
     - role: "general manager"
       name: "Herman Bernstein"
       person_id: "46776"
+    - role: "assistant to mr. aronson"
+      name: "Lisa Jalowetz"
+      person_id: "68001"
+    - role: "production assistant"
+      name: "Miriam Doyle"
+      person_id: "80389"
+    - role: "Assistant to Mr. Aronson"
+      name: "Lisa Jalowetz"
+      person_id: "68001"
     - role: "Stage Manager"
       name: "David Gray Jr."
       person_id: "21791"
@@ -793,14 +802,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Mr. Aronson | Lisa Jalowetz |
 | Company Manager | Warren P. Munsell, Jr. |
 | General Manager | Herman Bernstein |
 | Press Representative | Abner D Klipstein, Leo Freedman |
 | Production Stage Manager | David Gray Jr. |
 | Stage Manager | Arthur Hughes, David Gray Jr. |
+| assistant to mr. aronson | Lisa Jalowetz |
 | company manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general manager | Herman Bernstein |
 | press representative | Abner D Klipstein |
+| production assistant | Miriam Doyle |
 | production stage manager | David Gray Jr. |
 | stage manager | Arthur Hughes |
 
@@ -810,11 +822,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Assistant to Mr. Aronson | Lisa Jalowetz |
-| assistant to mr. aronson | Lisa Jalowetz |
-| production assistant | Miriam Doyle |
+No other credits credits recorded.
 
 ## Box Office
 

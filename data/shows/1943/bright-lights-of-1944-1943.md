@@ -266,6 +266,10 @@ people:
   standbys: []
   creative:
     - department: "music"
+      role: "music arrangements"
+      name: "Hans Spiaiek"
+      person_id: "43126"
+    - department: "music"
       role: "composer"
       name: "Jerry Livingston"
       person_id: "54968"
@@ -531,6 +535,7 @@ No guest appearances recorded.
 | composer | Jerry Livingston |
 | conductor | Max Meth |
 | lyricist | Mack David |
+| music arrangements | Hans Spiaiek |
 
 ## Direction and Choreography
 
@@ -578,7 +583,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Book | Charles Sherman, Norman H Anthony |
 | Lyrics | Mack David |
-| music arrangements | Hans Spiaiek |
 
 ## Box Office
 

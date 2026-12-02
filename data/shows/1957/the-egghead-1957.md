@@ -198,6 +198,9 @@ people:
     - role: "production stage manager"
       name: "Porter Van Zandt"
       person_id: "90351"
+    - role: "production assistant"
+      name: "Susan Roy"
+      person_id: "102176"
     - role: "Production Stage Manager"
       name: "Porter Van Zandt"
       person_id: "90351"
@@ -375,6 +378,7 @@ No music credits recorded.
 | company manager | Chandos Sweet |
 | general manager | Charles Mooney |
 | press representative | Harvey B Sabinson |
+| production assistant | Susan Roy |
 | production stage manager | Porter Van Zandt |
 | stage manager | Jack Betts |
 
@@ -384,9 +388,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| production assistant | Susan Roy |
+No other credits credits recorded.
 
 ## Box Office
 

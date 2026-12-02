@@ -407,6 +407,12 @@ people:
     - role: "production stage manager"
       name: "Lori M Doyle"
       person_id: "68648"
+    - role: "Assistant to Mr. McLane"
+      name: "Antje Ellermann"
+      person_id: "6288"
+    - role: "Assistant to Mr. Kaczorowski"
+      name: "Amy Appleyard"
+      person_id: "4332"
     - role: "Production Stage Manager"
       name: "Lori M Doyle"
       person_id: "68648"
@@ -434,7 +440,14 @@ people:
     - role: "Advertising"
       name: "Nappi / Eliran / Murphy, Ltd."
       person_id: "pbp-nappieliranmurphyltd"
-  orchestra: []
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
+  orchestra:
+    - instrument: "musician"
+      performer: "Gab Hegedus"
+      person_id: "37420"
+      chair: null
   replacements: []
   guest_appearances: []
 box_office:
@@ -542,7 +555,6 @@ recordings: []
 flags:
   - "no-wikipedia-match"
 gaps:
-  - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -690,8 +702,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Nappi / Eliran / Murphy, Ltd. |
+| Assistant to Mr. Kaczorowski | Amy Appleyard |
+| Assistant to Mr. McLane | Antje Ellermann |
 | Company Manager | Denys Baker |
 | Press Representative | Adrian Bryan Brown, Aperture Public Relations, Erin Dunn, Paula Mallino |
+| Production Photographer | Joan Marcus |
 | Production Stage Manager | Lori M Doyle |
 | Roundabout General Manager | Ellen Richard |
 | Stage Manager | Alex Lyu Volckhausen |
@@ -704,19 +719,17 @@ No music credits recorded.
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| musician | Gab Hegedus |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
-| Assistant to Mr. Kaczorowski | Amy Appleyard |
-| Assistant to Mr. McLane | Antje Ellermann |
-| Production Photographer | Joan Marcus |
 | Roundabout Artistic Associate | Jim Carnahan |
 | Translation Commissioned by | Hartford Stage |
 | Translator | Lanford Wilson |
-| musician | Gab Hegedus |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
@@ -758,7 +771,6 @@ Sisters Olga, Masha and Irina long to leave their provincial military town for M
 
 ## Data Gaps
 
-- No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 

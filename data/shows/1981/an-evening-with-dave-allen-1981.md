@@ -73,6 +73,9 @@ people:
     - role: "assistant to the general manager"
       name: "Dorothy Finn"
       person_id: "25072"
+    - role: "production supervisor"
+      name: "Jeremiah J Harris"
+      person_id: "54704"
     - role: "production stage manager"
       name: "Lynne Guerra"
       person_id: "70499"
@@ -82,6 +85,9 @@ people:
     - role: "press assistant"
       name: "Timothy Fisher"
       person_id: "105054"
+    - role: "Production Supervisor"
+      name: "Jeremiah J Harris"
+      person_id: "54704"
     - role: "Production Stage Manager"
       name: "Lynne Guerra"
       person_id: "70499"
@@ -254,12 +260,14 @@ No direction and choreography credits recorded.
 | Press Assistant | Timothy Fisher |
 | Press Representative | Barbara Schwei, Les Schecter |
 | Production Stage Manager | Lynne Guerra |
+| Production Supervisor | Jeremiah J Harris |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant to the general manager | Dorothy Finn |
 | general manager | Norman E Rothstein |
 | press assistant | Timothy Fisher |
 | press representative | Barbara Schwei |
 | production stage manager | Lynne Guerra |
+| production supervisor | Jeremiah J Harris |
 
 ## Orchestra
 
@@ -270,8 +278,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced in Association with | Theatre Now, Inc. |
-| Production Supervisor | Jeremiah J Harris |
-| production supervisor | Jeremiah J Harris |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

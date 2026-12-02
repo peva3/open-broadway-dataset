@@ -656,6 +656,9 @@ people:
       name: "Dwight Deere Wiman"
       person_id: "25974"
   crew:
+    - role: "assistant to mr. logan"
+      name: "Carmen Lewis"
+      person_id: "14628"
     - role: "stage manager"
       name: "Edward Mendelsohn"
       person_id: "28137"
@@ -942,6 +945,7 @@ No guest appearances recorded.
 | Stage Manager | Edward Mendelsohn |
 | assistant press representative | Howard Newman |
 | assistant stage manager | Elwell Cobb |
+| assistant to mr. logan | Carmen Lewis |
 | business manager | JH Del Bondio |
 | general manager | Forrest C Haring |
 | press representative | James Proctor |
@@ -962,7 +966,6 @@ No guest appearances recorded.
 | Book | Lorenz Hart, Richard Rodgers |
 | Lyrics | Lorenz Hart |
 | Music | Richard Rodgers |
-| assistant to mr. logan | Carmen Lewis |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

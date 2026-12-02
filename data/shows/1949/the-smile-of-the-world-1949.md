@@ -113,6 +113,10 @@ people:
       role: "Staging"
       name: "Garson Kanin"
       person_id: "37660"
+    - department: "direction"
+      role: "Director"
+      name: "Garson Kanin"
+      person_id: "37660"
     - department: "design"
       role: "scenic designer"
       name: "Donald Oenslager"
@@ -133,6 +137,22 @@ people:
       role: "Costume Design"
       name: "Forrest Thayer"
       person_id: "34450"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Forrest Thayer"
+      person_id: "34450"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Mainbocher"
+      person_id: "pbp-mainbocher"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Donald Oenslager"
+      person_id: "24343"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -258,6 +278,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Garson Kanin |
 | Staging | Garson Kanin |
 | director (staging) | Garson Kanin |
 
@@ -266,8 +287,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Forrest Thayer |
+| Costume Designer | Forrest Thayer, Mainbocher |
 | Lighting Design | Donald Oenslager |
+| Lighting Designer | Donald Oenslager |
 | Scenic Design | Donald Oenslager |
+| Scenic Designer | Donald Oenslager |
 | costume designer | Forrest Thayer |
 | scenic designer | Donald Oenslager |
 
@@ -323,3 +347,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-smile-of-the-world-2055): opening-night credits, orchestra and understudies.

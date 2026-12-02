@@ -378,12 +378,18 @@ people:
     - role: "press representative"
       name: "Barlow Hartman Public Relations"
       person_id: "8447"
+    - role: "assistant to mr. prince"
+      name: "Brad Rouse"
+      person_id: "12582"
     - role: "stage manager"
       name: "Brian Meister"
       person_id: "12913"
     - role: "marketing"
       name: "Hugh Hysell Communications"
       person_id: "47681"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "company manager"
       name: "Lane Marsh"
       person_id: "64572"
@@ -396,9 +402,15 @@ people:
     - role: "assistant stage manager"
       name: "Matthew Leiner"
       person_id: "76726"
+    - role: "technical supervisor"
+      name: "Nick Schwartz Hall"
+      person_id: "84713"
     - role: "advertising"
       name: "Inc. Spotco"
       person_id: "97728"
+    - role: "Assistant to Mr. Prince"
+      name: "Brad Rouse"
+      person_id: "12582"
     - role: "Production Stage Manager"
       name: "Lisa Dawn Cave"
       person_id: "67973"
@@ -408,6 +420,9 @@ people:
     - role: "Stage Manager"
       name: "Matthew Leiner"
       person_id: "76726"
+    - role: "Technical Supervisor"
+      name: "Nick Schwartz Hall"
+      person_id: "84713"
     - role: "Casting"
       name: "Mark Simon"
       person_id: "74804"
@@ -718,6 +733,7 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | SPOTCo, Inc., SpotCo |
 | Assistant Stage Manager | Matthew Leiner |
+| Assistant to Mr. Prince | Brad Rouse |
 | Associate General Manager | Aaron Lustbader |
 | Casting | Mark Simon |
 | Company Manager | Lane Marsh |
@@ -727,16 +743,20 @@ No guest appearances recorded.
 | Press Representative | Barlow Hartman Public Relations, Rob Finn, Wayne Wolfe |
 | Production Stage Manager | Lisa Dawn Cave |
 | Stage Manager | Brian Meister, Matthew Leiner |
+| Technical Supervisor | Nick Schwartz Hall |
 | advertising | Inc. Spotco |
 | assistant stage manager | Matthew Leiner |
+| assistant to mr. prince | Brad Rouse |
 | associate general manager | Aaron Lustbader |
 | casting | Mark Simon |
 | company manager | Lane Marsh |
 | general manager | Alan Wasser Associates |
 | marketing | Hugh Hysell Communications |
 | press representative | Barlow Hartman Public Relations |
+| production photographer | Joan Marcus |
 | production stage manager | Lisa Dawn Cave |
 | stage manager | Brian Meister |
+| technical supervisor | Nick Schwartz Hall |
 
 ## Orchestra
 
@@ -746,14 +766,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant to Mr. Prince | Brad Rouse |
 | Based on a Memoir | Carol Burnett |
 | Original Production | The Goodman Theatre |
 | Photographer | Joan Marcus |
-| Technical Supervisor | Nick Schwartz Hall |
-| assistant to mr. prince | Brad Rouse |
-| production photographer | Joan Marcus |
-| technical supervisor | Nick Schwartz Hall |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

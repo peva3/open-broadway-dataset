@@ -251,6 +251,10 @@ people:
   standbys: []
   creative:
     - department: "writing"
+      role: "dramaturgy"
+      name: "Edward Sobel"
+      person_id: "28303"
+    - department: "writing"
       role: "playwright"
       name: "Tracy Letts"
       person_id: "106077"
@@ -258,6 +262,10 @@ people:
       role: "Playwright"
       name: "Tracy Letts"
       person_id: "106077"
+    - department: "writing"
+      role: "Dramaturg"
+      name: "Edward Sobel"
+      person_id: "28303"
     - department: "direction"
       role: "director"
       name: "Anna D Shapiro"
@@ -406,6 +414,12 @@ people:
     - role: "Production Props"
       name: "Larry Jennino"
       person_id: "pbp-larryjennino"
+    - role: "Dance Captain"
+      name: "Ariana Venturi"
+      person_id: "pbp-arianaventuri"
+    - role: "Company Dialect and Vocal Coach"
+      name: "Gigi Buffington"
+      person_id: "pbp-gigibuffington"
     - role: "Company Manager"
       name: "Bruce Klinger"
       person_id: "13200"
@@ -862,7 +876,9 @@ No music credits recorded.
 | Assistant Company Manager | Annie Schroeder, David Norwood |
 | Assistant Stage Manager | Carolyn Reich, Shae Candelaria |
 | Casting | Caparelliotis Casting |
+| Company Dialect and Vocal Coach | Gigi Buffington |
 | Company Manager | Bruce Klinger, J Anthony Magner, Michael Altbaum |
+| Dance Captain | Ariana Venturi |
 | Digital Marketing | Situation Interactive |
 | General Press Representative | Alex Seeley, Chaliece Dillon, Jeffrey Fauver, Lauren Duffy, Matt Polk, Polk &amp; Co. |
 | Original Casting | JC Clementz |
@@ -878,17 +894,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Dialect and Vocal Coach | Gigi Buffington |
 | Cultural Collaborator | Ty Defoe |
-| Dance Captain | Ariana Venturi |
 | Digital Content and Community | Super Awesome Friends |
 | Diversity and Inclusion Consultant | Tiffanie Claude |
-| Dramaturg | Edward Sobel |
 | General Management | RCI Theatricals |
 | Original Production | Steppenwolf Theatre Company |
 | Production Photography | Jeremy Daniel, Michael Brosilow |
 | Technical Supervision | Hudson Theatrical Associates |
-| dramaturgy | Edward Sobel |
 | original music | André Pluess |
 
 ## Box Office

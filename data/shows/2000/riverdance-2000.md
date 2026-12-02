@@ -914,6 +914,10 @@ people:
       name: "Madeleine Cartwright"
       person_id: "pbp-madeleinecartwright"
     - department: "writing"
+      role: "additional material (special verse)"
+      name: "Theo Dorgan"
+      person_id: "104082"
+    - department: "writing"
       role: "source material (poetry excerpts)"
       name: "WB Yeats"
       person_id: "108655"
@@ -1050,9 +1054,21 @@ people:
       name: "Abhann Productions"
       person_id: "584"
   crew:
+    - role: "dance captain (irish dance troupe)"
+      name: "Andrea Curley"
+      person_id: "4571"
     - role: "production stage manager"
       name: "Anne Layde"
       person_id: "5853"
+    - role: "musical coordinator"
+      name: "David Lai"
+      person_id: "21949"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
+    - role: "dance captain (tappers)"
+      name: "Karen Callaway Williams"
+      person_id: "61765"
     - role: "production manager"
       name: "Marie Barrett"
       person_id: "73333"
@@ -1068,6 +1084,15 @@ people:
     - role: "company manager"
       name: "Thom Clay"
       person_id: "104303"
+    - role: "NY Musical Coordinator"
+      name: "David Lai"
+      person_id: "21949"
+    - role: "NY Musical Coordinator"
+      name: "Kristen Allen Blodgette"
+      person_id: "pbp-kristenallenblodgette"
+    - role: "Dance Captain (Moscow Folk Ballet Company)"
+      name: "Andrei Kisselev"
+      person_id: "4627"
     - role: "Production Manager"
       name: "Paula Burke"
       person_id: "pbp-paulaburke"
@@ -1083,6 +1108,15 @@ people:
     - role: "NY Casting Consultants"
       name: "Johnson Liff Associates"
       person_id: "58990"
+    - role: "Dance Captain (Irish Dance Troupe)"
+      name: "Paula Goulding"
+      person_id: "88131"
+    - role: "Dance Captain (Tappers)"
+      name: "Karen Callaway Williams"
+      person_id: "61765"
+    - role: "Assistant Dance Captain (Irish Dance Troupe)"
+      name: "Anthony Savage"
+      person_id: "6259"
     - role: "Company Manager"
       name: "Jennifer R. Graves"
       person_id: "pbp-jenniferrgraves"
@@ -1110,6 +1144,9 @@ people:
     - role: "Stage Manager"
       name: "Liz Nugent"
       person_id: "pbp-liznugent"
+    - role: "Dance Captain (Irish Dance Troupe)"
+      name: "Andrea Curley"
+      person_id: "4571"
     - role: "Company Manager"
       name: "Thom Clay"
       person_id: "104303"
@@ -1117,6 +1154,18 @@ people:
     - instrument: "Keyboards"
       performer: "David Downes"
       person_id: "pbp-daviddownes"
+      chair: null
+    - instrument: "Musician"
+      performer: "Brian Kenney"
+      person_id: "pbp-briankenney"
+      chair: null
+    - instrument: "Musician"
+      performer: "Tsidii Le Loka"
+      person_id: "106282"
+      chair: null
+    - instrument: "Musician"
+      performer: "Maria Pagés"
+      person_id: "73133"
       chair: null
     - instrument: "Accordion"
       performer: "Ã‰ilís Egan"
@@ -1831,19 +1880,28 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Serino Coyne |
+| Assistant Dance Captain (Irish Dance Troupe) | Anthony Savage |
 | Assistant Stage Manager | Nicholas Quaife |
 | Associate Company Manager | Lauren P Yates |
 | Company Manager | Jennifer R. Graves, Thom Clay |
+| Dance Captain (Irish Dance Troupe) | Andrea Curley, Paula Goulding |
+| Dance Captain (Moscow Folk Ballet Company) | Andrei Kisselev |
+| Dance Captain (Tappers) | Karen Callaway Williams |
 | Marketing | The Walton Group |
 | NY Casting Consultants | Johnson Liff Associates |
+| NY Musical Coordinator | David Lai, Kristen Allen Blodgette |
 | Press Representative | Merle Frimark Associates |
 | Production Manager | Marie Barrett, Paula Burke |
 | Production Stage Manager | Anne Layde, John C McNamara |
 | Stage Manager | Lisa Jean Lewis, Liz Nugent, Tariq Rifaat |
 | assistant stage manager | Nicholas Quaife |
 | company manager | Thom Clay |
+| dance captain (irish dance troupe) | Andrea Curley |
+| dance captain (tappers) | Karen Callaway Williams |
+| musical coordinator | David Lai |
 | press representative | Merle Frimark Associates |
 | production manager | Marie Barrett |
+| production photographer | Joan Marcus |
 | production stage manager | Anne Layde |
 | stage manager | Tariq Rifaat |
 
@@ -1856,6 +1914,7 @@ No guest appearances recorded.
 | Drums and Percussion | Desi Reynolds |
 | Electric and Acoustic Guitars | Des Moore |
 | Keyboards | David Downes |
+| Musician | Brian Kenney, Maria Pagés, Tsidii Le Loka |
 | Percussion | Noel Heraty |
 | Soprano and Alto Saxophones | Kenneth Edge |
 
@@ -1863,19 +1922,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Dance Captain (Irish Dance Troupe) | Anthony Savage |
 | Bodhran, Bongos | Robbie Harris |
 | Choir Leader - Riverdance Singers | Joanna Higgins |
 | Consultant | WattDobie Productions |
-| Dance Captain (Irish Dance Troupe) | Andrea Curley, Paula Goulding |
-| Dance Captain (Moscow Folk Ballet Company) | Andrei Kisselev |
-| Dance Captain (Tappers) | Karen Callaway Williams |
 | Fiddle | Athena O'Lochlainn |
 | Gadulka, Kaval, Gaida and Bazouki | Nicola Parov |
 | Lyrics | Bill Whelan |
 | Music | Bill Whelan |
-| Musician | Brian Kenney, Maria Pagés, Tsidii Le Loka |
-| NY Musical Coordinator | David Lai, Kristen Allen Blodgette |
 | Original Principal Irish Dance Choregrapher | Michael Flatley |
 | Original Riverdance Eurovision Costumes | Margaret Crosse |
 | Photographer | Joan Marcus, Tony Higgins |
@@ -1886,12 +1939,7 @@ No guest appearances recorded.
 | Riverdance Orchestra | Athena Tergis, Cathal Synnott, Ivan Goff |
 | Special written verse | Theo Dorgan |
 | Uilleann pipes/low whistles | John O'Brien |
-| additional material (special verse) | Theo Dorgan |
 | consultant | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| dance captain (irish dance troupe) | Andrea Curley |
-| dance captain (tappers) | Karen Callaway Williams |
-| musical coordinator | David Lai |
-| production photographer | Joan Marcus |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

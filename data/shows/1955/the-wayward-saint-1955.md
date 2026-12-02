@@ -193,12 +193,18 @@ people:
     - role: "stage manager"
       name: "Murray Queen"
       person_id: "83056"
+    - role: "production assistant"
+      name: "Nella Hinton"
+      person_id: "84239"
     - role: "press representative"
       name: "Phyllis Perlman"
       person_id: "90091"
     - role: "general manager"
       name: "Richard E French"
       person_id: "92682"
+    - role: "Production Supervisor"
+      name: "Elliott Nugent"
+      person_id: "30081"
     - role: "General Stage Manager"
       name: "Charles Durand"
       person_id: "16204"
@@ -391,12 +397,14 @@ No guest appearances recorded.
 | General Manager | Richard E French |
 | General Stage Manager | Charles Durand |
 | Press Representative | Marian Byram, Phyllis Perlman |
+| Production Supervisor | Elliott Nugent |
 | Stage Manager | Murray Queen |
 | advertising representative | Fred Golden |
 | associate press representative | David Powers |
 | general manager | Richard E French |
 | general stage manager | Charles Durand |
 | press representative | Phyllis Perlman |
+| production assistant | Nella Hinton |
 | stage manager | Murray Queen |
 
 ## Orchestra
@@ -409,8 +417,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Dramatic Pantomime | Betty Luster |
 | Produced In Association with | Elliott Nugent |
-| Production Supervisor | Elliott Nugent |
-| production assistant | Nella Hinton |
 
 ## Box Office
 

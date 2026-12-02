@@ -189,6 +189,9 @@ people:
     - role: "stage manager"
       name: "Anita Ross"
       person_id: "5152"
+    - role: "technical supervisor"
+      name: "Arthur Siccardi"
+      person_id: "7303"
     - role: "production stage manager"
       name: "Mitchell Erickson"
       person_id: "81190"
@@ -204,6 +207,15 @@ people:
     - role: "Stage Manager"
       name: "Anita Ross"
       person_id: "5152"
+    - role: "Technical Supervisor"
+      name: "Arthur P Siccardi"
+      person_id: "7224"
+    - role: "Technical Supervisor"
+      name: "Theatrical Services, Inc."
+      person_id: "pbp-theatricalservicesinc"
+    - role: "Dialogue Coach"
+      name: "Sandy Pace"
+      person_id: "pbp-sandypace"
     - role: "General Manager"
       name: "Niko Companies, Ltd."
       person_id: "pbp-nikocompaniesltd"
@@ -617,18 +629,21 @@ No music credits recorded.
 | --- | --- |
 | Advertising | LeDonne, Wilner &amp; Weiner, Inc., LeDonne, Wilner, & Weiner, Inc. |
 | Company Manager | Rick Shulman |
+| Dialogue Coach | Sandy Pace |
 | General Manager | Niko Associates, Inc. (Manny Kladitis, Founder and President), Niko Companies, Ltd. |
 | General Press Representation | SpringerChicoine Public Relations |
 | General Press Representative | SpringerChicoine Public Relations |
 | Press Representative | Ann Guzzi, Candi Adams, Charles J. Siedenburg, Gary Springer, Susan Chicoine, Tiina Piirsoo |
 | Production Stage Manager | Mitchell Erickson |
 | Stage Manager | Anita Ross |
+| Technical Supervisor | Arthur P Siccardi, Theatrical Services, Inc. |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Rick Shulman |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | SpringerChicoine Public Relations |
 | production stage manager | Mitchell Erickson |
 | stage manager | Anita Ross |
+| technical supervisor | Arthur Siccardi |
 
 ## Orchestra
 
@@ -638,9 +653,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Dialogue Coach | Sandy Pace |
-| Technical Supervisor | Arthur P Siccardi, Theatrical Services, Inc. |
-| technical supervisor | Arthur Siccardi |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

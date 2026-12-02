@@ -102,6 +102,9 @@ people:
     - role: "company manager"
       name: "Mark Bramble"
       person_id: "74590"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
     - role: "Stage Manager"
       name: "Larry Bussard"
       person_id: "64660"
@@ -264,6 +267,7 @@ No guest appearances recorded.
 | company manager | Mark Bramble |
 | general manager | Jack Schlissel |
 | press representative | C George Willard |
+| production photographer | Martha Swope |
 | production stage manager | Larry Bussard |
 
 ## Orchestra
@@ -279,7 +283,6 @@ No orchestra credits recorded.
 | Photographer | Martha Swope |
 | Pianist | Julian Stein, Paul Trueblood |
 | costumes (gowns) | John Fitzpatrick |
-| production photographer | Martha Swope |
 
 ## Box Office
 

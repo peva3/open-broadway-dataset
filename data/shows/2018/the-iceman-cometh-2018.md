@@ -531,6 +531,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Matthew Matulewicz"
       person_id: "pbp-matthewmatulewicz"
+    - role: "Dialect Coach"
+      name: "Kate Wilson"
+      person_id: "62142"
     - role: "Company Manager"
       name: "Daniel Hoyos"
       person_id: "20949"
@@ -558,6 +561,9 @@ people:
     - role: "Advertising"
       name: "BLT Communications"
       person_id: "pbp-bltcommunications"
+    - role: "Production Photographer"
+      name: "Brigitte Lacombe"
+      person_id: "13003"
     - role: "General Manager"
       name: "Joey+Parnes+Productions"
       person_id: "56666"
@@ -938,10 +944,12 @@ No music credits recorded.
 | Associate Company Manager | Jessica Fried |
 | Casting | Heidi Griffiths, Heidi Griffiths, C.S.A., Jordan Thaler, Jordan Thaler, C.S.A. |
 | Company Manager | Daniel Hoyos |
+| Dialect Coach | Kate Wilson |
 | General Manager | Joey+Parnes+Productions |
 | General Press Representative | DKC/O&amp;M |
 | Press Representative | Bill Coyle, DKC/O&M, Marie Bshara, Matthew Troillett, Rick Miramontez |
 | Production Manager | Aurora Productions |
+| Production Photographer | Brigitte Lacombe |
 | Production Stage Manager | Narda Alcorn, Narda E Alcorn |
 | Stage Manager | Anne McPherson |
 | general manager | Joey+Parnes+Productions |
@@ -956,9 +964,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Dialect Coach | Kate Wilson |
 | General Management | Joey+Parnes+Productions |
-| Production Photographer | Brigitte Lacombe |
 
 ## Box Office
 

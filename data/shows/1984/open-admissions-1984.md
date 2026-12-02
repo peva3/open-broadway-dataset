@@ -316,6 +316,9 @@ people:
     - role: "advertising"
       name: "Jon Wilner"
       person_id: "59077"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
     - role: "casting"
       name: "Meg Simon"
       person_id: "77948"
@@ -625,6 +628,7 @@ No music credits recorded.
 | general manager | The Kingwill Office |
 | general press representative | Shirley+Herz+Associates |
 | press associate | Sam Rudy |
+| production photographer | Martha Swope |
 | production stage manager | Paul Phillips |
 | stage manager | Michael J Frank |
 
@@ -640,7 +644,6 @@ No orchestra credits recorded.
 | Photographer | Martha Swope |
 | Presented in the fall of 1982 at | The Long Wharf Theatre |
 | Produced in Association with | Universal Theatrical Group |
-| production photographer | Martha Swope |
 | theatre owner / operator | Irving Berlin |
 
 ## Box Office

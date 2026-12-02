@@ -134,12 +134,20 @@ people:
       role: "Staging"
       name: "Lewis Allen"
       person_id: "66985"
+    - department: "direction"
+      role: "Director"
+      name: "Lewis Allen"
+      person_id: "66985"
     - department: "design"
       role: "scenic designer"
       name: "Watson Barratt"
       person_id: "109569"
     - department: "design"
       role: "Scenic Design"
+      name: "Watson Barratt"
+      person_id: "109569"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Watson Barratt"
       person_id: "109569"
   producers:
@@ -280,6 +288,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Lewis Allen |
 | Staging | Lewis Allen |
 | director (staging) | Lewis Allen |
 
@@ -288,6 +297,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Watson Barratt |
+| Scenic Designer | Watson Barratt |
 | scenic designer | Watson Barratt |
 
 ## Producing and Management
@@ -342,3 +352,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Laburnum Grove (play)](https://en.wikipedia.org/wiki/Laburnum_Grove_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/laburnum-grove-7926): opening-night credits, orchestra and understudies.

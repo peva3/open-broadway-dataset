@@ -262,6 +262,9 @@ people:
     - role: "casting consultant"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "production assistant"
+      name: "Don Tango"
+      person_id: "24119"
     - role: "general press representative"
       name: "Ellen Zeisler"
       person_id: "30029"
@@ -274,6 +277,18 @@ people:
     - role: "company manager"
       name: "Julie Crosby"
       person_id: "61159"
+    - role: "production associate"
+      name: "Nadine Aronson"
+      person_id: "83301"
+    - role: "musical coordinator"
+      name: "\"Red\" Seymour Press"
+      person_id: "99366"
+    - role: "technical supervisor"
+      name: "Val Medina"
+      person_id: "106534"
+    - role: "Musical Coordinator"
+      name: "Seymour Red Press"
+      person_id: "99389"
     - role: "Production Stage Manager"
       name: "Joe Lorden"
       person_id: "56387"
@@ -492,6 +507,7 @@ No guest appearances recorded.
 | Company Manager | Julie Crosby |
 | General Manager | Norman Rothstein & Associates, Inc., Norman Rothstein &amp; Associates, Inc. |
 | General Press Representative | Ellen Zeisler, Kevin P McAnarney, Susan Bloch & Company, Susan Bloch &amp; Company |
+| Musical Coordinator | Seymour Red Press |
 | Production Stage Manager | Joe Lorden |
 | Stage Manager | Jack Gianino |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -499,8 +515,12 @@ No guest appearances recorded.
 | company manager | Julie Crosby |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Ellen Zeisler |
+| musical coordinator | "Red" Seymour Press |
+| production assistant | Don Tango |
+| production associate | Nadine Aronson |
 | production stage manager | Joe Lorden |
 | stage manager | Jack Gianino |
+| technical supervisor | Val Medina |
 
 ## Orchestra
 
@@ -513,15 +533,10 @@ No orchestra credits recorded.
 | Conception | André Heller |
 | Conducted | J Leonard Oxley |
 | English adapation by | Mel Howard |
-| Musical Coordinator | Seymour Red Press |
 | Originally produced in Europe by | Peter Schwenkow, Stefan Seigner |
 | Originally produced in Europe in association with | Vereinigte Bühnen Wien GmbH |
 | Produced in Association with | Jean D Weill |
 | Technical Staff | Val Medina |
-| musical coordinator | "Red" Seymour Press |
-| production assistant | Don Tango |
-| production associate | Nadine Aronson |
-| technical supervisor | Val Medina |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

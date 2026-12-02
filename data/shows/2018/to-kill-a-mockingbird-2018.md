@@ -740,6 +740,12 @@ people:
     - role: "Production Props Supervisor"
       name: "Ray Wetmore"
       person_id: "pbp-raywetmore"
+    - role: "Fight Captain"
+      name: "Ted Koch"
+      person_id: "103232"
+    - role: "Dialect Coach"
+      name: "Kate Wilson"
+      person_id: "62142"
     - role: "General Manager"
       name: "Joey+Parnes+Productions"
       person_id: "56666"
@@ -764,6 +770,9 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Production Photographer"
+      name: "Julieta Cervantes"
+      person_id: "pbp-julietacervantes"
     - role: "Casting"
       name: "Telsey + Company"
       person_id: "103384"
@@ -1804,10 +1813,13 @@ No guest appearances recorded.
 | Associate Company Manager | Kendall Booher, Shira Wolf, Susan Keappock |
 | Casting | Daniel Swee, Telsey + Company |
 | Company Manager | Elizabeth M Talmadge, Megan Curren |
+| Dialect Coach | Kate Wilson |
+| Fight Captain | Ted Koch |
 | General Manager | Alchemy Production Group LLC, Joey+Parnes+Productions, Wagner Johnson Productions |
 | General Press Representative | DKC/O&amp;M |
 | Press Representative | Caroline Weber, Gerilyn Shur, Marie Bshara, Rick Miramontez |
 | Production Manager | Aurora Productions |
+| Production Photographer | Julieta Cervantes |
 | Production Props Supervisor | Ray Wetmore |
 | Production Stage Manager | Charles Means, J. Jason Daunter |
 | Stage Manager | Lisa Buxbaum, Rachel Zack |
@@ -1826,11 +1838,8 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Cultural Coordinator | Tavia Rivée Jefferson |
-| Dialect Coach | Kate Wilson |
 | Digital Consultant | Ian Tarbert, Tyler Fowler |
-| Fight Captain | Ted Koch |
 | Original Music by | Adam Guettel |
-| Production Photographer | Julieta Cervantes |
 | author | Aaron Sorkin |
 | music | Adam Guettel |
 

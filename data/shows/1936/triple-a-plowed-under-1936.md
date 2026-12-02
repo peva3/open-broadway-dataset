@@ -125,7 +125,19 @@ people:
     - role: "Producer"
       name: "Living Newspaper Unit of the Federal Theatre Project of the WPA"
       person_id: "pbp-livingnewspaperunitofthefederaltheatreprojectofthewpa"
-  crew: []
+  crew:
+    - role: "production supervisor"
+      name: "Morris Watson"
+      person_id: "81893"
+    - role: "Production Supervisor"
+      name: "Morris Watson"
+      person_id: "81893"
+    - role: "Production Supervisor"
+      name: "John Brennan"
+      person_id: "pbp-johnbrennan"
+    - role: "Production Supervisor"
+      name: "Ned Glass"
+      person_id: "84041"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -168,7 +180,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -270,7 +281,10 @@ No guest appearances recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Supervisor | John Brennan, Morris Watson, Ned Glass |
+| production supervisor | Morris Watson |
 
 ## Orchestra
 
@@ -281,8 +295,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Dramatization | Arthur Arent |
-| Production Supervisor | John Brennan, Morris Watson, Ned Glass |
-| production supervisor | Morris Watson |
 
 ## Box Office
 
@@ -305,7 +317,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.

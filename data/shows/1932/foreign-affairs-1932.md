@@ -86,6 +86,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Waiter"
+      performer: "Edouard Laroche"
+      person_id: "27603"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -120,6 +127,9 @@ people:
     - role: "Producer"
       name: "B F Kamsler"
       person_id: "7910"
+    - role: "Producer"
+      name: "B Franklin Kamsler"
+      person_id: "7916"
   crew: []
   orchestra: []
   replacements: []
@@ -213,6 +223,7 @@ No pre-Broadway engagement recorded.
 | Tigani | J Edward Bromberg |
 | Tito Lanni | Henry Hull |
 | Waiter | Edouard La Roche |
+| Waiter | Edouard Laroche |
 | Waiter | Edward La Roche |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -248,7 +259,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | B F Kamsler, Lester Fuller |
+| Producer | B F Kamsler, B Franklin Kamsler, Lester Fuller |
 | producer | B Franklin Kamsler |
 
 ## Stage Crew
@@ -296,3 +307,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/foreign-affairs-11531): opening-night credits, orchestra and understudies.

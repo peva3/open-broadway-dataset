@@ -337,6 +337,9 @@ people:
       name: "Mildred Freed Alberg"
       person_id: "79759"
   crew:
+    - role: "production assistant"
+      name: "Bruce W Stark"
+      person_id: "13259"
     - role: "press representative"
       name: "David Powers"
       person_id: "22154"
@@ -589,6 +592,7 @@ No music credits recorded.
 | general manager | Herman Bernstein |
 | general press representative | Harvey B Sabinson |
 | press representative | David Powers |
+| production assistant | Bruce W Stark |
 | production stage manager | Howard Whitfield |
 
 ## Orchestra
@@ -599,7 +603,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| production assistant | Bruce W Stark |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

@@ -382,6 +382,14 @@ people:
       name: "Jason Howland"
       person_id: "53134"
     - department: "music"
+      role: "Vocal Music Arrangements"
+      name: "Jason Howland"
+      person_id: "53134"
+    - department: "music"
+      role: "Vocal Music Arrangements"
+      name: "Ron Melrose"
+      person_id: "95652"
+    - department: "music"
       role: "Composer"
       name: "Frank Wildhorn"
       person_id: "36091"
@@ -682,6 +690,12 @@ people:
       name: "Stageventures 2010 Limited Partnership"
       person_id: "100778"
   crew:
+    - role: "Synthesizer Programmer"
+      name: "Randy Cohen"
+      person_id: "91355"
+    - role: "Music Preparation"
+      name: "Anixter Rice Music Services"
+      person_id: "pbp-anixterricemusicservices"
     - role: "Production Stage Manager"
       name: "David O'Brien"
       person_id: "22110"
@@ -691,12 +705,24 @@ people:
     - role: "Assistant Stage Manager"
       name: "Colleen Danaher"
       person_id: "19350"
+    - role: "Fight Captain"
+      name: "Stefan Raulston"
+      person_id: "101017"
+    - role: "Technical Supervisor"
+      name: "Christopher C Smith"
+      person_id: "18031"
     - role: "Casting"
       name: "Dave Clemmons"
       person_id: "21395"
     - role: "Casting"
       name: "Joy Dewing"
       person_id: "pbp-joydewing"
+    - role: "Dance Captain"
+      name: "Mallauri Esquibel"
+      person_id: "71808"
+    - role: "Assistant Dance Captain"
+      name: "Lauren Lim Jackson"
+      person_id: "65078"
     - role: "General Manager"
       name: "The Charlotte Wilcox Company"
       person_id: "pbp-thecharlottewilcoxcompany"
@@ -1064,6 +1090,7 @@ No guest appearances recorded.
 | Musical Supervisor | Kim Scharnberg |
 | Orchestrations | Kim Scharnberg |
 | Supervising Music Director | Jason Howland |
+| Vocal Music Arrangements | Jason Howland, Ron Melrose |
 | Vocal arrangements by | Jason Howland, Ron Melrose |
 | composer | Frank Wildhorn |
 
@@ -1135,16 +1162,22 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | SPOTCo, Inc., SpotCo |
 | Assistant Company Manager | Sherra Johnston |
+| Assistant Dance Captain | Lauren Lim Jackson |
 | Assistant Stage Manager | Colleen Danaher |
 | Casting | Clemmons/Dewing Casting, Dave Clemmons, Joy Dewing |
 | Company Manager | Alexandra Agosta |
+| Dance Captain | Mallauri Esquibel |
+| Fight Captain | Stefan Raulston |
 | General Manager | The Charlotte Wilcox Company |
 | General Press Representative | Aperture Public Relations |
 | Marketing | AKA |
 | Marketing & Sales Direction | AKA |
+| Music Preparation | Anixter Rice Music Services |
 | Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Kelly Guiod, Susanne Tighe |
 | Production Stage Manager | David O'Brien |
 | Stage Manager | Stephen R Gruse |
+| Synthesizer Programmer | Randy Cohen |
+| Technical Supervisor | Christopher C Smith |
 | Website/Interactive Marketing | SpotCo |
 
 ## Orchestra
@@ -1171,23 +1204,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Dance Captain | Lauren Lim Jackson |
 | Book | Gregory Boyd, Jack Murphy |
-| Dance Captain | Mallauri Esquibel |
-| Fight Captain | Stefan Raulston |
 | Lyrics | Jack Murphy |
 | Magic Consultant | Matthew Holtzclaw |
 | Music | Frank Wildhorn |
 | Music Coordinator | David Lai |
-| Music Preparation | Anixter Rice Music Services |
 | Musical Supervision | Kim Scharnberg |
 | Photographer | Michal Daniel |
 | President and CEO, Straz Center for the Performing Arts | Judy Lisi |
 | Set Design | Neil Patel |
 | Special Effects | Chic Silber |
-| Synthesizer Programmer | Randy Cohen |
-| Technical Supervisor | Christopher C Smith |
-| Vocal Music Arrangements | Jason Howland, Ron Melrose |
 | magic consultant | Matthew Holtzclaw |
 
 ## Box Office

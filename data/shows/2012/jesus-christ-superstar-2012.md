@@ -399,6 +399,10 @@ people:
       name: "Rick Fox"
       person_id: "93321"
     - department: "writing"
+      role: "dramaturge"
+      name: "Chad Sylvain"
+      person_id: "15779"
+    - department: "writing"
       role: "bookwriter"
       name: "Tom O'Horgan"
       person_id: "105542"
@@ -709,6 +713,9 @@ people:
       name: "TheatreDreams North America, LLC"
       person_id: "ibdbp-theatredreamsnorthamericallc"
   crew:
+    - role: "Synth Programmer"
+      name: "Greg Diakun"
+      person_id: "pbp-gregdiakun"
     - role: "Production Manager"
       name: "Jeff Parvin"
       person_id: "54211"
@@ -721,12 +728,27 @@ people:
     - role: "Assistant Stage Manager"
       name: "Kelly A Martindale"
       person_id: "63068"
+    - role: "Fight Captain"
+      name: "Julius Sermonia"
+      person_id: "61360"
+    - role: "Technical Supervisor"
+      name: "Hudson Theatrical Associates"
+      person_id: "47629"
+    - role: "Associate Technical Supervisor"
+      name: "John Tiggeloven"
+      person_id: "58680"
     - role: "New York Casting"
       name: "The TRC Company"
       person_id: "pbp-thetrccompany"
     - role: "Stratford Casting"
       name: "Beth Russell"
       person_id: "10340"
+    - role: "Dance Captain"
+      name: "Matthew Rossoff"
+      person_id: "76763"
+    - role: "Assistant Dance Captain"
+      name: "Krista Leis"
+      person_id: "64123"
     - role: "Senior Associate General Manager"
       name: "Jennifer F Vaughan"
       person_id: "54520"
@@ -754,6 +776,12 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Promotions"
+      name: "Red Rising Marketing"
+      person_id: "pbp-redrisingmarketing"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "General Manager"
       name: "Dodger Management Group"
       person_id: "23691"
@@ -1286,9 +1314,13 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Serino Coyne |
 | Assistant Company Manager | Michael Altbaum |
+| Assistant Dance Captain | Krista Leis |
 | Assistant Stage Manager | Kelly A Martindale, Kelly Martindale |
 | Associate General Manager | Flora Johnstone |
+| Associate Technical Supervisor | John Tiggeloven |
 | Company Manager | Kimberly Kelley |
+| Dance Captain | Matthew Rossoff |
+| Fight Captain | Julius Sermonia |
 | General Manager | Dodger Management Group |
 | Marketing | Dodger Marketing |
 | Marketing Associate | Ann E Van+Nostrand, Jessica Morris, Tony Lance |
@@ -1296,10 +1328,14 @@ No guest appearances recorded.
 | New York Casting | Tara Rubin Casting, The TRC Company |
 | Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Emily Meagher, Susanne Tighe |
 | Production Manager | Jeff Parvin |
+| Production Photographer | Joan Marcus |
 | Production Stage Manager | Frank Hartenstein |
+| Promotions | Red Rising Marketing |
 | Senior Associate General Manager | Jennifer F Vaughan |
 | Stage Manager | Brian Scott |
 | Stratford Casting | Beth Russell |
+| Synth Programmer | Greg Diakun |
+| Technical Supervisor | Hudson Theatrical Associates |
 
 ## Orchestra
 
@@ -1323,23 +1359,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Dance Captain | Krista Leis |
-| Associate Technical Supervisor | John Tiggeloven |
-| Dance Captain | Matthew Rossoff |
-| Fight Captain | Julius Sermonia |
 | General Management | Dodger Management Group |
 | Lyrics | Tim Rice |
 | Music | Andrew Lloyd+Webber |
 | Music Coordinator | John Miller |
 | Music Supervision | Rick Fox |
-| Production Photographer | Joan Marcus |
-| Promotions | Red Rising Marketing |
 | Stunt Coordinator | Simon Fon |
-| Synth Programmer | Greg Diakun |
-| Technical Supervisor | Hudson Theatrical Associates |
 | Video Design | Sean Nieuwenhuis |
 | aerial stunt coordinator | Simon Fon |
-| dramaturge | Chad Sylvain |
 
 ## Box Office
 

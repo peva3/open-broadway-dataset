@@ -59,6 +59,14 @@ people:
       role: "musical director"
       name: "David Alan Bunn"
       person_id: "21484"
+    - department: "writing"
+      role: "conceiver"
+      name: "Jaye Stewart"
+      person_id: "53375"
+    - department: "writing"
+      role: "additional material"
+      name: "Langston Hughes"
+      person_id: "64592"
     - department: "direction"
       role: "director/choreographer"
       name: "\"Smokey\" Ronald Stevens"
@@ -224,10 +232,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| additional material | Langston Hughes |
-| conceiver | Jaye Stewart |
+No other credits credits recorded.
 
 ## Box Office
 

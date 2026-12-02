@@ -371,6 +371,14 @@ people:
       name: "Sonny Paladino"
       person_id: "100565"
     - department: "writing"
+      role: "additional material"
+      name: "Sarah Saltzberg"
+      person_id: "98795"
+    - department: "writing"
+      role: "Additional Material"
+      name: "Sarah Saltzberg"
+      person_id: "98795"
+    - department: "writing"
       role: "Book Writer"
       name: "The Grundleshotz"
       person_id: "103787"
@@ -624,6 +632,12 @@ people:
       name: "Darrell Hankey/Trevor Coats/Ladybug Productions"
       person_id: "ibdbp-darrellhankeytrevorcoatsladybugproductions"
   crew:
+    - role: "Electronic Music Programmer"
+      name: "Jeff Marder"
+      person_id: "54201"
+    - role: "Music Copyist"
+      name: "Mike Casteel Music Service"
+      person_id: "pbp-mikecasteelmusicservice"
     - role: "Casting"
       name: "Eisenberg/Beans Casting"
       person_id: "pbp-eisenbergbeanscasting"
@@ -633,6 +647,9 @@ people:
     - role: "Casting"
       name: "Ally Beans"
       person_id: "pbp-allybeans"
+    - role: "Dance Captain"
+      name: "Jenny Hill"
+      person_id: "54656"
     - role: "Production Manager"
       name: "Juniper Street Productions"
       person_id: "61541"
@@ -645,6 +662,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Kelly A Martindale"
       person_id: "63068"
+    - role: "Fight Captain"
+      name: "Scott Richard Foster"
+      person_id: "99043"
     - role: "General Manager"
       name: "DTE Management"
       person_id: "20407"
@@ -681,6 +701,9 @@ people:
     - role: "Additional Marketing"
       name: "DTE Agency"
       person_id: "pbp-dteagency"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "Stage Manager"
       name: "Kelly A Martindale"
       person_id: "63068"
@@ -1009,11 +1032,16 @@ No guest appearances recorded.
 | Associate General Manager | Robert E. Schneider |
 | Casting | Ally Beans, Ally Beans, CSA, Daryl Eisenberg, Daryl Eisenberg, CSA, Eisenberg/Beans Casting |
 | Company Manager | Margaret Skoglund |
+| Dance Captain | Jenny Hill |
 | Digital Advertising & Interactive | ARTHOUSE |
+| Electronic Music Programmer | Jeff Marder |
+| Fight Captain | Scott Richard Foster |
 | General Manager | DTE Management, Ryan Conway |
 | General Press Representative | Aperture Public Relations |
+| Music Copyist | Mike Casteel Music Service |
 | Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Imani Punch, Jackie Green |
 | Production Manager | Juniper Street Productions |
+| Production Photographer | Joan Marcus |
 | Production Stage Manager | James Harker |
 | Stage Manager | Cherie B. Tay, Kelly A Martindale |
 
@@ -1031,20 +1059,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Additional Material | Sarah Saltzberg |
 | Book | Ken Davenport, The Grundleshotz |
-| Dance Captain | Jenny Hill |
-| Electronic Music Programmer | Jeff Marder |
-| Fight Captain | Scott Richard Foster |
 | Fight Consultant | Robert Westley |
 | Lyrics | Mark Allen |
 | Music | Mark Allen |
 | Music Coordinator | John Miller |
-| Music Copyist | Mike Casteel Music Service |
 | Music Direction | Sonny Paladino |
-| Production Photographer | Joan Marcus |
 | Synth Programming Associate | Alexander Greenberg |
-| additional material | Sarah Saltzberg |
 | book | The Grundleshotz |
 | music and lyrics | Mark Allen |
 

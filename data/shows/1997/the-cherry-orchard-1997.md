@@ -179,6 +179,10 @@ people:
       role: "Composer"
       name: "Rafail Khozaik"
       person_id: "90949"
+    - department: "music"
+      role: "Music Arrangements"
+      name: "Aleksander Aizenshtadt"
+      person_id: "2421"
     - department: "writing"
       role: "Playwright"
       name: "Anton Chekhov"
@@ -441,6 +445,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Composer | Rafail Khozaik |
+| Music Arrangements | Aleksander Aizenshtadt |
 | composer (incidental music) | Rafail Khozaik |
 | music arranger | Aleksander Aizenshtadt |
 
@@ -496,7 +501,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Music Arrangements | Aleksander Aizenshtadt |
 | The Russian-American Arts Foundation President | Marina Kovalyov |
 | The Russian-American Arts Foundation Vice-President | Rina Kovalyov |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

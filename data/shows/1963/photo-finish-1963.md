@@ -214,12 +214,18 @@ people:
     - role: "general manager"
       name: "C Edwin Knill"
       person_id: "13730"
+    - role: "costume supervisor"
+      name: "Frank Thompson"
+      person_id: "36014"
     - role: "advertising"
       name: "Fred Golden"
       person_id: "36413"
     - role: "stage manager"
       name: "Ronald Colby"
       person_id: "95735"
+    - role: "Costume Supervisor"
+      name: "Frank Thompson"
+      person_id: "36014"
     - role: "Production Stage Manager"
       name: "Ben Janney"
       person_id: "9220"
@@ -424,11 +430,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Fred Golden |
+| Costume Supervisor | Frank Thompson |
 | General Manager | C Edwin Knill |
 | Press Representative | Ben Washer, Frank Goodman |
 | Production Stage Manager | Ben Janney |
 | Stage Manager | Ronald Colby |
 | advertising | Fred Golden |
+| costume supervisor | Frank Thompson |
 | general manager | C Edwin Knill |
 | press representative | Ben Washer |
 | production stage manager | Ben Janney |
@@ -442,8 +450,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Costume Supervisor | Frank Thompson |
-| costume supervisor | Frank Thompson |
 | theatre owner / operator | Michael Myerberg |
 
 ## Box Office

@@ -570,9 +570,15 @@ people:
     - role: "stage manager"
       name: "Ben Janney"
       person_id: "9220"
+    - role: "assistant to mr. smith"
+      name: "David Guthrie"
+      person_id: "21804"
     - role: "press representative"
       name: "David Powers"
       person_id: "22154"
+    - role: "assistant to motley"
+      name: "Don Foote"
+      person_id: "23963"
     - role: "general manager"
       name: "Edward H Davis"
       person_id: "27936"
@@ -591,9 +597,33 @@ people:
     - role: "casting consultant"
       name: "Michael Shurtleff"
       person_id: "79177"
+    - role: "music contractor"
+      name: "Morris Stonzek"
+      person_id: "81885"
+    - role: "production assistant"
+      name: "Nelle Nugent"
+      person_id: "84247"
+    - role: "technical supervisor"
+      name: "Ralph O Willis"
+      person_id: "91146"
+    - role: "dance captain"
+      name: "Suzanne France"
+      person_id: "102334"
+    - role: "music copyist"
+      name: "Thomas Brown"
+      person_id: "104372"
+    - role: "assistant to mr. kidd"
+      name: "Tony Mordente"
+      person_id: "105939"
     - role: "production stage manager"
       name: "William Dodds"
       person_id: "110504"
+    - role: "Music Contractor"
+      name: "Morris Stonzek"
+      person_id: "81885"
+    - role: "Music Copyist"
+      name: "Thomas Brown"
+      person_id: "104372"
     - role: "Production Stage Manager"
       name: "William Dodds"
       person_id: "110504"
@@ -603,6 +633,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "John Hallow"
       person_id: "57641"
+    - role: "Technical Supervisor"
+      name: "Ralph O Willis"
+      person_id: "91146"
+    - role: "Dance Captain"
+      name: "Suzanne France"
+      person_id: "102334"
     - role: "General Manager"
       name: "Edward H Davis"
       person_id: "27936"
@@ -863,20 +899,32 @@ No guest appearances recorded.
 | Assistant Stage Manager | John Hallow |
 | Casting Consultant | Michael Shurtleff |
 | Company Manager | George Oshrin |
+| Dance Captain | Suzanne France |
 | General Manager | Edward H Davis |
 | General Press Representative | Harvey B Sabinson, Lee Solters |
+| Music Contractor | Morris Stonzek |
+| Music Copyist | Thomas Brown |
 | Press Representative | David Powers |
 | Production Stage Manager | William Dodds |
 | Stage Manager | Ben Janney |
+| Technical Supervisor | Ralph O Willis |
 | advertising | Ingram Ash |
 | assistant stage manager | John Hallow |
+| assistant to motley | Don Foote |
+| assistant to mr. kidd | Tony Mordente |
+| assistant to mr. smith | David Guthrie |
 | casting consultant | Michael Shurtleff |
 | company manager | George Oshrin |
+| dance captain | Suzanne France |
 | general manager | Edward H Davis |
 | general press representative | Lee Solters |
+| music contractor | Morris Stonzek |
+| music copyist | Thomas Brown |
 | press representative | David Powers |
+| production assistant | Nelle Nugent |
 | production stage manager | William Dodds |
 | stage manager | Ben Janney |
+| technical supervisor | Ralph O Willis |
 
 ## Orchestra
 
@@ -887,21 +935,9 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Book | Sidney Michaels |
-| Dance Captain | Suzanne France |
 | Lyrics | Sidney Michaels |
 | Music | Mark Sandrich Jr. |
-| Music Contractor | Morris Stonzek |
-| Music Copyist | Thomas Brown |
-| Technical Supervisor | Ralph O Willis |
 | Uncredited additional music and lyrics | Jerry Herman |
-| assistant to motley | Don Foote |
-| assistant to mr. kidd | Tony Mordente |
-| assistant to mr. smith | David Guthrie |
-| dance captain | Suzanne France |
-| music contractor | Morris Stonzek |
-| music copyist | Thomas Brown |
-| production assistant | Nelle Nugent |
-| technical supervisor | Ralph O Willis |
 
 ## Box Office
 

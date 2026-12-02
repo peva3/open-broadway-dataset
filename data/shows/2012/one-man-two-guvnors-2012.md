@@ -514,6 +514,9 @@ people:
       name: "Deborah Taylor"
       person_id: "22715"
   crew:
+    - role: "Technical Supervisor"
+      name: "David Benken"
+      person_id: "21536"
     - role: "UK Production Manager"
       name: "Anna Anderson"
       person_id: "pbp-annaanderson"
@@ -532,6 +535,9 @@ people:
     - role: "US Casting"
       name: "The TRC Company"
       person_id: "pbp-thetrccompany"
+    - role: "Dance Captain/Fight Captain"
+      name: "David Ryan Smith"
+      person_id: "22231"
     - role: "General Manager"
       name: "James Triner"
       person_id: "52228"
@@ -1141,6 +1147,7 @@ No guest appearances recorded.
 | Advertising & Marketing | SpotCo |
 | Assistant Stage Manager | Liz Baltes |
 | Company Manager | Elizabeth M Talmadge |
+| Dance Captain/Fight Captain | David Ryan Smith |
 | General Manager | James Triner |
 | Marketing | SPOTCo, Inc. |
 | Original U.K. Casting | Alastair Coomer+CDG |
@@ -1150,6 +1157,7 @@ No guest appearances recorded.
 | Production Manager | David Benken, Rose Palombo |
 | Production Stage Manager | William Joseph Barnes |
 | Stage Manager | Chris Zaccardi |
+| Technical Supervisor | David Benken |
 | U.S. Casting | Tara Rubin Casting |
 | UK Production Manager | Anna Anderson |
 | US Casting | The TRC Company |
@@ -1168,12 +1176,10 @@ No guest appearances recorded.
 | --- | --- |
 | Author | Richard Bean |
 | Based on <i>The Servant of Two Masters</i> by | Carlo Goldoni |
-| Dance Captain/Fight Captain | David Ryan Smith |
 | Lead Vocals | Jason Rabinowitz |
 | Production Management | David Benken, Rose Palombo |
 | Production Staff | Actors' Equity Association |
 | Set Design | Mark Thompson |
-| Technical Supervisor | David Benken |
 
 ## Box Office
 

@@ -192,12 +192,18 @@ people:
     - role: "advertising"
       name: "Ingram Ash"
       person_id: "48294"
+    - role: "assistant to mr. hays"
+      name: "John Gleason"
+      person_id: "57561"
     - role: "general press representative"
       name: "Lee Solters"
       person_id: "65735"
     - role: "production stage manager"
       name: "Mortimer Halpern"
       person_id: "81912"
+    - role: "assistant to mr. scott"
+      name: "Nancy Meckler"
+      person_id: "83543"
     - role: "assistant stage manager"
       name: "Tom Leith"
       person_id: "105484"
@@ -389,6 +395,8 @@ No music credits recorded.
 | Production Stage Manager | Mortimer Halpern, Mortimer V Halpern |
 | advertising | Ingram Ash |
 | assistant stage manager | Tom Leith |
+| assistant to mr. hays | John Gleason |
+| assistant to mr. scott | Nancy Meckler |
 | company manager | Helen Richards |
 | general manager | C Edwin Knill |
 | general press representative | Lee Solters |
@@ -403,8 +411,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| assistant to mr. hays | John Gleason |
-| assistant to mr. scott | Nancy Meckler |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

@@ -121,6 +121,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Elizabeth Kalness"
+      performer: "Elisabeth Risdon"
+      person_id: "ibdbp-elisabethrisdon"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -137,6 +144,10 @@ people:
       role: "Staging"
       name: "Daniel Jarrett"
       person_id: "20956"
+    - department: "direction"
+      role: "Director"
+      name: "Dan Jarrett"
+      person_id: "20672"
   producers:
     - role: "Producer"
       name: "Eddie Dowling"
@@ -238,6 +249,7 @@ No pre-Broadway engagement recorded.
 | Amy Lawrence | Marjorie Wood |
 | Andrew Goodrich | Alan Bunce |
 | Elizabeth Kalness | Elizabeth Risdon |
+| Elizabeth Kalness | Elisabeth Risdon |
 | Herbert Kalness | J C Nugent |
 | Herbert Kalness, Jr. | David Morris |
 | Jim Lawrence | George Lessey |
@@ -270,6 +282,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Dan Jarrett |
 | Staging | Daniel Jarrett |
 | director (staging) | Dan Jarrett |
 
@@ -333,3 +346,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Big Hearted Herbert](https://en.wikipedia.org/wiki/Big_Hearted_Herbert) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/big-hearted-herbert-11811): opening-night credits, orchestra and understudies.

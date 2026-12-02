@@ -458,6 +458,10 @@ people:
       name: "Robert Russell Bennett"
       person_id: "94763"
     - department: "music"
+      role: "Music Arrangements"
+      name: "Robert Russell Bennett"
+      person_id: "94763"
+    - department: "music"
       role: "Composer"
       name: "Jerome Kern"
       person_id: "54814"
@@ -734,6 +738,7 @@ No guest appearances recorded.
 | Composer | Jerome Kern |
 | Conductor | Robert Emmett Dolan |
 | Lyricist | Oscar Hammerstein II |
+| Music Arrangements | Robert Russell Bennett |
 | Musical Director | Robert Emmett Dolan |
 | Orchestrator | Robert Russell Bennett, Russell Bennett |
 | conductor | Robert Emmett Dolan |
@@ -794,7 +799,6 @@ No orchestra credits recorded.
 | Direction of Book | Oscar Hammerstein II |
 | Lyrics | Oscar Hammerstein II |
 | Music | Jerome Kern |
-| Music Arrangements | Robert Russell Bennett |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

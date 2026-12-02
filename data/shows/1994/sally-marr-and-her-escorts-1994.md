@@ -212,6 +212,9 @@ people:
     - role: "production stage manager"
       name: "Martin Gold"
       person_id: "75259"
+    - role: "technical supervisor"
+      name: "Neil A Mazzella"
+      person_id: "84093"
     - role: "advertising"
       name: "Inc. Serino Coyne"
       person_id: "99323"
@@ -224,6 +227,9 @@ people:
     - role: "Stage Manager"
       name: "Kenneth J Davis"
       person_id: "63363"
+    - role: "Technical Supervisor"
+      name: "Neil A Mazzella"
+      person_id: "84093"
     - role: "Casting"
       name: "Carol Hanzel"
       person_id: "14734"
@@ -511,6 +517,7 @@ No guest appearances recorded.
 | Press Representative | Bill Evans &amp; Associates |
 | Production Stage Manager | Martin Gold |
 | Stage Manager | Kenneth J Davis |
+| Technical Supervisor | Neil A Mazzella |
 | advertising | Inc. Serino Coyne |
 | casting | Carol Hanzel |
 | company manager | Steven H David |
@@ -518,6 +525,7 @@ No guest appearances recorded.
 | press representative | Bill Evans +Associates |
 | production stage manager | Martin Gold |
 | stage manager | Kenneth J Davis |
+| technical supervisor | Neil A Mazzella |
 
 ## Orchestra
 
@@ -547,9 +555,7 @@ No guest appearances recorded.
 | Ms. Rivers' Costumes Designed | David Dangle |
 | Production Costumes Designed | David C Woolard |
 | Suggested by the life of | Sally Marr |
-| Technical Supervisor | Neil A Mazzella |
 | Writen | Erin Sanders |
-| technical supervisor | Neil A Mazzella |
 | theatre owner / operator | Donald Tick |
 
 ## Box Office

@@ -583,6 +583,9 @@ people:
     - role: "stage manager"
       name: "Bernard Gersten"
       person_id: "9601"
+    - role: "assistant to mr. schlissel"
+      name: "David Payne"
+      person_id: "22129"
     - role: "general manager"
       name: "Jack Schlissel"
       person_id: "50635"
@@ -595,6 +598,12 @@ people:
     - role: "press representative"
       name: "Leo Stern"
       person_id: "66144"
+    - role: "music contractor"
+      name: "Morris Stonzek"
+      person_id: "81885"
+    - role: "Music Contractor"
+      name: "Morris Stonzek"
+      person_id: "81885"
     - role: "Stage Manager"
       name: "Bernard Gersten"
       person_id: "9601"
@@ -924,13 +933,16 @@ No guest appearances recorded.
 | Company Manager | A Gino Giglio, Gino Giglio |
 | General Manager | Jack Schlissel |
 | General Press Representative | Harvey B Sabinson, Lee Solters |
+| Music Contractor | Morris Stonzek |
 | Press | Leo Stern |
 | Press Representative | Harvey B Sabinson, Leo Stern |
 | Stage Manager | Bernard Gersten |
 | assistant stage manager | Jim Stark |
+| assistant to mr. schlissel | David Payne |
 | company manager | A Gino Giglio |
 | general manager | Jack Schlissel |
 | general press representative | Lee Solters |
+| music contractor | Morris Stonzek |
 | press representative | Leo Stern |
 | stage manager | Bernard Gersten |
 
@@ -958,12 +970,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Assistant | Martin Aronstein |
-| Music Contractor | Morris Stonzek |
 | Production Crew | Sylvia Schwartz |
 | Production Design | Rouben Ter Arutunian |
 | Staff Associate | Carol Capelletti, Warren Lyons |
-| assistant to mr. schlissel | David Payne |
-| music contractor | Morris Stonzek |
 | staff associate | Sylvia Schwartz |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

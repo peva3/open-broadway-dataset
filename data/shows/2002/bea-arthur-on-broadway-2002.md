@@ -101,9 +101,15 @@ people:
     - role: "general manager"
       name: "James Triner"
       person_id: "52228"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "marketing"
       name: "Leanne Schanzer"
       person_id: "65525"
+    - role: "technical supervisor"
+      name: "O'Donovan  Bradford"
+      person_id: "85592"
     - role: "advertising"
       name: "Inc. Spotco"
       person_id: "97728"
@@ -113,6 +119,9 @@ people:
     - role: "Production Stage Manager"
       name: "Matt Berman"
       person_id: "76551"
+    - role: "Technical Supervisor"
+      name: "O'Donovan &amp; Bradford"
+      person_id: "pbp-odonovanampbradford"
     - role: "General Manager"
       name: "Stuart Thompson Productions"
       person_id: "101875"
@@ -344,11 +353,14 @@ No direction and choreography credits recorded.
 | Marketing | Leanne Schanzer |
 | Press Representative | Barlow Hartman Public Relations, Jeremy Shaffer, John Barlow, Michael Hartman |
 | Production Stage Manager | Matt Berman |
+| Technical Supervisor | O'Donovan &amp; Bradford |
 | advertising | Inc. Spotco |
 | company manager | Sean Free |
 | general manager | James Triner |
 | marketing | Leanne Schanzer |
 | press representative | Barlow Hartman Public Relations |
+| production photographer | Joan Marcus |
+| technical supervisor | O'Donovan  Bradford |
 
 ## Orchestra
 
@@ -367,13 +379,10 @@ No direction and choreography credits recorded.
 | Photographer | Joan Marcus |
 | Production Consultant | Mark Waldrop, Richard Maltby Jr. |
 | Scenic Consultant | Ray Klausen |
-| Technical Supervisor | O'Donovan &amp; Bradford |
 | costume consultant | Jane Greenwood |
 | pianist | Billy Goldenberg |
 | production consultant | Mark Waldrop |
-| production photographer | Joan Marcus |
 | scenic consultant | Ray Klausen |
-| technical supervisor | O'Donovan  Bradford |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

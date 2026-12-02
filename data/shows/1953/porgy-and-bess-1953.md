@@ -652,6 +652,9 @@ people:
     - role: "associate press representative"
       name: "Robert Ullman"
       person_id: "94916"
+    - role: "promotions"
+      name: "Seymour Krawitz"
+      person_id: "99379"
     - role: "assistant stage manager"
       name: "Walter Riemer"
       person_id: "109280"
@@ -682,6 +685,9 @@ people:
     - role: "West Coast Press Representative"
       name: "Bill Watters"
       person_id: "pbp-billwatters"
+    - role: "Promotions"
+      name: "Seymour Krawitz"
+      person_id: "99379"
     - role: "General Manager"
       name: "Ben Boyar"
       person_id: "9147"
@@ -926,6 +932,7 @@ No guest appearances recorded.
 | General Manager | Ben A Boyar, Ben Boyar |
 | Master Carpenter | Larry Bland, Lawrence Bland |
 | National Press Representative | Bill Doll |
+| Promotions | Seymour Krawitz |
 | Stage Manager | George Quick |
 | West Coast Press Representative | Bill Watters |
 | assistant stage manager | Walter Riemer |
@@ -934,6 +941,7 @@ No guest appearances recorded.
 | general manager | Ben Boyar |
 | master carpenter | Lawrence Bland |
 | national press representative | Bill Doll |
+| promotions | Seymour Krawitz |
 | stage manager | George Quick |
 
 ## Orchestra
@@ -947,8 +955,6 @@ No orchestra credits recorded.
 | Based on the play "Porgy" | Dorothy Heyward, DuBose Heyward |
 | Lyrics | DuBose Heyward, Ira Gershwin |
 | Music | George Gershwin |
-| Promotions | Seymour Krawitz |
-| promotions | Seymour Krawitz |
 
 ## Box Office
 

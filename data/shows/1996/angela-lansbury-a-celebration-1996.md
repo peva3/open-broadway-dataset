@@ -560,6 +560,9 @@ people:
       name: "David Gotwald"
       person_id: "21784"
   producers:
+    - role: "presenter"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "producer (in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
@@ -569,13 +572,22 @@ people:
     - role: "Producer"
       name: "Barry M Brown"
       person_id: "8562"
+    - role: "Presenter"
+      name: "The American Foundation for AIDS Research"
+      person_id: "pbp-theamericanfoundationforaidsresearch"
     - role: "Producer"
       name: "Barry Brown"
       person_id: "8513"
   crew:
+    - role: "creative consultant"
+      name: "Arthur Laurents"
+      person_id: "7134"
     - role: "press representative"
       name: "Shirley+Herz+Associates"
       person_id: "99919"
+    - role: "Creative Consultant"
+      name: "Arthur Laurents"
+      person_id: "7134"
     - role: "Stage Manager"
       name: "Bethe Ward"
       person_id: "10365"
@@ -786,7 +798,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Presenter | The American Foundation for AIDS Research |
 | Producer | Barry Brown, Barry M Brown |
+| presenter | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Barry Brown |
 | producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -794,9 +808,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Creative Consultant | Arthur Laurents |
 | Press Associate | Wayne Wolfe |
 | Press Representative | Shirley+Herz+Associates |
 | Stage Manager | Barbara Mae Phillips, Bethe Ward |
+| creative consultant | Arthur Laurents |
 | press representative | Shirley+Herz+Associates |
 
 ## Orchestra
@@ -807,13 +823,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Creative Consultant | Arthur Laurents |
 | Musical Contractor | John Monaco |
-| Presenter | The American Foundation for AIDS Research |
 | Produced in Association with | Broadway Cares / Equity Fights AIDS |
 | Program Artwork | Al Hirschfeld |
-| creative consultant | Arthur Laurents |
-| presenter | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

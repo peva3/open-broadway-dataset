@@ -142,6 +142,14 @@ people:
       name: "Karen Gustafson"
       person_id: "61786"
     - department: "music"
+      role: "Music Arrangements"
+      name: "Michael Gibson"
+      person_id: "78695"
+    - department: "music"
+      role: "Music Arrangements"
+      name: "Jim Tyler"
+      person_id: "55579"
+    - department: "music"
       role: "Composer"
       name: "John Phillips"
       person_id: "58342"
@@ -358,6 +366,7 @@ No guest appearances recorded.
 | --- | --- |
 | Composer | John Phillips |
 | Lyricist | John Phillips |
+| Music Arrangements | Jim Tyler, Michael Gibson |
 | Musical Director | Karen Gustafson |
 | lyricist | John Phillips |
 | music arranger | Jim Tyler |
@@ -414,7 +423,6 @@ No orchestra credits recorded.
 | Book | John Phillips |
 | Lyrics | John Phillips |
 | Music | John Phillips |
-| Music Arrangements | Jim Tyler, Michael Gibson |
 | Produced in association with | Richard Turley |
 
 ## Box Office

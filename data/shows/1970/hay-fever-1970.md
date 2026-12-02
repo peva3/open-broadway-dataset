@@ -241,18 +241,27 @@ people:
       name: "James Catusi"
       person_id: "51324"
   crew:
+    - role: "assistant to miss greenwood"
+      name: "David James"
+      person_id: "21883"
     - role: "press representative"
       name: "David Roggensack"
       person_id: "22206"
     - role: "stage manager"
       name: "Dean McIlnay"
       person_id: "22578"
+    - role: "assistant to mr. edwards"
+      name: "Harold Tine"
+      person_id: "43454"
     - role: "press assistant"
       name: "Irene Gandy"
       person_id: "48451"
     - role: "advertising"
       name: "Inc. Krone-Olim Advertising"
       person_id: "64194"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
     - role: "production stage manager"
       name: "Mortimer Halpern"
       person_id: "81912"
@@ -473,9 +482,12 @@ No guest appearances recorded.
 | Production Stage Manager | Mortimer Halpern, Mortimer V Halpern |
 | Stage Manager | Dean McIlnay |
 | advertising | Inc. Krone-Olim Advertising |
+| assistant to miss greenwood | David James |
+| assistant to mr. edwards | Harold Tine |
 | general manager | Norman Maibaum |
 | press assistant | Irene Gandy |
 | press representative | David Roggensack |
+| production photographer | Martha Swope |
 | production stage manager | Mortimer Halpern |
 | stage manager | Dean McIlnay |
 
@@ -488,9 +500,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Photographer | Martha Swope |
-| assistant to miss greenwood | David James |
-| assistant to mr. edwards | Harold Tine |
-| production photographer | Martha Swope |
 | theatre owner / operator | Lester Osterman |
 
 ## Box Office

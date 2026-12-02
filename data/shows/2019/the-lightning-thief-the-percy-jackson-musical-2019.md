@@ -276,6 +276,9 @@ people:
       name: "Stewart F. Lane/Bonnie Comley/Leah Lane"
       person_id: "pbp-stewartflanebonniecomleyleahlane"
   crew:
+    - role: "Music Copyist"
+      name: "Christopher Deschene"
+      person_id: "pbp-christopherdeschene"
     - role: "Casting"
       name: "StewartWhitley"
       person_id: "101770"
@@ -285,6 +288,9 @@ people:
     - role: "Casting"
       name: "Benton Whitley"
       person_id: "9517"
+    - role: "Dance Captain"
+      name: "Kristin Stokes"
+      person_id: "64168"
     - role: "Production Manager"
       name: "Brian Lynch"
       person_id: "12898"
@@ -297,6 +303,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "Hollace Jeffords"
       person_id: "pbp-hollacejeffords"
+    - role: "Fight Captain"
+      name: "James Hayden Rodriguez"
+      person_id: "51633"
+    - role: "Vocal Coach"
+      name: "Amanda Flynn"
+      person_id: "pbp-amandaflynn"
     - role: "Company Manager"
       name: "Jim Brady"
       person_id: "pbp-jimbrady"
@@ -596,12 +608,16 @@ No guest appearances recorded.
 | Assistant Stage Manager | Hollace Jeffords |
 | Casting | Benton Whitley, Duncan Stewart, StewartWhitley |
 | Company Manager | Jim Brady |
+| Dance Captain | Kristin Stokes |
+| Fight Captain | James Hayden Rodriguez |
 | General Press Representative | Aperture Public Relations |
 | Marketing and Promotions | Leanne Schanzer Promotions |
+| Music Copyist | Christopher Deschene |
 | Press Representative | Adrian Bryan Brown, Imani Punch, Michelle Farabaugh |
 | Production Manager | Brian Lynch |
 | Production Stage Manager | Veronica Aglow |
 | Stage Manager | T.J. Kearney |
+| Vocal Coach | Amanda Flynn |
 
 ## Orchestra
 
@@ -624,20 +640,16 @@ No guest appearances recorded.
 | Brand Strategist | Ashlee Latimer |
 | Chiron and others | Ryan Knowles |
 | Clarisse and others | Sarah Beth Pfeifer |
-| Dance Captain | Kristin Stokes |
-| Fight Captain | James Hayden Rodriguez |
 | General Management | Martian Entertainment |
 | Grover | Jorrel Javier |
 | Luke and others | James Hayden Rodriguez |
 | Lyrics | Rob Rokicki |
 | Mr. D | Jorrel Javier |
 | Music | Rob Rokicki |
-| Music Copyist | Christopher Deschene |
 | New Puppetry Design | AchesonWalsh Studios |
 | Percy Jackson | Chris McCarrell |
 | Photographer | Jeremy Daniel |
 | Sally and others | Jalynn Steele |
-| Vocal Coach | Amanda Flynn |
 | fight direction | Rod Kinter |
 | puppet design | Acheson Walsh |
 

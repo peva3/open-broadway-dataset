@@ -330,6 +330,9 @@ people:
     - role: "Stage Manager"
       name: "Morgan R Holbrook"
       person_id: "81807"
+    - role: "Technical Supervisor"
+      name: "Hudson Theatrical Associates"
+      person_id: "47629"
     - role: "Associate General Manager"
       name: "Steve Dow"
       person_id: "101508"
@@ -357,6 +360,9 @@ people:
     - role: "Interactive Marketing"
       name: "Broadway's+Best+Shows"
       person_id: "13043"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "General Manager"
       name: "Bespoke Theatricals"
       person_id: "10137"
@@ -750,8 +756,10 @@ No music credits recorded.
 | Marketing | Alana Karpoff, Christopher Pineda, Irene Gandy, Thomas Raynor |
 | Marketing/Press Representative | Alana Karpoff, Christopher Pineda, Irene Gandy, Thomas Raynor |
 | Press Representative | Alana Karpoff, Christopher Pineda, Irene Gandy, Jeffrey Richards Associates, Thomas Raynor |
+| Production Photographer | Joan Marcus |
 | Production Stage Manager | Jill Cordle |
 | Stage Manager | Morgan R Holbrook |
+| Technical Supervisor | Hudson Theatrical Associates |
 | casting | Daniel Swee |
 | general manager | Bespoke Theatricals |
 
@@ -766,9 +774,7 @@ No orchestra credits recorded.
 | Commissioned by and Premiered at | Yale Repertory Theatre |
 | General Management | Bespoke Theatricals |
 | Produced in Association with | Yale Repertory Theatre |
-| Production Photographer | Joan Marcus |
 | Prop Supervisor | Kathy FabianPropstar |
-| Technical Supervisor | Hudson Theatrical Associates |
 
 ## Box Office
 

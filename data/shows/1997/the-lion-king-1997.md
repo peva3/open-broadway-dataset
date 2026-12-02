@@ -2080,6 +2080,10 @@ people:
       role: "source material (based on screenplay)"
       name: "Linda Woolverton"
       person_id: "67840"
+    - department: "writing"
+      role: "Conceiver"
+      name: "Julie Taymor"
+      person_id: "61244"
     - department: "direction"
       role: "resident director"
       name: "Brian Hill"
@@ -2418,6 +2422,9 @@ people:
       name: "Pam Young"
       person_id: "86605"
   crew:
+    - role: "music preparation"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "press associate"
       name: "Aaron Meier"
       person_id: "491"
@@ -2430,9 +2437,21 @@ people:
     - role: "casting"
       name: "Jay Binder"
       person_id: "53242"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
+    - role: "dance captain"
+      name: "Kellen Stancil"
+      person_id: "63044"
+    - role: "assistant dance captain"
+      name: "Leonora Stapleton"
+      person_id: "66535"
     - role: "assistant company manager"
       name: "Michael Height"
       person_id: "78759"
+    - role: "musical coordinator"
+      name: "Michael Keller"
+      person_id: "78841"
     - role: "production stage manager"
       name: "Ron Vodicka"
       person_id: "95704"
@@ -2442,12 +2461,30 @@ people:
     - role: "stage manager"
       name: "\"Doc\" Steve Zorthian"
       person_id: "101463"
+    - role: "fight captain"
+      name: "Steven Evan Washington"
+      person_id: "101644"
     - role: "company manager"
       name: "Thomas Schlenk"
       person_id: "104743"
     - role: "assistant stage manager"
       name: "Tom Reynolds"
       person_id: "105576"
+    - role: "Synthesizer Programmer"
+      name: "Ted Baker"
+      person_id: "103173"
+    - role: "Music Preparation"
+      name: "Donald Oliver"
+      person_id: "24345"
+    - role: "Music Preparation"
+      name: "Evan Morris"
+      person_id: "pbp-evanmorris"
+    - role: "Music Preparation"
+      name: "Chelsea Music Services, Inc."
+      person_id: "pbp-chelseamusicservicesinc"
+    - role: "Orchestral Synthesizer Programmer"
+      name: "Christopher Ward"
+      person_id: "pbp-christopherward"
     - role: "Production Stage Manager"
       name: "Jeff Lee"
       person_id: "54195"
@@ -2466,6 +2503,12 @@ people:
     - role: "Casting"
       name: "Mark Brandon"
       person_id: "74591"
+    - role: "Dance Captain"
+      name: "Aubrey Lynch II"
+      person_id: "7569"
+    - role: "Assistant Dance Captain"
+      name: "Rachel Tecora Tucker"
+      person_id: "90880"
     - role: "Company Manager"
       name: "Steven Chaikelson"
       person_id: "101637"
@@ -2487,9 +2530,21 @@ people:
     - role: "Press Representative"
       name: "Colleen Hughes"
       person_id: "pbp-colleenhughes"
+    - role: "Production Supervisor"
+      name: "Lisa Dawn Cave"
+      person_id: "67973"
     - role: "Production Stage Manager"
       name: "Lisa Dawn Cave"
       person_id: "67973"
+    - role: "Production Supervisor"
+      name: "Jason Trubitt"
+      person_id: "53204"
+    - role: "Associate Production Supervisor"
+      name: "Charles Underhill"
+      person_id: "17069"
+    - role: "Production Supervisor"
+      name: "Charles Underhill"
+      person_id: "17069"
     - role: "Production Stage Manager"
       name: "Ron Vodicka"
       person_id: "95704"
@@ -2499,6 +2554,9 @@ people:
     - role: "Production Stage Manager"
       name: "Elizabeth Burgess"
       person_id: "29511"
+    - role: "Production Supervisor"
+      name: "Holly R. Coombs"
+      person_id: "pbp-hollyrcoombs"
     - role: "Production Stage Manager"
       name: "Antonia Gianino"
       person_id: "pbp-antoniagianino"
@@ -2509,6 +2567,9 @@ people:
       name: "Theresa Bailey"
       person_id: "104230"
     - role: "Production Stage Manager"
+      name: "Kathleen E Purvis"
+      person_id: "62470"
+    - role: "Senior Production Supervisor"
       name: "Kathleen E Purvis"
       person_id: "62470"
     - role: "Stage Manager"
@@ -2568,9 +2629,78 @@ people:
     - role: "Assistant Stage Manager"
       name: "Gail Luna"
       person_id: "pbp-gailluna"
+    - role: "Fight Captain"
+      name: "Ryan Brooke Taylor"
+      person_id: "pbp-ryanbrooketaylor"
+    - role: "Fight Captain"
+      name: "Steven Evan Washington"
+      person_id: "101644"
+    - role: "Fight Captain"
+      name: "Ray Mercer"
+      person_id: "pbp-raymercer"
     - role: "Casting"
       name: "ARC"
       person_id: "pbp-arc"
+    - role: "Dance Captain"
+      name: "Garland Days"
+      person_id: "pbp-garlanddays"
+    - role: "Dance Captain"
+      name: "Willia-Noel Montague"
+      person_id: "pbp-willianoelmontague"
+    - role: "Dance Captain"
+      name: "Torya"
+      person_id: "pbp-torya"
+    - role: "Assistant Dance Captain"
+      name: "Torya"
+      person_id: "pbp-torya"
+    - role: "Dance Captain"
+      name: "Jennifer Harrison Newman"
+      person_id: "pbp-jenniferharrisonnewman"
+    - role: "Dance Captain"
+      name: "Paige Fraser-Hoffman"
+      person_id: "pbp-paigefraserhoffman"
+    - role: "Dance Captain"
+      name: "Kellen Stancil"
+      person_id: "63044"
+    - role: "Dance Captain"
+      name: "Keisha Laren Clarke Gray"
+      person_id: "pbp-keishalarenclarkegray"
+    - role: "Dance Captain"
+      name: "Alia Kaché"
+      person_id: "pbp-aliakache"
+    - role: "Dance Captain"
+      name: "Christopher L. McKenzie Jr."
+      person_id: "pbp-christopherlmckenziejr"
+    - role: "Dance Captain"
+      name: "Derrick Spear"
+      person_id: "pbp-derrickspear"
+    - role: "Dance Captain"
+      name: "Bravita Threatt"
+      person_id: "pbp-bravitathreatt"
+    - role: "Dance Captain"
+      name: "Sandy Alvarez"
+      person_id: "pbp-sandyalvarez"
+    - role: "Dance Captain"
+      name: "Natalie Turner"
+      person_id: "pbp-natalieturner"
+    - role: "Assistant Dance Captain"
+      name: "Natalie Turner"
+      person_id: "pbp-natalieturner"
+    - role: "Assistant Dance Captain"
+      name: "Leonora Stapleton"
+      person_id: "66535"
+    - role: "South African Dialect Coach"
+      name: "Ron Kunene"
+      person_id: "95639"
+    - role: "South African Dialect Coach"
+      name: "Mduduzi Madela"
+      person_id: "pbp-mduduzimadela"
+    - role: "Assistant Dance Captain"
+      name: "Jacqueline Tate"
+      person_id: "pbp-jacquelinetate"
+    - role: "Production Supervisor"
+      name: "Steve \"Doc\" Zorthian"
+      person_id: "pbp-stevedoczorthian"
     - role: "Production Stage Manager"
       name: "Sherry Cohen"
       person_id: "99814"
@@ -2699,6 +2829,10 @@ people:
     - instrument: "cello"
       performer: "Bruce Wang"
       person_id: "13261"
+      chair: null
+    - instrument: "concert master"
+      performer: "Claudia Hafer Tondi"
+      person_id: "18840"
       chair: null
     - instrument: "piccolo"
       performer: "David Weiss"
@@ -12481,26 +12615,42 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Serino Coyne, Situation Interactive |
 | Assistant Company Manager | Andrew Hollenbeck, Christopher A. Recker, Fred Hemminger, Heather Losey, Johanna Pfaelzer, Jon Farber, Kendra Moore, Laura Eichholz, Michael Height, Vincent Pendarvis II |
+| Assistant Dance Captain | Jacqueline Tate, Leonora Stapleton, Natalie Turner, Rachel Tecora Tucker, Torya |
 | Assistant Stage Manager | Amy McCraney, Arabella Powell, Ellen M. Lavaia, Ellen Mezzera, Gail Luna, Kenneth J McGee, Kristin Newhouse, Lucy Kennedy, Theron Alexander, Tom Reynolds, Victoria Epstein |
 | Associate Company Manager | Andrew Hollenbeck, Annie Schroeder, Christopher A. Recker, Fred Hemminger, Grace Murray, Heather Losey |
 | Associate General Manager | Alex Reyes, Caitlyn Thomson, Carly DiFulvio Allen, Kerry McGrath, Margie McGlone, Michael Height |
+| Associate Production Supervisor | Charles Underhill |
 | Casting | ARC, Jay Binder, Mark Brandon |
 | Company Manager | Christopher A. Recker, Dave Ehle, Kathryn Frawley, Kendra Moore, Marshall Jones, Sammy Ledbetter, Steven Chaikelson, Thomas Schlenk |
+| Dance Captain | Alia Kaché, Aubrey Lynch II, Bravita Threatt, Christopher L. McKenzie Jr., Derrick Spear, Garland Days, Jennifer Harrison Newman, Keisha Laren Clarke Gray, Kellen Stancil, Natalie Turner, Paige Fraser-Hoffman, Sandy Alvarez, Torya, Willia-Noel Montague |
+| Fight Captain | Ray Mercer, Ryan Brooke Taylor, Steven Evan Washington |
 | General Manager | Alan Levey, Anne Quart, Michael Bolgar, Thomas Schlenk |
 | General Press Representative | Aperture Public Relations |
 | Interactive Marketing | 87AM, Situation Interactive |
+| Music Preparation | Chelsea Music Services, Inc., Donald Oliver, Evan Morris |
+| Orchestral Synthesizer Programmer | Christopher Ward |
 | Press Associate | Christine Olver |
 | Press Representative | Adriana Douzos, Chris Boneau, Colleen Hughes, Jackie Green, Patty Onagan |
 | Production Stage Manager | Antonia Gianino, Elizabeth Burgess, Jeff Lee, Jimmie Lee Smith, Kathleen E Purvis, Lisa Dawn Cave, Ron Vodicka, Sherry Cohen, Theresa Bailey |
+| Production Supervisor | Charles Underhill, Holly R. Coombs, Jason Trubitt, Lisa Dawn Cave, Steve "Doc" Zorthian |
+| Senior Production Supervisor | Kathleen E Purvis |
+| South African Dialect Coach | Mduduzi Madela, Ron Kunene |
 | Stage Manager | Antonia Gianino, Arabella Powell, Beverly Jenkins, Carmen Abrazado, Elizabeth Burgess, Jimmie Lee Smith, Mahlon Kruse, Narda Alcorn, Ron Vodicka, Sherry Cohen, Steve "Doc" Zorthian, Tom Reynolds, Victoria Epstein |
+| Synthesizer Programmer | Ted Baker |
 | advertising | Inc. Serino Coyne |
 | assistant company manager | Michael Height |
+| assistant dance captain | Leonora Stapleton |
 | assistant stage manager | Tom Reynolds |
 | casting | Jay Binder |
 | company manager | Thomas Schlenk |
+| dance captain | Kellen Stancil |
+| fight captain | Steven Evan Washington |
 | general manager | Alan Levey |
+| music preparation | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| musical coordinator | Michael Keller |
 | press associate | Aaron Meier |
 | press representative | Boneau  Bryan Brown |
+| production photographer | Joan Marcus |
 | production stage manager | Ron Vodicka |
 | stage manager | "Doc" Steve Zorthian |
 
@@ -12527,6 +12677,7 @@ No guest appearances recorded.
 | Wood Flute Soloist/Flute/Piccolo | David Weiss |
 | bass trombone/tuba | George Flynn |
 | cello | Bruce Wang |
+| concert master | Claudia Hafer Tondi |
 | drums | Tommy Igoe |
 | flute/clarinet/bass clarinet | Bob Keller |
 | french horn | Jeff Scott |
@@ -12549,16 +12700,11 @@ No guest appearances recorded.
 | Additional Music & Lyrics | Hans Zimmer, Jay Rifkin, Julie Taymor, Lebo M, Mark Mancina |
 | Additional Score | Mark Mancina |
 | Additional Vocal Score | Lebo M |
-| Assistant Dance Captain | Jacqueline Tate, Leonora Stapleton, Natalie Turner, Rachel Tecora Tucker, Torya |
-| Associate Production Supervisor | Charles Underhill |
 | Associate Publicist | Emily McGill, Juliana Hannett, Michael Strassheim, Ryan Hallett |
 | Book | Irene Mecchi, Roger Allers |
-| Conceiver | Julie Taymor |
 | Concertmistress | Claudia Hafer Tondi |
-| Dance Captain | Alia Kaché, Aubrey Lynch II, Bravita Threatt, Christopher L. McKenzie Jr., Derrick Spear, Garland Days, Jennifer Harrison Newman, Keisha Laren Clarke Gray, Kellen Stancil, Natalie Turner, Paige Fraser-Hoffman, Sandy Alvarez, Torya, Willia-Noel Montague |
 | Dance Supervisor | Celise Hicks |
 | Equity, Diversity and Inclusion Advisor | Philip Dorian McAdoo |
-| Fight Captain | Ray Mercer, Ryan Brooke Taylor, Steven Evan Washington |
 | Flying | Flying by Foy |
 | Lighting Supervisor | Jeanne Koenig |
 | Lyrics | Tim Rice |
@@ -12566,31 +12712,18 @@ No guest appearances recorded.
 | Mask & Puppet Design | Julie Taymor, Michael Curry |
 | Music | Elton John |
 | Music Coordinator | Michael Keller |
-| Music Preparation | Chelsea Music Services, Inc., Donald Oliver, Evan Morris |
 | Music Produced for the Stage by | Mark Mancina |
-| Orchestral Synthesizer Programmer | Christopher Ward |
 | Produced for Disney Theatrical Productions | Peter Schneider, Thomas Schumacher |
 | Production Photography | Dean Van Meer, Joan Marcus, Marc Bryan Brown, Matthew Murphy |
-| Production Supervisor | Charles Underhill, Holly R. Coombs, Jason Trubitt, Lisa Dawn Cave, Steve "Doc" Zorthian |
 | Project Manager | Nina Essman, Todd Lacy |
 | Publicist | Michael Strassheim |
 | Rafiki's Chants | Tsidii Le Loka |
 | Resident Dance Supervisor | Ruthlyn Salomons |
-| Senior Production Supervisor | Kathleen E Purvis |
 | Senior Publicist | Dennis Crowley |
-| South African Dialect Coach | Mduduzi Madela, Ron Kunene |
 | Stunt Consultant | Peter Moore |
 | Synthesizer | Allen Farnham, Colin Welford, Paul J. Ascenzo |
-| Synthesizer Programmer | Ted Baker |
-| assistant dance captain | Leonora Stapleton |
-| concert master | Claudia Hafer Tondi |
-| dance captain | Kellen Stancil |
-| fight captain | Steven Evan Washington |
 | flying effects | By Foy |
 | music | Colin Welford |
-| music preparation | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| musical coordinator | Michael Keller |
-| production photographer | Joan Marcus |
 | project manager | Todd Lacy |
 | resident dance supervisor | Ruthlyn Salomons |
 

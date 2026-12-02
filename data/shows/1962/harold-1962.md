@@ -254,9 +254,15 @@ people:
     - role: "press representative"
       name: "Lila Glaser"
       person_id: "67196"
+    - role: "assistant to mr. edwards"
+      name: "Robin Wagner"
+      person_id: "95189"
     - role: "company manager"
       name: "William Craver"
       person_id: "110440"
+    - role: "Assistant to Mr. Edwards"
+      name: "Robin Wagner"
+      person_id: "95189"
     - role: "Production Stage Manager"
       name: "Burry Fredrik"
       person_id: "13535"
@@ -437,6 +443,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Ingram Ash |
+| Assistant to Mr. Edwards | Robin Wagner |
 | Company Manager | William Craver |
 | General Manager | C Edwin Knill |
 | General Press Representative | Harvey B Sabinson |
@@ -444,6 +451,7 @@ No music credits recorded.
 | Production Stage Manager | Burry Fredrik |
 | Stage Manager | Joe Calvan |
 | advertising | Ingram Ash |
+| assistant to mr. edwards | Robin Wagner |
 | company manager | William Craver |
 | general manager | C Edwin Knill |
 | general press representative | Harvey B Sabinson |
@@ -459,9 +467,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant to Mr. Edwards | Robin Wagner |
 | Produced in Association with | Ben Edwards, Wigwam Productions, Inc. |
-| assistant to mr. edwards | Robin Wagner |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

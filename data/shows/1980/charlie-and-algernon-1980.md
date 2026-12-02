@@ -318,6 +318,9 @@ people:
     - role: "stage manager"
       name: "Peter Dowling"
       person_id: "89118"
+    - role: "dance captain"
+      name: "Sydney Anderson"
+      person_id: "102509"
     - role: "casting"
       name: "Terry Fay"
       person_id: "103537"
@@ -336,6 +339,9 @@ people:
     - role: "Casting"
       name: "Terry Fay"
       person_id: "103537"
+    - role: "Dance Captain"
+      name: "Sydney Anderson"
+      person_id: "102509"
     - role: "General Manager"
       name: "Theatre Now, Inc."
       person_id: "pbp-theatrenowinc"
@@ -553,6 +559,7 @@ No guest appearances recorded.
 | Assistant Stage Manager | P'nenah Goldstein |
 | Casting | Terry Fay |
 | Company Manager | Michael Lonergan |
+| Dance Captain | Sydney Anderson |
 | General Manager | Theatre Now, Inc. |
 | General Press Representative | Alpert  LeVine, Mark Goldstaub |
 | Production Stage Manager | Martha Knight |
@@ -561,6 +568,7 @@ No guest appearances recorded.
 | assistant stage manager | P'nenah Goldstein |
 | casting | Terry Fay |
 | company manager | Michael Lonergan |
+| dance captain | Sydney Anderson |
 | general manager | Inc. Theatre Now |
 | general press representative | Alpert  LeVine |
 | production stage manager | Martha Knight |
@@ -576,10 +584,8 @@ No orchestra credits recorded.
 | --- | --- |
 | Based on the novel <i>Flowers for Algernon</i> | Daniel Keyes |
 | Book | David Rogers |
-| Dance Captain | Sydney Anderson |
 | Lyrics | David Rogers |
 | Music | Charles Strouse |
-| dance captain | Sydney Anderson |
 | theatre operator | Lester Osterman |
 
 ## Box Office

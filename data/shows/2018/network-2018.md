@@ -555,6 +555,9 @@ people:
     - role: "general manager"
       name: "Bespoke Theatricals"
       person_id: "10137"
+    - role: "Production Photographer"
+      name: "Jan Versweyveld"
+      person_id: "52437"
     - role: "Casting"
       name: "Telsey + Company"
       person_id: "103384"
@@ -567,6 +570,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Sherry Cohen"
       person_id: "99814"
+    - role: "Dialect & Voice Coach"
+      name: "Kate Wilson"
+      person_id: "62142"
     - role: "Company Manager"
       name: "Eduardo Castro"
       person_id: "27618"
@@ -1145,10 +1151,12 @@ No guest appearances recorded.
 | Assistant Stage Manager | Raynelle Wright, Sherry Cohen |
 | Casting | Telsey + Company |
 | Company Manager | Eduardo Castro |
+| Dialect & Voice Coach | Kate Wilson |
 | General Manager | Bespoke Theatricals |
 | General Press Representative | Polk &amp; Co. |
 | Press Representative | Colgan McNeil, Kelly Stotmeister, Lauren Duffy, Levi Jacobson, Matt Polk, Polk  Co |
 | Production Manager | Aurora Productions |
+| Production Photographer | Jan Versweyveld |
 | Production Stage Manager | Timothy R Semon |
 | general manager | Bespoke Theatricals |
 
@@ -1162,11 +1170,9 @@ No orchestra credits recorded.
 | --- | --- |
 | Adapted by | Lee Hall |
 | Based on the film by | Paddy Chayefsky |
-| Dialect & Voice Coach | Kate Wilson |
 | General Management | Bespoke Theatricals |
 | Produced in association with | Dean Stolber |
 | Production Management | Aurora Productions |
-| Production Photographer | Jan Versweyveld |
 | Sound & Music | Eric Sleichim |
 | Video Design | Tal Yarden |
 

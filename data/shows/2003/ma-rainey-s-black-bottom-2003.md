@@ -408,6 +408,9 @@ people:
       name: "Nancy Myers"
       person_id: "83547"
   crew:
+    - role: "technical supervisor"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "marketing"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
@@ -429,6 +432,9 @@ people:
     - role: "casting"
       name: "Janet Foster"
       person_id: "52858"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "general manager"
       name: "Roger Alan Gindi"
       person_id: "95340"
@@ -436,6 +442,9 @@ people:
       name: "Inc. Serino Coyne"
       person_id: "99323"
     - role: "Production Manager"
+      name: "Tech Production Services, Inc."
+      person_id: "pbp-techproductionservicesinc"
+    - role: "Technical Supervisor"
       name: "Tech Production Services, Inc."
       person_id: "pbp-techproductionservicesinc"
     - role: "Production Stage Manager"
@@ -469,6 +478,9 @@ people:
       name: "Jeremy Shaffer"
       person_id: "54753"
     - role: "Marketing"
+      name: "TMG - The Marketing Group"
+      person_id: "pbp-tmgthemarketinggroup"
+    - role: "Promotions"
       name: "TMG - The Marketing Group"
       person_id: "pbp-tmgthemarketinggroup"
     - role: "Internet Marketing"
@@ -782,7 +794,9 @@ No guest appearances recorded.
 | Press Representative | Barlow Hartman Public Relations, Jeremy Shaffer, John Barlow, Michael Hartman |
 | Production Manager | Tech Production Services, Inc. |
 | Production Stage Manager | Diane DiVita |
+| Promotions | TMG - The Marketing Group |
 | Stage Manager | Cynthia Kocher |
+| Technical Supervisor | Tech Production Services, Inc. |
 | advertising | Inc. Serino Coyne |
 | assistant company manager | Adam Miller |
 | casting | Janet Foster |
@@ -790,8 +804,10 @@ No guest appearances recorded.
 | general manager | Roger Alan Gindi |
 | marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press representative | Barlow Hartman Public Relations |
+| production photographer | Joan Marcus |
 | production stage manager | Diane DiVita |
 | stage manager | Cynthia Kocher |
+| technical supervisor | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Orchestra
 
@@ -807,10 +823,6 @@ No orchestra credits recorded.
 | Featuring "Ma Rainey's Black Bottom" and "See See Rider" | Ma Rainey |
 | Featuring "Trust No Man" | Lillian Hardeway Henderson |
 | Photographer | Joan Marcus |
-| Promotions | TMG - The Marketing Group |
-| Technical Supervisor | Tech Production Services, Inc. |
-| production photographer | Joan Marcus |
-| technical supervisor | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

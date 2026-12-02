@@ -346,6 +346,9 @@ people:
     - role: "advertising"
       name: "Ingram Ash"
       person_id: "48294"
+    - role: "assistant to mr. martin"
+      name: "Joanne Atkins"
+      person_id: "56109"
     - role: "casting"
       name: "Michael Montel"
       person_id: "78997"
@@ -361,6 +364,9 @@ people:
     - role: "Stage Manager"
       name: "Dom Salinaro"
       person_id: "23856"
+    - role: "Musical Coach"
+      name: "Ernest St. John Metz"
+      person_id: "pbp-erneststjohnmetz"
     - role: "Casting"
       name: "Michael Montel"
       person_id: "78997"
@@ -604,10 +610,12 @@ No music credits recorded.
 | Casting | Michael Montel |
 | General Manager | Al Goldin |
 | General Manager for Brooks Atkinson Theatre | Elizabeth I McCann |
+| Musical Coach | Ernest St. John Metz |
 | Press Representative | Mary Bryant, Sadie Stein, Stanley F Kamkinsky, Stanley F. Kaminsky |
 | Production Stage Manager | Norman Grogan |
 | Stage Manager | Dom Salinaro |
 | advertising | Ingram Ash |
+| assistant to mr. martin | Joanne Atkins |
 | casting | Michael Montel |
 | general manager | Al Goldin |
 | press representative | Sadie Stein |
@@ -624,9 +632,7 @@ No orchestra credits recorded.
 | --- | --- |
 | As presented by | Center Theatre Group |
 | Inspired by "Peter Abelard" by | Helen Waddell |
-| Musical Coach | Ernest St. John Metz |
 | Produced by arrangement with | John Gale |
-| assistant to mr. martin | Joanne Atkins |
 
 ## Box Office
 

@@ -245,6 +245,9 @@ people:
     - role: "production manager"
       name: "Jeff Wild"
       person_id: "54243"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "production stage manager"
       name: "Linda Marvel"
       person_id: "67791"
@@ -293,6 +296,9 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Production Photographer"
+      name: "Carol Rosegg"
+      person_id: "14815"
     - role: "General Manager"
       name: "Roy Gabay Productions"
       person_id: "96534"
@@ -606,6 +612,7 @@ No music credits recorded.
 | General Manager | Roy Gabay, Roy Gabay Productions |
 | Press Representative | Don Summa, Richard Kornberg &amp; Associates, Richard Kornberg +Associates, Tom D'Ambrosio |
 | Production Manager | Jeff Wild, Robert G. Mahon III |
+| Production Photographer | Carol Rosegg |
 | Production Stage Manager | Linda Marvel |
 | advertising | Inc. Spotco |
 | assistant stage manager | Alex Lyu Volckhausen |
@@ -614,6 +621,7 @@ No music credits recorded.
 | general manager | Roy Gabay |
 | press representative | Tom D'Ambrosio |
 | production manager | Jeff Wild |
+| production photographer | Joan Marcus |
 | production stage manager | Linda Marvel |
 
 ## Orchestra
@@ -625,9 +633,7 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Original Music | Lewis Flinn |
-| Production Photographer | Carol Rosegg |
 | World Premiere Produced by | Second Stage Theater |
-| production photographer | Joan Marcus |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

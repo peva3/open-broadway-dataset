@@ -419,6 +419,9 @@ people:
     - role: "general press representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
+    - role: "production photographer"
+      name: "Carol Rosegg"
+      person_id: "14815"
     - role: "production stage manager"
       name: "Ira Mont"
       person_id: "48368"
@@ -428,12 +431,21 @@ people:
     - role: "stage manager"
       name: "Matthew Lacey"
       person_id: "76722"
+    - role: "technical supervisor"
+      name: "Peter Fulbright"
+      person_id: "89162"
     - role: "Production Stage Manager"
       name: "Ira Mont"
       person_id: "48368"
     - role: "Stage Manager"
       name: "Matthew Lacey"
       person_id: "76722"
+    - role: "Technical Supervisor"
+      name: "Peter Fulbright"
+      person_id: "89162"
+    - role: "Technical Supervisor"
+      name: "Tech Production Services, Inc."
+      person_id: "pbp-techproductionservicesinc"
     - role: "Casting"
       name: "Jim Carnahan"
       person_id: "55454"
@@ -834,11 +846,14 @@ No guest appearances recorded.
 | Press Representative | Aaron Meier, Adrian Bryan Brown, Emily Meagher |
 | Production Stage Manager | Ira Mont |
 | Stage Manager | Matthew Lacey |
+| Technical Supervisor | Peter Fulbright, Tech Production Services, Inc. |
 | casting | Jim Carnahan C.S.A. |
 | general manager (us) | Ltd. 101 Productions |
 | general press representative | Boneau  Bryan Brown |
+| production photographer | Carol Rosegg |
 | production stage manager | Ira Mont |
 | stage manager | Matthew Lacey |
+| technical supervisor | Peter Fulbright |
 
 ## Orchestra
 
@@ -853,12 +868,9 @@ No orchestra credits recorded.
 | Music | Corin Buckeridge |
 | Photographer | Carol Rosegg |
 | Set Design | Hildegard Bechtler |
-| Technical Supervisor | Peter Fulbright, Tech Production Services, Inc. |
 | U.K. General Management | Sonia Friedman Productions |
 | US General Management | 101 Productions, Ltd. |
 | dialect consultant | Elizabeth Smith |
-| production photographer | Carol Rosegg |
-| technical supervisor | Peter Fulbright |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

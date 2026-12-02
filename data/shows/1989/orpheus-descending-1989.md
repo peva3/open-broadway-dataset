@@ -381,6 +381,9 @@ people:
     - role: "general manager"
       name: "Barbara Darwall"
       person_id: "8195"
+    - role: "vocal coach (u.k.)"
+      name: "Joan Washington"
+      person_id: "56055"
     - role: "casting"
       name: "Johnson Liff  Zerman"
       person_id: "58989"
@@ -390,6 +393,9 @@ people:
     - role: "stage manager"
       name: "Steven Shaw"
       person_id: "101708"
+    - role: "vocal coach (u.s.)"
+      name: "Tim Monich"
+      person_id: "104975"
     - role: "production stage manager"
       name: "William Dodds"
       person_id: "110504"
@@ -399,6 +405,12 @@ people:
     - role: "Stage Manager"
       name: "Steven Shaw"
       person_id: "101708"
+    - role: "US Vocal Coach"
+      name: "Tim Monich"
+      person_id: "104975"
+    - role: "UK Vocal Coach"
+      name: "Joan Washington"
+      person_id: "56055"
     - role: "Casting"
       name: "Johnson Liff Associates"
       person_id: "58990"
@@ -411,6 +423,12 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "US Production Photographer"
+      name: "Martha Swope"
+      person_id: "75168"
+    - role: "UK Production Photographer"
+      name: "John Haynes"
+      person_id: "57680"
     - role: "Properties"
       name: "Richard Popock"
       person_id: "ibdbp-richardpopock"
@@ -729,12 +747,18 @@ No guest appearances recorded.
 | Production Stage Manager | William Dodds |
 | Properties | Richard Popock |
 | Stage Manager | Steven Shaw |
+| UK Production Photographer | John Haynes |
+| UK Vocal Coach | Joan Washington |
+| US Production Photographer | Martha Swope |
+| US Vocal Coach | Tim Monich |
 | advertising | Inc. Serino Coyne |
 | casting | Johnson Liff  Zerman |
 | general manager | Barbara Darwall |
 | general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | William Dodds |
 | stage manager | Steven Shaw |
+| vocal coach (u.k.) | Joan Washington |
+| vocal coach (u.s.) | Tim Monich |
 
 ## Orchestra
 
@@ -752,13 +776,7 @@ No guest appearances recorded.
 | Electronic Score | Stephen Edwards |
 | Mask Design | Naomi Jeffries |
 | Special Effects | Chic Silber |
-| UK Production Photographer | John Haynes |
-| UK Vocal Coach | Joan Washington |
-| US Production Photographer | Martha Swope |
-| US Vocal Coach | Tim Monich |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| vocal coach (u.k.) | Joan Washington |
-| vocal coach (u.s.) | Tim Monich |
 
 ## Box Office
 

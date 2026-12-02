@@ -310,6 +310,9 @@ people:
     - role: "advertising"
       name: "Inc. Serino Coyne"
       person_id: "99323"
+    - role: "technical supervisor"
+      name: "Inc. Theatrical Services"
+      person_id: "104001"
     - role: "Production Stage Manager"
       name: "Peter Lawrence"
       person_id: "89290"
@@ -319,6 +322,9 @@ people:
     - role: "Stage Manager"
       name: "John Brigleb"
       person_id: "56967"
+    - role: "Technical Supervisor"
+      name: "Theatrical Services, Inc."
+      person_id: "pbp-theatricalservicesinc"
     - role: "Casting"
       name: "Jay Binder"
       person_id: "53242"
@@ -889,11 +895,13 @@ No music credits recorded.
 | General Press Representative | Bill Evans &amp; Associates |
 | Production Stage Manager | Peter Lawrence |
 | Stage Manager | John Brigleb, Peter Lawrence |
+| Technical Supervisor | Theatrical Services, Inc. |
 | advertising | Inc. Serino Coyne |
 | casting | Jay Binder |
 | company manager | Leslie Butler |
 | general press representative | Bill Evans +Associates |
 | production stage manager | Peter Lawrence |
+| technical supervisor | Inc. Theatrical Services |
 
 ## Orchestra
 
@@ -904,9 +912,7 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Consultant | Jose Véga |
-| Technical Supervisor | Theatrical Services, Inc. |
 | consultant | Jose Véga |
-| technical supervisor | Inc. Theatrical Services |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

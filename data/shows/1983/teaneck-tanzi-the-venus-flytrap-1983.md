@@ -157,7 +157,15 @@ people:
       name: "Martin Silvestri"
       person_id: "75365"
     - department: "music"
+      role: "Music Arrangements"
+      name: "Martin Silvestri"
+      person_id: "75365"
+    - department: "music"
       role: "Musical Supervisor"
+      name: "Jeremy Stone"
+      person_id: "54757"
+    - department: "music"
+      role: "Music Arrangements"
       name: "Jeremy Stone"
       person_id: "54757"
     - department: "writing"
@@ -278,9 +286,15 @@ people:
     - role: "general press representative"
       name: "Jacksina and Freedman"
       person_id: "50842"
+    - role: "production supervisor"
+      name: "Jeremiah J Harris"
+      person_id: "54704"
     - role: "production stage manager"
       name: "Kate Pollock"
       person_id: "62110"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
     - role: "stage manager"
       name: "Paul Schneeberger"
       person_id: "87973"
@@ -290,6 +304,9 @@ people:
     - role: "general manager"
       name: "Inc. Theatre Now"
       person_id: "103987"
+    - role: "Production Supervisor"
+      name: "Jeremiah J Harris"
+      person_id: "54704"
     - role: "Production Stage Manager"
       name: "Kate Pollock"
       person_id: "62110"
@@ -438,6 +455,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Composer | Chris Monks |
+| Music Arrangements | Jeremy Stone, Martin Silvestri |
 | Musical Supervisor | Jeremy Stone, Martin Silvestri |
 | musical supervisor | Jeremy Stone |
 
@@ -489,6 +507,7 @@ No guest appearances recorded.
 | General Manager | Theatre Now, Inc. |
 | General Press Representative | Jacksina and Freedman |
 | Production Stage Manager | Kate Pollock |
+| Production Supervisor | Jeremiah J Harris |
 | Stage Manager | Paul Schneeberger |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate general manager | Charlotte W Wilcox |
@@ -496,7 +515,9 @@ No guest appearances recorded.
 | company manager | Robb Lady |
 | general manager | Inc. Theatre Now |
 | general press representative | Jacksina and Freedman |
+| production photographer | Martha Swope |
 | production stage manager | Kate Pollock |
+| production supervisor | Jeremiah J Harris |
 | stage manager | Paul Schneeberger |
 
 ## Orchestra
@@ -507,15 +528,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Music Arrangements | Jeremy Stone, Martin Silvestri |
 | Music Consultant | Mark Magel |
 | Photographer | Martha Swope |
 | Produced by Arrangement with | Freedman Panter Ltd., Namara Ltd |
-| Production Supervisor | Jeremiah J Harris |
 | Scenic Environment | Lawrence Miller |
 | Wrestling | Brian Maxine |
-| production photographer | Martha Swope |
-| production supervisor | Jeremiah J Harris |
 | theatre owner / operator | The Nederlander Organization |
 
 ## Box Office

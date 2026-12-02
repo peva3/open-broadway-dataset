@@ -290,6 +290,9 @@ people:
     - role: "production stage manager"
       name: "Del Hughes"
       person_id: "22821"
+    - role: "assistant to edith lutyens"
+      name: "Evelyn Erb"
+      person_id: "32864"
     - role: "assistant stage manager"
       name: "Harry Young"
       person_id: "44530"
@@ -305,6 +308,9 @@ people:
     - role: "stage manager"
       name: "Leonard Patrick"
       person_id: "66432"
+    - role: "assistant to mr. aronson"
+      name: "Lisa Jalowetz"
+      person_id: "68001"
     - role: "general manager"
       name: "Louis A Lotito"
       person_id: "68977"
@@ -638,6 +644,8 @@ No guest appearances recorded.
 | Production Stage Manager | Del Hughes |
 | Stage Manager | Leonard Patrick |
 | assistant stage manager | Harry Young |
+| assistant to edith lutyens | Evelyn Erb |
+| assistant to mr. aronson | Lisa Jalowetz |
 | business manager | Jack Schlissel |
 | casting | Jane Broder |
 | company manager | SM Handelsman |
@@ -654,8 +662,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| assistant to edith lutyens | Evelyn Erb |
-| assistant to mr. aronson | Lisa Jalowetz |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

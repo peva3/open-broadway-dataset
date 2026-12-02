@@ -221,6 +221,9 @@ people:
     - role: "stage manager"
       name: "Howard Ostroff"
       person_id: "47499"
+    - role: "costume supervisor"
+      name: "Peggy Morrison"
+      person_id: "88638"
     - role: "press representative"
       name: "Samuel J Friedman"
       person_id: "98353"
@@ -236,7 +239,11 @@ people:
     - role: "Press Representative"
       name: "Samuel J Friedman"
       person_id: "98353"
-  orchestra: []
+  orchestra:
+    - instrument: "Musician"
+      performer: "Virginia de Luce"
+      person_id: "108085"
+      chair: null
   replacements: []
   guest_appearances: []
 box_office:
@@ -278,7 +285,6 @@ flags:
 gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -395,12 +401,15 @@ No guest appearances recorded.
 | Company Manager | Benjamin Rothman |
 | Press Representative | Samuel J Friedman |
 | Stage Manager | Howard Ostroff, John Holden |
+| costume supervisor | Peggy Morrison |
 | press representative | Samuel J Friedman |
 | stage manager | Howard Ostroff |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Musician | Virginia de Luce |
 
 ## Other Credits
 
@@ -410,9 +419,7 @@ No orchestra credits recorded.
 | Costume Supervision | Berman Costume Co., Peggy Morrison |
 | Lyrics | Billy Barnes |
 | Music | Billy Barnes |
-| Musician | Virginia de Luce |
 | Produced in Association With | Bob Reese |
-| costume supervisor | Peggy Morrison |
 
 ## Box Office
 
@@ -434,7 +441,6 @@ No plot summary recorded.
 
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.

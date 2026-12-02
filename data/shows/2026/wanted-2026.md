@@ -597,6 +597,12 @@ people:
     - role: "Casting"
       name: "Olivia Paige West"
       person_id: "pbp-oliviapaigewest"
+    - role: "Dance Captain"
+      name: "Timothy Hughes"
+      person_id: "105065"
+    - role: "Assistant Dance Captain"
+      name: "Danielle J. Summons"
+      person_id: "pbp-daniellejsummons"
     - role: "Production Manager"
       name: "Stewert Productions"
       person_id: "pbp-stewertproductions"
@@ -612,6 +618,12 @@ people:
     - role: "Production Props"
       name: "Lauren Page Russell"
       person_id: "pbp-laurenpagerussell"
+    - role: "Dialect Coach"
+      name: "Chris Berry"
+      person_id: "pbp-chrisberry"
+    - role: "Vocal Coach"
+      name: "Brandon Waddles"
+      person_id: "pbp-brandonwaddles"
     - role: "General Manager"
       name: "BJ Holt"
       person_id: "8000"
@@ -915,10 +927,13 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising & Marketing | RPM |
 | Assistant Company Manager | Jessica Sandler |
+| Assistant Dance Captain | Danielle J. Summons |
 | Assistant Stage Manager | Angela Dogani |
 | Associate General Manager | Dave Harris |
 | Casting | Kevin Metzger-Timson, Olivia Paige West, The TRC Company |
 | Company Manager | Dave Ehle |
+| Dance Captain | Timothy Hughes |
+| Dialect Coach | Chris Berry |
 | General Manager | BJ Holt |
 | General Press Representative | Rubenstein |
 | Influencer Marketing | Relay Influence |
@@ -927,6 +942,7 @@ No guest appearances recorded.
 | Production Props | Lauren Page Russell |
 | Production Stage Manager | Mary Macleod |
 | Stage Manager | Derek Michael DiGregorio |
+| Vocal Coach | Brandon Waddles |
 
 ## Orchestra
 
@@ -947,11 +963,8 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Arrangements | Austin Cook, Ross Baum |
-| Assistant Dance Captain | Danielle J. Summons |
 | Associate Music Coordinator | Anja Wood |
 | Book | Angelica Chéri |
-| Dance Captain | Timothy Hughes |
-| Dialect Coach | Chris Berry |
 | Electronic Music Design | Scott Wasserman |
 | Lyrics | Angelica Chéri |
 | Music | Ross Baum |
@@ -960,7 +973,6 @@ No guest appearances recorded.
 | Produced in association with | Paper Mill Playhouse, Signature Theatre |
 | Production Photography | Julieta Cervantes |
 | Social Media | Marathon Digital |
-| Vocal Coach | Brandon Waddles |
 
 ## Box Office
 

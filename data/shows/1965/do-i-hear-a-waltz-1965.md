@@ -492,9 +492,15 @@ people:
       name: "Richard Rodgers"
       person_id: "93093"
   crew:
+    - role: "production assistant to mr. fisher"
+      name: "Carl Seltzer"
+      person_id: "14382"
     - role: "casting"
       name: "Edward A Blum"
       person_id: "27636"
+    - role: "musical coordinator"
+      name: "Harold Glick"
+      person_id: "43286"
     - role: "assistant stage manager"
       name: "\"i\" Harry Clark"
       person_id: "43840"
@@ -504,6 +510,9 @@ people:
     - role: "production stage manager"
       name: "Jean Barrere"
       person_id: "53430"
+    - role: "production supervisor"
+      name: "Jerome Whyte"
+      person_id: "54862"
     - role: "advertising"
       name: "Lawrence Weiner And Associates"
       person_id: "65401"
@@ -519,6 +528,18 @@ people:
     - role: "46th street theatre general manager"
       name: "Richard Horner"
       person_id: "92828"
+    - role: "orchestra personnel manager"
+      name: "Sol Gusikoff"
+      person_id: "100468"
+    - role: "Musical Coordinator"
+      name: "Harold Glick"
+      person_id: "43286"
+    - role: "Orchestra Personnel Manager"
+      name: "Sol Gusikoff"
+      person_id: "100468"
+    - role: "Production Supervisor"
+      name: "Jerome Whyte"
+      person_id: "90515"
     - role: "Production Stage Manager"
       name: "Jean Barrere"
       person_id: "53430"
@@ -835,16 +856,23 @@ No guest appearances recorded.
 | Casting Assistant | Edward Blum |
 | Company Manager | Maurice Winters |
 | General Manager | Morris Jacobs |
+| Musical Coordinator | Harold Glick |
+| Orchestra Personnel Manager | Sol Gusikoff |
 | Press Representative | Frank Goodman, Martin Shwartz |
 | Production Stage Manager | Jean Barrere |
+| Production Supervisor | Jerome Whyte |
 | Stage Manager | Harry Clark, Harry Young |
 | advertising | Lawrence Weiner And Associates |
 | assistant stage manager | "i" Harry Clark |
 | casting | Edward A Blum |
 | company manager | Maurice Winters |
 | general manager | Morris Jacobs |
+| musical coordinator | Harold Glick |
+| orchestra personnel manager | Sol Gusikoff |
 | press representative | Martin Shwartz |
+| production assistant to mr. fisher | Carl Seltzer |
 | production stage manager | Jean Barrere |
+| production supervisor | Jerome Whyte |
 | stage manager | Harry Young |
 
 ## Orchestra
@@ -863,15 +891,8 @@ No guest appearances recorded.
 | Dance Arrangements | Richard De+Benidictis |
 | Lyrics | Stephen Sondheim |
 | Music | Richard Rodgers |
-| Musical Coordinator | Harold Glick |
-| Orchestra Personnel Manager | Sol Gusikoff |
 | Produced By Special Arrangement With | AML Enterprises, Inc. |
-| Production Supervisor | Jerome Whyte |
 | copyist supervisor | Emile Charlap |
-| musical coordinator | Harold Glick |
-| orchestra personnel manager | Sol Gusikoff |
-| production assistant to mr. fisher | Carl Seltzer |
-| production supervisor | Jerome Whyte |
 
 ## Box Office
 

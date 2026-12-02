@@ -330,6 +330,10 @@ people:
       role: "Staging"
       name: "Robert Ross"
       person_id: "94755"
+    - department: "direction"
+      role: "Director"
+      name: "Robert Ross"
+      person_id: "94755"
     - department: "design"
       role: "costume designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -346,6 +350,14 @@ people:
       role: "Costume Design"
       name: "Castillo"
       person_id: "ibdbp-castillo"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Wolfgang Roth"
+      person_id: "112085"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Castillo"
+      person_id: "ibdbp-castillo"
   producers:
     - role: "producer"
       name: "Luther Greene"
@@ -356,6 +368,9 @@ people:
     - role: "Producer"
       name: "The American National Theatre and Academy"
       person_id: "pbp-theamericannationaltheatreandacademy"
+    - role: "Producer"
+      name: "ANTA"
+      person_id: "ibdbp-anta"
   crew: []
   orchestra: []
   replacements: []
@@ -505,6 +520,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Robert Ross |
 | Staging | Robert Ross |
 | director (staging) | Robert Ross |
 
@@ -513,7 +529,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Castillo |
+| Costume Designer | Castillo |
 | Scenic Design | Wolfgang Roth |
+| Scenic Designer | Wolfgang Roth |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Wolfgang Roth |
 
@@ -521,7 +539,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Luther Greene, The American National Theatre and Academy |
+| Producer | ANTA, Luther Greene, The American National Theatre and Academy |
 | producer | Luther Greene |
 
 ## Stage Crew
@@ -571,3 +589,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-tower-beyond-tragedy-1894): opening-night credits, orchestra and understudies.

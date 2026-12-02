@@ -128,6 +128,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Marquis De Chatelard"
+      performer: "George Grossmith Jr."
+      person_id: "38822"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -140,6 +147,18 @@ people:
       role: "composer"
       name: "Ralph Benatsky"
       person_id: "91003"
+    - department: "music"
+      role: "Composer"
+      name: "Ralph Benatsky"
+      person_id: "91003"
+    - department: "music"
+      role: "Lyricist"
+      name: "Ralph Benatsky"
+      person_id: "91003"
+    - department: "music"
+      role: "Lyricist"
+      name: "Irving Schloss"
+      person_id: "48801"
     - department: "writing"
       role: "bookwriter"
       name: "Harry Wagstaff Gribble"
@@ -156,6 +175,10 @@ people:
       role: "Source Material"
       name: "Robert Blum"
       person_id: "pbp-robertblum"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Harry Wagstaff Gribble"
+      person_id: "44489"
     - department: "direction"
       role: "choreographer"
       name: "John Pierce"
@@ -172,12 +195,24 @@ people:
       role: "Choreography"
       name: "John Pierce"
       person_id: "58346"
+    - department: "direction"
+      role: "Choreographer"
+      name: "John Pierce"
+      person_id: "58346"
+    - department: "direction"
+      role: "Director"
+      name: "William Mollison"
+      person_id: "111192"
     - department: "design"
       role: "scenic designer"
       name: "Watson Barratt"
       person_id: "109569"
     - department: "design"
       role: "Scenic Design"
+      name: "Watson Barratt"
+      person_id: "109569"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Watson Barratt"
       person_id: "109569"
   producers:
@@ -190,6 +225,9 @@ people:
     - role: "Producer"
       name: "Lee Shubert"
       person_id: "65730"
+    - role: "Producer"
+      name: "Messrs. Shubert (Lee and J. J.)"
+      person_id: "ibdbp-messrsshubertleeandjj"
   crew: []
   orchestra: []
   replacements: []
@@ -288,6 +326,7 @@ No pre-Broadway engagement recorded.
 | Henriette; Dolly's Maid | Kay McKay |
 | Irma | Olive Olsen |
 | Marquis De Chatelard | George Grossmith |
+| Marquis De Chatelard | George Grossmith Jr. |
 | Otto H. Finkel | Harry Welsh |
 | President of the Divorce Court | Donald Campbell |
 
@@ -309,6 +348,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Ralph Benatsky |
+| Lyricist | Irving Schloss, Ralph Benatsky |
 | composer | Ralph Benatsky |
 | lyricist | Irving Schloss |
 
@@ -316,7 +357,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | John Pierce |
 | Choreography | John Pierce |
+| Director | William Mollison |
 | Staging | William Mollison |
 | choreographer | John Pierce |
 | director (staging) | William Mollison |
@@ -326,13 +369,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Watson Barratt |
+| Scenic Designer | Watson Barratt |
 | scenic designer | Watson Barratt |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
-| Producer | JJ Shubert, Lee Shubert |
+| Producer | JJ Shubert, Lee Shubert, Messrs. Shubert (Lee and J. J.) |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -384,3 +428,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/meet-my-sister-11301): opening-night credits, orchestra and understudies.

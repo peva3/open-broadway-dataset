@@ -598,6 +598,10 @@ people:
       name: "George Abbott"
       person_id: "38274"
     - department: "design"
+      role: "settings/lighting"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
       role: "costume designer"
       name: "John Koenig"
       person_id: "57901"
@@ -881,6 +885,7 @@ No guest appearances recorded.
 | Scenic Design | Jo Mielziner |
 | Scenic Designer | Jo Mielziner |
 | costume designer | John Koenig |
+| settings/lighting | Jo Mielziner |
 
 ## Producing and Management
 
@@ -910,7 +915,6 @@ No orchestra credits recorded.
 | Book | John O'Hara |
 | Lyrics | Lorenz Hart |
 | Music | Richard Rodgers |
-| settings/lighting | Jo Mielziner |
 
 ## Box Office
 

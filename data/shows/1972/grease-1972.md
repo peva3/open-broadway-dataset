@@ -386,6 +386,10 @@ people:
       role: "Musical Supervisor"
       name: "Louis St Louis"
       person_id: "69275"
+    - department: "writing"
+      role: "additional material (additional songs - 2007 broadway revival)"
+      name: "Scott J Simon"
+      person_id: "98997"
     - department: "direction"
       role: "choreographer"
       name: "Patricia Birch"
@@ -398,6 +402,10 @@ people:
       role: "costume designer"
       name: "Carrie F Robbins"
       person_id: "15102"
+    - department: "design"
+      role: "settings"
+      name: "Douglas W Schmidt"
+      person_id: "25760"
     - department: "design"
       role: "sound designer"
       name: "Jack Shearing"
@@ -462,12 +470,21 @@ people:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "production photographer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "general press representative"
       name: "Betty Lee Hunt"
       person_id: "10692"
     - role: "company manager"
       name: "Camille Ranson"
       person_id: "14091"
+    - role: "production assistant"
+      name: "Carolyn Ciplet"
+      person_id: "14991"
+    - role: "assistant to miss robbins"
+      name: "David James"
+      person_id: "21883"
     - role: "assistant stage manager"
       name: "Greg Zadikov"
       person_id: "41923"
@@ -477,6 +494,9 @@ people:
     - role: "press associate"
       name: "Henry Luhrman"
       person_id: "46248"
+    - role: "assistant to patricia birch"
+      name: "Liz Thompson"
+      person_id: "68146"
     - role: "press representative"
       name: "Maria Pucci"
       person_id: "73141"
@@ -489,6 +509,9 @@ people:
     - role: "general manager"
       name: "Inc. Theatre Now"
       person_id: "103987"
+    - role: "Production Assistant"
+      name: "Carolyn Ciplet"
+      person_id: "14991"
     - role: "Production Stage Manager"
       name: "Joe Calvan"
       person_id: "56263"
@@ -1184,6 +1207,7 @@ No guest appearances recorded.
 | costume designer | Carrie F Robbins |
 | hair designer | Nino Raffaello |
 | lighting designer | Karl Eigsti |
+| settings | Douglas W Schmidt |
 | sound designer | Jack Shearing |
 
 ## Producing and Management
@@ -1208,17 +1232,22 @@ No guest appearances recorded.
 | General Press Representative | Betty Lee Hunt, Betty Lee Hunt Associates, Inc. |
 | Press Associate | Henry Luhrman |
 | Press Representative | Maria Cristina Pucci |
+| Production Assistant | Carolyn Ciplet |
 | Production Stage Manager | Gigi Cascio, Joe Calvan, Lynne Guerra, T Schuyler Smith |
 | Stage Manager | A. Robert Altshuler, Michael Martorella, Paul Bengston, Steven Beckler, T Schuyler Smith |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant press representative | Harriett Trachtenberg |
 | assistant stage manager | Greg Zadikov |
+| assistant to miss robbins | David James |
+| assistant to patricia birch | Liz Thompson |
 | casting | Otto  Windsor |
 | company manager | Camille Ranson |
 | general manager | Inc. Theatre Now |
 | general press representative | Betty Lee Hunt |
 | press associate | Henry Luhrman |
 | press representative | Maria Pucci |
+| production assistant | Carolyn Ciplet |
+| production photographer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | T Schuyler Smith |
 
 ## Orchestra
@@ -1239,16 +1268,9 @@ No orchestra credits recorded.
 | Musical Numbers and Dances Staged | Patricia Birch |
 | Photographer | Zodiac |
 | Produced in association with | Anthony D'Amato |
-| Production Assistant | Carolyn Ciplet |
 | Production Crew | Barbara Jean Block |
-| additional material (additional songs - 2007 broadway revival) | Scott J Simon |
-| assistant to miss robbins | David James |
-| assistant to patricia birch | Liz Thompson |
 | copyist | Emile Charlap |
 | dance queen | Robin Vogel |
-| production assistant | Carolyn Ciplet |
-| production photographer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| settings | Douglas W Schmidt |
 
 ## Box Office
 

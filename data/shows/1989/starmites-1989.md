@@ -406,9 +406,15 @@ people:
     - role: "general manager"
       name: "Albert Poland"
       person_id: "2197"
+    - role: "production photographer"
+      name: "Armen Kachaturian"
+      person_id: "6658"
     - role: "advertising"
       name: "Great Scott Advertising"
       person_id: "41864"
+    - role: "technical supervisor"
+      name: "Jeremiah Harris Associates"
+      person_id: "54703"
     - role: "assistant stage manager"
       name: "Mary Ellen Allison"
       person_id: "75732"
@@ -430,6 +436,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Mary Ellen Allison"
       person_id: "75732"
+    - role: "Technical Supervisor"
+      name: "Jeremiah Harris Associates"
+      person_id: "54703"
     - role: "Casting"
       name: "Hughes / Moss Casting"
       person_id: "pbp-hughesmosscasting"
@@ -868,13 +877,16 @@ No guest appearances recorded.
 | Press Representative | Glenna Freedman |
 | Production Stage Manager | Zoya Kachadurian, Zoya Wyeth |
 | Stage Manager | Zoya Kachadurian, Zoya Wyeth |
+| Technical Supervisor | Jeremiah Harris Associates |
 | advertising | Great Scott Advertising |
 | assistant stage manager | Mary Ellen Allison |
 | casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Mitchell A Weiss |
 | general manager | Albert Poland |
 | general press representative | Shirley+Herz+Associates |
+| production photographer | Armen Kachaturian |
 | stage manager | Zoya Wyeth |
+| technical supervisor | Jeremiah Harris Associates |
 
 ## Orchestra
 
@@ -903,9 +915,6 @@ No guest appearances recorded.
 | Special Effects | Gregory Meeh |
 | Subsequently Developed and Produced at | American Stage Festival |
 | Subsequently Produced | Musical Theatre Works, Inc. |
-| Technical Supervisor | Jeremiah Harris Associates |
-| production photographer | Armen Kachaturian |
-| technical supervisor | Jeremiah Harris Associates |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

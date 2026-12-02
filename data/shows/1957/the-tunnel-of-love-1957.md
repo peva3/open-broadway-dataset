@@ -262,6 +262,9 @@ people:
     - role: "general manager"
       name: "Peter Davis"
       person_id: "89097"
+    - role: "production associate"
+      name: "Philip Langner"
+      person_id: "89766"
     - role: "casting"
       name: "Ruth Frankenstein"
       person_id: "97158"
@@ -495,6 +498,7 @@ No music credits recorded.
 | company manager | Ira Bernstein |
 | general manager | Peter Davis |
 | press representative | Irvin Dorfman |
+| production associate | Philip Langner |
 | stage manager | Karl Nielsen |
 
 ## Orchestra
@@ -507,7 +511,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Based on the novel by | Peter DeVries |
 | Gowns Designed | Marie McCarthy |
-| production associate | Philip Langner |
 
 ## Box Office
 

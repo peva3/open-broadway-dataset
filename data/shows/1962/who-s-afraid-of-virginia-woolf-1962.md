@@ -237,6 +237,9 @@ people:
       name: "Pisces Productions, Inc."
       person_id: "ibdbp-piscesproductionsinc"
   crew:
+    - role: "production photographer"
+      name: "Alix Jeffry"
+      person_id: "3628"
     - role: "stage manager"
       name: "Arthur Pepine"
       person_id: "7235"
@@ -255,6 +258,9 @@ people:
     - role: "business manager"
       name: "Michael Goldreyer"
       person_id: "78708"
+    - role: "assistant to the manager"
+      name: "Michael Kasdan"
+      person_id: "78834"
     - role: "Production Stage Manager"
       name: "Mark Wright"
       person_id: "74847"
@@ -264,6 +270,9 @@ people:
     - role: "Stage Manager"
       name: "Richard d'Anjou"
       person_id: "pbp-richarddanjou"
+    - role: "Assistant to Mr. Schneider"
+      name: "Joy Small"
+      person_id: "60469"
     - role: "Business Manager"
       name: "Michael Goldreyer"
       person_id: "78708"
@@ -605,15 +614,18 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Blaine Thompson, Don Josephson, The Blaine Thompson Agency |
+| Assistant to Mr. Schneider | Joy Small |
 | Business Manager | Michael Goldreyer |
 | General Press Representative | Howard Atlee |
 | Press Representative | Eugene Secunda, Howard Atlee, Michael Sean O'Shea, Ruth Cage |
 | Production Stage Manager | Mark Wright |
 | Stage Manager | Arthur Pepine, Richard d'Anjou |
 | advertising | Don Josephson |
+| assistant to the manager | Michael Kasdan |
 | business manager | Michael Goldreyer |
 | general press representative | Howard Atlee |
 | press representative | Eugene Secunda |
+| production photographer | Alix Jeffry |
 | production stage manager | Mark Wright |
 | stage manager | Arthur Pepine |
 
@@ -625,11 +637,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant to Mr. Schneider | Joy Small |
 | Photographer | Alix Jeffry |
 | Production Design | William Ritman |
-| assistant to the manager | Michael Kasdan |
-| production photographer | Alix Jeffry |
 
 ## Box Office
 

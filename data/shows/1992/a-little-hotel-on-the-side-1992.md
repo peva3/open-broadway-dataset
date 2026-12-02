@@ -401,6 +401,10 @@ people:
       name: "Maurice Desvallierès"
       person_id: "77128"
     - department: "writing"
+      role: "dramaturg"
+      name: "Paxton Whitehead"
+      person_id: "88339"
+    - department: "writing"
       role: "Writer"
       name: "Georges Feydeau"
       person_id: "pbp-georgesfeydeau"
@@ -408,6 +412,10 @@ people:
       role: "Writer"
       name: "Maurice Desvallierès"
       person_id: "77128"
+    - department: "writing"
+      role: "Dramaturg"
+      name: "Paxton Whitehead"
+      person_id: "88339"
     - department: "direction"
       role: "fight director"
       name: "B H Barry"
@@ -522,6 +530,9 @@ people:
     - role: "casting"
       name: "Georgianne Walken"
       person_id: "39777"
+    - role: "production supervisor"
+      name: "Glen Gardali"
+      person_id: "40919"
     - role: "stage manager"
       name: "John Handy"
       person_id: "57653"
@@ -534,6 +545,9 @@ people:
     - role: "advertising"
       name: "Ziff Marketing"
       person_id: "112590"
+    - role: "Production Supervisor"
+      name: "Glen Gardali"
+      person_id: "40919"
     - role: "Production Stage Manager"
       name: "Mitchell Erickson"
       person_id: "81190"
@@ -807,6 +821,7 @@ No guest appearances recorded.
 | General Manager | Niko Associates, Inc. (Manny Kladitis, Founder and President), Niko Companies, Ltd. |
 | General Press Representative | Springer Associates PR, Springer Associates, Inc. |
 | Production Stage Manager | Mitchell Erickson |
+| Production Supervisor | Glen Gardali |
 | Stage Manager | John Handy |
 | advertising | Ziff Marketing |
 | casting | Georgianne Walken |
@@ -814,6 +829,7 @@ No guest appearances recorded.
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Inc. Springer Associates |
 | production stage manager | Mitchell Erickson |
+| production supervisor | Glen Gardali |
 | stage manager | John Handy |
 
 ## Orchestra
@@ -824,14 +840,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Dramaturg | Paxton Whitehead |
 | Fight Direction | BH Barry |
 | Henri Paillardin | Erich Hamner |
 | Music | Larry Delinger |
-| Production Supervisor | Glen Gardali |
 | Translated from L'H&ocirc;tel du Libre Echange | John Mortimer |
-| dramaturg | Paxton Whitehead |
-| production supervisor | Glen Gardali |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

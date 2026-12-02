@@ -3092,6 +3092,9 @@ people:
     - role: "1st assistant stage manager"
       name: "Charles Atkin"
       person_id: "99413"
+    - role: "production photographer"
+      name: "David Wurzel"
+      person_id: "99417"
     - role: "assistant stage manager"
       name: "Irving Pincus"
       person_id: "99431"
@@ -3765,6 +3768,7 @@ No guest appearances recorded.
 | general press representative | Joseph Heidt |
 | press representative | Abner D Klipstein |
 | production manager | Irving P. Lazar |
+| production photographer | David Wurzel |
 | stage manager | Jerome Whyte |
 
 ## Orchestra
@@ -3783,7 +3787,6 @@ No guest appearances recorded.
 | Musical Arrangements | David Rose |
 | Photographer | S/Sgt. Philip Ellison, Sgt. David Wurzel |
 | Theatre Operator | Select Theatres Corporation |
-| production photographer | David Wurzel |
 | theatre operator | Select Theatres Corporation |
 
 ## Box Office

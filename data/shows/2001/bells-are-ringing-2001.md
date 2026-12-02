@@ -737,21 +737,45 @@ people:
     - role: "production stage manager"
       name: "Erica Schwartz"
       person_id: "31308"
+    - role: "dance captain"
+      name: "James Hadley"
+      person_id: "51606"
     - role: "stage manager"
       name: "James Latus"
       person_id: "51788"
     - role: "assistant company manager"
       name: "James Matthew Thompson"
       person_id: "51877"
+    - role: "technical supervisor"
+      name: "Larry Morley"
+      person_id: "64758"
+    - role: "promotions"
+      name: "Leanne Schanzer Promotions"
+      person_id: "65526"
+    - role: "assistant to mr. woolard"
+      name: "Melissa Schlachtmeyer"
+      person_id: "78115"
     - role: "assistant stage manager"
       name: "Richard Rauscher"
       person_id: "93074"
     - role: "general manager"
       name: "Robert V Straus"
       person_id: "94920"
+    - role: "musical coordinator"
+      name: "\"Red\" Seymour Press"
+      person_id: "99366"
     - role: "casting"
       name: "Stephanie Klapper"
       person_id: "101145"
+    - role: "Musical Coordinator"
+      name: "Seymour Red Press"
+      person_id: "99389"
+    - role: "Synthesizer Programmer"
+      name: "Bruce Samuels"
+      person_id: "13243"
+    - role: "Music Copyist"
+      name: "Larry H. Abel"
+      person_id: "pbp-larryhabel"
     - role: "Production Stage Manager"
       name: "Erica Schwartz"
       person_id: "31308"
@@ -761,9 +785,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "Richard Rauscher"
       person_id: "93074"
+    - role: "Technical Supervisor"
+      name: "Larry Morley"
+      person_id: "64758"
     - role: "Casting"
       name: "Stephanie Klapper"
       person_id: "101145"
+    - role: "Dance Captain"
+      name: "James Hadley"
+      person_id: "51606"
     - role: "General Manager"
       name: "Robert V. Straus Productions, Inc."
       person_id: "pbp-robertvstrausproductionsinc"
@@ -795,6 +825,9 @@ people:
       name: "Jeremy Shaffer"
       person_id: "54753"
     - role: "Marketing"
+      name: "Leanne Schanzer Promotions"
+      person_id: "65526"
+    - role: "Promotions"
       name: "Leanne Schanzer Promotions"
       person_id: "65526"
     - role: "Advertising"
@@ -1310,20 +1343,31 @@ No guest appearances recorded.
 | Associate Company Manager | Joseph Matthew Thompson |
 | Casting | Stephanie Klapper |
 | Company Manager | Bruce Kagel |
+| Dance Captain | James Hadley |
 | General Manager | Ellen Rusconi, Robert V Straus, Robert V. Straus Productions, Robert V. Straus Productions, Inc. |
 | General Press Representative | Barlow Hartman |
 | Marketing | Leanne Schanzer Promotions |
+| Music Copyist | Larry H. Abel |
+| Musical Coordinator | Seymour Red Press |
 | Press Representative | Ash Curtis, Barlow Hartman Public Relations, Jeremy Shaffer, John Barlow, Michael Hartman |
 | Production Stage Manager | Erica Schwartz |
+| Promotions | Leanne Schanzer Promotions |
 | Stage Manager | James Latus |
+| Synthesizer Programmer | Bruce Samuels |
+| Technical Supervisor | Larry Morley |
 | assistant company manager | James Matthew Thompson |
 | assistant stage manager | Richard Rauscher |
+| assistant to mr. woolard | Melissa Schlachtmeyer |
 | casting | Stephanie Klapper |
 | company manager | Bruce Kagel |
+| dance captain | James Hadley |
 | general manager | Robert V Straus |
+| musical coordinator | "Red" Seymour Press |
 | press representative | Barlow Hartman Public Relations |
 | production stage manager | Erica Schwartz |
+| promotions | Leanne Schanzer Promotions |
 | stage manager | James Latus |
+| technical supervisor | Larry Morley |
 
 ## Orchestra
 
@@ -1356,24 +1400,13 @@ No guest appearances recorded.
 | --- | --- |
 | Book | Adolph Green, Betty Comden |
 | Dance Arrangements | Mark Hummel |
-| Dance Captain | James Hadley |
 | Lyrics | Adolph Green, Betty Comden |
 | Music | Jule Styne |
-| Music Copyist | Larry H. Abel |
-| Musical Coordinator | Seymour Red Press |
 | Original Dance Arrangements for "Just in Time" | John Morris |
 | Photographer | Carol Rosegg |
 | Produced in Association with | Allen M Shore, Fred H. Krones, Momentum Productions, Inc. |
-| Promotions | Leanne Schanzer Promotions |
 | Rehearsal Pianist | Ian Herman |
-| Synthesizer Programmer | Bruce Samuels |
-| Technical Supervisor | Larry Morley |
 | Video Design | batwin + robin productions |
-| assistant to mr. woolard | Melissa Schlachtmeyer |
-| dance captain | James Hadley |
-| musical coordinator | "Red" Seymour Press |
-| promotions | Leanne Schanzer Promotions |
-| technical supervisor | Larry Morley |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | video | Inc. Batwin & Robin Productions |
 

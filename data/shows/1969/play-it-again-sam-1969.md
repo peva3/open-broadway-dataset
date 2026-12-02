@@ -274,6 +274,15 @@ people:
     - role: "stage manager"
       name: "Ted Tinling"
       person_id: "103297"
+    - role: "Assistant to Mr. Hardy"
+      name: "Ben Gerard"
+      person_id: "9189"
+    - role: "Assistant to Mr. Aronstein"
+      name: "Lawrence Metzler"
+      person_id: "65355"
+    - role: "Assistant to Miss Roth"
+      name: "Joseph G Aulisi"
+      person_id: "59605"
     - role: "Production Stage Manager"
       name: "Mitchell Erickson"
       person_id: "81190"
@@ -283,6 +292,9 @@ people:
     - role: "General Manager"
       name: "Jack Schlissel"
       person_id: "50635"
+    - role: "Assistant to Mr. Schlissel"
+      name: "Joel Thurm"
+      person_id: "56624"
     - role: "Company Manager"
       name: "Hugh McGauley"
       person_id: "47708"
@@ -534,6 +546,10 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Blaine Thompson, Fred Golden, The Blaine Thompson Agency |
+| Assistant to Miss Roth | Joseph G Aulisi |
+| Assistant to Mr. Aronstein | Lawrence Metzler |
+| Assistant to Mr. Hardy | Ben Gerard |
+| Assistant to Mr. Schlissel | Joel Thurm |
 | Company Manager | Hugh McGauley |
 | General Manager | Jack Schlissel |
 | General Press Representative | Harvey B Sabinson, Lee Solters |
@@ -554,10 +570,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant to Miss Roth | Joseph G Aulisi |
-| Assistant to Mr. Aronstein | Lawrence Metzler |
-| Assistant to Mr. Hardy | Ben Gerard |
-| Assistant to Mr. Schlissel | Joel Thurm |
 | Produced in Association with | Charles Joffe, Jack Rollins |
 
 ## Box Office

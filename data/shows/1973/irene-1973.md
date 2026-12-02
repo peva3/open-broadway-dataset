@@ -714,6 +714,12 @@ people:
       name: "Albert W Selden"
       person_id: "2276"
   crew:
+    - role: "production photographer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "production associate"
+      name: "Constance Montgomery"
+      person_id: "19595"
     - role: "company manager"
       name: "G Warren McClane"
       person_id: "37392"
@@ -729,15 +735,60 @@ people:
     - role: "general press representative"
       name: "John Springer Associates"
       person_id: "58589"
+    - role: "musical coordinator"
+      name: "Joseph A McCarthy"
+      person_id: "59366"
+    - role: "production coordinator"
+      name: "Maggie Minskoff"
+      person_id: "71646"
+    - role: "music contractor"
+      name: "Marty Grupp"
+      person_id: "75413"
+    - role: "assistant to mr. du bois"
+      name: "Mason Arvold"
+      person_id: "76426"
+    - role: "music preparation supervisor"
+      name: "Mathilde Pincus"
+      person_id: "76532"
     - role: "advertising"
       name: "Mike Mones"
       person_id: "79621"
+    - role: "assistant to mr. segal"
+      name: "Patrika Brown"
+      person_id: "87285"
     - role: "stage manager"
       name: "Robert Schear"
       person_id: "94783"
     - role: "general manager"
       name: "Walter Fried"
       person_id: "109066"
+    - role: "Musical Coordinator"
+      name: "Joseph A McCarthy"
+      person_id: "59366"
+    - role: "Music Contractor"
+      name: "Martin Grupp"
+      person_id: "75266"
+    - role: "Music Preparation Supervisor"
+      name: "Mathilde Pincus"
+      person_id: "76532"
+    - role: "Music Preparation Supervisor"
+      name: "Al Miller"
+      person_id: "pbp-almiller"
+    - role: "Dance Captain"
+      name: "Mary Ann Niles"
+      person_id: "75546"
+    - role: "Assistant to Mr. Du Bois"
+      name: "Mason Arvold"
+      person_id: "76426"
+    - role: "Assistant to Mr. Segal"
+      name: "Patrika Brown"
+      person_id: "87285"
+    - role: "Production Coordinator"
+      name: "Maggie Minskoff"
+      person_id: "71646"
+    - role: "Production Associate"
+      name: "Constance Montgomery"
+      person_id: "19595"
     - role: "Production Stage Manager"
       name: "James S Gelb"
       person_id: "52116"
@@ -1260,20 +1311,36 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Mike Mones, The Blaine Thompson Agency, The Blaine Thompson Company |
 | Assistant Stage Manager | Joe Lorden, Steven Beckler |
+| Assistant to Mr. Du Bois | Mason Arvold |
+| Assistant to Mr. Segal | Patrika Brown |
 | Company Manager | G Warren McClane |
+| Dance Captain | Mary Ann Niles |
 | General Manager | Walter Fried |
 | General Press Representative | John Springer, John Springer Associates, The Merlin Group, Ltd. |
 | Minskoff Theatre General Manager | Walter Fried |
+| Music Contractor | Martin Grupp |
+| Music Preparation Supervisor | Al Miller, Mathilde Pincus |
+| Musical Coordinator | Joseph A McCarthy |
 | Press | Henry Luhrman |
 | Press Representative | Ruth Cage |
+| Production Associate | Constance Montgomery |
+| Production Coordinator | Maggie Minskoff |
 | Production Stage Manager | James Gelb, James S Gelb |
 | Stage Manager | Robert Schear |
 | advertising | Mike Mones |
 | assistant stage manager | Joe Lorden |
+| assistant to mr. du bois | Mason Arvold |
+| assistant to mr. segal | Patrika Brown |
 | company manager | G Warren McClane |
 | general manager | Walter Fried |
 | general press representative | John Springer Associates |
+| music contractor | Marty Grupp |
+| music preparation supervisor | Mathilde Pincus |
+| musical coordinator | Joseph A McCarthy |
 | press representative | Henry Luhrman |
+| production associate | Constance Montgomery |
+| production coordinator | Maggie Minskoff |
+| production photographer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | James Gelb |
 | stage manager | Robert Schear |
 
@@ -1287,41 +1354,25 @@ No orchestra credits recorded.
 | --- | --- |
 | Additional lyrics | Charles Gaynor, Jack Lloyd, Otis Clements |
 | Additional music | Charles Gaynor, Otis Clements |
-| Assistant to Mr. Du Bois | Mason Arvold |
-| Assistant to Mr. Segal | Patrika Brown |
 | Based upon the play "Irene O\'Dare" | James Montgomery |
 | Book | Hugh Wheeler, Joseph Stein |
 | Costume Assistant | David Toser |
 | Dance Arrangements | Wally Harper |
-| Dance Captain | Mary Ann Niles |
 | Lyrics | Joseph McCarthy |
 | Minskoff Theatre Manager | Gino Giglio |
 | Miss Reynold's costumes | Irene Sharaff |
 | Music | Harry Tierney |
 | Music Consultant | Joseph A McCarthy |
-| Music Contractor | Martin Grupp |
-| Music Preparation Supervisor | Al Miller, Mathilde Pincus |
 | Music and Vocal Direction | Jack Lee |
-| Musical Coordinator | Joseph A McCarthy |
 | Photographer | Friedman-Abeles |
-| Production Associate | Constance Montgomery |
-| Production Coordinator | Maggie Minskoff |
 | Production Design | Raoul Pène+Du+Bois |
 | Scenic Assistant | Jack Brown |
 | Vocal Consultant to Debbie Reynolds | Nora Dunfee |
-| assistant to mr. du bois | Mason Arvold |
-| assistant to mr. segal | Patrika Brown |
 | book revisions | Hugh Wheeler |
 | costume assistant | David Toser |
 | costumes (additional) | Irene Sharaff |
 | lyrics (additional) | Jack Lloyd |
 | music (additional) | Charles Gaynor |
-| music contractor | Marty Grupp |
-| music preparation supervisor | Mathilde Pincus |
-| musical coordinator | Joseph A McCarthy |
-| production associate | Constance Montgomery |
-| production coordinator | Maggie Minskoff |
-| production photographer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic assistant | Jack Brown |
 | theatre owner / operator | Minskoff Organization |
 

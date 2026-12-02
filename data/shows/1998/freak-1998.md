@@ -141,6 +141,9 @@ people:
     - role: "marketing"
       name: "Inc. Fourfront"
       person_id: "34472"
+    - role: "technical supervisor"
+      name: "Gene O'Donovan"
+      person_id: "38003"
     - role: "company manager"
       name: "Lisa M Poyer"
       person_id: "68022"
@@ -162,6 +165,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Maximo Torres"
       person_id: "77462"
+    - role: "Technical Supervisor"
+      name: "Gene O'Donovan"
+      person_id: "38003"
     - role: "General Manager"
       name: "Robert Cole"
       person_id: "pbp-robertcole"
@@ -534,6 +540,7 @@ No music credits recorded.
 | Personal Publicity for Mr. Leguizamo | Ina Treciokas, Kelly Bush |
 | Press Representative | Bill Evans &amp; Associates, Bill Evans +Associates, Jim Randolph, Jonathan Schwartz |
 | Production Stage Manager | Pat Sosnow |
+| Technical Supervisor | Gene O'Donovan |
 | advertising | Inc. Spotco |
 | assistant stage manager | Maximo Torres |
 | company manager | Lisa M Poyer |
@@ -541,6 +548,7 @@ No music credits recorded.
 | marketing | Inc. Fourfront |
 | press representative | Bill Evans +Associates |
 | production stage manager | Pat Sosnow |
+| technical supervisor | Gene O'Donovan |
 
 ## Orchestra
 
@@ -555,8 +563,6 @@ No orchestra credits recorded.
 | Photographer | Joan Marcus |
 | Set Design | Douglas Stein |
 | Technical Supervision | Aurora Productions |
-| Technical Supervisor | Gene O'Donovan |
-| technical supervisor | Gene O'Donovan |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

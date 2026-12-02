@@ -437,6 +437,9 @@ people:
       name: "Takonkiet Viravan/Scenario Thailand"
       person_id: "ibdbp-takonkietviravanscenariothailand"
   crew:
+    - role: "Music Copyist"
+      name: "Alex Vorse"
+      person_id: "pbp-alexvorse"
     - role: "Production Stage Manager"
       name: "Lois Griffing"
       person_id: "68329"
@@ -449,6 +452,9 @@ people:
     - role: "Casting"
       name: "Cindy Tolan"
       person_id: "18270"
+    - role: "Dance Captain"
+      name: "Charlie Sutton"
+      person_id: "17243"
     - role: "Company Manager"
       name: "John E Gendron"
       person_id: "57344"
@@ -838,10 +844,12 @@ No guest appearances recorded.
 | Assistant Stage Manager | Neveen Mahmoud |
 | Casting | Cindy Tolan |
 | Company Manager | John E Gendron |
+| Dance Captain | Charlie Sutton |
 | General Manager | Alan Wasser Associates |
 | General Press Representative | The Hartman Group |
 | Marketing | Anne Rippey, Type A Marketing |
 | Marketing Direction | Anne Rippey, Type A Marketing |
+| Music Copyist | Alex Vorse |
 | Press Representative | Frances White, Michael Hartman, Tom D'Ambrosio |
 | Production Manager | Juniper Street Productions |
 | Production Stage Manager | Lois Griffing, Lois L Griffing |
@@ -866,14 +874,12 @@ No guest appearances recorded.
 | --- | --- |
 | Arrangements | Lewis Flinn |
 | Book | Douglas Carter Beane |
-| Dance Captain | Charlie Sutton |
 | Developed and First Presented in New York at | The Gym at Judson |
 | General Management | Aaron Lustbader, Alan Wasser Associates, Allan Williams |
 | Lyrics | Lewis Flinn |
 | Media Design | Howard Werner |
 | Music | Lewis Flinn |
 | Music Coordinator | Dean Sharenow |
-| Music Copyist | Alex Vorse |
 | Photographer | Joan Marcus |
 | Produced in Association with | Marianne Mills, Martin McCallum, Tony Meola |
 | Production Management | Juniper Street Productions |

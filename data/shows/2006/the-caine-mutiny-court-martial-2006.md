@@ -431,9 +431,15 @@ people:
     - role: "assistant stage manager"
       name: "Lisa Dawn Cave"
       person_id: "67973"
+    - role: "technical supervisor"
+      name: "Neil Mazzella"
+      person_id: "84144"
     - role: "advertising"
       name: "Inc. Spotco"
       person_id: "97728"
+    - role: "production photographer"
+      name: "Scott Landis"
+      person_id: "99011"
     - role: "production stage manager"
       name: "Steve Beckler"
       person_id: "101480"
@@ -482,6 +488,9 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Production Photographer"
+      name: "Scott Landis"
+      person_id: "99011"
     - role: "Production Stage Manager"
       name: "Steve Beckler"
       person_id: "101480"
@@ -853,6 +862,7 @@ No music credits recorded.
 | General Press Representative | Irene Gandy, Jeffrey Richards Associates |
 | Marketing | Brothers and Sisters Marketing, Irene Gandy |
 | Press Representative | Adam Farabee, Alana Karpoff, Eric Sanders |
+| Production Photographer | Scott Landis |
 | Production Stage Manager | Steve Beckler, Steven Beckler |
 | Stage Manager | Lisa Dawn Cave |
 | advertising | Inc. Spotco |
@@ -862,7 +872,9 @@ No music credits recorded.
 | company manager | Bruce Klinger |
 | general manager | Albert Poland |
 | marketing | Brothers and Sisters |
+| production photographer | Scott Landis |
 | production stage manager | Steve Beckler |
+| technical supervisor | Neil Mazzella |
 
 ## Orchestra
 
@@ -873,10 +885,7 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced in Association with | Roy Furman |
-| Production Photographer | Scott Landis |
 | Technical Supervision | Neil A Mazzella |
-| production photographer | Scott Landis |
-| technical supervisor | Neil Mazzella |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

@@ -416,6 +416,10 @@ people:
       name: "Jason Howland"
       person_id: "53134"
     - department: "writing"
+      role: "conceiver"
+      name: "Frank Wildhorn"
+      person_id: "36091"
+    - department: "writing"
       role: "bookwriter"
       name: "Leslie Bricusse"
       person_id: "66657"
@@ -542,6 +546,12 @@ people:
     - role: "general manager"
       name: "Matthew W Krawlec"
       person_id: "76788"
+    - role: "Music Preparation"
+      name: "JoAnn Kane Music Service"
+      person_id: "pbp-joannkanemusicservice"
+    - role: "Production Supervisor"
+      name: "MB Productions"
+      person_id: "pbp-mbproductions"
     - role: "Production Manager"
       name: "Buck Mason"
       person_id: "13359"
@@ -554,12 +564,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "Kelly Stillwell"
       person_id: "63109"
+    - role: "Fight Captain"
+      name: "Rob Richardson"
+      person_id: "93621"
     - role: "Casting"
       name: "Telsey + Company"
       person_id: "103384"
     - role: "Casting"
       name: "Justin Huff"
       person_id: "61572"
+    - role: "Dance Captain"
+      name: "Haley Swindal"
+      person_id: "42968"
+    - role: "Dialect Coach"
+      name: "Shane Ann Younts"
+      person_id: "99470"
     - role: "General Manager"
       name: "The Charlotte Wilcox Company"
       person_id: "pbp-thecharlottewilcoxcompany"
@@ -590,6 +609,9 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Production Photographer"
+      name: "Chris Bennion"
+      person_id: "pbp-chrisbennion"
   orchestra:
     - instrument: "Keyboard 2"
       performer: "Steven Landau"
@@ -894,11 +916,17 @@ No guest appearances recorded.
 | Assistant Stage Manager | Kelly Stillwell |
 | Casting | Justin Huff, Telsey + Company |
 | Company Manager | Ryan Lympus |
+| Dance Captain | Haley Swindal |
+| Dialect Coach | Shane Ann Younts |
+| Fight Captain | Rob Richardson |
 | General Manager | Matthew W Krawiec, The Charlotte Wilcox Company |
 | General Press Representative | The Hartman Group |
+| Music Preparation | JoAnn Kane Music Service |
 | Press Representative | Matt Ross, Michael Hartman, Nicole Capatasto, Whitney Holden Gore |
 | Production Manager | Buck Mason |
+| Production Photographer | Chris Bennion |
 | Production Stage Manager | Eric Sprosty |
+| Production Supervisor | MB Productions |
 | Stage Manager | Tom Jeffords |
 | general manager | Matthew W Krawlec |
 
@@ -926,18 +954,11 @@ No guest appearances recorded.
 | Arrangements | Jason Howland |
 | Book | Leslie Bricusse |
 | Conceived for the stage by | Frank Wildhorn, Steve Cuden |
-| Dance Captain | Haley Swindal |
-| Dialect Coach | Shane Ann Younts |
-| Fight Captain | Rob Richardson |
 | Lyrics | Leslie Bricusse |
 | Music | Frank Wildhorn |
 | Music Coordinator | David Lai |
-| Music Preparation | JoAnn Kane Music Service |
 | Original Broadway Production by | PACE Theatrical Group, Inc. |
-| Production Photographer | Chris Bennion |
-| Production Supervisor | MB Productions |
 | This production originally produced by | La Mirada Theatre for the Performing Arts, McCoy Rigby Entertainment |
-| conceiver | Frank Wildhorn |
 
 ## Box Office
 

@@ -786,6 +786,10 @@ people:
       name: "Brian Usifer"
       person_id: "12968"
     - department: "music"
+      role: "Additional Music Arrangements"
+      name: "Brian Usifer"
+      person_id: "12968"
+    - department: "music"
       role: "Orchestrations"
       name: "David Metzger"
       person_id: "22060"
@@ -1065,12 +1069,42 @@ people:
     - role: "casting"
       name: "Telsey + Company"
       person_id: "103384"
+    - role: "Ableton Programmer"
+      name: "Taylor Williams"
+      person_id: "103146"
+    - role: "Assistant Ableton Programmer"
+      name: "Jeffrey Roberts"
+      person_id: "pbp-jeffreyroberts"
+    - role: "Music Preparation"
+      name: "Anixter Rice Music Services"
+      person_id: "pbp-anixterricemusicservices"
+    - role: "Additional Music Preparation"
+      name: "Patti Wyss"
+      person_id: "pbp-pattiwyss"
+    - role: "Additional Music Preparation"
+      name: "Richard Rockage"
+      person_id: "pbp-richardrockage"
     - role: "Casting"
       name: "Telsey + Company"
       person_id: "103384"
     - role: "Casting"
       name: "Rachel Hoffman"
       person_id: "90846"
+    - role: "Dance Captain"
+      name: "Ashley Elizabeth Hale"
+      person_id: "7476"
+    - role: "Assistant Dance Captain"
+      name: "Jeff Pew"
+      person_id: "54213"
+    - role: "Senior Production Supervisor"
+      name: "Clifford Schwartz"
+      person_id: "19112"
+    - role: "Production Supervisor"
+      name: "Steve \"Doc\" Zorthian"
+      person_id: "pbp-stevedoczorthian"
+    - role: "Production Supervisor"
+      name: "Jason Trubitt"
+      person_id: "53204"
     - role: "Production Stage Manager"
       name: "Lisa Dawn Cave"
       person_id: "67973"
@@ -1083,6 +1117,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Matthew Kurtis Lutz"
       person_id: "pbp-matthewkurtislutz"
+    - role: "Fight Captain"
+      name: "Jacob Smith"
+      person_id: "50903"
     - role: "General Manager"
       name: "Randy Meyer"
       person_id: "91383"
@@ -1104,6 +1141,12 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Assistant Dance Captain"
+      name: "Robin Masella"
+      person_id: "95157"
+    - role: "Production Supervisor"
+      name: "Lisa Dawn Cave"
+      person_id: "67973"
     - role: "Production Manager"
       name: "Hunter Chancellor"
       person_id: "47802"
@@ -1116,6 +1159,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Angela F. Kiessel"
       person_id: "pbp-angelafkiessel"
+    - role: "Fight Captain"
+      name: "Matthew Kurtis Lutz"
+      person_id: "pbp-matthewkurtislutz"
     - role: "Casting"
       name: "Rachel Hoffman CSA"
       person_id: "90847"
@@ -2429,6 +2475,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Additional Dance Arranger | David Chase |
+| Additional Music Arrangements | Brian Usifer |
 | Assistant Conductor | Mat Eisenstein |
 | Associate Conductor | Annbritt duChateau |
 | Associate Music Director | Annbritt duChateau |
@@ -2512,16 +2559,25 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Ableton Programmer | Taylor Williams |
+| Additional Music Preparation | Patti Wyss, Richard Rockage |
 | Advertising | Serino Coyne |
+| Assistant Ableton Programmer | Jeffrey Roberts |
+| Assistant Dance Captain | Jeff Pew, Robin Masella |
 | Assistant Stage Manager | Angela F. Kiessel, Kelly Stillwell, Matthew Kurtis Lutz |
 | Associate Company Manager | Kristin Stewart |
 | Associate General Manager | Joy Sims, Kerry McGrath |
 | Casting | Rachel Hoffman, Rachel Hoffman CSA, Telsey + Company |
 | Company Manager | Michael Bolgar |
+| Dance Captain | Ashley Elizabeth Hale |
+| Fight Captain | Jacob Smith, Matthew Kurtis Lutz |
 | General Manager | Randy Meyer |
+| Music Preparation | Anixter Rice Music Services |
 | Press Representative | Dennis Crowley, Disney on Broadway Publicity |
 | Production Manager | Hunter Chancellor |
 | Production Stage Manager | Charles Underhill, Lisa Dawn Cave |
+| Production Supervisor | Jason Trubitt, Lisa Dawn Cave, Steve "Doc" Zorthian |
+| Senior Production Supervisor | Clifford Schwartz |
 | Stage Manager | Charles Underhill, Kelly Stillwell |
 | casting | Telsey + Company |
 | general manager | Randy Meyer |
@@ -2557,31 +2613,21 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Ableton Programmer | Taylor Williams |
-| Additional Music Arrangements | Brian Usifer |
-| Additional Music Preparation | Patti Wyss, Richard Rockage |
 | Arrangements | Stephen Oremus |
-| Assistant Ableton Programmer | Jeffrey Roberts |
-| Assistant Dance Captain | Jeff Pew, Robin Masella |
 | Associate Publicist | Juliana Hannett |
 | Based on the Disney film directed by | Chris Buck |
 | Based on the Disney film written and directed by | Jennifer Lee |
 | Book | Jennifer Lee |
 | Co-Music Coordinator | Michael Aarons, Michael Keller |
-| Dance Captain | Ashley Elizabeth Hale |
-| Fight Captain | Jacob Smith, Matthew Kurtis Lutz |
 | Lyrics | Kristen Anderson-Lopez, Robert Lopez |
 | Music | Kristen Anderson-Lopez, Robert Lopez |
-| Music Preparation | Anixter Rice Music Services |
 | Physical Movement Coordinator | Lorenzo Pisoni |
 | Physical Therapy | Neurosport |
 | President & CEO, Disney Theatrical Productions | Thomas Schumacher |
 | Production Photography | Deen Van+Meer |
-| Production Supervisor | Jason Trubitt, Lisa Dawn Cave, Steve "Doc" Zorthian |
 | Publicist | Michael Strassheim |
 | Puppet Design | Michael Curry |
 | Rehearsal Photography | Marc Brenner |
-| Senior Production Supervisor | Clifford Schwartz |
 | Special Effects Design | Jeremy Chernick |
 | Technical Supervision | Aurora Productions |
 | Video Design | Finn Ross |

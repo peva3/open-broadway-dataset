@@ -624,6 +624,9 @@ people:
     - role: "company manager"
       name: "Denys Baker"
       person_id: "23102"
+    - role: "technical supervisor"
+      name: "Gene O'Donovan"
+      person_id: "38003"
     - role: "casting"
       name: "Julie Tucker"
       person_id: "61248"
@@ -633,6 +636,9 @@ people:
     - role: "general manager"
       name: "Roy Gabay"
       person_id: "96533"
+    - role: "dialect coach"
+      name: "Sarah Felder"
+      person_id: "98719"
     - role: "advertising"
       name: "Inc. Serino Coyne"
       person_id: "99323"
@@ -651,6 +657,9 @@ people:
     - role: "Casting"
       name: "Julie Tucker"
       person_id: "61248"
+    - role: "Dialect Coach"
+      name: "Sarah Felder"
+      person_id: "98719"
     - role: "Assistant General Manager"
       name: "Jason P McLaughlin"
       person_id: "53170"
@@ -1364,6 +1373,7 @@ No guest appearances recorded.
 | Assistant General Manager | Jason P McLaughlin |
 | Casting | Julie Tucker |
 | Company Manager | Denys Baker |
+| Dialect Coach | Sarah Felder |
 | General Manager | Roy Gabay |
 | General Press Representative | Aperture Public Relations |
 | Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Erin Dunn |
@@ -1374,10 +1384,12 @@ No guest appearances recorded.
 | advertising | Inc. Serino Coyne |
 | casting | Julie Tucker |
 | company manager | Denys Baker |
+| dialect coach | Sarah Felder |
 | general manager | Roy Gabay |
 | press representative | Boneau  Bryan Brown |
 | production stage manager | Nancy Harrington |
 | stage manager | Shawn Senavinin |
+| technical supervisor | Gene O'Donovan |
 
 ## Orchestra
 
@@ -1387,14 +1399,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Dialect Coach | Sarah Felder |
 | Management Assistant | Cheryl Dennis |
 | Photographer | Joan Marcus |
 | Produced in Association with | Old Ivy Productions |
 | Roundabout Artistic Associate | Jim Carnahan |
-| dialect coach | Sarah Felder |
 | management assistant | Cheryl Dennis |
-| technical supervisor | Gene O'Donovan |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

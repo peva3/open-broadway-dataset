@@ -692,12 +692,21 @@ people:
     - role: "casting"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "production photographer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "stage manager"
       name: "Gary M Zabinski"
       person_id: "37736"
+    - role: "dance captain"
+      name: "Jennifer Rymer"
+      person_id: "54598"
     - role: "general manager"
       name: "Joey Parnes"
       person_id: "56665"
+    - role: "musical coordinator"
+      name: "John Monaco"
+      person_id: "58182"
     - role: "advertising"
       name: "LeDonne  Wilner"
       person_id: "65444"
@@ -710,9 +719,15 @@ people:
     - role: "assistant stage manager"
       name: "Robert B Gould"
       person_id: "93713"
+    - role: "vocal coach"
+      name: "Ronald Melrose"
+      person_id: "95783"
     - role: "general press representative"
       name: "Shirley+Herz+Associates"
       person_id: "99919"
+    - role: "Musical Coordinator"
+      name: "John Monaco"
+      person_id: "58182"
     - role: "Production Stage Manager"
       name: "Peter B Mumford"
       person_id: "89005"
@@ -722,9 +737,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "Robert B Gould"
       person_id: "93713"
+    - role: "Vocal Coach"
+      name: "Ron Melrose"
+      person_id: "95652"
     - role: "Casting"
       name: "Simon &amp; Kumin Casting, Inc."
       person_id: "pbp-simonampkumincastinginc"
+    - role: "Dance Captain"
+      name: "Jennifer Rymer"
+      person_id: "54598"
     - role: "General Manager"
       name: "Gary Gunas"
       person_id: "37708"
@@ -1294,18 +1315,25 @@ No guest appearances recorded.
 | Assistant Stage Manager | Robert B Gould |
 | Casting | Simon & Kumin Casting, Inc., Simon &amp; Kumin Casting, Inc. |
 | Company Manager | Nina Skriloff |
+| Dance Captain | Jennifer Rymer |
 | General Manager | Gary Gunas, Joey Parnes |
 | General Press Representative | Shirley+Herz+Associates |
+| Musical Coordinator | John Monaco |
 | Production Stage Manager | Peter B Mumford |
 | Stage Manager | Gary M Zabinski |
+| Vocal Coach | Ron Melrose |
 | advertising | LeDonne  Wilner |
 | assistant stage manager | Robert B Gould |
 | casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Nina Skriloff |
+| dance captain | Jennifer Rymer |
 | general manager | Joey Parnes |
 | general press representative | Shirley+Herz+Associates |
+| musical coordinator | John Monaco |
+| production photographer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Peter B Mumford |
 | stage manager | Gary M Zabinski |
+| vocal coach | Ronald Melrose |
 
 ## Orchestra
 
@@ -1346,22 +1374,15 @@ No guest appearances recorded.
 | Based on the movie "The Rise and Fall of Legs Diamond" | Warner Brothers Theatre Ventures |
 | Book | Charles Suppon, Harvey Fierstein |
 | Dance Arrangements | Mark Hummel |
-| Dance Captain | Jennifer Rymer |
 | In Association with | Jonathan Farkas |
 | Lyrics | Peter Allen |
 | Music | Peter Allen |
-| Musical Coordinator | John Monaco |
 | Photographer | Martha Swope and Associates |
 | Stunt Coordinator | J.P. Romano, S.A.M.P. |
 | Stunts | Kevin Weldon |
 | Synthesizer | Ron Melrose, Tim Stella |
-| Vocal Coach | Ron Melrose |
-| dance captain | Jennifer Rymer |
-| musical coordinator | John Monaco |
-| production photographer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | synthesizer | Tim Stella |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| vocal coach | Ronald Melrose |
 
 ## Box Office
 

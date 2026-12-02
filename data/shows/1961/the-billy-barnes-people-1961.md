@@ -144,6 +144,10 @@ people:
       name: "Billy Barnes"
       person_id: "11455"
     - department: "music"
+      role: "music arrangements"
+      name: "Ray Henderson"
+      person_id: "91535"
+    - department: "music"
       role: "Musical Supervisor"
       name: "Ray Henderson"
       person_id: "91535"
@@ -334,6 +338,7 @@ No guest appearances recorded.
 | Lyricist | Billy Barnes |
 | Musical Supervisor | Ray Henderson |
 | composer | Billy Barnes |
+| music arrangements | Ray Henderson |
 
 ## Direction and Choreography
 
@@ -382,7 +387,6 @@ No orchestra credits recorded.
 | Music | Billy Barnes |
 | Musical Arrangements | Ray Henderson |
 | film sequences (cartoons) | William Box |
-| music arrangements | Ray Henderson |
 
 ## Box Office
 

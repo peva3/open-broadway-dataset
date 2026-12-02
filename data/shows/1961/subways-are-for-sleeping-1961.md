@@ -566,6 +566,10 @@ people:
       name: "Freddy Wittop"
       person_id: "36774"
     - department: "design"
+      role: "settings/lighting"
+      name: "Will Steven Armstrong"
+      person_id: "110050"
+    - department: "design"
       role: "Scenic Design"
       name: "Will Steven Armstrong"
       person_id: "110050"
@@ -612,18 +616,42 @@ people:
     - role: "stage manager"
       name: "Joe Calvan"
       person_id: "56263"
+    - role: "dance captain"
+      name: "John Sharpe"
+      person_id: "58541"
     - role: "assistant stage manager"
       name: "Lawrence Pool"
       person_id: "65367"
     - role: "press representative"
       name: "Lila Glaser"
       person_id: "67196"
+    - role: "assistant to mr. armstrong"
+      name: "Lloyd Burlingame"
+      person_id: "68218"
+    - role: "assistant to mr. wittop"
+      name: "Mary McKinley"
+      person_id: "76093"
     - role: "casting"
       name: "Michael Shurtleff"
       person_id: "79177"
+    - role: "music contractor"
+      name: "Morris Stonzek"
+      person_id: "81885"
+    - role: "production associate"
+      name: "Robert Schear"
+      person_id: "94783"
     - role: "company manager"
       name: "Vince McKnight"
       person_id: "107382"
+    - role: "Music Contractor"
+      name: "Morris Stonzek"
+      person_id: "81885"
+    - role: "Assistant to Mr. Armstrong"
+      name: "Lloyd Burlingame"
+      person_id: "68218"
+    - role: "Assistant to Mr. Wittop"
+      name: "Mary McKinley"
+      person_id: "76093"
     - role: "Production Stage Manager"
       name: "Howard Whitfield"
       person_id: "47567"
@@ -636,6 +664,9 @@ people:
     - role: "Casting"
       name: "Michael Shurtleff"
       person_id: "79177"
+    - role: "Dance Captain"
+      name: "John Sharpe"
+      person_id: "58541"
     - role: "General Manager"
       name: "Jack Schlissel"
       person_id: "50635"
@@ -937,6 +968,7 @@ No guest appearances recorded.
 | Scenic Design | Will Steven Armstrong |
 | Scenic Designer | Will Steven Armstrong |
 | costume designer | Freddy Wittop |
+| settings/lighting | Will Steven Armstrong |
 
 ## Producing and Management
 
@@ -951,20 +983,29 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Fred Golden, The Blaine Thompson Agency, The Blaine Thompson Company |
 | Assistant Stage Manager | Lawrence Pool |
+| Assistant to Mr. Armstrong | Lloyd Burlingame |
+| Assistant to Mr. Wittop | Mary McKinley |
 | Casting | Michael Shurtleff |
 | Company Manager | Vince McKnight |
+| Dance Captain | John Sharpe |
 | General Manager | Jack Schlissel |
 | General Press Representative | Harvey B Sabinson |
+| Music Contractor | Morris Stonzek |
 | Press Representative | Lila Glaser, Lila Glaser King |
 | Production Stage Manager | Howard Whitfield, Joe Calvan |
 | Stage Manager | Joe Calvan, Warren Brown |
 | advertising | Fred Golden |
 | assistant stage manager | Lawrence Pool |
+| assistant to mr. armstrong | Lloyd Burlingame |
+| assistant to mr. wittop | Mary McKinley |
 | casting | Michael Shurtleff |
 | company manager | Vince McKnight |
+| dance captain | John Sharpe |
 | general manager | Jack Schlissel |
 | general press representative | Harvey B Sabinson |
+| music contractor | Morris Stonzek |
 | press representative | Lila Glaser |
+| production associate | Robert Schear |
 | production stage manager | Howard Whitfield |
 | stage manager | Joe Calvan |
 
@@ -976,21 +1017,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant to Mr. Armstrong | Lloyd Burlingame |
-| Assistant to Mr. Wittop | Mary McKinley |
 | Book | Adolph Green, Betty Comden |
 | Dance Arrangements | Peter Howard |
-| Dance Captain | John Sharpe |
 | Lyrics | Adolph Green, Betty Comden |
 | Music | Jule Styne |
-| Music Contractor | Morris Stonzek |
 | Suggested by the book of | Edmund G Love |
-| assistant to mr. armstrong | Lloyd Burlingame |
-| assistant to mr. wittop | Mary McKinley |
-| dance captain | John Sharpe |
-| music contractor | Morris Stonzek |
-| production associate | Robert Schear |
-| settings/lighting | Will Steven Armstrong |
 
 ## Box Office
 

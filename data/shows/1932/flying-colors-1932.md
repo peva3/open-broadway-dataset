@@ -759,6 +759,30 @@ people:
       role: "lyricist"
       name: "Arthur Schwartz"
       person_id: "7290"
+    - department: "music"
+      role: "Composer"
+      name: "Arthur Schwartz"
+      person_id: "7290"
+    - department: "music"
+      role: "Composer"
+      name: "Howard Dietz"
+      person_id: "47391"
+    - department: "music"
+      role: "Lyricist"
+      name: "Arthur Schwartz"
+      person_id: "7290"
+    - department: "music"
+      role: "Lyricist"
+      name: "Howard Dietz"
+      person_id: "47391"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Howard Dietz"
+      person_id: "47391"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Arthur Schwartz"
+      person_id: "7290"
     - department: "direction"
       role: "choreographer"
       name: "Albertina Rasch"
@@ -780,6 +804,10 @@ people:
       name: "Norman Bel Geddes"
       person_id: "85359"
     - department: "design"
+      role: "settings/lighting"
+      name: "Norman Bel Geddes"
+      person_id: "85359"
+    - department: "design"
       role: "costume designer"
       name: "Thomas Dennis Williams"
       person_id: "104428"
@@ -793,6 +821,18 @@ people:
       person_id: "85359"
     - department: "design"
       role: "Costume Design"
+      name: "Constance Ripley"
+      person_id: "pbp-constanceripley"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Norman Bel Geddes"
+      person_id: "85359"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Norman Bel Geddes"
+      person_id: "85359"
+    - department: "design"
+      role: "Costume Designer"
       name: "Constance Ripley"
       person_id: "pbp-constanceripley"
   producers:
@@ -1044,6 +1084,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Arthur Schwartz, Howard Dietz |
+| Lyricist | Arthur Schwartz, Howard Dietz |
 | lyricist | Arthur Schwartz |
 
 ## Direction and Choreography
@@ -1060,10 +1102,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Constance Ripley |
+| Costume Designer | Constance Ripley |
 | Lighting Design | Norman Bel Geddes |
+| Lighting Designer | Norman Bel Geddes |
 | Scenic Design | Norman Bel Geddes |
+| Scenic Designer | Norman Bel Geddes |
 | costume designer | Thomas Dennis Williams |
 | lighting designer | Norman Bel Geddes |
+| settings/lighting | Norman Bel Geddes |
 
 ## Producing and Management
 
@@ -1099,7 +1145,6 @@ No orchestra credits recorded.
 | Collaborator on "On the American Plan" | George S Kaufman |
 | Lyrics | Arthur Schwartz, Howard Dietz |
 | Music | Arthur Schwartz, Howard Dietz |
-| settings/lighting | Norman Bel Geddes |
 
 ## Box Office
 
@@ -1134,3 +1179,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Flying Colors (musical)](https://en.wikipedia.org/wiki/Flying_Colors_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/flying-colors-11624): opening-night credits, orchestra and understudies.

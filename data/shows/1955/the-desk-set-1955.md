@@ -233,6 +233,9 @@ people:
     - role: "advertising"
       name: "Fred Golden"
       person_id: "36413"
+    - role: "assistant to mr. jenkins"
+      name: "Hazel Arnett"
+      person_id: "44706"
     - role: "stage manager"
       name: "Keene Curtis"
       person_id: "62943"
@@ -455,6 +458,7 @@ No music credits recorded.
 | Stage Manager | Keene Curtis |
 | advertising | Fred Golden |
 | assistant stage manager | Doris Roberts |
+| assistant to mr. jenkins | Hazel Arnett |
 | company manager | Ben F Stein |
 | press representative | Maxine Keith |
 | production manager | Robert Linden |
@@ -468,7 +472,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| assistant to mr. jenkins | Hazel Arnett |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

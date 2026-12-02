@@ -455,12 +455,18 @@ people:
     - role: "production manager"
       name: "Hudson Theatrical Associates"
       person_id: "47629"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "company manager"
       name: "Nathan Gehan"
       person_id: "83920"
     - role: "advertising"
       name: "Inc. Spotco"
       person_id: "97728"
+    - role: "dialect coach"
+      name: "Stephen Gabis"
+      person_id: "101270"
     - role: "stage manager"
       name: "Thea Bradshaw Scott"
       person_id: "103965"
@@ -476,6 +482,12 @@ people:
     - role: "Stage Manager"
       name: "Thea Bradshaw Scott"
       person_id: "103965"
+    - role: "Fight Captain"
+      name: "Corey Stoll"
+      person_id: "19754"
+    - role: "Dialect Coach"
+      name: "Stephen Gabis"
+      person_id: "101270"
     - role: "Company Manager"
       name: "Nathan Gehan"
       person_id: "83920"
@@ -998,6 +1010,8 @@ No music credits recorded.
 | Advertising | SPOTCo, Inc., SpotCo |
 | Casting | Cindy Tolan |
 | Company Manager | Nathan Gehan |
+| Dialect Coach | Stephen Gabis |
+| Fight Captain | Corey Stoll |
 | General Manager | David Turner, Stuart Thompson Productions |
 | Internet Marketing | The Araca Group |
 | Marketing Direction | Type A Marketing |
@@ -1009,10 +1023,12 @@ No music credits recorded.
 | advertising | Inc. Spotco |
 | casting | Cindy Tolan |
 | company manager | Nathan Gehan |
+| dialect coach | Stephen Gabis |
 | general manager | "ii" David Turner |
 | marketing | Type A Marketing |
 | press representative | Boneau  Bryan Brown |
 | production manager | Hudson Theatrical Associates |
+| production photographer | Joan Marcus |
 | production stage manager | William Joseph Barnes |
 | stage manager | Thea Bradshaw Scott |
 
@@ -1024,13 +1040,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Dialect Coach | Stephen Gabis |
-| Fight Captain | Corey Stoll |
 | General Management | David Turner, Stuart Thompson Productions |
 | Photographer | Joan Marcus |
 | Production Management | Hudson Theatrical Associates, Neil A Mazzella |
-| dialect coach | Stephen Gabis |
-| production photographer | Joan Marcus |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

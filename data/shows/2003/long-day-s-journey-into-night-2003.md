@@ -283,12 +283,18 @@ people:
     - role: "company manager"
       name: "Bruce Klinger"
       person_id: "13200"
+    - role: "dialect coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
     - role: "press representative"
       name: "Don Summa"
       person_id: "24116"
     - role: "production stage manager"
       name: "Jane Grey"
       person_id: "52593"
+    - role: "technical supervisor"
+      name: "Neil Mazzella"
+      person_id: "84144"
     - role: "stage manager"
       name: "Philip Cusack"
       person_id: "89695"
@@ -301,9 +307,15 @@ people:
     - role: "Stage Manager"
       name: "Philip Cusack"
       person_id: "89695"
+    - role: "Technical Supervisor"
+      name: "Neil A Mazzella"
+      person_id: "84093"
     - role: "Casting"
       name: "Bernard Telsey"
       person_id: "9697"
+    - role: "Dialect Coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
     - role: "General Manager"
       name: "Albert Poland"
       person_id: "2197"
@@ -799,18 +811,22 @@ No music credits recorded.
 | Advertising | SpotCo |
 | Casting | Bernard Telsey |
 | Company Manager | Bruce Klinger |
+| Dialect Coach | Deborah Hecht |
 | General Manager | Albert Poland |
 | General Press Representative | Richard Kornberg &amp; Associates |
 | Press Representative | Carrie Friedman, Don Summa, Richard Kornberg, Rick Miramontez, Tom D'Ambrosio |
 | Production Stage Manager | Jane Grey-Jones |
 | Stage Manager | Philip Cusack |
+| Technical Supervisor | Neil A Mazzella |
 | advertising | Inc. Spotco |
 | casting | Inc. Bernard Telsey Casting |
 | company manager | Bruce Klinger |
+| dialect coach | Deborah Hecht |
 | general manager | Albert Poland |
 | press representative | Don Summa |
 | production stage manager | Jane Grey |
 | stage manager | Philip Cusack |
+| technical supervisor | Neil Mazzella |
 
 ## Orchestra
 
@@ -821,10 +837,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | A prior production of this play was presented in March 2002 by | The Goodman Theatre |
-| Dialect Coach | Deborah Hecht |
-| Technical Supervisor | Neil A Mazzella |
-| dialect coach | Deborah Hecht |
-| technical supervisor | Neil Mazzella |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

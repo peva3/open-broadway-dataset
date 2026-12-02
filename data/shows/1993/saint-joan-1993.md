@@ -501,6 +501,9 @@ people:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "production supervisor"
+      name: "Bonnie Panson"
+      person_id: "12441"
     - role: "associate company manager"
       name: "Brig Berney"
       person_id: "12997"
@@ -516,6 +519,9 @@ people:
     - role: "general press representative"
       name: "Inc. Springer Associates"
       person_id: "100713"
+    - role: "Production Supervisor"
+      name: "Bonnie Panson"
+      person_id: "12441"
     - role: "Production Stage Manager"
       name: "Perry Cline"
       person_id: "88933"
@@ -802,12 +808,14 @@ No guest appearances recorded.
 | General Manager | Niko Companies, Ltd. |
 | General Press Representative | Springer Associates PR |
 | Production Stage Manager | Perry Cline |
+| Production Supervisor | Bonnie Panson |
 | Stage Manager | Marjorie Horne |
 | associate company manager | Brig Berney |
 | casting | Georgianne Walken |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Inc. Springer Associates |
 | production stage manager | Perry Cline |
+| production supervisor | Bonnie Panson |
 | stage manager | Marjorie Horne |
 
 ## Orchestra
@@ -819,8 +827,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced in association with | Duncan C Weldon |
-| Production Supervisor | Bonnie Panson |
-| production supervisor | Bonnie Panson |
 | technical advisor | Christopher C Smith |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

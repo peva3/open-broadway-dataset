@@ -309,6 +309,9 @@ people:
       name: "Sydney Guilaroff"
       person_id: "pbp-sydneyguilaroff"
   producers:
+    - role: "presenter"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "producer"
       name: "The Shubert Organization"
       person_id: "103908"
@@ -340,6 +343,9 @@ people:
     - role: "stage manager"
       name: "Robert Corpora"
       person_id: "93913"
+    - role: "dance captain"
+      name: "Wayne Cilento"
+      person_id: "109592"
     - role: "Production Stage Manager"
       name: "Phil Friedman"
       person_id: "89573"
@@ -349,6 +355,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Richard Lombard"
       person_id: "92927"
+    - role: "Dance Captain"
+      name: "Wayne Cilento"
+      person_id: "109592"
     - role: "General Manager"
       name: "Joseph Harris"
       person_id: "59656"
@@ -646,6 +655,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Feuer  Martin, Feuer &amp; Martin |
+| presenter | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | The Shubert Organization |
 
 ## Stage Crew
@@ -654,6 +664,7 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising Representative | Blaine Thompson, Don Josephson, The Blaine Thompson Agency |
 | Assistant Stage Manager | Richard Lombard |
+| Dance Captain | Wayne Cilento |
 | General Manager | Ira Bernstein, Joseph Harris |
 | General Press Representative | Merle Debuskey |
 | Press Representative | Leo Stern |
@@ -661,6 +672,7 @@ No guest appearances recorded.
 | Stage Manager | Robert Corpora |
 | advertising representative | Don Josephson |
 | assistant stage manager | Richard Lombard |
+| dance captain | Wayne Cilento |
 | general manager | Joseph Harris |
 | general press representative | Merle Debuskey |
 | press representative | Leo Stern |
@@ -677,12 +689,9 @@ No orchestra credits recorded.
 | --- | --- |
 | Book | George Furth |
 | Dance Arrangements | Ron Melrose |
-| Dance Captain | Wayne Cilento |
 | Lyrics | Fred Ebb |
 | Music | John Kander |
 | Presented | The Shubert Organization |
-| dance captain | Wayne Cilento |
-| presenter | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

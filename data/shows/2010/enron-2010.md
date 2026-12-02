@@ -586,6 +586,9 @@ people:
     - role: "production stage manager"
       name: "Barclay Stiff"
       person_id: "8440"
+    - role: "technical supervisor"
+      name: "Hudson Theatrical Associates"
+      person_id: "47629"
     - role: "company manager"
       name: "Mary C Miller"
       person_id: "75641"
@@ -607,12 +610,18 @@ people:
     - role: "casting"
       name: "Telsey + Company"
       person_id: "103384"
+    - role: "Dance Captain"
+      name: "Ben Hartley"
+      person_id: "9206"
     - role: "Production Stage Manager"
       name: "Barclay Stiff"
       person_id: "8440"
     - role: "Stage Manager"
       name: "Matthew Farrell"
       person_id: "76688"
+    - role: "Vocal Coach"
+      name: "David Shrubsole"
+      person_id: "22285"
     - role: "Casting"
       name: "Telsey + Company"
       person_id: "103384"
@@ -998,6 +1007,7 @@ No music credits recorded.
 | Associate General Manager | Jeromy Smith, Michael Sag |
 | Casting | Telsey + Company |
 | Company Manager | Mary C Miller, Mary Miller |
+| Dance Captain | Ben Hartley |
 | General Manager | RichardsCliman Inc |
 | General Press Representative | Alana Karpoff, Irene Gandy, Jeffrey Richards Associates |
 | Interactive Marketing | Situation Interactive |
@@ -1006,6 +1016,7 @@ No music credits recorded.
 | Press Representative | Alana Karpoff, Diana Rissetto, Elon Rutberg, Irene Gandy, Jeffrey Richards Associates |
 | Production Stage Manager | Barclay Stiff |
 | Stage Manager | Matthew Farrell |
+| Vocal Coach | David Shrubsole |
 | advertising | Inc. Serino Coyne |
 | casting | Telsey + Company |
 | company manager | Mary C Miller |
@@ -1015,6 +1026,7 @@ No music credits recorded.
 | press representative | Alana Karpoff |
 | production stage manager | Barclay Stiff |
 | stage manager | Matthew Farrell |
+| technical supervisor | Hudson Theatrical Associates |
 
 ## Orchestra
 
@@ -1025,12 +1037,9 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Composition | Adam Cork |
-| Dance Captain | Ben Hartley |
 | General Management | RichardsCliman Inc |
 | Set Design | Anthony Ward |
 | Technical Supervision | Hudson Theatrical Associates |
-| Vocal Coach | David Shrubsole |
-| technical supervisor | Hudson Theatrical Associates |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

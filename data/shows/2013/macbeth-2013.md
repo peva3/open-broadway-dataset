@@ -455,6 +455,10 @@ people:
       name: "Curtis Moore"
       person_id: "20141"
     - department: "writing"
+      role: "dramaturg"
+      name: "Dakin Matthews"
+      person_id: "20504"
+    - department: "writing"
       role: "playwright"
       name: "William Shakespeare"
       person_id: "111483"
@@ -462,6 +466,10 @@ people:
       role: "Playwright"
       name: "William Shakespeare"
       person_id: "111483"
+    - department: "writing"
+      role: "Dramaturg"
+      name: "Dakin Matthews"
+      person_id: "20504"
     - department: "writing"
       role: "Writer"
       name: "William Shakespeare"
@@ -717,6 +725,9 @@ people:
     - role: "casting"
       name: "Daniel Swee"
       person_id: "21074"
+    - role: "fight captain"
+      name: "Derek Wilson"
+      person_id: "23137"
     - role: "assistant stage manager"
       name: "Jason Hindelang"
       person_id: "53129"
@@ -741,6 +752,9 @@ people:
     - role: "general press representative"
       name: "Philip Rinaldi"
       person_id: "89826"
+    - role: "production photographer"
+      name: "T Charles Erickson"
+      person_id: "102765"
     - role: "stage manager"
       name: "Tripp Phillips"
       person_id: "106182"
@@ -753,6 +767,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Jason Hindelang"
       person_id: "53129"
+    - role: "Fight Captain"
+      name: "Derek Wilson"
+      person_id: "23137"
     - role: "Casting"
       name: "Daniel Swee"
       person_id: "21074"
@@ -780,6 +797,9 @@ people:
     - role: "Marketing Promotion"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Production Photographer"
+      name: "T Charles Erickson"
+      person_id: "102765"
     - role: "General Manager"
       name: "Jessica Niebanck"
       person_id: "55188"
@@ -1115,6 +1135,7 @@ No guest appearances recorded.
 | Assistant Stage Manager | Jason Hindelang |
 | Casting | Daniel Swee |
 | Company Manager | Matthew Markoff |
+| Fight Captain | Derek Wilson |
 | General Manager | Jessica Niebanck |
 | General Press Representative | Philip Rinaldi |
 | LCT Associate General Manager | Meghan Lantzy |
@@ -1124,6 +1145,7 @@ No guest appearances recorded.
 | LCT Production Manager | Jeff Hamlin |
 | Marketing Promotion | Serino Coyne |
 | Production Manager | Jeff Hamlin |
+| Production Photographer | T Charles Erickson |
 | Stage Manager | Tripp Phillips |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant company manager | Jessica Fried |
@@ -1132,9 +1154,11 @@ No guest appearances recorded.
 | associate production manager | Paul Smithyman |
 | casting | Daniel Swee |
 | company manager | Matthew Markoff |
+| fight captain | Derek Wilson |
 | general manager | Jessica Niebanck |
 | general press representative | Philip Rinaldi |
 | production manager | Jeff Hamlin |
+| production photographer | T Charles Erickson |
 | stage manager | Tripp Phillips |
 
 ## Orchestra
@@ -1148,14 +1172,8 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Digital Outreach | Serino Coyne |
-| Dramaturg | Dakin Matthews |
-| Fight Captain | Derek Wilson |
-| Production Photographer | T Charles Erickson |
 | Set Design | Scott Pask |
 | Voice and Speech Consultant | Elizabeth Smith |
-| dramaturg | Dakin Matthews |
-| fight captain | Derek Wilson |
-| production photographer | T Charles Erickson |
 | theatre owner / operator | Lincoln+Center+Theater+(AndrÃ©+Bishop:+Producing+A |
 | videographer | Fresh Produce Productions |
 | voice and speech consultant | Elizabeth Smith |

@@ -179,9 +179,18 @@ people:
     - role: "company manager"
       name: "Ben Rosenberg"
       person_id: "9282"
+    - role: "costume supervisor"
+      name: "Bianca Stroock"
+      person_id: "10996"
     - role: "production stage manager"
       name: "David Gray Jr."
       person_id: "21791"
+    - role: "assistant to mr. oenslager"
+      name: "Klaus Holm"
+      person_id: "64071"
+    - role: "production assistant"
+      name: "Malcolm Wells"
+      person_id: "71793"
     - role: "assistant stage manager"
       name: "Michael Steele"
       person_id: "79205"
@@ -384,11 +393,14 @@ No music credits recorded.
 | Production Stage Manager | David Gray Jr. |
 | Stage Manager | David Gray Jr. |
 | assistant stage manager | Michael Steele |
+| assistant to mr. oenslager | Klaus Holm |
 | associate press representative | Walter Alford |
 | business manager | Victor Samrock |
 | company manager | Ben Rosenberg |
+| costume supervisor | Bianca Stroock |
 | press assistant | Pat Butler |
 | press representative | William Fields |
+| production assistant | Malcolm Wells |
 | production stage manager | David Gray Jr. |
 
 ## Orchestra
@@ -400,9 +412,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Supervision | Bianca Stroock |
-| assistant to mr. oenslager | Klaus Holm |
-| costume supervisor | Bianca Stroock |
-| production assistant | Malcolm Wells |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

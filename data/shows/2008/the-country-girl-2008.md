@@ -334,6 +334,12 @@ people:
     - role: "casting"
       name: "Tara Rubin Casting"
       person_id: "103089"
+    - role: "Assistant to Mr. Nichols"
+      name: "Colleen O'Donnell"
+      person_id: "19363"
+    - role: "Assistant to Mr. Nichols"
+      name: "Daniel Murray"
+      person_id: "21017"
     - role: "Production Manager"
       name: "Aurora Productions"
       person_id: "7773"
@@ -675,6 +681,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Serino Coyne, Serino Coyne, Inc. |
+| Assistant to Mr. Nichols | Colleen O'Donnell, Daniel Murray |
 | Casting | Tara Rubin Casting, The TRC Company |
 | Company Manager | Barbara Crompton, Steven Lukens |
 | General Manager | 101 Productions, Ltd. |
@@ -699,7 +706,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant to Mr. Nichols | Colleen O'Donnell, Daniel Murray |
 | Associate Set Design | Ted LeFevre |
 | Material Revisions | Jon Robin Baitz |
 | Photographer | Brigitte Lacombe |

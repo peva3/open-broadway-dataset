@@ -339,6 +339,9 @@ people:
     - role: "general press representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
+    - role: "production photographer"
+      name: "Carol Rosegg"
+      person_id: "14815"
     - role: "production stage manager"
       name: "Charles Means"
       person_id: "16737"
@@ -812,6 +815,7 @@ No guest appearances recorded.
 | general press representative | Boneau  Bryan Brown |
 | marketing, promotional and digital services | Allied Live |
 | production manager | Aurora Productions |
+| production photographer | Carol Rosegg |
 | production stage manager | Charles Means |
 | stage manager | Elizabeth Moloney |
 
@@ -827,7 +831,6 @@ No orchestra credits recorded.
 | Photographer | Carol Rosegg |
 | Produced in Association with | Naked Angels |
 | Production Management | Aurora Productions |
-| production photographer | Carol Rosegg |
 | theatre owner / operator | Donald Tick |
 
 ## Box Office

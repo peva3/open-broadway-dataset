@@ -218,12 +218,18 @@ people:
     - role: "casting"
       name: "Meg Simon"
       person_id: "77948"
+    - role: "production supervisor"
+      name: "Neil Mazzella"
+      person_id: "84144"
     - role: "company manager"
       name: "Noel Gilmore"
       person_id: "85094"
     - role: "advertising"
       name: "Inc. Serino Coyne"
       person_id: "99323"
+    - role: "Production Supervisor"
+      name: "Neil A Mazzella"
+      person_id: "84093"
     - role: "Production Stage Manager"
       name: "Karen L Carpenter"
       person_id: "61800"
@@ -720,6 +726,7 @@ No music credits recorded.
 | General Press Representative | Jeffrey Richards Associates |
 | Marketing Consultant | Delphine Lester |
 | Production Stage Manager | Karen L Carpenter |
+| Production Supervisor | Neil A Mazzella |
 | Stage Manager | Fred Seagraves |
 | advertising | Inc. Serino Coyne |
 | casting | Meg Simon |
@@ -728,6 +735,7 @@ No music credits recorded.
 | general press representative | Jeffrey Richards Associates |
 | marketing consultant | Delphine Lester |
 | production stage manager | Karen L Carpenter |
+| production supervisor | Neil Mazzella |
 | stage manager | Fred Seagraves |
 
 ## Orchestra
@@ -739,8 +747,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced in Association with | Huntington Theatre Company, Seattle Repertory Theatre, The Old Globe Theatre |
-| Production Supervisor | Neil A Mazzella |
-| production supervisor | Neil Mazzella |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

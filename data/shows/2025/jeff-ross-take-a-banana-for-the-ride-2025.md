@@ -68,6 +68,10 @@ people:
       role: "Writer"
       name: "Jeff Ross"
       person_id: "pbp-jeffross"
+    - department: "writing"
+      role: "Dramaturg"
+      name: "Seth Barrish"
+      person_id: "99332"
     - department: "direction"
       role: "Director"
       name: "Stephen Kessler"
@@ -150,6 +154,9 @@ people:
       name: "Eddie Ewing"
       person_id: "pbp-eddieewing"
   crew:
+    - role: "Creative Consultant"
+      name: "Jeff Calhoun"
+      person_id: "54150"
     - role: "Production Stage Manager"
       name: "Charles M. Turner III"
       person_id: "16671"
@@ -159,6 +166,9 @@ people:
     - role: "Production Props"
       name: "Lauren Page Russell"
       person_id: "pbp-laurenpagerussell"
+    - role: "Vocal Coach"
+      name: "Amanda Flynn"
+      person_id: "pbp-amandaflynn"
     - role: "General Manager"
       name: "Rebecca Crigler"
       person_id: "pbp-rebeccacrigler"
@@ -189,6 +199,9 @@ people:
     - role: "Advertising & Marketing"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Production Photographer"
+      name: "Emilio Madrid"
+      person_id: "pbp-emiliomadrid"
   orchestra:
     - instrument: "Violin"
       performer: "Felix Herbst"
@@ -392,11 +405,14 @@ No guest appearances recorded.
 | Assistant Stage Manager | Shana Ferguson |
 | Associate General Manager | Siani Woods |
 | Company Manager | Rebecca F. Sherman |
+| Creative Consultant | Jeff Calhoun |
 | General Manager | Rebecca Crigler |
 | General Press Representative | Vivacity Media Group |
 | Press Representative | Caitlin Brightman, Danaley Silan, Elizabeth Erb, Leslie Papa, Whitney Holden Gore |
+| Production Photographer | Emilio Madrid |
 | Production Props | Lauren Page Russell |
 | Production Stage Manager | Charles M. Turner III |
+| Vocal Coach | Amanda Flynn |
 
 ## Orchestra
 
@@ -411,15 +427,11 @@ No guest appearances recorded.
 | --- | --- |
 | Additional Music & Lyrics | Avery Pearson |
 | Arrangements | Asher Denburg |
-| Creative Consultant | Jeff Calhoun |
-| Dramaturg | Seth Barrish |
 | General Management | ShowTown Theatricals |
 | Head Animal Trainer | Bill Berloni |
 | Keys | Asher Denburg |
 | Original Music | Asher Denburg |
 | Production Management | Sightline Productions |
-| Production Photographer | Emilio Madrid |
-| Vocal Coach | Amanda Flynn |
 
 ## Box Office
 

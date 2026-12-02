@@ -609,12 +609,18 @@ people:
     - role: "assistant stage manager"
       name: "Robert B Sola"
       person_id: "93723"
+    - role: "orchestra personnel manager"
+      name: "Sol Gusikoff"
+      person_id: "100468"
     - role: "press representative"
       name: "Tom Weatherly"
       person_id: "105669"
     - role: "stage manager"
       name: "Tony Albert"
       person_id: "105831"
+    - role: "Orchestra Personnel Manager"
+      name: "Sol Gusikoff"
+      person_id: "100468"
     - role: "General Stage Manager"
       name: "John E Sola"
       person_id: "57357"
@@ -859,11 +865,13 @@ No guest appearances recorded.
 | Assistant Stage Manager | Robert B Sola |
 | Business Manager | Forrest C Haring, John H. Del Bondio |
 | General Stage Manager | John E Sola |
+| Orchestra Personnel Manager | Sol Gusikoff |
 | Press Representative | Tom Weatherly |
 | Stage Manager | Tony Albert |
 | assistant stage manager | Robert B Sola |
 | business manager | Forrest C Haring |
 | general stage manager | John E Sola |
+| orchestra personnel manager | Sol Gusikoff |
 | press representative | Tom Weatherly |
 | stage manager | Tony Albert |
 
@@ -878,9 +886,7 @@ No orchestra credits recorded.
 | Additional Numbers | Albert Hague, Bug Gregg, Herman Hupfeld, Maurice Valency |
 | Lyrics | James Shelton |
 | Music | James Shelton |
-| Orchestra Personnel Manager | Sol Gusikoff |
 | Produced In Association With | Robert Ross |
-| orchestra personnel manager | Sol Gusikoff |
 
 ## Box Office
 

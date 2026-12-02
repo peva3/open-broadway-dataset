@@ -260,12 +260,21 @@ people:
     - role: "press representative"
       name: "Ben Kornzweig"
       person_id: "9235"
+    - role: "assistant to ms. ballard"
+      name: "Florence Klotz"
+      person_id: "34110"
     - role: "production stage manager"
       name: "James Gelb"
       person_id: "51555"
+    - role: "assistant to mr. aronson"
+      name: "Lisa Jalowetz"
+      person_id: "68001"
     - role: "stage manager"
       name: "Norman Kean"
       person_id: "85425"
+    - role: "Assistant to Ms. Ballard"
+      name: "Florence Klotz"
+      person_id: "34110"
     - role: "Production Stage Manager"
       name: "James S Gelb"
       person_id: "52116"
@@ -511,10 +520,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Ms. Ballard | Florence Klotz |
 | Company Manager | Leonard Field |
 | Press Representative | Ben Kornzweig, Robert Ganshaw |
 | Production Stage Manager | James Gelb, James S Gelb |
 | Stage Manager | Beau Tilden, Norman Kean |
+| assistant to mr. aronson | Lisa Jalowetz |
+| assistant to ms. ballard | Florence Klotz |
 | press representative | Ben Kornzweig |
 | production stage manager | James Gelb |
 | stage manager | Norman Kean |
@@ -527,11 +539,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant to Ms. Ballard | Florence Klotz |
 | Lyrics ("Heavenly Grass") | Tennessee Williams |
 | Music for "Heavenly Grass" | Paul Bowles |
-| assistant to mr. aronson | Lisa Jalowetz |
-| assistant to ms. ballard | Florence Klotz |
 
 ## Box Office
 

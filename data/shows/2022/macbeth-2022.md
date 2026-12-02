@@ -196,6 +196,14 @@ people:
       role: "Playwright"
       name: "William Shakespeare"
       person_id: "111483"
+    - department: "writing"
+      role: "Dramaturgy & Text Consultant"
+      name: "Michael Sexton"
+      person_id: "79164"
+    - department: "writing"
+      role: "Dramaturgy & Text Consultant"
+      name: "Ayanna Thompson"
+      person_id: "pbp-ayannathompson"
     - department: "direction"
       role: "Director"
       name: "Sam Gold"
@@ -357,6 +365,15 @@ people:
     - role: "Production Props"
       name: "Peter Sarafin"
       person_id: "pbp-petersarafin"
+    - role: "Fight Captain"
+      name: "Che Ayende"
+      person_id: "pbp-cheayende"
+    - role: "Fight Captain"
+      name: "Grantham Coleman"
+      person_id: "41838"
+    - role: "Vocal Coach"
+      name: "Dawn-Elin Fraser"
+      person_id: "pbp-dawnelinfraser"
     - role: "General Manager"
       name: "101 Productions, Ltd."
       person_id: "pbp-101productionsltd"
@@ -384,6 +401,12 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Production Photographer"
+      name: "Charlie Gray"
+      person_id: "17214"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "Assistant Stage Manager"
       name: "Elizabeth Allen"
       person_id: "29481"
@@ -721,11 +744,14 @@ No music credits recorded.
 | Assistant Stage Manager | Elizabeth Allen, Jhanaë K-C Bonnick |
 | Casting | Caparelliotis Casting, David Caparelliotis, Joe Gery |
 | Company Manager | Christopher Taggart |
+| Fight Captain | Che Ayende, Grantham Coleman |
 | General Manager | 101 Productions, Ltd. |
 | General Press Representative | Polk &amp; Co. |
 | Press Representative | Emma Bird, Kelly Stotmeister, Lilly Claar, Matt Polk |
+| Production Photographer | Charlie Gray, Joan Marcus |
 | Production Props | Peter Sarafin |
 | Production Stage Manager | Kevin Bertolacci |
+| Vocal Coach | Dawn-Elin Fraser |
 
 ## Orchestra
 
@@ -741,17 +767,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Dramaturgy & Text Consultant | Ayanna Thompson, Michael Sexton |
-| Fight Captain | Che Ayende, Grantham Coleman |
 | Keys | Dave Mehling |
 | Movement | Sam Pinkleton |
 | Music Coordinator | Jill Dell'Abate |
 | Original Music | Gaelynn Lea |
 | Production Management | Aurora Productions |
-| Production Photographer | Charlie Gray, Joan Marcus |
 | Special Effects Design | Jeremy Chernick |
 | Violence Direction | David S Leong |
-| Vocal Coach | Dawn-Elin Fraser |
 
 ## Box Office
 

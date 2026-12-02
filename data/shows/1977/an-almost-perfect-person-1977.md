@@ -169,9 +169,18 @@ people:
     - role: "advertising"
       name: "Ash  LeDonne"
       person_id: "7455"
+    - role: "production photographer"
+      name: "Clifford Moore"
+      person_id: "19098"
+    - role: "assistant to miss greenwood"
+      name: "David Charles"
+      person_id: "21614"
     - role: "general manager"
       name: "David Lawlor"
       person_id: "21963"
+    - role: "production supervisor"
+      name: "Frank C Prince"
+      person_id: "35270"
     - role: "press representative"
       name: "Louise Weiner Ment"
       person_id: "69656"
@@ -187,6 +196,9 @@ people:
     - role: "general press representative"
       name: "Shirley Herz"
       person_id: "99918"
+    - role: "Production Supervisor"
+      name: "Frank C Prince"
+      person_id: "35270"
     - role: "Production Stage Manager"
       name: "Peter Lawrence"
       person_id: "89290"
@@ -364,13 +376,17 @@ No music credits recorded.
 | General Press Representative | Shirley Herz |
 | Press Representative | Louise Weiner Ment |
 | Production Stage Manager | Peter Lawrence |
+| Production Supervisor | Frank C Prince |
 | Stage Manager | Robert Bruyr |
 | advertising | Ash  LeDonne |
+| assistant to miss greenwood | David Charles |
 | company manager | Milton Moss |
 | general manager | David Lawlor |
 | general press representative | Shirley Herz |
 | press representative | Louise Weiner Ment |
+| production photographer | Clifford Moore |
 | production stage manager | Peter Lawrence |
+| production supervisor | Frank C Prince |
 | stage manager | Robert Bruyr |
 
 ## Orchestra
@@ -383,10 +399,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Ms. Dewhurst's portrait | Robert Lichtman |
 | Photographer | Clifford Moore |
-| Production Supervisor | Frank C Prince |
-| assistant to miss greenwood | David Charles |
-| production photographer | Clifford Moore |
-| production supervisor | Frank C Prince |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

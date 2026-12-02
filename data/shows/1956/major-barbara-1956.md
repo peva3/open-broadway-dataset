@@ -245,12 +245,18 @@ people:
     - role: "master carpenter"
       name: "Howard McDonald"
       person_id: "47484"
+    - role: "production coordinator"
+      name: "Ira Bernstein"
+      person_id: "48351"
     - role: "stage manager"
       name: "Joanne Taylor"
       person_id: "56142"
     - role: "general press representative"
       name: "Karl Bernstein"
       person_id: "61881"
+    - role: "assistant to mr. oenslager"
+      name: "Klaus Holm"
+      person_id: "64071"
     - role: "advertising"
       name: "Lawrence Weiner"
       person_id: "65400"
@@ -260,9 +266,18 @@ people:
     - role: "general manager"
       name: "Oscar Olesen"
       person_id: "86252"
+    - role: "production assistant"
+      name: "Shirley Farmer"
+      person_id: "99908"
+    - role: "Assistant to Mr. Oenslager"
+      name: "Klaus Holm"
+      person_id: "64071"
     - role: "Production Manager"
       name: "Louis Criss"
       person_id: "69028"
+    - role: "Production Coordinator"
+      name: "Ira Bernstein"
+      person_id: "48351"
     - role: "Production Stage Manager"
       name: "Harry Young"
       person_id: "44530"
@@ -510,20 +525,25 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Lawrence Weiner |
+| Assistant to Mr. Oenslager | Klaus Holm |
 | Company Manager | George Oshrin |
 | General Manager | Oscar E Olesen, Oscar Olesen |
 | General Press Representative | Karl Bernstein, Karl N Bernstein |
 | Master Carpenter | Howard McDonald |
 | Press Representative | Anne Sloper, Glendon Allvine, Robert Feinberg |
+| Production Coordinator | Ira Bernstein |
 | Production Manager | Louis Criss |
 | Production Stage Manager | Harry Young |
 | Stage Manager | Joanne Taylor |
 | advertising | Lawrence Weiner |
+| assistant to mr. oenslager | Klaus Holm |
 | company manager | George Oshrin |
 | general manager | Oscar Olesen |
 | general press representative | Karl Bernstein |
 | master carpenter | Howard McDonald |
 | press representative | Anne Sloper |
+| production assistant | Shirley Farmer |
+| production coordinator | Ira Bernstein |
 | production manager | Louis Criss |
 | production stage manager | Harry Young |
 | stage manager | Joanne Taylor |
@@ -536,11 +556,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant to Mr. Oenslager | Klaus Holm |
-| Production Coordinator | Ira Bernstein |
-| assistant to mr. oenslager | Klaus Holm |
-| production assistant | Shirley Farmer |
-| production coordinator | Ira Bernstein |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

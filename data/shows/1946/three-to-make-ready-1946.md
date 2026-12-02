@@ -384,6 +384,10 @@ people:
       name: "Walter Paul"
       person_id: "pbp-walterpaul"
     - department: "music"
+      role: "Music Arrangements"
+      name: "Joe Moon"
+      person_id: "56433"
+    - department: "music"
       role: "Vocal Arrangements"
       name: "Joe Moon"
       person_id: "56433"
@@ -621,6 +625,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Conductor | Ray Kavanaugh |
+| Music Arrangements | Joe Moon |
 | Musical Director | Ray Kavanaugh |
 | Orchestrator | Charles L Cooke, Elliott Jacoby, Hans Spialek, Robert Russell Bennett, Ted Royal, Walter Paul |
 | Vocal Arrangements | Joe Moon |
@@ -676,7 +681,6 @@ No orchestra credits recorded.
 | Conception | John Murray Anderson |
 | Lyrics | Nancy Hamilton |
 | Music | Morgan Lewis |
-| Music Arrangements | Joe Moon |
 | Musical Continuity | Joe Moon |
 
 ## Box Office

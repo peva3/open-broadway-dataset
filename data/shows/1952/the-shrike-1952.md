@@ -268,6 +268,15 @@ people:
     - role: "assistant stage manager"
       name: "Peter Zeisler"
       person_id: "89495"
+    - role: "assistant to mr. bay"
+      name: "Ralph Holmes"
+      person_id: "91084"
+    - role: "assistant to mr. ferrer"
+      name: "Robinson Stone"
+      person_id: "95208"
+    - role: "Assistant to Mr. Bay"
+      name: "Ralph Holmes"
+      person_id: "91084"
     - role: "Production Stage Manager"
       name: "Buford Armitage"
       person_id: "13456"
@@ -630,6 +639,7 @@ No music credits recorded.
 | --- | --- |
 | Assistant Press Representative | Johanna Grant |
 | Assistant Stage Manager | Peter Zeisler |
+| Assistant to Mr. Bay | Ralph Holmes |
 | Company Manager | Ben Rosenberg |
 | General Manager | Milton Baron |
 | General Press Representative | James D Proctor, James Proctor |
@@ -637,6 +647,8 @@ No music credits recorded.
 | Stage Manager | Herman Magidson, Thomas J King, Thomas King |
 | assistant press representative | Johanna Grant |
 | assistant stage manager | Peter Zeisler |
+| assistant to mr. bay | Ralph Holmes |
+| assistant to mr. ferrer | Robinson Stone |
 | company manager | Ben Rosenberg |
 | general press representative | James Proctor |
 | production stage manager | Buford Armitage |
@@ -650,11 +662,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant to Mr. Bay | Ralph Holmes |
 | Featured Songs | Hubert R. Charles |
 | Produced in Association with | Milton Baron |
-| assistant to mr. bay | Ralph Holmes |
-| assistant to mr. ferrer | Robinson Stone |
 | theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner | The Shubert Organization |
 

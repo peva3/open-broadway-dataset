@@ -713,6 +713,9 @@ people:
     - role: "advertising"
       name: "Fred Golden"
       person_id: "36413"
+    - role: "technical supervisor"
+      name: "Ian Albery"
+      person_id: "47891"
     - role: "general manager"
       name: "Jack Schlissel"
       person_id: "50635"
@@ -728,12 +731,27 @@ people:
     - role: "assistant stage manager"
       name: "Moose Peting"
       person_id: "81770"
+    - role: "music contractor"
+      name: "Morris Stonzek"
+      person_id: "81885"
+    - role: "production supervisor"
+      name: "Neil Hartley"
+      person_id: "84128"
     - role: "company manager"
       name: "Richard Highley"
       person_id: "92819"
     - role: "production stage manager"
       name: "Ross Bowman"
       person_id: "96385"
+    - role: "assistant to mr. hartley"
+      name: "Warren Lyons"
+      person_id: "109525"
+    - role: "Music Contractor"
+      name: "Morris Stonzek"
+      person_id: "81885"
+    - role: "Production Supervisor"
+      name: "Neil C Hartley"
+      person_id: "84107"
     - role: "Production Stage Manager"
       name: "Ross Bowman"
       person_id: "96385"
@@ -743,6 +761,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Moose Peting"
       person_id: "81770"
+    - role: "Technical Supervisor"
+      name: "Ian Albery"
+      person_id: "47891"
     - role: "Casting"
       name: "Michael Shurtleff"
       person_id: "79177"
@@ -755,6 +776,9 @@ people:
     - role: "Company Manager"
       name: "Richard Highley"
       person_id: "92819"
+    - role: "Assistant to Mr. Schlissel"
+      name: "David Payne"
+      person_id: "22129"
     - role: "General Press Representative"
       name: "Lee Solters"
       person_id: "65735"
@@ -1312,22 +1336,30 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Blaine Thompson, Fred Golden, The Blaine Thompson Agency |
 | Assistant Stage Manager | Moose Peting |
+| Assistant to Mr. Schlissel | David Payne |
 | Casting | Alan Shayne, Michael Shurtleff |
 | Company Manager | Richard Highley |
 | General Manager | Jack Schlissel |
 | General Press Representative | Harvey B Sabinson, Lee Solters |
+| Music Contractor | Morris Stonzek |
 | Press Representative | Lila Glaser, Lila Glaser King |
 | Production Stage Manager | Ross Bowman |
+| Production Supervisor | Neil C Hartley |
 | Stage Manager | Edward Hastings |
+| Technical Supervisor | Ian Albery |
 | advertising | Fred Golden |
 | assistant stage manager | Moose Peting |
+| assistant to mr. hartley | Warren Lyons |
 | casting | Michael Shurtleff |
 | company manager | Richard Highley |
 | general manager | Jack Schlissel |
 | general press representative | Lee Solters |
+| music contractor | Morris Stonzek |
 | press representative | Lila Glaser |
 | production stage manager | Ross Bowman |
+| production supervisor | Neil Hartley |
 | stage manager | Edward Hastings |
+| technical supervisor | Ian Albery |
 
 ## Orchestra
 
@@ -1337,20 +1369,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant to Mr. Schlissel | David Payne |
 | Book | Lionel Bart |
 | Dog Trainer | Howard Finklestein |
 | Freely adapted from <i>Oliver Twist</i> by | Charles Dickens |
 | Lyrics | Lionel Bart |
 | Music | Lionel Bart |
-| Music Contractor | Morris Stonzek |
-| Production Supervisor | Neil C Hartley |
-| Technical Supervisor | Ian Albery |
-| assistant to mr. hartley | Warren Lyons |
-| music contractor | Morris Stonzek |
-| production supervisor | Neil Hartley |
 | staff associate | Sylvia Schwartz |
-| technical supervisor | Ian Albery |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

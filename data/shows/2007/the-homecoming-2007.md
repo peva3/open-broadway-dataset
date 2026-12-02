@@ -317,6 +317,9 @@ people:
       name: "Ben West"
       person_id: "9337"
   crew:
+    - role: "special promotions"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "general manager"
       name: "Albert Poland"
       person_id: "2197"
@@ -329,15 +332,30 @@ people:
     - role: "stage manager"
       name: "Denise Yaney"
       person_id: "22988"
+    - role: "dialect coach"
+      name: "Elizabeth Smith"
+      person_id: "29754"
     - role: "press associate"
       name: "Elon Rutberg"
       person_id: "30211"
     - role: "press representative"
       name: "Irene Gandy"
       person_id: "48451"
+    - role: "technical supervisor"
+      name: "Neil A Mazzella"
+      person_id: "84093"
     - role: "production stage manager"
       name: "Roy Harris"
       person_id: "96547"
+    - role: "associate technical supervisor"
+      name: "Sam Ellis"
+      person_id: "98076"
+    - role: "production photographer"
+      name: "Scott Landis"
+      person_id: "99011"
+    - role: "production assistant"
+      name: "Sean M Thorne"
+      person_id: "99146"
     - role: "advertising"
       name: "Inc. Serino Coyne"
       person_id: "99323"
@@ -350,9 +368,18 @@ people:
     - role: "Stage Manager"
       name: "Denise Yaney"
       person_id: "22988"
+    - role: "Technical Supervisor"
+      name: "Hudson Theatrical Associates"
+      person_id: "47629"
+    - role: "Technical Supervisor"
+      name: "Neil A Mazzella"
+      person_id: "84093"
     - role: "Casting"
       name: "Telsey + Company"
       person_id: "103384"
+    - role: "Dialect Coach"
+      name: "Elizabeth Smith"
+      person_id: "29754"
     - role: "General Manager"
       name: "Albert Poland"
       person_id: "2197"
@@ -383,6 +410,9 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Special Promotions"
+      name: "TMG - The Marketing Group"
+      person_id: "pbp-tmgthemarketinggroup"
     - role: "General Manager Assistant"
       name: "Cesar Hawas"
       person_id: "15749"
@@ -852,6 +882,7 @@ No music credits recorded.
 | Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Casting | Telsey + Company |
 | Company Manager | Daniel Kuney |
+| Dialect Coach | Elizabeth Smith |
 | General Manager | Albert Poland |
 | General Manager Assistant | Cesar Hawas |
 | Marketing | HHC Marketing |
@@ -859,15 +890,23 @@ No music credits recorded.
 | Press Representative | Elon Rutberg, Irene Gandy, Jeffrey Richards Associates, Judith Hansen, Noah Himmelstein, Rachel Murch |
 | Production Stage Manager | Roy Harris |
 | Properties Coordinator | Kathy FabianPropstar |
+| Special Promotions | TMG - The Marketing Group |
 | Stage Manager | Denise Yaney |
+| Technical Supervisor | Hudson Theatrical Associates, Neil A Mazzella |
 | advertising | Inc. Serino Coyne |
+| associate technical supervisor | Sam Ellis |
 | company manager | Daniel Kuney |
+| dialect coach | Elizabeth Smith |
 | general manager | Albert Poland |
 | general manager assistant | Cesar Hawas |
 | press associate | Elon Rutberg |
 | press representative | Irene Gandy |
+| production assistant | Sean M Thorne |
+| production photographer | Scott Landis |
 | production stage manager | Roy Harris |
+| special promotions | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | stage manager | Denise Yaney |
+| technical supervisor | Neil A Mazzella |
 
 ## Orchestra
 
@@ -879,18 +918,9 @@ No orchestra credits recorded.
 | --- | --- |
 | Assistant Set Design | Tristan Jeffers |
 | Associate Set Design | Nick Francone |
-| Dialect Coach | Elizabeth Smith |
 | Photographer | Scott Landis |
 | Produced in Association with | Joseph Piacentile |
 | Set Design | Eugene Lee |
-| Special Promotions | TMG - The Marketing Group |
-| Technical Supervisor | Hudson Theatrical Associates, Neil A Mazzella |
-| associate technical supervisor | Sam Ellis |
-| dialect coach | Elizabeth Smith |
-| production assistant | Sean M Thorne |
-| production photographer | Scott Landis |
-| special promotions | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| technical supervisor | Neil A Mazzella |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

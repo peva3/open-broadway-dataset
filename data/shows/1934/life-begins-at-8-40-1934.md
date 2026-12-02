@@ -1146,6 +1146,9 @@ people:
     - role: "press representative"
       name: "C P Greneker"
       person_id: "13812"
+    - role: "assistant to john murray anderson"
+      name: "George Chihles"
+      person_id: "38512"
     - role: "assistant stage manager"
       name: "Jay Conley"
       person_id: "53259"
@@ -1459,6 +1462,7 @@ No guest appearances recorded.
 | Press Representative | CP Greneker |
 | Stage Manager | Archie Thomson |
 | assistant stage manager | Jay Conley |
+| assistant to john murray anderson | George Chihles |
 | company manager | John Shubert |
 | press representative | C P Greneker |
 | stage manager | Archie Thomson |
@@ -1474,7 +1478,6 @@ No orchestra credits recorded.
 | Entire Production Devised by | John Murray Anderson |
 | Lyrics | EY Harburg, Ira Gershwin |
 | Music | Harold Arlen |
-| assistant to john murray anderson | George Chihles |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

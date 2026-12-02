@@ -457,12 +457,18 @@ people:
     - role: "general manager (uk)"
       name: "Fiona Stewart"
       person_id: "33778"
+    - role: "technical supervisor (us)"
+      name: "Hudson Theatrical Associates"
+      person_id: "47629"
     - role: "casting (us)"
       name: "Jim Carnahan C.S.A."
       person_id: "55455"
     - role: "company manager"
       name: "Lizbeth Cone"
       person_id: "68165"
+    - role: "fight captain"
+      name: "Matt Harrington"
+      person_id: "76586"
     - role: "production manager (uk)"
       name: "Paul Russell"
       person_id: "87959"
@@ -478,6 +484,9 @@ people:
     - role: "Stage Manager"
       name: "Lee Micklin"
       person_id: "65673"
+    - role: "Fight Captain"
+      name: "Matt Harrington"
+      person_id: "76586"
     - role: "US Casting"
       name: "Jim Carnahan"
       person_id: "55454"
@@ -782,6 +791,7 @@ No guest appearances recorded.
 | Advertising | SPOTCo, Inc. |
 | Advertising & Marketing | SpotCo |
 | Company Manager | Lizbeth Cone |
+| Fight Captain | Matt Harrington |
 | General Press Representative | Aperture Public Relations |
 | Marketing | SPOTCo, Inc. |
 | Press Associate | Jim Byk |
@@ -795,12 +805,14 @@ No guest appearances recorded.
 | casting (uk) | Charlotte Bevan |
 | casting (us) | Jim Carnahan C.S.A. |
 | company manager | Lizbeth Cone |
+| fight captain | Matt Harrington |
 | general manager (uk) | Fiona Stewart |
 | general manager (us) | Bespoke Theatricals |
 | press representative | Boneau  Bryan Brown |
 | production manager (uk) | Paul Russell |
 | production stage manager | Arthur Gaffin |
 | stage manager | Bryan Paterson |
+| technical supervisor (us) | Hudson Theatrical Associates |
 
 ## Orchestra
 
@@ -818,7 +830,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Fight Captain | Matt Harrington |
 | Lute, Theorbo, Cittern, Hurdy Gurdy | Arngeir Hauksson, Grant Herreid |
 | Music | Claire van+Kampen |
 | Shawm, Curtal, Rauschpfeife, Recorders | Kathryn Montoya |
@@ -830,11 +841,9 @@ No guest appearances recorded.
 | US General Management | Bespoke Theatricals |
 | US Technical Supervision | Hudson Theatrical Associates |
 | alto sackbut, tenor sackbut, tenor recorder | Greg Ingles |
-| fight captain | Matt Harrington |
 | lute, theorbo, cittern | Arngeir Hauksson |
 | shawm, dulcian, curtal, sopranino rauschpfeife, recorder | Priscilla Herreid |
 | shawm, dulcian, curtal, soprano rauschpfeife, recorder | Emily Baines |
-| technical supervisor (us) | Hudson Theatrical Associates |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

@@ -168,6 +168,22 @@ people:
       role: "musical director"
       name: "Julius Rudel"
       person_id: "61356"
+    - department: "music"
+      role: "Composer"
+      name: "Bedrich Smetana"
+      person_id: "8990"
+    - department: "music"
+      role: "Musical Director"
+      name: "Laszlo Halasz"
+      person_id: "64841"
+    - department: "music"
+      role: "Musical Director"
+      name: "Julius Rudel"
+      person_id: "61356"
+    - department: "music"
+      role: "Musical Director"
+      name: "Thomas Martin"
+      person_id: "104632"
     - department: "writing"
       role: "librettist"
       name: "Eric Crozier"
@@ -180,8 +196,24 @@ people:
       role: "choreographer"
       name: "Igor Schwezoff"
       person_id: "48107"
+    - department: "direction"
+      role: "Director"
+      name: "Eugene S Bryden"
+      person_id: "32433"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Carl Randall"
+      person_id: "14360"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Igor Schwezoff"
+      person_id: "48107"
     - department: "design"
       role: "scenic designer"
+      name: "Richard Rychtarik"
+      person_id: "93107"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Richard Rychtarik"
       person_id: "93107"
   producers: []
@@ -308,6 +340,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Bedrich Smetana |
+| Musical Director | Julius Rudel, Laszlo Halasz, Thomas Martin |
 | composer | Bedrich Smetana |
 | musical director | Julius Rudel |
 
@@ -315,6 +349,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Carl Randall, Igor Schwezoff |
+| Director | Eugene S Bryden |
 | choreographer | Igor Schwezoff |
 | director (staging) | Eugene S Bryden |
 
@@ -322,6 +358,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Scenic Designer | Richard Rychtarik |
 | scenic designer | Richard Rychtarik |
 
 ## Producing and Management
@@ -373,3 +410,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://ibdb.com/broadway-production/the-bartered-bride-472368): opening-night credits, orchestra and understudies.

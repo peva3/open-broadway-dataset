@@ -386,6 +386,9 @@ people:
     - role: "general manager richards / climan, inc."
       name: "Tamar Climan"
       person_id: "102973"
+    - role: "Dance Captain"
+      name: "Kevin Worley"
+      person_id: "63730"
     - role: "Assistant Stage Manager"
       name: "Kevin Worley"
       person_id: "63730"
@@ -428,6 +431,9 @@ people:
     - role: "Advertising"
       name: "AKA"
       person_id: "pbp-aka"
+    - role: "Production Photographer"
+      name: "Jeremy Daniel"
+      person_id: "pbp-jeremydaniel"
     - role: "Stage Manager"
       name: "Jennifer Rogers"
       person_id: "ibdbp-jenniferrogers"
@@ -979,11 +985,13 @@ No guest appearances recorded.
 | Assistant Stage Manager | Kevin Worley |
 | Casting | Jason Styres, Jason Styres, CSA, Jay Binder, Jay Binder, CSA |
 | Company Manager | Holli Campbell |
+| Dance Captain | Kevin Worley |
 | General Manager | RichardsCliman Inc |
 | General Press Representative | Polk &amp; Co. |
 | Marketing | AKA |
 | Press Representative | Kelly Stotmeister, Matt Polk, Polk  Co, Wayne Wolfe |
 | Production Manager | Jeff Wild |
+| Production Photographer | Jeremy Daniel |
 | Production Stage Manager | Ira Mont |
 | Stage Manager | Jennifer N Rogers, Jennifer Rogers |
 | general manager | RichardsCliman Inc |
@@ -1008,14 +1016,12 @@ No guest appearances recorded.
 | --- | --- |
 | Book | George Haimsohn, Robin Miller |
 | Dance Arrangements | Robert Berman |
-| Dance Captain | Kevin Worley |
 | General Management | RichardsCliman Inc |
 | Lyrics | George Haimsohn, Robin Miller |
 | Music | Jim Wise |
 | Music Coordinator | Seymour Red Press |
 | Music Copying | Emily Grishman Music Preparation, Katharine Edmonds |
 | Music Supervision | Robert Berman |
-| Production Photographer | Jeremy Daniel |
 | music supervision, vocal and dance arrangements | Rob Berman |
 
 ## Box Office

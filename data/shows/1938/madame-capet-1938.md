@@ -381,6 +381,10 @@ people:
       role: "music arranger"
       name: "Lehman Engel"
       person_id: "65787"
+    - department: "music"
+      role: "Music Arrangements"
+      name: "Lehman Engel"
+      person_id: "65787"
     - department: "writing"
       role: "Adaptation"
       name: "George Middleton"
@@ -608,6 +612,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Music Arrangements | Lehman Engel |
 | music arranger | Lehman Engel |
 
 ## Direction and Choreography
@@ -657,7 +662,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | From the French of | Marcelle Maurette |
-| Music Arrangements | Lehman Engel |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

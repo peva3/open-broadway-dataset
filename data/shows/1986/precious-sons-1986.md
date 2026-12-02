@@ -242,6 +242,9 @@ people:
     - role: "advertising"
       name: "Fisher  Co"
       person_id: "33787"
+    - role: "production photographer"
+      name: "Henry Grossman"
+      person_id: "46158"
     - role: "stage manager"
       name: "Phil DiMaggio"
       person_id: "89563"
@@ -251,15 +254,27 @@ people:
     - role: "company manager"
       name: "Susan Gustafson"
       person_id: "102100"
+    - role: "technical supervisor"
+      name: "Inc. Theatre Services"
+      person_id: "103993"
+    - role: "dialect coach"
+      name: "Timothy Monich"
+      person_id: "105085"
     - role: "Production Stage Manager"
       name: "Steven Beckler"
       person_id: "101619"
     - role: "Stage Manager"
       name: "Phil DiMaggio"
       person_id: "89563"
+    - role: "Technical Supervisor"
+      name: "Theatrical Services, Inc."
+      person_id: "pbp-theatricalservicesinc"
     - role: "Casting"
       name: "Simon &amp; Kumin Casting, Inc."
       person_id: "pbp-simonampkumincastinginc"
+    - role: "Dialect Coach"
+      name: "Tim Monich"
+      person_id: "104975"
     - role: "General Manager"
       name: "Gatchell &amp; Neufeld, Ltd."
       person_id: "pbp-gatchellampneufeldltd"
@@ -634,17 +649,22 @@ No music credits recorded.
 | Advertising | Fisher  Co, Fisher &amp; Co. |
 | Casting | Simon & Kumin Casting, Inc., Simon &amp; Kumin Casting, Inc. |
 | Company Manager | Susan Gustafson |
+| Dialect Coach | Tim Monich |
 | General Manager | Gatchell & Neufeld, Ltd., Gatchell &amp; Neufeld, Ltd. |
 | General Press Representative | Adrian Bryan Brown, Cindy Valk, Jim Sapp, Joshua Ellis, Solters / Roskin / Friedman, Inc. |
 | Production Stage Manager | Steven Beckler |
 | Stage Manager | Phil DiMaggio |
+| Technical Supervisor | Theatrical Services, Inc. |
 | advertising | Fisher  Co |
 | casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Susan Gustafson |
+| dialect coach | Timothy Monich |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Cindy Valk |
+| production photographer | Henry Grossman |
 | production stage manager | Steven Beckler |
 | stage manager | Phil DiMaggio |
+| technical supervisor | Inc. Theatre Services |
 
 ## Orchestra
 
@@ -654,12 +674,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Dialect Coach | Tim Monich |
 | Photographer | Henry Grossman |
-| Technical Supervisor | Theatrical Services, Inc. |
-| dialect coach | Timothy Monich |
-| production photographer | Henry Grossman |
-| technical supervisor | Inc. Theatre Services |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

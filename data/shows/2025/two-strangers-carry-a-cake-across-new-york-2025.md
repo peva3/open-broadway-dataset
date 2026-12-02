@@ -238,6 +238,12 @@ people:
       name: "Leila Sykes"
       person_id: "pbp-leilasykes"
   crew:
+    - role: "Music Preparation"
+      name: "Utsav Bhargava"
+      person_id: "pbp-utsavbhargava"
+    - role: "Music Preparation"
+      name: "Chris Guard"
+      person_id: "pbp-chrisguard"
     - role: "Original UK Casting"
       name: "Julia Horan"
       person_id: "pbp-juliahoran"
@@ -247,6 +253,9 @@ people:
     - role: "US Casting"
       name: "Stephen Kopel"
       person_id: "101315"
+    - role: "Dance Captain"
+      name: "Phoenix Best"
+      person_id: "89985"
     - role: "Production Stage Manager"
       name: "Judith Schoenfeld"
       person_id: "60736"
@@ -289,6 +298,12 @@ people:
     - role: "Marketing"
       name: "The Pekoe Group"
       person_id: "103860"
+    - role: "Production Photographer"
+      name: "Matthew Murphy"
+      person_id: "pbp-matthewmurphy"
+    - role: "Production Photographer"
+      name: "Evan Zimmerman"
+      person_id: "pbp-evanzimmerman"
     - role: "Assistant Company Manager"
       name: "Bella Cordova"
       person_id: "pbp-bellacordova"
@@ -1098,10 +1113,13 @@ No guest appearances recorded.
 | Assistant Company Manager | Bella Cordova, Michelle Yard |
 | Assistant Stage Manager | Thea McRae |
 | Company Manager | Eric Rothstein |
+| Dance Captain | Phoenix Best |
 | General Press Representative | Vivacity Media Group |
 | Marketing | The Pekoe Group |
+| Music Preparation | Chris Guard, Utsav Bhargava |
 | Original UK Casting | Julia Horan |
 | Press Representative | Caitlin Brightman, Leslie Papa, Shea McGovern, Whitney Holden Gore |
+| Production Photographer | Evan Zimmerman, Matthew Murphy |
 | Production Props | BB Prop Services, Emiliano Pares |
 | Production Stage Manager | Judith Schoenfeld |
 | Stage Manager | Alfredo Macias |
@@ -1123,18 +1141,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Book | Jim Barne, Kit Buchan |
-| Dance Captain | Phoenix Best |
 | General Management | Ashley Berman, John E Gendron, Theater Matters |
 | Lyrics | Jim Barne, Kit Buchan |
 | Music | Jim Barne, Kit Buchan |
 | Music Coordinator | John Miller |
 | Music Direction | Ted Arthur |
-| Music Preparation | Chris Guard, Utsav Bhargava |
 | Music Production | Lux Pyramid |
 | Music Supervision | Nick Finlow |
 | Originating Theatre | The Kiln Theatre |
 | Production Management | Hudson Theatrical Associates |
-| Production Photographer | Evan Zimmerman, Matthew Murphy |
 | Social Media | The Pekoe Group |
 
 ## Box Office

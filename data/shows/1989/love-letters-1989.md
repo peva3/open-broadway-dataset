@@ -265,6 +265,9 @@ people:
     - role: "advertising"
       name: "Inc. Serino Coyne"
       person_id: "99323"
+    - role: "production photographer"
+      name: "Steve Shevett"
+      person_id: "101591"
     - role: "production stage manager"
       name: "William H Lang"
       person_id: "110756"
@@ -529,6 +532,7 @@ No music credits recorded.
 | company manager | Kim Sellon |
 | general manager | Marc Routh |
 | general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| production photographer | Steve Shevett |
 | production stage manager | William H Lang |
 
 ## Orchestra
@@ -542,7 +546,6 @@ No orchestra credits recorded.
 | Originally Presented | The Long Wharf Theatre |
 | Photographer | Anita Shevett, Steve Shevett |
 | Scenic Consultant | John Lee Beatty |
-| production photographer | Steve Shevett |
 | scenic consultant | John Lee Beatty |
 | theatre operator | Inc. Maria Productions |
 | theatre owner | Norman Kean |

@@ -138,6 +138,10 @@ people:
       role: "Playwright"
       name: "Kimberly Belflower"
       person_id: "pbp-kimberlybelflower"
+    - department: "writing"
+      role: "Dramaturg"
+      name: "Lauren Halvorsen"
+      person_id: "pbp-laurenhalvorsen"
     - department: "direction"
       role: "Director"
       name: "Danya Taymor"
@@ -355,12 +359,18 @@ people:
     - role: "Production Stage Manager"
       name: "Kamra A. Jacobs"
       person_id: "pbp-kamraajacobs"
+    - role: "Fight Captain"
+      name: "Kamra A. Jacobs"
+      person_id: "pbp-kamraajacobs"
     - role: "Stage Manager"
       name: "Andrew Petrick-Knoll"
       person_id: "pbp-andrewpetrickknoll"
     - role: "Production Props Supervisor"
       name: "Denise J. Grillo"
       person_id: "pbp-denisejgrillo"
+    - role: "Voice, Text & Dialect Coach"
+      name: "Gigi Buffington"
+      person_id: "pbp-gigibuffington"
     - role: "General Manager"
       name: "Wagner Johnson Productions"
       person_id: "pbp-wagnerjohnsonproductions"
@@ -912,6 +922,7 @@ No music credits recorded.
 | Associate General Manager | Celina Lam |
 | Casting | Taylor Williams |
 | Company Manager | Chandler Jez |
+| Fight Captain | Kamra A. Jacobs |
 | General Manager | Megan Curren, Wagner Johnson Productions |
 | General Press Representative | DKC/O&amp;M |
 | Press Representative | Ellie Detweiler, Evie Freeman, Marie Bshara, Rick Miramontez, Shea McGovern |
@@ -919,6 +930,7 @@ No music credits recorded.
 | Production Props Supervisor | Denise J. Grillo |
 | Production Stage Manager | Kamra A. Jacobs |
 | Stage Manager | Andrew Petrick-Knoll |
+| Voice, Text & Dialect Coach | Gigi Buffington |
 
 ## Orchestra
 
@@ -928,15 +940,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Dramaturg | Lauren Halvorsen |
-| Fight Captain | Kamra A. Jacobs |
 | Intimacy Direction | Ann James |
 | Movement | Tilly Evans Krueger |
 | Original Composition | Palmer Hefferan |
 | Scenography | AMP Scenography, Teresa L. Williams |
 | Social Media | Austin Spero |
 | Special Effects | Jeremy Chernick, Lillis Meeh |
-| Voice, Text & Dialect Coach | Gigi Buffington |
 
 ## Box Office
 

@@ -778,6 +778,9 @@ people:
     - role: "Casting"
       name: "Rachel Hoffman"
       person_id: "90846"
+    - role: "Dance Captain"
+      name: "Brooke Engen"
+      person_id: "13068"
     - role: "Production Stage Manager"
       name: "Matt DiCarlo"
       person_id: "pbp-mattdicarlo"
@@ -793,6 +796,9 @@ people:
     - role: "Props Supervisor"
       name: "Peter Sarafin"
       person_id: "pbp-petersarafin"
+    - role: "Dialect Coach"
+      name: "Kate Wilson"
+      person_id: "62142"
     - role: "Assistant General Manager"
       name: "Michael Demniak"
       person_id: "pbp-michaeldemniak"
@@ -823,6 +829,9 @@ people:
     - role: "Marketing"
       name: "Situation Interactive"
       person_id: "100362"
+    - role: "Production Photographer"
+      name: "Matthew Murphy"
+      person_id: "pbp-matthewmurphy"
     - role: "Production Stage Manager"
       name: "Rachel Bauder"
       person_id: "pbp-rachelbauder"
@@ -2001,6 +2010,8 @@ No guest appearances recorded.
 | Associate General Manager | Michael Demniak |
 | Casting | Rachel Hoffman, Rachel Hoffman CSA, Telsey + Company |
 | Company Manager | Carol M. Oune |
+| Dance Captain | Brooke Engen |
+| Dialect Coach | Kate Wilson |
 | Digital Marketing | Situation Interactive |
 | General Manager | Bespoke Theatricals |
 | General Press Representative | Polk &amp; Co. |
@@ -2008,6 +2019,7 @@ No guest appearances recorded.
 | Marketing | Situation Interactive |
 | Press Representative | Lauren Duffy, Matt Polk, Molly Wyatt, Polk  Co, Wayne Wolfe |
 | Production Manager | Aurora Productions |
+| Production Photographer | Matthew Murphy |
 | Production Stage Manager | Matt DiCarlo, Rachel Bauder |
 | Props Supervisor | Peter Sarafin |
 | Stage Manager | David Sugarman, Rachel Bauder |
@@ -2044,8 +2056,6 @@ No guest appearances recorded.
 | Based on the motion picture with a story by | Michael McDowell &amp; Larry Wilson |
 | Book | Anthony King, Scott Brown |
 | Dance Arrangements | David Dabbon |
-| Dance Captain | Brooke Engen |
-| Dialect Coach | Kate Wilson |
 | Electronic Music Design | Dana Haynes, Midiomatic LLC, Taylor Williams |
 | Magic and Illusion Design | Michael Weber |
 | Music & Lyrics | Eddie Perfect |
@@ -2055,7 +2065,6 @@ No guest appearances recorded.
 | Music Supervision | Kris Kukul |
 | Physical Movement Coordinator | Lorenzo Pisoni |
 | Production Management | Aurora Productions |
-| Production Photographer | Matthew Murphy |
 | Puppet Design | Michael Curry |
 | Special Effects Design | Jeremy Chernick |
 | illusions | Michael Weber |

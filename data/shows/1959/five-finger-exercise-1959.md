@@ -164,6 +164,9 @@ people:
     - role: "press associate"
       name: "Mae Lyons"
       person_id: "71551"
+    - role: "production assistant"
+      name: "Michael Mabry"
+      person_id: "78922"
     - role: "company manager"
       name: "Morton Gottlieb"
       person_id: "81933"
@@ -176,6 +179,12 @@ people:
     - role: "press representative"
       name: "William Fields"
       person_id: "110608"
+    - role: "assistant to mr. smith"
+      name: "William Pitkin"
+      person_id: "111320"
+    - role: "Assistant to Mr. Smith"
+      name: "William Pitkin"
+      person_id: "111320"
     - role: "Production Stage Manager"
       name: "Fred Hebert"
       person_id: "36442"
@@ -409,6 +418,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | William Bruce |
+| Assistant to Mr. Smith | William Pitkin |
 | Company Manager | Morton Gottlieb |
 | Press Associate | Mae Lyons, Reginald Denenholz, Walter Alford |
 | Press Representative | William Fields |
@@ -416,9 +426,11 @@ No music credits recorded.
 | Production Stage Manager | Fred Hebert |
 | Stage Manager | William Dodds |
 | assistant stage manager | William Bruce |
+| assistant to mr. smith | William Pitkin |
 | company manager | Morton Gottlieb |
 | press associate | Mae Lyons |
 | press representative | William Fields |
+| production assistant | Michael Mabry |
 | production stage manager | Fred Hebert |
 | stage manager | William Dodds |
 
@@ -430,11 +442,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant to Mr. Smith | William Pitkin |
 | Miss Tandy\'s clothes executed | Ray Diffen |
 | Produced by Arrangement with | H.M. Tennent, Ltd. |
-| assistant to mr. smith | William Pitkin |
-| production assistant | Michael Mabry |
 | theatre owner / operator | Irving Berlin |
 
 ## Box Office

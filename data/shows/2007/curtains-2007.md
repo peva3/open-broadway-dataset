@@ -476,6 +476,10 @@ people:
       name: "Sam Davis"
       person_id: "98068"
     - department: "writing"
+      role: "conceiver"
+      name: "Peter Stone"
+      person_id: "89439"
+    - department: "writing"
       role: "bookwriter"
       name: "Rupert Holmes"
       person_id: "96883"
@@ -716,6 +720,12 @@ people:
     - role: "marketing"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "assistant dance captain"
+      name: "Ashley Amber"
+      person_id: "7463"
+    - role: "production supervisor"
+      name: "Beverley Randolph"
+      person_id: "10917"
     - role: "associate company manager"
       name: "Beverly Edwards"
       person_id: "10930"
@@ -725,24 +735,57 @@ people:
     - role: "company manager"
       name: "Bruce Klinger"
       person_id: "13200"
+    - role: "dance captain"
+      name: "David Eggers"
+      person_id: "21695"
     - role: "casting"
       name: "Jim Carnahan"
       person_id: "55454"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
+    - role: "musical coordinator"
+      name: "John Monaco"
+      person_id: "58182"
+    - role: "moving light programmer"
+      name: "Josh Weitzman"
+      person_id: "60331"
     - role: "assistant company manager"
       name: "Kevin Beebee"
       person_id: "63589"
     - role: "assistant stage manager"
       name: "Kevin Bertolacci"
       person_id: "63593"
+    - role: "music copyist"
+      name: "Larry Abel"
+      person_id: "64632"
     - role: "press associate"
       name: "Matt Ross"
       person_id: "76622"
+    - role: "technical supervisor"
+      name: "Peter Fulbright"
+      person_id: "89162"
     - role: "stage manager"
       name: "Scott Taylor Rollison"
       person_id: "99072"
     - role: "advertising"
       name: "Inc. Serino Coyne"
       person_id: "99323"
+    - role: "Musical Coordinator"
+      name: "John Monaco"
+      person_id: "58182"
+    - role: "Assistant to Ms. Louizos"
+      name: "Zhanna Gurvich"
+      person_id: "112587"
+    - role: "Assistant to Mr. Long"
+      name: "Cathy Parrott"
+      person_id: "15524"
+    - role: "Assistant to Mr. Long"
+      name: "Brenda Abbandandolo"
+      person_id: "pbp-brendaabbandandolo"
+    - role: "Production Supervisor"
+      name: "Beverley Randolph"
+      person_id: "10917"
     - role: "Stage Manager"
       name: "Scott Taylor Rollison"
       person_id: "99072"
@@ -752,9 +795,24 @@ people:
     - role: "Assistant Stage Manager"
       name: "Jerome Vivona"
       person_id: "54859"
+    - role: "Technical Supervisor"
+      name: "Peter Fulbright"
+      person_id: "89162"
+    - role: "Technical Supervisor"
+      name: "Tech Production Services, Inc."
+      person_id: "pbp-techproductionservicesinc"
     - role: "Casting"
       name: "Jim Carnahan"
       person_id: "55454"
+    - role: "Dance Captain"
+      name: "David Eggers"
+      person_id: "21695"
+    - role: "Assistant Dance Captain"
+      name: "Ashley Amber"
+      person_id: "7463"
+    - role: "Dialect Coach"
+      name: "Kate Wilson"
+      person_id: "62142"
     - role: "General Manager"
       name: "101 Productions, Ltd."
       person_id: "pbp-101productionsltd"
@@ -785,6 +843,9 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "Company Manager"
       name: "Beverly Edwards"
       person_id: "10930"
@@ -2110,28 +2171,45 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Company Manager | Kevin Beebee |
+| Assistant Dance Captain | Ashley Amber |
 | Assistant Stage Manager | Jerome Vivona, Kevin Bertolacci |
+| Assistant to Mr. Long | Brenda Abbandandolo, Cathy Parrott |
+| Assistant to Ms. Louizos | Zhanna Gurvich |
 | Associate Company Manager | Beverly Edwards |
 | Casting | Jim Carnahan |
 | Company Manager | Beverly Edwards, Bruce Klinger |
+| Dance Captain | David Eggers |
+| Dialect Coach | Kate Wilson |
 | General Manager | 101 Productions, Ltd. |
 | General Press Representative | Aperture Public Relations |
 | Marketing | TMG - The Marketing Group |
+| Musical Coordinator | John Monaco |
 | Press Associate | Jim Byk, Juliana Hannett, Matt Ross |
 | Press Representative | Boneau  Bryan Brown, Chris Boneau, Jim Byk, Juliana Hannett, Matt Ross |
+| Production Photographer | Joan Marcus |
 | Production Stage Manager | Beverley Randolph |
+| Production Supervisor | Beverley Randolph |
 | Stage Manager | Scott Taylor Rollison |
+| Technical Supervisor | Peter Fulbright, Tech Production Services, Inc. |
 | advertising | Inc. Serino Coyne |
 | assistant company manager | Kevin Beebee |
+| assistant dance captain | Ashley Amber |
 | assistant stage manager | Kevin Bertolacci |
 | associate company manager | Beverly Edwards |
 | casting | Jim Carnahan |
 | company manager | Bruce Klinger |
+| dance captain | David Eggers |
 | general manager | Ltd. 101 Productions |
 | marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| moving light programmer | Josh Weitzman |
+| music copyist | Larry Abel |
+| musical coordinator | John Monaco |
 | press associate | Matt Ross |
 | press representative | Boneau  Bryan Brown |
+| production photographer | Joan Marcus |
+| production supervisor | Beverley Randolph |
 | stage manager | Scott Taylor Rollison |
+| technical supervisor | Peter Fulbright |
 
 ## Orchestra
 
@@ -2180,37 +2258,19 @@ No guest appearances recorded.
 | --- | --- |
 | Additional Lyrics | John Kander, Rupert Holmes |
 | Aerial Effects Design | Paul Rubin |
-| Assistant Dance Captain | Ashley Amber |
-| Assistant to Mr. Long | Brenda Abbandandolo, Cathy Parrott |
-| Assistant to Ms. Louizos | Zhanna Gurvich |
 | Book | Rupert Holmes |
 | Creative Associate to Mr. Holmes | Teressa Jennings |
 | Dance Arrangements | David Chase |
-| Dance Captain | David Eggers |
-| Dialect Coach | Kate Wilson |
 | House Contractor | Charles Gordon |
 | Lyrics | Fred Ebb |
 | Music | John Kander |
 | Music Copying Services | Larry H. Abel |
-| Musical Coordinator | John Monaco |
 | Original Book & Concept | Peter Stone |
-| Production Photographer | Joan Marcus |
-| Production Supervisor | Beverley Randolph |
 | Rehearsal Pianist | Paul Ford, Sue Anschutz |
 | Set Design | Anna Louizos |
-| Technical Supervisor | Peter Fulbright, Tech Production Services, Inc. |
-| assistant dance captain | Ashley Amber |
-| conceiver | Peter Stone |
 | creative associate to mr. holmes | Teressa Esposito |
-| dance captain | David Eggers |
 | house contractor | Charles Gordon |
-| moving light programmer | Josh Weitzman |
-| music copyist | Larry Abel |
-| musical coordinator | John Monaco |
-| production photographer | Joan Marcus |
-| production supervisor | Beverley Randolph |
 | rehearsal pianist | Paul Ford |
-| technical supervisor | Peter Fulbright |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

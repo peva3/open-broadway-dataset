@@ -101,6 +101,10 @@ people:
       role: "playwright"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - department: "writing"
+      role: "Writer"
+      name: "Anonymous"
+      person_id: "ibdbp-anonymous"
     - department: "direction"
       role: "director"
       name: "Norman F Thom"
@@ -295,3 +299,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-parsons-bride-10835): opening-night credits, orchestra and understudies.

@@ -127,15 +127,24 @@ people:
     - role: "advertising"
       name: "Fred Golden"
       person_id: "36413"
+    - role: "production assistant"
+      name: "Iris Merlis"
+      person_id: "48625"
     - role: "general press representative"
       name: "Lee Solters"
       person_id: "65735"
     - role: "press representative"
       name: "Leo Stern"
       person_id: "66144"
+    - role: "assistant to mr. skelton"
+      name: "Richard Nelson"
+      person_id: "93005"
     - role: "stage manager"
       name: "Richard Thayer"
       person_id: "93193"
+    - role: "Production Assistant"
+      name: "Iris Merlis"
+      person_id: "48625"
     - role: "Production Stage Manager"
       name: "D W Koehler"
       person_id: "20376"
@@ -315,13 +324,16 @@ No music credits recorded.
 | General Press Representative | Harvey B Sabinson, Lee Solters |
 | Press | Leo Stern |
 | Press Representative | Leo Stern |
+| Production Assistant | Iris Merlis |
 | Production Stage Manager | D W Koehler |
 | Stage Manager | Richard Thayer |
 | advertising | Fred Golden |
+| assistant to mr. skelton | Richard Nelson |
 | company manager | Dorothy Olim |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Lee Solters |
 | press representative | Leo Stern |
+| production assistant | Iris Merlis |
 | production stage manager | D W Koehler |
 | stage manager | Richard Thayer |
 
@@ -333,10 +345,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Production Assistant | Iris Merlis |
 | Slides produced by | Visual Environments |
-| assistant to mr. skelton | Richard Nelson |
-| production assistant | Iris Merlis |
 
 ## Box Office
 

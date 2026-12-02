@@ -447,6 +447,10 @@ people:
       name: "John Clancy"
       person_id: "57126"
     - department: "music"
+      role: "Music Arrangements"
+      name: "Glen Kelly"
+      person_id: "40925"
+    - department: "music"
       role: "Composer"
       name: "Matthew Sklar"
       person_id: "76775"
@@ -800,12 +804,24 @@ people:
     - role: "general manager"
       name: "Foresight Theatrical"
       person_id: "34423"
+    - role: "Synthesizer Programmer"
+      name: "Jim Abbott"
+      person_id: "55429"
+    - role: "Ableton Programmer"
+      name: "Chris Petti"
+      person_id: "pbp-chrispetti"
     - role: "Casting"
       name: "Telsey + Company"
       person_id: "103384"
     - role: "Casting"
       name: "Bethany Knox"
       person_id: "10359"
+    - role: "Dance Captain"
+      name: "Jack Sippel"
+      person_id: "50655"
+    - role: "Assistant Dance Captain"
+      name: "Kate Marilley"
+      person_id: "62079"
     - role: "Production Stage Manager"
       name: "Glynn David Turner"
       person_id: "41180"
@@ -860,6 +876,9 @@ people:
     - role: "Marketing Partnerships"
       name: "Rose Polidoro"
       person_id: "96210"
+    - role: "Production Photographer"
+      name: "Deen Van+Meer"
+      person_id: "22785"
     - role: "Company Manager"
       name: "Ashley Berman"
       person_id: "7467"
@@ -1677,6 +1696,7 @@ No guest appearances recorded.
 | Composer | Matthew Sklar |
 | Conductor | Meg Zervoulis |
 | Lyricist | Chad Beguelin |
+| Music Arrangements | Glen Kelly |
 | Music Director | Meg Zervoulis |
 | Music Supervisor | Mary Mitchell Campbell |
 | Music orchestrated by | Larry Hochman |
@@ -1747,12 +1767,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Ableton Programmer | Chris Petti |
 | Advertising | AKA |
 | Assistant Company Manager | Alexandra Wolfe |
+| Assistant Dance Captain | Kate Marilley |
 | Assistant Stage Manager | Luke Anderson |
 | Associate General Manager | Nick Ginsberg |
 | Casting | Bethany Knox, Bethany Knox C.S.A., Telsey + Company |
 | Company Manager | Ashley Berman, Marc Borsak |
+| Dance Captain | Jack Sippel |
 | Digital Marketing | Situation Interactive |
 | General Manager | Aaron Lustbader, Foresight Theatrical, Lane Marsh |
 | General Press Representative | Polk &amp; Co. |
@@ -1760,8 +1783,10 @@ No guest appearances recorded.
 | Marketing Partnerships | Rose Polidoro |
 | Press Representative | Colgan McNeil, Kelly Stotmeister, Lauren Duffy, Levi Jacobson, Matt Polk, Polk  Co |
 | Production Manager | Juniper Street Productions |
+| Production Photographer | Deen Van+Meer |
 | Production Stage Manager | Glynn David Turner |
 | Stage Manager | Peyton Taylor Becker |
+| Synthesizer Programmer | Jim Abbott |
 | casting | Bethany Knox |
 | general manager | Foresight Theatrical |
 
@@ -1783,22 +1808,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Ableton Programmer | Chris Petti |
-| Assistant Dance Captain | Kate Marilley |
 | Based on an original concept by | Jack Viertel |
 | Book | Bob Martin, Chad Beguelin |
-| Dance Captain | Jack Sippel |
 | Lyrics | Chad Beguelin |
 | Music | Matthew Sklar |
-| Music Arrangements | Glen Kelly |
 | Music Coordinator | Howard Joines |
 | Music Copying | Anne Kaye, Doug Houston, Kaye Houston Music |
 | Produced in association with | Independent Presenters Network, Jeremiah J. Harris &amp; Darren P. Deverna, Margot Astrachan, Reagan Silber |
 | Production Management | Juniper Street Productions |
-| Production Photographer | Deen Van+Meer |
 | Reed 1 | Julie Pacheco |
 | Reed 2 | John DiSanto |
-| Synthesizer Programmer | Jim Abbott |
 | book | Bob Martin |
 | book and lyrics | Chad Beguelin |
 | concept | Jack Viertel |

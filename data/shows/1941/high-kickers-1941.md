@@ -492,7 +492,10 @@ people:
     - role: "Producer"
       name: "Alfred Bloomingdale"
       person_id: "2876"
-  crew: []
+  crew:
+    - role: "Production Supervisor"
+      name: "Nat Karson"
+      person_id: "83728"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -536,7 +539,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -681,7 +683,9 @@ No design credits recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Supervisor | Nat Karson |
 
 ## Orchestra
 
@@ -695,7 +699,6 @@ No orchestra credits recorded.
 | Book | Bert Kalmar, George Jessel, Harry Ruby |
 | Lyrics | Bert Kalmar, Harry Ruby |
 | Music | Bert Kalmar, Harry Ruby |
-| Production Supervisor | Nat Karson |
 
 ## Box Office
 
@@ -718,7 +721,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.

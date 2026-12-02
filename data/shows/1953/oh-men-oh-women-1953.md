@@ -147,9 +147,15 @@ people:
     - role: "assistant stage manager"
       name: "Joseph Sullivan"
       person_id: "60047"
+    - role: "assistant to the eckarts"
+      name: "Ralph Holmes"
+      person_id: "91084"
     - role: "general manager"
       name: "Samuel H Schwartz"
       person_id: "98347"
+    - role: "Assistant to the Eckarts"
+      name: "Ralph Holmes"
+      person_id: "91084"
     - role: "Stage Manager"
       name: "Al West"
       person_id: "pbp-alwest"
@@ -311,10 +317,12 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Joseph Sullivan |
+| Assistant to the Eckarts | Ralph Holmes |
 | General Manager | Samuel H Schwartz |
 | Press Representative | Ben Washer |
 | Stage Manager | Al West |
 | assistant stage manager | Joseph Sullivan |
+| assistant to the eckarts | Ralph Holmes |
 | general manager | Samuel H Schwartz |
 | press representative | Ben Washer |
 
@@ -326,9 +334,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant to the Eckarts | Ralph Holmes |
 | Produced in association with | Anderson Lawler |
-| assistant to the eckarts | Ralph Holmes |
 
 ## Box Office
 

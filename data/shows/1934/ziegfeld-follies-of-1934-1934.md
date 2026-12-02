@@ -1241,6 +1241,38 @@ people:
       role: "Composer"
       name: "Samuel Pokrass"
       person_id: "98402"
+    - department: "music"
+      role: "Composer"
+      name: "Vernon Duke"
+      person_id: "106998"
+    - department: "music"
+      role: "Composer"
+      name: "Billy Hill"
+      person_id: "pbp-billyhill"
+    - department: "music"
+      role: "Composer"
+      name: "H I Phillips"
+      person_id: "42624"
+    - department: "music"
+      role: "Composer"
+      name: "Fred Allen"
+      person_id: "36285"
+    - department: "music"
+      role: "Composer"
+      name: "Harry Tugend"
+      person_id: "44469"
+    - department: "music"
+      role: "Composer"
+      name: "Ballard MacDonald"
+      person_id: "8091"
+    - department: "music"
+      role: "Lyricist"
+      name: "EY Harburg"
+      person_id: "26327"
+    - department: "music"
+      role: "Musical Director"
+      name: "John McManus"
+      person_id: "58129"
     - department: "writing"
       role: "playwright"
       name: "Harry Turgend"
@@ -1259,6 +1291,18 @@ people:
       person_id: "36285"
     - department: "writing"
       role: "Sketches"
+      name: "David Freedman"
+      person_id: "21742"
+    - department: "writing"
+      role: "Sketches by"
+      name: "H.I. Philips"
+      person_id: "pbp-hiphilips"
+    - department: "writing"
+      role: "Sketches by"
+      name: "Fred Allen"
+      person_id: "36285"
+    - department: "writing"
+      role: "Sketches by"
       name: "David Freedman"
       person_id: "21742"
     - department: "direction"
@@ -1285,6 +1329,10 @@ people:
       role: "Stage Director"
       name: "Dennis Murray"
       person_id: "23058"
+    - department: "direction"
+      role: "Director"
+      name: "Bobby Connolly"
+      person_id: "12262"
     - department: "design"
       role: "Lighting Design"
       name: "John Murray Anderson"
@@ -1317,6 +1365,22 @@ people:
       role: "Costume Design"
       name: "Kiviette"
       person_id: "pbp-kiviette"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Watson Barrett"
+      person_id: "109570"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Albert R Johnson"
+      person_id: "2202"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "John Murray Anderson"
+      person_id: "58216"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Russell Patterson"
+      person_id: "96987"
   producers:
     - role: "producer"
       name: "Florenz Ziegfeld Jr."
@@ -1327,10 +1391,19 @@ people:
     - role: "(Uncredited) Producer"
       name: "Lee Shubert"
       person_id: "65730"
+    - role: "Producer"
+      name: "Mrs. Florenz Ziegfeld, Jr."
+      person_id: "ibdbp-mrsflorenzziegfeldjr"
+    - role: "Producer"
+      name: "Lee Shubert"
+      person_id: "65730"
   crew:
     - role: "assistant stage manager"
       name: "Al Bloom"
       person_id: "1544"
+    - role: "assistant to john murray anderson"
+      name: "Carlton Winckler"
+      person_id: "14572"
     - role: "stage manager"
       name: "Dan Brennan"
       person_id: "20602"
@@ -1612,8 +1685,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Composer | Samuel Pokrass |
-| Musical Director | John L McManus |
+| Composer | Ballard MacDonald, Billy Hill, Fred Allen, H I Phillips, Harry Tugend, Samuel Pokrass, Vernon Duke |
+| Lyricist | EY Harburg |
+| Musical Director | John L McManus, John McManus |
 | bookwriter/lyricist | E Y Harburg |
 | composer | Harry Tugend |
 | lyricist | EY Harburg |
@@ -1623,6 +1697,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Bobby Connolly |
 | Stage Director | Dennis Murray |
 | Staging | Bobby Connolly |
 | choreographer (additional choreography) | John Murray Anderson |
@@ -1635,15 +1710,18 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Billy Livingston, Charles LeMaire, Kiviette, Raoul Pène+Du+Bois, Russell Patterson |
+| Costume Designer | Russell Patterson |
 | Lighting Design | John Murray Anderson |
+| Lighting Designer | John Murray Anderson |
 | Scenic Design | Albert R Johnson, Watson Barratt |
+| Scenic Designer | Albert R Johnson, Watson Barrett |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
 | (Uncredited) Producer | Lee Shubert |
-| Producer | Billie Burke |
+| Producer | Billie Burke, Lee Shubert, Mrs. Florenz Ziegfeld, Jr. |
 | producer | Florenz Ziegfeld Jr. |
 
 ## Stage Crew
@@ -1653,6 +1731,7 @@ No guest appearances recorded.
 | Assistant Stage Manager | Al Bloom |
 | Stage Manager | Dan Brennan |
 | assistant stage manager | Al Bloom |
+| assistant to john murray anderson | Carlton Winckler |
 | stage manager | Dan Brennan |
 
 ## Orchestra
@@ -1670,7 +1749,6 @@ No orchestra credits recorded.
 | Featured Songs with Lyrics | Ballard MacDonald, Billy Hill, Billy Rose, Edward Heyman |
 | Lyrics | EY Harburg |
 | Music | Ballard MacDonald, Billy Hill, Fred Allen, H I Phillips, Harry Tugend, Vernon Duke |
-| assistant to john murray anderson | Carlton Winckler |
 | lyrics | E Y Harburg |
 | music | Harry Tugend |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -1707,3 +1785,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/ziegfeld-follies-of-1934-11815): opening-night credits, orchestra and understudies.

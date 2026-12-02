@@ -164,7 +164,10 @@ people:
       role: "Projections created by"
       name: "Peter Wells Thorpe"
       person_id: "89472"
-  producers: []
+  producers:
+    - role: "Presenter"
+      name: "Citi"
+      person_id: "pbp-citi"
   crew:
     - role: "Wardrobe Design"
       name: "Jeffrey Bryant"
@@ -334,7 +337,9 @@ No guest appearances recorded.
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Presenter | Citi |
 
 ## Stage Crew
 
@@ -361,7 +366,6 @@ No producing and management credits recorded.
 | Band Manager | Wendy Laister |
 | Lyrics | Duran Duran |
 | Music | Duran Duran |
-| Presenter | Citi |
 | Tour Manager | Chris Rowley |
 | backing vocals | Anna Ross |
 | band manager | Wendy Laister |

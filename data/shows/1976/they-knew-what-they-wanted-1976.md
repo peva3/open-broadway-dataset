@@ -229,6 +229,9 @@ people:
     - role: "production manager"
       name: "Robert Beard"
       person_id: "93751"
+    - role: "production photographer"
+      name: "Van Williams"
+      person_id: "106690"
     - role: "Production Manager"
       name: "Robert Beard"
       person_id: "93751"
@@ -561,6 +564,7 @@ No music credits recorded.
 | general manager | Marilyn S Miller |
 | press representative | Inc. Gifford / Wallace |
 | production manager | Robert Beard |
+| production photographer | Van Williams |
 | stage manager | Jonathan Penzner |
 
 ## Orchestra
@@ -572,7 +576,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Photographer | Van Williams |
-| production photographer | Van Williams |
 
 ## Box Office
 

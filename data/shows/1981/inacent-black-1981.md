@@ -331,6 +331,9 @@ people:
     - role: "advertising"
       name: "Lawrence Weiner And Associates"
       person_id: "65401"
+    - role: "production photographer"
+      name: "Marcus De Voe"
+      person_id: "72223"
     - role: "company manager"
       name: "Mary Card"
       person_id: "75647"
@@ -541,6 +544,7 @@ No guest appearances recorded.
 | company manager | Mary Card |
 | general manager | Inc. Theatre Management Associates |
 | general press representative | Jacksina and Freedman |
+| production photographer | Marcus De Voe |
 | production stage manager | Ed Cambridge |
 | stage manager | David Blackwell |
 
@@ -554,7 +558,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Photographer | Marcus De Voe |
 | Produced in Association with | Spirit Will Productions, Inc., Zaida Coles Edle |
-| production photographer | Marcus De Voe |
 | theatre operator | The Messrs Nederlander |
 | theatre owner | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

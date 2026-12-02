@@ -681,6 +681,12 @@ people:
     - role: "Casting"
       name: "Merri Sugarman"
       person_id: "78282"
+    - role: "Dance Captain"
+      name: "Brittany Conigatti"
+      person_id: "13024"
+    - role: "Assistant Dance Captain"
+      name: "Michelle Aravena"
+      person_id: "79408"
     - role: "Production Stage Manager"
       name: "Beverly Jenkins"
       person_id: "10941"
@@ -690,6 +696,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Andrea Cibelli"
       person_id: "pbp-andreacibelli"
+    - role: "Fight Captain"
+      name: "Wonu Ogunfowora"
+      person_id: "112092"
     - role: "Company Manager"
       name: "Miguel Ortiz"
       person_id: "pbp-miguelortiz"
@@ -711,6 +720,15 @@ people:
     - role: "Advertising/Marketing"
       name: "AKA"
       person_id: "pbp-aka"
+    - role: "Promotions"
+      name: "Red Rising Marketing"
+      person_id: "pbp-redrisingmarketing"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
+    - role: "Assistant Dance Captain"
+      name: "Shannon Mullen"
+      person_id: "pbp-shannonmullen"
     - role: "Production Stage Manager"
       name: "Michael Rico Cohen"
       person_id: "pbp-michaelricocohen"
@@ -720,6 +738,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Joseph Heaton"
       person_id: "pbp-josephheaton"
+    - role: "Fight Captain"
+      name: "Michael Barra"
+      person_id: "78446"
     - role: "Associate General Manager"
       name: "Caitlyn Thomson"
       person_id: "pbp-caitlynthomson"
@@ -742,6 +763,50 @@ people:
       name: "Boneau  Bryan Brown"
       person_id: "12374"
   orchestra:
+    - instrument: "Musician"
+      performer: "Chazz Palminteri"
+      person_id: "17454"
+      chair: null
+    - instrument: "Musician"
+      performer: "Joe Barbara"
+      person_id: "56223"
+      chair: null
+    - instrument: "Musician"
+      performer: "Adam Kaplan"
+      person_id: "pbp-adamkaplan"
+      chair: null
+    - instrument: "Musician"
+      performer: "Kimber Elayne Sprawl"
+      person_id: "63833"
+      chair: null
+    - instrument: "Musician"
+      performer: "Christiani Pitts"
+      person_id: "17844"
+      chair: null
+    - instrument: "Musician"
+      performer: "Gerald Caesar"
+      person_id: "39853"
+      chair: null
+    - instrument: "Musician"
+      performer: "Frankie Leoni"
+      person_id: "36139"
+      chair: null
+    - instrument: "Musician"
+      performer: "Will Coombs"
+      person_id: "109939"
+      chair: null
+    - instrument: "Musician"
+      performer: "Levi Smith"
+      person_id: "pbp-levismith"
+      chair: null
+    - instrument: "Musician"
+      performer: "Hudson Loverro"
+      person_id: "47624"
+      chair: null
+    - instrument: "Musician"
+      performer: "Jonah Mussolino"
+      person_id: "59083"
+      chair: null
     - instrument: "Woodwinds"
       performer: "Kristy Norter"
       person_id: "64192"
@@ -1731,15 +1796,20 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising/Marketing | AKA |
+| Assistant Dance Captain | Michelle Aravena, Shannon Mullen |
 | Assistant Stage Manager | Andrea Cibelli, Joseph Heaton |
 | Associate Company Manager | Reeve Pierson |
 | Associate General Manager | Caitlyn Thomson |
 | Casting | Merri Sugarman, Merri Sugarman, CSA, Tara Rubin Casting, The TRC Company |
 | Company Manager | Kimberly Shaw, Miguel A. Ortiz, Miguel Ortiz |
+| Dance Captain | Brittany Conigatti |
+| Fight Captain | Michael Barra, Wonu Ogunfowora |
 | General Manager | Dodger Management Group |
 | General Press Representative | Aperture Public Relations |
 | Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Michelle Farabaugh, Susanne Tighe |
+| Production Photographer | Joan Marcus |
 | Production Stage Manager | Beverly Jenkins, Michael Rico Cohen |
+| Promotions | Red Rising Marketing |
 | Stage Manager | Michael Rico Cohen, Paul J Smith |
 | casting | Tara Rubin Casting |
 
@@ -1753,6 +1823,7 @@ No guest appearances recorded.
 | Drums | Perry Cavari |
 | Guitars | Bernd Schoenhart, Kenny Brescia |
 | Keyboard Programmer | Randy Cohen |
+| Musician | Adam Kaplan, Chazz Palminteri, Christiani Pitts, Frankie Leoni, Gerald Caesar, Hudson Loverro, Joe Barbara, Jonah Mussolino, Kimber Elayne Sprawl, Levi Smith, Will Coombs |
 | Percussion | Bill Hayes |
 | Trombone/Tuba | Clint Sharman |
 | Trumpet/Flugel | Jami Dauber |
@@ -1763,19 +1834,16 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Arrangements | Ron Melrose |
-| Assistant Dance Captain | Michelle Aravena, Shannon Mullen |
 | Assistant Fight Coordinator | Leighton Samuels |
 | Based on the Play by | Chazz Palminteri |
 | Book | Chazz Palminteri |
 | Calogero | Bobby Conte |
 | Carmine | Joe Barbara |
 | Crazy Mario | Dominic Nolfi |
-| Dance Captain | Brittany Conigatti |
 | Denise | Christiani Pitts |
 | Doo-Wop Guy | Cary Tedder, Dominic Nolfi, Keith White, Rory Max Kaplan |
 | Eddie Mush | Jonathan Brody |
 | Ensemble | Brittany Conigatti, Cary Tedder, Christiani Pitts, David Michael Garry, Dominic Nolfi, Gilbert L. Bailey II, Joe Barbara, Joey Sorge, Jonathan Brody, Kaleigh Cronin, Keith White, Kirstin Tucker, Michael Barra, Paul Salvatoriello, Rory Max Kaplan, Ted Brunetti, Trista Dollison |
-| Fight Captain | Michael Barra, Wonu Ogunfowora |
 | Fight Coordinator | Robert Westley |
 | Frankie Coffeecake | Ted Brunetti |
 | Frieda | Trista Dollison |
@@ -1793,12 +1861,9 @@ No guest appearances recorded.
 | Music Copying | Anixter Rice Music Services |
 | Music Direction | Jonathan Smith |
 | Music Supervision | Ron Melrose |
-| Musician | Adam Kaplan, Chazz Palminteri, Christiani Pitts, Frankie Leoni, Gerald Caesar, Hudson Loverro, Joe Barbara, Jonah Mussolino, Kimber Elayne Sprawl, Levi Smith, Will Coombs |
 | Period Music Consultant | Johnny Gale |
 | Police Officer | Joe Barbara |
 | Produced in association with | Paper Mill Playhouse |
-| Production Photographer | Joan Marcus |
-| Promotions | Red Rising Marketing |
 | Rosina | Lucia Giannetta |
 | Rudy the Voice | Joey Sorge |
 | Sally Slick | Keith White |

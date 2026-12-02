@@ -247,6 +247,10 @@ people:
       role: "Director"
       name: "Alexander Leftwich"
       person_id: "2653"
+    - department: "direction"
+      role: "Director"
+      name: "Egon Brecher"
+      person_id: "28710"
   producers:
     - role: "producer"
       name: "William Stephens"
@@ -400,7 +404,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Director | Alexander Leftwich |
+| Director | Alexander Leftwich, Egon Brecher |
 | Staging | Egon Brecher |
 | director | Alexander Leftwich |
 | director (staging) | Egon Brecher |
@@ -466,3 +470,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Two Seconds](https://en.wikipedia.org/wiki/Two_Seconds) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/two-seconds-11421): opening-night credits, orchestra and understudies.

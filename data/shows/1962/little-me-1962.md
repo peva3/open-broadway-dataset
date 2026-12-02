@@ -621,6 +621,9 @@ people:
     - role: "company manager"
       name: "Arthur Glicksman"
       person_id: "7018"
+    - role: "orchestra personnel manager"
+      name: "Henry Topper"
+      person_id: "46418"
     - role: "production stage manager"
       name: "Phil Friedman"
       person_id: "89573"
@@ -633,6 +636,12 @@ people:
     - role: "stage manager"
       name: "William Dodds"
       person_id: "110504"
+    - role: "Orchestra Personnel Manager"
+      name: "Henry Topper"
+      person_id: "46418"
+    - role: "Head Music Copyist"
+      name: "Emile Charlap"
+      person_id: "30606"
     - role: "Production Stage Manager"
       name: "Phil Friedman"
       person_id: "89573"
@@ -1061,11 +1070,14 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Stage Manager | Robert Merriman |
 | Company Manager | Arthur Glicksman, Marshall Young |
+| Head Music Copyist | Emile Charlap |
+| Orchestra Personnel Manager | Henry Topper |
 | Press Representative | Merle Debuskey, Seymour Krawitz |
 | Production Stage Manager | Phil Friedman |
 | Stage Manager | William Dodds |
 | assistant stage manager | Robert Merriman |
 | company manager | Arthur Glicksman |
+| orchestra personnel manager | Henry Topper |
 | press representative | Seymour Krawitz |
 | production stage manager | Phil Friedman |
 | stage manager | William Dodds |
@@ -1081,11 +1093,8 @@ No orchestra credits recorded.
 | Based on a novel by | Patrick Dennis |
 | Book | Neil Simon |
 | Dance Arrangements | Fred Werner |
-| Head Music Copyist | Emile Charlap |
 | Lyrics | Carolyn Leigh |
 | Music | Cy Coleman |
-| Orchestra Personnel Manager | Henry Topper |
-| orchestra personnel manager | Henry Topper |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

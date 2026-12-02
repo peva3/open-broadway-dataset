@@ -249,6 +249,9 @@ people:
       name: "Jean Rosenthal"
       person_id: "53730"
   producers:
+    - role: "presenter"
+      name: "Howard Lindsay"
+      person_id: "47471"
     - role: "Producer"
       name: "Howard Lindsay"
       person_id: "47471"
@@ -265,12 +268,18 @@ people:
     - role: "general manager"
       name: "Herman Bernstein"
       person_id: "46776"
+    - role: "assistant to mr. windust"
+      name: "James Adams"
+      person_id: "51147"
     - role: "company manager"
       name: "Lawrence Farrell"
       person_id: "65290"
     - role: "stage manager"
       name: "Peter Gumeny"
       person_id: "89195"
+    - role: "assistant to mr. sorvey"
+      name: "Ruth Morley"
+      person_id: "97332"
     - role: "assistant stage manager"
       name: "Sheppard Kerman"
       person_id: "99754"
@@ -480,6 +489,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Howard Lindsay, Russel Crouse |
+| presenter | Howard Lindsay |
 
 ## Stage Crew
 
@@ -492,6 +502,8 @@ No guest appearances recorded.
 | Production Stage Manager | David Gray Jr. |
 | Stage Manager | Peter Gumeny |
 | assistant stage manager | Sheppard Kerman |
+| assistant to mr. sorvey | Ruth Morley |
+| assistant to mr. windust | James Adams |
 | company manager | Lawrence Farrell |
 | general manager | Herman Bernstein |
 | press representative | Abner D Klipstein |
@@ -508,9 +520,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Men's costumes | Brooks Costume Company |
 | Miss Fontanne's Dresses | Mainbocher |
-| assistant to mr. sorvey | Ruth Morley |
-| assistant to mr. windust | James Adams |
-| presenter | Howard Lindsay |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

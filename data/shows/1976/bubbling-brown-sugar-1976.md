@@ -542,12 +542,18 @@ people:
     - role: "general manager"
       name: "Ashton Springer"
       person_id: "7500"
+    - role: "production photographer"
+      name: "Bert Andrews"
+      person_id: "9814"
     - role: "company manager"
       name: "Carolyne A Jones"
       person_id: "15073"
     - role: "press representative"
       name: "Fred Hoot"
       person_id: "36455"
+    - role: "production supervisor"
+      name: "I Mitchell Miller"
+      person_id: "47873"
     - role: "stage manager"
       name: "Kenneth Hanson"
       person_id: "63352"
@@ -563,6 +569,12 @@ people:
     - role: "assistant general manager"
       name: "Susan Chase"
       person_id: "102056"
+    - role: "Music Contractor"
+      name: "Rudy Stevenson"
+      person_id: "96827"
+    - role: "Production Supervisor"
+      name: "I Mitchell Miller"
+      person_id: "47873"
     - role: "Production Stage Manager"
       name: "Sam Ellis"
       person_id: "98076"
@@ -996,8 +1008,10 @@ No guest appearances recorded.
 | Assistant Stage Manager | Anthony Whitehouse, E Lynn Nickerson |
 | General Manager | Ashton Springer |
 | General Press Representative | Max Eisen |
+| Music Contractor | Rudy Stevenson |
 | Press Representative | Barbara Glenn, Fred Hoot |
 | Production Stage Manager | Michael Maurer, Sam Ellis |
+| Production Supervisor | I Mitchell Miller |
 | Stage Manager | Kenneth Hanson |
 | advertising | Lawrence Weiner And Associates |
 | assistant general manager | Susan Chase |
@@ -1006,7 +1020,9 @@ No guest appearances recorded.
 | general manager | Ashton Springer |
 | general press representative | Max Eisen |
 | press representative | Fred Hoot |
+| production photographer | Bert Andrews |
 | production stage manager | Michael Maurer |
+| production supervisor | I Mitchell Miller |
 | stage manager | Kenneth Hanson |
 
 ## Orchestra
@@ -1028,14 +1044,10 @@ No guest appearances recorded.
 | Featured Songs | Arthur Herzog, Avon Long, Benny Goodman, Bert Williams, Billie Holiday, Billy Strayhorn, Cab Calloway, Chick Webb, Duke Ellington, Earl "Fatha" Hines, Edgar Sampson, Eubie Blake, James Cox, Lil Armstrong, Maceo Pinkard, Noble Sissle, Renton Tunnah, Shelton Brooks, Thomas "Fats" Waller, W. Benton Overstreet, W. C. Handy |
 | Featured Songs with Lyrics | Alex Rogers, Andy Razaf, Billy Higgins, Eddie de Lange, Irving Mills, Loften Mitchell, Mitchell Parish, Paul Francis Webster |
 | Manager | Carolyne A Jones |
-| Music Contractor | Rudy Stevenson |
 | Photographer | Bert Andrews |
 | Pianist | Neal Tate |
 | Produced in Association with | Moe Septee |
-| Production Supervisor | I Mitchell Miller |
 | pianist | Neal Tate |
-| production photographer | Bert Andrews |
-| production supervisor | I Mitchell Miller |
 
 ## Box Office
 

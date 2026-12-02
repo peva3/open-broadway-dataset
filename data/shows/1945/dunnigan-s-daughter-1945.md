@@ -134,7 +134,16 @@ people:
     - role: "Producer"
       name: "The Theatre Guild"
       person_id: "pbp-thetheatreguild"
-  crew: []
+  crew:
+    - role: "production supervisor"
+      name: "Lawrence Langner"
+      person_id: "65337"
+    - role: "Production Supervisor"
+      name: "Theresa Helburn"
+      person_id: "104241"
+    - role: "Production Supervisor"
+      name: "Lawrence Langner"
+      person_id: "65337"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -178,7 +187,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -274,7 +282,10 @@ No music credits recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Supervisor | Lawrence Langner, Theresa Helburn |
+| production supervisor | Lawrence Langner |
 
 ## Orchestra
 
@@ -282,10 +293,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Production Supervisor | Lawrence Langner, Theresa Helburn |
-| production supervisor | Lawrence Langner |
+No other credits credits recorded.
 
 ## Box Office
 
@@ -308,7 +316,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.

@@ -470,6 +470,10 @@ people:
       name: "Jerome Robbins"
       person_id: "54836"
     - department: "design"
+      role: "settings (neverland)"
+      name: "Gary Leonard Bell"
+      person_id: "37732"
+    - department: "design"
       role: "costume designer"
       name: "Mariann Verheyen"
       person_id: "73266"
@@ -525,6 +529,9 @@ people:
     - role: "producer (in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "presenter"
+      name: "Arthur Rubin"
+      person_id: "7274"
     - role: "producer (in association with)"
       name: "Jon B Platt"
       person_id: "59009"
@@ -544,6 +551,9 @@ people:
       name: "McCoy Rigby Entertainment"
       person_id: "77911"
   crew:
+    - role: "dance captain"
+      name: "Bill Bateman"
+      person_id: "11036"
     - role: "stage manager"
       name: "Eric Insko"
       person_id: "31169"
@@ -580,6 +590,9 @@ people:
     - role: "Casting Consultant"
       name: "Jay Binder"
       person_id: "53242"
+    - role: "Dance Captain"
+      name: "Bill Bateman"
+      person_id: "11036"
     - role: "General Manager"
       name: "Lonn Entertainment, Ltd."
       person_id: "pbp-lonnentertainmentltd"
@@ -869,6 +882,7 @@ No guest appearances recorded.
 | costume designer | Mariann Verheyen |
 | lighting designer | Natasha Katz |
 | scenic designer | Michael J Hotopp |
+| settings (neverland) | Gary Leonard Bell |
 | sound designer | Peter J Fitzgerald |
 | wig designer | Rick Geyer |
 
@@ -878,6 +892,7 @@ No guest appearances recorded.
 | --- | --- |
 | Original Producer | McCoy Rigby Entertainment |
 | Producer | Keith Stava, Thomas P. McCoy |
+| presenter | Arthur Rubin |
 | producer | Keith Stava |
 | producer (in association with) | Jon B Platt, Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (original producer) | McCoy Rigby Entertainment |
@@ -890,6 +905,7 @@ No guest appearances recorded.
 | Assistant Stage Manager | Lewis Wilkenfeld |
 | Casting Consultant | Jay Binder |
 | Company Manager | Stephen Arnold, Stephen H Arnold |
+| Dance Captain | Bill Bateman |
 | General Manager | Lonn Entertainment, Ltd. |
 | General Press Representative | Miller Wright, Shirley+Herz+Associates |
 | National Press Representative | Lonn Entertainment, Ltd. |
@@ -899,6 +915,7 @@ No guest appearances recorded.
 | assistant stage manager | Lewis Wilkenfeld |
 | casting consultant | Jay Binder |
 | company manager | Stephen Arnold |
+| dance captain | Bill Bateman |
 | general manager | Ltd. Lonn Entertainment |
 | general press representative | Shirley+Herz+Associates |
 | production stage manager | John M Galo |
@@ -916,7 +933,6 @@ No orchestra credits recorded.
 | Additional Arrangements | Kevin Farrell, Michael Fauss |
 | Additional Lyrics | Adolph Green, Betty Comden |
 | Additional Music | Jule Styne |
-| Dance Captain | Bill Bateman |
 | Flying Illusions | Flying by Foy |
 | Lyrics | Carolyn Leigh |
 | Music | Mark Charlap |
@@ -925,10 +941,7 @@ No orchestra credits recorded.
 | Presented | Arthur Rubin, James M Nederlander |
 | Produced in Association with | Jon B Platt, P. P. Investments, Inc |
 | Tour Direction | Irving Siders, Marvin A Krauss |
-| dance captain | Bill Bateman |
 | flying effects | By Foy |
-| presenter | Arthur Rubin |
-| settings (neverland) | Gary Leonard Bell |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

@@ -608,9 +608,15 @@ people:
       name: "Lisa Stamm"
       person_id: "68057"
   crew:
+    - role: "production assistant"
+      name: "Binti Hoskins"
+      person_id: "11647"
     - role: "stage manager"
       name: "Fritz Holt"
       person_id: "37199"
+    - role: "assistant to mr. smith"
+      name: "Jack Brown"
+      person_id: "50103"
     - role: "company manager"
       name: "James Walsh"
       person_id: "52272"
@@ -620,6 +626,9 @@ people:
     - role: "general press representative"
       name: "Lee Solters"
       person_id: "65735"
+    - role: "production associate to mr. smith"
+      name: "Marian Kinsella"
+      person_id: "73216"
     - role: "assistant stage manager"
       name: "Moose Peting"
       person_id: "81770"
@@ -967,10 +976,13 @@ No guest appearances recorded.
 | Production Stage Manager | Kathleen A Sullivan |
 | Stage Manager | Fritz Holt |
 | assistant stage manager | Moose Peting |
+| assistant to mr. smith | Jack Brown |
 | casting | Terry Fay |
 | company manager | James Walsh |
 | general manager | Oscar Olsen |
 | general press representative | Lee Solters |
+| production assistant | Binti Hoskins |
+| production associate to mr. smith | Marian Kinsella |
 | production stage manager | Kathleen A Sullivan |
 | stage manager | Fritz Holt |
 
@@ -983,9 +995,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Music | Richard Peaslee |
-| assistant to mr. smith | Jack Brown |
-| production assistant | Binti Hoskins |
-| production associate to mr. smith | Marian Kinsella |
 | theatre owner / operator | James L Nederlander |
 
 ## Box Office

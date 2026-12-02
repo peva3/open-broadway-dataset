@@ -248,6 +248,10 @@ people:
       role: "bookwriter"
       name: "Nikita Balieff"
       person_id: "84837"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Nikita Balieff"
+      person_id: "84837"
   producers:
     - role: "producer"
       name: "Morris Gest"
@@ -452,3 +456,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/new-chauve-souris-11429): opening-night credits, orchestra and understudies.

@@ -525,6 +525,10 @@ people:
       name: "Stanley Lebowsky"
       person_id: "100910"
     - department: "music"
+      role: "Music Arrangements"
+      name: "Stanley Lebowsky"
+      person_id: "100910"
+    - department: "music"
       role: "Music Orchestrations"
       name: "Larry Wilcox"
       person_id: "64826"
@@ -727,6 +731,15 @@ people:
     - role: "advertising"
       name: "Jon Wilner"
       person_id: "59077"
+    - role: "production photographer"
+      name: "Kenn Duncan"
+      person_id: "63273"
+    - role: "music preparation supervisor"
+      name: "Mathilde Pincus"
+      person_id: "76532"
+    - role: "music contractor"
+      name: "Mel Rodnon"
+      person_id: "78022"
     - role: "press associate"
       name: "Peter Cromarty"
       person_id: "89086"
@@ -1368,6 +1381,7 @@ No guest appearances recorded.
 | Associate Conductor | Michael Dansicker |
 | Composer | Arthur Freed, Nacio Herb Brown |
 | Lyricist | Arthur Freed |
+| Music Arrangements | Stanley Lebowsky |
 | Music Orchestrations | Larry Wilcox |
 | Music orchestrated by | Larry Wilcox |
 | Musical Director | Robert Billig |
@@ -1445,7 +1459,10 @@ No guest appearances recorded.
 | casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Steven Suskin |
 | general press representative | Shirley+Herz+Associates |
+| music contractor | Mel Rodnon |
+| music preparation supervisor | Mathilde Pincus |
 | press associate | Peter Cromarty |
+| production photographer | Kenn Duncan |
 | production stage manager | Steven Zweigbaum |
 | stage manager | Arturo E Porazzi |
 
@@ -1467,7 +1484,6 @@ No guest appearances recorded.
 | Lyrics for "Moses Supposes" | Adolph Green, Betty Comden |
 | Lyrics for "Takin' Miss Mary to the Ball" | Edward Heyman |
 | Music | Nacio Herb Brown |
-| Music Arrangements | Stanley Lebowsky |
 | Music for "Blue Prelude" | Al Bishop |
 | Music for "Hub Bub" | Stanley Lebowsky |
 | Music for "Moses Supposes" | Roger Edens |
@@ -1475,9 +1491,6 @@ No guest appearances recorded.
 | Royal Rascal sequence and Cosmo Mood Music | Michael Dansicker |
 | Screenplay | Adolph Green, Betty Comden |
 | film sequences | Gordon Willis |
-| music contractor | Mel Rodnon |
-| music preparation supervisor | Mathilde Pincus |
-| production photographer | Kenn Duncan |
 | theatre owner / operator | The Nederlander Organization |
 
 ## Box Office

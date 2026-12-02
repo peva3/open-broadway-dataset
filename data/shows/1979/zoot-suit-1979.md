@@ -356,7 +356,15 @@ people:
       name: "Daniel Valdez"
       person_id: "21085"
     - department: "music"
+      role: "Music Arrangements"
+      name: "Daniel Valdez"
+      person_id: "21085"
+    - department: "music"
       role: "Additional Orchestrations"
+      name: "Dan Kuramota"
+      person_id: "20679"
+    - department: "music"
+      role: "Music Arrangements"
       name: "Dan Kuramota"
       person_id: "20679"
     - department: "writing"
@@ -416,6 +424,10 @@ people:
       name: "Roberto Morales"
       person_id: "pbp-robertomorales"
     - department: "design"
+      role: "Settings and Design Concept"
+      name: "Thomas A Walsh"
+      person_id: "104330"
+    - department: "design"
       role: "Costume Design"
       name: "Peter J Hall"
       person_id: "89242"
@@ -448,9 +460,15 @@ people:
     - role: "advertising"
       name: "Ash  LeDonne"
       person_id: "7455"
+    - role: "musical coordinator"
+      name: "Earl Shendell"
+      person_id: "26438"
     - role: "casting"
       name: "Johnson Liff Associates"
       person_id: "58990"
+    - role: "production associate"
+      name: "Kenneth S Brecher"
+      person_id: "63438"
     - role: "company manager"
       name: "Leo K Cohen"
       person_id: "66092"
@@ -466,6 +484,12 @@ people:
     - role: "press representative"
       name: "Owen Levy"
       person_id: "86420"
+    - role: "Musical Coordinator"
+      name: "Earl Shendell"
+      person_id: "26438"
+    - role: "Production Associate"
+      name: "Kenneth S Brecher"
+      person_id: "63438"
     - role: "Production Stage Manager"
       name: "Milt Commons"
       person_id: "80041"
@@ -673,6 +697,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Additional Orchestrations | Dan Kuramota |
+| Music Arrangements | Dan Kuramota, Daniel Valdez |
 | composer | Daniel Valdez |
 | music arranger | Daniel Valdez |
 | orchestrator (additional orchestrations) | Dan Kuramota |
@@ -697,6 +722,7 @@ No guest appearances recorded.
 | Hair Design | Ronald Demann |
 | Lighting Design | Dawn Chiang |
 | Scenic Design Concept | Roberto Morales |
+| Settings and Design Concept | Thomas A Walsh |
 | Sound Design | Abe Jacob |
 | costume designer | Peter J Hall |
 | hair designer | Ron De Mann |
@@ -720,7 +746,9 @@ No guest appearances recorded.
 | Company Manager | Leo K Cohen |
 | General Manager | Max Allentuck |
 | General Press Representative | Merle Debuskey |
+| Musical Coordinator | Earl Shendell |
 | Press Representative | Owen Levy |
+| Production Associate | Kenneth S Brecher |
 | Production Stage Manager | Milt Commons |
 | Stage Manager | Bethe Ward |
 | advertising | Ash  LeDonne |
@@ -728,7 +756,9 @@ No guest appearances recorded.
 | company manager | Leo K Cohen |
 | general manager | Max Allentuck |
 | general press representative | Merle Debuskey |
+| musical coordinator | Earl Shendell |
 | press representative | Owen Levy |
+| production associate | Kenneth S Brecher |
 | production stage manager | Milt Commons |
 
 ## Orchestra
@@ -741,16 +771,10 @@ No orchestra credits recorded.
 | --- | --- |
 | Lyrics | Lalo Guerrero |
 | Music | Daniel Valdez, Lalo Guerrero |
-| Music Arrangements | Dan Kuramota, Daniel Valdez |
-| Musical Coordinator | Earl Shendell |
 | Musical Sequences and Production | Daniel Valdez |
 | Originally Commissioned and Produced | Center Theatre Group |
 | Poster Illustration | Ignacio Gomez |
 | Produced in Association with | Lou Adler |
-| Production Associate | Kenneth S Brecher |
-| Settings and Design Concept | Thomas A Walsh |
-| musical coordinator | Earl Shendell |
-| production associate | Kenneth S Brecher |
 
 ## Box Office
 

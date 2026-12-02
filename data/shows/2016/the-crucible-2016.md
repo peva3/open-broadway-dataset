@@ -487,6 +487,9 @@ people:
     - role: "general manager"
       name: "Joey+Parnes+Productions"
       person_id: "56666"
+    - role: "Production Photographer"
+      name: "Jan Versweyveld"
+      person_id: "52437"
     - role: "Production Manager"
       name: "Aurora Productions"
       person_id: "7773"
@@ -499,6 +502,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "Kathryn L McKee"
       person_id: "62646"
+    - role: "Fight Captain"
+      name: "Michael Braun"
+      person_id: "78489"
+    - role: "Vocal Coach"
+      name: "Kate Wilson"
+      person_id: "62142"
     - role: "Company Manager"
       name: "Katrina Elliott"
       person_id: "pbp-katrinaelliott"
@@ -1044,12 +1053,15 @@ No music credits recorded.
 | Assistant Stage Manager | Kathryn L McKee |
 | Casting | Heidi Griffiths, C.S.A., Zoe E. Rotter, C.S.A. |
 | Company Manager | Katrina Elliott |
+| Fight Captain | Michael Braun |
 | General Manager | Joey+Parnes+Productions |
 | General Press Representative | DKC/O&amp;M, Philip+Rinaldi+Publicity |
 | Press Representative | Amanda Kaus, Andy Snyder, Ashley Downey, Chris Pineda, Christopher Pineda, Jim Byk, Juliana Hannett, Maddy Ransom, Meghan Keating, Philip Rinaldi, Philip+Rinaldi+Publicity, Rick Miramontez, Scott Braun, Thomas Raynor |
 | Production Manager | Aurora Productions |
+| Production Photographer | Jan Versweyveld |
 | Production Stage Manager | Martha Donaldson |
 | Stage Manager | Justin Scribner |
+| Vocal Coach | Kate Wilson |
 | general manager | Joey+Parnes+Productions |
 
 ## Orchestra
@@ -1060,14 +1072,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Fight Captain | Michael Braun |
 | Flying Supervisor | Tim Mackay |
 | General Management | Joey+Parnes+Productions |
 | Movement | Steven Hoggett |
 | Original Score | Philip Glass |
-| Production Photographer | Jan Versweyveld |
 | Video Design | Tal Yarden |
-| Vocal Coach | Kate Wilson |
 | movement | Steven Hoggett |
 | original score | Philip Glass |
 

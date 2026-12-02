@@ -282,6 +282,9 @@ people:
     - role: "advertising"
       name: "Grey Entertainment & Media"
       person_id: "42110"
+    - role: "technical supervisor"
+      name: "Harris Production Services"
+      person_id: "43656"
     - role: "general press representative"
       name: "Inc. Springer Associates"
       person_id: "100713"
@@ -294,6 +297,12 @@ people:
     - role: "Stage Manager"
       name: "Glen Gardali"
       person_id: "40919"
+    - role: "Technical Supervisor"
+      name: "Jeremiah J Harris"
+      person_id: "54704"
+    - role: "Technical Supervisor"
+      name: "Harris Production Services"
+      person_id: "43656"
     - role: "Casting"
       name: "Simon &amp; Kumin Casting, Inc."
       person_id: "pbp-simonampkumincastinginc"
@@ -721,6 +730,7 @@ No music credits recorded.
 | General Press Representative | Springer Associates PR, Springer Associates, Inc. |
 | Production Stage Manager | Bob Borod, Robert L Borod |
 | Stage Manager | Glen Gardali |
+| Technical Supervisor | Harris Production Services, Jeremiah J Harris |
 | advertising | Grey Entertainment & Media |
 | casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Wendy Orshan |
@@ -728,6 +738,7 @@ No music credits recorded.
 | general press representative | Inc. Springer Associates |
 | production stage manager | Bob Borod |
 | stage manager | Glen Gardali |
+| technical supervisor | Harris Production Services |
 
 ## Orchestra
 
@@ -737,8 +748,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Technical Supervisor | Harris Production Services, Jeremiah J Harris |
-| technical supervisor | Harris Production Services |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

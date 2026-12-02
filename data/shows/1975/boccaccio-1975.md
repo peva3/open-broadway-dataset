@@ -207,9 +207,17 @@ people:
       name: "Kenneth Bichel"
       person_id: "63285"
     - department: "music"
+      role: "Music Arrangements"
+      name: "Richard Peaslee"
+      person_id: "93038"
+    - department: "music"
       role: "Music Orchestrations"
       name: "Richard Peaslee"
       person_id: "93038"
+    - department: "music"
+      role: "Music Arrangements"
+      name: "Walt Levinsky"
+      person_id: "pbp-waltlevinsky"
     - department: "music"
       role: "Music Orchestrations"
       name: "Walt Levinsky"
@@ -341,9 +349,15 @@ people:
     - role: "casting"
       name: "Howard Feuer"
       person_id: "47405"
+    - role: "vocal coach"
+      name: "Jim Litt"
+      person_id: "55505"
     - role: "stage manager"
       name: "John Beven"
       person_id: "56904"
+    - role: "production photographer"
+      name: "Kenn Duncan"
+      person_id: "63273"
     - role: "general press representative"
       name: "Les Schecter Associates"
       person_id: "66610"
@@ -362,6 +376,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Claudia Burk"
       person_id: "18825"
+    - role: "Vocal Coach"
+      name: "Jim Litt"
+      person_id: "55505"
     - role: "Casting"
       name: "Howard Feuer"
       person_id: "47405"
@@ -502,6 +519,7 @@ No guest appearances recorded.
 | --- | --- |
 | Composer | Richard Peaslee |
 | Lyricist | Kenneth Cavander |
+| Music Arrangements | Richard Peaslee, Walt Levinsky |
 | Music Orchestrations | Richard Peaslee, Walt Levinsky |
 | Music orchestrated by | Richard Peaslee, Walt Levinsky |
 | Musical Director | Ken Bichel, Kenneth Bichel |
@@ -559,13 +577,16 @@ No guest appearances recorded.
 | General Press Representative | Les Schecter Associates |
 | Production Stage Manager | Ron Abbott |
 | Stage Manager | John Beven |
+| Vocal Coach | Jim Litt |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Claudia Burk |
 | casting | Howard Feuer |
 | general manager | Inc. Theatre Now |
 | general press representative | Les Schecter Associates |
+| production photographer | Kenn Duncan |
 | production stage manager | Ron Abbott |
 | stage manager | John Beven |
+| vocal coach | Jim Litt |
 
 ## Orchestra
 
@@ -580,13 +601,9 @@ No orchestra credits recorded.
 | Dramatized | Kenneth Cavander |
 | Lyrics | Kenneth Cavander |
 | Music | Richard Peaslee |
-| Music Arrangements | Richard Peaslee, Walt Levinsky |
 | Originally presented as a showcase production at the | Williamstown Theatre |
 | Photographer | Kenn Duncan |
 | Subsequently produced at | Arena Stage |
-| Vocal Coach | Jim Litt |
-| production photographer | Kenn Duncan |
-| vocal coach | Jim Litt |
 
 ## Box Office
 

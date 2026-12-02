@@ -293,6 +293,12 @@ people:
     - role: "Production Props"
       name: "Noah Mease"
       person_id: "pbp-noahmease"
+    - role: "Fight Captain"
+      name: "Max Roll"
+      person_id: "pbp-maxroll"
+    - role: "Vocal Coach"
+      name: "Kate Wilson"
+      person_id: "62142"
     - role: "General Manager"
       name: "101 Productions, Ltd."
       person_id: "pbp-101productionsltd"
@@ -326,6 +332,9 @@ people:
     - role: "Digital Marketing"
       name: "SINE Digital"
       person_id: "pbp-sinedigital"
+    - role: "Production Photographer"
+      name: "Emilio Madrid"
+      person_id: "pbp-emiliomadrid"
     - role: "General Manager, Circle in the Square"
       name: "Cheryl Dennis"
       person_id: "17497"
@@ -783,13 +792,16 @@ No guest appearances recorded.
 | Casting | Taylor Williams |
 | Company Manager | Rebecca F. Sherman |
 | Digital Marketing | SINE Digital |
+| Fight Captain | Max Roll |
 | General Manager | 101 Productions, Ltd. |
 | General Manager, Circle in the Square | Cheryl Dennis |
 | General Press Representative | Polk &amp; Co. |
 | Press Representative | Alex Seeley, Matt Polk, Nicolette Carcaldi, Wayne Wolfe |
+| Production Photographer | Emilio Madrid |
 | Production Props | Noah Mease |
 | Production Stage Manager | Rachel Bauder |
 | Stage Manager | Emily Hayes |
+| Vocal Coach | Kate Wilson |
 
 ## Orchestra
 
@@ -800,15 +812,12 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Chief Operating Officer, Circle in the Square | Susan Frankel |
-| Fight Captain | Max Roll |
 | HR/DEI Consulting | K+K Reset |
 | Music Consultant | Sara Ladé |
 | Music Coordinator | Kristy Norter |
 | President of Circle in the Square Theatre and Theatre School | Paul Libin |
-| Production Photographer | Emilio Madrid |
 | Social Media | Marathon Digital |
 | Technical Supervision | Juniper Street Productions |
-| Vocal Coach | Kate Wilson |
 
 ## Box Office
 

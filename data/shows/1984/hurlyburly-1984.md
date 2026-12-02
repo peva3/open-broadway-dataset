@@ -353,9 +353,15 @@ people:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "production photographer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "general press representative"
       name: "Bill Evans +Associates"
       person_id: "11121"
+    - role: "production associate"
+      name: "Georgianne Walken"
+      person_id: "39777"
     - role: "stage manager"
       name: "Jim Woolley"
       person_id: "55595"
@@ -679,6 +685,8 @@ No music credits recorded.
 | company manager | Roger Gindi |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Bill Evans +Associates |
+| production associate | Georgianne Walken |
+| production photographer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Peter Lawrence |
 | stage manager | Jim Woolley |
 
@@ -692,8 +700,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Photographer | Martha Swope and Associates |
 | Produced in association with | Estrin Rose Berman Productions, Ivan Bloch |
-| production associate | Georgianne Walken |
-| production photographer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

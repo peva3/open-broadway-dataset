@@ -704,15 +704,27 @@ people:
     - role: "production stage manager"
       name: "Beverly Jenkins"
       person_id: "10941"
+    - role: "moving light programmer"
+      name: "David Arch"
+      person_id: "21499"
     - role: "stage manager"
       name: "Mahlon Kruse"
       person_id: "71668"
+    - role: "costume supervisor"
+      name: "Nanette Golia"
+      person_id: "83638"
+    - role: "technical supervisor"
+      name: "Peter Fulbright"
+      person_id: "89162"
     - role: "advertising"
       name: "Inc. Serino Coyne"
       person_id: "99323"
     - role: "Wardrobe Supervisor"
       name: "Nanette Golia"
       person_id: "83638"
+    - role: "Moving Light Programmer"
+      name: "David Arch"
+      person_id: "21499"
     - role: "Production Stage Manager"
       name: "Beverly Jenkins"
       person_id: "10941"
@@ -728,6 +740,9 @@ people:
     - role: "Stage Manager"
       name: "Mahlon Kruse"
       person_id: "71668"
+    - role: "Technical Supervisor"
+      name: "Peter Fulbright"
+      person_id: "89162"
     - role: "Press Representative"
       name: "Barlow Hartman"
       person_id: "pbp-barlowhartman"
@@ -753,6 +768,10 @@ people:
     - instrument: "Trombone"
       performer: "Charles Gordon"
       person_id: "16364"
+      chair: null
+    - instrument: "Concert Master"
+      performer: "Jorge Avila"
+      person_id: "pbp-jorgeavila"
       chair: null
     - instrument: "Violin"
       performer: "Jorge Avila"
@@ -1078,14 +1097,19 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Serino Coyne, Serino Coyne, Inc. |
+| Moving Light Programmer | David Arch |
 | Press Representative | Barlow Hartman, Barlow Hartman Public Relations, John Barlow, Michael Hartman |
 | Production Stage Manager | Beverly Jenkins |
 | Stage Manager | Evan Ensign, Mahlon Kruse, Marci Glotzer, Stephen Gruse, Stephen R Gruse |
+| Technical Supervisor | Peter Fulbright |
 | Wardrobe Supervisor | Nanette Golia |
 | advertising | Inc. Serino Coyne |
+| costume supervisor | Nanette Golia |
+| moving light programmer | David Arch |
 | press representative | Barlow Hartman Public Relations |
 | production stage manager | Beverly Jenkins |
 | stage manager | Mahlon Kruse |
+| technical supervisor | Peter Fulbright |
 
 ## Orchestra
 
@@ -1093,6 +1117,7 @@ No guest appearances recorded.
 | --- | --- |
 | Bass | Peter Donovan |
 | Cello | Clay C Ruede, Eileen Folson |
+| Concert Master | Jorge Avila |
 | Drums | Kerry Meads |
 | Guitar | Kevin Kuhn |
 | Percussion | Shannon Ford |
@@ -1107,19 +1132,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Book | Tom Eyen |
-| Concert Master | Jorge Avila |
 | Costume Coordinator | Michael Harrell |
 | Lyrics | Tom Eyen |
-| Moving Light Programmer | David Arch |
 | Music | Henry Krieger |
 | Music Coordinator | Charles Gordon |
 | Scenic Consultant | Michael Brown |
-| Technical Supervisor | Peter Fulbright |
 | costume coordinator | Michael Harrell |
-| costume supervisor | Nanette Golia |
-| moving light programmer | David Arch |
 | scenic consultant | Michael Brown |
-| technical supervisor | Peter Fulbright |
 
 ## Box Office
 

@@ -344,6 +344,9 @@ people:
     - role: "assistant stage manager"
       name: "Mary E Baird"
       person_id: "75718"
+    - role: "production photographer"
+      name: "Terry O'Neill"
+      person_id: "103576"
     - role: "Production Stage Manager"
       name: "Franklin Keysar"
       person_id: "36179"
@@ -559,6 +562,7 @@ No guest appearances recorded.
 | casting | Johnson Liff Associates |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| production photographer | Terry O'Neill |
 | production stage manager | Franklin Keysar |
 
 ## Orchestra
@@ -571,7 +575,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Photographer | Terry O'Neill |
 | Speech Consultant | Robert Neff Williams |
-| production photographer | Terry O'Neill |
 | speech consultant | Robert Williams |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

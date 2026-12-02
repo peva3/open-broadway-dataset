@@ -378,6 +378,9 @@ people:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "production supervisor"
+      name: "Bonnie Panson"
+      person_id: "12441"
     - role: "casting"
       name: "Georgianne Walken"
       person_id: "39777"
@@ -390,6 +393,9 @@ people:
     - role: "general press representative"
       name: "Inc. Springer Associates"
       person_id: "100713"
+    - role: "Production Supervisor"
+      name: "Bonnie Panson"
+      person_id: "12441"
     - role: "Production Stage Manager"
       name: "James Harker"
       person_id: "51619"
@@ -655,11 +661,13 @@ No guest appearances recorded.
 | General Press Representative | Springer Associates PR, Springer Associates, Inc. |
 | N.A.T. Advertising | Ziff Marketing |
 | Production Stage Manager | James Harker |
+| Production Supervisor | Bonnie Panson |
 | Stage Manager | Glen Gardali, John M Atherlay |
 | casting | Georgianne Walken |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Inc. Springer Associates |
 | production stage manager | James Harker |
+| production supervisor | Bonnie Panson |
 | stage manager | Glen Gardali |
 
 ## Orchestra
@@ -670,10 +678,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Production Supervisor | Bonnie Panson |
 | Technical Advisor | Christopher C Smith |
 | Translator | David French |
-| production supervisor | Bonnie Panson |
 | speech consultant | Robert Williams |
 | technical advisor | Christopher C Smith |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

@@ -104,6 +104,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Music Arrangements"
+      name: "Alexander Haas"
+      person_id: "2634"
     - department: "writing"
       role: "playwright"
       name: "Terence Rattigan"
@@ -302,7 +306,9 @@ No guest appearances recorded.
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Music Arrangements | Alexander Haas |
 
 ## Direction and Choreography
 
@@ -349,7 +355,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Music Arrangements | Alexander Haas |
 | Orchestra Direction | Alexander Haas |
 | Produced In Association With | Bronson Albery, Howard Wyndham |
 

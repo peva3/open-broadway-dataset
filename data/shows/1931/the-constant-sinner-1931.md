@@ -303,6 +303,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ensemble"
+      performer: "Harry Howard"
+      person_id: "44064"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -429,6 +436,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | George Bush |
 | Ensemble | George Williams |
 | Ensemble | Grey Patrick |
+| Ensemble | Harry Howard |
 | Ensemble | Harry Owens |
 | Ensemble | Henry Matthews |
 | Ensemble | Marie Remsen |
@@ -526,3 +534,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-constant-sinner-11162): opening-night credits, orchestra and understudies.

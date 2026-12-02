@@ -501,7 +501,13 @@ people:
     - role: "Producer"
       name: "Lawrence J Anhalt"
       person_id: "65322"
-  crew: []
+  crew:
+    - role: "production supervisor"
+      name: "Lawrence J Anhalt"
+      person_id: "65322"
+    - role: "Production Supervisor"
+      name: "Lawrence J Anhalt"
+      person_id: "65322"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -545,7 +551,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -694,7 +699,10 @@ No guest appearances recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Supervisor | Lawrence J Anhalt |
+| production supervisor | Lawrence J Anhalt |
 
 ## Orchestra
 
@@ -705,8 +713,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Music | Sir Arthur Sullivan |
-| Production Supervisor | Lawrence J Anhalt |
-| production supervisor | Lawrence J Anhalt |
 
 ## Box Office
 
@@ -729,7 +735,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.

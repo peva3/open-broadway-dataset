@@ -247,9 +247,17 @@ people:
       name: "Dale Wasserman"
       person_id: "20547"
     - department: "writing"
+      role: "dramaturg"
+      name: "Michele Volansky"
+      person_id: "79400"
+    - department: "writing"
       role: "Playwright"
       name: "Dale Wasserman"
       person_id: "20547"
+    - department: "writing"
+      role: "Dramaturg"
+      name: "Michele Volansky"
+      person_id: "79400"
     - department: "direction"
       role: "fight director"
       name: "Robin H McFarquhar"
@@ -399,6 +407,9 @@ people:
       name: "Steppenwolf Theatre Company"
       person_id: "101445"
   crew:
+    - role: "technical supervisor"
+      name: "Gene O'Donovan"
+      person_id: "38003"
     - role: "general manager"
       name: "Jennifer F Vaughan"
       person_id: "54520"
@@ -429,6 +440,9 @@ people:
     - role: "Stage Manager"
       name: "Michele A Kay"
       person_id: "79372"
+    - role: "Technical Supervisor"
+      name: "Gene O'Donovan"
+      person_id: "38003"
     - role: "Casting"
       name: "Phyllis Schuringa"
       person_id: "90108"
@@ -840,6 +854,7 @@ No music credits recorded.
 | Press Representative | Don Summa, Richard Kornberg, Tom D'Ambrosio |
 | Production Stage Manager | Robert H Satterlee |
 | Stage Manager | Michele A Kay |
+| Technical Supervisor | Gene O'Donovan |
 | advertising | Inc. Serino Coyne |
 | casting | Phyllis Schuringa |
 | company manager | Lisa M Poyer |
@@ -848,6 +863,7 @@ No music credits recorded.
 | press representative | Richard Kornberg |
 | production stage manager | Robert H Satterlee |
 | stage manager | Michele A Kay |
+| technical supervisor | Gene O'Donovan |
 
 ## Orchestra
 
@@ -858,15 +874,11 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Based on the novel by | Ken Kesey |
-| Dramaturg | Michele Volansky |
 | Original Music | Michael Bodeen, Rob Milburn |
 | Photographer | Alistair Muir, Sandro, Tristram Kenton |
 | Produced in Association with | Dori Berinstein, John York Noble, Randall L Wreghitt |
 | Set Design | Robert Brill |
 | Special Effects | Gregory Meeh |
-| Technical Supervisor | Gene O'Donovan |
-| dramaturg | Michele Volansky |
-| technical supervisor | Gene O'Donovan |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

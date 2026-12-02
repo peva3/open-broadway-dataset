@@ -241,6 +241,9 @@ people:
     - role: "press representative"
       name: "Walter Alford"
       person_id: "108912"
+    - role: "production photographer"
+      name: "Werner Kuhn"
+      person_id: "109730"
     - role: "Production Stage Manager"
       name: "Wade Miller"
       person_id: "108754"
@@ -452,6 +455,7 @@ No guest appearances recorded.
 | general manager | George Banyai |
 | general press representative | John Springer Associates |
 | press representative | Walter Alford |
+| production photographer | Werner Kuhn |
 | production stage manager | Wade Miller |
 | stage manager | Donald Bumgardner |
 
@@ -465,7 +469,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Photographer | Werner Kuhn |
 | Scenery Supervisor | James A Taylor |
-| production photographer | Werner Kuhn |
 | scenery supervisor | James A Taylor |
 | theatre owner / operator | Michael Myerberg |
 

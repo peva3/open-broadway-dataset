@@ -400,6 +400,9 @@ people:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "music preparation"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "marketing"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
@@ -412,18 +415,42 @@ people:
     - role: "stage manager"
       name: "Jim Woolley"
       person_id: "55595"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "company manager"
       name: "LA Glassburn"
       person_id: "64413"
     - role: "associate general manager"
       name: "Maggie Edelman"
       person_id: "71623"
+    - role: "creative consultant"
+      name: "Mary Pat Walsh"
+      person_id: "76165"
+    - role: "musical coordinator"
+      name: "Michael Keller"
+      person_id: "78841"
     - role: "casting"
       name: "Tara Rubin Casting"
       person_id: "103089"
     - role: "press representative"
       name: "The Publicity Office"
       person_id: "103886"
+    - role: "technical supervisor"
+      name: "Theatresmith Inc"
+      person_id: "103998"
+    - role: "Musical Coordinator"
+      name: "Michael Keller"
+      person_id: "78841"
+    - role: "Synthesizer Programmer"
+      name: "Bruce Samuels"
+      person_id: "13243"
+    - role: "Music Preparation"
+      name: "JoAnn Kane Music Service"
+      person_id: "pbp-joannkanemusicservice"
+    - role: "Dance Captain"
+      name: "Jim Osorno"
+      person_id: "55532"
     - role: "Production Stage Manager"
       name: "Evan Ensign"
       person_id: "32703"
@@ -433,6 +460,9 @@ people:
     - role: "Stage Manager"
       name: "Joel Rosen"
       person_id: "pbp-joelrosen"
+    - role: "Technical Supervisor"
+      name: "Full Stage Productions, LLC"
+      person_id: "pbp-fullstageproductionsllc"
     - role: "Casting"
       name: "The TRC Company"
       person_id: "pbp-thetrccompany"
@@ -809,21 +839,31 @@ No guest appearances recorded.
 | Associate General Manager | Maggie Edelman |
 | Casting | Tara Rubin Casting, The TRC Company |
 | Company Manager | LA Glassburn |
+| Dance Captain | Jim Osorno |
 | General Manager | Nina Lannan Associates |
 | General Press Representative | The Publicity Office |
 | Marketing | The Nancy Richards Group |
+| Music Preparation | JoAnn Kane Music Service |
+| Musical Coordinator | Michael Keller |
 | Press Representative | Bob Fennell, Candi Adams, Marc Thibodeau, Michael S Borowski, The Publicity Office |
 | Production Stage Manager | Evan Ensign |
 | Stage Manager | Jim Woolley, Joel Rosen |
+| Synthesizer Programmer | Bruce Samuels |
+| Technical Supervisor | Full Stage Productions, LLC |
 | assistant company manager | Benny Burnett |
 | associate general manager | Maggie Edelman |
 | casting | Tara Rubin Casting |
 | company manager | LA Glassburn |
+| creative consultant | Mary Pat Walsh |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| music preparation | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| musical coordinator | Michael Keller |
 | press representative | The Publicity Office |
+| production photographer | Joan Marcus |
 | production stage manager | Evan Ensign |
 | stage manager | Jim Woolley |
+| technical supervisor | Theatresmith Inc |
 
 ## Orchestra
 
@@ -847,18 +887,8 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Dance Arrangements | Ron Melrose |
-| Dance Captain | Jim Osorno |
 | Lyrics | Craig Carnelia |
-| Music Preparation | JoAnn Kane Music Service |
-| Musical Coordinator | Michael Keller |
 | Photographer | Joan Marcus |
-| Synthesizer Programmer | Bruce Samuels |
-| Technical Supervisor | Full Stage Productions, LLC |
-| creative consultant | Mary Pat Walsh |
-| music preparation | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| musical coordinator | Michael Keller |
-| production photographer | Joan Marcus |
-| technical supervisor | Theatresmith Inc |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

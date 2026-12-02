@@ -1048,6 +1048,12 @@ people:
       name: "Michael Fuchs"
       person_id: "78679"
   crew:
+    - role: "Musical Coordinator"
+      name: "John Miller"
+      person_id: "58164"
+    - role: "Music Copyist"
+      name: "Miller Music Services"
+      person_id: "79963"
     - role: "Additional Casting"
       name: "David Crooks"
       person_id: "pbp-davidcrooks"
@@ -1060,6 +1066,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Maximo Torres"
       person_id: "77462"
+    - role: "Technical Supervisor"
+      name: "Brian Lynch"
+      person_id: "12898"
     - role: "Casting"
       name: "Bernard Telsey"
       person_id: "9697"
@@ -1980,10 +1989,13 @@ No guest appearances recorded.
 | Company Manager | Brig Berney |
 | General Manager | John S Corker |
 | Marketing | TMG - The Marketing Group |
+| Music Copyist | Miller Music Services |
+| Musical Coordinator | John Miller |
 | Press Associate | Amy Jacobs, Juliana Hannett |
 | Press Representative | Aperture Public Relations |
 | Production Stage Manager | Frank Hartenstein |
 | Stage Manager | Kelly A Martindale |
+| Technical Supervisor | Brian Lynch |
 
 ## Orchestra
 
@@ -2015,12 +2027,9 @@ No guest appearances recorded.
 | Key Artwork Photography | Douglas Kirkland |
 | Movement Coordinator | Mark T Swanhart |
 | Music | Giacomo Puccini |
-| Music Copyist | Miller Music Services |
-| Musical Coordinator | John Miller |
 | Originally Commissioned and Presented by Opera Australia on July 28, 1990 at | The Sydney Opera House |
 | Production Photography | Sue Adler |
 | Production Premiered at | The Curran Theatre |
-| Technical Supervisor | Brian Lynch |
 
 ## Box Office
 

@@ -251,9 +251,18 @@ people:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "assistant to mr. billington"
+      name: "John McKernon"
+      person_id: "58124"
     - role: "general manager"
       name: "Inc. Maria Productions"
       person_id: "73140"
+    - role: "production supervisor"
+      name: "Sam Ellis"
+      person_id: "98076"
+    - role: "Production Supervisor"
+      name: "Sam Ellis"
+      person_id: "98076"
     - role: "General Manager"
       name: "Maria Productions, Inc."
       person_id: "pbp-mariaproductionsinc"
@@ -468,9 +477,12 @@ No music credits recorded.
 | Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
 | General Manager | Maria Productions, Inc. |
 | General Press Representative | Mark Goldstaub, Mark Goldstaub Public Relations |
+| Production Supervisor | Sam Ellis |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| assistant to mr. billington | John McKernon |
 | general manager | Inc. Maria Productions |
 | general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| production supervisor | Sam Ellis |
 
 ## Orchestra
 
@@ -481,9 +493,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Conception | Diane Lynn Dupuy, C.M. |
-| Production Supervisor | Sam Ellis |
-| assistant to mr. billington | John McKernon |
-| production supervisor | Sam Ellis |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

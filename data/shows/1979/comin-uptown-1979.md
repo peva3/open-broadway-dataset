@@ -691,6 +691,9 @@ people:
     - role: "general manager"
       name: "Jay Kingwill"
       person_id: "53299"
+    - role: "assistant to mr. wagner"
+      name: "John Kasarda"
+      person_id: "57861"
     - role: "press representative"
       name: "Leo Stern"
       person_id: "66144"
@@ -997,6 +1000,7 @@ No guest appearances recorded.
 | Stage Manager | Nate Barnett |
 | advertising | Ash  LeDonne |
 | assistant stage manager | Lisa Blackwell |
+| assistant to mr. wagner | John Kasarda |
 | casting | Lynda Watson |
 | company manager | Louise M Bayer |
 | general manager | Jay Kingwill |
@@ -1020,7 +1024,6 @@ No orchestra credits recorded.
 | Lyrics | Peter Udell |
 | Music | Garry Sherman |
 | Produced in association with | Columbia Pictures |
-| assistant to mr. wagner | John Kasarda |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

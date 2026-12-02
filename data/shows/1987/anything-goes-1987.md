@@ -897,6 +897,9 @@ people:
       name: "Bernard Gersten"
       person_id: "9601"
   crew:
+    - role: "dance captain"
+      name: "Alice Ann Oakes"
+      person_id: "3128"
     - role: "production stage manager"
       name: "George Darveris"
       person_id: "38575"
@@ -918,6 +921,9 @@ people:
     - role: "lct general manager"
       name: "Steven C Callahan"
       person_id: "101633"
+    - role: "Music Contractor"
+      name: "Seymour Red Press"
+      person_id: "99389"
     - role: "LCT Production Manager"
       name: "Jeff Hamlin"
       person_id: "54180"
@@ -930,6 +936,9 @@ people:
     - role: "Stage Manager"
       name: "Leslie Loeb"
       person_id: "66721"
+    - role: "Dance Captain"
+      name: "Alice Anne Oakes"
+      person_id: "3129"
     - role: "LCT General Manager"
       name: "Steven C Callahan"
       person_id: "101633"
@@ -945,6 +954,9 @@ people:
     - role: "Advertising"
       name: "Russek Advertising"
       person_id: "96911"
+    - role: "Assistant Dance Captain"
+      name: "Rob Ashford"
+      person_id: "93578"
     - role: "Press"
       name: "John W. Redsecker"
       person_id: "ibdbp-johnwredsecker"
@@ -957,7 +969,27 @@ people:
     - role: "Press"
       name: "Andrew Stein"
       person_id: "4802"
-  orchestra: []
+  orchestra:
+    - instrument: "Musician"
+      performer: "Jane Labanz"
+      person_id: "pbp-janelabanz"
+      chair: null
+    - instrument: "Musician"
+      performer: "Michaela Hughes"
+      person_id: "79318"
+      chair: null
+    - instrument: "Musician"
+      performer: "Ken Shepski"
+      person_id: "63230"
+      chair: null
+    - instrument: "Musician"
+      performer: "Kim Darwin"
+      person_id: "63789"
+      chair: null
+    - instrument: "Musician"
+      performer: "Jack Dabdoub"
+      person_id: "50175"
+      chair: null
   replacements:
     - role: "Replacement Performer"
       name: "Joe Deer"
@@ -1879,7 +1911,6 @@ recordings: []
 flags: []
 gaps:
   - "Preview start is known but the number of previews is not recorded."
-  - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -2126,15 +2157,19 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Russek Advertising |
+| Assistant Dance Captain | Rob Ashford |
 | Associate Press Representative | William Schelble |
+| Dance Captain | Alice Anne Oakes |
 | LCT Company Manager | Lynn Landis |
 | LCT General Manager | Steven C Callahan |
 | LCT General Press Agent | Merle Debuskey |
 | LCT Production Manager | Jeff Hamlin |
+| Music Contractor | Seymour Red Press |
 | Press | Andrew Stein, John W. Redsecker, Roger Rosenberg, Santo Russo |
 | Production Stage Manager | George Darveris |
 | Stage Manager | Chet Leaming, Leslie Loeb |
 | advertising | Russek Advertising |
+| dance captain | Alice Ann Oakes |
 | lct company manager | Lynn Landis |
 | lct general manager | Steven C Callahan |
 | lct general press agent | Merle Debuskey |
@@ -2144,23 +2179,20 @@ No guest appearances recorded.
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Musician | Jack Dabdoub, Jane Labanz, Ken Shepski, Kim Darwin, Michaela Hughes |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
-| Assistant Dance Captain | Rob Ashford |
 | Dance Arrangements | Tom Fay |
-| Dance Captain | Alice Anne Oakes |
 | Lyrics | Cole Porter |
 | Music | Cole Porter |
-| Music Contractor | Seymour Red Press |
-| Musician | Jack Dabdoub, Jane Labanz, Ken Shepski, Kim Darwin, Michaela Hughes |
 | New Book | John Weidman, Timothy Crouse |
 | Original Book | Guy Bolton, Howard Lindsay, P G Wodehouse, Russel Crouse |
 | book revisions | John Weidman |
-| dance captain | Alice Ann Oakes |
 
 ## Box Office
 
@@ -2223,7 +2255,6 @@ Five versions of the libretto of Anything Goes exist: the original 1934 libretto
 ## Data Gaps
 
 - Preview start is known but the number of previews is not recorded.
-- No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 

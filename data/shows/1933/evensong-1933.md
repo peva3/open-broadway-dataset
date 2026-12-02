@@ -394,6 +394,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Nurse Phillips"
+      performer: "Hilda Spong"
+      person_id: "47028"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -414,6 +421,10 @@ people:
       role: "Writer"
       name: "Edward Knoblock"
       person_id: "28045"
+    - department: "writing"
+      role: "Writer"
+      name: "Edward Knoblauch"
+      person_id: "ibdbp-edwardknoblauch"
     - department: "direction"
       role: "director (staging)"
       name: "Paul Smythe"
@@ -432,6 +443,9 @@ people:
     - role: "Producer"
       name: "Arch Selwyn"
       person_id: "6442"
+    - role: "Producer"
+      name: "Sir Barry Jackson"
+      person_id: "ibdbp-sirbarryjackson"
   crew: []
   orchestra: []
   replacements: []
@@ -564,6 +578,7 @@ No pre-Broadway engagement recorded.
 | Mr. Freddie Parks | A. C. Fothringham Lysons |
 | Mr. Freddie Parks | Fothringham Lysons |
 | Mr. Stamper | Walter Fitzgerald |
+| Nurse Phillips | Hilda Spong |
 | Nurse Phillips | Hilda Sprong |
 | Pablo Sovino | Dennis Val Norton |
 | Pauline Lacey | Jane Wyatt |
@@ -614,7 +629,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Arch Selwyn, Barry Jackson |
+| Producer | Arch Selwyn, Barry Jackson, Sir Barry Jackson |
 | producer | Arch Selwyn |
 
 ## Stage Crew
@@ -663,3 +678,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Evensong (play)](https://en.wikipedia.org/wiki/Evensong_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/evensong-11188): opening-night credits, orchestra and understudies.

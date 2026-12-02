@@ -1214,15 +1214,30 @@ people:
       name: "Kevin Stites"
       person_id: "63724"
   crew:
+    - role: "technical supervisor"
+      name: "Drew Siccardi"
+      person_id: "25834"
     - role: "press representative"
       name: "Jeremy Shaffer"
       person_id: "54753"
     - role: "production stage manager"
       name: "Mark Dobrow"
       person_id: "74617"
+    - role: "music contractor"
+      name: "Martin Agee"
+      person_id: "75206"
     - role: "stage manager"
       name: "Rachel Wolff"
       person_id: "90886"
+    - role: "sound consultant"
+      name: "Scott Stauffer"
+      person_id: "99066"
+    - role: "Music Contractor"
+      name: "Martin Agee"
+      person_id: "75206"
+    - role: "Sound Consultant"
+      name: "Scott Stauffer"
+      person_id: "99066"
     - role: "Production Stage Manager"
       name: "Mark Dobrow"
       person_id: "74617"
@@ -1277,6 +1292,9 @@ people:
     - role: "Stage Manager"
       name: "Rachel Wolff"
       person_id: "90886"
+    - role: "Technical Supervisor"
+      name: "Drew Siccardi"
+      person_id: "25834"
     - role: "Associate General Manager"
       name: "Kim Sellon"
       person_id: "63820"
@@ -1329,6 +1347,10 @@ people:
     - instrument: "trumpet"
       performer: "Timothy Schadt"
       person_id: "105097"
+      chair: null
+    - instrument: "Concert Master"
+      performer: "Martin Agee"
+      person_id: "75206"
       chair: null
     - instrument: "Violin"
       performer: "Martin Agee"
@@ -1774,12 +1796,18 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate General Manager | Kim Sellon |
+| Music Contractor | Martin Agee |
 | Press Representative | Jeremy Shaffer |
 | Production Stage Manager | Mark Dobrow |
+| Sound Consultant | Scott Stauffer |
 | Stage Manager | Angelique Villegas, Bart Kahn, Chad Lewis, Charlene Speyerer, James Valletti, Kenneth J McGee, Kenneth McGee, Kerry B. Riffle, Larry Baker, Mary Kathryn Flynt, Matthew Aaron Stern, Michael Wilhoite, Rachel Wolff, Renee Rimland, Samuel-Moses Jones, Sherry Cohen, Susan Davison, Valerie Lau Kee, Valerie Lau Kee Lai |
+| Technical Supervisor | Drew Siccardi |
+| music contractor | Martin Agee |
 | press representative | Jeremy Shaffer |
 | production stage manager | Mark Dobrow |
+| sound consultant | Scott Stauffer |
 | stage manager | Rachel Wolff |
+| technical supervisor | Drew Siccardi |
 
 ## Orchestra
 
@@ -1787,6 +1815,7 @@ No guest appearances recorded.
 | --- | --- |
 | Bass | Peter Donovan |
 | Cello | Charles duChateau, Clay C Ruede, Sarah Seiver |
+| Concert Master | Martin Agee |
 | Drums / Percussion | Billy Miller, Damien Bassman |
 | French Horn | Larry DiBello, Lawrence DiBello, Theresa MacDonnell |
 | Harp | Barbara Biggers |
@@ -1811,21 +1840,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Concert Master | Martin Agee |
 | Costume Consultant | Janine McCabe |
 | Lighting Consultant | Jeanne Koenig |
 | Lyrics | Stephen Sondheim |
 | Music | Stephen Sondheim |
-| Music Contractor | Martin Agee |
 | Rehearsal Pianist | Annbritt duChateau, Brad Haak, Paul Raiman |
 | Set Consultant | Peter Eastman |
-| Sound Consultant | Scott Stauffer |
-| Technical Supervisor | Drew Siccardi |
 | costume consultant | Janine McCabe |
-| music contractor | Martin Agee |
 | rehearsal pianist | Paul Raiman |
-| sound consultant | Scott Stauffer |
-| technical supervisor | Drew Siccardi |
 
 ## Box Office
 

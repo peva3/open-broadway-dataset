@@ -226,9 +226,15 @@ people:
     - role: "advertising"
       name: "Fred Golden"
       person_id: "36413"
+    - role: "assistant to mr. willman"
+      name: "Janet O'Morrison"
+      person_id: "52922"
     - role: "production manager"
       name: "Jose Véga"
       person_id: "59334"
+    - role: "assistant to mr. armstrong"
+      name: "Larry Reehling"
+      person_id: "64779"
     - role: "press representative"
       name: "Martin Shwartz"
       person_id: "75364"
@@ -480,6 +486,8 @@ No guest appearances recorded.
 | advertising | Fred Golden |
 | assistant general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Ty McConnell |
+| assistant to mr. armstrong | Larry Reehling |
+| assistant to mr. willman | Janet O'Morrison |
 | casting consultant | Michael Shurtleff |
 | press representative | Martin Shwartz |
 | production manager | Jose Véga |
@@ -493,8 +501,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| assistant to mr. armstrong | Larry Reehling |
-| assistant to mr. willman | Janet O'Morrison |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

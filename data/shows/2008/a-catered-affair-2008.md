@@ -276,6 +276,10 @@ people:
       role: "Orchestrations"
       name: "Jonathan Tunick"
       person_id: "59210"
+    - department: "music"
+      role: "Music Arrangements"
+      name: "Constantine Kitsopoulos"
+      person_id: "19631"
     - department: "writing"
       role: "source material (based on motion picture)"
       name: "Gore Vidal"
@@ -473,6 +477,9 @@ people:
     - role: "stage manager"
       name: "Claudia Lynch"
       person_id: "18849"
+    - role: "dialect and vocal coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
     - role: "assistant stage manager"
       name: "Heather Weiss"
       person_id: "44891"
@@ -482,6 +489,9 @@ people:
     - role: "production manager"
       name: "Juniper Street Productions"
       person_id: "61541"
+    - role: "music copyist"
+      name: "Kaye Houston Music"
+      person_id: "62914"
     - role: "company manager"
       name: "Penelope Daulton"
       person_id: "88750"
@@ -491,9 +501,18 @@ people:
     - role: "advertising"
       name: "Inc. Serino Coyne"
       person_id: "99323"
+    - role: "automated lighting programmer"
+      name: "Timothy F Rogers"
+      person_id: "105052"
     - role: "marketing"
       name: "Type A Marketing"
       person_id: "106356"
+    - role: "Musical Coordinator"
+      name: "John Miller"
+      person_id: "58164"
+    - role: "Music Preparation"
+      name: "Kaye Houston Music"
+      person_id: "62914"
     - role: "Production Stage Manager"
       name: "Adam John Hunter"
       person_id: "794"
@@ -506,6 +525,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "Heather Weiss"
       person_id: "44891"
+    - role: "Vocal Coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
+    - role: "Dialect Coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
     - role: "Casting"
       name: "Telsey + Company"
       person_id: "103384"
@@ -1136,6 +1161,7 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Conductor | Ethyl Will |
 | Conductor | Constantine Kitsopoulos |
+| Music Arrangements | Constantine Kitsopoulos |
 | Musical Director | Constantine Kitsopoulos |
 | Orchestrations | Jonathan Tunick |
 | associate conductor | Ethyl Will |
@@ -1204,22 +1230,29 @@ No guest appearances recorded.
 | Associate General Manager | Aaron Lustbader |
 | Casting | Telsey + Company |
 | Company Manager | Penelope Daulton |
+| Dialect Coach | Deborah Hecht |
 | General Manager | Alan Wasser Associates |
 | General Press Representative | DKC/O&amp;M |
 | Marketing | Type A Marketing |
+| Music Preparation | Kaye Houston Music |
+| Musical Coordinator | John Miller |
 | Press Representative | Jaron Caldwell, Jon Dimond, Molly Barnett, Rick Miramontez |
 | Production Manager | Juniper Street Productions |
 | Production Stage Manager | Adam John Hunter |
 | Stage Manager | Claudia Lynch |
+| Vocal Coach | Deborah Hecht |
 | advertising | Inc. Serino Coyne |
 | assistant company manager | Ashley Berman |
 | assistant general manager | Jake Hirzel |
 | assistant stage manager | Heather Weiss |
 | associate general manager | Aaron Lustbader |
+| automated lighting programmer | Timothy F Rogers |
 | company manager | Penelope Daulton |
+| dialect and vocal coach | Deborah Hecht |
 | general manager | Allan Williams |
 | general press representative | Rick Miramontez |
 | marketing | Type A Marketing |
+| music copyist | Kaye Houston Music |
 | production manager | Juniper Street Productions |
 | production stage manager | Adam John Hunter |
 | stage manager | Claudia Lynch |
@@ -1252,22 +1285,14 @@ No guest appearances recorded.
 | Based on the Turner Entertainment motion picture distributed by | Warner Brothers Theatre Ventures |
 | Based on the Turner Entertainment motion picture written by | Gore Vidal |
 | Book | Harvey Fierstein |
-| Dialect Coach | Deborah Hecht |
 | Lyrics | John Bucchino |
 | Music | John Bucchino |
-| Music Arrangements | Constantine Kitsopoulos |
-| Music Preparation | Kaye Houston Music |
 | Music Transcription | Mario Vaz+De+Mello |
-| Musical Coordinator | John Miller |
 | Original Teleplay | Paddy Chayefsky |
 | Photographer | Jim Cox |
 | Produced in Association with | Broadway+Across+America, Jan Kallish, Rick Steiner, The Osher, Staton, Bell Mayerson Group, The RFBV Group, True Love Productions |
 | Technical Supervision | Juniper Street Productions |
-| Vocal Coach | Deborah Hecht |
 | World Premiere | The Old Globe Theatre |
-| automated lighting programmer | Timothy F Rogers |
-| dialect and vocal coach | Deborah Hecht |
-| music copyist | Kaye Houston Music |
 | music transcription | Mario Vaz+De+Mello |
 | produced in association with | Tom Viertel |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

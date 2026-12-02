@@ -373,6 +373,9 @@ people:
     - role: "Stage Manager"
       name: "Kamra A. Jacobs"
       person_id: "pbp-kamraajacobs"
+    - role: "Voice Coach"
+      name: "Kate Wilson"
+      person_id: "62142"
     - role: "General Manager"
       name: "RCI Theatricals"
       person_id: "90812"
@@ -400,6 +403,9 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Production Photographer"
+      name: "Matthew Murphy"
+      person_id: "pbp-matthewmurphy"
     - role: "Production Manager"
       name: "Aurora Productions"
       person_id: "7773"
@@ -799,8 +805,10 @@ No music credits recorded.
 | General Press Representative | DKC/O&amp;M |
 | Press Representative | Aaron Meier, Collin Yarusso, DKC/O&M, Haley DeLuca, Rick Miramontez |
 | Production Manager | Aurora Productions |
+| Production Photographer | Matthew Murphy |
 | Production Stage Manager | Cambra Overend |
 | Stage Manager | Kamra A. Jacobs |
+| Voice Coach | Kate Wilson |
 | Website & Interactive Marketing | SPOTCo, Inc. |
 | casting | Telsey + Company |
 | general manager | RCI Theatricals |
@@ -818,8 +826,6 @@ No music credits recorded.
 | --- | --- |
 | Original Music Composed by | Branford Marsalis |
 | Production Management | Aurora Productions |
-| Production Photographer | Matthew Murphy |
-| Voice Coach | Kate Wilson |
 
 ## Box Office
 

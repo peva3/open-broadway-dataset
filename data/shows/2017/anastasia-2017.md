@@ -991,12 +991,21 @@ people:
     - role: "stage manager"
       name: "Trey Johnson"
       person_id: "106156"
+    - role: "Music Preparation"
+      name: "JoAnn Kane Music Service"
+      person_id: "pbp-joannkanemusicservice"
+    - role: "Music Preparation"
+      name: "Russell Bartmus"
+      person_id: "pbp-russellbartmus"
     - role: "Casting"
       name: "Telsey + Company"
       person_id: "103384"
     - role: "Casting"
       name: "Craig Burns"
       person_id: "pbp-craigburns"
+    - role: "Dance Captain"
+      name: "Dustin Layton"
+      person_id: "25954"
     - role: "Production Stage Manager"
       name: "Bonnie Panson"
       person_id: "12441"
@@ -1006,6 +1015,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Lee Micklin"
       person_id: "65673"
+    - role: "Vocal & Text Coach"
+      name: "Claudia Hill Sparks"
+      person_id: "18844"
     - role: "Company Manager"
       name: "Kimberly Kelley"
       person_id: "63855"
@@ -1033,6 +1045,12 @@ people:
     - role: "Interactive Marketing"
       name: "Situation Interactive"
       person_id: "100362"
+    - role: "Production Photographer"
+      name: "Matthew Murphy"
+      person_id: "pbp-matthewmurphy"
+    - role: "Dance Captain"
+      name: "Kristen Smith Davis"
+      person_id: "64144"
     - role: "Assistant Stage Manager"
       name: "Sarah Helgesen"
       person_id: "pbp-sarahhelgesen"
@@ -2521,13 +2539,17 @@ No guest appearances recorded.
 | Associate Company Manager | Joel Glassman |
 | Casting | Craig Burns, Craig Burns CSA, Telsey + Company |
 | Company Manager | Joel Glassman, Kimberly Kelley |
+| Dance Captain | Dustin Layton, Kristen Smith Davis |
 | General Manager | RichardsCliman Inc |
 | General Press Representative | Jessica Johnson, Juliana Hannett, Lauren Murphy, Maral Chouljian, Matt Polk, Polk &amp; Co. |
 | Interactive Marketing | Situation Interactive |
+| Music Preparation | JoAnn Kane Music Service, Russell Bartmus |
 | Press Representative | Polk  Co |
 | Production Manager | Aurora Productions |
+| Production Photographer | Matthew Murphy |
 | Production Stage Manager | Bonnie Panson |
 | Stage Manager | Trey Johnson |
+| Vocal & Text Coach | Claudia Hill Sparks |
 | assistant stage manager | Lee Micklin |
 | casting | Telsey + Company |
 | company manager | Kimberly Kelley |
@@ -2563,20 +2585,16 @@ No guest appearances recorded.
 | Book | Terrence McNally |
 | Commissioned by | Dmitry Bogachev |
 | Dance Arrangements | David Chase |
-| Dance Captain | Dustin Layton, Kristen Smith Davis |
 | General Management | RCI Theatricals, RichardsCliman Inc |
 | Inspired by the Motion Pictures | 20th Century Fox |
 | Lyrics | Lynn Ahrens |
 | Music | Stephen Flaherty |
 | Music Coordinator | Michael Aarons, Michael Keller |
-| Music Preparation | JoAnn Kane Music Service, Russell Bartmus |
 | Produced in association with | Hartford Stage |
 | Production Management | Aurora Productions |
-| Production Photographer | Matthew Murphy |
 | Reed 1 | Rick Heckman |
 | Reed 2 | Edward Joffe |
 | Reed 3 | Dan Sullivan |
-| Vocal & Text Coach | Claudia Hill Sparks |
 | commissioned by | Dmitry Bogachev |
 | dance arrangements | David Chase |
 | in association with | Carolyn & Marc Seriff |

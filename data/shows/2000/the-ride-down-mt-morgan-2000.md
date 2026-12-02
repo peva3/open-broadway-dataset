@@ -335,12 +335,18 @@ people:
     - role: "general manager"
       name: "Carl Pasbjerg"
       person_id: "14356"
+    - role: "dialect coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
     - role: "production stage manager"
       name: "Erica Schwartz"
       person_id: "31308"
     - role: "company manager"
       name: "Erich Hamner"
       person_id: "31318"
+    - role: "production supervisor"
+      name: "Fred Gallo Jr."
+      person_id: "36409"
     - role: "nysf casting"
       name: "Jordan Thaler"
       person_id: "59268"
@@ -353,6 +359,15 @@ people:
     - role: "advertising"
       name: "Inc. Serino Coyne"
       person_id: "99323"
+    - role: "Moving Light Programmer"
+      name: "Robert Tooker"
+      person_id: "pbp-roberttooker"
+    - role: "Production Supervisor"
+      name: "Fred Gallo Jr."
+      person_id: "36409"
+    - role: "Technical Supervisor"
+      name: "Fred Gallo Jr."
+      person_id: "36409"
     - role: "Production Stage Manager"
       name: "Erica Schwartz"
       person_id: "31308"
@@ -371,6 +386,9 @@ people:
     - role: "Casting"
       name: "Heidi Griffiths"
       person_id: "pbp-heidigriffiths"
+    - role: "Dialect Coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
     - role: "General Manager"
       name: "Niko Companies, Ltd."
       person_id: "pbp-nikocompaniesltd"
@@ -764,22 +782,28 @@ No guest appearances recorded.
 | Assistant Stage Manager | Amy Ehrenberg |
 | Casting | Heidi Griffiths, Jordan Thaler, Pat McCorkle |
 | Company Manager | Erich Hamner |
+| Dialect Coach | Deborah Hecht |
 | General Manager | Carl Pasbjerg, Marvin A. Krauss Associates, Marvin A. Krauss Associates, Inc., Niko Associates, Inc. (Manny Kladitis, Founder and President), Niko Companies, Ltd. |
 | General Press Representative | Barlow Hartman |
 | Marketing | The Karpel Group |
+| Moving Light Programmer | Robert Tooker |
 | Mr. Stewart's wardrobe by | Brioni |
 | NYSF Casting | Heidi Griffiths, C.S.A., Jordan Thaler |
 | Press Representative | Andy Shearer, Barlow Hartman Public Relations, John Barlow, Michael Hartman |
 | Production Stage Manager | Erica Schwartz |
+| Production Supervisor | Fred Gallo Jr. |
 | Stage Manager | Sally Jacobs |
+| Technical Supervisor | Fred Gallo Jr. |
 | advertising | Inc. Serino Coyne |
 | assistant stage manager | Amy Ehrenberg |
 | casting | Pat McCorkle |
 | company manager | Erich Hamner |
+| dialect coach | Deborah Hecht |
 | general manager | Carl Pasbjerg |
 | nysf casting | Jordan Thaler |
 | press representative | Barlow Hartman Public Relations |
 | production stage manager | Erica Schwartz |
+| production supervisor | Fred Gallo Jr. |
 | stage manager | Sally Jacobs |
 
 ## Orchestra
@@ -796,19 +820,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | American premiere produced by | The Williamstown Theatre Festival |
-| Dialect Coach | Deborah Hecht |
 | Fur | Ben Kahn Furs |
 | In Association with | The Joseph Papp Public Theater / New York Shakespeare Festival |
-| Moving Light Programmer | Robert Tooker |
 | Original Music | Dan Moses Schreier |
 | Photographer | Joan Marcus |
 | Pianist | Glen Pearson |
-| Production Supervisor | Fred Gallo Jr. |
-| Technical Supervisor | Fred Gallo Jr. |
 | World premiere presented at Wyndham's Theatre, London, England in 1991 | Robert Fox Ltd |
-| dialect coach | Deborah Hecht |
 | pianist | Glen Pearson |
-| production supervisor | Fred Gallo Jr. |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

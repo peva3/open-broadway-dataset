@@ -379,6 +379,15 @@ people:
       name: "Efrem Zimbalist Jr."
       person_id: "28702"
   crew:
+    - role: "orchestra personnel manager"
+      name: "Bernard Eichenbaum"
+      person_id: "9589"
+    - role: "production coordinator"
+      name: "Bill Butler"
+      person_id: "11062"
+    - role: "assistant to mr. menotti"
+      name: "Bill Butler"
+      person_id: "11062"
     - role: "general manager"
       name: "Chandos Sweet"
       person_id: "15803"
@@ -394,6 +403,18 @@ people:
     - role: "press assistant"
       name: "Madelin Blitzstein"
       person_id: "71285"
+    - role: "musical coordinator"
+      name: "Thomas Schippers"
+      person_id: "104741"
+    - role: "Orchestra Personnel Manager"
+      name: "Bernard Eichenbaum"
+      person_id: "9589"
+    - role: "Musical Coordinator"
+      name: "Thomas Schippers"
+      person_id: "104741"
+    - role: "Production Coordinator"
+      name: "Bill Butler"
+      person_id: "11062"
     - role: "Stage Manager"
       name: "Charles Pratt Jr."
       person_id: "16849"
@@ -774,13 +795,20 @@ No guest appearances recorded.
 | --- | --- |
 | General Manager | Chandos Sweet |
 | General Stage Manager | David Kanter |
+| Musical Coordinator | Thomas Schippers |
+| Orchestra Personnel Manager | Bernard Eichenbaum |
 | Press Assistant | Madelin Blitzstein |
 | Press Representative | Dorothy Ross, George Ross |
+| Production Coordinator | Bill Butler |
 | Stage Manager | Charles Pratt Jr. |
+| assistant to mr. menotti | Bill Butler |
 | general manager | Chandos Sweet |
 | general stage manager | David Kanter |
+| musical coordinator | Thomas Schippers |
+| orchestra personnel manager | Bernard Eichenbaum |
 | press assistant | Madelin Blitzstein |
 | press representative | Dorothy Ross |
+| production coordinator | Bill Butler |
 | stage manager | Charles Pratt Jr. |
 
 ## Orchestra
@@ -795,13 +823,6 @@ No orchestra credits recorded.
 | Lyrics | Gian Carlo Menotti |
 | Music | Gian Carlo Menotti |
 | Musical Contractor | Bernard Eichenbaum |
-| Musical Coordinator | Thomas Schippers |
-| Orchestra Personnel Manager | Bernard Eichenbaum |
-| Production Coordinator | Bill Butler |
-| assistant to mr. menotti | Bill Butler |
-| musical coordinator | Thomas Schippers |
-| orchestra personnel manager | Bernard Eichenbaum |
-| production coordinator | Bill Butler |
 | theatre operator | Barrymore Theatre Corporation |
 | theatre owner | The Shubert Organization |
 

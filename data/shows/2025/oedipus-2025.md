@@ -395,6 +395,12 @@ people:
     - role: "Production Props Supervisor"
       name: "Susan Barras"
       person_id: "pbp-susanbarras"
+    - role: "Fight Captain"
+      name: "Karl Kenzler"
+      person_id: "61902"
+    - role: "Dialect Coach"
+      name: "Kate Wilson"
+      person_id: "62142"
     - role: "U.S. General Manager"
       name: "Wagner Johnson Productions"
       person_id: "pbp-wagnerjohnsonproductions"
@@ -919,6 +925,8 @@ No music credits recorded.
 | Assistant Company Manager | Beatriz Izidoro |
 | Associate General Manager | Celina Lam |
 | Company Manager | Chandler Jez, Weiyi Liang |
+| Dialect Coach | Kate Wilson |
+| Fight Captain | Karl Kenzler |
 | General Press Representative | DKC/O&amp;M |
 | Press Representative | Marie Bshara, Morgan Zysman, Rick Miramontez |
 | Production Props Supervisor | Susan Barras |
@@ -937,8 +945,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Chief Advancement Officer, Roundabout Theatre Company | Christopher Nave |
-| Dialect Coach | Kate Wilson |
-| Fight Captain | Karl Kenzler |
 | Original Play | Sophocles |
 | Produced in association with | Roundabout Theatre Company |
 | Production Management | Juniper Street Productions |

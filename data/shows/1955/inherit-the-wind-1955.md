@@ -504,9 +504,15 @@ people:
     - role: "general manager"
       name: "Barney Klawans"
       person_id: "8467"
+    - role: "assistant to mr. larkin"
+      name: "Blanche Wise"
+      person_id: "11883"
     - role: "stage manager"
       name: "Henry Velez"
       person_id: "46426"
+    - role: "assistant to miss morley"
+      name: "Jean Vaughn"
+      person_id: "53788"
     - role: "assistant stage manager"
       name: "Kathleen A Sullivan"
       person_id: "62431"
@@ -516,6 +522,9 @@ people:
     - role: "production stage manager"
       name: "Lucia Victor"
       person_id: "69772"
+    - role: "production photographer"
+      name: "Ted Croner"
+      person_id: "103190"
     - role: "Production Stage Manager"
       name: "Burry Fredrik"
       person_id: "13535"
@@ -1075,8 +1084,11 @@ No music credits recorded.
 | Production Stage Manager | Burry Fredrik, Lucia Victor |
 | Stage Manager | David Clive, Henry Velez |
 | assistant stage manager | Kathleen A Sullivan |
+| assistant to miss morley | Jean Vaughn |
+| assistant to mr. larkin | Blanche Wise |
 | general manager | Barney Klawans |
 | general press representative | Leo Freedman |
+| production photographer | Ted Croner |
 | production stage manager | Lucia Victor |
 | stage manager | Henry Velez |
 
@@ -1090,9 +1102,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Photographer | Ted Croner |
 | Produced in Association with | Margo Jones |
-| assistant to miss morley | Jean Vaughn |
-| assistant to mr. larkin | Blanche Wise |
-| production photographer | Ted Croner |
 | theatre owner / operator | Select Operating Corporation |
 
 ## Box Office

@@ -364,12 +364,21 @@ people:
     - role: "stage manager"
       name: "Bruce A Hoover"
       person_id: "13111"
+    - role: "assistant to mr. rabb"
+      name: "Jack O'Brien"
+      person_id: "50540"
     - role: "assistant general manager"
       name: "Marilyn S Miller"
       person_id: "73876"
     - role: "general manager"
       name: "Norman Kean"
       person_id: "85425"
+    - role: "assistant to mr. tilton"
+      name: "Paula Salamone"
+      person_id: "88175"
+    - role: "assistant to miss potts"
+      name: "Ritchie Spencer"
+      person_id: "93558"
     - role: "production stage manager"
       name: "Robert Moss"
       person_id: "94574"
@@ -382,6 +391,9 @@ people:
     - role: "Stage Manager"
       name: "Bruce A Hoover"
       person_id: "13111"
+    - role: "Dance Coach"
+      name: "Thomas Pazik"
+      person_id: "pbp-thomaspazik"
     - role: "General Manager"
       name: "Norman Kean"
       person_id: "85425"
@@ -610,11 +622,15 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant General Manager | Marilyn S Miller |
+| Dance Coach | Thomas Pazik |
 | General Manager | Norman Kean |
 | Press Representative | Anne Woll, Reginald Denenholz |
 | Production Stage Manager | Robert Moss |
 | Stage Manager | Bruce A Hoover, Sean Gillespie |
 | assistant general manager | Marilyn S Miller |
+| assistant to miss potts | Ritchie Spencer |
+| assistant to mr. rabb | Jack O'Brien |
+| assistant to mr. tilton | Paula Salamone |
 | general manager | Norman Kean |
 | press representative | Anne Woll |
 | production stage manager | Robert Moss |
@@ -628,11 +644,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Dance Coach | Thomas Pazik |
 | New York Supervision | Norris Houghton |
-| assistant to miss potts | Ritchie Spencer |
-| assistant to mr. rabb | Jack O'Brien |
-| assistant to mr. tilton | Paula Salamone |
 
 ## Box Office
 

@@ -205,6 +205,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Arlova"
+      performer: "Batami"
+      person_id: "ibdbp-batami"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Arthur"
+      performer: "Fred DeCordova"
+      person_id: "36376"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -223,6 +237,10 @@ people:
       person_id: "33640"
     - department: "direction"
       role: "Staging"
+      name: "Felix Weissberger"
+      person_id: "33640"
+    - department: "direction"
+      role: "Director"
       name: "Felix Weissberger"
       person_id: "33640"
     - department: "design"
@@ -335,7 +353,9 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Arlova | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Arlova | Batami |
 | Arthur | Fred De Cordova |
+| Arthur | Fred DeCordova |
 | Arthur | Frederick De Cordova |
 | Baranoff | Adia Kuznetzoff |
 | Bartender; Priest; Tramp | Seth Arnold |
@@ -382,6 +402,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Felix Weissberger |
 | Staging | Felix Weissberger |
 | director (staging) | Felix Weissberger |
 
@@ -445,3 +466,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Symphony](https://en.wikipedia.org/wiki/Symphony) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/symphony-9739): opening-night credits, orchestra and understudies.

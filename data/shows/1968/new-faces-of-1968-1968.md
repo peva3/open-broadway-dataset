@@ -163,6 +163,10 @@ people:
       role: "sketches"
       name: "Kenny Solms"
       person_id: "63512"
+    - department: "writing"
+      role: "conceiver"
+      name: "Leonard Sillman"
+      person_id: "66451"
     - department: "direction"
       role: "director"
       name: "Frank Wagner"
@@ -210,12 +214,18 @@ people:
     - role: "production stage manager"
       name: "Jack Timmers"
       person_id: "50707"
+    - role: "Music Contractor"
+      name: "Morris Stonzek"
+      person_id: "81885"
     - role: "Production Stage Manager"
       name: "Jack Timmers"
       person_id: "50707"
     - role: "Stage Manager"
       name: "Paul Sullivan"
       person_id: "88034"
+    - role: "Dance Captain"
+      name: "Robert Lone"
+      person_id: "94439"
     - role: "General Manager"
       name: "Richard Osorio"
       person_id: "93028"
@@ -389,8 +399,10 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Fred Golden, The Blaine Thompson Agency |
 | Company Manager | Martin Cohen |
+| Dance Captain | Robert Lone |
 | General Manager | Richard Osorio |
 | General Press Representative | Lewis Harmon, Sol Jacobson |
+| Music Contractor | Morris Stonzek |
 | Production Stage Manager | Jack Timmers |
 | Stage Manager | Paul Sullivan |
 | production stage manager | Jack Timmers |
@@ -404,11 +416,8 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Conception | Leonard Sillman |
-| Dance Captain | Robert Lone |
 | Lyrics | Gene Bissell, June Carroll |
 | Music | Gene Bissell, June Carroll |
-| Music Contractor | Morris Stonzek |
-| conceiver | Leonard Sillman |
 
 ## Box Office
 

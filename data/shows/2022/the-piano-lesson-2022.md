@@ -169,6 +169,9 @@ people:
       name: "Benjamin Mordecai"
       person_id: "9428"
   crew:
+    - role: "Production Supervisor"
+      name: "Neil A Mazzella"
+      person_id: "84093"
     - role: "Production Stage Manager"
       name: "Karen L Carpenter"
       person_id: "61800"
@@ -615,6 +618,7 @@ No guest appearances recorded.
 | General Press Representative | Jeffrey Richards Associates |
 | Marketing Consultant | Delphine Lester |
 | Production Stage Manager | Karen L Carpenter |
+| Production Supervisor | Neil A Mazzella |
 | Stage Manager | Russell W Johnson |
 
 ## Orchestra
@@ -627,7 +631,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Originally Mounted in 1987 | Huntington Theatre Company, Yale Repertory Theatre |
 | Produced in Association with | Huntington Theatre Company, Manhattan+Theatre+Club, The Eugene O'Neill Memorial Theatre Center, The Goodman Theatre, The Old Globe Theatre |
-| Production Supervisor | Neil A Mazzella |
 
 ## Box Office
 

@@ -810,18 +810,39 @@ people:
     - role: "general manager"
       name: "Ltd. 101 Productions"
       person_id: "79"
+    - role: "dance captain"
+      name: "Ashley Yeater"
+      person_id: "7496"
     - role: "production manager"
       name: "Aurora Productions"
       person_id: "7773"
     - role: "company manager"
       name: "David Van+Zyll+de+Jong"
       person_id: "22376"
+    - role: "synthesizer programmer"
+      name: "James Abbott"
+      person_id: "51145"
     - role: "stage manager"
       name: "Jason Brouillard"
       person_id: "53109"
+    - role: "fight captain"
+      name: "Joshua Buscher"
+      person_id: "60343"
+    - role: "production supervisor"
+      name: "Joshua Halperin"
+      person_id: "60355"
     - role: "assistant company manager"
       name: "Katie Pope"
       person_id: "62773"
+    - role: "music preparation"
+      name: "Kaye Houston Music"
+      person_id: "62914"
+    - role: "musical coordinator"
+      name: "Michael Keller"
+      person_id: "78841"
+    - role: "production photographer"
+      name: "Paul Kolnik"
+      person_id: "87759"
     - role: "assistant stage manager"
       name: "Rachel Miller Davis"
       person_id: "90859"
@@ -834,15 +855,36 @@ people:
     - role: "press representative"
       name: "The Hartman Group"
       person_id: "103794"
+    - role: "Synthesizer Programmer"
+      name: "Jim Abbott"
+      person_id: "55429"
+    - role: "Music Preparation"
+      name: "Kaye Houston Music"
+      person_id: "62914"
+    - role: "Production Supervisor"
+      name: "Joshua Halperin"
+      person_id: "60355"
     - role: "Stage Manager"
       name: "Jason Brouillard"
       person_id: "53109"
     - role: "Assistant Stage Manager"
       name: "Rachel Miller Davis"
       person_id: "90859"
+    - role: "Fight Captain"
+      name: "Joshua Buscher"
+      person_id: "60343"
+    - role: "Dance Captain"
+      name: "Joshua Buscher"
+      person_id: "60343"
     - role: "Casting"
       name: "The TRC Company"
       person_id: "pbp-thetrccompany"
+    - role: "Dance Captain"
+      name: "Ashley Yeater"
+      person_id: "7496"
+    - role: "Dialect Coach"
+      name: "Kate Wilson"
+      person_id: "62142"
     - role: "General Manager"
       name: "101 Productions, Ltd."
       person_id: "pbp-101productionsltd"
@@ -867,6 +909,9 @@ people:
     - role: "Advertising & Interactive Marketing"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Production Photographer"
+      name: "Paul Kolnik"
+      person_id: "87759"
     - role: "Production Manager"
       name: "Aurora Productions"
       person_id: "7773"
@@ -1427,22 +1472,36 @@ No guest appearances recorded.
 | Assistant Stage Manager | Rachel Miller Davis |
 | Casting | Tara Rubin Casting, The TRC Company |
 | Company Manager | David Van+Zyll+de+Jong |
+| Dance Captain | Ashley Yeater, Joshua Buscher |
+| Dialect Coach | Kate Wilson |
+| Fight Captain | Joshua Buscher |
 | General Manager | 101 Productions, Ltd. |
 | General Press Representative | The Hartman Group |
 | Interactive Marketing | SPOTCo, Inc. |
 | Marketing | SPOTCo, Inc. |
+| Music Preparation | Kaye Houston Music |
 | Press Representative | Colgan McNeil, Michael Hartman, The Hartman Group, Wayne Wolfe |
 | Production Manager | Aurora Productions |
+| Production Photographer | Paul Kolnik |
+| Production Supervisor | Joshua Halperin |
 | Stage Manager | Jason Brouillard |
+| Synthesizer Programmer | Jim Abbott |
 | assistant company manager | Katie Pope |
 | assistant stage manager | Rachel Miller Davis |
 | casting | Tara Rubin Casting C.S.A. |
 | company manager | David Van+Zyll+de+Jong |
+| dance captain | Ashley Yeater |
+| fight captain | Joshua Buscher |
 | general manager | Ltd. 101 Productions |
 | marketing | Inc. Spotco |
+| music preparation | Kaye Houston Music |
+| musical coordinator | Michael Keller |
 | press representative | The Hartman Group |
 | production manager | Aurora Productions |
+| production photographer | Paul Kolnik |
+| production supervisor | Joshua Halperin |
 | stage manager | Jason Brouillard |
+| synthesizer programmer | James Abbott |
 
 ## Orchestra
 
@@ -1480,26 +1539,12 @@ No guest appearances recorded.
 | Based on the novel <i>Big Fish</i> by | Daniel Wallace |
 | Book | John August |
 | Costume Assistant | Angela Harner |
-| Dance Captain | Ashley Yeater, Joshua Buscher |
-| Dialect Coach | Kate Wilson |
-| Fight Captain | Joshua Buscher |
 | Music & Lyrics | Andrew Lippa |
 | Music Coordinator | Michael Keller |
-| Music Preparation | Kaye Houston Music |
 | Produced in Association with | CJ ENM, Carole L. Haber, Clay Floren, Columbia Pictures, Dancing Elephant Productions, Harvey Weinstein, James Fantaci, Lucky Fish, Parrothead Productions, Peter May, Ted Hartley, Ted Liebowitz |
 | Production Management | Aurora Productions |
-| Production Photographer | Paul Kolnik |
-| Production Supervisor | Joshua Halperin |
 | Puppetry Design | Will Pike |
 | Special Effects Design | Jeremy Chernick |
-| Synthesizer Programmer | Jim Abbott |
-| dance captain | Ashley Yeater |
-| fight captain | Joshua Buscher |
-| music preparation | Kaye Houston Music |
-| musical coordinator | Michael Keller |
-| production photographer | Paul Kolnik |
-| production supervisor | Joshua Halperin |
-| synthesizer programmer | James Abbott |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

@@ -378,6 +378,18 @@ people:
       name: "Ambassador Theatre Group Productions"
       person_id: "ibdbp-ambassadortheatregroupproductions"
   crew:
+    - role: "Synthesizer Programmer"
+      name: "Karl Mansfield"
+      person_id: "61917"
+    - role: "Dance & Vocal Captain"
+      name: "Chris Giarmo"
+      person_id: "17710"
+    - role: "Technical Supervisor"
+      name: "Hudson Theatrical Associates"
+      person_id: "47629"
+    - role: "Technical Supervisor"
+      name: "Mark Edwards"
+      person_id: "pbp-markedwards"
     - role: "Production Stage Manager"
       name: "Gregory T. Livoti"
       person_id: "pbp-gregorytlivoti"
@@ -629,12 +641,15 @@ No guest appearances recorded.
 | Advertising & Digital Marketing | SpotCo |
 | Assistant Company Manager | Julia Sattler |
 | Company Manager | Cathy Kwon, Todd Piskin |
+| Dance & Vocal Captain | Chris Giarmo |
 | General Manager | Foresight Theatrical |
 | General Press Representative | Aperture Public Relations |
 | Hudson Theatre General Manager | Eric Paris |
 | Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Michelle Farabaugh, Susanne Tighe |
 | Production Stage Manager | Gregory T. Livoti |
 | Stage Manager | Julie DeVore |
+| Synthesizer Programmer | Karl Mansfield |
+| Technical Supervisor | Hudson Theatrical Associates, Mark Edwards |
 
 ## Orchestra
 
@@ -644,13 +659,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Dance & Vocal Captain | Chris Giarmo |
 | General Management | Foresight Theatrical |
 | Music | David Byrne |
 | Production Consultant | Alex Timbers |
 | Production Photography | Matthew Murphy |
-| Synthesizer Programmer | Karl Mansfield |
-| Technical Supervisor | Hudson Theatrical Associates, Mark Edwards |
 | lighting | Rob Sinclair |
 | music, lyrics | David Byrne |
 | production consultant | Alex Timbers |

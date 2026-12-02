@@ -376,12 +376,21 @@ people:
     - role: "lct associate general manager"
       name: "Melanie Weinraub"
       person_id: "78052"
+    - role: "production photographer"
+      name: "Paul Kolnik"
+      person_id: "87759"
     - role: "general press agent"
       name: "Philip Rinaldi"
       person_id: "89826"
+    - role: "dialect coach"
+      name: "Ralph Zito"
+      person_id: "91235"
     - role: "advertising"
       name: "Inc. Serino Coyne"
       person_id: "99323"
+    - role: "moving light programmer"
+      name: "Steve Garner"
+      person_id: "101514"
     - role: "LCT Production Manager"
       name: "Jeff Hamlin"
       person_id: "54180"
@@ -391,6 +400,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Denise Yaney"
       person_id: "22988"
+    - role: "Dialect Coach"
+      name: "Ralph Zito"
+      person_id: "91235"
     - role: "LCT General Manager"
       name: "Adam Siegel"
       person_id: "824"
@@ -968,6 +980,7 @@ No music credits recorded.
 | Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Stage Manager | Denise Yaney |
 | Company Manager | Matthew Markoff |
+| Dialect Coach | Ralph Zito |
 | General Press Agent | Philip Rinaldi |
 | LCT Associate General Manager | Melanie Weinraub |
 | LCT General Manager | Adam Siegel |
@@ -978,10 +991,13 @@ No music credits recorded.
 | advertising | Inc. Serino Coyne |
 | assistant stage manager | Denise Yaney |
 | company manager | Matthew Markoff |
+| dialect coach | Ralph Zito |
 | general press agent | Philip Rinaldi |
 | lct associate general manager | Melanie Weinraub |
 | lct general manager | Adam Siegel |
 | lct production manager | Jeff Hamlin |
+| moving light programmer | Steve Garner |
+| production photographer | Paul Kolnik |
 
 ## Orchestra
 
@@ -992,15 +1008,11 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Animal Trainer | Bill Berloni |
-| Dialect Coach | Ralph Zito |
 | Photographer | Paul Kolnik |
 | Poster Art | James McMullan |
 | Set Design | Michael Yeargan |
 | Technical Supervision | Patrick Merryman, Walter Murphy |
 | animals trainer | Inc. William Berloni Theatrical Animals |
-| dialect coach | Ralph Zito |
-| moving light programmer | Steve Garner |
-| production photographer | Paul Kolnik |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

@@ -244,6 +244,9 @@ people:
     - role: "Production Props Supervisor"
       name: "Andrew Diaz"
       person_id: "pbp-andrewdiaz"
+    - role: "Vocal Coach"
+      name: "Kate Wilson"
+      person_id: "62142"
     - role: "General Manager"
       name: "Chris McGinnis"
       person_id: "pbp-chrismcginnis"
@@ -271,6 +274,9 @@ people:
     - role: "Advertising"
       name: "AKA"
       person_id: "pbp-aka"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -546,9 +552,11 @@ No guest appearances recorded.
 | General Press Representative | Polk &amp; Co. |
 | Press Representative | Emma Bird, Lauren Duffy, Matt Polk, Tom D'Ambrosio |
 | Production Manager | Kyrie Bayles |
+| Production Photographer | Joan Marcus |
 | Production Props Supervisor | Andrew Diaz |
 | Production Stage Manager | John C. Moore |
 | Stage Manager | Andie Lerner, Bryan Bauer |
+| Vocal Coach | Kate Wilson |
 
 ## Orchestra
 
@@ -560,8 +568,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Fight Consultant | Marcus Watson |
 | Interim Chief Financial Officer, Second Stage Theater | Lynne Pratt |
-| Production Photographer | Joan Marcus |
-| Vocal Coach | Kate Wilson |
 | World Premiere | Playwrights Horizons |
 
 ## Box Office

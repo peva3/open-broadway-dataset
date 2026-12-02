@@ -295,6 +295,15 @@ people:
     - role: "press representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
+    - role: "music copyist"
+      name: "Emily Grishman Music Preparation"
+      person_id: "30709"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
+    - role: "musical coordinator"
+      name: "John Miller"
+      person_id: "58164"
     - role: "stage manager"
       name: "Jon Krause"
       person_id: "59039"
@@ -304,9 +313,15 @@ people:
     - role: "production stage manager"
       name: "Peter Hanson"
       person_id: "89208"
+    - role: "roundabout technical supervisor"
+      name: "Steve Beers"
+      person_id: "101481"
     - role: "roundabout general manager"
       name: "Sydney Beers"
       person_id: "102516"
+    - role: "moving light programmer"
+      name: "Victor Seastone"
+      person_id: "107234"
   orchestra:
     - instrument: "percussion/drums"
       performer: "Charles Descarfino"
@@ -617,9 +632,14 @@ No guest appearances recorded.
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant company manager | Allyn Bard Rathus |
 | company manager | Nichole Larson |
+| moving light programmer | Victor Seastone |
+| music copyist | Emily Grishman Music Preparation |
+| musical coordinator | John Miller |
 | press representative | Boneau  Bryan Brown |
+| production photographer | Joan Marcus |
 | production stage manager | Peter Hanson |
 | roundabout general manager | Sydney Beers |
+| roundabout technical supervisor | Steve Beers |
 | stage manager | Jon Krause |
 
 ## Orchestra
@@ -639,11 +659,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | book revisions (translation) | Wallace Shawn |
-| moving light programmer | Victor Seastone |
-| music copyist | Emily Grishman Music Preparation |
-| musical coordinator | John Miller |
-| production photographer | Joan Marcus |
-| roundabout technical supervisor | Steve Beers |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

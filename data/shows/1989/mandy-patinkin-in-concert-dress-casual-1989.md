@@ -69,6 +69,9 @@ people:
     - role: "general press representative"
       name: "PMK Public Relations"
       person_id: "86526"
+    - role: "production photographer"
+      name: "Peter Cunningham"
+      person_id: "89088"
     - role: "Production Stage Manager"
       name: "Brian A Kaufman"
       person_id: "12792"
@@ -279,6 +282,7 @@ No direction and choreography credits recorded.
 | advertising | LeDonne  Wilner |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | PMK Public Relations |
+| production photographer | Peter Cunningham |
 | production stage manager | Brian A Kaufman |
 
 ## Orchestra
@@ -296,7 +300,6 @@ No direction and choreography credits recorded.
 | Originally Presented at the Public Theater | New York Shakespeare Festival |
 | Photographer | Peter Cunningham |
 | Scenic Consultant | Tony Straiges |
-| production photographer | Peter Cunningham |
 | scenic consultant | Tony Straiges |
 | theatre owner / operator | Donald Tick |
 

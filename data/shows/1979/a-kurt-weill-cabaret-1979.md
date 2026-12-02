@@ -82,6 +82,10 @@ people:
       name: "Steven Blier"
       person_id: "101627"
     - department: "music"
+      role: "Music Arrangements"
+      name: "Steven Blier"
+      person_id: "101627"
+    - department: "music"
       role: "Composer"
       name: "Kurt Weill"
       person_id: "64241"
@@ -96,12 +100,21 @@ people:
     - role: "general manager"
       name: "Christopher Dunlop"
       person_id: "18059"
+    - role: "production supervisor"
+      name: "Herb Vogler"
+      person_id: "46505"
     - role: "advertising"
       name: "Michael DeLuise"
       person_id: "78596"
     - role: "press representative"
       name: "Robert Pontarelli"
       person_id: "94675"
+    - role: "Production Supervisor"
+      name: "Herb Vogler"
+      person_id: "46505"
+    - role: "Production Supervisor"
+      name: "Billie McBride"
+      person_id: "11394"
     - role: "General Manager"
       name: "Christopher Dunlop"
       person_id: "18059"
@@ -235,6 +248,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Composer | Kurt Weill |
+| Music Arrangements | Steven Blier |
 | composer | Kurt Weill |
 | lyricist | Arnold Weinstein |
 | music arranger | Steven Blier |
@@ -260,9 +274,11 @@ No design credits recorded.
 | Advertising | Interart, Michael DeLuise |
 | General Manager | Christopher Dunlop |
 | Press Representative | Robert Pontarelli |
+| Production Supervisor | Billie McBride, Herb Vogler |
 | advertising | Michael DeLuise |
 | general manager | Christopher Dunlop |
 | press representative | Robert Pontarelli |
+| production supervisor | Herb Vogler |
 
 ## Orchestra
 
@@ -277,13 +293,10 @@ No design credits recorded.
 | Featured Songs with Lyrics | Arnold Weinstein, Bertolt Brecht, Ira Gershwin, Marc Blitzstein, Maxwell Anderson, Ogden Nash, Will Holt |
 | Lyrics translated | Arnold Weinstein, George Tabori, Marc Blitzstein, Will Holt |
 | Music | Kurt Weill |
-| Music Arrangements | Steven Blier |
 | Music adapted | Steven Blier |
 | Pianist | Larry Hochman, Steven Blier |
 | Production Advisor | Richard G. Miller |
-| Production Supervisor | Billie McBride, Herb Vogler |
 | production advisor | Richard JC Miller |
-| production supervisor | Herb Vogler |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

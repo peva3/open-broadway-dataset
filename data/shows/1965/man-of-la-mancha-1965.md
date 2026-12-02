@@ -655,6 +655,10 @@ people:
       role: "Assistant Conductor"
       name: "Teresa Montes"
       person_id: "103450"
+    - department: "music"
+      role: "Music Arrangements"
+      name: "Music Makers, Inc."
+      person_id: "pbp-musicmakersinc"
     - department: "writing"
       role: "source material (suggested by life and works)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -687,6 +691,10 @@ people:
       role: "ANTA Theatre Managing Director"
       name: "Louis A Lotito"
       person_id: "68977"
+    - department: "design"
+      role: "settings/lighting"
+      name: "Howard Bay"
+      person_id: "47356"
     - department: "design"
       role: "costume designer"
       name: "Patton Campbell"
@@ -728,9 +736,21 @@ people:
       name: "The Goodspeed Opera House"
       person_id: "pbp-thegoodspeedoperahouse"
   crew:
+    - role: "production assistant"
+      name: "Dwight Frye"
+      person_id: "25977"
+    - role: "dance captain"
+      name: "Eddie Roll"
+      person_id: "26810"
+    - role: "assistant to mr. marre"
+      name: "Edward Roll"
+      person_id: "28256"
     - role: "company manager"
       name: "Gino Giglio"
       person_id: "40644"
+    - role: "assistant to mr. bay"
+      name: "John Braden"
+      person_id: "56950"
     - role: "production stage manager"
       name: "Michael Turque"
       person_id: "79245"
@@ -746,6 +766,9 @@ people:
     - role: "casting"
       name: "Wendy Mackenzie"
       person_id: "109700"
+    - role: "Music Contractor"
+      name: "Martin Grupp"
+      person_id: "75266"
     - role: "Production Stage Manager"
       name: "Marnel Sumner"
       person_id: "74908"
@@ -758,6 +781,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Phill Lipman"
       person_id: "89894"
+    - role: "Dance Captain"
+      name: "Eddie Roll"
+      person_id: "26810"
     - role: "General Manager"
       name: "Walter Fried"
       person_id: "109066"
@@ -791,6 +817,9 @@ people:
     - role: "Casting"
       name: "Wendy Mackenzie"
       person_id: "109700"
+    - role: "Dance Captain"
+      name: "Ted Forlow"
+      person_id: "103205"
     - role: "Press Representative"
       name: "Violet Welles"
       person_id: "107733"
@@ -1370,6 +1399,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Conductor | Teresa Montes |
+| Music Arrangements | Music Makers, Inc. |
 | Musical Director | Neil Warner, R. Bennett Benetsky |
 | assistant conductor | Teresa Montes |
 | music arranger | Inc. Music Makers |
@@ -1394,6 +1424,7 @@ No guest appearances recorded.
 | Lighting Design | Howard Bay |
 | Scenic Design | Howard Bay |
 | costume designer | Patton Campbell |
+| settings/lighting | Howard Bay |
 
 ## Producing and Management
 
@@ -1411,15 +1442,21 @@ No guest appearances recorded.
 | Assistant Stage Manager | Alfred Leberfeld, Phill Lipman, Renato Cibelli |
 | Casting | Wendy Mackenzie |
 | Company Manager | Gino Giglio |
+| Dance Captain | Eddie Roll, Ted Forlow |
 | General Manager | Walter Fried |
+| Music Contractor | Martin Grupp |
 | Press Representative | Arthur Cantor, Arthur Solomon, Faith Geer, Merle Debuskey, Violet Welles |
 | Production Stage Manager | James S Gelb, Marnel Sumner, Michael Turque |
 | Stage Manager | Martin Newman, Michael Turque |
 | assistant stage manager | Phill Lipman |
+| assistant to mr. bay | John Braden |
+| assistant to mr. marre | Edward Roll |
 | casting | Wendy Mackenzie |
 | company manager | Gino Giglio |
+| dance captain | Eddie Roll |
 | general manager | Walter Fried |
 | press representative | Violet Welles |
+| production assistant | Dwight Frye |
 | production stage manager | Michael Turque |
 
 ## Orchestra
@@ -1434,18 +1471,10 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Dance Arrangements | Neil Warner |
-| Dance Captain | Eddie Roll, Ted Forlow |
 | Lyrics | Joe Darion |
 | Music | Mitch Leigh |
-| Music Arrangements | Music Makers, Inc. |
-| Music Contractor | Martin Grupp |
 | Suggested by the life and works of | Miguel de Cervantes |
 | Technical Advisor | John Higgins |
-| assistant to mr. bay | John Braden |
-| assistant to mr. marre | Edward Roll |
-| dance captain | Eddie Roll |
-| production assistant | Dwight Frye |
-| settings/lighting | Howard Bay |
 | technical advisor | John Higgins |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

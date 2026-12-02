@@ -497,6 +497,12 @@ people:
     - role: "advertising"
       name: "Ash  LeDonne"
       person_id: "7455"
+    - role: "production photographer"
+      name: "Bert Andrews"
+      person_id: "9814"
+    - role: "dance captain"
+      name: "Candy Darling"
+      person_id: "14144"
     - role: "press representative"
       name: "Irene Gandy"
       person_id: "48451"
@@ -512,12 +518,21 @@ people:
     - role: "general press representative"
       name: "Max Eisen"
       person_id: "77319"
+    - role: "production supervisor"
+      name: "Ron Abbott"
+      person_id: "95595"
     - role: "general manager"
       name: "Inc. Theatre Management Associates"
       person_id: "103986"
     - role: "casting"
       name: "Warren Pincus"
       person_id: "109544"
+    - role: "Production Supervisor"
+      name: "Ron Abbott"
+      person_id: "95595"
+    - role: "Creative Consultant"
+      name: "G William Oakley"
+      person_id: "37393"
     - role: "Production Stage Manager"
       name: "John J Bonanni"
       person_id: "57788"
@@ -530,6 +545,9 @@ people:
     - role: "Casting"
       name: "Warren Pincus"
       person_id: "109544"
+    - role: "Dance Captain"
+      name: "Candy Darling"
+      person_id: "14144"
     - role: "General Manager"
       name: "Theatre Management Associates, Inc."
       person_id: "pbp-theatremanagementassociatesinc"
@@ -801,19 +819,25 @@ No guest appearances recorded.
 | Assistant Stage Manager | Jo Ann Cifala |
 | Casting | Warren Pincus |
 | Company Manager | Alexander Holt |
+| Creative Consultant | G William Oakley |
+| Dance Captain | Candy Darling |
 | General Manager | Theatre Management Associates, Inc. |
 | General Press Representative | Max Eisen |
 | Press Representative | Francine L Trevens, Irene Gandy |
 | Production Stage Manager | John Bonanni, John J Bonanni |
+| Production Supervisor | Ron Abbott |
 | Stage Manager | John Beven |
 | advertising | Ash  LeDonne |
 | assistant stage manager | Jo Ann Cifala |
 | casting | Warren Pincus |
 | company manager | Alexander Holt |
+| dance captain | Candy Darling |
 | general manager | Inc. Theatre Management Associates |
 | general press representative | Max Eisen |
 | press representative | Irene Gandy |
+| production photographer | Bert Andrews |
 | production stage manager | John Bonanni |
+| production supervisor | Ron Abbott |
 | stage manager | John Beven |
 
 ## Orchestra
@@ -826,18 +850,12 @@ No orchestra credits recorded.
 | --- | --- |
 | Based on "The Nervous Wreck" by | Owen Davis |
 | Book | William Anthony McGuire |
-| Creative Consultant | G William Oakley |
 | Dance Arrangements | Russell Warner |
-| Dance Captain | Candy Darling |
 | Lyrics | Gus Kahn |
 | Music | Walter Donaldson |
 | Music Research Consultant | Alfred Simon |
 | Photographer | Bert Andrews |
-| Production Supervisor | Ron Abbott |
-| dance captain | Candy Darling |
 | production consultant | G William Oakley |
-| production photographer | Bert Andrews |
-| production supervisor | Ron Abbott |
 
 ## Box Office
 

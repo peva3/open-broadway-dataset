@@ -149,6 +149,9 @@ people:
       name: "Glenn Orsher"
       person_id: "pbp-glennorsher"
   crew:
+    - role: "Creative Consultant"
+      name: "Wayne Wilson"
+      person_id: "109630"
     - role: "Production Manager"
       name: "Mary Duffe"
       person_id: "pbp-maryduffe"
@@ -179,6 +182,9 @@ people:
     - role: "Digital Marketing"
       name: "Super Awesome Friends"
       person_id: "pbp-superawesomefriends"
+    - role: "Production Photographer"
+      name: "Jenny Anderson"
+      person_id: "pbp-jennyanderson"
     - role: "Press Representative"
       name: "Caitlin Brightman"
       person_id: "pbp-caitlinbrightman"
@@ -409,10 +415,12 @@ No music credits recorded.
 | --- | --- |
 | Assistant Stage Manager | Giles T. Horne |
 | Company Manager | Heidi Neven |
+| Creative Consultant | Wayne Wilson |
 | Digital Marketing | Super Awesome Friends |
 | General Press Representative | Vivacity Media Group |
 | Press Representative | Caitlin Brightman, Caroline Meredith, Leslie Papa, Macy Sullivan, Whitney Holden Gore |
 | Production Manager | Mary Duffe |
+| Production Photographer | Jenny Anderson |
 | Production Stage Manager | McBee |
 | Stage Manager | Cherie B. Tay |
 
@@ -424,10 +432,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Creative Consultant | Wayne Wilson |
 | General Management | Alchemy Production Group LLC |
 | President of Circle in the Square Theatre and Theatre School | Paul Libin |
-| Production Photographer | Jenny Anderson |
 
 ## Box Office
 

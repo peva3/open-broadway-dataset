@@ -543,12 +543,27 @@ people:
     - role: "general stage manager"
       name: "Charles Atkin"
       person_id: "15912"
+    - role: "assistant to mr. colt"
+      name: "Frank Spencer"
+      person_id: "35974"
+    - role: "production supervisor"
+      name: "Jerome Whyte"
+      person_id: "54862"
     - role: "casting"
       name: "John Fearnley"
       person_id: "57436"
+    - role: "assistant to mr. mielziner"
+      name: "John Harvey"
+      person_id: "57667"
     - role: "advertising"
       name: "Lawrence Weiner"
       person_id: "65400"
+    - role: "assistant to mr. rodgers"
+      name: "Margot Hopkins"
+      person_id: "72880"
+    - role: "assistant to mr. hammerstein"
+      name: "Mary Steele"
+      person_id: "76267"
     - role: "company manager"
       name: "Maurice Winters"
       person_id: "77252"
@@ -558,9 +573,21 @@ people:
     - role: "general manager"
       name: "Morris Jacobs"
       person_id: "81864"
+    - role: "assistant to mr. dell'isola"
+      name: "Robert Stanley"
+      person_id: "94835"
     - role: "stage manager"
       name: "Ruth Mitchell"
       person_id: "97326"
+    - role: "orchestra personnel manager"
+      name: "Sol Gusikoff"
+      person_id: "100468"
+    - role: "Orchestra Personnel Manager"
+      name: "Sol Gusikoff"
+      person_id: "100468"
+    - role: "Production Supervisor"
+      name: "Jerome Whyte"
+      person_id: "90515"
     - role: "General Stage Manager"
       name: "Charles Atkin"
       person_id: "99413"
@@ -1047,14 +1074,23 @@ No guest appearances recorded.
 | General Manager | Morris Jacobs |
 | General Press Representative | Michel Mok |
 | General Stage Manager | Charles Atkin |
+| Orchestra Personnel Manager | Sol Gusikoff |
+| Production Supervisor | Jerome Whyte |
 | Stage Manager | Ruth Mitchell |
 | advertising | Lawrence Weiner |
 | assistant stage manager | Beau Tilden |
+| assistant to mr. colt | Frank Spencer |
+| assistant to mr. dell'isola | Robert Stanley |
+| assistant to mr. hammerstein | Mary Steele |
+| assistant to mr. mielziner | John Harvey |
+| assistant to mr. rodgers | Margot Hopkins |
 | casting | John Fearnley |
 | company manager | Maurice Winters |
 | general manager | Morris Jacobs |
 | general press representative | Michel Mok |
 | general stage manager | Charles Atkin |
+| orchestra personnel manager | Sol Gusikoff |
+| production supervisor | Jerome Whyte |
 | stage manager | Ruth Mitchell |
 
 ## Orchestra
@@ -1071,15 +1107,6 @@ No orchestra credits recorded.
 | Dance Arrangements | John Morris |
 | Lyrics | Oscar Hammerstein II |
 | Music | Richard Rodgers |
-| Orchestra Personnel Manager | Sol Gusikoff |
-| Production Supervisor | Jerome Whyte |
-| assistant to mr. colt | Frank Spencer |
-| assistant to mr. dell'isola | Robert Stanley |
-| assistant to mr. hammerstein | Mary Steele |
-| assistant to mr. mielziner | John Harvey |
-| assistant to mr. rodgers | Margot Hopkins |
-| orchestra personnel manager | Sol Gusikoff |
-| production supervisor | Jerome Whyte |
 | theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner | The Shubert Organization |
 

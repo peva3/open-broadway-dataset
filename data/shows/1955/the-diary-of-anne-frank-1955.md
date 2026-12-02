@@ -126,6 +126,10 @@ people:
       role: "source material"
       name: "Anne Frank"
       person_id: "5822"
+    - department: "writing"
+      role: "Dramaturg"
+      name: "Anne Gordon"
+      person_id: "5827"
     - department: "direction"
       role: "director"
       name: "Garson Kanin"
@@ -187,6 +191,9 @@ people:
     - role: "press representative"
       name: "James D Proctor"
       person_id: "51383"
+    - role: "assistant to mr. aronson"
+      name: "Lisa Jalowetz"
+      person_id: "68001"
     - role: "general manager"
       name: "Max Allentuck"
       person_id: "77291"
@@ -620,6 +627,7 @@ No music credits recorded.
 | Production Stage Manager | William Hammerstein |
 | Stage Manager | Clifford Cothren, Walter Neal |
 | assistant press representative | Shelly Secunda |
+| assistant to mr. aronson | Lisa Jalowetz |
 | company manager | Gerald O'Connell |
 | general manager | Max Allentuck |
 | press representative | James D Proctor |
@@ -636,9 +644,7 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Dramatized | Albert Hackett, Frances Goodrich |
-| Dramaturg | Anne Gordon |
 | Production Designed | Boris Aronson |
-| assistant to mr. aronson | Lisa Jalowetz |
 | story and play department | Anne Gordon |
 | theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

@@ -78,6 +78,10 @@ people:
       role: "Staging"
       name: "Herman Shumlin"
       person_id: "46845"
+    - department: "direction"
+      role: "Director"
+      name: "Herman Shumlin"
+      person_id: "46845"
     - department: "design"
       role: "lighting designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -98,6 +102,18 @@ people:
       role: "Costume Design"
       name: "Edith Lutyens"
       person_id: "27129"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "William and Jean Eckart"
+      person_id: "pbp-williamandjeaneckart"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Edith Lutyens"
+      person_id: "27129"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "William and Jean Eckart"
+      person_id: "pbp-williamandjeaneckart"
   producers:
     - role: "producer"
       name: "Kermit Bloomgarden"
@@ -106,9 +122,21 @@ people:
       name: "Kermit Bloomgarden"
       person_id: "63551"
   crew:
+    - role: "production supervisor"
+      name: "Del Hughes"
+      person_id: "22821"
+    - role: "assistant to william and jean eckart"
+      name: "Klaus Holm"
+      person_id: "64071"
     - role: "stage manager"
       name: "Leonard Patrick"
       person_id: "66432"
+    - role: "Assistant to William and Jean Eckart"
+      name: "Klaus Holm"
+      person_id: "64071"
+    - role: "Production Supervisor"
+      name: "Del Hughes"
+      person_id: "22821"
     - role: "Stage Manager"
       name: "Leonard Patrick"
       person_id: "66432"
@@ -223,6 +251,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Herman Shumlin |
 | Staging | Herman Shumlin |
 | director (staging) | Herman Shumlin |
 
@@ -231,8 +260,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Edith Lutyens |
+| Costume Designer | Edith Lutyens |
 | Lighting Design | William and Jean Eckart |
+| Lighting Designer | William and Jean Eckart |
 | Scenic Design | William and Jean Eckart |
+| Scenic Designer | William and Jean Eckart |
 | costume designer | Edith Lutyens |
 | lighting designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -247,7 +279,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to William and Jean Eckart | Klaus Holm |
+| Production Supervisor | Del Hughes |
 | Stage Manager | Leonard Patrick |
+| assistant to william and jean eckart | Klaus Holm |
+| production supervisor | Del Hughes |
 | stage manager | Leonard Patrick |
 
 ## Orchestra
@@ -256,12 +292,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Assistant to William and Jean Eckart | Klaus Holm |
-| Production Supervisor | Del Hughes |
-| assistant to william and jean eckart | Klaus Holm |
-| production supervisor | Del Hughes |
+No other credits credits recorded.
 
 ## Box Office
 
@@ -295,3 +326,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/wedding-breakfast-2478): opening-night credits, orchestra and understudies.

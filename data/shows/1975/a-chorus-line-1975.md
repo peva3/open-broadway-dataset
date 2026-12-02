@@ -957,6 +957,10 @@ people:
       name: "James Kirkwood"
       person_id: "51756"
     - department: "writing"
+      role: "conceiver"
+      name: "Michael Bennett"
+      person_id: "78460"
+    - department: "writing"
       role: "Book Writer"
       name: "James Kirkwood"
       person_id: "51756"
@@ -1079,21 +1083,45 @@ people:
       name: "Novella Nelson"
       person_id: "85563"
   crew:
+    - role: "vocal coach"
+      name: "Antony Geralis"
+      person_id: "6390"
     - role: "press representative"
       name: "Bob Ullman"
       person_id: "12171"
     - role: "press assistant"
       name: "\"i\" Bruce Cohen"
       person_id: "13144"
+    - role: "assistant to mr. jacob"
+      name: "David Congdon"
+      person_id: "21632"
     - role: "advertising"
       name: "Don Josephson"
       person_id: "24001"
     - role: "assistant stage manager"
       name: "Fraser Ellis"
       person_id: "36267"
+    - role: "orchestra personnel manager"
+      name: "Herbert Harris"
+      person_id: "46623"
+    - role: "music copyist"
+      name: "Larry Abel"
+      person_id: "64632"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
+    - role: "dance captain"
+      name: "Michael Ricardo"
+      person_id: "79107"
     - role: "press associate"
       name: "Richard Kornberg"
       person_id: "92887"
+    - role: "assistant to miss musser"
+      name: "Richard Winkler"
+      person_id: "93268"
+    - role: "musical coordinator"
+      name: "Robert Thomas"
+      person_id: "94893"
     - role: "stage manager"
       name: "Ronald Stafford"
       person_id: "95815"
@@ -1106,6 +1134,18 @@ people:
     - role: "production stage manager"
       name: "Tom Porter"
       person_id: "105566"
+    - role: "Orchestra Personnel Manager"
+      name: "Herbert Harris"
+      person_id: "46623"
+    - role: "Music Copyist"
+      name: "Larry H. Abel"
+      person_id: "pbp-larryhabel"
+    - role: "Musical Coordinator"
+      name: "Robert Thomas"
+      person_id: "94893"
+    - role: "Assistant to Miss Musser"
+      name: "Richard Winkler"
+      person_id: "93268"
     - role: "Production Manager for NYSF"
       name: "Andrew Mihok"
       person_id: "4766"
@@ -1118,6 +1158,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Scott Allen"
       person_id: "98925"
+    - role: "Dance Captain"
+      name: "Baayork Lee"
+      person_id: "8018"
     - role: "General Manager for NYSF"
       name: "Robert Kamlot"
       person_id: "94327"
@@ -1139,6 +1182,9 @@ people:
     - role: "Advertising"
       name: "The Blaine Thompson Agency"
       person_id: "pbp-theblainethompsonagency"
+    - role: "Production Supervisor for the NYSF"
+      name: "Jason Steven Cohen"
+      person_id: "53192"
     - role: "Production Stage Manager"
       name: "Tom Porter"
       person_id: "105566"
@@ -1151,6 +1197,24 @@ people:
     - role: "Stage Manager"
       name: "Christopher Gregory"
       person_id: "18083"
+    - role: "Vocal Coach"
+      name: "Antony Geralis"
+      person_id: "6390"
+    - role: "Vocal Coach"
+      name: "Fran L Forchetti"
+      person_id: "34493"
+    - role: "Dance Captain"
+      name: "T Michael Reed"
+      person_id: "102819"
+    - role: "Dance Captain"
+      name: "Troy Garza"
+      person_id: "pbp-troygarza"
+    - role: "Dance Captain"
+      name: "Patti D'Beck"
+      person_id: "87343"
+    - role: "Dance Captain"
+      name: "Michael Ricardo"
+      person_id: "79107"
     - role: "General Manager for NYSF"
       name: "Bob MacDonald"
       person_id: "12076"
@@ -4379,26 +4443,41 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Don Josephson, Serino Coyne, The Blaine Thompson Agency, The Blaine Thompson Company |
 | Assistant Stage Manager | Scott Allen |
+| Assistant to Miss Musser | Richard Winkler |
 | Assistant to the General Manager | Sally Campbell |
 | Associate General Manager for NYSF | Susan Sampliner |
 | Company Manager | Bob MacDonald, Bob Reilly, Mitchell Weiss, Patricia Carney, Susan Sampliner |
+| Dance Captain | Baayork Lee, Michael Ricardo, Patti D'Beck, T Michael Reed, Troy Garza |
 | General Manager for NYSF | Bob MacDonald, Robert Kamlot |
 | General Press Representative for NYSF | Merle Debuskey |
+| Music Copyist | Larry H. Abel |
+| Musical Coordinator | Robert Thomas |
+| Orchestra Personnel Manager | Herbert Harris |
 | Press Assistant | Bruce Cohen, Norman L Berman |
 | Press Associate | Richard Kornberg |
 | Press Representative | Bob Ullman, Bruce Campbell, William Schelble |
 | Production Manager for NYSF | Andrew Mihok |
 | Production Stage Manager | Jeff Hamlin, Tom Porter |
+| Production Supervisor for the NYSF | Jason Steven Cohen |
 | Stage Manager | Christopher Gregory, Frank Hartenstein, Ronald Stafford, Wendy Mansfield |
+| Vocal Coach | Antony Geralis, Fran L Forchetti |
 | advertising | Don Josephson |
 | assistant stage manager | Fraser Ellis |
+| assistant to miss musser | Richard Winkler |
+| assistant to mr. jacob | David Congdon |
 | assistant to the general manager | Sally Campbell |
 | associate general manager for nysf | Susan Sampliner |
+| dance captain | Michael Ricardo |
+| music copyist | Larry Abel |
+| musical coordinator | Robert Thomas |
+| orchestra personnel manager | Herbert Harris |
 | press assistant | "i" Bruce Cohen |
 | press associate | Richard Kornberg |
 | press representative | Bob Ullman |
+| production photographer | Martha Swope |
 | production stage manager | Tom Porter |
 | stage manager | Ronald Stafford |
+| vocal coach | Antony Geralis |
 
 ## Orchestra
 
@@ -4432,35 +4511,19 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant to Miss Musser | Richard Winkler |
 | Associate to Miss Aldredge | Bill Kellard |
 | Book | James Kirkwood, Nicholas Dante |
 | Conception | Michael Bennett |
-| Dance Captain | Baayork Lee, Michael Ricardo, Patti D'Beck, T Michael Reed, Troy Garza |
 | Graphics Design | Susan Frank |
 | Lyrics | Edward Kleban |
 | Music | Marvin Hamlisch |
-| Music Copyist | Larry H. Abel |
-| Musical Coordinator | Robert Thomas |
-| Orchestra Personnel Manager | Herbert Harris |
 | Photographer | George E Joseph, Martha Swope |
 | Produced In Association with | Plum Productions, Inc. |
-| Production Supervisor for the NYSF | Jason Steven Cohen |
 | Rehearsal Pianist | Nicholas Archer |
 | Sound Supervisor | Otts Munderloh |
-| Vocal Coach | Antony Geralis, Fran L Forchetti |
-| assistant to miss musser | Richard Winkler |
-| assistant to mr. jacob | David Congdon |
 | associate to miss aldredge | Bill Kellard |
-| conceiver | Michael Bennett |
-| dance captain | Michael Ricardo |
-| music copyist | Larry Abel |
-| musical coordinator | Robert Thomas |
-| orchestra personnel manager | Herbert Harris |
-| production photographer | Martha Swope |
 | rehearsal pianist | Nick Archer |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| vocal coach | Antony Geralis |
 
 ## Box Office
 

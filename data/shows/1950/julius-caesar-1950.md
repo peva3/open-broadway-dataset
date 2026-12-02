@@ -334,9 +334,15 @@ people:
       name: "Derrick Lynn Thomas"
       person_id: "23158"
   crew:
+    - role: "costume supervisor"
+      name: "Beulah Frankel"
+      person_id: "10895"
     - role: "production stage manager"
       name: "Morgan O'Brien James"
       person_id: "81806"
+    - role: "Costume Supervisor"
+      name: "Beulah Frankel"
+      person_id: "10895"
     - role: "Stage Manager"
       name: "Morgan James"
       person_id: "81797"
@@ -537,8 +543,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Supervisor | Beulah Frankel |
 | Production Stage Manager | Morgan O'Brien James |
 | Stage Manager | Morgan James |
+| costume supervisor | Beulah Frankel |
 | production stage manager | Morgan O'Brien James |
 
 ## Orchestra
@@ -547,10 +555,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Costume Supervisor | Beulah Frankel |
-| costume supervisor | Beulah Frankel |
+No other credits credits recorded.
 
 ## Box Office
 

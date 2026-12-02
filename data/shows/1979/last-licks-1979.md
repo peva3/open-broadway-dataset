@@ -194,6 +194,9 @@ people:
     - role: "press representative"
       name: "Bill Evans"
       person_id: "11120"
+    - role: "production supervisor"
+      name: "Jerry Adler"
+      person_id: "54877"
     - role: "stage manager"
       name: "Jonathan Weiss"
       person_id: "59220"
@@ -206,6 +209,12 @@ people:
     - role: "company manager"
       name: "Manny Kladitis"
       person_id: "71881"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
+    - role: "Production Supervisor"
+      name: "Jerry Adler"
+      person_id: "54877"
     - role: "Stage Manager"
       name: "Jonathan Weiss"
       person_id: "59220"
@@ -405,12 +414,15 @@ No music credits recorded.
 | Company Manager | Manny Kladitis |
 | General Manager | Jose Véga |
 | Press Representative | Bill Evans, Claudia McAllister, Howard Atlee, Jim Baldassare |
+| Production Supervisor | Jerry Adler |
 | Stage Manager | Jonathan Weiss |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Liz Woodman Casting |
 | company manager | Manny Kladitis |
 | general manager | Jose Véga |
 | press representative | Bill Evans |
+| production photographer | Martha Swope |
+| production supervisor | Jerry Adler |
 | stage manager | Jonathan Weiss |
 
 ## Orchestra
@@ -422,9 +434,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Photographer | Martha Swope |
-| Production Supervisor | Jerry Adler |
-| production photographer | Martha Swope |
-| production supervisor | Jerry Adler |
 
 ## Box Office
 

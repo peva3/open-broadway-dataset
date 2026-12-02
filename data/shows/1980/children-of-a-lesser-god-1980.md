@@ -319,6 +319,12 @@ people:
       name: "Leslie Butler"
       person_id: "66662"
   crew:
+    - role: "assistant to mr. davidson"
+      name: "April Webster"
+      person_id: "6423"
+    - role: "technical supervisor"
+      name: "Arthur Siccardi"
+      person_id: "7303"
     - role: "advertising"
       name: "Ash  LeDonne"
       person_id: "7455"
@@ -328,18 +334,27 @@ people:
     - role: "press associate"
       name: "\"i\" Bruce Cohen"
       person_id: "13144"
+    - role: "assistant to mr. musser"
+      name: "Curt Ostermann"
+      person_id: "20118"
     - role: "stage manager"
       name: "Jonathan Barlow Lee"
       person_id: "59095"
     - role: "general manager"
       name: "Jose Véga"
       person_id: "59334"
+    - role: "assistant to ms. potts"
+      name: "Kenneth M Yount"
+      person_id: "63396"
     - role: "company manager"
       name: "Lilli Afan"
       person_id: "67259"
     - role: "production stage manager"
       name: "Mark Wright"
       person_id: "74847"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
     - role: "assistant stage manager"
       name: "Richard Kendall"
       person_id: "92873"
@@ -352,6 +367,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Richard Kendall"
       person_id: "92873"
+    - role: "Technical Supervisor"
+      name: "Arthur P Siccardi"
+      person_id: "7224"
     - role: "Special Casting"
       name: "TNI Casting"
       person_id: "102898"
@@ -754,14 +772,20 @@ No music credits recorded.
 | Production Stage Manager | Frank Marino, Mark Wright |
 | Special Casting | Barry Moss, Julie Hughes, TNI Casting |
 | Stage Manager | Jonathan Barlow Lee, Judith Binus |
+| Technical Supervisor | Arthur P Siccardi |
 | advertising | Ash  LeDonne |
 | assistant stage manager | Richard Kendall |
+| assistant to mr. davidson | April Webster |
+| assistant to mr. musser | Curt Ostermann |
+| assistant to ms. potts | Kenneth M Yount |
 | company manager | Lilli Afan |
 | general manager | Jose Véga |
 | press associate | "i" Bruce Cohen |
 | press representative | Bill Evans |
+| production photographer | Martha Swope |
 | production stage manager | Mark Wright |
 | stage manager | Jonathan Barlow Lee |
+| technical supervisor | Arthur Siccardi |
 
 ## Orchestra
 
@@ -773,12 +797,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Photographer | Martha Swope |
 | Sign Language Consultant | Lou Fant |
-| Technical Supervisor | Arthur P Siccardi |
-| assistant to mr. davidson | April Webster |
-| assistant to mr. musser | Curt Ostermann |
-| assistant to ms. potts | Kenneth M Yount |
-| production photographer | Martha Swope |
-| technical supervisor | Arthur Siccardi |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

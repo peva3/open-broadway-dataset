@@ -732,6 +732,10 @@ people:
       name: "Ruth Roberts"
       person_id: "97385"
     - department: "design"
+      role: "settings/costumes"
+      name: "Sean Kenny"
+      person_id: "99145"
+    - department: "design"
       role: "Scenic Design"
       name: "Sean Kenny"
       person_id: "99145"
@@ -819,6 +823,9 @@ people:
     - role: "casting"
       name: "Johnson Liff Associates"
       person_id: "58990"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
     - role: "production manager"
       name: "Paul MacKay"
       person_id: "87802"
@@ -831,6 +838,9 @@ people:
     - role: "company manager"
       name: "Steven H David"
       person_id: "101655"
+    - role: "technical supervisor"
+      name: "Inc. Theatre Services"
+      person_id: "103993"
     - role: "Production Manager"
       name: "Paul MacKay"
       person_id: "87802"
@@ -843,6 +853,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "Richard Jay Alexander"
       person_id: "92855"
+    - role: "Dance Captain"
+      name: "Richard Jay Alexander"
+      person_id: "92855"
+    - role: "Technical Supervisor"
+      name: "Theatrical Services, Inc."
+      person_id: "pbp-theatricalservicesinc"
     - role: "Casting"
       name: "Johnson Liff Associates"
       person_id: "58990"
@@ -1127,6 +1143,7 @@ No guest appearances recorded.
 | associate lighting designer | Ruth Roberts |
 | associate scenic designer | David Chapman |
 | lighting designer | Andrew Bridge |
+| settings/costumes | Sean Kenny |
 
 ## Producing and Management
 
@@ -1146,11 +1163,13 @@ No guest appearances recorded.
 | Assistant Stage Manager | Richard Jay Alexander |
 | Casting | Johnson Liff Associates |
 | Company Manager | Steven H David |
+| Dance Captain | Richard Jay Alexander |
 | General Manager | Gatchell & Neufeld, Ltd., Gatchell &amp; Neufeld, Ltd. |
 | General Press Representative | Fred Nathan & Associates, Fred Nathan &amp; Associates |
 | Production Manager | Paul MacKay |
 | Production Stage Manager | Sam Stickler |
 | Stage Manager | Bethe Ward |
+| Technical Supervisor | Theatrical Services, Inc. |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Richard Jay Alexander |
 | casting | Johnson Liff Associates |
@@ -1158,8 +1177,10 @@ No guest appearances recorded.
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production manager | Paul MacKay |
+| production photographer | Martha Swope |
 | production stage manager | Sam Stickler |
 | stage manager | Bethe Ward |
+| technical supervisor | Inc. Theatre Services |
 
 ## Orchestra
 
@@ -1174,15 +1195,10 @@ No guest appearances recorded.
 | Animals | William Berloni Theatrical Animals, Inc. |
 | Based on <i>Oliver Twist</i> | Charles Dickens |
 | Book | Lionel Bart |
-| Dance Captain | Richard Jay Alexander |
 | Lyrics | Lionel Bart |
 | Music | Lionel Bart |
 | Photographer | Martha Swope |
 | Produced by Arrangement with | Southbrook Group |
-| Technical Supervisor | Theatrical Services, Inc. |
-| production photographer | Martha Swope |
-| settings/costumes | Sean Kenny |
-| technical supervisor | Inc. Theatre Services |
 | theatre owner / operator | The Messrs Nederlander |
 
 ## Box Office

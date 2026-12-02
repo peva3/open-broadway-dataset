@@ -1142,18 +1142,36 @@ people:
       name: "Messrs. Shubert (Lee and J. J.)"
       person_id: "ibdbp-messrsshubertleeandjj"
   crew:
+    - role: "assistant to john murray anderson"
+      name: "Arny Saint Subber"
+      person_id: "6765"
     - role: "assistant stage manager"
       name: "Cliff Crist"
       person_id: "19027"
     - role: "company manager"
       name: "George Leffler"
       person_id: "39024"
+    - role: "production supervisor"
+      name: "Harry A Kaufman"
+      person_id: "43707"
+    - role: "assistant to robert alton"
+      name: "Harry Pogue"
+      person_id: "44309"
     - role: "stage manager"
       name: "Henning Irgens"
       person_id: "45885"
+    - role: "assistant to mr. livingston"
+      name: "Kasia Spilos"
+      person_id: "61970"
+    - role: "assistant to mr. chaney"
+      name: "Peggy Clark"
+      person_id: "88510"
     - role: "press representative"
       name: "Stanley Seiden"
       person_id: "100949"
+    - role: "Production Supervisor"
+      name: "Harry A Kaufman"
+      person_id: "43707"
     - role: "Stage Manager"
       name: "Henning Irgens"
       person_id: "45885"
@@ -1475,10 +1493,16 @@ No guest appearances recorded.
 | Assistant Stage Manager | Cliff Crist |
 | Company Manager | George Leffler |
 | Press Representative | CP Greneker, Joe Flynn, Stanley Seiden |
+| Production Supervisor | Harry A Kaufman |
 | Stage Manager | Henning Irgens |
 | assistant stage manager | Cliff Crist |
+| assistant to john murray anderson | Arny Saint Subber |
+| assistant to mr. chaney | Peggy Clark |
+| assistant to mr. livingston | Kasia Spilos |
+| assistant to robert alton | Harry Pogue |
 | company manager | George Leffler |
 | press representative | Stanley Seiden |
+| production supervisor | Harry A Kaufman |
 | stage manager | Henning Irgens |
 
 ## Orchestra
@@ -1494,12 +1518,6 @@ No orchestra credits recorded.
 | Direction of Comedy | Edward Cline |
 | Lyrics | Burton Lane |
 | Music | Burton Lane |
-| Production Supervisor | Harry A Kaufman |
-| assistant to john murray anderson | Arny Saint Subber |
-| assistant to mr. chaney | Peggy Clark |
-| assistant to mr. livingston | Kasia Spilos |
-| assistant to robert alton | Harry Pogue |
-| production supervisor | Harry A Kaufman |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

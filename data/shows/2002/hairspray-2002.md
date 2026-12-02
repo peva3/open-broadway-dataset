@@ -1394,6 +1394,10 @@ people:
       name: "Seth Farber"
       person_id: "99334"
     - department: "music"
+      role: "Music Arrangements"
+      name: "Marc Shaiman"
+      person_id: "72057"
+    - department: "music"
       role: "Orchestrations"
       name: "Harold Wheeler"
       person_id: "43476"
@@ -1710,6 +1714,9 @@ people:
       name: "The Aspen Group"
       person_id: "ibdbp-theaspengroup"
   crew:
+    - role: "promotions"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "associate company manager"
       name: "Aliza Wassner"
       person_id: "3635"
@@ -1719,12 +1726,24 @@ people:
     - role: "press representative"
       name: "Don Summa"
       person_id: "24116"
+    - role: "music preparation"
+      name: "Emily Grishman Music Preparation"
+      person_id: "30709"
     - role: "production stage manager"
       name: "Frank Lombardi"
       person_id: "35687"
+    - role: "musical coordinator"
+      name: "John Miller"
+      person_id: "58164"
+    - role: "dance captain"
+      name: "Lindsay Thomas"
+      person_id: "67864"
     - role: "assistant stage manager"
       name: "Marisha Ploski"
       person_id: "74269"
+    - role: "production photographer"
+      name: "Paul Kolnik"
+      person_id: "87759"
     - role: "general manager"
       name: "Richard Frankel Productions"
       person_id: "92732"
@@ -1737,6 +1756,24 @@ people:
     - role: "assistant company manager"
       name: "Tracy Geltman"
       person_id: "106071"
+    - role: "Musical Coordinator"
+      name: "John Miller"
+      person_id: "58164"
+    - role: "Assistant to David Rockwell"
+      name: "Michael Dereskewicz"
+      person_id: "pbp-michaeldereskewicz"
+    - role: "Assistant to David Rockwell"
+      name: "Joanie Schlafer"
+      person_id: "56071"
+    - role: "Assistant to William Ivey-Long"
+      name: "Melissa-Anne Blizzard"
+      person_id: "pbp-melissaanneblizzard"
+    - role: "Assistant to William Ivey Long"
+      name: "Donald Sanders"
+      person_id: "24366"
+    - role: "Production Supervisor"
+      name: "Steven Beckler"
+      person_id: "101619"
     - role: "Production Stage Manager"
       name: "Steven Beckler"
       person_id: "101619"
@@ -1746,12 +1783,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Marisha Ploski"
       person_id: "74269"
+    - role: "Technical Supervisor"
+      name: "Tech Production Services, Inc."
+      person_id: "pbp-techproductionservicesinc"
     - role: "Casting"
       name: "Bernard Telsey"
       person_id: "9697"
     - role: "Casting"
       name: "Craig Burns"
       person_id: "pbp-craigburns"
+    - role: "Dance Captain"
+      name: "Greg Graham"
+      person_id: "41883"
     - role: "General Manager"
       name: "Richard Frankel Productions"
       person_id: "92732"
@@ -1800,6 +1843,27 @@ people:
     - role: "Assistant Stage Manager"
       name: "Thomas J Gates"
       person_id: "104552"
+    - role: "Dance Captain"
+      name: "Michelle Kittrell"
+      person_id: "79426"
+    - role: "Dance Captain"
+      name: "Rusty Mowery"
+      person_id: "97018"
+    - role: "Dance Captain"
+      name: "Joe Abraham"
+      person_id: "pbp-joeabraham"
+    - role: "Dance Captain"
+      name: "Jason Snow"
+      person_id: "53190"
+    - role: "Dance Captain"
+      name: "Brooke Engen"
+      person_id: "13068"
+    - role: "Dance Captain"
+      name: "Robbie Roby"
+      person_id: "pbp-robbieroby"
+    - role: "Dance Captain"
+      name: "Lindsay Thomas"
+      person_id: "67864"
     - role: "Company Manager"
       name: "Sammy Ledbetter"
       person_id: "98281"
@@ -5206,6 +5270,7 @@ No guest appearances recorded.
 | Composer | Marc Shaiman |
 | Conductor | Lon Hoyt |
 | Lyricist | Marc Shaiman, Scott Wittman |
+| Music Arrangements | Marc Shaiman |
 | Musical Director | Lon Hoyt |
 | Orchestrations | Harold Wheeler |
 | Orchestrator | Harold Wheeler |
@@ -5293,24 +5358,36 @@ No guest appearances recorded.
 | Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Company Manager | Tracy Geltman |
 | Assistant Stage Manager | Jason Brouillard, Marisha Ploski, Thomas J Gates |
+| Assistant to David Rockwell | Joanie Schlafer, Michael Dereskewicz |
+| Assistant to William Ivey Long | Donald Sanders |
+| Assistant to William Ivey-Long | Melissa-Anne Blizzard |
 | Associate Company Manager | Aliza Wassner, Tracy Geltman |
 | Casting | Bernard Telsey, Bernard Telsey Casting, Inc., Craig Burns |
 | Company Manager | Aliza Wassner, Marc Borsak, Sammy Ledbetter |
+| Dance Captain | Brooke Engen, Greg Graham, Jason Snow, Joe Abraham, Lindsay Thomas, Michelle Kittrell, Robbie Roby, Rusty Mowery |
 | General Manager | Laura Green, Richard Frankel Productions |
 | General Press Representative | Richard Kornberg &amp; Associates |
+| Musical Coordinator | John Miller |
 | Press Representative | Alyssa Hart, Carrie Friedman, Don Summa, Richard Kornberg, Rick Miramontez, Tom D'Ambrosio |
 | Production Stage Manager | Frank Lombardi, Lois Griffing, Steven Beckler |
+| Production Supervisor | Steven Beckler |
 | Promotions/Marketing | TMG - The Marketing Group |
 | Stage Manager | J Philip Bassett, Marisha Ploski |
+| Technical Supervisor | Tech Production Services, Inc. |
 | advertising | Inc. Serino Coyne |
 | assistant company manager | Tracy Geltman |
 | assistant stage manager | Marisha Ploski |
 | associate company manager | Aliza Wassner |
 | casting | Inc. Bernard Telsey Casting |
 | company manager | Sammy Ledbetter |
+| dance captain | Lindsay Thomas |
 | general manager | Richard Frankel Productions |
+| music preparation | Emily Grishman Music Preparation |
+| musical coordinator | John Miller |
 | press representative | Don Summa |
+| production photographer | Paul Kolnik |
 | production stage manager | Frank Lombardi |
+| promotions | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Orchestra
 
@@ -5354,36 +5431,23 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant to David Rockwell | Joanie Schlafer, Michael Dereskewicz |
-| Assistant to William Ivey Long | Donald Sanders |
-| Assistant to William Ivey-Long | Melissa-Anne Blizzard |
 | Associate to David Rockwell | Barry Richards |
 | Based on the New Line Cinema film written and directed by | John Waters |
 | Book | Mark O'Donnell, Thomas Meehan |
 | Consultant | John Waters |
-| Dance Captain | Brooke Engen, Greg Graham, Jason Snow, Joe Abraham, Lindsay Thomas, Michelle Kittrell, Robbie Roby, Rusty Mowery |
 | In Association with | Allan S. Gordon, Bonnie Osher, Clear Channel Entertainment, Dede Harris, John Osher, Kardana Productions |
 | Lyrics | Marc Shaiman, Scott Wittman |
 | Music | Marc Shaiman |
-| Music Arrangements | Marc Shaiman |
 | Music Copying | Emily Grishman Music Preparation |
-| Musical Coordinator | John Miller |
 | Onstage Glockenspiel | Joel Vig, Kevin Meaney |
 | Photographer | Paul Kolnik |
-| Production Supervisor | Steven Beckler |
-| Technical Supervisor | Tech Production Services, Inc. |
 | World Premiere Produced in Seattle, Washington with | The 5th Avenue Theatre |
 | assistant (to david rockwell) | Joanie Schlafer |
 | assistant (to william ivey-long) | Donald Sanders |
 | associate (to david rockwell) | Barry Richards |
 | consultant | John Waters |
-| dance captain | Lindsay Thomas |
 | exclusive tour direction | "i" On The Road |
 | glockenspiel (onstage) | Joel Vig |
-| music preparation | Emily Grishman Music Preparation |
-| musical coordinator | John Miller |
-| production photographer | Paul Kolnik |
-| promotions | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | technical supervision | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

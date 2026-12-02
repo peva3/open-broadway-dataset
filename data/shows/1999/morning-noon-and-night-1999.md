@@ -101,9 +101,15 @@ people:
     - role: "assistant company manager"
       name: "Manjit Kapany"
       person_id: "71867"
+    - role: "creative consultant"
+      name: "Paul Spencer"
+      person_id: "88009"
     - role: "lct general manager"
       name: "Steven C Callahan"
       person_id: "101633"
+    - role: "Creative Consultant"
+      name: "Paul Spencer"
+      person_id: "88009"
     - role: "Production Manager"
       name: "Jeff Hamlin"
       person_id: "54180"
@@ -364,6 +370,7 @@ No design credits recorded.
 | Assistant General Manager | Mala Yee Mosher |
 | Assistant Production Manager | Paul Smithyman |
 | Company Manager | Susan Sampliner |
+| Creative Consultant | Paul Spencer |
 | General Manager | Steven C Callahan |
 | General Press Representative | Philip Rinaldi |
 | LCT General Manager | Steven C Callahan |
@@ -371,6 +378,7 @@ No design credits recorded.
 | LCT Production Manager | Jeff Hamlin |
 | Production Manager | Jeff Hamlin |
 | assistant company manager | Manjit Kapany |
+| creative consultant | Paul Spencer |
 | lct general manager | Steven C Callahan |
 | lct production manager | Jeff Hamlin |
 
@@ -383,10 +391,8 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Commissioned by | The Raymond F. Kravis Center for the Performing Arts |
-| Creative Consultant | Paul Spencer |
 | Photographer | Paula Court |
 | Sound | Marc Salzberg |
-| creative consultant | Paul Spencer |
 
 ## Box Office
 

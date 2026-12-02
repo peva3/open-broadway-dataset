@@ -757,6 +757,10 @@ people:
       name: "Kurt Weill"
       person_id: "64241"
     - department: "music"
+      role: "Music Arrangements"
+      name: "Kurt Weill"
+      person_id: "64241"
+    - department: "music"
       role: "Lyricist"
       name: "Alan Jay Lerner"
       person_id: "1849"
@@ -813,6 +817,12 @@ people:
       name: "Cheryl Crawford"
       person_id: "17495"
   crew:
+    - role: "assistant to miss ballard"
+      name: "Anna Hill Johnstone"
+      person_id: "5570"
+    - role: "assistant to mr. weill on ballet music"
+      name: "Irving Schlein"
+      person_id: "48800"
     - role: "stage manager"
       name: "James C Wicker"
       person_id: "51297"
@@ -822,6 +832,12 @@ people:
     - role: "production stage manager"
       name: "Robert Calley"
       person_id: "93844"
+    - role: "Assistant to Mr. Weill on Ballet Music"
+      name: "Irving Schlein"
+      person_id: "48800"
+    - role: "Assistant to Miss Ballard"
+      name: "Anna Hill Johnstone"
+      person_id: "5570"
     - role: "Production Stage Manager"
       name: "Robert Calley"
       person_id: "93844"
@@ -1187,6 +1203,7 @@ No guest appearances recorded.
 | --- | --- |
 | Composer | Kurt Weill |
 | Lyricist | Alan Jay Lerner |
+| Music Arrangements | Kurt Weill |
 | Musical Director | Joseph Littau |
 | Orchestrations | Kurt Weill |
 | Orchestrator | Kurt Weill |
@@ -1222,9 +1239,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Miss Ballard | Anna Hill Johnstone |
+| Assistant to Mr. Weill on Ballet Music | Irving Schlein |
 | General Manager | John Yorke |
 | Production Stage Manager | Robert Calley |
 | Stage Manager | James C Wicker, Jules Racine |
+| assistant to miss ballard | Anna Hill Johnstone |
+| assistant to mr. weill on ballet music | Irving Schlein |
 | general manager | John Yorke |
 | production stage manager | Robert Calley |
 | stage manager | James C Wicker |
@@ -1237,15 +1258,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant to Miss Ballard | Anna Hill Johnstone |
-| Assistant to Mr. Weill on Ballet Music | Irving Schlein |
 | Book | Alan Jay Lerner |
 | Lyrics | Alan Jay Lerner |
 | Music | Kurt Weill |
-| Music Arrangements | Kurt Weill |
 | Orchestra Manager | Morris Stonzek |
-| assistant to miss ballard | Anna Hill Johnstone |
-| assistant to mr. weill on ballet music | Irving Schlein |
 | orchestra manager | Morris Stonzek |
 | theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

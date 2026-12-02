@@ -274,7 +274,13 @@ people:
     - role: "Producer"
       name: "Max Gordon"
       person_id: "77337"
-  crew: []
+  crew:
+    - role: "production supervisor"
+      name: "Arnold Saint Subber"
+      person_id: "6740"
+    - role: "Production Supervisor"
+      name: "Arnold Saint Subber"
+      person_id: "6740"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -317,7 +323,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -444,7 +449,10 @@ No guest appearances recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Supervisor | Arnold Saint Subber |
+| production supervisor | Arnold Saint Subber |
 
 ## Orchestra
 
@@ -457,8 +465,6 @@ No orchestra credits recorded.
 | Book | George S Kaufman, Nunnally Johnson |
 | Lyrics | Ira Gershwin |
 | Music | Arthur Schwartz |
-| Production Supervisor | Arnold Saint Subber |
-| production supervisor | Arnold Saint Subber |
 
 ## Box Office
 
@@ -481,7 +487,6 @@ The preparations for the wedding of young lovers Madge Bennett and Ned Scott are
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.

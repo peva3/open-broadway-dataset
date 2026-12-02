@@ -321,6 +321,9 @@ people:
     - role: "Advertising and Marketing"
       name: "AKA"
       person_id: "pbp-aka"
+    - role: "Production Photographer"
+      name: "Carol Rosegg"
+      person_id: "14815"
     - role: "Production Manager"
       name: "Aurora Productions"
       person_id: "7773"
@@ -694,6 +697,7 @@ No music credits recorded.
 | Marketing | AKA |
 | Press Representative | Sam Rudy, Shane Marshall Brown |
 | Production Manager | Aurora Productions |
+| Production Photographer | Carol Rosegg |
 | Production Stage Manager | Robert Bennett |
 | Stage Manager | Lois Griffing |
 | press associate | Shane Marshall Brown |
@@ -709,7 +713,6 @@ No orchestra credits recorded.
 | Digital and Interactive | AKA |
 | Original Production | Vineyard Theatre |
 | Production Management | Aurora Productions |
-| Production Photographer | Carol Rosegg |
 
 ## Box Office
 

@@ -168,6 +168,10 @@ people:
       role: "Conductor"
       name: "Alexander Haas"
       person_id: "2634"
+    - department: "music"
+      role: "Music Arrangements"
+      name: "Alexander Haas"
+      person_id: "2634"
     - department: "writing"
       role: "playwright"
       name: "Leslie Stokes"
@@ -219,6 +223,9 @@ people:
     - role: "company manager"
       name: "Herman Bernstein"
       person_id: "46776"
+    - role: "assistant to raymond sovey"
+      name: "Jean Tait"
+      person_id: "53772"
     - role: "assistant stage manager"
       name: "John Fearnley"
       person_id: "57436"
@@ -369,6 +376,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Conductor | Alexander Haas |
+| Music Arrangements | Alexander Haas |
 | conductor | Alexander Haas |
 
 ## Direction and Choreography
@@ -403,6 +411,7 @@ No guest appearances recorded.
 | Press Representative | Richard Maney |
 | Stage Manager | Elbert Gruver |
 | assistant stage manager | John Fearnley |
+| assistant to raymond sovey | Jean Tait |
 | company manager | Herman Bernstein |
 | press representative | Richard Maney |
 | stage manager | Elbert Gruver |
@@ -415,8 +424,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Music Arrangements | Alexander Haas |
-| assistant to raymond sovey | Jean Tait |
 | theatre owner / operator | Sam H Grisman |
 
 ## Box Office

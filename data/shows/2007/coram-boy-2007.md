@@ -455,6 +455,14 @@ people:
       role: "source material (based on novel)"
       name: "Jamila Gavin"
       person_id: "52372"
+    - department: "writing"
+      role: "dramaturg (uk)"
+      name: "Tom Morris"
+      person_id: "105523"
+    - department: "writing"
+      role: "UK Dramaturg"
+      name: "Tom Morris"
+      person_id: "105523"
     - department: "direction"
       role: "fight director (original)"
       name: "Alision De Burgh"
@@ -748,9 +756,24 @@ people:
     - role: "general manager"
       name: "Ltd. 101 Productions"
       person_id: "79"
+    - role: "fight captain"
+      name: "Eric William Morris"
+      person_id: "31287"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "press representative"
       name: "Joe Perrotta"
       person_id: "56464"
+    - role: "musical coordinator"
+      name: "John Miller"
+      person_id: "58164"
+    - role: "technical supervisor"
+      name: "Juniper Street Productions"
+      person_id: "61541"
+    - role: "synthesizer programmer"
+      name: "Karl Mansfield"
+      person_id: "61917"
     - role: "production stage manager"
       name: "Kim Vernace"
       person_id: "63829"
@@ -766,10 +789,22 @@ people:
     - role: "casting"
       name: "StanczykCherpakov Casting"
       person_id: "100818"
+    - role: "dialect coach"
+      name: "Stephen Gabis"
+      person_id: "101270"
     - role: "company manager"
       name: "Thom Clay"
       person_id: "104303"
+    - role: "Synthesizer Programmer"
+      name: "Karl Mansfield"
+      person_id: "61917"
+    - role: "Music Preparation"
+      name: "Anixter Rice Music Services"
+      person_id: "pbp-anixterricemusicservices"
     - role: "Production Manager"
+      name: "David Benken"
+      person_id: "21536"
+    - role: "Technical Supervisor"
       name: "David Benken"
       person_id: "21536"
     - role: "Production Stage Manager"
@@ -781,9 +816,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Matthew Melchoirre"
       person_id: "76737"
+    - role: "Fight Captain"
+      name: "Eric William Morris"
+      person_id: "31287"
+    - role: "Technical Supervisor"
+      name: "Juniper Street Productions"
+      person_id: "61541"
     - role: "Casting"
       name: "StanczykCherpakov Casting"
       person_id: "100818"
+    - role: "Dialect Coach"
+      name: "Stephen Gabis"
+      person_id: "101270"
     - role: "General Manager"
       name: "101 Productions, Ltd."
       person_id: "pbp-101productionsltd"
@@ -808,6 +852,9 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "Press Representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
@@ -1374,21 +1421,33 @@ No guest appearances recorded.
 | Assistant Stage Manager | Matthew Melchoirre |
 | Casting | StanczykCherpakov Casting |
 | Company Manager | Thom Clay |
+| Dialect Coach | Stephen Gabis |
+| Fight Captain | Eric William Morris |
 | General Manager | 101 Productions, Ltd. |
 | General Press Representative | Adrian Bryan Brown, Aperture Public Relations, Ian Bjorklund, Joe Perrotta |
 | Marketing | HHC Marketing |
+| Music Preparation | Anixter Rice Music Services |
 | Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Ian Bjorklund, Joe Perrotta |
 | Production Manager | David Benken |
+| Production Photographer | Joan Marcus |
 | Production Stage Manager | Kim Vernace |
 | Stage Manager | Paul J Smith |
+| Synthesizer Programmer | Karl Mansfield |
+| Technical Supervisor | David Benken, Juniper Street Productions |
 | advertising | Inc. Spotco |
 | assistant stage manager | Matthew Melchoirre |
 | casting | StanczykCherpakov Casting |
 | company manager | Thom Clay |
+| dialect coach | Stephen Gabis |
+| fight captain | Eric William Morris |
 | general manager | Ltd. 101 Productions |
+| musical coordinator | John Miller |
 | press representative | Joe Perrotta |
+| production photographer | Joan Marcus |
 | production stage manager | Kim Vernace |
 | stage manager | Paul J Smith |
+| synthesizer programmer | Karl Mansfield |
+| technical supervisor | Juniper Street Productions |
 
 ## Orchestra
 
@@ -1410,23 +1469,9 @@ No guest appearances recorded.
 | --- | --- |
 | Adaptor | Helen Edmundson |
 | Author of the Novel <i>Coram Boy</i> | Jamila Gavin |
-| Dialect Coach | Stephen Gabis |
-| Fight Captain | Eric William Morris |
 | Music | Adrian Sutton |
 | Music Coordinator | John Miller |
-| Music Preparation | Anixter Rice Music Services |
-| Production Photographer | Joan Marcus |
-| Synthesizer Programmer | Karl Mansfield |
-| Technical Supervisor | David Benken, Juniper Street Productions |
-| UK Dramaturg | Tom Morris |
 | costume assistant | Brian Russman |
-| dialect coach | Stephen Gabis |
-| dramaturg (uk) | Tom Morris |
-| fight captain | Eric William Morris |
-| musical coordinator | John Miller |
-| production photographer | Joan Marcus |
-| synthesizer programmer | Karl Mansfield |
-| technical supervisor | Juniper Street Productions |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

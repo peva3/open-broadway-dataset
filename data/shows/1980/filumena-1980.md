@@ -295,6 +295,9 @@ people:
     - role: "production stage manager"
       name: "Larry Forde"
       person_id: "64695"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
     - role: "general manager"
       name: "Norman E Rothstein"
       person_id: "85396"
@@ -561,6 +564,7 @@ No guest appearances recorded.
 | general press representative | Seymour Krawitz |
 | press assistant | Scott Mauro |
 | press representative | Patricia Krawitz |
+| production photographer | Martha Swope |
 | production stage manager | Larry Forde |
 | stage manager | Robert Rigamonti |
 
@@ -576,7 +580,6 @@ No orchestra credits recorded.
 | Photographer | Martha Swope |
 | Produced in Association with | Mecca Productions |
 | Speech Consultant | Edith Skinner |
-| production photographer | Martha Swope |
 | speech consultant | Edith Skinner |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

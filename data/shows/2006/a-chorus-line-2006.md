@@ -722,6 +722,10 @@ people:
       name: "James Kirkwood"
       person_id: "51756"
     - department: "writing"
+      role: "conceiver"
+      name: "Michael Bennett"
+      person_id: "78460"
+    - department: "writing"
       role: "lighting designer (adaptation)"
       name: "Natasha Katz"
       person_id: "83878"
@@ -943,12 +947,30 @@ people:
     - role: "press representative"
       name: "Barlow Hartman Public Relations"
       person_id: "8447"
+    - role: "synthesizer programmer"
+      name: "Bruce Samuels"
+      person_id: "13243"
+    - role: "music copyist"
+      name: "Emily Grishman Music Preparation"
+      person_id: "30709"
     - role: "production stage manager"
       name: "Laurie Goldfeder"
       person_id: "65188"
+    - role: "assistant dance captain"
+      name: "Lyndy Franklin"
+      person_id: "70393"
+    - role: "automated lighting programmer"
+      name: "Matthew Hudson"
+      person_id: "76709"
     - role: "casting"
       name: "Megan Larche"
       person_id: "77962"
+    - role: "musical coordinator"
+      name: "Michael Keller"
+      person_id: "78841"
+    - role: "production photographer"
+      name: "Paul Kolnik"
+      person_id: "87759"
     - role: "advertising"
       name: "Inc. Serino Coyne"
       person_id: "99323"
@@ -961,7 +983,16 @@ people:
     - role: "stage manager"
       name: "Timothy Semon"
       person_id: "105099"
+    - role: "Musical Coordinator"
+      name: "Michael Keller"
+      person_id: "78841"
+    - role: "Synthesizer Programmer"
+      name: "Bruce Samuels"
+      person_id: "13243"
     - role: "Assistant Stage Manager"
+      name: "Michael Gorman"
+      person_id: "78714"
+    - role: "Dance Captain"
       name: "Michael Gorman"
       person_id: "78714"
     - role: "Production Manager"
@@ -979,6 +1010,9 @@ people:
     - role: "Casting"
       name: "Megan Larche Dominick"
       person_id: "pbp-meganlarchedominick"
+    - role: "Assistant Dance Captain"
+      name: "Lyndy Franklin"
+      person_id: "70393"
     - role: "General Manager"
       name: "Alan Wasser Associates"
       person_id: "1954"
@@ -1015,6 +1049,9 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Production Photographer"
+      name: "Paul Kolnik"
+      person_id: "87759"
     - role: "Production Stage Manager"
       name: "Laurie Goldfeder"
       person_id: "65188"
@@ -1033,6 +1070,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "Kathryn L McKee"
       person_id: "62646"
+    - role: "Dance Captain"
+      name: "Lyndy Franklin"
+      person_id: "70393"
+    - role: "Assistant Dance Captain"
+      name: "Grant Turner"
+      person_id: "41833"
     - role: "Company Manager"
       name: "Adam J Miller"
       person_id: "788"
@@ -2223,31 +2266,42 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Company Manager | Michael Altbaum |
+| Assistant Dance Captain | Grant Turner, Lyndy Franklin |
 | Assistant Stage Manager | Jon Krause, Kathryn L McKee, Michael Gorman, Timothy R Semon |
 | Associate Company Manager | Adam J Miller |
 | Associate General Manager | Aaron Lustbader |
 | Casting | Binder Casting, Jay Binder, Megan Larche, Megan Larche Dominick |
 | Company Manager | Adam J Miller, Susan Bell |
+| Dance Captain | Lyndy Franklin, Michael Gorman |
 | General Manager | Alan Wasser Associates |
 | General Press Representative | Barlow Hartman |
 | Marketing | TMG - The Marketing Group |
 | Marketing Manager | Apel |
 | Marketing Services | TMG - The Marketing Group |
+| Musical Coordinator | Michael Keller |
 | Press Representative | Andy Snyder, Barlow Hartman Public Relations, John Barlow, Michael Hartman, Wayne Wolfe |
 | Production Manager | Arthur P Siccardi, Arthur Siccardi |
+| Production Photographer | Paul Kolnik |
 | Production Stage Manager | Laurie Goldfeder, William Joseph Barnes |
 | Stage Manager | Justin Scribner, Laurie Goldfeder, Timothy R Semon |
+| Synthesizer Programmer | Bruce Samuels |
 | Website Design & Online Marketing Strategy | Damian Bazadona, Sara Fitzpatrick, Situation Interactive, Situation Marketing, Steve Tate |
 | advertising | Inc. Serino Coyne |
+| assistant dance captain | Lyndy Franklin |
 | associate company manager | Adam J Miller |
+| automated lighting programmer | Matthew Hudson |
 | casting | Megan Larche |
 | company manager | Susan Bell |
 | general manager | Alan Wasser Associates |
 | marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| music copyist | Emily Grishman Music Preparation |
+| musical coordinator | Michael Keller |
 | press representative | Barlow Hartman Public Relations |
 | production manager | Arthur Siccardi |
+| production photographer | Paul Kolnik |
 | production stage manager | Laurie Goldfeder |
 | stage manager | Timothy Semon |
+| synthesizer programmer | Bruce Samuels |
 | web design/online marketing strategy | Steve Tate |
 
 ## Orchestra
@@ -2295,27 +2349,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Dance Captain | Grant Turner, Lyndy Franklin |
 | Book | James Kirkwood, Nicholas Dante |
 | Conception | Michael Bennett |
-| Dance Captain | Lyndy Franklin, Michael Gorman |
 | General Management Associate | Connie Yung, Jake Hirzel, Thom Mitchell |
 | Lyrics | Edward Kleban |
 | Music | Marvin Hamlisch |
 | Music Copying | Emily Grishman Music Preparation |
-| Musical Coordinator | Michael Keller |
-| Production Photographer | Paul Kolnik |
 | Production Staff | Actors' Equity Association |
 | Reed 3 | Rick Heckman |
 | Rehearsal Pianist | John O'Neill |
-| Synthesizer Programmer | Bruce Samuels |
-| assistant dance captain | Lyndy Franklin |
-| automated lighting programmer | Matthew Hudson |
-| conceiver | Michael Bennett |
-| music copyist | Emily Grishman Music Preparation |
-| musical coordinator | Michael Keller |
-| production photographer | Paul Kolnik |
-| synthesizer programmer | Bruce Samuels |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

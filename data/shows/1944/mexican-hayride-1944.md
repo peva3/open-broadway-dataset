@@ -1024,6 +1024,9 @@ people:
     - role: "general press representative"
       name: "Bill Doll"
       person_id: "11105"
+    - role: "assistant to mr. todd"
+      name: "Harry Bloomfield"
+      person_id: "43772"
     - role: "stage manager"
       name: "John Scott"
       person_id: "58522"
@@ -1033,12 +1036,21 @@ people:
     - role: "press representative"
       name: "Lewis Harmon"
       person_id: "67025"
+    - role: "assistant to mr. haakon"
+      name: "Margaret Sande"
+      person_id: "72639"
+    - role: "assistant to mr. jenkins"
+      name: "Peggy Clark"
+      person_id: "88510"
     - role: "general stage manager"
       name: "Sammy Lambert"
       person_id: "98280"
     - role: "company manager"
       name: "William G Norton"
       person_id: "110652"
+    - role: "assistant to mr. short"
+      name: "William Strahlman"
+      person_id: "111546"
     - role: "General Stage Manager"
       name: "Sammy Lambert"
       person_id: "98280"
@@ -1370,6 +1382,10 @@ No guest appearances recorded.
 | Press Representative | Lewis Harmon |
 | Stage Manager | John Scott |
 | advertising | Lawrence Weiner |
+| assistant to mr. haakon | Margaret Sande |
+| assistant to mr. jenkins | Peggy Clark |
+| assistant to mr. short | William Strahlman |
+| assistant to mr. todd | Harry Bloomfield |
 | company manager | William G Norton |
 | general press representative | Bill Doll |
 | general stage manager | Sammy Lambert |
@@ -1388,10 +1404,6 @@ No orchestra credits recorded.
 | Lyrics | Cole Porter |
 | Music | Cole Porter |
 | Musical Contractor | Charles Kunen |
-| assistant to mr. haakon | Margaret Sande |
-| assistant to mr. jenkins | Peggy Clark |
-| assistant to mr. short | William Strahlman |
-| assistant to mr. todd | Harry Bloomfield |
 
 ## Box Office
 

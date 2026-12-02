@@ -360,6 +360,9 @@ people:
     - role: "Stage Manager"
       name: "Jamie Greathouse"
       person_id: "52342"
+    - role: "Dialect Coach"
+      name: "Kate Wilson"
+      person_id: "62142"
     - role: "Casting"
       name: "The TRC Company"
       person_id: "pbp-thetrccompany"
@@ -387,6 +390,9 @@ people:
     - role: "Marketing"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "Company Manager"
       name: "Bobby Driggers"
       person_id: "12271"
@@ -726,10 +732,12 @@ No guest appearances recorded.
 | Advertising | Serino Coyne |
 | Casting | Tara Rubin Casting, The TRC Company |
 | Company Manager | Bobby Driggers, Penelope Daulton |
+| Dialect Coach | Kate Wilson |
 | General Press Representative | Aperture Public Relations |
 | Marketing | Serino Coyne |
 | Press Representative | Adrian Bryan Brown, Amy Kass, Boneau  Bryan Brown, Heath Schwartz, Matt Polk |
 | Production Manager | Peter Fulbright, Tech Production Services, Inc. |
+| Production Photographer | Joan Marcus |
 | Production Stage Manager | Arthur Gaffin |
 | Stage Manager | Jamie Greathouse |
 
@@ -743,11 +751,9 @@ No orchestra credits recorded.
 | --- | --- |
 | Authors' Representative | Judy Goetz Sanger |
 | Based on the novel <i>Washington Square</i> by | Henry James |
-| Dialect Coach | Kate Wilson |
 | Digital Outreach & Website | Serino Coyne |
 | General Management | 101 Productions, Ltd. |
 | Original Music | Peter Golub |
-| Production Photographer | Joan Marcus |
 
 ## Box Office
 

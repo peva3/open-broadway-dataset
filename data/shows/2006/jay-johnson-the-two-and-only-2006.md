@@ -46,9 +46,25 @@ people:
       name: "Jay Johnson"
       person_id: "53295"
     - department: "writing"
+      role: "conceiver"
+      name: "Paul Kreppel"
+      person_id: "87763"
+    - department: "writing"
       role: "Writer"
       name: "Jay Johnson"
       person_id: "53295"
+    - department: "writing"
+      role: "Conceiver"
+      name: "Jay Johnson"
+      person_id: "53295"
+    - department: "writing"
+      role: "Conceiver"
+      name: "Murphy Cross"
+      person_id: "83011"
+    - department: "writing"
+      role: "Conceiver"
+      name: "Paul Kreppel"
+      person_id: "87763"
     - department: "direction"
       role: "director"
       name: "Paul Kreppel"
@@ -180,6 +196,9 @@ people:
     - role: "company manager"
       name: "A Scott Falk"
       person_id: "335"
+    - role: "production photographer"
+      name: "Carol Rosegg"
+      person_id: "14815"
     - role: "general manager"
       name: "Gindi Theatrical Management"
       person_id: "40609"
@@ -457,6 +476,7 @@ No music credits recorded.
 | general manager | Gindi Theatrical Management |
 | press representative | OriglioMiramontez Co |
 | production manager | Jeff Wild |
+| production photographer | Carol Rosegg |
 | production stage manager | Lori Ann Zepp |
 
 ## Orchestra
@@ -469,15 +489,12 @@ No orchestra credits recorded.
 | --- | --- |
 | Assistant Set Design | Jessie Moore |
 | Associate Set Design | Jo Winiarski |
-| Conceiver | Jay Johnson, Murphy Cross, Paul Kreppel |
 | Original Music | Michael Andreas |
 | Photographer | Carol Rosegg, Ed Krieger |
 | Presented in 2006, Burbank | Colony Theatre |
 | Presented in 2006, Cambridge | American Repertory Theater |
 | Set Design | Beowulf Boritt |
 | World Premiere Presented in 2004, New York City | Atlantic Theater Company |
-| conceiver | Paul Kreppel |
-| production photographer | Carol Rosegg |
 | theatre owner / operator | Donald Tick |
 | world premier (presented in 2004) | Atlantic Theatre Company |
 

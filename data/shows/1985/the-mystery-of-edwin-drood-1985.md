@@ -804,12 +804,21 @@ people:
     - role: "company manager"
       name: "Bob MacDonald"
       person_id: "12076"
+    - role: "dialect coach"
+      name: "Cindia Huppeler"
+      person_id: "18261"
     - role: "production stage manager"
       name: "James Harker"
       person_id: "51619"
     - role: "nysf general manager"
       name: "Laurel Ann Wilson"
       person_id: "65048"
+    - role: "vocal coach"
+      name: "Marge Rivingston"
+      person_id: "72755"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
     - role: "nysf general press representative"
       name: "Merle Debuskey"
       person_id: "78261"
@@ -819,15 +828,42 @@ people:
     - role: "nysf press representative"
       name: "Richard Kornberg"
       person_id: "92887"
+    - role: "dance captain"
+      name: "Rob Marshall"
+      person_id: "93609"
     - role: "stage manager"
       name: "Robin Herskowitz"
       person_id: "95137"
     - role: "nysf casting"
       name: "Rosemarie Tichler"
       person_id: "96268"
+    - role: "music contractor"
+      name: "\"Red\" Seymour Press"
+      person_id: "99366"
     - role: "assistant company manager"
       name: "Susan Sampliner"
       person_id: "102179"
+    - role: "Assistant to Ms. Daniele"
+      name: "Rob Marshall"
+      person_id: "93609"
+    - role: "Dance Captain"
+      name: "Rob Marshall"
+      person_id: "93609"
+    - role: "Assistant to Mr. Shaw"
+      name: "Matthew Bliss"
+      person_id: "pbp-matthewbliss"
+    - role: "Assistant to Mr. Davis"
+      name: "Laura Drawbaugh"
+      person_id: "64892"
+    - role: "Assistant to Mr. Davis"
+      name: "Mary L. Hayes"
+      person_id: "pbp-marylhayes"
+    - role: "Assistant to Mr. Gallo"
+      name: "Martha Contente"
+      person_id: "pbp-marthacontente"
+    - role: "Assistant to Mr. Morse"
+      name: "Tony Meola"
+      person_id: "105935"
     - role: "NYSF Production Manager"
       name: "Andrew Mihok"
       person_id: "4766"
@@ -840,9 +876,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "Michele Pigliavento"
       person_id: "79391"
+    - role: "Vocal Coach"
+      name: "Marjorie Rivingston"
+      person_id: "pbp-marjorierivingston"
     - role: "NYSF Casting"
       name: "Rosemarie Tichler"
       person_id: "96268"
+    - role: "Dialect Coach"
+      name: "Cindia Huppeler"
+      person_id: "18261"
     - role: "General Manager"
       name: "Laurel Ann Wilson"
       person_id: "65048"
@@ -2181,7 +2223,14 @@ No guest appearances recorded.
 | Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
 | Assistant Company Manager | Susan Sampliner |
 | Assistant Stage Manager | Laurent Giroux, Michele Pigliavento |
+| Assistant to Mr. Davis | Laura Drawbaugh, Mary L. Hayes |
+| Assistant to Mr. Gallo | Martha Contente |
+| Assistant to Mr. Morse | Tony Meola |
+| Assistant to Mr. Shaw | Matthew Bliss |
+| Assistant to Ms. Daniele | Rob Marshall |
 | Company Manager | Bob MacDonald, David Conte |
+| Dance Captain | Rob Marshall |
+| Dialect Coach | Cindia Huppeler |
 | General Manager | Laurel Ann Wilson |
 | NYSF Casting | Rosemarie Tichler |
 | NYSF General Manager | Laurel Ann Wilson |
@@ -2191,17 +2240,23 @@ No guest appearances recorded.
 | Press Representative | Richard Kornberg |
 | Production Stage Manager | James Harker |
 | Stage Manager | Robin Herskowitz |
+| Vocal Coach | Marjorie Rivingston |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant company manager | Susan Sampliner |
 | assistant stage manager | Michele Pigliavento |
 | company manager | Bob MacDonald |
+| dance captain | Rob Marshall |
+| dialect coach | Cindia Huppeler |
+| music contractor | "Red" Seymour Press |
 | nysf casting | Rosemarie Tichler |
 | nysf general manager | Laurel Ann Wilson |
 | nysf general press representative | Merle Debuskey |
 | nysf press representative | Richard Kornberg |
 | nysf production manager | Andrew Mihok |
+| production photographer | Martha Swope |
 | production stage manager | James Harker |
 | stage manager | Robin Herskowitz |
+| vocal coach | Marge Rivingston |
 
 ## Orchestra
 
@@ -2222,27 +2277,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant to Mr. Davis | Laura Drawbaugh, Mary L. Hayes |
-| Assistant to Mr. Gallo | Martha Contente |
-| Assistant to Mr. Morse | Tony Meola |
-| Assistant to Mr. Shaw | Matthew Bliss |
-| Assistant to Ms. Daniele | Rob Marshall |
 | Book | Rupert Holmes |
-| Dance Captain | Rob Marshall |
-| Dialect Coach | Cindia Huppeler |
 | Lyrics | Rupert Holmes |
 | Music | Rupert Holmes |
 | Music Copying | Music Preparation International |
 | Orchestra Contractor | Seymour Red Press |
 | Photographer | Martha Swope |
 | Suggested by the unfinished novel <i>The Mystery of Edwin Drood</i> | Charles Dickens |
-| Vocal Coach | Marjorie Rivingston |
-| dance captain | Rob Marshall |
-| dialect coach | Cindia Huppeler |
-| music contractor | "Red" Seymour Press |
-| production photographer | Martha Swope |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| vocal coach | Marge Rivingston |
 
 ## Box Office
 

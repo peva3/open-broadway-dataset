@@ -234,6 +234,12 @@ people:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "production photographer"
+      name: "Armen Kachaturian"
+      person_id: "6658"
+    - role: "production supervisor"
+      name: "Arthur Siccardi"
+      person_id: "7303"
     - role: "general manager"
       name: "Darwall Associates"
       person_id: "21355"
@@ -255,6 +261,9 @@ people:
     - role: "production stage manager"
       name: "Zoya Wyeth"
       person_id: "112642"
+    - role: "Production Supervisor"
+      name: "Arthur P Siccardi"
+      person_id: "7224"
     - role: "Production Stage Manager"
       name: "Zoya Kachadurian"
       person_id: "pbp-zoyakachadurian"
@@ -558,6 +567,7 @@ No music credits recorded.
 | Press Associate | David Roggensack, Glenna Freedman, Pete Sanders, Peter Cromarty |
 | Press Representative | Shirley Herz, Shirley+Herz+Associates |
 | Production Stage Manager | Zoya Kachadurian, Zoya Wyeth |
+| Production Supervisor | Arthur P Siccardi |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Stacey Fleischer |
 | casting | Deborah Brown Casting |
@@ -565,7 +575,9 @@ No music credits recorded.
 | general manager | Darwall Associates |
 | press associate | Pete Sanders |
 | press representative | Shirley+Herz+Associates |
+| production photographer | Armen Kachaturian |
 | production stage manager | Zoya Wyeth |
+| production supervisor | Arthur Siccardi |
 
 ## Orchestra
 
@@ -577,9 +589,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Photographer | Armen Kachaturian, T Charles Erickson |
 | Produced in association with | Charles Patsos |
-| Production Supervisor | Arthur P Siccardi |
-| production photographer | Armen Kachaturian |
-| production supervisor | Arthur Siccardi |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

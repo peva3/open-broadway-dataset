@@ -237,9 +237,18 @@ people:
     - role: "advertising"
       name: "Inc. Serino Coyne"
       person_id: "99323"
+    - role: "production associate"
+      name: "Shyrl Ponder"
+      person_id: "100006"
+    - role: "production supervisor"
+      name: "Thomas Ware"
+      person_id: "104806"
     - role: "casting"
       name: "Tracy Lilienfield"
       person_id: "106078"
+    - role: "Production Supervisor"
+      name: "Thomas Ware"
+      person_id: "104806"
     - role: "Production Stage Manager"
       name: "Arthur Gaffin"
       person_id: "7008"
@@ -471,6 +480,7 @@ No music credits recorded.
 | General Manager | Marvin A. Krauss Associates, Marvin A. Krauss Associates, Inc. |
 | Press Representative | The Pete Sanders Group |
 | Production Stage Manager | Arthur Gaffin |
+| Production Supervisor | Thomas Ware |
 | Stage Manager | Daniel Munson |
 | advertising | Inc. Serino Coyne |
 | casting | Tracy Lilienfield |
@@ -478,7 +488,9 @@ No music credits recorded.
 | company manager | Nina Skriloff |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| production associate | Shyrl Ponder |
 | production stage manager | Arthur Gaffin |
+| production supervisor | Thomas Ware |
 | stage manager | Daniel Munson |
 
 ## Orchestra
@@ -489,9 +501,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Production Supervisor | Thomas Ware |
-| production associate | Shyrl Ponder |
-| production supervisor | Thomas Ware |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

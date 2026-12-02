@@ -333,6 +333,9 @@ people:
     - role: "general manager"
       name: "Abbie M Strassler"
       person_id: "521"
+    - role: "fight captain"
+      name: "Bruce A Young"
+      person_id: "13113"
     - role: "company manager"
       name: "Edward J Nelson"
       person_id: "28009"
@@ -345,12 +348,18 @@ people:
     - role: "production stage manager"
       name: "John M Galo"
       person_id: "58017"
+    - role: "technical supervisor"
+      name: "Unitech"
+      person_id: "106378"
     - role: "Production Stage Manager"
       name: "John M Galo"
       person_id: "58017"
     - role: "Stage Manager"
       name: "Jenny Dewar"
       person_id: "54645"
+    - role: "Fight Captain"
+      name: "Bruce A Young"
+      person_id: "13113"
     - role: "Casting"
       name: "Jay Binder"
       person_id: "53242"
@@ -562,6 +571,7 @@ No music credits recorded.
 | Advertising | SpotCo |
 | Casting | Jay Binder |
 | Company Manager | Edward J Nelson |
+| Fight Captain | Bruce A Young |
 | General Manager | Abbie M Strassler |
 | General Press Representative | Barlow Hartman |
 | Press Representative | John Barlow, Michael Hartman, Wayne Wolfe |
@@ -569,9 +579,11 @@ No music credits recorded.
 | Stage Manager | Jenny Dewar |
 | casting | Jay Binder |
 | company manager | Edward J Nelson |
+| fight captain | Bruce A Young |
 | general manager | Abbie M Strassler |
 | production stage manager | John M Galo |
 | stage manager | Jenny Dewar |
+| technical supervisor | Unitech |
 
 ## Orchestra
 
@@ -581,15 +593,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Fight Captain | Bruce A Young |
 | Original Music | Colin Towns |
 | Photographer | Joan Marcus |
 | Set Design | Timothy O'Brien |
 | Special Effects | Gregory Meeh |
 | Technical Supervision | Unitech II, Corp |
-| fight captain | Bruce A Young |
 | public relations | Barlow Hartman Public Relations |
-| technical supervisor | Unitech |
 | theatre owner / operator | Irving Berlin |
 
 ## Box Office

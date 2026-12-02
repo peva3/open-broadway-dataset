@@ -253,6 +253,9 @@ people:
     - role: "production stage manager"
       name: "Marti McIntosh"
       person_id: "75194"
+    - role: "dialect coach"
+      name: "Suzanne Celeste Brown"
+      person_id: "102314"
     - role: "Production Manager"
       name: "Juniper Street Productions"
       person_id: "61541"
@@ -262,6 +265,9 @@ people:
     - role: "Stage Manager"
       name: "Bernita Robinson"
       person_id: "9805"
+    - role: "Dialect Coach"
+      name: "Suzanne Celeste Brown"
+      person_id: "102314"
     - role: "General Manager"
       name: "Alan Wasser"
       person_id: "1953"
@@ -630,6 +636,7 @@ No music credits recorded.
 | --- | --- |
 | Advertising | Barbara Eliran, Eliran Murphy Group, Jon Bierman, Sasha DeFazio, The Eliran Murphy Group, Ltd. |
 | Company Manager | Dwayne Mann |
+| Dialect Coach | Suzanne Celeste Brown |
 | General Manager | Alan Wasser, Allan Williams |
 | General Press Representative | Fifteen Minutes Public Relations |
 | Marketing | Type A Marketing |
@@ -639,6 +646,7 @@ No music credits recorded.
 | Stage Manager | Bernita Robinson |
 | advertising | Barbara Eliran |
 | company manager | Dwayne Mann |
+| dialect coach | Suzanne Celeste Brown |
 | general manager | Allan Williams |
 | production manager | Juniper Street Productions |
 | production stage manager | Marti McIntosh |
@@ -652,11 +660,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Dialect Coach | Suzanne Celeste Brown |
 | Produced in Association with | Ostar Productions |
 | Produced in Association with/Originating Theatre | Westport Country Playhouse |
 | Technical Supervision | Juniper Street Productions |
-| dialect coach | Suzanne Celeste Brown |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

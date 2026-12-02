@@ -135,6 +135,9 @@ people:
     - role: "general manager"
       name: "Ltd. Grq Productions"
       person_id: "37419"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
     - role: "general press representative"
       name: "Merle Debuskey"
       person_id: "78261"
@@ -325,6 +328,7 @@ No music credits recorded.
 | general manager | Ltd. Grq Productions |
 | general press representative | Merle Debuskey |
 | press representative | William Schelble |
+| production photographer | Martha Swope |
 | production stage manager | Mitch Erickson |
 | stage manager | Timothy Farmer |
 
@@ -341,7 +345,6 @@ No orchestra credits recorded.
 | Produced in Association with | Marlene Mancini |
 | Silhouettes | Jane Eakin |
 | Translator | Herbert Berghof, Uta Hagen |
-| production photographer | Martha Swope |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

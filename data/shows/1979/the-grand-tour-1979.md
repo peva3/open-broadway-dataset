@@ -595,6 +595,12 @@ people:
     - role: "stage manager"
       name: "Richard Elkow"
       person_id: "92689"
+    - role: "production photographer"
+      name: "Roger Greenawalt"
+      person_id: "95388"
+    - role: "dance captain"
+      name: "Tina Paul"
+      person_id: "105142"
     - role: "Production Stage Manager"
       name: "Mary Porter Hall"
       person_id: "76188"
@@ -610,6 +616,9 @@ people:
     - role: "Casting"
       name: "Feuer &amp; Ritzer"
       person_id: "pbp-feuerampritzer"
+    - role: "Dance Captain"
+      name: "Tina Paul"
+      person_id: "105142"
     - role: "General Manager"
       name: "Jack Schlissel"
       person_id: "50635"
@@ -944,6 +953,7 @@ No guest appearances recorded.
 | Assistant Stage Manager | Debra Lyman, Marc Schlackman |
 | Associate General Manager | Charles Willard |
 | Casting | Feuer  Ritzer, Feuer &amp; Ritzer |
+| Dance Captain | Tina Paul |
 | General Manager | Jack Schlissel, Jay Kingwill |
 | General Press Representative | Betty Lee Hunt, Maria Cristina Pucci |
 | Production Stage Manager | Mary Porter Hall |
@@ -952,8 +962,10 @@ No guest appearances recorded.
 | assistant stage manager | Marc Schlackman |
 | associate general manager | Charles Willard |
 | casting | Feuer  Ritzer |
+| dance captain | Tina Paul |
 | general manager | Jack Schlissel |
 | general press representative | Maria Cristina Pucci |
+| production photographer | Roger Greenawalt |
 | production stage manager | Mary Porter Hall |
 | stage manager | Richard Elkow |
 
@@ -969,14 +981,11 @@ No orchestra credits recorded.
 | Based upon the original play "Jacobowsky and the Colonel" | Franz Werfel |
 | Book | Mark Bramble, Michael Stewart |
 | Dance Arrangements | Peter Howard |
-| Dance Captain | Tina Paul |
 | Lyrics | Jerry Herman |
 | Music | Jerry Herman |
 | Photographer | Roger Greenawalt |
 | Poster Art | David Edward Byrd |
 | Produced in Association with | Carole Shorenstein Hays, Stewart F Lane |
-| dance captain | Tina Paul |
-| production photographer | Roger Greenawalt |
 | theatre owner / operator | The Messrs Nederlander |
 
 ## Box Office

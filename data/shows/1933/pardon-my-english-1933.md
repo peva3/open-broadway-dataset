@@ -712,6 +712,10 @@ people:
       name: "John McGowan"
       person_id: "pbp-johnmcgowan"
     - department: "design"
+      role: "settings"
+      name: "John Wenger"
+      person_id: "58811"
+    - department: "design"
       role: "costume designer"
       name: "Robert Ten Eyck"
       person_id: "94885"
@@ -964,6 +968,7 @@ No guest appearances recorded.
 | Scenic Design | John Wenger |
 | Scenic Designer | John Wenger |
 | costume designer | Robert Ten Eyck |
+| settings | John Wenger |
 
 ## Producing and Management
 
@@ -986,7 +991,6 @@ No orchestra credits recorded.
 | Book | Herbert Fields |
 | Lyrics | Ira Gershwin |
 | Music | George Gershwin |
-| settings | John Wenger |
 
 ## Box Office
 

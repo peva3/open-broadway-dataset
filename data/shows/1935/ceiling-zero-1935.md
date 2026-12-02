@@ -207,6 +207,10 @@ people:
       role: "Staging"
       name: "Antoinette Perry"
       person_id: "pbp-antoinetteperry"
+    - department: "direction"
+      role: "Director"
+      name: "Antoinette Perry"
+      person_id: "pbp-antoinetteperry"
     - department: "design"
       role: "scenic designer"
       name: "John Root"
@@ -361,6 +365,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Antoinette Perry |
 | Staging | Antoinette Perry |
 
 ## Design
@@ -425,3 +430,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Ceiling Zero](https://en.wikipedia.org/wiki/Ceiling_Zero) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/ceiling-zero-9734): opening-night credits, orchestra and understudies.

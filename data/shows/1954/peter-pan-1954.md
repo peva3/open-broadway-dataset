@@ -663,9 +663,18 @@ people:
     - role: "production stage manager"
       name: "Robert Linden"
       person_id: "94425"
+    - role: "music contractor"
+      name: "Sol Gusikoff"
+      person_id: "100468"
+    - role: "assistant to motley"
+      name: "Terrie Youngerman"
+      person_id: "103511"
     - role: "stage manager"
       name: "Walter Neal"
       person_id: "109225"
+    - role: "Music Contractor"
+      name: "Sol Gusikoff"
+      person_id: "100468"
     - role: "Production Manager"
       name: "Michael Jeffrey"
       person_id: "78814"
@@ -1027,13 +1036,16 @@ No guest appearances recorded.
 | Advertising | Lawrence Weiner |
 | Assistant Stage Manager | Frank Roberts |
 | General Manager | Herman Bernstein |
+| Music Contractor | Sol Gusikoff |
 | Press Representative | Michel Mok |
 | Production Manager | Michael Jeffrey |
 | Production Stage Manager | Robert Linden |
 | Stage Manager | Walter Neal |
 | advertising | Lawrence Weiner |
 | assistant stage manager | Frank Roberts |
+| assistant to motley | Terrie Youngerman |
 | general manager | Herman Bernstein |
+| music contractor | Sol Gusikoff |
 | press representative | Michel Mok |
 | production manager | Michael Jeffrey |
 | production stage manager | Robert Linden |
@@ -1054,11 +1066,8 @@ No orchestra credits recorded.
 | Flying Supervisor | Peter Foy |
 | Lyrics | Carolyn Leigh |
 | Music | Mark Charlap |
-| Music Contractor | Sol Gusikoff |
-| assistant to motley | Terrie Youngerman |
 | flying effects | Joseph Kirby |
 | flying effects (supervision) | Peter Foy |
-| music contractor | Sol Gusikoff |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

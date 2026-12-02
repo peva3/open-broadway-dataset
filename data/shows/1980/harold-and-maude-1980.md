@@ -339,6 +339,9 @@ people:
     - role: "assistant stage manager"
       name: "Doug Bergman"
       person_id: "25573"
+    - role: "music contractor"
+      name: "John Monaco"
+      person_id: "58182"
     - role: "general press representative"
       name: "Joshua Ellis"
       person_id: "60351"
@@ -348,6 +351,12 @@ people:
     - role: "stage manager"
       name: "Valentine Mayer"
       person_id: "106562"
+    - role: "Music Contractor"
+      name: "John Monaco"
+      person_id: "58182"
+    - role: "Assistant to Miss Klotz"
+      name: "David Toser"
+      person_id: "22355"
     - role: "Production Stage Manager"
       name: "Ben Strobach"
       person_id: "9311"
@@ -572,9 +581,11 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
 | Assistant Stage Manager | Doug Bergman |
+| Assistant to Miss Klotz | David Toser |
 | Company Manager | Malcolm Allen |
 | General Manager | Richard Horner, Richard Horner Associates, Ltd. |
 | General Press Representative | David LeShay, Joshua Ellis, Solters & Roskin, Inc., Solters &amp; Roskin, Inc., Tom Trenkle |
+| Music Contractor | John Monaco |
 | Press Assistant | Cindy Valk |
 | Press Associate | David LeShay |
 | Press Representative | Tom Trenkle |
@@ -585,6 +596,7 @@ No guest appearances recorded.
 | company manager | Malcolm Allen |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Joshua Ellis |
+| music contractor | John Monaco |
 | production stage manager | Ben Strobach |
 | stage manager | Valentine Mayer |
 
@@ -596,14 +608,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant to Miss Klotz | David Toser |
 | Manager | Malcolm Allen |
-| Music Contractor | John Monaco |
 | Music, Lyrics and Sounds | David Amram |
 | Scenery Supervisor | Lynn Pecktal |
 | Special Effects | Chic Silber |
 | Technical Coordinator | Arthur P Siccardi |
-| music contractor | John Monaco |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

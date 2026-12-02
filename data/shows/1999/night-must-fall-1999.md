@@ -273,6 +273,9 @@ people:
     - role: "production stage manager"
       name: "Anne Keefe"
       person_id: "5847"
+    - role: "technical supervisor"
+      name: "Arthur Siccardi"
+      person_id: "7303"
     - role: "stage manager"
       name: "Cynthia Bauer Espinosa"
       person_id: "20176"
@@ -285,6 +288,9 @@ people:
     - role: "casting"
       name: "Deborah Brown"
       person_id: "22665"
+    - role: "dialect coach"
+      name: "Elizabeth Smith"
+      person_id: "29754"
     - role: "general manager"
       name: "Erich Hamner"
       person_id: "31318"
@@ -306,9 +312,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "David Dartley"
       person_id: "21660"
+    - role: "Technical Supervisor"
+      name: "Theatrical Services, Inc."
+      person_id: "pbp-theatricalservicesinc"
     - role: "Casting"
       name: "Deborah Brown"
       person_id: "22665"
+    - role: "Dialect Coach"
+      name: "Elizabeth Smith"
+      person_id: "29754"
     - role: "General Manager"
       name: "Niko Companies, Ltd."
       person_id: "pbp-nikocompaniesltd"
@@ -673,6 +685,7 @@ No guest appearances recorded.
 | Assistant Stage Manager | David Dartley |
 | Casting | Deborah Brown |
 | Company Manager | Dan Swartz |
+| Dialect Coach | Elizabeth Smith |
 | General Manager | Erich Hamner, Niko Associates, Inc. (Manny Kladitis, Founder and President), Niko Companies, Ltd. |
 | General Press Representative | SpringerChicoine Public Relations |
 | National Press Representation | SpringerChicoine Public Relations |
@@ -680,15 +693,18 @@ No guest appearances recorded.
 | Production Manager | Anita Ross |
 | Production Stage Manager | Anne Keefe |
 | Stage Manager | Cynthia Bauer Espinosa |
+| Technical Supervisor | Theatrical Services, Inc. |
 | advertising | Wilner Advertising |
 | assistant stage manager | David Dartley |
 | casting | Deborah Brown |
 | company manager | Dan Swartz |
+| dialect coach | Elizabeth Smith |
 | general manager | Erich Hamner |
 | general press representative | SpringerChicoine Public Relations |
 | production manager | Anita Ross |
 | production stage manager | Anne Keefe |
 | stage manager | Cynthia Bauer Espinosa |
+| technical supervisor | Arthur Siccardi |
 
 ## Orchestra
 
@@ -699,13 +715,9 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Set Design | Vicki Davis |
-| Dialect Coach | Elizabeth Smith |
 | Music | David Van+Tieghem |
 | Photographer | Joan Marcus |
 | Set Design | James Noone |
-| Technical Supervisor | Theatrical Services, Inc. |
-| dialect coach | Elizabeth Smith |
-| technical supervisor | Arthur Siccardi |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

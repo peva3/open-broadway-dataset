@@ -638,6 +638,10 @@ people:
       role: "Musical Director"
       name: "David Mendoza"
       person_id: "22056"
+    - department: "music"
+      role: "Music Arrangements"
+      name: "Paul Van Loan"
+      person_id: "88061"
     - department: "direction"
       role: "director (staging)"
       name: "Catherine Littlefield"
@@ -897,6 +901,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Music Arrangements | Paul Van Loan |
 | Musical Director | David Mendoza |
 | lyricist | James Littlefield |
 | music arranger | Paul Van Loan |
@@ -945,7 +950,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Lyrics | James Littlefield, John Fortis |
 | Music | James Littlefield, John Fortis |
-| Music Arrangements | Paul Van Loan |
 
 ## Box Office
 

@@ -273,6 +273,12 @@ people:
     - role: "Stage Manager"
       name: "Olivia Roberts"
       person_id: "pbp-oliviaroberts"
+    - role: "Technical Supervisor"
+      name: "Juniper Street Productions"
+      person_id: "61541"
+    - role: "Dialect Coach"
+      name: "Jill McCulloch"
+      person_id: "pbp-jillmcculloch"
     - role: "Company Manager"
       name: "Cathy Kwon"
       person_id: "15521"
@@ -542,6 +548,7 @@ No guest appearances recorded.
 | Advertising | AKA |
 | Advertising & Marketing | AKA |
 | Company Manager | Cathy Kwon |
+| Dialect Coach | Jill McCulloch |
 | Digital & Interactive Marketing by | AKA |
 | General Manager | Alan Wasser, Allan Williams, Mark D Shacket |
 | General Press Representative | Aperture Public Relations |
@@ -549,6 +556,7 @@ No guest appearances recorded.
 | Production Manager | Patrick Molony |
 | Production Stage Manager | Howard Jepson |
 | Stage Manager | Olivia Roberts |
+| Technical Supervisor | Juniper Street Productions |
 
 ## Orchestra
 
@@ -558,10 +566,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Dialect Coach | Jill McCulloch |
 | General Management | Alan Wasser, Allan Williams, Mark Shacket |
 | Produced by Duncan C. Weldon and Paul Elliott for | Triumph Entertainment Ltd. |
-| Technical Supervisor | Juniper Street Productions |
 
 ## Box Office
 

@@ -65,6 +65,18 @@ people:
     - role: "producer"
       name: "Eva Price"
       person_id: "32660"
+    - role: "Presenter"
+      name: "Robert Ahrens"
+      person_id: "93677"
+    - role: "Presenter"
+      name: "Eva Price"
+      person_id: "32660"
+    - role: "Presenter"
+      name: "MEP"
+      person_id: "pbp-mep"
+    - role: "Presenter"
+      name: "Manny Kladitis"
+      person_id: "71881"
   crew:
     - role: "general press representative"
       name: "Sachs & Associates Sunshine"
@@ -222,6 +234,7 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Presenter | Eva Price, MEP, Manny Kladitis, Robert Ahrens |
 | producer | Eva Price |
 
 ## Stage Crew
@@ -244,7 +257,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Digital Outreach | Art Meets Commerce |
-| Presenter | Eva Price, MEP, Manny Kladitis, Robert Ahrens |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

@@ -206,6 +206,9 @@ people:
     - role: "assistant stage manager"
       name: "Ron Nguvu"
       person_id: "95661"
+    - role: "technical supervisor"
+      name: "Sander Hacker"
+      person_id: "98445"
     - role: "general press representative"
       name: "Susan Bloch"
       person_id: "102039"
@@ -215,6 +218,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Ron Nguvu"
       person_id: "95661"
+    - role: "Technical Supervisor"
+      name: "Sander Hacker"
+      person_id: "98445"
     - role: "General Manager"
       name: "Ken Myers"
       person_id: "63203"
@@ -386,11 +392,13 @@ No music credits recorded.
 | General Manager | Ken Myers |
 | General Press Representative | Susan Bloch |
 | Production Stage Manager | Murray Gitlin |
+| Technical Supervisor | Sander Hacker |
 | advertising | Hy Jacobs |
 | assistant stage manager | Ron Nguvu |
 | general manager | Ken Myers |
 | general press representative | Susan Bloch |
 | production stage manager | Murray Gitlin |
+| technical supervisor | Sander Hacker |
 
 ## Orchestra
 
@@ -401,8 +409,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Paintings | Robert Yodice |
-| Technical Supervisor | Sander Hacker |
-| technical supervisor | Sander Hacker |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

@@ -293,6 +293,9 @@ people:
       name: "Greg Holland"
       person_id: "41886"
   crew:
+    - role: "assistant to scott rudin"
+      name: "Aaron Janus"
+      person_id: "482"
     - role: "press associate"
       name: "Aaron Meier"
       person_id: "491"
@@ -314,6 +317,9 @@ people:
     - role: "associate general manager"
       name: "James Triner"
       person_id: "52228"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "assistant company manager"
       name: "Laura Penney"
       person_id: "64990"
@@ -323,6 +329,9 @@ people:
     - role: "advertising"
       name: "Inc. Spotco"
       person_id: "97728"
+    - role: "dialect coach"
+      name: "Stephen Gabis"
+      person_id: "101270"
     - role: "general manager"
       name: "Stuart Thompson Productions"
       person_id: "101875"
@@ -341,6 +350,9 @@ people:
     - role: "Casting"
       name: "David Caparelliotis"
       person_id: "21599"
+    - role: "Dialect Coach"
+      name: "Stephen Gabis"
+      person_id: "101270"
     - role: "General Manager"
       name: "Stuart Thompson Productions"
       person_id: "101875"
@@ -1266,6 +1278,7 @@ No guest appearances recorded.
 | Advertising | SPOTCo, Inc., SpotCo |
 | Casting | David Caparelliotis, Nancy Piccione |
 | Company Manager | Bobby Driggers |
+| Dialect Coach | Stephen Gabis |
 | General Manager | James Triner, Stuart Thompson Productions |
 | General Press Representative | Aperture Public Relations |
 | Marketing | TMG - The Marketing Group |
@@ -1276,13 +1289,16 @@ No guest appearances recorded.
 | Stage Manager | Elizabeth Moloney |
 | advertising | Inc. Spotco |
 | assistant company manager | Laura Penney |
+| assistant to scott rudin | Aaron Janus |
 | associate general manager | James Triner |
 | casting | Nancy Piccione |
 | company manager | Bobby Driggers |
+| dialect coach | Stephen Gabis |
 | general manager | Stuart Thompson Productions |
 | press associate | Aaron Meier |
 | press representative | Boneau  Bryan Brown |
 | production manager | Aurora Productions |
+| production photographer | Joan Marcus |
 | production stage manager | Charles Means |
 | stage manager | Elizabeth Moloney |
 
@@ -1296,13 +1312,9 @@ No orchestra credits recorded.
 | --- | --- |
 | Assistant Set Design | Yoshinori Tanakura |
 | Associate Set Design | Eric Renschler |
-| Dialect Coach | Stephen Gabis |
 | Original Music | David Van+Tieghem |
 | Photographer | Joan Marcus |
 | Set Design | John Lee Beatty |
-| assistant to scott rudin | Aaron Janus |
-| dialect coach | Stephen Gabis |
-| production photographer | Joan Marcus |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

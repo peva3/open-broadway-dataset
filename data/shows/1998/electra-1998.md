@@ -240,9 +240,15 @@ people:
     - role: "advertising"
       name: "Grey Entertainment & Media"
       person_id: "42110"
+    - role: "production supervisor"
+      name: "Larry Morley"
+      person_id: "64758"
     - role: "production stage manager"
       name: "Robert I Cohen"
       person_id: "94278"
+    - role: "Production Supervisor"
+      name: "Larry Morley"
+      person_id: "64758"
     - role: "Production Stage Manager"
       name: "Robert I Cohen"
       person_id: "94278"
@@ -280,6 +286,9 @@ people:
       name: "Judith Schell"
       person_id: "pbp-judithschell"
     - role: "Marketing"
+      name: "Pro-Marketing"
+      person_id: "pbp-promarketing"
+    - role: "Promotions"
       name: "Pro-Marketing"
       person_id: "pbp-promarketing"
     - role: "Advertising"
@@ -702,6 +711,8 @@ No guest appearances recorded.
 | Marketing | Pro-Marketing |
 | Press Representative | Candi Adams, Faith Wilson, James LL Morrison & Associates, James Morrison, Judith Schell, Tom D'Ambrosio |
 | Production Stage Manager | Robert I Cohen |
+| Production Supervisor | Larry Morley |
+| Promotions | Pro-Marketing |
 | Stage Manager | Emily N Wells |
 | advertising | Grey Entertainment & Media |
 | casting | Inc. Bernard Telsey Casting |
@@ -710,6 +721,7 @@ No guest appearances recorded.
 | marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Robert I Cohen |
+| production supervisor | Larry Morley |
 | stage manager | Emily N Wells |
 
 ## Orchestra
@@ -722,11 +734,8 @@ No orchestra credits recorded.
 | --- | --- |
 | Adapted | Frank McGuinness |
 | Photographer | Joan Marcus, T Charles Erickson |
-| Production Supervisor | Larry Morley |
-| Promotions | Pro-Marketing |
 | Set Design | Johan Engels |
 | This new version opened on September 11, 1997 at | Chichester Festival Theatre |
-| production supervisor | Larry Morley |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

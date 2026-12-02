@@ -667,15 +667,30 @@ people:
     - role: "casting"
       name: "Cindy Tolan"
       person_id: "18270"
+    - role: "automated lights programmer"
+      name: "Hillary Knox"
+      person_id: "47065"
     - role: "stage manager"
       name: "John M Atherlay"
       person_id: "58015"
+    - role: "musical coordinator"
+      name: "John Miller"
+      person_id: "58164"
     - role: "company manager"
       name: "Jolie Gabler"
       person_id: "59002"
+    - role: "technical supervisor"
+      name: "Juniper Street Productions"
+      person_id: "61541"
+    - role: "music copyist"
+      name: "Kaye Houston Music"
+      person_id: "62914"
     - role: "general manager"
       name: "Laura Heller"
       person_id: "64926"
+    - role: "dance captain"
+      name: "Marty Thomas"
+      person_id: "75433"
     - role: "press representative"
       name: "Pete Sanders"
       person_id: "88982"
@@ -685,7 +700,19 @@ people:
     - role: "advertising"
       name: "Sasha DeFazio"
       person_id: "98849"
+    - role: "Synthesizer Programmer"
+      name: "Karl Mansfield"
+      person_id: "61917"
+    - role: "Musical Coordinator"
+      name: "John Miller"
+      person_id: "58164"
+    - role: "Skating Coach"
+      name: "David Tankersley"
+      person_id: "22334"
     - role: "Production Manager"
+      name: "Juniper Street Productions"
+      person_id: "61541"
+    - role: "Technical Supervisor"
       name: "Juniper Street Productions"
       person_id: "61541"
     - role: "Production Stage Manager"
@@ -700,6 +727,9 @@ people:
     - role: "Casting"
       name: "Cindy Tolan"
       person_id: "18270"
+    - role: "Dance Captain"
+      name: "Marty Thomas"
+      person_id: "75433"
     - role: "General Manager"
       name: "Laura Heller"
       person_id: "64926"
@@ -721,6 +751,9 @@ people:
     - role: "Advertising"
       name: "Eliran Murphy Group"
       person_id: "pbp-eliranmurphygroup"
+    - role: "Dance Captain"
+      name: "Patti Murin"
+      person_id: "87358"
     - role: "Press Representative"
       name: "Blue Current Public Relations"
       person_id: "pbp-bluecurrentpublicrelations"
@@ -1570,21 +1603,31 @@ No guest appearances recorded.
 | Casting | Cindy Tolan |
 | Casting Associate | Adam Caldwell |
 | Company Manager | Jolie Gabler |
+| Dance Captain | Marty Thomas, Patti Murin |
 | General Manager | Laura Heller |
 | General Press Representative | Blue Current Public Relations |
 | Marketing | HHC Marketing |
+| Musical Coordinator | John Miller |
 | Press Representative | Andy Snyder, Blue Current Public Relations, Pete Sanders |
 | Production Manager | Juniper Street Productions |
 | Production Stage Manager | Arturo E Porazzi |
+| Skating Coach | David Tankersley |
 | Stage Manager | John M Atherlay |
+| Synthesizer Programmer | Karl Mansfield |
+| Technical Supervisor | Juniper Street Productions |
 | advertising | Sasha DeFazio |
 | assistant stage manager | Peter Samuel |
+| automated lights programmer | Hillary Knox |
 | casting | Cindy Tolan |
 | company manager | Jolie Gabler |
+| dance captain | Marty Thomas |
 | general manager | Laura Heller |
+| music copyist | Kaye Houston Music |
+| musical coordinator | John Miller |
 | press representative | Pete Sanders |
 | production stage manager | Arturo E Porazzi |
 | stage manager | John M Atherlay |
+| technical supervisor | Juniper Street Productions |
 
 ## Orchestra
 
@@ -1602,22 +1645,12 @@ No guest appearances recorded.
 | Arrangements | Eric Stern |
 | Book | Douglas Carter Beane |
 | Dance Assistant | David Tankersley |
-| Dance Captain | Marty Thomas, Patti Murin |
 | Lyrics | Jeff Lynne, John Farrar |
 | Music | Jeff Lynne, John Farrar |
 | Music Copying | Kaye Houston Music |
-| Musical Coordinator | John Miller |
-| Skating Coach | David Tankersley |
-| Synthesizer Programmer | Karl Mansfield |
 | Synths | Eric Stern, Karl Mansfield |
-| Technical Supervisor | Juniper Street Productions |
 | associate to mr. ahrens | Eric Sanders |
-| automated lights programmer | Hillary Knox |
 | dance assistant | David Tankersley |
-| dance captain | Marty Thomas |
-| music copyist | Kaye Houston Music |
-| musical coordinator | John Miller |
-| technical supervisor | Juniper Street Productions |
 | theatre owner / operator | Donald Tick |
 
 ## Box Office

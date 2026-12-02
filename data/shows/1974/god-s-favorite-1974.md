@@ -277,9 +277,18 @@ people:
     - role: "press representative"
       name: "Bud Westman"
       person_id: "13392"
+    - role: "assistant to mr. rittman"
+      name: "Carole Lee Carroll"
+      person_id: "14870"
     - role: "assistant general manager"
       name: "Douglas C Baker"
       person_id: "25641"
+    - role: "assistant to miss rich"
+      name: "Ellie Heller"
+      person_id: "30037"
+    - role: "production assistant"
+      name: "Helen Kira"
+      person_id: "45334"
     - role: "general manager"
       name: "Jose Véga"
       person_id: "59334"
@@ -292,9 +301,18 @@ people:
     - role: "stage manager"
       name: "Philip Cusack"
       person_id: "89695"
+    - role: "assistant to miss musser"
+      name: "Richard Winkler"
+      person_id: "93268"
     - role: "casting"
       name: "Shirley Rich"
       person_id: "99948"
+    - role: "production supervisor"
+      name: "Tom Porter"
+      person_id: "105566"
+    - role: "Production Supervisor"
+      name: "Tom Porter"
+      person_id: "105566"
     - role: "Production Stage Manager"
       name: "Tom Porter"
       person_id: "105566"
@@ -540,14 +558,20 @@ No music credits recorded.
 | Press | Bud Westman |
 | Press Representative | Bud Westman, Milly Schoenbaum |
 | Production Stage Manager | Tom Porter |
+| Production Supervisor | Tom Porter |
 | Stage Manager | Philip Cusack |
 | assistant general manager | Douglas C Baker |
 | assistant press representative | Nini Finkelstein |
+| assistant to miss musser | Richard Winkler |
+| assistant to miss rich | Ellie Heller |
+| assistant to mr. rittman | Carole Lee Carroll |
 | casting | Shirley Rich |
 | company manager | Martin Cohen |
 | general manager | Jose Véga |
 | general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press representative | Bud Westman |
+| production assistant | Helen Kira |
+| production supervisor | Tom Porter |
 | stage manager | Philip Cusack |
 
 ## Orchestra
@@ -559,12 +583,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Production Crew | Helen Kira |
-| Production Supervisor | Tom Porter |
-| assistant to miss musser | Richard Winkler |
-| assistant to miss rich | Ellie Heller |
-| assistant to mr. rittman | Carole Lee Carroll |
-| production assistant | Helen Kira |
-| production supervisor | Tom Porter |
 | theatre owner / operator | Inc. Nancy Enterprises |
 
 ## Box Office

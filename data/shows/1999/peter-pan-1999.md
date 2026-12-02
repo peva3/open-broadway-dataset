@@ -476,6 +476,9 @@ people:
     - role: "associate general manager"
       name: "David Auster"
       person_id: "21510"
+    - role: "technical supervisor"
+      name: "David Benken"
+      person_id: "21536"
     - role: "marketing"
       name: "Inc. Fourfront"
       person_id: "34472"
@@ -497,6 +500,9 @@ people:
     - role: "Stage Manager"
       name: "Michael McEowen"
       person_id: "78964"
+    - role: "Technical Supervisor"
+      name: "David Benken"
+      person_id: "21536"
     - role: "Casting"
       name: "Julia Flores"
       person_id: "60944"
@@ -888,6 +894,7 @@ No guest appearances recorded.
 | Press | Glenna Freedman |
 | Press Representative | Pete Sanders |
 | Stage Manager | Michael McEowen |
+| Technical Supervisor | David Benken |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Gina Farina |
 | associate general manager | David Auster |
@@ -897,6 +904,7 @@ No guest appearances recorded.
 | marketing | Inc. Fourfront |
 | national press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Michael McEowen |
+| technical supervisor | David Benken |
 
 ## Orchestra
 
@@ -913,8 +921,6 @@ No orchestra credits recorded.
 | Flying Illusionist | Paul Rubin |
 | Lyrics | Carolyn Leigh |
 | Special Effects | ZFX, Inc. |
-| Technical Supervisor | David Benken |
-| technical supervisor | David Benken |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

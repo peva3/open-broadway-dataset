@@ -106,12 +106,20 @@ people:
       role: "Staging"
       name: "William Harris"
       person_id: "110815"
+    - department: "direction"
+      role: "Director"
+      name: "William Harris, Jr."
+      person_id: "pbp-williamharrisjr"
     - department: "design"
       role: "scenic designer"
       name: "Livingston Platt"
       person_id: "68124"
     - department: "design"
       role: "Scenic Design"
+      name: "Livingston Platt"
+      person_id: "68124"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Livingston Platt"
       person_id: "68124"
   producers:
@@ -121,6 +129,9 @@ people:
     - role: "Producer"
       name: "William Harris, Jr."
       person_id: "pbp-williamharrisjr"
+    - role: "Producer"
+      name: "William H. Harris Jr."
+      person_id: "110752"
   crew:
     - role: "press representative"
       name: "Charles Washburn"
@@ -261,6 +272,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | William Harris, Jr. |
 | Staging | William Harris |
 | director (staging) | William Harris |
 
@@ -269,13 +281,14 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Livingston Platt |
+| Scenic Designer | Livingston Platt |
 | scenic designer | Livingston Platt |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
-| Producer | William Harris, Jr. |
+| Producer | William H. Harris Jr., William Harris, Jr. |
 | producer | William H. Harris Jr. |
 
 ## Stage Crew
@@ -332,3 +345,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/three-and-one-11778): opening-night credits, orchestra and understudies.

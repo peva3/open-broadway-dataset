@@ -385,24 +385,39 @@ people:
     - role: "production stage manager"
       name: "Anita Ross"
       person_id: "5152"
+    - role: "technical supervisor"
+      name: "Arthur Siccardi"
+      person_id: "7303"
     - role: "company manager"
       name: "Bethanie Smith"
       person_id: "10354"
     - role: "general manager"
       name: "Carl Pasbjerg"
       person_id: "14356"
+    - role: "production supervisor"
+      name: "Mitchell Erickson"
+      person_id: "81190"
     - role: "general press representative"
       name: "SpringerChicoine Public Relations"
       person_id: "100714"
+    - role: "Production Supervisor"
+      name: "Mitchell Erickson"
+      person_id: "81190"
     - role: "Production Stage Manager"
       name: "Anita Ross"
       person_id: "5152"
     - role: "Assistant Stage Manager"
       name: "Christine Catti"
       person_id: "pbp-christinecatti"
+    - role: "Technical Supervisor"
+      name: "Arthur P Siccardi"
+      person_id: "7224"
     - role: "Casting"
       name: "Jay Binder"
       person_id: "53242"
+    - role: "Dialect Coach"
+      name: "Susan Kellermann"
+      person_id: "102118"
     - role: "General Manager"
       name: "Niko Companies, Ltd."
       person_id: "pbp-nikocompaniesltd"
@@ -825,14 +840,19 @@ No guest appearances recorded.
 | Assistant Stage Manager | Christine Catti |
 | Casting | Jay Binder |
 | Company Manager | Bethanie Smith |
+| Dialect Coach | Susan Kellermann |
 | General Manager | Carl Pasbjerg, Niko Companies, Ltd. |
 | General Press Representative | SpringerChicoine Public Relations |
 | Press Representative | Ann Guzzi, Gary Springer, Joe Trentacosta, Michelle Moretta, Susan Chicoine |
 | Production Stage Manager | Anita Ross |
+| Production Supervisor | Mitchell Erickson |
+| Technical Supervisor | Arthur P Siccardi |
 | company manager | Bethanie Smith |
 | general manager | Carl Pasbjerg |
 | general press representative | SpringerChicoine Public Relations |
 | production stage manager | Anita Ross |
+| production supervisor | Mitchell Erickson |
+| technical supervisor | Arthur Siccardi |
 
 ## Orchestra
 
@@ -842,14 +862,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Dialect Coach | Susan Kellermann |
 | In Association with | Earle I. Mack |
 | Photographer | Joan Marcus |
-| Production Supervisor | Mitchell Erickson |
 | Set Design | James Noone |
-| Technical Supervisor | Arthur P Siccardi |
-| production supervisor | Mitchell Erickson |
-| technical supervisor | Arthur Siccardi |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

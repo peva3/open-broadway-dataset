@@ -848,18 +848,36 @@ people:
       name: "Emanuel Azenberg"
       person_id: "30525"
   crew:
+    - role: "Dance Captain"
+      name: "Josh Walden"
+      person_id: "60329"
+    - role: "Production Supervisor"
+      name: "Peter Lawrence"
+      person_id: "89290"
     - role: "Stage Manager"
       name: "Karen Moore"
       person_id: "61815"
     - role: "Assistant Stage Manager"
       name: "Jim Woolley"
       person_id: "55595"
+    - role: "Fight Captain"
+      name: "Aaron Galligan Stierle"
+      person_id: "472"
+    - role: "Technical Supervisor"
+      name: "Brian Lynch"
+      person_id: "12898"
     - role: "Casting"
       name: "Laura Stanczyk"
       person_id: "65013"
     - role: "Casting Assistant"
       name: "Benton Whitley"
       person_id: "9517"
+    - role: "Assistant Dance Captain"
+      name: "Jim Weaver"
+      person_id: "55587"
+    - role: "Dialect Coach"
+      name: "Anita Maynard-Losh"
+      person_id: "pbp-anitamaynardlosh"
     - role: "General Manager"
       name: "John S Corker"
       person_id: "58481"
@@ -902,6 +920,10 @@ people:
     - instrument: "Keyboards"
       performer: "Sue Anschutz"
       person_id: "101905"
+      chair: null
+    - instrument: "Concert Master"
+      performer: "Rick Dolan"
+      person_id: "93315"
       chair: null
     - instrument: "Bass"
       performer: "Jeff Cooper"
@@ -1593,14 +1615,20 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | SpotCo |
 | Assistant Company Manager | Michael Bolgar |
+| Assistant Dance Captain | Jim Weaver |
 | Assistant Stage Manager | Jim Woolley |
 | Casting | Laura Stanczyk |
 | Casting Assistant | Benton Whitley |
 | Company Manager | Roeya Banuazizi |
+| Dance Captain | Josh Walden |
+| Dialect Coach | Anita Maynard-Losh |
+| Fight Captain | Aaron Galligan Stierle |
 | General Manager | John S Corker, Lizbeth Cone |
 | General Press Representative | Aperture Public Relations |
 | Press Representative | Chris Boneau, Joe Perrotta, Michael Strassheim |
+| Production Supervisor | Peter Lawrence |
 | Stage Manager | Karen Moore |
+| Technical Supervisor | Brian Lynch |
 | Website/Internet Marketing | SpotCo |
 
 ## Orchestra
@@ -1609,6 +1637,7 @@ No guest appearances recorded.
 | --- | --- |
 | Bass | Jeff Cooper |
 | Cello | Laura Bontrager, Sarah Hewitt Roth |
+| Concert Master | Rick Dolan |
 | Drums | Rich Rosenzweig |
 | French Horn | Patrick Pridemore, William De Vos |
 | Guitar | Greg Utzig |
@@ -1627,13 +1656,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Dance Captain | Jim Weaver |
 | Based on the novel <i>Ragtime</i> by | E L Doctorow |
 | Book | Terrence McNally |
-| Concert Master | Rick Dolan |
-| Dance Captain | Josh Walden |
-| Dialect Coach | Anita Maynard-Losh |
-| Fight Captain | Aaron Galligan Stierle |
 | Lyrics | Lynn Ahrens |
 | Music | Stephen Flaherty |
 | Music Coordinator | John Miller |
@@ -1641,9 +1665,7 @@ No guest appearances recorded.
 | Photographer | Joan Marcus |
 | President of the Kennedy Center | Michael M. Kaiser |
 | Produced in Association with | The John F. Kennedy Center for the Performing Arts |
-| Production Supervisor | Peter Lawrence |
 | Rehearsal Pianist | Sue Anschutz |
-| Technical Supervisor | Brian Lynch |
 | Vice President of the Kennedy Center | Max A. Woodward |
 
 ## Box Office

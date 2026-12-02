@@ -673,6 +673,9 @@ people:
     - role: "general manager"
       name: "Robert Kamlot"
       person_id: "94327"
+    - role: "technical supervisor"
+      name: "Inc. Theatrical Services"
+      person_id: "104001"
     - role: "Production Stage Manager"
       name: "Charles Blackwell"
       person_id: "15985"
@@ -682,6 +685,9 @@ people:
     - role: "Stage Manager"
       name: "Loretta Robertson"
       person_id: "68614"
+    - role: "Technical Supervisor"
+      name: "Theatrical Services, Inc."
+      person_id: "pbp-theatricalservicesinc"
     - role: "Casting"
       name: "John Lyons"
       person_id: "58013"
@@ -1632,6 +1638,7 @@ No guest appearances recorded.
 | General Press Representative | Fred Nathan & Associates, Fred Nathan &amp; Associates |
 | Production Stage Manager | Charles Blackwell, Fredric H Orner |
 | Stage Manager | Fredric H Orner, Loretta Robertson, Steven Shaw |
+| Technical Supervisor | Theatrical Services, Inc. |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | John S Lyons |
 | company manager | Richard Berg |
@@ -1639,6 +1646,7 @@ No guest appearances recorded.
 | general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Charles Blackwell |
 | stage manager | Loretta Robertson |
+| technical supervisor | Inc. Theatrical Services |
 
 ## Orchestra
 
@@ -1674,11 +1682,9 @@ No guest appearances recorded.
 | Speech Consultant | Kristin Linklater |
 | Suggested by the painting <i>A Sunday Afternoon on the Island of La Grande Jatte</i> and the life of | Georges Seurat |
 | Synthesizer | Ted Sperling |
-| Technical Supervisor | Theatrical Services, Inc. |
 | concert mistress | Marilyn Reynolds |
 | speech consultant | Kristin Linklater |
 | synthesizer | Ted Sperling |
-| technical supervisor | Inc. Theatrical Services |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

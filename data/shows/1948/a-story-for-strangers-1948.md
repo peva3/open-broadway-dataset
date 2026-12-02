@@ -162,6 +162,10 @@ people:
       role: "Staging"
       name: "Marc Connelly"
       person_id: "71990"
+    - department: "direction"
+      role: "Director"
+      name: "Marc Connelly"
+      person_id: "71990"
     - department: "design"
       role: "costume designer"
       name: "Mildred Sutherland"
@@ -176,6 +180,14 @@ people:
       person_id: "90994"
     - department: "design"
       role: "Costume Design"
+      name: "Mildred Sutherland"
+      person_id: "79897"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Costume Designer"
       name: "Mildred Sutherland"
       person_id: "79897"
   producers:
@@ -313,6 +325,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Marc Connelly |
 | Staging | Marc Connelly |
 | director (staging) | Marc Connelly |
 
@@ -321,7 +334,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Mildred Sutherland |
+| Costume Designer | Mildred Sutherland |
 | Scenic Design | Ralph Alswang |
+| Scenic Designer | Ralph Alswang |
 | costume designer | Mildred Sutherland |
 | scenic designer | Ralph Alswang |
 
@@ -377,3 +392,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/a-story-for-strangers-2019): opening-night credits, orchestra and understudies.

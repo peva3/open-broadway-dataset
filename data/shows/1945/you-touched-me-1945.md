@@ -111,6 +111,14 @@ people:
       role: "Costume Design"
       name: "Motley"
       person_id: "pbp-motley"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Motley"
+      person_id: "pbp-motley"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Motley"
+      person_id: "pbp-motley"
   producers:
     - role: "producer"
       name: "Guthrie McClintic"
@@ -158,6 +166,12 @@ people:
     - role: "Press Representative"
       name: "Lorella Val Mery"
       person_id: "68534"
+    - role: "Company Manager"
+      name: "William Tisdale"
+      person_id: "111605"
+    - role: "Press Representative"
+      name: "Francis Robinson"
+      person_id: "35075"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -279,7 +293,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Motley |
+| Costume Designer | Motley |
 | Scenic Design | Motley |
+| Scenic Designer | Motley |
 | scenic designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Producing and Management
@@ -295,9 +311,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | James McMahon |
-| Company Manager | William G Tisdale |
+| Company Manager | William G Tisdale, William Tisdale |
 | General Manager | Stanley Gilkey |
-| Press Representative | Frances Robinson, Lorella Val Mery |
+| Press Representative | Frances Robinson, Francis Robinson, Lorella Val Mery |
 | Stage Manager | Freeman Hammond |
 | assistant stage manager | James McMahon |
 | company manager | William Tisdale |
@@ -348,3 +364,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/you-touched-me-1725): opening-night credits, orchestra and understudies.

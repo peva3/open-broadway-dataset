@@ -559,6 +559,22 @@ people:
       role: "Choral Arrangements and Direction"
       name: "Maurice Levine"
       person_id: "77183"
+    - department: "music"
+      role: "Composer"
+      name: "Arthur Jones"
+      person_id: "pbp-arthurjones"
+    - department: "music"
+      role: "Composer"
+      name: "Fred Stamer"
+      person_id: "36646"
+    - department: "music"
+      role: "Lyricist"
+      name: "Gen Genovese"
+      person_id: "pbp-gengenovese"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Don Walker"
+      person_id: "24133"
     - department: "writing"
       role: "bookwriter"
       name: "Billy Gilbert"
@@ -569,6 +585,14 @@ people:
       person_id: "42872"
     - department: "writing"
       role: "Based On An Original Story By"
+      name: "Gen Genovese"
+      person_id: "pbp-gengenovese"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Billy Gilbert"
+      person_id: "11521"
+    - department: "writing"
+      role: "Book Writer"
       name: "Gen Genovese"
       person_id: "pbp-gengenovese"
     - department: "direction"
@@ -603,6 +627,18 @@ people:
       role: "Costume Design"
       name: "Sal Anthony"
       person_id: "97829"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Samuel Leve"
+      person_id: "98375"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Sal Anthony"
+      person_id: "97829"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Samuel Leve"
+      person_id: "98375"
   producers:
     - role: "Producer"
       name: "Gen Genovese"
@@ -610,7 +646,31 @@ people:
     - role: "Producer"
       name: "Edward Woods"
       person_id: "28397"
-  crew: []
+  crew:
+    - role: "Company Manager"
+      name: "Paul Groll"
+      person_id: "87651"
+    - role: "Stage Manager"
+      name: "David Kanter"
+      person_id: "21898"
+    - role: "Stage Manager"
+      name: "J. Myles Putnam"
+      person_id: "ibdbp-jmylesputnam"
+    - role: "Stage Manager"
+      name: "Bruce Laffney"
+      person_id: "ibdbp-brucelaffney"
+    - role: "Press Representative"
+      name: "Bill Doll"
+      person_id: "11105"
+    - role: "Press Representative"
+      name: "Stan Brody"
+      person_id: "ibdbp-stanbrody"
+    - role: "Press Representative"
+      name: "Robert Ganshaw"
+      person_id: "94139"
+    - role: "Press Representative"
+      name: "Robert Ullman"
+      person_id: "94916"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -654,7 +714,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -787,9 +846,12 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choral Arrangements and Direction | Maurice Levine |
+| Composer | Arthur Jones, Fred Stamer |
 | Dance Arrangements and Composer | Roger Adams |
+| Lyricist | Gen Genovese |
 | Music Orchestrator | Don Walker |
 | Musical Director | Maurice Levine |
+| Orchestrator | Don Walker |
 | composer | Fred Stamer |
 | lyricist | Genovese |
 | orchestrator | Don Walker |
@@ -807,8 +869,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Sal Anthony |
+| Costume Designer | Sal Anthony |
 | Lighting Design | Samuel Leve |
+| Lighting Designer | Samuel Leve |
 | Scenic Design | Samuel Leve |
+| Scenic Designer | Samuel Leve |
 | costume designer | Sal Anthony |
 | scenic designer | Samuel Leve |
 
@@ -820,7 +885,11 @@ No guest appearances recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Company Manager | Paul Groll |
+| Press Representative | Bill Doll, Robert Ganshaw, Robert Ullman, Stan Brody |
+| Stage Manager | Bruce Laffney, David Kanter, J. Myles Putnam |
 
 ## Orchestra
 
@@ -856,7 +925,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
@@ -868,3 +936,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/buttrio-square-2341): opening-night credits, orchestra and understudies.

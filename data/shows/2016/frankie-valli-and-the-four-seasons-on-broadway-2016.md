@@ -101,6 +101,9 @@ people:
       name: "Maximum Entertainment"
       person_id: "ibdbp-maximumentertainment"
   crew:
+    - role: "moving light programmer"
+      name: "Chris Herman"
+      person_id: "17716"
     - role: "General Press Representative"
       name: "Polk &amp; Co."
       person_id: "pbp-polkampco"
@@ -317,6 +320,7 @@ No design credits recorded.
 | Press Representative | Kelly Stotmeister, Matt Polk, Wayne Wolfe |
 | Production Manager | Aurora Productions |
 | Tour Press Representative | Varela Media, Victoria Varela |
+| moving light programmer | Chris Herman |
 
 ## Orchestra
 
@@ -344,7 +348,6 @@ No design credits recorded.
 | Tour Management & Design | Dean Egnater |
 | design | Dean Egnater |
 | movement | Doriana Sanchez |
-| moving light programmer | Chris Herman |
 | sound | Jim Sanders |
 
 ## Box Office

@@ -124,6 +124,10 @@ people:
       name: "Wayne Barker"
       person_id: "109587"
     - department: "writing"
+      role: "additional material"
+      name: "Andrew Ross"
+      person_id: "4788"
+    - department: "writing"
       role: "playwright"
       name: "Barry Humphries"
       person_id: "8542"
@@ -131,6 +135,10 @@ people:
       role: "Deviser and Writer"
       name: "Barry Humphries"
       person_id: "8542"
+    - department: "writing"
+      role: "Additional Material"
+      name: "Andrew Ross"
+      person_id: "4788"
     - department: "direction"
       role: "choreographer"
       name: "Jason Gilkison"
@@ -261,6 +269,9 @@ people:
     - role: "general manager"
       name: "Ltd. 101 Productions"
       person_id: "79"
+    - role: "production photographer"
+      name: "Greg Gorman"
+      person_id: "41882"
     - role: "production stage manager"
       name: "James W Gibbs"
       person_id: "52258"
@@ -276,6 +287,9 @@ people:
     - role: "advertising"
       name: "Inc. Serino Coyne"
       person_id: "99323"
+    - role: "dance captain"
+      name: "Teri DiGianfelice"
+      person_id: "103468"
     - role: "Production Manager"
       name: "Peter Fulbright"
       person_id: "89162"
@@ -288,6 +302,9 @@ people:
     - role: "Stage Manager"
       name: "Ruth Saunders"
       person_id: "97401"
+    - role: "Dance Captain"
+      name: "Teri DiGianfelice"
+      person_id: "103468"
     - role: "General Manager"
       name: "101 Productions, Ltd."
       person_id: "pbp-101productionsltd"
@@ -625,6 +642,7 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Company Manager | Scott Wilcox |
+| Dance Captain | Teri DiGianfelice |
 | General Manager | 101 Productions, Ltd. |
 | General Press Representative | Bill Evans &amp; Associates |
 | Marketing | HHC Marketing |
@@ -634,8 +652,10 @@ No guest appearances recorded.
 | Stage Manager | Ruth Saunders |
 | advertising | Inc. Serino Coyne |
 | company manager | Scott Wilcox |
+| dance captain | Teri DiGianfelice |
 | general manager | Ltd. 101 Productions |
 | production manager | Peter Fulbright |
+| production photographer | Greg Gorman |
 | production stage manager | James W Gibbs |
 | stage manager | Ruth Saunders |
 
@@ -647,17 +667,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Additional Material | Andrew Ross |
-| Dance Captain | Teri DiGianfelice |
 | Lyrics | Barry Humphries, Wayne Barker |
 | Music | Wayne Barker |
 | Musical Arrangements | Wayne Barker |
 | Photographer | David Allen, Greg Gorman |
 | Produced by Arrangement with | Boxjellyfish LLC, Harley Medcalf |
 | Production Design | Brian Thomson |
-| additional material | Andrew Ross |
-| dance captain | Teri DiGianfelice |
-| production photographer | Greg Gorman |
 | theatre owner / operator | Irving Berlin |
 
 ## Box Office

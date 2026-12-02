@@ -355,6 +355,9 @@ people:
     - role: "assistant stage manager"
       name: "William Putch"
       person_id: "111342"
+    - role: "Assistant to Mr. Kerz"
+      name: "Louise Manning"
+      person_id: "69541"
     - role: "Production Stage Manager"
       name: "Bill Ross"
       person_id: "11259"
@@ -681,6 +684,7 @@ No music credits recorded.
 | Advertising | Lawrence Weiner |
 | Advertising Representative | Lawrence Weiner |
 | Assistant Stage Manager | C K Alexander, William Myers, William Putch |
+| Assistant to Mr. Kerz | Louise Manning |
 | General Manager | Al Golden, Walter Fried |
 | General Press Representative | Harvey B Sabinson |
 | Press Representative | Barry Hyams, David Powers, Lila Glaser, Lila Glaser King, Ted Goldsmith |
@@ -702,7 +706,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant to Mr. Kerz | Louise Manning |
 | Produced in Association with | Seven Arts Associates Corp. |
 | Sound Engineer | Saki Oura |
 | Translator | Derek Prouse |

@@ -99,6 +99,9 @@ people:
     - role: "production stage manager"
       name: "CA Clark"
       person_id: "13882"
+    - role: "production supervisor"
+      name: "David Bosboom"
+      person_id: "21558"
     - role: "advertising"
       name: "Grey Entertainment & Media"
       person_id: "42110"
@@ -108,6 +111,9 @@ people:
     - role: "press representative"
       name: "Inc. Springer Associates"
       person_id: "100713"
+    - role: "Production Supervisor"
+      name: "David Bosboom"
+      person_id: "21558"
     - role: "Production Stage Manager"
       name: "CA Clark"
       person_id: "13882"
@@ -498,11 +504,13 @@ No music credits recorded.
 | General Manager | Brent Peek, Elizabeth I McCann |
 | Press Representative | Springer Associates PR, Springer Associates, Inc. |
 | Production Stage Manager | CA Clark |
+| Production Supervisor | David Bosboom |
 | advertising | Grey Entertainment & Media |
 | company manager | Roy Gabay |
 | general manager | Brent Peek |
 | press representative | Inc. Springer Associates |
 | production stage manager | CA Clark |
+| production supervisor | David Bosboom |
 
 ## Orchestra
 
@@ -513,8 +521,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Conception | Lynn Redgrave |
-| Production Supervisor | David Bosboom |
-| production supervisor | David Bosboom |
 | theatre owner / operator | Donald Tick |
 
 ## Box Office

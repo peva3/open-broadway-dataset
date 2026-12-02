@@ -275,18 +275,27 @@ people:
     - role: "general manager"
       name: "Robert Kamlot"
       person_id: "94327"
+    - role: "production photographer"
+      name: "Ron Scherl"
+      person_id: "95684"
     - role: "advertising"
       name: "Spier  BBDO"
       person_id: "100699"
     - role: "stage manager"
       name: "Terrence J Witter"
       person_id: "103490"
+    - role: "technical supervisor"
+      name: "Inc. Theatrical Services"
+      person_id: "104001"
     - role: "Production Stage Manager"
       name: "Martin Gold"
       person_id: "75259"
     - role: "Stage Manager"
       name: "Terrence J Witter"
       person_id: "103490"
+    - role: "Technical Supervisor"
+      name: "Theatrical Services, Inc."
+      person_id: "pbp-theatricalservicesinc"
     - role: "Casting"
       name: "Simon &amp; Kumin Casting, Inc."
       person_id: "pbp-simonampkumincastinginc"
@@ -308,6 +317,9 @@ people:
     - role: "Advertising"
       name: "Spier  BBDO"
       person_id: "100699"
+    - role: "Production Photographer"
+      name: "Ron Scherl"
+      person_id: "95684"
     - role: "Casting"
       name: "Simon & Kumin Casting, Inc."
       person_id: "ibdbp-simonkumincastinginc"
@@ -1108,15 +1120,19 @@ No music credits recorded.
 | Company Manager | Lisa M Poyer |
 | General Manager | Robert Kamlot |
 | General Press Representative | Adrian Bryan Brown, Joshua Ellis, Reva Cooper |
+| Production Photographer | Ron Scherl |
 | Production Stage Manager | Martin Gold |
 | Stage Manager | Terrence J Witter |
+| Technical Supervisor | Theatrical Services, Inc. |
 | advertising | Spier  BBDO |
 | casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Lisa M Poyer |
 | general manager | Robert Kamlot |
 | general press representative | Joshua Ellis |
+| production photographer | Ron Scherl |
 | production stage manager | Martin Gold |
 | stage manager | Terrence J Witter |
+| technical supervisor | Inc. Theatrical Services |
 
 ## Orchestra
 
@@ -1127,11 +1143,7 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced in Association with | Yale Repertory Theatre |
-| Production Photographer | Ron Scherl |
-| Technical Supervisor | Theatrical Services, Inc. |
 | World Premiere | Yale Repertory Theatre |
-| production photographer | Ron Scherl |
-| technical supervisor | Inc. Theatrical Services |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

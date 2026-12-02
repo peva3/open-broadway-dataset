@@ -201,6 +201,9 @@ people:
     - role: "stage manager"
       name: "George Petrarca"
       person_id: "39241"
+    - role: "production assistant"
+      name: "Gertrude Appelbaum"
+      person_id: "40158"
     - role: "press representative"
       name: "Mary Ward"
       person_id: "76325"
@@ -388,6 +391,7 @@ No music credits recorded.
 | advertising | Fred Golden |
 | company manager | Richard Skinner |
 | press representative | Mary Ward |
+| production assistant | Gertrude Appelbaum |
 | production stage manager | Perry Bruskin |
 | stage manager | George Petrarca |
 
@@ -397,9 +401,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| production assistant | Gertrude Appelbaum |
+No other credits credits recorded.
 
 ## Box Office
 

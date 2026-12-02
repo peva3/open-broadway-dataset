@@ -242,6 +242,9 @@ people:
       name: "Alan Adelman"
       person_id: "1742"
   producers:
+    - role: "presenter"
+      name: "James M Nederlander"
+      person_id: "51839"
     - role: "producer"
       name: "Lee Moskof"
       person_id: "65686"
@@ -264,6 +267,15 @@ people:
       name: "New Vision Communications"
       person_id: "pbp-newvisioncommunications"
   crew:
+    - role: "NYC Production Coordinator"
+      name: "Sheryl Nafissian"
+      person_id: "pbp-sherylnafissian"
+    - role: "Vancouver Production Coordinator"
+      name: "Fiona Smith"
+      person_id: "pbp-fionasmith"
+    - role: "Vancouver Production Coordinator"
+      name: "Katherine Belamy"
+      person_id: "pbp-katherinebelamy"
     - role: "Broadway General Manager"
       name: "Peter T Kulok"
       person_id: "89444"
@@ -434,6 +446,7 @@ No music credits recorded.
 | Executive Producer, Video and Album | Phil Ramone |
 | Producer | John Love, Lee Moskof, New Vision Communications |
 | Producer, Video | John Love, New Vision Communications |
+| presenter | James M Nederlander |
 | producer | Lee Moskof |
 
 ## Stage Crew
@@ -443,6 +456,8 @@ No music credits recorded.
 | Broadway General Manager | Peter Kulok, Peter T Kulok |
 | Concert Tour Stage Manager | Mick Hatherley, Paul Way |
 | General Manager, Troubadour Records | Lynne Partridge |
+| NYC Production Coordinator | Sheryl Nafissian |
+| Vancouver Production Coordinator | Fiona Smith, Katherine Belamy |
 
 ## Orchestra
 
@@ -452,11 +467,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| NYC Production Coordinator | Sheryl Nafissian |
 | Presented | James L Nederlander, James M Nederlander |
-| Vancouver Production Coordinator | Fiona Smith, Katherine Belamy |
 | Video | John Love, Milton Lage, New Vision Communications |
-| presenter | James M Nederlander |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

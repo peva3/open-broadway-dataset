@@ -339,18 +339,33 @@ people:
     - role: "general press representative"
       name: "OM Co"
       person_id: "85590"
+    - role: "technical supervisor"
+      name: "Patrick Sullivan"
+      person_id: "87261"
     - role: "company manager"
       name: "Penny Daulton"
       person_id: "88773"
+    - role: "Production Supervisor"
+      name: "Theatrical Services, Inc."
+      person_id: "pbp-theatricalservicesinc"
     - role: "Production Stage Manager"
       name: "Alan Fox"
       person_id: "pbp-alanfox"
     - role: "Stage Manager"
       name: "Michael Joseph Ormond"
       person_id: "78822"
+    - role: "Technical Supervisor"
+      name: "Arthur P Siccardi"
+      person_id: "7224"
+    - role: "Technical Supervisor"
+      name: "Patrick Sullivan"
+      person_id: "87261"
     - role: "Additional Casting"
       name: "Jim Carnahan"
       person_id: "55454"
+    - role: "Dialect Coach"
+      name: "Ralph Zito"
+      person_id: "91235"
     - role: "General Manager"
       name: "Leonard Soloway"
       person_id: "66452"
@@ -372,6 +387,9 @@ people:
     - role: "Advertising"
       name: "Eliran Murphy Group"
       person_id: "pbp-eliranmurphygroup"
+    - role: "Production Photographer"
+      name: "Carol Rosegg"
+      person_id: "14815"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -650,17 +668,22 @@ No music credits recorded.
 | Additional Casting | Jim Carnahan |
 | Advertising | Eliran Murphy Group |
 | Company Manager | Penelope Daulton |
+| Dialect Coach | Ralph Zito |
 | General Manager | Leonard Soloway |
 | General Press Representative | DKC/O&amp;M, Molly Barnett, Rick Miramontez |
 | Marketing | HHC Marketing |
+| Production Photographer | Carol Rosegg |
 | Production Stage Manager | Alan Fox |
+| Production Supervisor | Theatrical Services, Inc. |
 | Stage Manager | Michael Joseph Ormond |
+| Technical Supervisor | Arthur P Siccardi, Patrick Sullivan |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Penny Daulton |
 | general manager | Leonard Soloway |
 | general press representative | OM Co |
 | production stage manager | "ii" Alan Fox |
 | stage manager | Michael Joseph Ormond |
+| technical supervisor | Patrick Sullivan |
 
 ## Orchestra
 
@@ -670,13 +693,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Dialect Coach | Ralph Zito |
 | Inspired by the Life of | Irena Gut Opdyke |
 | Original Music | Quentin Chiappetta |
-| Production Photographer | Carol Rosegg |
-| Production Supervisor | Theatrical Services, Inc. |
-| Technical Supervisor | Arthur P Siccardi, Patrick Sullivan |
-| technical supervisor | Patrick Sullivan |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

@@ -449,6 +449,9 @@ people:
     - role: "Stage Manager"
       name: "Hannah Sullivan"
       person_id: "pbp-hannahsullivan"
+    - role: "Fight Captain"
+      name: "Sebastian Beacon"
+      person_id: "99183"
     - role: "Associate General Manager"
       name: "Lisa Jaeger"
       person_id: "pbp-lisajaeger"
@@ -756,6 +759,7 @@ No music credits recorded.
 | Advertising | RPM |
 | Associate General Manager | Kate Egan, Lisa Jaeger, Mattea Cogliano-Benedict, Michael Demniak |
 | Company Manager | Joel Glassman, Roseanna Sharrow |
+| Fight Captain | Sebastian Beacon |
 | General Manager | Bespoke Theatricals |
 | General Press Representative | Polk &amp; Co. |
 | Press Representative | Colgan McNeil, Matt Polk, Molly Wyatt, Polk  Co |
@@ -772,7 +776,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Fight Captain | Sebastian Beacon |
 | General Management | Bespoke Theatricals |
 | Production Management | Hudson Theatrical Associates |
 | author | Martin McDonagh |

@@ -229,6 +229,10 @@ people:
       name: "Stephen Edwards"
       person_id: "101252"
     - department: "writing"
+      role: "lct dramaturg"
+      name: "Anne Cattaneo"
+      person_id: "5791"
+    - department: "writing"
       role: "playwright"
       name: "John Guare"
       person_id: "57601"
@@ -236,6 +240,10 @@ people:
       role: "Writer"
       name: "John Guare"
       person_id: "57601"
+    - department: "writing"
+      role: "LCT Dramaturg"
+      name: "Anne Cattaneo"
+      person_id: "5791"
     - department: "direction"
       role: "lct director of development"
       name: "Hattie K Jutagir"
@@ -386,6 +394,9 @@ people:
     - role: "Stage Manager"
       name: "Mark Dobrow"
       person_id: "74617"
+    - role: "Children's Vocal Coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
     - role: "LCT Casting"
       name: "Daniel Swee"
       person_id: "21074"
@@ -404,7 +415,11 @@ people:
     - role: "Advertising"
       name: "Russek Advertising"
       person_id: "96911"
-  orchestra: []
+  orchestra:
+    - instrument: "Musician"
+      performer: "Cameron Boyd"
+      person_id: "14037"
+      chair: null
   replacements: []
   guest_appearances: []
 box_office:
@@ -563,7 +578,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -711,6 +725,7 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Russek Advertising |
 | Casting | Judy Dennis |
+| Children's Vocal Coach | Deborah Hecht |
 | LCT Casting | Daniel Swee |
 | LCT Company Manager | Edward J Nelson |
 | LCT General Manager | Steven C Callahan |
@@ -730,16 +745,13 @@ No guest appearances recorded.
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Musician | Cameron Boyd |
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Children's Vocal Coach | Deborah Hecht |
-| LCT Dramaturg | Anne Cattaneo |
-| Musician | Cameron Boyd |
-| lct dramaturg | Anne Cattaneo |
+No other credits credits recorded.
 
 ## Box Office
 
@@ -772,7 +784,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.

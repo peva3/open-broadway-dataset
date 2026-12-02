@@ -352,6 +352,24 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Barbara Woodruff"
+      performer: "Vi Velasco"
+      person_id: "107072"
+      covers: null
+      start: null
+      end: null
+    - character: "Gabrielle Bertin"
+      performer: "Dorothy Frank"
+      person_id: "25089"
+      covers: null
+      start: null
+      end: null
+    - character: "Marcello Agnolotti"
+      performer: "Gene GeBauer"
+      person_id: "37947"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -383,8 +401,24 @@ people:
       role: "Music Orchestrations"
       name: "Ralph Burns"
       person_id: "91023"
+    - department: "music"
+      role: "Composer"
+      name: "Richard Rodgers"
+      person_id: "93093"
+    - department: "music"
+      role: "Lyricist"
+      name: "Richard Rodgers"
+      person_id: "93093"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Ralph Burns"
+      person_id: "91023"
     - department: "writing"
       role: "bookwriter"
+      name: "Samuel Taylor"
+      person_id: "98426"
+    - department: "writing"
+      role: "Book Writer"
       name: "Samuel Taylor"
       person_id: "98426"
     - department: "direction"
@@ -439,6 +473,26 @@ people:
       role: "Hair Design"
       name: "Ronald Demann"
       person_id: "95743"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Hays"
+      person_id: "21829"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Fred Voelpel"
+      person_id: "36679"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Donald Brooks"
+      person_id: "24181"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "David Hays"
+      person_id: "21829"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Ronald Demann"
+      person_id: "95743"
   producers:
     - role: "producer (in association with)"
       name: "Samuel Taylor"
@@ -453,12 +507,18 @@ people:
     - role: "production stage manager"
       name: "Charles Atkin"
       person_id: "15912"
+    - role: "assistant to fred voelpel"
+      name: "E Oliver Olsen"
+      person_id: "26189"
     - role: "casting"
       name: "Edward Blum"
       person_id: "27709"
     - role: "assistant stage manager"
       name: "\"i\" Harry Clark"
       person_id: "43840"
+    - role: "production supervisor"
+      name: "Jerome Whyte"
+      person_id: "54862"
     - role: "advertising"
       name: "Lawrence Weiner And Associates"
       person_id: "65401"
@@ -468,6 +528,18 @@ people:
     - role: "general manager"
       name: "Morris Jacobs"
       person_id: "81864"
+    - role: "orchestra personnel manager"
+      name: "Sol Gusikoff"
+      person_id: "100468"
+    - role: "dance captain"
+      name: "Wakefield Poole"
+      person_id: "108766"
+    - role: "Orchestra Personnel Manager"
+      name: "Sol Gusikoff"
+      person_id: "100468"
+    - role: "Production Supervisor"
+      name: "Jerome Whyte"
+      person_id: "90515"
     - role: "Production Stage Manager"
       name: "Charles Atkin"
       person_id: "99413"
@@ -480,6 +552,9 @@ people:
     - role: "Casting"
       name: "Edward Blum"
       person_id: "27709"
+    - role: "Dance Captain"
+      name: "Wakefield Poole"
+      person_id: "108766"
     - role: "General Manager"
       name: "Morris Jacobs"
       person_id: "81864"
@@ -872,13 +947,16 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Barbara Woodruff | Vi Valesco | Understudy/Swing |
+| Barbara Woodruff | Vi Velasco | Understudy/Swing |
 | Comfort O'Connell; Mollie Plummer | Ann Hodges | Understudy/Swing |
 | David Jordan; Mike Robinson | John Carter | Understudy/Swing |
 | Gabrielle Bertin | Diana Hrubetz | Understudy/Swing |
+| Gabrielle Bertin | Dorothy Frank | Understudy/Swing |
 | Jeanette Valmy | Dellas Rennie | Understudy/Swing |
 | Louis dePourtal | Paul Cambeilh | Understudy/Swing |
 | Luc Delbert | Alan Johnson | Understudy/Swing |
 | Marcello Agnolotti | Calvin von Reinhold | Understudy/Swing |
+| Marcello Agnolotti | Gene GeBauer | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -901,8 +979,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Conductor | Milton Greene |
+| Composer | Richard Rodgers |
+| Lyricist | Richard Rodgers |
 | Music Orchestrations | Ralph Burns |
 | Musical Director | Peter Matz |
+| Orchestrator | Ralph Burns |
 | assistant conductor | Milton Greene |
 | composer | Richard Rodgers |
 | dance music arranger | Peter Matz |
@@ -923,9 +1004,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Donald Brooks, Fred Voelpel |
+| Costume Designer | Donald Brooks, Fred Voelpel |
 | Hair Design | Ronald Demann |
+| Hair Designer | Ronald Demann |
 | Lighting Design | David Hays |
+| Lighting Designer | David Hays |
 | Scenic Design | David Hays |
+| Scenic Designer | David Hays |
 | costume designer | Fred Voelpel |
 | hair designer | Ronald De Mann |
 | scenic designer | David Hays |
@@ -945,17 +1030,24 @@ No guest appearances recorded.
 | Assistant Stage Manager | Harry Clark |
 | Casting | Edward Blum |
 | Company Manager | Maurice Winters |
+| Dance Captain | Wakefield Poole |
 | General Manager | Morris Jacobs |
+| Orchestra Personnel Manager | Sol Gusikoff |
 | Press Representative | Arlene Wolf, Ben Washer, Frank Goodman |
 | Production Stage Manager | Charles Atkin |
+| Production Supervisor | Jerome Whyte |
 | Stage Manager | Fred Smith |
 | advertising | Lawrence Weiner And Associates |
 | assistant stage manager | "i" Harry Clark |
+| assistant to fred voelpel | E Oliver Olsen |
 | casting | Edward Blum |
 | company manager | Maurice Winters |
+| dance captain | Wakefield Poole |
 | general manager | Morris Jacobs |
+| orchestra personnel manager | Sol Gusikoff |
 | press | Arlene Wolf |
 | production stage manager | Charles Atkin |
+| production supervisor | Jerome Whyte |
 
 ## Orchestra
 
@@ -982,17 +1074,10 @@ No guest appearances recorded.
 | --- | --- |
 | Book | Samuel Taylor |
 | Dance Arrangements | Peter Matz |
-| Dance Captain | Wakefield Poole |
 | Dresses for Diahann Carroll, Polly Rowles, and Bernie Massi Designed | Donald Brooks |
 | Lyrics | Richard Rodgers |
 | Music | Richard Rodgers |
-| Orchestra Personnel Manager | Sol Gusikoff |
 | Produced in Association with | Samuel Taylor |
-| Production Supervisor | Jerome Whyte |
-| assistant to fred voelpel | E Oliver Olsen |
-| dance captain | Wakefield Poole |
-| orchestra personnel manager | Sol Gusikoff |
-| production supervisor | Jerome Whyte |
 
 ## Box Office
 
@@ -1039,5 +1124,6 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [No Strings](https://en.wikipedia.org/wiki/No_Strings) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/no-strings-54th-street-theatre-vault-0000003729): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/no-strings-2770): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

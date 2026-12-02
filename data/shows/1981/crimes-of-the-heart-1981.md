@@ -272,6 +272,9 @@ people:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "production coordinator"
+      name: "Brent Peek"
+      person_id: "12761"
     - role: "assistant stage manager"
       name: "David Caine"
       person_id: "21590"
@@ -281,6 +284,9 @@ people:
     - role: "production stage manager"
       name: "James Pentecost"
       person_id: "52023"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
     - role: "assistant company manager"
       name: "Mary Kelley"
       person_id: "75952"
@@ -290,6 +296,9 @@ people:
     - role: "casting"
       name: "Shirley Rich"
       person_id: "99948"
+    - role: "Production Coordinator"
+      name: "Brent Peek"
+      person_id: "12761"
     - role: "Production Stage Manager"
       name: "James Pentecost"
       person_id: "52023"
@@ -458,7 +467,7 @@ awards:
     result: "nominated"
     recipient: "Mary Beth Hurt"
     recipient_type: "person"
-    person_id: "75596"
+    person_id: "76384"
     productions:
       - "Crimes of the Heart"
     production_ids:
@@ -694,6 +703,7 @@ No music credits recorded.
 | General Manager | McCann & Nugent Productions, Inc., McCann &amp; Nugent Productions, Inc. |
 | General Press Representative | Hunt / Pucci Associates |
 | MTC Casting | Deborah Brown |
+| Production Coordinator | Brent Peek |
 | Production Stage Manager | James Pentecost |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant company manager | Mary Kelley |
@@ -703,6 +713,8 @@ No music credits recorded.
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | mtc casting | Deborah Brown |
+| production coordinator | Brent Peek |
+| production photographer | Martha Swope |
 | production stage manager | James Pentecost |
 
 ## Orchestra
@@ -716,10 +728,7 @@ No orchestra credits recorded.
 | Managerial Associate | Sam Crothers |
 | Originally Produced in 1979 | Actors Theatre of Louisville |
 | Photographer | Gerry Goodstein, Martha Swope |
-| Production Coordinator | Brent Peek |
 | Special Effects | Chic Silber |
-| production coordinator | Brent Peek |
-| production photographer | Martha Swope |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

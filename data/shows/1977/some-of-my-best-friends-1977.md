@@ -238,12 +238,21 @@ people:
     - role: "press representative"
       name: "Judy Jacksina"
       person_id: "60793"
+    - role: "assistant to mr. schlissel"
+      name: "Larry Goossen"
+      person_id: "64707"
+    - role: "assistant to mr. billington"
+      name: "Marcia Madeira"
+      person_id: "72173"
     - role: "general press representative"
       name: "Max Eisen"
       person_id: "77319"
     - role: "advertising"
       name: "Mike Mones"
       person_id: "79621"
+    - role: "assistant to mr. kingwill"
+      name: "Sandra Mandel"
+      person_id: "98496"
     - role: "Production Stage Manager"
       name: "Ben Strobach"
       person_id: "9311"
@@ -434,6 +443,9 @@ No music credits recorded.
 | Production Stage Manager | Ben Strobach |
 | Stage Manager | Joseph Scalzo |
 | advertising | Mike Mones |
+| assistant to mr. billington | Marcia Madeira |
+| assistant to mr. kingwill | Sandra Mandel |
+| assistant to mr. schlissel | Larry Goossen |
 | casting | Elizabeth R Woodman |
 | general manager | Jay Kingwill |
 | general press representative | Max Eisen |
@@ -450,9 +462,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Graphics | Saul Bass |
-| assistant to mr. billington | Marcia Madeira |
-| assistant to mr. kingwill | Sandra Mandel |
-| assistant to mr. schlissel | Larry Goossen |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

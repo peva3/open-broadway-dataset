@@ -641,6 +641,9 @@ people:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "assistant to ms. gennaro"
+      name: "Bill Badolato"
+      person_id: "11029"
     - role: "press representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
@@ -653,12 +656,18 @@ people:
     - role: "casting"
       name: "Jay Binder"
       person_id: "53242"
+    - role: "musical coordinator"
+      name: "John Miller"
+      person_id: "58164"
     - role: "company manager"
       name: "Marcia Goldberg"
       person_id: "72150"
     - role: "marketing consultant"
       name: "Margery Singer"
       person_id: "72795"
+    - role: "assistant to ms. greenwood"
+      name: "Milan Shahani"
+      person_id: "79684"
     - role: "production manager"
       name: "Peter Fulbright"
       person_id: "89162"
@@ -668,12 +677,33 @@ people:
     - role: "production stage manager"
       name: "Steve Beckler"
       person_id: "101480"
+    - role: "production supervisor"
+      name: "Steven Beckler"
+      person_id: "101619"
     - role: "associate general manager"
       name: "Steven H David"
       person_id: "101655"
     - role: "press associate"
       name: "Susanne Tighe"
       person_id: "102256"
+    - role: "dance captain"
+      name: "Thomas Titone"
+      person_id: "104774"
+    - role: "Synthesizer Programmer"
+      name: "Bruce Samuels"
+      person_id: "13243"
+    - role: "Music Preparation"
+      name: "Peter Miller"
+      person_id: "pbp-petermiller"
+    - role: "Assistant to Ms. Gennaro"
+      name: "Bill Badolato"
+      person_id: "11029"
+    - role: "Assistant to Ms. Greenwood"
+      name: "Milan Shahani"
+      person_id: "79684"
+    - role: "Production Supervisor"
+      name: "Steven Beckler"
+      person_id: "101619"
     - role: "Production Stage Manager"
       name: "Steven Beckler"
       person_id: "101619"
@@ -686,9 +716,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "Tracy Burns"
       person_id: "106064"
+    - role: "Assistant Technical Supervisor"
+      name: "Robert W. Schuck"
+      person_id: "pbp-robertwschuck"
     - role: "Casting"
       name: "Jay Binder"
       person_id: "53242"
+    - role: "Dance Captain"
+      name: "Thomas Titone"
+      person_id: "104774"
     - role: "General Manager"
       name: "David, Strong, Warner, Inc."
       person_id: "pbp-davidstrongwarnerinc"
@@ -755,6 +791,10 @@ people:
       performer: "Liuh Wen Ting"
       person_id: "68115"
       chair: null
+    - instrument: "concert master"
+      performer: "Michael Roth"
+      person_id: "79129"
+      chair: null
     - instrument: "bass"
       performer: "Richard Sarpola"
       person_id: "93119"
@@ -770,6 +810,10 @@ people:
     - instrument: "Keyboards"
       performer: "Todd Ellison"
       person_id: "105223"
+      chair: null
+    - instrument: "Concert Master"
+      performer: "Michael Roth"
+      person_id: "79129"
       chair: null
     - instrument: "Bass"
       performer: "Richard Sarpola"
@@ -1293,27 +1337,39 @@ No guest appearances recorded.
 | Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Company Manager | Brian Sumby |
 | Assistant Stage Manager | Tracy Burns |
+| Assistant Technical Supervisor | Robert W. Schuck |
+| Assistant to Ms. Gennaro | Bill Badolato |
+| Assistant to Ms. Greenwood | Milan Shahani |
 | Associate General Manager | Steven H David |
 | Casting | Jay Binder |
 | Company Manager | Marcia Goldberg |
+| Dance Captain | Thomas Titone |
 | General Manager | David, Strong, Warner, Inc. |
 | Marketing Consultant | Margery Singer |
+| Music Preparation | Peter Miller |
 | Press Associate | Amy Jacobs, Susanne Tighe |
 | Press Representative | Adrian Bryan Brown, Amy Jacobs, Aperture Public Relations, Boneau  Bryan Brown, Susanne Tighe |
 | Production Manager | Peter Fulbright |
 | Production Stage Manager | Steve Beckler, Steven Beckler |
+| Production Supervisor | Steven Beckler |
 | Stage Manager | Brian Meister |
+| Synthesizer Programmer | Bruce Samuels |
 | advertising | Inc. Serino Coyne |
 | assistant company manager | Brian Sumby |
+| assistant to ms. gennaro | Bill Badolato |
+| assistant to ms. greenwood | Milan Shahani |
 | associate general manager | Steven H David |
 | casting | Jay Binder |
 | company manager | Marcia Goldberg |
+| dance captain | Thomas Titone |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | marketing consultant | Margery Singer |
+| musical coordinator | John Miller |
 | press associate | Susanne Tighe |
 | press representative | Boneau  Bryan Brown |
 | production manager | Peter Fulbright |
 | production stage manager | Steve Beckler |
+| production supervisor | Steven Beckler |
 | stage manager | Brian Meister |
 
 ## Orchestra
@@ -1322,6 +1378,7 @@ No guest appearances recorded.
 | --- | --- |
 | Bass | Richard Sarpola |
 | Cello | Daniel D Miller, David Miller, Laura Bontrager |
+| Concert Master | Michael Roth |
 | Drums/Percussion | John Meyers |
 | Keyboards | Adam Ben David, Todd Ellison |
 | Trombone | Keith O'Quinn |
@@ -1330,6 +1387,7 @@ No guest appearances recorded.
 | Woodwinds | Edward Joffe, Rick Heckman, Roger Rosenberg |
 | bass | Richard Sarpola |
 | cello | David Miller |
+| concert master | Michael Roth |
 | drums/percussion | John Meyers |
 | keyboards | Todd Ellison |
 | trombone | Keith O'Quinn |
@@ -1341,27 +1399,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Technical Supervisor | Robert W. Schuck |
-| Assistant to Ms. Gennaro | Bill Badolato |
-| Assistant to Ms. Greenwood | Milan Shahani |
 | Based on "The Princess and the Pea" | Hans Christian Andersen |
 | Book | Dean Fuller, Jay Thompson, Marshall Barer |
-| Concert Master | Michael Roth |
 | Dance Arrangements | Tom Fay |
-| Dance Captain | Thomas Titone |
 | Lyrics | Marshall Barer |
 | Music | Mary Rodgers |
 | Music Coordinator | John Miller |
-| Music Preparation | Peter Miller |
 | Princess Pratfall Coordinator | Rick Sordelet |
-| Production Supervisor | Steven Beckler |
-| Synthesizer Programmer | Bruce Samuels |
-| assistant to ms. gennaro | Bill Badolato |
-| assistant to ms. greenwood | Milan Shahani |
-| concert master | Michael Roth |
-| dance captain | Thomas Titone |
-| musical coordinator | John Miller |
-| production supervisor | Steven Beckler |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

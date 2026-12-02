@@ -133,12 +133,33 @@ people:
       name: "William Brown Meloney"
       person_id: "110309"
   crew:
+    - role: "costume supervisor"
+      name: "Bianca Stroock"
+      person_id: "10996"
+    - role: "assistant to mr. sovey"
+      name: "Johnnie Johnstone"
+      person_id: "58897"
     - role: "press representative"
       name: "Leo Freedman"
       person_id: "66072"
+    - role: "production associate"
+      name: "Peter Davis"
+      person_id: "89097"
     - role: "stage manager"
       name: "Robert Champlain"
       person_id: "93868"
+    - role: "production assistant"
+      name: "Ruth Champlain"
+      person_id: "97093"
+    - role: "Costume Supervisor"
+      name: "Bianca Stroock"
+      person_id: "10996"
+    - role: "Production Associate"
+      name: "Peter Davis"
+      person_id: "89097"
+    - role: "Production Associate"
+      name: "Buford Armitage"
+      person_id: "13456"
     - role: "Stage Manager"
       name: "Robert Champlain"
       person_id: "93868"
@@ -287,9 +308,15 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Company Manager | Edward O'Keefe |
+| Costume Supervisor | Bianca Stroock |
 | Press Representative | Leo Freedman |
+| Production Associate | Buford Armitage, Peter Davis |
 | Stage Manager | Robert Champlain |
+| assistant to mr. sovey | Johnnie Johnstone |
+| costume supervisor | Bianca Stroock |
 | press representative | Leo Freedman |
+| production assistant | Ruth Champlain |
+| production associate | Peter Davis |
 | stage manager | Robert Champlain |
 
 ## Orchestra
@@ -300,14 +327,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Costume Supervisor | Bianca Stroock |
-| Production Associate | Buford Armitage, Peter Davis |
 | Production Crew | Ruth Champlain |
 | Women's Clothes | Hattie Carnegie |
-| assistant to mr. sovey | Johnnie Johnstone |
-| costume supervisor | Bianca Stroock |
-| production assistant | Ruth Champlain |
-| production associate | Peter Davis |
 | theatre operator | Magoro Operating Corporation |
 | theatre owner | The Shubert Organization |
 

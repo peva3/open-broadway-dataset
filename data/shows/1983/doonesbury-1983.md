@@ -215,6 +215,10 @@ people:
       name: "Elizabeth Swados"
       person_id: "29770"
     - department: "music"
+      role: "Music Arrangements"
+      name: "Jeffrey Waxman"
+      person_id: "54366"
+    - department: "music"
       role: "Lyricist"
       name: "Garry Trudeau"
       person_id: "37659"
@@ -317,12 +321,18 @@ people:
     - role: "stage manager"
       name: "Deborah Clelland"
       person_id: "22671"
+    - role: "musical coordinator"
+      name: "Earl Shendell"
+      person_id: "26438"
     - role: "general press representative"
       name: "Jeffrey Richards Associates"
       person_id: "54339"
     - role: "casting"
       name: "Juliet Taylor"
       person_id: "61290"
+    - role: "dance captain"
+      name: "Lauren Tom"
+      person_id: "65101"
     - role: "advertising"
       name: "Scott Mauro"
       person_id: "99021"
@@ -332,6 +342,9 @@ people:
     - role: "production stage manager"
       name: "Warren Crane"
       person_id: "109491"
+    - role: "Musical Coordinator"
+      name: "Earl Shendell"
+      person_id: "26438"
     - role: "Production Stage Manager"
       name: "Warren Crane"
       person_id: "109491"
@@ -344,6 +357,9 @@ people:
     - role: "Casting"
       name: "Juliet Taylor"
       person_id: "61290"
+    - role: "Dance Captain"
+      name: "Lauren Tom"
+      person_id: "65101"
     - role: "General Manager"
       name: "James Walsh"
       person_id: "52272"
@@ -578,6 +594,7 @@ No guest appearances recorded.
 | Composer | Elizabeth Swados |
 | Conductor | Jeff Waxman, Jeffrey Waxman |
 | Lyricist | Garry Trudeau |
+| Music Arrangements | Jeffrey Waxman |
 | Music Orchestrations | Elizabeth Swados |
 | Music orchestrated by | Elizabeth Swados |
 | Musical Director | Jeff Waxman, Jeffrey Waxman |
@@ -626,14 +643,18 @@ No guest appearances recorded.
 | Advertising | Ash  LeDonne, Scott H. Mauro, Scott Mauro |
 | Casting | Juliet Taylor |
 | Company Manager | Susan Bell |
+| Dance Captain | Lauren Tom |
 | General Manager | James Walsh |
 | General Press Representative | Jeffrey Richards Associates |
+| Musical Coordinator | Earl Shendell |
 | Production Stage Manager | Warren Crane |
 | Stage Manager | Deborah Clelland, Scott Evans |
 | advertising | Scott Mauro |
 | casting | Juliet Taylor |
 | company manager | Susan Bell |
+| dance captain | Lauren Tom |
 | general press representative | Jeffrey Richards Associates |
+| musical coordinator | Earl Shendell |
 | production stage manager | Warren Crane |
 | stage manager | Deborah Clelland |
 
@@ -649,15 +670,10 @@ No guest appearances recorded.
 | --- | --- |
 | Based on the comic strip | Garry Trudeau |
 | Book | Garry Trudeau |
-| Dance Captain | Lauren Tom |
 | Lyrics | Garry Trudeau |
 | Music | Elizabeth Swados |
-| Music Arrangements | Jeffrey Waxman |
-| Musical Coordinator | Earl Shendell |
 | Produced in Association with | Universal Theatrical Group |
 | Puppet Design | Edward G Christie |
-| dance captain | Lauren Tom |
-| musical coordinator | Earl Shendell |
 | puppets | Edward G Christie |
 | rights holder | Universal Press Syndicate |
 | theatre operator | The Nederlander Organization |

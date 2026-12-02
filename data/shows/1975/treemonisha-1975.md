@@ -603,27 +603,51 @@ people:
     - role: "production stage manager"
       name: "Ben Janney"
       person_id: "9220"
+    - role: "assistant to mr. louis"
+      name: "Charles Augins"
+      person_id: "15914"
     - role: "stage manager"
       name: "Clinton Davis"
       person_id: "19157"
     - role: "assistant stage manager"
       name: "David Drisin"
       person_id: "21682"
+    - role: "production associate to mr. colavecchia"
+      name: "Grethe Holby"
+      person_id: "42099"
+    - role: "dance captain"
+      name: "James Thurston"
+      person_id: "52220"
     - role: "company manager"
       name: "John Scott"
       person_id: "58522"
     - role: "press representative"
       name: "Joshua Ellis"
       person_id: "60351"
+    - role: "production associate"
+      name: "Marian Kinsella"
+      person_id: "73216"
     - role: "general press representative"
       name: "Marilynn LeVine"
       person_id: "73889"
     - role: "general manager"
       name: "Nelle Nugent"
       person_id: "84247"
+    - role: "Dance Captain"
+      name: "James Thurston"
+      person_id: "52220"
+    - role: "Assistant to Mr. Louis"
+      name: "Charles Augins"
+      person_id: "15914"
     - role: "Master of Properties"
       name: "Barry-Robert Molitch"
       person_id: "pbp-barryrobertmolitch"
+    - role: "Creative Consultant"
+      name: "Vera Brodsky Lawrence"
+      person_id: "pbp-verabrodskylawrence"
+    - role: "Production Associate"
+      name: "Marian Kinsella"
+      person_id: "73216"
     - role: "Production Stage Manager"
       name: "Ben Janney"
       person_id: "9220"
@@ -893,18 +917,26 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | David Drisin |
+| Assistant to Mr. Louis | Charles Augins |
 | Company Manager | John Scott |
+| Creative Consultant | Vera Brodsky Lawrence |
+| Dance Captain | James Thurston |
 | General Manager | Nelle Nugent |
 | General Press Representative | Marilynn LeVine, Michael Alpert |
 | Master of Properties | Barry-Robert Molitch |
 | Press Representative | Joshua Ellis |
+| Production Associate | Marian Kinsella |
 | Production Stage Manager | Ben Janney |
 | Stage Manager | Clinton Davis, Clinton Turner Davis, Elizabeth Caldwell |
 | assistant stage manager | David Drisin |
+| assistant to mr. louis | Charles Augins |
 | company manager | John Scott |
+| dance captain | James Thurston |
 | general manager | Nelle Nugent |
 | general press representative | Marilynn LeVine |
 | press representative | Joshua Ellis |
+| production associate | Marian Kinsella |
+| production associate to mr. colavecchia | Grethe Holby |
 | production stage manager | Ben Janney |
 | stage manager | Clinton Davis |
 
@@ -916,22 +948,14 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant to Mr. Louis | Charles Augins |
 | Chorus Contractor | Earl Baker |
 | Conception | Frank Corsaro |
 | Conducted | Gunther Schuller |
-| Creative Consultant | Vera Brodsky Lawrence |
-| Dance Captain | James Thurston |
 | Music | Scott Joplin |
 | Music Publisher | Chappell &amp; Co. Inc. |
 | Orchestra Contractor | Charles Russo |
 | Produced by Arrangement with | Dramatic Publishing Company |
-| Production Associate | Marian Kinsella |
-| assistant to mr. louis | Charles Augins |
-| dance captain | James Thurston |
 | orchestra contractor | Charles Russo |
-| production associate | Marian Kinsella |
-| production associate to mr. colavecchia | Grethe Holby |
 | theatre owner / operator | Gerald Oestreicher |
 
 ## Box Office

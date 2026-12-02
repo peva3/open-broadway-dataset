@@ -558,6 +558,12 @@ people:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "dance captain"
+      name: "Carlos Gorbea"
+      person_id: "14511"
+    - role: "assistant to franne and eugene lee"
+      name: "Carrie Laurie Rosten"
+      person_id: "15120"
     - role: "stage manager"
       name: "Errol Selsby"
       person_id: "31680"
@@ -567,13 +573,22 @@ people:
     - role: "general manager"
       name: "Howard Haines"
       person_id: "47424"
+    - role: "assistant to tharon musser"
+      name: "Richard Winkler"
+      person_id: "93268"
     - role: "assistant company manager"
       name: "Terry Grossman"
       person_id: "103542"
+    - role: "Production Supervisor"
+      name: "Ruth Mitchell"
+      person_id: "97326"
     - role: "Production Stage Manager"
       name: "James Doolan"
       person_id: "pbp-jamesdoolan"
     - role: "Assistant Stage Manager"
+      name: "Carlos Gorbea"
+      person_id: "14511"
+    - role: "Dance Captain"
       name: "Carlos Gorbea"
       person_id: "14511"
     - role: "General Manager"
@@ -1159,12 +1174,17 @@ No guest appearances recorded.
 | Assistant Company Manager | Terry Grossman |
 | Assistant Stage Manager | Carlos Gorbea |
 | Company Manager | Howard Haines |
+| Dance Captain | Carlos Gorbea |
 | General Manager | Howard Haines |
 | Press Representative | Betty Lee Hunt Associates, Inc. |
 | Production Stage Manager | George Martin, James Doolan |
+| Production Supervisor | Ruth Mitchell |
 | Stage Manager | Errol Selsby |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant company manager | Terry Grossman |
+| assistant to franne and eugene lee | Carrie Laurie Rosten |
+| assistant to tharon musser | Richard Winkler |
+| dance captain | Carlos Gorbea |
 | general manager | Howard Haines |
 | press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | George Martin |
@@ -1180,14 +1200,9 @@ No orchestra credits recorded.
 | --- | --- |
 | Additional lyrics | John Latouche, Stephen Sondheim |
 | Based on the novel "Candide" by | Voltaire |
-| Dance Captain | Carlos Gorbea |
 | Lyrics | Richard Wilbur |
 | Music | Leonard Bernstein |
 | Produced in conjunction with | Harold Prince, Ruth Mitchell |
-| Production Supervisor | Ruth Mitchell |
-| assistant to franne and eugene lee | Carrie Laurie Rosten |
-| assistant to tharon musser | Richard Winkler |
-| dance captain | Carlos Gorbea |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

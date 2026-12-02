@@ -1052,6 +1052,9 @@ people:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "technical supervisor"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "press representative"
       name: "Barlow Hartman Public Relations"
       person_id: "8447"
@@ -1064,18 +1067,36 @@ people:
     - role: "stage manager"
       name: "Jack Gianino"
       person_id: "50267"
+    - role: "musical coordinator"
+      name: "John Miller"
+      person_id: "58164"
     - role: "advertising"
       name: "Jon Bierman"
       person_id: "59010"
+    - role: "fight captain"
+      name: "Marcos Dinnerstein"
+      person_id: "72213"
     - role: "casting"
       name: "Mark Simon"
       person_id: "74804"
     - role: "production manager"
       name: "Peter Fulbright"
       person_id: "89162"
+    - role: "dialect coach"
+      name: "Stephen Gabis"
+      person_id: "101270"
+    - role: "production supervisor"
+      name: "Steven Beckler"
+      person_id: "101619"
+    - role: "Musical Coordinator"
+      name: "John Miller"
+      person_id: "58164"
     - role: "Production Manager"
       name: "Peter Fulbright"
       person_id: "89162"
+    - role: "Production Supervisor"
+      name: "Steven Beckler"
+      person_id: "101619"
     - role: "Production Stage Manager"
       name: "Steven Beckler"
       person_id: "101619"
@@ -1085,12 +1106,27 @@ people:
     - role: "Assistant Stage Manager"
       name: "Marcos Dinnerstein"
       person_id: "72213"
+    - role: "Fight Captain"
+      name: "Marcos Dinnerstein"
+      person_id: "72213"
+    - role: "Technical Supervisor"
+      name: "Tech Production Services, Inc."
+      person_id: "pbp-techproductionservicesinc"
+    - role: "Moving Light Programmer"
+      name: "Paul J Sonnleitner"
+      person_id: "87715"
+    - role: "Assistant Moving Light Programmer"
+      name: "Tiffany Yelton"
+      person_id: "pbp-tiffanyyelton"
     - role: "Casting"
       name: "Julie Hughes"
       person_id: "61193"
     - role: "Casting"
       name: "Barry Moss"
       person_id: "8577"
+    - role: "Dialect Coach"
+      name: "Stephen Gabis"
+      person_id: "101270"
     - role: "General Manager"
       name: "101 Productions, Ltd."
       person_id: "pbp-101productionsltd"
@@ -1189,6 +1225,10 @@ people:
       performer: "Leslie Tomkins"
       person_id: "66783"
       chair: null
+    - instrument: "concert master"
+      performer: "Michael Roth"
+      person_id: "79129"
+      chair: null
     - instrument: "trombone"
       performer: "Mike Christianson"
       person_id: "79578"
@@ -1204,6 +1244,10 @@ people:
     - instrument: "Keyboards"
       performer: "Andrew Wilder"
       person_id: "4822"
+      chair: null
+    - instrument: "Concert Master"
+      performer: "Michael Roth"
+      person_id: "79129"
       chair: null
     - instrument: "Bass"
       performer: "Richard Sarpola"
@@ -2217,25 +2261,37 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Grey Advertising, Grey Entertainment, Inc., Jon Bierman |
+| Assistant Moving Light Programmer | Tiffany Yelton |
 | Assistant Stage Manager | Bonnie L Becker, Marcos Dinnerstein |
 | Associate Company Manager | Charles Underhill |
 | Casting | Barry Moss, Hughes / Moss Casting, Julie Hughes, Mark Simon |
 | Company Manager | Charles Underhill, Ron Gubin |
+| Dialect Coach | Stephen Gabis |
+| Fight Captain | Marcos Dinnerstein |
 | General Manager | 101 Productions, Ltd. |
 | General Press Representative | Aperture Public Relations |
 | Marketing | FourFront, Inc. |
+| Moving Light Programmer | Paul J Sonnleitner |
+| Musical Coordinator | John Miller |
 | Press Representative | Adrian Bryan Brown, Andy Shearer, Barlow Hartman, Boneau  Bryan Brown, Jackie Green, Michael Hartman, Stephen Pitalo, Wayne Wolfe |
 | Production Manager | Peter Fulbright |
 | Production Stage Manager | Bonnie L Becker, Steven Beckler |
+| Production Supervisor | Steven Beckler |
 | Stage Manager | Bonnie L Becker, Jack Gianino, Kenneth J Davis |
+| Technical Supervisor | Tech Production Services, Inc. |
 | advertising | Jon Bierman |
 | casting | Mark Simon |
 | company manager | Charles Underhill |
+| dialect coach | Stephen Gabis |
+| fight captain | Marcos Dinnerstein |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | marketing | Inc. Fourfront |
+| musical coordinator | John Miller |
 | press representative | Barlow Hartman Public Relations |
 | production manager | Peter Fulbright |
+| production supervisor | Steven Beckler |
 | stage manager | Jack Gianino |
+| technical supervisor | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Orchestra
 
@@ -2245,6 +2301,7 @@ No guest appearances recorded.
 | Bassoon & Contra Bassoon | Gilbert DeJean |
 | Cello | Daniel D Miller, Sarah Hewitt |
 | Cellos | Daniel D Miller, Sarah Hewitt Roth |
+| Concert Master | Michael Roth |
 | French Horn | Chris Komer, Kelly Dent |
 | Keyboards | Andrew Wilder, Robert Gustafson, Wendy Bobbitt Cavett |
 | Percussion | Benjamin Herman, John Meyers |
@@ -2258,6 +2315,7 @@ No guest appearances recorded.
 | Woodwinds | Andrew Sterman, Edward Joffe, James Roe |
 | bass | Richard Sarpola |
 | cello | Daniel D Miller |
+| concert master | Michael Roth |
 | french horn | Chris Komer |
 | percussion | John Meyers |
 | trombone | Mike Christianson |
@@ -2270,27 +2328,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Moving Light Programmer | Tiffany Yelton |
 | Based on the novel "The Scarlet Pimpernel" | Baroness Orczy |
 | Book | Nan Knighton |
-| Concert Master | Michael Roth |
 | Dance Arrangements | David Chase |
-| Dialect Coach | Stephen Gabis |
-| Fight Captain | Marcos Dinnerstein |
 | Lyrics | Nan Knighton |
-| Moving Light Programmer | Paul J Sonnleitner |
 | Music | Frank Wildhorn |
-| Musical Coordinator | John Miller |
 | Photographer | Joan Marcus |
-| Production Supervisor | Steven Beckler |
 | Special Effects | Jim Steinmeyer |
-| Technical Supervisor | Tech Production Services, Inc. |
-| concert master | Michael Roth |
-| dialect coach | Stephen Gabis |
-| fight captain | Marcos Dinnerstein |
-| musical coordinator | John Miller |
-| production supervisor | Steven Beckler |
-| technical supervisor | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner / operator | James M Nederlander |
 
 ## Box Office

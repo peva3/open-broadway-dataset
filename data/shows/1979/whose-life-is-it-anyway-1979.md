@@ -254,6 +254,9 @@ people:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "technical supervisor"
+      name: "Arthur Siccardi"
+      person_id: "7303"
     - role: "casting"
       name: "Barry Moss"
       person_id: "8577"
@@ -266,15 +269,27 @@ people:
     - role: "assistant stage manager"
       name: "Dianne Trulock"
       person_id: "23429"
+    - role: "production assistant"
+      name: "Gary Zabinski"
+      person_id: "37790"
     - role: "general manager"
       name: "Jose Véga"
       person_id: "59334"
     - role: "company manager"
       name: "Laurel Ann Wilson"
       person_id: "65048"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
     - role: "production stage manager"
       name: "Martin Herzer"
       person_id: "75273"
+    - role: "assistant to mr. nederlander"
+      name: "Stewart F Lane"
+      person_id: "101750"
+    - role: "Production Assistant"
+      name: "Gary M Zabinski"
+      person_id: "37736"
     - role: "Production Stage Manager"
       name: "Martin Herzer"
       person_id: "75273"
@@ -284,6 +299,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Dianne Trulock"
       person_id: "23429"
+    - role: "Technical Supervisor"
+      name: "Arthur P Siccardi"
+      person_id: "7224"
     - role: "Casting"
       name: "Theatre Now, Inc."
       person_id: "pbp-theatrenowinc"
@@ -576,16 +594,22 @@ No music credits recorded.
 | For her effort and support, Emanuel Azenberg & Iron Mountain Prods express special thanks to | Dasha Epstein |
 | General Manager | Jose Véga |
 | Press Representative | Bill Evans, Claudia McAllister, Howard Atlee, Jim Baldassare |
+| Production Assistant | Gary M Zabinski |
 | Production Stage Manager | Martin Herzer |
 | Stage Manager | Cathy B Blaser |
+| Technical Supervisor | Arthur P Siccardi |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Dianne Trulock |
+| assistant to mr. nederlander | Stewart F Lane |
 | casting | Barry Moss |
 | company manager | Laurel Ann Wilson |
 | general manager | Jose Véga |
 | press representative | Bill Evans |
+| production assistant | Gary Zabinski |
+| production photographer | Martha Swope |
 | production stage manager | Martin Herzer |
 | stage manager | Cathy B Blaser |
+| technical supervisor | Arthur Siccardi |
 
 ## Orchestra
 
@@ -598,12 +622,6 @@ No orchestra credits recorded.
 | Cover Art | Frank Verlizzo |
 | Photographer | Martha Swope |
 | Produced by Arrangement with | Mermaid Theatre Trust |
-| Production Assistant | Gary M Zabinski |
-| Technical Supervisor | Arthur P Siccardi |
-| assistant to mr. nederlander | Stewart F Lane |
-| production assistant | Gary Zabinski |
-| production photographer | Martha Swope |
-| technical supervisor | Arthur Siccardi |
 | theatre owner / operator | The Nederlander Organization |
 
 ## Box Office

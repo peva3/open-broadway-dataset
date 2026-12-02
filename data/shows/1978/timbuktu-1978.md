@@ -533,6 +533,10 @@ people:
       name: "Charles H Coleman"
       person_id: "16392"
     - department: "music"
+      role: "Music Arrangements"
+      name: "Charles H Coleman"
+      person_id: "16392"
+    - department: "music"
       role: "Composer"
       name: "Robert Wright"
       person_id: "95018"
@@ -686,12 +690,24 @@ people:
     - role: "company manager"
       name: "Drew Murphy"
       person_id: "25829"
+    - role: "musical coordinator"
+      name: "Earl Shendell"
+      person_id: "26438"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
+    - role: "dance captain"
+      name: "Miguel Godreau"
+      person_id: "79552"
     - role: "general press representative"
       name: "Milly Schoenbaum"
       person_id: "80027"
     - role: "stage manager"
       name: "Pat Trott"
       person_id: "86876"
+    - role: "Musical Coordinator"
+      name: "Earl Shendell"
+      person_id: "26438"
     - role: "Production Stage Manager"
       name: "Donald Christy"
       person_id: "24202"
@@ -701,6 +717,9 @@ people:
     - role: "Stage Manager"
       name: "Pat Trott"
       person_id: "86876"
+    - role: "Dance Captain"
+      name: "Miguel Godreau"
+      person_id: "79552"
     - role: "General Manager"
       name: "Gatchell &amp; Neufeld, Ltd."
       person_id: "pbp-gatchellampneufeldltd"
@@ -1007,6 +1026,7 @@ No guest appearances recorded.
 | Incidental Music | Charles H Coleman |
 | Incidental music by | Charles H Coleman |
 | Lyricist | George Forrest, Robert Wright |
+| Music Arrangements | Charles H Coleman |
 | Musical Director | Charles H Coleman |
 | Musical Supervisor | Charles H Coleman |
 | composer (original) | Alexander Borodin |
@@ -1063,14 +1083,19 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Matthew Serino & Associates, Matthew Serino &amp; Associates |
 | Company Manager | Drew Murphy |
+| Dance Captain | Miguel Godreau |
 | General Manager | Gatchell & Neufeld, Ltd., Gatchell &amp; Neufeld, Ltd. |
 | General Press Representative | Joshua Ellis, Milly Schoenbaum, Solters & Roskin, Inc., Solters &amp; Roskin, Inc. |
+| Musical Coordinator | Earl Shendell |
 | Production Stage Manager | Donald Christy |
 | Stage Manager | Jeanna Belkin, Pat Trott |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Drew Murphy |
+| dance captain | Miguel Godreau |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Milly Schoenbaum |
+| musical coordinator | Earl Shendell |
+| production photographer | Martha Swope |
 | stage manager | Pat Trott |
 
 ## Orchestra
@@ -1083,19 +1108,13 @@ No orchestra credits recorded.
 | --- | --- |
 | Based on the musical | Charles Lederer, Luther Davis |
 | Book | Luther Davis |
-| Dance Captain | Miguel Godreau |
 | From the play | Edward Knoblock |
 | Lyrics | George Forrest, Robert Wright |
 | Manager | Drew Murphy |
 | Music | George Forrest, Robert Wright |
-| Music Arrangements | Charles H Coleman |
-| Musical Coordinator | Earl Shendell |
 | Photographer | Martha Swope |
 | Playbill Cover Illustration | Geoffrey Holder |
 | Produced in Association with | Sarnoff International Enterprises, The John F. Kennedy Center for the Performing Arts, William D. Cunningham |
-| dance captain | Miguel Godreau |
-| musical coordinator | Earl Shendell |
-| production photographer | Martha Swope |
 | theatre owner / operator | The Nederlander Organization |
 
 ## Box Office

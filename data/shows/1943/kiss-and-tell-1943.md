@@ -270,6 +270,9 @@ people:
     - role: "business manager"
       name: "Charles Harris"
       person_id: "16448"
+    - role: "production assistant"
+      name: "Judith Abbott"
+      person_id: "60666"
     - role: "press representative"
       name: "Phyllis Perlman"
       person_id: "90091"
@@ -285,6 +288,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Tom Gray"
       person_id: "105415"
+    - role: "Production Assistant"
+      name: "Judith Abbott"
+      person_id: "60666"
     - role: "Business Manager"
       name: "Charles Harris"
       person_id: "16448"
@@ -459,10 +465,12 @@ No music credits recorded.
 | Assistant Stage Manager | Tom Gray |
 | Business Manager | Charles Harris |
 | Press Representative | Phyllis Perlman |
+| Production Assistant | Judith Abbott |
 | Stage Manager | Walter Davis |
 | assistant stage manager | Tom Gray |
 | business manager | Charles Harris |
 | press representative | Phyllis Perlman |
+| production assistant | Judith Abbott |
 | stage manager | Walter Davis |
 
 ## Orchestra
@@ -473,8 +481,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Production Assistant | Judith Abbott |
-| production assistant | Judith Abbott |
 | theatre owner / operator | Bernard Klawans |
 
 ## Box Office

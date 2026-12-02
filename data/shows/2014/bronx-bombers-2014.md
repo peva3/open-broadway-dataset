@@ -172,6 +172,10 @@ people:
       name: "Eric Simonson"
       person_id: "31253"
     - department: "writing"
+      role: "conceiver"
+      name: "Fran Kirmser"
+      person_id: "34491"
+    - department: "writing"
       role: "Playwright"
       name: "Eric Simonson"
       person_id: "31253"
@@ -330,6 +334,9 @@ people:
     - role: "Stage Manager"
       name: "Kelly Glasow"
       person_id: "pbp-kellyglasow"
+    - role: "Fight Captain"
+      name: "John Wernke"
+      person_id: "58815"
     - role: "Casting"
       name: "Stephanie Klapper"
       person_id: "101145"
@@ -360,6 +367,9 @@ people:
     - role: "Interactive Marketing"
       name: "Situation Interactive"
       person_id: "100362"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "General Manager, Circle in the Square"
       name: "Susan Frankel"
       person_id: "pbp-susanfrankel"
@@ -600,6 +610,7 @@ No guest appearances recorded.
 | Advertising & Marketing | SpotCo |
 | Casting | Stephanie Klapper |
 | Company Manager | James Viggiano |
+| Fight Captain | John Wernke |
 | General Manager | RichardsCliman Inc |
 | General Manager, Circle in the Square | Susan Frankel |
 | General Press Representative | Polk &amp; Co. |
@@ -608,6 +619,7 @@ No guest appearances recorded.
 | Marketing Coordinator | Marissa Stoll |
 | Press Representative | Jessica Johnson, Layne McNish, Matt Polk, Michelle Bergmann, Polk  Co |
 | Production Manager | Aurora Productions |
+| Production Photographer | Joan Marcus |
 | Production Stage Manager | Adam John Hunter |
 | Stage Manager | Kelly Glasow |
 | general manager | RichardsCliman Inc |
@@ -622,16 +634,13 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Conceived by | Fran Kirmser |
-| Fight Captain | John Wernke |
 | General Management | RichardsCliman Inc |
 | Original Production | Primary Stages |
 | President of Circle in the Square Theatre and Theatre School | Paul Libin |
 | Produced in Association with | Major League Baseball, New York Yankees |
 | Production Management | Aurora Productions |
-| Production Photographer | Joan Marcus |
 | Production Staff | Circle in the Square Theatre School |
 | Sports Outreach | Joseph Favorito |
-| conceiver | Fran Kirmser |
 
 ## Box Office
 

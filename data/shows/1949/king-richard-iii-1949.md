@@ -248,6 +248,9 @@ people:
     - role: "assistant stage manager"
       name: "Charles Nahabedian"
       person_id: "16776"
+    - role: "assistant to mr. barr"
+      name: "Henry Colman"
+      person_id: "46057"
     - role: "business manager"
       name: "Irving Cooper"
       person_id: "48733"
@@ -431,6 +434,7 @@ No music credits recorded.
 | Press Representative | Frank Goodman, Richard Maney |
 | Stage Manager | Joseph Leon |
 | assistant stage manager | Charles Nahabedian |
+| assistant to mr. barr | Henry Colman |
 | business manager | Irving Cooper |
 | press representative | Richard Maney |
 | stage manager | Joseph Leon |
@@ -443,7 +447,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| assistant to mr. barr | Henry Colman |
 | orchestra manager | Morris Stonzek |
 | theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner | The Shubert Organization |

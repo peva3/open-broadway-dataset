@@ -169,6 +169,10 @@ people:
       role: "director (staging)"
       name: "George Somnes"
       person_id: "39418"
+    - department: "direction"
+      role: "Director"
+      name: "George Somnes"
+      person_id: "39418"
     - department: "design"
       role: "costume designer"
       name: "Frank Bevan"
@@ -185,6 +189,14 @@ people:
       role: "Costume Design"
       name: "Frank Bevan"
       person_id: "35223"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Root"
+      person_id: "58457"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Frank Bevan"
+      person_id: "35223"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -192,6 +204,9 @@ people:
     - role: "Producer"
       name: "Bonfils &amp; Somnes, Inc."
       person_id: "pbp-bonfilsampsomnesinc"
+    - role: "Producer"
+      name: "Bonfils & Somnes, Inc."
+      person_id: "ibdbp-bonfilssomnesinc"
   crew: []
   orchestra: []
   replacements: []
@@ -318,6 +333,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | George Somnes |
 | director (staging) | George Somnes |
 
 ## Design
@@ -325,7 +341,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Frank Bevan |
+| Costume Designer | Frank Bevan |
 | Scenic Design | John Root |
+| Scenic Designer | John Root |
 | costume designer | Frank Bevan |
 | scenic designer | John Root |
 
@@ -333,7 +351,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Bonfils &amp; Somnes, Inc. |
+| Producer | Bonfils & Somnes, Inc., Bonfils &amp; Somnes, Inc. |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -381,3 +399,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-greatest-show-on-earth-10704): opening-night credits, orchestra and understudies.

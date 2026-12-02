@@ -356,12 +356,24 @@ people:
     - role: "production stage manager"
       name: "Scott Rollison"
       person_id: "99049"
+    - role: "Synthesizer Programmer"
+      name: "Taylor Williams"
+      person_id: "103146"
+    - role: "Synthesizer Programmer"
+      name: "Randy Cohen Keyboards"
+      person_id: "pbp-randycohenkeyboards"
+    - role: "Assistant Synthesizer Programmer"
+      name: "Jeremy King"
+      person_id: "pbp-jeremyking"
     - role: "Casting"
       name: "Tara Rubin"
       person_id: "103088"
     - role: "Casting"
       name: "Eric Woodall"
       person_id: "31289"
+    - role: "Dance Captain"
+      name: "Tally Sessions"
+      person_id: "102967"
     - role: "Production Manager"
       name: "Paul Smithyman"
       person_id: "87999"
@@ -404,6 +416,9 @@ people:
     - role: "Advertising, Marketing, Digital"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "Properties"
       name: "Kathy Fabian"
       person_id: "62715"
@@ -911,18 +926,22 @@ No guest appearances recorded.
 | 2nd Assistant Stage Manager | Samantha Fremer |
 | Advertising, Marketing, Digital | SPOTCo, Inc., SpotCo |
 | Assistant Production Manager | Polina Minchuk |
+| Assistant Synthesizer Programmer | Jeremy King |
 | Associate General Manager | Meghan Lantzy |
 | Associate Production Manager | Kevin Orzechowski |
 | Casting | Eric Woodall, Eric Woodall, CSA, Tara Rubin, Tara Rubin, C.S.A. |
 | Company Manager | Matthew Markoff |
+| Dance Captain | Tally Sessions |
 | General Manager | Jessica Niebanck |
 | General Press Agent | Philip Rinaldi |
 | Press Assistant | Ashley Downey |
 | Press Associate | Amanda Kaus |
 | Production Manager | Paul Smithyman |
+| Production Photographer | Joan Marcus |
 | Production Stage Manager | Scott Taylor Rollison |
 | Properties | Kathy Fabian, Propstar |
 | Props Supervisor | Kathy FabianPropstar |
+| Synthesizer Programmer | Randy Cohen Keyboards, Taylor Williams |
 | casting | Eric Woodall |
 | production stage manager | Scott Rollison |
 
@@ -939,20 +958,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Synthesizer Programmer | Jeremy King |
 | Book | James Lapine, William Finn |
 | Costumes | Jennifer Caprio |
-| Dance Captain | Tally Sessions |
 | Lighting | Jeff Croiter |
 | Music Coordinator | Michael Keller |
 | Music Copying | Emily Grishman Music Preparation |
 | Music Direction | Vadim Feichtner |
 | Music and Lyrics | William Finn |
 | Produced in association with | Jujamcyn Theaters |
-| Production Photographer | Joan Marcus |
 | Sets | David Rockwell |
 | Sound | Dan Moses Schreier |
-| Synthesizer Programmer | Randy Cohen Keyboards, Taylor Williams |
 | Technical Supervision | Patrick Merryman, William Nagle |
 
 ## Box Office

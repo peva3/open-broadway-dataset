@@ -397,6 +397,18 @@ people:
       role: "Musical Director"
       name: "Maurice Rubens"
       person_id: "77218"
+    - department: "music"
+      role: "Composer"
+      name: "Haskell Brown"
+      person_id: "44611"
+    - department: "music"
+      role: "Lyricist"
+      name: "Edward Eliscu"
+      person_id: "27841"
+    - department: "music"
+      role: "Musical Director"
+      name: "Maury Rubens"
+      person_id: "77275"
     - department: "writing"
       role: "bookwriter"
       name: "\"i\" Harry Clarke"
@@ -409,6 +421,10 @@ people:
       role: "Source Material (from the German)"
       name: "R. Wilde"
       person_id: "pbp-rwilde"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Harry Clarke"
+      person_id: "pbp-harryclarke"
     - department: "direction"
       role: "choreographer"
       name: "Albertina Rasch"
@@ -449,6 +465,18 @@ people:
       role: "Costume Design"
       name: "Ernest Schrapps"
       person_id: "31577"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Watson Barratt"
+      person_id: "109569"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ernest Schrapps"
+      person_id: "31577"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Alison McLellan Hunter"
+      person_id: "pbp-alisonmclellanhunter"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -459,6 +487,9 @@ people:
     - role: "Producer"
       name: "JJ Shubert"
       person_id: "49938"
+    - role: "Producer"
+      name: "Messrs. Shubert (Lee and J. J.)"
+      person_id: "ibdbp-messrsshubertleeandjj"
   crew: []
   orchestra: []
   replacements: []
@@ -613,7 +644,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Musical Director | Maurice Rubens |
+| Composer | Haskell Brown |
+| Lyricist | Edward Eliscu |
+| Musical Director | Maurice Rubens, Maury Rubens |
 | composer | Haskell Brown |
 | composer (additional music) | Dmitri Tiomkin |
 | lyricist | Edward Eliscu |
@@ -633,7 +666,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Alison McLellan Hunter, Ernest Schrapps |
+| Costume Designer | Alison McLellan Hunter, Ernest Schrapps |
 | Scenic Design | Watson Barratt |
+| Scenic Designer | Watson Barratt |
 | costume designer | Ernest Schrapps |
 | scenic designer | Watson Barratt |
 
@@ -641,7 +676,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | JJ Shubert, Lee Shubert |
+| Producer | JJ Shubert, Lee Shubert, Messrs. Shubert (Lee and J. J.) |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -695,3 +730,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/a-little-racketeer-7892): opening-night credits, orchestra and understudies.

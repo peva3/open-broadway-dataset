@@ -246,9 +246,18 @@ people:
     - role: "assistant press representative"
       name: "Bill Evans"
       person_id: "11120"
+    - role: "assistant to mr. brooks"
+      name: "Clifford Capone"
+      person_id: "19063"
+    - role: "assistant to mr. burbridge"
+      name: "John Dapper"
+      person_id: "57230"
     - role: "assistant general manager"
       name: "John Wessel"
       person_id: "58817"
+    - role: "assistant to mr. billington"
+      name: "Judith Binus"
+      person_id: "60673"
     - role: "stage manager"
       name: "Louis Pulvino"
       person_id: "69231"
@@ -264,6 +273,9 @@ people:
     - role: "assistant stage manager"
       name: "Val Mayer"
       person_id: "106533"
+    - role: "production photographer"
+      name: "Van Williams"
+      person_id: "106690"
     - role: "Production Stage Manager"
       name: "Murray Gitlin"
       person_id: "83035"
@@ -470,8 +482,12 @@ No music credits recorded.
 | assistant general manager | John Wessel |
 | assistant press representative | Bill Evans |
 | assistant stage manager | Val Mayer |
+| assistant to mr. billington | Judith Binus |
+| assistant to mr. brooks | Clifford Capone |
+| assistant to mr. burbridge | John Dapper |
 | general manager | Marilyn S Miller |
 | press representative | Shirley Herz |
+| production photographer | Van Williams |
 | production stage manager | Murray Gitlin |
 | stage manager | Louis Pulvino |
 
@@ -485,10 +501,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Music Consultant | Paul Gemignani |
 | Photographer | Van Williams |
-| assistant to mr. billington | Judith Binus |
-| assistant to mr. brooks | Clifford Capone |
-| assistant to mr. burbridge | John Dapper |
-| production photographer | Van Williams |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

@@ -87,9 +87,15 @@ people:
     - role: "advertising"
       name: "Entertrainment Advertising Associates"
       person_id: "31071"
+    - role: "sound consultant"
+      name: "John Aiosa"
+      person_id: "56749"
     - role: "press representative"
       name: "Lisa Markowitz"
       person_id: "68025"
+    - role: "Sound Consultant"
+      name: "John Aiosa"
+      person_id: "56749"
     - role: "Production Manager"
       name: "Chris Kansey"
       person_id: "17724"
@@ -260,9 +266,11 @@ No direction and choreography credits recorded.
 | Advertising | Entertrainment Advertising Associates |
 | Press Representative | Elliot Hubbard, Lisa Markowitz |
 | Production Manager | Chris Kansey |
+| Sound Consultant | John Aiosa |
 | advertising | Entertrainment Advertising Associates |
 | press representative | Lisa Markowitz |
 | production manager | Chris Kansey |
+| sound consultant | John Aiosa |
 
 ## Orchestra
 
@@ -281,11 +289,9 @@ No direction and choreography credits recorded.
 | --- | --- |
 | Drummer | Sandy Gennaro, Uptown Horns |
 | Public Relations | Ren Grevatt Associates |
-| Sound Consultant | John Aiosa |
 | Tour Manager | Elliot Saltzman |
 | drummer | Uptown Horns |
 | public relations | Ren Grevatt Associates |
-| sound consultant | John Aiosa |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

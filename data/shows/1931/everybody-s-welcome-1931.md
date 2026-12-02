@@ -380,6 +380,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Mrs. Platt"
+      performer: "Lucille Osborn"
+      person_id: "ibdbp-lucilleosborn"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -400,6 +407,14 @@ people:
       role: "Musical Director"
       name: "Tom Jones"
       person_id: "105459"
+    - department: "music"
+      role: "Composer"
+      name: "Sammy Fain"
+      person_id: "98276"
+    - department: "music"
+      role: "Lyricist"
+      name: "Irving Kahal"
+      person_id: "48765"
     - department: "writing"
       role: "bookwriter"
       name: "Lambert Carroll"
@@ -412,6 +427,10 @@ people:
       role: "Source Material (\"Up Pops the Devil\")"
       name: "Albert Hackett"
       person_id: "2097"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Lambert Carroll"
+      person_id: "64535"
     - department: "direction"
       role: "choreographer"
       name: "William Holbrook"
@@ -432,6 +451,10 @@ people:
       role: "Supervisor of Choreography"
       name: "Albertina Rasch"
       person_id: "2325"
+    - department: "direction"
+      role: "Choreographer"
+      name: "William Holbrook"
+      person_id: "110863"
     - department: "design"
       role: "costume designer"
       name: "Ernest Schrapps"
@@ -452,6 +475,18 @@ people:
       role: "Costume Design"
       name: "Ernest Schrapps"
       person_id: "31577"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Watson Barratt"
+      person_id: "109569"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ernest Schrapps"
+      person_id: "31577"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Alison McLellan Hunter"
+      person_id: "pbp-alisonmclellanhunter"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -462,6 +497,9 @@ people:
     - role: "Producer"
       name: "JJ Shubert"
       person_id: "49938"
+    - role: "Producer"
+      name: "Messrs. Shubert (Lee and J. J.)"
+      person_id: "ibdbp-messrsshubertleeandjj"
   crew: []
   orchestra: []
   replacements: []
@@ -601,6 +639,7 @@ No pre-Broadway engagement recorded.
 | Mr. Platt; Ensemble | Charles Garland |
 | Mrs. Geroge Kent | Jean Newcombe |
 | Mrs. Platt | Lucille Osborne |
+| Mrs. Platt | Lucille Osborn |
 | Polly Bascom | Frances Williams |
 | Specialty Dancer | Louise Carr |
 | Steve Merrick | Oscar Shaw |
@@ -625,6 +664,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Sammy Fain |
+| Lyricist | Irving Kahal |
 | Musical Director | Tom Jones |
 | composer (additional music) | Manning Sherwin |
 | lyricist | Irving Kahal |
@@ -634,6 +675,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | William Holbrook |
 | Choreography | William Holbrook |
 | Director | William Mollison |
 | Supervisor of Choreography | Albertina Rasch |
@@ -645,7 +687,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Alison McLellan Hunter, Ernest Schrapps |
+| Costume Designer | Alison McLellan Hunter, Ernest Schrapps |
 | Scenic Design | Watson Barratt |
+| Scenic Designer | Watson Barratt |
 | costume designer | Ernest Schrapps |
 | scenic designer | Watson Barratt |
 
@@ -653,7 +697,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | JJ Shubert, Lee Shubert |
+| Producer | JJ Shubert, Lee Shubert, Messrs. Shubert (Lee and J. J.) |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -708,3 +752,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Everybody's Welcome](https://en.wikipedia.org/wiki/Everybody%27s_Welcome) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/everybodys-welcome-11424): opening-night credits, orchestra and understudies.

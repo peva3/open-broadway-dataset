@@ -508,27 +508,57 @@ people:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "assistant to mr. chapman"
+      name: "Frank J Boros"
+      person_id: "35593"
     - role: "company manager"
       name: "Gary Gunas"
       person_id: "37708"
     - role: "general press representative"
       name: "Inc. Gifford / Wallace"
       person_id: "40427"
+    - role: "assistant to mr. henning"
+      name: "Glen Priest"
+      person_id: "40933"
+    - role: "assistant to mr. ramone"
+      name: "Hank Cattaneo"
+      person_id: "43046"
     - role: "production stage manager"
       name: "Herb Vogler"
       person_id: "46505"
     - role: "assistant stage manager"
       name: "Jay Fox"
       person_id: "53273"
+    - role: "assistant to mr. nelson"
+      name: "Jim Harrison"
+      person_id: "55486"
     - role: "stage manager"
       name: "John Actman"
       person_id: "56735"
+    - role: "production photographer"
+      name: "Kenn Duncan"
+      person_id: "63273"
     - role: "casting"
       name: "Otto  Windsor"
       person_id: "86337"
+    - role: "production assistant"
+      name: "Walter Wood"
+      person_id: "109375"
     - role: "Assistant Stage Manager"
       name: "Jay Fox"
       person_id: "53273"
+    - role: "Dance Captain"
+      name: "Jay Fox"
+      person_id: "53273"
+    - role: "Production Assistant"
+      name: "Sam Christensen"
+      person_id: "pbp-samchristensen"
+    - role: "Production Assistant"
+      name: "Darrell Jonas"
+      person_id: "pbp-darrelljonas"
+    - role: "Production Assistant"
+      name: "Walter Wood"
+      person_id: "109375"
     - role: "Production Stage Manager"
       name: "Herb Vogler"
       person_id: "46505"
@@ -921,16 +951,24 @@ No guest appearances recorded.
 | Assistant Stage Manager | Jay Fox |
 | Casting | Otto  Windsor, Otto &amp; Windsor |
 | Company Manager | Gary Gunas |
+| Dance Captain | Jay Fox |
 | General Manager | Marvin A Krauss, Marvin A. Krauss Associates, Inc. |
 | General Press Representative | Gifford / Wallace, Inc. |
+| Production Assistant | Darrell Jonas, Sam Christensen, Walter Wood |
 | Production Stage Manager | Herb Vogler |
 | Stage Manager | John Actman |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Jay Fox |
+| assistant to mr. chapman | Frank J Boros |
+| assistant to mr. henning | Glen Priest |
+| assistant to mr. nelson | Jim Harrison |
+| assistant to mr. ramone | Hank Cattaneo |
 | casting | Otto  Windsor |
 | company manager | Gary Gunas |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Inc. Gifford / Wallace |
+| production assistant | Walter Wood |
+| production photographer | Kenn Duncan |
 | production stage manager | Herb Vogler |
 | stage manager | John Actman |
 
@@ -957,19 +995,11 @@ No guest appearances recorded.
 | Audio Design | Phil Ramone |
 | Book | Bob Randall |
 | Dance Arrangements | David Sheridan Spangler |
-| Dance Captain | Jay Fox |
 | Lyrics | Stephen Schwartz |
 | Magic | Doug Henning |
 | Music | Stephen Schwartz |
 | Photographer | Kenn Duncan |
-| Production Assistant | Darrell Jonas, Sam Christensen, Walter Wood |
-| assistant to mr. chapman | Frank J Boros |
-| assistant to mr. henning | Glen Priest |
-| assistant to mr. nelson | Jim Harrison |
-| assistant to mr. ramone | Hank Cattaneo |
 | magic | Doug Henning |
-| production assistant | Walter Wood |
-| production photographer | Kenn Duncan |
 
 ## Box Office
 

@@ -719,12 +719,21 @@ people:
     - role: "business manager"
       name: "Charles Harris"
       person_id: "16448"
+    - role: "assistant to mr. balanchine"
+      name: "Mchale"
+      person_id: "25906"
     - role: "assistant stage manager"
       name: "Edison Rice"
       person_id: "26983"
+    - role: "assistant to mr. mielziner"
+      name: "George Jenkins"
+      person_id: "38939"
     - role: "stage manager"
       name: "Jerome Whyte"
       person_id: "54862"
+    - role: "Assistant to Mr. Mielziner"
+      name: "George Jenkins"
+      person_id: "38939"
     - role: "Stage Manager"
       name: "Jerome Whyte"
       person_id: "90515"
@@ -987,10 +996,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Edison Rice, Robert E Griffith, Robert Griffith |
+| Assistant to Mr. Mielziner | George Jenkins |
 | Business Manager | Carl Fisher, Charles Harris |
 | Press Representative | Barclay McCarty, Ted Goldsmith |
 | Stage Manager | Jerome Whyte |
 | assistant stage manager | Edison Rice |
+| assistant to mr. balanchine | Mchale |
+| assistant to mr. mielziner | George Jenkins |
 | business manager | Charles Harris |
 | press representative | Barclay McCarty |
 | stage manager | Jerome Whyte |
@@ -1003,14 +1015,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant to Mr. Mielziner | George Jenkins |
 | Based on the play "The Comedy of Errors" | William Shakespeare |
 | Book | George Abbott |
 | Conducted | Harry S Levant |
 | Lyrics | Lorenz Hart |
 | Music | Richard Rodgers |
-| assistant to mr. balanchine | Mchale |
-| assistant to mr. mielziner | George Jenkins |
 | music | Richard Rodgers |
 
 ## Box Office

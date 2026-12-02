@@ -620,6 +620,9 @@ people:
       name: "Harold Prince"
       person_id: "43400"
   crew:
+    - role: "assistant to mr. hastings"
+      name: "Arthur Wagner"
+      person_id: "7374"
     - role: "assistant stage manager"
       name: "Bob Burland"
       person_id: "11950"
@@ -629,6 +632,12 @@ people:
     - role: "press representative"
       name: "David Rothenberg"
       person_id: "22220"
+    - role: "assistant to miss zipprodt"
+      name: "Domingo Rodriguez"
+      person_id: "23865"
+    - role: "dance captain"
+      name: "George Martin"
+      person_id: "39096"
     - role: "stage manager"
       name: "James Bronson"
       person_id: "51256"
@@ -653,6 +662,9 @@ people:
     - role: "Casting"
       name: "Shirley Rich"
       person_id: "99948"
+    - role: "Dance Captain"
+      name: "George Martin"
+      person_id: "39096"
     - role: "General Manager"
       name: "Carl Fisher"
       person_id: "14270"
@@ -1113,13 +1125,17 @@ No guest appearances recorded.
 | Assistant Stage Manager | Bob Burland |
 | Casting | Shirley Rich |
 | Company Manager | Warren O'Hara |
+| Dance Captain | George Martin |
 | General Manager | Carl Fisher |
 | Press Representative | David P Rothenberg, David Rothenberg, Ellen Levene, Mary Bryant |
 | Production Stage Manager | Ruth Mitchell |
 | Stage Manager | James Bronson |
 | assistant stage manager | Bob Burland |
+| assistant to miss zipprodt | Domingo Rodriguez |
+| assistant to mr. hastings | Arthur Wagner |
 | casting | Shirley Rich |
 | company manager | Warren O'Hara |
+| dance captain | George Martin |
 | general manager | Carl Fisher |
 | press representative | David Rothenberg |
 | production stage manager | Ruth Mitchell |
@@ -1136,14 +1152,10 @@ No orchestra credits recorded.
 | Adapated from "Zorba the Greek" | Nikos Kazantzakis |
 | Book | Joseph Stein |
 | Dance Arrangements | Dorothea Freitag |
-| Dance Captain | George Martin |
 | Instrumental Interlude Soloist | Al Hafid, Angelo Saridis, Jerry Sappir |
 | Lyrics | Fred Ebb |
 | Music | John Kander |
 | Produced in association with | Ruth Mitchell |
-| assistant to miss zipprodt | Domingo Rodriguez |
-| assistant to mr. hastings | Arthur Wagner |
-| dance captain | George Martin |
 
 ## Box Office
 

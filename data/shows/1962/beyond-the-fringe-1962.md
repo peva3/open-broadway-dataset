@@ -128,6 +128,10 @@ people:
       name: "Eleanor Fazan"
       person_id: "29039"
     - department: "design"
+      role: "settings"
+      name: "John Wyckham"
+      person_id: "58866"
+    - department: "design"
       role: "lighting designer"
       name: "Ralph Alswang"
       person_id: "90994"
@@ -170,6 +174,9 @@ people:
     - role: "general press representative"
       name: "David Rothenberg"
       person_id: "22220"
+    - role: "production associate"
+      name: "Gabriel Katzka"
+      person_id: "37440"
     - role: "advertising"
       name: "Ingram Ash"
       person_id: "48294"
@@ -182,9 +189,18 @@ people:
     - role: "company manager"
       name: "Seymour Herscher"
       person_id: "99375"
+    - role: "music contractor"
+      name: "Vincent Rifici"
+      person_id: "107461"
+    - role: "production assistant"
+      name: "Virigina Snow"
+      person_id: "108088"
     - role: "casting"
       name: "Warren McClane"
       person_id: "109528"
+    - role: "Music Contractor"
+      name: "Vincent Rifici"
+      person_id: "107461"
     - role: "Production Stage Manager"
       name: "Alan Hall"
       person_id: "1834"
@@ -194,6 +210,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "Brendan Burke"
       person_id: "12733"
+    - role: "Production Associate"
+      name: "Andre Goulston"
+      person_id: "4534"
+    - role: "Production Associate"
+      name: "Gabriel Katzka"
+      person_id: "37440"
     - role: "Casting"
       name: "G Warren McClane"
       person_id: "37392"
@@ -445,6 +467,7 @@ No music credits recorded.
 | Scenic Design | John Wyckham |
 | Scenic Designer | John Wyckham |
 | lighting designer | Ralph Alswang |
+| settings | John Wyckham |
 
 ## Producing and Management
 
@@ -466,7 +489,9 @@ No music credits recorded.
 | General Manager | Roy A Somlyo |
 | General Press Representative | David P Rothenberg, David Rothenberg |
 | Master Electrician | Milton Smith |
+| Music Contractor | Vincent Rifici |
 | Press Assistant | Michael Alpert, Robin Rudd |
+| Production Associate | Andre Goulston, Gabriel Katzka |
 | Production Stage Manager | Alan Hall |
 | advertising | Ingram Ash |
 | assistant stage manager | Brendan Burke |
@@ -474,7 +499,10 @@ No music credits recorded.
 | company manager | Seymour Herscher |
 | general manager | Roy A Somlyo |
 | general press representative | David Rothenberg |
+| music contractor | Vincent Rifici |
 | press assistant | Michael Alpert |
+| production assistant | Virigina Snow |
+| production associate | Gabriel Katzka |
 | production stage manager | Alan Hall |
 
 ## Orchestra
@@ -486,13 +514,7 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Book | Alan Bennett, Dudley Moore, Jonathan Miller, Peter Cook |
-| Music Contractor | Vincent Rifici |
 | Produced by Arrangement with | Donald Albery, William Donaldson |
-| Production Associate | Andre Goulston, Gabriel Katzka |
-| music contractor | Vincent Rifici |
-| production assistant | Virigina Snow |
-| production associate | Gabriel Katzka |
-| settings | John Wyckham |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

@@ -378,6 +378,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Stephen Ravet"
       person_id: "101380"
+    - role: "Dialect Coach"
+      name: "Ben Furey"
+      person_id: "9184"
     - role: "UK Casting"
       name: "Joyce Nettles"
       person_id: "pbp-joycenettles"
@@ -405,6 +408,12 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "U.S. Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
+    - role: "U.K. Production Photographer"
+      name: "Johan Persson"
+      person_id: "pbp-johanpersson"
     - role: "Press Representative"
       name: "Sarah Babin"
       person_id: "pbp-sarahbabin"
@@ -434,6 +443,14 @@ people:
     - instrument: "producer (president, the shubert organization)"
       performer: "Robert E Wankel"
       person_id: "94036"
+      chair: null
+    - instrument: "Musician"
+      performer: "Maria Jeffers"
+      person_id: "pbp-mariajeffers"
+      chair: null
+    - instrument: "Musician"
+      performer: "Christa Robinson"
+      person_id: "pbp-christarobinson"
       chair: null
     - instrument: "Oboe"
       performer: "Christa Robinson"
@@ -892,18 +909,22 @@ No guest appearances recorded.
 | Advertising | SPOTCo, Inc., SpotCo |
 | Assistant Stage Manager | Stephen Ravet |
 | Company Manager | Megan Curren |
+| Dialect Coach | Ben Furey |
 | General Press Representative | DKC/O&amp;M |
 | Press Representative | Jaron Caldwell, Lily Robinson, Michael Jorgensen, O+M Co, Rick Miramontez, Sarah Babin, Shelly Massachi |
 | Production Manager | Aurora Productions |
 | Production Stage Manager | Barclay Stiff |
 | U.K. Casting | Joyce Nettles |
+| U.K. Production Photographer | Johan Persson |
 | U.S. Casting | Jim Carnahan, Jim Carnahan Casting |
+| U.S. Production Photographer | Joan Marcus |
 | UK Casting | Joyce Nettles |
 
 ## Orchestra
 
 | Role | Person |
 | --- | --- |
+| Musician | Christa Robinson, Maria Jeffers |
 | Oboe | Christa Robinson |
 | producer (chairman, the shubert organization) | Philip J Smith |
 | producer (president, the shubert organization) | Robert E Wankel |
@@ -912,11 +933,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Dialect Coach | Ben Furey |
-| Musician | Christa Robinson, Maria Jeffers |
 | Production Management | Aurora Productions |
-| U.K. Production Photographer | Johan Persson |
-| U.S. Production Photographer | Joan Marcus |
 | UK General Management | Sonia Friedman Productions |
 | UK General Management for Sonia Friedman Productions | Diane Benjamin, Fiona Stewart |
 | UK Production Consultant | Patrick Molony |

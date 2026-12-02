@@ -266,6 +266,10 @@ people:
       role: "Incidental Music"
       name: "Paul Bowles"
       person_id: "87470"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Paul Bowles"
+      person_id: "87470"
     - department: "writing"
       role: "playwright"
       name: "William Saroyan"
@@ -286,12 +290,24 @@ people:
       role: "Staging"
       name: "Eddie Dowling"
       person_id: "pbp-eddiedowling"
+    - department: "direction"
+      role: "Director"
+      name: "Eddie Dowling"
+      person_id: "pbp-eddiedowling"
+    - department: "direction"
+      role: "Director"
+      name: "William Saroyan"
+      person_id: "111452"
     - department: "design"
       role: "scenic designer"
       name: "Watson Barratt"
       person_id: "109569"
     - department: "design"
       role: "Scenic Design"
+      name: "Watson Barratt"
+      person_id: "109569"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Watson Barratt"
       person_id: "109569"
   producers:
@@ -301,7 +317,16 @@ people:
     - role: "Producer"
       name: "The Theatre Guild"
       person_id: "pbp-thetheatreguild"
-  crew: []
+  crew:
+    - role: "Production Supervisor"
+      name: "Lawrence Langner"
+      person_id: "65337"
+    - role: "Production Supervisor"
+      name: "Theresa Helburn"
+      person_id: "104241"
+    - role: "Production Supervisor"
+      name: "Armina Marshall"
+      person_id: "6666"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -345,7 +370,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -439,12 +463,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Paul Bowles |
+| Incidental music by | Paul Bowles |
 | composer (incidental music) | Paul Bowles |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Eddie Dowling, William Saroyan |
 | Staging | Eddie Dowling, William Saroyan |
 | director (staging) | William Saroyan |
 
@@ -453,6 +479,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Watson Barratt |
+| Scenic Designer | Watson Barratt |
 | scenic designer | Watson Barratt |
 
 ## Producing and Management
@@ -464,7 +491,9 @@ No guest appearances recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Supervisor | Armina Marshall, Lawrence Langner, Theresa Helburn |
 
 ## Orchestra
 
@@ -475,7 +504,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced in Association with | Eddie Dowling |
-| Production Supervisor | Armina Marshall, Lawrence Langner, Theresa Helburn |
 
 ## Box Office
 
@@ -498,7 +526,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
@@ -510,3 +537,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/loves-old-sweet-song-13133): opening-night credits, orchestra and understudies.

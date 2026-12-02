@@ -647,12 +647,30 @@ people:
     - role: "company manager assistant"
       name: "Brent McCreary"
       person_id: "12759"
+    - role: "moving light programmer"
+      name: "David Arch"
+      person_id: "21499"
+    - role: "music copyist"
+      name: "Emily Grishman Emily Grishman Music Preparation/kathari"
+      person_id: "30712"
+    - role: "dance captain"
+      name: "Hayley Podschun"
+      person_id: "44689"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "interactive marketing (situation marketing)"
       name: "Joey Oliva"
       person_id: "56664"
+    - role: "musical coordinator"
+      name: "John Miller"
+      person_id: "58164"
     - role: "stage manager"
       name: "Jon Krause"
       person_id: "59039"
+    - role: "dialect coach"
+      name: "Kate Wilson"
+      person_id: "62142"
     - role: "company manager"
       name: "Nancy Mulliner"
       person_id: "83546"
@@ -668,6 +686,15 @@ people:
     - role: "interactive marketing"
       name: "Situation Marketing"
       person_id: "100363"
+    - role: "roundabout technical supervisor"
+      name: "Steve Beers"
+      person_id: "101481"
+    - role: "Musical Coordinator"
+      name: "John Miller"
+      person_id: "58164"
+    - role: "Synthesizer Programmer"
+      name: "Bruce Samuels"
+      person_id: "13243"
     - role: "Properties Coordinator"
       name: "Kathy FabianPropstar"
       person_id: "62716"
@@ -680,6 +707,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "Rachel Zack"
       person_id: "90888"
+    - role: "Roundabout Technical Supervisor"
+      name: "Steve Beers"
+      person_id: "101481"
+    - role: "Dance Captain"
+      name: "Hayley Podschun"
+      person_id: "44689"
+    - role: "Dialect Coach"
+      name: "Kate Wilson"
+      person_id: "62142"
     - role: "Roundabout General Manager"
       name: "Sydney Beers"
       person_id: "102516"
@@ -1526,21 +1562,33 @@ No guest appearances recorded.
 | Assistant Stage Manager | Rachel Zack |
 | Company Manager | Denise Cooper |
 | Company Manager Assistant | Brent McCreary |
+| Dance Captain | Hayley Podschun |
+| Dialect Coach | Kate Wilson |
 | General Press Representative | Aperture Public Relations |
 | Interactive Marketing | Damian Bazadona, Joey Oliva, John Lanasa, Ryan Klink, Situation Interactive, Situation Marketing |
+| Musical Coordinator | John Miller |
 | Press Representative | Adrian Bryan Brown, Amy Kass, Boneau  Bryan Brown, Jessica Johnson, Matt Polk |
 | Production Stage Manager | Peter Hanson |
 | Properties Coordinator | Kathy FabianPropstar |
 | Roundabout General Manager | Sydney Beers |
+| Roundabout Technical Supervisor | Steve Beers |
 | Stage Manager | Jon Krause |
+| Synthesizer Programmer | Bruce Samuels |
 | advertising | Inc. Spotco |
 | assistant stage manager | Rachel Zack |
 | company manager | Nancy Mulliner |
 | company manager assistant | Brent McCreary |
+| dance captain | Hayley Podschun |
+| dialect coach | Kate Wilson |
 | interactive marketing | Situation Marketing |
 | interactive marketing (situation marketing) | Joey Oliva |
+| moving light programmer | David Arch |
+| music copyist | Emily Grishman Emily Grishman Music Preparation/kathari |
+| musical coordinator | John Miller |
 | press representative | Boneau  Bryan Brown |
+| production photographer | Joan Marcus |
 | production stage manager | Peter Hanson |
+| roundabout technical supervisor | Steve Beers |
 | stage manager | Jon Krause |
 
 ## Orchestra
@@ -1564,29 +1612,17 @@ No guest appearances recorded.
 | --- | --- |
 | Animation & Visual Effects Production | The Knifedge Creative Network |
 | Book | James Lapine |
-| Dance Captain | Hayley Podschun |
-| Dialect Coach | Kate Wilson |
 | Events Photographer | Anita Shevett, Steve Shevett |
 | House Contractor | Matthew Lehmann |
 | In Association with | Barbara Manocherian, Bob Boyett, Caro Newling, Debra Black, JAM Theatricals, Jennifer Manocherian, Mark Rubinstein LTD., Neal Street Productions, Ostar Productions, Stephanie P McClelland, Stewart F. Lane/Bonnie Comley |
 | Lyrics | Stephen Sondheim |
 | Music | Stephen Sondheim |
 | Music Copying | Emily Grishman Music Preparation |
-| Musical Coordinator | John Miller |
 | Originally Directed on Broadway | James Lapine |
 | Photographer | Joan Marcus |
 | Produced Original Production in 1983 | Playwrights Horizons |
 | Production Staff | Actors' Equity Association |
-| Roundabout Technical Supervisor | Steve Beers |
 | Set Design | David Farley |
-| Synthesizer Programmer | Bruce Samuels |
-| dance captain | Hayley Podschun |
-| dialect coach | Kate Wilson |
-| moving light programmer | David Arch |
-| music copyist | Emily Grishman Emily Grishman Music Preparation/kathari |
-| musical coordinator | John Miller |
-| production photographer | Joan Marcus |
-| roundabout technical supervisor | Steve Beers |
 
 ## Box Office
 

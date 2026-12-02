@@ -331,6 +331,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "lark hackshaw"
       person_id: "pbp-larkhackshaw"
+    - role: "Voice Coach"
+      name: "Kate Wilson"
+      person_id: "62142"
     - role: "Casting"
       name: "Melcap Casting"
       person_id: "78067"
@@ -358,6 +361,9 @@ people:
     - role: "Marketing & Promotions"
       name: "Walker International Communications Group"
       person_id: "pbp-walkerinternationalcommunicationsgroup"
+    - role: "Special Promotions"
+      name: "Jeffrey Solis"
+      person_id: "54353"
     - role: "Company Manager"
       name: "Bobby Driggers"
       person_id: "12271"
@@ -668,7 +674,9 @@ No music credits recorded.
 | Press Representative | Chris Boneau, Emily Meagher, Heath Schwartz |
 | Production Manager | Aurora Productions |
 | Production Stage Manager | Robert Bennett |
+| Special Promotions | Jeffrey Solis |
 | Stage Manager | lark hackshaw |
+| Voice Coach | Kate Wilson |
 | general press representative | Boneau  Bryan Brown |
 
 ## Orchestra
@@ -684,8 +692,6 @@ No orchestra credits recorded.
 | Production Management | Aurora Productions |
 | Production Photography | Richard Termine |
 | Set Design | David Gallo |
-| Special Promotions | Jeffrey Solis |
-| Voice Coach | Kate Wilson |
 | Website & Social Media | Bay+Bridge+Productions |
 
 ## Box Office

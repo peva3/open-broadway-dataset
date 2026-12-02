@@ -280,6 +280,9 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "Press Representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
@@ -543,6 +546,7 @@ No music credits recorded.
 | General Manager | Florie Seery |
 | General Press Representative | Aperture Public Relations |
 | Press Representative | Aaron Meier, Boneau  Bryan Brown, Chris Boneau, Melissa Cohen, Michelle Farabaugh |
+| Production Photographer | Joan Marcus |
 | Production Stage Manager | James FitzSimmons |
 | Stage Manager | Jeff Brancato |
 | production stage manager | James FitzSimmons |
@@ -557,7 +561,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Dialect Consultant | Stephen Gabis |
-| Production Photographer | Joan Marcus |
 | author | Simon Stephens |
 | dialect consultant | Stephen Gabis |
 

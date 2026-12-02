@@ -244,9 +244,17 @@ people:
       name: "Arthur Miller"
       person_id: "7189"
     - department: "writing"
+      role: "dramaturg"
+      name: "Tom Creamer"
+      person_id: "105341"
+    - department: "writing"
       role: "Playwright"
       name: "Arthur Miller"
       person_id: "7189"
+    - department: "writing"
+      role: "Dramaturg"
+      name: "Tom Creamer"
+      person_id: "105341"
     - department: "direction"
       role: "director"
       name: "Robert Falls"
@@ -385,9 +393,15 @@ people:
     - role: "press representative"
       name: "Don Summa"
       person_id: "24116"
+    - role: "technical supervisor"
+      name: "Gene O'Donovan"
+      person_id: "38003"
     - role: "company manager"
       name: "Lisa M Poyer"
       person_id: "68022"
+    - role: "production supervisor"
+      name: "Martin Gold"
+      person_id: "75259"
     - role: "general manager"
       name: "\"i\" Robert Cole"
       person_id: "93896"
@@ -400,12 +414,21 @@ people:
     - role: "chicago casting"
       name: "Tara Lonzo"
       person_id: "103085"
+    - role: "Production Supervisor"
+      name: "Martin Gold"
+      person_id: "75259"
     - role: "Production Stage Manager"
       name: "Joseph Drummond"
       person_id: "59553"
     - role: "Stage Manager"
       name: "Robert Kellogg"
       person_id: "94342"
+    - role: "Technical Supervisor"
+      name: "Neil A Mazzella"
+      person_id: "84093"
+    - role: "Technical Supervisor"
+      name: "Gene O'Donovan"
+      person_id: "38003"
     - role: "Casting"
       name: "Bernard Telsey"
       person_id: "9697"
@@ -1161,14 +1184,18 @@ No guest appearances recorded.
 | Marketing | Scott Walton Communications |
 | Press Representative | Don Summa, Jim Byk, Richard Kornberg, Rick Miramontez |
 | Production Stage Manager | Jane Grey-Jones, Joseph Drummond |
+| Production Supervisor | Martin Gold |
 | Stage Manager | Philip Cusack, Robert Kellogg |
+| Technical Supervisor | Gene O'Donovan, Neil A Mazzella |
 | advertising | Inc. Serino Coyne |
 | casting | Inc. Bernard Telsey Casting |
 | chicago casting | Tara Lonzo |
 | company manager | Lisa M Poyer |
 | general manager | "i" Robert Cole |
 | press representative | Don Summa |
+| production supervisor | Martin Gold |
 | stage manager | Robert Kellogg |
+| technical supervisor | Gene O'Donovan |
 
 ## Orchestra
 
@@ -1178,15 +1205,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Dramaturg | Tom Creamer |
 | Jujamcyn Theaters President | Rocco Landesman |
 | Original Production | The Goodman Theatre |
 | Photographer | Eric Y. Exit |
-| Production Supervisor | Martin Gold |
-| Technical Supervisor | Gene O'Donovan, Neil A Mazzella |
-| dramaturg | Tom Creamer |
-| production supervisor | Martin Gold |
-| technical supervisor | Gene O'Donovan |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

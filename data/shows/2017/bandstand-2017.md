@@ -778,6 +778,12 @@ people:
     - role: "Casting"
       name: "Lindsay Levine"
       person_id: "pbp-lindsaylevine"
+    - role: "Dance Captain"
+      name: "Marc A Heitzman"
+      person_id: "71975"
+    - role: "Assistant Dance Captain"
+      name: "Kevin Worley"
+      person_id: "63730"
     - role: "Production Stage Manager"
       name: "Mark Dobrow"
       person_id: "74617"
@@ -811,6 +817,9 @@ people:
     - role: "Advertising & Marketing"
       name: "AKA"
       person_id: "pbp-aka"
+    - role: "Production Photographer"
+      name: "Jeremy Daniel"
+      person_id: "pbp-jeremydaniel"
     - role: "Company Manager"
       name: "Lizbeth Cone"
       person_id: "68165"
@@ -1640,13 +1649,16 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising & Marketing | AKA |
 | Assistant Company Manager | Zak Jacobs |
+| Assistant Dance Captain | Kevin Worley |
 | Assistant Stage Manager | Colyn W. Fiendel |
 | Casting | Lindsay Levine, Lindsay Levine, CSA, Tara Rubin Casting, The TRC Company |
 | Company Manager | Katie Pope, Lizbeth Cone |
+| Dance Captain | Marc A Heitzman |
 | General Manager | The Charlotte Wilcox Company |
 | General Press Representative | Aperture Public Relations |
 | Press Representative | Boneau  Bryan Brown, Chris Boneau, Joe Perrotta, Melissa Cohen |
 | Production Manager | Juniper Street Productions |
+| Production Photographer | Jeremy Daniel |
 | Production Stage Manager | Mark Dobrow |
 | Stage Manager | Julia Jones, Julia P Jones |
 | casting | Tara Rubin Casting |
@@ -1671,16 +1683,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Dance Captain | Kevin Worley |
 | Book | Richard Oberacker, Rob Taylor |
-| Dance Captain | Marc A Heitzman |
 | Lyrics | Richard Oberacker, Rob Taylor |
 | Music | Richard Oberacker |
 | Music Coordinator | Howard Joines |
 | Music Copying | Alden Terry, Emily Grishman Music Preparation |
 | Produced in association with | Paper Mill Playhouse |
 | Production Management | Juniper Street Productions |
-| Production Photographer | Jeremy Daniel |
 | Social Media Manager | Marathon Digital |
 | lyrics and book | Robert Taylor |
 | music | Richard Oberacker |

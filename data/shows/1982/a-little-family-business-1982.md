@@ -249,6 +249,9 @@ people:
     - role: "production stage manager"
       name: "Frank Hartenstein"
       person_id: "35543"
+    - role: "production associate"
+      name: "Harvey Elliott"
+      person_id: "44561"
     - role: "Production Stage Manager"
       name: "Frank Hartenstein"
       person_id: "35543"
@@ -436,6 +439,7 @@ No music credits recorded.
 | advertising | Ash  LeDonne |
 | general manager | Alan Wasser |
 | general press representative | Arthur Cantor Associates |
+| production associate | Harvey Elliott |
 | production stage manager | Frank Hartenstein |
 | stage manager | Edward R Fitzgerald |
 
@@ -450,7 +454,6 @@ No orchestra credits recorded.
 | Book Adaptor | Jay Presson Allen |
 | From a play by | Jean Pierre Gredy, Pierre Barillet |
 | Produced in Association with | Center Theatre Group |
-| production associate | Harvey Elliott |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

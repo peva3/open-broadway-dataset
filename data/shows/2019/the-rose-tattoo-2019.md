@@ -274,6 +274,10 @@ people:
       role: "Playwright"
       name: "Tennessee Williams"
       person_id: "103405"
+    - department: "writing"
+      role: "Italian Dramaturg"
+      name: "Marco Calvani"
+      person_id: "pbp-marcocalvani"
     - department: "direction"
       role: "director"
       name: "Trip Cullman"
@@ -406,6 +410,12 @@ people:
     - role: "Production Properties Supervisor"
       name: "Kathy FabianPropstar"
       person_id: "62716"
+    - role: "Fight Captain"
+      name: "Burke Swanson"
+      person_id: "13501"
+    - role: "Dialect Coach"
+      name: "Charlotte Fleck"
+      person_id: "17304"
     - role: "General Manager"
       name: "Denise Cooper"
       person_id: "22954"
@@ -433,6 +443,9 @@ people:
     - role: "Interactive Marketing"
       name: "Situation Interactive"
       person_id: "100362"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "General Manager, Roundabout Theatre Company"
       name: "Sydney Beers"
       person_id: "102516"
@@ -765,11 +778,14 @@ No guest appearances recorded.
 | Assistant Stage Manager | Benjamin E.C. Pfister |
 | Casting | Carrie Gardner, Jim Carnahan |
 | Company Manager | Kathryn McCumber |
+| Dialect Coach | Charlotte Fleck |
+| Fight Captain | Burke Swanson |
 | General Manager | Denise Cooper |
 | General Manager, Roundabout Theatre Company | Sydney Beers |
 | General Press Representative | Polk &amp; Co. |
 | Interactive Marketing | Situation Interactive |
 | Press Representative | Jeffrey Fauver, Jessica Johnson, Maral Chouljian, Matt Polk |
+| Production Photographer | Joan Marcus |
 | Production Properties Supervisor | Kathy FabianPropstar |
 | Production Stage Manager | Arabella Powell |
 
@@ -784,12 +800,8 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Chief Administrative Officer, Roundabout Theatre Company | Steve Dow |
-| Dialect Coach | Charlotte Fleck |
-| Fight Captain | Burke Swanson |
-| Italian Dramaturg | Marco Calvani |
 | Original Music, Arrangement & Music Direction | Jason Michael Webb |
 | Production Management | Aurora Productions |
-| Production Photographer | Joan Marcus |
 | Southern Italian Folklore Consultant | Alessandra Belloni |
 | costumes | Clint Ramos |
 | lights | Ben Stanton |

@@ -216,6 +216,10 @@ people:
       name: "Tennessee Williams"
       person_id: "103405"
     - department: "writing"
+      role: "Dramaturg"
+      name: "Shauneille Perry"
+      person_id: "99580"
+    - department: "writing"
       role: "Writer"
       name: "Tennessee Williams"
       person_id: "103405"
@@ -372,6 +376,9 @@ people:
     - role: "casting"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "dialect coach"
+      name: "Barbara Montgomery"
+      person_id: "8331"
     - role: "stage manager"
       name: "Charles Underhill"
       person_id: "17069"
@@ -384,6 +391,9 @@ people:
     - role: "production stage manager"
       name: "Gwendolyn M Gilliam"
       person_id: "42443"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "press representative (springer associates pr)"
       name: "Joe Trentacosta"
       person_id: "56527"
@@ -399,9 +409,18 @@ people:
     - role: "press representative"
       name: "Inc. Springer Associates"
       person_id: "100713"
+    - role: "production supervisor"
+      name: "Theatresmith Inc"
+      person_id: "103998"
     - role: "marketing"
       name: "Walk Tall Girl Productions"
       person_id: "108793"
+    - role: "Production Supervisor"
+      name: "Full Stage Productions, LLC"
+      person_id: "pbp-fullstageproductionsllc"
+    - role: "Production Supervisor"
+      name: "Christopher C Smith"
+      person_id: "18031"
     - role: "Production Stage Manager"
       name: "Gwendolyn M Gilliam"
       person_id: "42443"
@@ -411,6 +430,9 @@ people:
     - role: "Casting"
       name: "Peter Wise"
       person_id: "pbp-peterwise"
+    - role: "Dialect Coach"
+      name: "Barbara Montgomery"
+      person_id: "8331"
     - role: "General Manager"
       name: "Nina Lannan Associates"
       person_id: "pbp-ninalannanassociates"
@@ -788,22 +810,27 @@ No guest appearances recorded.
 | Assistant Company Manager | Elizabeth M Talmadge |
 | Casting | Peter Wise, Peter Wise & Associates |
 | Company Manager | Paul Morer |
+| Dialect Coach | Barbara Montgomery |
 | General Manager | Devin Keudell, Nina Lannan Associates |
 | General Press Representative | Springer Associates PR |
 | Group Sales/Marketing | Marcia Pendelton, Walk Tall Girl Productions |
 | Press Representative | D'Arcy Drollinger, Ethnee Lea, Gary Springer, Jennifer Blum, Joe Trentacosta, Shane Marshall Brown, Springer Associates, Inc. |
 | Production Stage Manager | Gwendolyn M Gilliam |
+| Production Supervisor | Christopher C Smith, Full Stage Productions, LLC |
 | Stage Manager | Charles Underhill |
 | advertising | Inc. Spotco |
 | assistant company manager | Elizabeth M Talmadge |
 | casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Paul Morer |
+| dialect coach | Barbara Montgomery |
 | general manager | Devin Keudell |
 | group sales/marketing | Marcia Pendelton |
 | marketing | Walk Tall Girl Productions |
 | press representative | Inc. Springer Associates |
 | press representative (springer associates pr) | Joe Trentacosta |
+| production photographer | Joan Marcus |
 | production stage manager | Gwendolyn M Gilliam |
+| production supervisor | Theatresmith Inc |
 | stage manager | Charles Underhill |
 
 ## Orchestra
@@ -818,15 +845,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Dialect Coach | Barbara Montgomery |
-| Dramaturg | Shauneille Perry |
 | In Association with | Al Wilson, Anthony Lacavera, Clarence J. Chandran, Edward J. Jones, Jovan Vitagliano, Michael Fuchs, Norm Nixon, Sheanna Pang |
 | Original Music | Andrew "Tex" Allen |
 | Photographer | Joan Marcus |
-| Production Supervisor | Christopher C Smith, Full Stage Productions, LLC |
-| dialect coach | Barbara Montgomery |
-| production photographer | Joan Marcus |
-| production supervisor | Theatresmith Inc |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

@@ -697,12 +697,21 @@ people:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "production supervisor"
+      name: "Arthur Siccardi"
+      person_id: "7303"
+    - role: "dance captain"
+      name: "Bernard Dotson"
+      person_id: "9582"
     - role: "press representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
     - role: "production stage manager"
       name: "Bonnie Panson"
       person_id: "12441"
+    - role: "musical coordinator"
+      name: "David Lai"
+      person_id: "21949"
     - role: "stage manager"
       name: "Ira Mont"
       person_id: "48368"
@@ -712,6 +721,9 @@ people:
     - role: "press associate"
       name: "Matt Polk"
       person_id: "76618"
+    - role: "music preparation"
+      name: "Miller Music Services"
+      person_id: "79963"
     - role: "company manager"
       name: "Susan Sampliner"
       person_id: "102179"
@@ -721,6 +733,24 @@ people:
     - role: "marketing"
       name: "The Karpel Group"
       person_id: "103808"
+    - role: "Musical Coordinator"
+      name: "David Lai"
+      person_id: "21949"
+    - role: "Synthesizer Programmer"
+      name: "Stuart Andrews"
+      person_id: "101804"
+    - role: "Music Preparation"
+      name: "Miller Music Services"
+      person_id: "79963"
+    - role: "Music Preparation Supervisor"
+      name: "Peter Miller"
+      person_id: "pbp-petermiller"
+    - role: "Moving Light Programmer"
+      name: "Stuart Porter"
+      person_id: "101863"
+    - role: "Production Supervisor"
+      name: "Arthur P Siccardi"
+      person_id: "7224"
     - role: "Production Manager"
       name: "Elisa Cardone"
       person_id: "pbp-elisacardone"
@@ -733,6 +763,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "Kenneth J McGee"
       person_id: "63364"
+    - role: "Fight Captain"
+      name: "Bernard Dotson"
+      person_id: "9582"
+    - role: "Dance Captain"
+      name: "Bernard Dotson"
+      person_id: "9582"
     - role: "Casting"
       name: "Johnson Liff Associates"
       person_id: "58990"
@@ -1363,24 +1399,36 @@ No guest appearances recorded.
 | Assistant Stage Manager | Kenneth J McGee, Kenneth McGee |
 | Casting | Johnson Liff Associates, Tara Rubin |
 | Company Manager | Susan Sampliner |
+| Dance Captain | Bernard Dotson |
+| Fight Captain | Bernard Dotson |
 | General Manager | Charlotte W Wilcox, The Charlotte Wilcox Company |
 | General Press Representative | Aperture Public Relations |
 | Marketing | The Karpel Group |
+| Moving Light Programmer | Stuart Porter |
+| Music Preparation | Miller Music Services |
+| Music Preparation Supervisor | Peter Miller |
+| Musical Coordinator | David Lai |
 | Press Associate | Amy Jacobs, Matt Polk |
 | Press Representative | Adrian Bryan Brown, Amy Jacobs, Boneau  Bryan Brown, Matt Polk |
 | Press Representative for A. Lloyd Webber & The Really Useful Group | Brown Lloyd James |
 | Press Representative for Andrew Lloyd Webber and The Really Useful Group | Brown Lloyd James - Peter Brown |
 | Production Manager | Elisa Cardone |
 | Production Stage Manager | Bonnie Panson |
+| Production Supervisor | Arthur P Siccardi |
 | Stage Manager | Ira Mont |
+| Synthesizer Programmer | Stuart Andrews |
 | assistant stage manager | Kenneth J McGee |
 | casting | Tara Rubin |
 | company manager | Susan Sampliner |
+| dance captain | Bernard Dotson |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | marketing | The Karpel Group |
+| music preparation | Miller Music Services |
+| musical coordinator | David Lai |
 | press associate | Matt Polk |
 | press representative | Boneau  Bryan Brown |
 | production stage manager | Bonnie Panson |
+| production supervisor | Arthur Siccardi |
 | stage manager | Ira Mont |
 
 ## Orchestra
@@ -1418,23 +1466,11 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Musical Supervision | Kristen Allen Blodgette |
 | Associate Set Design | Larry Gruber |
-| Dance Captain | Bernard Dotson |
-| Fight Captain | Bernard Dotson |
 | Lyrics | Tim Rice |
-| Moving Light Programmer | Stuart Porter |
 | Music | Andrew Lloyd+Webber |
-| Music Preparation | Miller Music Services |
-| Music Preparation Supervisor | Peter Miller |
-| Musical Coordinator | David Lai |
 | Photographer | Ivan Kyncl |
 | Produced In Association with | Terry Allen Kramer |
-| Production Supervisor | Arthur P Siccardi |
 | Rehearsal Pianist | Tim Stella |
-| Synthesizer Programmer | Stuart Andrews |
-| dance captain | Bernard Dotson |
-| music preparation | Miller Music Services |
-| musical coordinator | David Lai |
-| production supervisor | Arthur Siccardi |
 | theatre owner / operator | SFX Theatrical Group |
 
 ## Box Office

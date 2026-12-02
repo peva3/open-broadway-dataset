@@ -708,6 +708,9 @@ people:
     - role: "advertising"
       name: "Don Josephson"
       person_id: "24001"
+    - role: "dance captain"
+      name: "Edward Henkel"
+      person_id: "27966"
     - role: "general manager"
       name: "Eugene Wolsk"
       person_id: "32479"
@@ -720,6 +723,9 @@ people:
     - role: "company manager"
       name: "Michael Brandman"
       person_id: "78487"
+    - role: "assistant to theoni v. aldredge"
+      name: "Nancy Adzima"
+      person_id: "83409"
     - role: "production stage manager"
       name: "R Derek Swire"
       person_id: "90648"
@@ -744,6 +750,12 @@ people:
     - role: "NYSF Casting"
       name: "Jeanne Hepple"
       person_id: "53984"
+    - role: "Dance Captain"
+      name: "Edward Henkel"
+      person_id: "27966"
+    - role: "Chorus Captain"
+      name: "Kenneth Lowry"
+      person_id: "63393"
     - role: "NYSF Production Manager"
       name: "Andrew Mihok"
       person_id: "4766"
@@ -1507,7 +1519,9 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Blaine Thompson, Don Josephson, The Blaine Thompson Agency |
 | Assistant Stage Manager | Anthony Neely |
+| Chorus Captain | Kenneth Lowry |
 | Company Manager | Michael Brandman |
+| Dance Captain | Edward Henkel |
 | General Manager | Emanuel Azenberg, Eugene V Wolsk, Eugene Wolsk |
 | NYSF Associate Press Representative | Bob Ullman, Robert Ullman |
 | NYSF Casting | Jeanne Hepple, Vincent Gugleotti Jr. |
@@ -1518,7 +1532,9 @@ No guest appearances recorded.
 | Stage Manager | D W Koehler |
 | advertising | Don Josephson |
 | assistant stage manager | Anthony Neely |
+| assistant to theoni v. aldredge | Nancy Adzima |
 | company manager | Michael Brandman |
+| dance captain | Edward Henkel |
 | general manager | Eugene Wolsk |
 | nysf associate press representative | Robert Ullman |
 | nysf casting | Vincent Gugleotti Jr. |
@@ -1565,16 +1581,12 @@ No guest appearances recorded.
 | --- | --- |
 | Based on the play | William Shakespeare |
 | Book Adaptor | Mel Shapiro |
-| Chorus Captain | Kenneth Lowry |
 | Conga | David Earl Johnson, Norman Pride |
-| Dance Captain | Edward Henkel |
 | Lyrics | John Guare |
 | Marimba | Gordon Gottlieb |
 | Music | Galt MacDermot |
 | Music Publisher | Chappell &amp; Co. Inc. |
 | Orchestra Manager | Herbert Harris |
-| assistant to theoni v. aldredge | Nancy Adzima |
-| dance captain | Edward Henkel |
 | orchestra manager | Herb Harris |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

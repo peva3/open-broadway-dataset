@@ -749,9 +749,15 @@ people:
     - role: "company manager"
       name: "Bruce Klinger"
       person_id: "13200"
+    - role: "dialect coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
     - role: "stage manager"
       name: "Frank Lombardi"
       person_id: "35687"
+    - role: "technical supervisor"
+      name: "Kenneth G Keneally"
+      person_id: "63343"
     - role: "production stage manager"
       name: "Martin Gold"
       person_id: "75259"
@@ -764,6 +770,12 @@ people:
     - role: "advertising"
       name: "Inc. Serino Coyne"
       person_id: "99323"
+    - role: "musical coordinator"
+      name: "\"Red\" Seymour Press"
+      person_id: "99366"
+    - role: "Musical Coordinator"
+      name: "Seymour Red Press"
+      person_id: "99389"
     - role: "Production Stage Manager"
       name: "Martin Gold"
       person_id: "75259"
@@ -773,9 +785,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Richard Hester"
       person_id: "92816"
+    - role: "Technical Supervisor"
+      name: "Kenneth G Keneally"
+      person_id: "63343"
     - role: "Casting"
       name: "Hughes / Moss Casting"
       person_id: "pbp-hughesmosscasting"
+    - role: "Dance Captain"
+      name: "Ginger Thatcher"
+      person_id: "40623"
+    - role: "Dialect Coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
     - role: "General Manager"
       name: "Robert Kamlot"
       person_id: "94327"
@@ -1283,18 +1304,25 @@ No guest appearances recorded.
 | Assistant Stage Manager | Richard Hester |
 | Casting | Hughes / Moss Casting |
 | Company Manager | Bruce Klinger |
+| Dance Captain | Ginger Thatcher |
+| Dialect Coach | Deborah Hecht |
 | General Manager | Robert Kamlot |
+| Musical Coordinator | Seymour Red Press |
 | Press Representative | Frimark & Thibodeau Associates, Frimark &amp; Thibodeau Associates |
 | Production Stage Manager | Martin Gold |
 | Stage Manager | Frank Lombardi |
+| Technical Supervisor | Kenneth G Keneally |
 | advertising | Inc. Serino Coyne |
 | assistant stage manager | Richard Hester |
 | casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Bruce Klinger |
+| dialect coach | Deborah Hecht |
 | general manager | Robert Kamlot |
+| musical coordinator | "Red" Seymour Press |
 | press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Martin Gold |
 | stage manager | Frank Lombardi |
+| technical supervisor | Kenneth G Keneally |
 
 ## Orchestra
 
@@ -1330,18 +1358,11 @@ No guest appearances recorded.
 | Ballet Arrangements | Gordon Lowry Harrell |
 | Book | Marsha Norman |
 | Dance Arrangements | Gordon Lowry Harrell |
-| Dance Captain | Ginger Thatcher |
-| Dialect Coach | Deborah Hecht |
 | Flying | Flying by Foy |
 | Lyrics | Bob Merrill, Marsha Norman |
 | Music | Jule Styne |
-| Musical Coordinator | Seymour Red Press |
 | Produced in Association with | James M Nederlander, MCA/ Universal |
-| Technical Supervisor | Kenneth G Keneally |
 | ballet and dance arrangements | Gordon Lowry Harrell |
-| dialect coach | Deborah Hecht |
-| musical coordinator | "Red" Seymour Press |
-| technical supervisor | Kenneth G Keneally |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

@@ -416,6 +416,10 @@ people:
       name: "Tom Kitt"
       person_id: "105470"
     - department: "music"
+      role: "Music Arrangements"
+      name: "Tom Kitt"
+      person_id: "105470"
+    - department: "music"
       role: "Composer"
       name: "Green Day"
       person_id: "pbp-greenday"
@@ -802,12 +806,21 @@ people:
     - role: "general manager"
       name: "Abbie M Strassler"
       person_id: "521"
+    - role: "assistant dance captain"
+      name: "Ben Thompson"
+      person_id: "9319"
     - role: "assistant stage manager"
       name: "Bethany Russell"
       person_id: "10363"
+    - role: "production photographer"
+      name: "Doug Hamilton"
+      person_id: "25581"
     - role: "stage manager"
       name: "Freda Farrell"
       person_id: "36726"
+    - role: "technical supervisor"
+      name: "Hudson Theatrical Associates"
+      person_id: "47629"
     - role: "production stage manager"
       name: "James Harker"
       person_id: "51619"
@@ -817,6 +830,15 @@ people:
     - role: "company manager"
       name: "Kimberly Helms"
       person_id: "63851"
+    - role: "vocal coach"
+      name: "Liz Caplan"
+      person_id: "68129"
+    - role: "dance captain"
+      name: "Lorin Latarro"
+      person_id: "68668"
+    - role: "musical coordinator"
+      name: "Michael Keller"
+      person_id: "78841"
     - role: "assistant company manager"
       name: "Rachel Scheer"
       person_id: "90874"
@@ -829,6 +851,12 @@ people:
     - role: "marketing"
       name: "Type A Marketing"
       person_id: "106356"
+    - role: "Music Preparation"
+      name: "Colleen Darnall"
+      person_id: "19351"
+    - role: "Dance Captain"
+      name: "Lorin Latarro"
+      person_id: "68668"
     - role: "Production Stage Manager"
       name: "James Harker"
       person_id: "51619"
@@ -838,12 +866,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Bethany Russell"
       person_id: "10363"
+    - role: "Technical Supervisor"
+      name: "Hudson Theatrical Associates"
+      person_id: "47629"
     - role: "Casting"
       name: "Jim Carnahan"
       person_id: "55454"
     - role: "Casting"
       name: "Carrie Gardner"
       person_id: "15107"
+    - role: "Assistant Dance Captain"
+      name: "Ben Thompson"
+      person_id: "9319"
     - role: "General Manager"
       name: "Abbie M Strassler"
       person_id: "521"
@@ -1619,6 +1653,7 @@ No guest appearances recorded.
 | Composer | Green Day |
 | Conductor | Carmel Dean |
 | Lyricist | Billie Joe Armstrong |
+| Music Arrangements | Tom Kitt |
 | Music Director | Carmel Dean |
 | Music Orchestrations | Tom Kitt |
 | Music Supervisor | Tom Kitt |
@@ -1713,26 +1748,36 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Company Manager | Rachel Scheer |
+| Assistant Dance Captain | Ben Thompson |
 | Assistant Stage Manager | Bethany Russell |
 | Casting | Carrie Gardner, Carrie Gardner C.S.A., Jim Carnahan, Jim Carnahan C.S.A. |
 | Company Manager | Kimberly Helms |
+| Dance Captain | Lorin Latarro |
 | General Manager | Abbie M Strassler |
 | General Press Representative | The Hartman Group |
 | Interactive Marketing | Situation Interactive |
 | Marketing | Type A Marketing |
+| Music Preparation | Colleen Darnall |
 | Press Representative | Alyssa Hart, Leslie Papa, Michael Hartman |
 | Production Stage Manager | James Harker |
 | Stage Manager | Freda Farrell |
+| Technical Supervisor | Hudson Theatrical Associates |
 | advertising | Inc. Serino Coyne |
 | assistant company manager | Rachel Scheer |
+| assistant dance captain | Ben Thompson |
 | assistant stage manager | Bethany Russell |
 | casting | Jim Carnahan C.S.A. |
 | company manager | Kimberly Helms |
+| dance captain | Lorin Latarro |
 | general manager | Abbie M Strassler |
 | general press representative | The Hartman Group |
 | marketing | Type A Marketing |
+| musical coordinator | Michael Keller |
+| production photographer | Doug Hamilton |
 | production stage manager | James Harker |
 | stage manager | Freda Farrell |
+| technical supervisor | Hudson Theatrical Associates |
+| vocal coach | Liz Caplan |
 
 ## Orchestra
 
@@ -1761,28 +1806,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Dance Captain | Ben Thompson |
 | Book | Billie Joe Armstrong, Michael Mayer |
-| Dance Captain | Lorin Latarro |
 | Flying | Flying by Foy |
 | Lyrics | Billie Joe Armstrong, Green Day |
 | Music | Green Day |
-| Music Arrangements | Tom Kitt |
 | Music Coordinator | Michael Keller |
-| Music Preparation | Colleen Darnall |
 | Photographer | Doug Hamilton |
 | Produced in Association with | Awaken Entertainment, John Arthur Pinckard, John Domo |
 | Production Vocal Supervisor | Liz Caplan |
-| Technical Supervisor | Hudson Theatrical Associates |
 | World Premiere Produced in September 2009 by | Berkeley Repertory Theatre |
-| assistant dance captain | Ben Thompson |
-| dance captain | Lorin Latarro |
 | flying effects | By Foy |
-| musical coordinator | Michael Keller |
-| production photographer | Doug Hamilton |
-| technical supervisor | Hudson Theatrical Associates |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| vocal coach | Liz Caplan |
 
 ## Box Office
 

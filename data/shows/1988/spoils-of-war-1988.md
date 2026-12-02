@@ -258,6 +258,12 @@ people:
     - role: "advertising"
       name: "Inc. Serino Coyne"
       person_id: "99323"
+    - role: "production photographer"
+      name: "Susan Cook"
+      person_id: "102060"
+    - role: "technical supervisor"
+      name: "Inc. Theatrical Services"
+      person_id: "104001"
     - role: "assistant company manager"
       name: "Wendy Orshan"
       person_id: "109704"
@@ -267,6 +273,9 @@ people:
     - role: "Stage Manager"
       name: "James Harker"
       person_id: "51619"
+    - role: "Technical Supervisor"
+      name: "Theatrical Services, Inc."
+      person_id: "pbp-theatricalservicesinc"
     - role: "Casting"
       name: "Meg Simon"
       person_id: "77948"
@@ -541,14 +550,17 @@ No music credits recorded.
 | Press Representative | Adrian Bryan Brown, Susanne Tighe |
 | Production Stage Manager | Pamela Edington |
 | Stage Manager | James Harker |
+| Technical Supervisor | Theatrical Services, Inc. |
 | advertising | Inc. Serino Coyne |
 | assistant company manager | Wendy Orshan |
 | casting | Meg Simon |
 | company manager | J Anthony Magner |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| production photographer | Susan Cook |
 | production stage manager | Pamela Edington |
 | stage manager | James Harker |
+| technical supervisor | Inc. Theatrical Services |
 
 ## Orchestra
 
@@ -561,9 +573,6 @@ No orchestra credits recorded.
 | Originally Produced at | Second Stage Theater |
 | Photographer | Susan Cook |
 | Produced in Association with | Second Stage Theater |
-| Technical Supervisor | Theatrical Services, Inc. |
-| production photographer | Susan Cook |
-| technical supervisor | Inc. Theatrical Services |
 | theatre owner / operator | Irving Berlin |
 
 ## Box Office

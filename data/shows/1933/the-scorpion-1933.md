@@ -106,6 +106,10 @@ people:
       role: "Director"
       name: "J Bernard Steele"
       person_id: "49283"
+    - department: "direction"
+      role: "Director"
+      name: "Bernard J. Steele"
+      person_id: "ibdbp-bernardjsteele"
   producers:
     - role: "producer"
       name: "Maris Productions"
@@ -230,7 +234,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Director | J Bernard Steele |
+| Director | Bernard J. Steele, J Bernard Steele |
 | director (staging) | J Bernard Steele |
 
 ## Design
@@ -289,3 +293,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-scorpion-11800): opening-night credits, orchestra and understudies.

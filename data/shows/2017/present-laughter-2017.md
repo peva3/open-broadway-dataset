@@ -359,6 +359,9 @@ people:
     - role: "general manager"
       name: "Bespoke Theatricals"
       person_id: "10137"
+    - role: "dialect coach"
+      name: "Stephen Gabis"
+      person_id: "101270"
     - role: "casting"
       name: "Telsey + Company"
       person_id: "103384"
@@ -377,6 +380,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Jereme Kyle Lewis"
       person_id: "pbp-jeremekylelewis"
+    - role: "Dialect Coach"
+      name: "Stephen Gabis"
+      person_id: "101270"
     - role: "General Manager"
       name: "Bespoke Theatricals"
       person_id: "10137"
@@ -398,6 +404,9 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "Company Manager"
       name: "Beverly Edwards"
       person_id: "10930"
@@ -892,15 +901,18 @@ No music credits recorded.
 | Assistant Stage Manager | Jereme Kyle Lewis |
 | Casting | Adam Caldwell, Adam Caldwell, CSA, Telsey + Company |
 | Company Manager | Beverly Edwards, Thom Clay |
+| Dialect Coach | Stephen Gabis |
 | General Manager | Bespoke Theatricals |
 | General Press Representative | DKC/O&amp;M |
 | Marketing, Content and Community | Serino Coyne |
 | Press Representative | Collin Yarusso, DKC/O&M, Michael Jorgensen, Rick Miramontez, Scott Braun |
 | Production Manager | Juniper Street Productions |
+| Production Photographer | Joan Marcus |
 | Production Stage Manager | James FitzSimmons |
 | Stage Manager | Jereme Kyle Lewis |
 | casting | Telsey + Company |
 | company manager | Thom Clay |
+| dialect coach | Stephen Gabis |
 | general manager | Bespoke Theatricals |
 
 ## Orchestra
@@ -914,11 +926,8 @@ No orchestra credits recorded.
 | Associate Costume Desogmer | Tricia Barsamian |
 | Associate Lighting Desogmer | Kirk Fitzgerald |
 | Associate Scenic Desogmer | Tim McMath |
-| Dialect Coach | Stephen Gabis |
 | Production Management | Juniper Street Productions |
-| Production Photographer | Joan Marcus |
 | Set Design | David Zinn |
-| dialect coach | Stephen Gabis |
 
 ## Box Office
 

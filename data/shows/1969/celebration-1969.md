@@ -371,6 +371,9 @@ people:
     - role: "stage manager"
       name: "Robert Schear"
       person_id: "94783"
+    - role: "dance captain"
+      name: "Stephan de Ghelder"
+      person_id: "101112"
     - role: "Production Stage Manager"
       name: "May Muth"
       person_id: "77741"
@@ -380,6 +383,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "John Boni"
       person_id: "56927"
+    - role: "Dance Captain"
+      name: "Stephen deGhelder"
+      person_id: "pbp-stephendeghelder"
     - role: "General Manager"
       name: "Arthur Waxman"
       person_id: "7382"
@@ -641,11 +647,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | John Boni |
+| Dance Captain | Stephen deGhelder |
 | General Manager | Arthur Waxman |
 | Press Representative | David Powers, Harvey B Sabinson, Lee Solters |
 | Production Stage Manager | May Muth |
 | Stage Manager | Robert Schear |
 | assistant stage manager | John Boni |
+| dance captain | Stephan de Ghelder |
 | general manager | Arthur Waxman |
 | press representative | Lee Solters |
 | production stage manager | May Muth |
@@ -671,11 +679,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Book | Tom Jones |
-| Dance Captain | Stephen deGhelder |
 | Lyrics | Tom Jones |
 | Music | Harvey Schmidt |
 | Music Publisher | Chappell &amp; Co. Inc. |
-| dance captain | Stephan de Ghelder |
 
 ## Box Office
 

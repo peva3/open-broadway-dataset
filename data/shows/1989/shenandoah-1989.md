@@ -459,6 +459,10 @@ people:
       name: "Guy Geoly"
       person_id: "42333"
     - department: "design"
+      role: "settings"
+      name: "Kert Lundell"
+      person_id: "63571"
+    - department: "design"
       role: "scenic designer"
       name: "Reginald Bronskill"
       person_id: "92025"
@@ -514,12 +518,21 @@ people:
     - role: "company manager"
       name: "Leo K Cohen"
       person_id: "66092"
+    - role: "dance captain"
+      name: "Mark Ferguson"
+      person_id: "74627"
     - role: "production stage manager"
       name: "Mortimer Halpern"
       person_id: "81912"
     - role: "advertising"
       name: "Inc. Serino Coyne"
       person_id: "99323"
+    - role: "musical coordinator"
+      name: "\"Red\" Seymour Press"
+      person_id: "99366"
+    - role: "Musical Coordinator"
+      name: "Seymour Red Press"
+      person_id: "99389"
     - role: "Production Stage Manager"
       name: "Mortimer V Halpern"
       person_id: "81921"
@@ -532,6 +545,9 @@ people:
     - role: "Casting"
       name: "Karen Hazzard"
       person_id: "61788"
+    - role: "Dance Captain"
+      name: "Mark Ferguson"
+      person_id: "74627"
     - role: "General Manager"
       name: "Charlotte W Wilcox"
       person_id: "17391"
@@ -782,6 +798,7 @@ No guest appearances recorded.
 | costume designer | Guy Geoly |
 | lighting designer | Stephen Ross |
 | scenic designer | Reginald Bronskill |
+| settings | Kert Lundell |
 | special effects designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Producing and Management
@@ -799,16 +816,20 @@ No guest appearances recorded.
 | Assistant Stage Manager | Amelia Linden |
 | Casting | Karen Hazzard |
 | Company Manager | Leo K Cohen |
+| Dance Captain | Mark Ferguson |
 | General Manager | Charlotte W Wilcox, Charlotte Wilcox |
 | General Press Representative | The Joshua Ellis Office |
+| Musical Coordinator | Seymour Red Press |
 | Production Stage Manager | Mortimer Halpern, Mortimer V Halpern |
 | Stage Manager | Jim Roe |
 | advertising | Inc. Serino Coyne |
 | assistant stage manager | Amelia Linden |
 | casting | Karen Hazzard |
 | company manager | Leo K Cohen |
+| dance captain | Mark Ferguson |
 | general manager | Charlotte W Wilcox |
 | general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| musical coordinator | "Red" Seymour Press |
 | production stage manager | Mortimer Halpern |
 | stage manager | Jim Roe |
 
@@ -824,16 +845,11 @@ No guest appearances recorded.
 | --- | --- |
 | Based on the Screenplay | James Lee Barrett |
 | Book | James Lee Barrett, Peter Udell, Philip Rose |
-| Dance Captain | Mark Ferguson |
 | Lyrics | Peter Udell |
 | Music | Gary Geld |
-| Musical Coordinator | Seymour Red Press |
 | Original Set Design | Kert F Lundell |
 | Scenery Adaptor | Reginald Bronskill |
 | Special Effects | J&amp;M Special Effects |
-| dance captain | Mark Ferguson |
-| musical coordinator | "Red" Seymour Press |
-| settings | Kert Lundell |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

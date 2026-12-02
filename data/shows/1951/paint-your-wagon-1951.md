@@ -770,6 +770,12 @@ people:
       name: "Cheryl Crawford"
       person_id: "17495"
   crew:
+    - role: "production associate"
+      name: "Bea Lawrence"
+      person_id: "8715"
+    - role: "assistant to motley"
+      name: "Frank Spencer"
+      person_id: "35974"
     - role: "assistant stage manager"
       name: "John Schmidt"
       person_id: "58518"
@@ -788,6 +794,9 @@ people:
     - role: "general press representative"
       name: "Wolfe Kaufman"
       person_id: "112078"
+    - role: "Assistant to Motley"
+      name: "Frank Spencer"
+      person_id: "35974"
     - role: "Production Stage Manager"
       name: "Ward Bishop"
       person_id: "109429"
@@ -1205,15 +1214,18 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | John Schmidt |
+| Assistant to Motley | Frank Spencer |
 | General Manager | John Yorke |
 | General Press Representative | Wolfe Kaufman |
 | Press Assistant | Merle Debuskey |
 | Production Stage Manager | Ward Bishop |
 | Stage Manager | Stone Widney |
 | assistant stage manager | John Schmidt |
+| assistant to motley | Frank Spencer |
 | general manager | John Yorke |
 | general press representative | Wolfe Kaufman |
 | press assistant | Merle Debuskey |
+| production associate | Bea Lawrence |
 | production stage manager | Ward Bishop |
 | stage manager | Stone Widney |
 
@@ -1225,15 +1237,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant to Motley | Frank Spencer |
 | Book | Alan Jay Lerner |
 | Dance Arrangements | Trude Rittman |
 | Lyrics | Alan Jay Lerner |
 | Music | Frederick Loewe |
 | Orchestra Manager | Sol Gusikoff |
-| assistant to motley | Frank Spencer |
 | orchestra manager | Sol Gusikoff |
-| production associate | Bea Lawrence |
 | theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner | The Shubert Organization |
 

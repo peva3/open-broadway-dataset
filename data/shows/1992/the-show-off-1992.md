@@ -272,12 +272,18 @@ people:
     - role: "casting"
       name: "McCorkleCole Casting"
       person_id: "77910"
+    - role: "technical supervisor"
+      name: "Sam Gossard"
+      person_id: "98090"
     - role: "Production Stage Manager"
       name: "Kathy J Faul"
       person_id: "62721"
     - role: "Stage Manager"
       name: "Matthew T Mundinger"
       person_id: "76783"
+    - role: "Technical Supervisor"
+      name: "Sam Gossard"
+      person_id: "98090"
     - role: "Casting"
       name: "McCorkleCole Casting"
       person_id: "77910"
@@ -513,12 +519,14 @@ No music credits recorded.
 | Production Stage Manager | Kathy J Faul |
 | Roundabout General Manager | Ellen Richard |
 | Stage Manager | Matthew T Mundinger |
+| Technical Supervisor | Sam Gossard |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | McCorkleCole Casting |
 | press representative | Boneau  Bryan Brown |
 | production stage manager | Kathy J Faul |
 | roundabout general manager | Ellen Richard |
 | stage manager | Matthew T Mundinger |
+| technical supervisor | Sam Gossard |
 
 ## Orchestra
 
@@ -529,9 +537,7 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Roundabout Artistic Associate | Gloria Muzio |
-| Technical Supervisor | Sam Gossard |
 | roundabout artistic associate | Gloria Muzio |
-| technical supervisor | Sam Gossard |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

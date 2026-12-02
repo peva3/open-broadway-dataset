@@ -396,6 +396,9 @@ people:
     - role: "press representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
+    - role: "production assistant"
+      name: "Christine Zinno"
+      person_id: "17991"
     - role: "company manager"
       name: "Denise Cooper"
       person_id: "22954"
@@ -790,6 +793,7 @@ No music credits recorded.
 | mtc production manager | Ryan McMahon |
 | press associate | Aaron Meier |
 | press representative | Boneau  Bryan Brown |
+| production assistant | Christine Zinno |
 | production stage manager | James FitzSimmons |
 | stage manager | Jill Cordle |
 
@@ -807,7 +811,6 @@ No orchestra credits recorded.
 | Photographer | Joan Marcus |
 | Set Design | Allen Moyer |
 | Sign Language Consultant | Lewis Merkin |
-| production assistant | Christine Zinno |
 
 ## Box Office
 

@@ -246,6 +246,9 @@ people:
     - role: "Production Props Supervisor"
       name: "Kathy FabianPropstar"
       person_id: "62716"
+    - role: "Vocal Coach"
+      name: "Gigi Buffington"
+      person_id: "pbp-gigibuffington"
     - role: "General Manager"
       name: "Chris McGinnis"
       person_id: "pbp-chrismcginnis"
@@ -273,6 +276,9 @@ people:
     - role: "Advertising"
       name: "AKA"
       person_id: "pbp-aka"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -559,9 +565,11 @@ No music credits recorded.
 | General Press Representative | Polk &amp; Co. |
 | Press Representative | Emma Bird, Lauren Duffy, Matt Polk, Tom D'Ambrosio |
 | Production Manager | Kyrie Bayles |
+| Production Photographer | Joan Marcus |
 | Production Props Supervisor | Kathy FabianPropstar |
 | Production Stage Manager | John C. Moore |
 | Stage Manager | Bryan Bauer |
+| Vocal Coach | Gigi Buffington |
 
 ## Orchestra
 
@@ -575,8 +583,6 @@ No orchestra credits recorded.
 | Interim Chief Financial Officer, Second Stage Theater | Lynne Pratt |
 | Intimacy Consultant | Crista Marie Jackson |
 | Original Music | Ryan Rumery |
-| Production Photographer | Joan Marcus |
-| Vocal Coach | Gigi Buffington |
 
 ## Box Office
 

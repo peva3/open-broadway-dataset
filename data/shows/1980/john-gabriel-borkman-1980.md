@@ -278,6 +278,9 @@ people:
     - role: "Stage Manager"
       name: "Rick Ralston"
       person_id: "93351"
+    - role: "Voice and Speech Coach"
+      name: "Linda Gates"
+      person_id: "pbp-lindagates"
     - role: "Casting"
       name: "Lynn Kressel"
       person_id: "70446"
@@ -466,6 +469,7 @@ No guest appearances recorded.
 | Press Representative | David Roggensack |
 | Production Stage Manager | Randall Brooks |
 | Stage Manager | Rick Ralston |
+| Voice and Speech Coach | Linda Gates |
 | casting | Lynn Kressel |
 | circle in the square press representative | David Roggensack |
 | company manager | William Conn |
@@ -483,7 +487,6 @@ No orchestra credits recorded.
 | Literary Advisor | Penelope Hirsch |
 | Play Development | Garrison Fishgall |
 | Translator | Rolf Fjelde |
-| Voice and Speech Coach | Linda Gates |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

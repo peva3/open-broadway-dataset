@@ -120,6 +120,10 @@ people:
       role: "Conductor"
       name: "Max Marlin"
       person_id: "77367"
+    - department: "music"
+      role: "Music Arrangements"
+      name: "Lehman Engel"
+      person_id: "65787"
     - department: "writing"
       role: "playwright"
       name: "Henrik Ibsen"
@@ -330,6 +334,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Conductor | Max Marlin |
+| Music Arrangements | Lehman Engel |
 | Musical Director | Lehman Engel |
 | conductor | Max Marlin |
 | music arranger | Lehman Engel |
@@ -382,7 +387,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Music Arrangements | Lehman Engel |
 | Orchestra Manager | Sol Gusikoff |
 | Translation | Eva LeGallienne |
 | orchestra manager | Sol Gusikoff |

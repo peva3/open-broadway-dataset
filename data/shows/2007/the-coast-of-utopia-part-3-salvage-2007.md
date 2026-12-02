@@ -545,6 +545,10 @@ people:
       name: "Curtis Moore"
       person_id: "20141"
     - department: "writing"
+      role: "lct dramaturg"
+      name: "Anne Cattaneo"
+      person_id: "5791"
+    - department: "writing"
       role: "playwright"
       name: "Tom Stoppard"
       person_id: "105628"
@@ -552,6 +556,10 @@ people:
       role: "Playwright"
       name: "Tom Stoppard"
       person_id: "105628"
+    - department: "writing"
+      role: "LCT Dramaturg"
+      name: "Anne Cattaneo"
+      person_id: "5791"
     - department: "writing"
       role: "Writer"
       name: "Tom Stoppard"
@@ -830,12 +838,18 @@ people:
     - role: "company manager"
       name: "Matthew Markoff"
       person_id: "76734"
+    - role: "production photographer"
+      name: "Paul Kolnik"
+      person_id: "87759"
     - role: "lct general press agent"
       name: "Philip Rinaldi"
       person_id: "89826"
     - role: "advertising"
       name: "Inc. Serino Coyne"
       person_id: "99323"
+    - role: "Vocal Music/Instrumental Coach"
+      name: "Dan Lipton"
+      person_id: "pbp-danlipton"
     - role: "LCT Production Manager"
       name: "Jeff Hamlin"
       person_id: "54180"
@@ -1328,6 +1342,7 @@ No guest appearances recorded.
 | LCT Press Associate | Barbara Carroll |
 | LCT Production Manager | Jeff Hamlin |
 | Production Stage Manager | Robert Bennett |
+| Vocal Music/Instrumental Coach | Dan Lipton |
 | advertising | Inc. Serino Coyne |
 | assistant company manager | Jessica Perlmeter Cochrane |
 | assistant stage manager | Jennifer Rae Moore |
@@ -1335,6 +1350,7 @@ No guest appearances recorded.
 | lct general manager | Adam Siegel |
 | lct general press agent | Philip Rinaldi |
 | lct production manager | Jeff Hamlin |
+| production photographer | Paul Kolnik |
 
 ## Orchestra
 
@@ -1348,16 +1364,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| LCT Dramaturg | Anne Cattaneo |
 | Original Music & Sound | Mark Bennett |
 | Photographer | Paul Kolnik |
 | Pianist | Dan Lipton |
 | Produced in Association with | Bob Boyett |
 | Set Design | Bob Crowley, Scott Pask |
-| Vocal Music/Instrumental Coach | Dan Lipton |
 | Voice, Speech Consultant | Elizabeth Smith |
-| lct dramaturg | Anne Cattaneo |
-| production photographer | Paul Kolnik |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | videographer | Fresh Produce Productions |
 | voice and speech consultant | Elizabeth Smith |

@@ -150,6 +150,9 @@ people:
     - role: "production stage manager"
       name: "Herman Shapiro"
       person_id: "46844"
+    - role: "production associate"
+      name: "John Haggott"
+      person_id: "57634"
     - role: "general press representative"
       name: "Karl Bernstein"
       person_id: "61881"
@@ -162,6 +165,9 @@ people:
     - role: "Stage Manager"
       name: "Elmer Brown"
       person_id: "30147"
+    - role: "Production Associate"
+      name: "John Haggott"
+      person_id: "57634"
     - role: "General Manager"
       name: "Paul Vroom"
       person_id: "88067"
@@ -341,11 +347,13 @@ No music credits recorded.
 | General Manager | Paul Vroom |
 | General Press Representative | Karl Bernstein, Karl N Bernstein |
 | Press Representative | Harvey B Sabinson, Harvey Sabinson |
+| Production Associate | John Haggott |
 | Production Stage Manager | Herman Shapiro |
 | Stage Manager | Elmer Brown |
 | general manager | Paul Vroom |
 | general press representative | Karl Bernstein |
 | press representative | Harvey B Sabinson |
+| production associate | John Haggott |
 | production stage manager | Herman Shapiro |
 | stage manager | Elmer Brown |
 
@@ -357,8 +365,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Production Associate | John Haggott |
-| production associate | John Haggott |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

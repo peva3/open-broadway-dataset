@@ -177,6 +177,9 @@ people:
     - role: "production stage manager"
       name: "Alan Hall"
       person_id: "1834"
+    - role: "production photographer"
+      name: "Bert Andrews"
+      person_id: "9814"
     - role: "casting"
       name: "Elizabeth R Woodman"
       person_id: "29720"
@@ -380,6 +383,7 @@ No music credits recorded.
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Shirley Herz |
 | press representative | William Schelble |
+| production photographer | Bert Andrews |
 | production stage manager | Alan Hall |
 | stage manager | Richard Elkow |
 
@@ -392,7 +396,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Photographer | Bert Andrews |
-| production photographer | Bert Andrews |
 
 ## Box Office
 

@@ -748,7 +748,10 @@ people:
     - role: "Producer"
       name: "Paul Feigay"
       person_id: "87600"
-  crew: []
+  crew:
+    - role: "production assistant"
+      name: "Peter Foster"
+      person_id: "89153"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -895,7 +898,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -1114,7 +1116,9 @@ No guest appearances recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| production assistant | Peter Foster |
 
 ## Orchestra
 
@@ -1131,7 +1135,6 @@ No orchestra credits recorded.
 | Music | Leonard Bernstein |
 | Production Design | Oliver Smith |
 | music | Leonard Bernstein |
-| production assistant | Peter Foster |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office
@@ -1162,7 +1165,6 @@ Ozzie accompanies Claire back to her apartment, where he meets Claire's fiancé,
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.

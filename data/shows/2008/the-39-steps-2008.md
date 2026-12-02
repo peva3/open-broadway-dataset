@@ -400,6 +400,9 @@ people:
     - role: "stage manager"
       name: "Janet Takami"
       person_id: "52955"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "press associate"
       name: "Matt Polk"
       person_id: "76618"
@@ -415,6 +418,9 @@ people:
     - role: "advertising"
       name: "Inc. Spotco"
       person_id: "97728"
+    - role: "dialect coach"
+      name: "Stephen Gabis"
+      person_id: "101270"
     - role: "Production Properties Supervisor"
       name: "Peter Sarafin"
       person_id: "pbp-petersarafin"
@@ -433,6 +439,9 @@ people:
     - role: "Casting"
       name: "Jack Bowdan"
       person_id: "50097"
+    - role: "Dialect Coach"
+      name: "Stephen Gabis"
+      person_id: "101270"
     - role: "General Manager"
       name: "Rebecca Habel"
       person_id: "91870"
@@ -469,6 +478,9 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "Company Manager"
       name: "Daniel Kuney"
       person_id: "20974"
@@ -1397,12 +1409,14 @@ No music credits recorded.
 | Assistant Company Manager | Carly DiFulvio Allen |
 | Casting | Jack Bowdan, Jay Binder |
 | Company Manager | Bobby Driggers, Daniel Kuney, Nichole Jennino |
+| Dialect Coach | Stephen Gabis |
 | General Manager | Rebecca Habel, Roy Gabay |
 | General Press Representative | Aperture Public Relations |
 | Interactive Marketing | Situation Interactive |
 | Marketing | HHC Marketing |
 | Press Representative | Adrian Bryan Brown, Amy Kass, Jessica Johnson, Matt Polk |
 | Production Manager | Aurora Productions |
+| Production Photographer | Joan Marcus |
 | Production Properties Supervisor | Peter Sarafin |
 | Production Stage Manager | Nevin Hedley |
 | Roundabout General Manager | Sydney Beers |
@@ -1410,11 +1424,13 @@ No music credits recorded.
 | advertising | Inc. Spotco |
 | casting | Jack Bowdan |
 | company manager | Daniel Kuney |
+| dialect coach | Stephen Gabis |
 | dresser | Renee Mariotti |
 | general manager | Rebecca Habel |
 | press associate | Matt Polk |
 | press representative | Boneau  Bryan Brown |
 | production manager | Aurora Productions |
+| production photographer | Joan Marcus |
 | production stage manager | Nevin Hadley |
 | stage manager | Janet Takami |
 
@@ -1430,15 +1446,11 @@ No orchestra credits recorded.
 | Additional Movement | Christopher Bayes |
 | Based on an Original Concept by | Nobby Dimon, Simon Corble |
 | Based on the Book by | John Buchan |
-| Dialect Coach | Stephen Gabis |
 | Events Photographer | Anita Shevett, Steve Shevett |
 | In Association with | Barbara Manocherian, Bob Boyett, Douglas Denoff, Fiery Angel Ltd., Harriet Newman Leve, Huntington Theatre Company, Jennifer Manocherian, Manocherian Golden Prods., Marek J. Cantor, Olympus Theatricals, Patricia Flicker Addiss, Peg McFeeley Golden, Ron Nicynski, Roundabout Theatre Company, Stewart F. Lane/Bonnie Comley |
 | Original Movement | Toby Sedgwick |
-| Production Photographer | Joan Marcus |
 | Production Staff | Actors' Equity Association |
 | This production premiered at the Tricycle Theatre, London in August 2006 | The Tricycle Theatre |
-| dialect coach | Stephen Gabis |
-| production photographer | Joan Marcus |
 | theatre owner / operator | Donald Tick |
 
 ## Box Office

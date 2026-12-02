@@ -1169,9 +1169,21 @@ people:
     - role: "US Casting Associate"
       name: "Alexandre Bleau"
       person_id: "pbp-alexandrebleau"
+    - role: "Movement/Fight Captain"
+      name: "Benjamin Wheelwright"
+      person_id: "9457"
+    - role: "Movement/Fight Captain"
+      name: "Adeola Role"
+      person_id: "1087"
+    - role: "Vocal Captain"
+      name: "Brian Thomas Abraham"
+      person_id: "pbp-brianthomasabraham"
     - role: "Assistant Stage Manager"
       name: "Derek Michael DiGregorio"
       person_id: "pbp-derekmichaeldigregorio"
+    - role: "International Production Supervisor"
+      name: "Sam Hunter"
+      person_id: "pbp-samhunter"
     - role: "Production Stage Manager"
       name: "Rolt Smith"
       person_id: "95559"
@@ -1187,6 +1199,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "Rachel Sterner"
       person_id: "pbp-rachelsterner"
+    - role: "U.S. Vocal Coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
+    - role: "U.S. Voice & Dialect Coach"
+      name: "Andrew Wade"
+      person_id: "4817"
+    - role: "U.K. Dialect Coach"
+      name: "Danièle Lydon"
+      person_id: "pbp-danielelydon"
     - role: "Company Manager"
       name: "Kate Egan"
       person_id: "pbp-kateegan"
@@ -1211,9 +1232,30 @@ people:
     - role: "Advertising/Marketing/Digital"
       name: "AKA"
       person_id: "pbp-aka"
+    - role: "Production Photographer"
+      name: "Manuel Harlan"
+      person_id: "pbp-manuelharlan"
+    - role: "Movement Captain"
+      name: "Chelsey Arce"
+      person_id: "pbp-chelseyarce"
+    - role: "Movement Captain"
+      name: "James Brown III"
+      person_id: "51260"
+    - role: "Movement Captain"
+      name: "John Alix"
+      person_id: "pbp-johnalix"
+    - role: "Assistant Movement Captain"
+      name: "Will Rhem Jr."
+      person_id: "pbp-willrhemjr"
+    - role: "Assistant Movement Captain"
+      name: "Dan Plehal"
+      person_id: "pbp-danplehal"
     - role: "Stage Manager"
       name: "Melissa Chacón"
       person_id: "pbp-melissachacon"
+    - role: "Assistant Movement Captain"
+      name: "Logan James Hall"
+      person_id: "pbp-loganjameshall"
     - role: "Assistant Stage Manager"
       name: "Johnny Milani"
       person_id: "58959"
@@ -1232,6 +1274,9 @@ people:
     - role: "Production Stage Manager"
       name: "Rachel Sterner"
       person_id: "pbp-rachelsterner"
+    - role: "Production Supervisor"
+      name: "Rolt Smith"
+      person_id: "95559"
     - role: "Production Stage Manager"
       name: "Timothy R Semon"
       person_id: "105093"
@@ -1268,6 +1313,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Vanessa M. Coakley"
       person_id: "pbp-vanessamcoakley"
+    - role: "U.S. Voice & Dialect Coach"
+      name: "Liz Hayes"
+      person_id: "pbp-lizhayes"
     - role: "General Manager"
       name: "Michael Demniak"
       person_id: "pbp-michaeldemniak"
@@ -1340,6 +1388,9 @@ people:
     - role: "Influencer Marketing"
       name: "Our Time Influence"
       person_id: "pbp-ourtimeinfluence"
+    - role: "Production Photographer"
+      name: "Matthew Murphy"
+      person_id: "pbp-matthewmurphy"
     - role: "Company Manager"
       name: "Deirdre Murphy"
       person_id: "pbp-deirdremurphy"
@@ -4597,6 +4648,7 @@ No guest appearances recorded.
 | Advertising/Marketing/Digital | AKA, Michele Groner |
 | Assistant Company Manager | Grace Murray, Jae Weit, Kaylin Kellin, Michael Rudd |
 | Assistant General Manager | Caroline Knapp, Kiana Alexander, Liam Bierley, Mattea Cogliano-Benedict, Taylor Courtney |
+| Assistant Movement Captain | Dan Plehal, Logan James Hall, Will Rhem Jr. |
 | Assistant Stage Manager | Alexander Allen, Andrea O Saraffian, Andrea Saraffian, Andrew Carnero, Christopher Flores, Derek Michael DiGregorio, Johnny Milani, Madison DeCoske, Maia Tivony, Matthew Kurtis Lutz, Nicholas Ibarguen, Rachel Sterner, Ryan B. Gibbs, Ryan W. Gardner, Vanessa M. Coakley |
 | Associate Company Manager | Grace Murray, Michael Rudd, Michelle Yard |
 | Associate General Manager | AJ Orth, Kate Egan, Lisa Jaeger, Mattea Cogliano-Benedict, Michael Demniak, Taylor Courtney |
@@ -4605,14 +4657,23 @@ No guest appearances recorded.
 | General Manager | Kate Egan, Mattea Cogliano-Benedict, Michael Demniak |
 | General Press Representative | Aperture Public Relations |
 | Influencer Marketing | Our Time Influence |
+| International Production Supervisor | Sam Hunter |
 | Lyric Theatre General Manager | Hayley Sharples |
 | Marketing Consultant | Michele Groner |
+| Movement Captain | Chelsey Arce, James Brown III, John Alix |
+| Movement/Fight Captain | Adeola Role, Benjamin Wheelwright |
 | Press Representative | Adrian Bryan Brown, Angela Yamarone, Boneau  Bryan Brown, Chris Boneau, Heath Schwartz, Jordan Goins, Kelly Guiod, Michelle Farabaugh |
 | Production Manager | Juniper Street Productions |
+| Production Photographer | Manuel Harlan, Matthew Murphy |
 | Production Stage Manager | Andrea Saraffian, Julie DeVore, Rachel Sterner, Rolt Smith, Timothy R Semon |
+| Production Supervisor | Rolt Smith |
 | Stage Manager | Andrea Saraffian, Derek Michael DiGregorio, Frank Lombardi, Madison DeCoske, Melissa Chacón, Rachel Sterner |
+| U.K. Dialect Coach | Danièle Lydon |
+| U.S. Vocal Coach | Deborah Hecht |
+| U.S. Voice & Dialect Coach | Andrew Wade, Liz Hayes |
 | US Casting Associate | Alexandre Bleau |
 | US Production Props Supervisor | Buist Bickley |
+| Vocal Captain | Brian Thomas Abraham |
 
 ## Orchestra
 
@@ -4623,23 +4684,14 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Arrangements | Martin Lowe |
-| Assistant Movement Captain | Dan Plehal, Logan James Hall, Will Rhem Jr. |
 | Based on an Original New Story by | JK Rowling, Jack Thorne, John Tiffany |
 | Illusions & Magic | Jamie Harrison |
 | Illusions & Magic Associate | Chris Fisher |
-| International Production Supervisor | Sam Hunter |
 | International Scenic Supervisor | Brett J Banakis |
-| Movement Captain | Chelsey Arce, James Brown III, John Alix |
-| Movement/Fight Captain | Adeola Role, Benjamin Wheelwright |
 | Music Editor | Phij Adams |
 | Music Production | Imogen Heap |
 | Production Management | Juniper Street Productions |
-| Production Photographer | Manuel Harlan, Matthew Murphy |
-| Production Supervisor | Rolt Smith |
 | Social Media & Content | Ai, Industria |
-| U.K. Dialect Coach | Danièle Lydon |
-| U.S. Vocal Coach | Deborah Hecht |
-| U.S. Voice & Dialect Coach | Andrew Wade, Liz Hayes |
 | UK General Management | Sonia Friedman Productions |
 | US Associate Video Coordinator | Caite Hevner |
 | US General Management | Bespoke Theatricals |
@@ -4647,7 +4699,6 @@ No orchestra credits recorded.
 | US Illusions & Magic Associate | Skylar Fox |
 | US Video Assistant | Yana Biryükova |
 | US Video Coordinator | Caite Hevner |
-| Vocal Captain | Brian Thomas Abraham |
 | illusions and magic | Jamie Harrison |
 | illusions and magic associate | Chris Fisher |
 | movement | Steven Hoggett |

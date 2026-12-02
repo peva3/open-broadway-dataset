@@ -243,6 +243,9 @@ people:
     - role: "advertising"
       name: "Scott Mauro"
       person_id: "99021"
+    - role: "production associate"
+      name: "Seymour Herscher"
+      person_id: "99375"
     - role: "Production Stage Manager"
       name: "Robert L Borod"
       person_id: "94362"
@@ -453,6 +456,7 @@ No music credits recorded.
 | casting | Meg Simon |
 | company manager | Charles Willard |
 | press representative | David Roggensack |
+| production associate | Seymour Herscher |
 | production stage manager | Robert L Borod |
 | stage manager | Christopher A Cohen |
 
@@ -469,7 +473,6 @@ No orchestra credits recorded.
 | Presented in Association with | Michael Redington |
 | Public Relations | Merle Debuskey Associates |
 | Technical Coordinator | Arthur P Siccardi |
-| production associate | Seymour Herscher |
 | public relations | Merle Debuskey Associates |
 | technical coordinator | Arthur Siccardi |
 | theatre owner / operator | The Messrs Nederlander |

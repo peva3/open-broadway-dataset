@@ -521,12 +521,18 @@ people:
     - role: "press representative"
       name: "David Powers"
       person_id: "22154"
+    - role: "production supervisor"
+      name: "\"i\" John Berry"
+      person_id: "56898"
     - role: "stage manager"
       name: "Marnel Sumner"
       person_id: "74908"
     - role: "production stage manager"
       name: "Michael Turque"
       person_id: "79245"
+    - role: "Production Supervisor"
+      name: "John Berry"
+      person_id: "pbp-johnberry"
     - role: "Production Stage Manager"
       name: "Michael Turque"
       person_id: "79245"
@@ -536,7 +542,63 @@ people:
     - role: "Press Representative"
       name: "David Powers"
       person_id: "22154"
-  orchestra: []
+  orchestra:
+    - instrument: "musician"
+      performer: "Earl Williams"
+      person_id: "26456"
+      chair: null
+    - instrument: "Musician"
+      performer: "John Gill"
+      person_id: "pbp-johngill"
+      chair: null
+    - instrument: "Musician"
+      performer: "Allan Vache"
+      person_id: "pbp-allanvache"
+      chair: null
+    - instrument: "Musician"
+      performer: "Sam Pilafian"
+      person_id: "pbp-sampilafian"
+      chair: null
+    - instrument: "Musician"
+      performer: "Vince Giordano"
+      person_id: "pbp-vincegiordano"
+      chair: null
+    - instrument: "Musician"
+      performer: "Warren Vache, Jr."
+      person_id: "pbp-warrenvachejr"
+      chair: null
+    - instrument: "Musician"
+      performer: "Francis Williams"
+      person_id: "pbp-franciswilliams"
+      chair: null
+    - instrument: "Musician"
+      performer: "George Davis Jr."
+      person_id: "38581"
+      chair: null
+    - instrument: "Musician"
+      performer: "Haywood Henry"
+      person_id: "44699"
+      chair: null
+    - instrument: "Musician"
+      performer: "Bob Stewart"
+      person_id: "pbp-bobstewart"
+      chair: null
+    - instrument: "Musician"
+      performer: "Candy Ross"
+      person_id: "pbp-candyross"
+      chair: null
+    - instrument: "Musician"
+      performer: "Dennis Drury"
+      person_id: "pbp-dennisdrury"
+      chair: null
+    - instrument: "Musician"
+      performer: "Danny Moore"
+      person_id: "pbp-dannymoore"
+      chair: null
+    - instrument: "Musician"
+      performer: "Earl Williams"
+      person_id: "26456"
+      chair: null
   replacements: []
   guest_appearances: []
 box_office:
@@ -634,7 +696,6 @@ recordings: []
 flags:
   - "no-box-office"
 gaps:
-  - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -812,14 +873,19 @@ No guest appearances recorded.
 | --- | --- |
 | Press Representative | David Powers |
 | Production Stage Manager | Michael Turque |
+| Production Supervisor | John Berry |
 | Stage Manager | Marnel Sumner |
 | press representative | David Powers |
 | production stage manager | Michael Turque |
+| production supervisor | "i" John Berry |
 | stage manager | Marnel Sumner |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Musician | Allan Vache, Bob Stewart, Candy Ross, Danny Moore, Dennis Drury, Earl Williams, Francis Williams, George Davis Jr., Haywood Henry, John Gill, Sam Pilafian, Vince Giordano, Warren Vache, Jr. |
+| musician | Earl Williams |
 
 ## Other Credits
 
@@ -833,12 +899,8 @@ No orchestra credits recorded.
 | Lyrics | Buster Davis |
 | Music | Buster Davis, Luther Henderson |
 | Music )rchestrated | Sy Oliver |
-| Musician | Allan Vache, Bob Stewart, Candy Ross, Danny Moore, Dennis Drury, Earl Williams, Francis Williams, George Davis Jr., Haywood Henry, John Gill, Sam Pilafian, Vince Giordano, Warren Vache, Jr. |
-| Production Supervisor | John Berry |
 | Scenic Coordinator | Mason Arvold |
 | costume coordinator | David Toser |
-| musician | Earl Williams |
-| production supervisor | "i" John Berry |
 | scenic coordinator | Mason Arvold |
 
 ## Box Office
@@ -868,7 +930,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.

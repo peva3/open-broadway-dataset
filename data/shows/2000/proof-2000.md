@@ -193,9 +193,17 @@ people:
       name: "John Gromada"
       person_id: "57599"
     - department: "writing"
+      role: "dramaturg"
+      name: "Christian Parker"
+      person_id: "17835"
+    - department: "writing"
       role: "Playwright"
       name: "David Auburn"
       person_id: "21509"
+    - department: "writing"
+      role: "Dramaturg"
+      name: "Christian Parker"
+      person_id: "17835"
     - department: "writing"
       role: "Writer"
       name: "David Auburn"
@@ -383,6 +391,9 @@ people:
     - role: "press associate"
       name: "Martine Sainvil"
       person_id: "75400"
+    - role: "technical supervisor"
+      name: "Neil A Mazzella"
+      person_id: "84093"
     - role: "assistant company manager"
       name: "Shawn M Fertitta"
       person_id: "99590"
@@ -401,6 +412,9 @@ people:
     - role: "Stage Manager"
       name: "Heather Cousens"
       person_id: "44851"
+    - role: "Technical Supervisor"
+      name: "Neil A Mazzella"
+      person_id: "84093"
     - role: "Casting"
       name: "Nancy Piccione"
       person_id: "83565"
@@ -1523,6 +1537,7 @@ No guest appearances recorded.
 | Press Representative | Boneau  Bryan Brown, Chris Boneau, Rachel Applegate, Steven Padla |
 | Production Stage Manager | James Harker |
 | Stage Manager | Heather Cousens, Thea Bradshaw Scott |
+| Technical Supervisor | Neil A Mazzella |
 | advertising | Jon Bierman |
 | assistant company manager | Shawn M Fertitta |
 | company manager | James Triner |
@@ -1531,6 +1546,7 @@ No guest appearances recorded.
 | press associate | Martine Sainvil |
 | press representative | Boneau  Bryan Brown |
 | stage manager | Thea Bradshaw Gillies |
+| technical supervisor | Neil A Mazzella |
 
 ## Orchestra
 
@@ -1540,13 +1556,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Dramaturg | Christian Parker |
 | Original Music | John Gromada |
 | Photographer | Joan Marcus |
 | Set Design | John Lee Beatty |
-| Technical Supervisor | Neil A Mazzella |
-| dramaturg | Christian Parker |
-| technical supervisor | Neil A Mazzella |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

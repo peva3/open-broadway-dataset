@@ -339,6 +339,9 @@ people:
     - role: "general manager"
       name: "Florie Seery"
       person_id: "34349"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "production manager"
       name: "Kurt Gardner"
       person_id: "64216"
@@ -396,6 +399,9 @@ people:
     - role: "Stage Manager"
       name: "Denise Yaney"
       person_id: "22988"
+    - role: "Technical Supervisor"
+      name: "Larry Morley"
+      person_id: "64758"
     - role: "General Manager"
       name: "Peter Bogyo"
       person_id: "89032"
@@ -752,12 +758,14 @@ No guest appearances recorded.
 | Production Manager | Kurt Gardner |
 | Production Stage Manager | Robert Bennett |
 | Stage Manager | Denise Yaney, Shanna Spinello |
+| Technical Supervisor | Larry Morley |
 | Website Design/New Media Marketing | Art Meets Commerce |
 | advertising | Inc. Spotco |
 | company manager | Seth Shepsle |
 | general manager | Florie Seery |
 | general press representative | Boneau  Bryan Brown |
 | production manager | Kurt Gardner |
+| production photographer | Joan Marcus |
 | production stage manager | "i" Robert Bennett |
 | stage manager | Shanna Spinello |
 
@@ -775,8 +783,6 @@ No orchestra credits recorded.
 | Photographer | Joan Marcus |
 | Produced by Special Arrangement with | Nelle Nugent, Wendy Federman |
 | Produced in Association with | Elisabeth Morten, Jack M. Dalgleish, Joe Sirola, Sharon A. Carr |
-| Technical Supervisor | Larry Morley |
-| production photographer | Joan Marcus |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

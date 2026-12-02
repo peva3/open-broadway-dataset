@@ -359,6 +359,9 @@ people:
     - role: "Executive Producer"
       name: "Robert Nederlander, Jr."
       person_id: "pbp-robertnederlanderjr"
+    - role: "Presenter"
+      name: "China on Broadway"
+      person_id: "pbp-chinaonbroadway"
     - role: "Producer"
       name: "Eastern Shanghai Cultural Film & Television Group"
       person_id: "ibdbp-easternshanghaiculturalfilmtelevisiongroup"
@@ -366,6 +369,12 @@ people:
     - role: "Shanghai Production Manager"
       name: "Fang Yongnian"
       person_id: "pbp-fangyongnian"
+    - role: "Production Supervisor"
+      name: "Mike Ward"
+      person_id: "pbp-mikeward"
+    - role: "Production Coordinator"
+      name: "Danielle Rudess"
+      person_id: "pbp-daniellerudess"
     - role: "Shanghai General Manager"
       name: "Li Zhixiang"
       person_id: "pbp-lizhixiang"
@@ -637,6 +646,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Executive Producer | Fang Jun, Robert Nederlander, Jr. |
+| Presenter | China on Broadway |
 | Producer | Eastern Shanghai Cultural Film & Television Group, Eastern Shanghai International Culture Film &amp; Television Group, Nederlander Worldwide Productions |
 | Shanghai Producer | Wang Jingbo |
 
@@ -653,6 +663,8 @@ No guest appearances recorded.
 | Marketing Agency | Margery Singer Company |
 | Press Associate | Christine Olver |
 | Press Representative | Aaron Meier, Aperture Public Relations, Chris Boneau, Christine Olver |
+| Production Coordinator | Danielle Rudess |
+| Production Supervisor | Mike Ward |
 | Shanghai General Manager | Li Zhixiang |
 | Shanghai Production Manager | Fang Yongnian |
 
@@ -665,9 +677,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Music | Zhou Chenglong |
-| Presenter | China on Broadway |
-| Production Coordinator | Danielle Rudess |
-| Production Supervisor | Mike Ward |
 | Stage Supervisor | Wang Zhenpeng |
 
 ## Box Office

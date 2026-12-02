@@ -316,12 +316,24 @@ people:
     - role: "assistant stage manager"
       name: "E W Swackhamer"
       person_id: "26248"
+    - role: "production assistant"
+      name: "Edward H Davis"
+      person_id: "27936"
+    - role: "assistant to mr. white"
+      name: "Florence Klotz"
+      person_id: "34110"
+    - role: "production associate"
+      name: "George Hamlin"
+      person_id: "38860"
     - role: "production stage manager"
       name: "James Gelb"
       person_id: "51555"
     - role: "press assistant"
       name: "Mae Lyons"
       person_id: "71551"
+    - role: "music contractor"
+      name: "Morris Stonzek"
+      person_id: "81885"
     - role: "company manager"
       name: "Morton Gottlieb"
       person_id: "81933"
@@ -331,12 +343,18 @@ people:
     - role: "stage manager"
       name: "Robert Fitzsimmons"
       person_id: "94104"
+    - role: "assistant to mr. smith"
+      name: "Robert O'Hearn"
+      person_id: "94613"
     - role: "general manager"
       name: "Victor Samrock"
       person_id: "107230"
     - role: "press representative"
       name: "William Fields"
       person_id: "110608"
+    - role: "Music Contractor"
+      name: "Morris Stonzek"
+      person_id: "81885"
     - role: "Production Stage Manager"
       name: "George Hamlin"
       person_id: "38860"
@@ -689,17 +707,23 @@ No guest appearances recorded.
 | Company Manager | Ben Rosenberg, Morton Gottlieb |
 | General Manager | Victor Samrock |
 | Master Electrician | Harry Romar |
+| Music Contractor | Morris Stonzek |
 | Press Assistant | Mae Lyons |
 | Press Associate | Reginald Denenholz, Walter Alford |
 | Press Representative | William Fields |
 | Production Stage Manager | George Hamlin, James S Gelb |
 | Stage Manager | Robert Fitzsimmons |
 | assistant stage manager | E W Swackhamer |
+| assistant to mr. smith | Robert O'Hearn |
+| assistant to mr. white | Florence Klotz |
 | company manager | Morton Gottlieb |
 | general manager | Victor Samrock |
+| music contractor | Morris Stonzek |
 | press assistant | Mae Lyons |
 | press associate | Reginald Denenholz |
 | press representative | William Fields |
+| production assistant | Edward H Davis |
+| production associate | George Hamlin |
 | production stage manager | James Gelb |
 | stage manager | Robert Fitzsimmons |
 
@@ -712,15 +736,9 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | English Version | Patricia Moyes |
-| Music Contractor | Morris Stonzek |
 | Pianist | Edmund Horn |
 | Produced in Association With | Milton Sperling |
-| assistant to mr. smith | Robert O'Hearn |
-| assistant to mr. white | Florence Klotz |
-| music contractor | Morris Stonzek |
 | pianist | Edmund Horn |
-| production assistant | Edward H Davis |
-| production associate | George Hamlin |
 
 ## Box Office
 

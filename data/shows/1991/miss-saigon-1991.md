@@ -1462,6 +1462,14 @@ people:
       name: "William D Brohn"
       person_id: "110457"
     - department: "writing"
+      role: "additional material"
+      name: "Richard Maltby Jr."
+      person_id: "92949"
+    - department: "writing"
+      role: "Additional Material"
+      name: "Richard Maltby Jr."
+      person_id: "92949"
+    - department: "writing"
       role: "Book Writer"
       name: "Alain Boublil"
       person_id: "1729"
@@ -1691,6 +1699,9 @@ people:
     - role: "production stage manager"
       name: "Fred Hanson"
       person_id: "36433"
+    - role: "dance captain"
+      name: "Howard Kaye"
+      person_id: "47451"
     - role: "casting"
       name: "Johnson Liff  Zerman"
       person_id: "58989"
@@ -1706,6 +1717,9 @@ people:
     - role: "general press representative"
       name: "The Publicity Office"
       person_id: "103886"
+    - role: "promotions"
+      name: "The Walton Group"
+      person_id: "103955"
     - role: "Production Stage Manager"
       name: "Fred Hanson"
       person_id: "36433"
@@ -1724,6 +1738,9 @@ people:
     - role: "Casting"
       name: "Johnson Liff Associates"
       person_id: "58990"
+    - role: "Dance Captain"
+      name: "Howard Kaye"
+      person_id: "47451"
     - role: "General Manager"
       name: "Alan Wasser"
       person_id: "1953"
@@ -1748,6 +1765,9 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Production Photographer"
+      name: "Michael Le Poer Trench"
+      person_id: "pbp-michaellepoertrench"
     - role: "Production Stage Manager"
       name: "Sherry Cohen"
       person_id: "99814"
@@ -1760,6 +1780,9 @@ people:
     - role: "Stage Manager"
       name: "Mark Dobrow"
       person_id: "74617"
+    - role: "Dance Captain"
+      name: "Jeff Siebert"
+      person_id: "54224"
     - role: "Company Manager"
       name: "Susan Bell"
       person_id: "102029"
@@ -1772,6 +1795,9 @@ people:
     - role: "General Press Representative"
       name: "The Publicity Office"
       person_id: "103886"
+    - role: "Promotions"
+      name: "The Walton Group"
+      person_id: "103955"
     - role: "Assistant to General Manager"
       name: "Bill Klemm"
       person_id: "11179"
@@ -5727,11 +5753,14 @@ No guest appearances recorded.
 | Associate General Manager | Allan Williams |
 | Casting | Johnson Liff  Zerman, Johnson Liff Associates |
 | Company Manager | Martin Cohen, Susan Bell |
+| Dance Captain | Howard Kaye, Jeff Siebert |
 | General Manager | Alan Wasser |
 | General Press Representative | Fred Nathan &amp; Associates, The Fred Nathan Company, Inc., The Publicity Office |
 | Press Associate | Dennis Crowley, Merle Frimark |
 | Press Representative | Marc Thibodeau |
+| Production Photographer | Michael Le Poer Trench |
 | Production Stage Manager | Fred Hanson, Sherry Cohen |
+| Promotions | The Walton Group |
 | Stage Manager | Beverly Jenkins, Mark Dobrow, Peter Wolf, Sherry Cohen, Tom Capps |
 | Technical Production Manager | John H. Paull, III |
 | Technical Production Managers | Jake Bell |
@@ -5740,9 +5769,11 @@ No guest appearances recorded.
 | associate general manager | Allan Williams |
 | casting | Johnson Liff  Zerman |
 | company manager | Martin Cohen |
+| dance captain | Howard Kaye |
 | general manager | Alan Wasser |
 | general press representative | The Publicity Office |
 | production stage manager | Fred Hanson |
+| promotions | The Walton Group |
 | stage manager | Peter Wolf |
 
 ## Orchestra
@@ -5794,11 +5825,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Additional Material | Richard Maltby Jr. |
 | Assistant Orchestra Contractor | Louann Montesi |
 | Associate Photographer | Joan Marcus |
 | Book | Alain Boublil, Claude Michel Schönberg |
-| Dance Captain | Howard Kaye, Jeff Siebert |
 | Electronic Music Design/Programming | Brett Alan Sommer |
 | General Management Associate | Michael Gill, Thom Mitchell |
 | Lyrics | Alain Boublil, Richard Maltby Jr. |
@@ -5807,12 +5836,7 @@ No guest appearances recorded.
 | Orchestra Contractor | Mel Rodnon Music Management, Inc. |
 | Original French Lyrics | Alain Boublil |
 | Production Design | John Napier |
-| Production Photographer | Michael Le Poer Trench |
-| Promotions | The Walton Group |
 | Rehearsal Pianist | Beth Williams, Jay Alger, Peter Calandra |
-| additional material | Richard Maltby Jr. |
-| dance captain | Howard Kaye |
-| promotions | The Walton Group |
 | rehearsal pianist | Beth Fremgen |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

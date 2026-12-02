@@ -172,6 +172,9 @@ people:
     - role: "general press representative"
       name: "Phillip Bloom"
       person_id: "89896"
+    - role: "production assistant"
+      name: "Robert P Tyler"
+      person_id: "94632"
     - role: "Stage Manager"
       name: "Edmund Baylies"
       person_id: "27278"
@@ -371,6 +374,7 @@ No music credits recorded.
 | company manager | Edward A Blatt |
 | general press representative | Phillip Bloom |
 | press representative | David Lipsky |
+| production assistant | Robert P Tyler |
 | stage manager | Edmund Baylies |
 
 ## Orchestra
@@ -383,7 +387,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Produced In Association With | A. Ridgeley Bullock, Jr. |
 | The song "Je t'aime" by | Noel Coward |
-| production assistant | Robert P Tyler |
 
 ## Box Office
 

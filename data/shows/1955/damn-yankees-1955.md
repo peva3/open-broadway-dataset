@@ -633,6 +633,10 @@ people:
       name: "Hazel Roy"
       person_id: "44804"
     - department: "design"
+      role: "settings/costumes"
+      name: "Jean Eckart"
+      person_id: "53529"
+    - department: "design"
       role: "assistant to the designer (scenery)"
       name: "Klaus Holm"
       person_id: "64071"
@@ -721,6 +725,12 @@ people:
     - role: "company manager"
       name: "Richard Horner"
       person_id: "92828"
+    - role: "music contractor"
+      name: "Sol Gusikoff"
+      person_id: "100468"
+    - role: "Music Contractor"
+      name: "Sol Gusikoff"
+      person_id: "100468"
     - role: "Stage Manager"
       name: "James Hammerstein"
       person_id: "51616"
@@ -1164,6 +1174,7 @@ No guest appearances recorded.
 | assistant to the designer (scenery) | Klaus Holm |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| settings/costumes | Jean Eckart |
 | sound designer | Harry Green |
 
 ## Producing and Management
@@ -1185,12 +1196,14 @@ No guest appearances recorded.
 | Electrician | Harry Green |
 | General Manager | Carl Fisher |
 | Master Carpenter | Fred Feller |
+| Music Contractor | Sol Gusikoff |
 | Press Representative | Howard Newman, Reuben Rabinovitch |
 | Stage Manager | Fred Hearn, James Hammerstein, Robert Evans |
 | casting | Betty Wharton |
 | company manager | Richard Horner |
 | general manager | Carl Fisher |
 | master carpenter | Fred Feller |
+| music contractor | Sol Gusikoff |
 | press representative | Reuben Rabinovitch |
 | stage manager | Dan Sattler |
 
@@ -1208,9 +1221,6 @@ No orchestra credits recorded.
 | From the novel "The Year the Yankees Lost the Pennant" | Douglass Wallop |
 | Lyrics | Jerry Ross, Richard Adler |
 | Music | Jerry Ross, Richard Adler |
-| Music Contractor | Sol Gusikoff |
-| music contractor | Sol Gusikoff |
-| settings/costumes | Jean Eckart |
 | theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner | The Shubert Organization |
 

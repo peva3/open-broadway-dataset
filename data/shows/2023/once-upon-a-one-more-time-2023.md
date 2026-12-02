@@ -525,12 +525,33 @@ people:
       name: "We R Broadway Artists Alliance"
       person_id: "pbp-werbroadwayartistsalliance"
   crew:
+    - role: "Music Preparation"
+      name: "Russell Bartmus"
+      person_id: "pbp-russellbartmus"
+    - role: "Music Preparation"
+      name: "Nathan Serot"
+      person_id: "pbp-nathanserot"
+    - role: "Music Preparation"
+      name: "Alex Chilowicz"
+      person_id: "pbp-alexchilowicz"
+    - role: "Music Preparation"
+      name: "JoAnn Kane Music Service"
+      person_id: "pbp-joannkanemusicservice"
+    - role: "Creative Consultant"
+      name: "David Leveaux"
+      person_id: "21986"
     - role: "Casting"
       name: "Hardt Casting"
       person_id: "pbp-hardtcasting"
     - role: "Casting"
       name: "Paul Hardt"
       person_id: "pbp-paulhardt"
+    - role: "Dance Captain"
+      name: "Selene Haro"
+      person_id: "pbp-seleneharo"
+    - role: "Technical Supervisor"
+      name: "Hudson Theatrical Associates"
+      person_id: "47629"
     - role: "Production Manager"
       name: "Resolution Productions"
       person_id: "pbp-resolutionproductions"
@@ -585,6 +606,9 @@ people:
     - role: "Marketing"
       name: "RPM"
       person_id: "pbp-rpm"
+    - role: "Production Photographer"
+      name: "Matthew Murphy"
+      person_id: "pbp-matthewmurphy"
     - role: "Assistant Company Manager"
       name: "Weiyi Liang"
       person_id: "pbp-weiyiliang"
@@ -992,14 +1016,19 @@ No guest appearances recorded.
 | Associate General Manager | Susie Brant |
 | Casting | Hardt Casting, Paul Hardt |
 | Company Manager | Roseanna Sharrow |
+| Creative Consultant | David Leveaux |
+| Dance Captain | Selene Haro |
 | General Manager | 101 Productions, Ltd. |
 | General Press Representative | Vivacity Media Group |
 | Marketing | RPM |
+| Music Preparation | Alex Chilowicz, JoAnn Kane Music Service, Nathan Serot, Russell Bartmus |
 | Press Representative | Leslie Papa, Macy Sullivan, Maura Consedine, Whitney Holden Gore |
 | Production Manager | Matt Marsden, Resolution Productions |
+| Production Photographer | Matthew Murphy |
 | Production Props | Dan Brown |
 | Production Stage Manager | Jennifer Rae Moore |
 | Stage Manager | Lisa Ann Chernoff |
+| Technical Supervisor | Hudson Theatrical Associates |
 
 ## Orchestra
 
@@ -1025,18 +1054,13 @@ No guest appearances recorded.
 | Air Sculptor | Daniel Wurtzel |
 | Based on the Music Performed and Recorded By | Britney Spears |
 | Book | Jon Hartmere, Jr. |
-| Creative Consultant | David Leveaux |
 | DEI/HR Consultant | Karen Robinson |
 | DEI/HR Consulting | K+K Reset, Kiah Jones |
-| Dance Captain | Selene Haro |
 | Electronic Music Design | Billy Jay Stein, Hiro Iida, James Olmstead, Strange Cranium |
 | Magic Consultant | Adam Blumenthal |
 | Music Coordinator | Patrick Vaccariello |
-| Music Preparation | Alex Chilowicz, JoAnn Kane Music Service, Nathan Serot, Russell Bartmus |
 | Originating Theatre | Shakespeare Theatre Company |
-| Production Photographer | Matthew Murphy |
 | Social Media | Marathon Digital |
-| Technical Supervisor | Hudson Theatrical Associates |
 
 ## Box Office
 

@@ -263,10 +263,19 @@ people:
     - role: "general manager"
       name: "Jose Véga"
       person_id: "59334"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
     - role: "advertising"
       name: "Matthew Serino"
       person_id: "76770"
+    - role: "assistant to ms. musser"
+      name: "Spencer Mosse"
+      person_id: "100687"
     - role: "stage manager"
+      name: "Tom Porter"
+      person_id: "105566"
+    - role: "Production Supervisor"
       name: "Tom Porter"
       person_id: "105566"
     - role: "Stage Manager"
@@ -290,6 +299,9 @@ people:
     - role: "Advertising"
       name: "The Blaine Thompson Agency"
       person_id: "pbp-theblainethompsonagency"
+    - role: "Assistant to Ms. Musser"
+      name: "Spencer Mosse"
+      person_id: "100687"
     - role: "Stage Manager"
       name: "James Bernardi"
       person_id: "51218"
@@ -590,14 +602,18 @@ No music credits recorded.
 | --- | --- |
 | Advertising | Ingram Ash, Matthew Serino, The Blaine Thompson Agency, The Blaine Thompson Company |
 | Assistant Stage Manager | James Bernardi |
+| Assistant to Ms. Musser | Spencer Mosse |
 | Casting | Otto  Windsor, Otto &amp; Windsor |
 | General Manager | Jose Véga |
 | Press Representative | Cheryl Sue Dolby, Harvey B Sabinson, Solters / Sabinson / Roskin Inc. |
+| Production Supervisor | Tom Porter |
 | Stage Manager | James Bernardi, Joe Calvan, Tom Porter |
 | advertising | Matthew Serino |
 | assistant stage manager | James Bernardi |
+| assistant to ms. musser | Spencer Mosse |
 | general manager | Jose Véga |
 | press representative | Harvey B Sabinson |
+| production photographer | Martha Swope |
 | stage manager | Tom Porter |
 
 ## Orchestra
@@ -611,11 +627,7 @@ No orchestra credits recorded.
 | "Lipton Tea Commercial" arranged | Lee Schumer |
 | All voices and instruments in "Lipton Tea Commerical" | Don Elliott |
 | Assistant | Douglas Baker |
-| Assistant to Ms. Musser | Spencer Mosse |
 | Photographer | Martha Swope |
-| Production Supervisor | Tom Porter |
-| assistant to ms. musser | Spencer Mosse |
-| production photographer | Martha Swope |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

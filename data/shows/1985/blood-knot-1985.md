@@ -169,18 +169,27 @@ people:
     - role: "assistant company manager"
       name: "Debbie Levy"
       person_id: "22634"
+    - role: "production photographer"
+      name: "Gerry Goodstein"
+      person_id: "40109"
     - role: "advertising"
       name: "Jon Wilner"
       person_id: "59077"
     - role: "production stage manager"
       name: "Neal Ann Stephens"
       person_id: "84000"
+    - role: "technical supervisor"
+      name: "Inc. Theatrical Services"
+      person_id: "104001"
     - role: "Production Stage Manager"
       name: "Neal Ann Stephens"
       person_id: "84000"
     - role: "Stage Manager"
       name: "Chan Chandler"
       person_id: "15792"
+    - role: "Technical Supervisor"
+      name: "Theatrical Services, Inc."
+      person_id: "pbp-theatricalservicesinc"
     - role: "General Manager"
       name: "Fremont Associates"
       person_id: "pbp-fremontassociates"
@@ -447,12 +456,15 @@ No music credits recorded.
 | General Press Representative | Bill Evans &amp; Associates |
 | Production Stage Manager | Neal Ann Stephens |
 | Stage Manager | Chan Chandler |
+| Technical Supervisor | Theatrical Services, Inc. |
 | advertising | Jon Wilner |
 | assistant company manager | Debbie Levy |
 | general manager | Dana Sherman |
 | general press representative | Bill Evans +Associates |
+| production photographer | Gerry Goodstein |
 | production stage manager | Neal Ann Stephens |
 | stage manager | Chan Chandler |
+| technical supervisor | Inc. Theatrical Services |
 
 ## Orchestra
 
@@ -464,9 +476,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Photographer | Gerry Goodstein |
 | Produced in association with | F. W. M. Producing Group |
-| Technical Supervisor | Theatrical Services, Inc. |
-| production photographer | Gerry Goodstein |
-| technical supervisor | Inc. Theatrical Services |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

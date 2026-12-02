@@ -733,9 +733,15 @@ people:
       name: "Osher/Staton/Bell/Mayerson Group"
       person_id: "ibdbp-osherstatonbellmayersongroup"
   crew:
+    - role: "dance captain"
+      name: "Angelique Ilo"
+      person_id: "5016"
     - role: "associate company manager"
       name: "Beverly Edwards"
       person_id: "10930"
+    - role: "dialogue coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
     - role: "press representative"
       name: "Don Summa"
       person_id: "24116"
@@ -745,12 +751,18 @@ people:
     - role: "assistant stage manager"
       name: "Janet Takami"
       person_id: "52955"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "stage manager"
       name: "Julie Baldauff"
       person_id: "61136"
     - role: "production manager"
       name: "Juniper Street Productions"
       person_id: "61541"
+    - role: "assistant dance captain"
+      name: "Michael McGurk"
+      person_id: "78973"
     - role: "production stage manager"
       name: "Rolt Smith"
       person_id: "95559"
@@ -760,6 +772,12 @@ people:
     - role: "general manager"
       name: "The Charlotte Wilcox"
       person_id: "103713"
+    - role: "automated lighting programmer"
+      name: "Tim Rodgers"
+      person_id: "104993"
+    - role: "Electronic Musical Instrument Programmer"
+      name: "Irwin Fisch"
+      person_id: "48829"
     - role: "Production Manager"
       name: "Juniper Street Productions"
       person_id: "61541"
@@ -775,6 +793,15 @@ people:
     - role: "Casting"
       name: "Bernard Telsey"
       person_id: "9697"
+    - role: "Dance Captain"
+      name: "Angelique Ilo"
+      person_id: "5016"
+    - role: "Assistant Dance Captain"
+      name: "Michael McGurk"
+      person_id: "78973"
+    - role: "Dialogue Coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
     - role: "General Manager"
       name: "The Charlotte Wilcox Company"
       person_id: "pbp-thecharlottewilcoxcompany"
@@ -1636,10 +1663,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Serino Coyne, Serino Coyne, Inc. |
+| Assistant Dance Captain | Michael McGurk |
 | Assistant Stage Manager | Janet Takami |
 | Associate Company Manager | Beverly Edwards |
 | Casting | Bernard Telsey, Bernard Telsey Casting, Inc. |
 | Company Manager | Edward J Nelson, Edward Nelson |
+| Dance Captain | Angelique Ilo |
+| Dialogue Coach | Deborah Hecht |
+| Electronic Musical Instrument Programmer | Irwin Fisch |
 | General Manager | The Charlotte Wilcox Company |
 | General Press Representative | Richard Kornberg &amp; Associates |
 | Marketing | The Araca Group |
@@ -1648,12 +1679,17 @@ No guest appearances recorded.
 | Production Stage Manager | Rolt Smith |
 | Stage Manager | Julie Baldauff |
 | advertising | Inc. Serino Coyne |
+| assistant dance captain | Michael McGurk |
 | assistant stage manager | Janet Takami |
 | associate company manager | Beverly Edwards |
+| automated lighting programmer | Tim Rodgers |
 | company manager | Edward Nelson |
+| dance captain | Angelique Ilo |
+| dialogue coach | Deborah Hecht |
 | general manager | The Charlotte Wilcox |
 | press representative | Don Summa |
 | production manager | Juniper Street Productions |
+| production photographer | Joan Marcus |
 | production stage manager | Rolt Smith |
 | stage manager | Julie Baldauff |
 
@@ -1681,12 +1717,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Dance Captain | Michael McGurk |
 | Based upon the New Line Cinema film written by | Tim Herlihy |
 | Book | Chad Beguelin, Tim Herlihy |
-| Dance Captain | Angelique Ilo |
-| Dialogue Coach | Deborah Hecht |
-| Electronic Musical Instrument Programmer | Irwin Fisch |
 | Featured Songs ("Somebody Kill Me" and "Grow Old With You") | Adam Sandler, Tim Herlihy |
 | Lyrics | Chad Beguelin |
 | Music | Matthew Sklar |
@@ -1695,11 +1727,6 @@ No guest appearances recorded.
 | Produced in Association with | Adam Epstein, Allan S. Gordon, Dancap Productions, Inc., Elan McAllister, Gary Winnick, Jay Furman, Jujamcyn Theaters, Lawrence Horowitz, Marisa Sechrest, Michael Gill, Rhoda Mayerson |
 | Production Photography | Joan Marcus |
 | World Premiere of <i>The Wedding Singer</i> Presented by | The 5th Avenue Theatre |
-| assistant dance captain | Michael McGurk |
-| automated lighting programmer | Tim Rodgers |
-| dance captain | Angelique Ilo |
-| dialogue coach | Deborah Hecht |
-| production photographer | Joan Marcus |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

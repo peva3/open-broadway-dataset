@@ -332,6 +332,10 @@ people:
       name: "Michael Tschudin"
       person_id: "79242"
     - department: "music"
+      role: "Music Arrangements"
+      name: "Michael Kamen"
+      person_id: "78830"
+    - department: "music"
       role: "Composer"
       name: "Ras Karbi"
       person_id: "91431"
@@ -395,6 +399,10 @@ people:
       role: "bookwriter"
       name: "Melvin Van Peebles"
       person_id: "78184"
+    - department: "writing"
+      role: "conceiver"
+      name: "Michael Butler"
+      person_id: "78509"
     - department: "writing"
       role: "Book Writer"
       name: "Melvin Van Peebles"
@@ -510,21 +518,36 @@ people:
     - role: "press representative"
       name: "Cheryl Sue Dolby"
       person_id: "17516"
+    - role: "musical coordinator"
+      name: "Dennis Lopez"
+      person_id: "23050"
     - role: "company manager"
       name: "Dennis Purcell"
       person_id: "23073"
+    - role: "music contractor"
+      name: "Joe Wilder"
+      person_id: "56545"
     - role: "general manager"
       name: "Ken Myers"
       person_id: "63203"
     - role: "stage manager"
       name: "Lee Murray"
       person_id: "65687"
+    - role: "dance captain"
+      name: "Lewis Whitlock"
+      person_id: "67071"
     - role: "casting"
       name: "Mae Washington"
       person_id: "71592"
+    - role: "production photographer"
+      name: "Paul Gremmler"
+      person_id: "87650"
     - role: "production stage manager"
       name: "Robert D Currie"
       person_id: "93951"
+    - role: "Musical Coordinator"
+      name: "Dennis Lopez"
+      person_id: "23050"
     - role: "Production Stage Manager"
       name: "Robert D Currie"
       person_id: "93951"
@@ -537,6 +560,9 @@ people:
     - role: "Casting"
       name: "Mae Washington"
       person_id: "71592"
+    - role: "Dance Captain"
+      name: "Lewis Whitlock"
+      person_id: "67071"
     - role: "General Manager"
       name: "Ken Myers"
       person_id: "63203"
@@ -717,6 +743,7 @@ No guest appearances recorded.
 | Composer | Jackie Mittoo, Kendrew Lascelles, Max Romeo, Michael Kamen, Randy Bishop, Ras Karbi, Stafford Harrison |
 | Conductor | Jackie Mittoo |
 | Lyricist | Jackie Mittoo, Kendrew Lascelles, Max Romeo, Michael Kamen, Randy Bishop, Ras Karbi, Stafford Harrison |
+| Music Arrangements | Michael Kamen |
 | Musical Director | Michael Kamen |
 | associate musical director | Michael Tschudin |
 | composer/lyricist | Max Romeo |
@@ -768,8 +795,10 @@ No guest appearances recorded.
 | Assistant Stage Manager | Breeha Clarke |
 | Casting | Mae Washington |
 | Company Manager | Dennis Purcell |
+| Dance Captain | Lewis Whitlock |
 | General Manager | Ken Myers |
 | General Press Representative | The Merlin Group, Ltd. |
+| Musical Coordinator | Dennis Lopez |
 | Press Representative | Cheryl Sue Dolby, Marguerite Wolfe, Sandra Manley |
 | Production Stage Manager | Robert D Currie |
 | Stage Manager | Lee Murray |
@@ -777,9 +806,13 @@ No guest appearances recorded.
 | assistant stage manager | Breeha Clarke |
 | casting | Mae Washington |
 | company manager | Dennis Purcell |
+| dance captain | Lewis Whitlock |
 | general manager | Ken Myers |
 | general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| music contractor | Joe Wilder |
+| musical coordinator | Dennis Lopez |
 | press representative | Cheryl Sue Dolby |
+| production photographer | Paul Gremmler |
 | production stage manager | Robert D Currie |
 | stage manager | Lee Murray |
 
@@ -800,19 +833,11 @@ No guest appearances recorded.
 | Concept and production | Michael Butler |
 | Conducted | Jackie Mittoo |
 | Cultural Consultant Dance | Rex Nettleford |
-| Dance Captain | Lewis Whitlock |
 | Lyrics | Jackie Mittoo, Kendrew Lascelles, Max Romeo, Michael Kamen, Randy Bishop, Ras Karbi, Stafford Harrison |
 | Music | Jackie Mittoo, Kendrew Lascelles, Max Romeo, Michael Kamen, Randy Bishop, Ras Karbi, Stafford Harrison |
-| Music Arrangements | Michael Kamen |
 | Musical Contractor | Joe Wilder |
-| Musical Coordinator | Dennis Lopez |
 | Photographer | Paul Gremmler |
 | Story and book | Kendrew Lascelles |
-| conceiver | Michael Butler |
-| dance captain | Lewis Whitlock |
-| music contractor | Joe Wilder |
-| musical coordinator | Dennis Lopez |
-| production photographer | Paul Gremmler |
 
 ## Box Office
 

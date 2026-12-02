@@ -510,10 +510,46 @@ people:
       role: "Music Orchestrations"
       name: "Domenico Savino"
       person_id: "23862"
+    - department: "music"
+      role: "Composer"
+      name: "EY Harburg"
+      person_id: "26327"
+    - department: "music"
+      role: "Composer"
+      name: "Jay Gorney"
+      person_id: "53280"
+    - department: "music"
+      role: "Lyricist"
+      name: "EY Harburg"
+      person_id: "26327"
+    - department: "music"
+      role: "Lyricist"
+      name: "Jay Gorney"
+      person_id: "53280"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Domenico Savino"
+      person_id: "23862"
+    - department: "music"
+      role: "Conductor"
+      name: "Ray Kavanaugh"
+      person_id: "91551"
     - department: "writing"
       role: "bookwriter"
       name: "Sidney Skolsky"
       person_id: "100174"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Earl Carroll"
+      person_id: "26358"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Sidney Skolsky"
+      person_id: "100174"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Eddie Cantor"
+      person_id: "26702"
     - department: "direction"
       role: "director"
       name: "Edgar MacGregor"
@@ -526,6 +562,10 @@ people:
       role: "Director"
       name: "Edgar MacGregor"
       person_id: "26928"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Leroy J Prinz"
+      person_id: "66588"
     - department: "design"
       role: "costume designer"
       name: "Florence Weber"
@@ -546,6 +586,18 @@ people:
       role: "Costume Design"
       name: "Florence Weber"
       person_id: "34299"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Joseph Teichner Studios"
+      person_id: "60053"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Hugh Willoughby"
+      person_id: "47753"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Florence Weber"
+      person_id: "34299"
   producers:
     - role: "producer"
       name: "Earl Carroll"
@@ -553,7 +605,10 @@ people:
     - role: "Producer"
       name: "Earl Carroll"
       person_id: "26358"
-  crew: []
+  crew:
+    - role: "Production Supervisor"
+      name: "Earl Carroll"
+      person_id: "26358"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -596,7 +651,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -730,8 +784,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Composer | Charles L. Sansone, Harry Tobias, Renee Russell |
+| Composer | Charles L. Sansone, EY Harburg, Harry Tobias, Jay Gorney, Renee Russell |
+| Conductor | Ray Kavanaugh |
+| Lyricist | EY Harburg, Jay Gorney |
 | Music Orchestrations | Domenico Savino |
+| Orchestrator | Domenico Savino |
 | composer | EY Harburg |
 | conductor | Ray Kavanaugh |
 | orchestrator | Domenico Savino |
@@ -740,6 +797,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Leroy J Prinz |
 | Director | Edgar MacGregor |
 | choreographer | Leroy J Prinz |
 | director | Edgar MacGregor |
@@ -749,7 +807,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Florence Weber |
+| Costume Designer | Florence Weber |
 | Scenic Design | Hugh Willoughby, Joseph Teichner Studios |
+| Scenic Designer | Hugh Willoughby, Joseph Teichner Studios |
 | costume designer | Florence Weber |
 | scenic designer | Hugh Willoughby |
 
@@ -762,7 +822,9 @@ No guest appearances recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Supervisor | Earl Carroll |
 
 ## Orchestra
 
@@ -781,7 +843,6 @@ No orchestra credits recorded.
 | Costume Execution | Arlington |
 | Lyrics | EY Harburg, Jay Gorney |
 | Music | EY Harburg, Jay Gorney |
-| Production Supervisor | Earl Carroll |
 
 ## Box Office
 
@@ -804,7 +865,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
@@ -817,3 +877,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Earl Carroll's Sketch Book](https://en.wikipedia.org/wiki/Earl_Carroll%27s_Sketch_Book) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/earl-carrolls-sketch-book-1929-10909): opening-night credits, orchestra and understudies.

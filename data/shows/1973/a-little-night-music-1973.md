@@ -288,15 +288,24 @@ people:
       name: "Harold Prince"
       person_id: "43400"
   crew:
+    - role: "assistant to mr. hastings"
+      name: "Arthur Wagner"
+      person_id: "7374"
     - role: "press assistant"
       name: "Bill Evans"
       person_id: "11120"
+    - role: "assistant to miss klotz"
+      name: "David Toser"
+      person_id: "22355"
     - role: "second assistant stage manager"
       name: "David Wolf"
       person_id: "22431"
     - role: "production stage manager"
       name: "George Martin"
       person_id: "39096"
+    - role: "production assistant"
+      name: "Harold Apter"
+      person_id: "43202"
     - role: "general manager"
       name: "Howard Haines"
       person_id: "47424"
@@ -306,12 +315,36 @@ people:
     - role: "casting"
       name: "Joanna Merlin"
       person_id: "56093"
+    - role: "assistant to mr. aronson"
+      name: "John Jay Moore"
+      person_id: "57835"
     - role: "press representative"
       name: "Mary Bryant"
       person_id: "75633"
+    - role: "music preparation supervisor"
+      name: "Mathilde Pincus"
+      person_id: "76532"
+    - role: "assistant to miss musser"
+      name: "R S Winkler"
+      person_id: "90746"
     - role: "company manager"
       name: "Ralph Roseman"
       person_id: "91170"
+    - role: "production supervisor"
+      name: "Ruth Mitchell"
+      person_id: "97326"
+    - role: "Music Preparation Supervisor"
+      name: "Mathilde Pincus"
+      person_id: "76532"
+    - role: "Music Preparation Supervisor"
+      name: "Al Miller"
+      person_id: "pbp-almiller"
+    - role: "Production Supervisor"
+      name: "Ruth Mitchell"
+      person_id: "97326"
+    - role: "Production Assistant"
+      name: "Harold Apter"
+      person_id: "43202"
     - role: "Production Stage Manager"
       name: "George Martin"
       person_id: "39096"
@@ -342,7 +375,27 @@ people:
     - role: "Advertising"
       name: "Jeffrey Ash"
       person_id: "pbp-jeffreyash"
-  orchestra: []
+  orchestra:
+    - instrument: "Musician"
+      performer: "William Daniels"
+      person_id: "110469"
+      chair: null
+    - instrument: "Musician"
+      performer: "Dick Sabol"
+      person_id: "23518"
+      chair: null
+    - instrument: "Musician"
+      performer: "Sheila K Adams"
+      person_id: "99641"
+      chair: null
+    - instrument: "Musician"
+      performer: "Sherry Mathis"
+      person_id: "99827"
+      chair: null
+    - instrument: "Musician"
+      performer: "Joy Franz"
+      person_id: "60441"
+      chair: null
   replacements: []
   guest_appearances: []
 box_office:
@@ -741,7 +794,6 @@ flags:
   - "no-box-office"
 gaps:
   - "Preview start is known but the number of previews is not recorded."
-  - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -886,22 +938,34 @@ No guest appearances recorded.
 | Company Manager | Ralph Roseman |
 | First Assistant Stage Manager | John Grigas |
 | General Manager | Howard Haines |
+| Music Preparation Supervisor | Al Miller, Mathilde Pincus |
 | Press Assistant | Bill Evans |
 | Press Representative | Mary Bryant |
+| Production Assistant | Harold Apter |
 | Production Stage Manager | George Martin |
+| Production Supervisor | Ruth Mitchell |
 | Second Assistant Stage Manager | David Wolf |
 | advertising | Jeff Ash |
+| assistant to miss klotz | David Toser |
+| assistant to miss musser | R S Winkler |
+| assistant to mr. aronson | John Jay Moore |
+| assistant to mr. hastings | Arthur Wagner |
 | casting | Joanna Merlin |
 | company manager | Ralph Roseman |
 | general manager | Howard Haines |
+| music preparation supervisor | Mathilde Pincus |
 | press assistant | Bill Evans |
 | press representative | Mary Bryant |
+| production assistant | Harold Apter |
 | production stage manager | George Martin |
+| production supervisor | Ruth Mitchell |
 | second assistant stage manager | David Wolf |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Musician | Dick Sabol, Joy Franz, Sheila K Adams, Sherry Mathis, William Daniels |
 
 ## Other Credits
 
@@ -926,22 +990,11 @@ No orchestra credits recorded.
 | Mrs. Nordstrom | Teri Ralston |
 | Mrs. Segstrom | Beth Fowler |
 | Music | Stephen Sondheim |
-| Music Preparation Supervisor | Al Miller, Mathilde Pincus |
-| Musician | Dick Sabol, Joy Franz, Sheila K Adams, Sherry Mathis, William Daniels |
 | Osa | Sherry Mathis |
 | Petra | D Jamin Bartlett |
 | Produced in association with | Ruth Mitchell |
-| Production Assistant | Harold Apter |
-| Production Supervisor | Ruth Mitchell |
 | Sound | Jack Mann |
 | Suggested by the film "Smiles of a Summer Night" | Ingmar Bergman |
-| assistant to miss klotz | David Toser |
-| assistant to miss musser | R S Winkler |
-| assistant to mr. aronson | John Jay Moore |
-| assistant to mr. hastings | Arthur Wagner |
-| music preparation supervisor | Mathilde Pincus |
-| production assistant | Harold Apter |
-| production supervisor | Ruth Mitchell |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
@@ -996,7 +1049,6 @@ Madame Armfeldt offers advice to young Fredrika. The elderly woman reflects poig
 ## Data Gaps
 
 - Preview start is known but the number of previews is not recorded.
-- No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.

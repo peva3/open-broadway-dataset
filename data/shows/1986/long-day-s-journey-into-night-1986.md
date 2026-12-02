@@ -222,6 +222,9 @@ people:
       name: "Mona Berwald Schlachter"
       person_id: "81583"
   crew:
+    - role: "production photographer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "stage manager"
       name: "Barbara Mae Phillips"
       person_id: "8431"
@@ -243,6 +246,9 @@ people:
     - role: "assistant company manager"
       name: "Sammy Ledbetter"
       person_id: "98281"
+    - role: "technical supervisor"
+      name: "Inc. Theatrical Services"
+      person_id: "104001"
     - role: "Stage Manager"
       name: "Martin Herzer"
       person_id: "75273"
@@ -252,6 +258,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Laura MacDermott"
       person_id: "64963"
+    - role: "Technical Supervisor"
+      name: "Theatrical Services, Inc."
+      person_id: "pbp-theatricalservicesinc"
     - role: "Casting"
       name: "Meg Simon"
       person_id: "77948"
@@ -605,13 +614,16 @@ No music credits recorded.
 | General Manager | Robert Kamlot |
 | General Press Representative | Bill Evans &amp; Associates, Bill Evans +Associates |
 | Stage Manager | Barbara Mae Phillips, Martin Herzer |
+| Technical Supervisor | Theatrical Services, Inc. |
 | assistant company manager | Sammy Ledbetter |
 | assistant stage manager | Laura MacDermott |
 | casting | Meg Simon |
 | company manager | Leslie Butler |
 | general manager | Robert Kamlot |
 | general press representative | Bill Evans +Associates |
+| production photographer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | stage manager | Barbara Mae Phillips |
+| technical supervisor | Inc. Theatrical Services |
 
 ## Orchestra
 
@@ -622,9 +634,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Photographer | Martha Swope and Associates |
-| Technical Supervisor | Theatrical Services, Inc. |
-| production photographer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| technical supervisor | Inc. Theatrical Services |
 
 ## Box Office
 

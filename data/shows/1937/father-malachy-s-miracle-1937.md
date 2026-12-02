@@ -340,6 +340,9 @@ people:
       name: "Delos Chappell"
       person_id: "22894"
   crew:
+    - role: "assistant to mr. miner"
+      name: "Armina Marshall"
+      person_id: "6666"
     - role: "general manager"
       name: "Ben Ketcham"
       person_id: "9231"
@@ -352,6 +355,9 @@ people:
     - role: "press representative"
       name: "Philo Higley"
       person_id: "89949"
+    - role: "assistant to mr. mielziner"
+      name: "Walter Jagemann"
+      person_id: "109134"
     - role: "Stage Manager"
       name: "Paul Porter"
       person_id: "87919"
@@ -539,6 +545,8 @@ No music credits recorded.
 | Press Representative | Philo Higley, Ruth Benedict |
 | Stage Manager | Paul Porter |
 | assistant stage manager | Charles F O'Connor |
+| assistant to mr. mielziner | Walter Jagemann |
+| assistant to mr. miner | Armina Marshall |
 | general manager | Ben Ketcham |
 | press representative | Philo Higley |
 | stage manager | Paul Porter |
@@ -552,8 +560,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | From A Novel By | Bruce Marshall |
-| assistant to mr. mielziner | Walter Jagemann |
-| assistant to mr. miner | Armina Marshall |
 
 ## Box Office
 

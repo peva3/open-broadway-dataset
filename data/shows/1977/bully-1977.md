@@ -130,12 +130,21 @@ people:
     - role: "assistant stage manager"
       name: "Leanna Lenhart"
       person_id: "65522"
+    - role: "production photographer"
+      name: "Marque Neal Jr."
+      person_id: "74921"
     - role: "production stage manager"
       name: "Martha Knight"
       person_id: "75109"
     - role: "advertising"
       name: "Matthew Serino"
       person_id: "76770"
+    - role: "production supervisor"
+      name: "Mitch Miller"
+      person_id: "81172"
+    - role: "Production Supervisor"
+      name: "Mitch Miller"
+      person_id: "81172"
     - role: "Production Stage Manager"
       name: "Martha Knight"
       person_id: "75109"
@@ -154,6 +163,9 @@ people:
     - role: "Advertising"
       name: "Matthew Serino"
       person_id: "76770"
+    - role: "Special Promotions"
+      name: "Nancy Seltzer"
+      person_id: "pbp-nancyseltzer"
     - role: "General Manager"
       name: "Richard Horner Associates, Ltd."
       person_id: "ibdbp-richardhornerassociatesltd"
@@ -314,12 +326,16 @@ No music credits recorded.
 | General Manager | Richard Horner, Richard Horner Associates, Ltd. |
 | Press Representative | Faith Geer |
 | Production Stage Manager | Martha Knight |
+| Production Supervisor | Mitch Miller |
+| Special Promotions | Nancy Seltzer |
 | advertising | Matthew Serino |
 | assistant stage manager | Leanna Lenhart |
 | company manager | Jo Rosner |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press representative | Faith Geer |
+| production photographer | Marque Neal Jr. |
 | production stage manager | Martha Knight |
+| production supervisor | Mitch Miller |
 
 ## Orchestra
 
@@ -335,10 +351,6 @@ No music credits recorded.
 | Manager | Jo Rosner |
 | Photographer | Ken Howard, Marque Neal Jr. |
 | Produced in Association with | Kathleen Raitt |
-| Production Supervisor | Mitch Miller |
-| Special Promotions | Nancy Seltzer |
-| production photographer | Marque Neal Jr. |
-| production supervisor | Mitch Miller |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

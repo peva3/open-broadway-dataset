@@ -463,6 +463,9 @@ people:
       name: "Theatrical Interests Plan, Inc."
       person_id: "pbp-theatricalinterestsplaninc"
   crew:
+    - role: "production photographer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "general manager"
       name: "Ben F Stein"
       person_id: "9173"
@@ -478,6 +481,12 @@ people:
     - role: "advertising"
       name: "Fred Golden"
       person_id: "36413"
+    - role: "assistant to mr. ter-arutunian"
+      name: "Klaus Holm"
+      person_id: "64071"
+    - role: "production associate"
+      name: "Robert Linden"
+      person_id: "94425"
     - role: "production stage manager"
       name: "Ross Bowman"
       person_id: "96385"
@@ -740,9 +749,12 @@ No music credits recorded.
 | advertising | Fred Golden |
 | assistant stage manager | Frank Roberts |
 | assistant to general manager | Sam Pagliaro |
+| assistant to mr. ter-arutunian | Klaus Holm |
 | company manager | David Lawlor |
 | general manager | Ben F Stein |
 | press representative | Betty Lee Hunt |
+| production associate | Robert Linden |
+| production photographer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Ross Bowman |
 
 ## Orchestra
@@ -756,9 +768,6 @@ No orchestra credits recorded.
 | Based on the Pulitzer Prize Novel <i>Advise and Consent</i> | Allen Drury |
 | Photographer | Friedman-Abeles |
 | Produced in Association with | John Herman |
-| assistant to mr. ter-arutunian | Klaus Holm |
-| production associate | Robert Linden |
-| production photographer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

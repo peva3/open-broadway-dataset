@@ -394,6 +394,9 @@ people:
     - role: "Casting"
       name: "Mele Nagler"
       person_id: "78071"
+    - role: "Vocal Coach"
+      name: "Grace Zandarski"
+      person_id: "pbp-gracezandarski"
     - role: "Company Manager"
       name: "Jennifer Hindman Kemp"
       person_id: "54541"
@@ -1028,6 +1031,7 @@ No guest appearances recorded.
 | Production Manager | Aurora Productions |
 | Production Stage Manager | Jill Cordle |
 | Stage Manager | Matthew Aaron Stern |
+| Vocal Coach | Grace Zandarski |
 
 ## Orchestra
 
@@ -1048,7 +1052,6 @@ No guest appearances recorded.
 | General Management | Patrick Gracey, Stuart Thompson Productions |
 | Original Music | Alex North |
 | Production Management | Aurora Productions |
-| Vocal Coach | Grace Zandarski |
 
 ## Box Office
 

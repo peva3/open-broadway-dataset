@@ -165,6 +165,12 @@ people:
     - role: "stage manager"
       name: "Fred Baker"
       person_id: "36298"
+    - role: "production assistant"
+      name: "Ida Martucci"
+      person_id: "48049"
+    - role: "assistant to mr. preminger"
+      name: "Max Slater"
+      person_id: "77415"
     - role: "advertising"
       name: "Monroe Greenthal Co"
       person_id: "81692"
@@ -352,8 +358,10 @@ No music credits recorded.
 | Production Stage Manager | David M Pardoll, David Pardoll |
 | Stage Manager | Fred Baker |
 | advertising | Monroe Greenthal Co |
+| assistant to mr. preminger | Max Slater |
 | general manager | Al Goldin |
 | press representative | Ben Washer |
+| production assistant | Ida Martucci |
 | production stage manager | David Pardoll |
 | stage manager | Fred Baker |
 
@@ -366,8 +374,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Production Design | George Jenkins |
-| assistant to mr. preminger | Max Slater |
-| production assistant | Ida Martucci |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

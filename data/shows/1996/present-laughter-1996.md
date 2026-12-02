@@ -298,6 +298,9 @@ people:
     - role: "stage manager"
       name: "John J Harmon"
       person_id: "57802"
+    - role: "technical supervisor"
+      name: "Neil A Mazzella"
+      person_id: "84093"
     - role: "company manager"
       name: "Nick Kaledin"
       person_id: "84676"
@@ -307,9 +310,15 @@ people:
     - role: "Stage Manager"
       name: "John J Harmon"
       person_id: "57802"
+    - role: "Technical Supervisor"
+      name: "Neil A Mazzella"
+      person_id: "84093"
     - role: "Casting"
       name: "Telsey + Company"
       person_id: "103384"
+    - role: "Dialect Coach"
+      name: "Stephen Gabis"
+      person_id: "101270"
     - role: "General Manager"
       name: "Albert Poland"
       person_id: "2197"
@@ -804,12 +813,14 @@ No music credits recorded.
 | Advertising | Grey Entertainment, Inc., Jon Bierman |
 | Casting | Bernard Telsey Casting, Inc., Telsey + Company |
 | Company Manager | Nick Kaledin |
+| Dialect Coach | Stephen Gabis |
 | General Manager | Albert Poland |
 | General Press Representative | Jeffrey Richards Associates |
 | Press Representative | Irene Gandy, Jeffrey Richards Associates, Mark Cannistraro, Roger Bean |
 | Production Stage Manager | Barnaby Harris |
 | Promotions and Marketing | Pro-Marketing |
 | Stage Manager | John J Harmon |
+| Technical Supervisor | Neil A Mazzella |
 | advertising | Grey Entertainment & Media |
 | casting | Inc. Bernard Telsey Casting |
 | company manager | Nick Kaledin |
@@ -817,6 +828,7 @@ No music credits recorded.
 | press representative | Jeffrey Richards Associates |
 | production stage manager | Barnaby Harris |
 | stage manager | John J Harmon |
+| technical supervisor | Neil A Mazzella |
 
 ## Orchestra
 
@@ -826,11 +838,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Dialect Coach | Stephen Gabis |
 | Photographer | Carol Rosegg |
 | Produced in Association with | Jujamcyn Theaters |
-| Technical Supervisor | Neil A Mazzella |
-| technical supervisor | Neil A Mazzella |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

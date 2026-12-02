@@ -316,6 +316,9 @@ people:
     - role: "LCT Executive Producer"
       name: "Bernard Gersten"
       person_id: "9601"
+    - role: "Original Presenter in NYC"
+      name: "Truck and Warehouse Theater"
+      person_id: "pbp-truckandwarehousetheater"
     - role: "Original Producer in NYC"
       name: "Warren Lyons"
       person_id: "109525"
@@ -924,6 +927,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | LCT Executive Producer | Bernard Gersten |
+| Original Presenter in NYC | Truck and Warehouse Theater |
 | Original Producer in NYC | Betty Ann Besch, Warren Lyons |
 | Producer | Lincoln Center Theater |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -964,7 +968,6 @@ No music credits recorded.
 | --- | --- |
 | Featured Songs | John Guare |
 | Featured Songs with Lyrics | John Guare |
-| Original Presenter in NYC | Truck and Warehouse Theater |
 
 ## Box Office
 

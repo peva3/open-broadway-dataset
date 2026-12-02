@@ -373,9 +373,15 @@ people:
     - role: "production stage manager"
       name: "David Hyslop"
       person_id: "21874"
+    - role: "dialect/vocal coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
     - role: "marketing"
       name: "Inc. Fourfront"
       person_id: "34472"
+    - role: "technical supervisor"
+      name: "Gene O'Donovan"
+      person_id: "38003"
     - role: "stage manager"
       name: "Greg Schanuel"
       person_id: "41908"
@@ -400,6 +406,21 @@ people:
     - role: "Stage Manager"
       name: "Gregory Schanuel"
       person_id: "42008"
+    - role: "Dance Coach"
+      name: "Gregory Schanuel"
+      person_id: "42008"
+    - role: "Vocal Coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
+    - role: "Dialect Coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
+    - role: "Technical Supervisor"
+      name: "Gene O'Donovan"
+      person_id: "38003"
+    - role: "Technical Supervisor"
+      name: "Aurora Productions"
+      person_id: "7773"
     - role: "Casting"
       name: "Ilene Starger"
       person_id: "48133"
@@ -918,21 +939,27 @@ No music credits recorded.
 | Advertising | SPOTCo, Inc., SpotCo |
 | Casting | Ilene Starger, Ilene Starger C.S.A. |
 | Company Manager | Marcia Goldberg |
+| Dance Coach | Gregory Schanuel |
+| Dialect Coach | Deborah Hecht |
 | General Manager | Stuart Thompson, Stuart Thompson Productions |
 | General Press Representative | The Publicity Office |
 | Marketing | FourFront, Inc. |
 | Press Representative | Bob Fennell, Marc Thibodeau, Michael S Borowski, The Publicity Office |
 | Production Stage Manager | David Hyslop |
 | Stage Manager | Greg Schanuel, Gregory Schanuel |
+| Technical Supervisor | Aurora Productions, Gene O'Donovan |
+| Vocal Coach | Deborah Hecht |
 | advertising | Inc. Spotco |
 | assistant stage manager | Bart Kahn |
 | casting | Ilene Starger |
 | company manager | Marcia Goldberg |
+| dialect/vocal coach | Deborah Hecht |
 | general manager | Stuart Thompson |
 | marketing | Inc. Fourfront |
 | press representative | The Publicity Office |
 | production stage manager | David Hyslop |
 | stage manager | Greg Schanuel |
+| technical supervisor | Gene O'Donovan |
 
 ## Orchestra
 
@@ -942,16 +969,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Dance Coach | Gregory Schanuel |
-| Dialect Coach | Deborah Hecht |
 | Photographer | Joan Marcus |
 | Production Staff | The Anne Frank Center USA, The Anne Frank Fonds |
-| Technical Supervisor | Aurora Productions, Gene O'Donovan |
 | This production proudly supports | Survivors of the Shoah Visual History Foundation |
-| Vocal Coach | Deborah Hecht |
-| dialect/vocal coach | Deborah Hecht |
 | miss lavin's fur | Ben Kahn Furs |
-| technical supervisor | Gene O'Donovan |
 | theatre owner / operator | Irving Berlin |
 
 ## Box Office

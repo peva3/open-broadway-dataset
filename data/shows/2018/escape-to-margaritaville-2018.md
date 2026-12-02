@@ -588,12 +588,30 @@ people:
     - role: "casting"
       name: "Rachel Hoffman CSA"
       person_id: "90847"
+    - role: "Kemper Programmer"
+      name: "Scott Minchk"
+      person_id: "pbp-scottminchk"
+    - role: "Kemper Programmer"
+      name: "Doug Breidenbach"
+      person_id: "pbp-dougbreidenbach"
+    - role: "Music Preparation"
+      name: "Anixter Rice Music Services"
+      person_id: "pbp-anixterricemusicservices"
     - role: "Casting"
       name: "Telsey + Company"
       person_id: "103384"
     - role: "Casting"
       name: "Rachel Hoffman"
       person_id: "90846"
+    - role: "Dance Captain"
+      name: "Marjorie Failoni"
+      person_id: "74378"
+    - role: "Assistant Dance Captain"
+      name: "Justin Keats"
+      person_id: "61574"
+    - role: "Fight Captain"
+      name: "Justin Keats"
+      person_id: "61574"
     - role: "Production Manager"
       name: "Juniper Street Productions"
       person_id: "61541"
@@ -642,6 +660,9 @@ people:
     - role: "Marketing Direction"
       name: "Bond Theatrical Group"
       person_id: "pbp-bondtheatricalgroup"
+    - role: "Production Photographer"
+      name: "Matthew Murphy"
+      person_id: "pbp-matthewmurphy"
     - role: "Production Stage Manager"
       name: "Megan Schneid"
       person_id: "77973"
@@ -1045,14 +1066,20 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Serino Coyne |
 | Assistant Company Manager | Andrew Joy |
+| Assistant Dance Captain | Justin Keats |
 | Assistant Stage Manager | Janet Takami |
 | Casting | Rachel Hoffman, Telsey + Company |
 | Company Manager | Katie Pope |
+| Dance Captain | Marjorie Failoni |
+| Fight Captain | Justin Keats |
 | General Manager | Allan Williams, Foresight Theatrical, Lane Marsh |
 | General Press Representative | DKC/O&amp;M |
+| Kemper Programmer | Doug Breidenbach, Scott Minchk |
 | Marketing Direction | Bond Theatrical Group |
+| Music Preparation | Anixter Rice Music Services |
 | Press Representative | Aaron Meier, Michael Jorgensen, Rick Miramontez, Sammy Wolfin |
 | Production Manager | Juniper Street Productions |
+| Production Photographer | Matthew Murphy |
 | Production Stage Manager | Kim Vernace, Megan Schneid |
 | Stage Manager | Martha Donaldson, Megan Schneid |
 | casting | Rachel Hoffman CSA |
@@ -1077,19 +1104,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Dance Captain | Justin Keats |
 | Book | Greg Garcia, Mike O'Malley |
 | Co-Music Coordinator | Michael Aarons, Michael Keller |
-| Dance Captain | Marjorie Failoni |
-| Fight Captain | Justin Keats |
 | Fight Consultant | David Anzuelo |
 | Flight Effects | Flying by Foy |
-| Kemper Programmer | Doug Breidenbach, Scott Minchk |
 | Music Consultant | Mac McAnally |
-| Music Preparation | Anixter Rice Music Services |
 | Music Supervision | Christopher Jahnke |
 | Music and Lyrics | Jimmy Buffett |
-| Production Photographer | Matthew Murphy |
 | Quick Change Consultant | Dania Maas, David Maas |
 | Social Media | Marathon Digital |
 | general management | Foresight Theatrical |

@@ -415,6 +415,10 @@ people:
       name: "Hans Hagen"
       person_id: "43100"
     - department: "music"
+      role: "music arrangements"
+      name: "Hans Hageo"
+      person_id: "43101"
+    - department: "music"
       role: "composer"
       name: "\"ii\" Johann Strauss"
       person_id: "56685"
@@ -426,6 +430,10 @@ people:
       role: "Musical Director"
       name: "Oswald Unterhauser"
       person_id: "86303"
+    - department: "music"
+      role: "Music Arrangements"
+      name: "Hans Hagen"
+      person_id: "43100"
     - department: "music"
       role: "Composer"
       name: "Johann Strauss"
@@ -686,9 +694,11 @@ No guest appearances recorded.
 | --- | --- |
 | Composer | Johann Strauss |
 | Lyricist | Leo Stein, Victor Leon |
+| Music Arrangements | Hans Hagen |
 | Musical Director | Oswald Unterhauser |
 | composer | "ii" Johann Strauss |
 | lyricist | Glen MacDonough |
+| music arrangements | Hans Hageo |
 | music arranger | Hans Hagen |
 | musical director | Oswald Unterhauser |
 
@@ -737,9 +747,7 @@ No orchestra credits recorded.
 | Book Adaptor | Tony Neissner |
 | Lyrics | Leo Stein, Victor Leon |
 | Music | Johann Strauss Jr. |
-| Music Arrangements | Hans Hagen |
 | costumes | Hilt Rheis Gromes |
-| music arrangements | Hans Hageo |
 | production design | Ferry Windberger |
 
 ## Box Office

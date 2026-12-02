@@ -290,6 +290,9 @@ people:
     - role: "casting"
       name: "Ilene Starger C.S.A."
       person_id: "48134"
+    - role: "moving light programmer"
+      name: "Jay Penfield"
+      person_id: "53334"
     - role: "marketing"
       name: "Julie Wechsler"
       person_id: "61251"
@@ -341,6 +344,9 @@ people:
     - role: "Marketing"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "Production Stage Manager"
       name: "Laurie Goldfeder"
       person_id: "65188"
@@ -610,6 +616,7 @@ No guest appearances recorded.
 | Press Associate | Christine Olver |
 | Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Christine Olver, Susanne Tighe |
 | Production Manager | Aurora Productions |
+| Production Photographer | Joan Marcus |
 | Production Stage Manager | Laurie Goldfeder, William Joseph Barnes |
 | Stage Manager | Laurie Goldfeder, Michelle Heller |
 | advertising | Inc. Spotco |
@@ -617,6 +624,7 @@ No guest appearances recorded.
 | company manager | Megan Curren |
 | general manager | Marshall B Purdy |
 | marketing | Julie Wechsler |
+| moving light programmer | Jay Penfield |
 | press representative | Boneau  Bryan Brown |
 | production manager | Aurora Productions |
 | production stage manager | William Joseph Barnes |
@@ -636,11 +644,9 @@ No orchestra credits recorded.
 | Ian McKellen is appearing with the permission of | Actors' Equity Association |
 | Originally produced in August 2013 by | Berkeley Repertory Theatre |
 | Production Management | Aurora Productions |
-| Production Photographer | Joan Marcus |
 | action coordinator | Christian Kelly Sordelet |
 | dialect consultant | Elizabeth A Smith |
 | digital outreach & website | Kyle Yong |
-| moving light programmer | Jay Penfield |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

@@ -200,6 +200,10 @@ people:
       name: "Robert Waldman"
       person_id: "94954"
     - department: "writing"
+      role: "lct dramaturg"
+      name: "Anne Cattaneo"
+      person_id: "5791"
+    - department: "writing"
       role: "playwright"
       name: "Ruth Goetz"
       person_id: "97175"
@@ -211,6 +215,10 @@ people:
       role: "Writer"
       name: "Augustus Goetz"
       person_id: "7731"
+    - department: "writing"
+      role: "LCT Dramaturg"
+      name: "Anne Cattaneo"
+      person_id: "5791"
     - department: "direction"
       role: "director"
       name: "Gerald Gutierrez"
@@ -346,6 +354,9 @@ people:
       name: "Bernard Gersten"
       person_id: "9601"
   crew:
+    - role: "production assistant"
+      name: "Bob E Gasper"
+      person_id: "11978"
     - role: "stage manager"
       name: "Christopher Wigle"
       person_id: "18176"
@@ -929,6 +940,7 @@ No guest appearances recorded.
 | lct general manager | Steven C Callahan |
 | lct general press agent | Merle Debuskey |
 | lct production manager | Jeff Hamlin |
+| production assistant | Bob E Gasper |
 | production stage manager | Michael Brunner |
 | stage manager | Christopher Wigle |
 
@@ -940,11 +952,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| LCT Dramaturg | Anne Cattaneo |
 | Original Music | Robert Waldman |
 | Photographer | T Charles Erickson |
-| lct dramaturg | Anne Cattaneo |
-| production assistant | Bob E Gasper |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

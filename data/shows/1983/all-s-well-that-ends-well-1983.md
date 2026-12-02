@@ -415,6 +415,10 @@ people:
       name: "John Gunter"
       person_id: "57606"
     - department: "design"
+      role: "American Settings Designed in Association with"
+      name: "John Kasarda"
+      person_id: "57861"
+    - department: "design"
       role: "Costume Design"
       name: "Linda Fisher"
       person_id: "67744"
@@ -502,9 +506,24 @@ people:
     - role: "general press representative"
       name: "Joshua Ellis"
       person_id: "60351"
+    - role: "production coordinator"
+      name: "Mary T Nealon"
+      person_id: "76285"
+    - role: "music contractor"
+      name: "Mel Rodnon"
+      person_id: "78022"
+    - role: "production photographer"
+      name: "Nobby Clark"
+      person_id: "85066"
     - role: "assistant stage manager"
       name: "Simon Dodson"
       person_id: "100278"
+    - role: "Music Contractor"
+      name: "Mel Rodnon"
+      person_id: "78022"
+    - role: "Production Coordinator"
+      name: "Mary T Nealon"
+      person_id: "76285"
     - role: "Production Stage Manager"
       name: "Janet Beroza"
       person_id: "52833"
@@ -890,6 +909,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| American Settings Designed in Association with | John Kasarda |
 | Costume Design | Linda Fisher |
 | Costume Designer | Linda Fisher |
 | Lighting Design | Beverly Emmons |
@@ -921,6 +941,8 @@ No guest appearances recorded.
 | General Manager | McCann & Nugent Productions, Inc., McCann &amp; Nugent Productions, Inc. |
 | General Press Representative | Joshua Ellis, Solters / Roskin / Friedman, Inc. |
 | Marketing Assistant | James C. Ezzes |
+| Music Contractor | Mel Rodnon |
+| Production Coordinator | Mary T Nealon |
 | Production Stage Manager | Janet Beroza |
 | Stage Manager | Jane Tamlyn |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -928,6 +950,9 @@ No guest appearances recorded.
 | company manager | Jane Tamlyn |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Joshua Ellis |
+| music contractor | Mel Rodnon |
+| production coordinator | Mary T Nealon |
+| production photographer | Nobby Clark |
 | production stage manager | Janet Beroza |
 
 ## Orchestra
@@ -938,20 +963,14 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| American Settings Designed in Association with | John Kasarda |
 | Costumes After Original Designs by | Lindy Hemming |
 | Dances | Geraldine Stephenson |
 | Lighting After Original Designs by | Robert Bryan |
 | Logo and Playbill Cover Art Design | Ginni Moo Young |
-| Music Contractor | Mel Rodnon |
 | Photographer | Nobby Clark |
 | Produced by Arrangement with | The Royal Shakespeare Company |
-| Production Coordinator | Mary T Nealon |
 | Sound Supervision | T Richard Fitzgerald |
 | music | Richard Weinstock |
-| music contractor | Mel Rodnon |
-| production coordinator | Mary T Nealon |
-| production photographer | Nobby Clark |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

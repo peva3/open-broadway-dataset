@@ -232,6 +232,9 @@ people:
     - role: "Press Representative"
       name: "Matt Polk"
       person_id: "76618"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "General Manager, Roundabout Theatre Company"
       name: "Sydney Beers"
       person_id: "102516"
@@ -494,6 +497,7 @@ No music credits recorded.
 | Interactive Marketing | Situation Interactive |
 | Press Representative | Jeffrey Fauver, Jessica Johnson, Maral Chouljian, Matt Polk, Polk  Co |
 | Production Manager | Aurora Productions |
+| Production Photographer | Joan Marcus |
 | Production Stage Manager | Roy Harris |
 | general manager | Denise Cooper |
 
@@ -510,7 +514,6 @@ No orchestra credits recorded.
 | Chief Administrative Officer, Roundabout Theatre Company | Steve Dow |
 | Produced in association with | Staci Levine |
 | Production Management | Aurora Productions |
-| Production Photographer | Joan Marcus |
 | Set Design | John Lee Beatty |
 
 ## Box Office

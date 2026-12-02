@@ -92,6 +92,10 @@ people:
       role: "Staging"
       name: "Frank S Merlin"
       person_id: "35925"
+    - department: "direction"
+      role: "Director"
+      name: "Frank S Merlin"
+      person_id: "35925"
   producers:
     - role: "producer"
       name: "Robert Rockmore"
@@ -214,6 +218,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Frank S Merlin |
 | Staging | Frank S Merlin |
 | director (staging) | Frank S Merlin |
 
@@ -273,3 +278,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/triple-crossed-10317): opening-night credits, orchestra and understudies.

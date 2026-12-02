@@ -118,6 +118,9 @@ people:
     - role: "general press representative"
       name: "Karl Bernstein"
       person_id: "61881"
+    - role: "assistant to mr. oenslager"
+      name: "Klaus Holm"
+      person_id: "64071"
     - role: "assistant stage manager"
       name: "Paul Ashley"
       person_id: "87433"
@@ -327,6 +330,7 @@ No music credits recorded.
 | Press Representative | Ben Kornzweig, Robert E Feinberg |
 | Stage Manager | Bill Ross, Grant Gordon |
 | assistant stage manager | Paul Ashley |
+| assistant to mr. oenslager | Klaus Holm |
 | company manager | Helen Hoerle |
 | general press representative | Karl Bernstein |
 | press representative | Ben Kornzweig |
@@ -340,7 +344,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| assistant to mr. oenslager | Klaus Holm |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

@@ -442,11 +442,19 @@ people:
       name: "Martin Silvestri"
       person_id: "75365"
     - department: "music"
+      role: "Music Arrangements"
+      name: "Martin Silvestri"
+      person_id: "75365"
+    - department: "music"
       role: "Music Orchestrator"
       name: "Jeremy Stone"
       person_id: "54757"
     - department: "music"
       role: "Musical Supervisor"
+      name: "Jeremy Stone"
+      person_id: "54757"
+    - department: "music"
+      role: "Music Arrangements"
       name: "Jeremy Stone"
       person_id: "54757"
     - department: "music"
@@ -624,6 +632,15 @@ people:
     - role: "general press representative"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "production photographer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "assistant to ms. dolan"
+      name: "Danajean Cicerchi"
+      person_id: "20826"
+    - role: "orchestra personnel manager"
+      name: "Earl Shendell"
+      person_id: "26438"
     - role: "company manager"
       name: "Helen V Meier"
       person_id: "45663"
@@ -645,6 +662,15 @@ people:
     - role: "general manager"
       name: "Inc. Theatre Now"
       person_id: "103987"
+    - role: "assistant to mr. eigsti"
+      name: "Tom Cariello"
+      person_id: "105323"
+    - role: "Orchestra Personnel Manager"
+      name: "Earl Shendell"
+      person_id: "26438"
+    - role: "Music Copyist"
+      name: "Music Services Int'l, Ltd."
+      person_id: "pbp-musicservicesintlltd"
     - role: "Production Stage Manager"
       name: "Michael Martorella"
       person_id: "78941"
@@ -660,6 +686,9 @@ people:
     - role: "Casting"
       name: "Fran Kumin"
       person_id: "pbp-frankumin"
+    - role: "Dance Captain"
+      name: "Joni Masella"
+      person_id: "59231"
     - role: "General Manager"
       name: "Theatre Now, Inc."
       person_id: "pbp-theatrenowinc"
@@ -675,6 +704,9 @@ people:
     - role: "Advertising"
       name: "Jon Wilner"
       person_id: "59077"
+    - role: "Dance Captain"
+      name: "Stephen Hope"
+      person_id: "101294"
     - role: "General Press Representative"
       name: "Fred Nathan & Associates"
       person_id: "ibdbp-frednathanassociates"
@@ -1072,6 +1104,7 @@ No guest appearances recorded.
 | Assistant Conductor | Allen Cohen, Michael Tornick |
 | Composer | Andrew Lloyd+Webber |
 | Lyricist | Tim Rice |
+| Music Arrangements | Jeremy Stone, Martin Silvestri |
 | Music Orchestrator | Jeremy Stone, Martin Silvestri |
 | Music orchestrated by | Jeremy Stone, Martin Silvestri |
 | Musical Director | David Friedman |
@@ -1133,16 +1166,23 @@ No guest appearances recorded.
 | Assistant Stage Manager | John Ganzer |
 | Casting | Fran Kumin, Meg Simon |
 | Company Manager | Helen V Meier |
+| Dance Captain | Joni Masella, Stephen Hope |
 | General Manager | Theatre Now, Inc. |
 | General Press Representative | Fred Nathan & Associates, Fred Nathan &amp; Associates |
+| Music Copyist | Music Services Int'l, Ltd. |
+| Orchestra Personnel Manager | Earl Shendell |
 | Production Stage Manager | Michael Martorella |
 | Stage Manager | John Fennessy |
 | advertising | Jon Wilner |
 | assistant stage manager | John Ganzer |
+| assistant to mr. eigsti | Tom Cariello |
+| assistant to ms. dolan | Danajean Cicerchi |
 | casting | Meg Simon |
 | company manager | Helen V Meier |
 | general manager | Inc. Theatre Now |
 | general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| orchestra personnel manager | Earl Shendell |
+| production photographer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Michael Martorella |
 | stage manager | John Fennessy |
 
@@ -1156,20 +1196,12 @@ No orchestra credits recorded.
 | --- | --- |
 | Beaded Headpieces Designed | Paige Southard |
 | Book | Tim Rice |
-| Dance Captain | Joni Masella, Stephen Hope |
 | Lyrics | Tim Rice |
 | Music | Andrew Lloyd+Webber |
-| Music Arrangements | Jeremy Stone, Martin Silvestri |
-| Music Copyist | Music Services Int'l, Ltd. |
-| Orchestra Personnel Manager | Earl Shendell |
 | Originally Directed at Ford's Theatre in the U.S. | James D. Waring |
 | Photographer | Martha Swope and Associates |
 | Produced by Arrangement with | David Land, The Robert Stigwood Organization Ltd. |
-| assistant to mr. eigsti | Tom Cariello |
-| assistant to ms. dolan | Danajean Cicerchi |
 | copyist | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| orchestra personnel manager | Earl Shendell |
-| production photographer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

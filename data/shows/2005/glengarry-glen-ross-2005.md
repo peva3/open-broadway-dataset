@@ -308,9 +308,18 @@ people:
     - role: "assistant stage manager"
       name: "Jill Cordle"
       person_id: "55376"
+    - role: "technical supervisor"
+      name: "Neil A Mazzella"
+      person_id: "84093"
     - role: "advertising"
       name: "Inc. Spotco"
       person_id: "97728"
+    - role: "dialect coach"
+      name: "Sam Chwat"
+      person_id: "98056"
+    - role: "production photographer"
+      name: "Scott Landis"
+      person_id: "99011"
     - role: "production stage manager"
       name: "William Joseph Barnes"
       person_id: "110967"
@@ -320,9 +329,15 @@ people:
     - role: "Stage Manager"
       name: "Jill Cordle"
       person_id: "55376"
+    - role: "Technical Supervisor"
+      name: "Neil A Mazzella"
+      person_id: "84093"
     - role: "Casting"
       name: "Bernard Telsey"
       person_id: "9697"
+    - role: "Dialect Coach"
+      name: "Sam Chwat"
+      person_id: "98056"
     - role: "General Manager"
       name: "Albert Poland"
       person_id: "2197"
@@ -338,6 +353,9 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Production Photographer"
+      name: "Scott Landis"
+      person_id: "99011"
     - role: "Assistant Stage Manager"
       name: "Jill Cordle"
       person_id: "55376"
@@ -955,18 +973,24 @@ No music credits recorded.
 | Associate Press Representative | Adam Farabee, Alana Karpoff, Eric Sanders |
 | Casting | Bernard Telsey |
 | Company Manager | Bruce Klinger |
+| Dialect Coach | Sam Chwat |
 | General Manager | Albert Poland |
 | Press Representative | Irene Gandy, Jeffrey Richards Associates |
+| Production Photographer | Scott Landis |
 | Production Stage Manager | William Joseph Barnes |
 | Stage Manager | Jill Cordle |
+| Technical Supervisor | Neil A Mazzella |
 | advertising | Inc. Spotco |
 | assistant stage manager | Jill Cordle |
 | associate press representative | Eric Sanders |
 | casting | Bernard Telsey |
 | company manager | Bruce Klinger |
+| dialect coach | Sam Chwat |
 | general manager | Albert Poland |
 | press representative | Irene Gandy |
+| production photographer | Scott Landis |
 | production stage manager | William Joseph Barnes |
+| technical supervisor | Neil A Mazzella |
 
 ## Orchestra
 
@@ -976,15 +1000,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Dialect Coach | Sam Chwat |
 | Produced by Special Arrangement with | Roundabout Theatre Company |
 | Produced in Association with | Herbert Goldsmith |
-| Production Photographer | Scott Landis |
 | Set Design | Santo Loquasto |
-| Technical Supervisor | Neil A Mazzella |
-| dialect coach | Sam Chwat |
-| production photographer | Scott Landis |
-| technical supervisor | Neil A Mazzella |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

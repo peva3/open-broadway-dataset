@@ -348,6 +348,10 @@ people:
       name: "Dean Sharenow"
       person_id: "22593"
     - department: "writing"
+      role: "Israeli Dramaturg & Dialect Coach"
+      name: "Zohar Tirosh-Polk"
+      person_id: "pbp-zohartiroshpolk"
+    - department: "writing"
       role: "Book Writer"
       name: "Itamar Moses"
       person_id: "pbp-itamarmoses"
@@ -631,9 +635,18 @@ people:
     - role: "casting"
       name: "Tara Rubin Casting"
       person_id: "103089"
+    - role: "Music Preparation"
+      name: "Peter Foley"
+      person_id: "pbp-peterfoley"
+    - role: "Arabic Language & Egyptian Dialect Coach"
+      name: "Mouna R'miki"
+      person_id: "pbp-mounarmiki"
     - role: "Casting"
       name: "The TRC Company"
       person_id: "pbp-thetrccompany"
+    - role: "Dance Captain"
+      name: "Sharone Sayegh"
+      person_id: "99563"
     - role: "Production Stage Manager"
       name: "Richard A. Hodge"
       person_id: "pbp-richardahodge"
@@ -643,6 +656,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Ashley-Rose Galligan"
       person_id: "pbp-ashleyrosegalligan"
+    - role: "Fight Captain"
+      name: "Bill Army"
+      person_id: "11026"
     - role: "General Manager"
       name: "Foresight Theatrical"
       person_id: "34423"
@@ -679,6 +695,9 @@ people:
     - role: "Digital Marketing"
       name: "Situation Interactive"
       person_id: "100362"
+    - role: "Production Photographer"
+      name: "Matthew Murphy"
+      person_id: "pbp-matthewmurphy"
     - role: "Assistant Company Manager"
       name: "Michelle Heller"
       person_id: "pbp-michelleheller"
@@ -1691,18 +1710,23 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | AKA |
 | Advertising and Marketing | AKA |
+| Arabic Language & Egyptian Dialect Coach | Mouna R'miki |
 | Assistant Company Manager | Brian Tucker, Michelle Heller |
 | Assistant Stage Manager | Ashley-Rose Galligan |
 | Associate General Manager | Jalaina Ross, Nick Ginsberg |
 | Casting | Tara Rubin Casting, The TRC Company |
 | Company Manager | Tracy Geltman |
+| Dance Captain | Sharone Sayegh |
 | Digital Marketing | Situation Interactive |
+| Fight Captain | Bill Army |
 | General Manager | Foresight Theatrical |
 | General Press Representative | Polk &amp; Co. |
 | Marketing | AKA |
 | Marketing Direction | The GROner Group |
+| Music Preparation | Peter Foley |
 | Press Representative | Jeffrey Fauver, Matt Polk, Molly Wyatt, Polk  Co, Wayne Wolfe |
 | Production Manager | Juniper Street Productions |
+| Production Photographer | Matthew Murphy |
 | Production Stage Manager | Richard A. Hodge, Richard Hodge |
 | Stage Manager | Charlene Speyerer |
 | casting | Tara Rubin Casting |
@@ -1729,23 +1753,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Arabic Language & Egyptian Dialect Coach | Mouna R'miki |
 | Based on the screenplay by | Eran Kolirin |
 | Book | Itamar Moses |
-| Dance Captain | Sharone Sayegh |
 | Darbouka/Riq | Ossama Farouk |
 | Electronic Music Design | Billy Jay Stein, Hiro Iida, Strange Cranium |
-| Fight Captain | Bill Army |
-| Israeli Dramaturg & Dialect Coach | Zohar Tirosh-Polk |
 | Keys | Andrea Grody, Jeff Theiss |
 | Keys 2 | Dan Lipton, Jeff Theiss, Justin Hornback |
 | Lyrics | David Yazbek |
 | Music | David Yazbek |
 | Music Associate | Max Gordon |
 | Music Coordinator | Dean Sharenow |
-| Music Preparation | Peter Foley |
 | Production Management | Juniper Street Productions |
-| Production Photographer | Matthew Murphy |
 | Translations | Jonathan Raviv, Mouna R'miki, Zohar Tirosh-Polk |
 | darbuka | George Abud |
 | music and lyrics | David Yazbek |

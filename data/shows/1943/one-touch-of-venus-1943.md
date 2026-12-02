@@ -702,6 +702,9 @@ people:
     - role: "assistant stage manager"
       name: "Paul Morrison"
       person_id: "87854"
+    - role: "Sound Consultant"
+      name: "Saki Oura"
+      person_id: "97827"
     - role: "Stage Manager"
       name: "Frank Coletti"
       person_id: "35308"
@@ -1001,6 +1004,7 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Stage Manager | Paul Morrison |
 | Press Representative | Anthony Buttitta, Jean Dalrymple |
+| Sound Consultant | Saki Oura |
 | Stage Manager | Frank Coletti |
 | assistant stage manager | Paul Morrison |
 | press representative | Jean Dalrymple |
@@ -1019,7 +1023,6 @@ No orchestra credits recorded.
 | Miss Martin's Gowns | Mainbocher |
 | Music | Kurt Weill |
 | Musical Arrangement | Kurt Weill |
-| Sound Consultant | Saki Oura |
 | Suggested by "The Tinted Venus" | F Anstey |
 | sound (consultant) | Saki Oura |
 | theatre owner / operator | The Shubert Organization |

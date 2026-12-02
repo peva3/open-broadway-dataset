@@ -797,9 +797,29 @@ people:
       name: "John L McManus"
       person_id: "57928"
     - department: "music"
+      role: "Music Arrangements"
+      name: "Hans Spialek"
+      person_id: "43127"
+    - department: "music"
       role: "Vocal Arrangements"
       name: "Hugh Martin"
       person_id: "47705"
+    - department: "music"
+      role: "Composer"
+      name: "James McHugh"
+      person_id: "ibdbp-jamesmchugh"
+    - department: "music"
+      role: "Lyricist"
+      name: "Al Dubin"
+      person_id: "1562"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Hugh Martin"
+      person_id: "47705"
+    - department: "music"
+      role: "Conductor"
+      name: "John McManus"
+      person_id: "58129"
     - department: "writing"
       role: "bookwriter"
       name: "James La Ver"
@@ -836,6 +856,38 @@ people:
       role: "Sketches"
       name: "Lee Brody"
       person_id: "65575"
+    - department: "writing"
+      role: "Sketches by"
+      name: "Tom McKnight"
+      person_id: "105511"
+    - department: "writing"
+      role: "Sketches by"
+      name: "Charles Sherman"
+      person_id: "16977"
+    - department: "writing"
+      role: "Sketches by"
+      name: "S Jay Kaufman"
+      person_id: "97624"
+    - department: "writing"
+      role: "Sketches by"
+      name: "Mitchell Hodges"
+      person_id: "pbp-mitchellhodges"
+    - department: "writing"
+      role: "Sketches by"
+      name: "Edward Duryea Dowling"
+      person_id: "27831"
+    - department: "writing"
+      role: "Sketches by"
+      name: "James La Ver"
+      person_id: "51777"
+    - department: "writing"
+      role: "Sketches by"
+      name: "Frank Eyton"
+      person_id: "pbp-frankeyton"
+    - department: "writing"
+      role: "Sketches by"
+      name: "Lee Brody"
+      person_id: "65575"
     - department: "direction"
       role: "Director"
       name: "Edward D Dowling"
@@ -844,6 +896,10 @@ people:
       role: "Staging of Dances and Ensembles"
       name: "Robert Alton"
       person_id: "93688"
+    - department: "direction"
+      role: "Director"
+      name: "Edward Duryea Dowling"
+      person_id: "27831"
     - department: "design"
       role: "lighting designer"
       name: "Edward Duryea Dowling"
@@ -868,6 +924,18 @@ people:
       role: "Costume Design"
       name: "Irene Sharaff"
       person_id: "48549"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Lawrence L Goldwasser"
+      person_id: "65335"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Irene Sharaff"
+      person_id: "48549"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Edward Duryea Dowling"
+      person_id: "27831"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -878,6 +946,9 @@ people:
     - role: "Producer"
       name: "Messrs Shubert"
       person_id: "78339"
+    - role: "Producer"
+      name: "Messrs. Shubert (Lee and J. J.)"
+      person_id: "ibdbp-messrsshubertleeandjj"
   crew:
     - role: "stage manager"
       name: "Archie Thomson"
@@ -1121,8 +1192,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Conductor | John L McManus |
+| Composer | James McHugh |
+| Conductor | John L McManus, John McManus |
+| Lyricist | Al Dubin |
+| Music Arrangements | Hans Spialek |
 | Vocal Arrangements | Hugh Martin |
+| Vocal arrangements by | Hugh Martin |
 | conductor | John McManus |
 | lyricist | Al Dubin |
 | music arranger | Hans Spialek |
@@ -1132,7 +1207,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Director | Edward D Dowling |
+| Director | Edward D Dowling, Edward Duryea Dowling |
 | Staging of Dances and Ensembles | Robert Alton |
 
 ## Design
@@ -1140,8 +1215,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Irene Sharaff |
+| Costume Designer | Irene Sharaff |
 | Lighting Design | Edward D Dowling |
+| Lighting Designer | Edward Duryea Dowling |
 | Scenic Design | Lawrence L Goldwasser |
+| Scenic Designer | Lawrence L Goldwasser |
 | costume designer | Irene Sharaff |
 | lighting designer | Edward Duryea Dowling |
 | scenic designer | Lawrence L Goldwasser |
@@ -1150,7 +1228,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Messrs Shubert |
+| Producer | Messrs Shubert, Messrs. Shubert (Lee and J. J.) |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (in association with) | Olsen  Johnson |
 
@@ -1180,7 +1258,6 @@ No orchestra credits recorded.
 | Additional Numbers | Harold J Rome |
 | Lyrics | Al Dubin |
 | Music | Jimmy McHugh |
-| Music Arrangements | Hans Spialek |
 | Produced in Association with | Olsen &amp; Johnson |
 | Production Consultant | Jean Le Seyeux |
 
@@ -1216,3 +1293,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/streets-of-paris-12880): opening-night credits, orchestra and understudies.

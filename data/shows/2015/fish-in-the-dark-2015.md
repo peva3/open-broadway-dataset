@@ -572,6 +572,9 @@ people:
     - role: "Stage Manager"
       name: "Julia P Jones"
       person_id: "61008"
+    - role: "Voice Coach"
+      name: "Kate Wilson"
+      person_id: "62142"
     - role: "Casting"
       name: "Caparelliotis Casting"
       person_id: "14156"
@@ -991,6 +994,7 @@ No music credits recorded.
 | Production Manager | Aurora Productions |
 | Production Stage Manager | Julia P Jones, Rolt Smith |
 | Stage Manager | Julia P Jones |
+| Voice Coach | Kate Wilson |
 
 ## Orchestra
 
@@ -1008,7 +1012,6 @@ No music credits recorded.
 | Production Management | Aurora Productions |
 | Production Videographer | David Kane |
 | Video Design | Brad Peterson |
-| Voice Coach | Kate Wilson |
 | original music | David Yazbek |
 
 ## Box Office

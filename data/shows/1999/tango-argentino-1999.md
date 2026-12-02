@@ -222,6 +222,18 @@ people:
       role: "Musical Director"
       name: "Roberto Pansera"
       person_id: "95103"
+    - department: "writing"
+      role: "conceiver"
+      name: "Claudio Segovia"
+      person_id: "18880"
+    - department: "writing"
+      role: "Conceiver"
+      name: "Claudio Segovia"
+      person_id: "18880"
+    - department: "writing"
+      role: "Conceiver"
+      name: "Hector Orezzoli"
+      person_id: "pbp-hectororezzoli"
     - department: "direction"
       role: "choreographer"
       name: "Lorena Yácono"
@@ -302,6 +314,10 @@ people:
       role: "Choreographer"
       name: "Nelson"
       person_id: "82426"
+    - department: "design"
+      role: "settings/costumes/lighting (concept)"
+      name: "Claudio Segovia"
+      person_id: "18880"
     - department: "design"
       role: "sound designer"
       name: "Gastón Brisky"
@@ -707,6 +723,7 @@ No guest appearances recorded.
 | Sound Design | Gastón Brisky |
 | Sound Designer | Gastón Brisky |
 | make-up designer | Jean Luc Don Vito |
+| settings/costumes/lighting (concept) | Claudio Segovia |
 | sound designer | Gastón Brisky |
 
 ## Producing and Management
@@ -755,15 +772,12 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Bandoneón | Horacio Romo, Roberto Pansera |
-| Conceiver | Claudio Segovia, Hector Orezzoli |
 | Costume Conception | Claudio Segovia, Hector Orezzoli |
 | General Management | Nina Lannan Associates |
 | Lighting Conception | Claudio Segovia, Hector Orezzoli |
 | Lighting Consultant | Marcelo Cuervo |
 | Scenery Conception | Claudio Segovia, Hector Orezzoli |
 | Tour Manager | Carlos Rivadulla |
-| conceiver | Claudio Segovia |
-| settings/costumes/lighting (concept) | Claudio Segovia |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

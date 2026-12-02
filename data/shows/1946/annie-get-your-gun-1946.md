@@ -1052,6 +1052,9 @@ people:
     - role: "general stage manager"
       name: "Charles Atkin"
       person_id: "15912"
+    - role: "assistant to miss ballard"
+      name: "Ellen Freeman"
+      person_id: "29928"
     - role: "press representative"
       name: "Helen Hoerle"
       person_id: "45288"
@@ -1061,6 +1064,9 @@ people:
     - role: "advertising"
       name: "Lawrence Weiner"
       person_id: "65400"
+    - role: "vocal coach"
+      name: "Margot Hopkins"
+      person_id: "72880"
     - role: "company manager"
       name: "Maurice Winters"
       person_id: "77252"
@@ -1070,12 +1076,24 @@ people:
     - role: "general manager"
       name: "Morris Jacobs"
       person_id: "81864"
+    - role: "orchestra personnel manager"
+      name: "Sol Gusikoff"
+      person_id: "100468"
+    - role: "assistant to mr. mielziner"
+      name: "Walter Jagemann"
+      person_id: "109134"
+    - role: "Orchestra Personnel Manager"
+      name: "Sol Gusikoff"
+      person_id: "100468"
     - role: "General Stage Manager"
       name: "Charles Atkin"
       person_id: "99413"
     - role: "Stage Manager"
       name: "Beau Tilden"
       person_id: "8943"
+    - role: "Vocal Coach"
+      name: "Margot Hopkins"
+      person_id: "72880"
     - role: "Casting"
       name: "John Fearnley"
       person_id: "57436"
@@ -1916,18 +1934,24 @@ No guest appearances recorded.
 | General Manager | Morris Jacobs |
 | General Press Representative | Michel Mok |
 | General Stage Manager | Charles Atkin, William Hammerstein |
+| Orchestra Personnel Manager | Sol Gusikoff |
 | Press Associate | Abner D Klipstein |
 | Press Representative | Helen Hoerle |
 | Stage Manager | Beau Tilden |
+| Vocal Coach | Margot Hopkins |
 | advertising | Lawrence Weiner |
+| assistant to miss ballard | Ellen Freeman |
+| assistant to mr. mielziner | Walter Jagemann |
 | casting | John Fearnley |
 | company manager | Maurice Winters |
 | general manager | Morris Jacobs |
 | general press representative | Michel Mok |
 | general stage manager | Charles Atkin |
+| orchestra personnel manager | Sol Gusikoff |
 | press associate | Abner D Klipstein |
 | press representative | Helen Hoerle |
 | stage manager | Beau Tilden |
+| vocal coach | Margot Hopkins |
 
 ## Orchestra
 
@@ -1944,13 +1968,7 @@ No guest appearances recorded.
 | Book | Dorothy Fields, Herbert Fields |
 | Lyrics | Irving Berlin |
 | Music | Irving Berlin |
-| Orchestra Personnel Manager | Sol Gusikoff |
-| Vocal Coach | Margot Hopkins |
-| assistant to miss ballard | Ellen Freeman |
-| assistant to mr. mielziner | Walter Jagemann |
-| orchestra personnel manager | Sol Gusikoff |
 | theatre owner / operator | The Shubert Organization |
-| vocal coach | Margot Hopkins |
 
 ## Box Office
 

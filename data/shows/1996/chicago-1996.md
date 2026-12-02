@@ -2932,15 +2932,30 @@ people:
     - role: "press representative"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "music preparation"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "technical supervisor"
+      name: "Arthur Siccardi"
+      person_id: "7303"
+    - role: "production photographer"
+      name: "Carol Rosegg"
+      person_id: "14815"
     - role: "general manager"
       name: "Dana Sherman"
       person_id: "20810"
     - role: "casting"
       name: "Duncan Stewart"
       person_id: "25939"
+    - role: "promotions"
+      name: "Hugh Hysell Communications"
+      person_id: "47681"
     - role: "casting (original)"
       name: "Jay Binder"
       person_id: "53242"
+    - role: "dance captain"
+      name: "Jeff Shade"
+      person_id: "54223"
     - role: "second assistant stage manager"
       name: "Jenny Dewar"
       person_id: "54645"
@@ -2959,6 +2974,18 @@ people:
     - role: "stage manager"
       name: "Terrence J Witter"
       person_id: "103490"
+    - role: "Musical Coordinator"
+      name: "Seymour Red Press"
+      person_id: "99389"
+    - role: "Music Preparation"
+      name: "Chelsea Music Services, Inc."
+      person_id: "pbp-chelseamusicservicesinc"
+    - role: "Music Preparation"
+      name: "Donald Oliver"
+      person_id: "24345"
+    - role: "Music Preparation"
+      name: "Evan Morris"
+      person_id: "pbp-evanmorris"
     - role: "Production Stage Manager"
       name: "Clifford Schwartz"
       person_id: "19112"
@@ -2968,6 +2995,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "Mindy Farbrother"
       person_id: "pbp-mindyfarbrother"
+    - role: "Technical Supervisor"
+      name: "Arthur P Siccardi"
+      person_id: "7224"
+    - role: "Dance Captain"
+      name: "Caitlin Carter"
+      person_id: "13971"
+    - role: "Dance Captain"
+      name: "Luis Perez"
+      person_id: "70137"
     - role: "General Manager"
       name: "Darwall Associates"
       person_id: "21355"
@@ -2998,6 +3034,9 @@ people:
     - role: "Advertising"
       name: "Grey Entertainment, Inc."
       person_id: "pbp-greyentertainmentinc"
+    - role: "Assistant to Mr. Lehrer"
+      name: "Thom Mohrman"
+      person_id: "104312"
     - role: "Production Stage Manager"
       name: "Evan Ensign"
       person_id: "32703"
@@ -3103,6 +3142,57 @@ people:
     - role: "Casting"
       name: "Amy Schecter"
       person_id: "4431"
+    - role: "Dance Captain"
+      name: "Denny Paschall"
+      person_id: "23097"
+    - role: "Dance Captain"
+      name: "David Bushman"
+      person_id: "pbp-davidbushman"
+    - role: "Dance Captain"
+      name: "Chelsea James"
+      person_id: "pbp-chelseajames"
+    - role: "Dance Captain"
+      name: "Jennifer Dunne"
+      person_id: "54516"
+    - role: "Dance Captain"
+      name: "Beth Johnson Nicely"
+      person_id: "10311"
+    - role: "Dance Captain"
+      name: "Melissa Rae Mahon"
+      person_id: "78112"
+    - role: "Assistant Dance Captain"
+      name: "Melissa Rae Mahon"
+      person_id: "78112"
+    - role: "Dance Captain"
+      name: "Tonya Wathen"
+      person_id: "pbp-tonyawathen"
+    - role: "Dance Captain"
+      name: "Gabriela Garcia"
+      person_id: "pbp-gabrielagarcia"
+    - role: "Dance Captain"
+      name: "David Kent"
+      person_id: "pbp-davidkent"
+    - role: "Dance Captain"
+      name: "Gregory Butler"
+      person_id: "41952"
+    - role: "Dance Captain"
+      name: "Mindy Cooper"
+      person_id: "80227"
+    - role: "Dance Captain"
+      name: "Bernard Dotson"
+      person_id: "9582"
+    - role: "Dance Captain"
+      name: "Jeff Shade"
+      person_id: "54223"
+    - role: "Dance Captain"
+      name: "Michelle Potterf"
+      person_id: "79444"
+    - role: "Dance Captain"
+      name: "JoAnn M Hunter"
+      person_id: "55798"
+    - role: "Dance Captain"
+      name: "Denis Jones"
+      person_id: "22941"
     - role: "Casting"
       name: "StewartWhitley"
       person_id: "101770"
@@ -12675,29 +12765,40 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Grey Entertainment, Inc., RPM, SpotCo |
 | Assistant Company Manager | Arysbells Figueredo, Jessica Sandler, Kiana Alexander |
+| Assistant Dance Captain | Melissa Rae Mahon |
 | Assistant Stage Manager | Mindy Farbrother, Scott Faris, Tamlyn Freund |
+| Assistant to Mr. Lehrer | Thom Mohrman |
 | Associate General Manager | Hilary Hamilton, Matthew Rimmer, Mickey Lee Nelson, Susan Sampliner |
 | Casting | ARC, Amy Schecter, Benton Whitley, Define, Duncan Stewart, Howard Meltzer, Howie Cherpakov, James Calleri, StewartWhitley, Stuart Howard |
 | Company Manager | Alexandra Agosta, Amanda Murray, Beverly Edwards, Bill Schaeffer, Dave Harris, Eduardo Castro, Hilary Hamilton, Jean Haring, Jim Brandeberry, Jolie Gabler, Laura Janik Cronin, Lizbeth Cone, Rina L Saltzman, Scott A Moore, Susan Keappock |
+| Dance Captain | Bernard Dotson, Beth Johnson Nicely, Caitlin Carter, Chelsea James, David Bushman, David Kent, Denis Jones, Denny Paschall, Gabriela Garcia, Gregory Butler, Jeff Shade, Jennifer Dunne, JoAnn M Hunter, Luis Perez, Melissa Rae Mahon, Michelle Potterf, Mindy Cooper, Tonya Wathen |
 | General Manager | BJ Holt, Dana Sherman, Darwall Associates, Devin Keudell, Maria Di Dia |
 | General Press Representative | Aperture Public Relations |
 | House Manager | Felice Rose |
 | Marketing/Promotions | HHC Marketing |
+| Music Preparation | Chelsea Music Services, Inc., Donald Oliver, Evan Morris |
+| Musical Coordinator | Seymour Red Press |
 | Press Associate | Glenna Freedman |
 | Press Representative | Adrian Bryan Brown, Adriana Douzos, Amy Kass, Angela Yamarone, Bill Coyle, Blue Current Public Relations, Bridget Klapinski, Clint Bond Jr., Faith Maciolek, Glenna Freedman, Heath Schwartz, Helene Davis, Jeremy Shaffer, Marc Thibodeau, Michael S Borowski, Michelle Farabaugh, Pete Sanders, The Pete Sanders Group, The Publicity Office |
 | Production Stage Manager | Clifford Schwartz, David Hyslop, Evan Ensign, Kristen Harris, Mahlon Kruse, Mindy Farbrother, Rolt Smith, Scott Faris, Terrence J Witter, Tripp Phillips |
 | Second Assistant Stage Manager | Jenny Dewar |
 | Stage Manager | Anne McPherson, Bethany Sortman, Howard Tilkin, Jessica R. Aguilar, Joshua Halperin, Mahlon Kruse, Marian DeWitt, Michael Danek, Mindy Farbrother, Rebecca Azenberg, Scott Faris, Sherry Cohen, Stephen R Gruse, Tamlyn Freund, Terrence J Witter |
+| Technical Supervisor | Arthur P Siccardi |
 | advertising | Inc. Spotco |
 | assistant stage manager | Tamlyn Freund |
 | associate general manager | Susan Sampliner |
 | casting | Duncan Stewart |
 | casting (original) | Jay Binder |
 | company manager | Scott Moore |
+| dance captain | Jeff Shade |
 | general manager | Dana Sherman |
+| music preparation | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| production photographer | Carol Rosegg |
+| promotions | Hugh Hysell Communications |
 | second assistant stage manager | Jenny Dewar |
 | stage manager | Terrence J Witter |
+| technical supervisor | Arthur Siccardi |
 
 ## Orchestra
 
@@ -12729,8 +12830,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Dance Captain | Melissa Rae Mahon |
-| Assistant to Mr. Lehrer | Thom Mohrman |
 | Associate Costume Assistant | Donald Sanders |
 | Based on the Play <i>Chicago</i> by | Maurine Dallas Watkins |
 | Based on the Presentation by | New York City Center Encores! |
@@ -12738,28 +12837,19 @@ No guest appearances recorded.
 | Company Management Assistant | Ken Sperr |
 | Company Management Associate | Hilary Kieserman |
 | Costume Assistant | Donald Sanders |
-| Dance Captain | Bernard Dotson, Beth Johnson Nicely, Caitlin Carter, Chelsea James, David Bushman, David Kent, Denis Jones, Denny Paschall, Gabriela Garcia, Gregory Butler, Jeff Shade, Jennifer Dunne, JoAnn M Hunter, Luis Perez, Melissa Rae Mahon, Michelle Potterf, Mindy Cooper, Tonya Wathen |
 | Dance Supervisor | Gary Chryst |
 | General Management Associate | Stephen Spadaro |
 | Lyrics | Fred Ebb |
 | Management Associate | Robert Pullen |
 | Music | John Kander |
-| Music Preparation | Chelsea Music Services, Inc., Donald Oliver, Evan Morris |
-| Musical Coordinator | Seymour Red Press |
 | Photographer | Carol Rosegg |
 | Presented by Special Arrangement with | American Play Company |
 | Presented in Association with | Broadway+Across+America |
 | Produced in Association with | Clear Channel Entertainment, Evamere Entertainment, Hart Sharp Entertainment, Kardana Productions, PACE Theatrical Group, Inc. |
 | Production Staff | Actors' Equity Association |
-| Technical Supervisor | Arthur P Siccardi |
-| dance captain | Jeff Shade |
 | management associate | Stephen Spadaro |
-| music preparation | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | personal assistant (to ken billington) | Jon Kusner |
-| production photographer | Carol Rosegg |
-| promotions | Hugh Hysell Communications |
 | special production arrangement | American Stage Company |
-| technical supervisor | Arthur Siccardi |
 
 ## Box Office
 

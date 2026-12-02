@@ -226,6 +226,10 @@ people:
       name: "Walter Schumann"
       person_id: "109305"
     - department: "music"
+      role: "Music Arrangements"
+      name: "Nathan Scott"
+      person_id: "83946"
+    - department: "music"
       role: "Lyricist"
       name: "Robert Wells"
       person_id: "94983"
@@ -249,6 +253,9 @@ people:
     - role: "producer"
       name: "Charles Laughton"
       person_id: "16624"
+    - role: "presenter"
+      name: "Paul Gregory"
+      person_id: "87649"
     - role: "Producer"
       name: "Paul Gregory"
       person_id: "87649"
@@ -483,6 +490,7 @@ No guest appearances recorded.
 | --- | --- |
 | Conductor | Richard Pribor |
 | Lyricist | Robert Wells |
+| Music Arrangements | Nathan Scott |
 | composer | Walter Schumann |
 | composer (additional music) | Jack Norworth |
 | conductor | Richard Pribor |
@@ -505,6 +513,7 @@ No design credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Charles Laughton, Paul Gregory |
+| presenter | Paul Gregory |
 | producer | Charles Laughton |
 
 ## Stage Crew
@@ -543,13 +552,11 @@ No design credits recorded.
 | Additional music | Jack Norworth |
 | Conducted | Richard Pribor |
 | Lyrics | Robert Wells |
-| Music Arrangements | Nathan Scott |
 | Original Music | Walter Schumann |
 | Pianist | John Williams |
 | Presented | Paul Gregory |
 | Special Material | Robert Wells |
 | pianist | John Williams |
-| presenter | Paul Gregory |
 | theatre operator | Select Operating Corporation |
 | theatre owner | The Shubert Organization |
 

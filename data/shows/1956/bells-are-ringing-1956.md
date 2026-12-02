@@ -884,18 +884,36 @@ people:
     - role: "assistant stage manager"
       name: "Fred Smith"
       person_id: "36639"
+    - role: "production supervisor"
+      name: "Jerome Whyte"
+      person_id: "54862"
     - role: "general press representative"
       name: "Nat Dorfman"
       person_id: "83717"
     - role: "general manager"
       name: "Peter Davis"
       person_id: "89097"
+    - role: "production associate"
+      name: "Philip Langner"
+      person_id: "89766"
     - role: "casting"
       name: "Ruth Frankenstein"
       person_id: "97158"
     - role: "stage manager"
       name: "Ruth Mitchell"
       person_id: "97326"
+    - role: "orchestra personnel manager"
+      name: "Sol Gusikoff"
+      person_id: "100468"
+    - role: "Orchestra Personnel Manager"
+      name: "Sol Gusikoff"
+      person_id: "100468"
+    - role: "Music Contractor"
+      name: "Sol Gusikoff"
+      person_id: "100468"
+    - role: "Production Supervisor"
+      name: "Jerome Whyte"
+      person_id: "90515"
     - role: "General Stage Manager"
       name: "Charles Atkin"
       person_id: "99413"
@@ -1461,15 +1479,21 @@ No guest appearances recorded.
 | General Manager | Peter Davis |
 | General Press Representative | Nat Dorfman, Nat N Dorfman |
 | General Stage Manager | Billy Matthews, Charles Atkin |
+| Music Contractor | Sol Gusikoff |
+| Orchestra Personnel Manager | Sol Gusikoff |
 | Press | Alfred H Tamarin |
 | Press Representative | Dick Weaver, John L Toohey, Max Gendel |
+| Production Supervisor | Jerome Whyte |
 | Stage Manager | Joseph Dooley, Ruth Mitchell |
 | assistant stage manager | Fred Smith |
 | casting | Ruth Frankenstein |
 | general manager | Peter Davis |
 | general press representative | Nat Dorfman |
 | general stage manager | Billy Matthews |
+| orchestra personnel manager | Sol Gusikoff |
 | press representative | Dick Weaver |
+| production associate | Philip Langner |
+| production supervisor | Jerome Whyte |
 | stage manager | Ruth Mitchell |
 
 ## Orchestra
@@ -1484,12 +1508,6 @@ No orchestra credits recorded.
 | Dance Arrangements | John Morris |
 | Lyrics | Adolph Green, Betty Comden |
 | Music | Jule Styne |
-| Music Contractor | Sol Gusikoff |
-| Orchestra Personnel Manager | Sol Gusikoff |
-| Production Supervisor | Jerome Whyte |
-| orchestra personnel manager | Sol Gusikoff |
-| production associate | Philip Langner |
-| production supervisor | Jerome Whyte |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

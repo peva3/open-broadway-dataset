@@ -242,18 +242,30 @@ people:
     - role: "production stage manager"
       name: "Del Hughes"
       person_id: "22821"
+    - role: "production assistant"
+      name: "Ethel Winant"
+      person_id: "32237"
     - role: "press representative"
       name: "James D Proctor"
       person_id: "51383"
     - role: "assistant stage manager"
       name: "James Gregory"
       person_id: "51581"
+    - role: "assistant to mr. mielziner"
+      name: "John Harvey"
+      person_id: "57667"
+    - role: "music contractor"
+      name: "Joseph Haber"
+      person_id: "59645"
     - role: "stage manager"
       name: "Leonard Patrick"
       person_id: "66432"
     - role: "general manager"
       name: "Max Allentuck"
       person_id: "77291"
+    - role: "Assistant to Mr. Mielziner"
+      name: "John Harvey"
+      person_id: "57667"
     - role: "Production Stage Manager"
       name: "Del Hughes"
       person_id: "22821"
@@ -843,14 +855,18 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Press Representative | Anne Sloper |
 | Assistant Stage Manager | Gene Lyons, James Gregory |
+| Assistant to Mr. Mielziner | John Harvey |
 | General Manager | Max Allentuck |
 | Press Representative | James D Proctor |
 | Production Stage Manager | Del Hughes |
 | Stage Manager | Leonard Patrick |
 | assistant press representative | Anne Sloper |
 | assistant stage manager | James Gregory |
+| assistant to mr. mielziner | John Harvey |
 | general manager | Max Allentuck |
+| music contractor | Joseph Haber |
 | press representative | James D Proctor |
+| production assistant | Ethel Winant |
 | production stage manager | Del Hughes |
 | stage manager | Leonard Patrick |
 
@@ -871,11 +887,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant to Mr. Mielziner | John Harvey |
 | Musical Contractor | Joseph Haber |
-| assistant to mr. mielziner | John Harvey |
-| music contractor | Joseph Haber |
-| production assistant | Ethel Winant |
 | theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

@@ -741,9 +741,42 @@ people:
     - role: "casting"
       name: "Telsey + Company"
       person_id: "103384"
+    - role: "production supervisor"
+      name: "Theatersmith Associates LLC"
+      person_id: "103978"
     - role: "production stage manager"
       name: "Thomas Recktenwald"
       person_id: "104724"
+    - role: "Synthesizer Programmer"
+      name: "Randy Cohen"
+      person_id: "91355"
+    - role: "Synthesizer Programmer"
+      name: "Randy Cohen Keyboards"
+      person_id: "pbp-randycohenkeyboards"
+    - role: "Associate Synthesizer Programmer"
+      name: "Taylor Williams"
+      person_id: "103146"
+    - role: "Assistant Synthesizer Programmer"
+      name: "Jeremy King"
+      person_id: "pbp-jeremyking"
+    - role: "Music Preparation"
+      name: "JoAnn Kane Music Service"
+      person_id: "pbp-joannkanemusicservice"
+    - role: "Music Preparation"
+      name: "Russell Bartmus"
+      person_id: "pbp-russellbartmus"
+    - role: "Music Preparation"
+      name: "Mark Graham"
+      person_id: "pbp-markgraham"
+    - role: "Dance Captain"
+      name: "Natalie Caruncho"
+      person_id: "83792"
+    - role: "Assistant Dance Captain"
+      name: "Héctor Juan Maisonet"
+      person_id: "pbp-hectorjuanmaisonet"
+    - role: "Production Supervisor"
+      name: "Full Stage Productions, LLC"
+      person_id: "pbp-fullstageproductionsllc"
     - role: "Production Stage Manager"
       name: "Thomas Recktenwald"
       person_id: "104724"
@@ -786,6 +819,9 @@ people:
     - role: "Digital Marketing"
       name: "Situation Interactive"
       person_id: "100362"
+    - role: "Production Photographer"
+      name: "Matthew Murphy"
+      person_id: "pbp-matthewmurphy"
     - role: "Assistant Stage Manager"
       name: "Anthony CeFala"
       person_id: "pbp-anthonycefala"
@@ -2187,20 +2223,29 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Serino Coyne |
+| Assistant Dance Captain | Héctor Juan Maisonet |
 | Assistant Stage Manager | Anthony CeFala, Shannon Hammons |
+| Assistant Synthesizer Programmer | Jeremy King |
 | Associate Company Manager | Mandy Tate |
+| Associate Synthesizer Programmer | Taylor Williams |
 | Casting | Justin Huff, Telsey + Company |
 | Company Manager | Bobby Driggers |
+| Dance Captain | Natalie Caruncho |
 | Digital Marketing | Situation Interactive |
 | General Manager | The Charlotte Wilcox Company |
 | General Press Representative | Vivacity Media Group |
+| Music Preparation | JoAnn Kane Music Service, Mark Graham, Russell Bartmus |
 | Press Representative | Brittnee Walker, Leslie Papa, Whitney Holden Gore |
+| Production Photographer | Matthew Murphy |
 | Production Stage Manager | Thomas Recktenwald |
+| Production Supervisor | Full Stage Productions, LLC |
 | Stage Manager | Mary Macleod |
+| Synthesizer Programmer | Randy Cohen, Randy Cohen Keyboards |
 | assistant stage manager | Shannon Hammons |
 | casting | Telsey + Company |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Thomas Recktenwald |
+| production supervisor | Theatersmith Associates LLC |
 | props supervisor | Kathy Fabian |
 | stage manager | Mary Macleod |
 
@@ -2223,22 +2268,13 @@ No guest appearances recorded.
 | --- | --- |
 | Additional Synthesizer Programming | Clay Ostwald |
 | Arrangements | Lon Hoyt |
-| Assistant Dance Captain | Héctor Juan Maisonet |
-| Assistant Synthesizer Programmer | Jeremy King |
-| Associate Synthesizer Programmer | Taylor Williams |
 | Book | Alexander Dinelaris |
-| Dance Captain | Natalie Caruncho |
 | Featured Music Produced and Recorded by | Emilio Estefan, Gloria Estefan, Miami Sound Machine |
 | Music Coordinator | Patrick Vaccariello |
-| Music Preparation | JoAnn Kane Music Service, Mark Graham, Russell Bartmus |
-| Production Photographer | Matthew Murphy |
-| Production Supervisor | Full Stage Productions, LLC |
 | Prop Supervisor | Kathy FabianPropstar |
-| Synthesizer Programmer | Randy Cohen, Randy Cohen Keyboards |
 | book | Alexander Dinelaris |
 | music coordinator | Patrick Vaccariello |
 | music, lyrics | Emilio Estefan |
-| production supervisor | Theatersmith Associates LLC |
 | set desgin | David Rockwell |
 
 ## Box Office

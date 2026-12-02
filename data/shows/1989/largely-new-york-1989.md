@@ -316,6 +316,9 @@ people:
     - role: "stage manager"
       name: "Anna Jo Gender"
       person_id: "5580"
+    - role: "production photographer"
+      name: "Bob Marshak"
+      person_id: "12081"
     - role: "company manager"
       name: "Dana Sherman"
       person_id: "20810"
@@ -325,12 +328,18 @@ people:
     - role: "advertising"
       name: "LeDonne  Wilner"
       person_id: "65444"
+    - role: "dance captain"
+      name: "Lori Vadino"
+      person_id: "68656"
     - role: "assistant stage manager"
       name: "Mitchell Hamilton"
       person_id: "81195"
     - role: "production stage manager"
       name: "Nancy Harrington"
       person_id: "83494"
+    - role: "production associate"
+      name: "Susan West"
+      person_id: "102219"
     - role: "Production Stage Manager"
       name: "Nancy Harrington"
       person_id: "83494"
@@ -340,6 +349,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Mitchell Hamilton"
       person_id: "81195"
+    - role: "Dance Captain"
+      name: "Lori Vadino"
+      person_id: "68656"
     - role: "General Manager"
       name: "Fremont Associates"
       person_id: "pbp-fremontassociates"
@@ -758,6 +770,7 @@ No music credits recorded.
 | Advertising | LeDonne  Wilner, LeDonne &amp; Wilner |
 | Assistant Stage Manager | Mitchell Hamilton |
 | Company Manager | Dana Sherman |
+| Dance Captain | Lori Vadino |
 | General Manager | Fremont Associates, Fremont Associates, Inc. |
 | General Press Representative | Fred Nathan & Associates, Fred Nathan &amp; Associates |
 | Press Representative | Marc Thibodeau |
@@ -766,8 +779,11 @@ No music credits recorded.
 | advertising | LeDonne  Wilner |
 | assistant stage manager | Mitchell Hamilton |
 | company manager | Dana Sherman |
+| dance captain | Lori Vadino |
 | general manager | Inc. Fremont Associates |
 | general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| production associate | Susan West |
+| production photographer | Bob Marshak |
 | production stage manager | Nancy Harrington |
 | stage manager | Anna Jo Gender |
 
@@ -779,15 +795,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Dance Captain | Lori Vadino |
 | Developed at | City Center, Seattle Repertory Theatre, The John F. Kennedy Center for the Performing Arts |
 | Featured Songs | Wayne Horvitz |
 | Original Steps and Routines | Leon Chesney, Margaret Eginton, Steve Clemente |
 | Photographer | Bob Marshak, Joan Marcus |
 | Video Design | Dennis Diamond, Video Studios |
-| dance captain | Lori Vadino |
-| production associate | Susan West |
-| production photographer | Bob Marshak |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

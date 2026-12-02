@@ -308,9 +308,15 @@ people:
     - role: "stage manager"
       name: "Denise Yaney"
       person_id: "22988"
+    - role: "production assistant"
+      name: "Gregory Covert"
+      person_id: "41957"
     - role: "mtc general manager"
       name: "Harold Wolpert"
       person_id: "43485"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "casting"
       name: "Nancy Piccione"
       person_id: "83565"
@@ -682,6 +688,8 @@ No guest appearances recorded.
 | mtc general manager | Harold Wolpert |
 | press associate | Aaron Meier |
 | press representative | Boneau  Bryan Brown |
+| production assistant | Gregory Covert |
+| production photographer | Joan Marcus |
 | production stage manager | Roy Harris |
 | stage manager | Denise Yaney |
 
@@ -696,8 +704,6 @@ No orchestra credits recorded.
 | Commissioned and Originally Produced in September 1991 | South Coast Repertory |
 | MTC Literary Manager | Elizabeth Bennett |
 | Photographer | Joan Marcus |
-| production assistant | Gregory Covert |
-| production photographer | Joan Marcus |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

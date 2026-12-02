@@ -899,15 +899,30 @@ people:
     - role: "general press representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
+    - role: "synthesizer programmer"
+      name: "Bruce Samuels"
+      person_id: "13243"
     - role: "company manager"
       name: "Denise Cooper"
       person_id: "22954"
+    - role: "music preparation"
+      name: "Emily Grishman Emily Grishman Music Preparation/kathari"
+      person_id: "30712"
+    - role: "musical coordinator"
+      name: "Howard Joines"
+      person_id: "47447"
     - role: "casting"
       name: "Jim Carnahan C.S.A."
       person_id: "55455"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "stage manager"
       name: "Jon Krause"
       person_id: "59039"
+    - role: "dance captain"
+      name: "Julia Knitel"
+      person_id: "60979"
     - role: "production stage manager"
       name: "Peter Hanson"
       person_id: "89208"
@@ -917,6 +932,12 @@ people:
     - role: "interactive marketing"
       name: "Situation Interactive"
       person_id: "100362"
+    - role: "roundabout technical supervisor"
+      name: "Steve Beers"
+      person_id: "101481"
+    - role: "Synthesizer Programmer"
+      name: "Bruce Samuels"
+      person_id: "13243"
     - role: "Properties Coordinator"
       name: "Kathy FabianPropstar"
       person_id: "62716"
@@ -926,9 +947,15 @@ people:
     - role: "Stage Manager"
       name: "Jon Krause"
       person_id: "59039"
+    - role: "Roundabout Technical Supervisor"
+      name: "Steve Beers"
+      person_id: "101481"
     - role: "Roundabout Casting Associate"
       name: "Kate Boka"
       person_id: "61994"
+    - role: "Dance Captain"
+      name: "Julia Knitel"
+      person_id: "60979"
     - role: "Roundabout General Manager"
       name: "Sydney Beers"
       person_id: "102516"
@@ -1482,6 +1509,7 @@ No guest appearances recorded.
 | Assistant Stage Manager | Rachel Bauder |
 | Casting | Jim Carnahan C.S.A., Kate Boka, CSA |
 | Company Manager | Denise Cooper |
+| Dance Captain | Julia Knitel |
 | General Press Representative | Aperture Public Relations, Boneau  Bryan Brown |
 | Interactive Marketing | Situation Interactive |
 | Press Representative | Adrian Bryan Brown, Amy Kass, Emily Meagher, Jessica Johnson, Matt Polk |
@@ -1489,14 +1517,22 @@ No guest appearances recorded.
 | Properties Coordinator | Kathy FabianPropstar |
 | Roundabout Casting Associate | Kate Boka |
 | Roundabout General Manager | Sydney Beers |
+| Roundabout Technical Supervisor | Steve Beers |
 | Stage Manager | Jon Krause |
+| Synthesizer Programmer | Bruce Samuels |
 | advertising | Inc. Spotco |
 | casting | Jim Carnahan C.S.A. |
 | company manager | Denise Cooper |
+| dance captain | Julia Knitel |
 | general press representative | Boneau  Bryan Brown |
 | interactive marketing | Situation Interactive |
+| music preparation | Emily Grishman Emily Grishman Music Preparation/kathari |
+| musical coordinator | Howard Joines |
+| production photographer | Joan Marcus |
 | production stage manager | Peter Hanson |
+| roundabout technical supervisor | Steve Beers |
 | stage manager | Jon Krause |
+| synthesizer programmer | Bruce Samuels |
 
 ## Orchestra
 
@@ -1526,7 +1562,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Book | Michael Stewart |
-| Dance Captain | Julia Knitel |
 | Lyrics | Lee Adams |
 | Music | Charles Strouse |
 | Music Coordinator | Howard Joines |
@@ -1534,16 +1569,8 @@ No guest appearances recorded.
 | Photographer | Joan Marcus |
 | Rehearsal Drummer | Paul Pizzuti |
 | Rehearsal Pianist | Mat Eisenstein |
-| Roundabout Technical Supervisor | Steve Beers |
 | Set Design | Andrew Jackness |
-| Synthesizer Programmer | Bruce Samuels |
 | Vocal and Dance Arrangements | David Chase |
-| dance captain | Julia Knitel |
-| music preparation | Emily Grishman Emily Grishman Music Preparation/kathari |
-| musical coordinator | Howard Joines |
-| production photographer | Joan Marcus |
-| roundabout technical supervisor | Steve Beers |
-| synthesizer programmer | Bruce Samuels |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

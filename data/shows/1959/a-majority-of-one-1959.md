@@ -262,6 +262,12 @@ people:
     - role: "press representative"
       name: "Jane Randall"
       person_id: "52723"
+    - role: "assistant to mr. schary"
+      name: "Jean Barrere"
+      person_id: "53430"
+    - role: "assistant to mr. oenslager"
+      name: "Klaus Holm"
+      person_id: "64071"
     - role: "company manager"
       name: "Marshall Young"
       person_id: "75011"
@@ -572,6 +578,8 @@ No music credits recorded.
 | Production Stage Manager | Elliot Martin |
 | Stage Manager | David Ford |
 | assistant stage manager | Arsenio Trinidad |
+| assistant to mr. oenslager | Klaus Holm |
+| assistant to mr. schary | Jean Barrere |
 | company manager | Marshall Young |
 | general manager | Peter Davis |
 | general press representative | Nat Dorfman |
@@ -587,8 +595,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| assistant to mr. oenslager | Klaus Holm |
-| assistant to mr. schary | Jean Barrere |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

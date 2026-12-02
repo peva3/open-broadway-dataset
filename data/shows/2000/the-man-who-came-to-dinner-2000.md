@@ -555,12 +555,18 @@ people:
     - role: "roundabout general manager"
       name: "Sydney Davolos"
       person_id: "102532"
+    - role: "technical supervisor"
+      name: "Unitech"
+      person_id: "106378"
     - role: "Production Stage Manager"
       name: "Andrea J Testani"
       person_id: "4585"
     - role: "Stage Manager"
       name: "Brendan Smith"
       person_id: "12744"
+    - role: "Technical Supervisor"
+      name: "Unitech II, Corp"
+      person_id: "pbp-unitechiicorp"
     - role: "Roundabout General Manager"
       name: "Sydney Beers"
       person_id: "102516"
@@ -927,12 +933,14 @@ No music credits recorded.
 | Production Stage Manager | Andrea J Testani |
 | Roundabout General Manager | Sydney Beers, Sydney Davolos |
 | Stage Manager | Brendan Smith |
+| Technical Supervisor | Unitech II, Corp |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Jean Haring |
 | press representative | Boneau  Bryan Brown |
 | production stage manager | Andrea J Testani |
 | roundabout general manager | Sydney Davolos |
 | stage manager | Brendan Smith |
+| technical supervisor | Unitech |
 
 ## Orchestra
 
@@ -943,8 +951,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Featuring "What Am I To Do" | Cole Porter |
-| Technical Supervisor | Unitech II, Corp |
-| technical supervisor | Unitech |
 
 ## Box Office
 

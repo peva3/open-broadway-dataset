@@ -211,6 +211,9 @@ people:
     - role: "Properties Supervisor"
       name: "Jessica Zivny"
       person_id: "pbp-jessicazivny"
+    - role: "Dialect & Vocal Coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
     - role: "Interim General Manager"
       name: "Matthew W Krawiec"
       person_id: "76787"
@@ -457,6 +460,7 @@ No music credits recorded.
 | --- | --- |
 | Advertising | Serino Coyne |
 | Company Manager | Michelle Tamagawa |
+| Dialect & Vocal Coach | Deborah Hecht |
 | General Press Representative | Aperture Public Relations |
 | Interim General Manager | Matthew W Krawiec |
 | New York Casting | Caparelliotis Casting, Kelly Gillespie |
@@ -477,7 +481,6 @@ No orchestra credits recorded.
 | Artistic Advisor, Manhattan Theatre Club | Ruben Santiago Hudson |
 | By Special Arrangement With | Anthology Theatre, Denis O’Sullivan, Eleanor Lloyd Productions, Stanley F. Buchthal |
 | DJ | theoretic |
-| Dialect & Vocal Coach | Deborah Hecht |
 | Original Music | Ayanna Witter-Johnson |
 | Production Photography | Jeremy Daniel, Matthew Murphy |
 

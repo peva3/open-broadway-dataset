@@ -258,6 +258,9 @@ people:
     - role: "stage manager"
       name: "Arthur Marlowe"
       person_id: "7171"
+    - role: "production assistant"
+      name: "Daniel Selznick"
+      person_id: "21059"
     - role: "press representative"
       name: "Jane Randall"
       person_id: "52723"
@@ -267,6 +270,12 @@ people:
     - role: "company manager"
       name: "Jesse Long"
       person_id: "55119"
+    - role: "assistant to mr. oenslager"
+      name: "Klaus Holm"
+      person_id: "64071"
+    - role: "production associate"
+      name: "Marshall Young"
+      person_id: "75011"
     - role: "general press representative"
       name: "Nat Dorfman"
       person_id: "83717"
@@ -291,6 +300,18 @@ people:
     - role: "Press Representative"
       name: "Jane Randall"
       person_id: "52723"
+    - role: "Production Associate"
+      name: "Philip Langner"
+      person_id: "89766"
+    - role: "Production Associate"
+      name: "Warren Caro"
+      person_id: "pbp-warrencaro"
+    - role: "Production Associate"
+      name: "Frank Perry"
+      person_id: "35850"
+    - role: "Production Associate"
+      name: "Marshall Young"
+      person_id: "75011"
     - role: "General Press Representative"
       name: "Nat Dorfman"
       person_id: "83717"
@@ -456,12 +477,16 @@ No music credits recorded.
 | General Manager | Peter Davis |
 | General Press Representative | Nat Dorfman |
 | Press Representative | Irvin Dorfman, Jane Randall |
+| Production Associate | Frank Perry, Marshall Young, Philip Langner, Warren Caro |
 | Production Manager | Jean Barrere |
 | Stage Manager | Arthur Marlowe |
+| assistant to mr. oenslager | Klaus Holm |
 | company manager | Jesse Long |
 | general manager | Peter Davis |
 | general press representative | Nat Dorfman |
 | press representative | Jane Randall |
+| production assistant | Daniel Selznick |
+| production associate | Marshall Young |
 | production manager | Jean Barrere |
 | stage manager | Arthur Marlowe |
 
@@ -473,10 +498,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Production Associate | Frank Perry, Marshall Young, Philip Langner, Warren Caro |
-| assistant to mr. oenslager | Klaus Holm |
-| production assistant | Daniel Selznick |
-| production associate | Marshall Young |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

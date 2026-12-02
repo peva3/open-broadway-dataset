@@ -439,6 +439,9 @@ people:
     - role: "production stage manager"
       name: "Lucia Victor"
       person_id: "69772"
+    - role: "production assistant"
+      name: "Michael Shurtleff"
+      person_id: "79177"
     - role: "Production Stage Manager"
       name: "Lucia Victor"
       person_id: "69772"
@@ -448,6 +451,9 @@ people:
     - role: "Stage Manager"
       name: "Lee Williams"
       person_id: "pbp-leewilliams"
+    - role: "Production Assistant"
+      name: "Michael Shurtleff"
+      person_id: "79177"
     - role: "Company Manager"
       name: "Gilman Haskell"
       person_id: "40570"
@@ -639,8 +645,10 @@ No guest appearances recorded.
 | --- | --- |
 | Company Manager | Gilman Haskell |
 | Press Representative | John L Toohey |
+| Production Assistant | Michael Shurtleff |
 | Production Stage Manager | Lucia Victor |
 | Stage Manager | Hans Sondheimer, Lee Williams |
+| production assistant | Michael Shurtleff |
 | production stage manager | Lucia Victor |
 | stage manager | Hans Sondheimer |
 
@@ -655,8 +663,6 @@ No orchestra credits recorded.
 | Book | Glenn Jordan |
 | English Book and Lyrics By | Ruth Martin, Thomas Martin |
 | Music | Johann Strauss Jr. |
-| Production Assistant | Michael Shurtleff |
-| production assistant | Michael Shurtleff |
 
 ## Box Office
 

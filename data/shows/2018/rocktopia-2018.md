@@ -330,6 +330,9 @@ people:
     - role: "Marketing Consultant"
       name: "Keith Hurd"
       person_id: "62987"
+    - role: "Production Photographer"
+      name: "Matthew Murphy"
+      person_id: "pbp-matthewmurphy"
     - role: "Production Manager"
       name: "Juniper Street Productions"
       person_id: "61541"
@@ -365,6 +368,14 @@ people:
     - instrument: "Violin"
       performer: "Mairead Nesbitt"
       person_id: "71704"
+      chair: null
+    - instrument: "Musician"
+      performer: "The New York Contemporary Symphony Orchestra"
+      person_id: "pbp-thenewyorkcontemporarysymphonyorchestra"
+      chair: null
+    - instrument: "Musician"
+      performer: "New York Contemporary Choir"
+      person_id: "pbp-newyorkcontemporarychoir"
       chair: null
     - instrument: "Flute"
       performer: "Katie Althen"
@@ -632,6 +643,7 @@ No direction and choreography credits recorded.
 | Marketing Consultant | Keith Hurd, Marketing Entertainment Group, Marketing Entertainment Group of America, Inc. |
 | Press Representative | Ailsa Hoke, Kevin Chiaramonte, Leslie Papa, PFA Media, Vivacity Media Group, Whitney Holden Gore |
 | Production Manager | Juniper Street Productions |
+| Production Photographer | Matthew Murphy |
 | advertising | AKA NYC |
 
 ## Orchestra
@@ -645,6 +657,7 @@ No direction and choreography credits recorded.
 | Flute | Katie Althen |
 | French Horn | Aaron Korn, Jenny Ney |
 | Guitar/MD | Tony Bruno |
+| Musician | New York Contemporary Choir, The New York Contemporary Symphony Orchestra |
 | Oboe | Hsuan-Fong Chen |
 | Percussion | Roger Cohen |
 | Piano | Henry Aronson |
@@ -662,10 +675,8 @@ No direction and choreography credits recorded.
 | Fashion Design | Mimi Prober |
 | Music Coordinator | Michael Keller |
 | Musical Arrangements | Randall Craig Fleischer |
-| Musician | New York Contemporary Choir, The New York Contemporary Symphony Orchestra |
 | Production Design | Michael Stiller |
 | Production Management | Juniper Street Productions |
-| Production Photographer | Matthew Murphy |
 | Talent Coordinator | Dina Fanai |
 | Video Design | Austin Switser, Michael Stiller |
 | creator | Randall Craig Fleischer |

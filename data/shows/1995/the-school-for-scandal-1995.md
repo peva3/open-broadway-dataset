@@ -449,6 +449,9 @@ people:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "production supervisor"
+      name: "Arthur Siccardi"
+      person_id: "7303"
     - role: "company manager"
       name: "David R Richards"
       person_id: "22170"
@@ -461,6 +464,9 @@ people:
     - role: "general press representative"
       name: "Inc. Springer Associates"
       person_id: "100713"
+    - role: "Production Supervisor"
+      name: "Arthur P Siccardi"
+      person_id: "7224"
     - role: "Production Stage Manager"
       name: "Maureen F Gibson"
       person_id: "77067"
@@ -743,11 +749,13 @@ No guest appearances recorded.
 | General Press Representative | Springer Associates PR, Springer Associates, Inc. |
 | Press Representative | Ann Guzzi, Candi Adams, John Springer |
 | Production Stage Manager | Maureen F Gibson |
+| Production Supervisor | Arthur P Siccardi |
 | Stage Manager | Richard Costabile |
 | company manager | David R Richards |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Inc. Springer Associates |
 | production stage manager | Maureen F Gibson |
+| production supervisor | Arthur Siccardi |
 | stage manager | Richard Costabile |
 
 ## Orchestra
@@ -760,9 +768,7 @@ No orchestra credits recorded.
 | --- | --- |
 | Produced by Special Arrangement with | The Acting Company |
 | Produced in Association with | Great Lakes Theater Festival |
-| Production Supervisor | Arthur P Siccardi |
 | Voice, Speech and Period Movement | Cindia Huppeler |
-| production supervisor | Arthur Siccardi |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

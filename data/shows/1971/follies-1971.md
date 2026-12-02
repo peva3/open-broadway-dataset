@@ -665,15 +665,24 @@ people:
       name: "Harold Prince"
       person_id: "43400"
   crew:
+    - role: "assistant to mr. prince"
+      name: "Annette Brafman Meyers"
+      person_id: "5966"
     - role: "general manager"
       name: "Carl Fisher"
       person_id: "14270"
+    - role: "assistant to miss klotz"
+      name: "Domingo Rodriguez"
+      person_id: "23865"
     - role: "assistant stage manager"
       name: "Donald Weissmuller"
       person_id: "24400"
     - role: "production stage manager"
       name: "Fritz Holt"
       person_id: "37199"
+    - role: "dance captain"
+      name: "George Martin"
+      person_id: "39096"
     - role: "advertising"
       name: "Ingram Ash"
       person_id: "48294"
@@ -683,13 +692,40 @@ people:
     - role: "company manager"
       name: "John Caruso"
       person_id: "57095"
+    - role: "assistant to mr. aronson"
+      name: "John Jay Moore"
+      person_id: "57835"
+    - role: "assistant to mr. bennett"
+      name: "Mary Jane Houdina"
+      person_id: "75904"
+    - role: "music copyist"
+      name: "Mathilde Pincus"
+      person_id: "76532"
     - role: "press representative"
       name: "Sadie Stein"
       person_id: "97797"
+    - role: "assistant to ms. musser"
+      name: "Spencer Mosse"
+      person_id: "100687"
+    - role: "production assistant"
+      name: "Theodore S Chapin"
+      person_id: "104188"
+    - role: "Music Preparation Supervisor"
+      name: "Mathilde Pincus"
+      person_id: "76532"
+    - role: "Music Preparation Supervisor"
+      name: "Al Miller"
+      person_id: "pbp-almiller"
+    - role: "Production Supervisor"
+      name: "Ruth Mitchell"
+      person_id: "97326"
     - role: "Production Stage Manager"
       name: "Fritz Holt"
       person_id: "37199"
     - role: "Stage Manager"
+      name: "George Martin"
+      person_id: "39096"
+    - role: "Dance Captain"
       name: "George Martin"
       person_id: "39096"
     - role: "Assistant Stage Manager"
@@ -698,6 +734,36 @@ people:
     - role: "Casting"
       name: "Joanna Merlin"
       person_id: "56093"
+    - role: "Assistant to Miss Klotz"
+      name: "Domingo A Rodriguez"
+      person_id: "23864"
+    - role: "Assistant to Miss Klotz"
+      name: "Joseph E Miller"
+      person_id: "59563"
+    - role: "Assistant to Mr. Aronson"
+      name: "Lisa Jalowetz"
+      person_id: "68001"
+    - role: "Assistant to Mr. Aronson"
+      name: "James F Göhl"
+      person_id: "51491"
+    - role: "Assistant to Mr. Aronson"
+      name: "John J. Moore"
+      person_id: "pbp-johnjmoore"
+    - role: "Assistant to Mr. Bennett"
+      name: "Mary Jane Houdina"
+      person_id: "75904"
+    - role: "Assistant to Mr. Bennett"
+      name: "Graciela Daniele"
+      person_id: "41747"
+    - role: "Assistant to Mr. Prince"
+      name: "Annette Brafman Meyers"
+      person_id: "5966"
+    - role: "Assistant to Ms. Musser"
+      name: "Spencer Mosse"
+      person_id: "100687"
+    - role: "Production Assistant"
+      name: "Ted Chapin"
+      person_id: "pbp-tedchapin"
     - role: "General Manager"
       name: "Carl Fisher"
       person_id: "14270"
@@ -722,7 +788,31 @@ people:
     - role: "Press Representative"
       name: "Susan L Schulman"
       person_id: "102126"
-  orchestra: []
+  orchestra:
+    - instrument: "party musician"
+      performer: "John Blowers"
+      person_id: "56918"
+      chair: null
+    - instrument: "Party Musician"
+      performer: "Aaron Bell"
+      person_id: "459"
+      chair: null
+    - instrument: "Party Musician"
+      performer: "Taft Jordan"
+      person_id: "102933"
+      chair: null
+    - instrument: "Party Musician"
+      performer: "Robert Curtis"
+      person_id: "93944"
+      chair: null
+    - instrument: "Party Musician"
+      performer: "Charles Spies"
+      person_id: "16995"
+      chair: null
+    - instrument: "Party Musician"
+      performer: "John Blowers"
+      person_id: "56918"
+      chair: null
   replacements:
     - role: "Replacement Performer"
       name: "Ted Lawrie"
@@ -1171,7 +1261,6 @@ flags:
   - "no-box-office"
 gaps:
   - "Preview start is known but the number of previews is not recorded."
-  - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -1393,52 +1482,53 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Ingram Ash |
 | Assistant Stage Manager | Donald Weissmuller, John Grigas |
-| Casting | Joanna Merlin |
-| Company Manager | John Caruso |
-| General Manager | Carl Fisher |
-| Press Representative | Mary Bryant, Sadie Stein, Stanley F Kamkinsky, Susan L Schulman |
-| Production Stage Manager | Fritz Holt |
-| Stage Manager | George Martin |
-| advertising | Ingram Ash |
-| assistant stage manager | Donald Weissmuller |
-| casting | Joanna Merlin |
-| company manager | John Caruso |
-| general manager | Carl Fisher |
-| press representative | Sadie Stein |
-| production stage manager | Fritz Holt |
-
-## Orchestra
-
-No orchestra credits recorded.
-
-## Other Credits
-
-| Role | Person |
-| --- | --- |
 | Assistant to Miss Klotz | Domingo A Rodriguez, Joseph E Miller |
 | Assistant to Mr. Aronson | James F Göhl, John J. Moore, Lisa Jalowetz |
 | Assistant to Mr. Bennett | Graciela Daniele, Mary Jane Houdina |
 | Assistant to Mr. Prince | Annette Brafman Meyers |
 | Assistant to Ms. Musser | Spencer Mosse |
-| Book | James Goldman |
-| Dance Arrangements | John Berkman |
+| Casting | Joanna Merlin |
+| Company Manager | John Caruso |
 | Dance Captain | George Martin |
-| Lyrics | Stephen Sondheim |
-| Music | Stephen Sondheim |
+| General Manager | Carl Fisher |
 | Music Preparation Supervisor | Al Miller, Mathilde Pincus |
-| Party Musician | Aaron Bell, Charles Spies, John Blowers, Robert Curtis, Taft Jordan |
-| Produced in Association with | Ruth Mitchell |
+| Press Representative | Mary Bryant, Sadie Stein, Stanley F Kamkinsky, Susan L Schulman |
 | Production Assistant | Ted Chapin |
+| Production Stage Manager | Fritz Holt |
 | Production Supervisor | Ruth Mitchell |
+| Stage Manager | George Martin |
+| advertising | Ingram Ash |
+| assistant stage manager | Donald Weissmuller |
 | assistant to miss klotz | Domingo Rodriguez |
 | assistant to mr. aronson | John Jay Moore |
 | assistant to mr. bennett | Mary Jane Houdina |
 | assistant to mr. prince | Annette Brafman Meyers |
 | assistant to ms. musser | Spencer Mosse |
+| casting | Joanna Merlin |
+| company manager | John Caruso |
 | dance captain | George Martin |
+| general manager | Carl Fisher |
 | music copyist | Mathilde Pincus |
-| party musician | John Blowers |
+| press representative | Sadie Stein |
 | production assistant | Theodore S Chapin |
+| production stage manager | Fritz Holt |
+
+## Orchestra
+
+| Role | Person |
+| --- | --- |
+| Party Musician | Aaron Bell, Charles Spies, John Blowers, Robert Curtis, Taft Jordan |
+| party musician | John Blowers |
+
+## Other Credits
+
+| Role | Person |
+| --- | --- |
+| Book | James Goldman |
+| Dance Arrangements | John Berkman |
+| Lyrics | Stephen Sondheim |
+| Music | Stephen Sondheim |
+| Produced in Association with | Ruth Mitchell |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office
@@ -1492,7 +1582,6 @@ Phyllis interrupts this tender moment and has a biting encounter with Sally. Bef
 ## Data Gaps
 
 - Preview start is known but the number of previews is not recorded.
-- No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.

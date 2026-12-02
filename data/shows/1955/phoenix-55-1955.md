@@ -328,12 +328,32 @@ people:
       role: "Music Orchestrations"
       name: "Clare Grundman"
       person_id: "18568"
+    - department: "music"
+      role: "Composer"
+      name: "David Baker"
+      person_id: "21516"
+    - department: "music"
+      role: "Lyricist"
+      name: "David Craig"
+      person_id: "21641"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Ralph Burns"
+      person_id: "91023"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Clare Grundman"
+      person_id: "18568"
     - department: "writing"
       role: "bookwriter"
       name: "Ira Wallach"
       person_id: "48376"
     - department: "writing"
       role: "Sketches"
+      name: "Ira Wallach"
+      person_id: "48376"
+    - department: "writing"
+      role: "Sketches by"
       name: "Ira Wallach"
       person_id: "48376"
     - department: "direction"
@@ -360,6 +380,10 @@ people:
       role: "Publicity Director"
       name: "Ben Kornzweig"
       person_id: "9235"
+    - department: "direction"
+      role: "Director"
+      name: "Marc Daniels"
+      person_id: "71993"
     - department: "design"
       role: "costume designer"
       name: "Alvin Colt"
@@ -392,6 +416,34 @@ people:
       role: "Hairstyles and make-up"
       name: "Ernest Adler"
       person_id: "31438"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Eldon Elder"
+      person_id: "28962"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Alvin Colt"
+      person_id: "4089"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Klaus Holm"
+      person_id: "64071"
+    - department: "design"
+      role: "Assistant to the Designer"
+      name: "Jesse F. Beers, Jr."
+      person_id: "ibdbp-jessefbeersjr"
+    - department: "design"
+      role: "Assistant to the Designer"
+      name: "Joseph Fretwell III"
+      person_id: "59602"
+    - department: "design"
+      role: "Assistant to the Designer"
+      name: "Stanley Simmons"
+      person_id: "100957"
+    - department: "design"
+      role: "Hairstyles and make-up by"
+      name: "Ernest Adler"
+      person_id: "31438"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -415,6 +467,9 @@ people:
     - role: "production stage manager"
       name: "Robert Woods"
       person_id: "95014"
+    - role: "assistant to mr. daniels"
+      name: "William Wheeling"
+      person_id: "111702"
     - role: "Production Stage Manager"
       name: "Robert Woods"
       person_id: "95014"
@@ -624,8 +679,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | David Baker |
+| Lyricist | David Craig |
 | Music Orchestrations | Clare Grundman, Ralph Burns |
 | Musical Director | Buster Davis |
+| Orchestrator | Clare Grundman, Ralph Burns |
 | composer | David Baker |
 | lyricist | David Craig |
 | musical director | Buster Davis |
@@ -636,6 +694,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | Boris Runanin |
+| Director | Marc Daniels |
 | Publicity Director | Ben Kornzweig |
 | Staging | Marc Daniels |
 | choreographer | Boris Runanin |
@@ -646,10 +705,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Designer | Jesse F. Beers, Jr., Joseph Fretwell III, Stanley Simmons |
 | Costume Design | Alvin Colt |
+| Costume Designer | Alvin Colt |
 | Hairstyles and make-up | Ernest Adler |
+| Hairstyles and make-up by | Ernest Adler |
 | Lighting Design | Klaus Holm |
+| Lighting Designer | Klaus Holm |
 | Scenic Design | Eldon Elder |
+| Scenic Designer | Eldon Elder |
 | assistant to the designer | Stanley Simmons |
 | costume designer | Alvin Colt |
 | lighting designer | Klaus Holm |
@@ -672,6 +736,7 @@ No guest appearances recorded.
 | Production Stage Manager | Robert Woods |
 | Stage Manager | Elliot Martin |
 | assistant stage manager | David Hooks |
+| assistant to mr. daniels | William Wheeling |
 | company manager | Nathan Parnes |
 | general manager | Carl Fisher |
 | production stage manager | Robert Woods |
@@ -690,7 +755,6 @@ No orchestra credits recorded.
 | Lyrics | David Craig |
 | Music | David Baker |
 | Pianists | Dorothea Freitag, John Morris |
-| assistant to mr. daniels | William Wheeling |
 | pianists | John Morris |
 
 ## Box Office
@@ -732,4 +796,5 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/phoenix-55-13524): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

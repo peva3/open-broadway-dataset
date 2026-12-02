@@ -260,6 +260,22 @@ people:
       role: "Choral Director"
       name: "Jack Best"
       person_id: "50079"
+    - department: "music"
+      role: "Music Arrangements"
+      name: "Tom Waring"
+      person_id: "105665"
+    - department: "music"
+      role: "Music Arrangements"
+      name: "Buddy Bernier"
+      person_id: "pbp-buddybernier"
+    - department: "music"
+      role: "Music Arrangements"
+      name: "Livingston Gearhart"
+      person_id: "pbp-livingstongearhart"
+    - department: "music"
+      role: "Music Arrangements"
+      name: "Hawley Ades"
+      person_id: "pbp-hawleyades"
     - department: "direction"
       role: "orchestra director"
       name: "Fred Culley"
@@ -566,6 +582,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choral Director | Jack Best |
+| Music Arrangements | Buddy Bernier, Hawley Ades, Livingston Gearhart, Tom Waring |
 | choral director | Jack Best |
 | composer | Phyllis Williams |
 | music arranger | Tom Waring |
@@ -634,7 +651,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Music Arrangements | Buddy Bernier, Hawley Ades, Livingston Gearhart, Tom Waring |
 | Special Songs and Material | Buddy Bernier, Charles Henderson, Hugh "Lumpy" Brannum, Jack Dolph, Phyllis Williams, Tom Waring |
 | Stage Direction | Ray Sax |
 

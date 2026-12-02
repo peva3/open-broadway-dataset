@@ -757,15 +757,33 @@ people:
       name: "Junkyard+Dog+Productions"
       person_id: "61547"
   crew:
+    - role: "dialect coach"
+      name: "Joel Goldes"
+      person_id: "56579"
     - role: "casting"
       name: "Rachel Hoffman CSA"
       person_id: "90847"
+    - role: "Music Preparation"
+      name: "Zach Redler"
+      person_id: "pbp-zachredler"
+    - role: "Music Preparation"
+      name: "Ryan Driscoll"
+      person_id: "97527"
+    - role: "Creative Consultant"
+      name: "Michael Rubinoff"
+      person_id: "pbp-michaelrubinoff"
     - role: "Casting"
       name: "Telsey + Company"
       person_id: "103384"
     - role: "Casting"
       name: "Rachel Hoffman"
       person_id: "90846"
+    - role: "Dance Captain"
+      name: "Josh Breckenridge"
+      person_id: "60290"
+    - role: "Assistant Dance Captain"
+      name: "Caesar Samayoa"
+      person_id: "13961"
     - role: "Production Stage Manager"
       name: "Arturo E Porazzi"
       person_id: "7435"
@@ -775,6 +793,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Jennifer Kozumplik"
       person_id: "pbp-jenniferkozumplik"
+    - role: "Dialect Coach"
+      name: "Joel Goldes"
+      person_id: "56579"
     - role: "Company Manager"
       name: "Dave Ehle"
       person_id: "21401"
@@ -805,6 +826,15 @@ people:
     - role: "Marketing Strategy and Direction"
       name: "On the Rialto"
       person_id: "86069"
+    - role: "Production Photographer"
+      name: "Matthew Murphy"
+      person_id: "pbp-matthewmurphy"
+    - role: "Dance Captain"
+      name: "Caesar Samayoa"
+      person_id: "13961"
+    - role: "Dance Captain"
+      name: "Happy McPartlin"
+      person_id: "pbp-happymcpartlin"
     - role: "Assistant Stage Manager"
       name: "Sandra M. Franck"
       person_id: "pbp-sandramfranck"
@@ -2692,19 +2722,26 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | AKA |
 | Assistant Company Manager | Alex Stone, David Barnathan, Heather Cloud |
+| Assistant Dance Captain | Caesar Samayoa |
 | Assistant Stage Manager | Jennifer Kozumplik, Sandra M. Franck, Sarah G. Harris |
 | Associate Company Manager | David Barnathan, Joy Sims, Laura Eichholz |
 | Casting | Rachel Hoffman, Rachel Hoffman CSA, Telsey + Company |
 | Company Manager | Dave Ehle |
+| Creative Consultant | Michael Rubinoff |
+| Dance Captain | Caesar Samayoa, Happy McPartlin, Josh Breckenridge |
+| Dialect Coach | Joel Goldes |
 | Digital Advertising and Marketing | ARTHOUSE |
 | General Manager | Alchemy Production Group |
 | General Press Representative | Polk &amp; Co. |
 | Marketing Strategy and Direction | On the Rialto |
+| Music Preparation | Ryan Driscoll, Zach Redler |
 | Press Representative | Colgan McNeil, Mary Parris, Matt Polk, Molly Wyatt, Nina Chae-Gordon, Polk  Co, Saidu Sinlah, Wayne Wolfe |
 | Production Manager | Juniper Street Productions |
+| Production Photographer | Matthew Murphy |
 | Production Stage Manager | Arturo E Porazzi |
 | Stage Manager | Gary Mickelson, Mark Dobrow |
 | casting | Rachel Hoffman CSA |
+| dialect coach | Joel Goldes |
 
 ## Orchestra
 
@@ -2723,23 +2760,16 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Arrangements | Ian Eisendrath |
-| Assistant Dance Captain | Caesar Samayoa |
 | Book | David Hein, Irene Sankoff |
-| Creative Consultant | Michael Rubinoff |
-| Dance Captain | Caesar Samayoa, Happy McPartlin, Josh Breckenridge |
-| Dialect Coach | Joel Goldes |
 | Electronic Music Design | Andrew Barrett, Lionella Music LLC |
 | Fiddle | Caitlin Warbelow |
 | General Management | Alchemy Production Group LLC |
 | Lyrics | David Hein, Irene Sankoff |
 | Music | David Hein, Irene Sankoff |
 | Music Coordinator | David Lai |
-| Music Preparation | Ryan Driscoll, Zach Redler |
 | Music Supervision | Ian Eisendrath |
 | Production Management | Juniper Street Productions |
-| Production Photographer | Matthew Murphy |
 | book, music, and lyrics | Irene Sankoff |
-| dialect coach | Joel Goldes |
 
 ## Box Office
 

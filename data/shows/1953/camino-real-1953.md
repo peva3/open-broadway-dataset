@@ -457,18 +457,30 @@ people:
       name: "Cheryl Crawford"
       person_id: "17495"
   crew:
+    - role: "production associate"
+      name: "Anderson Lawler"
+      person_id: "4504"
     - role: "press representative"
       name: "Ben Washer"
       person_id: "9332"
     - role: "stage manager"
       name: "Guy Thomajan"
       person_id: "42386"
+    - role: "production assistant"
+      name: "Hope Abelson"
+      person_id: "47223"
     - role: "company manager"
       name: "Robert C Schnitzer"
       person_id: "93837"
     - role: "production stage manager"
       name: "Seymour Milbert"
       person_id: "99384"
+    - role: "Production Associate"
+      name: "Anderson Lawler"
+      person_id: "4504"
+    - role: "Production Assistant"
+      name: "Hope Abelson"
+      person_id: "47223"
     - role: "Stage Manager"
       name: "Seymour Milbert"
       person_id: "99384"
@@ -684,10 +696,14 @@ No guest appearances recorded.
 | --- | --- |
 | Company Manager | Robert C Schnitzer |
 | Press Representative | Ben Washer |
+| Production Assistant | Hope Abelson |
+| Production Associate | Anderson Lawler |
 | Production Stage Manager | Seymour Milbert |
 | Stage Manager | Guy Edward Thomajan, Guy Thomajan, Seymour Milbert |
 | company manager | Robert C Schnitzer |
 | press representative | Ben Washer |
+| production assistant | Hope Abelson |
+| production associate | Anderson Lawler |
 | production stage manager | Seymour Milbert |
 | stage manager | Guy Thomajan |
 
@@ -701,10 +717,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Produce4 | Cheryl Crawford |
 | Produced in Association with | Walter P. Chrysler, Jr. |
-| Production Assistant | Hope Abelson |
-| Production Associate | Anderson Lawler |
-| production assistant | Hope Abelson |
-| production associate | Anderson Lawler |
 | theatre owner / operator | Select Theatres Corporation |
 
 ## Box Office

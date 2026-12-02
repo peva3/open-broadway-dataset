@@ -278,6 +278,10 @@ people:
       role: "Staging"
       name: "George S Kaufman"
       person_id: "39348"
+    - department: "direction"
+      role: "Director"
+      name: "George S Kaufman"
+      person_id: "39348"
     - department: "design"
       role: "costume designer"
       name: "Irene Sharaff"
@@ -298,6 +302,18 @@ people:
       role: "Costume Design"
       name: "Irene Sharaff"
       person_id: "48549"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Irene Sharaff"
+      person_id: "48549"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
   producers:
     - role: "producer"
       name: "Max Gordon"
@@ -321,6 +337,9 @@ people:
     - role: "stage manager"
       name: "William McFadden"
       person_id: "111148"
+    - role: "Technical Assistant to Mr. Mielziner"
+      name: "George Jenkins"
+      person_id: "38939"
     - role: "Stage Manager"
       name: "William McFadden"
       person_id: "111148"
@@ -487,6 +506,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | George S Kaufman |
 | Staging | George S Kaufman |
 | director (staging) | George S Kaufman |
 
@@ -495,8 +515,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Irene Sharaff |
+| Costume Designer | Irene Sharaff |
 | Lighting Design | Jo Mielziner |
+| Lighting Designer | Jo Mielziner |
 | Scenic Design | Jo Mielziner |
+| Scenic Designer | Jo Mielziner |
 | costume designer | Irene Sharaff |
 | lighting designer | Jo Mielziner |
 
@@ -516,6 +539,7 @@ No music credits recorded.
 | General Manager | Morris Jacobs |
 | Press Representative | Ben Kornzweig, John Peter Toohey |
 | Stage Manager | William McFadden |
+| Technical Assistant to Mr. Mielziner | George Jenkins |
 | assistant stage manager | Barbara Adams |
 | casting | Myra Hampton Streger |
 | general manager | Morris Jacobs |
@@ -528,9 +552,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Technical Assistant to Mr. Mielziner | George Jenkins |
+No other credits credits recorded.
 
 ## Box Office
 
@@ -565,3 +587,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Land Is Bright](https://en.wikipedia.org/wiki/The_Land_Is_Bright) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-land-is-bright-1122): opening-night credits, orchestra and understudies.

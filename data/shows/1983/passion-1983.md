@@ -313,9 +313,15 @@ people:
     - role: "stage manager"
       name: "Jody Boese"
       person_id: "56201"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
     - role: "casting"
       name: "Mary Colquhoun"
       person_id: "75677"
+    - role: "production associate"
+      name: "Scott Green"
+      person_id: "98982"
     - role: "Production Stage Manager"
       name: "Fred Reinglas"
       person_id: "36607"
@@ -542,6 +548,8 @@ No music credits recorded.
 | company manager | David Hedges |
 | general manager | Brent Peek Productions |
 | general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| production associate | Scott Green |
+| production photographer | Martha Swope |
 | production stage manager | Fred Reinglas |
 | stage manager | Jody Boese |
 
@@ -556,8 +564,6 @@ No orchestra credits recorded.
 | Photographer | Martha Swope |
 | Produced by Arrangement with | The Royal Shakespeare Company |
 | Speech Consultant | Elizabeth Smith |
-| production associate | Scott Green |
-| production photographer | Martha Swope |
 | speech consultant | Elizabeth Smith |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

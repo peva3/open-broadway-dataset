@@ -242,9 +242,15 @@ people:
     - role: "assistant stage manager"
       name: "Bryan Landrine"
       person_id: "13303"
+    - role: "creative consultant"
+      name: "Ira Weitzman"
+      person_id: "48377"
     - role: "production stage manager"
       name: "Kimberly Russell"
       person_id: "63860"
+    - role: "production photographer"
+      name: "Marc Bryan Brown"
+      person_id: "71987"
     - role: "company manager"
       name: "Scott T Stevens"
       person_id: "99070"
@@ -254,6 +260,12 @@ people:
     - role: "marketing"
       name: "The Walton Group"
       person_id: "103955"
+    - role: "Sound Consultant"
+      name: "Craig Cassidy"
+      person_id: "19959"
+    - role: "Creative Consultant"
+      name: "Ira Weitzman"
+      person_id: "48377"
     - role: "Production Stage Manager"
       name: "Kimberly Russell"
       person_id: "63860"
@@ -451,15 +463,19 @@ No guest appearances recorded.
 | Assistant Stage Manager | Bryan Landrine, Samuel-Moses Jones |
 | Casting | Alan Filderman |
 | Company Manager | Scott T Stevens |
+| Creative Consultant | Ira Weitzman |
 | Marketing | The Walton Group |
 | Press Representative | Boneau  Bryan Brown |
 | Production Stage Manager | Kimberly Russell |
+| Sound Consultant | Craig Cassidy |
 | advertising | Inc. Serino Coyne |
 | assistant stage manager | Bryan Landrine |
 | casting | Alan Filderman |
 | company manager | Scott T Stevens |
+| creative consultant | Ira Weitzman |
 | marketing | The Walton Group |
 | press representative | Boneau  Bryan Brown |
+| production photographer | Marc Bryan Brown |
 | production stage manager | Kimberly Russell |
 
 ## Orchestra
@@ -473,15 +489,11 @@ No orchestra credits recorded.
 | Based on the novel "My Love, My Love" by | Rosa Guy |
 | Book | Lynn Ahrens |
 | Costume Coordinator | Emilio Sosa |
-| Creative Consultant | Ira Weitzman |
 | Lyrics | Lynn Ahrens |
 | Music | Stephen Flaherty |
 | Photographer | Marc Bryan Brown |
-| Sound Consultant | Craig Cassidy |
 | Vocal and Dance Arrangements and Musical Continuity | Stephen Flaherty |
 | costumes (coodinator) | Emilio Sosa |
-| creative consultant | Ira Weitzman |
-| production photographer | Marc Bryan Brown |
 | sound (consultant) | Craig Cassidy |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

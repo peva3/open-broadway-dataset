@@ -433,12 +433,18 @@ people:
     - role: "assistant to the general manager"
       name: "Audrey Koran"
       person_id: "7626"
+    - role: "music contractor"
+      name: "Bernard Karl"
+      person_id: "9626"
     - role: "press representative"
       name: "David Powers"
       person_id: "22154"
     - role: "production stage manager"
       name: "Jack Timmers"
       person_id: "50707"
+    - role: "music preparation"
+      name: "Leslie Abramson"
+      person_id: "66635"
     - role: "stage manager"
       name: "Mary Porter Hall"
       person_id: "76188"
@@ -451,6 +457,15 @@ people:
     - role: "general manager"
       name: "Virigina Snow"
       person_id: "108088"
+    - role: "Music Contractor"
+      name: "Bernard Karl"
+      person_id: "9626"
+    - role: "Music Preparation"
+      name: "Leslie Abramson"
+      person_id: "66635"
+    - role: "Dance Captain"
+      name: "Todd Jackson"
+      person_id: "105233"
     - role: "Production Stage Manager"
       name: "Jack Timmers"
       person_id: "50707"
@@ -677,7 +692,10 @@ No guest appearances recorded.
 | Advertising | The Blaine Thompson Agency, The Blaine Thompson Company |
 | Assistant Stage Manager | Terry Nicholson |
 | Assistant to the General Manager | Audrey Koran |
+| Dance Captain | Todd Jackson |
 | General Manager | Virigina Snow |
+| Music Contractor | Bernard Karl |
+| Music Preparation | Leslie Abramson |
 | Press Assistant | Michael Ewell |
 | Press Representative | David Powers |
 | Production Stage Manager | Jack Timmers |
@@ -686,6 +704,8 @@ No guest appearances recorded.
 | assistant stage manager | Terry Nicholson |
 | assistant to the general manager | Audrey Koran |
 | general manager | Virigina Snow |
+| music contractor | Bernard Karl |
+| music preparation | Leslie Abramson |
 | press assistant | Michael Ewell |
 | press representative | David Powers |
 | production stage manager | Jack Timmers |
@@ -703,15 +723,10 @@ No orchestra credits recorded.
 | Audio | Jack Shearing |
 | Book | Michael Brown |
 | Dance Arrangements | Rene Wiegert |
-| Dance Captain | Todd Jackson |
 | Lyrics | Michael Brown |
 | Music | Michael Brown |
-| Music Contractor | Bernard Karl |
-| Music Preparation | Leslie Abramson |
 | Produced in association with | William J. Gumperz, William L Witt |
 | associate to mr. aronstein | Lawrence Metzler |
-| music contractor | Bernard Karl |
-| music preparation | Leslie Abramson |
 
 ## Box Office
 

@@ -292,6 +292,9 @@ people:
     - role: "general manager"
       name: "Inc. Theatre Now"
       person_id: "103987"
+    - role: "production photographer"
+      name: "Theo Westenberger"
+      person_id: "104091"
     - role: "Production Stage Manager"
       name: "Frank Hartenstein"
       person_id: "35543"
@@ -514,6 +517,7 @@ No music credits recorded.
 | company manager | Peter H Russell |
 | general manager | Inc. Theatre Now |
 | general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| production photographer | Theo Westenberger |
 | production stage manager | Frank Hartenstein |
 
 ## Orchestra
@@ -526,7 +530,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Photographer | Theo Westenberger |
 | Produced in Association With | Susan Madden Samson |
-| production photographer | Theo Westenberger |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

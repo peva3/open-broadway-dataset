@@ -227,6 +227,9 @@ people:
     - role: "press representative"
       name: "Bernard Simon"
       person_id: "9686"
+    - role: "assistant to mr. oenslager"
+      name: "Charles Elson"
+      person_id: "16252"
     - role: "company manager"
       name: "Charles Mulligan"
       person_id: "16769"
@@ -409,6 +412,7 @@ No guest appearances recorded.
 | Press Representative | Bernard Simon, June Greenwall |
 | Stage Manager | Harry Altner |
 | assistant stage manager | Joanna Albus |
+| assistant to mr. oenslager | Charles Elson |
 | company manager | Charles Mulligan |
 | press representative | Bernard Simon |
 | stage manager | Harry Altner |
@@ -422,7 +426,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced in Association With | George McLain |
-| assistant to mr. oenslager | Charles Elson |
 
 ## Box Office
 

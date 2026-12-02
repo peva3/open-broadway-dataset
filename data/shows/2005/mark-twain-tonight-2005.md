@@ -90,12 +90,24 @@ people:
     - role: "general manager"
       name: "Abbie M Strassler"
       person_id: "521"
+    - role: "production supervisor"
+      name: "Richard Costabile"
+      person_id: "92620"
     - role: "company manager"
       name: "Sean Free"
       person_id: "99131"
     - role: "advertising"
       name: "Inc. Serino Coyne"
       person_id: "99323"
+    - role: "technical supervisor"
+      name: "Inc. Theatretech"
+      person_id: "103999"
+    - role: "Production Supervisor"
+      name: "Richard Costabile"
+      person_id: "92620"
+    - role: "Technical Supervisor"
+      name: "Theatretech, Inc."
+      person_id: "pbp-theatretechinc"
     - role: "General Manager"
       name: "Abbie M Strassler"
       person_id: "521"
@@ -273,9 +285,13 @@ No design credits recorded.
 | Company Manager | Sean Free |
 | General Manager | Abbie M Strassler |
 | Press Representative | Bill Evans &amp; Associates, Bill Evans +Associates, Jim Randolph |
+| Production Supervisor | Richard Costabile |
+| Technical Supervisor | Theatretech, Inc. |
 | advertising | Inc. Serino Coyne |
 | company manager | Sean Free |
 | general manager | Abbie M Strassler |
+| production supervisor | Richard Costabile |
+| technical supervisor | Inc. Theatretech |
 
 ## Orchestra
 
@@ -285,10 +301,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Production Supervisor | Richard Costabile |
-| Technical Supervisor | Theatretech, Inc. |
-| production supervisor | Richard Costabile |
-| technical supervisor | Inc. Theatretech |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

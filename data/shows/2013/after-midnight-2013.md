@@ -420,6 +420,10 @@ people:
       name: "James Burton III"
       person_id: "51271"
     - department: "writing"
+      role: "conceiver"
+      name: "Jack Viertel"
+      person_id: "50719"
+    - department: "writing"
       role: "bookwriter (selected text by)"
       name: "Langston Hughes"
       person_id: "64592"
@@ -576,6 +580,9 @@ people:
       name: "Gretchen Androsavich"
       person_id: "42058"
   producers:
+    - role: "presenter (based on production)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "producer"
       name: "Candy Spelling"
       person_id: "14150"
@@ -646,6 +653,9 @@ people:
       name: "Carol R Fineman"
       person_id: "14804"
   crew:
+    - role: "assistant dance captain"
+      name: "Bahiyah Hibah"
+      person_id: "8076"
     - role: "general manager"
       name: "Bespoke Theatricals"
       person_id: "10137"
@@ -658,9 +668,15 @@ people:
     - role: "company manager"
       name: "Doug Gaeta"
       person_id: "25579"
+    - role: "music copyist"
+      name: "Katharine Edmonds Emily Grishman Music Preparation/emily G"
+      person_id: "30711"
     - role: "production manager"
       name: "Hudson Theatrical Associates"
       person_id: "47629"
+    - role: "dance captain"
+      name: "Justin Prescott"
+      person_id: "61593"
     - role: "production stage manager"
       name: "Kim Vernace"
       person_id: "63829"
@@ -673,6 +689,9 @@ people:
     - role: "stage manager"
       name: "Megan Schneid"
       person_id: "77973"
+    - role: "technical supervisor"
+      name: "Neil A Mazzella"
+      person_id: "84093"
     - role: "press representative"
       name: "OM Co"
       person_id: "85590"
@@ -682,6 +701,9 @@ people:
     - role: "advertising"
       name: "Inc. Spotco"
       person_id: "97728"
+    - role: "music contractor"
+      name: "\"Red\" Seymour Press"
+      person_id: "99366"
     - role: "Production Stage Manager"
       name: "Kim Vernace"
       person_id: "63829"
@@ -691,9 +713,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "Cody Renard Richard"
       person_id: "19253"
+    - role: "Technical Supervisor"
+      name: "Hudson Theatrical Associates"
+      person_id: "47629"
+    - role: "Technical Supervisor"
+      name: "Neil A Mazzella"
+      person_id: "84093"
     - role: "Casting"
       name: "Laura Stanczyk"
       person_id: "65013"
+    - role: "Dance Captain"
+      name: "Justin Prescott"
+      person_id: "61593"
+    - role: "Assistant Dance Captain"
+      name: "Bahiyah Hibah"
+      person_id: "8076"
     - role: "Associate General Manager"
       name: "David Roth"
       person_id: "pbp-davidroth"
@@ -724,6 +758,9 @@ people:
     - role: "Marketing & Press Outreach"
       name: "Linda J. Stewart"
       person_id: "pbp-lindajstewart"
+    - role: "Production Photographer"
+      name: "Matthew Murphy"
+      person_id: "pbp-matthewmurphy"
     - role: "Press Representative"
       name: "Jaron Caldwell"
       person_id: "pbp-jaroncaldwell"
@@ -1619,6 +1656,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Adam S. Gordon, Allan S. Gordon, Candy Spelling, Carol R Fineman, Catherine Adler, Frederick R. Adler, Hal Newman, James Fantaci, James L Nederlander, Jeffrey Bolton, Robert Appel, Robert K. Kraft, Roy Furman, Sandy Block, Scott M. Delman, Scott Sanders, Starry Night Entertainment, Stephanie P McClelland, Ted Liebowitz, Wynton Marsalis |
+| presenter (based on production) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Candy Spelling |
 | producer (in association with) | Ruth Hendel, Thomas Kirdahy |
 
@@ -1628,27 +1666,36 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising & Marketing | SpotCo |
 | Assistant Company Manager | Reeve Pierson |
+| Assistant Dance Captain | Bahiyah Hibah |
 | Assistant Stage Manager | Cody Renard Richard |
 | Associate General Manager | David Roth |
 | Casting | Laura Stanczyk |
 | Company Manager | Doug Gaeta |
+| Dance Captain | Justin Prescott |
 | General Press Representative | DKC/O&amp;M |
 | Marketing & Press Outreach | Linda J. Stewart |
 | Press Representative | Andrew Esposito, Jaron Caldwell, Michael Jorgensen, Rick Miramontez, Ryan Ratelle |
+| Production Photographer | Matthew Murphy |
 | Production Stage Manager | Kim Vernace |
 | Stage Manager | Megan Schneid |
+| Technical Supervisor | Hudson Theatrical Associates, Neil A Mazzella |
 | advertising | Inc. Spotco |
 | assistant company manager | Reeve Pierson |
+| assistant dance captain | Bahiyah Hibah |
 | assistant stage manager | Cody Renard Richard |
 | associate general manager | "ii" David Roth |
 | casting | Laura Stanczyk C.S.A. |
 | company manager | Doug Gaeta |
+| dance captain | Justin Prescott |
 | general manager | Bespoke Theatricals |
 | marketing & press outreach | Linda Stewart |
+| music contractor | "Red" Seymour Press |
+| music copyist | Katharine Edmonds Emily Grishman Music Preparation/emily G |
 | press representative | OM Co |
 | production manager | Hudson Theatrical Associates |
 | production stage manager | Kim Vernace |
 | stage manager | Megan Schneid |
+| technical supervisor | Neil A Mazzella |
 
 ## Orchestra
 
@@ -1677,10 +1724,8 @@ No guest appearances recorded.
 | --- | --- |
 | Additional Arrangements | Daryl Waters |
 | Artist in Residence | Ruben Toledo |
-| Assistant Dance Captain | Bahiyah Hibah |
 | Based on the presentation by | New York City Center Encores! |
 | Conceived by | Jack Viertel |
-| Dance Captain | Justin Prescott |
 | General Management | Bespoke Theatricals |
 | Music Coordinator | Seymour Red Press |
 | Music Copying | Emily Grishman Music Preparation |
@@ -1688,16 +1733,7 @@ No guest appearances recorded.
 | Music Supervision | Daryl Waters |
 | Original Arrangements | Duke Ellington |
 | Produced in Association with | Marks-Moore-Turnbull Group, Ruth Hendel, Stephen Hendel, Tom Kirdahy |
-| Production Photographer | Matthew Murphy |
 | Selected text by | Langston Hughes |
-| Technical Supervisor | Hudson Theatrical Associates, Neil A Mazzella |
-| assistant dance captain | Bahiyah Hibah |
-| conceiver | Jack Viertel |
-| dance captain | Justin Prescott |
-| music contractor | "Red" Seymour Press |
-| music copyist | Katharine Edmonds Emily Grishman Music Preparation/emily G |
-| presenter (based on production) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| technical supervisor | Neil A Mazzella |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

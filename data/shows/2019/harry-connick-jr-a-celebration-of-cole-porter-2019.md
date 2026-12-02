@@ -163,6 +163,9 @@ people:
     - role: "Marketing Direction & Tour Booking"
       name: "Bond Theatrical Group"
       person_id: "pbp-bondtheatricalgroup"
+    - role: "Production Photographer"
+      name: "Matthew Murphy"
+      person_id: "pbp-matthewmurphy"
   orchestra:
     - instrument: "Conductor/Keyboards"
       performer: "Andrew Fisher"
@@ -428,6 +431,7 @@ No guest appearances recorded.
 | Marketing Direction & Tour Booking | Bond Theatrical Group |
 | National Press Representation | Full Coverage Communications, Kristen Foster |
 | Production Manager | Ted Jonas |
+| Production Photographer | Matthew Murphy |
 | Production Stage Manager | Thomas Recktenwald |
 | Stage Manager | Shannon Hammons |
 
@@ -459,7 +463,6 @@ No guest appearances recorded.
 | Management Associate | Maria Betro |
 | Music and Lyrics | Cole Porter |
 | Production Management | Juniper Street Productions |
-| Production Photographer | Matthew Murphy |
 | Tour Manager | Brendan Goedde |
 | Written by | Harry Connick Jr. |
 | creator | Harry Connick Jr. |

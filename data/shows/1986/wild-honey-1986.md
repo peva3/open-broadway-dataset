@@ -326,15 +326,24 @@ people:
     - role: "production stage manager"
       name: "Bob Borod"
       person_id: "11940"
+    - role: "production photographer"
+      name: "Frederic Ohringer"
+      person_id: "36826"
     - role: "casting"
       name: "Howard Feuer"
       person_id: "47405"
+    - role: "technical supervisor"
+      name: "Jeremiah Harris Associates"
+      person_id: "54703"
     - role: "stage manager"
       name: "Joseph Cappelli"
       person_id: "59468"
     - role: "company manager"
       name: "Thomas P Santopietro"
       person_id: "104692"
+    - role: "sound consultant"
+      name: "Tom Angelotti"
+      person_id: "105278"
     - role: "Production Stage Manager"
       name: "Robert L Borod"
       person_id: "94362"
@@ -344,6 +353,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Arthur Gaffin"
       person_id: "7008"
+    - role: "Technical Supervisor"
+      name: "Jeremiah Harris Associates"
+      person_id: "54703"
     - role: "Casting"
       name: "Howard Feuer"
       person_id: "47405"
@@ -665,14 +677,18 @@ No guest appearances recorded.
 | General Press Representative | Fred Nathan &amp; Associates, The Fred Nathan Company, Inc. |
 | Production Stage Manager | Bob Borod, Robert L Borod |
 | Stage Manager | Joseph Cappelli |
+| Technical Supervisor | Jeremiah Harris Associates |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Arthur Gaffin |
 | casting | Howard Feuer |
 | company manager | Thomas P Santopietro |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| production photographer | Frederic Ohringer |
 | production stage manager | Bob Borod |
+| sound consultant | Tom Angelotti |
 | stage manager | Joseph Cappelli |
+| technical supervisor | Jeremiah Harris Associates |
 
 ## Orchestra
 
@@ -687,10 +703,6 @@ No orchestra credits recorded.
 | Originally Presented by | Center Theatre Group |
 | Photographer | Frederic Ohringer |
 | Produced in association with | National Theatre |
-| Technical Supervisor | Jeremiah Harris Associates |
-| production photographer | Frederic Ohringer |
-| sound consultant | Tom Angelotti |
-| technical supervisor | Jeremiah Harris Associates |
 
 ## Box Office
 

@@ -615,9 +615,18 @@ people:
     - role: "casting consultant"
       name: "Monte Kay"
       person_id: "81738"
+    - role: "assistant to oliver messel"
+      name: "Robert O'Hearn"
+      person_id: "94613"
     - role: "press assistant"
       name: "Shirley Herz"
       person_id: "99918"
+    - role: "music contractor"
+      name: "Sidney Rich"
+      person_id: "100155"
+    - role: "Music Contractor"
+      name: "Sidney Rich"
+      person_id: "100155"
     - role: "Production Stage Manager"
       name: "Lucia Victor"
       person_id: "69772"
@@ -894,13 +903,16 @@ No guest appearances recorded.
 | Casting Consultant | Monte Kay |
 | General Manager | C Edwin Knill |
 | General Press Representative | Dorothy Ross |
+| Music Contractor | Sidney Rich |
 | Press Assistant | Shirley Herz |
 | Press Representative | Betty Lee Hunt |
 | Production Stage Manager | Lucia Victor |
 | Stage Manager | John Barry Ryan, John Scott |
+| assistant to oliver messel | Robert O'Hearn |
 | casting consultant | Monte Kay |
 | general manager | C Edwin Knill |
 | general press representative | Dorothy Ross |
+| music contractor | Sidney Rich |
 | press assistant | Shirley Herz |
 | press representative | Betty Lee Hunt |
 | production stage manager | Lucia Victor |
@@ -919,11 +931,8 @@ No orchestra credits recorded.
 | Dance Arrangements | Peter Matz |
 | Lyrics | Harold Arlen, Truman Capote |
 | Music | Harold Arlen |
-| Music Contractor | Sidney Rich |
 | Rehearsal Pianist | Peter Matz |
 | Steel Band Member | Alphonso Marshall, Michael Alexander, Roderick Clavery |
-| assistant to oliver messel | Robert O'Hearn |
-| music contractor | Sidney Rich |
 
 ## Box Office
 

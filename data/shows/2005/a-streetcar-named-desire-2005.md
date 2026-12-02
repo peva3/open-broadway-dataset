@@ -442,12 +442,21 @@ people:
     - role: "press representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
+    - role: "dialect coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "company manager"
       name: "Nichole Larson"
       person_id: "84633"
     - role: "stage manager"
       name: "Philip Cusack"
       person_id: "89695"
+    - role: "roundabout technical supervisor"
+      name: "Steve Beers"
+      person_id: "101481"
     - role: "roundabout general manager"
       name: "Sydney Beers"
       person_id: "102516"
@@ -457,6 +466,15 @@ people:
     - role: "Stage Manager"
       name: "Philip Cusack"
       person_id: "89695"
+    - role: "Roundabout Technical Supervisor"
+      name: "Steve Beers"
+      person_id: "101481"
+    - role: "Assistant to the Technical Supervisor"
+      name: "Elisa Kuhar"
+      person_id: "29384"
+    - role: "Dialect Coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
     - role: "Roundabout General Manager"
       name: "Sydney Beers"
       person_id: "102516"
@@ -484,6 +502,9 @@ people:
     - role: "Advertising"
       name: "Eliran Murphy Group"
       person_id: "pbp-eliranmurphygroup"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "Company Manager"
       name: "Nichole Larson"
       person_id: "84633"
@@ -917,17 +938,24 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Eliran Murphy Group, The Eliran Murphy Group, Ltd. |
+| Assistant to the Technical Supervisor | Elisa Kuhar |
 | Associate Company Manager | Nancy Mulliner |
 | Associate General Manager/Company Manager | Nichole Larson |
 | Casting | Jim Carnahan |
 | Company Manager | Nichole Larson |
+| Dialect Coach | Deborah Hecht |
 | Press Representative | Adrian Bryan Brown, Aperture Public Relations, Boneau  Bryan Brown, Jessica Johnson, Joe Perrotta, Matt Polk |
+| Production Photographer | Joan Marcus |
 | Production Stage Manager | Jane Grey, Jane Grey-Jones |
 | Roundabout General Manager | Sydney Beers |
+| Roundabout Technical Supervisor | Steve Beers |
 | Stage Manager | Philip Cusack |
 | company manager | Nichole Larson |
+| dialect coach | Deborah Hecht |
 | press representative | Boneau  Bryan Brown |
+| production photographer | Joan Marcus |
 | roundabout general manager | Sydney Beers |
+| roundabout technical supervisor | Steve Beers |
 | stage manager | Philip Cusack |
 
 ## Orchestra
@@ -938,18 +966,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant to the Technical Supervisor | Elisa Kuhar |
-| Dialect Coach | Deborah Hecht |
 | Original Music | John Gromada |
 | Presented by Arrangement with | The University of the South, Sewanee, Tennessee |
-| Production Photographer | Joan Marcus |
-| Roundabout Technical Supervisor | Steve Beers |
 | Set Design | Robert Brill |
 | Set Design Assistant | Erica Hemminger, Michael Byrnes |
-| dialect coach | Deborah Hecht |
 | presented by arrangement with | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| production photographer | Joan Marcus |
-| roundabout technical supervisor | Steve Beers |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

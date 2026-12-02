@@ -585,6 +585,10 @@ people:
       name: "Larry Hochman"
       person_id: "64720"
     - department: "music"
+      role: "Music Arrangements"
+      name: "Glen Kelly"
+      person_id: "40925"
+    - department: "music"
       role: "Vocal Arrangements"
       name: "Todd Ellison"
       person_id: "105223"
@@ -855,15 +859,42 @@ people:
     - role: "company manager"
       name: "Edward Nelson"
       person_id: "28171"
+    - role: "music copyist"
+      name: "Emily Grishman Music Preparation"
+      person_id: "30709"
+    - role: "fight captain"
+      name: "Greg Reuter"
+      person_id: "41902"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "assistant company manager"
       name: "Justin Sweeney"
       person_id: "61603"
+    - role: "vocal coach"
+      name: "Kate Wilson"
+      person_id: "62142"
+    - role: "moving light programmer"
+      name: "Laura Frank"
+      person_id: "64907"
+    - role: "dance captain"
+      name: "Lee A Wilkins"
+      person_id: "65545"
+    - role: "production associate"
+      name: "Lisa Gilbar"
+      person_id: "67986"
+    - role: "musical coordinator"
+      name: "Michael Keller"
+      person_id: "78841"
     - role: "advertising"
       name: "Inc. Serino Coyne"
       person_id: "99323"
     - role: "casting"
       name: "Tara Rubin Casting"
       person_id: "103089"
+    - role: "Musical Coordinator"
+      name: "Michael Keller"
+      person_id: "78841"
     - role: "Production Stage Manager"
       name: "Peter Lawrence"
       person_id: "89290"
@@ -882,9 +913,24 @@ people:
     - role: "Stage Manager"
       name: "Rachel Wolff"
       person_id: "90886"
+    - role: "Fight Captain"
+      name: "Greg Reuter"
+      person_id: "41902"
+    - role: "Vocal Coach"
+      name: "Kate Wilson"
+      person_id: "62142"
     - role: "Casting"
       name: "The TRC Company"
       person_id: "pbp-thetrccompany"
+    - role: "Dance Captain"
+      name: "Pamela Remler"
+      person_id: "86677"
+    - role: "Dance Captain"
+      name: "Scott Taylor"
+      person_id: "99071"
+    - role: "Production Associate"
+      name: "Lisa Gilbar"
+      person_id: "67986"
     - role: "Company Manager"
       name: "Elie Landau"
       person_id: "29318"
@@ -927,6 +973,21 @@ people:
     - role: "Stage Manager"
       name: "Kenneth J McGee"
       person_id: "63364"
+    - role: "Fight Captain"
+      name: "Thomas Cannizzaro"
+      person_id: "104384"
+    - role: "Dance Captain"
+      name: "Rick Spaans"
+      person_id: "93360"
+    - role: "Dance Captain"
+      name: "Beth Johnson Nicely"
+      person_id: "10311"
+    - role: "Dance Captain"
+      name: "Lee A Wilkins"
+      person_id: "65545"
+    - role: "Dance Captain"
+      name: "Callie Carter"
+      person_id: "14009"
     - role: "Company Manager"
       name: "Edward J Nelson"
       person_id: "28009"
@@ -937,6 +998,10 @@ people:
       name: "Justin Sweeney"
       person_id: "61603"
   orchestra:
+    - instrument: "concert master"
+      performer: "Ann Labin"
+      person_id: "5321"
+      chair: null
     - instrument: "trumpet"
       performer: "Anthony Gorruso"
       person_id: "6172"
@@ -2945,6 +3010,7 @@ No guest appearances recorded.
 | Assistant Conductor | Randy Cohen |
 | Associate Conductor | Antony Geralis, Ethyl Will |
 | Conductor | Todd Ellison |
+| Music Arrangements | Glen Kelly |
 | Musical Director | Todd Ellison |
 | Orchestrations | Larry Hochman |
 | Vocal Arrangements | Todd Ellison |
@@ -3026,19 +3092,32 @@ No guest appearances recorded.
 | Associate Company Manager | Katharine Croke |
 | Casting | The TRC Company |
 | Company Manager | Edward J Nelson, Elie Landau |
+| Dance Captain | Beth Johnson Nicely, Callie Carter, Lee A Wilkins, Pamela Remler, Rick Spaans, Scott Taylor |
+| Fight Captain | Greg Reuter, Thomas Cannizzaro |
 | Marketing | HHC Marketing |
+| Musical Coordinator | Michael Keller |
 | Press Representative | Aaron Meier, Adrian Bryan Brown, Aperture Public Relations, Jackie Green |
+| Production Associate | Lisa Gilbar |
 | Production Manager | Aurora Productions, Gene O'Donovan |
 | Production Stage Manager | Frank Lombardi, Mahlon Kruse, Peter Lawrence |
 | Stage Manager | Allison A Lee, Chad Lewis, Jim Woolley, Kenneth J McGee, Mahlon Kruse, Rachel Wolff, Sheri K. Turner |
+| Vocal Coach | Kate Wilson |
 | advertising | Inc. Serino Coyne |
 | assistant company manager | Justin Sweeney |
 | casting | Tara Rubin Casting |
 | company manager | Edward Nelson |
+| dance captain | Lee A Wilkins |
+| fight captain | Greg Reuter |
 | general manager | Ltd. 101 Productions |
+| moving light programmer | Laura Frank |
+| music copyist | Emily Grishman Music Preparation |
+| musical coordinator | Michael Keller |
 | press associate | Aaron Meier |
 | press representative | Boneau  Bryan Brown |
+| production associate | Lisa Gilbar |
 | production manager | Aurora Productions |
+| production photographer | Joan Marcus |
+| vocal coach | Kate Wilson |
 
 ## Orchestra
 
@@ -3062,6 +3141,7 @@ No guest appearances recorded.
 | Violin | Ann Labin, Maura Giannini, Ming Yeh |
 | bass | Dave Kuhn |
 | cello | Diane Barere |
+| concert master | Ann Labin |
 | drums | Sean McDaniel |
 | french horn | Zohar Schondorf |
 | guitars | Scott Kuney |
@@ -3081,36 +3161,21 @@ No guest appearances recorded.
 | Based on the screenplay <i>Monty Python and the Holy Grail</i> | Eric Idle, Graham Chapman, John Cleese, Michael Palin, Terry Gilliam, Terry Jones |
 | Book | Eric Idle |
 | Costume Associate | Ilona Somogyi |
-| Dance Captain | Beth Johnson Nicely, Callie Carter, Lee A Wilkins, Pamela Remler, Rick Spaans, Scott Taylor |
 | Electronic Music Programming | Jim Abbott |
-| Fight Captain | Greg Reuter, Thomas Cannizzaro |
 | General Management | 101 Productions, Ltd. |
 | Lyrics | Eric Idle |
 | Magic Consultant | Marshall Magoon |
 | Music | Eric Idle, John Du+Prez |
-| Music Arrangements | Glen Kelly |
 | Music Copying | Emily Grishman Music Preparation |
-| Musical Coordinator | Michael Keller |
 | Photographer | Joan Marcus |
-| Production Associate | Lisa Gilbar |
 | Puppetry Consultant | Michael Curry |
 | Rehearsal Drummer | Sean McDaniel |
 | Rehearsal Pianist | Antony Geralis, Ethyl Will, Glen Kelly |
 | Special Effects Design | Gregory Meeh |
-| Vocal Coach | Kate Wilson |
 | book, lyrics and music | Eric Idle |
-| concert master | Ann Labin |
 | costume associate | Ilona Somogy |
-| dance captain | Lee A Wilkins |
-| fight captain | Greg Reuter |
 | magic consultant | Marshall Magoon |
-| moving light programmer | Laura Frank |
-| music copyist | Emily Grishman Music Preparation |
-| musical coordinator | Michael Keller |
-| production associate | Lisa Gilbar |
-| production photographer | Joan Marcus |
 | puppetry consultant | Michael Curry |
-| vocal coach | Kate Wilson |
 
 ## Box Office
 

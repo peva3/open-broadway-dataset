@@ -132,12 +132,18 @@ people:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "production supervisor"
+      name: "Charles Bowden"
+      person_id: "15994"
     - role: "general press representative"
       name: "Inc. Domino Media"
       person_id: "23894"
     - role: "production stage manager"
       name: "Janet Beroza"
       person_id: "52833"
+    - role: "production photographer"
+      name: "Norman Seeff"
+      person_id: "85492"
     - role: "stage manager"
       name: "Pamela J Young"
       person_id: "86646"
@@ -147,6 +153,9 @@ people:
     - role: "general manager"
       name: "Veronica Claypool"
       person_id: "107032"
+    - role: "Production Supervisor"
+      name: "Charles Bowden"
+      person_id: "15994"
     - role: "Production Stage Manager"
       name: "Janet Beroza"
       person_id: "52833"
@@ -740,12 +749,15 @@ No music credits recorded.
 | Miss Tomlin's Press Representative | PMK Public Relations, PMK-BNC |
 | Press Assistant | Elizabeth Rogers, Valerie Weinstein |
 | Production Stage Manager | Janet Beroza |
+| Production Supervisor | Charles Bowden |
 | Stage Manager | Pamela J Young |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general manager | Veronica Claypool |
 | general press representative | Inc. Domino Media |
 | press assistant | Valerie Weinstein |
+| production photographer | Norman Seeff |
 | production stage manager | Janet Beroza |
+| production supervisor | Charles Bowden |
 | stage manager | Pamela J Young |
 
 ## Orchestra
@@ -757,9 +769,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Photographer | Norman Seeff |
-| Production Supervisor | Charles Bowden |
-| production photographer | Norman Seeff |
-| production supervisor | Charles Bowden |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

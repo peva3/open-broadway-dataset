@@ -729,27 +729,69 @@ people:
     - role: "assistant stage manager"
       name: "Bonnie Metzgar"
       person_id: "12436"
+    - role: "technical supervisor"
+      name: "Christopher C Smith"
+      person_id: "18031"
+    - role: "dance captain"
+      name: "Dan O'Grady"
+      person_id: "20717"
+    - role: "music preparation"
+      name: "Donald Oliver"
+      person_id: "24345"
     - role: "general manager"
       name: "Frank P Scardino"
       person_id: "35829"
+    - role: "musical coordinator"
+      name: "John Monaco"
+      person_id: "58182"
     - role: "casting"
       name: "Johnson Liff  Zerman"
       person_id: "58989"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
     - role: "stage manager"
       name: "Michael Pule"
       person_id: "79082"
+    - role: "assistant dance captain"
+      name: "Nancy Hess"
+      person_id: "83500"
+    - role: "assistant to mr. prince"
+      name: "Ruth Mitchell"
+      person_id: "97326"
     - role: "press associate"
       name: "William Wolfe"
       person_id: "111723"
+    - role: "Musical Coordinator"
+      name: "John Monaco"
+      person_id: "58182"
+    - role: "Music Preparation"
+      name: "Evan Morris"
+      person_id: "pbp-evanmorris"
+    - role: "Music Preparation"
+      name: "Donald Oliver"
+      person_id: "24345"
+    - role: "Music Preparation"
+      name: "Chelsea Music Services, Inc."
+      person_id: "pbp-chelseamusicservicesinc"
+    - role: "Assistant to Mr. Prince"
+      name: "Ruth Mitchell"
+      person_id: "97326"
     - role: "Production Stage Manager"
       name: "Beverley Randolph"
       person_id: "10917"
     - role: "Stage Manager"
       name: "Clayton Phillips"
       person_id: "18938"
+    - role: "Technical Supervisor"
+      name: "Christopher C Smith"
+      person_id: "18031"
     - role: "Casting"
       name: "Johnson Liff Associates"
       person_id: "58990"
+    - role: "Dance Captain"
+      name: "Keith McDaniel"
+      person_id: "63001"
     - role: "General Manager"
       name: "Frank Scardino"
       person_id: "35938"
@@ -780,6 +822,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "Bonnie Metzgar"
       person_id: "12436"
+    - role: "Dance Captain"
+      name: "Dan O'Grady"
+      person_id: "20717"
+    - role: "Assistant Dance Captain"
+      name: "Nancy Hess"
+      person_id: "83500"
     - role: "Company Manager"
       name: "Alan R Markinson"
       person_id: "1911"
@@ -2126,24 +2174,37 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | LeDonne, Wilner &amp; Weiner, Inc., LeDonne, Wilner, & Weiner, Inc. |
+| Assistant Dance Captain | Nancy Hess |
 | Assistant Stage Manager | Bonnie Metzgar, Dale Kaufman |
+| Assistant to Mr. Prince | Ruth Mitchell |
 | Casting | Johnson Liff  Zerman, Johnson Liff Associates |
 | Company Manager | Alan R Markinson, Jim Brandeberry |
+| Dance Captain | Dan O'Grady, Keith McDaniel |
 | General Manager | Frank P Scardino, Frank Scardino |
 | General Press Representative | Mary Bryant, Norman Zagier |
 | General Press Representative (Canada) | Norman Zaiger |
 | General Press Representative (US) | Mary Bryant |
+| Music Preparation | Chelsea Music Services, Inc., Donald Oliver, Evan Morris |
+| Musical Coordinator | John Monaco |
 | Press Associate | Wayne Wolfe, William Wolfe |
 | Production Stage Manager | Beverley Randolph, Bonnie Panson |
 | Stage Manager | Clayton Phillips, Michael Pule |
+| Technical Supervisor | Christopher C Smith |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| assistant dance captain | Nancy Hess |
 | assistant stage manager | Bonnie Metzgar |
+| assistant to mr. prince | Ruth Mitchell |
 | casting | Johnson Liff  Zerman |
 | company manager | Alan R Markinson |
+| dance captain | Dan O'Grady |
 | general manager | Frank P Scardino |
+| music preparation | Donald Oliver |
+| musical coordinator | John Monaco |
 | press associate | William Wolfe |
+| production photographer | Martha Swope |
 | production stage manager | Beverley Randolph |
 | stage manager | Michael Pule |
+| technical supervisor | Christopher C Smith |
 
 ## Orchestra
 
@@ -2181,37 +2242,24 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Dance Captain | Nancy Hess |
-| Assistant to Mr. Prince | Ruth Mitchell |
 | Based on the novel | Manuel Puig |
 | Book | Terrence McNally |
 | Concert Mistress | Susan Follari |
-| Dance Captain | Dan O'Grady, Keith McDaniel |
 | Electronic Music Consultant | Andrew Barrett |
 | Flying Effects | Flying by Foy |
 | Lyrics | Fred Ebb |
 | Music | John Kander |
-| Music Preparation | Chelsea Music Services, Inc., Donald Oliver, Evan Morris |
-| Musical Coordinator | John Monaco |
 | Photographer | Martha Swope |
 | Reed I | Alva Hunt |
 | Reed II | Mort Silver |
 | Reed III | Rick Heckman |
 | Reed IV | Ken Berger |
 | Rehearsal Pianist | Jason Robert Brown |
-| Technical Supervisor | Christopher C Smith |
-| assistant dance captain | Nancy Hess |
-| assistant to mr. prince | Ruth Mitchell |
-| dance captain | Dan O'Grady |
-| music preparation | Donald Oliver |
-| musical coordinator | John Monaco |
-| production photographer | Martha Swope |
 | reed i | Alva Hunt |
 | reed ii | Mort Silver |
 | reed iii | Richard A Heckman |
 | reed iv | Ken Berger |
 | rehearsal pianist | Jason Robert Brown |
-| technical supervisor | Christopher C Smith |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

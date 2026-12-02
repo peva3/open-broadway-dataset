@@ -317,6 +317,10 @@ people:
       name: "William Shakespeare"
       person_id: "111483"
     - department: "writing"
+      role: "NYSF Dramaturg"
+      name: "John Dias"
+      person_id: "57272"
+    - department: "writing"
       role: "Writer"
       name: "William Shakespeare"
       person_id: "111483"
@@ -489,12 +493,24 @@ people:
     - role: "nysf casting"
       name: "Jordan Thaler"
       person_id: "59268"
+    - role: "dance captain"
+      name: "Michelle M Robinson"
+      person_id: "79429"
     - role: "nysf production manager"
       name: "Rik Kaye"
       person_id: "93404"
     - role: "advertising"
       name: "Inc. Serino Coyne"
       person_id: "99323"
+    - role: "musical coordinator"
+      name: "\"Red\" Seymour Press"
+      person_id: "99366"
+    - role: "vocal coach"
+      name: "Teresa Bowers Parker"
+      person_id: "103433"
+    - role: "Musical Coordinator"
+      name: "Seymour Red Press"
+      person_id: "99389"
     - role: "NYSF Production Manager"
       name: "Rik Kaye"
       person_id: "93404"
@@ -510,12 +526,24 @@ people:
     - role: "Stage Manager"
       name: "Lisa Buxbaum"
       person_id: "67966"
+    - role: "Voice and Text Coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
+    - role: "Vocal Coach"
+      name: "Teresa Bowers Parker"
+      person_id: "103433"
     - role: "NYSF Casting"
       name: "Jordan Thaler"
       person_id: "59268"
     - role: "NYSF Casting"
       name: "Heidi Griffiths"
       person_id: "pbp-heidigriffiths"
+    - role: "Dance Captain"
+      name: "Michelle M Robinson"
+      person_id: "79429"
+    - role: "Rehearsal Dance Captain"
+      name: "Midori Nakamura"
+      person_id: "79522"
     - role: "Company Manager"
       name: "Jeffrey M Wilson"
       person_id: "54328"
@@ -896,20 +924,28 @@ No guest appearances recorded.
 | Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Associate Company Manager | Michael Hurst |
 | Company Manager | Jeffrey M Wilson |
+| Dance Captain | Michelle M Robinson |
+| Musical Coordinator | Seymour Red Press |
 | NYSF Associate Production Manager | Bonnie Metzgar |
 | NYSF Casting | Heidi Griffiths, Heidi Griffiths, C.S.A., Jordan Thaler |
 | NYSF General Press Representative | Carol R Fineman |
 | NYSF Press Assistant | Bill Coyle |
 | NYSF Production Manager | Rik Kaye |
 | Production Stage Manager | Bonnie Panson |
+| Rehearsal Dance Captain | Midori Nakamura |
 | Stage Manager | Buzz Cohen, Lisa Buxbaum |
+| Vocal Coach | Teresa Bowers Parker |
+| Voice and Text Coach | Deborah Hecht |
 | advertising | Inc. Serino Coyne |
 | company manager | Jeffrey M Wilson |
+| dance captain | Michelle M Robinson |
+| musical coordinator | "Red" Seymour Press |
 | nysf casting | Jordan Thaler |
 | nysf general press representative | Carol R Fineman |
 | nysf production manager | Rik Kaye |
 | production stage manager | Bonnie Panson |
 | stage manager | Buzz Cohen |
+| vocal coach | Teresa Bowers Parker |
 
 ## Orchestra
 
@@ -927,22 +963,13 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Mask and Puppet Design | Emily Gaunt, Stephen Kaplin |
 | By Special Arrangement with | Capital Cities / ABC Inc., Jujamcyn Theaters, The Shubert Organization |
-| Dance Captain | Michelle M Robinson |
 | Mask Design | Barbara Pollitt |
-| Musical Coordinator | Seymour Red Press |
-| NYSF Dramaturg | John Dias |
 | NYSF Literary Manager | Shelby Jiggetts |
 | Original Music | Carlos Valdez, Dan Moses Schreier |
 | Photographer | Carol Rosegg, Michal Daniel |
 | Puppet Design | Barbara Pollitt |
-| Rehearsal Dance Captain | Midori Nakamura |
 | Sword Consultant | J Steven White |
-| Vocal Coach | Teresa Bowers Parker |
-| Voice and Text Coach | Deborah Hecht |
-| dance captain | Michelle M Robinson |
-| musical coordinator | "Red" Seymour Press |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| vocal coach | Teresa Bowers Parker |
 
 ## Box Office
 

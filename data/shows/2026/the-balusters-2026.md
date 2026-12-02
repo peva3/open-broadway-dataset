@@ -265,12 +265,18 @@ people:
     - role: "Production Stage Manager"
       name: "Tripp Phillips"
       person_id: "106182"
+    - role: "Fight Captain"
+      name: "Tripp Phillips"
+      person_id: "106182"
     - role: "Stage Manager"
       name: "Janette Braggs"
       person_id: "pbp-janettebraggs"
     - role: "Production Props"
       name: "Samantha Shoffner"
       person_id: "pbp-samanthashoffner"
+    - role: "Vocal Coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
     - role: "General Manager, Manhattan Theatre Club"
       name: "Robert Carroll"
       person_id: "93858"
@@ -784,6 +790,7 @@ No music credits recorded.
 | Casting | Caparelliotis Casting, Kelly Gillespie |
 | Chief Marketing Officer, Manhattan Theatre Club | Debra Waxman Pilla |
 | Company Manager | Carissa Barry-Moilanen |
+| Fight Captain | Tripp Phillips |
 | General Manager, Manhattan Theatre Club | Robert Carroll |
 | General Press Representative | The Press Room |
 | Press Representative | Diane Vadnal, Jim Byk, Shane Marshall Brown |
@@ -791,6 +798,7 @@ No music credits recorded.
 | Production Stage Manager | Janette Braggs, Tripp Phillips |
 | Senior Production Manager | Celeste Lagrotteria |
 | Stage Manager | Janette Braggs, Via Greene |
+| Vocal Coach | Deborah Hecht |
 
 ## Orchestra
 
@@ -801,10 +809,8 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Chief Strategy and Communications Officer, Manhattan Theatre Club | Amy Gilkes Loe |
-| Fight Captain | Tripp Phillips |
 | Fight Direction | Thomas Schall |
 | Production Photography | Jeremy Daniel |
-| Vocal Coach | Deborah Hecht |
 
 ## Box Office
 

@@ -162,6 +162,9 @@ people:
     - role: "company manager"
       name: "Robert Hector"
       person_id: "94233"
+    - role: "production assistant"
+      name: "Sallie Wilensky"
+      person_id: "97874"
     - role: "Stage Manager"
       name: "Richard Bender"
       person_id: "92513"
@@ -387,6 +390,7 @@ No music credits recorded.
 | general manager | George Banyai |
 | press assistant | Lila Glaser |
 | press representative | Martin Shwartz |
+| production assistant | Sallie Wilensky |
 | stage manager | Richard Bender |
 
 ## Orchestra
@@ -399,7 +403,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Produced by arrangement with | EP Clift |
 | Produced in association with | Loew's, Inc |
-| production assistant | Sallie Wilensky |
 
 ## Box Office
 

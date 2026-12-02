@@ -539,21 +539,48 @@ people:
     - role: "press representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
+    - role: "synthesizer programmer"
+      name: "Bruce Samuels"
+      person_id: "13243"
     - role: "assistant stage manager"
       name: "Dan da Silva"
       person_id: "20776"
     - role: "assistant company manager"
       name: "Dave Solomon"
       person_id: "21449"
+    - role: "assistant technical supervisor"
+      name: "Elisa Kuhar"
+      person_id: "29384"
+    - role: "music copyist"
+      name: "Emily Grishman Emily Grishman Music Preparation/kathari"
+      person_id: "30712"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
+    - role: "dance captain"
+      name: "Matt Wall"
+      person_id: "76639"
     - role: "company manager"
       name: "Nancy Mulliner"
       person_id: "83546"
     - role: "production stage manager"
       name: "Peter Hanson"
       person_id: "89208"
+    - role: "dialect coach"
+      name: "Stephen Gabis"
+      person_id: "101270"
+    - role: "roundabout technical supervisor"
+      name: "Steve Beers"
+      person_id: "101481"
     - role: "roundabout general manager"
       name: "Sydney Beers"
       person_id: "102516"
+    - role: "moving light programmer"
+      name: "Victor Seastone"
+      person_id: "107234"
+    - role: "Synthesizer Programmer"
+      name: "Bruce Samuels"
+      person_id: "13243"
     - role: "Properties Coordinator"
       name: "Kathy FabianPropstar"
       person_id: "62716"
@@ -563,6 +590,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Daniel Da Silva"
       person_id: "20892"
+    - role: "Roundabout Technical Supervisor"
+      name: "Steve Beers"
+      person_id: "101481"
+    - role: "Assistant Technical Supervisor"
+      name: "Elisa Kuhar"
+      person_id: "29384"
+    - role: "Dance Captain"
+      name: "Matt Wall"
+      person_id: "76639"
+    - role: "Dialect Coach"
+      name: "Stephen Gabis"
+      person_id: "101270"
     - role: "Roundabout General Manager"
       name: "Sydney Beers"
       person_id: "102516"
@@ -590,6 +629,9 @@ people:
     - role: "Advertising"
       name: "Eliran Murphy Group"
       person_id: "pbp-eliranmurphygroup"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "Assistant Stage Manager"
       name: "Dan da Silva"
       person_id: "20776"
@@ -1187,19 +1229,33 @@ No guest appearances recorded.
 | Advertising | Eliran Murphy Group, The Eliran Murphy Group, Ltd. |
 | Assistant Company Manager | Dave Solomon |
 | Assistant Stage Manager | Dan da Silva, Daniel Da Silva |
+| Assistant Technical Supervisor | Elisa Kuhar |
 | Company Manager | Nancy Mulliner |
+| Dance Captain | Matt Wall |
+| Dialect Coach | Stephen Gabis |
 | General Press Representative | Adrian Bryan Brown, Amy Kass, Aperture Public Relations, Jessica Johnson, Matt Polk |
 | Press Representative | Boneau  Bryan Brown |
+| Production Photographer | Joan Marcus |
 | Production Stage Manager | Peter Hanson |
 | Properties Coordinator | Kathy FabianPropstar |
 | Roundabout General Manager | Sydney Beers |
+| Roundabout Technical Supervisor | Steve Beers |
+| Synthesizer Programmer | Bruce Samuels |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant company manager | Dave Solomon |
 | assistant stage manager | Dan da Silva |
+| assistant technical supervisor | Elisa Kuhar |
 | company manager | Nancy Mulliner |
+| dance captain | Matt Wall |
+| dialect coach | Stephen Gabis |
+| moving light programmer | Victor Seastone |
+| music copyist | Emily Grishman Emily Grishman Music Preparation/kathari |
 | press representative | Boneau  Bryan Brown |
+| production photographer | Joan Marcus |
 | production stage manager | Peter Hanson |
 | roundabout general manager | Sydney Beers |
+| roundabout technical supervisor | Steve Beers |
+| synthesizer programmer | Bruce Samuels |
 
 ## Orchestra
 
@@ -1232,27 +1288,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Technical Supervisor | Elisa Kuhar |
 | Based on the Play <i>The Rainmaker</i> | N Richard Nash |
 | Book | N Richard Nash |
-| Dance Captain | Matt Wall |
-| Dialect Coach | Stephen Gabis |
 | Lyrics | Tom Jones |
 | Music | Harvey Schmidt |
 | Music Associate | Paul Ford |
 | Music Copying | Emily Grishman Music Preparation |
-| Production Photographer | Joan Marcus |
-| Roundabout Technical Supervisor | Steve Beers |
 | Set Design | Santo Loquasto |
-| Synthesizer Programmer | Bruce Samuels |
-| assistant technical supervisor | Elisa Kuhar |
-| dance captain | Matt Wall |
-| dialect coach | Stephen Gabis |
-| moving light programmer | Victor Seastone |
-| music copyist | Emily Grishman Emily Grishman Music Preparation/kathari |
-| production photographer | Joan Marcus |
-| roundabout technical supervisor | Steve Beers |
-| synthesizer programmer | Bruce Samuels |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

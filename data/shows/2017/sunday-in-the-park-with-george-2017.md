@@ -666,18 +666,45 @@ people:
     - role: "company manager"
       name: "Holly Sutton"
       person_id: "47160"
+    - role: "technical supervisor"
+      name: "Hudson Theatrical Association"
+      person_id: "47630"
+    - role: "production supervisor"
+      name: "Peter Lawrence"
+      person_id: "89290"
     - role: "associate general manager"
       name: "Rob Gubin"
       person_id: "93599"
     - role: "casting"
       name: "Stephen Kopel"
       person_id: "101315"
+    - role: "Synthesizer Programmer"
+      name: "Randy Cohen"
+      person_id: "91355"
+    - role: "Synthesizer Programmer"
+      name: "Taylor Williams"
+      person_id: "103146"
+    - role: "Synthesizer Programmer"
+      name: "Randy Cohen Keyboards"
+      person_id: "pbp-randycohenkeyboards"
+    - role: "Assistant Synthesizer Programmer"
+      name: "Jeremy King"
+      person_id: "pbp-jeremyking"
     - role: "Casting"
       name: "Stephen Kopel"
       person_id: "101315"
     - role: "Casting"
       name: "Carrie Gardner"
       person_id: "15107"
+    - role: "Dance Captain"
+      name: "Laura Irion"
+      person_id: "64934"
+    - role: "Technical Supervisor"
+      name: "Hudson Theatrical Associates"
+      person_id: "47629"
+    - role: "Production Supervisor"
+      name: "Peter Lawrence"
+      person_id: "89290"
     - role: "Stage Manager"
       name: "Stephen Milosevich"
       person_id: "101349"
@@ -720,6 +747,9 @@ people:
     - role: "Marketing/ATG"
       name: "Damien Hewitt"
       person_id: "pbp-damienhewitt"
+    - role: "Production Photographer"
+      name: "Matthew Murphy"
+      person_id: "pbp-matthewmurphy"
     - role: "Casting"
       name: "Carrie Gardner C.S.A."
       person_id: "15108"
@@ -1104,18 +1134,26 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising/Marketing | AKA |
 | Assistant Stage Manager | Kate Croasdale |
+| Assistant Synthesizer Programmer | Jeremy King |
 | Associate General Manager | Ron Gubin |
 | Casting | Carrie Gardner, Carrie Gardner C.S.A., Stephen Kopel, Stephen Kopel C.S.A. |
 | Company Manager | Holly Sutton, Jolie Gabler |
+| Dance Captain | Laura Irion |
 | General Manager | 101 Productions, Ltd. |
 | General Press Representative | DKC/O&amp;M |
 | Marketing/ATG | Damien Hewitt |
 | Press Representative | Chelsea Nachman, DKC/O&M, Michael Jorgensen, Molly Barnett, Rick Miramontez |
+| Production Photographer | Matthew Murphy |
+| Production Supervisor | Peter Lawrence |
 | Props Supervisor | Kathy FabianPropstar |
 | Stage Manager | Stephen Milosevich |
+| Synthesizer Programmer | Randy Cohen, Randy Cohen Keyboards, Taylor Williams |
+| Technical Supervisor | Hudson Theatrical Associates |
 | associate general manager | Rob Gubin |
 | casting | Stephen Kopel |
 | company manager | Holly Sutton |
+| production supervisor | Peter Lawrence |
+| technical supervisor | Hudson Theatrical Association |
 
 ## Orchestra
 
@@ -1138,20 +1176,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Synthesizer Programmer | Jeremy King |
 | Book | James Lapine |
-| Dance Captain | Laura Irion |
 | Music Coordinator | Seymour Red Press |
 | Music Copying | Emily Grishman, Emily Grishman Music Preparation, Katharine Edmonds |
 | Music and Lyrics | Stephen Sondheim |
-| Production Photographer | Matthew Murphy |
-| Production Supervisor | Peter Lawrence |
-| Synthesizer Programmer | Randy Cohen, Randy Cohen Keyboards, Taylor Williams |
-| Technical Supervisor | Hudson Theatrical Associates |
 | general management | Ltd. 101 Productions |
 | music coordinator | Seymour Red Press |
-| production supervisor | Peter Lawrence |
-| technical supervisor | Hudson Theatrical Association |
 
 ## Box Office
 

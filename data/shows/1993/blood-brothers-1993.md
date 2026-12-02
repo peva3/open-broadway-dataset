@@ -395,6 +395,10 @@ people:
       name: "Joseph Baker"
       person_id: "59403"
     - department: "music"
+      role: "Music Arrangements"
+      name: "Del Newman"
+      person_id: "22826"
+    - department: "music"
       role: "Composer"
       name: "Willy Russell"
       person_id: "111829"
@@ -422,6 +426,10 @@ people:
       role: "Director"
       name: "Bob Tomson"
       person_id: "12167"
+    - department: "design"
+      role: "settings/costumes"
+      name: "Andy Walmsley"
+      person_id: "4915"
     - department: "design"
       role: "assistant costume designer"
       name: "Elizabeth Hope Clancy"
@@ -496,15 +504,24 @@ people:
       name: "Jon Miller"
       person_id: "59050"
   crew:
+    - role: "technical supervisor"
+      name: "Aurora Productions"
+      person_id: "7773"
     - role: "company manager"
       name: "Bruce Klinger"
       person_id: "13200"
     - role: "assistant stage manager"
       name: "Douglas Weston"
       person_id: "25764"
+    - role: "assistant to mr. thompson"
+      name: "Eric Muratalla"
+      person_id: "31212"
     - role: "press associate"
       name: "James LL Morrison"
       person_id: "51774"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "stage manager"
       name: "John McNamara"
       person_id: "58131"
@@ -514,6 +531,9 @@ people:
     - role: "production stage manager"
       name: "Mary Porter Hall"
       person_id: "76188"
+    - role: "musical coordinator"
+      name: "Mort Silver"
+      person_id: "81907"
     - role: "assistant company manager"
       name: "Nick Kaledin"
       person_id: "84676"
@@ -529,6 +549,9 @@ people:
     - role: "general manager"
       name: "Stuart Thompson Productions"
       person_id: "101875"
+    - role: "Musical Coordinator"
+      name: "Mort Silver"
+      person_id: "81907"
     - role: "Production Stage Manager"
       name: "Mary Porter Hall"
       person_id: "76188"
@@ -538,9 +561,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "Douglas Weston"
       person_id: "25764"
+    - role: "Technical Supervisor"
+      name: "Gene O'Donovan"
+      person_id: "38003"
+    - role: "Technical Supervisor"
+      name: "Neil A Mazzella"
+      person_id: "84093"
+    - role: "Technical Supervisor"
+      name: "Aurora Productions"
+      person_id: "7773"
     - role: "Casting"
       name: "Pat McCorkle"
       person_id: "86830"
+    - role: "Assistant to Mr. Thompson"
+      name: "Eric Muratalla"
+      person_id: "31212"
     - role: "General Manager"
       name: "Stuart Thompson Productions"
       person_id: "101875"
@@ -1298,6 +1333,7 @@ No guest appearances recorded.
 | Assistant Conductor | Mark Berman |
 | Composer | Willy Russell |
 | Lyricist | Willy Russell |
+| Music Arrangements | Del Newman |
 | Musical Director | Joseph Baker, Rick Fox |
 | music arranger | Del Newman |
 | musical director | Rick Fox |
@@ -1327,6 +1363,7 @@ No guest appearances recorded.
 | assistant costume designer | Elizabeth Hope Clancy |
 | assistant scenic designer | Leigh Rand |
 | lighting designer | Joe Atkins |
+| settings/costumes | Andy Walmsley |
 | sound designer | Paul Astbury |
 
 ## Producing and Management
@@ -1345,25 +1382,32 @@ No guest appearances recorded.
 | Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Company Manager | Nick Kaledin |
 | Assistant Stage Manager | Douglas Weston, Karyn Quackenbush |
+| Assistant to Mr. Thompson | Eric Muratalla |
 | Casting | Pat McCorkle |
 | Company Manager | Bruce Klinger, Richard Berg |
 | General Manager | Stuart Thompson Productions |
 | General Press Representative | Philip+Rinaldi+Publicity |
+| Musical Coordinator | Mort Silver |
 | Press Assistant | Lotte Stavisky |
 | Press Associate | Dennis Crowley, James LL Morrison |
 | Production Stage Manager | Mary Porter Hall |
 | Stage Manager | John C McNamara, John Lucas |
+| Technical Supervisor | Aurora Productions, Gene O'Donovan, Neil A Mazzella |
 | advertising | Inc. Serino Coyne |
 | assistant company manager | Nick Kaledin |
 | assistant stage manager | Douglas Weston |
+| assistant to mr. thompson | Eric Muratalla |
 | casting | Pat McCorkle |
 | company manager | Bruce Klinger |
 | general manager | Stuart Thompson Productions |
 | general press representative | Philip+Rinaldi+Publicity |
+| musical coordinator | Mort Silver |
 | press assistant | Lotte Stavisky |
 | press associate | James LL Morrison |
+| production photographer | Joan Marcus |
 | production stage manager | Mary Porter Hall |
 | stage manager | John McNamara |
+| technical supervisor | Aurora Productions |
 
 ## Orchestra
 
@@ -1389,20 +1433,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant to Mr. Thompson | Eric Muratalla |
 | Book | Willy Russell |
 | Lyrics | Willy Russell |
 | Music | Willy Russell |
-| Music Arrangements | Del Newman |
-| Musical Coordinator | Mort Silver |
 | Photographer | Joan Marcus |
 | Production Musical Direction | Rod Edwards |
-| Technical Supervisor | Aurora Productions, Gene O'Donovan, Neil A Mazzella |
-| assistant to mr. thompson | Eric Muratalla |
-| musical coordinator | Mort Silver |
-| production photographer | Joan Marcus |
-| settings/costumes | Andy Walmsley |
-| technical supervisor | Aurora Productions |
 | theatre owner / operator | Irving Berlin |
 
 ## Box Office

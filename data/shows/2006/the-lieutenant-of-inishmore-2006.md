@@ -348,6 +348,12 @@ people:
     - role: "stage manager"
       name: "Freda Farrell"
       person_id: "36726"
+    - role: "fight captain"
+      name: "Jeff Binder"
+      person_id: "54141"
+    - role: "production photographer"
+      name: "Monique Carboni"
+      person_id: "81671"
     - role: "casting"
       name: "Pat McCorkle"
       person_id: "86830"
@@ -357,6 +363,9 @@ people:
     - role: "advertising"
       name: "Inc. Spotco"
       person_id: "97728"
+    - role: "dialect coach"
+      name: "Stephen Gabis"
+      person_id: "101270"
     - role: "general manager richards / climan, inc."
       name: "Tamar Climan"
       person_id: "102973"
@@ -369,9 +378,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "Freda Farrell"
       person_id: "36726"
+    - role: "Fight Captain"
+      name: "Jeff Binder"
+      person_id: "54141"
     - role: "Casting"
       name: "Pat McCorkle"
       person_id: "86830"
+    - role: "Dialect Coach"
+      name: "Stephen Gabis"
+      person_id: "101270"
     - role: "General Manager"
       name: "RichardsCliman Inc"
       person_id: "93289"
@@ -396,6 +411,9 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Production Photographer"
+      name: "Monique Carboni"
+      person_id: "81671"
     - role: "Production Manager"
       name: "Aurora Productions"
       person_id: "7773"
@@ -832,21 +850,27 @@ No guest appearances recorded.
 | Assistant Stage Manager | Freda Farrell |
 | Casting | Pat McCorkle |
 | Company Manager | Thom Clay |
+| Dialect Coach | Stephen Gabis |
+| Fight Captain | Jeff Binder |
 | General Manager | RichardsCliman Inc |
 | General Press Representative | Aperture Public Relations |
 | Marketing | HHC Marketing |
 | Press Associate | Heath Schwartz |
 | Press Representative | Boneau  Bryan Brown, Chris Boneau, Heath Schwartz, Susanne Tighe |
 | Production Manager | Aurora Productions |
+| Production Photographer | Monique Carboni |
 | Production Stage Manager | James Harker |
 | Stage Manager | Freda Farrell |
 | advertising | Inc. Spotco |
 | casting | Pat McCorkle |
 | company manager | Thom Clay |
+| dialect coach | Stephen Gabis |
+| fight captain | Jeff Binder |
 | general manager | Inc. Richards / Climan |
 | general manager richards / climan, inc. | Tamar Climan |
 | press representative | Boneau  Bryan Brown |
 | production manager | Aurora Productions |
+| production photographer | Monique Carboni |
 | stage manager | Freda Farrell |
 
 ## Orchestra
@@ -858,17 +882,11 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Arrangements | Andrew Ranken |
-| Dialect Coach | Stephen Gabis |
-| Fight Captain | Jeff Binder |
 | Music | Matt McKenzie |
 | Originally Produced by Special Arrangement with | Dede Harris, Randall L Wreghitt |
 | Originally Produced on February 27th, 2006 | Atlantic Theater Company |
 | Production Management | Aurora Productions |
-| Production Photographer | Monique Carboni |
 | Set Design | Scott Pask |
-| dialect coach | Stephen Gabis |
-| fight captain | Jeff Binder |
-| production photographer | Monique Carboni |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

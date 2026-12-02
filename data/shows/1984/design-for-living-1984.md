@@ -286,6 +286,9 @@ people:
     - role: "production stage manager"
       name: "Michael F Ritchie"
       person_id: "78646"
+    - role: "assistant to mr. conn"
+      name: "Susan Elrod"
+      person_id: "102082"
     - role: "stage manager"
       name: "Ted William Sowa"
       person_id: "103310"
@@ -522,6 +525,7 @@ No music credits recorded.
 | Production Stage Manager | Michael F Ritchie, Michael Ritchie |
 | Stage Manager | Ted William Sowa |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| assistant to mr. conn | Susan Elrod |
 | casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | circle in the square press representative | David Roggensack |
 | circle in the square senior press agent | Merle Debuskey |
@@ -540,7 +544,6 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| assistant to mr. conn | Susan Elrod |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

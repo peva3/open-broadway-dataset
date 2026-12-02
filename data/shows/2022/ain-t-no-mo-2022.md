@@ -312,6 +312,9 @@ people:
     - role: "Production Props"
       name: "Ray Wetmore"
       person_id: "pbp-raywetmore"
+    - role: "Vocal Coach"
+      name: "Julie Congress"
+      person_id: "pbp-juliecongress"
     - role: "General Manager"
       name: "Megan Curren"
       person_id: "77954"
@@ -689,6 +692,7 @@ No music credits recorded.
 | Press Representative | Amanda Meyer, Gerilyn Shur, Kianga Moore, Morgan Zysman, Rick Miramontez |
 | Production Props | Ray Wetmore |
 | Production Stage Manager | Kevin Bertolacci |
+| Vocal Coach | Julie Congress |
 
 ## Orchestra
 
@@ -701,7 +705,6 @@ No orchestra credits recorded.
 | General Management | Wagner Johnson Productions |
 | Original Music | Sterling Overshown |
 | Production Management | Juniper Street Productions |
-| Vocal Coach | Julie Congress |
 
 ## Box Office
 

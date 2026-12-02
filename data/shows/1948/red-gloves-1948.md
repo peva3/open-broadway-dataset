@@ -201,6 +201,9 @@ people:
     - role: "assistant press representative"
       name: "David Powers"
       person_id: "22154"
+    - role: "production assistant to mr. harris"
+      name: "Fred F Finklehoffe"
+      person_id: "36396"
     - role: "general manager"
       name: "Harry Essex"
       person_id: "43945"
@@ -213,6 +216,9 @@ people:
     - role: "assistant stage manager"
       name: "Richard Martin"
       person_id: "92961"
+    - role: "assistant to mr. harris"
+      name: "Shirley Berick"
+      person_id: "99888"
     - role: "Stage Manager"
       name: "Herman Shapiro"
       person_id: "46844"
@@ -450,8 +456,10 @@ No music credits recorded.
 | Stage Manager | Herman Shapiro |
 | assistant press representative | David Powers |
 | assistant stage manager | Richard Martin |
+| assistant to mr. harris | Shirley Berick |
 | general manager | Harry Essex |
 | press representative | Marian Graham |
+| production assistant to mr. harris | Fred F Finklehoffe |
 | stage manager | Herman Shapiro |
 
 ## Orchestra
@@ -463,8 +471,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced by Arrangement with | Gabriel Pascal |
-| assistant to mr. harris | Shirley Berick |
-| production assistant to mr. harris | Fred F Finklehoffe |
 
 ## Box Office
 

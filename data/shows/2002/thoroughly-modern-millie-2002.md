@@ -978,12 +978,24 @@ people:
     - role: "assistant stage manager"
       name: "Charles Underhill"
       person_id: "17069"
+    - role: "dance captain"
+      name: "David Eggers"
+      person_id: "21695"
     - role: "assistant company manager"
       name: "Dean Strober"
       person_id: "22596"
+    - role: "music preparation"
+      name: "Emily Grishman Music Preparation"
+      person_id: "30709"
     - role: "casting"
       name: "Jim Carnahan"
       person_id: "55454"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
+    - role: "musical coordinator"
+      name: "John Miller"
+      person_id: "58164"
     - role: "company manager"
       name: "Ken Davenport"
       person_id: "63151"
@@ -993,7 +1005,13 @@ people:
     - role: "production manager"
       name: "Theatresmith Inc"
       person_id: "103998"
+    - role: "Musical Coordinator"
+      name: "John Miller"
+      person_id: "58164"
     - role: "Production Manager"
+      name: "Smitty/Theatersmith, Inc."
+      person_id: "pbp-smittytheatersmithinc"
+    - role: "Technical Supervisor"
       name: "Smitty/Theatersmith, Inc."
       person_id: "pbp-smittytheatersmithinc"
     - role: "Production Stage Manager"
@@ -1008,6 +1026,9 @@ people:
     - role: "Casting"
       name: "Jim Carnahan"
       person_id: "55454"
+    - role: "Dance Captain"
+      name: "David Eggers"
+      person_id: "21695"
     - role: "General Manager"
       name: "Nina Lannan Associates"
       person_id: "pbp-ninalannanassociates"
@@ -1035,6 +1056,9 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "Stage Manager"
       name: "Charlene Speyerer"
       person_id: "15846"
@@ -2687,22 +2711,30 @@ No guest appearances recorded.
 | Associate Company Manager | Dean Strober, Seth Marquette |
 | Casting | Jim Carnahan |
 | Company Manager | Jim Brandeberry, Ken Davenport |
+| Dance Captain | David Eggers |
 | General Manager | Nina Lannan Associates |
 | General Press Representative | Barlow Hartman |
 | Marketing | TMG - The Marketing Group |
+| Musical Coordinator | John Miller |
 | Press Representative | Jeremy Shaffer, John Barlow, Michael Hartman |
 | Production Manager | Smitty/Theatersmith, Inc. |
+| Production Photographer | Joan Marcus |
 | Production Stage Manager | Bonnie L Becker |
 | Stage Manager | Charlene Speyerer, Pat Sosnow |
+| Technical Supervisor | Smitty/Theatersmith, Inc. |
 | advertising | Inc. Serino Coyne |
 | assistant company manager | Dean Strober |
 | assistant stage manager | Charles Underhill |
 | casting | Jim Carnahan |
 | company manager | Ken Davenport |
+| dance captain | David Eggers |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Barlow Hartman Public Relations |
 | marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| music preparation | Emily Grishman Music Preparation |
+| musical coordinator | John Miller |
 | production manager | Theatresmith Inc |
+| production photographer | Joan Marcus |
 | production stage manager | Bonnie L Becker |
 | stage manager | Charlene Speyerer |
 
@@ -2728,20 +2760,12 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Book | Dick Scanlan, Richard Morris |
-| Dance Captain | David Eggers |
 | Featured Songs | James Van+Heusen, Jay Thompson, Peter Ilyich Tchaikovsky, Rida Johnson Young, Sammy Cahn, Sir Arthur Sullivan, W S Gilbert, Walter Donaldson |
 | Featured Songs ("I'm Falling in Love with Someone") | Victor Herbert |
 | Music Copying | Emily Grishman Music Preparation |
-| Musical Coordinator | John Miller |
 | New Lyrics | Dick Scanlan |
 | New Music | Jeanine Tesori |
-| Production Photographer | Joan Marcus |
 | Rehearsal Pianist | Lawrence Yurman |
-| Technical Supervisor | Smitty/Theatersmith, Inc. |
-| dance captain | David Eggers |
-| music preparation | Emily Grishman Music Preparation |
-| musical coordinator | John Miller |
-| production photographer | Joan Marcus |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

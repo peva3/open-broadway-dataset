@@ -363,15 +363,24 @@ people:
       name: "Skylight Productions"
       person_id: "100407"
   crew:
+    - role: "production supervisor"
+      name: "Arthur Siccardi"
+      person_id: "7303"
     - role: "production manager"
       name: "Beverley Randolph"
       person_id: "10917"
     - role: "press representative"
       name: "David Rothenberg Associates"
       person_id: "22221"
+    - role: "dialect coach"
+      name: "Elizabeth Smith"
+      person_id: "29754"
     - role: "advertising"
       name: "Grey Entertainment & Media"
       person_id: "42110"
+    - role: "production photographer"
+      name: "Henry Grossman"
+      person_id: "46158"
     - role: "casting"
       name: "Johnson Liff Associates"
       person_id: "58990"
@@ -390,6 +399,9 @@ people:
     - role: "Production Manager"
       name: "Beverley Randolph"
       person_id: "10917"
+    - role: "Production Supervisor"
+      name: "Arthur P Siccardi"
+      person_id: "7224"
     - role: "Stage Manager"
       name: "Robert Levinstein"
       person_id: "94417"
@@ -399,6 +411,9 @@ people:
     - role: "Casting"
       name: "Johnson Liff Associates"
       person_id: "58990"
+    - role: "Dialect Coach"
+      name: "Elizabeth Smith"
+      person_id: "29754"
     - role: "General Manager"
       name: "Leonard Soloway"
       person_id: "66452"
@@ -833,18 +848,23 @@ No music credits recorded.
 | Assistant Stage Manager | Scott Rollison, Scott Taylor Rollison |
 | Casting | Johnson Liff Associates |
 | Company Manager | Victoria Stevenson |
+| Dialect Coach | Elizabeth Smith |
 | General Manager | Leonard Soloway, Soloway  Levy, Steven M Levy |
 | General Press Representative | David P Rothenberg |
 | Press Representative | David Rothenberg Associates |
 | Production Manager | Beverley Randolph |
+| Production Supervisor | Arthur P Siccardi |
 | Stage Manager | Fredric H Orner, Robert Levinstein |
 | advertising | Grey Entertainment & Media |
 | assistant stage manager | Scott Rollison |
 | casting | Johnson Liff Associates |
 | company manager | Victoria Stevenson |
+| dialect coach | Elizabeth Smith |
 | general manager | Soloway  Levy |
 | press representative | David Rothenberg Associates |
 | production manager | Beverley Randolph |
+| production photographer | Henry Grossman |
+| production supervisor | Arthur Siccardi |
 | stage manager | Robert Levinstein |
 
 ## Orchestra
@@ -857,13 +877,8 @@ No orchestra credits recorded.
 | --- | --- |
 | As Revisited by | Jeremy Sams |
 | Associate Music Coordinator | Deborah Lapidus |
-| Dialect Coach | Elizabeth Smith |
 | Music Coordinator | Mark Vietor |
 | Photographer | Henry Grossman |
-| Production Supervisor | Arthur P Siccardi |
-| dialect coach | Elizabeth Smith |
-| production photographer | Henry Grossman |
-| production supervisor | Arthur Siccardi |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

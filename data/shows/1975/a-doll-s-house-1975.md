@@ -321,9 +321,21 @@ people:
     - role: "nysf general manager"
       name: "David Black"
       person_id: "21550"
+    - role: "assistant to mr. loquasto"
+      name: "Edward Pisoni"
+      person_id: "28210"
     - role: "press representative"
       name: "Faith Geer"
       person_id: "33381"
+    - role: "production photographer"
+      name: "George E Joseph"
+      person_id: "38647"
+    - role: "assistant to ms. aldredge"
+      name: "Hilary Rosenfeld"
+      person_id: "46965"
+    - role: "assistant to mr. aronstein"
+      name: "Larry Metzler"
+      person_id: "64754"
     - role: "nysf general press representative"
       name: "Merle Debuskey"
       person_id: "78261"
@@ -607,6 +619,9 @@ No music credits recorded.
 | Stage Manager | D W Koehler |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Michael Chambers |
+| assistant to mr. aronstein | Larry Metzler |
+| assistant to mr. loquasto | Edward Pisoni |
+| assistant to ms. aldredge | Hilary Rosenfeld |
 | company manager | Patricia Carney |
 | nysf at lincoln center general manager | Robert Kamlot |
 | nysf general manager | David Black |
@@ -614,6 +629,7 @@ No music credits recorded.
 | nysf production manager | Andrew Mihok |
 | press assistant | Sally Campbell |
 | press representative | Faith Geer |
+| production photographer | George E Joseph |
 | production stage manager | Barnett Epstein |
 | stage manager | D W Koehler |
 
@@ -628,10 +644,6 @@ No orchestra credits recorded.
 | Assistant | Dan Leigh |
 | Music Consultant | Herbert Harris |
 | Photographer | George E Joseph |
-| assistant to mr. aronstein | Larry Metzler |
-| assistant to mr. loquasto | Edward Pisoni |
-| assistant to ms. aldredge | Hilary Rosenfeld |
-| production photographer | George E Joseph |
 | staff assistant | Roger Gindi |
 
 ## Box Office

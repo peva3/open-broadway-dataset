@@ -239,7 +239,13 @@ people:
     - role: "Producer"
       name: "Harold Orlob"
       person_id: "43392"
-  crew: []
+  crew:
+    - role: "production supervisor"
+      name: "Mack Hilliard"
+      person_id: "71190"
+    - role: "Production Supervisor"
+      name: "Mack Hilliard"
+      person_id: "71190"
   orchestra:
     - instrument: "trombone"
       performer: "Elaine Fitch"
@@ -358,7 +364,6 @@ flags:
 gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -473,7 +478,10 @@ No guest appearances recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Supervisor | Mack Hilliard |
+| production supervisor | Mack Hilliard |
 
 ## Orchestra
 
@@ -502,8 +510,6 @@ No stage crew credits recorded.
 | Book | Harold Orlob |
 | Lyrics | Harold Orlob |
 | Music | Harold Orlob |
-| Production Supervisor | Mack Hilliard |
-| production supervisor | Mack Hilliard |
 | saxaphone | Nadine Winstead |
 
 ## Box Office
@@ -526,7 +532,6 @@ No plot summary recorded.
 
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.

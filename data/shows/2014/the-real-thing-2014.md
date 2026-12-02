@@ -269,6 +269,9 @@ people:
     - role: "production stage manager"
       name: "Charles Means"
       person_id: "16737"
+    - role: "dialect coach"
+      name: "Kate Wilson"
+      person_id: "62142"
     - role: "props supervisor"
       name: "Kathy FabianPropstar"
       person_id: "62716"
@@ -284,6 +287,9 @@ people:
     - role: "Casting"
       name: "Carrie Gardner"
       person_id: "15107"
+    - role: "Dialect Coach"
+      name: "Kate Wilson"
+      person_id: "62142"
     - role: "Props Supervisor"
       name: "Kathy FabianPropstar"
       person_id: "62716"
@@ -320,6 +326,9 @@ people:
     - role: "Interactive Marketing"
       name: "Situation Interactive"
       person_id: "100362"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -568,14 +577,17 @@ No music credits recorded.
 | Associate Properties Supervisor | John Estep |
 | Casting | Carrie Gardner, Jim Carnahan |
 | Company Manager | Carly DiFulvio Allen |
+| Dialect Coach | Kate Wilson |
 | General Manager | Denise Cooper |
 | General Press Representative | Polk &amp; Co. |
 | Interactive Marketing | Situation Interactive |
 | Press Representative | Alexandra Cutler, Jeffrey Fauver, Jessica Johnson, Matt Polk |
+| Production Photographer | Joan Marcus |
 | Production Stage Manager | Charles Means |
 | Props Supervisor | Kathy FabianPropstar |
 | Roundabout General Manager | Sydney Beers |
 | Stage Manager | Samantha Watson |
+| dialect coach | Kate Wilson |
 | production stage manager | Charles Means |
 | props supervisor | Kathy FabianPropstar |
 
@@ -587,11 +599,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Dialect Coach | Kate Wilson |
 | Production Management | Aurora Productions |
-| Production Photographer | Joan Marcus |
 | Set Design | David Zinn |
-| dialect coach | Kate Wilson |
 | set design | David Zinn |
 
 ## Box Office

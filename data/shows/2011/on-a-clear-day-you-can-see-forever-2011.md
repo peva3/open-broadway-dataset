@@ -374,6 +374,10 @@ people:
       role: "Additional Orchestrations"
       name: "Larry Blank"
       person_id: "64649"
+    - department: "music"
+      role: "Vocal & Instrumental Music Arrangements"
+      name: "Lawrence Yurman"
+      person_id: "65415"
     - department: "writing"
       role: "bookwriter (new book)"
       name: "Peter Parnell"
@@ -571,10 +575,22 @@ people:
     - role: "Associate Producer"
       name: "Stage Ventures"
       person_id: "pbp-stageventures"
+    - role: "Original Presenter"
+      name: "New York Stage and Film Company"
+      person_id: "pbp-newyorkstageandfilmcompany"
+    - role: "Original Presenter"
+      name: "Powerhouse Theater"
+      person_id: "pbp-powerhousetheater"
   crew:
     - role: "press representative"
       name: "The Hartman Group"
       person_id: "103794"
+    - role: "Music Preparation Services"
+      name: "Anixter Rice Music Services"
+      person_id: "pbp-anixterricemusicservices"
+    - role: "Dance Captain"
+      name: "Patrick O'Neill"
+      person_id: "87243"
     - role: "Properties Coordinator"
       name: "Kathy FabianPropstar"
       person_id: "62716"
@@ -587,6 +603,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Steve Henry"
       person_id: "pbp-stevehenry"
+    - role: "Technical Supervisor"
+      name: "Sam Ellis"
+      person_id: "98076"
     - role: "Casting"
       name: "Jim Carnahan"
       person_id: "55454"
@@ -967,6 +986,7 @@ No guest appearances recorded.
 | Conductor | Lawrence Yurman |
 | Music Director | Lawrence Yurman |
 | Orchestrations | Doug Besterman |
+| Vocal & Instrumental Music Arrangements | Lawrence Yurman |
 | composer | Richard Rodgers |
 | lyricist | Alan Jay Lerner |
 | musical director | Lawrence Yurman |
@@ -1014,6 +1034,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Stage Ventures |
+| Original Presenter | New York Stage and Film Company, Powerhouse Theater |
 | Producer | Adam Blanshay, Alexandra Jupin, Bernard Abrams, Brannon Wiles, Broadway+Across+America, Carlos Arana, Christopher Maring, Ira Pittelman, Jacki Barlia Florin, Joseph Smith, Liza Lerner, Margot Astrachan, Martian Entertainment, Michael McCabe, Michael Speyer, Michael Watt, Paul Boskind, Paul Chau, Richard Speciale, Takonkiet Viravan, Tom Hulce |
 | associate producer | Stageventures 2010 Limited Partnership |
 | producer | Brannon Wiles |
@@ -1027,13 +1048,16 @@ No guest appearances recorded.
 | Assistant Stage Manager | Steve Henry |
 | Casting | Jim Carnahan, Stephen Kopel |
 | Company Manager | James Lawson |
+| Dance Captain | Patrick O'Neill |
 | General Manager | The Charlotte Wilcox Company |
 | General Press Representative | The Hartman Group |
 | Marketing | Anne Rippey, Type A Marketing |
+| Music Preparation Services | Anixter Rice Music Services |
 | Press Representative | Leslie Papa, Michael Hartman, Whitney Holden Gore |
 | Production Stage Manager | Lisa Iacucci |
 | Properties Coordinator | Kathy FabianPropstar |
 | Stage Manager | Rachel Wolff |
+| Technical Supervisor | Sam Ellis |
 | press representative | The Hartman Group |
 
 ## Orchestra
@@ -1058,20 +1082,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Dance Captain | Patrick O'Neill |
 | Developmental Lab Production | Vineyard Theatre |
 | Lyrics | Alan Jay Lerner |
 | Music | Burton Lane |
 | Music Coordinator | John Miller |
-| Music Preparation Services | Anixter Rice Music Services |
 | New Book | Peter Parnell |
 | Original Book | Alan Jay Lerner |
-| Original Presenter | New York Stage and Film Company, Powerhouse Theater |
 | Photographer | Paul Kolnik |
 | Re-Conception | Michael Mayer |
 | Technical Supervision | Hudson Theatrical Associates |
-| Technical Supervisor | Sam Ellis |
-| Vocal & Instrumental Music Arrangements | Lawrence Yurman |
 
 ## Box Office
 

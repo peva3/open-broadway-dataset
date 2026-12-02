@@ -140,7 +140,8 @@ def test_staff_rows_classify_and_skip_venue_rows():
     assert "Assistant Stage Manager" in roles
     assert "Press Representative" in roles
     assert "Theatre Owned / Operated" not in roles
-    assert "Assistant to Mr. Merrick" not in roles
+    # Assistants are real staff credits, so they survive as crew.
+    assert "Assistant to Mr. Merrick" in roles
     # The block repeats at the bottom of the page; de-duplication keeps one.
     assert [row.name for row in rows if row.role == "Producer"] == ["David Merrick"]
 

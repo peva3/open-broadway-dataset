@@ -709,6 +709,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Gentleman of the Ensemble"
+      performer: "David Leight"
+      person_id: "21978"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ensemble"
+      performer: "Madge Smylle"
+      person_id: "ibdbp-madgesmylle"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -729,8 +743,24 @@ people:
       role: "Musical Director"
       name: "Al Goodman"
       person_id: "1586"
+    - department: "music"
+      role: "Composer"
+      name: "Sigmund Romberg"
+      person_id: "100216"
+    - department: "music"
+      role: "Lyricist"
+      name: "Irving Caesar"
+      person_id: "48728"
+    - department: "music"
+      role: "Musical Director"
+      name: "Frank Cork"
+      person_id: "35329"
     - department: "writing"
       role: "bookwriter"
+      name: "Edward Childs Carpenter"
+      person_id: "27763"
+    - department: "writing"
+      role: "Book Writer"
       name: "Edward Childs Carpenter"
       person_id: "27763"
     - department: "direction"
@@ -741,6 +771,10 @@ people:
       role: "Musical Number Staging"
       name: "Bobby Connolly"
       person_id: "12262"
+    - department: "direction"
+      role: "Stage Director"
+      name: "Frederick B Manatt"
+      person_id: "36859"
     - department: "design"
       role: "costume designer"
       name: "Charles Le Maire"
@@ -757,6 +791,14 @@ people:
       role: "Costume Design"
       name: "Charles LeMaire"
       person_id: "16631"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Joseph Urban"
+      person_id: "60074"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Charles LeMaire"
+      person_id: "16631"
   producers:
     - role: "producer"
       name: "George White"
@@ -764,7 +806,16 @@ people:
     - role: "Producer"
       name: "George White"
       person_id: "39604"
-  crew: []
+  crew:
+    - role: "General Manager"
+      name: "Al Lee"
+      person_id: "pbp-allee"
+    - role: "Stage Manager"
+      name: "Zack Caulley"
+      person_id: "ibdbp-zackcaulley"
+    - role: "Press Representative"
+      name: "Nat N Dorfman"
+      person_id: "83740"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -807,7 +858,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -889,6 +939,7 @@ No pre-Broadway engagement recorded.
 | Gentleman of the Ensemble | Carl Weber |
 | Gentleman of the Ensemble | Carroll Godwin |
 | Gentleman of the Ensemble | David Leigh |
+| Gentleman of the Ensemble | David Leight |
 | Gentleman of the Ensemble | David Norton |
 | Gentleman of the Ensemble | Edward Martin |
 | Gentleman of the Ensemble | George Collins |
@@ -932,6 +983,7 @@ No pre-Broadway engagement recorded.
 | Lady of the Ensemble | Paula Sands |
 | Lady of the Ensemble | Peggy Ring |
 | Lady of the Ensemble | Ruth Doran |
+| Lady of the Ensemble | Madge Smylle |
 | Lady of the Ensemble | Anne Collins |
 | Lazare | Frederick B Manatt |
 | Leon Tabar; Toby | Milton Douglas |
@@ -975,7 +1027,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Musical Director | Al Goodman |
+| Composer | Sigmund Romberg |
+| Lyricist | Irving Caesar |
+| Musical Director | Al Goodman, Frank Cork |
 | composer | Sigmund Romberg |
 | lyricist | Irving Caesar |
 | musical director | Al Goodman |
@@ -986,13 +1040,16 @@ No guest appearances recorded.
 | --- | --- |
 | Director | George White |
 | Musical Number Staging | Bobby Connolly |
+| Stage Director | Frederick B Manatt |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
 | Costume Design | Charles LeMaire |
+| Costume Designer | Charles LeMaire |
 | Scenic Design | Joseph Urban |
+| Scenic Designer | Joseph Urban |
 | costume designer | Charles Le Maire |
 | scenic designer | Joseph Urban |
 
@@ -1005,7 +1062,11 @@ No guest appearances recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| General Manager | Al Lee |
+| Press Representative | Nat N Dorfman |
+| Stage Manager | Zack Caulley |
 
 ## Orchestra
 
@@ -1040,7 +1101,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
@@ -1053,3 +1113,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Melody (musical)](https://en.wikipedia.org/wiki/Melody_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/melody-11719): opening-night credits, orchestra and understudies.

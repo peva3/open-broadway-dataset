@@ -267,6 +267,10 @@ people:
       name: "David Henry Hwang"
       person_id: "21838"
     - department: "writing"
+      role: "Dramaturg"
+      name: "Julie Taymor"
+      person_id: "61244"
+    - department: "writing"
       role: "Writer"
       name: "David Henry Hwang"
       person_id: "21838"
@@ -474,6 +478,9 @@ people:
     - role: "general manager richards / climan, inc."
       name: "Tamar Climan"
       person_id: "102973"
+    - role: "Fitness & Nutrition Coach"
+      name: "Joe Rosko"
+      person_id: "pbp-joerosko"
     - role: "Casting"
       name: "Telsey + Company"
       person_id: "103384"
@@ -486,12 +493,21 @@ people:
     - role: "Casting"
       name: "Adam Caldwell"
       person_id: "760"
+    - role: "Dance Captain"
+      name: "Erica Wong"
+      person_id: "31314"
     - role: "Production Stage Manager"
       name: "Robert Bennett"
       person_id: "93759"
     - role: "Assistant Stage Manager"
       name: "Jereme Kyle Lewis"
       person_id: "pbp-jeremekylelewis"
+    - role: "Fight Captain"
+      name: "Emmanuel Brown"
+      person_id: "30931"
+    - role: "Dialect Coach"
+      name: "Kate Wilson"
+      person_id: "62142"
     - role: "General Manager"
       name: "RichardsCliman Inc"
       person_id: "93289"
@@ -519,6 +535,9 @@ people:
     - role: "Digital Marketing"
       name: "Situation Interactive"
       person_id: "100362"
+    - role: "Production Photographer"
+      name: "Matthew Murphy"
+      person_id: "pbp-matthewmurphy"
     - role: "Casting"
       name: "Adam Caldwell, CSA"
       person_id: "ibdbp-adamcaldwellcsa"
@@ -797,10 +816,15 @@ No music credits recorded.
 | Assistant Stage Manager | Jereme Kyle Lewis |
 | Casting | Adam Caldwell, Adam Caldwell, CSA, Karyn Casl, Karyn Casl, CSA, Telsey + Company, Will Cantler, CSA, William Cantler |
 | Company Manager | Bruce Klinger |
+| Dance Captain | Erica Wong |
+| Dialect Coach | Kate Wilson |
 | Digital Marketing | Situation Interactive |
+| Fight Captain | Emmanuel Brown |
+| Fitness & Nutrition Coach | Joe Rosko |
 | General Manager | RichardsCliman Inc |
 | General Press Representative | Polk &amp; Co. |
 | Press Representative | Lauren Murphy, Matt Polk, Polk  Co, Tom D'Ambrosio |
+| Production Photographer | Matthew Murphy |
 | Production Stage Manager | Robert Bennett |
 | general manager | RichardsCliman Inc |
 | general manager richards / climan, inc. | Tamar Climan |
@@ -817,16 +841,10 @@ No music credits recorded.
 | --- | --- |
 | Consultant | Chinese Theatre Works, Oskar Eustis |
 | Cultural Advisor | Joanna C. Lee, Ken Smith |
-| Dance Captain | Erica Wong |
-| Dialect Coach | Kate Wilson |
-| Dramaturg | Julie Taymor |
-| Fight Captain | Emmanuel Brown |
-| Fitness & Nutrition Coach | Joe Rosko |
 | Masks & Puppets | Stephen Kaplan |
 | Original Music and Soundscapes Composed by | Elliot Goldenthal |
 | Peking Opera Trainer & Consultant | Kuang-Yu Fong |
 | Produced in association with | Alix Ritchie, Jeffrey Sosnick, Kades-Reese, Storyboard Entertainment |
-| Production Photographer | Matthew Murphy |
 | Technical Supervision | Hudson Theatrical Associates |
 | original music | Elliot Goldenthal |
 

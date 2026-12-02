@@ -333,15 +333,24 @@ people:
     - role: "production stage manager"
       name: "James Gelb"
       person_id: "51555"
+    - role: "production assistant"
+      name: "Jemison Hammond"
+      person_id: "54388"
     - role: "assistant stage manager"
       name: "Joanne Taylor"
       person_id: "56142"
     - role: "stage manager"
       name: "Louis Criss"
       person_id: "69028"
+    - role: "music contractor"
+      name: "Meyer Davis"
+      person_id: "78364"
     - role: "business manager"
       name: "Victor Samrock"
       person_id: "107230"
+    - role: "Music Contractor"
+      name: "Meyer Davis"
+      person_id: "78364"
     - role: "Production Stage Manager"
       name: "James S Gelb"
       person_id: "52116"
@@ -664,13 +673,16 @@ No guest appearances recorded.
 | Assistant Stage Manager | Joanne Taylor |
 | Business Manager | Victor Samrock |
 | Company Manager | George Oshrin, Morry Efron |
+| Music Contractor | Meyer Davis |
 | Press Representative | David Powers, Harvey B Sabinson, Karl Bernstein, Karl N Bernstein |
 | Production Stage Manager | James Gelb, James S Gelb |
 | Stage Manager | Louis Criss |
 | assistant stage manager | Joanne Taylor |
 | business manager | Victor Samrock |
 | company manager | George Oshrin |
+| music contractor | Meyer Davis |
 | press representative | Harvey B Sabinson |
+| production assistant | Jemison Hammond |
 | production stage manager | James Gelb |
 | stage manager | Louis Criss |
 
@@ -682,11 +694,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Music Contractor | Meyer Davis |
 | Produced In Association With | Henry M Margolis |
 | Translator | Christopher Fry |
-| music contractor | Meyer Davis |
-| production assistant | Jemison Hammond |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

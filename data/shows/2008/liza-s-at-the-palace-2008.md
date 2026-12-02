@@ -78,7 +78,15 @@ people:
       name: "Ralph Burns"
       person_id: "91023"
     - department: "music"
+      role: "Music Arrangements"
+      name: "Ralph Burns"
+      person_id: "91023"
+    - department: "music"
       role: "Orchestrations"
+      name: "Ned Ginsburg"
+      person_id: "pbp-nedginsburg"
+    - department: "music"
+      role: "Music Arrangements"
       name: "Ned Ginsburg"
       person_id: "pbp-nedginsburg"
     - department: "music"
@@ -86,7 +94,15 @@ people:
       name: "Marvin Hamlisch"
       person_id: "75467"
     - department: "music"
+      role: "Music Arrangements"
+      name: "Marvin Hamlisch"
+      person_id: "75467"
+    - department: "music"
       role: "Orchestrations"
+      name: "Sonny Kompanek"
+      person_id: "pbp-sonnykompanek"
+    - department: "music"
+      role: "Music Arrangements"
       name: "Sonny Kompanek"
       person_id: "pbp-sonnykompanek"
     - department: "music"
@@ -94,7 +110,15 @@ people:
       name: "Don Sebesky"
       person_id: "24103"
     - department: "music"
+      role: "Music Arrangements"
+      name: "Don Sebesky"
+      person_id: "24103"
+    - department: "music"
       role: "Orchestrations"
+      name: "Artie Schroek"
+      person_id: "pbp-artieschroek"
+    - department: "music"
+      role: "Music Arrangements"
       name: "Artie Schroek"
       person_id: "pbp-artieschroek"
     - department: "music"
@@ -106,11 +130,19 @@ people:
       name: "Billy Stritch"
       person_id: "11622"
     - department: "music"
+      role: "Music Arrangements"
+      name: "Billy Stritch"
+      person_id: "11622"
+    - department: "music"
       role: "Vocal Arrangements"
       name: "Billy Stritch"
       person_id: "11622"
     - department: "music"
       role: "Orchestrations"
+      name: "Torrie Zito"
+      person_id: "106016"
+    - department: "music"
+      role: "Music Arrangements"
       name: "Torrie Zito"
       person_id: "106016"
     - department: "music"
@@ -157,6 +189,10 @@ people:
       role: "Music orchestrated by"
       name: "Torrie Zito"
       person_id: "106016"
+    - department: "writing"
+      role: "Additional Material"
+      name: "David Zippel"
+      person_id: "22452"
     - department: "direction"
       role: "director"
       name: "Ron Lewis"
@@ -256,12 +292,24 @@ people:
       name: "Gary Labriola"
       person_id: "37728"
   crew:
+    - role: "Music Contractor"
+      name: "Ross Konikoff"
+      person_id: "pbp-rosskonikoff"
+    - role: "Music Preparation"
+      name: "Chelsea Music Services, Inc."
+      person_id: "pbp-chelseamusicservicesinc"
     - role: "Production Stage Manager"
       name: "Matt Berman"
       person_id: "76551"
+    - role: "Dance Captain"
+      name: "Tiger Martina"
+      person_id: "pbp-tigermartina"
     - role: "Assistant Stage Manager"
       name: "Rocky Noel"
       person_id: "pbp-rockynoel"
+    - role: "Technical Supervisor"
+      name: "Fred Gallo Jr."
+      person_id: "36409"
     - role: "Company Manager"
       name: "Petrina Moritz"
       person_id: "pbp-petrinamoritz"
@@ -518,6 +566,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Conductor | Michael Berkowitz |
+| Music Arrangements | Artie Schroek, Billy Stritch, Don Sebesky, Marvin Hamlisch, Ned Ginsburg, Ralph Burns, Sonny Kompanek, Torrie Zito |
 | Music orchestrated by | Artie Schroek, Billy Stritch, Don Sebesky, Marvin Hamlisch, Ned Ginsburg, Ralph Burns, Sonny Kompanek, Torrie Zito |
 | Musical Supervisor | Billy Stritch |
 | Orchestrations | Artie Schroek, Billy Stritch, Don Sebesky, Marvin Hamlisch, Ned Ginsburg, Ralph Burns, Sonny Kompanek, Torrie Zito |
@@ -569,10 +618,14 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Stage Manager | Rocky Noel |
 | Company Manager | Petrina Moritz |
+| Dance Captain | Tiger Martina |
 | General Manager | Niko Companies, Ltd. |
 | Marketing | HHC Marketing |
+| Music Contractor | Ross Konikoff |
+| Music Preparation | Chelsea Music Services, Inc. |
 | Press Representative | Alice Cromarty, Cromarty and Company, Peter Cromarty |
 | Production Stage Manager | Matt Berman |
+| Technical Supervisor | Fred Gallo Jr. |
 
 ## Orchestra
 
@@ -592,13 +645,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Additional Material | David Zippel |
-| Dance Captain | Tiger Martina |
 | General Management | Niko Companies, Ltd. |
-| Music Arrangements | Artie Schroek, Billy Stritch, Don Sebesky, Marvin Hamlisch, Ned Ginsburg, Ralph Burns, Sonny Kompanek, Torrie Zito |
-| Music Contractor | Ross Konikoff |
-| Music Preparation | Chelsea Music Services, Inc. |
-| Technical Supervisor | Fred Gallo Jr. |
 
 ## Box Office
 

@@ -141,6 +141,9 @@ people:
     - role: "Stage Manager"
       name: "Amber Jones"
       person_id: "pbp-amberjones"
+    - role: "NY Technical Supervisor"
+      name: "Neil A Mazzella"
+      person_id: "84093"
     - role: "Company Manager"
       name: "Adam Kief"
       person_id: "pbp-adamkief"
@@ -390,6 +393,7 @@ No guest appearances recorded.
 | General Manager | Bespoke Theatricals, Stiletto Entertainment |
 | General Press Representative | DKC/O&amp;M |
 | Marketing | SPOTCo, Inc., SpotCo |
+| NY Technical Supervisor | Neil A Mazzella |
 | Press Representative | Andy Snyder, Michael Jorgensen, O+M Co, Philip Carrubba, Rick Miramontez, Varela Media |
 | Production Manager | Sacha Bambadji |
 | Stage Manager | Amber Jones, Amber Martin |
@@ -411,7 +415,6 @@ No guest appearances recorded.
 | --- | --- |
 | Background Vocals | Kye Brackett, Sharon Hendrix |
 | General Management | Bespoke Theatricals |
-| NY Technical Supervisor | Neil A Mazzella |
 | Public Relations for Mr. Manilow | Varela Media |
 | Special Material | Larry Amoros |
 | creator | Barry Manilow |

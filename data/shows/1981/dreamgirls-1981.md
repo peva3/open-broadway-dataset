@@ -948,24 +948,57 @@ people:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "dance captain"
+      name: "Brenda Braxton"
+      person_id: "12704"
+    - role: "production assistant"
+      name: "Charles Suisman"
+      person_id: "17022"
+    - role: "assistant to mr. munderloh"
+      name: "Cynthia J Hawkins"
+      person_id: "20209"
     - role: "press representative"
       name: "Diane Judge"
       person_id: "23385"
     - role: "general manager"
       name: "Gary Gunas"
       person_id: "37708"
+    - role: "assistant to ms. musser"
+      name: "Gregg Marriner"
+      person_id: "41937"
     - role: "production stage manager"
       name: "Jeff Hamlin"
       person_id: "54180"
     - role: "casting consultant"
       name: "Johnson Liff Associates"
       person_id: "58990"
+    - role: "assistant to mr. wagner"
+      name: "Linda Hacker"
+      person_id: "67756"
+    - role: "music preparation supervisor"
+      name: "Mathilde Pincus"
+      person_id: "76532"
     - role: "general press representative"
       name: "Merle Debuskey"
       person_id: "78261"
+    - role: "music contractor"
+      name: "\"Red\" Seymour Press"
+      person_id: "99366"
     - role: "stage manager"
       name: "Zane Weiner"
       person_id: "112519"
+    - role: "Music Contractor"
+      name: "Seymour Red Press"
+      person_id: "99389"
+    - role: "Music Preparation Supervisor"
+      name: "Mathilde Pincus"
+      person_id: "76532"
+    - role: "Music Preparation Supervisor"
+      name: "Al Miller"
+      person_id: "pbp-almiller"
+    - role: "Music Preparation Supervisor"
+      name: "Bob Holloway"
+      person_id: "pbp-bobholloway"
     - role: "Production Stage Manager"
       name: "Jeff Hamlin"
       person_id: "54180"
@@ -981,6 +1014,9 @@ people:
     - role: "Casting Consultant"
       name: "Johnson Liff Associates"
       person_id: "58990"
+    - role: "Dance Captain"
+      name: "Brenda Braxton"
+      person_id: "12704"
     - role: "General Manager"
       name: "Marvin A. Krauss Associates"
       person_id: "pbp-marvinakraussassociates"
@@ -1854,17 +1890,27 @@ No guest appearances recorded.
 | Assistant Stage Manager | Jacqueline Yancey |
 | Casting | OLAIYA |
 | Casting Consultant | Johnson Liff Associates |
+| Dance Captain | Brenda Braxton |
 | General Manager | Eric M. Angelson, Gary Gunas, Marvin A. Krauss Associates, Marvin A. Krauss Associates, Inc., Steven C Callahan |
 | General Press Representative | Merle Debuskey |
+| Music Contractor | Seymour Red Press |
+| Music Preparation Supervisor | Al Miller, Bob Holloway, Mathilde Pincus |
 | Press Representative | Diane Judge |
 | Production Stage Manager | Jeff Hamlin |
 | Stage Manager | Frank di Filia, Zane Weiner |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| assistant to mr. munderloh | Cynthia J Hawkins |
+| assistant to mr. wagner | Linda Hacker |
+| assistant to ms. musser | Gregg Marriner |
 | casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting consultant | Johnson Liff Associates |
+| dance captain | Brenda Braxton |
 | general manager | Gary Gunas |
 | general press representative | Merle Debuskey |
+| music contractor | "Red" Seymour Press |
+| music preparation supervisor | Mathilde Pincus |
 | press representative | Diane Judge |
+| production assistant | Charles Suisman |
 | production stage manager | Jeff Hamlin |
 | stage manager | Zane Weiner |
 
@@ -1886,21 +1932,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Book | Tom Eyen |
-| Dance Captain | Brenda Braxton |
 | Lyrics | Tom Eyen |
 | Management Associate | Allan Williams, Jeff Capitola, Joey Parnes |
 | Music | Henry Krieger |
-| Music Contractor | Seymour Red Press |
-| Music Preparation Supervisor | Al Miller, Bob Holloway, Mathilde Pincus |
 | Technical Coordinator | Arthur P Siccardi |
-| assistant to mr. munderloh | Cynthia J Hawkins |
-| assistant to mr. wagner | Linda Hacker |
-| assistant to ms. musser | Gregg Marriner |
-| dance captain | Brenda Braxton |
 | management associate | Joey Parnes |
-| music contractor | "Red" Seymour Press |
-| music preparation supervisor | Mathilde Pincus |
-| production assistant | Charles Suisman |
 | technical coordinator | Arthur Siccardi |
 
 ## Box Office

@@ -304,6 +304,10 @@ people:
       role: "Orchestrations"
       name: "Mike Morris"
       person_id: "79622"
+    - department: "writing"
+      role: "Dramaturg"
+      name: "Jama McMahon"
+      person_id: "pbp-jamamcmahon"
     - department: "direction"
       role: "Director"
       name: "Christopher Gattelli"
@@ -472,6 +476,24 @@ people:
       name: "Taylor Tranfaglia"
       person_id: "pbp-taylortranfaglia"
   crew:
+    - role: "Synthesizer Programmer"
+      name: "Randy Cohen Keyboards"
+      person_id: "pbp-randycohenkeyboards"
+    - role: "Synthesizer Programmer"
+      name: "Sam Starobin"
+      person_id: "pbp-samstarobin"
+    - role: "Synthesizer Programmer"
+      name: "Drew Nichols"
+      person_id: "pbp-drewnichols"
+    - role: "Synthesizer Programmer"
+      name: "Nick Schenkel"
+      person_id: "pbp-nickschenkel"
+    - role: "Synthesizer Programmer"
+      name: "Tim Crook"
+      person_id: "pbp-timcrook"
+    - role: "Creative Consultant"
+      name: "Sarah Schneider"
+      person_id: "pbp-sarahschneider"
     - role: "Casting"
       name: "The Telsey Office"
       person_id: "pbp-thetelseyoffice"
@@ -481,6 +503,9 @@ people:
     - role: "Casting"
       name: "Kristian Charbonier"
       person_id: "pbp-kristiancharbonier"
+    - role: "Dance Captain"
+      name: "Lauralyn Mcclelland"
+      person_id: "65044"
     - role: "Production Stage Manager"
       name: "Matthew Lacey"
       person_id: "76722"
@@ -529,6 +554,9 @@ people:
     - role: "Digital Marketing"
       name: "SINE Digital"
       person_id: "pbp-sinedigital"
+    - role: "Assistant Dance Captain"
+      name: "Brandon Block"
+      person_id: "pbp-brandonblock"
     - role: "Associate General Manager"
       name: "Vivian Yining Cao"
       person_id: "pbp-vivianyiningcao"
@@ -1477,11 +1505,14 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising & Marketing | AKA |
 | Assistant Company Manager | Abri Berg |
+| Assistant Dance Captain | Brandon Block |
 | Assistant General Manager | Vivian Yining Cao |
 | Assistant Stage Manager | Michael Domue |
 | Associate General Manager | Vivian Yining Cao |
 | Casting | Bernard Telsey, Kristian Charbonier, The Telsey Office |
 | Company Manager | Carrie Jablansky |
+| Creative Consultant | Sarah Schneider |
+| Dance Captain | Lauralyn Mcclelland |
 | Digital Marketing | SINE Digital |
 | General Manager | TT Partners |
 | General Press Representative | Rubenstein |
@@ -1491,6 +1522,7 @@ No guest appearances recorded.
 | Production Stage Manager | Matthew Lacey |
 | Rehearsal Stage Manager | Rodrigo Herrera |
 | Stage Manager | Willie Porter |
+| Synthesizer Programmer | Drew Nichols, Nick Schenkel, Randy Cohen Keyboards, Sam Starobin, Tim Crook |
 
 ## Orchestra
 
@@ -1513,12 +1545,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Dance Captain | Brandon Block |
 | Based on the Apple TV+ series “Schmigadoon!” co-created by | Cinco Paul, Ken Daurio |
 | Book | Cinco Paul |
-| Creative Consultant | Sarah Schneider |
-| Dance Captain | Lauralyn Mcclelland |
-| Dramaturg | Jama McMahon |
 | General Management | Brittany Weber, David Turner |
 | Lyrics | Cinco Paul |
 | Music | Cinco Paul |
@@ -1528,7 +1556,6 @@ No guest appearances recorded.
 | Music Supervision & Arrangements | David Chase |
 | Production Management | Juniper Street Productions |
 | Production Photography | Evan Zimmerman, Matthew Murphy, MurphyMade |
-| Synthesizer Programmer | Drew Nichols, Nick Schenkel, Randy Cohen Keyboards, Sam Starobin, Tim Crook |
 
 ## Box Office
 

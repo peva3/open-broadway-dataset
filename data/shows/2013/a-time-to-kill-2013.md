@@ -498,6 +498,18 @@ people:
     - role: "Stage Manager"
       name: "David Sugarman"
       person_id: "22327"
+    - role: "Fight Captain"
+      name: "Dashiell Eaves"
+      person_id: "21374"
+    - role: "Dialect Coach"
+      name: "Stephen Gabis"
+      person_id: "101270"
+    - role: "Technical Supervisor"
+      name: "Peter Fulbright"
+      person_id: "89162"
+    - role: "Technical Supervisor"
+      name: "Tech Production Services, Inc."
+      person_id: "pbp-techproductionservicesinc"
     - role: "Casting"
       name: "The TRC Company"
       person_id: "pbp-thetrccompany"
@@ -519,6 +531,12 @@ people:
     - role: "Advertising & Marketing"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Special Promotions"
+      name: "Jeffrey Solis"
+      person_id: "54353"
+    - role: "Production Photographer"
+      name: "Carol Rosegg"
+      person_id: "14815"
     - role: "General Manager"
       name: "101 Productions, Ltd."
       person_id: "pbp-101productionsltd"
@@ -771,12 +789,17 @@ No music credits recorded.
 | Advertising & Marketing | Serino Coyne |
 | Casting | Tara Rubin Casting, The TRC Company |
 | Company Manager | Jennifer Hindman Kemp |
+| Dialect Coach | Stephen Gabis |
+| Fight Captain | Dashiell Eaves |
 | General Manager | 101 Productions, Ltd. |
 | General Press Representative | DKC/O&amp;M |
 | Marketing | Serino Coyne |
 | Press Representative | O+M Co, Pete Sanders, Rick Miramontez, Scott Braun |
+| Production Photographer | Carol Rosegg |
 | Production Stage Manager | James Latus |
+| Special Promotions | Jeffrey Solis |
 | Stage Manager | David Sugarman |
+| Technical Supervisor | Peter Fulbright, Tech Production Services, Inc. |
 
 ## Orchestra
 
@@ -786,15 +809,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Dialect Coach | Stephen Gabis |
 | Digital Outreach & Website | Serino Coyne |
-| Fight Captain | Dashiell Eaves |
 | General Management | 101 Productions, Ltd. |
 | Original Novel | John Grisham |
 | Originally presented by | Arena Stage |
-| Production Photographer | Carol Rosegg |
-| Special Promotions | Jeffrey Solis |
-| Technical Supervisor | Peter Fulbright, Tech Production Services, Inc. |
 | adaptor | Rupert Holmes |
 | dialect consultant | Lynn Watson |
 

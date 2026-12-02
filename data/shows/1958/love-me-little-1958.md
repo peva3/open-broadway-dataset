@@ -194,6 +194,9 @@ people:
       name: "Alexander H Cohen"
       person_id: "2633"
   crew:
+    - role: "production associate"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "stage manager"
       name: "Leonard Patrick"
       person_id: "66432"
@@ -203,6 +206,9 @@ people:
     - role: "production stage manager"
       name: "Mary Ellen Hecht"
       person_id: "75739"
+    - role: "Production Associate"
+      name: "Arthur C. Twitchell, Jr."
+      person_id: "pbp-arthurctwitchelljr"
     - role: "Production Stage Manager"
       name: "Mary Ellen Hecht"
       person_id: "75739"
@@ -391,9 +397,11 @@ No music credits recorded.
 | --- | --- |
 | General Manager | Robert Alex Baron |
 | Press Representative | Martin Shwartz, Richard Maney |
+| Production Associate | Arthur C. Twitchell, Jr. |
 | Production Stage Manager | Mary Ellen Hecht |
 | Stage Manager | Edmund Roney, Leonard Patrick, Marc Vinson |
 | press representative | Martin Shwartz |
+| production associate | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Mary Ellen Hecht |
 | stage manager | Leonard Patrick |
 
@@ -406,8 +414,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | From the Novel by | Amanda Vail |
-| Production Associate | Arthur C. Twitchell, Jr. |
-| production associate | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

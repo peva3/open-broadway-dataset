@@ -52,6 +52,10 @@ people:
       role: "music arranger"
       name: "Burt Wallace"
       person_id: "13565"
+    - department: "music"
+      role: "Music Arrangements"
+      name: "Burt Wallace"
+      person_id: "13565"
     - department: "writing"
       role: "playwright"
       name: "Philip Hayes Dean"
@@ -135,6 +139,12 @@ people:
       name: "Don Gregory"
       person_id: "23978"
   crew:
+    - role: "production photographer"
+      name: "Bert Andrews"
+      person_id: "9814"
+    - role: "production coordinator"
+      name: "Ed Gazich"
+      person_id: "26565"
     - role: "company manager"
       name: "L Liberatore"
       person_id: "64359"
@@ -156,6 +166,9 @@ people:
     - role: "general press representative"
       name: "Seymour Krawitz"
       person_id: "99379"
+    - role: "assistant to mr. reilly"
+      name: "Timothy Helgeson"
+      person_id: "105063"
     - role: "Production Stage Manager"
       name: "Phil Stein"
       person_id: "89631"
@@ -320,6 +333,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Music Arrangements | Burt Wallace |
 | music arranger | Burt Wallace |
 
 ## Direction and Choreography
@@ -367,10 +381,13 @@ No guest appearances recorded.
 | Production Stage Manager | Phil Stein |
 | Stage Manager | Louis Mascolo |
 | advertising | Lawrence Weiner And Associates |
+| assistant to mr. reilly | Timothy Helgeson |
 | company manager | L Liberatore |
 | general manager | Leonard A Mulhern |
 | general press representative | Seymour Krawitz |
 | press representative | Louise Weiner Ment |
+| production coordinator | Ed Gazich |
+| production photographer | Bert Andrews |
 | production stage manager | Phil Stein |
 | stage manager | Louis Mascolo |
 
@@ -384,15 +401,11 @@ No orchestra credits recorded.
 | --- | --- |
 | A Production Of | Cinegraph / Creative Image |
 | Dialect Consultant | Nora Dunfee |
-| Music Arrangements | Burt Wallace |
 | Music Consultant | William Luce |
 | Photographer | Bert Andrews |
 | Produced by Arrangement with | Carmen F Zollo |
 | Production Crew | Ed Gazich |
-| assistant to mr. reilly | Timothy Helgeson |
 | dialect consultant | Nora Dunfee |
-| production coordinator | Ed Gazich |
-| production photographer | Bert Andrews |
 | theatre owner / operator | The Nederlander Organization |
 
 ## Box Office

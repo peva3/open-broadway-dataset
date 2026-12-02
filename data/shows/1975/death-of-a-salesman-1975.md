@@ -315,6 +315,9 @@ people:
     - role: "circle in the square advertising"
       name: "Don Josephson"
       person_id: "24001"
+    - role: "production photographer"
+      name: "Inge Morath"
+      person_id: "48282"
     - role: "stage manager"
       name: "James Bernardi"
       person_id: "51218"
@@ -563,6 +566,7 @@ No guest appearances recorded.
 | circle in the square general press representative | Merle Debuskey |
 | company manager | William Conn |
 | press representative | Susan L Schulman |
+| production photographer | Inge Morath |
 | production stage manager | Randall Brooks |
 | stage manager | James Bernardi |
 
@@ -575,7 +579,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Photographer | Inge Morath |
-| production photographer | Inge Morath |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

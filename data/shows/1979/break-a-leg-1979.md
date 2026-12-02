@@ -254,6 +254,9 @@ people:
     - role: "advertising"
       name: "Ash  LeDonne"
       person_id: "7455"
+    - role: "production associate"
+      name: "Claire Nichtern"
+      person_id: "18399"
     - role: "casting"
       name: "Feuer  Ritzer"
       person_id: "33737"
@@ -266,6 +269,9 @@ people:
     - role: "production stage manager"
       name: "Peter Lawrence"
       person_id: "89290"
+    - role: "Production Associate"
+      name: "Claire Nichtern"
+      person_id: "18399"
     - role: "Production Stage Manager"
       name: "Peter Lawrence"
       person_id: "89290"
@@ -464,6 +470,7 @@ No music credits recorded.
 | Company Manager | James G Mennen, James Mennen |
 | General Manager | Gatchell & Neufeld, Ltd., Gatchell &amp; Neufeld, Ltd. |
 | General Press Representative | Solters & Roskin, Inc., Solters &amp; Roskin, Inc. |
+| Production Associate | Claire Nichtern |
 | Production Stage Manager | Peter Lawrence |
 | Stage Manager | Fred Chalfy, Jim Woolley |
 | advertising | Ash  LeDonne |
@@ -471,6 +478,7 @@ No music credits recorded.
 | company manager | James G Mennen |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| production associate | Claire Nichtern |
 | production stage manager | Peter Lawrence |
 | stage manager | Jim Woolley |
 
@@ -485,9 +493,7 @@ No orchestra credits recorded.
 | Japanese Movement Consultant | Atsumi Sakato |
 | Produced In Association With | Warner Plays, Inc. |
 | Produced in Association with | Arthur Mogull, Jerold H Rubenstein |
-| Production Associate | Claire Nichtern |
 | Technical Coordinator | Arthur P Siccardi |
-| production associate | Claire Nichtern |
 | technical coordinator | Arthur Siccardi |
 | theatre owner / operator | The Messrs Nederlander |
 

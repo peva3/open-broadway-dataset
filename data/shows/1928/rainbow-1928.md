@@ -836,7 +836,10 @@ people:
     - role: "Producer"
       name: "Philip Goodman"
       person_id: "89726"
-  crew: []
+  crew:
+    - role: "Production Supervisor"
+      name: "Philip Goodman"
+      person_id: "89726"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -879,7 +882,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -1087,7 +1089,9 @@ No guest appearances recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Supervisor | Philip Goodman |
 
 ## Orchestra
 
@@ -1100,7 +1104,6 @@ No orchestra credits recorded.
 | Book | Laurence Stallings, Oscar Hammerstein II |
 | Lyrics | Oscar Hammerstein II |
 | Music | Vincent Youmans |
-| Production Supervisor | Philip Goodman |
 
 ## Box Office
 
@@ -1123,7 +1126,6 @@ Set in the years 1849–1851, the plot follows the soldier Harry Stanton who is 
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.

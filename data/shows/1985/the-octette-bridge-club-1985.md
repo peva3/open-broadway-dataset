@@ -232,9 +232,15 @@ people:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "production photographer"
+      name: "Gerry Goodstein"
+      person_id: "40109"
     - role: "company manager"
       name: "Hans Hortig"
       person_id: "43107"
+    - role: "technical supervisor"
+      name: "Jeremiah J Harris"
+      person_id: "54704"
     - role: "casting"
       name: "Johnson Liff Associates"
       person_id: "58990"
@@ -247,15 +253,24 @@ people:
     - role: "general manager"
       name: "Inc. Theatre Now"
       person_id: "103987"
+    - role: "dialect coach"
+      name: "Tim Monich"
+      person_id: "104975"
     - role: "Production Stage Manager"
       name: "Steven Beckler"
       person_id: "101619"
     - role: "Stage Manager"
       name: "Lynne Guerra"
       person_id: "70499"
+    - role: "Technical Supervisor"
+      name: "Jeremiah J Harris"
+      person_id: "54704"
     - role: "Casting"
       name: "Johnson Liff Associates"
       person_id: "58990"
+    - role: "Dialect Coach"
+      name: "Tim Monich"
+      person_id: "104975"
     - role: "General Manager"
       name: "Theatre Now, Inc."
       person_id: "pbp-theatrenowinc"
@@ -507,17 +522,22 @@ No music credits recorded.
 | Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
 | Casting | Johnson Liff Associates |
 | Company Manager | Hans Hortig |
+| Dialect Coach | Tim Monich |
 | General Manager | Edward H Davis, Theatre Now, Inc. |
 | General Press Representative | Hunt / Pucci Associates |
 | Production Stage Manager | Steve Beckler, Steven Beckler |
 | Stage Manager | Lynne Guerra |
+| Technical Supervisor | Jeremiah J Harris |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Johnson Liff Associates |
 | company manager | Hans Hortig |
+| dialect coach | Tim Monich |
 | general manager | Inc. Theatre Now |
 | general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| production photographer | Gerry Goodstein |
 | production stage manager | Steve Beckler |
 | stage manager | Lynne Guerra |
+| technical supervisor | Jeremiah J Harris |
 
 ## Orchestra
 
@@ -527,13 +547,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Dialect Coach | Tim Monich |
 | Photographer | Gerry Goodstein |
 | Produced in association with | MTM Enterprises, Inc. |
-| Technical Supervisor | Jeremiah J Harris |
-| dialect coach | Tim Monich |
-| production photographer | Gerry Goodstein |
-| technical supervisor | Jeremiah J Harris |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

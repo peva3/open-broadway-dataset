@@ -1354,6 +1354,9 @@ people:
     - role: "general press representative"
       name: "Barlow Hartman Public Relations"
       person_id: "8447"
+    - role: "musical coordinator"
+      name: "Charles Gordon"
+      person_id: "16364"
     - role: "stage manager"
       name: "James Valletti"
       person_id: "52241"
@@ -1363,6 +1366,15 @@ people:
     - role: "production stage manager"
       name: "Sherry Cohen"
       person_id: "99814"
+    - role: "Synthesizer Programmer"
+      name: "Jesse C Vargas"
+      person_id: "55097"
+    - role: "Music Preparation"
+      name: "Jesse C Vargas"
+      person_id: "55097"
+    - role: "Assistant to Costume Coordinator"
+      name: "Derek Moreno"
+      person_id: "23126"
     - role: "Production Stage Manager"
       name: "Sherry Cohen"
       person_id: "99814"
@@ -1412,6 +1424,10 @@ people:
       name: "SPOTCo, Inc."
       person_id: "ibdbp-spotcoinc"
   orchestra:
+    - instrument: "Concert Master"
+      performer: "Jorge Avila"
+      person_id: "pbp-jorgeavila"
+      chair: null
     - instrument: "Violin"
       performer: "Jorge Avila"
       person_id: "pbp-jorgeavila"
@@ -1843,12 +1859,16 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | SPOTCo, Inc., SpotCo |
+| Assistant to Costume Coordinator | Derek Moreno |
 | General Press Representative | Barlow Hartman, Barlow Hartman Public Relations |
+| Music Preparation | Jesse C Vargas |
 | Press Representative | John Barlow, Michael Hartman |
 | Production Stage Manager | Sherry Cohen |
 | Stage Manager | Beverly Jenkins, James Valletti, Jenny Dewar, Kenneth J McGee, Kenneth McGee, Mahlon Kruse, Marci Glotzer, Stephen Gruse, Stephen R Gruse |
+| Synthesizer Programmer | Jesse C Vargas |
 | advertising | Inc. Spotco |
 | general press representative | Barlow Hartman Public Relations |
+| musical coordinator | Charles Gordon |
 | production stage manager | Sherry Cohen |
 | stage manager | James Valletti |
 
@@ -1863,6 +1883,7 @@ No guest appearances recorded.
 | Basson | Mark Thrasher |
 | Cello | Anik Oulianine, Laura Bontrager |
 | Clarinet | Steven J Greenfield |
+| Concert Master | Jorge Avila |
 | Drums | James Saporito |
 | Flute, Piccolo | Vincent DellaRocca |
 | French Horn | Theresa MacDonnell |
@@ -1879,22 +1900,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant to Costume Coordinator | Derek Moreno |
 | Based on an idea by | Tim Rice |
-| Concert Master | Jorge Avila |
 | Costume Coordinator | Michael Growler |
 | Lyrics | Tim Rice |
 | Music | Benny Andersson, Björn Ulvaeus |
 | Music Coordinator | Charles Gordon |
-| Music Preparation | Jesse C Vargas |
 | Original Broadway production presented by | 3 Knights Ltd., Robert Fox Ltd, The Shubert Organization |
 | Presented with special permission by the author of the original Broadway production | Richard Nelson |
 | Synthesizer 1 | Steve Marzullo |
 | Synthesizer 2 | Rob Preuss |
 | Synthesizer 3 | Jesse C Vargas |
-| Synthesizer Programmer | Jesse C Vargas |
 | costume coordinator | Michael Growler |
-| musical coordinator | Charles Gordon |
 
 ## Box Office
 

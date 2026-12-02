@@ -658,6 +658,10 @@ people:
       name: "Don Walker"
       person_id: "24133"
     - department: "music"
+      role: "Ballet Music Arrangements"
+      name: "Trude Rittman"
+      person_id: "106238"
+    - department: "music"
       role: "Composer"
       name: "Sigmund Romberg"
       person_id: "100216"
@@ -744,12 +748,30 @@ people:
     - role: "stage manager"
       name: "Bruce Savan"
       person_id: "13244"
+    - role: "assistant to miles white"
+      name: "Elinor Robbins"
+      person_id: "29358"
     - role: "press representative"
       name: "George Ross"
       person_id: "39330"
     - role: "general manager"
       name: "JH Del Bondio"
       person_id: "49908"
+    - role: "music preparation"
+      name: "Mathilde Pincus"
+      person_id: "76532"
+    - role: "orchestra personnel manager"
+      name: "Sol Gusikoff"
+      person_id: "100468"
+    - role: "assistant to eldon elder"
+      name: "Warwick Brown"
+      person_id: "109562"
+    - role: "Orchestra Personnel Manager"
+      name: "Sol Gusikoff"
+      person_id: "100468"
+    - role: "Music Preparation"
+      name: "Mathilde Pincus"
+      person_id: "76532"
     - role: "Production Stage Manager"
       name: "Bill Ross"
       person_id: "11259"
@@ -985,6 +1007,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Ballet Music Arrangements | Trude Rittman |
 | Choral Director | Sylvan Levin |
 | Composer | Sigmund Romberg |
 | Lyricist | Leo Robin |
@@ -1026,10 +1049,16 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | General Manager | JH Del Bondio, John H. Del Bondio |
+| Music Preparation | Mathilde Pincus |
+| Orchestra Personnel Manager | Sol Gusikoff |
 | Press Representative | George Ross, Madelin Blitzstein |
 | Production Stage Manager | Bill Ross |
 | Stage Manager | Bruce Savan, Perry Bruskin |
+| assistant to eldon elder | Warwick Brown |
+| assistant to miles white | Elinor Robbins |
 | general manager | JH Del Bondio |
+| music preparation | Mathilde Pincus |
+| orchestra personnel manager | Sol Gusikoff |
 | press representative | George Ross |
 | production stage manager | Bill Ross |
 | stage manager | Bruce Savan |
@@ -1042,18 +1071,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Ballet Music Arrangements | Trude Rittman |
 | Book | Jerome Chodorov, Joseph A Fields |
 | Lyrics | Leo Robin |
 | Music | Sigmund Romberg |
-| Music Preparation | Mathilde Pincus |
-| Orchestra Personnel Manager | Sol Gusikoff |
 | Produced in association with | Anthony B Farrell |
-| assistant to eldon elder | Warwick Brown |
-| assistant to miles white | Elinor Robbins |
 | dance arrangements (ballet) | Trude Rittman |
-| music preparation | Mathilde Pincus |
-| orchestra personnel manager | Sol Gusikoff |
 | theatre owner / operator | Anthony Brady Farrell |
 
 ## Box Office

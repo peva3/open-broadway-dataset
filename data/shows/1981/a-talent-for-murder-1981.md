@@ -218,6 +218,9 @@ people:
     - role: "casting"
       name: "Meg Simon"
       person_id: "77948"
+    - role: "production photographer"
+      name: "Peter Cunningham"
+      person_id: "89088"
     - role: "production stage manager"
       name: "Robert Townsend"
       person_id: "94905"
@@ -409,6 +412,7 @@ No music credits recorded.
 | company manager | David Hedges |
 | general manager | Victor Samrock |
 | general press representative | Jeffrey Richards Associates |
+| production photographer | Peter Cunningham |
 | production stage manager | Robert Townsend |
 | stage manager | Charles Kindl |
 
@@ -420,7 +424,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| production photographer | Peter Cunningham |
 | theatre operator | The Messrs Nederlander |
 | theatre owner | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

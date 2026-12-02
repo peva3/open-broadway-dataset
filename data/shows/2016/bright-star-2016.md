@@ -531,12 +531,27 @@ people:
     - role: "general manager"
       name: "Joey+Parnes+Productions"
       person_id: "56666"
+    - role: "dialect coach"
+      name: "Kate Wilson"
+      person_id: "62142"
     - role: "production stage manager"
       name: "Michael J Passaro"
       person_id: "78797"
     - role: "assistant stage manager"
       name: "Michelle Bosch"
       person_id: "79412"
+    - role: "Music Preparation"
+      name: "Ryan Driscoll"
+      person_id: "97527"
+    - role: "Music Preparation"
+      name: "Zach Redler"
+      person_id: "pbp-zachredler"
+    - role: "Dance Captain"
+      name: "Richard Gatta"
+      person_id: "92755"
+    - role: "Fight Captain"
+      name: "Richard Gatta"
+      person_id: "92755"
     - role: "Production Stage Manager"
       name: "Michael J Passaro"
       person_id: "78797"
@@ -546,6 +561,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Michelle Bosch"
       person_id: "79412"
+    - role: "Dialect Coach"
+      name: "Kate Wilson"
+      person_id: "62142"
     - role: "Casting"
       name: "Howie Cherpakov"
       person_id: "47579"
@@ -946,7 +964,7 @@ awards:
     result: "nominated"
     recipient: "Patrick Cummings"
     recipient_type: "person"
-    person_id: "87165"
+    person_id: "87164"
     productions:
       - "Bright Star"
     production_ids:
@@ -1417,12 +1435,17 @@ No guest appearances recorded.
 | Associate Company Manager | Tegan Meyer |
 | Casting | Howie Cherpakov |
 | Company Manager | Cathy Kwon |
+| Dance Captain | Richard Gatta |
+| Dialect Coach | Kate Wilson |
+| Fight Captain | Richard Gatta |
 | General Press Representative | DKC/O&amp;M |
+| Music Preparation | Ryan Driscoll, Zach Redler |
 | Press Representative | Andy Snyder, Matthew Troillett, Michael Jorgensen, Rick Miramontez |
 | Production Stage Manager | Michael J Passaro |
 | Stage Manager | Anjee Nero |
 | assistant stage manager | Michelle Bosch |
 | casting | Howie Cherpakov |
+| dialect coach | Kate Wilson |
 | general manager | Joey+Parnes+Productions |
 | production stage manager | Michael J Passaro |
 | stage manager | Anjee Nero |
@@ -1452,20 +1475,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Book | Steve Martin |
-| Dance Captain | Richard Gatta |
-| Dialect Coach | Kate Wilson |
-| Fight Captain | Richard Gatta |
 | General Management | Joey+Parnes+Productions |
 | Lyrics | Edie Brickell |
 | Music | Edie Brickell, Steve Martin |
 | Music Coordinator | Seymour Red Press |
-| Music Preparation | Ryan Driscoll, Zach Redler |
 | Music Supervision | Peter Asher |
 | Originating Theatre | The Old Globe Theatre |
 | Produced in association with | Agnes Gund, Broadway+Across+America, Diana DiMenna, Exeter Capital, Rodger Hess A.C. Orange International, Sally Jacobs &amp; Warren Baker, True Love Productions |
 | Story | Edie Brickell, Steve Martin |
 | book and music | Steve Martin |
-| dialect coach | Kate Wilson |
 | music and lyrics | Edie Brickell |
 | music coordinator | Seymour Red Press |
 

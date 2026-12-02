@@ -132,6 +132,9 @@ people:
     - role: "general manager"
       name: "C Edwin Knill"
       person_id: "13730"
+    - role: "assistant to mr. oenslager"
+      name: "Charles Elson"
+      person_id: "16252"
     - role: "company manager"
       name: "Charles Mulligan"
       person_id: "16769"
@@ -147,6 +150,9 @@ people:
     - role: "assistant stage manager"
       name: "William Armitage"
       person_id: "110188"
+    - role: "Assistant to Mr. Oenslager"
+      name: "Charles Elson"
+      person_id: "16252"
     - role: "Stage Manager"
       name: "Stephan Eugene Cole"
       person_id: "101107"
@@ -304,12 +310,14 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | William Armitage |
+| Assistant to Mr. Oenslager | Charles Elson |
 | Company Manager | Charles Mulligan |
 | Company Press Representative | Richard Maney |
 | General Manager | C Edwin Knill |
 | General Press Representative | Willard Keefe |
 | Stage Manager | Stephan Eugene Cole |
 | assistant stage manager | William Armitage |
+| assistant to mr. oenslager | Charles Elson |
 | company manager | Charles Mulligan |
 | company press representative | Richard Maney |
 | general manager | C Edwin Knill |
@@ -324,8 +332,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant to Mr. Oenslager | Charles Elson |
-| assistant to mr. oenslager | Charles Elson |
 | theatre owner / operator | Plymouth Theatre Corporation |
 
 ## Box Office

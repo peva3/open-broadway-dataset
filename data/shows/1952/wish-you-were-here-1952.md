@@ -674,15 +674,33 @@ people:
     - role: "stage manager"
       name: "Dan W Sattler"
       person_id: "20764"
+    - role: "assistant to mr mackintosh"
+      name: "Florence Klotz"
+      person_id: "34110"
     - role: "general manager"
       name: "Herman Bernstein"
       person_id: "46776"
+    - role: "assistant to mr. mielziner"
+      name: "John Harvey"
+      person_id: "57667"
+    - role: "production assistant"
+      name: "Joseph Curtis"
+      person_id: "59518"
+    - role: "assistant to mr. rome"
+      name: "Margot Hopkins"
+      person_id: "72880"
     - role: "casting"
       name: "Marshall Jamison"
       person_id: "74989"
     - role: "production stage manager"
       name: "Robert Griffith"
       person_id: "94178"
+    - role: "music contractor"
+      name: "Sol Gusikoff"
+      person_id: "100468"
+    - role: "Music Contractor"
+      name: "Sol Gusikoff"
+      person_id: "100468"
     - role: "Press Assistant"
       name: "Betty Lee Hunt"
       person_id: "10692"
@@ -692,6 +710,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Joe Calvan"
       person_id: "56263"
+    - role: "Production Assistant"
+      name: "Joseph Curtis"
+      person_id: "59518"
     - role: "Production Stage Manager"
       name: "Robert E Griffith"
       person_id: "94023"
@@ -1222,16 +1243,23 @@ No guest appearances recorded.
 | Company Manager | Carl Fisher |
 | General Manager | Herman Bernstein |
 | Master Carpenter | Abe Kurnit |
+| Music Contractor | Sol Gusikoff |
 | Press Assistant | Betty Lee Hunt |
 | Press Representative | Abner D Klipstein, Leo Freedman |
+| Production Assistant | Joseph Curtis |
 | Production Stage Manager | Robert E Griffith, Robert Griffith |
 | Stage Manager | Dan W Sattler |
+| assistant to mr mackintosh | Florence Klotz |
+| assistant to mr. mielziner | John Harvey |
+| assistant to mr. rome | Margot Hopkins |
 | casting | Marshall Jamison |
 | company manager | Carl Fisher |
 | general manager | Herman Bernstein |
 | master carpenter | Abe Kurnit |
+| music contractor | Sol Gusikoff |
 | press assistant | Betty Lee Hunt |
 | press representative | Abner D Klipstein |
+| production assistant | Joseph Curtis |
 | production stage manager | Robert Griffith |
 | stage manager | Dan W Sattler |
 
@@ -1247,15 +1275,8 @@ No orchestra credits recorded.
 | Book | Arthur Kober, Joshua Logan |
 | Dances | Joshua Logan |
 | Music | Harold J Rome |
-| Music Contractor | Sol Gusikoff |
 | Musical Continuity | Trude Rittman |
-| Production Assistant | Joseph Curtis |
 | Uncredited show doctoring | Jerome Robbins |
-| assistant to mr mackintosh | Florence Klotz |
-| assistant to mr. mielziner | John Harvey |
-| assistant to mr. rome | Margot Hopkins |
-| music contractor | Sol Gusikoff |
-| production assistant | Joseph Curtis |
 | theatre operator | Select Operating Corporation |
 
 ## Box Office

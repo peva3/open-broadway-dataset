@@ -155,6 +155,9 @@ people:
     - role: "stage manager"
       name: "Joanne Dalsass"
       person_id: "56119"
+    - role: "production associate"
+      name: "Karen Leahy"
+      person_id: "61804"
     - role: "company manager"
       name: "Susan Bell"
       person_id: "102029"
@@ -361,6 +364,7 @@ No guest appearances recorded.
 | company manager | Susan Bell |
 | general manager | Buckley  Urbanski |
 | general press representative | Cindy Valk |
+| production associate | Karen Leahy |
 | production stage manager | Warren Crane |
 | stage manager | Joanne Dalsass |
 
@@ -374,7 +378,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Based on the novel | Elizabeth Forsythe Hailey |
 | Produced in Association with | Della Koenig, Sandra Moss, Warren Cowan |
-| production associate | Karen Leahy |
 | theatre operator | The Messrs Nederlander |
 | theatre owner | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

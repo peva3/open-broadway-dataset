@@ -237,12 +237,18 @@ people:
       name: "Jack Lenny"
       person_id: "50415"
   crew:
+    - role: "production associate"
+      name: "Joy Welfeld"
+      person_id: "60476"
     - role: "press representative"
       name: "Marilynn LeVine"
       person_id: "73889"
     - role: "production stage manager"
       name: "Murray Gitlin"
       person_id: "83035"
+    - role: "Production Associate"
+      name: "Joy Welfeld"
+      person_id: "60476"
     - role: "Production Stage Manager"
       name: "Murray Gitlin"
       person_id: "83035"
@@ -424,8 +430,10 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Press Representative | Marilynn LeVine, Solters / Sabinson / Roskin Inc. |
+| Production Associate | Joy Welfeld |
 | Production Stage Manager | Murray Gitlin |
 | press representative | Marilynn LeVine |
+| production associate | Joy Welfeld |
 | production stage manager | Murray Gitlin |
 
 ## Orchestra
@@ -434,10 +442,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Production Associate | Joy Welfeld |
-| production associate | Joy Welfeld |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -155,6 +155,10 @@ people:
       role: "Staging"
       name: "Frank Merlin"
       person_id: "35770"
+    - department: "direction"
+      role: "Director"
+      name: "Frank Merlin"
+      person_id: "35770"
     - department: "design"
       role: "scenic designer"
       name: "Cirker  Robbins"
@@ -163,6 +167,10 @@ people:
       role: "Scenic Design"
       name: "Cirker &amp; Robbins"
       person_id: "pbp-cirkeramprobbins"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Cirker  Robbins"
+      person_id: "18277"
   producers:
     - role: "producer"
       name: "Harry Howard"
@@ -294,6 +302,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Frank Merlin |
 | Staging | Frank Merlin |
 | director (staging) | Frank Merlin |
 
@@ -302,6 +311,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Cirker &amp; Robbins |
+| Scenic Designer | Cirker  Robbins |
 | scenic designer | Cirker  Robbins |
 
 ## Producing and Management
@@ -356,3 +366,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-scene-of-the-crime-13246): opening-night credits, orchestra and understudies.

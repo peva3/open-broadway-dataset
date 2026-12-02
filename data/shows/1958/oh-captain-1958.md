@@ -639,6 +639,10 @@ people:
       name: "Jacques Rabiroff"
       person_id: "51036"
     - department: "music"
+      role: "music arrangements"
+      name: "Jay Blackton"
+      person_id: "53245"
+    - department: "music"
       role: "composer/lyricist"
       name: "Jay Livingston"
       person_id: "53310"
@@ -834,18 +838,39 @@ people:
     - role: "general manager"
       name: "C Edwin Knill"
       person_id: "13730"
+    - role: "music contractor"
+      name: "Constantine Merjos"
+      person_id: "19633"
     - role: "stage manager"
       name: "Doris S Einstein"
       person_id: "24746"
+    - role: "assistant to mr. white"
+      name: "Elinor Robbins"
+      person_id: "29358"
     - role: "production stage manager"
       name: "George Quick"
       person_id: "39271"
     - role: "general press representative"
       name: "Harvey B Sabinson"
       person_id: "44551"
+    - role: "assistant to mr. blackton"
+      name: "Peter Howard"
+      person_id: "89231"
     - role: "assistant stage manager"
       name: "Rafael Ferrer"
       person_id: "90940"
+    - role: "production associate"
+      name: "Sylvia Drulie"
+      person_id: "102641"
+    - role: "assistant to mr. starbuck"
+      name: "Victor Griffin"
+      person_id: "107166"
+    - role: "assistant to mr. ferrer"
+      name: "Vincent Donahue"
+      person_id: "107412"
+    - role: "Based on the screenplay \"The Captain\\'s Paradise\""
+      name: "Alec Coppel"
+      person_id: "2383"
     - role: "Production Stage Manager"
       name: "George Quick"
       person_id: "39271"
@@ -1222,6 +1247,7 @@ No guest appearances recorded.
 | Vocal arrangements by | Jay Blackton |
 | assistant conductor | Jacques Rabiroff |
 | composer/lyricist | Jay Livingston |
+| music arrangements | Jay Blackton |
 | orchestrator | Sy Oliver |
 
 ## Direction and Choreography
@@ -1262,15 +1288,22 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Rafael Ferrer |
+| Based on the screenplay "The Captain\'s Paradise" | Alec Coppel |
 | General Manager | C Edwin Knill |
 | General Press Representative | Harvey B Sabinson |
 | Press Representative | Bernard Simon, David Powers, Jay Russell |
 | Production Stage Manager | George Quick |
 | Stage Manager | Doris S Einstein |
 | assistant stage manager | Rafael Ferrer |
+| assistant to mr. blackton | Peter Howard |
+| assistant to mr. ferrer | Vincent Donahue |
+| assistant to mr. starbuck | Victor Griffin |
+| assistant to mr. white | Elinor Robbins |
 | general manager | C Edwin Knill |
 | general press representative | Harvey B Sabinson |
+| music contractor | Constantine Merjos |
 | press representative | Bernard Simon |
+| production associate | Sylvia Drulie |
 | production stage manager | George Quick |
 | stage manager | Doris S Einstein |
 
@@ -1283,21 +1316,13 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Ballet arrangements | Jay Blackton |
-| Based on the screenplay "The Captain\'s Paradise" | Alec Coppel |
 | Book | José Ferrer |
 | Copyist | Mathilde Pincus |
 | Dances and Musical Numbers Created | James Starbuck |
 | Lyrics | Jay Livingston, Ray Evans |
 | Music | Jay Livingston, Ray Evans |
 | Musical Contractor | Constantine Merjos |
-| assistant to mr. blackton | Peter Howard |
-| assistant to mr. ferrer | Vincent Donahue |
-| assistant to mr. starbuck | Victor Griffin |
-| assistant to mr. white | Elinor Robbins |
 | copyist | Mathilde Pincus |
-| music arrangements | Jay Blackton |
-| music contractor | Constantine Merjos |
-| production associate | Sylvia Drulie |
 | theatre owner / operator | Herman Bernstein |
 
 ## Box Office

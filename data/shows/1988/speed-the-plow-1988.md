@@ -253,6 +253,9 @@ people:
     - role: "production stage manager"
       name: "Thomas A Kelly"
       person_id: "104325"
+    - role: "sound consultant"
+      name: "Tony Meola"
+      person_id: "105935"
     - role: "LCT Production Manager"
       name: "Jeff Hamlin"
       person_id: "54180"
@@ -772,6 +775,7 @@ No music credits recorded.
 | lct general press agent | Merle Debuskey |
 | lct production manager | Jeff Hamlin |
 | production stage manager | Thomas A Kelly |
+| sound consultant | Tony Meola |
 | stage manager | Charles Kindl |
 
 ## Orchestra
@@ -782,7 +786,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| sound consultant | Tony Meola |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

@@ -265,6 +265,9 @@ people:
     - role: "Stage Manager"
       name: "Lee Micklin"
       person_id: "65673"
+    - role: "Technical Supervisor"
+      name: "Steve Beers"
+      person_id: "101481"
     - role: "Casting"
       name: "Caparelliotis Casting"
       person_id: "14156"
@@ -286,6 +289,9 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Production Photographer"
+      name: "Jeremy Daniel Photography"
+      person_id: "pbp-jeremydanielphotography"
     - role: "Press Representative"
       name: "Polk  Co"
       person_id: "90270"
@@ -553,9 +559,11 @@ No guest appearances recorded.
 | General Press Representative | Polk &amp; Co. |
 | Marketing | Serino Coyne |
 | Press Representative | Colgan McNeil, Jessica Johnson, Matt Polk, Polk  Co |
+| Production Photographer | Jeremy Daniel Photography |
 | Production Properties Supervisor | Buist Bickley |
 | Production Stage Manager | Arthur Gaffin |
 | Stage Manager | Lee Micklin |
+| Technical Supervisor | Steve Beers |
 
 ## Orchestra
 
@@ -572,8 +580,6 @@ No guest appearances recorded.
 | General Management | 101 Productions, Ltd. |
 | Illusion Consultant | Paul Kieve |
 | Music | Adam Schlesinger |
-| Production Photographer | Jeremy Daniel Photography |
-| Technical Supervisor | Steve Beers |
 
 ## Box Office
 

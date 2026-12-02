@@ -489,6 +489,15 @@ people:
     - role: "assistant company manager"
       name: "Carrie Sherriff"
       person_id: "15139"
+    - role: "dialect coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
+    - role: "automated lights programmer"
+      name: "Josh Weitzman"
+      person_id: "60331"
     - role: "production stage manager"
       name: "Judith Schoenfeld"
       person_id: "60736"
@@ -498,12 +507,18 @@ people:
     - role: "company manager"
       name: "Mark D Shacket"
       person_id: "74606"
+    - role: "synthesizer programmer"
+      name: "Randy Cohen"
+      person_id: "91355"
     - role: "advertising"
       name: "Inc. Serino Coyne"
       person_id: "99323"
     - role: "press representative"
       name: "The Publicity Office"
       person_id: "103886"
+    - role: "Synthesizer Programmer"
+      name: "Randy Cohen"
+      person_id: "91355"
     - role: "Production Manager"
       name: "Juniper Street Productions"
       person_id: "61541"
@@ -519,6 +534,12 @@ people:
     - role: "Casting"
       name: "Telsey + Company"
       person_id: "103384"
+    - role: "Dance Captain"
+      name: "Megan Lewis"
+      person_id: "77964"
+    - role: "Dialect Coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
     - role: "General Manager"
       name: "Alan Wasser Associates"
       person_id: "1954"
@@ -555,6 +576,9 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "Stage Manager"
       name: "Bryan Landrine"
       person_id: "13303"
@@ -1258,23 +1282,31 @@ No guest appearances recorded.
 | Assistant Stage Manager | Colleen Danaher, Stephen R Gruse |
 | Casting | Telsey + Company |
 | Company Manager | Mark D Shacket, Mark Shacket |
+| Dance Captain | Megan Lewis |
+| Dialect Coach | Deborah Hecht |
 | General Manager | Alan Wasser, Alan Wasser Associates, Allan Williams |
 | General Press Representative | Bob Fennell, Candi Adams, Marc Thibodeau, Michael S Borowski, The Publicity Office |
 | Marketing | TMG - The Marketing Group |
 | Press Representative | The Publicity Office |
 | Production Manager | Juniper Street Productions |
+| Production Photographer | Joan Marcus |
 | Production Stage Manager | Judith Schoenfeld |
 | Stage Manager | Bryan Landrine, J Philip Bassett, Stephen R Gruse |
+| Synthesizer Programmer | Randy Cohen |
 | advertising | Inc. Serino Coyne |
 | assistant company manager | Carrie Sherriff |
 | assistant stage manager | Bryan Landrine |
+| automated lights programmer | Josh Weitzman |
 | casting | Inc. Bernard Telsey Casting |
 | company manager | Mark D Shacket |
+| dialect coach | Deborah Hecht |
 | general manager | Allan Williams |
 | marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press representative | The Publicity Office |
 | production manager | Juniper Street Productions |
+| production photographer | Joan Marcus |
 | production stage manager | Judith Schoenfeld |
+| synthesizer programmer | Randy Cohen |
 
 ## Orchestra
 
@@ -1307,19 +1339,11 @@ No guest appearances recorded.
 | --- | --- |
 | Based on the film <i>Grey Gardens</i> by | Albert Maysles, David Maysles, Ellen Hovde, Muffie Meyer, Susan Froemke |
 | Book | Doug Wright |
-| Dance Captain | Megan Lewis |
 | Developed with the assistance of | The Sundance Institute Theatre Program |
-| Dialect Coach | Deborah Hecht |
 | In Association with | Playwrights Horizons |
 | Music | Scott Frankel |
 | Music Coordinator | John Miller |
 | Music Copying | Emily Grishman Music Preparation |
-| Production Photographer | Joan Marcus |
-| Synthesizer Programmer | Randy Cohen |
-| automated lights programmer | Josh Weitzman |
-| dialect coach | Deborah Hecht |
-| production photographer | Joan Marcus |
-| synthesizer programmer | Randy Cohen |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

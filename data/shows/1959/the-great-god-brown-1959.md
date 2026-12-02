@@ -288,6 +288,9 @@ people:
     - role: "company manager"
       name: "Harold Kussell"
       person_id: "43340"
+    - role: "assistant to mr. armstrong"
+      name: "Peter Wingate"
+      person_id: "89483"
     - role: "production stage manager"
       name: "Richard Blofson"
       person_id: "92533"
@@ -495,6 +498,7 @@ No guest appearances recorded.
 | General Press Representative | Ben Kornzweig, Karl Bernstein, Karl N Bernstein |
 | Production Stage Manager | Richard Blofson |
 | Stage Manager | Gordon Davidson |
+| assistant to mr. armstrong | Peter Wingate |
 | associate press representative | Robert Ganshaw |
 | company manager | Harold Kussell |
 | production stage manager | Richard Blofson |
@@ -506,9 +510,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| assistant to mr. armstrong | Peter Wingate |
+No other credits credits recorded.
 
 ## Box Office
 

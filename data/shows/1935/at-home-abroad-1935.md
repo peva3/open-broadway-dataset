@@ -680,6 +680,10 @@ people:
       name: "Harry Losee"
       person_id: "44189"
     - department: "design"
+      role: "settings/costumes"
+      name: "Vincente Minnelli"
+      person_id: "107491"
+    - department: "design"
       role: "Scenic Design"
       name: "Vincente Minnelli"
       person_id: "107491"
@@ -916,6 +920,7 @@ No guest appearances recorded.
 | --- | --- |
 | Scenic Design | Vincente Minnelli |
 | Scenic Designer | Vincente Minnelli |
+| settings/costumes | Vincente Minnelli |
 
 ## Producing and Management
 
@@ -939,7 +944,6 @@ No orchestra credits recorded.
 | Book | Howard Dietz |
 | Lyrics | Howard Dietz |
 | Music | Arthur Schwartz |
-| settings/costumes | Vincente Minnelli |
 
 ## Box Office
 

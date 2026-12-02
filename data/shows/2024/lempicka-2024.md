@@ -483,12 +483,30 @@ people:
       name: "Jillian Robbins"
       person_id: "55428"
   crew:
+    - role: "Music Preparation"
+      name: "Anixter Rice Music Services"
+      person_id: "pbp-anixterricemusicservices"
+    - role: "Music Preparation"
+      name: "Russ Anixter"
+      person_id: "pbp-russanixter"
+    - role: "Music Preparation"
+      name: "Richard Rockage"
+      person_id: "pbp-richardrockage"
+    - role: "Creative Consultant"
+      name: "Peter Duchan"
+      person_id: "pbp-peterduchan"
     - role: "Casting"
       name: "The Telsey Office"
       person_id: "pbp-thetelseyoffice"
     - role: "Casting"
       name: "Craig Burns"
       person_id: "pbp-craigburns"
+    - role: "Dance Captain"
+      name: "Michael Milkanin"
+      person_id: "pbp-michaelmilkanin"
+    - role: "Assistant Dance Captain"
+      name: "Khori Michelle Petinaud"
+      person_id: "63749"
     - role: "Production Stage Manager"
       name: "Cody Renard Richard"
       person_id: "19253"
@@ -504,6 +522,9 @@ people:
     - role: "Production Props Supervisor"
       name: "JR Goodman"
       person_id: "pbp-jrgoodman"
+    - role: "Vocal and Dialect Coach"
+      name: "Dawn-Elin Fraser"
+      person_id: "pbp-dawnelinfraser"
     - role: "General Manager"
       name: "Wagner Johnson Productions"
       person_id: "pbp-wagnerjohnsonproductions"
@@ -534,6 +555,12 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Production Photographer"
+      name: "Matthew Murphy"
+      person_id: "pbp-matthewmurphy"
+    - role: "Production Photographer"
+      name: "Evan Zimmerman"
+      person_id: "pbp-evanzimmerman"
   orchestra:
     - instrument: "Keyboard 1"
       performer: "Charity Wicks"
@@ -937,16 +964,22 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | SpotCo |
+| Assistant Dance Captain | Khori Michelle Petinaud |
 | Assistant Stage Manager | Angela M. Griggs |
 | Associate Company Manager | Brian DeCaluwe |
 | Casting | Craig Burns, The Telsey Office |
 | Company Manager | Dylan Glen |
+| Creative Consultant | Peter Duchan |
+| Dance Captain | Michael Milkanin |
 | General Manager | Megan Curren, Wagner Johnson Productions |
 | General Press Representative | DKC/O&amp;M |
+| Music Preparation | Anixter Rice Music Services, Richard Rockage, Russ Anixter |
 | Press Representative | Bailey Everett, Kendall Edwards, Marie Bshara, Rick Miramontez |
+| Production Photographer | Evan Zimmerman, Matthew Murphy |
 | Production Props Supervisor | JR Goodman, Ray Wetmore |
 | Production Stage Manager | Cody Renard Richard |
 | Stage Manager | Howard Tilkin |
+| Vocal and Dialect Coach | Dawn-Elin Fraser |
 
 ## Orchestra
 
@@ -970,21 +1003,15 @@ No guest appearances recorded.
 | --- | --- |
 | Ableton Programming | Midiomatic LLC, Taylor Williams |
 | Arrangements | Remy Kurs |
-| Assistant Dance Captain | Khori Michelle Petinaud |
 | Book | Carson Kreitzer, Matt Gould |
-| Creative Consultant | Peter Duchan |
-| Dance Captain | Michael Milkanin |
 | Intimacy Coordinator | Ann James |
 | Lyrics | Carson Kreitzer |
 | Music | Matt Gould |
 | Music Coordinator | Kristy Norter |
-| Music Preparation | Anixter Rice Music Services, Richard Rockage, Russ Anixter |
 | Music Supervision | Remy Kurs |
 | Original Concept | Carson Kreitzer |
 | Produced in association with | LaJolla Playhouse, The Williamstown Theatre Festival |
 | Production Management | Juniper Street Productions |
-| Production Photographer | Evan Zimmerman, Matthew Murphy |
-| Vocal and Dialect Coach | Dawn-Elin Fraser |
 
 ## Box Office
 

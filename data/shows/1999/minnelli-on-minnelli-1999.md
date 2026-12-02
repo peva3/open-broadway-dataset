@@ -155,11 +155,19 @@ people:
       name: "Billy Stritch"
       person_id: "11622"
     - department: "music"
+      role: "Music Arrangements"
+      name: "Billy Stritch"
+      person_id: "11622"
+    - department: "music"
       role: "Vocal Arrangements"
       name: "Billy Stritch"
       person_id: "11622"
     - department: "music"
       role: "Musical Supervisor"
+      name: "Marvin Hamlisch"
+      person_id: "75467"
+    - department: "music"
+      role: "Music Arrangements"
       name: "Marvin Hamlisch"
       person_id: "75467"
     - department: "music"
@@ -380,6 +388,9 @@ people:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "dance captain"
+      name: "Alec Timerman"
+      person_id: "2400"
     - role: "press representative"
       name: "Barlow Hartman Public Relations"
       person_id: "8447"
@@ -395,6 +406,12 @@ people:
     - role: "production stage manager"
       name: "Karl Lengel"
       person_id: "61910"
+    - role: "technical supervisor"
+      name: "Neil Mazzella"
+      person_id: "84144"
+    - role: "moving light programmer"
+      name: "Richard Tyndall"
+      person_id: "93215"
     - role: "advertising"
       name: "Inc. Serino Coyne"
       person_id: "99323"
@@ -404,15 +421,36 @@ people:
     - role: "assistant company manager"
       name: "Todd Shotz"
       person_id: "105252"
+    - role: "Music Contractor"
+      name: "Russell Kassoff"
+      person_id: "96969"
+    - role: "Music Preparation"
+      name: "Music Preparation International"
+      person_id: "pbp-musicpreparationinternational"
+    - role: "Music Preparation"
+      name: "Chelsea Music Services, Inc."
+      person_id: "pbp-chelseamusicservicesinc"
+    - role: "Assistant to Mr. Lane"
+      name: "Bonnie Comley"
+      person_id: "12408"
     - role: "Production Stage Manager"
       name: "Karl Lengel"
       person_id: "61910"
     - role: "Stage Manager"
       name: "Sherry Cohen"
       person_id: "99814"
+    - role: "Technical Supervisor"
+      name: "Neil A Mazzella"
+      person_id: "84093"
+    - role: "Technical Supervisor"
+      name: "Hudson Theatrical Associates"
+      person_id: "47629"
     - role: "Casting"
       name: "Jay Binder"
       person_id: "53242"
+    - role: "Dance Captain"
+      name: "Alec Timerman"
+      person_id: "2400"
     - role: "General Manager"
       name: "101 Productions, Ltd."
       person_id: "pbp-101productionsltd"
@@ -494,6 +532,10 @@ people:
     - instrument: "french horn"
       performer: "Kaitilin Mahoney"
       person_id: "61698"
+      chair: null
+    - instrument: "concert master"
+      performer: "Lisa Brooke"
+      person_id: "67963"
       chair: null
     - instrument: "cello"
       performer: "Monica LaVorgna"
@@ -743,6 +785,7 @@ No guest appearances recorded.
 | --- | --- |
 | Conductor | Bill LaVorgna |
 | Dance Music Arrangements | David Krane, Peter Howard |
+| Music Arrangements | Billy Stritch, Marvin Hamlisch |
 | Music Orchestrator | Don Sebesky, Jonathan Tunick, Jorge Calendrelli, Ned Ginsburg, Peter Matz, Russell Kassoff, Torrie Zito, William David Brohn |
 | Music orchestrated by | Don Sebesky, Jonathan Tunick, Jorge Calendrelli, Michael Abene, Ned Ginsburg, Peter Matz, Russell Kassoff, Torrie Zito, William David Brohn |
 | Musical Director | Bill LaVorgna |
@@ -811,23 +854,31 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Company Manager | Todd Shotz |
+| Assistant to Mr. Lane | Bonnie Comley |
 | Assistant to the General Managers | Karl Baudendistel |
 | Associate General Manager | David Auster |
 | Casting | Jay Binder |
 | Company Manager | Judith Drasner |
+| Dance Captain | Alec Timerman |
 | General Manager | 101 Productions, Ltd. |
+| Music Contractor | Russell Kassoff |
+| Music Preparation | Chelsea Music Services, Inc., Music Preparation International |
 | Press Representative | Barlow Hartman, Barlow Hartman Public Relations, John Barlow, Michael Hartman |
 | Production Stage Manager | Karl Lengel |
 | Stage Manager | Sherry Cohen |
+| Technical Supervisor | Hudson Theatrical Associates, Neil A Mazzella |
 | advertising | Inc. Serino Coyne |
 | assistant company manager | Todd Shotz |
 | associate general manager | David Auster |
 | casting | Jay Binder |
 | company manager | Judith Drasner |
+| dance captain | Alec Timerman |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| moving light programmer | Richard Tyndall |
 | press representative | Barlow Hartman Public Relations |
 | production stage manager | Karl Lengel |
 | stage manager | Sherry Cohen |
+| technical supervisor | Neil Mazzella |
 
 ## Orchestra
 
@@ -853,6 +904,7 @@ No guest appearances recorded.
 | bass | Sean Smith |
 | bass trombone | George Flynn |
 | cello | Monica LaVorgna |
+| concert master | Lisa Brooke |
 | drums | Bill LaVorgna |
 | french horn | Kaitilin Mahoney |
 | guitars | Bill Washer |
@@ -870,21 +922,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant to Mr. Lane | Bonnie Comley |
 | Book | Fred Ebb |
-| Dance Captain | Alec Timerman |
 | Featured Songs | Jimmy Campbell |
 | Film Sequences | Jack Haley, Jr. |
-| Music Arrangements | Billy Stritch, Marvin Hamlisch |
-| Music Contractor | Russell Kassoff |
-| Music Preparation | Chelsea Music Services, Inc., Music Preparation International |
 | Songs from the movies of | Vincente Minnelli |
-| Technical Supervisor | Hudson Theatrical Associates, Neil A Mazzella |
 | Vice President Entertainment Finance, RCE | Bob Garcia |
-| concert master | Lisa Brooke |
-| dance captain | Alec Timerman |
-| moving light programmer | Richard Tyndall |
-| technical supervisor | Neil Mazzella |
 | theatre owner / operator | Stewart F Lane |
 
 ## Box Office

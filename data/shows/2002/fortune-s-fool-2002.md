@@ -366,9 +366,15 @@ people:
       name: "Jill Furman"
       person_id: "pbp-jillfurman"
   crew:
+    - role: "promotions"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "casting"
       name: "Amy Schecter"
       person_id: "4431"
+    - role: "production photographer"
+      name: "Carol Rosegg"
+      person_id: "14815"
     - role: "company manager"
       name: "Chris Morey"
       person_id: "17745"
@@ -384,12 +390,18 @@ people:
     - role: "press representative"
       name: "The Publicity Office"
       person_id: "103886"
+    - role: "technical supervisor"
+      name: "Unitech"
+      person_id: "106378"
     - role: "Production Stage Manager"
       name: "Jane Grey-Jones"
       person_id: "pbp-janegreyjones"
     - role: "Stage Manager"
       name: "Robert Kellogg"
       person_id: "94342"
+    - role: "Technical Supervisor"
+      name: "Unitech II, Corp"
+      person_id: "pbp-unitechiicorp"
     - role: "Casting"
       name: "Stuart Howard"
       person_id: "101838"
@@ -423,6 +435,9 @@ people:
     - role: "Advertising"
       name: "Rave Advertising"
       person_id: "pbp-raveadvertising"
+    - role: "Promotions"
+      name: "The Big Frog Inc"
+      person_id: "pbp-thebigfroginc"
     - role: "Production Stage Manager"
       name: "Jane Grey"
       person_id: "52593"
@@ -872,13 +887,18 @@ No guest appearances recorded.
 | General Press Representative | The Publicity Office |
 | Press Representative | Bob Fennell, Candi Adams, Marc Thibodeau, Michael S Borowski, The Publicity Office |
 | Production Stage Manager | Jane Grey, Jane Grey-Jones |
+| Promotions | The Big Frog Inc |
 | Stage Manager | Robert Kellogg |
+| Technical Supervisor | Unitech II, Corp |
 | casting | Amy Schecter |
 | company manager | Chris Morey |
 | general manager | Peter Bogyo |
 | press representative | The Publicity Office |
+| production photographer | Carol Rosegg |
 | production stage manager | Jane Grey |
+| promotions | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | stage manager | Robert Kellogg |
+| technical supervisor | Unitech |
 
 ## Orchestra
 
@@ -890,11 +910,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Originally Presented at Rich Forum in Association with | Stamford Center for the Arts |
 | Photographer | Carol Rosegg |
-| Promotions | The Big Frog Inc |
-| Technical Supervisor | Unitech II, Corp |
-| production photographer | Carol Rosegg |
-| promotions | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| technical supervisor | Unitech |
 | theatre owner / operator | Irving Berlin |
 
 ## Box Office

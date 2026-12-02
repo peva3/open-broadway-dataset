@@ -322,6 +322,9 @@ people:
     - role: "production stage manager"
       name: "Jane Grey"
       person_id: "52593"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "general manager"
       name: "Lisa M Poyer"
       person_id: "68022"
@@ -654,6 +657,7 @@ No guest appearances recorded.
 | general press representative | Boneau  Bryan Brown |
 | marketing | Situation Interactive |
 | production manager | Aurora Productions |
+| production photographer | Joan Marcus |
 | production stage manager | Jane Grey |
 | stage manager | Cambra Overend |
 
@@ -669,7 +673,6 @@ No orchestra credits recorded.
 | Original Music | Michael Barrett |
 | Photographer | Joan Marcus |
 | Set Design | Michael Yeargan |
-| production photographer | Joan Marcus |
 
 ## Box Office
 

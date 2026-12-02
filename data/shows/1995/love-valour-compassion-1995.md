@@ -294,6 +294,9 @@ people:
     - role: "production manager"
       name: "Michael R Moody"
       person_id: "79086"
+    - role: "technical supervisor"
+      name: "Neil A Mazzella"
+      person_id: "84093"
     - role: "casting"
       name: "Randy Carrig"
       person_id: "91353"
@@ -309,9 +312,15 @@ people:
     - role: "Stage Manager"
       name: "Ira Mont"
       person_id: "48368"
+    - role: "Technical Supervisor"
+      name: "Neil A Mazzella"
+      person_id: "84093"
     - role: "Casting"
       name: "Randy Carrig"
       person_id: "91353"
+    - role: "Dialect Coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
     - role: "General Manager"
       name: "Victoria Bailey"
       person_id: "107273"
@@ -916,6 +925,7 @@ No music credits recorded.
 | Advertising | Grey Entertainment, Inc., Jon Bierman |
 | Casting | Randy Carrig |
 | Company Manager | Denise Cooper |
+| Dialect Coach | Deborah Hecht |
 | General Manager | Victoria Bailey |
 | General Press Representative | Kevin P McAnarney |
 | Manhattan Theatre Club General Manager | Victoria Bailey |
@@ -925,6 +935,7 @@ No music credits recorded.
 | Production Manager | Michael R Moody |
 | Production Stage Manager | William Joseph Barnes |
 | Stage Manager | Ira Mont |
+| Technical Supervisor | Neil A Mazzella |
 | advertising | Grey Entertainment & Media |
 | casting | Randy Carrig |
 | company manager | Denise Cooper |
@@ -934,6 +945,7 @@ No music credits recorded.
 | production manager | Michael R Moody |
 | production stage manager | William Joseph Barnes |
 | stage manager | Ira Mont |
+| technical supervisor | Neil A Mazzella |
 
 ## Orchestra
 
@@ -944,10 +956,7 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | By Special Arrangement with | Jujamcyn Theaters |
-| Dialect Coach | Deborah Hecht |
-| Technical Supervisor | Neil A Mazzella |
 | dialect consultant | Deborah Hecht |
-| technical supervisor | Neil A Mazzella |
 
 ## Box Office
 

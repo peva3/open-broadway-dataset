@@ -380,6 +380,9 @@ people:
       name: "John J Wildberg"
       person_id: "57825"
   crew:
+    - role: "orchestra personnel manager"
+      name: "Charles Kunen"
+      person_id: "16589"
     - role: "general manager"
       name: "Charles Stewart"
       person_id: "17009"
@@ -392,6 +395,9 @@ people:
     - role: "assistant stage manager"
       name: "Robert Williams"
       person_id: "95003"
+    - role: "Orchestra Personnel Manager"
+      name: "Charles Kunen"
+      person_id: "16589"
     - role: "Assistant Stage Manager"
       name: "Paul Du+Pont"
       person_id: "87569"
@@ -605,11 +611,13 @@ No guest appearances recorded.
 | Assistant Stage Manager | Paul Du+Pont, Robert Williams |
 | Company Manager | Clarence Jacobson |
 | General Manager | Charles Stewart |
+| Orchestra Personnel Manager | Charles Kunen |
 | Press Representative | Jean Dalrymple |
 | Stage Manager | Al West, William Richardson |
 | assistant stage manager | Robert Williams |
 | company manager | Clarence Jacobson |
 | general manager | Charles Stewart |
+| orchestra personnel manager | Charles Kunen |
 | press representative | Jean Dalrymple |
 
 ## Orchestra
@@ -623,9 +631,7 @@ No orchestra credits recorded.
 | Founded on the Play "Porgy" | Dorothy Heyward, DuBose Heyward |
 | Lyrics | DuBose Heyward, Ira Gershwin |
 | Music | George Gershwin |
-| Orchestra Personnel Manager | Charles Kunen |
 | Theatre Operator | Magoro Operating Corporation |
-| orchestra personnel manager | Charles Kunen |
 | theatre operator | Magoro Operating Corporation |
 
 ## Box Office

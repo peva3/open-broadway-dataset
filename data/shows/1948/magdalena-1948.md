@@ -694,7 +694,13 @@ people:
     - role: "Producer"
       name: "Edwin Lester"
       person_id: "28526"
-  crew: []
+  crew:
+    - role: "dance captain"
+      name: "Matt Mattox"
+      person_id: "76606"
+    - role: "Dance Captain"
+      name: "Matt Mattox"
+      person_id: "76606"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -786,7 +792,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -976,7 +981,10 @@ No guest appearances recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Dance Captain | Matt Mattox |
+| dance captain | Matt Mattox |
 
 ## Orchestra
 
@@ -987,12 +995,10 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Book | Frederick Hazlitt Brennan, Homer Curran |
-| Dance Captain | Matt Mattox |
 | Lyrics | George Forrest, Robert Wright |
 | Music | Heitor Villa Lobos |
 | Presented by | Homer Curran |
 | costumes | Irene Sharaff |
-| dance captain | Matt Mattox |
 
 ## Box Office
 
@@ -1030,7 +1036,6 @@ A bus driver falls for a spirited, wealthy woman in South America, in this opere
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.

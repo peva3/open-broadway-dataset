@@ -471,15 +471,33 @@ people:
     - role: "roundabout general manager"
       name: "Ellen Richard"
       person_id: "29995"
+    - role: "production supervisor"
+      name: "Jay Adler"
+      person_id: "53230"
     - role: "production stage manager"
       name: "Lori M Doyle"
       person_id: "68648"
     - role: "stage manager"
       name: "Matthew T Mundinger"
       person_id: "76783"
+    - role: "dance captain"
+      name: "Nancy Hess"
+      person_id: "83500"
     - role: "casting"
       name: "Pat McCorkle"
       person_id: "86830"
+    - role: "musical coordinator"
+      name: "\"Red\" Seymour Press"
+      person_id: "99366"
+    - role: "Musical Coordinator"
+      name: "Seymour Red Press"
+      person_id: "99389"
+    - role: "Music Copyist"
+      name: "Peggy Serra"
+      person_id: "88686"
+    - role: "Roundabout Production Supervisor"
+      name: "Jay Adler"
+      person_id: "53230"
     - role: "Production Stage Manager"
       name: "Lori M Doyle"
       person_id: "68648"
@@ -489,6 +507,9 @@ people:
     - role: "Casting"
       name: "Pat McCorkle"
       person_id: "86830"
+    - role: "Dance Captain"
+      name: "Nancy Hess"
+      person_id: "83500"
     - role: "Roundabout General Manager"
       name: "Ellen Richard"
       person_id: "29995"
@@ -918,17 +939,24 @@ No guest appearances recorded.
 | Advertising | Nappi / Eliran / Murphy, Ltd. |
 | Casting | Pat McCorkle |
 | Company Manager | Denys Baker |
+| Dance Captain | Nancy Hess |
 | General Press Representative | Aperture Public Relations |
+| Music Copyist | Peggy Serra |
+| Musical Coordinator | Seymour Red Press |
 | Press Representative | Adrian Bryan Brown, Andy Shearer, Boneau  Bryan Brown, Susanne Tighe |
 | Production Stage Manager | Lori M Doyle |
 | Roundabout Assistant General Manager | Kelly Welch |
 | Roundabout General Manager | Ellen Richard |
+| Roundabout Production Supervisor | Jay Adler |
 | Stage Manager | Matthew T Mundinger |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Pat McCorkle |
 | company manager | Denys Baker |
+| dance captain | Nancy Hess |
+| musical coordinator | "Red" Seymour Press |
 | press representative | Boneau  Bryan Brown |
 | production stage manager | Lori M Doyle |
+| production supervisor | Jay Adler |
 | roundabout general manager | Ellen Richard |
 | stage manager | Matthew T Mundinger |
 
@@ -955,19 +983,12 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Book | George Furth |
-| Dance Captain | Nancy Hess |
 | Fight Direction | David S Leong |
 | Lyrics | Stephen Sondheim |
 | Music | Stephen Sondheim |
-| Music Copyist | Peggy Serra |
-| Musical Coordinator | Seymour Red Press |
 | Photographer | Carol Rosegg |
 | Roundabout Artistic Associate | Jim Carnahan |
-| Roundabout Production Supervisor | Jay Adler |
 | Special Effects | Sebasco Inc. |
-| dance captain | Nancy Hess |
-| musical coordinator | "Red" Seymour Press |
-| production supervisor | Jay Adler |
 | roundabout artistic associate | Jim Carnahan |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

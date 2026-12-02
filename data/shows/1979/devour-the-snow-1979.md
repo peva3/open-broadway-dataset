@@ -284,6 +284,9 @@ people:
     - role: "assistant stage manager"
       name: "Joanne Dorian"
       person_id: "56122"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
     - role: "general manager"
       name: "Max Allentuck"
       person_id: "77291"
@@ -496,6 +499,7 @@ No music credits recorded.
 | casting | Barry Moss |
 | general manager | Max Allentuck |
 | general press representative | Bill Evans |
+| production photographer | Martha Swope |
 | production stage manager | Frank Marino |
 
 ## Orchestra
@@ -511,7 +515,6 @@ No orchestra credits recorded.
 | Photographer | Martha Swope |
 | Technical Coordinator | Arthur P Siccardi |
 | dialect consultant | Nora Dunfee |
-| production photographer | Martha Swope |
 | technical coordinator | Arthur Siccardi |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

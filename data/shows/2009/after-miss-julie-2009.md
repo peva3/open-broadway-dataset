@@ -350,12 +350,18 @@ people:
     - role: "company manager"
       name: "Carly DiFulvio"
       person_id: "14574"
+    - role: "dialect coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
     - role: "production stage manager"
       name: "James FitzSimmons"
       person_id: "51515"
     - role: "casting"
       name: "Jim Carnahan C.S.A."
       person_id: "55455"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "general manager"
       name: "Rebecca Habel"
       person_id: "91870"
@@ -371,6 +377,9 @@ people:
     - role: "Stage Manager"
       name: "Bryce McDonald"
       person_id: "13334"
+    - role: "Dialect Coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
     - role: "General Manager"
       name: "Rebecca Habel"
       person_id: "91870"
@@ -675,6 +684,7 @@ No music credits recorded.
 | Advertising | SPOTCo, Inc., SpotCo |
 | Casting | Jim Carnahan C.S.A. |
 | Company Manager | Carly DiFulvio, Carly DiFulvio Allen |
+| Dialect Coach | Deborah Hecht |
 | General Manager | Rebecca Habel |
 | General Press Representative | Aperture Public Relations |
 | Interactive Marketing | Situation Interactive |
@@ -686,10 +696,12 @@ No music credits recorded.
 | advertising | Inc. Spotco |
 | casting | Jim Carnahan C.S.A. |
 | company manager | Carly DiFulvio |
+| dialect coach | Deborah Hecht |
 | general manager | Rebecca Habel |
 | general press representative | Boneau  Bryan Brown |
 | interactive marketing | Situation Interactive |
 | production manager | Aurora Productions |
+| production photographer | Joan Marcus |
 | production stage manager | James FitzSimmons |
 | stage manager | Bryce McDonald |
 
@@ -702,7 +714,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Author of <i>Miss Julie</i> | August Strindberg |
-| Dialect Coach | Deborah Hecht |
 | Original Music | David Van+Tieghem |
 | Photographer | Joan Marcus |
 | Produced in Association with | Ostar Productions, Sonia Friedman Productions |
@@ -710,8 +721,6 @@ No orchestra credits recorded.
 | Production Prop Coordinator | Peter Sarafin |
 | Set Design | Allen Moyer |
 | World Stage Premiere Presented at | The Donmar Warehouse |
-| dialect coach | Deborah Hecht |
-| production photographer | Joan Marcus |
 
 ## Box Office
 

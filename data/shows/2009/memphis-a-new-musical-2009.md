@@ -247,6 +247,10 @@ people:
       name: "Kenny Seymour"
       person_id: "63510"
     - department: "writing"
+      role: "dramaturg"
+      name: "Gabriel Greene"
+      person_id: "37436"
+    - department: "writing"
       role: "source material (based on concept)"
       name: "George W George"
       person_id: "39546"
@@ -356,18 +360,30 @@ people:
     - role: "casting"
       name: "Inc. Bernard Telsey Casting"
       person_id: "9698"
+    - role: "moving light programmer"
+      name: "David Arch"
+      person_id: "21499"
     - role: "stage manager"
       name: "Gary Mickelson"
       person_id: "37743"
     - role: "assistant stage manager"
       name: "Janet Takami"
       person_id: "52955"
+    - role: "dance captain"
+      name: "Jermaine R Rembert"
+      person_id: "54771"
     - role: "company manager"
       name: "Jim Brandeberry"
       person_id: "55446"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "production manager"
       name: "Juniper Street Productions"
       person_id: "61541"
+    - role: "music contractor"
+      name: "Michael Keller"
+      person_id: "78841"
     - role: "advertising"
       name: "Inc. Spotco"
       person_id: "97728"
@@ -717,10 +733,14 @@ No guest appearances recorded.
 | associate company manager | Tegan Meyer |
 | casting | Inc. Bernard Telsey Casting |
 | company manager | Jim Brandeberry |
+| dance captain | Jermaine R Rembert |
 | general manager | Alchemy Production Group |
 | general press representative | The Hartman Group |
 | marketing | Anne Rippey |
+| moving light programmer | David Arch |
+| music contractor | Michael Keller |
 | production manager | Juniper Street Productions |
+| production photographer | Joan Marcus |
 | production stage manager | Arturo E Porazzi |
 | stage manager | Gary Mickelson |
 
@@ -740,11 +760,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| dance captain | Jermaine R Rembert |
-| dramaturg | Gabriel Greene |
-| moving light programmer | David Arch |
-| music contractor | Michael Keller |
-| production photographer | Joan Marcus |
 | sound intern | Stephanie Celustka |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

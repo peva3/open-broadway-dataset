@@ -229,6 +229,9 @@ people:
     - role: "casting"
       name: "Elissa Myers"
       person_id: "29459"
+    - role: "production supervisor"
+      name: "Gene O'Donovan"
+      person_id: "38003"
     - role: "production stage manager"
       name: "Kelley Kirkpatrick"
       person_id: "63048"
@@ -238,6 +241,9 @@ people:
     - role: "marketing"
       name: "The Richards Group"
       person_id: "103895"
+    - role: "Production Supervisor"
+      name: "Aurora Productions"
+      person_id: "7773"
     - role: "Production Stage Manager"
       name: "Kelley Kirkpatrick"
       person_id: "63048"
@@ -487,6 +493,7 @@ No music credits recorded.
 | Press Associate | Glenna Freedman |
 | Press Representative | Ash Curtis, Glenna Freedman, Pete Sanders, The Pete Sanders Group |
 | Production Stage Manager | Kelley Kirkpatrick |
+| Production Supervisor | Aurora Productions |
 | Stage Manager | Kirsten Mooney |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Elissa Myers |
@@ -495,6 +502,7 @@ No music credits recorded.
 | marketing | The Richards Group |
 | press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Kelley Kirkpatrick |
+| production supervisor | Gene O'Donovan |
 | stage manager | Kirsten Mooney |
 
 ## Orchestra
@@ -506,9 +514,7 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Photographer | Carol Rosegg |
-| Production Supervisor | Aurora Productions |
 | World Premiere | The Old Globe Theatre |
-| production supervisor | Gene O'Donovan |
 | theatre owner / operator | Donald Tick |
 
 ## Box Office

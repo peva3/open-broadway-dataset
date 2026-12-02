@@ -454,6 +454,9 @@ people:
     - role: "Stage Manager"
       name: "Davin De Santis"
       person_id: "pbp-davindesantis"
+    - role: "Dialect Coach"
+      name: "Kate Wilson"
+      person_id: "62142"
     - role: "Casting"
       name: "Jim Carnahan"
       person_id: "55454"
@@ -493,6 +496,9 @@ people:
     - role: "Interactive Marketing"
       name: "Situation Interactive"
       person_id: "100362"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "'Cyrano de Bergerac' General Manager"
       name: "Denise Cooper"
       person_id: "22954"
@@ -798,10 +804,12 @@ No guest appearances recorded.
 | Advertising | SPOTCo, Inc., SpotCo |
 | Casting | Carrie Gardner, Carrie Gardner C.S.A., Jim Carnahan, Jim Carnahan C.S.A. |
 | Company Manager | Carly DiFulvio, Carly DiFulvio Allen |
+| Dialect Coach | Kate Wilson |
 | General Press Representative | Aperture Public Relations |
 | Interactive Marketing | Situation Interactive |
 | Press Representative | Adrian Bryan Brown, Amy Kass, Boneau  Bryan Brown, Jessica Johnson, Matt Polk |
 | Production Manager | Aurora Productions |
+| Production Photographer | Joan Marcus |
 | Production Stage Manager | Nevin Hedley |
 | Properties Supervisor | Matthew Hodges |
 | Roundabout General Manager | Sydney Beers |
@@ -816,11 +824,9 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Additional Music | Drew McVety |
-| Dialect Coach | Kate Wilson |
 | Movement | Chris Bailey |
 | Music | Charlie Rosen |
 | Production Management | Aurora Productions |
-| Production Photographer | Joan Marcus |
 | Set Design | Soutra Gilmour |
 | Translation | Ranjit Bolt |
 

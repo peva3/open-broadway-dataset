@@ -213,6 +213,12 @@ people:
     - role: "stage manager"
       name: "Dan Hild"
       person_id: "20662"
+    - role: "technical supervisor"
+      name: "Harris Production Services"
+      person_id: "43656"
+    - role: "production supervisor"
+      name: "Jeremiah J Harris"
+      person_id: "54704"
     - role: "general manager"
       name: "Joseph Harris"
       person_id: "59656"
@@ -225,6 +231,9 @@ people:
     - role: "company manager"
       name: "Thomas P Santopietro"
       person_id: "104692"
+    - role: "Production Supervisor"
+      name: "Jeremiah J Harris"
+      person_id: "54704"
     - role: "Production Stage Manager"
       name: "Sally Jacobs"
       person_id: "97939"
@@ -669,6 +678,7 @@ No music credits recorded.
 | General Manager | Joseph Harris |
 | General Press Representative | Miller Wright, Shirley Herz, Shirley+Herz+Associates |
 | Production Stage Manager | Sally Jacobs |
+| Production Supervisor | Jeremiah J Harris |
 | Stage Manager | Dan Hild |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting consultant | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -676,7 +686,9 @@ No music credits recorded.
 | general manager | Joseph Harris |
 | general press representative | Shirley+Herz+Associates |
 | production stage manager | Sally Jacobs |
+| production supervisor | Jeremiah J Harris |
 | stage manager | Dan Hild |
+| technical supervisor | Harris Production Services |
 
 ## Orchestra
 
@@ -687,10 +699,7 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced in association with | Joseph Harris |
-| Production Supervisor | Jeremiah J Harris |
 | Technical | Harris Production Services |
-| production supervisor | Jeremiah J Harris |
-| technical supervisor | Harris Production Services |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

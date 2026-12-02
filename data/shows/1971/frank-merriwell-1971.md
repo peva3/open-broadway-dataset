@@ -307,6 +307,9 @@ people:
     - role: "company manager"
       name: "Barry Hoffman"
       person_id: "8541"
+    - role: "production coordinator"
+      name: "Don Eckstein"
+      person_id: "23952"
     - role: "production stage manager"
       name: "Don Lamb"
       person_id: "24017"
@@ -319,6 +322,9 @@ people:
     - role: "press representative"
       name: "Martin Shwartz"
       person_id: "75364"
+    - role: "Production Coordinator"
+      name: "Don Eckstein"
+      person_id: "23952"
     - role: "Production Stage Manager"
       name: "Don Lamb"
       person_id: "24017"
@@ -514,11 +520,13 @@ No guest appearances recorded.
 | Company Manager | Barry Hoffman |
 | General Manager | Elias Goldin |
 | Press Representative | Martin Shwartz, Patricia Krawitz, Patricia McLean Krawitz, Seymour Krawitz |
+| Production Coordinator | Don Eckstein |
 | Production Stage Manager | Don Lamb |
 | Stage Manager | James Bernardi |
 | company manager | Barry Hoffman |
 | general manager | Elias Goldin |
 | press representative | Martin Shwartz |
+| production coordinator | Don Eckstein |
 | production stage manager | Don Lamb |
 | stage manager | James Bernardi |
 
@@ -536,8 +544,6 @@ No orchestra credits recorded.
 | Lyrics | Larry Frank, Skip Redwine |
 | Music | Larry Frank, Skip Redwine |
 | Produced in association with | Nathan Friedman |
-| Production Coordinator | Don Eckstein |
-| production coordinator | Don Eckstein |
 
 ## Box Office
 

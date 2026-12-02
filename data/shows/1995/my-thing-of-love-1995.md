@@ -214,6 +214,9 @@ people:
     - role: "casting"
       name: "Amy Schecter"
       person_id: "4431"
+    - role: "technical supervisor"
+      name: "Arthur Siccardi"
+      person_id: "7303"
     - role: "general manager"
       name: "Barbara Darwall"
       person_id: "8195"
@@ -235,6 +238,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Terrence J Witter"
       person_id: "103490"
+    - role: "Technical Supervisor"
+      name: "Arthur P Siccardi"
+      person_id: "7224"
     - role: "Casting"
       name: "Stuart Howard"
       person_id: "101838"
@@ -444,6 +450,7 @@ No guest appearances recorded.
 | Press Associate | Glenna Freedman |
 | Press Representative | Pete Sanders, The Pete Sanders Group |
 | Production Stage Manager | Jane E Neufeld |
+| Technical Supervisor | Arthur P Siccardi |
 | advertising | Inc. Serino Coyne |
 | assistant stage manager | Terrence J Witter |
 | casting | Amy Schecter |
@@ -451,6 +458,7 @@ No guest appearances recorded.
 | general manager | Barbara Darwall |
 | press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Jane E Neufeld |
+| technical supervisor | Arthur Siccardi |
 
 ## Orchestra
 
@@ -461,9 +469,7 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | In Association with | PACE Theatrical Group, Inc. |
-| Technical Supervisor | Arthur P Siccardi |
 | World Premiere | Steppenwolf Theatre Company |
-| technical supervisor | Arthur Siccardi |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

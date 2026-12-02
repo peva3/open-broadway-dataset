@@ -301,15 +301,24 @@ people:
     - role: "press assistant"
       name: "Arthur Cantor"
       person_id: "6901"
+    - role: "assistant to mr. oenslager"
+      name: "Frederick Stover"
+      person_id: "37059"
     - role: "production stage manager"
       name: "John Effrat"
       person_id: "57372"
     - role: "general manager"
       name: "John H Potter"
       person_id: "57625"
+    - role: "production assistant"
+      name: "Roy A Somlyo"
+      person_id: "96474"
     - role: "press representative"
       name: "William Fields"
       person_id: "110608"
+    - role: "Assistant to Mr. Oenslager"
+      name: "Frederick Stover"
+      person_id: "37059"
     - role: "Production Stage Manager"
       name: "John Effrat"
       person_id: "57372"
@@ -545,14 +554,17 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Tom Donovan |
+| Assistant to Mr. Oenslager | Frederick Stover |
 | General Manager | John H Potter |
 | Press Assistant | Arthur Cantor |
 | Press Representative | Walter Alford, William Fields |
 | Production Stage Manager | John Effrat |
 | Stage Manager | John Effrat, Tom Donovan |
+| assistant to mr. oenslager | Frederick Stover |
 | general manager | John H Potter |
 | press assistant | Arthur Cantor |
 | press representative | William Fields |
+| production assistant | Roy A Somlyo |
 | production stage manager | John Effrat |
 
 ## Orchestra
@@ -563,10 +575,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant to Mr. Oenslager | Frederick Stover |
 | Produced in Association with | Richard Aldrich, Richard Meyers |
-| assistant to mr. oenslager | Frederick Stover |
-| production assistant | Roy A Somlyo |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

@@ -197,6 +197,10 @@ people:
       name: "Jeremy Sams"
       person_id: "54751"
     - department: "writing"
+      role: "lct dramaturg"
+      name: "Anne Cattaneo"
+      person_id: "5791"
+    - department: "writing"
       role: "playwright"
       name: "Richard Nelson"
       person_id: "93005"
@@ -204,6 +208,10 @@ people:
       role: "Writer"
       name: "Richard Nelson"
       person_id: "93005"
+    - department: "writing"
+      role: "LCT Dramaturg"
+      name: "Anne Cattaneo"
+      person_id: "5791"
     - department: "direction"
       role: "lct director of development"
       name: "Hattie K Jutagir"
@@ -294,6 +302,9 @@ people:
       name: "Bernard Gersten"
       person_id: "9601"
   crew:
+    - role: "sound consultant"
+      name: "Bill Dreisbach"
+      person_id: "11107"
     - role: "lct production manager"
       name: "Jeff Hamlin"
       person_id: "54180"
@@ -312,6 +323,9 @@ people:
     - role: "lct general manager"
       name: "Steven C Callahan"
       person_id: "101633"
+    - role: "Sound Consultant"
+      name: "Bill Dreisbach"
+      person_id: "11107"
     - role: "LCT Production Manager"
       name: "Jeff Hamlin"
       person_id: "54180"
@@ -640,12 +654,14 @@ No guest appearances recorded.
 | LCT General Press Agent | Merle Debuskey |
 | LCT Production Manager | Jeff Hamlin |
 | Production Stage Manager | Michael F Ritchie, Michael Ritchie |
+| Sound Consultant | Bill Dreisbach |
 | Stage Manager | Mark Baltazar |
 | company manager | Lynn Landis |
 | lct general manager | Steven C Callahan |
 | lct general press agent | Merle Debuskey |
 | lct production manager | Jeff Hamlin |
 | production stage manager | Michael F Ritchie |
+| sound consultant | Bill Dreisbach |
 | stage manager | Mark Baltazar |
 
 ## Orchestra
@@ -661,12 +677,8 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Commissioned and First Presented at the Pit in the Barbican Centre | The Royal Shakespeare Company |
-| LCT Dramaturg | Anne Cattaneo |
 | Produced by Arrangement with | The Royal Shakespeare Company |
 | Singer | Michelle Johnson |
-| Sound Consultant | Bill Dreisbach |
-| lct dramaturg | Anne Cattaneo |
-| sound consultant | Bill Dreisbach |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

@@ -247,15 +247,24 @@ people:
     - role: "company manager"
       name: "Lilli Afan"
       person_id: "67259"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
     - role: "press representative"
       name: "Sandra Manley"
       person_id: "98497"
+    - role: "technical supervisor"
+      name: "Inc. Theatrical Services"
+      person_id: "104001"
     - role: "Production Stage Manager"
       name: "Franklin Keysar"
       person_id: "36179"
     - role: "Stage Manager"
       name: "Kathy J Faul"
       person_id: "62721"
+    - role: "Technical Supervisor"
+      name: "Theatrical Services, Inc."
+      person_id: "pbp-theatricalservicesinc"
     - role: "Casting"
       name: "David Tochterman"
       person_id: "22348"
@@ -614,13 +623,16 @@ No music credits recorded.
 | Press Representative | Jim Baldassare, Leslie Anderson, Sandra Manley |
 | Production Stage Manager | Franklin Keysar |
 | Stage Manager | Kathy J Faul |
+| Technical Supervisor | Theatrical Services, Inc. |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | David Tochterman |
 | company manager | Lilli Afan |
 | general manager | Bruce Birkenhead |
 | press representative | Sandra Manley |
+| production photographer | Martha Swope |
 | production stage manager | Franklin Keysar |
 | stage manager | Kathy J Faul |
+| technical supervisor | Inc. Theatrical Services |
 
 ## Orchestra
 
@@ -634,10 +646,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Photographer | Martha Swope |
-| Technical Supervisor | Theatrical Services, Inc. |
 | ms. gleason's fur | The Dunham Brothers |
-| production photographer | Martha Swope |
-| technical supervisor | Inc. Theatrical Services |
 
 ## Box Office
 

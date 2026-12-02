@@ -274,9 +274,15 @@ people:
     - role: "stage manager"
       name: "Alden Vasquez"
       person_id: "2363"
+    - role: "technical supervisor"
+      name: "Arthur Siccardi"
+      person_id: "7303"
     - role: "company manager"
       name: "Dana Sherman"
       person_id: "20810"
+    - role: "dialect coach"
+      name: "Gillian Lane Plescia"
+      person_id: "40559"
     - role: "production stage manager"
       name: "Malcolm Ewen"
       person_id: "71758"
@@ -292,6 +298,12 @@ people:
     - role: "Stage Manager"
       name: "Alden Vasquez"
       person_id: "2363"
+    - role: "Technical Supervisor"
+      name: "Arthur P Siccardi"
+      person_id: "7224"
+    - role: "Dialect Coach"
+      name: "Gillian Lane Plescia"
+      person_id: "40559"
     - role: "General Manager"
       name: "Leonard Soloway"
       person_id: "66452"
@@ -510,15 +522,19 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Serino Coyne |
 | Company Manager | Dana Sherman |
+| Dialect Coach | Gillian Lane Plescia |
 | General Manager | Leonard Soloway |
 | Press Representative | Shirley+Herz+Associates |
 | Production Stage Manager | Malcolm Ewen |
 | Stage Manager | Alden Vasquez |
+| Technical Supervisor | Arthur P Siccardi |
 | advertising | Inc. Serino Coyne |
 | company manager | Dana Sherman |
+| dialect coach | Gillian Lane Plescia |
 | press representative | Shirley+Herz+Associates |
 | production stage manager | Malcolm Ewen |
 | stage manager | Alden Vasquez |
+| technical supervisor | Arthur Siccardi |
 
 ## Orchestra
 
@@ -529,13 +545,9 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Action Sequences | BH Barry |
-| Dialect Coach | Gillian Lane Plescia |
 | Originally produced in the United States | Steppenwolf Theatre Company |
 | Produced in association with | Matt Garfield |
 | Special Effects | Gregory Meeh |
-| Technical Supervisor | Arthur P Siccardi |
-| dialect coach | Gillian Lane Plescia |
-| technical supervisor | Arthur Siccardi |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

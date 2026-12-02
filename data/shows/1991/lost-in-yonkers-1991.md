@@ -447,9 +447,15 @@ people:
     - role: "general manager"
       name: "Leonard Soloway"
       person_id: "66452"
+    - role: "production supervisor"
+      name: "Peter Lawrence"
+      person_id: "89290"
     - role: "advertising"
       name: "Inc. Serino Coyne"
       person_id: "99323"
+    - role: "Production Supervisor"
+      name: "Peter Lawrence"
+      person_id: "89290"
     - role: "Stage Manager"
       name: "Jim Woolley"
       person_id: "55595"
@@ -1379,12 +1385,14 @@ No music credits recorded.
 | Company Manager | Brian Dunbar |
 | General Manager | Leonard Soloway |
 | General Press Representative | Bill Evans &amp; Associates, Bill Evans +Associates |
+| Production Supervisor | Peter Lawrence |
 | Stage Manager | Jim Woolley |
 | advertising | Inc. Serino Coyne |
 | casting | Jay Binder |
 | company manager | Brian Dunbar |
 | general manager | Leonard Soloway |
 | general press representative | Bill Evans +Associates |
+| production supervisor | Peter Lawrence |
 | stage manager | Jim Woolley |
 
 ## Orchestra
@@ -1396,8 +1404,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Originally Performed at | Stevens Center of the North Carolina School of the Arts |
-| Production Supervisor | Peter Lawrence |
-| production supervisor | Peter Lawrence |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

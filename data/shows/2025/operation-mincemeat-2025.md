@@ -372,6 +372,9 @@ people:
       name: "Julien Matthews"
       person_id: "pbp-julienmatthews"
   crew:
+    - role: "Music Preparation"
+      name: "Richard Sidwell"
+      person_id: "pbp-richardsidwell"
     - role: "Casting"
       name: "C12 Casting"
       person_id: "pbp-c12casting"
@@ -381,6 +384,9 @@ people:
     - role: "U.K. Casting"
       name: "Pearson Casting"
       person_id: "pbp-pearsoncasting"
+    - role: "Dance Captain"
+      name: "Jessi Kirtley"
+      person_id: "pbp-jessikirtley"
     - role: "Production Stage Manager"
       name: "Karen Moore"
       person_id: "61815"
@@ -393,6 +399,15 @@ people:
     - role: "U.K. Props Supervisor"
       name: "Marcus Hall Props"
       person_id: "pbp-marcushallprops"
+    - role: "Vocal Coach"
+      name: "Amanda Flynn"
+      person_id: "pbp-amandaflynn"
+    - role: "U.K. Singing Coach"
+      name: "Travis Baker"
+      person_id: "pbp-travisbaker"
+    - role: "U.K. Voice/Dialect Coach"
+      name: "Caitlin Stegemoller"
+      person_id: "pbp-caitlinstegemoller"
     - role: "Associate General Manager"
       name: "Jessie Douglas"
       person_id: "pbp-jessiedouglas"
@@ -429,6 +444,15 @@ people:
     - role: "Digital Marketing"
       name: "SINE Digital"
       person_id: "pbp-sinedigital"
+    - role: "U.K. Production Photographer"
+      name: "Matt Crockett"
+      person_id: "pbp-mattcrockett"
+    - role: "Dance Captain"
+      name: "Robert Ariza"
+      person_id: "93701"
+    - role: "Dance Captain"
+      name: "Sam Hartley"
+      person_id: "pbp-samhartley"
     - role: "Assistant Stage Manager"
       name: "Jason DePinto"
       person_id: "53115"
@@ -1605,13 +1629,19 @@ No guest appearances recorded.
 | Associate General Manager | Jessie Douglas |
 | Casting | C12 Casting, Carrie Gardner |
 | Company Manager | Brittany Weber, Tameka Sadler |
+| Dance Captain | Jessi Kirtley, Robert Ariza, Sam Hartley |
 | Digital Marketing | SINE Digital |
 | General Press Representative | DKC/O&amp;M |
+| Music Preparation | Richard Sidwell |
 | Press Representative | Evie Freeman, Marie Bshara, Morgan Zysman, Rick Miramontez, Shea McGovern |
 | Production Stage Manager | Karen Moore |
 | Stage Manager | Jeffrey Rodriguez |
 | U.K. Casting | Pearson Casting |
+| U.K. Production Photographer | Matt Crockett |
 | U.K. Props Supervisor | Marcus Hall Props |
+| U.K. Singing Coach | Travis Baker |
+| U.K. Voice/Dialect Coach | Caitlin Stegemoller |
+| Vocal Coach | Amanda Flynn |
 
 ## Orchestra
 
@@ -1626,22 +1656,16 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Book | David Cumming, Felix Hagan, Natasha Hodgson, Zoë Roberts |
-| Dance Captain | Jessi Kirtley, Robert Ariza, Sam Hartley |
 | Flying | Flying by Foy |
 | General Management | Adam J Miller, David Turner, TT Partners |
 | Keys | Amanda Morton, Charity Wicks, Chris Gurr, Joe Bunker, Joshua Zecher-Ross |
 | Lyrics | David Cumming, Felix Hagan, Natasha Hodgson, Zoë Roberts |
 | Music | David Cumming, Felix Hagan, Natasha Hodgson, Zoë Roberts |
 | Music Coordinator | Kristy Norter |
-| Music Preparation | Richard Sidwell |
 | Produced in Association with | SpitLip |
 | Production Management | Aurora Productions |
 | Synthesizer Technician | Randy Cohen, Randy Cohen Keyboards |
 | U.K. Production Management | Patrick Molony |
-| U.K. Production Photographer | Matt Crockett |
-| U.K. Singing Coach | Travis Baker |
-| U.K. Voice/Dialect Coach | Caitlin Stegemoller |
-| Vocal Coach | Amanda Flynn |
 
 ## Box Office
 

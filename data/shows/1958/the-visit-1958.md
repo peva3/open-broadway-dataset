@@ -296,6 +296,9 @@ people:
     - role: "associate press representative"
       name: "Bob Ullman"
       person_id: "12171"
+    - role: "production assistant"
+      name: "Doris Blum"
+      person_id: "24626"
     - role: "production stage manager"
       name: "Frederic de Wilde"
       person_id: "36846"
@@ -665,6 +668,7 @@ No music credits recorded.
 | casting | Terry Fay |
 | general manager | Oscar Olesen |
 | general press representative | Barry Hyams |
+| production assistant | Doris Blum |
 | production stage manager | Frederic de Wilde |
 | stage manager | John Maxtone Graham |
 
@@ -679,7 +683,6 @@ No orchestra credits recorded.
 | Book Adaptor | Maurice Valency |
 | Production Design | Teo Otto |
 | Supervision & Lighting | Paul Morrison |
-| production assistant | Doris Blum |
 
 ## Box Office
 

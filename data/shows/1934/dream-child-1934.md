@@ -134,6 +134,10 @@ people:
       role: "Staging"
       name: "Julius Evans"
       person_id: "61339"
+    - department: "direction"
+      role: "Director"
+      name: "Julius Evans"
+      person_id: "61339"
     - department: "design"
       role: "scenic designer"
       name: "Stewart Chaney"
@@ -152,6 +156,9 @@ people:
     - role: "Producer"
       name: "Westport Country Playhouse"
       person_id: "109777"
+    - role: "Producer"
+      name: "The Westport Country Playhouse"
+      person_id: "ibdbp-thewestportcountryplayhouse"
   crew: []
   orchestra: []
   replacements: []
@@ -273,6 +280,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Julius Evans |
 | Staging | Julius Evans |
 | director (staging) | Julius Evans |
 
@@ -287,7 +295,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Albert Ingalls Jr., Westport Country Playhouse |
+| Producer | Albert Ingalls Jr., The Westport Country Playhouse, Westport Country Playhouse |
 | producer | Albert Ingalls Jr. |
 
 ## Stage Crew
@@ -335,3 +343,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/dream-child-11920): opening-night credits, orchestra and understudies.

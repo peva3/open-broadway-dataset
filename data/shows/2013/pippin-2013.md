@@ -914,36 +914,75 @@ people:
     - role: "press representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
+    - role: "music preparation"
+      name: "Donald Oliver"
+      person_id: "24345"
+    - role: "technical supervisor"
+      name: "Jake Bell"
+      person_id: "51083"
     - role: "company manager"
       name: "Jeff Klein"
       person_id: "54190"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
+    - role: "musical coordinator"
+      name: "John Miller"
+      person_id: "58164"
     - role: "stage manager"
       name: "Julie Baldauff"
       person_id: "61136"
     - role: "production stage manager"
       name: "Nancy Harrington"
       person_id: "83494"
+    - role: "dialect coach"
+      name: "Nancy Houfek"
+      person_id: "83503"
+    - role: "assistant dance captain"
+      name: "Philip Rosenberg"
+      person_id: "89833"
     - role: "advertising"
       name: "Inc. Spotco"
       person_id: "97728"
     - role: "assistant stage manager"
       name: "Stephen R Gruse"
       person_id: "101378"
+    - role: "Music Preparation"
+      name: "Donald Oliver"
+      person_id: "24345"
+    - role: "Music Preparation"
+      name: "Paul Holderbaum"
+      person_id: "pbp-paulholderbaum"
+    - role: "Music Preparation"
+      name: "Chelsea Music Services, Inc."
+      person_id: "pbp-chelseamusicservicesinc"
     - role: "Production Stage Manager"
       name: "Nancy Harrington"
       person_id: "83494"
+    - role: "Dance Captain"
+      name: "Brad Musgrove"
+      person_id: "12579"
     - role: "Stage Manager"
       name: "Julie Baldauff"
       person_id: "61136"
     - role: "Assistant Stage Manager"
       name: "Stephen R Gruse"
       person_id: "101378"
+    - role: "Technical Supervisor"
+      name: "Jake Bell"
+      person_id: "51083"
     - role: "Casting"
       name: "Duncan Stewart"
       person_id: "25939"
     - role: "Casting"
       name: "Benton Whitley"
       person_id: "9517"
+    - role: "Assistant Dance Captain"
+      name: "Philip Rosenberg"
+      person_id: "89833"
+    - role: "Dialect Coach"
+      name: "Nancy Houfek"
+      person_id: "83503"
     - role: "General Manager"
       name: "BJ Holt"
       person_id: "8000"
@@ -989,6 +1028,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Marian DeWitt"
       person_id: "pbp-mariandewitt"
+    - role: "Dance Captain"
+      name: "Philip Rosenberg"
+      person_id: "89833"
     - role: "Company Manager"
       name: "Daniel Hoyos"
       person_id: "20949"
@@ -2529,24 +2571,35 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | SPOTCo, Inc., SpotCo |
+| Assistant Dance Captain | Philip Rosenberg |
 | Assistant Stage Manager | Marian DeWitt, Michael Ulreich, Stephen R Gruse |
 | Casting | Benton Whitley, Benton Whitley, C.S.A., Duncan Stewart, Duncan Stewart, C.S.A., StewartWhitley |
 | Company Manager | Daniel Hoyos, Jeff Klein |
+| Dance Captain | Brad Musgrove, Philip Rosenberg |
+| Dialect Coach | Nancy Houfek |
 | General Manager | BJ Holt |
 | General Press Representative | Aperture Public Relations |
 | Marketing Strategy | Clint Bond Jr., Jared Fine, Ken Sperr |
 | Marketing Strategy by | Clint Bond Jr. |
+| Music Preparation | Chelsea Music Services, Inc., Donald Oliver, Paul Holderbaum |
 | Press Representative | Adrian Bryan Brown, Amy Kass, Boneau  Bryan Brown, Heath Schwartz |
 | Production Stage Manager | Michael J Passaro, Nancy Harrington, Pat Sosnow, Thomas J Gates |
 | Stage Manager | Julie Baldauff, Michael Danek |
+| Technical Supervisor | Jake Bell |
 | advertising | Inc. Spotco |
+| assistant dance captain | Philip Rosenberg |
 | assistant stage manager | Stephen R Gruse |
 | casting | Benton Whitley |
 | company manager | Jeff Klein |
+| dialect coach | Nancy Houfek |
 | general manager | BJ Holt |
+| music preparation | Donald Oliver |
+| musical coordinator | John Miller |
 | press representative | Boneau  Bryan Brown |
+| production photographer | Joan Marcus |
 | production stage manager | Nancy Harrington |
 | stage manager | Julie Baldauff |
+| technical supervisor | Jake Bell |
 
 ## Orchestra
 
@@ -2578,34 +2631,23 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | "Spread a Little Sunshine" dance arrangement by | Zane Mark |
-| Assistant Dance Captain | Philip Rosenberg |
 | Associate Fire Specialist | Aaron Waitz |
 | Book | Roger O Hirson |
 | Circus Creation | Gypsy Snider |
-| Dance Captain | Brad Musgrove, Philip Rosenberg |
 | Design Supervisor | Edward Pierce |
-| Dialect Coach | Nancy Houfek |
 | Fire Effects | Chic Silber |
 | Flying Effects | ZFX, Inc. |
 | Illusions | Paul Kieve |
 | Matthew James Thomas is appearing with the permission of | Actors' Equity Association |
 | Music & Lyrics | Stephen Schwartz |
 | Music Coordinator | John Miller |
-| Music Preparation | Chelsea Music Services, Inc., Donald Oliver, Paul Holderbaum |
 | Music Supervision and Arrangements | Nadia DiGiallonardo |
 | Original Production | American Repertory Theater |
 | Production Photography | Joan Marcus |
-| Technical Supervisor | Jake Bell |
 | Website Design | ARTHOUSE |
-| assistant dance captain | Philip Rosenberg |
 | circus creator | Gypsy Snider |
 | design supervisor | Edward Pierce |
-| dialect coach | Nancy Houfek |
 | flying effects | Inc. Zfx |
-| music preparation | Donald Oliver |
-| musical coordinator | John Miller |
-| production photographer | Joan Marcus |
-| technical supervisor | Jake Bell |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

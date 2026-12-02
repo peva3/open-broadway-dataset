@@ -785,6 +785,10 @@ people:
       name: "Joe Passaro"
       person_id: "56456"
     - department: "music"
+      role: "Music Arrangements"
+      name: "Cy Coleman"
+      person_id: "20159"
+    - department: "music"
       role: "Music Orchestrator"
       name: "Bill Byers"
       person_id: "11063"
@@ -1027,9 +1031,15 @@ people:
     - role: "press associate"
       name: "Carol R Fineman"
       person_id: "14804"
+    - role: "assistant to wendall k. harrington"
+      name: "Craig McMeekin"
+      person_id: "19980"
     - role: "press assistant"
       name: "Don Summa"
       person_id: "24116"
+    - role: "music contractor"
+      name: "John Miller"
+      person_id: "58164"
     - role: "general press representative"
       name: "Judy Jacksina"
       person_id: "60793"
@@ -1051,6 +1061,12 @@ people:
     - role: "advertising"
       name: "Inc. Serino Coyne"
       person_id: "99323"
+    - role: "Music Contractor"
+      name: "John Miller"
+      person_id: "58164"
+    - role: "Assistant to Wendall K. Harrington"
+      name: "Craig McMeekin"
+      person_id: "19980"
     - role: "Production Stage Manager"
       name: "Peter von+Mayrhauser"
       person_id: "89497"
@@ -2628,6 +2644,7 @@ No guest appearances recorded.
 | Composer | Cy Coleman |
 | Conductor | Eric Stern |
 | Lyricist | Adolph Green, Betty Comden |
+| Music Arrangements | Cy Coleman |
 | Music Orchestrator | Bill Byers |
 | Music orchestrated by | Billy Byers |
 | Musical Director | Eric Stern |
@@ -2701,11 +2718,13 @@ No guest appearances recorded.
 | Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Company Manager | Elizabeth M Blitzer, Ken Silverman |
 | Assistant Stage Manager | Kimberly Russell, Michael J Passaro, Paul J Smith |
+| Assistant to Wendall K. Harrington | Craig McMeekin |
 | Associate General Manager | Nina Skriloff |
 | Casting | Barry Moss, Julie Hughes |
 | Company Manager | Nina Skriloff |
 | General Manager | Marvin A. Krauss Associates, Marvin A. Krauss Associates, Inc. |
 | General Press Representative | Judy Jacksina, Richard Kornberg &amp; Associates |
+| Music Contractor | John Miller |
 | Press Assistant | Don Summa, Thomas V Naro |
 | Press Associate | Carol R Fineman |
 | Production Stage Manager | Peter von+Mayrhauser |
@@ -2713,10 +2732,12 @@ No guest appearances recorded.
 | advertising | Inc. Serino Coyne |
 | assistant company manager | Ken Silverman |
 | assistant stage manager | Kimberly Russell |
+| assistant to wendall k. harrington | Craig McMeekin |
 | associate general manager | Nina Skriloff |
 | casting | Barry Moss |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Judy Jacksina |
+| music contractor | John Miller |
 | press assistant | Don Summa |
 | press associate | Carol R Fineman |
 | production stage manager | Peter Von Mayrhauser |
@@ -2757,21 +2778,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant to Wendall K. Harrington | Craig McMeekin |
 | Book | Peter Stone |
 | Concertmistress | Amy Hiraga Wyrick |
 | Inspired by the words of | Betty Blake Rogers, Will Rogers |
 | Living Picture Supervision | Glen Eytchison |
 | Lyrics | Adolph Green, Betty Comden |
 | Music | Cy Coleman |
-| Music Arrangements | Cy Coleman |
-| Music Contractor | John Miller |
 | Music Copying Service | Larry H. Abel |
 | Produced in Association with | Japan Satellite Broadcasting, Inc. |
 | Smoke and fog effects | Zeller International, Ltd. |
-| assistant to wendall k. harrington | Craig McMeekin |
 | concertmistress | Amy Hiraga Wyrick |
-| music contractor | John Miller |
 
 ## Box Office
 

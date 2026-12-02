@@ -220,6 +220,12 @@ people:
     - role: "press representative"
       name: "Michael Gifford"
       person_id: "78696"
+    - role: "production associate"
+      name: "Seymour Gendal"
+      person_id: "99372"
+    - role: "Production Associate"
+      name: "Seymour Gendal"
+      person_id: "99372"
     - role: "Production Stage Manager"
       name: "Martin Gold"
       person_id: "75259"
@@ -399,6 +405,7 @@ No music credits recorded.
 | General Manager | George Thorn, Leonard A Mulhern |
 | General Press Representative | Gifford / Wallace, Inc. |
 | Press Representative | Michael Gifford |
+| Production Associate | Seymour Gendal |
 | Production Stage Manager | Martin Gold |
 | Stage Manager | Jean Weigel |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -407,6 +414,7 @@ No music credits recorded.
 | general manager | George Thorn |
 | general press representative | Inc. Gifford / Wallace |
 | press representative | Michael Gifford |
+| production associate | Seymour Gendal |
 | production stage manager | Martin Gold |
 | stage manager | Jean Weigel |
 
@@ -419,8 +427,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Original music by | Peggy Stuart Coolidge |
-| Production Associate | Seymour Gendal |
-| production associate | Seymour Gendal |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

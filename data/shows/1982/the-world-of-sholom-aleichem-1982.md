@@ -241,6 +241,10 @@ people:
       name: "Stan Free"
       person_id: "100786"
     - department: "music"
+      role: "Music Arrangements"
+      name: "Earl Shendell"
+      person_id: "26438"
+    - department: "music"
       role: "Incidental music by"
       name: "Stan Free"
       person_id: "100786"
@@ -322,6 +326,12 @@ people:
     - role: "casting"
       name: "Joseph E Gilford"
       person_id: "59558"
+    - role: "production supervisor"
+      name: "Larry Arrick"
+      person_id: "64638"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
     - role: "general press representative"
       name: "Merle Debuskey Associates"
       person_id: "78262"
@@ -337,6 +347,9 @@ people:
     - role: "advertising"
       name: "Wyse Advertising"
       person_id: "112179"
+    - role: "Production Supervisor"
+      name: "Larry Arrick"
+      person_id: "64638"
     - role: "Production Stage Manager"
       name: "Mortimer V Halpern"
       person_id: "81921"
@@ -515,6 +528,7 @@ No guest appearances recorded.
 | --- | --- |
 | Incidental Music | Stan Free |
 | Incidental music by | Stan Free |
+| Music Arrangements | Earl Shendell |
 | composer (incidental music) | Stan Free |
 | music arranger | Earl Shendell |
 
@@ -559,6 +573,7 @@ No guest appearances recorded.
 | General Press Representative | Merle Debuskey Associates |
 | Press Representative | Bruce Cohen, David Roggensack |
 | Production Stage Manager | Mortimer Halpern, Mortimer V Halpern |
+| Production Supervisor | Larry Arrick |
 | Stage Manager | Sherry Lambert |
 | advertising | Wyse Advertising |
 | casting | Joseph E Gilford |
@@ -566,7 +581,9 @@ No guest appearances recorded.
 | general manager | Ben Sprecher |
 | general press representative | Merle Debuskey Associates |
 | press representative | David Roggensack |
+| production photographer | Martha Swope |
 | production stage manager | Mortimer Halpern |
+| production supervisor | Larry Arrick |
 | stage manager | Sherry Lambert |
 
 ## Orchestra
@@ -581,13 +598,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Music Arrangements | Earl Shendell |
 | Original Production Conception | Arnold Perl, Howard Da Silva |
 | Photographer | Martha Swope |
-| Production Supervisor | Larry Arrick |
 | Stage Movement | Pearl Lang |
-| production photographer | Martha Swope |
-| production supervisor | Larry Arrick |
 | theatre owner / operator | Inc. Loubern Broadway |
 
 ## Box Office

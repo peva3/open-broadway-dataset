@@ -261,6 +261,9 @@ people:
       name: "Eric Falkenstein"
       person_id: "pbp-ericfalkenstein"
   crew:
+    - role: "technical supervisor"
+      name: "Bob Zimmerman"
+      person_id: "12189"
     - role: "production stage manager"
       name: "Casi Pacilio"
       person_id: "15251"
@@ -279,9 +282,15 @@ people:
     - role: "Production Stage Manager"
       name: "Casi Pacilio"
       person_id: "15251"
+    - role: "Moving Light Programmer"
+      name: "Josh Weitzman"
+      person_id: "60331"
     - role: "Stage Manager"
       name: "Hugh Hitchens"
       person_id: "47677"
+    - role: "Technical Supervisor"
+      name: "Bob Zimmerman"
+      person_id: "12189"
     - role: "Additional Casting"
       name: "Stephanie Klapper"
       person_id: "101145"
@@ -520,14 +529,17 @@ No guest appearances recorded.
 | General Manager | William Repicci |
 | General Press Representative | Jeffrey Richards Associates |
 | Marketing Consultant | FourFront, Inc. |
+| Moving Light Programmer | Josh Weitzman |
 | Press Representative | Brett Kristofferson, Caral Craig, Jeffrey Richards Associates |
 | Production Stage Manager | Casi Pacilio |
 | Stage Manager | Hugh Hitchens |
+| Technical Supervisor | Bob Zimmerman |
 | casting (additional casting) | Stephanie Klapper |
 | company manager | Ellen Rusconi |
 | press representative | Jeffrey Richards Associates |
 | production stage manager | Casi Pacilio |
 | stage manager | Hugh Hitchens |
+| technical supervisor | Bob Zimmerman |
 
 ## Orchestra
 
@@ -542,16 +554,13 @@ No orchestra credits recorded.
 | Creator | Jackie Dempsey, Steve O'Hearn |
 | Image Book | Steve O'Hearn |
 | Lyrics | Jana Losey |
-| Moving Light Programmer | Josh Weitzman |
 | Music | Jackie Dempsey |
 | Photographer | Carol Rosegg |
 | Produced In Association With | Michael Stoller, Rare Gem Productions |
 | Puppet Design | Steve O'Hearn |
 | Technical Consultant | Gene O'Donovan |
-| Technical Supervisor | Bob Zimmerman |
 | creator | Steve O'Hearn |
 | technical consultant | Gene O'Donovan |
-| technical supervisor | Bob Zimmerman |
 | theatre owner / operator | Donald Tick |
 
 ## Box Office

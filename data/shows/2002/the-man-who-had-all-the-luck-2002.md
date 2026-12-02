@@ -348,6 +348,12 @@ people:
     - role: "company manager"
       name: "Jean Haring"
       person_id: "53582"
+    - role: "vocal coach"
+      name: "Kate Wilson"
+      person_id: "62142"
+    - role: "technical supervisor"
+      name: "Steve Beers"
+      person_id: "101481"
     - role: "roundabout general manager"
       name: "Sydney Davolos"
       person_id: "102532"
@@ -357,6 +363,12 @@ people:
     - role: "Stage Manager"
       name: "Brendan Smith"
       person_id: "12744"
+    - role: "Vocal Coach"
+      name: "Kate Wilson"
+      person_id: "62142"
+    - role: "Technical Supervisor"
+      name: "Steve Beers"
+      person_id: "101481"
     - role: "Casting"
       name: "Amy Christopher"
       person_id: "4348"
@@ -381,6 +393,9 @@ people:
     - role: "Advertising"
       name: "Eliran Murphy Group"
       person_id: "pbp-eliranmurphygroup"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "Roundabout General Manager"
       name: "Sydney Davolos"
       person_id: "102532"
@@ -674,9 +689,12 @@ No guest appearances recorded.
 | Company Manager | Jean Haring |
 | General Press Representative | Aperture Public Relations |
 | Press Representative | Adrian Bryan Brown, Amy Dinnerman, Boneau  Bryan Brown, Matt Polk |
+| Production Photographer | Joan Marcus |
 | Production Stage Manager | Andrea J Testani |
 | Roundabout General Manager | Sydney Beers, Sydney Davolos |
 | Stage Manager | Brendan Smith |
+| Technical Supervisor | Steve Beers |
+| Vocal Coach | Kate Wilson |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Amy Christopher |
 | company manager | Jean Haring |
@@ -684,6 +702,8 @@ No guest appearances recorded.
 | production stage manager | Andrea J Testani |
 | roundabout general manager | Sydney Davolos |
 | stage manager | Brendan Smith |
+| technical supervisor | Steve Beers |
+| vocal coach | Kate Wilson |
 
 ## Orchestra
 
@@ -695,12 +715,7 @@ No orchestra credits recorded.
 | --- | --- |
 | First Presented in July 2001 | The Williamstown Theatre Festival |
 | Original Music | Tom Kochan |
-| Production Photographer | Joan Marcus |
-| Technical Supervisor | Steve Beers |
-| Vocal Coach | Kate Wilson |
-| technical supervisor | Steve Beers |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| vocal coach | Kate Wilson |
 
 ## Box Office
 

@@ -184,6 +184,12 @@ people:
     - role: "stage manager"
       name: "David Ford"
       person_id: "21736"
+    - role: "assistant to mr. mielziner"
+      name: "John Harvey"
+      person_id: "57667"
+    - role: "assistant to mr. logan"
+      name: "Joseph Curtis"
+      person_id: "59518"
     - role: "master carpenter"
       name: "Larry Bland"
       person_id: "64648"
@@ -492,6 +498,8 @@ No guest appearances recorded.
 | Press Representative | Abner D Klipstein, Frank Goodman, Leo Freedman |
 | Production Stage Manager | Neil C Hartley, Neil Hartley |
 | Stage Manager | David Ford |
+| assistant to mr. logan | Joseph Curtis |
+| assistant to mr. mielziner | John Harvey |
 | casting consultant | Abe Newborn |
 | master carpenter | Larry Bland |
 | press representative | Abner D Klipstein |
@@ -504,10 +512,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| assistant to mr. logan | Joseph Curtis |
-| assistant to mr. mielziner | John Harvey |
+No other credits credits recorded.
 
 ## Box Office
 

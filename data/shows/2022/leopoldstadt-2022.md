@@ -615,6 +615,9 @@ people:
     - role: "Production Properties"
       name: "Andrew Diaz"
       person_id: "pbp-andrewdiaz"
+    - role: "Dialect Coach"
+      name: "Kate Wilson"
+      person_id: "62142"
     - role: "Company Manager"
       name: "Brittany Weber"
       person_id: "pbp-brittanyweber"
@@ -636,6 +639,9 @@ people:
     - role: "Advertising & Marketing"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1356,8 +1362,10 @@ No music credits recorded.
 | Associate Company Manager | Carrie Jablansky |
 | Casting | Jim Carnahan, Maureen Kelleher |
 | Company Manager | Brittany Weber |
+| Dialect Coach | Kate Wilson |
 | General Press Representative | Aperture Public Relations |
 | Press Representative | Adrian Bryan Brown, Angela Yamarone, Michelle Farabaugh |
+| Production Photographer | Joan Marcus |
 | Production Properties | Andrew Diaz |
 | Production Stage Manager | Martha Donaldson |
 | Stage Manager | Lisa Buxbaum |
@@ -1373,10 +1381,8 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Associate Movement | Ashley Elizabeth Hale |
-| Dialect Coach | Kate Wilson |
 | Movement | Emily Jane Boyle |
 | Production Management | Aurora Productions |
-| Production Photographer | Joan Marcus |
 | UK General Management | Diane Benjamin, Ros Brooke-Taylor |
 | US General Management | Rebecca Habel, TT Partners, Thompson Turner Productions |
 

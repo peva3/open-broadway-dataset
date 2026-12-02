@@ -265,6 +265,9 @@ people:
     - role: "assistant stage manager"
       name: "Diana M Scott"
       person_id: "23299"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
     - role: "general press representative"
       name: "Patt Dale Associates"
       person_id: "87327"
@@ -570,6 +573,7 @@ No guest appearances recorded.
 | company manager | Susan Bell |
 | general manager | Robert Buckley Associates |
 | general press representative | Patt Dale Associates |
+| production photographer | Martha Swope |
 | production stage manager | Bruce A Hoover |
 
 ## Orchestra
@@ -586,7 +590,6 @@ No orchestra credits recorded.
 | Music | Barbara Damashek |
 | Originally developed and produced | The Denver Center Theatre Company |
 | Photographer | Martha Swope |
-| production photographer | Martha Swope |
 | theatre owner / operator | Jack Lawrence |
 
 ## Box Office

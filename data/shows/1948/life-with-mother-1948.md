@@ -157,6 +157,10 @@ people:
       role: "musical supervisor"
       name: "Al Pearl"
       person_id: "1653"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Al Pearl"
+      person_id: "1653"
     - department: "writing"
       role: "playwright"
       name: "Howard Lindsay"
@@ -185,6 +189,10 @@ people:
       role: "Costume Design"
       name: "Donald Oenslager"
       person_id: "24343"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Donald Oenslager"
+      person_id: "24343"
   producers:
     - role: "producer"
       name: "Oscar Serlin"
@@ -193,24 +201,45 @@ people:
       name: "Oscar Serlin"
       person_id: "86268"
   crew:
+    - role: "assistant to mr. serlin"
+      name: "Barna Ostertag"
+      person_id: "8449"
     - role: "advertising"
       name: "Clifford Strohl Assoc"
       person_id: "19120"
+    - role: "assistant to mr. oenslager (setting)"
+      name: "Frederick Stover"
+      person_id: "37059"
     - role: "press representative"
       name: "Harry Forwood"
       person_id: "43970"
+    - role: "assistant to mr. mcclintic"
+      name: "James Neilson"
+      person_id: "51964"
     - role: "assistant stage manager"
       name: "John Armstrong"
       person_id: "56787"
     - role: "general manager"
       name: "John Tuerk"
       person_id: "58702"
+    - role: "assistant to mr. oenslager (costumes)"
+      name: "Joseph Fretwell III"
+      person_id: "59602"
     - role: "press assistant"
       name: "Raymond Ericson"
       person_id: "91701"
     - role: "stage manager"
       name: "Windsor Lewis"
       person_id: "111919"
+    - role: "Assistant to Mr. McClintic"
+      name: "James Neilson"
+      person_id: "51964"
+    - role: "Assistant to Mr. Oenslager (Setting)"
+      name: "Frederick Stover"
+      person_id: "37059"
+    - role: "Assistant to Mr. Oenslager (Costumes)"
+      name: "Joseph Fretwell III"
+      person_id: "59602"
     - role: "Stage Manager"
       name: "Windsor Lewis"
       person_id: "111919"
@@ -229,6 +258,9 @@ people:
     - role: "Advertising"
       name: "Clifford Strohl Associates"
       person_id: "pbp-cliffordstrohlassociates"
+    - role: "Advertising"
+      name: "Clifford Strohl Assoc"
+      person_id: "19120"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -430,6 +462,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Musical Supervisor | Al Pearl |
 | musical supervisor | Al Pearl |
 
 ## Direction and Choreography
@@ -444,6 +477,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Donald Oenslager |
+| Costume Designer | Donald Oenslager |
 | costume designer | Donald Oenslager |
 
 ## Producing and Management
@@ -457,14 +491,21 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Clifford Strohl Associates |
+| Advertising | Clifford Strohl Assoc, Clifford Strohl Associates |
 | Assistant Stage Manager | John Armstrong |
+| Assistant to Mr. McClintic | James Neilson |
+| Assistant to Mr. Oenslager (Costumes) | Joseph Fretwell III |
+| Assistant to Mr. Oenslager (Setting) | Frederick Stover |
 | General Manager | John Tuerk |
 | Press Assistant | Raymond Ericson |
 | Press Representative | Harry Forwood |
 | Stage Manager | Windsor Lewis |
 | advertising | Clifford Strohl Assoc |
 | assistant stage manager | John Armstrong |
+| assistant to mr. mcclintic | James Neilson |
+| assistant to mr. oenslager (costumes) | Joseph Fretwell III |
+| assistant to mr. oenslager (setting) | Frederick Stover |
+| assistant to mr. serlin | Barna Ostertag |
 | general manager | John Tuerk |
 | press assistant | Raymond Ericson |
 | press representative | Harry Forwood |
@@ -478,16 +519,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant to Mr. McClintic | James Neilson |
-| Assistant to Mr. Oenslager (Costumes) | Joseph Fretwell III |
-| Assistant to Mr. Oenslager (Setting) | Frederick Stover |
 | Based on Stories by | Clarence Day |
 | Country home setting | Donald Oenslager |
 | Town house setting | Stewart Chaney |
-| assistant to mr. mcclintic | James Neilson |
-| assistant to mr. oenslager (costumes) | Joseph Fretwell III |
-| assistant to mr. oenslager (setting) | Frederick Stover |
-| assistant to mr. serlin | Barna Ostertag |
 
 ## Box Office
 
@@ -533,4 +567,5 @@ Flags: `no-understudies`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/life-with-mother-2032): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.

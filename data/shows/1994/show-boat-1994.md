@@ -1311,15 +1311,24 @@ people:
     - role: "associate company manager"
       name: "\"ii\" David Turner"
       person_id: "22367"
+    - role: "music preparation"
+      name: "Donald Oliver"
+      person_id: "24345"
     - role: "general manager"
       name: "Frank P Scardino"
       person_id: "35829"
     - role: "company manager"
       name: "Jim Brandeberry"
       person_id: "55446"
+    - role: "musical coordinator"
+      name: "John Monaco"
+      person_id: "58182"
     - role: "associate general manager"
       name: "Judith Richardson"
       person_id: "60726"
+    - role: "assistant dance captain"
+      name: "Louise St Cyr"
+      person_id: "69627"
     - role: "marketing consultant"
       name: "Margery Singer"
       person_id: "72795"
@@ -1332,6 +1341,30 @@ people:
     - role: "production stage manager"
       name: "Randall Buck"
       person_id: "91287"
+    - role: "technical supervisor"
+      name: "Robert Whelan"
+      person_id: "94989"
+    - role: "dance captain"
+      name: "Ron Gibbs"
+      person_id: "95626"
+    - role: "assistant to mr. prince"
+      name: "Ruth Mitchell"
+      person_id: "97326"
+    - role: "Musical Coordinator"
+      name: "John Monaco"
+      person_id: "58182"
+    - role: "Music Preparation"
+      name: "Donald Oliver"
+      person_id: "24345"
+    - role: "Music Preparation"
+      name: "Evan Morris"
+      person_id: "pbp-evanmorris"
+    - role: "Music Preparation"
+      name: "Chelsea Music Services, Inc."
+      person_id: "pbp-chelseamusicservicesinc"
+    - role: "Dance Captain"
+      name: "Ron Gibbs"
+      person_id: "95626"
     - role: "Production Manager"
       name: "Peter W Lamb"
       person_id: "89463"
@@ -1347,9 +1380,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "Lisa Dawn Cave"
       person_id: "67973"
+    - role: "Technical Supervisor"
+      name: "Robert Whelan"
+      person_id: "94989"
     - role: "Livent VP, Casting and Creative Development"
       name: "Beth Russell"
       person_id: "10340"
+    - role: "Assistant Dance Captain"
+      name: "Louise St Cyr"
+      person_id: "69627"
     - role: "General Manager"
       name: "Frank Scardino"
       person_id: "35938"
@@ -1386,12 +1425,18 @@ people:
     - role: "Advertising"
       name: "LeDonne, Wilner &amp; Weiner, Inc."
       person_id: "pbp-ledonnewilnerampweinerinc"
+    - role: "Assistant to Mr. Prince"
+      name: "Ruth Mitchell"
+      person_id: "97326"
     - role: "Production Stage Manager"
       name: "Craig Jacobs"
       person_id: "19971"
     - role: "Stage Manager"
       name: "Peter Wolf"
       person_id: "89484"
+    - role: "Dance Captain"
+      name: "Scott Taylor"
+      person_id: "99071"
     - role: "General Manager"
       name: "Frank P Scardino"
       person_id: "35829"
@@ -1479,6 +1524,10 @@ people:
     - instrument: "Piano"
       performer: "David Holcenberg"
       person_id: "21853"
+      chair: null
+    - instrument: "Concert Master"
+      performer: "Yuval Waldman"
+      person_id: "112358"
       chair: null
     - instrument: "Violin"
       performer: "Yuval Waldman"
@@ -3063,10 +3112,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | LeDonne, Wilner &amp; Weiner, Inc., LeDonne, Wilner, & Weiner, Inc. |
+| Assistant Dance Captain | Louise St Cyr |
 | Assistant Stage Manager | Andrew Fenton, Lisa Dawn Cave |
+| Assistant to Mr. Prince | Ruth Mitchell |
 | Associate Company Manager | David Turner, Ken Davenport |
 | Associate General Manager | Judith Richardson |
 | Company Manager | Jim Brandeberry |
+| Dance Captain | Ron Gibbs, Scott Taylor |
 | General Manager | Frank P Scardino, Frank Scardino |
 | General Press Representative | Mary Bryant |
 | Livent Press Representatives | Dennis Kucherawy, Norman Zagier |
@@ -3074,21 +3126,30 @@ No guest appearances recorded.
 | Livent VP & General Manager of Production | Frank P Scardino, Frank Scardino |
 | Livent VP, Casting and Creative Development | Beth Russell |
 | Marketing Consultant | Margery Singer |
+| Music Preparation | Chelsea Music Services, Inc., Donald Oliver, Evan Morris |
+| Musical Coordinator | John Monaco |
 | Press Associate | Wayne Wolfe |
 | Production Manager | Peter W Lamb |
 | Production Stage Manager | Craig Jacobs, Randall Buck |
 | Stage Manager | Betsy Nicholson, Peter Wolf |
+| Technical Supervisor | Robert Whelan |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| assistant dance captain | Louise St Cyr |
 | assistant stage manager | Andrew Fenton |
+| assistant to mr. prince | Ruth Mitchell |
 | associate company manager | "ii" David Turner |
 | associate general manager | Judith Richardson |
 | company manager | Jim Brandeberry |
+| dance captain | Ron Gibbs |
 | general manager | Frank P Scardino |
 | general press representative | Mary Bryant |
 | marketing consultant | Margery Singer |
+| music preparation | Donald Oliver |
+| musical coordinator | John Monaco |
 | production manager | Peter W Lamb |
 | production stage manager | Randall Buck |
 | stage manager | Betsy Nicholson |
+| technical supervisor | Robert Whelan |
 
 ## Orchestra
 
@@ -3100,6 +3161,7 @@ No guest appearances recorded.
 | Cello | David Calhoun, Ellen Hassman |
 | Clarinet | Paul Gallo |
 | Clarinet / Bass Clarinet / Alto Sax | Dale Kleps |
+| Concert Master | Yuval Waldman |
 | Drums | Hank Jaramillo |
 | Flute / Clarinet / Soprano Sax | Vincent DellaRocca |
 | Flute / Piccolo | Brian Miller |
@@ -3135,32 +3197,19 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Dance Captain | Louise St Cyr |
-| Assistant to Mr. Prince | Ruth Mitchell |
 | Based on the novel | Edna Ferber |
 | Book | Oscar Hammerstein II |
-| Concert Master | Yuval Waldman |
 | Dance Arrangements | David Krane |
-| Dance Captain | Ron Gibbs, Scott Taylor |
 | Livent VP, Creative Affairs | Marty Bell |
 | Lyrics | Oscar Hammerstein II |
 | Lyrics for "After the Ball" | Charles K. Harris |
 | Lyrics for "Bill" | P G Wodehouse |
 | Lyrics for "The Washington Post" | John Philip Sousa |
 | Music | Jerome Kern |
-| Music Preparation | Chelsea Music Services, Inc., Donald Oliver, Evan Morris |
 | Music and lyrics for "Goodbye, My Lady Love" | Joseph E Howard |
-| Musical Coordinator | John Monaco |
 | Production Consultant | Pat Thomas |
 | Special Effects | Gregory Meeh |
-| Technical Supervisor | Robert Whelan |
-| assistant dance captain | Louise St Cyr |
-| assistant to mr. prince | Ruth Mitchell |
-| dance captain | Ron Gibbs |
-| music preparation | Donald Oliver |
-| musical coordinator | John Monaco |
 | production consultant | Pat Thomas |
-| technical supervisor | Robert Whelan |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

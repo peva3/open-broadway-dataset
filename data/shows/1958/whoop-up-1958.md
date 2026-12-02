@@ -577,6 +577,9 @@ people:
     - role: "press representative"
       name: "Ben Kornzweig"
       person_id: "9235"
+    - role: "assistant to miss white"
+      name: "Eugene Louis"
+      person_id: "32388"
     - role: "general manager"
       name: "Ira Bernstein"
       person_id: "48351"
@@ -879,6 +882,7 @@ No guest appearances recorded.
 | Production Stage Manager | Phil Friedman |
 | Stage Manager | Lawrence Kasha |
 | assistant stage manager | Paul Michael |
+| assistant to miss white | Eugene Louis |
 | general manager | Ira Bernstein |
 | general press representative | Karl Bernstein |
 | press assistant | Robert E Feinberg |
@@ -899,7 +903,6 @@ No orchestra credits recorded.
 | Dance Arrangements | Peter Matz |
 | Lyrics | Norman Gimbel |
 | Music | Mark Charlap |
-| assistant to miss white | Eugene Louis |
 
 ## Box Office
 

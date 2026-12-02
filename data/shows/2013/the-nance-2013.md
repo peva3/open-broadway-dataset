@@ -301,6 +301,12 @@ people:
       name: "Bernard Gersten"
       person_id: "9601"
   crew:
+    - role: "Synthesizer Programmer"
+      name: "Randy Cohen"
+      person_id: "91355"
+    - role: "Music Copyist"
+      name: "Anixter Rice Music Services"
+      person_id: "pbp-anixterricemusicservices"
     - role: "LCT Production Manager"
       name: "Jeff Hamlin"
       person_id: "54180"
@@ -313,6 +319,9 @@ people:
     - role: "Casting"
       name: "Daniel Swee"
       person_id: "21074"
+    - role: "Dance Captain"
+      name: "Megan Sikora"
+      person_id: "77974"
     - role: "LCT General Manager"
       name: "Jessica Niebanck"
       person_id: "55188"
@@ -334,6 +343,9 @@ people:
     - role: "Marketing Promotion"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
   orchestra:
     - instrument: "Drums/Percussion"
       performer: "Bruce Doctor"
@@ -888,12 +900,16 @@ No guest appearances recorded.
 | Assistant Stage Manager | Andrea Saraffian |
 | Casting | Daniel Swee |
 | Company Manager | Matthew Markoff |
+| Dance Captain | Megan Sikora |
 | General Press Agent | Philip Rinaldi |
 | LCT General Manager | Jessica Niebanck |
 | LCT Production Manager | Jeff Hamlin |
 | Marketing Promotion | Serino Coyne |
+| Music Copyist | Anixter Rice Music Services |
 | Press Associate | Amanda Kaus, Ryan Hallett |
+| Production Photographer | Joan Marcus |
 | Stage Manager | Rolt Smith |
+| Synthesizer Programmer | Randy Cohen |
 
 ## Orchestra
 
@@ -909,14 +925,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Dance Captain | Megan Sikora |
 | Digital Outreach | Serino Coyne |
 | Music Coordinator | Bruce Doctor |
-| Music Copyist | Anixter Rice Music Services |
 | Original Music | Glen Kelly |
-| Production Photographer | Joan Marcus |
 | Set Design | John Lee Beatty |
-| Synthesizer Programmer | Randy Cohen |
 | Technical Supervision | Patrick Merryman, William Nagle |
 
 ## Box Office

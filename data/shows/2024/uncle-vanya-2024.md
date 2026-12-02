@@ -135,6 +135,10 @@ people:
       role: "Playwright"
       name: "Anton Chekhov"
       person_id: "pbp-antonchekhov"
+    - department: "writing"
+      role: "Dramaturg"
+      name: "Jenna Clark Embrey"
+      person_id: "pbp-jennaclarkembrey"
     - department: "direction"
       role: "Director"
       name: "Lila Neugebauer"
@@ -208,6 +212,9 @@ people:
       name: "Lincoln Center Theater"
       person_id: "pbp-lincolncentertheater"
   crew:
+    - role: "Creative Consultant"
+      name: "Ayanna Thompson"
+      person_id: "pbp-ayannathompson"
     - role: "Casting"
       name: "Daniel Swee"
       person_id: "21074"
@@ -215,6 +222,9 @@ people:
       name: "Paul Smithyman"
       person_id: "87999"
     - role: "Stage Manager"
+      name: "Charles M. Turner III"
+      person_id: "16671"
+    - role: "Fight Captain"
       name: "Charles M. Turner III"
       person_id: "16671"
     - role: "1st Assistant Stage Manager"
@@ -226,6 +236,9 @@ people:
     - role: "Props Supervisor"
       name: "Alexander Wylie"
       person_id: "pbp-alexanderwylie"
+    - role: "Vocal Coach"
+      name: "Kate Wilson"
+      person_id: "62142"
     - role: "General Manager"
       name: "Jessica Niebanck"
       person_id: "55188"
@@ -244,6 +257,9 @@ people:
     - role: "Press Representative"
       name: "Nicholas Buchholz"
       person_id: "pbp-nicholasbuchholz"
+    - role: "Production Photographer"
+      name: "Marc J. Franklin"
+      person_id: "pbp-marcjfranklin"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -539,11 +555,15 @@ No guest appearances recorded.
 | Associate General Manager | Laura Stuart |
 | Casting | Daniel Swee |
 | Company Manager | Matthew Markoff |
+| Creative Consultant | Ayanna Thompson |
+| Fight Captain | Charles M. Turner III |
 | General Manager | Jessica Niebanck |
 | Press Representative | Juliana Hannett, Nicholas Buchholz |
 | Production Manager | Paul Smithyman |
+| Production Photographer | Marc J. Franklin |
 | Props Supervisor | Alexander Wylie |
 | Stage Manager | Charles M. Turner III |
+| Vocal Coach | Kate Wilson |
 
 ## Orchestra
 
@@ -555,15 +575,10 @@ No orchestra credits recorded.
 | --- | --- |
 | Adaptor | Heidi Schreck |
 | Costumes | Kaye Voyce |
-| Creative Consultant | Ayanna Thompson |
-| Dramaturg | Jenna Clark Embrey |
-| Fight Captain | Charles M. Turner III |
 | Lighting | Elizabeth Harper, Lap Chi Chu |
-| Production Photographer | Marc J. Franklin |
 | Sets | Mimi Lien |
 | Sound | Beth Lake, Mikhail Fiksel |
 | Translator | Heidi Schreck |
-| Vocal Coach | Kate Wilson |
 
 ## Box Office
 

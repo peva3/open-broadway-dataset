@@ -441,6 +441,9 @@ people:
     - role: "Stage Manager"
       name: "Howard Tilkin"
       person_id: "pbp-howardtilkin"
+    - role: "Dialect Coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
     - role: "General Manager"
       name: "Florie Seery"
       person_id: "34349"
@@ -786,6 +789,7 @@ No music credits recorded.
 | Advertising | Serino Coyne |
 | Casting | Caparelliotis Casting, Kelly Gillespie |
 | Company Manager | Robert Carroll |
+| Dialect Coach | Deborah Hecht |
 | General Manager | Florie Seery |
 | General Press Representative | Aperture Public Relations |
 | Press Representative | Adriana Douzos, Chris Boneau, Melissa Cohen, Michelle Farabaugh |
@@ -800,7 +804,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Dialect Coach | Deborah Hecht |
 | Original Music | Bill Frisell |
 | Production Photography | Joan Marcus |
 | Production in association with | Eddie Marks/Ostar |

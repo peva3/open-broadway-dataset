@@ -566,6 +566,9 @@ people:
     - role: "production stage manager"
       name: "Samuel Liff"
       person_id: "98381"
+    - role: "assistant to mr. layton"
+      name: "Wakefield Poole"
+      person_id: "108766"
     - role: "Production Stage Manager"
       name: "Samuel Liff"
       person_id: "98381"
@@ -840,6 +843,7 @@ No guest appearances recorded.
 | Press Representative | Martin Shwartz, Richard Maney |
 | Production Stage Manager | Samuel Liff |
 | Stage Manager | Jerry Adler |
+| assistant to mr. layton | Wakefield Poole |
 | press representative | Martin Shwartz |
 | production stage manager | Samuel Liff |
 | stage manager | Jerry Adler |
@@ -857,7 +861,6 @@ No orchestra credits recorded.
 | Dance Arrangements | Genevieve Pitot |
 | Lyrics | Noel Coward |
 | Music | Noel Coward |
-| assistant to mr. layton | Wakefield Poole |
 | costumes | Irene Sharaff |
 
 ## Box Office

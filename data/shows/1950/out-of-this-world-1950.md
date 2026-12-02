@@ -494,6 +494,10 @@ people:
       name: "Agnes de+Mille"
       person_id: "1397"
     - department: "design"
+      role: "settings/costumes"
+      name: "Lemuel Ayers"
+      person_id: "65915"
+    - department: "design"
       role: "Scenic Design"
       name: "Lemuel Ayers"
       person_id: "65915"
@@ -520,18 +524,36 @@ people:
     - role: "general manager"
       name: "C Edwin Knill"
       person_id: "13730"
+    - role: "assistant to miss de mille"
+      name: "Dania Krupska"
+      person_id: "20848"
     - role: "assistant stage manager"
       name: "Frank Milton"
       person_id: "35778"
+    - role: "assistant to mr. ayers (costumes)"
+      name: "Frank Thompson"
+      person_id: "36014"
     - role: "press representative"
       name: "George Ross"
       person_id: "39330"
+    - role: "assistant to mr. davenport"
+      name: "Irving Schlein"
+      person_id: "48800"
     - role: "stage manager"
       name: "John Mayo"
       person_id: "58085"
+    - role: "music contractor"
+      name: "Morris Stonzek"
+      person_id: "81885"
+    - role: "assistant to miss holm"
+      name: "Ray Harrison"
+      person_id: "91530"
     - role: "production stage manager"
       name: "Ward Bishop"
       person_id: "109429"
+    - role: "Music Contractor"
+      name: "Morris Stonzek"
+      person_id: "81885"
     - role: "Production Stage Manager"
       name: "Ward Bishop"
       person_id: "109429"
@@ -541,6 +563,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Frank Milton"
       person_id: "35778"
+    - role: "Ballet Captain"
+      name: "Glen Tetley"
+      person_id: "40937"
     - role: "General Manager"
       name: "C Edwin Knill"
       person_id: "13730"
@@ -813,6 +838,7 @@ No guest appearances recorded.
 | Costume Designer | Lemuel Ayers |
 | Scenic Design | Lemuel Ayers |
 | Scenic Designer | Lemuel Ayers |
+| settings/costumes | Lemuel Ayers |
 
 ## Producing and Management
 
@@ -825,12 +851,19 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Frank Milton |
+| Ballet Captain | Glen Tetley |
 | General Manager | C Edwin Knill |
+| Music Contractor | Morris Stonzek |
 | Press Representative | Dorothy Ross, George Ross |
 | Production Stage Manager | Ward Bishop |
 | Stage Manager | John Mayo |
 | assistant stage manager | Frank Milton |
+| assistant to miss de mille | Dania Krupska |
+| assistant to miss holm | Ray Harrison |
+| assistant to mr. ayers (costumes) | Frank Thompson |
+| assistant to mr. davenport | Irving Schlein |
 | general manager | C Edwin Knill |
+| music contractor | Morris Stonzek |
 | press representative | George Ross |
 | production stage manager | Ward Bishop |
 | stage manager | John Mayo |
@@ -844,17 +877,9 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Additional Direction | George Abbott |
-| Ballet Captain | Glen Tetley |
 | Book | Dwight Taylor, Reginald Lawrence |
 | Lyrics | Cole Porter |
 | Music | Cole Porter |
-| Music Contractor | Morris Stonzek |
-| assistant to miss de mille | Dania Krupska |
-| assistant to miss holm | Ray Harrison |
-| assistant to mr. ayers (costumes) | Frank Thompson |
-| assistant to mr. davenport | Irving Schlein |
-| music contractor | Morris Stonzek |
-| settings/costumes | Lemuel Ayers |
 | theatre owner / operator | Barrymore Theatre Corporation |
 
 ## Box Office

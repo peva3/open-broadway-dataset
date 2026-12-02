@@ -1100,6 +1100,15 @@ people:
     - role: "production stage manager"
       name: "Janet Beroza"
       person_id: "52833"
+    - role: "production supervisor"
+      name: "Jerry Adler"
+      person_id: "54877"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
+    - role: "dance captain"
+      name: "Mary Jane Houdina"
+      person_id: "75904"
     - role: "assistant stage manager"
       name: "Patrick O'Leary"
       person_id: "87239"
@@ -1109,6 +1118,24 @@ people:
     - role: "assistant company manager"
       name: "Steven H David"
       person_id: "101655"
+    - role: "music preparation"
+      name: "Thomas P Brown"
+      person_id: "104686"
+    - role: "Music Preparation"
+      name: "Thomas Brown"
+      person_id: "104372"
+    - role: "Assistant to Mr. Gennaro"
+      name: "Mary Jane Houdina"
+      person_id: "75904"
+    - role: "Dance Captain"
+      name: "Mary Jane Houdina"
+      person_id: "75904"
+    - role: "Assistant to Mr. Mitchell"
+      name: "Ray Recht"
+      person_id: "91603"
+    - role: "Assistant to Mrs. Aldredge"
+      name: "Donna Tomas"
+      person_id: "24486"
     - role: "Production Stage Manager"
       name: "Janet Beroza"
       person_id: "52833"
@@ -1124,6 +1151,9 @@ people:
     - role: "General Manager"
       name: "Gatchell &amp; Neufeld, Ltd."
       person_id: "pbp-gatchellampneufeldltd"
+    - role: "Assistant to Gatchell & Neufeld"
+      name: "Steven H David"
+      person_id: "101655"
     - role: "Company Manager"
       name: "Drew Murphy"
       person_id: "25829"
@@ -1133,6 +1163,12 @@ people:
     - role: "Advertising"
       name: "Ash  LeDonne"
       person_id: "7455"
+    - role: "Production Photographer"
+      name: "Martha Swope"
+      person_id: "75168"
+    - role: "Production Supervisor"
+      name: "Jerry Adler"
+      person_id: "54877"
     - role: "Stage Manager"
       name: "Patrick O'Leary"
       person_id: "87239"
@@ -1142,6 +1178,9 @@ people:
     - role: "Casting"
       name: "Peter Cereghetti"
       person_id: "89063"
+    - role: "Dance Captain"
+      name: "Don Bonnell"
+      person_id: "23915"
     - role: "Company Manager"
       name: "Douglas C Baker"
       person_id: "25641"
@@ -1993,20 +2032,32 @@ No guest appearances recorded.
 | Advertising | Ash  LeDonne |
 | Assistant Company Manager | Steven H David |
 | Assistant Stage Manager | Patrick O'Leary, Roy Meachum, Sally Hassenfelt |
+| Assistant to Gatchell & Neufeld | Steven H David |
+| Assistant to Mr. Gennaro | Mary Jane Houdina |
+| Assistant to Mr. Mitchell | Ray Recht |
+| Assistant to Mrs. Aldredge | Donna Tomas |
 | Casting | Peter Cereghetti |
 | Company Manager | Douglas C Baker, Drew Murphy |
+| Dance Captain | Don Bonnell, Mary Jane Houdina |
 | General Manager | Gatchell & Neufeld, Ltd., Gatchell &amp; Neufeld, Ltd. |
 | General Press Representative | David Powers |
+| Music Preparation | Thomas Brown |
+| Production Photographer | Martha Swope |
 | Production Stage Manager | Janet Beroza |
+| Production Supervisor | Jerry Adler |
 | Stage Manager | Jack Timmers, Patrick O'Leary |
 | advertising | Ash  LeDonne |
 | assistant company manager | Steven H David |
 | assistant stage manager | Patrick O'Leary |
 | casting | Peter Cereghetti |
 | company manager | Drew Murphy |
+| dance captain | Mary Jane Houdina |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | David Powers |
+| music preparation | Thomas P Brown |
+| production photographer | Martha Swope |
 | production stage manager | Janet Beroza |
+| production supervisor | Jerry Adler |
 | stage manager | Jack Timmers |
 
 ## Orchestra
@@ -2017,27 +2068,15 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant to Gatchell & Neufeld | Steven H David |
-| Assistant to Mr. Gennaro | Mary Jane Houdina |
-| Assistant to Mr. Mitchell | Ray Recht |
-| Assistant to Mrs. Aldredge | Donna Tomas |
 | Based on "Little Orphan Annie" | Harold Gray |
 | Book | Thomas Meehan |
 | Dance Arrangements | Peter Howard |
-| Dance Captain | Don Bonnell, Mary Jane Houdina |
 | Lyrics | Martin Charnin |
 | Music | Charles Strouse |
-| Music Preparation | Thomas Brown |
 | Produced in Association with | Peter Crane |
-| Production Photographer | Martha Swope |
-| Production Supervisor | Jerry Adler |
 | Sandy and Arf's Owner | Bill Berloni |
 | Technical Coordinator | Arthur P Siccardi |
 | Training Supervisor for Sandy and Arf | Capt. Haggerty |
-| dance captain | Mary Jane Houdina |
-| music preparation | Thomas P Brown |
-| production photographer | Martha Swope |
-| production supervisor | Jerry Adler |
 | technical coordinator | Arthur Siccardi |
 | theatre owner / operator | The Nederlander Organization |
 

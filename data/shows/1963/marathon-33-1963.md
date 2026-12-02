@@ -444,6 +444,9 @@ people:
     - role: "press representative"
       name: "Midori Tsuji"
       person_id: "79523"
+    - role: "Production Supervisor"
+      name: "Lee Strasberg"
+      person_id: "65741"
     - role: "Production Stage Manager"
       name: "Martin Fried"
       person_id: "75252"
@@ -745,6 +748,7 @@ No guest appearances recorded.
 | Press | Midori Tsuji, Shirley Herz |
 | Press Representative | Bill Doll & Company, Inc., Bill Doll &amp; Company, Inc., Midori Tsuji, Shirley Herz |
 | Production Stage Manager | Martin Fried |
+| Production Supervisor | Lee Strasberg |
 | Stage Manager | Bernard Pollack |
 | press representative | Midori Tsuji |
 | production stage manager | Martin Fried |
@@ -760,7 +764,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Based on the novel <i>Early Havoc</i> by | June Havoc |
 | Music | Conrad Janis |
-| Production Supervisor | Lee Strasberg |
 
 ## Box Office
 

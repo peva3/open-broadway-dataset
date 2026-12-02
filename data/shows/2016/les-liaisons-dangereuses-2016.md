@@ -449,12 +449,18 @@ people:
     - role: "Casting, Original Donmar Production"
       name: "Alastair Coomer+CDG"
       person_id: "1978"
+    - role: "Production Supervisor"
+      name: "Aurora Productions"
+      person_id: "7773"
     - role: "Production Stage Manager"
       name: "Jane Grey-Jones"
       person_id: "pbp-janegreyjones"
     - role: "Assistant Stage Manager"
       name: "Chris De+Camillis"
       person_id: "17695"
+    - role: "Dialect/Vocal Coach"
+      name: "Kate Wilson"
+      person_id: "62142"
     - role: "General Manager"
       name: "101 Productions, Ltd."
       person_id: "pbp-101productionsltd"
@@ -482,6 +488,9 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "Production Stage Manager"
       name: "Jane Grey"
       person_id: "52593"
@@ -780,12 +789,15 @@ No guest appearances recorded.
 | Casting | Caparelliotis Casting |
 | Casting, Original Donmar Production | Alastair Coomer+CDG |
 | Company Manager | Thom Clay |
+| Dialect/Vocal Coach | Kate Wilson |
 | General Manager | 101 Productions, Ltd. |
 | General Press Representative | Aperture Public Relations |
 | Marketing, Insights and Content & Community | Serino Coyne |
 | Original Donmar Production Casting | Alastair Coomer+CDG |
 | Press Representative | Adrian Bryan Brown, Amy Kass, Boneau  Bryan Brown, Heath Schwartz |
+| Production Photographer | Joan Marcus |
 | Production Stage Manager | Jane Grey, Jane Grey-Jones |
+| Production Supervisor | Aurora Productions |
 | Stage Manager | Chris De+Camillis |
 | casting | Alastair Coomer+CDG |
 | production stage manager | Jane Grey |
@@ -801,11 +813,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Dialect/Vocal Coach | Kate Wilson |
 | From the novel by | Choderlos de+Laclos |
 | Music Coordinator | Antoine Silverman |
-| Production Photographer | Joan Marcus |
-| Production Supervisor | Aurora Productions |
 | general management | Ltd. 101 Productions |
 
 ## Box Office

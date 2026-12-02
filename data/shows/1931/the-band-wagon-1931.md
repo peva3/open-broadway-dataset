@@ -195,6 +195,22 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Composer"
+      name: "Arthur Schwartz"
+      person_id: "7290"
+    - department: "music"
+      role: "Lyricist"
+      name: "Howard Dietz"
+      person_id: "47391"
+    - department: "writing"
+      role: "Book Writer"
+      name: "George S Kaufman"
+      person_id: "39348"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Howard Dietz"
+      person_id: "47391"
     - department: "direction"
       role: "Staging"
       name: "Hassard Short"
@@ -203,6 +219,10 @@ people:
       role: "Choreographer"
       name: "Albertina Rasch"
       person_id: "2325"
+    - department: "direction"
+      role: "Director"
+      name: "Hassard Short"
+      person_id: "44615"
     - department: "design"
       role: "Lighting Design"
       name: "Hassard Short"
@@ -219,6 +239,22 @@ people:
       role: "Costume Design"
       name: "Kiviette"
       person_id: "pbp-kiviette"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Hassard Short"
+      person_id: "44615"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Albert R Johnson"
+      person_id: "2202"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Kiviette"
+      person_id: "pbp-kiviette"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Constance Ripley"
+      person_id: "pbp-constanceripley"
   producers:
     - role: "Producer"
       name: "Max Gordon"
@@ -358,13 +394,17 @@ No guest appearances recorded.
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Composer | Arthur Schwartz |
+| Lyricist | Howard Dietz |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
 | Choreographer | Albertina Rasch |
+| Director | Hassard Short |
 | Staging | Hassard Short |
 
 ## Design
@@ -372,8 +412,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Constance Ripley, Kiviette |
+| Costume Designer | Constance Ripley, Kiviette |
 | Lighting Design | Hassard Short |
+| Lighting Designer | Hassard Short |
 | Scenic Design | Albert R Johnson |
+| Scenic Designer | Albert R Johnson |
 
 ## Producing and Management
 
@@ -435,3 +478,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Band Wagon](https://en.wikipedia.org/wiki/The_Band_Wagon) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-band-wagon-11380): opening-night credits, orchestra and understudies.

@@ -315,6 +315,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Stephen R Gruse"
       person_id: "101378"
+    - role: "Technical Supervisor"
+      name: "Aurora Productions"
+      person_id: "7773"
     - role: "Casting"
       name: "Calleri Casting"
       person_id: "14007"
@@ -580,6 +583,7 @@ No music credits recorded.
 | General Press Representative | Aperture Public Relations |
 | Press Representative | Amy Kass, Boneau  Bryan Brown, Chris Boneau, Heath Schwartz |
 | Production Stage Manager | Beverly Jenkins |
+| Technical Supervisor | Aurora Productions |
 
 ## Orchestra
 
@@ -594,7 +598,6 @@ No orchestra credits recorded.
 | General Management | Amy Jacobs, Bespoke Theatricals, Devin Keudell, Maggie Brohn, Nina Lannan |
 | Music Consultant | Rob Fisher |
 | Prop Supervisor | Kathy FabianPropstar |
-| Technical Supervisor | Aurora Productions |
 | based on peccadillo by | Garson Kanin |
 | general management | Mandy Greenfield |
 | music consultant | Rob Fisher |

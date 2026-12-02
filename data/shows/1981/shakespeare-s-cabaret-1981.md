@@ -239,6 +239,12 @@ people:
     - role: "general manager"
       name: "Sherman Gross"
       person_id: "99789"
+    - role: "production photographer"
+      name: "Stephanie Saia"
+      person_id: "101170"
+    - role: "dance captain"
+      name: "Weyman Thompson"
+      person_id: "109780"
     - role: "Production Stage Manager"
       name: "Kitzi Becker"
       person_id: "64061"
@@ -248,6 +254,9 @@ people:
     - role: "Casting"
       name: "James Kramer and Associates"
       person_id: "pbp-jameskramerandassociates"
+    - role: "Dance Captain"
+      name: "Weyman Thompson"
+      person_id: "109780"
     - role: "General Manager"
       name: "Sherman Gross"
       person_id: "99789"
@@ -446,14 +455,17 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Betty Valdes, Interart, Michael DeLuise |
 | Casting | James Kramer and Associates |
+| Dance Captain | Weyman Thompson |
 | General Manager | Sherman Gross |
 | General Press Representative | Jeffrey Richards Associates |
 | Production Stage Manager | Kitzi Becker |
 | Stage Manager | John Handy |
 | advertising | Betty Valdes |
 | casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| dance captain | Weyman Thompson |
 | general manager | Sherman Gross |
 | general press representative | Jeffrey Richards Associates |
+| production photographer | Stephanie Saia |
 | production stage manager | Kitzi Becker |
 | stage manager | John Handy |
 
@@ -467,13 +479,10 @@ No orchestra credits recorded.
 | --- | --- |
 | "Come Live With Me and Be My Love" quoted by Shakespeare in "Twelfth Night" by | Christopher Marlowe |
 | Conception | Lance Mulcahy |
-| Dance Captain | Weyman Thompson |
 | Lyrics are from the plays and poems by or attributed to | William Shakespeare |
 | Music | Lance Mulcahy |
 | Originally Produced at | Colonnades Theatre Lab |
 | Photographer | Stephanie Saia |
-| dance captain | Weyman Thompson |
-| production photographer | Stephanie Saia |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

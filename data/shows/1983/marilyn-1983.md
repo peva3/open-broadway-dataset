@@ -491,6 +491,10 @@ people:
       name: "Norman Thalheimer"
       person_id: "85504"
     - department: "music"
+      role: "music arrangements"
+      name: "Steven Margoshes"
+      person_id: "101686"
+    - department: "music"
       role: "Musical Director"
       name: "Steve Margoshes"
       person_id: "101546"
@@ -512,6 +516,10 @@ people:
       person_id: "1863"
     - department: "music"
       role: "Musical Supervisor"
+      name: "Steve Margoshes"
+      person_id: "101546"
+    - department: "music"
+      role: "Music Arrangements"
       name: "Steve Margoshes"
       person_id: "101546"
     - department: "music"
@@ -767,6 +775,9 @@ people:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "promotions"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "stage manager"
       name: "Arturo E Porazzi"
       person_id: "7435"
@@ -776,12 +787,24 @@ people:
     - role: "casting"
       name: "Barry Moss"
       person_id: "8577"
+    - role: "dance captain"
+      name: "Ivson Polk"
+      person_id: "49166"
     - role: "company manager"
       name: "Jean Rocco"
       person_id: "53727"
+    - role: "technical supervisor"
+      name: "Jeremiah J Harris"
+      person_id: "54704"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
     - role: "press associate"
       name: "Sam Rudy"
       person_id: "98184"
+    - role: "music contractor"
+      name: "\"Red\" Seymour Press"
+      person_id: "99366"
     - role: "assistant stage manager"
       name: "Sherry Cohen"
       person_id: "99814"
@@ -794,6 +817,9 @@ people:
     - role: "assistant company manager"
       name: "Thomas P Santopietro"
       person_id: "104692"
+    - role: "Music Contractor"
+      name: "Seymour Red Press"
+      person_id: "99389"
     - role: "Production Stage Manager"
       name: "Steven Zweigbaum"
       person_id: "101734"
@@ -803,6 +829,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Sherry Cohen"
       person_id: "99814"
+    - role: "Technical Supervisor"
+      name: "Jeremiah J Harris"
+      person_id: "54704"
     - role: "Casting"
       name: "Julie Hughes"
       person_id: "61193"
@@ -812,6 +841,9 @@ people:
     - role: "Juvenile Casting"
       name: "Audrey Stier Adams"
       person_id: "pbp-audreystieradams"
+    - role: "Dance Captain"
+      name: "Ivson Polk"
+      person_id: "49166"
     - role: "General Manager"
       name: "Joseph P. Harris Associates"
       person_id: "pbp-josephpharrisassociates"
@@ -833,6 +865,9 @@ people:
     - role: "Advertising"
       name: "Ash  LeDonne"
       person_id: "7455"
+    - role: "Promotions"
+      name: "Peter W. Duke Associates, Inc."
+      person_id: "pbp-peterwdukeassociatesinc"
     - role: "Production Stage Manager"
       name: "Steve Zweigbaum"
       person_id: "101613"
@@ -1024,12 +1059,14 @@ No guest appearances recorded.
 | Assistant Conductor | Donald Rebic |
 | Composer | Beth Lawrence, Doug Frank, Gary Portnoy, Jeanne Napoli, Norman Thalheimer |
 | Lyricist | Beth Lawrence, Doug Frank, Gary Portnoy, Jeanne Napoli, Norman Thalheimer |
+| Music Arrangements | Steve Margoshes |
 | Music Orchestrations | William David Brohn |
 | Music orchestrated by | Bill Brohn |
 | Musical Director | Steve Margoshes, Steven Margoshes |
 | Musical Supervisor | Steve Margoshes, Steven Margoshes |
 | assistant conductor | Donald Rebic |
 | composer/lyricist | Norman Thalheimer |
+| music arrangements | Steven Margoshes |
 | orchestrator | Bill Brohn |
 | orchestrator (additional orchestrations) | Alan Leichtling |
 
@@ -1092,22 +1129,31 @@ No guest appearances recorded.
 | Assistant Stage Manager | Sherry Cohen |
 | Casting | Barry Moss, Julie Hughes |
 | Company Manager | Jean Rocco |
+| Dance Captain | Ivson Polk |
 | General Manager | Joseph P. Harris Associates |
 | General Press Representative | Shirley+Herz+Associates |
 | Juvenile Casting | Audrey Stier Adams |
+| Music Contractor | Seymour Red Press |
 | Press Associate | Peter Cromarty, Sam Rudy |
 | Production Stage Manager | Steve Zweigbaum, Steven Zweigbaum |
+| Promotions | Peter W. Duke Associates, Inc. |
 | Stage Manager | Arturo E Porazzi |
+| Technical Supervisor | Jeremiah J Harris |
 | advertising | Ash  LeDonne |
 | assistant company manager | Thomas P Santopietro |
 | assistant stage manager | Sherry Cohen |
 | casting | Barry Moss |
 | company manager | Jean Rocco |
+| dance captain | Ivson Polk |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Shirley+Herz+Associates |
+| music contractor | "Red" Seymour Press |
 | press associate | Sam Rudy |
+| production photographer | Martha Swope |
 | production stage manager | Steve Zweigbaum |
+| promotions | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | stage manager | Arturo E Porazzi |
+| technical supervisor | Jeremiah J Harris |
 
 ## Orchestra
 
@@ -1119,22 +1165,11 @@ No orchestra credits recorded.
 | --- | --- |
 | Additional Dance Arrangements | Ron Melrose |
 | Dance Arrangements | Donald Johnston |
-| Dance Captain | Ivson Polk |
 | Lyrics | Beth Lawrence, Doug Frank, Gary Portnoy, Jeanne Napoli, Norman Thalheimer |
 | Music | Beth Lawrence, Doug Frank, Gary Portnoy, Jeanne Napoli, Norman Thalheimer |
-| Music Arrangements | Steve Margoshes |
-| Music Contractor | Seymour Red Press |
 | Photographer | Martha Swope |
 | Produced in Association with | Jerome Minskoff |
-| Promotions | Peter W. Duke Associates, Inc. |
-| Technical Supervisor | Jeremiah J Harris |
 | additional dance arrangements by | Ronald Melrose |
-| dance captain | Ivson Polk |
-| music arrangements | Steven Margoshes |
-| music contractor | "Red" Seymour Press |
-| production photographer | Martha Swope |
-| promotions | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| technical supervisor | Jeremiah J Harris |
 | theatre operator | James M Nederlander |
 | theatre owner / operator | Minskoff Organization |
 

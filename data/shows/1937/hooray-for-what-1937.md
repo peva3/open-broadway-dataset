@@ -695,6 +695,14 @@ people:
       name: "Paul Sterrett"
       person_id: "88025"
     - department: "music"
+      role: "Music Arrangements"
+      name: "Kay Thompson"
+      person_id: "62890"
+    - department: "music"
+      role: "Music Arrangements"
+      name: "Hugh Martin"
+      person_id: "47705"
+    - department: "music"
       role: "Composer"
       name: "Harold Arlen"
       person_id: "43203"
@@ -773,7 +781,10 @@ people:
     - role: "Producer"
       name: "Messrs. Shubert (Lee and J. J.)"
       person_id: "ibdbp-messrsshubertleeandjj"
-  crew: []
+  crew:
+    - role: "Singing Ensemble Coach"
+      name: "Kay Thompson"
+      person_id: "62890"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -816,7 +827,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -977,6 +987,7 @@ No guest appearances recorded.
 | Additional orchestrations by | Conrad Salinger, Joseph Glover, Paul Sterrett |
 | Composer | Harold Arlen |
 | Lyricist | EY Harburg |
+| Music Arrangements | Hugh Martin, Kay Thompson |
 | Music Orchestrations | Don Walker |
 | Musical Director | Robert Emmett Dolan |
 | Orchestrator | Conrad Salinger, Don Walker, Joseph Glover |
@@ -1015,7 +1026,9 @@ No guest appearances recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Singing Ensemble Coach | Kay Thompson |
 
 ## Orchestra
 
@@ -1030,8 +1043,6 @@ No orchestra credits recorded.
 | Conception | EY Harburg |
 | Lyrics | EY Harburg |
 | Music | Harold Arlen |
-| Music Arrangements | Hugh Martin, Kay Thompson |
-| Singing Ensemble Coach | Kay Thompson |
 | Special Effects | Ferry Corwey, George Hanlon, Harry LaMore, Langdon McCormack |
 
 ## Box Office
@@ -1055,7 +1066,6 @@ In Sprinkle, Indiana, Chuckles, a chemist, accidentally discovers a poisonous ga
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.

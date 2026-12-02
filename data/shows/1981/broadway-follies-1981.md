@@ -335,6 +335,10 @@ people:
       role: "Vocal arrangements by"
       name: "Marvin Laird"
       person_id: "75475"
+    - department: "writing"
+      role: "conceiver"
+      name: "Donald Driver"
+      person_id: "24226"
     - department: "direction"
       role: "choreographer"
       name: "Arthur Faria"
@@ -436,6 +440,9 @@ people:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "dance captain"
+      name: "Debbie Bier Prouty"
+      person_id: "22627"
     - role: "general press representative"
       name: "Inc. Gifford / Wallace"
       person_id: "40427"
@@ -454,6 +461,9 @@ people:
     - role: "company manager"
       name: "Sally Campbell"
       person_id: "97899"
+    - role: "Production Supervisor"
+      name: "Robert V Straus"
+      person_id: "94920"
     - role: "Production Stage Manager"
       name: "Robert V Straus"
       person_id: "94920"
@@ -463,6 +473,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "Joel Tropper"
       person_id: "56625"
+    - role: "Dance Captain"
+      name: "Joel Czarlinsky"
+      person_id: "pbp-joelczarlinsky"
+    - role: "Dance Captain"
+      name: "Debbie Bier Prouty"
+      person_id: "22627"
     - role: "General Manager"
       name: "Marvin A Krauss"
       person_id: "75455"
@@ -711,13 +727,16 @@ No guest appearances recorded.
 | Advertising | Interart, Interart Marketing & Advertising |
 | Assistant Stage Manager | Joel Tropper |
 | Company Manager | Sally Campbell, Sally Campbell Morse |
+| Dance Captain | Debbie Bier Prouty, Joel Czarlinsky |
 | General Manager | Marvin A Krauss |
 | General Press Representative | Gifford / Wallace, Inc. |
 | Production Stage Manager | Robert Straus, Robert V Straus |
+| Production Supervisor | Robert V Straus |
 | Stage Manager | John Actman |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Joel Tropper |
 | company manager | Sally Campbell |
+| dance captain | Debbie Bier Prouty |
 | general manager | Marvin A Krauss |
 | general press representative | Inc. Gifford / Wallace |
 | production stage manager | Robert V Straus |
@@ -734,13 +753,9 @@ No orchestra credits recorded.
 | Animal Consultant | Dawn Animal Agency, Inc. |
 | Conception | Donald Driver |
 | Dance Arrangements | Marvin Laird |
-| Dance Captain | Debbie Bier Prouty, Joel Czarlinsky |
 | Lyrics | Walter Marks |
 | Music | Walter Marks |
-| Production Supervisor | Robert V Straus |
 | Talent Coordinator | Gilbert Miller |
-| conceiver | Donald Driver |
-| dance captain | Debbie Bier Prouty |
 | theatre owner / operator | The Messrs Nederlander |
 
 ## Box Office

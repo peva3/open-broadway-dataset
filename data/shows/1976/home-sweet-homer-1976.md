@@ -397,15 +397,24 @@ people:
     - role: "casting"
       name: "Dwight Frye"
       person_id: "25977"
+    - role: "musical coordinator"
+      name: "Earl Shendell"
+      person_id: "26438"
     - role: "stage manager"
       name: "Patrick Horrigan"
       person_id: "87201"
     - role: "press representative"
       name: "Ruth Cage"
       person_id: "97082"
+    - role: "assistant to mitch leigh"
+      name: "Sy Mann"
+      person_id: "102448"
     - role: "general manager"
       name: "Wolsk  Azenberg"
       person_id: "112089"
+    - role: "Musical Coordinator"
+      name: "Earl Shendell"
+      person_id: "26438"
     - role: "Stage Manager"
       name: "Patrick Horrigan"
       person_id: "87201"
@@ -634,12 +643,15 @@ No guest appearances recorded.
 | Casting | Dwight Frye |
 | General Manager | Wolsk  Azenberg, Wolsk &amp; Azenberg |
 | General Press Representative | Betty Lee Hunt, Betty Lee Hunt Associates, Inc. |
+| Musical Coordinator | Earl Shendell |
 | Press Representative | Ruth Cage |
 | Stage Manager | Gregory A. Hirsch, Gregory Allen Hirsch, Patrick Horrigan |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| assistant to mitch leigh | Sy Mann |
 | casting | Dwight Frye |
 | general manager | Wolsk  Azenberg |
 | general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| musical coordinator | Earl Shendell |
 | press representative | Ruth Cage |
 | stage manager | Patrick Horrigan |
 
@@ -654,9 +666,6 @@ No orchestra credits recorded.
 | Book | Albert Marre, Roland Kibbee |
 | Lyrics | Charles Burr |
 | Music | Mitch Leigh |
-| Musical Coordinator | Earl Shendell |
-| assistant to mitch leigh | Sy Mann |
-| musical coordinator | Earl Shendell |
 | theatre owner / operator | The Messrs Nederlander |
 
 ## Box Office

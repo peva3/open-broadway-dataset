@@ -500,6 +500,10 @@ people:
       name: "\"ii\" Robert Mackintosh"
       person_id: "94480"
     - department: "design"
+      role: "settings/lighting"
+      name: "Robert Randolph"
+      person_id: "94704"
+    - department: "design"
       role: "Scenic Design"
       name: "Robert Randolph"
       person_id: "94704"
@@ -770,6 +774,7 @@ No guest appearances recorded.
 | Scenic Design | Robert Randolph |
 | Scenic Designer | Robert Randolph |
 | costume designer | "ii" Robert Mackintosh |
+| settings/lighting | Robert Randolph |
 
 ## Producing and Management
 
@@ -808,7 +813,6 @@ No orchestra credits recorded.
 | Dance Arrangements | John Morris |
 | Lyrics | James Lipton |
 | Music | Laurence Rosenthal |
-| settings/lighting | Robert Randolph |
 
 ## Box Office
 

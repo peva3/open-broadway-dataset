@@ -1649,15 +1649,39 @@ people:
     - role: "company manager"
       name: "Dave Ehle"
       person_id: "21401"
+    - role: "music contractor"
+      name: "David Lai"
+      person_id: "21949"
+    - role: "dialect coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
+    - role: "music copyist"
+      name: "Emily Grishman Music Preparation"
+      person_id: "30709"
     - role: "stage manager"
       name: "Jason Trubitt"
       person_id: "53204"
+    - role: "production associate"
+      name: "Jeff Parvin"
+      person_id: "54211"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
+    - role: "assistant dance captain"
+      name: "Jonathan Richard Sandler"
+      person_id: "59183"
     - role: "assistant company manager"
       name: "Laura Eichholz"
       person_id: "64897"
     - role: "assistant stage manager"
       name: "Michael Wilhoite"
       person_id: "79293"
+    - role: "automated lighting programmer"
+      name: "Robert Halliday"
+      person_id: "94201"
+    - role: "dance captain"
+      name: "Rommy Sandhu"
+      person_id: "95588"
     - role: "advertising"
       name: "Inc. Serino Coyne"
       person_id: "99323"
@@ -1667,6 +1691,12 @@ people:
     - role: "production stage manager"
       name: "Tom Capps"
       person_id: "105321"
+    - role: "Music Copyist"
+      name: "Emily Grishman Music Preparation"
+      person_id: "30709"
+    - role: "Scenic Production Supervisor"
+      name: "Patrick Eviston"
+      person_id: "pbp-patrickeviston"
     - role: "Production Stage Manager"
       name: "Tom Capps"
       person_id: "105321"
@@ -1679,9 +1709,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Jason Trubitt"
       person_id: "53204"
+    - role: "Dialect & Vocal Coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
+    - role: "Assistant Technical Supervisor"
+      name: "Rose Palombo"
+      person_id: "96204"
     - role: "Casting"
       name: "The TRC Company"
       person_id: "pbp-thetrccompany"
+    - role: "Dance Captain"
+      name: "Rommy Sandhu"
+      person_id: "95588"
     - role: "Associate General Manager"
       name: "Alan Wasser"
       person_id: "1953"
@@ -1739,6 +1778,39 @@ people:
     - role: "Assistant Stage Manager"
       name: "Nancy Elizabeth Vest"
       person_id: "83471"
+    - role: "Resident Dialect Coach"
+      name: "Shane Ann Younts"
+      person_id: "99470"
+    - role: "Dance Captain"
+      name: "Brian Collier"
+      person_id: "12818"
+    - role: "Assistant Dance Captain"
+      name: "Brian Collier"
+      person_id: "12818"
+    - role: "Dance Captain"
+      name: "Barrett Davis"
+      person_id: "pbp-barrettdavis"
+    - role: "Assistant Dance Captain"
+      name: "Barrett Davis"
+      person_id: "pbp-barrettdavis"
+    - role: "Dance Captain"
+      name: "Suzanne Hylenski"
+      person_id: "102345"
+    - role: "Assistant Dance Captain"
+      name: "Suzanne Hylenski"
+      person_id: "102345"
+    - role: "Dance Captain"
+      name: "Kelly Jacobs"
+      person_id: "pbp-kellyjacobs"
+    - role: "Dance Captain"
+      name: "Geoffrey Goldberg"
+      person_id: "pbp-geoffreygoldberg"
+    - role: "Assistant Dance Captain"
+      name: "Jonathan Richard Sandler"
+      person_id: "59183"
+    - role: "Assistant Dance Captain"
+      name: "Kathy Calahan"
+      person_id: "pbp-kathycalahan"
     - role: "Press Representative"
       name: "Christine Olver"
       person_id: "17961"
@@ -4810,25 +4882,40 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Company Manager | Laura Eichholz |
+| Assistant Dance Captain | Barrett Davis, Brian Collier, Jonathan Richard Sandler, Kathy Calahan, Suzanne Hylenski |
 | Assistant Stage Manager | Alexis R. Prussack, Jason Trubitt, Michael Wilhoite, Nancy Elizabeth Vest, Terence Orleans Alexander, Valerie Lau Kee, Valerie Lau Kee Lai |
+| Assistant Technical Supervisor | Rose Palombo |
 | Associate General Manager | Alan Wasser |
 | Casting | Tara Rubin Casting, The TRC Company |
 | Company Manager | Dave Ehle |
+| Dance Captain | Barrett Davis, Brian Collier, Geoffrey Goldberg, Kelly Jacobs, Rommy Sandhu, Suzanne Hylenski |
+| Dialect & Vocal Coach | Deborah Hecht |
 | General Press Representative | Aperture Public Relations |
 | Interactive Marketing | Situation Interactive, Situation Marketing |
+| Music Copyist | Emily Grishman Music Preparation |
 | Press Associate | Christine Olver |
 | Press Representative | Aaron Meier, Adriana Douzos, Boneau  Bryan Brown, Chris Boneau, Christine Olver, Jackie Green, Matt Polk, Matt Ross |
 | Production Manager | Jason Juenker |
 | Production Stage Manager | Clifford Schwartz, Jimmie Lee Smith, Mark Dobrow, Tom Capps |
+| Resident Dialect Coach | Shane Ann Younts |
+| Scenic Production Supervisor | Patrick Eviston |
 | Stage Manager | David Sugarman, Jason Trubitt, Mark Dobrow |
 | advertising | Inc. Serino Coyne |
 | assistant company manager | Laura Eichholz |
+| assistant dance captain | Jonathan Richard Sandler |
 | assistant stage manager | Michael Wilhoite |
 | associate general manager | Alan Wasser |
+| automated lighting programmer | Robert Halliday |
 | casting | Tara Rubin Casting |
 | company manager | Dave Ehle |
+| dance captain | Rommy Sandhu |
+| dialect coach | Deborah Hecht |
+| music contractor | David Lai |
+| music copyist | Emily Grishman Music Preparation |
 | press associate | Aaron Meier |
 | press representative | Boneau  Bryan Brown |
+| production associate | Jeff Parvin |
+| production photographer | Joan Marcus |
 | production stage manager | Tom Capps |
 | stage manager | Jason Trubitt |
 
@@ -4882,38 +4969,23 @@ No guest appearances recorded.
 | --- | --- |
 | Additional Lyrics | Anthony Drewe |
 | Additional Music | George Stiles |
-| Assistant Dance Captain | Barrett Davis, Brian Collier, Jonathan Richard Sandler, Kathy Calahan, Suzanne Hylenski |
-| Assistant Technical Supervisor | Rose Palombo |
 | Associate Publicist | Michelle Bergmann, Ryan Hallett |
 | Author of the Mary Poppins stories | PL Travers |
 | Based on the film by | Disney Theatrical Productions |
 | Book | Julian Fellowes |
 | Co-Creator | Cameron Mackintosh |
-| Dance Captain | Barrett Davis, Brian Collier, Geoffrey Goldberg, Kelly Jacobs, Rommy Sandhu, Suzanne Hylenski |
 | Design Consultant | Tony Walton |
-| Dialect & Vocal Coach | Deborah Hecht |
 | Flying | Flying by Foy |
 | Music Coordinator | David Lai |
-| Music Copyist | Emily Grishman Music Preparation |
 | New Songs | Anthony Drewe, George Stiles |
 | Original Music & Lyrics | Richard M Sherman, Robert B Sherman |
 | Original film screenplay for Walt Disney's <i>Mary Poppins</i> | Bill Walsh, Don Da Gradi |
 | Photographer | Joan Marcus |
 | Produced for Disney Theatrical Productions by | Thomas Schumacher |
 | Production Staff | Actors' Equity Association |
-| Resident Dialect Coach | Shane Ann Younts |
-| Scenic Production Supervisor | Patrick Eviston |
 | Senior Publicist | Dennis Crowley |
 | U.K. Scenic Assistant | Adam Wiltshire, Al Turner, Charles Quiggin |
 | U.S. Scenic Assistant | Daniel Kuchar, Frank McCullough, Rachel Short Janocko |
-| assistant dance captain | Jonathan Richard Sandler |
-| automated lighting programmer | Robert Halliday |
-| dance captain | Rommy Sandhu |
-| dialect coach | Deborah Hecht |
-| music contractor | David Lai |
-| music copyist | Emily Grishman Music Preparation |
-| production associate | Jeff Parvin |
-| production photographer | Joan Marcus |
 | scenic assistant (u.k.) | Adam Wiltshire |
 | scenic assistant (u.s.) | Dan Kuchar |
 | senior publicist | Dennis Crowley |

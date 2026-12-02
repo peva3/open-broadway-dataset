@@ -153,6 +153,10 @@ people:
       role: "Playwright"
       name: "Selina Fillinger"
       person_id: "pbp-selinafillinger"
+    - department: "writing"
+      role: "Dramaturg"
+      name: "HaJ"
+      person_id: "pbp-haj"
     - department: "direction"
       role: "Director"
       name: "Susan Stroman"
@@ -315,6 +319,9 @@ people:
     - role: "Stage Manager"
       name: "J E Nash"
       person_id: "49379"
+    - role: "Fight Captain"
+      name: "J E Nash"
+      person_id: "49379"
     - role: "Props Supervision"
       name: "Kathy FabianPropstar"
       person_id: "62716"
@@ -342,6 +349,9 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Production Photographer"
+      name: "Paul Kolnik"
+      person_id: "87759"
     - role: "Company Manager"
       name: "Elizabeth M Talmadge"
       person_id: "29663"
@@ -696,8 +706,10 @@ No music credits recorded.
 | Assistant Company Manager | Reanne Barrett |
 | Associate General Manager | Jalaina Ross |
 | Company Manager | Elizabeth M Talmadge, Rebecca F. Sherman |
+| Fight Captain | J E Nash |
 | General Press Representative | Vivacity Media Group |
 | Press Representative | Leslie Papa, Macy Sullivan, Whitney Holden Gore |
+| Production Photographer | Paul Kolnik |
 | Production Stage Manager | Johnny Milani |
 | Props Supervision | Kathy FabianPropstar |
 | Stage Manager | J E Nash |
@@ -711,12 +723,9 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Arrangements | Sonny Paladino |
-| Dramaturg | HaJ |
-| Fight Captain | J E Nash |
 | General Management | Foresight Theatrical, Mark Shacket |
 | Music Direction | Sonny Paladino |
 | Production Management | Juniper Street Productions |
-| Production Photographer | Paul Kolnik |
 | Social Media | Marathon Digital |
 | Talent & Influencer Strategy | Special Projects |
 

@@ -565,6 +565,10 @@ people:
       role: "Composer"
       name: "Felix Mendelssohn"
       person_id: "33627"
+    - department: "music"
+      role: "Music Arrangements"
+      name: "Gordon Jacob"
+      person_id: "41297"
     - department: "writing"
       role: "adaptation"
       name: "Caca Rosset"
@@ -620,6 +624,12 @@ people:
     - role: "producer (original producer)"
       name: "Old Vic"
       person_id: "85704"
+    - role: "presenter"
+      name: "S Hurok"
+      person_id: "97617"
+    - role: "Presenter"
+      name: "S Hurok"
+      person_id: "97617"
     - role: "Original Producer"
       name: "The Old Vic Theatre"
       person_id: "pbp-theoldvictheatre"
@@ -846,6 +856,7 @@ No guest appearances recorded.
 | Composer | Felix Mendelssohn |
 | Conductor | Hugo Rignold |
 | Guest Conductor | Arthur Lief |
+| Music Arrangements | Gordon Jacob |
 | composer | William Penn |
 | music arranger | Gordon Jacob |
 
@@ -872,6 +883,8 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Original Producer | The Old Vic Theatre |
+| Presenter | S Hurok |
+| presenter | S Hurok |
 | producer (by arrangement with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (original producer) | Old Vic |
 
@@ -904,13 +917,10 @@ No orchestra credits recorded.
 | Administrator | Mae Frohman, Walter Prude |
 | Advance Representative | Gertrude Bromberg |
 | Ballet Mistress | Barbara Fewster |
-| Music Arrangements | Gordon Jacob |
 | Orchestra Manager | George Koukly |
-| Presenter | S Hurok |
 | Produced By Arrangement With | Arts Council of Great Britain, Old Vic Trust, Ltd. |
 | music | Michael Philip Ward |
 | orchestra manager | George Koukly |
-| presenter | S Hurok |
 
 ## Box Office
 

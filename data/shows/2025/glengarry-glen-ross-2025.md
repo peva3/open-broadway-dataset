@@ -192,9 +192,15 @@ people:
     - role: "Stage Manager"
       name: "Jill Cordle"
       person_id: "55376"
+    - role: "Technical Supervisor"
+      name: "Neil A Mazzella"
+      person_id: "84093"
     - role: "Casting"
       name: "Bernard Telsey"
       person_id: "9697"
+    - role: "Dialect Coach"
+      name: "Sam Chwat"
+      person_id: "98056"
     - role: "General Manager"
       name: "Albert Poland"
       person_id: "2197"
@@ -210,6 +216,9 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Production Photographer"
+      name: "Scott Landis"
+      person_id: "99011"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -516,10 +525,13 @@ No music credits recorded.
 | Advertising | SpotCo |
 | Casting | Bernard Telsey |
 | Company Manager | Bruce Klinger |
+| Dialect Coach | Sam Chwat |
 | General Manager | Albert Poland |
 | Press Representative | Irene Gandy, Jeffrey Richards Associates |
+| Production Photographer | Scott Landis |
 | Production Stage Manager | William Joseph Barnes |
 | Stage Manager | Jill Cordle |
+| Technical Supervisor | Neil A Mazzella |
 
 ## Orchestra
 
@@ -529,12 +541,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Dialect Coach | Sam Chwat |
 | Produced by Special Arrangement with | Roundabout Theatre Company |
 | Produced in Association with | Herbert Goldsmith |
-| Production Photographer | Scott Landis |
 | Set Design | Santo Loquasto |
-| Technical Supervisor | Neil A Mazzella |
 
 ## Box Office
 

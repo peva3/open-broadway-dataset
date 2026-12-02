@@ -318,6 +318,9 @@ people:
       name: "Billy Porter"
       person_id: "11600"
   crew:
+    - role: "Music Preparation"
+      name: "Adam Wiggins"
+      person_id: "pbp-adamwiggins"
     - role: "Casting"
       name: "The Telsey Office"
       person_id: "pbp-thetelseyoffice"
@@ -327,6 +330,9 @@ people:
     - role: "Casting"
       name: "Alaine Alldaffer"
       person_id: "1738"
+    - role: "Dance Captain"
+      name: "Edwin Bates"
+      person_id: "pbp-edwinbates"
     - role: "Production Stage Manager"
       name: "Erin Gioia Albrecht"
       person_id: "pbp-eringioiaalbrecht"
@@ -381,6 +387,9 @@ people:
     - role: "Digital Marketing"
       name: "Biz Chica Media"
       person_id: "pbp-bizchicamedia"
+    - role: "Production Photographer"
+      name: "Marc J. Franklin"
+      person_id: "pbp-marcjfranklin"
     - role: "Assistant Stage Manager"
       name: "John C. Moore"
       person_id: "pbp-johncmoore"
@@ -1062,9 +1071,12 @@ No guest appearances recorded.
 | Casting | Alaine Alldaffer, Destiny Lilly, The Telsey Office |
 | Company Manager | Eric Armstrong, Spencer Smith |
 | Cultural Press | Cheryl Duncan &amp; Company |
+| Dance Captain | Edwin Bates |
 | Digital Marketing | Biz Chica Media |
 | General Press Representative | Polk &amp; Co. |
+| Music Preparation | Adam Wiggins |
 | Press Representative | Alimah Boyd, Cheryl Duncan, Jessica Johnson, Lilly Claar, Matt Polk, Nina Chae-Gordon, Wayne Wolfe |
+| Production Photographer | Marc J. Franklin |
 | Production Props Supervisor | Ray Wetmore |
 | Production Stage Manager | Erin Gioia Albrecht |
 | Stage Manager | Becky Fleming, Cherie B. Tay |
@@ -1089,15 +1101,12 @@ No guest appearances recorded.
 | --- | --- |
 | Additional Arrangements | Rona Siddiqui |
 | Book | Michael R. Jackson |
-| Dance Captain | Edwin Bates |
 | Diversity, Equity, and Inclusion Consultant | Philip Dorian McAdoo |
 | General Management | 321 Theatrical Management |
 | Lyrics | Michael R. Jackson |
 | Music | Michael R. Jackson |
 | Music Coordinator | Tomoko Akaboshi |
-| Music Preparation | Adam Wiggins |
 | Production Management | Juniper Street Productions |
-| Production Photographer | Marc J. Franklin |
 | Set Design | Arnulfo Maldonado |
 | Synthesizer Programming | Julianne Merrill, Randy Cohen, Randy Cohen Keyboards |
 

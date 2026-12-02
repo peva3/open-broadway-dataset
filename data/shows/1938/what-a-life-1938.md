@@ -236,6 +236,9 @@ people:
     - role: "business manager"
       name: "Carl Fisher"
       person_id: "14270"
+    - role: "production assistant"
+      name: "Ezra Stone"
+      person_id: "33123"
     - role: "stage manager"
       name: "George W Smith"
       person_id: "39569"
@@ -430,6 +433,7 @@ No music credits recorded.
 | Stage Manager | George W Smith |
 | business manager | Carl Fisher |
 | press representative | Barclay McCarty |
+| production assistant | Ezra Stone |
 | stage manager | George W Smith |
 
 ## Orchestra
@@ -440,7 +444,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| production assistant | Ezra Stone |
 | theatre owner / operator | Bernard Klawans |
 
 ## Box Office

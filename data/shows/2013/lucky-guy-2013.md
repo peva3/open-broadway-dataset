@@ -503,6 +503,18 @@ people:
     - role: "Stage Manager"
       name: "Cambra Overend"
       person_id: "14031"
+    - role: "Fight Captain"
+      name: "Dustyn Gulledge"
+      person_id: "25959"
+    - role: "Dialect Coach"
+      name: "Stephen Gabis"
+      person_id: "101270"
+    - role: "Technical Supervisor"
+      name: "Peter Fulbright"
+      person_id: "89162"
+    - role: "Technical Supervisor"
+      name: "Tech Production Services, Inc."
+      person_id: "pbp-techproductionservicesinc"
     - role: "Casting"
       name: "Jordan Thaler"
       person_id: "59268"
@@ -530,6 +542,9 @@ people:
     - role: "Website Design & Online Marketing"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "Production Stage Manager"
       name: "Jane Grey"
       person_id: "52593"
@@ -1029,12 +1044,16 @@ No music credits recorded.
 | Advertising | SPOTCo, Inc., SpotCo |
 | Casting | Heidi Griffiths, Heidi Griffiths, C.S.A., Jordan Thaler |
 | Company Manager | Penelope Daulton |
+| Dialect Coach | Stephen Gabis |
+| Fight Captain | Dustyn Gulledge |
 | General Press Representative | Aperture Public Relations |
 | Press Associate | Christine Olver, Jim Byk |
 | Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Christine Olver, Jim Byk |
+| Production Photographer | Joan Marcus |
 | Production Stage Manager | Jane Grey, Jane Grey-Jones |
 | Props Supervisor | Kathy FabianPropstar |
 | Stage Manager | Cambra Overend |
+| Technical Supervisor | Peter Fulbright, Tech Production Services, Inc. |
 | Website Design & Online Marketing | SPOTCo, Inc., SpotCo |
 | production manager | Peter Fulbright |
 | production stage manager | Jane Grey |
@@ -1051,12 +1070,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Dialect Coach | Stephen Gabis |
-| Fight Captain | Dustyn Gulledge |
 | General Management | 101 Productions, Ltd. |
 | Produced in Association with | Sonia Friedman Productions, The Shubert Organization |
-| Production Photographer | Joan Marcus |
-| Technical Supervisor | Peter Fulbright, Tech Production Services, Inc. |
 
 ## Box Office
 

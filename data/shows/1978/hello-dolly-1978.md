@@ -627,6 +627,9 @@ people:
     - role: "advertising"
       name: "Ash  LeDonne"
       person_id: "7455"
+    - role: "production supervisor"
+      name: "Jerry Herman"
+      person_id: "54944"
     - role: "assistant stage manager"
       name: "Judith Binus"
       person_id: "60673"
@@ -639,9 +642,15 @@ people:
     - role: "production stage manager"
       name: "Pat Tolson"
       person_id: "86875"
+    - role: "dance captain"
+      name: "Ron Crofoot"
+      person_id: "95610"
     - role: "stage manager"
       name: "TL Boston"
       person_id: "102893"
+    - role: "Production Supervisor"
+      name: "Jerry Herman"
+      person_id: "54944"
     - role: "Production Stage Manager"
       name: "Pat Tolson"
       person_id: "86875"
@@ -657,6 +666,9 @@ people:
     - role: "Casting"
       name: "Julie Hughes"
       person_id: "61193"
+    - role: "Dance Captain"
+      name: "Ron Crofoot"
+      person_id: "95610"
     - role: "General Manager"
       name: "Schlissel &amp; Kingwill, Inc."
       person_id: "pbp-schlisselampkingwillinc"
@@ -946,16 +958,20 @@ No guest appearances recorded.
 | Assistant Stage Manager | Judith Binus |
 | Casting | Julie Hughes, TNI Casting |
 | Company Manager | Morry Efron |
+| Dance Captain | Ron Crofoot |
 | General Manager | Robert A Buckley, Robert Buckley, Schlissel & Kingwill, Inc., Schlissel &amp; Kingwill, Inc. |
 | General Press Representative | Solters & Roskin, Inc., Solters &amp; Roskin, Inc. |
 | Production Stage Manager | Pat Tolson |
+| Production Supervisor | Jerry Herman |
 | Stage Manager | TL Boston |
 | advertising | Ash  LeDonne |
 | assistant stage manager | Judith Binus |
 | casting | Julie Hughes |
 | company manager | Morry Efron |
+| dance captain | Ron Crofoot |
 | general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Pat Tolson |
+| production supervisor | Jerry Herman |
 | stage manager | TL Boston |
 
 ## Orchestra
@@ -969,13 +985,9 @@ No orchestra credits recorded.
 | Based on the original play | Thornton Wilder |
 | Book | Michael Stewart |
 | Conducted | Jack Everly |
-| Dance Captain | Ron Crofoot |
 | Lyrics | Jerry Herman |
 | Music | Jerry Herman |
 | Produced In Conjunction | Charles Lowe Productions, Inc. |
-| Production Supervisor | Jerry Herman |
-| dance captain | Ron Crofoot |
-| production supervisor | Jerry Herman |
 | theatre owner / operator | The Messrs Nederlander |
 
 ## Box Office

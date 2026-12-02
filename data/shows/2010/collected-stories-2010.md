@@ -283,6 +283,9 @@ people:
     - role: "mtc general manager"
       name: "Florie Seery"
       person_id: "34349"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "production manager"
       name: "Kurt Gardner"
       person_id: "64216"
@@ -634,6 +637,7 @@ No music credits recorded.
 | general press representative | Boneau  Bryan Brown |
 | mtc general manager | Florie Seery |
 | production manager | Kurt Gardner |
+| production photographer | Joan Marcus |
 | production stage manager | Laurie Goldfeder |
 | stage manager | Timothy R Semon |
 
@@ -648,7 +652,6 @@ No orchestra credits recorded.
 | Original Music | Obadiah Eaves |
 | Photographer | Joan Marcus |
 | Video Design | Rocco DiSanti |
-| production photographer | Joan Marcus |
 
 ## Box Office
 

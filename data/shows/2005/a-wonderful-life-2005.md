@@ -692,12 +692,18 @@ people:
     - role: "production stage manager"
       name: "Lisa Iacucci"
       person_id: "67999"
+    - role: "production supervisor"
+      name: "Mahlon Kruse"
+      person_id: "71668"
     - role: "casting"
       name: "Mark Simon"
       person_id: "74804"
     - role: "Production Manager"
       name: "Patrick Weaver"
       person_id: "87273"
+    - role: "Production Supervisor"
+      name: "Mahlon Kruse"
+      person_id: "71668"
     - role: "Production Stage Manager"
       name: "Lisa Iacucci"
       person_id: "67999"
@@ -1040,11 +1046,13 @@ No guest appearances recorded.
 | Press Representative | Apollo Public Relations, Chuck Mirarchi |
 | Production Manager | Patrick Weaver |
 | Production Stage Manager | Lisa Iacucci |
+| Production Supervisor | Mahlon Kruse |
 | Stage Manager | Andrea Cibelli, Betsy Ayer, Carol A. Sullivan, Sherry Cohen |
 | advertising | Frank Verlizzo |
 | casting | Mark Simon |
 | press representative | Apollo Public Relations |
 | production stage manager | Lisa Iacucci |
+| production supervisor | Mahlon Kruse |
 
 ## Orchestra
 
@@ -1073,9 +1081,7 @@ No guest appearances recorded.
 | Music | Joe Raposo |
 | Music Coordinator | Charles Gordon |
 | Presented through Special Arrangement with | R&amp;H Theatricals |
-| Production Supervisor | Mahlon Kruse |
 | costume coordinator | Meganne George |
-| production supervisor | Mahlon Kruse |
 
 ## Box Office
 

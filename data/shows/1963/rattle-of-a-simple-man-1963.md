@@ -158,6 +158,9 @@ people:
     - role: "press representative"
       name: "Lee Solters"
       person_id: "65735"
+    - role: "Production Supervisor"
+      name: "Neil C Hartley"
+      person_id: "84107"
     - role: "Production Stage Manager"
       name: "Charles Blackwell"
       person_id: "15985"
@@ -336,6 +339,7 @@ No music credits recorded.
 | General Manager | Jack Schlissel |
 | Press Representative | David Powers, Harry Nigro, Harvey B Sabinson, Lee Solters |
 | Production Stage Manager | Charles Blackwell |
+| Production Supervisor | Neil C Hartley |
 | Stage Manager | Edward Claymore |
 | press representative | Lee Solters |
 | production stage manager | Charles Blackwell |
@@ -349,7 +353,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced in Association with | Michael Codron |
-| Production Supervisor | Neil C Hartley |
 
 ## Box Office
 

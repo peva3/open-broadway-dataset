@@ -304,6 +304,18 @@ people:
       name: "Louisa May Alcott"
       person_id: "69326"
     - department: "writing"
+      role: "Original Conceiver"
+      name: "Allan Knee"
+      person_id: "3685"
+    - department: "writing"
+      role: "Original Conceiver"
+      name: "Kim Oler"
+      person_id: "pbp-kimoler"
+    - department: "writing"
+      role: "Original Conceiver"
+      name: "Alison Hubbard"
+      person_id: "pbp-alisonhubbard"
+    - department: "writing"
       role: "Book Writer"
       name: "Allan Knee"
       person_id: "3685"
@@ -544,12 +556,27 @@ people:
     - role: "casting"
       name: "Barry Moss"
       person_id: "8577"
+    - role: "production supervisor"
+      name: "Beverley Randolph"
+      person_id: "10917"
+    - role: "dialect coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
+    - role: "production assistant"
+      name: "James Valletti"
+      person_id: "52241"
     - role: "assistant company manager"
       name: "Janice Anderson"
       person_id: "52972"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "assistant stage manager"
       name: "Joe Bowerman"
       person_id: "56246"
+    - role: "technical supervisor"
+      name: "Larry Morley"
+      person_id: "64758"
     - role: "general manager"
       name: "Inc. Richards / Climan"
       person_id: "93288"
@@ -562,18 +589,36 @@ people:
     - role: "marketing"
       name: "Group"
       person_id: "103832"
+    - role: "Musical Coordinator"
+      name: "John Miller"
+      person_id: "58164"
     - role: "Assistant Stage Manager"
       name: "Joe Bowerman"
       person_id: "56246"
+    - role: "Dance Captain"
+      name: "Joe Bowerman"
+      person_id: "56246"
+    - role: "Production Supervisor"
+      name: "Beverley Randolph"
+      person_id: "10917"
     - role: "Stage Manager"
       name: "Scott Taylor Rollison"
       person_id: "99072"
+    - role: "Technical Supervisor"
+      name: "Larry Morley"
+      person_id: "64758"
+    - role: "Technical Supervisor"
+      name: "William J. Craven"
+      person_id: "pbp-williamjcraven"
     - role: "Casting"
       name: "Barry Moss"
       person_id: "8577"
     - role: "Casting"
       name: "Bob Kale"
       person_id: "pbp-bobkale"
+    - role: "Dialect Coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
     - role: "General Manager"
       name: "RichardsCliman Inc"
       person_id: "93289"
@@ -1126,21 +1171,31 @@ No guest appearances recorded.
 | Assistant Stage Manager | Joe Bowerman |
 | Casting | Barry Moss, Bob Kale |
 | Company Manager | Amy Merlino |
+| Dance Captain | Joe Bowerman |
+| Dialect Coach | Deborah Hecht |
 | General Manager | RichardsCliman Inc |
 | Marketing | TMG - The Marketing Group, The Marketing Group |
+| Musical Coordinator | John Miller |
 | Press Associate | Glenna Freedman |
 | Press Representative | Glenna Freedman, Jeremy Shaffer, Pete Sanders, The Pete Sanders Group |
+| Production Supervisor | Beverley Randolph |
 | Stage Manager | Scott Taylor Rollison |
+| Technical Supervisor | Larry Morley, William J. Craven |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant company manager | Janice Anderson |
 | assistant stage manager | Joe Bowerman |
 | casting | Barry Moss |
 | company manager | Amy Merlino |
+| dialect coach | Deborah Hecht |
 | general manager | Inc. Richards / Climan |
 | general manager richards / climan, inc. | Tamar Climan |
 | marketing | Group |
 | press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| production assistant | James Valletti |
+| production photographer | Joan Marcus |
+| production supervisor | Beverley Randolph |
 | stage manager | Scott Taylor Rollison |
+| technical supervisor | Larry Morley |
 
 ## Orchestra
 
@@ -1176,23 +1231,12 @@ No guest appearances recorded.
 | Based on the Novel <i>Little Women</i> by | Louisa May Alcott |
 | Based on the play originally commissioned and produced by | Theatreworks/USA |
 | Book | Allan Knee |
-| Dance Captain | Joe Bowerman |
-| Dialect Coach | Deborah Hecht |
 | Lyrics | Mindi Dickstein |
 | Music | Jason Howland |
 | Music Copying | Anixter Rice Music Services |
-| Musical Coordinator | John Miller |
-| Original Conceiver | Alison Hubbard, Allan Knee, Kim Oler |
 | Photographer | Joan Marcus |
-| Production Supervisor | Beverley Randolph |
 | Set Design | Derek McLane |
-| Technical Supervisor | Larry Morley, William J. Craven |
-| dialect coach | Deborah Hecht |
 | logo artwork | Frank Verlizzo |
-| production assistant | James Valletti |
-| production photographer | Joan Marcus |
-| production supervisor | Beverley Randolph |
-| technical supervisor | Larry Morley |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

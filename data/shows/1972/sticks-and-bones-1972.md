@@ -264,6 +264,9 @@ people:
     - role: "press representative"
       name: "Leo Stern"
       person_id: "66144"
+    - role: "assistant to mr. loquasto"
+      name: "Marjorie Kellogg"
+      person_id: "74422"
     - role: "company manager"
       name: "Michael Brandman"
       person_id: "78487"
@@ -650,6 +653,7 @@ No music credits recorded.
 | Production Stage Manager | David Eidenberg |
 | advertising | Don Josephson |
 | assistant stage manager | Tom Gardner |
+| assistant to mr. loquasto | Marjorie Kellogg |
 | casting | Vincent Gugleotti Jr. |
 | company manager | Michael Brandman |
 | general manager | Eugene Wolsk |
@@ -667,7 +671,6 @@ No orchestra credits recorded.
 | Featuring the song "Baby When I Find You" with Lyrics by | David Rabe |
 | Featuring the song "Baby When I Find You" with Music by | Galt MacDermot |
 | Slides Photography | Joseph Linsalata |
-| assistant to mr. loquasto | Marjorie Kellogg |
 
 ## Box Office
 

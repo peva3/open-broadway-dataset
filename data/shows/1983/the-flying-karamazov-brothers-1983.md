@@ -167,9 +167,15 @@ people:
     - role: "stage manager"
       name: "Amy Richards"
       person_id: "4423"
+    - role: "assistant to mr. fletcher"
+      name: "David Sackeroff"
+      person_id: "22243"
     - role: "general press representative"
       name: "Henry Luhrman Associates"
       person_id: "46249"
+    - role: "music contractor"
+      name: "John Monaco"
+      person_id: "58182"
     - role: "press representative"
       name: "Keith Sherman"
       person_id: "63021"
@@ -185,6 +191,12 @@ people:
     - role: "advertising"
       name: "Scott Mauro"
       person_id: "99021"
+    - role: "assistant to mr. weiss"
+      name: "Susan A White"
+      person_id: "102020"
+    - role: "Music Contractor"
+      name: "John Monaco"
+      person_id: "58182"
     - role: "Production Stage Manager"
       name: "Phil Friedman"
       person_id: "89573"
@@ -227,7 +239,31 @@ people:
     - role: "Advertising"
       name: "Scott Mauro"
       person_id: "99021"
-  orchestra: []
+  orchestra:
+    - instrument: "musician"
+      performer: "Alec Willows"
+      person_id: "2403"
+      chair: null
+    - instrument: "Musician"
+      performer: "Gina Leishman"
+      person_id: "40591"
+      chair: null
+    - instrument: "Musician"
+      performer: "Douglas Wieselman"
+      person_id: "25765"
+      chair: null
+    - instrument: "Musician"
+      performer: "Mike Van Liew"
+      person_id: "pbp-mikevanliew"
+      chair: null
+    - instrument: "Musician"
+      performer: "Bud Chase"
+      person_id: "13369"
+      chair: null
+    - instrument: "Musician"
+      performer: "Alec Willows"
+      person_id: "2403"
+      chair: null
   replacements: []
   guest_appearances: []
 box_office:
@@ -267,7 +303,6 @@ flags:
   - "no-box-office"
 gaps:
   - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -386,35 +421,36 @@ No direction and choreography credits recorded.
 | Company Manager | Leonard Soloway |
 | General Manager | Richard Horner Associates, Ltd. |
 | General Press Representative | Henry Luhrman Associates |
+| Music Contractor | John Monaco |
 | Press Representative | Keith Sherman, Kevin P McAnarney, Terry M. Lilly |
 | Production Stage Manager | Phil Friedman |
 | Stage Manager | Amy Richards |
 | advertising | Scott Mauro |
 | assistant company manager | Kerrin K Clark |
+| assistant to mr. fletcher | David Sackeroff |
+| assistant to mr. weiss | Susan A White |
 | company manager | Leonard Soloway |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Henry Luhrman Associates |
+| music contractor | John Monaco |
 | press representative | Keith Sherman |
 | production stage manager | Phil Friedman |
 | stage manager | Amy Richards |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Musician | Alec Willows, Bud Chase, Douglas Wieselman, Gina Leishman, Mike Van Liew |
+| musician | Alec Willows |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
-| Music Contractor | John Monaco |
 | Music to "Ivan's Antique Store" and "The Chumleighland March" | Thaddeus Spae |
-| Musician | Alec Willows, Bud Chase, Douglas Wieselman, Gina Leishman, Mike Van Liew |
 | Other Music | Douglas Wieselman |
 | Public Relations Consultant | Zarem Inc. |
-| assistant to mr. fletcher | David Sackeroff |
-| assistant to mr. weiss | Susan A White |
-| music contractor | John Monaco |
-| musician | Alec Willows |
 | public relations consultant | Inc. Zarem |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -437,7 +473,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.

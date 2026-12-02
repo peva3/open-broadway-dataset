@@ -581,6 +581,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "\"Ringalevio\" Singer"
+      performer: "Biff McGuire"
+      person_id: "11011"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -596,12 +602,32 @@ people:
       role: "Orchestrations"
       name: "Ted Royal"
       person_id: "103270"
+    - department: "music"
+      role: "Composer"
+      name: "Richard Lewine"
+      person_id: "92920"
+    - department: "music"
+      role: "Lyricist"
+      name: "Arnold B Horwitt"
+      person_id: "6696"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Ted Royal"
+      person_id: "103270"
     - department: "writing"
       role: "director (sketches director)"
       name: "Max Liebman"
       person_id: "77361"
     - department: "writing"
       role: "Sketches Direction"
+      name: "Max Liebman"
+      person_id: "77361"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Arnold B Horwitt"
+      person_id: "6696"
+    - department: "writing"
+      role: "Sketches directed by"
       name: "Max Liebman"
       person_id: "77361"
     - department: "direction"
@@ -612,6 +638,10 @@ people:
       role: "Choreographer"
       name: "Lee Sherman"
       person_id: "65729"
+    - department: "direction"
+      role: "Director"
+      name: "Hassard Short"
+      person_id: "44615"
     - department: "design"
       role: "Lighting Design"
       name: "Hassard Short"
@@ -624,6 +654,18 @@ people:
       role: "Costume Design"
       name: "Morton Haack"
       person_id: "81935"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Frederick Fox"
+      person_id: "36919"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Morton Haack"
+      person_id: "81935"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Hassard Short"
+      person_id: "44615"
   producers:
     - role: "Producer"
       name: "Joseph M Hyman"
@@ -635,6 +677,9 @@ people:
     - role: "general manager"
       name: "Al Goldin"
       person_id: "1585"
+    - role: "production assistant"
+      name: "Ann Brooks Oakman"
+      person_id: "5202"
     - role: "press representative"
       name: "Dick Williams"
       person_id: "23544"
@@ -653,6 +698,9 @@ people:
     - role: "general press representative"
       name: "Michel Mok"
       person_id: "79358"
+    - role: "assistant to mr. short"
+      name: "William Strahlman"
+      person_id: "111546"
     - role: "General Stage Manager"
       name: "Don Hershey"
       person_id: "23990"
@@ -1018,6 +1066,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | "I Fell in Love With You" Singer; "Movie House in Manhattan" Performer | Jean Jones | Understudy/Swing |
+| "Ringalevio" Singer | Biff McGuire | Understudy/Swing |
 | "Ringalevio" Singer | William Biff McGuire | Understudy/Swing |
 | "The Good Old Days" Performer; Bassett; Jukes; Mr. Rappaport; The Billionaire; The Salesman | Perry Bruskin | Understudy/Swing |
 | Dancer | Tony Charmoli | Understudy/Swing |
@@ -1040,8 +1089,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Richard Lewine |
+| Lyricist | Arnold B Horwitt |
 | Musical Director | Charles Sanford |
 | Orchestrations | Ted Royal |
+| Orchestrator | Ted Royal |
 | sketches/lyricist | Arnold B Horwitt |
 
 ## Direction and Choreography
@@ -1049,6 +1101,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | Lee Sherman |
+| Director | Hassard Short |
 | Staging | Hassard Short |
 
 ## Design
@@ -1056,8 +1109,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Morton Haack |
+| Costume Designer | Morton Haack |
 | Lighting Design | Hassard Short |
+| Lighting Designer | Hassard Short |
 | Scenic Design | Frederick Fox |
+| Scenic Designer | Frederick Fox |
 
 ## Producing and Management
 
@@ -1078,12 +1134,14 @@ No guest appearances recorded.
 | Press Representative | Dick Williams, Michael O'Shea |
 | Stage Manager | Francis Spencer, Sterling Mace |
 | advertising | Lawrence Weiner |
+| assistant to mr. short | William Strahlman |
 | associate press representative | Abner D Klipstein |
 | casting | Maurice Lapue |
 | general manager | Al Goldin |
 | general press representative | Michel Mok |
 | general stage manager | Don Hershey |
 | press representative | Dick Williams |
+| production assistant | Ann Brooks Oakman |
 | stage manager | Francis Spencer |
 
 ## Orchestra
@@ -1097,8 +1155,6 @@ No orchestra credits recorded.
 | Book | Arnold B Horwitt |
 | Lyrics | Arnold B Horwitt |
 | Music | Richard Lewine |
-| assistant to mr. short | William Strahlman |
-| production assistant | Ann Brooks Oakman |
 
 ## Box Office
 
@@ -1142,4 +1198,5 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Make Mine Manhattan](https://en.wikipedia.org/wiki/Make_Mine_Manhattan) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/make-mine-manhattan-1639): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.

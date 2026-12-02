@@ -204,6 +204,10 @@ people:
       role: "Staging"
       name: "William Kilcullen"
       person_id: "110997"
+    - department: "direction"
+      role: "Director"
+      name: "William Kilcullen"
+      person_id: "110997"
     - department: "design"
       role: "costume designer"
       name: "Lucielle Samuels"
@@ -218,6 +222,14 @@ people:
       person_id: "84631"
     - department: "design"
       role: "Costume Design"
+      name: "Lucielle Samuels"
+      person_id: "69791"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Nicholas Yellenti"
+      person_id: "84631"
+    - department: "design"
+      role: "Costume Designer"
       name: "Lucielle Samuels"
       person_id: "69791"
   producers:
@@ -355,6 +367,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | William Kilcullen |
 | Staging | William Kilcullen |
 | director (staging) | William Kilcullen |
 
@@ -363,7 +376,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Lucielle Samuels |
+| Costume Designer | Lucielle Samuels |
 | Scenic Design | Nicholas Yellenti |
+| Scenic Designer | Nicholas Yellenti |
 | costume designer | Lucielle Samuels |
 | scenic designer | Nicholas Yellenti |
 
@@ -418,3 +433,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/bright-rebel-11227): opening-night credits, orchestra and understudies.

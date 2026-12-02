@@ -180,6 +180,9 @@ people:
     - role: "stage manager"
       name: "Elliot Martin"
       person_id: "30057"
+    - role: "production associate"
+      name: "Theodore Mann"
+      person_id: "104166"
     - role: "Stage Manager"
       name: "Elliot Martin"
       person_id: "30057"
@@ -342,6 +345,7 @@ No music credits recorded.
 | Company Manager | Clifford Hayman |
 | General Press Representative | David Shearer |
 | Stage Manager | Elliot Martin, Ray Boyle |
+| production associate | Theodore Mann |
 | stage manager | Elliot Martin |
 
 ## Orchestra
@@ -353,7 +357,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced In Association With | Peter Flournoy, Richard Cook |
-| production associate | Theodore Mann |
 
 ## Box Office
 

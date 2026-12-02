@@ -304,24 +304,42 @@ people:
     - role: "general press representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
+    - role: "dialect coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
     - role: "company manager"
       name: "Denys Baker"
       person_id: "23102"
     - role: "roundabout general manager"
       name: "Ellen Richard"
       person_id: "29995"
+    - role: "production supervisor"
+      name: "Jay Adler"
+      person_id: "53230"
+    - role: "technical supervisor"
+      name: "Larry Morley"
+      person_id: "64758"
     - role: "production stage manager"
       name: "Lori M Doyle"
       person_id: "68648"
     - role: "casting"
       name: "Pat McCorkle"
       person_id: "86830"
+    - role: "Production Supervisor"
+      name: "Jay Adler"
+      person_id: "53230"
     - role: "Production Stage Manager"
       name: "Lori M Doyle"
       person_id: "68648"
+    - role: "Technical Supervisor"
+      name: "Larry Morley"
+      person_id: "64758"
     - role: "Casting"
       name: "Pat McCorkle"
       person_id: "86830"
+    - role: "Dialect Coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
     - role: "Roundabout General Manager"
       name: "Ellen Richard"
       person_id: "29995"
@@ -609,15 +627,21 @@ No guest appearances recorded.
 | Advertising | Nappi / Eliran Advertising, Ltd. |
 | Casting | Pat McCorkle |
 | Company Manager | Denys Baker |
+| Dialect Coach | Deborah Hecht |
 | General Press Representative | Aperture Public Relations |
 | Production Stage Manager | Lori M Doyle |
+| Production Supervisor | Jay Adler |
 | Roundabout General Manager | Ellen Richard |
+| Technical Supervisor | Larry Morley |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Pat McCorkle |
 | company manager | Denys Baker |
+| dialect coach | Deborah Hecht |
 | general press representative | Boneau  Bryan Brown |
 | production stage manager | Lori M Doyle |
+| production supervisor | Jay Adler |
 | roundabout general manager | Ellen Richard |
+| technical supervisor | Larry Morley |
 
 ## Orchestra
 
@@ -627,14 +651,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Dialect Coach | Deborah Hecht |
-| Production Supervisor | Jay Adler |
 | Roundabout Artistic Associate | Gloria Muzio |
-| Technical Supervisor | Larry Morley |
-| dialect coach | Deborah Hecht |
-| production supervisor | Jay Adler |
 | roundabout artistic associate | Gloria Muzio |
-| technical supervisor | Larry Morley |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

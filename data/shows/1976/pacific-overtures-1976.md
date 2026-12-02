@@ -478,9 +478,17 @@ people:
       name: "Danny Troob"
       person_id: "21214"
     - department: "writing"
+      role: "additional material"
+      name: "Hugh Wheeler"
+      person_id: "47748"
+    - department: "writing"
       role: "bookwriter"
       name: "John Weidman"
       person_id: "58806"
+    - department: "writing"
+      role: "Additional material"
+      name: "Hugh Wheeler"
+      person_id: "47748"
     - department: "writing"
       role: "Book Writer"
       name: "John Weidman"
@@ -606,9 +614,15 @@ people:
     - role: "assistant stage manager"
       name: "Carlos Gorbea"
       person_id: "14511"
+    - role: "assistant to miss klotz"
+      name: "Domingo Rodriguez"
+      person_id: "23865"
     - role: "production stage manager"
       name: "George Martin"
       person_id: "39096"
+    - role: "dance captain"
+      name: "Haruki Fujimoto"
+      person_id: "44545"
     - role: "general manager"
       name: "Howard Haines"
       person_id: "47424"
@@ -618,12 +632,21 @@ people:
     - role: "stage manager"
       name: "John Grigas"
       person_id: "57594"
+    - role: "technical supervisor"
+      name: "John Jay Moore"
+      person_id: "57835"
     - role: "company manager"
       name: "Leo K Cohen"
       person_id: "66092"
+    - role: "assistant to miss musser"
+      name: "Marilyn Rennagel"
+      person_id: "73870"
     - role: "press representative"
       name: "Mary Bryant"
       person_id: "75633"
+    - role: "Dance Captain"
+      name: "Haruki Fujimoto"
+      person_id: "44545"
     - role: "Production Stage Manager"
       name: "George Martin"
       person_id: "39096"
@@ -633,6 +656,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Carlos Gorbea"
       person_id: "14511"
+    - role: "Technical Supervisor"
+      name: "John J. Moore"
+      person_id: "pbp-johnjmoore"
     - role: "Casting"
       name: "Joanna Merlin"
       person_id: "56093"
@@ -1195,18 +1221,24 @@ No guest appearances recorded.
 | Assistant Stage Manager | Carlos Gorbea |
 | Casting | Joanna Merlin |
 | Company Manager | Leo K Cohen |
+| Dance Captain | Haruki Fujimoto |
 | General Manager | Howard Haines |
 | Press Representative | Mary Bryant |
 | Production Stage Manager | George Martin |
 | Stage Manager | John Grigas |
+| Technical Supervisor | John J. Moore |
 | advertising | Ash  LeDonne |
 | assistant stage manager | Carlos Gorbea |
+| assistant to miss klotz | Domingo Rodriguez |
+| assistant to miss musser | Marilyn Rennagel |
 | casting | Joanna Merlin |
 | company manager | Leo K Cohen |
+| dance captain | Haruki Fujimoto |
 | general manager | Howard Haines |
 | press representative | Mary Bryant |
 | production stage manager | George Martin |
 | stage manager | John Grigas |
+| technical supervisor | John Jay Moore |
 
 ## Orchestra
 
@@ -1218,21 +1250,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Additional material | Hugh Wheeler |
 | Book | John Weidman |
-| Dance Captain | Haruki Fujimoto |
 | Kabuki consultant | Haruki Fujimoto |
 | Lyrics | Stephen Sondheim |
 | Martial Arts Sequence | Soon Teck Oh |
 | Masks & Dolls | E.J. Taylor |
 | Music | Stephen Sondheim |
 | Produced in Association with | Ruth Mitchell |
-| Technical Supervisor | John J. Moore |
-| additional material | Hugh Wheeler |
-| assistant to miss klotz | Domingo Rodriguez |
-| assistant to miss musser | Marilyn Rennagel |
-| dance captain | Haruki Fujimoto |
-| technical supervisor | John Jay Moore |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

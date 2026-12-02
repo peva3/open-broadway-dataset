@@ -677,6 +677,9 @@ people:
       name: "New York City Center Light Opera Company"
       person_id: "pbp-newyorkcitycenterlightoperacompany"
   crew:
+    - role: "assistant to miss dalrymple"
+      name: "Alan Green"
+      person_id: "1828"
     - role: "production stage manager"
       name: "Bernard Gersten"
       person_id: "9601"
@@ -958,6 +961,7 @@ No guest appearances recorded.
 | Press Assistant to Miss Dalrymple | Tom Trenkle |
 | Production Stage Manager | Bernard Gersten |
 | Stage Manager | John Maxtone Graham |
+| assistant to miss dalrymple | Alan Green |
 | production stage manager | Bernard Gersten |
 | stage manager | John Maxtone Graham |
 
@@ -974,7 +978,6 @@ No orchestra credits recorded.
 | Music | Frederick Loewe |
 | Produced by Arrangement with | Lowal Corp |
 | Transferred from | City Center |
-| assistant to miss dalrymple | Alan Green |
 
 ## Box Office
 

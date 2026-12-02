@@ -204,6 +204,9 @@ people:
     - role: "Stage Manager"
       name: "William H Batchelder"
       person_id: "110724"
+    - role: "Production Assistant"
+      name: "Marian Kinsella"
+      person_id: "73216"
     - role: "Company Manager"
       name: "Gertrude Macy"
       person_id: "40294"
@@ -361,6 +364,7 @@ No guest appearances recorded.
 | --- | --- |
 | Company Manager | Gertrude Macy |
 | Press Representative | Isadora Bennett |
+| Production Assistant | Marian Kinsella |
 | Stage Manager | Anne Sullivan, William H Batchelder |
 
 ## Orchestra
@@ -374,7 +378,6 @@ No orchestra credits recorded.
 | Baritone | Mario Laurenti |
 | Musical Advisor | Eugene Lister |
 | Photographer | Jack Mitchell |
-| Production Assistant | Marian Kinsella |
 | Soprano | Rosalia Maresca |
 
 ## Box Office

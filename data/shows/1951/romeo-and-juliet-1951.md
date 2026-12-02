@@ -435,12 +435,21 @@ people:
     - role: "stage manager"
       name: "Arthur Marlowe"
       person_id: "7171"
+    - role: "assistant to mr. messel"
+      name: "Charles Lisanby"
+      person_id: "16650"
     - role: "press representative"
       name: "David Tebet"
       person_id: "22337"
     - role: "production stage manager"
       name: "John E Sola"
       person_id: "57357"
+    - role: "orchestra personnel manager"
+      name: "Sol Gusikoff"
+      person_id: "100468"
+    - role: "Orchestra Personnel Manager"
+      name: "Sol Gusikoff"
+      person_id: "100468"
     - role: "Production Stage Manager"
       name: "John E Sola"
       person_id: "57357"
@@ -695,9 +704,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Orchestra Personnel Manager | Sol Gusikoff |
 | Press Representative | David Tebet, Willard Keefe |
 | Production Stage Manager | John E Sola |
 | Stage Manager | Arthur Marlowe, Edmund Bayliss |
+| assistant to mr. messel | Charles Lisanby |
+| orchestra personnel manager | Sol Gusikoff |
 | press representative | David Tebet |
 | production stage manager | John E Sola |
 | stage manager | Arthur Marlowe |
@@ -710,10 +722,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Orchestra Personnel Manager | Sol Gusikoff |
-| assistant to mr. messel | Charles Lisanby |
 | music | Jonathan Sanborn |
-| orchestra personnel manager | Sol Gusikoff |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

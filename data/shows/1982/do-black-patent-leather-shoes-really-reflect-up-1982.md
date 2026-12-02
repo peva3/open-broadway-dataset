@@ -362,6 +362,12 @@ people:
     - role: "assistant stage manager"
       name: "Carol Estey"
       person_id: "14713"
+    - role: "music contractor"
+      name: "John Monaco"
+      person_id: "58182"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
     - role: "stage manager"
       name: "Mitchell Lemsky"
       person_id: "81201"
@@ -371,6 +377,15 @@ people:
     - role: "advertising"
       name: "Scott Mauro"
       person_id: "99021"
+    - role: "production supervisor"
+      name: "William Gardner"
+      person_id: "110661"
+    - role: "Music Contractor"
+      name: "John Monaco"
+      person_id: "58182"
+    - role: "Production Supervisor"
+      name: "William Gardner"
+      person_id: "110661"
     - role: "Production Stage Manager"
       name: "Mortimer V Halpern"
       person_id: "81921"
@@ -378,6 +393,9 @@ people:
       name: "Mitchell Lemsky"
       person_id: "81201"
     - role: "Assistant Stage Manager"
+      name: "Carol Estey"
+      person_id: "14713"
+    - role: "Dance Captain"
       name: "Carol Estey"
       person_id: "14713"
     - role: "Casting"
@@ -599,9 +617,12 @@ No guest appearances recorded.
 | Assistant Stage Manager | Carol Estey |
 | Casting | Alan Coleridge, Professional Casting Associates |
 | Company Manager | Bruce Birkenhead |
+| Dance Captain | Carol Estey |
 | General Manager | Richard Horner Associates, Ltd. |
 | General Press Representative | Fred Nathan & Associates, Fred Nathan &amp; Associates |
+| Music Contractor | John Monaco |
 | Production Stage Manager | Mortimer Halpern, Mortimer V Halpern |
+| Production Supervisor | William Gardner |
 | Stage Manager | Mitchell Lemsky |
 | advertising | Scott Mauro |
 | assistant stage manager | Carol Estey |
@@ -609,7 +630,10 @@ No guest appearances recorded.
 | company manager | Bruce Birkenhead |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| music contractor | John Monaco |
+| production photographer | Martha Swope |
 | production stage manager | Mortimer Halpern |
+| production supervisor | William Gardner |
 | stage manager | Mitchell Lemsky |
 
 ## Orchestra
@@ -623,15 +647,9 @@ No orchestra credits recorded.
 | Based on the novel by | John R Powers |
 | Book | John R Powers |
 | Dance Arrangements | Peter Larson |
-| Dance Captain | Carol Estey |
 | Lyrics | Alaric Jans, James Quinn |
 | Music | Alaric Jans, James Quinn |
-| Music Contractor | John Monaco |
 | Photographer | Jack Hoffman, Martha Swope |
-| Production Supervisor | William Gardner |
-| music contractor | John Monaco |
-| production photographer | Martha Swope |
-| production supervisor | William Gardner |
 | theatre owner / operator | The Messrs Nederlander |
 
 ## Box Office

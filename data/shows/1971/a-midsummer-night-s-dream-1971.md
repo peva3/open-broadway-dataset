@@ -306,9 +306,15 @@ people:
     - role: "general stage manager"
       name: "Roger Howells"
       person_id: "95397"
+    - role: "production supervisor"
+      name: "Samuel Liff"
+      person_id: "98381"
     - role: "company manager"
       name: "Vince McKnight"
       person_id: "107382"
+    - role: "Production Supervisor"
+      name: "Samuel Liff"
+      person_id: "98381"
     - role: "General Stage Manager"
       name: "Roger Howells"
       person_id: "95397"
@@ -597,12 +603,14 @@ No guest appearances recorded.
 | General Manager | Jack Schlissel |
 | General Stage Manager | Roger Howells |
 | Press Associate | Edie Kean, Harvey B Sabinson, Lee Solters, Leo Stern |
+| Production Supervisor | Samuel Liff |
 | Stage Manager | Lawrence Burns, Roger Gregory |
 | assistant stage manager | John Watts |
 | company manager | Vince McKnight |
 | general manager | Jack Schlissel |
 | general stage manager | Roger Howells |
 | press associate | Leo Stern |
+| production supervisor | Samuel Liff |
 | stage manager | Roger Gregory |
 
 ## Orchestra
@@ -613,9 +621,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Production Supervisor | Samuel Liff |
 | music | Michael Philip Ward |
-| production supervisor | Samuel Liff |
 
 ## Box Office
 

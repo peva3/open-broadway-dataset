@@ -577,9 +577,15 @@ people:
       name: "Goodman Theatre"
       person_id: "ibdbp-goodmantheatre"
   crew:
+    - role: "Music Preparation"
+      name: "Emily Grishman Music Preparation"
+      person_id: "30709"
     - role: "Casting"
       name: "Telsey + Company"
       person_id: "103384"
+    - role: "Dance Captain"
+      name: "Barbara Jo Bednarczuk"
+      person_id: "8267"
     - role: "Production Stage Manager"
       name: "Tripp Phillips"
       person_id: "106182"
@@ -589,6 +595,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Rachel Zack"
       person_id: "90888"
+    - role: "Dialect Coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
     - role: "Company Manager"
       name: "Tracy Geltman"
       person_id: "106071"
@@ -616,6 +625,9 @@ people:
     - role: "Digital Marketing"
       name: "Situation Interactive"
       person_id: "100362"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "Company Manager"
       name: "Rina L Saltzman"
       person_id: "93420"
@@ -1356,11 +1368,15 @@ No guest appearances recorded.
 | Assistant Stage Manager | Rachel Zack |
 | Casting | Craig Burns CSA, Telsey + Company |
 | Company Manager | Adam Jackson, Rina L Saltzman, Tracy Geltman |
+| Dance Captain | Barbara Jo Bednarczuk |
+| Dialect Coach | Deborah Hecht |
 | Digital Marketing | Situation Interactive |
 | General Manager | 321 Theatrical Management |
 | General Press Representative | Polk &amp; Co. |
+| Music Preparation | Emily Grishman Music Preparation |
 | Press Representative | Kelly Stotmeister, Lauren Murphy, Matt Polk, Polk  Co, Tom D'Ambrosio |
 | Production Manager | Juniper Street Productions |
+| Production Photographer | Joan Marcus |
 | Production Stage Manager | Tripp Phillips |
 | Stage Manager | Jason Hindelang |
 
@@ -1387,17 +1403,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Book | Doug Wright |
-| Dance Captain | Barbara Jo Bednarczuk |
-| Dialect Coach | Deborah Hecht |
 | General Management | 321 Theatrical Management |
 | Inspired by "The Powder & the Glory," by | Ann Carol Grossman, Arnie Reisman |
 | Inspired by "War Paint," by | Lindy Woodhead |
 | Lyrics | Michael Korie |
 | Music | Scott Frankel |
 | Music Coordinator | Michael Aarons, Michael Keller |
-| Music Preparation | Emily Grishman Music Preparation |
 | Production Management | Juniper Street Productions |
-| Production Photographer | Joan Marcus |
 | Reed 1 | Tom Murray |
 | Reed 2 | Ben Kono, Michael Favreau |
 | book | Doug Wright |

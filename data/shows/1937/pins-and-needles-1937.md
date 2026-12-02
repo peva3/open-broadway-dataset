@@ -589,9 +589,21 @@ people:
   standbys: []
   creative:
     - department: "music"
+      role: "music arrangements"
+      name: "George Davis"
+      person_id: "38579"
+    - department: "music"
       role: "lyricist"
       name: "Harold J Rome"
       person_id: "43326"
+    - department: "music"
+      role: "Music Arrangements"
+      name: "George Davis"
+      person_id: "38579"
+    - department: "music"
+      role: "Music Arrangements"
+      name: "Baldwin Bergersen"
+      person_id: "8086"
     - department: "writing"
       role: "bookwriter"
       name: "Joseph Schrank"
@@ -664,6 +676,9 @@ people:
     - role: "Producer"
       name: "Labor Stage Inc"
       person_id: "64481"
+    - role: "Presenter"
+      name: "International Ladies' Garment Workers' Union"
+      person_id: "pbp-internationalladiesgarmentworkersunion"
   crew:
     - role: "assistant production manager"
       name: "Al Eben"
@@ -872,7 +887,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Music Arrangements | Baldwin Bergersen, George Davis |
 | lyricist | Harold J Rome |
+| music arrangements | George Davis |
 
 ## Direction and Choreography
 
@@ -895,6 +912,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Presenter | International Ladies' Garment Workers' Union |
 | Producer | Labor Stage Inc |
 
 ## Stage Crew
@@ -922,10 +940,7 @@ No orchestra credits recorded.
 | Featured Songs | Bernece Kazounoff |
 | Lyrics | Harold J Rome |
 | Music | Harold J Rome |
-| Music Arrangements | Baldwin Bergersen, George Davis |
 | Pianist | Baldwin Bergersen, George Davis |
-| Presenter | International Ladies' Garment Workers' Union |
-| music arrangements | George Davis |
 | theatre owner / operator | Labor Stage Inc |
 
 ## Box Office

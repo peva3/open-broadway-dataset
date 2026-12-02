@@ -345,6 +345,10 @@ people:
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
     - department: "design"
+      role: "settings/lighting"
+      name: "Jean Eckart"
+      person_id: "53529"
+    - department: "design"
       role: "costume designer"
       name: "Patricia Zipprodt"
       person_id: "87134"
@@ -390,6 +394,9 @@ people:
       name: "Harold Prince"
       person_id: "43400"
   crew:
+    - role: "dance captain"
+      name: "Jack Leigh"
+      person_id: "50413"
     - role: "production stage manager"
       name: "Ruth Mitchell"
       person_id: "97326"
@@ -406,6 +413,9 @@ people:
       name: "Tom Stone"
       person_id: "105627"
     - role: "Assistant Stage Manager"
+      name: "Jack Leigh"
+      person_id: "50413"
+    - role: "Dance Captain"
       name: "Jack Leigh"
       person_id: "50413"
     - role: "General Manager"
@@ -681,6 +691,7 @@ No guest appearances recorded.
 | Scenic Designer | William and Jean Eckart |
 | costume designer | Patricia Zipprodt |
 | scenic designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| settings/lighting | Jean Eckart |
 
 ## Producing and Management
 
@@ -695,11 +706,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Jack Leigh |
+| Dance Captain | Jack Leigh |
 | General Manager | Carl Fisher |
 | Press Representative | Lewis Harmon, Mary Bryant, Sol Jacobson, Warren Pincus |
 | Production Stage Manager | Ruth Mitchell |
 | Second Assistant Stage Manager | Jack Leigh |
 | Stage Manager | Tom Stone |
+| dance captain | Jack Leigh |
 | press representative | Sol Jacobson |
 | production stage manager | Ruth Mitchell |
 | stage manager | Tom Stone |
@@ -714,12 +727,9 @@ No orchestra credits recorded.
 | --- | --- |
 | Based on a play by | Miklos Laszlo |
 | Book | Joe Masteroff |
-| Dance Captain | Jack Leigh |
 | Lyrics | Sheldon Harnick |
 | Music | Jerry Bock |
 | Produced in Association with | Lawrence Kasha, Philip C McKenna |
-| dance captain | Jack Leigh |
-| settings/lighting | Jean Eckart |
 
 ## Box Office
 

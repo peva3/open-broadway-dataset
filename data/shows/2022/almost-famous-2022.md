@@ -484,6 +484,12 @@ people:
       name: "Devin Keudell"
       person_id: "23202"
   crew:
+    - role: "Musical Coordinator"
+      name: "Kimberlee Wertz"
+      person_id: "63836"
+    - role: "Creative Consultant"
+      name: "Michael Balderrama"
+      person_id: "78437"
     - role: "Casting"
       name: "Jim Carnahan"
       person_id: "55454"
@@ -493,6 +499,12 @@ people:
     - role: "Casting"
       name: "Jason Thinger"
       person_id: "pbp-jasonthinger"
+    - role: "Dance Captain"
+      name: "Erica Mansfield"
+      person_id: "31305"
+    - role: "Assistant Dance Captain"
+      name: "Danny Lindgren"
+      person_id: "pbp-dannylindgren"
     - role: "Production Stage Manager"
       name: "Rachel Sterner"
       person_id: "pbp-rachelsterner"
@@ -948,14 +960,18 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising & Marketing | SpotCo |
 | Assistant Company Manager | Kristopher Thompson-Bolden |
+| Assistant Dance Captain | Danny Lindgren |
 | Assistant General Manager | Kerrick Dougherty |
 | Assistant Stage Manager | Imani Champion, Willie Porter |
 | Associate General Manager | Lisa Jaeger, Mattea Cogliano-Benedict, Michael Demniak |
 | Casting | Jason Thinger, Jillian Cimini, Jim Carnahan |
 | Company Manager | Roseanna Sharrow |
+| Creative Consultant | Michael Balderrama |
+| Dance Captain | Erica Mansfield |
 | Digital Marketing | Situation Interactive |
 | General Manager | Kate Egan |
 | General Press Representative | DKC/O&amp;M |
+| Musical Coordinator | Kimberlee Wertz |
 | Press Representative | Amanda Meyer, Christopher Reyes, Ellie Detweiler, Rick Miramontez |
 | Production Properties Supervisor | Matthew Frew |
 | Production Stage Manager | Rachel Sterner |
@@ -978,10 +994,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Arrangements | Tom Kitt |
-| Assistant Dance Captain | Danny Lindgren |
 | Book | Cameron Crowe |
-| Creative Consultant | Michael Balderrama |
-| Dance Captain | Erica Mansfield |
 | Drum Programming | Damien Bassman |
 | General Management | Bespoke Theatricals |
 | Keys 1 | Bryan Perri |
@@ -991,7 +1004,6 @@ No guest appearances recorded.
 | Music Coordinator | Seymour Red Press |
 | Music Copying | Adrianna Grace, Alden Terry, Emily Grishman, Emily Grishman Music Preparation |
 | Music Supervision & Direction | Bryan Perri |
-| Musical Coordinator | Kimberlee Wertz |
 | Original Motion Picture Written By | Cameron Crowe |
 | Physical Movement Coordinator | Lorenzo Pisoni |
 | Production Management | Aurora Productions |

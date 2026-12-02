@@ -307,6 +307,14 @@ people:
       role: "Costume Design"
       name: "Robert Davison"
       person_id: "93965"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Robert Davison"
+      person_id: "93965"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Robert Davison"
+      person_id: "93965"
   producers:
     - role: "producer"
       name: "Harrison Woodhull"
@@ -469,7 +477,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Robert Davison |
+| Costume Designer | Robert Davison |
 | Scenic Design | Robert Davison |
+| Scenic Designer | Robert Davison |
 | costume designer | Robert Davison |
 
 ## Producing and Management
@@ -524,3 +534,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/miracle-in-the-mountains-1547): opening-night credits, orchestra and understudies.

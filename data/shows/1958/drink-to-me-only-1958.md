@@ -215,6 +215,14 @@ people:
       role: "Playwright"
       name: "Ira Wallach"
       person_id: "48376"
+    - department: "writing"
+      role: "Writer"
+      name: "Abram S Ginnes"
+      person_id: "631"
+    - department: "writing"
+      role: "Writer"
+      name: "Ira Wallach"
+      person_id: "48376"
     - department: "direction"
       role: "director"
       name: "George Abbott"
@@ -239,6 +247,18 @@ people:
       role: "Costume Design"
       name: "Julia Sze"
       person_id: "61037"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Robert Lloyd"
+      person_id: "58444"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Julia Sze"
+      person_id: "61037"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "John Robert Lloyd"
+      person_id: "58444"
   producers:
     - role: "producer"
       name: "George Ross"
@@ -271,6 +291,12 @@ people:
     - role: "Press Representative"
       name: "Madelin Blitzstein"
       person_id: "71285"
+    - role: "General Manager"
+      name: "JH Del Bondio"
+      person_id: "49908"
+    - role: "Press Representative"
+      name: "Madi Blitzstein"
+      person_id: "71472"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -410,8 +436,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Julia Sze |
+| Costume Designer | Julia Sze |
 | Lighting Design | John Robert Lloyd |
+| Lighting Designer | John Robert Lloyd |
 | Scenic Design | John Robert Lloyd |
+| Scenic Designer | John Robert Lloyd |
 | costume designer | Julia Sze |
 
 ## Producing and Management
@@ -426,8 +455,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | John H. Del Bondio |
-| Press Representative | Madelin Blitzstein |
+| General Manager | JH Del Bondio, John H. Del Bondio |
+| Press Representative | Madelin Blitzstein, Madi Blitzstein |
 | Production Stage Manager | Bert Wood |
 | Stage Manager | John Allen |
 | general manager | JH Del Bondio |
@@ -475,3 +504,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/drink-to-me-only-2696): opening-night credits, orchestra and understudies.

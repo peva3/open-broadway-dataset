@@ -721,9 +721,27 @@ people:
       name: "Shellback"
       person_id: "pbp-shellback"
   crew:
+    - role: "Music Copyist"
+      name: "Emily Grishman Music Preparation"
+      person_id: "30709"
+    - role: "Music Copyist"
+      name: "Adriana Grace"
+      person_id: "pbp-adrianagrace"
+    - role: "Music Copyist"
+      name: "Alden Terry"
+      person_id: "pbp-aldenterry"
+    - role: "UK Music Copyist"
+      name: "Mark Cumberland"
+      person_id: "74605"
     - role: "Casting"
       name: "C12 Casting"
       person_id: "pbp-c12casting"
+    - role: "Dance Captain"
+      name: "Brittany Nicholas"
+      person_id: "13029"
+    - role: "Assistant Dance Captain"
+      name: "Nico DeJesus"
+      person_id: "84744"
     - role: "Production Stage Manager"
       name: "David Lober"
       person_id: "22000"
@@ -763,6 +781,27 @@ people:
     - role: "Advertising, Marketing & Website"
       name: "AKA"
       person_id: "pbp-aka"
+    - role: "Production Photographer"
+      name: "Matthew Murphy"
+      person_id: "pbp-matthewmurphy"
+    - role: "Dance Captain"
+      name: "Alaina Vi Maderal"
+      person_id: "pbp-alainavimaderal"
+    - role: "Assistant Dance Captain"
+      name: "Alaina Vi Maderal"
+      person_id: "pbp-alainavimaderal"
+    - role: "Dance Captain"
+      name: "Phil Colgan"
+      person_id: "pbp-philcolgan"
+    - role: "Assistant Dance Captain"
+      name: "Phil Colgan"
+      person_id: "pbp-philcolgan"
+    - role: "Dance Captain"
+      name: "Romy Vuksan"
+      person_id: "pbp-romyvuksan"
+    - role: "Assistant Dance Captain"
+      name: "TJ Tapp"
+      person_id: "pbp-tjtapp"
     - role: "UK Production Manager"
       name: "Simon Marlow"
       person_id: "pbp-simonmarlow"
@@ -787,6 +826,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "Lou Reed Williams"
       person_id: "pbp-loureedwilliams"
+    - role: "Dialect Coach"
+      name: "Dawn-Elin Fraser"
+      person_id: "pbp-dawnelinfraser"
+    - role: "Vocal Coach/Consultant"
+      name: "Matt Farnsworth"
+      person_id: "76577"
     - role: "Associate General Manager"
       name: "Kyle Christopher"
       person_id: "pbp-kylechristopher"
@@ -2694,6 +2739,7 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising, Marketing & Website | AKA |
 | Assistant Company Manager | Annie Schroeder, Kevin Gallagher |
+| Assistant Dance Captain | Alaina Vi Maderal, Nico DeJesus, Phil Colgan, TJ Tapp |
 | Assistant General Manager | Bradley Baumhover |
 | Assistant Stage Manager | Lou Reed Williams, Noam Lautman, Suzi Bonnot |
 | Associate Company Manager | Kevin Gallagher |
@@ -2701,13 +2747,19 @@ No guest appearances recorded.
 | Broadway Production Props Supervisor | Buist Bickley |
 | Casting | C12 Casting |
 | Company Manager | Kimberly Kelley, Steven Lukens |
+| Dance Captain | Alaina Vi Maderal, Brittany Nicholas, Phil Colgan, Romy Vuksan |
+| Dialect Coach | Dawn-Elin Fraser |
 | General Manager | RCI Theatricals |
 | General Press Representative | grapevine pr |
+| Music Copyist | Adriana Grace, Alden Terry, Emily Grishman Music Preparation |
 | Press Representative | Amanda Marie Miller, Chelsea Nachman, Molly Barnett, Sammy Wolfin |
+| Production Photographer | Matthew Murphy |
 | Production Stage Manager | Adam John Hunter, Christine D'Amore, David Lober, Rachel Bauder |
 | Stage Manager | Christine D'Amore, Danielle Ranno, Suzi Bonnot |
+| UK Music Copyist | Mark Cumberland |
 | UK Originating Props | Chris Marcus |
 | UK Production Manager | Simon Marlow |
+| Vocal Coach/Consultant | Matt Farnsworth |
 
 ## Orchestra
 
@@ -2727,20 +2779,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Arrangements | Bill Sherman |
-| Assistant Dance Captain | Alaina Vi Maderal, Nico DeJesus, Phil Colgan, TJ Tapp |
 | Book | David West Read |
-| Dance Captain | Alaina Vi Maderal, Brittany Nicholas, Phil Colgan, Romy Vuksan |
-| Dialect Coach | Dawn-Elin Fraser |
 | Music & Lyrics | Max Martin |
 | Music Coordinator | Michael Aarons, M² Music |
-| Music Copyist | Adriana Grace, Alden Terry, Emily Grishman Music Preparation |
 | Music Technology & Ableton System Design | Phij Adams |
 | Musical Supervision | Bill Sherman |
 | Production Management | Juniper Street Productions |
-| Production Photographer | Matthew Murphy |
-| UK Music Copyist | Mark Cumberland |
 | US Music Technology | Randy Cohen, Randy Cohen Keyboards |
-| Vocal Coach/Consultant | Matt Farnsworth |
 
 ## Box Office
 

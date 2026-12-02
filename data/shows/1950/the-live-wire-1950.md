@@ -196,9 +196,15 @@ people:
     - role: "production stage manager"
       name: "David Perdoll"
       person_id: "22132"
+    - role: "production supervisor"
+      name: "Kip Good"
+      person_id: "63896"
     - role: "stage manager"
       name: "Richard Martin"
       person_id: "92961"
+    - role: "Production Supervisor"
+      name: "Kip Good"
+      person_id: "63896"
     - role: "Production Stage Manager"
       name: "David Perdoll"
       person_id: "22132"
@@ -369,8 +375,10 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Production Stage Manager | David Perdoll |
+| Production Supervisor | Kip Good |
 | Stage Manager | Richard Martin |
 | production stage manager | David Perdoll |
+| production supervisor | Kip Good |
 | stage manager | Richard Martin |
 
 ## Orchestra
@@ -379,10 +387,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Production Supervisor | Kip Good |
-| production supervisor | Kip Good |
+No other credits credits recorded.
 
 ## Box Office
 

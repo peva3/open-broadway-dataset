@@ -341,6 +341,9 @@ people:
     - role: "press representative"
       name: "Barbara Glenn"
       person_id: "8231"
+    - role: "costume supervisor"
+      name: "David Toser"
+      person_id: "22355"
     - role: "general press representative"
       name: "Max Eisen"
       person_id: "77319"
@@ -353,6 +356,9 @@ people:
     - role: "general manager"
       name: "Ralph Roseman"
       person_id: "91170"
+    - role: "Costume Supervisor"
+      name: "David Toser"
+      person_id: "22355"
     - role: "Production Stage Manager"
       name: "Patrick Horrigan"
       person_id: "87201"
@@ -553,6 +559,7 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Mike Mones, The Blaine Thompson Agency |
 | Assistant Stage Manager | Andre Love, Barbara Dilker |
+| Costume Supervisor | David Toser |
 | General Manager | Ralph Roseman |
 | General Press Representative | Max Eisen |
 | Press | Barbara Glenn |
@@ -560,6 +567,7 @@ No guest appearances recorded.
 | Production Stage Manager | Patrick Horrigan |
 | advertising | Mike Mones |
 | assistant stage manager | Andre Love |
+| costume supervisor | David Toser |
 | general manager | Ralph Roseman |
 | general press representative | Max Eisen |
 | press representative | Barbara Glenn |
@@ -577,11 +585,9 @@ No orchestra credits recorded.
 | American Scenic Supervision | Robert D Mitchell |
 | Book | Bertha Egnos |
 | Conception | Bertha Egnos |
-| Costume Supervisor | David Toser |
 | Music | Bertha Egnos |
 | Originally Produced in March 1974 | Brooke Theatre |
 | Produced by Arrangement with | Academy Theatre, Brooke Theatre, Ray Cooney Productions, LTD |
-| costume supervisor | David Toser |
 | theatre operator | Theodore S Bartwink |
 
 ## Box Office

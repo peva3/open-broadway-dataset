@@ -49,6 +49,10 @@ people:
       role: "Writer"
       name: "David Hare"
       person_id: "21818"
+    - department: "writing"
+      role: "Dramaturg"
+      name: "Anne Cattaneo"
+      person_id: "5791"
     - department: "direction"
       role: "lct director of development"
       name: "Hattie K Jutagir"
@@ -459,7 +463,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Dramaturg | Anne Cattaneo |
 | Photographer | Joan Marcus |
 | Vocal Services | The Voice and Speech Center |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

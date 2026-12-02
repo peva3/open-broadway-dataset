@@ -253,9 +253,15 @@ people:
     - role: "general manager"
       name: "Joseph Harris"
       person_id: "59656"
+    - role: "production assistant to david hays"
+      name: "Marshall Spiller"
+      person_id: "75001"
     - role: "stage manager"
       name: "Paul Leaf"
       person_id: "87777"
+    - role: "production assistant"
+      name: "Selma Tamber"
+      person_id: "99254"
     - role: "Production Stage Manager"
       name: "David Kanter"
       person_id: "21898"
@@ -530,6 +536,8 @@ No music credits recorded.
 | company manager | Ira Bernstein |
 | general manager | Joseph Harris |
 | press representative | Harvey B Sabinson |
+| production assistant | Selma Tamber |
+| production assistant to david hays | Marshall Spiller |
 | production stage manager | David Kanter |
 | stage manager | Paul Leaf |
 
@@ -543,8 +551,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Dances Supervisor | Belle Didjah |
 | Special Promotion | James J. O'Rourke, Lee Solters |
-| production assistant | Selma Tamber |
-| production assistant to david hays | Marshall Spiller |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

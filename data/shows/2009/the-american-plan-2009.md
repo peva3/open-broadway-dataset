@@ -273,6 +273,9 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Production Photographer"
+      name: "Carol Rosegg"
+      person_id: "14815"
     - role: "Associate Production Manager"
       name: "Philip Naudé"
       person_id: "89805"
@@ -512,6 +515,7 @@ No music credits recorded.
 | MTC General Manager | Florie Seery |
 | Press Representative | Aaron Meier, Aperture Public Relations, Chris Boneau, Christine Olver |
 | Production Manager | Kurt Gardner |
+| Production Photographer | Carol Rosegg |
 | Production Stage Manager | Laurie Goldfeder |
 | Stage Manager | Justin Scribner |
 | advertising | Inc. Spotco |
@@ -530,7 +534,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Dialect Consultant | Kate Wilson |
-| Production Photographer | Carol Rosegg |
 
 ## Box Office
 

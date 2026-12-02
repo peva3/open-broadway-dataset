@@ -215,6 +215,9 @@ people:
       name: "Chandler Cowles"
       person_id: "15796"
   crew:
+    - role: "assistant to mr. gabel"
+      name: "Ann Noyes"
+      person_id: "5377"
     - role: "stage manager"
       name: "Mort Marshall"
       person_id: "81903"
@@ -227,6 +230,9 @@ people:
     - role: "press representative"
       name: "Richard Maney"
       person_id: "92951"
+    - role: "assistant to mr. ffolkes"
+      name: "Roger P Myers"
+      person_id: "95440"
     - role: "Stage Manager"
       name: "Peter Zeisler"
       person_id: "89495"
@@ -402,6 +408,8 @@ No music credits recorded.
 | Press Representative | Ben Kornzweig, Frank Goodman, Richard Maney |
 | Production Stage Manager | Peter Zeisler |
 | Stage Manager | Mort Marshall, Peter Zeisler |
+| assistant to mr. ffolkes | Roger P Myers |
+| assistant to mr. gabel | Ann Noyes |
 | general manager | Philip Adler |
 | press representative | Richard Maney |
 | production stage manager | Peter Zeisler |
@@ -413,10 +421,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| assistant to mr. ffolkes | Roger P Myers |
-| assistant to mr. gabel | Ann Noyes |
+No other credits credits recorded.
 
 ## Box Office
 

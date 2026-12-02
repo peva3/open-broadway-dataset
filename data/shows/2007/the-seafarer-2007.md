@@ -281,6 +281,9 @@ people:
     - role: "press representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
+    - role: "technical supervisor"
+      name: "David Benken"
+      person_id: "21536"
     - role: "casting"
       name: "Laura Stanczyk"
       person_id: "65013"
@@ -297,6 +300,9 @@ people:
       name: "Thom Clay"
       person_id: "104303"
     - role: "Production Manager"
+      name: "David Benken"
+      person_id: "21536"
+    - role: "Technical Supervisor"
       name: "David Benken"
       person_id: "21536"
     - role: "Production Manager"
@@ -762,6 +768,7 @@ No music credits recorded.
 | Production Manager | David Benken, Rose Palombo |
 | Production Stage Manager | Barclay Stiff |
 | Stage Manager | Mary Kathryn Flynt |
+| Technical Supervisor | David Benken |
 | advertising | Inc. Serino Coyne |
 | casting | Laura Stanczyk |
 | company manager | Thom Clay |
@@ -771,6 +778,7 @@ No music credits recorded.
 | production manager | Rose Palombo |
 | production stage manager | Barclay Stiff |
 | stage manager | Mary Kathryn Flynt |
+| technical supervisor | David Benken |
 
 ## Orchestra
 
@@ -782,8 +790,6 @@ No orchestra credits recorded.
 | --- | --- |
 | General Management | 101 Productions, Ltd. |
 | Production Staff | Actors' Equity Association |
-| Technical Supervisor | David Benken |
-| technical supervisor | David Benken |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

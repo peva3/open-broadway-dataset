@@ -142,18 +142,27 @@ people:
     - role: "company manager"
       name: "Jodi Moss"
       person_id: "56193"
+    - role: "technical supervisor"
+      name: "Joseph Monaco"
+      person_id: "59861"
     - role: "stage manager"
       name: "Ruth E Rinklin"
       person_id: "97133"
     - role: "advertising"
       name: "Scott Mauro"
       person_id: "99021"
+    - role: "production associate"
+      name: "Seymour Herscher"
+      person_id: "99375"
     - role: "Production Stage Manager"
       name: "Alan Hall"
       person_id: "1834"
     - role: "Stage Manager"
       name: "Ruth E Rinklin"
       person_id: "97133"
+    - role: "Technical Supervisor"
+      name: "Joseph Monaco"
+      person_id: "59861"
     - role: "Company Manager"
       name: "Jodi Moss"
       person_id: "56193"
@@ -317,11 +326,14 @@ No music credits recorded.
 | Press Representative | David Roggensack |
 | Production Stage Manager | Alan Hall |
 | Stage Manager | Ruth E Rinklin |
+| Technical Supervisor | Joseph Monaco |
 | advertising | Scott Mauro |
 | company manager | Jodi Moss |
 | press representative | David Roggensack |
+| production associate | Seymour Herscher |
 | production stage manager | Alan Hall |
 | stage manager | Ruth E Rinklin |
+| technical supervisor | Joseph Monaco |
 
 ## Orchestra
 
@@ -335,11 +347,8 @@ No orchestra credits recorded.
 | Produced in Association with | Duncan C Weldon, Lionel Becker, Paul Gregg, Peter Wilson |
 | Public Relations | Merle Debuskey Associates |
 | Technical Coordinator | Arthur P Siccardi |
-| Technical Supervisor | Joseph Monaco |
-| production associate | Seymour Herscher |
 | public relations | Merle Debuskey Associates |
 | technical coordinator | Arthur Siccardi |
-| technical supervisor | Joseph Monaco |
 | theatre owner / operator | The Messrs Nederlander |
 
 ## Box Office

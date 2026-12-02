@@ -412,6 +412,9 @@ people:
       name: "The Public Theater"
       person_id: "103884"
   crew:
+    - role: "moving light programmer"
+      name: "Caroline Chao"
+      person_id: "14905"
     - role: "company manager"
       name: "Daniel Hoyos"
       person_id: "20949"
@@ -424,12 +427,18 @@ people:
     - role: "Casting"
       name: "Heidi Griffiths"
       person_id: "pbp-heidigriffiths"
+    - role: "Production Coordinator"
+      name: "Aurora Productions"
+      person_id: "7773"
     - role: "Production Stage Manager"
       name: "Donald Fried"
       person_id: "24246"
     - role: "Stage Manager"
       name: "Alexandra Hall"
       person_id: "2750"
+    - role: "Vocal Coach"
+      name: "Kate Wilson"
+      person_id: "62142"
     - role: "Company Manager"
       name: "Daniel Hoyos"
       person_id: "20949"
@@ -448,6 +457,9 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "General Manager"
       name: "Thompson Turner Productions"
       person_id: "104838"
@@ -938,10 +950,14 @@ No music credits recorded.
 | General Manager | Thompson Turner Productions |
 | General Press Representative | Aperture Public Relations |
 | Press Representative | Aaron Meier, Amy Kass, Boneau  Bryan Brown, Chris Boneau |
+| Production Coordinator | Aurora Productions |
+| Production Photographer | Joan Marcus |
 | Production Stage Manager | Donald Fried |
 | Stage Manager | Alexandra Hall |
+| Vocal Coach | Kate Wilson |
 | company manager | Daniel Hoyos |
 | general manager | Thompson Turner Productions |
+| moving light programmer | Caroline Chao |
 
 ## Orchestra
 
@@ -953,11 +969,7 @@ No orchestra credits recorded.
 | --- | --- |
 | Co-Commissioned by | Arena Stage, Oregon+Shakespeare+Festival |
 | General Management | Daniel Hoyos, Thompson Turner Productions |
-| Production Coordinator | Aurora Productions |
-| Production Photographer | Joan Marcus |
 | Technical Supervision | Steve Beers |
-| Vocal Coach | Kate Wilson |
-| moving light programmer | Caroline Chao |
 
 ## Box Office
 

@@ -452,6 +452,15 @@ people:
     - role: "general manager"
       name: "Marvin A Krauss"
       person_id: "75455"
+    - role: "production supervisor"
+      name: "Robert V Straus"
+      person_id: "94920"
+    - role: "production associate"
+      name: "Warren Pincus"
+      person_id: "109544"
+    - role: "Production Supervisor"
+      name: "Robert V Straus"
+      person_id: "94920"
     - role: "General Manager"
       name: "Marvin A Krauss"
       person_id: "75455"
@@ -673,8 +682,11 @@ No guest appearances recorded.
 | Assistant Stage Manager | Earl Aaron Levine |
 | General Manager | Marvin A Krauss |
 | Press Representative | Eileen McMahon, Fred Nathan |
+| Production Supervisor | Robert V Straus |
 | Stage Manager | John Actman |
 | general manager | Marvin A Krauss |
+| production associate | Warren Pincus |
+| production supervisor | Robert V Straus |
 
 ## Orchestra
 
@@ -690,10 +702,7 @@ No orchestra credits recorded.
 | Lyrics | George M Cohan |
 | Music | George M Cohan |
 | Music Consultant | Alfred Simon |
-| Production Supervisor | Robert V Straus |
 | dance arrangements (additional) | Robert Fisher |
-| production associate | Warren Pincus |
-| production supervisor | Robert V Straus |
 
 ## Box Office
 

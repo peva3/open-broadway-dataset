@@ -699,24 +699,45 @@ people:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "dance captain"
+      name: "Bonnie Walker"
+      person_id: "12453"
     - role: "press representative"
       name: "Dick Williams"
       person_id: "23544"
+    - role: "assistant to mr. aghayan"
+      name: "Harry Curtis"
+      person_id: "43876"
     - role: "assistant stage manager"
       name: "Howard Kahl"
       person_id: "47450"
+    - role: "assistant to miss musser"
+      name: "Ken Billington"
+      person_id: "63139"
     - role: "stage manager"
       name: "Lanier Davis"
       person_id: "64599"
     - role: "general manager"
       name: "Philip Adler"
       person_id: "89649"
+    - role: "production associate"
+      name: "Phyllis Dukore"
+      person_id: "90036"
     - role: "company manager"
       name: "SM Handelsman"
       person_id: "97709"
     - role: "production stage manager"
       name: "Terence Little"
       person_id: "103420"
+    - role: "music preparation"
+      name: "Thomas P Brown"
+      person_id: "104686"
+    - role: "assistant to mr. randolph"
+      name: "Tom Scott"
+      person_id: "105604"
+    - role: "Music Preparation"
+      name: "Thomas Brown"
+      person_id: "104372"
     - role: "Production Stage Manager"
       name: "Terence J. Little"
       person_id: "pbp-terencejlittle"
@@ -729,6 +750,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Howard Kahl"
       person_id: "47450"
+    - role: "Dance Captain"
+      name: "Ed Nolfi"
+      person_id: "26607"
     - role: "General Manager"
       name: "Philip Adler"
       person_id: "89649"
@@ -765,6 +789,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "John Herbert"
       person_id: "57707"
+    - role: "Dance Captain"
+      name: "Bonnie Walker"
+      person_id: "12453"
     - role: "Company Manager"
       name: "Milton Pollack"
       person_id: "80119"
@@ -1347,15 +1374,23 @@ No guest appearances recorded.
 | Advertising | The Blaine Thompson Agency |
 | Assistant Stage Manager | Howard Kahl, John Herbert, Lanier Davis |
 | Company Manager | Milton Pollack, Sam Handelsman |
+| Dance Captain | Bonnie Walker, Ed Nolfi |
 | General Manager | Philip Adler |
+| Music Preparation | Thomas Brown |
 | Press Representative | Bill Doll &amp; Company, Inc., Dick Williams, Midori Lederer, Susan L Schulman, Virginia Holden |
 | Production Stage Manager | Donald Christy, Robert L Borod, Terence J. Little |
 | Stage Manager | Donald Christy, Lanier Davis |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Howard Kahl |
+| assistant to miss musser | Ken Billington |
+| assistant to mr. aghayan | Harry Curtis |
+| assistant to mr. randolph | Tom Scott |
 | company manager | SM Handelsman |
+| dance captain | Bonnie Walker |
 | general manager | Philip Adler |
+| music preparation | Thomas P Brown |
 | press representative | Dick Williams |
+| production associate | Phyllis Dukore |
 | production stage manager | Terence Little |
 | stage manager | Lanier Davis |
 
@@ -1369,19 +1404,11 @@ No orchestra credits recorded.
 | --- | --- |
 | Book | Adolph Green, Betty Comden |
 | Dance Arrangements | Mel Marvin |
-| Dance Captain | Bonnie Walker, Ed Nolfi |
 | Lyrics | Lee Adams |
 | Music | Charles Strouse |
-| Music Preparation | Thomas Brown |
 | Orchestra Personnel Supervisor | Morris Stonzek |
 | Produced in Association with | Nederlander Productions, Inc |
 | Produced in association with | George M. Steinbrenner III |
-| assistant to miss musser | Ken Billington |
-| assistant to mr. aghayan | Harry Curtis |
-| assistant to mr. randolph | Tom Scott |
-| dance captain | Bonnie Walker |
-| music preparation | Thomas P Brown |
-| production associate | Phyllis Dukore |
 | theatre owner / operator | The Messrs Nederlander |
 
 ## Box Office

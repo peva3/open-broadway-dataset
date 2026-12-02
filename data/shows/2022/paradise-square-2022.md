@@ -406,6 +406,18 @@ people:
       role: "Assistant Music Director"
       name: "Daniel Edmonds"
       person_id: "pbp-danieledmonds"
+    - department: "writing"
+      role: "Conceiver"
+      name: "Larry Kirwan"
+      person_id: "pbp-larrykirwan"
+    - department: "writing"
+      role: "Dramaturg"
+      name: "Sydné Mahone"
+      person_id: "pbp-sydnemahone"
+    - department: "writing"
+      role: "Dramaturg"
+      name: "Thulani Davis"
+      person_id: "pbp-thulanidavis"
     - department: "direction"
       role: "Director"
       name: "Moisés Kaufman"
@@ -629,6 +641,15 @@ people:
       name: "David Miller"
       person_id: "22066"
   crew:
+    - role: "Music Preparation"
+      name: "JoAnn Kane Music Service"
+      person_id: "pbp-joannkanemusicservice"
+    - role: "Music Preparation"
+      name: "Russell Bartmus"
+      person_id: "pbp-russellbartmus"
+    - role: "Music Preparation"
+      name: "Megan Sperger"
+      person_id: "pbp-megansperger"
     - role: "Casting"
       name: "StewartWhitley"
       person_id: "101770"
@@ -638,9 +659,21 @@ people:
     - role: "Casting"
       name: "Benton Whitley"
       person_id: "9517"
+    - role: "Dance Captain"
+      name: "Chloe Davis"
+      person_id: "pbp-chloedavis"
+    - role: "Assistant Dance Captain"
+      name: "Colin Barkell"
+      person_id: "pbp-colinbarkell"
+    - role: "Assistant Dance Captain"
+      name: "Kristen Beth Williams"
+      person_id: "64129"
     - role: "Production Manager"
       name: "Tinc Productions"
       person_id: "pbp-tincproductions"
+    - role: "Production Supervisor"
+      name: "Peter W Lamb"
+      person_id: "89463"
     - role: "Production Stage Manager"
       name: "Karyn Meek"
       person_id: "61963"
@@ -653,6 +686,9 @@ people:
     - role: "Production Props"
       name: "Shawn Riley-Rau"
       person_id: "pbp-shawnrileyrau"
+    - role: "Fight Captain"
+      name: "Kennedy Caughell"
+      person_id: "pbp-kennedycaughell"
     - role: "General Manager"
       name: "Jeffrey Chrzczon"
       person_id: "54282"
@@ -677,6 +713,12 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Production Photographer"
+      name: "Kevin Berne"
+      person_id: "pbp-kevinberne"
+    - role: "Production Photographer"
+      name: "Julieta Cervantes"
+      person_id: "pbp-julietacervantes"
     - role: "Assistant Stage Manager"
       name: "Ron Vodicka"
       person_id: "95704"
@@ -689,6 +731,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Dana Williams"
       person_id: "20823"
+    - role: "Dialect Coach"
+      name: "Linda Gates"
+      person_id: "pbp-lindagates"
     - role: "Company Manager"
       name: "Walter Milani"
       person_id: "pbp-waltermilani"
@@ -1695,15 +1740,22 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | SpotCo |
+| Assistant Dance Captain | Colin Barkell, Kristen Beth Williams |
 | Assistant Stage Manager | Christopher Kee Anaya-Gorman, Dana Williams, Ron Vodicka |
 | Casting | Benton Whitley, Duncan Stewart, StewartWhitley |
 | Company Manager | Walter Milani |
+| Dance Captain | Chloe Davis |
+| Dialect Coach | Linda Gates |
+| Fight Captain | Kennedy Caughell |
 | General Manager | Jeffrey Chrzczon |
 | General Press Representative | The Press Room |
+| Music Preparation | JoAnn Kane Music Service, Megan Sperger, Russell Bartmus |
 | Press Representative | Jim Byk, Juliana Hannett, Kelly Guiod, Nina Ward, Shane Marshall Brown |
 | Production Manager | Tinc Productions |
+| Production Photographer | Julieta Cervantes, Kevin Berne |
 | Production Props | Shawn Riley-Rau |
 | Production Stage Manager | Karyn Meek, Ron Vodicka |
+| Production Supervisor | Peter W Lamb |
 | Stage Manager | Christopher Kee Anaya-Gorman, Lee Micklin |
 
 ## Orchestra
@@ -1743,24 +1795,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Additional Music | Larry Kirwan |
-| Assistant Dance Captain | Colin Barkell, Kristen Beth Williams |
 | Book | Christina Anderson, Craig Lucas, Larry Kirwan |
-| Conceiver | Larry Kirwan |
-| Dance Captain | Chloe Davis |
-| Dialect Coach | Linda Gates |
 | Diversity Consultant | REALEMN Productions |
 | Dobro | Kevin Ramessar |
-| Dramaturg | Sydné Mahone, Thulani Davis |
 | Drum Arrangements | Chris Jago |
 | Electronic Music Design | Billy Jay Stein, Hiro Iida, Strange Cranium |
-| Fight Captain | Kennedy Caughell |
 | Irish Bouzouki | Ayodele Maakheru |
 | Lyrics | Masi Asare, Nathan Tysen |
 | Music | Jason Howland |
 | Music Coordinator | Antoine Silverman |
-| Music Preparation | JoAnn Kane Music Service, Megan Sperger, Russell Bartmus |
-| Production Photographer | Julieta Cervantes, Kevin Berne |
-| Production Supervisor | Peter W Lamb |
 | Special Effects | Gregory Meeh |
 | Tin Whistles | Julie Pacheco |
 

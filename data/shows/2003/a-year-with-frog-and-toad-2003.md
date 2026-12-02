@@ -323,24 +323,42 @@ people:
     - role: "casting"
       name: "Cindy Tolan"
       person_id: "18270"
+    - role: "production photographer"
+      name: "Don Perdue"
+      person_id: "24064"
+    - role: "music copyist"
+      name: "Emily Grishman Music Preparation"
+      person_id: "30709"
     - role: "company manager"
       name: "Heidi Neven"
       person_id: "44931"
     - role: "marketing"
       name: "Hugh Hysell Communications"
       person_id: "47681"
+    - role: "assistant to mr. pakledinaz"
+      name: "Janine McCabe"
+      person_id: "53023"
     - role: "assistant stage manager"
       name: "Jason Brouillard"
       person_id: "53109"
+    - role: "musical coordinator"
+      name: "Kimberlee Wertz"
+      person_id: "63836"
     - role: "production stage manager"
       name: "Michael J Passaro"
       person_id: "78797"
+    - role: "technical supervisor"
+      name: "Peter Fulbright"
+      person_id: "89162"
     - role: "advertising"
       name: "Inc. Serino Coyne"
       person_id: "99323"
     - role: "stage manager"
       name: "Stacy McIntosh"
       person_id: "100768"
+    - role: "Musical Coordinator"
+      name: "Kimberlee Wertz"
+      person_id: "63836"
     - role: "Production Stage Manager"
       name: "Michael J Passaro"
       person_id: "78797"
@@ -350,6 +368,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "Jason Brouillard"
       person_id: "53109"
+    - role: "Technical Supervisor"
+      name: "Peter Fulbright"
+      person_id: "89162"
+    - role: "Technical Supervisor"
+      name: "Tech Production Services, Inc."
+      person_id: "pbp-techproductionservicesinc"
     - role: "Casting"
       name: "Cindy Tolan"
       person_id: "18270"
@@ -378,6 +402,9 @@ people:
       name: "Rob Finn"
       person_id: "pbp-robfinn"
     - role: "Marketing"
+      name: "HHC Marketing"
+      person_id: "pbp-hhcmarketing"
+    - role: "Promotions"
       name: "HHC Marketing"
       person_id: "pbp-hhcmarketing"
     - role: "Advertising"
@@ -746,18 +773,26 @@ No guest appearances recorded.
 | General Manager | 101 Productions, Ltd. |
 | General Press Representative | Barlow Hartman |
 | Marketing | HHC Marketing, Hugh Hysell Communications |
+| Musical Coordinator | Kimberlee Wertz |
 | Press Representative | Barlow Hartman Public Relations, John Barlow, Michael Hartman, Rob Finn, Wayne Wolfe |
 | Production Stage Manager | Michael J Passaro |
+| Promotions | HHC Marketing |
 | Stage Manager | Michelle Bosch, Stacy McIntosh |
+| Technical Supervisor | Peter Fulbright, Tech Production Services, Inc. |
 | advertising | Inc. Serino Coyne |
 | assistant stage manager | Jason Brouillard |
+| assistant to mr. pakledinaz | Janine McCabe |
 | casting | Cindy Tolan |
 | company manager | Heidi Neven |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | marketing | Hugh Hysell Communications |
+| music copyist | Emily Grishman Music Preparation |
+| musical coordinator | Kimberlee Wertz |
 | press representative | Barlow Hartman Public Relations |
+| production photographer | Don Perdue |
 | production stage manager | Michael J Passaro |
 | stage manager | Stacy McIntosh |
+| technical supervisor | Peter Fulbright |
 
 ## Orchestra
 
@@ -780,17 +815,9 @@ No guest appearances recorded.
 | Lyrics | Willie Reale |
 | Music | Robert Reale |
 | Music Copying | Emily Grishman Music Preparation |
-| Musical Coordinator | Kimberlee Wertz |
 | New York City Premiere at The New Victory Theater, November 2002 | The New 42nd Street Inc. |
 | Photographer | Don Perdue, Joan Marcus, Robert Levine |
-| Promotions | HHC Marketing |
-| Technical Supervisor | Peter Fulbright, Tech Production Services, Inc. |
 | World Premiere Production | The Children's Theatre Company |
-| assistant to mr. pakledinaz | Janine McCabe |
-| music copyist | Emily Grishman Music Preparation |
-| musical coordinator | Kimberlee Wertz |
-| production photographer | Don Perdue |
-| technical supervisor | Peter Fulbright |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

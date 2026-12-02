@@ -305,18 +305,30 @@ people:
       name: "Anthony B Farrell"
       person_id: "6123"
   crew:
+    - role: "production associate"
+      name: "Benet Segal"
+      person_id: "9364"
     - role: "general stage manager"
       name: "Bob Margulies"
       person_id: "12079"
+    - role: "production supervisor"
+      name: "David Kanter"
+      person_id: "21898"
     - role: "press representative"
       name: "Dorothy Ross"
       person_id: "25361"
     - role: "general manager"
       name: "Paul Groll"
       person_id: "87651"
+    - role: "assistant to mr. morrison"
+      name: "Richard Burns"
+      person_id: "92565"
     - role: "assistant stage manager"
       name: "William Armitage"
       person_id: "110188"
+    - role: "Production Supervisor"
+      name: "David Kanter"
+      person_id: "21898"
     - role: "General Stage Manager"
       name: "Bob Margulies"
       person_id: "12079"
@@ -632,10 +644,14 @@ No music credits recorded.
 | General Manager | Paul Groll |
 | General Stage Manager | Bob Margulies |
 | Press Representative | Dorothy Ross, George Ross |
+| Production Supervisor | David Kanter |
 | assistant stage manager | William Armitage |
+| assistant to mr. morrison | Richard Burns |
 | general manager | Paul Groll |
 | general stage manager | Bob Margulies |
 | press representative | Dorothy Ross |
+| production associate | Benet Segal |
+| production supervisor | David Kanter |
 
 ## Orchestra
 
@@ -647,10 +663,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Based on the novel | Herman Melville |
 | Costumes | Brooks Costume Company |
-| Production Supervisor | David Kanter |
-| assistant to mr. morrison | Richard Burns |
-| production associate | Benet Segal |
-| production supervisor | David Kanter |
 | theatre operator | Bernard Klawans |
 | theatre owner | Warner Brothers |
 

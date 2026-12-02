@@ -68,7 +68,11 @@ people:
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "writing"
+      role: "conceiver"
+      name: "Philippe Genty"
+      person_id: "89888"
   producers:
     - role: "producer"
       name: "Arthur Shafman"
@@ -77,12 +81,18 @@ people:
       name: "Arthur Shafman"
       person_id: "7294"
   crew:
+    - role: "production supervisor"
+      name: "Christopher Dunlop"
+      person_id: "18059"
     - role: "production stage manager"
       name: "Remy Julien"
       person_id: "92112"
     - role: "press representative"
       name: "Robert Ganshaw"
       person_id: "94139"
+    - role: "Production Supervisor"
+      name: "Christopher Dunlop"
+      person_id: "18059"
     - role: "Production Stage Manager"
       name: "Remy Julien"
       person_id: "92112"
@@ -238,8 +248,10 @@ No design credits recorded.
 | --- | --- |
 | Press Representative | Jeffrey Richards Associates, Robert Ganshaw |
 | Production Stage Manager | Remy Julien |
+| Production Supervisor | Christopher Dunlop |
 | press representative | Robert Ganshaw |
 | production stage manager | Remy Julien |
+| production supervisor | Christopher Dunlop |
 
 ## Orchestra
 
@@ -247,11 +259,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Production Supervisor | Christopher Dunlop |
-| conceiver | Philippe Genty |
-| production supervisor | Christopher Dunlop |
+No other credits credits recorded.
 
 ## Box Office
 

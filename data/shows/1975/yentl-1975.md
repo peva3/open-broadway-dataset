@@ -480,6 +480,9 @@ people:
     - role: "company manager"
       name: "Gino Giglio"
       person_id: "40644"
+    - role: "production photographer"
+      name: "Laura Pettibone"
+      person_id: "64993"
     - role: "general manager"
       name: "Paul B Berkowsky"
       person_id: "87439"
@@ -883,6 +886,7 @@ No guest appearances recorded.
 | company manager | Gino Giglio |
 | general manager | Paul B Berkowsky |
 | general press representative | Betty Lee Hunt |
+| production photographer | Laura Pettibone |
 | production stage manager | Clint Jakeman |
 | stage manager | Richard Manheim |
 
@@ -896,7 +900,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Conception | Robert Kalfin |
 | Photographer | Laura Pettibone |
-| production photographer | Laura Pettibone |
 | theatre owner / operator | Inc. Nancy Enterprises |
 
 ## Box Office

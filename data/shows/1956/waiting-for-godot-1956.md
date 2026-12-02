@@ -141,9 +141,15 @@ people:
       name: "Michael Myerberg"
       person_id: "79007"
   crew:
+    - role: "production supervisor"
+      name: "John Paul"
+      person_id: "58315"
     - role: "assistant stage manager"
       name: "Oliver K Berg"
       person_id: "85979"
+    - role: "Production Supervisor"
+      name: "John Paul"
+      person_id: "58315"
     - role: "Stage Manager"
       name: "Oliver K Berg"
       person_id: "85979"
@@ -316,8 +322,10 @@ No music credits recorded.
 | --- | --- |
 | General Manager | Ben A Boyar, Ben Boyar |
 | General Press Representative | Betty Lee Hunt, Bill Doll, Martin Shwartz, Seymour Krawitz |
+| Production Supervisor | John Paul |
 | Stage Manager | Oliver K Berg |
 | assistant stage manager | Oliver K Berg |
+| production supervisor | John Paul |
 
 ## Orchestra
 
@@ -328,8 +336,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced by Arrangement With | Independent Plays Limited |
-| Production Supervisor | John Paul |
-| production supervisor | John Paul |
 
 ## Box Office
 

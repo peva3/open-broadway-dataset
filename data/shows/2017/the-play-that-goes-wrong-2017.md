@@ -448,6 +448,9 @@ people:
     - role: "Stage Manager"
       name: "Sharika Niles"
       person_id: "99509"
+    - role: "Vocal Coach"
+      name: "Kate Wilson"
+      person_id: "62142"
     - role: "Company Manager"
       name: "Michelle Tamagawa"
       person_id: "pbp-michelletamagawa"
@@ -469,6 +472,9 @@ people:
     - role: "Advertising & Marketing"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "U.S. Production Photographer"
+      name: "Jeremy Daniel"
+      person_id: "pbp-jeremydaniel"
     - role: "Production Stage Manager"
       name: "Sharika Niles"
       person_id: "99509"
@@ -1295,6 +1301,8 @@ No music credits recorded.
 | Production Stage Manager | Matt DiCarlo, Sharika Niles |
 | Stage Manager | Alfredo Macias, David Sugarman, Rachel Bauder, Sharika Niles |
 | U.S. Casting | Stephen Kopel, Stephen Kopel C.S.A. |
+| U.S. Production Photographer | Jeremy Daniel |
+| Vocal Coach | Kate Wilson |
 
 ## Orchestra
 
@@ -1307,9 +1315,7 @@ No orchestra credits recorded.
 | General Management | Bespoke Theatricals |
 | Original Music | Rob Falconer |
 | Production Management | David Benken |
-| U.S. Production Photographer | Jeremy Daniel |
 | UK Production Management | Digby Robinson |
-| Vocal Coach | Kate Wilson |
 | author | Henry Shields |
 
 ## Box Office

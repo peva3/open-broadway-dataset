@@ -263,6 +263,18 @@ people:
       role: "Lighting Design"
       name: "Feder"
       person_id: "pbp-feder"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ariel Ballif"
+      person_id: "6531"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ruth Morley"
+      person_id: "97332"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Feder"
+      person_id: "pbp-feder"
   producers:
     - role: "producer"
       name: "Nancy Davids"
@@ -419,8 +431,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Ruth Morley |
+| Costume Designer | Ruth Morley |
 | Lighting Design | Feder |
+| Lighting Designer | Feder |
 | Scenic Design | Ariel Ballif |
+| Scenic Designer | Ariel Ballif |
 | costume designer | Ruth Morley |
 | scenic designer | Ariel Ballif |
 
@@ -480,3 +495,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/a-pin-to-see-the-peepshow-2240): opening-night credits, orchestra and understudies.

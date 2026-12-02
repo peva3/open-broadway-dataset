@@ -643,6 +643,9 @@ people:
       name: "Warner Bros. Theatre Ventures Inc."
       person_id: "109457"
   crew:
+    - role: "music preparation"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "marketing"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
@@ -658,9 +661,21 @@ people:
     - role: "production stage manager"
       name: "Bonnie L Becker"
       person_id: "12426"
+    - role: "automated lights programmer"
+      name: "David Arch"
+      person_id: "21499"
+    - role: "synthesizer programmer"
+      name: "Guy Babylon"
+      person_id: "42307"
     - role: "stage manager"
       name: "J Philip Bassett"
       person_id: "49691"
+    - role: "musical coordinator"
+      name: "John Miller"
+      person_id: "58164"
+    - role: "technical supervisor"
+      name: "Juniper Street Productions"
+      person_id: "61541"
     - role: "assistant stage manager"
       name: "Kimberly Russell"
       person_id: "63860"
@@ -673,12 +688,27 @@ people:
     - role: "company manager"
       name: "Mark D Shacket"
       person_id: "74606"
+    - role: "production photographer"
+      name: "Paul Kolnik"
+      person_id: "87759"
     - role: "advertising"
       name: "Inc. Spotco"
       person_id: "97728"
+    - role: "dance captain"
+      name: "Sarah Solie"
+      person_id: "98803"
     - role: "website design/online marketing"
       name: "Situation Marketing"
       person_id: "100363"
+    - role: "fight captain"
+      name: "Steve Wilson"
+      person_id: "101609"
+    - role: "Synthesizer Programmer"
+      name: "Guy Babylon"
+      person_id: "42307"
+    - role: "Music Preparation"
+      name: "Chelsea Music Services, Inc."
+      person_id: "pbp-chelseamusicservicesinc"
     - role: "Production Stage Manager"
       name: "Bonnie L Becker"
       person_id: "12426"
@@ -688,12 +718,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Kimberly Russell"
       person_id: "63860"
+    - role: "Fight Captain"
+      name: "Steve Wilson"
+      person_id: "101609"
     - role: "Casting"
       name: "Jay Binder"
       person_id: "53242"
     - role: "Casting"
       name: "Mark Brandon"
       person_id: "74591"
+    - role: "Dance Captain"
+      name: "Sarah Solie"
+      person_id: "98803"
     - role: "Associate General Manager"
       name: "Aaron Lustbader"
       person_id: "490"
@@ -727,6 +763,9 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Production Photographer"
+      name: "Paul Kolnik"
+      person_id: "87759"
     - role: "General Manager"
       name: "Alan Wasser Associates"
       person_id: "1954"
@@ -778,6 +817,10 @@ people:
     - instrument: "cello"
       performer: "Chungsun Kim"
       person_id: "18241"
+      chair: null
+    - instrument: "concert master"
+      performer: "Dale Stuckenbruck"
+      person_id: "20546"
       chair: null
     - instrument: "drums/percussion"
       performer: "Dave Ratajczak"
@@ -1246,24 +1289,37 @@ No guest appearances recorded.
 | Associate General Manager | Aaron Lustbader |
 | Casting | Jay Binder, Mark Brandon |
 | Company Manager | Mark D Shacket, Mark Shacket |
+| Dance Captain | Sarah Solie |
+| Fight Captain | Steve Wilson |
 | General Manager | Alan Wasser Associates, Allan Williams |
 | General Press Representative | Barlow Hartman |
 | Marketing | TMG - The Marketing Group |
+| Music Preparation | Chelsea Music Services, Inc. |
 | Press Representative | Andy Snyder, Barlow Hartman Public Relations, John Barlow, Michael Hartman, Wayne Wolfe |
+| Production Photographer | Paul Kolnik |
 | Production Stage Manager | Bonnie L Becker |
 | Stage Manager | J Philip Bassett |
+| Synthesizer Programmer | Guy Babylon |
 | Website Design/Online Marketing | Damian Bazadona, Ian Bennett, Sara Fitzpatrick, Situation Interactive, Situation Marketing |
 | advertising | Inc. Spotco |
 | assistant stage manager | Kimberly Russell |
 | associate company manager | Maria Mazza |
 | associate general manager | Aaron Lustbader |
+| automated lights programmer | David Arch |
 | casting | Mark Brandon |
 | company manager | Mark D Shacket |
+| dance captain | Sarah Solie |
+| fight captain | Steve Wilson |
 | general manager | Allan Williams |
 | marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| music preparation | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| musical coordinator | John Miller |
 | press representative | Barlow Hartman Public Relations |
+| production photographer | Paul Kolnik |
 | production stage manager | Bonnie L Becker |
 | stage manager | J Philip Bassett |
+| synthesizer programmer | Guy Babylon |
+| technical supervisor | Juniper Street Productions |
 | website design/online marketing | Situation Marketing |
 
 ## Orchestra
@@ -1287,6 +1343,7 @@ No guest appearances recorded.
 | Violin | Cecilia Hobbs Gardner, Cenovia Cummins, Natalie Cenovia Cummins |
 | bass | Brian Hamm |
 | cello | Chungsun Kim |
+| concert master | Dale Stuckenbruck |
 | drums/percussion | Dave Ratajczak |
 | flute/clarinet | Chuck Wilson |
 | french horn | Chris Komer |
@@ -1305,28 +1362,14 @@ No guest appearances recorded.
 | --- | --- |
 | Based on <i>The Vampire Chronicles</i> by | Anne Rice |
 | Book | Linda Woolverton |
-| Dance Captain | Sarah Solie |
-| Fight Captain | Steve Wilson |
 | General Management | Alan Wasser Associates, Allan Williams |
 | Lyrics | Bernie Taupin |
 | Music | Elton John |
 | Music Coordinator | John Miller |
 | Music Direction | Brad Haak |
-| Music Preparation | Chelsea Music Services, Inc. |
-| Production Photographer | Paul Kolnik |
 | Set Design | Derek McLane |
-| Synthesizer Programmer | Guy Babylon |
 | Technical Supervision | Juniper Street Productions |
 | Visual Concept Design | Dave McKean |
-| automated lights programmer | David Arch |
-| concert master | Dale Stuckenbruck |
-| dance captain | Sarah Solie |
-| fight captain | Steve Wilson |
-| music preparation | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| musical coordinator | John Miller |
-| production photographer | Paul Kolnik |
-| synthesizer programmer | Guy Babylon |
-| technical supervisor | Juniper Street Productions |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

@@ -127,6 +127,9 @@ people:
       name: "Dori Berinstein"
       person_id: "pbp-doriberinstein"
   crew:
+    - role: "technical supervisor"
+      name: "Arthur Siccardi"
+      person_id: "7303"
     - role: "general press representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
@@ -142,6 +145,9 @@ people:
     - role: "production stage manager"
       name: "James Harker"
       person_id: "51619"
+    - role: "production associate"
+      name: "Nancy Harrington"
+      person_id: "83494"
     - role: "Production Stage Manager"
       name: "James Harker"
       person_id: "51619"
@@ -399,7 +405,9 @@ No direction and choreography credits recorded.
 | company manager | Daniel Kearns |
 | general manager | Inc. Fremont Associates |
 | general press representative | Boneau  Bryan Brown |
+| production associate | Nancy Harrington |
 | production stage manager | James Harker |
+| technical supervisor | Arthur Siccardi |
 
 ## Orchestra
 
@@ -412,8 +420,6 @@ No orchestra credits recorded.
 | Creator | Bill Irwin, David Shiner |
 | Flying Effects | Flying by Foy |
 | Technical | Arthur P Siccardi |
-| production associate | Nancy Harrington |
-| technical supervisor | Arthur Siccardi |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

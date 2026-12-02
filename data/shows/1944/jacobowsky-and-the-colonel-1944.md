@@ -342,12 +342,18 @@ people:
     - role: "general stage manager"
       name: "Coby Ruskin"
       person_id: "19244"
+    - role: "assistant to mr. chaney"
+      name: "Edward Gilbert"
+      person_id: "27913"
     - role: "press representative"
       name: "Lorella Val Mery"
       person_id: "68534"
     - role: "company manager"
       name: "Max Allentuck"
       person_id: "77291"
+    - role: "Costume Supervisor"
+      name: "Emeline C Roche"
+      person_id: "30543"
     - role: "General Stage Manager"
       name: "Coby Ruskin"
       person_id: "19244"
@@ -569,10 +575,12 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Stage Manager | Bettina Cerf |
 | Company Manager | Max Allentuck |
+| Costume Supervisor | Emeline C Roche |
 | General Press Representative | Alfred H Tamarin |
 | General Stage Manager | Coby Ruskin |
 | Press Representative | Alfred H Tamarin, Lorella Val Mery |
 | assistant stage manager | Bettina Cerf |
+| assistant to mr. chaney | Edward Gilbert |
 | company manager | Max Allentuck |
 | general press representative | Alfred H Tamarin |
 | general stage manager | Coby Ruskin |
@@ -586,10 +594,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Costume Supervisor | Emeline C Roche |
 | Lighting Consultant | Hans Sondheimer |
 | Production Design | Stewart Chaney |
-| assistant to mr. chaney | Edward Gilbert |
 | costumes supervisor | Emeline Roche |
 | theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

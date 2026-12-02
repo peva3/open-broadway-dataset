@@ -190,9 +190,15 @@ people:
       name: "David Merrick"
       person_id: "22057"
   crew:
+    - role: "assistant to mr. wittop"
+      name: "Albert Wolsky"
+      person_id: "2293"
     - role: "press representative"
       name: "Ben Washer"
       person_id: "9332"
+    - role: "assistant to mr. smith"
+      name: "David Guthrie"
+      person_id: "21804"
     - role: "advertising"
       name: "Fred Golden"
       person_id: "36413"
@@ -214,9 +220,24 @@ people:
     - role: "46th street theatre general manager"
       name: "Richard Horner"
       person_id: "92828"
+    - role: "assistant to mr. schlissel"
+      name: "Robert Greenwald"
+      person_id: "94174"
+    - role: "music copyist"
+      name: "Tom Brown"
+      person_id: "105311"
     - role: "stage manager"
       name: "Wade Miller"
       person_id: "108754"
+    - role: "assistant to miss rosenthal"
+      name: "William H Batchelder"
+      person_id: "110724"
+    - role: "Music Copyist"
+      name: "Thomas Brown"
+      person_id: "104372"
+    - role: "Production Supervisor"
+      name: "Lucia Victor"
+      person_id: "69772"
     - role: "Stage Manager"
       name: "Wade Miller"
       person_id: "108754"
@@ -564,14 +585,21 @@ No guest appearances recorded.
 | Company Manager | Richard Highley |
 | General Manager | Jack Schlissel |
 | General Press Representative | Harvey B Sabinson, Lee Solters |
+| Music Copyist | Thomas Brown |
 | Press Representative | Ben Washer, Jay Russell |
+| Production Supervisor | Lucia Victor |
 | Stage Manager | Wade Miller |
 | advertising | Fred Golden |
 | assistant stage manager | Patricia Drylie |
+| assistant to miss rosenthal | William H Batchelder |
+| assistant to mr. schlissel | Robert Greenwald |
+| assistant to mr. smith | David Guthrie |
+| assistant to mr. wittop | Albert Wolsky |
 | casting | Linda Otto |
 | company manager | Richard Highley |
 | general manager | Jack Schlissel |
 | general press representative | Lee Solters |
+| music copyist | Tom Brown |
 | press representative | Ben Washer |
 | stage manager | Wade Miller |
 
@@ -590,13 +618,6 @@ No guest appearances recorded.
 | Book | Tom Jones |
 | Lyrics | Tom Jones |
 | Music | Harvey Schmidt |
-| Music Copyist | Thomas Brown |
-| Production Supervisor | Lucia Victor |
-| assistant to miss rosenthal | William H Batchelder |
-| assistant to mr. schlissel | Robert Greenwald |
-| assistant to mr. smith | David Guthrie |
-| assistant to mr. wittop | Albert Wolsky |
-| music copyist | Tom Brown |
 | staff associate | Juliet Taylor |
 | theatre owner / operator | The Shubert Organization |
 

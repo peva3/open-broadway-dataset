@@ -285,6 +285,9 @@ people:
     - role: "casting consultant"
       name: "Lynn Kressel"
       person_id: "70446"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
     - role: "stage manager"
       name: "Rick Ralston"
       person_id: "93351"
@@ -567,6 +570,7 @@ No guest appearances recorded.
 | casting consultant | Lynn Kressel |
 | company manager | Janet Spencer |
 | press representative | David Roggensack |
+| production photographer | Martha Swope |
 | production stage manager | James Bernardi |
 | stage manager | Rick Ralston |
 
@@ -579,7 +583,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Photographer | Martha Swope |
-| production photographer | Martha Swope |
 
 ## Box Office
 

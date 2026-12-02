@@ -348,12 +348,18 @@ people:
     - role: "press associate"
       name: "Heath Schwartz"
       person_id: "44842"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "stage manager"
       name: "Kasey Ostopchuck"
       person_id: "61965"
     - role: "casting"
       name: "Laura Stanczyk"
       person_id: "65013"
+    - role: "automated lighting programmer"
+      name: "Marc Polimeni"
+      person_id: "72042"
     - role: "production stage manager"
       name: "Richard Costabile"
       person_id: "92620"
@@ -726,12 +732,14 @@ No guest appearances recorded.
 | Production Stage Manager | Richard Costabile |
 | Stage Manager | Kasey Ostopchuck |
 | advertising | Inc. Spotco |
+| automated lighting programmer | Marc Polimeni |
 | casting | Laura Stanczyk |
 | company manager | Seth Shepsle |
 | mtc general manager | Florie Seery |
 | press associate | Heath Schwartz |
 | press representative | Boneau  Bryan Brown |
 | production manager | Ryan McMahon |
+| production photographer | Joan Marcus |
 | production stage manager | Richard Costabile |
 | stage manager | Kasey Ostopchuck |
 
@@ -747,9 +755,7 @@ No orchestra credits recorded.
 | Original Music | Sam Jackson |
 | Photographer | Joan Marcus |
 | Production Staff | Actors' Equity Association |
-| automated lighting programmer | Marc Polimeni |
 | dialect consultant | Charlotte Fleck |
-| production photographer | Joan Marcus |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

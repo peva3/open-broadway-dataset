@@ -209,6 +209,9 @@ people:
     - role: "company manager"
       name: "Ben Rosenberg"
       person_id: "9282"
+    - role: "assistant to mr. samrock"
+      name: "Claire Nichtern"
+      person_id: "18399"
     - role: "production stage manager"
       name: "Fred Hebert"
       person_id: "36442"
@@ -218,6 +221,9 @@ people:
     - role: "assistant stage manager"
       name: "Jeff Killion"
       person_id: "54189"
+    - role: "assistant to mr. oenslager"
+      name: "Klaus Holm"
+      person_id: "64071"
     - role: "press assistant"
       name: "Mae Lyons"
       person_id: "71551"
@@ -503,6 +509,8 @@ No music credits recorded.
 | Stage Manager | Gerald O'Brien |
 | Wardrobe Consultant | Suzanne Taylor |
 | assistant stage manager | Jeff Killion |
+| assistant to mr. oenslager | Klaus Holm |
+| assistant to mr. samrock | Claire Nichtern |
 | business manager | Victor Samrock |
 | company manager | Ben Rosenberg |
 | press assistant | Mae Lyons |
@@ -520,8 +528,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Production Design | Donald Oenslager |
 | Written In Collaboration With | Cornelia Otis Skinner |
-| assistant to mr. oenslager | Klaus Holm |
-| assistant to mr. samrock | Claire Nichtern |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

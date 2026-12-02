@@ -437,6 +437,10 @@ people:
       name: "Cy Coleman"
       person_id: "20159"
     - department: "music"
+      role: "music arrangements"
+      name: "Sid Ramin"
+      person_id: "100038"
+    - department: "music"
       role: "Musical Director"
       name: "John Morris"
       person_id: "58197"
@@ -445,7 +449,15 @@ people:
       name: "Robert Ginzler"
       person_id: "94155"
     - department: "music"
+      role: "Music Arrangements"
+      name: "Robert Ginzler"
+      person_id: "94155"
+    - department: "music"
       role: "Music Orchestrations"
+      name: "Sid Ramin"
+      person_id: "100038"
+    - department: "music"
+      role: "Music Arrangements"
       name: "Sid Ramin"
       person_id: "100038"
     - department: "music"
@@ -779,11 +791,13 @@ No guest appearances recorded.
 | Dance and Vocal Arrangements | John Morris |
 | Dance and vocal arrangements by | John Morris |
 | Lyricist | Carolyn Leigh |
+| Music Arrangements | Robert Ginzler, Sid Ramin |
 | Music Orchestrations | Robert Ginzler, Sid Ramin |
 | Musical Director | John Morris |
 | Orchestrator | Robert Ginzler, Sid Ramin |
 | composer | Cy Coleman |
 | lyricist | Carolyn Leigh |
+| music arrangements | Sid Ramin |
 
 ## Direction and Choreography
 
@@ -844,8 +858,6 @@ No orchestra credits recorded.
 | Book | N Richard Nash |
 | Lyrics | Carolyn Leigh |
 | Music | Cy Coleman |
-| Music Arrangements | Robert Ginzler, Sid Ramin |
-| music arrangements | Sid Ramin |
 
 ## Box Office
 

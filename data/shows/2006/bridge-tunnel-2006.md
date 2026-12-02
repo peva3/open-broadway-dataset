@@ -146,12 +146,18 @@ people:
     - role: "press representative"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "technical supervisor"
+      name: "Aurora Productions"
+      person_id: "7773"
     - role: "production stage manager"
       name: "Beverly Jenkins"
       person_id: "10941"
     - role: "marketing"
       name: "Nancy Richards"
       person_id: "83579"
+    - role: "production photographer"
+      name: "Paul Kolnik"
+      person_id: "87759"
     - role: "advertising"
       name: "Inc. Serino Coyne"
       person_id: "99323"
@@ -490,7 +496,9 @@ No music credits recorded.
 | general manager richards / climan, inc. | Tamar Climan |
 | marketing | Nancy Richards |
 | press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| production photographer | Paul Kolnik |
 | production stage manager | Beverly Jenkins |
+| technical supervisor | Aurora Productions |
 
 ## Orchestra
 
@@ -507,8 +515,6 @@ No orchestra credits recorded.
 | Music | Asa Taccone, DJ Rekha |
 | Production Photography | Paul Kolnik |
 | Technical Supervision | Aurora Productions |
-| production photographer | Paul Kolnik |
-| technical supervisor | Aurora Productions |
 | theatre owner / operator | Donald Tick |
 
 ## Box Office

@@ -606,6 +606,12 @@ people:
     - role: "general manager"
       name: "Allan Williams"
       person_id: "3730"
+    - role: "Synthesizer Programmer"
+      name: "Randy Cohen"
+      person_id: "91355"
+    - role: "Music Copyist"
+      name: "Stephen Lamb"
+      person_id: "pbp-stephenlamb"
     - role: "Production Stage Manager"
       name: "Linda Marvel"
       person_id: "67791"
@@ -621,6 +627,12 @@ people:
     - role: "Casting"
       name: "Rachel Hoffman"
       person_id: "90846"
+    - role: "Dance Captain"
+      name: "Janet Krupin"
+      person_id: "52888"
+    - role: "Dialect Coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
     - role: "Company Manager"
       name: "Cathy Kwon"
       person_id: "15521"
@@ -645,6 +657,9 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Production Photographer"
+      name: "Chad Batka"
+      person_id: "pbp-chadbatka"
     - role: "General Manager"
       name: "Foresight Theatrical"
       person_id: "34423"
@@ -1281,13 +1296,18 @@ No guest appearances recorded.
 | Associate Company Manager | Daniel Hoyos |
 | Casting | Rachel Hoffman, Rachel Hoffman CSA, Telsey + Company |
 | Company Manager | Cathy Kwon |
+| Dance Captain | Janet Krupin |
+| Dialect Coach | Deborah Hecht |
 | General Manager | Allan Williams, Foresight Theatrical |
 | General Press Representative | The Hartman Group |
 | Marketing | Type A Marketing |
+| Music Copyist | Stephen Lamb |
 | Press Representative | Matt Ross, Michael Hartman, Nicole Capatasto, The Hartman Group |
 | Production Manager | Juniper Street Productions |
+| Production Photographer | Chad Batka |
 | Production Stage Manager | Linda Marvel |
 | Stage Manager | Matthew Aaron Stern, Matthew Stern |
+| Synthesizer Programmer | Randy Cohen |
 | general manager | Allan Williams |
 
 ## Orchestra
@@ -1311,20 +1331,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Book | Doug Wright |
-| Dance Captain | Janet Krupin |
-| Dialect Coach | Deborah Hecht |
 | Digital Outreach/Website/Video | Serino Coyne |
 | Fight Consultant | J David Brimmer |
 | General Management | Allan Williams, Foresight Theatrical |
 | Lyrics | Amanda Green |
 | Music | Amanda Green, Trey Anastasio |
 | Music Coordinator | Michael Keller |
-| Music Copyist | Stephen Lamb |
 | Musical Direction | Carmel Dean |
 | Originally Produced by | LaJolla Playhouse |
 | Production Management | Juniper Street Productions |
-| Production Photographer | Chad Batka |
-| Synthesizer Programmer | Randy Cohen |
 
 ## Box Office
 

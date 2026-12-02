@@ -77,6 +77,12 @@ people:
     - role: "Executive Producer/Manager"
       name: "David Steinberg"
       person_id: "22314"
+    - role: "Presenter"
+      name: "The Comedy Garden"
+      person_id: "pbp-thecomedygarden"
+    - role: "Presenter"
+      name: "Metropolitan Entertainment Group"
+      person_id: "pbp-metropolitanentertainmentgroup"
     - role: "Associate Producer"
       name: "Carol Turner"
       person_id: "pbp-carolturner"
@@ -216,6 +222,7 @@ No music credits recorded.
 | Associate Producer | Carol Turner |
 | Executive Producer | David Steinberg, Marsha Garces Williams |
 | Executive Producer/Manager | David Steinberg |
+| Presenter | Metropolitan Entertainment Group, The Comedy Garden |
 | Producer | Home Box Office, Inc., Marty Callner, Randall Gladstein |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -233,7 +240,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Presenter | Metropolitan Entertainment Group, The Comedy Garden |
 | Production and Set Design | Jim Day, Steven A Cohen |
 | Script Coordinator | Steve Nation |
 | Script Supervisor | Jeffrey R. Rudeen |

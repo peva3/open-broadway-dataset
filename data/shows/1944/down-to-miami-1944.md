@@ -146,6 +146,14 @@ people:
       role: "Lighting Design"
       name: "Stewart Chaney"
       person_id: "101745"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Stewart Chaney"
+      person_id: "101745"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Stewart Chaney"
+      person_id: "101745"
   producers:
     - role: "producer"
       name: "Edgar J MacGregor"
@@ -153,7 +161,25 @@ people:
     - role: "Producer"
       name: "Edgar MacGregor"
       person_id: "26928"
-  crew: []
+    - role: "Producer"
+      name: "Edgar J MacGregor"
+      person_id: "26915"
+  crew:
+    - role: "production supervisor"
+      name: "Macurdy Hilliard"
+      person_id: "71215"
+    - role: "Production Supervisor"
+      name: "Macurdy Hilliard"
+      person_id: "71215"
+    - role: "General Manager"
+      name: "Macurdy Hilliard"
+      person_id: "71215"
+    - role: "Stage Manager"
+      name: "Zac Caully"
+      person_id: "ibdbp-zaccaully"
+    - role: "Press Representative"
+      name: "Samuel J Friedman"
+      person_id: "98353"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -197,7 +223,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -282,19 +307,27 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Stewart Chaney |
+| Lighting Designer | Stewart Chaney |
 | Scenic Design | Stewart Chaney |
+| Scenic Designer | Stewart Chaney |
 | lighting designer | Stewart Chaney |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
-| Producer | Edgar MacGregor |
+| Producer | Edgar J MacGregor, Edgar MacGregor |
 | producer | Edgar J MacGregor |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| General Manager | Macurdy Hilliard |
+| Press Representative | Samuel J Friedman |
+| Production Supervisor | Macurdy Hilliard |
+| Stage Manager | Zac Caully |
+| production supervisor | Macurdy Hilliard |
 
 ## Orchestra
 
@@ -302,10 +335,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Production Supervisor | Macurdy Hilliard |
-| production supervisor | Macurdy Hilliard |
+No other credits credits recorded.
 
 ## Box Office
 
@@ -328,7 +358,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
@@ -340,3 +369,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/down-to-miami-1429): opening-night credits, orchestra and understudies.

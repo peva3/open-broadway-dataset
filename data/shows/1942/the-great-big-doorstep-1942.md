@@ -183,12 +183,24 @@ people:
     - role: "general manager"
       name: "Kermit Bloomgarden"
       person_id: "63551"
+    - role: "costume supervisor"
+      name: "Peggy Clark"
+      person_id: "88510"
+    - role: "production assistant"
+      name: "Richard Beckhard"
+      person_id: "92510"
     - role: "press representative"
       name: "Richard Maney"
       person_id: "92951"
+    - role: "Costume Supervisor"
+      name: "Peggy Clark"
+      person_id: "88510"
     - role: "Stage Manager"
       name: "Coby Ruskin"
       person_id: "19244"
+    - role: "Production Assistant"
+      name: "Richard Beckhard"
+      person_id: "92510"
     - role: "General Manager"
       name: "Kermit Bloomgarden"
       person_id: "63551"
@@ -341,11 +353,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Supervisor | Peggy Clark |
 | General Manager | Kermit Bloomgarden |
 | Press Representative | Richard Maney, Ted Goldsmith |
+| Production Assistant | Richard Beckhard |
 | Stage Manager | Coby Ruskin |
+| costume supervisor | Peggy Clark |
 | general manager | Kermit Bloomgarden |
 | press representative | Richard Maney |
+| production assistant | Richard Beckhard |
 | stage manager | Coby Ruskin |
 
 ## Orchestra
@@ -356,10 +372,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Costume Supervisor | Peggy Clark |
-| Production Assistant | Richard Beckhard |
-| costume supervisor | Peggy Clark |
-| production assistant | Richard Beckhard |
 | theatre owner / operator | Select Operating Corporation |
 
 ## Box Office

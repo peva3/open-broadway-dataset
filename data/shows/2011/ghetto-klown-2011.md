@@ -205,15 +205,27 @@ people:
     - role: "general press representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
+    - role: "production photographer"
+      name: "Carol Rosegg"
+      person_id: "14815"
     - role: "stage manager"
       name: "Chelsea Antrim"
       person_id: "17458"
+    - role: "technical supervisor"
+      name: "Hudson Theatrical Associates"
+      person_id: "47629"
     - role: "company manager"
       name: "John E Gendron"
       person_id: "57344"
     - role: "advertising"
       name: "Neil Turton"
       person_id: "84172"
+    - role: "moving light programmer"
+      name: "Sean Beach"
+      person_id: "99115"
+    - role: "Developmental Production Coordinator"
+      name: "Rus Snelling"
+      person_id: "pbp-russnelling"
     - role: "Production Stage Manager"
       name: "Arabella Powell"
       person_id: "6431"
@@ -244,6 +256,9 @@ people:
     - role: "Advertising"
       name: "Neil Turton"
       person_id: "84172"
+    - role: "Special Promotions"
+      name: "Jeffrey Solis"
+      person_id: "54353"
     - role: "Publicity"
       name: "Creative Link"
       person_id: "ibdbp-creativelink"
@@ -540,19 +555,24 @@ No music credits recorded.
 | --- | --- |
 | Advertising | Neil Turton |
 | Company Manager | John E Gendron |
+| Developmental Production Coordinator | Rus Snelling |
 | General Press Representative | Aperture Public Relations, Boneau  Bryan Brown |
 | Online Marketing | Bay+Bridge+Productions |
 | Press Representative | Adrian Bryan Brown, Jackie Green, Kelly Guiod |
 | Production Stage Manager | Arabella Powell |
 | Publicity | Blanca Lasalle, Creative Link |
+| Special Promotions | Jeffrey Solis |
 | Stage Manager | Chelsea Antrim |
 | advertising | Neil Turton |
 | company manager | John E Gendron |
 | general press representative | Boneau  Bryan Brown |
+| moving light programmer | Sean Beach |
 | online marketing | Bay+Bridge+Productions |
+| production photographer | Carol Rosegg |
 | production stage manager | Arabella Powell |
 | publicity | Blanca Lasalle |
 | stage manager | Chelsea Antrim |
+| technical supervisor | Hudson Theatrical Associates |
 
 ## Orchestra
 
@@ -563,15 +583,10 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Author | John Leguizamo |
-| Developmental Production Coordinator | Rus Snelling |
 | Movement Consultant | Marlyn Ortiz |
 | Photographer | Carol Rosegg |
-| Special Promotions | Jeffrey Solis |
 | Technical Supervision | Hudson Theatrical Associates |
 | movement consultant | Marlyn Ortiz |
-| moving light programmer | Sean Beach |
-| production photographer | Carol Rosegg |
-| technical supervisor | Hudson Theatrical Associates |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

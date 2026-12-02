@@ -155,6 +155,10 @@ people:
       role: "Staging"
       name: "Edgar Selwyn"
       person_id: "26951"
+    - department: "direction"
+      role: "Director"
+      name: "Edgar Selwyn"
+      person_id: "26951"
   producers:
     - role: "Producer"
       name: "Edgar Selwyn"
@@ -283,6 +287,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Edgar Selwyn |
 | Staging | Edgar Selwyn |
 | director (staging) | Edgar Selwyn |
 
@@ -341,3 +346,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/possession-10732): opening-night credits, orchestra and understudies.

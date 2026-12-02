@@ -2736,6 +2736,9 @@ people:
       name: "The Really Useful Theatre Company Ltd."
       person_id: "ibdbp-thereallyusefultheatrecompanyltd"
   crew:
+    - role: "music preparation"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "general manager"
       name: "Alan Wasser Associates"
       person_id: "1954"
@@ -2754,6 +2757,9 @@ people:
     - role: "2nd assistant stage manager"
       name: "Frank Marino"
       person_id: "35723"
+    - role: "assistant dance captain"
+      name: "Heather McFadden"
+      person_id: "44880"
     - role: "technical production manager"
       name: "John H Paull,"
       person_id: "57624"
@@ -2763,6 +2769,18 @@ people:
     - role: "assistant to the technical production manager"
       name: "Laura Eichholz"
       person_id: "64897"
+    - role: "dance captain"
+      name: "Laurie V Langdon"
+      person_id: "65204"
+    - role: "music contractor"
+      name: "Mel Rodnon Music"
+      person_id: "78023"
+    - role: "assistant to gillian lynne"
+      name: "Naomi Sorkin"
+      person_id: "83690"
+    - role: "production supervisor"
+      name: "Peter von+Mayrhauser"
+      person_id: "89497"
     - role: "company manager"
       name: "Robert Nolan"
       person_id: "94600"
@@ -2775,12 +2793,36 @@ people:
     - role: "general press representative"
       name: "The Fred Nathan"
       person_id: "103771"
+    - role: "promotions"
+      name: "The New Group"
+      person_id: "103854"
     - role: "press representative"
       name: "The Publicity Office"
       person_id: "103886"
     - role: "associate company manager"
       name: "Thomas Schlenk"
       person_id: "104743"
+    - role: "Music Preparation"
+      name: "Chelsea Music Services, Inc."
+      person_id: "pbp-chelseamusicservicesinc"
+    - role: "Music Preparation"
+      name: "Mathilde Pincus"
+      person_id: "76532"
+    - role: "Music Preparation"
+      name: "Victor Jaroway"
+      person_id: "pbp-victorjaroway"
+    - role: "Synthesizer Programmer"
+      name: "Stuart Andrews"
+      person_id: "101804"
+    - role: "Music Preparation"
+      name: "David Sawicki"
+      person_id: "pbp-davidsawicki"
+    - role: "Assistant to Mr. Prince"
+      name: "Ruth Mitchell"
+      person_id: "97326"
+    - role: "Assistant to Gillian Lynne"
+      name: "Naomi Sorkin"
+      person_id: "83690"
     - role: "Technical Production Manager"
       name: "John H. Paull, III"
       person_id: "pbp-johnhpaulliii"
@@ -2796,6 +2838,9 @@ people:
     - role: "Stage Manager"
       name: "Bethe Ward"
       person_id: "10365"
+    - role: "Dance Captain"
+      name: "Denny Berry"
+      person_id: "23091"
     - role: "Casting"
       name: "Johnson Liff Associates"
       person_id: "58990"
@@ -2832,12 +2877,21 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
+    - role: "Original Production Photographer"
+      name: "Clive Barda"
+      person_id: "pbp-clivebarda"
     - role: "Technical Production Manager"
       name: "Jake Bell"
       person_id: "51083"
     - role: "Assistant to the Technical Production Manager"
       name: "Laura Eichholz"
       person_id: "64897"
+    - role: "Production Supervisor"
+      name: "Peter von+Mayrhauser"
+      person_id: "89497"
+    - role: "Production Supervisor"
+      name: "Seth Sklar Heyn"
+      person_id: "99351"
     - role: "Production Stage Manager"
       name: "Gregory T. Livoti"
       person_id: "pbp-gregorytlivoti"
@@ -2916,6 +2970,48 @@ people:
     - role: "Casting"
       name: "Xavier Rubiano"
       person_id: "pbp-xavierrubiano"
+    - role: "Dance Captain"
+      name: "Justin Peck"
+      person_id: "61592"
+    - role: "Assistant Dance Captain"
+      name: "Justin Peck"
+      person_id: "61592"
+    - role: "Dance Captain"
+      name: "Polly Baird"
+      person_id: "pbp-pollybaird"
+    - role: "Dance Captain"
+      name: "Laurie V Langdon"
+      person_id: "65204"
+    - role: "Dance Captain"
+      name: "Dara Adler"
+      person_id: "pbp-daraadler"
+    - role: "Assistant Dance Captain"
+      name: "Dara Adler"
+      person_id: "pbp-daraadler"
+    - role: "Dance Captain"
+      name: "Harriet Clark"
+      person_id: "43520"
+    - role: "Assistant Dance Captain"
+      name: "Amanda Edge"
+      person_id: "4177"
+    - role: "Assistant Dance Captain"
+      name: "Heather McFadden"
+      person_id: "44880"
+    - role: "Assistant Dance Captain"
+      name: "Lori MacPherson"
+      person_id: "68649"
+    - role: "Assistant Dance Captain"
+      name: "Carly Blake Sebouhian"
+      person_id: "pbp-carlyblakesebouhian"
+    - role: "Assistant Dance Captain"
+      name: "Courtney Kristen Liu"
+      person_id: "pbp-courtneykristenliu"
+    - role: "Assistant Dance Captain"
+      name: "Joelle Gates"
+      person_id: "pbp-joellegates"
+    - role: "Dance Captain"
+      name: "Joelle Gates"
+      person_id: "pbp-joellegates"
     - role: "General Manager"
       name: "Foresight Theatrical"
       person_id: "34423"
@@ -2979,6 +3075,12 @@ people:
     - role: "Advertising"
       name: "RPM"
       person_id: "pbp-rpm"
+    - role: "Promotions"
+      name: "The Walton Group"
+      person_id: "103955"
+    - role: "Promotions"
+      name: "HHC Marketing"
+      person_id: "pbp-hhcmarketing"
     - role: "General Manager"
       name: "Alan Wasser"
       person_id: "1953"
@@ -3057,6 +3159,10 @@ people:
     - instrument: "Keyboards"
       performer: "Jeffrey Huard"
       person_id: "54308"
+      chair: null
+    - instrument: "Concert Master"
+      performer: "Louann Montesi"
+      person_id: "pbp-louannmontesi"
       chair: null
     - instrument: "Violin"
       performer: "Louann Montesi"
@@ -3193,6 +3299,10 @@ people:
     - instrument: "Keyboards"
       performer: "Norman Weiss"
       person_id: "85519"
+      chair: null
+    - instrument: "Concert Master"
+      performer: "Joyce Hammann"
+      person_id: "60515"
       chair: null
     - instrument: "Violin"
       performer: "Joyce Hammann"
@@ -14293,7 +14403,10 @@ No guest appearances recorded.
 | 2nd assistant stage manager | Frank Marino |
 | Advertising | Dewynters, Limited, RPM, Serino Coyne, Serino, Coyne &amp; Nappi |
 | Assistant Company Manager | Cathy Kwon, Judi Wilfore |
+| Assistant Dance Captain | Amanda Edge, Carly Blake Sebouhian, Courtney Kristen Liu, Dara Adler, Heather McFadden, Joelle Gates, Justin Peck, Lori MacPherson |
 | Assistant Stage Manager | Andrew Feigin, Brendan Smith, Cathy Kwon |
+| Assistant to Gillian Lynne | Naomi Sorkin |
+| Assistant to Mr. Prince | Ruth Mitchell |
 | Assistant to the Technical Production Manager | Laura Eichholz |
 | Associate Company Manager | Christopher D'Angelo, Katherine McNamee, Matthew Aibel, Thomas Schlenk |
 | Associate General Manager | Allan Williams |
@@ -14301,29 +14414,42 @@ No guest appearances recorded.
 | Casting | Eric Woodall, Johnson Liff  Zerman, Johnson Liff Associates, Kaitlin Shaw, Peter Van Dam, The TRC Company, Xavier Rubiano |
 | Casting Associate | Tara Rubin, The TRC Company |
 | Company Manager | Lane Marsh, Mark Andrews, Michael Gill, Robert Nolan, Steve Greer, Susan Bell |
+| Dance Captain | Dara Adler, Denny Berry, Harriet Clark, Joelle Gates, Justin Peck, Laurie V Langdon, Polly Baird |
 | General Manager | Aaron Lustbader, Alan Wasser, Alan Wasser Associates, Foresight Theatrical |
 | General Press Representative | Fred Nathan &amp; Associates, The Fred Nathan Company, Inc., The Publicity Office |
 | House Manager | Spofford Beadle |
 | Marketing | DJ Martin |
 | Marketing Direction | Type A Marketing |
+| Music Preparation | Chelsea Music Services, Inc., David Sawicki, Mathilde Pincus, Victor Jaroway |
+| Original Production Photographer | Clive Barda |
 | Press Assistant | Dennis Crowley |
 | Press Associate | Bert Fink, Dennis Crowley, Marc Thibodeau, Merle Frimark |
 | Press Representative | Jeremy Shaffer, Marc Thibodeau, Michael S Borowski, Philip Rinaldi |
 | Production Stage Manager | Andrew Fenton, Bethe Ward, Craig Jacobs, Frank Marino, Fred Hanson, Gregory T. Livoti, Michael J Passaro, Mitchell Lemsky |
+| Production Supervisor | Peter von+Mayrhauser, Seth Sklar Heyn |
+| Promotions | HHC Marketing, The Walton Group |
 | Stage Manager | Andrew Glant-Linden, Barbara Mae Phillips, Bethe Ward, Brendan Smith, Fred Hanson, Gregory T. Livoti, Jillian M Oliver, Jim Athens, Libby Unsworth, Shaun Colledge, Sheryl Polancos |
+| Synthesizer Programmer | Stuart Andrews |
 | Technical Production Manager | Jake Bell, John H. Paull, III |
 | advertising | Limited Dewynters |
 | assistant company manager | Judi Wilfore |
+| assistant dance captain | Heather McFadden |
 | assistant stage manager | Brendan Smith |
+| assistant to gillian lynne | Naomi Sorkin |
 | assistant to the technical production manager | Laura Eichholz |
 | associate company manager | Thomas Schlenk |
 | associate general manager | Allan Williams |
 | casting | Tara Rubin Casting |
 | casting associate | Tara Rubin |
 | company manager | Robert Nolan |
+| dance captain | Laurie V Langdon |
 | general manager | Alan Wasser Associates |
 | general press representative | The Fred Nathan |
+| music contractor | Mel Rodnon Music |
+| music preparation | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press representative | The Publicity Office |
+| production supervisor | Peter von+Mayrhauser |
+| promotions | The New Group |
 | stage manager | Bethe Ward |
 | technical production manager | John H Paull, |
 
@@ -14337,6 +14463,7 @@ No guest appearances recorded.
 | Bassoon | Atsuko Sato |
 | Cello | Bonnie Hartman, Jeanne LeBlanc, Karl Bennion, Ted Ackerman |
 | Clarinet | Matthew Goodman |
+| Concert Master | Joyce Hammann, Louann Montesi |
 | Eb Clarinet | Matthew Goodman |
 | English Horn | Melanie Feld |
 | Flute | Sheryl Henze |
@@ -14370,41 +14497,24 @@ No guest appearances recorded.
 | --- | --- |
 | Additional Lyrics | Richard Stilgoe |
 | Additional Photography | Joan Marcus, Matthew Murphy, Peter Cunningham |
-| Assistant Dance Captain | Amanda Edge, Carly Blake Sebouhian, Courtney Kristen Liu, Dara Adler, Heather McFadden, Joelle Gates, Justin Peck, Lori MacPherson |
-| Assistant to Gillian Lynne | Naomi Sorkin |
-| Assistant to Mr. Prince | Ruth Mitchell |
 | Associate Manager | Thom Mitchell |
 | Associate Photographer | Bob Marshak |
 | Based on the Novel <i>Le Fantóme de l'Opéra</i> by | Gaston Leroux |
 | Book | Andrew Lloyd+Webber, Richard Stilgoe |
-| Concert Master | Joyce Hammann, Louann Montesi |
-| Dance Captain | Dara Adler, Denny Berry, Harriet Clark, Joelle Gates, Justin Peck, Laurie V Langdon, Polly Baird |
 | Diversity & Inclusion Consultant | Dr. Derrick Gay |
 | Lyrics | Charles Hart |
 | Magic Consultant | Paul Daniels |
 | Music | Andrew Lloyd+Webber |
-| Music Preparation | Chelsea Music Services, Inc., David Sawicki, Mathilde Pincus, Victor Jaroway |
 | Musical Contractor | Mel Rodnon Music Management, Inc. |
-| Original Production Photographer | Clive Barda |
 | Production Dance Supervisor | Denny Berry, Polly Baird |
 | Production Design | Maria Björnson |
-| Production Supervisor | Peter von+Mayrhauser, Seth Sklar Heyn |
-| Promotions | HHC Marketing, The Walton Group |
 | Rehearsal Pianist | Kristen Allen Blodgette, Sande Campbell |
 | Synthesizer Consultant | Andrew Barrett, Brett Alan Sommer, Stuart Andrews |
-| Synthesizer Programmer | Stuart Andrews |
-| assistant dance captain | Heather McFadden |
-| assistant to gillian lynne | Naomi Sorkin |
 | book and additional lyrics | Richard Stilgoe |
-| dance captain | Laurie V Langdon |
 | furs | Alixandré |
 | lyrics | Charles Hart |
 | mumm champagne | The Seagram Classics |
-| music contractor | Mel Rodnon Music |
-| music preparation | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production dance supervisor | Denny Berry |
-| production supervisor | Peter von+Mayrhauser |
-| promotions | The New Group |
 | shoes | Peter Fox Limited |
 
 ## Box Office

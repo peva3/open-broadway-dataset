@@ -429,6 +429,10 @@ people:
       name: "David Singer"
       person_id: "22292"
     - department: "writing"
+      role: "production dramaturg"
+      name: "Edward Sobel"
+      person_id: "28303"
+    - department: "writing"
       role: "playwright"
       name: "Tracy Letts"
       person_id: "106077"
@@ -436,6 +440,10 @@ people:
       role: "Playwright"
       name: "Tracy Letts"
       person_id: "106077"
+    - department: "writing"
+      role: "Dramaturg"
+      name: "Edward Sobel"
+      person_id: "28303"
     - department: "writing"
       role: "Writer"
       name: "Tracy Letts"
@@ -681,15 +689,27 @@ people:
     - role: "stage manager"
       name: "Cambra Overend"
       person_id: "14031"
+    - role: "dialect coach"
+      name: "Cecilie O'Reilly"
+      person_id: "15678"
+    - role: "technical supervisor"
+      name: "Christopher C Smith"
+      person_id: "18031"
     - role: "production stage manager"
       name: "Deb Styler"
       person_id: "22624"
     - role: "casting (original)"
       name: "Erica Daniels"
       person_id: "31293"
+    - role: "production supervisor"
+      name: "Jane Grey"
+      person_id: "52593"
     - role: "press representative"
       name: "Jeffrey Richards Associates"
       person_id: "54339"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "company manager"
       name: "Mary Miller"
       person_id: "76119"
@@ -702,9 +722,18 @@ people:
     - role: "general manager richards / climan, inc."
       name: "Tamar Climan"
       person_id: "102973"
+    - role: "Production Supervisor"
+      name: "Jane Grey-Jones"
+      person_id: "pbp-janegreyjones"
     - role: "Production Stage Manager"
       name: "Deb Styer"
       person_id: "pbp-debstyer"
+    - role: "Technical Supervisor"
+      name: "Smitty/Theatersmith, Inc."
+      person_id: "pbp-smittytheatersmithinc"
+    - role: "Technical Supervisor"
+      name: "Christopher C Smith"
+      person_id: "18031"
     - role: "Casting"
       name: "Stuart Howard"
       person_id: "101838"
@@ -717,6 +746,9 @@ people:
     - role: "Original Casting"
       name: "Erica Daniels"
       person_id: "31293"
+    - role: "Dialect Coach"
+      name: "Cecilie O'Reilly"
+      person_id: "15678"
     - role: "General Manager"
       name: "RichardsCliman Inc"
       person_id: "93289"
@@ -1824,6 +1856,7 @@ No guest appearances recorded.
 | Assistant Company Manager | Erica Ezold |
 | Casting | Amy Schecter, Paul Hardt, Stuart Howard |
 | Company Manager | Mary Miller |
+| Dialect Coach | Cecilie O'Reilly |
 | General Manager | RichardsCliman Inc |
 | General Press Representative | Jeffrey Richards Associates |
 | Marketing | TMG - The Marketing Group |
@@ -1833,18 +1866,24 @@ No guest appearances recorded.
 | Press Associate | Elon Rutberg, Judith Hansen, Noah Himmelstein |
 | Press Representative | Elon Rutberg, Irene Gandy, Jeffrey Richards Associates, Judith Hansen, Noah Himmelstein |
 | Production Stage Manager | Deb Styer |
+| Production Supervisor | Jane Grey-Jones |
 | Stage Manager | Cambra Overend |
+| Technical Supervisor | Christopher C Smith, Smitty/Theatersmith, Inc. |
 | Website Design/Internet Marketing | Damian Bazadona, John Lanasa, Situation Interactive, Situation Marketing |
 | advertising | Inc. Spotco |
 | casting (new york) | Amy Schecter |
 | casting (original) | Erica Daniels |
 | company manager | Mary Miller |
+| dialect coach | Cecilie O'Reilly |
 | general manager | Inc. Richards / Climan |
 | general manager richards / climan, inc. | Tamar Climan |
 | marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press representative | Jeffrey Richards Associates |
+| production photographer | Joan Marcus |
 | production stage manager | Deb Styler |
+| production supervisor | Jane Grey |
 | stage manager | Cambra Overend |
+| technical supervisor | Christopher C Smith |
 
 ## Orchestra
 
@@ -1854,18 +1893,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Dialect Coach | Cecilie O'Reilly |
-| Dramaturg | Edward Sobel |
 | Original Music | David Singer |
 | Photographer | Joan Marcus |
-| Production Supervisor | Jane Grey-Jones |
-| Technical Supervisor | Christopher C Smith, Smitty/Theatersmith, Inc. |
 | World Premiere Presented at | Steppenwolf Theatre Company |
-| dialect coach | Cecilie O'Reilly |
-| production dramaturg | Edward Sobel |
-| production photographer | Joan Marcus |
-| production supervisor | Jane Grey |
-| technical supervisor | Christopher C Smith |
 
 ## Box Office
 

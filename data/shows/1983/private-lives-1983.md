@@ -225,6 +225,12 @@ people:
     - role: "national press representative"
       name: "Charles Cinnamon"
       person_id: "16085"
+    - role: "technical supervisor"
+      name: "Jeremiah J Harris"
+      person_id: "54704"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
     - role: "company manager"
       name: "Michael Lonergan"
       person_id: "78910"
@@ -240,6 +246,9 @@ people:
     - role: "Stage Manager"
       name: "Brian Meister"
       person_id: "12913"
+    - role: "Technical Supervisor"
+      name: "Jeremiah J Harris"
+      person_id: "54704"
     - role: "Casting"
       name: "Shirley Rich"
       person_id: "99948"
@@ -439,14 +448,17 @@ No guest appearances recorded.
 | Press Representative to Elizabeth Theatre Group | Chen Sam & Associates, Chen Sam &amp; Associates |
 | Production Stage Manager | Patrick Horrigan |
 | Stage Manager | Brian Meister |
+| Technical Supervisor | Jeremiah J Harris |
 | advertising | Ash  LeDonne |
 | casting | Shirley Rich |
 | company manager | Michael Lonergan |
 | general manager | Alexander Morr |
 | general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | national press representative | Charles Cinnamon |
+| production photographer | Martha Swope |
 | production stage manager | Patrick Horrigan |
 | stage manager | Brian Meister |
+| technical supervisor | Jeremiah J Harris |
 
 ## Orchestra
 
@@ -458,10 +470,7 @@ No orchestra credits recorded.
 | --- | --- |
 | Photographer | Martha Swope |
 | Speech Consultant | Elizabeth Smith |
-| Technical Supervisor | Jeremiah J Harris |
-| production photographer | Martha Swope |
 | speech consultant | Elizabeth Smith |
-| technical supervisor | Jeremiah J Harris |
 | theatre owner / operator | The Messrs Nederlander |
 
 ## Box Office

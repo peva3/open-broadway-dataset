@@ -213,9 +213,18 @@ people:
     - role: "production stage manager"
       name: "James S Gelb"
       person_id: "52116"
+    - role: "production assistant"
+      name: "Jerry Zafer"
+      person_id: "55056"
     - role: "general manager"
       name: "Paul Vroom"
       person_id: "88067"
+    - role: "assistant to mr. morrison"
+      name: "Richard Burns"
+      person_id: "92565"
+    - role: "Assistant to Mr. Morrison"
+      name: "Richard Burns"
+      person_id: "92565"
     - role: "Production Stage Manager"
       name: "James S Gelb"
       person_id: "52116"
@@ -404,12 +413,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Mr. Morrison | Richard Burns |
 | General Manager | Paul Vroom |
 | Press Representative | David Lipsky, Fred Weterick |
 | Production Stage Manager | James S Gelb |
 | Stage Manager | Ian Cadenhead |
+| assistant to mr. morrison | Richard Burns |
 | general manager | Paul Vroom |
 | press representative | Fred Weterick |
+| production assistant | Jerry Zafer |
 | production stage manager | James S Gelb |
 | stage manager | Ian Cadenhead |
 
@@ -421,10 +433,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant to Mr. Morrison | Richard Burns |
 | Transition Sequences Design | Abner Dean |
-| assistant to mr. morrison | Richard Burns |
-| production assistant | Jerry Zafer |
 
 ## Box Office
 

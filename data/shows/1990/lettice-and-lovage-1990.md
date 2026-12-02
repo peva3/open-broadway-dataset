@@ -259,6 +259,9 @@ people:
     - role: "general press representative"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "technical supervisor"
+      name: "Arthur Siccardi"
+      person_id: "7303"
     - role: "stage manager"
       name: "John Handy"
       person_id: "57653"
@@ -277,6 +280,9 @@ people:
     - role: "assistant stage manager"
       name: "Tyrone Wilson"
       person_id: "106375"
+    - role: "production photographer"
+      name: "Zoë Dominic"
+      person_id: "112643"
     - role: "Production Stage Manager"
       name: "Mitchell Erickson"
       person_id: "81190"
@@ -286,6 +292,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Tyrone Wilson"
       person_id: "106375"
+    - role: "Technical Supervisor"
+      name: "Arthur P Siccardi"
+      person_id: "7224"
     - role: "Casting"
       name: "Johnson Liff Associates"
       person_id: "58990"
@@ -826,14 +835,17 @@ No music credits recorded.
 | Press Representative | William Schelble |
 | Production Stage Manager | Mitchell Erickson |
 | Stage Manager | John Handy |
+| Technical Supervisor | Arthur P Siccardi |
 | advertising | Inc. Serino Coyne |
 | assistant stage manager | Tyrone Wilson |
 | casting | Johnson Liff  Zerman |
 | company manager | Mitzi Harder |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| production photographer | Zoë Dominic |
 | production stage manager | Mitchell Erickson |
 | stage manager | John Handy |
+| technical supervisor | Arthur Siccardi |
 
 ## Orchestra
 
@@ -847,9 +859,6 @@ No orchestra credits recorded.
 | Miss Smith's Costumes | Anthony Powell |
 | Originally Produced in London | The Globe Theatre |
 | Photographer | Zoë Dominic |
-| Technical Supervisor | Arthur P Siccardi |
-| production photographer | Zoë Dominic |
-| technical supervisor | Arthur Siccardi |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

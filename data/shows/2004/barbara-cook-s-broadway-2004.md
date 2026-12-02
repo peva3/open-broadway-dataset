@@ -91,6 +91,9 @@ people:
     - role: "company manager"
       name: "Gillian Roth"
       person_id: "40563"
+    - role: "creative consultant"
+      name: "Graciela Daniele"
+      person_id: "41747"
     - role: "lct production manager"
       name: "Jeff Hamlin"
       person_id: "54180"
@@ -112,6 +115,9 @@ people:
     - role: "Stage Manager"
       name: "Mahlon Kruse"
       person_id: "71668"
+    - role: "Creative Consultant"
+      name: "Graciela Daniele"
+      person_id: "41747"
     - role: "LCT General Manager"
       name: "Adam Siegel"
       person_id: "824"
@@ -317,6 +323,7 @@ No design credits recorded.
 | Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Company Manager | Josh Lowenthal |
 | Company Manager | Gillian Roth |
+| Creative Consultant | Graciela Daniele |
 | General Press Representative | Philip Rinaldi |
 | LCT Assistant General Manager | Melanie Weinraub |
 | LCT General Manager | Adam Siegel |
@@ -326,6 +333,7 @@ No design credits recorded.
 | advertising | Inc. Serino Coyne |
 | assistant company manager | Josh Lowenthal |
 | company manager | Gillian Roth |
+| creative consultant | Graciela Daniele |
 | general press representative | Philip Rinaldi |
 | lct general manager | Adam Siegel |
 | lct production manager | Jeff Hamlin |
@@ -342,13 +350,11 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Creative Consultant | Graciela Daniele |
 | Featured Songs | Bob Merrill, Burton Lane, Cy Coleman, Irving Berlin, Jerry Bock, Jerry Herman, Jule Styne, Leonard Bernstein, Richard Rodgers, Stephen Sondheim |
 | Featured Songs with Lyrics | Adolph Green, Alan Jay Lerner, Betty Comden, Dorothy Fields, Fred Ebb, Oscar Hammerstein II, Sheldon Harnick |
 | Musical Arrangements | Wally Harper |
 | Photographer | Rahav Segev |
 | Pianist | Wally Harper |
-| creative consultant | Graciela Daniele |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

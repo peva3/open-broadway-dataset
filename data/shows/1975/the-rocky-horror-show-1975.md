@@ -171,6 +171,10 @@ people:
       name: "D'Vaughn Pershing"
       person_id: "20300"
     - department: "music"
+      role: "Music Arrangements"
+      name: "Richard Hartley"
+      person_id: "92801"
+    - department: "music"
       role: "Composer"
       name: "Richard O'Brien"
       person_id: "93015"
@@ -282,6 +286,12 @@ people:
     - role: "production stage manager"
       name: "David H Banks"
       person_id: "21805"
+    - role: "costume supervisor"
+      name: "Pearl Somner"
+      person_id: "88413"
+    - role: "Costume Supervisor"
+      name: "Pearl Somner"
+      person_id: "88413"
     - role: "Production Stage Manager"
       name: "David H Banks"
       person_id: "21805"
@@ -506,6 +516,7 @@ No guest appearances recorded.
 | --- | --- |
 | Composer | Richard O'Brien |
 | Lyricist | Richard O'Brien |
+| Music Arrangements | Richard Hartley |
 | Musical Director | D'Vaughn Pershing |
 | music arranger | Richard Hartley |
 | musical director | D'Vaughn Pershing |
@@ -552,10 +563,12 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Casting | Geri Windsor and Associates |
+| Costume Supervisor | Pearl Somner |
 | General Manager | Avnet  Krauss |
 | Press Representative | Anne Obert Weinberg, Ellen Levene, Marilynn LeVine, Michael Alpert Public Relations, Warren Knowlton |
 | Production Stage Manager | David H Banks |
 | casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| costume supervisor | Pearl Somner |
 | general manager | Avnet  Krauss |
 | press representative | Anne Obert Weinberg |
 | production stage manager | David H Banks |
@@ -569,12 +582,9 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Book | Richard O'Brien |
-| Costume Supervisor | Pearl Somner |
 | Lyrics | Richard O'Brien |
 | Music | Richard O'Brien |
-| Music Arrangements | Richard Hartley |
 | Scenic Supervisor | Peter Harvey |
-| costume supervisor | Pearl Somner |
 | scenic supervisor | Peter Harvey |
 
 ## Box Office

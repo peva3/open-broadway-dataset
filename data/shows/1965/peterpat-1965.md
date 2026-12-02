@@ -85,6 +85,10 @@ people:
       role: "music arranger"
       name: "Walter Marks"
       person_id: "109190"
+    - department: "music"
+      role: "Music Arrangements"
+      name: "Walter Marks"
+      person_id: "109190"
     - department: "writing"
       role: "playwright"
       name: "Enid Rudd"
@@ -294,6 +298,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Music Arrangements | Walter Marks |
 | music arranger | Walter Marks |
 
 ## Direction and Choreography
@@ -351,7 +356,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Featured Songs | Walter Marks |
-| Music Arrangements | Walter Marks |
 
 ## Box Office
 

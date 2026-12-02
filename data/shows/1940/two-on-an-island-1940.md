@@ -580,6 +580,9 @@ people:
     - role: "press representative"
       name: "Phil Stevenson"
       person_id: "89632"
+    - role: "assistant to mr. rice"
+      name: "Selma Rich"
+      person_id: "99248"
     - role: "business manager"
       name: "Victor Samrock"
       person_id: "107230"
@@ -823,6 +826,7 @@ No guest appearances recorded.
 | Press Representative | Phil Stevenson, William Fields |
 | Stage Manager | Glenn Coulter |
 | assistant stage manager | John Triggs |
+| assistant to mr. rice | Selma Rich |
 | business manager | Victor Samrock |
 | company manager | John Tuerk |
 | press representative | Phil Stevenson |
@@ -834,9 +838,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| assistant to mr. rice | Selma Rich |
+No other credits credits recorded.
 
 ## Box Office
 

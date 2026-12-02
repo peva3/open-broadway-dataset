@@ -279,6 +279,12 @@ people:
     - role: "company manager"
       name: "Jim Brandeberry"
       person_id: "55446"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
+    - role: "technical supervisor"
+      name: "Neil A Mazzella"
+      person_id: "84093"
     - role: "advertising"
       name: "Inc. Serino Coyne"
       person_id: "99323"
@@ -288,6 +294,12 @@ people:
     - role: "Stage Manager"
       name: "Fredric H Orner"
       person_id: "37120"
+    - role: "Technical Supervisor"
+      name: "Neil A Mazzella"
+      person_id: "84093"
+    - role: "Technical Supervisor"
+      name: "Brian Lynch"
+      person_id: "12898"
     - role: "Casting"
       name: "Jay Binder"
       person_id: "53242"
@@ -839,12 +851,15 @@ No guest appearances recorded.
 | Press Representative | Bill Evans +Associates, Jim Randolph |
 | Production Stage Manager | Bonnie Panson |
 | Stage Manager | Fredric H Orner |
+| Technical Supervisor | Brian Lynch, Neil A Mazzella |
 | advertising | Inc. Serino Coyne |
 | company manager | Jim Brandeberry |
 | general manager | Abbie M Strassler |
 | press representative | Bill Evans +Associates |
+| production photographer | Joan Marcus |
 | production stage manager | Bonnie Panson |
 | stage manager | Fredric H Orner |
+| technical supervisor | Neil A Mazzella |
 
 ## Orchestra
 
@@ -858,9 +873,6 @@ No orchestra credits recorded.
 | Original Music | Paddy Cunneen |
 | Photographer | Joan Marcus |
 | Produced in England | Duncan C Weldon, Emanuel Azenberg, Ira Pittelman, James M Nederlander, Paul Elliott, Scott Nederlander, Triumph Entertainment Ltd. |
-| Technical Supervisor | Brian Lynch, Neil A Mazzella |
-| production photographer | Joan Marcus |
-| technical supervisor | Neil A Mazzella |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

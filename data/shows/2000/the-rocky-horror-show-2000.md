@@ -537,6 +537,12 @@ people:
       name: "Jordan Roth"
       person_id: "59264"
   crew:
+    - role: "technical supervisor"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "assistant to mr. woolard"
+      name: "Andrea Varga"
+      person_id: "4603"
     - role: "casting"
       name: "Inc. Bernard Telsey Casting"
       person_id: "9698"
@@ -546,9 +552,24 @@ people:
     - role: "production stage manager"
       name: "Brian Meister"
       person_id: "12913"
+    - role: "production photographer"
+      name: "Carol Rosegg"
+      person_id: "14815"
+    - role: "automated lighting programmer"
+      name: "David Arch"
+      person_id: "21499"
     - role: "company manager"
       name: "Eric Muratalla"
       person_id: "31212"
+    - role: "musical coordinator"
+      name: "John Miller"
+      person_id: "58164"
+    - role: "promotions"
+      name: "Leanne Schanzer Promotions"
+      person_id: "65526"
+    - role: "dance captain"
+      name: "Mark Price"
+      person_id: "74766"
     - role: "production manager"
       name: "Peter Fulbright"
       person_id: "89162"
@@ -558,6 +579,12 @@ people:
     - role: "press representative"
       name: "The Jacksina Company"
       person_id: "103802"
+    - role: "Musical Coordinator"
+      name: "John Miller"
+      person_id: "58164"
+    - role: "Music Preparation"
+      name: "Emily Grishman Music Preparation"
+      person_id: "30709"
     - role: "Production Stage Manager"
       name: "Brian Meister"
       person_id: "12913"
@@ -567,9 +594,18 @@ people:
     - role: "Stage Manager"
       name: "Marisha Ploski"
       person_id: "74269"
+    - role: "Technical Supervisor"
+      name: "Peter Fulbright"
+      person_id: "89162"
+    - role: "Technical Supervisor"
+      name: "Tech Production Services, Inc."
+      person_id: "pbp-techproductionservicesinc"
     - role: "Casting"
       name: "Bernard Telsey"
       person_id: "9697"
+    - role: "Dance Captain"
+      name: "Mark Price"
+      person_id: "74766"
     - role: "General Manager"
       name: "Richard Frankel Productions"
       person_id: "92732"
@@ -600,6 +636,9 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Promotions"
+      name: "Leanne Schanzer Promotions"
+      person_id: "65526"
     - role: "Production Stage Manager"
       name: "David Hyslop"
       person_id: "21874"
@@ -1389,19 +1428,31 @@ No guest appearances recorded.
 | Associate Company Manager | Jackie Newman |
 | Casting | Bernard Telsey |
 | Company Manager | Eric Muratalla, Penelope Daulton |
+| Dance Captain | Mark Price |
 | General Manager | David W. Caldwell, Richard Frankel Productions |
 | General Press Representative | The Jacksina Company, Inc. |
+| Music Preparation | Emily Grishman Music Preparation |
+| Musical Coordinator | John Miller |
 | Press Representative | Heather Prince, Judy Jacksina, Laura Williams |
 | Production Stage Manager | Brian Meister, David Hyslop |
+| Promotions | Leanne Schanzer Promotions |
 | Promotions/Marketing | TMG - The Marketing Group |
 | Stage Manager | Brendan Smith, Marisha Ploski |
+| Technical Supervisor | Peter Fulbright, Tech Production Services, Inc. |
+| assistant to mr. woolard | Andrea Varga |
+| automated lighting programmer | David Arch |
 | casting | Inc. Bernard Telsey Casting |
 | company manager | Eric Muratalla |
+| dance captain | Mark Price |
 | general manager | Richard Frankel Productions |
+| musical coordinator | John Miller |
 | press representative | The Jacksina Company |
 | production manager | Peter Fulbright |
+| production photographer | Carol Rosegg |
 | production stage manager | Brian Meister |
+| promotions | Leanne Schanzer Promotions |
 | stage manager | Brendan Smith |
+| technical supervisor | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Orchestra
 
@@ -1420,30 +1471,18 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Book | Richard O'Brien |
-| Dance Captain | Mark Price |
 | Flying Effects | Antigravity, Inc. |
 | Licensor | The Rocky Horror Company Ltd. |
 | Lyrics | Richard O'Brien |
 | Music | Richard O'Brien |
-| Music Preparation | Emily Grishman Music Preparation |
-| Musical Coordinator | John Miller |
 | Photographer | Carol Rosegg, Joseph Cultice |
 | Produced by Arrangement with The Rocky Horror Company Ltd. | Christopher Malcolm, Howard Panter, Richard O'Brien |
-| Promotions | Leanne Schanzer Promotions |
 | Rehearsal Pianist | John Korba, Lon Hoyt |
 | Sets and Effects | Showmotion, Inc. |
 | Synthesizer | John Korba |
 | Synthesizer Programming | Henry Aronson |
-| Technical Supervisor | Peter Fulbright, Tech Production Services, Inc. |
 | Video Design | batwin + robin productions |
-| assistant to mr. woolard | Andrea Varga |
-| automated lighting programmer | David Arch |
-| dance captain | Mark Price |
-| musical coordinator | John Miller |
-| production photographer | Carol Rosegg |
-| promotions | Leanne Schanzer Promotions |
 | synthesizer | John Korba |
-| technical supervisor | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

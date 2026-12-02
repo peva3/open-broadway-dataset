@@ -354,6 +354,10 @@ people:
       name: "Luther Henderson"
       person_id: "70250"
     - department: "music"
+      role: "Music Arrangements"
+      name: "Luther Henderson"
+      person_id: "70250"
+    - department: "music"
       role: "Music orchestrated by"
       name: "Luther Henderson"
       person_id: "70250"
@@ -365,6 +369,10 @@ people:
       role: "bookwriter"
       name: "Cheryl L West"
       person_id: "17505"
+    - department: "writing"
+      role: "conceiver"
+      name: "Sheldon Epps"
+      person_id: "99678"
     - department: "writing"
       role: "Book Writer"
       name: "Cheryl L West"
@@ -554,12 +562,21 @@ people:
       name: "Mike Skipper"
       person_id: "79641"
   crew:
+    - role: "production supervisor"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "production photographer"
+      name: "Carol Rosegg"
+      person_id: "14815"
     - role: "general manager"
       name: "Charlotte W Wilcox"
       person_id: "17391"
     - role: "press representative"
       name: "Don Summa"
       person_id: "24116"
+    - role: "creative consultant"
+      name: "Louis Johnson"
+      person_id: "69140"
     - role: "stage manager"
       name: "Matthew Aaron Stern"
       person_id: "76652"
@@ -578,6 +595,18 @@ people:
     - role: "casting"
       name: "Tim Sutton"
       person_id: "105003"
+    - role: "musical coordinator"
+      name: "William Meade"
+      person_id: "111167"
+    - role: "Musical Coordinator"
+      name: "William Meade"
+      person_id: "111167"
+    - role: "Music Preparation"
+      name: "Duane H. Grant"
+      person_id: "pbp-duanehgrant"
+    - role: "Creative Consultant"
+      name: "Louis Johnson"
+      person_id: "69140"
     - role: "Production Manager"
       name: "John H. Paull, III"
       person_id: "pbp-johnhpaulliii"
@@ -596,12 +625,18 @@ people:
     - role: "Stage Manager"
       name: "Matthew Aaron Stern"
       person_id: "76652"
+    - role: "Production Supervisor"
+      name: "Technical Theater Services, Ltd."
+      person_id: "pbp-technicaltheaterservicesltd"
     - role: "Casting"
       name: "Pat McCorkle"
       person_id: "86830"
     - role: "Casting"
       name: "Tim Sutton"
       person_id: "105003"
+    - role: "Dance Captain"
+      name: "Frantz Hall"
+      person_id: "36240"
     - role: "General Manager"
       name: "Charlotte W Wilcox"
       person_id: "17391"
@@ -962,6 +997,7 @@ No guest appearances recorded.
 | Assistant Conductor | George Caldwell |
 | Composer | Duke Ellington |
 | Conductor | J Leonard Oxley |
+| Music Arrangements | Luther Henderson |
 | Music orchestrated by | Luther Henderson |
 | Musical Director | J Leonard Oxley |
 | Musical Supervisor | Luther Henderson |
@@ -1029,19 +1065,28 @@ No guest appearances recorded.
 | Assistant Company Manager | Lauren P Yates |
 | Casting | Pat McCorkle, Tim Sutton |
 | Company Manager | Susan Sampliner |
+| Creative Consultant | Louis Johnson |
+| Dance Captain | Frantz Hall |
 | General Manager | Charlotte W Wilcox |
+| Music Preparation | Duane H. Grant |
+| Musical Coordinator | William Meade |
 | Press Associate | Jim Byk |
 | Press Representative | Don Summa, Jim Byk, Richard Kornberg &amp; Associates, Richard Kornberg +Associates, Rick Miramontez |
 | Production Manager | John H. Paull, III, Rhys Williams |
 | Production Stage Manager | Robert Mark Kalfin |
+| Production Supervisor | Technical Theater Services, Ltd. |
 | Stage Manager | Jimmie Lee Smith, Lurie Horns Pfeffer, Matthew Aaron Stern |
 | advertising | Russek Advertising |
 | casting | Tim Sutton |
 | company manager | Susan Sampliner |
+| creative consultant | Louis Johnson |
 | general manager | Charlotte W Wilcox |
+| musical coordinator | William Meade |
 | press representative | Don Summa |
 | production manager | Rhys Williams |
+| production photographer | Carol Rosegg |
 | production stage manager | Robert Mark Kalfin |
+| production supervisor | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | stage manager | Matthew Aaron Stern |
 
 ## Orchestra
@@ -1062,19 +1107,8 @@ No guest appearances recorded.
 | Book | Cheryl L West |
 | Conception | Sheldon Epps |
 | Conducted | J Leonard Oxley |
-| Creative Consultant | Louis Johnson |
 | Creative Historic Consultant | Frankie Manning |
-| Dance Captain | Frantz Hall |
-| Music Arrangements | Luther Henderson |
-| Music Preparation | Duane H. Grant |
-| Musical Coordinator | William Meade |
 | Photographer | Carol Rosegg |
-| Production Supervisor | Technical Theater Services, Ltd. |
-| conceiver | Sheldon Epps |
-| creative consultant | Louis Johnson |
-| musical coordinator | William Meade |
-| production photographer | Carol Rosegg |
-| production supervisor | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

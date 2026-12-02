@@ -692,6 +692,9 @@ people:
     - role: "production stage manager"
       name: "Bernita Robinson"
       person_id: "9805"
+    - role: "music preparation"
+      name: "DJ Thacker"
+      person_id: "20405"
     - role: "assistant stage manager"
       name: "Jason Truitt"
       person_id: "53205"
@@ -701,6 +704,15 @@ people:
     - role: "casting consultant"
       name: "Mark Simon"
       person_id: "74804"
+    - role: "Music Preparation Supervisor"
+      name: "Nick Cheng"
+      person_id: "pbp-nickcheng"
+    - role: "Music Preparation"
+      name: "Seth Bisen-Hersh"
+      person_id: "pbp-sethbisenhersh"
+    - role: "Music Preparation"
+      name: "DJ Thacker"
+      person_id: "20405"
     - role: "Props Design"
       name: "David Masenheimer"
       person_id: "22043"
@@ -867,6 +879,10 @@ people:
     - instrument: "Trombone"
       performer: "Charles Gordon"
       person_id: "16364"
+      chair: null
+    - instrument: "Concert Master"
+      performer: "Ella Rutkovsky"
+      person_id: "29871"
       chair: null
     - instrument: "Violin"
       performer: "Ella Rutkovsky"
@@ -1185,6 +1201,8 @@ No guest appearances recorded.
 | Assistant Stage Manager | Jason Truitt, Karen Monkel, Mary Kathryn Flynt, Susan Davison |
 | Casting Consultant | Mark Simon |
 | Event Marketing | Adam Jay, HHC Marketing |
+| Music Preparation | DJ Thacker, Seth Bisen-Hersh |
+| Music Preparation Supervisor | Nick Cheng |
 | Press Representative | Jeremy Shaffer, Shaffer Coyle Public Relations |
 | Production Stage Manager | Bernita Robinson |
 | Props Design | David Masenheimer, Jerry Marshall |
@@ -1192,6 +1210,7 @@ No guest appearances recorded.
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Jason Truitt |
 | casting consultant | Mark Simon |
+| music preparation | DJ Thacker |
 | press representative | Jeremy Shaffer |
 | production stage manager | Bernita Robinson |
 | stage manager | Alissa Zulvergold |
@@ -1203,6 +1222,7 @@ No guest appearances recorded.
 | Bass | Brian Cassier |
 | Bass Trombone | Jack Schatz |
 | Cello | Anik Oulianine, Eileen Folson |
+| Concert Master | Ella Rutkovsky |
 | French Horn | Brad Gemeinhardt, Jeffrey Nelson |
 | Harp | Barbara Biggers |
 | Keyboard | Steve Marzullo |
@@ -1229,19 +1249,15 @@ No guest appearances recorded.
 | --- | --- |
 | Based on the plays of | Ben Hecht, Charles Bruce Millholland, Charles MacArthur |
 | Book | Adolph Green, Betty Comden |
-| Concert Master | Ella Rutkovsky |
 | Lyrics | Adolph Green, Betty Comden |
 | Music | Cy Coleman |
 | Music Coordinator | Charles Gordon |
-| Music Preparation | DJ Thacker, Seth Bisen-Hersh |
-| Music Preparation Supervisor | Nick Cheng |
 | Produced on the Broadway stage | James Cresson, Martin Richards, Mary Lea Johnson, Robert Fryer |
 | Reed I | Steven Kenyon |
 | Reed II | Steven J Greenfield |
 | Reed III | Rick Heckman |
 | Reed IV | Mark Thrasher |
 | Reed V | Frank Santagata |
-| music preparation | DJ Thacker |
 | reed i | Steven Kenyon |
 | reed ii | Steven J Greenfield |
 | reed iii | Rick Heckman |

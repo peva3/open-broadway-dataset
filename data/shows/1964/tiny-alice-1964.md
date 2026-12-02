@@ -189,6 +189,9 @@ people:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "production photographer"
+      name: "Alix Jeffry"
+      person_id: "3628"
     - role: "stage manager"
       name: "Arthur Pepine"
       person_id: "7235"
@@ -498,6 +501,7 @@ No music credits recorded.
 | general manager | Michael Goldreyer |
 | general press representative | Howard Atlee |
 | press representative | Warren Pincus |
+| production photographer | Alix Jeffry |
 | production stage manager | Mark Wright |
 | stage manager | Arthur Pepine |
 
@@ -511,7 +515,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Gowns | Mainbocher |
 | Photographer | Alix Jeffry |
-| production photographer | Alix Jeffry |
 
 ## Box Office
 

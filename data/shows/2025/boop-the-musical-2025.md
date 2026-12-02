@@ -349,6 +349,21 @@ people:
       name: "Peg McGetrick"
       person_id: "pbp-pegmcgetrick"
   crew:
+    - role: "Music Preparation"
+      name: "Jacob Fjeldheim"
+      person_id: "pbp-jacobfjeldheim"
+    - role: "Music Preparation"
+      name: "Nathan Serot"
+      person_id: "pbp-nathanserot"
+    - role: "Music Preparation"
+      name: "Megan Sperger"
+      person_id: "pbp-megansperger"
+    - role: "Music Preparation"
+      name: "J&amp;J Music Preparation"
+      person_id: "pbp-jampjmusicpreparation"
+    - role: "Music Preparation"
+      name: "7th Avenue Music Service"
+      person_id: "pbp-7thavenuemusicservice"
     - role: "Casting"
       name: "The TRC Company"
       person_id: "pbp-thetrccompany"
@@ -358,6 +373,12 @@ people:
     - role: "Casting"
       name: "Tara Rubin"
       person_id: "103088"
+    - role: "Dance Captain"
+      name: "Ian Gallagher Fitzgerald"
+      person_id: "pbp-iangallagherfitzgerald"
+    - role: "Assistant Dance Captain"
+      name: "Rebecca Corrigan"
+      person_id: "pbp-rebeccacorrigan"
     - role: "Production Stage Manager"
       name: "Bonnie L Becker"
       person_id: "12426"
@@ -397,6 +418,12 @@ people:
     - role: "Advertising & Marketing"
       name: "RPM"
       person_id: "pbp-rpm"
+    - role: "Production Photographer"
+      name: "Matthew Murphy"
+      person_id: "pbp-matthewmurphy"
+    - role: "Production Photographer"
+      name: "Evan Zimmerman"
+      person_id: "pbp-evanzimmerman"
   orchestra:
     - instrument: "Keyboard"
       performer: "Rick Fox"
@@ -1234,12 +1261,16 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising & Marketing | RPM |
 | Assistant Company Manager | Jayla Pollock |
+| Assistant Dance Captain | Rebecca Corrigan |
 | Assistant Stage Manager | John Carpentier, Kathleen Rose Gallardo |
 | Associate General Manager | Devon Miller |
 | Casting | Kevin Metzger-Timson, Tara Rubin, The TRC Company |
 | Company Manager | Steve Greer |
+| Dance Captain | Ian Gallagher Fitzgerald |
 | General Press Representative | Aperture Public Relations |
+| Music Preparation | 7th Avenue Music Service, J&amp;J Music Preparation, Jacob Fjeldheim, Megan Sperger, Nathan Serot |
 | Press Representative | Adrian Bryan Brown, Colleen Donahue, Susanne Tighe |
+| Production Photographer | Evan Zimmerman, Matthew Murphy |
 | Production Properties Supervisor | Kathy FabianPropstar |
 | Production Stage Manager | Bonnie L Becker |
 | Stage Manager | Katherine Wallace |
@@ -1266,7 +1297,6 @@ No guest appearances recorded.
 | Additional Arrangements | Andrew Resnick |
 | Arnie Finkle | Colin Bradbury |
 | Arrangements | Daryl Waters, David Foster |
-| Assistant Dance Captain | Rebecca Corrigan |
 | Associate Music Coordinator | Anja Wood |
 | Based on Characters Created by | Max Fleischer |
 | Betty Boop | Jasmine Amy Rogers |
@@ -1275,7 +1305,6 @@ No guest appearances recorded.
 | Cheryl King | Morgan McGhee |
 | Clarence | Ricky Schroeder |
 | Dance Arrangements | Zane Mark |
-| Dance Captain | Ian Gallagher Fitzgerald |
 | Dwayne | Ainsley Melham |
 | Ensemble | Christian Probst, Colin Bradbury, Dan Castiglione, Derek Jordan Taylor, Gabriella Sorrentino, Joshua Burrage, Lawrence Alexander, Lizzy Tucker, Morgan McGhee, Nina Lafarga, RJ Higton, Rebecca Corrigan, Ryah Nixon, Tristen Buettel, Victoria Byrd |
 | General Management | Foresight Theatrical, Lane Marsh, Nick Ginsberg |
@@ -1287,11 +1316,9 @@ No guest appearances recorded.
 | Mascot | Christian Probst, Morgan McGhee, Ryah Nixon |
 | Music | David Foster |
 | Music Coordinator | Michael Aarons, M² Music |
-| Music Preparation | 7th Avenue Music Service, J&amp;J Music Preparation, Jacob Fjeldheim, Megan Sperger, Nathan Serot |
 | Music Supervision | Daryl Waters |
 | Oscar | Aubie Merrylees |
 | Production Management | Juniper Street Productions |
-| Production Photographer | Evan Zimmerman, Matthew Murphy |
 | Pudgy | Phillip Huber |
 | Raymond | Erich Bergen |
 | Trisha | Angelica Hale |

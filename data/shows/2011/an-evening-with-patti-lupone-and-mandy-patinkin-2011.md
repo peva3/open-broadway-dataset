@@ -56,6 +56,10 @@ people:
       role: "Music Director"
       name: "Paul Ford"
       person_id: "87607"
+    - department: "writing"
+      role: "conceiver"
+      name: "Mandy Patinkin"
+      person_id: "71856"
     - department: "direction"
       role: "choreographer"
       name: "Ann Reinking"
@@ -374,7 +378,6 @@ No guest appearances recorded.
 | Production Design | David Korins |
 | Production Management | Aurora Productions |
 | Production Photos | Brigitte Lacombe |
-| conceiver | Mandy Patinkin |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

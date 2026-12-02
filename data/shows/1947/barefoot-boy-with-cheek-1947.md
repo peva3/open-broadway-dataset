@@ -518,8 +518,28 @@ people:
       role: "Assistant Vocal Arrangements"
       name: "Buster Davis"
       person_id: "13598"
+    - department: "music"
+      role: "Composer"
+      name: "Sidney Lippman"
+      person_id: "100123"
+    - department: "music"
+      role: "Lyricist"
+      name: "Sylvia Dee"
+      person_id: "102635"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Hugh Martin"
+      person_id: "47705"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Philip Lang"
+      person_id: "89765"
     - department: "writing"
       role: "source material (based on novel)"
+      name: "Max Shulman"
+      person_id: "77411"
+    - department: "writing"
+      role: "Book Writer"
       name: "Max Shulman"
       person_id: "77411"
     - department: "direction"
@@ -534,10 +554,18 @@ people:
       role: "Choreographer"
       name: "Richard Barstow"
       person_id: "92501"
+    - department: "direction"
+      role: "Director"
+      name: "George Abbott"
+      person_id: "38274"
     - department: "design"
       role: "costume designer"
       name: "Alvin Colt"
       person_id: "4089"
+    - department: "design"
+      role: "settings/lighting"
+      name: "Jo Mielziner"
+      person_id: "55771"
     - department: "design"
       role: "Scenic Design"
       name: "Jo Mielziner"
@@ -548,6 +576,18 @@ people:
       person_id: "55771"
     - department: "design"
       role: "Costume Design"
+      name: "Alvin Colt"
+      person_id: "4089"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Designer"
       name: "Alvin Colt"
       person_id: "4089"
   producers:
@@ -564,15 +604,24 @@ people:
     - role: "stage manager"
       name: "Dan Sattler"
       person_id: "20740"
+    - role: "assistant to jo mielziner"
+      name: "John Harvey"
+      person_id: "57667"
     - role: "press representative"
       name: "Richard Maney"
       person_id: "92951"
     - role: "general stage manager"
       name: "Robert Griffith"
       person_id: "94178"
+    - role: "Assistant to Richard Barstow"
+      name: "Fred Hearn"
+      person_id: "36440"
     - role: "Stage Manager"
       name: "Fred Hearn"
       person_id: "36440"
+    - role: "Assistant to Jo Mielziner"
+      name: "John Harvey"
+      person_id: "57667"
     - role: "Stage Manager"
       name: "Dan W Sattler"
       person_id: "20764"
@@ -588,6 +637,12 @@ people:
     - role: "Press Representative"
       name: "Ned Armstrong"
       person_id: "84029"
+    - role: "Stage Manager"
+      name: "Dan Sattler"
+      person_id: "20740"
+    - role: "General Stage Manager"
+      name: "Robert Griffith"
+      person_id: "94178"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -787,9 +842,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Vocal Arrangements | Buster Davis |
+| Composer | Sidney Lippman |
+| Lyricist | Sylvia Dee |
 | Musical Director | Milton Rosenstock |
 | Orchestrations | Philip J Lang |
+| Orchestrator | Philip Lang |
 | Vocal Arrangements | Hugh Martin |
+| Vocal arrangements by | Hugh Martin |
 | composer | Sidney Lippman |
 | lyricist | Sylvia Dee |
 | musical director | Milton Rosenstock |
@@ -801,6 +860,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | Richard Barstow |
+| Director | George Abbott |
 | Staging | George Abbott |
 | choreographer | Richard Barstow |
 
@@ -809,9 +869,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Alvin Colt |
+| Costume Designer | Alvin Colt |
 | Lighting Design | Jo Mielziner |
+| Lighting Designer | Jo Mielziner |
 | Scenic Design | Jo Mielziner |
+| Scenic Designer | Jo Mielziner |
 | costume designer | Alvin Colt |
+| settings/lighting | Jo Mielziner |
 
 ## Producing and Management
 
@@ -824,10 +888,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Jo Mielziner | John Harvey |
+| Assistant to Richard Barstow | Fred Hearn |
 | General Manager | Charles Harris |
-| General Stage Manager | Robert E Griffith |
+| General Stage Manager | Robert E Griffith, Robert Griffith |
 | Press Representative | Ned Armstrong, Richard Maney |
-| Stage Manager | Dan W Sattler, Fred Hearn |
+| Stage Manager | Dan Sattler, Dan W Sattler, Fred Hearn |
+| assistant to jo mielziner | John Harvey |
 | general manager | Charles Harris |
 | general stage manager | Robert Griffith |
 | press representative | Richard Maney |
@@ -841,16 +908,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant to Jo Mielziner | John Harvey |
-| Assistant to Richard Barstow | Fred Hearn |
 | Based on the Novel by | Max Shulman |
 | Book | Max Shulman |
 | Lyrics | Sylvia Dee |
 | Music | Sidney Lippman |
 | Musical Contractor | Philip Palmer |
-| assistant to jo mielziner | John Harvey |
 | orchestra manager | Philip Palmer |
-| settings/lighting | Jo Mielziner |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
@@ -891,4 +954,5 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Barefoot Boy with Cheek](https://en.wikipedia.org/wiki/Barefoot_Boy_with_Cheek) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/barefoot-boy-with-cheek-1541): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -320,12 +320,24 @@ people:
     - role: "company manager"
       name: "David Conte"
       person_id: "21637"
+    - role: "assistant to mr. blakemore"
+      name: "Elizabeth Cameron"
+      person_id: "29514"
     - role: "casting"
       name: "Feuer  Ritzer"
       person_id: "33737"
+    - role: "technical supervisor"
+      name: "Jeremiah Harris"
+      person_id: "54702"
+    - role: "assistant to mr. annals"
+      name: "John Dunn"
+      person_id: "57328"
     - role: "stage manager"
       name: "Laura deBuys"
       person_id: "65041"
+    - role: "assistant to mr. aronstein"
+      name: "Lawrence Metzler"
+      person_id: "65355"
     - role: "assistant stage manager"
       name: "Patrick Clear"
       person_id: "87159"
@@ -344,6 +356,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Patrick Clear"
       person_id: "87159"
+    - role: "Technical Supervisor"
+      name: "Jeremiah J Harris"
+      person_id: "54704"
     - role: "Casting"
       name: "Feuer &amp; Ritzer"
       person_id: "pbp-feuerampritzer"
@@ -712,15 +727,20 @@ No music credits recorded.
 | General Press Representative | Fred Nathan & Associates, Fred Nathan &amp; Associates |
 | Production Stage Manager | Susie Cordon |
 | Stage Manager | Laura deBuys |
+| Technical Supervisor | Jeremiah J Harris |
 | advertising | Ash  LeDonne |
 | assistant company manager | Tom Santopietro |
 | assistant stage manager | Patrick Clear |
+| assistant to mr. annals | John Dunn |
+| assistant to mr. aronstein | Lawrence Metzler |
+| assistant to mr. blakemore | Elizabeth Cameron |
 | casting | Feuer  Ritzer |
 | company manager | David Conte |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Susie Cordon |
 | stage manager | Laura deBuys |
+| technical supervisor | Jeremiah Harris |
 
 ## Orchestra
 
@@ -733,11 +753,6 @@ No orchestra credits recorded.
 | Miss Thorson's Dress Design | Giovanni de Moura |
 | Produced in association with | Jonathan Farkas, MTM Enterprises, Inc. |
 | Stunt Coordinator | BH Barry |
-| Technical Supervisor | Jeremiah J Harris |
-| assistant to mr. annals | John Dunn |
-| assistant to mr. aronstein | Lawrence Metzler |
-| assistant to mr. blakemore | Elizabeth Cameron |
-| technical supervisor | Jeremiah Harris |
 | theatre owner / operator | The Messrs Nederlander |
 
 ## Box Office

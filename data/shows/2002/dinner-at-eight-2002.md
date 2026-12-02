@@ -344,6 +344,10 @@ people:
   standbys: []
   creative:
     - department: "writing"
+      role: "lct dramaturg"
+      name: "Anne Cattaneo"
+      person_id: "5791"
+    - department: "writing"
       role: "playwright"
       name: "George S Kaufman"
       person_id: "39348"
@@ -355,6 +359,10 @@ people:
       role: "Playwright"
       name: "Edna Ferber"
       person_id: "27428"
+    - department: "writing"
+      role: "LCT Dramaturg"
+      name: "Anne Cattaneo"
+      person_id: "5791"
     - department: "writing"
       role: "Writer"
       name: "George S Kaufman"
@@ -538,6 +546,9 @@ people:
     - role: "lct production manager"
       name: "Jeff Hamlin"
       person_id: "54180"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "assistant company manager"
       name: "Josh Lowenthal"
       person_id: "60313"
@@ -1098,6 +1109,7 @@ No music credits recorded.
 | lct general manager | Adam Siegel |
 | lct general press agent | Philip Rinaldi |
 | lct production manager | Jeff Hamlin |
+| production photographer | Joan Marcus |
 | production stage manager | Karen Armstrong |
 
 ## Orchestra
@@ -1109,12 +1121,9 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Animal Trainer | Bill Berloni |
-| LCT Dramaturg | Anne Cattaneo |
 | Original Music | Robert Waldman |
 | Photographer | Joan Marcus |
 | Set Design | John Lee Beatty |
-| lct dramaturg | Anne Cattaneo |
-| production photographer | Joan Marcus |
 
 ## Box Office
 

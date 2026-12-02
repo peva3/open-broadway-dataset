@@ -552,6 +552,14 @@ people:
       name: "Irving Actman"
       person_id: "48714"
     - department: "music"
+      role: "Music Arrangements"
+      name: "George Bassman"
+      person_id: "38349"
+    - department: "music"
+      role: "Music Arrangements"
+      name: "Ted Royal"
+      person_id: "103270"
+    - department: "music"
       role: "Vocal Arrangements and Direction"
       name: "Herbert Greene"
       person_id: "46612"
@@ -603,6 +611,10 @@ people:
       role: "costume designer"
       name: "Alvin Colt"
       person_id: "4089"
+    - department: "design"
+      role: "settings/costumes"
+      name: "Jo Mielziner"
+      person_id: "55771"
     - department: "design"
       role: "Scenic Design"
       name: "Jo Mielziner"
@@ -658,6 +670,9 @@ people:
     - role: "production stage manager"
       name: "Henri Caubisens"
       person_id: "45897"
+    - role: "music contractor"
+      name: "Henry Topper"
+      person_id: "46418"
     - role: "stage manager"
       name: "James Wicker"
       person_id: "52299"
@@ -670,6 +685,9 @@ people:
     - role: "general manager"
       name: "Otto Hartman"
       person_id: "86351"
+    - role: "Music Contractor"
+      name: "Henry Topper"
+      person_id: "46418"
     - role: "Production Stage Manager"
       name: "Henri Caubisens"
       person_id: "45897"
@@ -1267,6 +1285,7 @@ No guest appearances recorded.
 | --- | --- |
 | Composer | Frank Loesser |
 | Lyricist | Frank Loesser |
+| Music Arrangements | George Bassman, Ted Royal |
 | Musical Director | Irving Actman |
 | Vocal Arrangements and Direction | Herbert Greene |
 | Vocal arrangements by | Herbert Greene |
@@ -1295,6 +1314,7 @@ No guest appearances recorded.
 | Scenic Design | Jo Mielziner |
 | Scenic Designer | Jo Mielziner |
 | costume designer | Alvin Colt |
+| settings/costumes | Jo Mielziner |
 
 ## Producing and Management
 
@@ -1313,12 +1333,14 @@ No guest appearances recorded.
 | Casting | Ira Bernstein |
 | General Manager | Otto Hartman |
 | General Press Representative | Karl Bernstein, Karl N Bernstein |
+| Music Contractor | Henry Topper |
 | Press Representative | Anne Sloper, Harvey B Sabinson |
 | Production Stage Manager | Henri Caubisens |
 | Stage Manager | James Wicker |
 | assistant stage manager | Marge Ellis |
 | general manager | Otto Hartman |
 | general press representative | Karl Bernstein |
+| music contractor | Henry Topper |
 | press representative | Harvey B Sabinson |
 | production stage manager | Henri Caubisens |
 | stage manager | James Wicker |
@@ -1336,10 +1358,6 @@ No orchestra credits recorded.
 | Dances and Musical Numbers Staged | Michael Kidd |
 | Lyrics | Frank Loesser |
 | Music | Frank Loesser |
-| Music Arrangements | George Bassman, Ted Royal |
-| Music Contractor | Henry Topper |
-| music contractor | Henry Topper |
-| settings/costumes | Jo Mielziner |
 | theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner / operator | The Shubert Organization |
 

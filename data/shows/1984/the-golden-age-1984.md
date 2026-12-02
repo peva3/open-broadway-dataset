@@ -198,6 +198,9 @@ people:
     - role: "press representative"
       name: "Leo Stern"
       person_id: "66144"
+    - role: "production associate"
+      name: "Scott Green"
+      person_id: "98982"
     - role: "Production Stage Manager"
       name: "Franklin Keysar"
       person_id: "36179"
@@ -419,6 +422,7 @@ No music credits recorded.
 | general manager | Brent Peek Productions |
 | general press representative | David Powers |
 | press representative | Leo Stern |
+| production associate | Scott Green |
 | production stage manager | Franklin Keysar |
 | stage manager | Jody Boese |
 
@@ -431,7 +435,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Suggested by <i>The Aspern Papers</i> | Henry James |
-| production associate | Scott Green |
 | theatre owner / operator | Jack Lawrence |
 
 ## Box Office

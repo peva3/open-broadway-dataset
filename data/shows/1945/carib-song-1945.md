@@ -278,6 +278,22 @@ people:
       role: "Music Orchestrations"
       name: "Ted Royal"
       person_id: "103270"
+    - department: "music"
+      role: "Composer"
+      name: "Baldwin Bergersen"
+      person_id: "8086"
+    - department: "music"
+      role: "Lyricist"
+      name: "William Archibald"
+      person_id: "110185"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Ted Royal"
+      person_id: "103270"
+    - department: "writing"
+      role: "Book Writer"
+      name: "William Archibald"
+      person_id: "110185"
     - department: "direction"
       role: "choreographer"
       name: "Katherine Dunham"
@@ -318,6 +334,18 @@ people:
       role: "Costume Design"
       name: "Motley"
       person_id: "pbp-motley"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Motley"
+      person_id: "pbp-motley"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
   producers:
     - role: "producer"
       name: "George Stanton"
@@ -469,8 +497,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Baldwin Bergersen |
+| Lyricist | William Archibald |
 | Music Orchestrations | Ted Royal |
 | Musical Director | Pembroke Davenport |
+| Orchestrator | Ted Royal |
 | composer | Baldwin Bergersen |
 | lyricist | William Archibald |
 | musical director | Pembroke Davenport |
@@ -489,8 +520,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Motley |
+| Costume Designer | Motley |
 | Lighting Design | Jo Mielziner |
+| Lighting Designer | Jo Mielziner |
 | Scenic Design | Jo Mielziner |
+| Scenic Designer | Jo Mielziner |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | lighting designer | Jo Mielziner |
 
@@ -551,3 +585,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Carib Song](https://en.wikipedia.org/wiki/Carib_Song) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/carib-song-1727): opening-night credits, orchestra and understudies.

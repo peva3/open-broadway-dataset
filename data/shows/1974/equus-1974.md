@@ -516,6 +516,9 @@ people:
     - role: "production stage manager"
       name: "Brent Peek"
       person_id: "12761"
+    - role: "assistant to mr. bloomgarden"
+      name: "John Bloomgarden"
+      person_id: "56917"
     - role: "press representative"
       name: "Louis Sica"
       person_id: "69266"
@@ -534,6 +537,12 @@ people:
     - role: "stage manager"
       name: "Nicholas Russiyan"
       person_id: "84610"
+    - role: "production assistant"
+      name: "Scott Rudin"
+      person_id: "99051"
+    - role: "Production Assistant"
+      name: "Scott Rudin"
+      person_id: "99051"
     - role: "Production Stage Manager"
       name: "Robert L Borod"
       person_id: "94362"
@@ -543,6 +552,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Michael Wieben"
       person_id: "79290"
+    - role: "Dialect Coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
     - role: "General Manager"
       name: "Max Allentuck"
       person_id: "77291"
@@ -1210,17 +1222,21 @@ No music credits recorded.
 | --- | --- |
 | Advertising | Matthew Serino, The Blaine Thompson Agency, The Blaine Thompson Company |
 | Assistant Stage Manager | David M. Everard, Michael Wieben |
+| Dialect Coach | Deborah Hecht |
 | General Manager | Max Allentuck |
 | General Press Representative | John Springer Associates, Marilynn LeVine, Michael Alpert Public Relations |
 | Press | Louis Sica |
 | Press Representative | Louis Sica |
+| Production Assistant | Scott Rudin |
 | Production Stage Manager | Brent Peek, Robert L Borod |
 | Stage Manager | Moose Peting, Nicholas Russiyan |
 | advertising | Matthew Serino |
 | assistant stage manager | Michael Wieben |
+| assistant to mr. bloomgarden | John Bloomgarden |
 | general manager | Max Allentuck |
 | general press representative | Marilynn LeVine |
 | press representative | Louis Sica |
+| production assistant | Scott Rudin |
 | production stage manager | Brent Peek |
 | stage manager | Nicholas Russiyan |
 
@@ -1235,12 +1251,8 @@ No orchestra credits recorded.
 | American supervision of costumes | Patricia Adshead |
 | American supervision of scenery and lighting | Howard Bay |
 | Cinema Music | Cy Coleman |
-| Dialect Coach | Deborah Hecht |
 | Mime | Claude Chagrin |
 | Produced in Association with | Frank Milton |
-| Production Assistant | Scott Rudin |
-| assistant to mr. bloomgarden | John Bloomgarden |
-| production assistant | Scott Rudin |
 
 ## Box Office
 

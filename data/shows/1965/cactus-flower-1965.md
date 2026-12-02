@@ -362,6 +362,12 @@ people:
     - role: "production stage manager"
       name: "Charles Durand"
       person_id: "16204"
+    - role: "assistant to mr. schlissel"
+      name: "David W Payne"
+      person_id: "22389"
+    - role: "assistant to mr. burrows"
+      name: "Evelyn Greene"
+      person_id: "32893"
     - role: "advertising"
       name: "Fred Golden"
       person_id: "36413"
@@ -703,6 +709,8 @@ No music credits recorded.
 | Stage Manager | Geoffrey Johnson, May Muth |
 | advertising | Fred Golden |
 | assistant stage manager | Will Gregory |
+| assistant to mr. burrows | Evelyn Greene |
+| assistant to mr. schlissel | David W Payne |
 | casting | Linda Otto |
 | company manager | Vince McKnight |
 | general manager | Jack Schlissel |
@@ -722,8 +730,6 @@ No orchestra credits recorded.
 | Based on a play | Jean Pierre Gredy, Pierre Barillet |
 | Miss Bacall's clothes | Norman Norell |
 | Produced in association with | Beresford Productions, Ltd. |
-| assistant to mr. burrows | Evelyn Greene |
-| assistant to mr. schlissel | David W Payne |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

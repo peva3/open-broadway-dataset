@@ -177,6 +177,10 @@ people:
       name: "Lynn Crigler"
       person_id: "70421"
     - department: "music"
+      role: "Music Arrangements"
+      name: "Russell Warner"
+      person_id: "97010"
+    - department: "music"
       role: "Vocal Arrangements"
       name: "Lynn Crigler"
       person_id: "70421"
@@ -484,6 +488,7 @@ No guest appearances recorded.
 | --- | --- |
 | Composer | Louis A Hirsch |
 | Lyricist | Otto Harbach |
+| Music Arrangements | Russell Warner |
 | Musical Director | Lynn Crigler |
 | Vocal Arrangements | Lynn Crigler |
 | Vocal arrangements by | Lynn Crigler |
@@ -563,7 +568,6 @@ No orchestra credits recorded.
 | Lyrics for "I'll Think of You" | Rennold Wolf |
 | Lyrics for "My Sumurun Girl" | Al Jolson |
 | Music | Louis A Hirsch |
-| Music Arrangements | Russell Warner |
 | Produced in Association with | Irwin Meyer, Stephen R. Friedman |
 | Special Consultant | Alfred Simon |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

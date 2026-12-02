@@ -247,6 +247,9 @@ people:
     - role: "general press representative"
       name: "Howard Atlee"
       person_id: "47351"
+    - role: "production assistant to mr. hays"
+      name: "Keith Cuerden"
+      person_id: "62972"
     - role: "press representative"
       name: "Michael Sean O'Shea"
       person_id: "79157"
@@ -480,6 +483,7 @@ No music credits recorded.
 | general manager | Robert Alex Baron |
 | general press representative | Howard Atlee |
 | press representative | Michael Sean O'Shea |
+| production assistant to mr. hays | Keith Cuerden |
 | production stage manager | Richard Blofson |
 | stage manager | D S Wilson |
 
@@ -493,7 +497,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Produced by Arrangement with | Circle in the Square |
 | Speech Consultant | Dr. Simon R. Mitchneck |
-| production assistant to mr. hays | Keith Cuerden |
 | speech consultant | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

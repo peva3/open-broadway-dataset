@@ -163,6 +163,9 @@ people:
     - role: "casting"
       name: "Barry Moss"
       person_id: "8577"
+    - role: "creative consultant"
+      name: "Bob Dishy"
+      person_id: "11974"
     - role: "assistant to the general manager"
       name: "Charlotte W Wilcox"
       person_id: "17391"
@@ -172,6 +175,9 @@ people:
     - role: "general press representative"
       name: "Joshua Ellis"
       person_id: "60351"
+    - role: "technical supervisor"
+      name: "Mitch Miller"
+      person_id: "81172"
     - role: "production stage manager"
       name: "Mortimer Halpern"
       person_id: "81912"
@@ -181,12 +187,18 @@ people:
     - role: "general manager"
       name: "Inc. Theatre Now"
       person_id: "103987"
+    - role: "Creative Consultant"
+      name: "Bob Dishy"
+      person_id: "11974"
     - role: "Production Stage Manager"
       name: "Mortimer V Halpern"
       person_id: "81921"
     - role: "Stage Manager"
       name: "Conwell S. Worthington II"
       person_id: "19659"
+    - role: "Technical Supervisor"
+      name: "Mitch Miller"
+      person_id: "81172"
     - role: "Casting"
       name: "TNI Casting"
       person_id: "102898"
@@ -386,19 +398,23 @@ No music credits recorded.
 | Assistant to the General Manager | Charlotte Wilcox |
 | Casting | Barry Moss, Julie Hughes, TNI Casting |
 | Company Manager | Stephen H Arnold |
+| Creative Consultant | Bob Dishy |
 | General Manager | Theatre Now, Inc. |
 | General Press Representative | Joshua Ellis, Rima Corben, Solters & Roskin, Inc., Solters &amp; Roskin, Inc. |
 | Press Representative | Joshua Ellis |
 | Production Stage Manager | Mortimer Halpern, Mortimer V Halpern |
 | Stage Manager | Conwell S. Worthington II, Conwell Worthington II |
+| Technical Supervisor | Mitch Miller |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant to the general manager | Charlotte W Wilcox |
 | casting | Barry Moss |
 | company manager | Stephen H Arnold |
+| creative consultant | Bob Dishy |
 | general manager | Inc. Theatre Now |
 | general press representative | Joshua Ellis |
 | production stage manager | Mortimer Halpern |
 | stage manager | Conwell Worthington II |
+| technical supervisor | Mitch Miller |
 
 ## Orchestra
 
@@ -408,10 +424,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Creative Consultant | Bob Dishy |
-| Technical Supervisor | Mitch Miller |
-| creative consultant | Bob Dishy |
-| technical supervisor | Mitch Miller |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

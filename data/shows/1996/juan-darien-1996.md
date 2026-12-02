@@ -451,6 +451,9 @@ people:
     - role: "company manager"
       name: "Edward J Nelson"
       person_id: "28009"
+    - role: "music preparation"
+      name: "Emily Grishman"
+      person_id: "30708"
     - role: "casting"
       name: "Jay Binder"
       person_id: "53242"
@@ -460,18 +463,30 @@ people:
     - role: "stage manager"
       name: "Jeff Lee"
       person_id: "54195"
+    - role: "dialect coach"
+      name: "Nico Castel"
+      person_id: "84743"
     - role: "lct press representative"
       name: "Philip Rinaldi"
       person_id: "89826"
     - role: "advertising"
       name: "Russek Advertising"
       person_id: "96911"
+    - role: "musical coordinator"
+      name: "\"Red\" Seymour Press"
+      person_id: "99366"
     - role: "assistant stage manager"
       name: "\"Doc\" Steve Zorthian"
       person_id: "101463"
     - role: "lct general manager"
       name: "Steven C Callahan"
       person_id: "101633"
+    - role: "Musical Coordinator"
+      name: "Seymour Red Press"
+      person_id: "99389"
+    - role: "Music Preparation"
+      name: "Emily Grishman"
+      person_id: "30708"
     - role: "LCT Production Manager"
       name: "Jeff Hamlin"
       person_id: "54180"
@@ -487,6 +502,9 @@ people:
     - role: "Casting"
       name: "Jay Binder"
       person_id: "53242"
+    - role: "Dialect Coach"
+      name: "Nico Castel"
+      person_id: "84743"
     - role: "LCT General Manager"
       name: "Steven C Callahan"
       person_id: "101633"
@@ -1000,17 +1018,23 @@ No guest appearances recorded.
 | Assistant Stage Manager | Elizabeth Burgess, Steve "Doc" Zorthian |
 | Casting | Jay Binder |
 | Company Manager | Edward J Nelson |
+| Dialect Coach | Nico Castel |
 | LCT General Manager | Steven C Callahan |
 | LCT Press Representative | Philip Rinaldi |
 | LCT Production Manager | Jeff Hamlin |
+| Music Preparation | Emily Grishman |
+| Musical Coordinator | Seymour Red Press |
 | Stage Manager | Jeff Lee, Theresa Bailey |
 | advertising | Russek Advertising |
 | assistant stage manager | "Doc" Steve Zorthian |
 | casting | Jay Binder |
 | company manager | Edward J Nelson |
+| dialect coach | Nico Castel |
 | lct general manager | Steven C Callahan |
 | lct press representative | Philip Rinaldi |
 | lct production manager | Jeff Hamlin |
+| music preparation | Emily Grishman |
+| musical coordinator | "Red" Seymour Press |
 | stage manager | Jeff Lee |
 
 ## Orchestra
@@ -1033,14 +1057,11 @@ No guest appearances recorded.
 | --- | --- |
 | Based on a tale by | Horacio Quirogá |
 | Book | Elliot Goldenthal, Julie Taymor |
-| Dialect Coach | Nico Castel |
 | Didjeridu, Wind Instruments | Susan Rawcliffe |
 | Electronic Music Programming | Richard Martinez |
 | Latin Text Chosen and Arranged by | Elliot Goldenthal |
 | Mask Design | Julie Taymor |
 | Music | Elliot Goldenthal |
-| Music Preparation | Emily Grishman |
-| Musical Coordinator | Seymour Red Press |
 | Original Lyrics | Elliot Goldenthal |
 | Photographer | Joan Marcus |
 | Produced in Association with | Music Theatre Group |
@@ -1048,10 +1069,7 @@ No guest appearances recorded.
 | Pyrotechnics | Bill Horton |
 | Rehearsal Pianist | Richard Martinez |
 | Special Effects | Gregory Meeh |
-| dialect coach | Nico Castel |
 | didjeridu, wind instruments | Susan Rawcliffe |
-| music preparation | Emily Grishman |
-| musical coordinator | "Red" Seymour Press |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

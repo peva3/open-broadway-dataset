@@ -112,6 +112,9 @@ people:
       name: "Sherman S Krellberg"
       person_id: "99798"
   crew:
+    - role: "Creative Consultant"
+      name: "Felix G Gerstman"
+      person_id: "33614"
     - role: "Josephine Baker's Wardrobe"
       name: "Christian Dior"
       person_id: "pbp-christiandior"
@@ -280,6 +283,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Creative Consultant | Felix G Gerstman |
 | Josephine Baker's Wardrobe | Balenciaga, Christian Dior, House of Lanvin, Pierre Balmain |
 | Josephine Baker's wardrobe by | Balenciaga, Christian Dior, House of Lanvin, Pierre Balmain |
 
@@ -289,9 +293,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Creative Consultant | Felix G Gerstman |
+No other credits credits recorded.
 
 ## Box Office
 

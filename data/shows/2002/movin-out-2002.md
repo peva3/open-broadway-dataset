@@ -678,6 +678,10 @@ people:
       role: "Orchestrator"
       name: "Billy Joel"
       person_id: "11548"
+    - department: "writing"
+      role: "conceiver"
+      name: "Twyla Tharp"
+      person_id: "106328"
     - department: "direction"
       role: "assistant choreographer"
       name: "Scott Wise"
@@ -960,12 +964,33 @@ people:
     - role: "press representative"
       name: "Barlow Hartman Public Relations"
       person_id: "8447"
+    - role: "technical supervisor"
+      name: "Brian Lynch"
+      person_id: "12898"
+    - role: "synthesizer programmer"
+      name: "David Rosenthal"
+      person_id: "22214"
+    - role: "production associate"
+      name: "Ginger Montel"
+      person_id: "40619"
     - role: "assistant stage manager"
       name: "Gregory Victor"
       person_id: "42015"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
+    - role: "music copyist"
+      name: "\"ii\" John Leonard"
+      person_id: "57973"
+    - role: "music contractor"
+      name: "John Miller"
+      person_id: "58164"
     - role: "stage manager"
       name: "Kim Vernace"
       person_id: "63829"
+    - role: "dance captain"
+      name: "Meg Paul"
+      person_id: "77946"
     - role: "casting"
       name: "Sarah Prosser"
       person_id: "98787"
@@ -981,21 +1006,45 @@ people:
     - role: "production stage manager"
       name: "Tom Bartlett"
       person_id: "105289"
+    - role: "Musical Coordinator"
+      name: "John Miller"
+      person_id: "58164"
+    - role: "Synthesizer Programmer"
+      name: "David Rosenthal"
+      person_id: "22214"
     - role: "Production Stage Manager"
       name: "Thomas A Bartlett"
       person_id: "104319"
+    - role: "Production Associate"
+      name: "Jesse Huot"
+      person_id: "pbp-jessehuot"
+    - role: "Production Associate"
+      name: "Ginger Montel"
+      person_id: "40619"
     - role: "Stage Manager"
       name: "Kim Vernace"
       person_id: "63829"
     - role: "Assistant Stage Manager"
       name: "Gregory Victor"
       person_id: "42015"
+    - role: "Technical Supervisor"
+      name: "Brian Lynch"
+      person_id: "12898"
+    - role: "Technical Supervisor"
+      name: "Theatretech, Inc."
+      person_id: "pbp-theatretechinc"
     - role: "Casting"
       name: "Jay Binder"
       person_id: "53242"
     - role: "Casting"
       name: "Sarah Prosser"
       person_id: "98787"
+    - role: "Dance Captain"
+      name: "Rod McCune"
+      person_id: "95264"
+    - role: "Dance Captain"
+      name: "Meg Paul"
+      person_id: "77946"
     - role: "General Manager"
       name: "Abbie M Strassler"
       person_id: "521"
@@ -2729,25 +2778,37 @@ No guest appearances recorded.
 | Assistant Stage Manager | Gregory Victor |
 | Casting | Binder Casting, Jay Binder, Sarah Prosser |
 | Company Manager | Sean Free |
+| Dance Captain | Meg Paul, Rod McCune |
 | Dance Press Representation | Ellen Jacobs, Ellen Jacobs Associates |
 | General Manager | Abbie M Strassler |
 | General Press Representative | Barlow Hartman |
 | Marketing | TMG - The Marketing Group |
+| Musical Coordinator | John Miller |
 | Press Assistant | Leslie Papa |
 | Press Associate | Bill Coyle, Joe Perrotta |
 | Press Representative | Barlow Hartman Public Relations, Bill Coyle, John Barlow, Michael Hartman |
+| Production Associate | Ginger Montel, Jesse Huot |
 | Production Stage Manager | Thomas A Bartlett, Tom Bartlett |
 | Stage Manager | Kim Vernace |
+| Synthesizer Programmer | David Rosenthal |
+| Technical Supervisor | Brian Lynch, Theatretech, Inc. |
 | advertising | Inc. Serino Coyne |
 | assistant company manager | Shelley Ott |
 | assistant stage manager | Gregory Victor |
 | casting | Sarah Prosser |
 | company manager | Sean Free |
+| dance captain | Meg Paul |
 | general manager | Abbie M Strassler |
 | marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| music contractor | John Miller |
+| music copyist | "ii" John Leonard |
 | press representative | Barlow Hartman Public Relations |
+| production associate | Ginger Montel |
+| production photographer | Joan Marcus |
 | production stage manager | Tom Bartlett |
 | stage manager | Kim Vernace |
+| synthesizer programmer | David Rosenthal |
+| technical supervisor | Brian Lynch |
 
 ## Orchestra
 
@@ -2780,7 +2841,6 @@ No guest appearances recorded.
 | --- | --- |
 | Classical Pieces Recorded and Produced by | David Rosenthal |
 | Conception | Twyla Tharp |
-| Dance Captain | Meg Paul, Rod McCune |
 | Dance Supervisor | Stacy Caddell |
 | Drill Instruction | Stephan Wolfert |
 | Lyrics | Billy Joel |
@@ -2788,22 +2848,10 @@ No guest appearances recorded.
 | Music Copying | John Leonard |
 | Musical Consultant | Tommy Byrnes |
 | Musical Continuity & Supervision | Stuart Malina |
-| Musical Coordinator | John Miller |
 | Photographer | Joan Marcus |
-| Production Associate | Ginger Montel, Jesse Huot |
 | Research/Historian | Gregory Victor |
-| Synthesizer Programmer | David Rosenthal |
-| Technical Supervisor | Brian Lynch, Theatretech, Inc. |
-| conceiver | Twyla Tharp |
-| dance captain | Meg Paul |
 | dance supervisor | Stacy Caddell |
-| music contractor | John Miller |
-| music copyist | "ii" John Leonard |
-| production associate | Ginger Montel |
-| production photographer | Joan Marcus |
 | sax | Scott Kreitzer |
-| synthesizer programmer | David Rosenthal |
-| technical supervisor | Brian Lynch |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

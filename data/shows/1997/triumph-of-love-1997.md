@@ -207,6 +207,10 @@ people:
       name: "Michael Kosarin"
       person_id: "78859"
     - department: "music"
+      role: "Music Arrangements"
+      name: "Michael Kosarin"
+      person_id: "78859"
+    - department: "music"
       role: "Orchestrations"
       name: "Bruce Coughlin"
       person_id: "13145"
@@ -473,6 +477,9 @@ people:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "technical supervisor"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "press associate"
       name: "Andy Shearer"
       person_id: "4905"
@@ -488,12 +495,21 @@ people:
     - role: "company manager"
       name: "David Auster"
       person_id: "21510"
+    - role: "music preparation"
+      name: "Emily Grishman Music Preparation"
+      person_id: "30709"
     - role: "stage manager"
       name: "Gary Mickelson"
       person_id: "37743"
     - role: "casting"
       name: "Jay Binder"
       person_id: "53242"
+    - role: "musical coordinator"
+      name: "John Miller"
+      person_id: "58164"
+    - role: "moving light programmer"
+      name: "Kim Grethen"
+      person_id: "63796"
     - role: "assistant company manager"
       name: "Laura Janik Cronin"
       person_id: "64938"
@@ -503,6 +519,18 @@ people:
     - role: "advertising"
       name: "Inc. Serino Coyne"
       person_id: "99323"
+    - role: "Musical Coordinator"
+      name: "John Miller"
+      person_id: "58164"
+    - role: "Synthesizer Programmer"
+      name: "Bruce Samuels"
+      person_id: "13243"
+    - role: "Music Preparation"
+      name: "Emily Grishman Music Preparation"
+      person_id: "30709"
+    - role: "Production Coordinator"
+      name: "Alexander Fraser"
+      person_id: "2620"
     - role: "Production Manager"
       name: "Peter Fulbright"
       person_id: "89162"
@@ -515,6 +543,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Cori Gardner"
       person_id: "19757"
+    - role: "Technical Supervisor"
+      name: "Tech Production Services, Inc."
+      person_id: "pbp-techproductionservicesinc"
     - role: "Casting"
       name: "Jay Binder"
       person_id: "53242"
@@ -584,6 +615,10 @@ people:
       performer: "Richard Brice"
       person_id: "92553"
       chair: null
+    - instrument: "concert master"
+      performer: "Rick Dolan"
+      person_id: "93315"
+      chair: null
     - instrument: "trumpet"
       performer: "Terry Szor"
       person_id: "103587"
@@ -599,6 +634,10 @@ people:
     - instrument: "Percussion"
       performer: "Larry Spivack"
       person_id: "64804"
+      chair: null
+    - instrument: "Concert Master"
+      performer: "Rick Dolan"
+      person_id: "93315"
       chair: null
     - instrument: "Bass"
       performer: "William Sloat"
@@ -927,6 +966,7 @@ No guest appearances recorded.
 | Composer | Jeffrey Stock |
 | Conductor | Patrick Brady, Patrick S Brady |
 | Lyricist | Susan Birkenhead |
+| Music Arrangements | Michael Kosarin |
 | Music Supervisor | Michael Kosarin |
 | Music orchestrated by | Bruce Coughlin |
 | Musical Director | Patrick Brady |
@@ -1019,22 +1059,31 @@ No guest appearances recorded.
 | Company Manager | David Auster |
 | General Manager | 101 Productions, Ltd. |
 | General Press Representative | Aperture Public Relations |
+| Music Preparation | Emily Grishman Music Preparation |
+| Musical Coordinator | John Miller |
 | Press Associate | Amy Jacobs, Andy Shearer, Jackie Green, John Barlow |
 | Press Representative | Amy Jacobs, Andy Shearer, Boneau  Bryan Brown, Chris Boneau, Jackie Green, John Barlow |
+| Production Coordinator | Alexander Fraser |
 | Production Manager | Peter Fulbright |
 | Production Stage Manager | Arturo E Porazzi |
 | Stage Manager | Gary Mickelson |
+| Synthesizer Programmer | Bruce Samuels |
+| Technical Supervisor | Tech Production Services, Inc. |
 | advertising | Inc. Serino Coyne |
 | assistant company manager | Laura Janik Cronin |
 | assistant stage manager | Cori Gardner |
 | casting | Jay Binder |
 | company manager | David Auster |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| moving light programmer | Kim Grethen |
+| music preparation | Emily Grishman Music Preparation |
+| musical coordinator | John Miller |
 | press associate | Andy Shearer |
 | press representative | Boneau  Bryan Brown |
 | production manager | Peter Fulbright |
 | production stage manager | Arturo E Porazzi |
 | stage manager | Gary Mickelson |
+| technical supervisor | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Orchestra
 
@@ -1042,6 +1091,7 @@ No guest appearances recorded.
 | --- | --- |
 | Bass | William Sloat |
 | Cello | Chungsun Kim |
+| Concert Master | Rick Dolan |
 | Horn | Kate Dennis, Katie Dennis |
 | Keyboard | Patrick Brady, Patrick S Brady |
 | Percussion | Larry Spivack |
@@ -1050,6 +1100,7 @@ No guest appearances recorded.
 | Woodwind | Chuck Wilson, Frank Santagata, Rick Heckman |
 | bass | William Sloat |
 | cello | Chungsun Kim |
+| concert master | Rick Dolan |
 | horn | Katie Dennis |
 | keyboard | Patrick S Brady |
 | trumpet | Terry Szor |
@@ -1064,23 +1115,11 @@ No guest appearances recorded.
 | "Mr. Right" composed | Van Dyke Parks |
 | Based on the play by | Carlet de Chamberlain de Marivaux |
 | Book | James Magruder |
-| Concert Master | Rick Dolan |
 | Lyrics | Susan Birkenhead |
 | Music | Jeffrey Stock |
-| Music Arrangements | Michael Kosarin |
-| Music Preparation | Emily Grishman Music Preparation |
-| Musical Coordinator | John Miller |
 | Photographer | Joan Marcus |
 | Produced In Association with | Alex Hitz, PACE Theatrical Group, Inc., The RFBV Group |
-| Production Coordinator | Alexander Fraser |
 | Promotion | Keith Hurd |
-| Synthesizer Programmer | Bruce Samuels |
-| Technical Supervisor | Tech Production Services, Inc. |
-| concert master | Rick Dolan |
-| moving light programmer | Kim Grethen |
-| music preparation | Emily Grishman Music Preparation |
-| musical coordinator | John Miller |
-| technical supervisor | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

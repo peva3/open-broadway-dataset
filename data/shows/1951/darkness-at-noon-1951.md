@@ -239,6 +239,18 @@ people:
       role: "Costume Design"
       name: "Kenn Barr"
       person_id: "63272"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Frederick Fox"
+      person_id: "36919"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Frederick Fox"
+      person_id: "36919"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Kenn Barr"
+      person_id: "63272"
   producers:
     - role: "associate producer"
       name: "May Kirshner"
@@ -259,6 +271,9 @@ people:
     - role: "production stage manager"
       name: "David Gray Jr."
       person_id: "21791"
+    - role: "assistant to mr. fox"
+      name: "Margery Quitzau"
+      person_id: "72793"
     - role: "assistant stage manager"
       name: "Norman Roland"
       person_id: "85482"
@@ -295,6 +310,9 @@ people:
     - role: "Press Representative"
       name: "Arthur Cantor"
       person_id: "6901"
+    - role: "Production Stage Manager"
+      name: "David Gray Jr."
+      person_id: "21791"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -527,8 +545,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Kenn Barr |
+| Costume Designer | Kenn Barr |
 | Lighting Design | Frederick Fox |
+| Lighting Designer | Frederick Fox |
 | Scenic Design | Frederick Fox |
+| Scenic Designer | Frederick Fox |
 | costume designer | Kenn Barr |
 | lighting designer | Frederick Fox |
 
@@ -549,8 +570,10 @@ No guest appearances recorded.
 | Company Manager | Warren P. Munsell, Jr. |
 | General Manager | Warren P Munsell |
 | Press Representative | Arthur Cantor, Walter Alford, William Fields |
+| Production Stage Manager | David Gray Jr. |
 | Stage Manager | David Gray Jr., William McFadden |
 | assistant stage manager | Norman Roland |
+| assistant to mr. fox | Margery Quitzau |
 | company manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general manager | Warren P Munsell |
 | press representative | William Fields |
@@ -566,7 +589,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Based on the novel | Arthur Koestler |
-| assistant to mr. fox | Margery Quitzau |
 | theatre owner / operator | Herman Bernstein |
 
 ## Box Office
@@ -620,6 +642,7 @@ Flags: `no-understudies`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/darkness-at-noon-1905): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

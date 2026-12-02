@@ -411,6 +411,9 @@ people:
     - role: "stage manager"
       name: "Henry Velez"
       person_id: "46426"
+    - role: "production photographer"
+      name: "Jay Thompson"
+      person_id: "53360"
     - role: "assistant stage manager"
       name: "Joyce O'Brien"
       person_id: "60543"
@@ -423,6 +426,9 @@ people:
     - role: "general manager"
       name: "Robert Kamlot"
       person_id: "94327"
+    - role: "technical supervisor"
+      name: "Inc. Theatrical Services"
+      person_id: "104001"
     - role: "Stage Manager"
       name: "Charles Blackwell"
       person_id: "15985"
@@ -432,6 +438,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Joyce O'Brien"
       person_id: "60543"
+    - role: "Technical Supervisor"
+      name: "Theatrical Services, Inc."
+      person_id: "pbp-theatricalservicesinc"
     - role: "Casting"
       name: "Meg Simon"
       person_id: "77948"
@@ -1158,13 +1167,16 @@ No music credits recorded.
 | General Press Representative | Bill Evans &amp; Associates, Bill Evans +Associates |
 | Production Stage Manager | Henry Velez |
 | Stage Manager | Charles Blackwell, Henry Velez, Jane E Cooper, Martin Herzer |
+| Technical Supervisor | Theatrical Services, Inc. |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Joyce O'Brien |
 | casting | Meg Simon |
 | company manager | Leslie Butler |
 | general manager | Robert Kamlot |
 | general press representative | Bill Evans +Associates |
+| production photographer | Jay Thompson |
 | stage manager | Henry Velez |
+| technical supervisor | Inc. Theatrical Services |
 
 ## Orchestra
 
@@ -1177,10 +1189,7 @@ No orchestra credits recorded.
 | Consultant | Jose Véga |
 | Photographer | Jay Thompson, Martha Swope |
 | Produced in Association with | Center Theatre Group |
-| Technical Supervisor | Theatrical Services, Inc. |
 | consultant | Jose Véga |
-| production photographer | Jay Thompson |
-| technical supervisor | Inc. Theatrical Services |
 | theatre owner / operator | The Messrs Nederlander |
 
 ## Box Office

@@ -491,6 +491,10 @@ people:
       name: "Peter Howard"
       person_id: "89231"
     - department: "music"
+      role: "Music Arrangements"
+      name: "John Berkman"
+      person_id: "56897"
+    - department: "music"
       role: "Vocal Arrangements"
       name: "John Berkman"
       person_id: "56897"
@@ -625,30 +629,57 @@ people:
       name: "\"Bozo\""
       person_id: "pbp-bozo"
   crew:
+    - role: "assistant to mr. brooks"
+      name: "Connie Wexler"
+      person_id: "19480"
     - role: "assistant stage manager"
       name: "Doug Spingler"
       person_id: "25611"
     - role: "production stage manager"
       name: "Frank Hamilton"
       person_id: "35530"
+    - role: "music contractor"
+      name: "Joe Soldo"
+      person_id: "56516"
     - role: "stage manager"
       name: "John Andrews"
       person_id: "56775"
+    - role: "assistant to mr. wexler"
+      name: "John Scheffler"
+      person_id: "58510"
     - role: "casting"
       name: "Larry Goossen"
       person_id: "64707"
+    - role: "assistant to mr. fisher"
+      name: "Marc B Weiss"
+      person_id: "71979"
     - role: "general manager"
       name: "Marvin A Krauss"
       person_id: "75455"
+    - role: "music preparation"
+      name: "Mathilde Pincus"
+      person_id: "76532"
     - role: "advertising"
       name: "Matthew Serino"
       person_id: "76770"
     - role: "general press representative"
       name: "Max Eisen"
       person_id: "77319"
+    - role: "production assistant"
+      name: "Susan Bell"
+      person_id: "102029"
     - role: "press representative"
       name: "Warren Pincus"
       person_id: "109544"
+    - role: "Music Preparation"
+      name: "Mathilde Pincus"
+      person_id: "76532"
+    - role: "Music Preparation"
+      name: "Al Miller"
+      person_id: "pbp-almiller"
+    - role: "Dance Captain"
+      name: "Dennis Cole"
+      person_id: "23016"
     - role: "Production Stage Manager"
       name: "Frank Hamilton"
       person_id: "35530"
@@ -901,6 +932,7 @@ No guest appearances recorded.
 | Incidental Music | Marvin Hamlisch, Peter Howard |
 | Incidental music by | Marvin Hamlisch, Peter Howard |
 | Lyricist | Hal Hackady |
+| Music Arrangements | John Berkman |
 | Music Orchestrations | Ralph Burns |
 | Music orchestrated by | Ralph Burns |
 | Musical Director | John Berkman |
@@ -958,17 +990,25 @@ No guest appearances recorded.
 | Advertising | Ingram Ash, Matthew Serino |
 | Assistant Stage Manager | Ci Herzog, Doug Spingler |
 | Casting | Larry Goossen |
+| Dance Captain | Dennis Cole |
 | General Manager | Marvin A Krauss |
 | General Press Representative | Max Eisen |
+| Music Preparation | Al Miller, Mathilde Pincus |
 | Press Representative | Warren Pincus |
 | Production Stage Manager | Frank Hamilton |
 | Stage Manager | John Andrews |
 | advertising | Matthew Serino |
 | assistant stage manager | Doug Spingler |
+| assistant to mr. brooks | Connie Wexler |
+| assistant to mr. fisher | Marc B Weiss |
+| assistant to mr. wexler | John Scheffler |
 | casting | Larry Goossen |
 | general manager | Marvin A Krauss |
 | general press representative | Max Eisen |
+| music contractor | Joe Soldo |
+| music preparation | Mathilde Pincus |
 | press representative | Warren Pincus |
+| production assistant | Susan Bell |
 | production stage manager | Frank Hamilton |
 | stage manager | John Andrews |
 
@@ -983,19 +1023,10 @@ No orchestra credits recorded.
 | Based on the life of | The Marx Brothers |
 | Book | Arthur Marx, Robert Fisher |
 | Dance Arrangements | Marvin Hamlisch, Peter Howard |
-| Dance Captain | Dennis Cole |
 | Lyrics | Hal Hackady |
 | Music | Larry Grossman |
-| Music Arrangements | John Berkman |
-| Music Preparation | Al Miller, Mathilde Pincus |
 | Music published | Tommy Valando |
 | Musical Contractor | Joe Soldo |
-| assistant to mr. brooks | Connie Wexler |
-| assistant to mr. fisher | Marc B Weiss |
-| assistant to mr. wexler | John Scheffler |
-| music contractor | Joe Soldo |
-| music preparation | Mathilde Pincus |
-| production assistant | Susan Bell |
 | production consultant | Groucho Marx |
 
 ## Box Office

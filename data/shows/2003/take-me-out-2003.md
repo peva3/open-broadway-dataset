@@ -396,12 +396,18 @@ people:
     - role: "stage manager"
       name: "CA Clark"
       person_id: "13882"
+    - role: "assistant to stuart thompson"
+      name: "Caroline Prugh"
+      person_id: "14952"
     - role: "production manager"
       name: "Gene O'Donovan"
       person_id: "38003"
     - role: "general manager"
       name: "James Triner"
       person_id: "52228"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "casting"
       name: "Jordan Thaler"
       person_id: "59268"
@@ -1240,6 +1246,7 @@ No music credits recorded.
 | Production Stage Manager | William Joseph Barnes |
 | Stage Manager | CA Clark |
 | advertising | Inc. Serino Coyne |
+| assistant to stuart thompson | Caroline Prugh |
 | casting | Jordan Thaler |
 | company manager | Shawn M Fertitta |
 | general manager | James Triner |
@@ -1247,6 +1254,7 @@ No music credits recorded.
 | marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press associate | Amy Jacobs |
 | production manager | Gene O'Donovan |
+| production photographer | Joan Marcus |
 | production stage manager | William Joseph Barnes |
 | stage manager | CA Clark |
 
@@ -1260,9 +1268,7 @@ No orchestra credits recorded.
 | --- | --- |
 | Photographer | Joan Marcus |
 | Production Management | Aurora Productions, Gene O'Donovan |
-| assistant to stuart thompson | Caroline Prugh |
 | production management | Aurora Productions |
-| production photographer | Joan Marcus |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

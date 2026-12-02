@@ -642,6 +642,24 @@ people:
     - role: "casting"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "synthesizer programmer"
+      name: "Andrew Barrett"
+      person_id: "4643"
+    - role: "fight captain"
+      name: "Eric Chan"
+      person_id: "31127"
+    - role: "production coordinator"
+      name: "Fred Gallo Jr."
+      person_id: "36409"
+    - role: "technical supervisor"
+      name: "Harris Production Services"
+      person_id: "43656"
+    - role: "dance captain (co-dance captain)"
+      name: "\"i\" Jason Ma"
+      person_id: "53156"
+    - role: "production supervisor"
+      name: "Jeremiah J Harris"
+      person_id: "54704"
     - role: "assistant general manager"
       name: "Kathleen Griffin"
       person_id: "62487"
@@ -660,6 +678,18 @@ people:
     - role: "press representative"
       name: "Shirley+Herz+Associates"
       person_id: "99919"
+    - role: "Captain General Ferriera"
+      name: "Lee Lobenhofer"
+      person_id: "65655"
+    - role: "Synthesizer Programmer"
+      name: "Andrew Barrett"
+      person_id: "4643"
+    - role: "Production Supervisor"
+      name: "Jeremiah J Harris"
+      person_id: "54704"
+    - role: "Production Coordinator"
+      name: "Fred Gallo Jr."
+      person_id: "36409"
     - role: "Production Stage Manager"
       name: "S Randolph Post"
       person_id: "97668"
@@ -672,9 +702,24 @@ people:
     - role: "Stage Manager"
       name: "Donna A Drake"
       person_id: "24428"
+    - role: "Fight Captain"
+      name: "Eric YL Chan"
+      person_id: "31290"
+    - role: "Assistant Fight Captain"
+      name: "Kenji Nakao"
+      person_id: "63270"
+    - role: "Technical Supervisor"
+      name: "Harris Production Services"
+      person_id: "43656"
     - role: "Casting"
       name: "Hughes / Moss Casting"
       person_id: "pbp-hughesmosscasting"
+    - role: "Co - Dance Captain"
+      name: "JoAnn M Hunter"
+      person_id: "55798"
+    - role: "Co - Dance Captain"
+      name: "Jason Ma"
+      person_id: "pbp-jasonma"
     - role: "General Manager"
       name: "Joseph Harris"
       person_id: "59656"
@@ -1081,19 +1126,33 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | LeDonne  Wilner, LeDonne &amp; Wilner |
+| Assistant Fight Captain | Kenji Nakao |
+| Captain General Ferriera | Lee Lobenhofer |
 | Casting | Hughes / Moss Casting |
+| Co - Dance Captain | Jason Ma, JoAnn M Hunter |
 | Company Manager | Robb Lady |
+| Fight Captain | Eric YL Chan |
 | General Manager | Joseph Harris |
 | Press Representative | Shirley+Herz+Associates |
+| Production Coordinator | Fred Gallo Jr. |
 | Production Stage Manager | S Randolph Post |
+| Production Supervisor | Jeremiah J Harris |
 | Stage Manager | Deborah Clelland, Donna A Drake, Michael Pule |
+| Synthesizer Programmer | Andrew Barrett |
+| Technical Supervisor | Harris Production Services |
 | advertising | LeDonne  Wilner |
 | assistant general manager | Kathleen Griffin |
 | casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Robb Lady |
+| dance captain (co-dance captain) | "i" Jason Ma |
+| fight captain | Eric Chan |
 | press representative | Shirley+Herz+Associates |
+| production coordinator | Fred Gallo Jr. |
 | production stage manager | S Randolph Post |
+| production supervisor | Jeremiah J Harris |
 | stage manager | Michael Pule |
+| synthesizer programmer | Andrew Barrett |
+| technical supervisor | Harris Production Services |
 
 ## Orchestra
 
@@ -1110,16 +1169,12 @@ No guest appearances recorded.
 | A Captured Samurai | Tito Abeleda |
 | A Ninja | Andrew Pacho |
 | An Acolyte | Jason Ma |
-| Assistant Fight Captain | Kenji Nakao |
 | Book | John Driver |
-| Captain General Ferriera | Lee Lobenhofer |
 | Catholic Daimyo | Cholsu Kim, Kenji Nakao, Marc Oka |
 | Chimmoko | Kiki Moritsugu |
-| Co - Dance Captain | Jason Ma, JoAnn M Hunter |
 | Dancer | Alan Ariano, Andrew Pacho, Betsy Chang, Cheri Nakamura, Chi en Telemaque, Cholsu Kim, Darren Lee, Deborah Geneviere, Eric YL Chan, Jason Ma, Jenny Woo, JoAnn M Hunter, John Herrera, Kathy Wilhelm, Kenji Nakao, Kiki Moritsugu, Lee Lobenhofer, Linda Igarashi, Marc Oka, Owen Johnston, Ron Navarre, Tina Horii, Tito Abeleda |
 | Digital Sound Effects | Dan Tramon |
 | Father Alvito | John Herrera |
-| Fight Captain | Eric YL Chan |
 | First Samurai Guard | Darren Lee |
 | Fujiko | Leslie Ishii |
 | Gyoko | Freda Foh Shen |
@@ -1137,8 +1192,6 @@ No guest appearances recorded.
 | Osagi | Jason Ma |
 | Osaka Guard | Andrew Pacho, Kenji Nakao |
 | Pieterzoon | Lee Lobenhofer |
-| Production Coordinator | Fred Gallo Jr. |
-| Production Supervisor | Jeremiah J Harris |
 | Red guard of Osaka Castle | Alan Ariano, Marc Oka |
 | Roper | Ron Navarre |
 | Sazuko | Jenny Woo |
@@ -1146,17 +1199,9 @@ No guest appearances recorded.
 | Slattern of the Hovel | Chi en Telemaque, Linda Igarashi, Tina Horii |
 | Sonk | Terry Lehmkuhl |
 | Special Effects | Peter Kunz |
-| Synthesizer Programmer | Andrew Barrett |
 | Taiko Drummer | Jason Ma, Lee Lobenhofer, Leslie Ishii, Marc Oka |
-| Technical Supervisor | Harris Production Services |
 | The Courtier of Osaka | Darren Lee |
 | Third Samurai Guard | Owen Johnston |
-| dance captain (co-dance captain) | "i" Jason Ma |
-| fight captain | Eric Chan |
-| production coordinator | Fred Gallo Jr. |
-| production supervisor | Jeremiah J Harris |
-| synthesizer programmer | Andrew Barrett |
-| technical supervisor | Harris Production Services |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

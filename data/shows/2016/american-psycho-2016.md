@@ -643,6 +643,18 @@ people:
     - role: "casting"
       name: "Telsey + Company"
       person_id: "103384"
+    - role: "Ableton Programmer"
+      name: "David Shrubsole"
+      person_id: "22285"
+    - role: "Drum Programmer"
+      name: "Jim Abbott"
+      person_id: "55429"
+    - role: "Dance Captain"
+      name: "Holly James"
+      person_id: "47153"
+    - role: "Technical Supervisor"
+      name: "Hudson Theatrical Associates"
+      person_id: "47629"
     - role: "Production Stage Manager"
       name: "Arthur Gaffin"
       person_id: "7008"
@@ -691,6 +703,9 @@ people:
     - role: "Digital Marketing"
       name: "Situation Interactive"
       person_id: "100362"
+    - role: "Production Photographer"
+      name: "Jeremy Daniel"
+      person_id: "pbp-jeremydaniel"
     - role: "General Manager"
       name: "Foresight Theatrical"
       person_id: "34423"
@@ -1324,20 +1339,25 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Ableton Programmer | David Shrubsole |
 | Advertising | AKA |
 | Assistant Company Manager | Amy Gahm |
 | Assistant Stage Manager | Jeff Siebert |
 | Casting | Craig Burns, Craig Burns CSA, Telsey + Company |
 | Company Manager | Daniel Hoyos |
+| Dance Captain | Holly James |
 | Digital Marketing | Situation Interactive |
+| Drum Programmer | Jim Abbott |
 | General Manager | Foresight Theatrical |
 | General Press Representative | Jeffrey Richards Associates |
 | Marketing | Type A Marketing |
 | Press Associate | Bill Coyle |
 | Press Representative | Alana Karpoff, Bill Coyle, Hayley Hall, Irene Gandy, Jeffrey Richards Associates, Rachael Singer |
 | Production Manager | Hudson Theatrical Associates |
+| Production Photographer | Jeremy Daniel |
 | Production Stage Manager | Arthur Gaffin |
 | Stage Manager | Jeff Siebert, Lee Micklin |
+| Technical Supervisor | Hudson Theatrical Associates |
 | casting | Telsey + Company |
 | general manager | Foresight Theatrical |
 
@@ -1356,19 +1376,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Ableton Programmer | David Shrubsole |
 | Based on the novel by | Bret Easton Ellis |
 | Book | Roberto Aguirre Sacasa |
 | Copyist | Benjamin Rauhala |
-| Dance Captain | Holly James |
-| Drum Programmer | Jim Abbott |
 | Lyrics | Duncan Sheik |
 | Music | Duncan Sheik |
 | Music Coordinator | John Miller |
 | Produced in cooperation with | Edward R Pressman |
-| Production Photographer | Jeremy Daniel |
 | Special Effects Consultant | Jeremy Chernick |
-| Technical Supervisor | Hudson Theatrical Associates |
 | Video Design | Finn Ross |
 | music and lyrics | Duncan Sheik |
 

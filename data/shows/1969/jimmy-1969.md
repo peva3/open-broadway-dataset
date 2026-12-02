@@ -589,6 +589,10 @@ people:
       name: "Milton Rosenstock"
       person_id: "80129"
     - department: "music"
+      role: "Music Arrangements"
+      name: "Jack Andrews"
+      person_id: "50047"
+    - department: "music"
       role: "Vocal arrangements"
       name: "Milton Rosenstock"
       person_id: "80129"
@@ -725,6 +729,9 @@ people:
     - role: "general manager"
       name: "Al Goldin"
       person_id: "1585"
+    - role: "dance captain"
+      name: "\"ii\" David Evans"
+      person_id: "21714"
     - role: "assistant stage manager"
       name: "Ellen Wittman"
       person_id: "30026"
@@ -749,6 +756,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Ellen Wittman"
       person_id: "30026"
+    - role: "Dance Captain"
+      name: "David Evans"
+      person_id: "21713"
     - role: "General Manager"
       name: "Al Goldin"
       person_id: "1585"
@@ -969,6 +979,7 @@ No guest appearances recorded.
 | --- | --- |
 | Composer | Bill Jacob, Patti Jacob |
 | Lyricist | Bill Jacob, Patti Jacob |
+| Music Arrangements | Jack Andrews |
 | Musical Director | Milton Rosenstock |
 | Vocal arrangements | Milton Rosenstock |
 | Vocal arrangements by | Milton Rosenstock |
@@ -1018,12 +1029,14 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Stage Manager | Ellen Wittman, Jeanna Belkin |
 | Company Manager | G Warren McClane |
+| Dance Captain | David Evans |
 | General Manager | Al Goldin |
 | Press Representative | Marvin Kohn |
 | Production Stage Manager | Bill Ross, William Ross |
 | Stage Manager | Michael Sinclair |
 | assistant stage manager | Ellen Wittman |
 | company manager | G Warren McClane |
+| dance captain | "ii" David Evans |
 | general manager | Al Goldin |
 | press representative | Marvin Kohn |
 | stage manager | Michael Sinclair |
@@ -1040,13 +1053,10 @@ No orchestra credits recorded.
 | Based on "Beau James" | Gene Fowler |
 | Book | Melville Shavelson |
 | Cats Trainer and Handler | Dawn Animal Agency, Inc. |
-| Dance Captain | David Evans |
 | Dance arrangements | John Berkman |
 | Lyrics | Bill Jacob, Patti Jacob |
 | Music | Bill Jacob, Patti Jacob |
-| Music Arrangements | Jack Andrews |
 | Produced in association with | Don Saxon |
-| dance captain | "ii" David Evans |
 
 ## Box Office
 

@@ -122,6 +122,9 @@ people:
     - role: "press representative"
       name: "Ben Kornzweig"
       person_id: "9235"
+    - role: "production assistant"
+      name: "Ethel Wald"
+      person_id: "32220"
     - role: "production stage manager"
       name: "Jose Véga"
       person_id: "59334"
@@ -368,6 +371,7 @@ No music credits recorded.
 | Stage Manager | Joseph Leon |
 | company manager | Max Siegel |
 | press representative | Ben Kornzweig |
+| production assistant | Ethel Wald |
 | production stage manager | Jose Véga |
 | stage manager | Joseph Leon |
 
@@ -381,7 +385,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Miss Palmer's costumes | Valentina |
 | Other costumes designed | Anna Hill Johnstone |
-| production assistant | Ethel Wald |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

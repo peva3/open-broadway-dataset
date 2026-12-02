@@ -314,6 +314,9 @@ people:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "vocal coach"
+      name: "Clive Vinson"
+      person_id: "19191"
     - role: "company manager"
       name: "Jane Tamlyn"
       person_id: "52773"
@@ -329,6 +332,9 @@ people:
     - role: "stage manager"
       name: "Paul Mills Holmes"
       person_id: "87848"
+    - role: "production photographer"
+      name: "Steve Macmillan"
+      person_id: "101542"
     - role: "production stage manager"
       name: "Susie Cordon"
       person_id: "102263"
@@ -338,6 +344,9 @@ people:
     - role: "Stage Manager"
       name: "Paul Mills Holmes"
       person_id: "87848"
+    - role: "Vocal Coach"
+      name: "Clive Vinson"
+      person_id: "19191"
     - role: "General Manager"
       name: "Next Wave Management"
       person_id: "84507"
@@ -940,13 +949,16 @@ No guest appearances recorded.
 | Press Representative | Adrian Bryan Brown, Jackie Green, Jim Sapp, Joshua Ellis, Reva Cooper |
 | Production Stage Manager | Susie Cordon |
 | Stage Manager | Paul Mills Holmes |
+| Vocal Coach | Clive Vinson |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting consultant | Johnson Liff Associates |
 | company manager | Jane Tamlyn |
 | general manager | Next Wave Management |
 | press representative | Jim Sapp |
+| production photographer | Steve Macmillan |
 | production stage manager | Susie Cordon |
 | stage manager | Paul Mills Holmes |
+| vocal coach | Clive Vinson |
 
 ## Orchestra
 
@@ -963,10 +975,7 @@ No orchestra credits recorded.
 | Produced in January 1986 | The Pit |
 | Produced in October 1986 | Ambassadors Theatre |
 | Produced in association with | Jonathan Farkas |
-| Vocal Coach | Clive Vinson |
-| production photographer | Steve Macmillan |
 | theatre owner / operator | Irving Berlin |
-| vocal coach | Clive Vinson |
 
 ## Box Office
 

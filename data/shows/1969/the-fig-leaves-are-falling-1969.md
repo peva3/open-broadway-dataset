@@ -458,6 +458,10 @@ people:
       name: "Eddie Gasper"
       person_id: "26738"
     - department: "design"
+      role: "settings"
+      name: "Jean Eckart"
+      person_id: "53529"
+    - department: "design"
       role: "costume designer"
       name: "\"ii\" Robert Mackintosh"
       person_id: "94480"
@@ -760,6 +764,7 @@ No guest appearances recorded.
 | costume designer | "ii" Robert Mackintosh |
 | lighting designer | Tharon Musser |
 | scenic designer | William Eckart |
+| settings | Jean Eckart |
 
 ## Producing and Management
 
@@ -791,7 +796,6 @@ No orchestra credits recorded.
 | Dance Arrangements | Jack Lee |
 | Lyrics | Allan Sherman |
 | Music | Albert Hague |
-| settings | Jean Eckart |
 
 ## Box Office
 

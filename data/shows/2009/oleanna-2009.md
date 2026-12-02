@@ -234,6 +234,9 @@ people:
     - role: "production stage manager"
       name: "Charles Means"
       person_id: "16737"
+    - role: "production photographer"
+      name: "Craig Schwartz"
+      person_id: "19994"
     - role: "production manager"
       name: "Juniper Street Productions"
       person_id: "61541"
@@ -253,6 +256,9 @@ people:
       name: "Juniper Street Productions"
       person_id: "61541"
     - role: "Production Stage Manager"
+      name: "Charles Means"
+      person_id: "16737"
+    - role: "Fight Captain"
       name: "Charles Means"
       person_id: "16737"
     - role: "Stage Manager"
@@ -511,6 +517,7 @@ No music credits recorded.
 | --- | --- |
 | Advertising | SPOTCo, Inc., SpotCo |
 | Company Manager | Penelope Daulton |
+| Fight Captain | Charles Means |
 | General Manager | Alan Wasser, Allan Williams, Mark D Shacket, Mark Shacket |
 | General Press Representative | The Publicity Office |
 | Marketing | B & B Marketing, B&amp;B Marketing |
@@ -524,6 +531,7 @@ No music credits recorded.
 | general press representative | The Publicity Office |
 | marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production manager | Juniper Street Productions |
+| production photographer | Craig Schwartz |
 | production stage manager | Charles Means |
 | stage manager | Marti McIntosh |
 
@@ -535,9 +543,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Fight Captain | Charles Means |
 | Photographer | Craig Schwartz |
-| production photographer | Craig Schwartz |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

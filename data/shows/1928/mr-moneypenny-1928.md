@@ -408,6 +408,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "One of the Dull Rich"
+      performer: "Miss Cameron"
+      person_id: "ibdbp-misscameron"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -562,6 +569,7 @@ No pre-Broadway engagement recorded.
 | One of the Dull Rich | Edith Babson |
 | One of the Dull Rich | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | One of the Dull Rich | Cameron |
+| One of the Dull Rich | Miss Cameron |
 | One of the Dull Rich | Mackay |
 | Pansy | Audrey Baird |
 | Rose | Helen Spring |
@@ -648,3 +656,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/mr-moneypenny-10749): opening-night credits, orchestra and understudies.

@@ -38,6 +38,10 @@ people:
       role: "sketches/composer/lyricist"
       name: "Henry Myers"
       person_id: "46296"
+    - department: "writing"
+      role: "additional material"
+      name: "Tibor Serly"
+      person_id: "104881"
   producers: []
   crew: []
   orchestra: []
@@ -174,9 +178,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| additional material | Tibor Serly |
+No other credits credits recorded.
 
 ## Box Office
 

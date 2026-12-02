@@ -165,6 +165,10 @@ people:
   standbys: []
   creative:
     - department: "music"
+      role: "music arrangements"
+      name: "Robert Wolinsky"
+      person_id: "95010"
+    - department: "music"
       role: "musical director"
       name: "Wilbur Pauley"
       person_id: "109844"
@@ -176,6 +180,10 @@ people:
       role: "bookwriter"
       name: "Susan Feldman"
       person_id: "102084"
+    - department: "writing"
+      role: "conceiver"
+      name: "Wilbur Pauley"
+      person_id: "109844"
     - department: "writing"
       role: "Book Writer"
       name: "Susan Feldman"
@@ -232,6 +240,10 @@ people:
       role: "sound designer"
       name: "David Schnirman"
       person_id: "22254"
+    - department: "design"
+      role: "settings"
+      name: "Douglas W Schmidt"
+      person_id: "25760"
     - department: "design"
       role: "costume designer"
       name: "Gregory A Gale"
@@ -370,6 +382,9 @@ people:
     - role: "company manager"
       name: "Ellen Rusconi"
       person_id: "29999"
+    - role: "production supervisor"
+      name: "Harris Production Services"
+      person_id: "43656"
     - role: "casting"
       name: "Johnson Liff Associates"
       person_id: "58990"
@@ -379,6 +394,12 @@ people:
     - role: "production stage manager"
       name: "Robert Mark Kalfin"
       person_id: "94496"
+    - role: "Music Preparation"
+      name: "Wayne Hankin"
+      person_id: "pbp-waynehankin"
+    - role: "Production Supervisor"
+      name: "Harris Production Services"
+      person_id: "43656"
     - role: "Production Stage Manager"
       name: "Robert Mark Kalfin"
       person_id: "94496"
@@ -569,6 +590,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Musical Director | Wilbur Pauley |
+| music arrangements | Robert Wolinsky |
 | musical director | Wilbur Pauley |
 
 ## Direction and Choreography
@@ -601,6 +623,7 @@ No guest appearances recorded.
 | Sound Designer | David Schnirman |
 | costume designer | Gregory A Gale |
 | lighting designer | Kirk Bookman |
+| settings | Douglas W Schmidt |
 | sound designer | David Schnirman |
 
 ## Producing and Management
@@ -626,8 +649,10 @@ No guest appearances recorded.
 | General Manager | Robert V Straus, Robert V. Straus Productions |
 | General Press Representative | James LL Morrison |
 | Marketing | Pro-Marketing |
+| Music Preparation | Wayne Hankin |
 | Press Representative | Candi Adams, James LL Morrison & Associates, James Morrison |
 | Production Stage Manager | Robert Mark Kalfin |
+| Production Supervisor | Harris Production Services |
 | Stage Manager | Debora F Porazzi |
 | advertising | Jon Bierman |
 | casting | Johnson Liff Associates |
@@ -636,6 +661,7 @@ No guest appearances recorded.
 | marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Robert Mark Kalfin |
+| production supervisor | Harris Production Services |
 | stage manager | Debora F Porazzi |
 
 ## Orchestra
@@ -652,19 +678,13 @@ No guest appearances recorded.
 | Conception | Susan Feldman |
 | English translations | Wilbur Pauley |
 | Filmmaker | Eric Rodine |
-| Music Preparation | Wayne Hankin |
 | Photographer | Carol Rosegg |
-| Production Supervisor | Harris Production Services |
 | Puppet Design | Stephen Kaplin |
 | Set Design | Douglas W Schmidt |
 | Video Design | Anthony Chase |
-| conceiver | Wilbur Pauley |
 | film sequences | Eric Rodine |
 | multimedia | Richard Law |
-| music arrangements | Robert Wolinsky |
-| production supervisor | Harris Production Services |
 | puppets | Stephen Kaplin |
-| settings | Douglas W Schmidt |
 | theatre owner / operator | Donald Tick |
 
 ## Box Office

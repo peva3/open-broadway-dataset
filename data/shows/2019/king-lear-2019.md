@@ -380,6 +380,9 @@ people:
       name: "Jillian Robbins"
       person_id: "55428"
   crew:
+    - role: "Music Preparation and Copying"
+      name: "Cory Davis"
+      person_id: "pbp-corydavis"
     - role: "Production Stage Manager"
       name: "Kevin Bertolacci"
       person_id: "63593"
@@ -395,6 +398,12 @@ people:
     - role: "Production Props Supervisor"
       name: "Claire Rufiange"
       person_id: "pbp-clairerufiange"
+    - role: "Fight Captain"
+      name: "Ian Lassiter"
+      person_id: "47931"
+    - role: "Vocal Coach"
+      name: "Andrew Wade"
+      person_id: "4817"
     - role: "Company Manager"
       name: "Lizbeth Cone"
       person_id: "68165"
@@ -422,6 +431,9 @@ people:
     - role: "Digital Marketing Consultant"
       name: "Ian Tarbert"
       person_id: "pbp-iantarbert"
+    - role: "Production Photographer"
+      name: "Brigitte Lacombe"
+      person_id: "13003"
   orchestra:
     - instrument: "Violin"
       performer: "Cenovia Cummins"
@@ -786,10 +798,14 @@ No guest appearances recorded.
 | Assistant Stage Manager | Mariah P. Mackenzie |
 | Company Manager | Lizbeth Cone |
 | Digital Marketing Consultant | Ian Tarbert, Tyler Fowler |
+| Fight Captain | Ian Lassiter |
+| Music Preparation and Copying | Cory Davis |
 | Press Representative | DKC/O&amp;M, Marie Bshara, Rick Miramontez |
+| Production Photographer | Brigitte Lacombe |
 | Production Props Supervisor | Claire Rufiange, Ray Wetmore |
 | Production Stage Manager | Kevin Bertolacci |
 | Stage Manager | Lisa Buxbaum |
+| Vocal Coach | Andrew Wade |
 
 ## Orchestra
 
@@ -804,16 +820,12 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Special Effects | Lillis Meeh |
-| Fight Captain | Ian Lassiter |
 | General Management | Joey+Parnes+Productions |
 | Music Coordinator | Seymour Red Press |
-| Music Preparation and Copying | Cory Davis |
 | Original Music | Philip Glass |
 | Production Management | Aurora Productions |
-| Production Photographer | Brigitte Lacombe |
 | Special Effects | Jeremy Chernick |
 | Text Consultant | Michael Sexton |
-| Vocal Coach | Andrew Wade |
 | original score | Philip Glass |
 
 ## Box Office

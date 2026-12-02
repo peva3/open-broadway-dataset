@@ -370,6 +370,9 @@ people:
     - role: "Production Properties Supervisor"
       name: "Kathy FabianPropstar"
       person_id: "62716"
+    - role: "Voice Coach"
+      name: "Kate Wilson"
+      person_id: "62142"
     - role: "General Manager"
       name: "Denise Cooper"
       person_id: "22954"
@@ -391,6 +394,9 @@ people:
     - role: "Press Representative"
       name: "Matt Polk"
       person_id: "76618"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "General Manager, Roundabout Theatre Company"
       name: "Sydney Beers"
       person_id: "102516"
@@ -865,8 +871,10 @@ No music credits recorded.
 | General Press Representative | Polk &amp; Co. |
 | Press Representative | Jeffrey Fauver, Jessica Johnson, Maral Chouljian, Matt Polk, Polk  Co |
 | Production Manager | Aurora Productions |
+| Production Photographer | Joan Marcus |
 | Production Properties Supervisor | Kathy FabianPropstar |
 | Production Stage Manager | Tripp Phillips |
+| Voice Coach | Kate Wilson |
 
 ## Orchestra
 
@@ -879,8 +887,6 @@ No orchestra credits recorded.
 | Chief Administrative Officer, Roundabout Theatre Company | Steve Dow |
 | Original Music | Bob James |
 | Production Management | Aurora Productions |
-| Production Photographer | Joan Marcus |
-| Voice Coach | Kate Wilson |
 | original music | Bob James |
 
 ## Box Office

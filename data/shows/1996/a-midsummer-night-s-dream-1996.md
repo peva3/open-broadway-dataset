@@ -406,6 +406,9 @@ people:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "production supervisor"
+      name: "Alan Hall"
+      person_id: "1834"
     - role: "company manager"
       name: "Diana L Fairbanks"
       person_id: "23290"
@@ -418,9 +421,15 @@ people:
     - role: "stage manager"
       name: "Kate Vinnicombe"
       person_id: "62137"
+    - role: "promotions"
+      name: "Meredith Westgate Moore"
+      person_id: "78242"
     - role: "general manager"
       name: "Roy Gabay"
       person_id: "96533"
+    - role: "Production Supervisor"
+      name: "Alan Hall"
+      person_id: "1834"
     - role: "RSC Production Manager"
       name: "Geoff Locker"
       person_id: "38173"
@@ -443,6 +452,9 @@ people:
       name: "Kirsten Durbrow"
       person_id: "pbp-kirstendurbrow"
     - role: "U.S. Tour General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Promotions"
       name: "Aperture Public Relations"
       person_id: "pbp-aperturepublicrelations"
     - role: "U.S. Tour Press Representative"
@@ -811,6 +823,8 @@ No guest appearances recorded.
 | General Manager | Roy Gabay |
 | Production Manager | Geoff Locker |
 | Production Stage Manager | Eric Lumsden |
+| Production Supervisor | Alan Hall |
+| Promotions | Aperture Public Relations |
 | RSC Marketing (Development) | Michael Simmons |
 | RSC Production Manager | Geoff Locker |
 | RSC Production Stage Manager | Eric Lumsden |
@@ -822,6 +836,8 @@ No guest appearances recorded.
 | general manager | Roy Gabay |
 | production manager | Geoff Locker |
 | production stage manager | Eric Lumsden |
+| production supervisor | Alan Hall |
+| promotions | Meredith Westgate Moore |
 | stage manager | Kate Vinnicombe |
 
 ## Orchestra
@@ -835,12 +851,8 @@ No orchestra credits recorded.
 | Company Voice Work | Andrew Wade, Barbara Houseman |
 | Movement | Sue Lefton |
 | Principal Sponsor of the RSC | Allied Domecq |
-| Production Supervisor | Alan Hall |
-| Promotions | Aperture Public Relations |
 | RSC Tour Manager | Charles Evans |
 | music | Michael Philip Ward |
-| production supervisor | Alan Hall |
-| promotions | Meredith Westgate Moore |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

@@ -439,6 +439,9 @@ people:
     - role: "stage manager"
       name: "Paul Morrison"
       person_id: "87854"
+    - role: "production associate"
+      name: "Virginia Bolen"
+      person_id: "107802"
     - role: "Stage Manager"
       name: "Paul Morrison"
       person_id: "87854"
@@ -679,6 +682,7 @@ No music credits recorded.
 | business manager | Edward Choate |
 | general press representative | Barry Hyams |
 | press representative | Lorella Val Mery |
+| production associate | Virginia Bolen |
 | stage manager | Paul Morrison |
 
 ## Orchestra
@@ -690,7 +694,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Based on "Crime and Punishment" | Fyodor Mikhaylovitch Dostoyevsky |
-| production associate | Virginia Bolen |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

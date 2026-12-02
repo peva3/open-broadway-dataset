@@ -293,12 +293,18 @@ people:
     - role: "production stage manager"
       name: "Martin Gold"
       person_id: "75259"
+    - role: "technical supervisor"
+      name: "Peter Fulbright"
+      person_id: "89162"
     - role: "Production Stage Manager"
       name: "Martin Gold"
       person_id: "75259"
     - role: "Stage Manager"
       name: "John C McNamara"
       person_id: "57037"
+    - role: "Technical Supervisor"
+      name: "Peter Fulbright"
+      person_id: "89162"
     - role: "Casting"
       name: "Elissa Myers"
       person_id: "29459"
@@ -525,12 +531,14 @@ No guest appearances recorded.
 | Press Representative | Keith Sherman &amp; Associates, Keith Sherman Associates |
 | Production Stage Manager | Martin Gold |
 | Stage Manager | John C McNamara, John McNamara |
+| Technical Supervisor | Peter Fulbright |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Elissa Myers |
 | press associate | Joel Dein |
 | press representative | Keith Sherman Associates |
 | production stage manager | Martin Gold |
 | stage manager | John McNamara |
+| technical supervisor | Peter Fulbright |
 
 ## Orchestra
 
@@ -541,8 +549,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced in Association with | Sally Sears |
-| Technical Supervisor | Peter Fulbright |
-| technical supervisor | Peter Fulbright |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

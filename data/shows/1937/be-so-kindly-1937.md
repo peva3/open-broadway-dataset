@@ -127,6 +127,10 @@ people:
       role: "Staging"
       name: "Kenneth MacKenna"
       person_id: "63398"
+    - department: "direction"
+      role: "Director"
+      name: "Kenneth MacKenna"
+      person_id: "63398"
   producers:
     - role: "producer"
       name: "Richard Skinner"
@@ -266,6 +270,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Kenneth MacKenna |
 | Staging | Kenneth MacKenna |
 | director (staging) | Kenneth MacKenna |
 
@@ -327,3 +332,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/be-so-kindly-12194): opening-night credits, orchestra and understudies.

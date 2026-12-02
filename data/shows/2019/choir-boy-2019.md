@@ -386,6 +386,12 @@ people:
     - role: "Casting"
       name: "Kelly Gillespie"
       person_id: "pbp-kellygillespie"
+    - role: "Dance Captain"
+      name: "Jonathan Burke"
+      person_id: "59104"
+    - role: "Song Captain"
+      name: "Nicholas L Ashe"
+      person_id: "84587"
     - role: "Production Manager"
       name: "Celeste Lagrotteria"
       person_id: "pbp-celestelagrotteria"
@@ -422,6 +428,9 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Production Photographer"
+      name: "Matthew Murphy"
+      person_id: "pbp-matthewmurphy"
     - role: "Production Stage Manager"
       name: "Narda E Alcorn"
       person_id: "83700"
@@ -902,11 +911,14 @@ No guest appearances recorded.
 | Associate General Manager | Lindsey Sag |
 | Casting | Kelly Gillespie, Nancy Piccione |
 | Company Manager | Robert Carroll |
+| Dance Captain | Jonathan Burke |
 | General Manager | Florie Seery |
 | General Press Representative | Amy Kass, Aperture Public Relations, Chris Boneau, Melissa Cohen, Michelle Farabaugh |
 | Press Representative | Boneau  Bryan Brown |
 | Production Manager | Celeste Lagrotteria |
+| Production Photographer | Matthew Murphy |
 | Production Stage Manager | Narda Alcorn, Narda E Alcorn |
+| Song Captain | Nicholas L Ashe |
 | Stage Manager | Benjamin E.C. Pfister |
 
 ## Orchestra
@@ -919,12 +931,9 @@ No orchestra credits recorded.
 | --- | --- |
 | Arrangements | Jason Michael Webb |
 | Choroegraphy | Camille A Brown |
-| Dance Captain | Jonathan Burke |
 | Fight Direction | Thomas Schall |
 | Music Direction | Jason Michael Webb |
 | Original Music | Jason Michael Webb |
-| Production Photographer | Matthew Murphy |
-| Song Captain | Nicholas L Ashe |
 | music direction, arrangements, & original music | Jason Michael Webb |
 
 ## Box Office

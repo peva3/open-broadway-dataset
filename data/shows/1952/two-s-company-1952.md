@@ -943,6 +943,15 @@ people:
     - role: "production stage manager"
       name: "Bill Ross"
       person_id: "11259"
+    - role: "assistant to mr. white"
+      name: "Elinor Robbins"
+      person_id: "29358"
+    - role: "production supervisor"
+      name: "John Murray Anderson"
+      person_id: "58216"
+    - role: "assistant to mr. robbins"
+      name: "June Graham"
+      person_id: "61429"
     - role: "assistant stage manager"
       name: "May Muth"
       person_id: "77741"
@@ -952,6 +961,9 @@ people:
     - role: "casting"
       name: "Viola Rubber"
       person_id: "107597"
+    - role: "Production Supervisor"
+      name: "John Murray Anderson"
+      person_id: "58216"
     - role: "Production Stage Manager"
       name: "Bill Ross"
       person_id: "11259"
@@ -1310,10 +1322,14 @@ No guest appearances recorded.
 | General Manager | Clifford Hayman |
 | Press | Lenny Traube |
 | Production Stage Manager | Bill Ross |
+| Production Supervisor | John Murray Anderson |
 | Stage Manager | Perry Bruskin |
 | assistant stage manager | May Muth |
+| assistant to mr. robbins | June Graham |
+| assistant to mr. white | Elinor Robbins |
 | casting | Viola Rubber |
 | production stage manager | Bill Ross |
+| production supervisor | John Murray Anderson |
 | stage manager | Perry Bruskin |
 
 ## Orchestra
@@ -1331,12 +1347,8 @@ No orchestra credits recorded.
 | Lyrics | Ogden Nash |
 | Music | Vernon Duke |
 | Orchestra Contractor | Philip Palmer |
-| Production Supervisor | John Murray Anderson |
 | Scenario for "Roundabout" | Horton Foote, Jerome Robbins |
-| assistant to mr. robbins | June Graham |
-| assistant to mr. white | Elinor Robbins |
 | orchestra contractor | Phil Palmer |
-| production supervisor | John Murray Anderson |
 | theatre owner / operator | Herman Bernstein |
 
 ## Box Office

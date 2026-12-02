@@ -139,9 +139,15 @@ people:
     - role: "assistant stage manager"
       name: "Francoise Du Moulin"
       person_id: "35150"
+    - role: "assistant to aline bernstein"
+      name: "Irene Sharaff"
+      person_id: "48549"
     - role: "stage manager"
       name: "Walter Tupper Jones"
       person_id: "109341"
+    - role: "Assistant to Aline Bernstein"
+      name: "Irene Sharaff"
+      person_id: "48549"
     - role: "Stage Manager"
       name: "Walter Tupper Jones"
       person_id: "109341"
@@ -299,8 +305,10 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Francoise Du Moulin, Landon Herrick |
+| Assistant to Aline Bernstein | Irene Sharaff |
 | Stage Manager | Walter Tupper Jones |
 | assistant stage manager | Francoise Du Moulin |
+| assistant to aline bernstein | Irene Sharaff |
 | business manager | Caroline King Drum |
 | stage manager | Walter Tupper Jones |
 
@@ -312,10 +320,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant to Aline Bernstein | Irene Sharaff |
 | Manager | Caroline King Drum |
 | Revised Translation | Eva LeGallienne, Paul Leyssac |
-| assistant to aline bernstein | Irene Sharaff |
 
 ## Box Office
 

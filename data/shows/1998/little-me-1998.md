@@ -609,6 +609,15 @@ people:
     - role: "stage manager"
       name: "David Sugarman"
       person_id: "22327"
+    - role: "music copyist"
+      name: "Emily Grishman Music Preparation"
+      person_id: "30709"
+    - role: "dance captain"
+      name: "Joey Pizzi"
+      person_id: "56667"
+    - role: "musical coordinator"
+      name: "John Miller"
+      person_id: "58164"
     - role: "production manager"
       name: "Michael Curry"
       person_id: "78568"
@@ -618,6 +627,12 @@ people:
     - role: "production stage manager"
       name: "Perry Cline"
       person_id: "88933"
+    - role: "Musical Coordinator"
+      name: "John Miller"
+      person_id: "58164"
+    - role: "Synthesizer Programmer"
+      name: "Bruce Samuels"
+      person_id: "13243"
     - role: "Production Manager"
       name: "Michael Curry"
       person_id: "78569"
@@ -627,6 +642,9 @@ people:
     - role: "Stage Manager"
       name: "David Sugarman"
       person_id: "22327"
+    - role: "Dance Captain"
+      name: "Joey Pizzi"
+      person_id: "56667"
     - role: "Company Manager"
       name: "Peilin Chou"
       person_id: "88735"
@@ -1175,13 +1193,19 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Nappi / Eliran / Murphy, Ltd. |
 | Company Manager | Peilin Chou |
+| Dance Captain | Joey Pizzi |
 | General Press Representative | Aperture Public Relations |
+| Musical Coordinator | John Miller |
 | Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Erin Dunn, Lisa Arkin |
 | Production Manager | Michael Curry |
 | Production Stage Manager | Perry Cline |
 | Stage Manager | David Sugarman |
+| Synthesizer Programmer | Bruce Samuels |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Peilin Chou |
+| dance captain | Joey Pizzi |
+| music copyist | Emily Grishman Music Preparation |
+| musical coordinator | John Miller |
 | press representative | Boneau  Bryan Brown |
 | production manager | Michael Curry |
 | production stage manager | Perry Cline |
@@ -1215,18 +1239,12 @@ No guest appearances recorded.
 | Book | Neil Simon |
 | Costume Assistant | Mitchell Bloom |
 | Dance Arrangements | David Krane |
-| Dance Captain | Joey Pizzi |
 | Lyrics | Carolyn Leigh |
 | Music | Cy Coleman |
 | Music Copying | Emily Grishman Music Preparation |
-| Musical Coordinator | John Miller |
 | Rehearsal Drummer | Raymond Grappone |
 | Rehearsal Pianist | David Krane, Robert Berman |
 | Roundabout Artistic Associate | Jim Carnahan |
-| Synthesizer Programmer | Bruce Samuels |
-| dance captain | Joey Pizzi |
-| music copyist | Emily Grishman Music Preparation |
-| musical coordinator | John Miller |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

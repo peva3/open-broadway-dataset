@@ -244,6 +244,9 @@ people:
     - role: "assistant company manager"
       name: "Brian Dunbar"
       person_id: "12843"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
     - role: "production stage manager"
       name: "Martin Gold"
       person_id: "75259"
@@ -259,12 +262,21 @@ people:
     - role: "stage manager"
       name: "Steven Shaw"
       person_id: "101708"
+    - role: "technical supervisor"
+      name: "Inc. Theatrical Services"
+      person_id: "104001"
+    - role: "sound consultant"
+      name: "Tom Morse"
+      person_id: "105525"
     - role: "Production Stage Manager"
       name: "Martin Gold"
       person_id: "75259"
     - role: "Stage Manager"
       name: "Bonnie Panson"
       person_id: "12441"
+    - role: "Technical Supervisor"
+      name: "Theatrical Services, Inc."
+      person_id: "pbp-theatricalservicesinc"
     - role: "Casting"
       name: "Meg Simon"
       person_id: "77948"
@@ -651,13 +663,17 @@ No music credits recorded.
 | General Press Representative | Bill Evans &amp; Associates, Bill Evans +Associates |
 | Production Stage Manager | Martin Gold |
 | Stage Manager | Bonnie Panson, Steven Shaw |
+| Technical Supervisor | Theatrical Services, Inc. |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant company manager | Brian Dunbar |
 | casting | Meg Simon |
 | company manager | Noel Gilmore |
 | general manager | Robert Kamlot |
+| production photographer | Martha Swope |
 | production stage manager | Martin Gold |
+| sound consultant | Tom Morse |
 | stage manager | Steven Shaw |
+| technical supervisor | Inc. Theatrical Services |
 
 ## Orchestra
 
@@ -668,10 +684,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Photographer | Martha Swope |
-| Technical Supervisor | Theatrical Services, Inc. |
-| production photographer | Martha Swope |
-| sound consultant | Tom Morse |
-| technical supervisor | Inc. Theatrical Services |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

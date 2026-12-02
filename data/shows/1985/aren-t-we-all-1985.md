@@ -386,6 +386,12 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
+    - role: "New York Production Photographer"
+      name: "Martha Swope"
+      person_id: "75168"
+    - role: "London Production Photographer"
+      name: "Zoë Dominic"
+      person_id: "112643"
     - role: "General Manager"
       name: "Kingwill & Goossen, Inc."
       person_id: "ibdbp-kingwillgoosseninc"
@@ -649,6 +655,8 @@ No guest appearances recorded.
 | Casting | Hughes / Moss Casting |
 | General Manager | Kingwill & Goossen, Inc., Kingwill &amp; Goossen, Inc. |
 | General Press Representative | Adrian Bryan Brown, Cindy Valk, Joshua Ellis, Keith Sherman, Solters / Roskin / Friedman, Inc. |
+| London Production Photographer | Zoë Dominic |
+| New York Production Photographer | Martha Swope |
 | Production Stage Manager | Warren Crane |
 | Stage Manager | William Weaver |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -668,8 +676,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| London Production Photographer | Zoë Dominic |
-| New York Production Photographer | Martha Swope |
 | Produced in Association with | Duncan C Weldon, Jerome Minskoff, Lionel Becker, Paul Gregg |
 | theatre owner / operator | The Messrs Nederlander |
 

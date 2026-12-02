@@ -708,6 +708,10 @@ people:
       name: "Jean Block"
       person_id: "53445"
     - department: "design"
+      role: "settings/costumes"
+      name: "Keith Anderson"
+      person_id: "62958"
+    - department: "design"
       role: "costume designer"
       name: "Keith Anderson"
       person_id: "62958"
@@ -831,6 +835,9 @@ people:
     - role: "general press representative"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "dance captain"
+      name: "Carol Schuberg"
+      person_id: "14821"
     - role: "stage manager"
       name: "Jay Adler"
       person_id: "53230"
@@ -840,12 +847,21 @@ people:
     - role: "assistant stage manager"
       name: "Jim Semmelman"
       person_id: "55554"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
     - role: "production stage manager"
       name: "\"i\" Robert Bennett"
       person_id: "93760"
     - role: "advertising"
       name: "Inc. Serino Coyne"
       person_id: "99323"
+    - role: "technical supervisor"
+      name: "Inc. Theatrical Services"
+      person_id: "104001"
+    - role: "Musical Coordinator"
+      name: "Seymour Red Press"
+      person_id: "99389"
     - role: "Production Stage Manager"
       name: "Robert Bennett"
       person_id: "93759"
@@ -858,9 +874,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Jim Semmelman"
       person_id: "55554"
+    - role: "Technical Supervisor"
+      name: "Theatrical Services, Inc."
+      person_id: "pbp-theatricalservicesinc"
     - role: "Casting"
       name: "Jay Binder"
       person_id: "53242"
+    - role: "Dance Captain"
+      name: "Carol Schuberg"
+      person_id: "14821"
+    - role: "Dance Captain"
+      name: "K Craig Innes"
+      person_id: "61647"
     - role: "General Manager"
       name: "Weiler / Miller / Carrellas"
       person_id: "pbp-weilermillercarrellas"
@@ -1564,6 +1589,7 @@ No guest appearances recorded.
 | costume designer | Keith Anderson |
 | hair designer | Jean Block |
 | lighting designer | Ken Billington |
+| settings/costumes | Keith Anderson |
 | sound designer | Alan Stieb |
 
 ## Producing and Management
@@ -1582,18 +1608,24 @@ No guest appearances recorded.
 | Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Stage Manager | Jim Semmelman, Robin Rumpf |
 | Casting | Jay Binder |
+| Dance Captain | Carol Schuberg, K Craig Innes |
 | General Manager | Weiler / Miller / Carrellas |
 | General Press Representative | The Joshua Ellis Office |
+| Musical Coordinator | Seymour Red Press |
 | Press Representative | Adrian Bryan Brown |
 | Production Stage Manager | Robert Bennett |
 | Stage Manager | Jay Adler |
+| Technical Supervisor | Theatrical Services, Inc. |
 | advertising | Inc. Serino Coyne |
 | assistant stage manager | Jim Semmelman |
 | casting | Jay Binder |
+| dance captain | Carol Schuberg |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| production photographer | Martha Swope |
 | production stage manager | "i" Robert Bennett |
 | stage manager | Jay Adler |
+| technical supervisor | Inc. Theatrical Services |
 
 ## Orchestra
 
@@ -1628,22 +1660,15 @@ No guest appearances recorded.
 | Based on the motion picture "Meet Me in St. Louis" | MGM |
 | Book | Hugh Wheeler |
 | Dance Arrangements | James Raitt |
-| Dance Captain | Carol Schuberg, K Craig Innes |
 | Drummer | John Redsecker |
 | Featured Songs | Kerry Mills, Robert Cole |
 | Lyrics | Hugh Martin, Ralph Blane |
 | Music | Hugh Martin, Ralph Blane |
-| Musical Coordinator | Seymour Red Press |
 | New Lyrics | Hugh Martin, Ralph Blane |
 | Photographer | Martha Swope |
-| Technical Supervisor | Theatrical Services, Inc. |
 | book revisions | Hugh Wheeler |
-| dance captain | Carol Schuberg |
 | drummer | John Redsucker |
 | film sequences | Ashley Lazarus |
-| production photographer | Martha Swope |
-| settings/costumes | Keith Anderson |
-| technical supervisor | Inc. Theatrical Services |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

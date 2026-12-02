@@ -69,6 +69,9 @@ people:
     - role: "general press representative"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "production supervisor"
+      name: "Ellis Island Entertainment"
+      person_id: "30102"
     - role: "advertising"
       name: "Grey Entertainment & Media"
       person_id: "42110"
@@ -81,6 +84,12 @@ people:
     - role: "Production Manager"
       name: "Michel Quesnel"
       person_id: "79360"
+    - role: "Production Supervisor"
+      name: "Ellis Island Entertainment"
+      person_id: "30102"
+    - role: "Production Supervisor"
+      name: "Sam Ellis"
+      person_id: "98076"
     - role: "General Manager"
       name: "Maria Productions, Inc."
       person_id: "pbp-mariaproductionsinc"
@@ -247,10 +256,12 @@ No design credits recorded.
 | General Manager | Maria Productions, Inc. |
 | General Press Representative | Dan Klores Associates, Inc., Diana Kashan |
 | Production Manager | Michel Quesnel |
+| Production Supervisor | Ellis Island Entertainment, Sam Ellis |
 | advertising | Grey Entertainment & Media |
 | general manager | Inc. Maria Productions |
 | general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production manager | Michel Quesnel |
+| production supervisor | Ellis Island Entertainment |
 
 ## Orchestra
 
@@ -265,8 +276,6 @@ No design credits recorded.
 | Music Coordinator | Bill Hayes |
 | Personal Manager | Lévon Sayan |
 | Produced by Arrangement with | Lévon Sayan |
-| Production Supervisor | Ellis Island Entertainment, Sam Ellis |
-| production supervisor | Ellis Island Entertainment |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

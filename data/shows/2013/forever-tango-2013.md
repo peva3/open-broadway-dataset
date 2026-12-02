@@ -270,6 +270,10 @@ people:
       role: "Music orchestrated by"
       name: "Lisandro Adrover"
       person_id: "68071"
+    - department: "writing"
+      role: "conceiver"
+      name: "Luis Bravo"
+      person_id: "70121"
     - department: "direction"
       role: "creator and director"
       name: "Luis Bravo"
@@ -411,9 +415,18 @@ people:
     - role: "press agent"
       name: "O+M Co"
       person_id: "85596"
+    - role: "Dance Captain"
+      name: "Juan Paulo Horvath"
+      person_id: "60594"
     - role: "Production Manager"
       name: "Carlos Diaz"
       person_id: "14503"
+    - role: "Technical Supervisor"
+      name: "Hudson Theatrical Associates"
+      person_id: "47629"
+    - role: "Technical Supervisor"
+      name: "Neil A Mazzella"
+      person_id: "84093"
     - role: "Company Manager"
       name: "Oscar Leguizamón"
       person_id: "86239"
@@ -711,6 +724,7 @@ No guest appearances recorded.
 | Advertising | Serino Coyne |
 | Advertising & Marketing | Serino Coyne |
 | Company Manager | Oscar Leguizamón |
+| Dance Captain | Juan Paulo Horvath |
 | General Manager | Frankel Green Theatrical Management, Joe Watson |
 | General Press Representative | DKC/O&amp;M |
 | Hispanic Marketing & Press Consultant | Publi-City |
@@ -718,6 +732,7 @@ No guest appearances recorded.
 | New York Company Manager | Sammy Ledbetter |
 | Press Representative | Michael Jorgensen, O+M Co, Rick Miramontez, Ryan Ratelle |
 | Production Manager | Carlos Diaz |
+| Technical Supervisor | Hudson Theatrical Associates, Neil A Mazzella |
 | press agent | O+M Co |
 
 ## Orchestra
@@ -737,11 +752,8 @@ No guest appearances recorded.
 | --- | --- |
 | Bandoneon | Carlos Niesi, Eduardo Miceli, Jorge Trivisonno, Victor Lavallén |
 | Creator | Luis Bravo |
-| Dance Captain | Juan Paulo Horvath |
 | Digital Outreach & Website | Serino Coyne |
 | General Management | Frankel Green Theatrical Management, Joe Watson |
-| Technical Supervisor | Hudson Theatrical Associates, Neil A Mazzella |
-| conceiver | Luis Bravo |
 
 ## Box Office
 

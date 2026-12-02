@@ -602,6 +602,10 @@ people:
       name: "Robert Russell Bennett"
       person_id: "94763"
     - department: "music"
+      role: "Music Arrangements"
+      name: "Hans Spialek"
+      person_id: "43127"
+    - department: "music"
       role: "Choral Arrangements"
       name: "Ray Johnson"
       person_id: "91548"
@@ -904,6 +908,7 @@ No guest appearances recorded.
 | Choral arrangements by | Ray Johnson |
 | Composer | Cole Porter |
 | Lyricist | Cole Porter |
+| Music Arrangements | Hans Spialek |
 | Music Arranger | Robert Russell Bennett |
 | composer | Cole Porter |
 | music arranger | Hans Spialek |
@@ -963,7 +968,6 @@ No orchestra credits recorded.
 | Gowns | Jenkins |
 | Lyrics | Cole Porter |
 | Music | Cole Porter |
-| Music Arrangements | Hans Spialek |
 | Revised Book | Howard Lindsay, Russel Crouse |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

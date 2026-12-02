@@ -136,6 +136,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Special music arrangements"
+      name: "Rudolph Bennett"
+      person_id: "96786"
     - department: "writing"
       role: "playwright"
       name: "Paul Zindel"
@@ -227,6 +231,9 @@ people:
     - role: "general press representative"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "production photographer"
+      name: "Bert Andrews"
+      person_id: "9814"
     - role: "assistant stage manager"
       name: "Bill McIntyre"
       person_id: "11208"
@@ -236,6 +243,15 @@ people:
     - role: "stage manager"
       name: "Frank Hartenstein"
       person_id: "35543"
+    - role: "assistant to miss robbins"
+      name: "Karen Roston"
+      person_id: "61830"
+    - role: "assistant to mr. loquasto"
+      name: "Leigh Rand"
+      person_id: "65811"
+    - role: "assistant to mr. skelton"
+      name: "Mark Kruger"
+      person_id: "74691"
     - role: "general manager"
       name: "Ralph Roseman"
       person_id: "91170"
@@ -380,7 +396,9 @@ No guest appearances recorded.
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Special music arrangements | Rudolph Bennett |
 
 ## Direction and Choreography
 
@@ -429,9 +447,13 @@ No music credits recorded.
 | Stage Manager | Frank Hartenstein |
 | advertising | Blaine Thompson |
 | assistant stage manager | Bill McIntyre |
+| assistant to miss robbins | Karen Roston |
+| assistant to mr. loquasto | Leigh Rand |
+| assistant to mr. skelton | Mark Kruger |
 | general manager | Ralph Roseman |
 | general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press representative | Sandra Manley |
+| production photographer | Bert Andrews |
 | stage manager | Frank Hartenstein |
 
 ## Orchestra
@@ -443,12 +465,7 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Photographer | Bert Andrews |
-| Special music arrangements | Rudolph Bennett |
 | Special sound | James Reichert |
-| assistant to miss robbins | Karen Roston |
-| assistant to mr. loquasto | Leigh Rand |
-| assistant to mr. skelton | Mark Kruger |
-| production photographer | Bert Andrews |
 
 ## Box Office
 

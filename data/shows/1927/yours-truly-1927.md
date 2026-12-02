@@ -791,7 +791,10 @@ people:
     - role: "Producer"
       name: "Gene Buck"
       person_id: "37905"
-  crew: []
+  crew:
+    - role: "Production Supervisor"
+      name: "Gene Buck"
+      person_id: "37905"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -835,7 +838,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -1028,7 +1030,9 @@ No guest appearances recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Supervisor | Gene Buck |
 
 ## Orchestra
 
@@ -1041,7 +1045,6 @@ No orchestra credits recorded.
 | Book | Clyde North |
 | Lyrics | Anne Caldwell |
 | Music | Raymond Hubbell |
-| Production Supervisor | Gene Buck |
 
 ## Box Office
 
@@ -1064,7 +1067,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.

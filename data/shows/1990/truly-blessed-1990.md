@@ -259,18 +259,39 @@ people:
     - role: "stage manager"
       name: "Janice C Lane"
       person_id: "52975"
+    - role: "technical supervisor"
+      name: "Jeremiah Harris Associates"
+      person_id: "54703"
     - role: "casting"
       name: "Jillian Childers Hewitt"
       person_id: "55421"
     - role: "production stage manager"
       name: "Kenneth Hanson"
       person_id: "63352"
+    - role: "dance captain"
+      name: "Lawrence Hamilton"
+      person_id: "65307"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
+    - role: "production supervisor"
+      name: "Mortimer Halpern"
+      person_id: "81912"
     - role: "advertising"
       name: "Russek Advertising"
       person_id: "96911"
+    - role: "music contractor"
+      name: "\"Red\" Seymour Press"
+      person_id: "99366"
     - role: "assistant stage manager"
       name: "Tina Fabrique"
       person_id: "105125"
+    - role: "Music Contractor"
+      name: "Seymour Red Press"
+      person_id: "99389"
+    - role: "Production Supervisor"
+      name: "Mortimer V Halpern"
+      person_id: "81921"
     - role: "Production Stage Manager"
       name: "Kenneth Hanson"
       person_id: "63352"
@@ -280,9 +301,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "Tina Fabrique"
       person_id: "105125"
+    - role: "Technical Supervisor"
+      name: "Jeremiah Harris Associates"
+      person_id: "54703"
     - role: "Casting"
       name: "Jillian Childers Hewitt"
       person_id: "55421"
+    - role: "Dance Captain"
+      name: "Lawrence Hamilton"
+      person_id: "65307"
     - role: "General Manager"
       name: "Charlotte W Wilcox"
       person_id: "17391"
@@ -508,18 +535,27 @@ No guest appearances recorded.
 | Advertising | Russek Advertising |
 | Assistant Stage Manager | Tina Fabrique |
 | Casting | Jillian Childers Hewitt |
+| Dance Captain | Lawrence Hamilton |
 | General Manager | Charlotte W Wilcox, Charlotte Wilcox |
 | General Press Representative | The Joshua Ellis Office |
+| Music Contractor | Seymour Red Press |
 | Press Representative | Jackie Green |
 | Production Stage Manager | Kenneth Hanson |
+| Production Supervisor | Mortimer V Halpern |
 | Stage Manager | Janice C Lane |
+| Technical Supervisor | Jeremiah Harris Associates |
 | advertising | Russek Advertising |
 | assistant stage manager | Tina Fabrique |
 | casting | Jillian Childers Hewitt |
+| dance captain | Lawrence Hamilton |
 | general manager | Charlotte W Wilcox |
 | general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| music contractor | "Red" Seymour Press |
+| production photographer | Martha Swope |
 | production stage manager | Kenneth Hanson |
+| production supervisor | Mortimer Halpern |
 | stage manager | Janice C Lane |
+| technical supervisor | Jeremiah Harris Associates |
 
 ## Orchestra
 
@@ -537,20 +573,11 @@ No guest appearances recorded.
 | Additional Music | Reginald Royal |
 | Based on the life of | Mahalia Jackson |
 | Conception | Esther Marrow |
-| Dance Captain | Lawrence Hamilton |
 | Featured Songs | Thomas A. Dorsey |
 | Lyrics | Esther Marrow |
 | Music | Esther Marrow |
-| Music Contractor | Seymour Red Press |
 | Photographer | Eric Stephen Jacobs, Martha Swope |
 | Produced in Association with | Frankie Hewitt |
-| Production Supervisor | Mortimer V Halpern |
-| Technical Supervisor | Jeremiah Harris Associates |
-| dance captain | Lawrence Hamilton |
-| music contractor | "Red" Seymour Press |
-| production photographer | Martha Swope |
-| production supervisor | Mortimer Halpern |
-| technical supervisor | Jeremiah Harris Associates |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

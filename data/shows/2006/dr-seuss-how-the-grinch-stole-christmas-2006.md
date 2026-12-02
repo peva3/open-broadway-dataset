@@ -621,6 +621,10 @@ people:
       name: "Seuss"
       person_id: "25795"
     - department: "writing"
+      role: "conceiver (original)"
+      name: "Jack O'Brien"
+      person_id: "50540"
+    - department: "writing"
       role: "Book Writer"
       name: "Timothy Mason"
       person_id: "105082"
@@ -867,6 +871,9 @@ people:
     - role: "producer"
       name: "Running Subway"
       person_id: "96866"
+    - role: "presenter"
+      name: "Target Stores"
+      person_id: "103096"
     - role: "Associate Producer"
       name: "Joshua Rosenblum"
       person_id: "60370"
@@ -906,6 +913,9 @@ people:
     - role: "Original Producer"
       name: "The Children's Theatre Company"
       person_id: "pbp-thechildrenstheatrecompany"
+    - role: "Presenter"
+      name: "Target Stores"
+      person_id: "103096"
     - role: "Producer"
       name: "Bernie Abrams"
       person_id: "ibdbp-bernieabrams"
@@ -919,15 +929,24 @@ people:
     - role: "assistant company manager"
       name: "Alyssa Mann"
       person_id: "4160"
+    - role: "synthesizer programmer"
+      name: "Bruce Samuels"
+      person_id: "13243"
     - role: "1st assistant stage manager"
       name: "Daniel S Rosokoff"
       person_id: "21055"
     - role: "general manager"
       name: "David Waggett"
       person_id: "22394"
+    - role: "technical supervisor"
+      name: "Don S Gilmore"
+      person_id: "24097"
     - role: "company manager"
       name: "Heidi Neven"
       person_id: "44931"
+    - role: "production supervisor"
+      name: "Jack O'Brien"
+      person_id: "50540"
     - role: "associate company manager"
       name: "Jolie Gabler"
       person_id: "59002"
@@ -937,15 +956,24 @@ people:
     - role: "assistant general manager"
       name: "Kathryn Schwarz"
       person_id: "62688"
+    - role: "dance captain"
+      name: "Kurt Kelly"
+      person_id: "64225"
     - role: "advertising"
       name: "Margeotes Fertitta Powell"
       person_id: "72759"
     - role: "production stage manager"
       name: "Michael Brunner"
       person_id: "78496"
+    - role: "musical coordinator"
+      name: "\"Red\" Seymour Press"
+      person_id: "99366"
     - role: "marketing"
       name: "Tomm Miller"
       person_id: "105699"
+    - role: "Synthesizer Programmer"
+      name: "Bruce Samuels"
+      person_id: "13243"
     - role: "Production Stage Manager"
       name: "Michael Brunner"
       person_id: "78496"
@@ -958,9 +986,15 @@ people:
     - role: "2nd Assistant Stage Manager"
       name: "Dana Williams"
       person_id: "20823"
+    - role: "Technical Supervisor"
+      name: "Don S Gilmore"
+      person_id: "24097"
     - role: "Casting"
       name: "Telsey + Company"
       person_id: "103384"
+    - role: "Dance Captain"
+      name: "Kurt Kelly"
+      person_id: "64225"
     - role: "General Manager"
       name: "Running Subway"
       person_id: "96866"
@@ -1449,8 +1483,10 @@ No guest appearances recorded.
 | Associate Producer | Audrey Geisel, Joshua Rosenblum |
 | Executive Producer | James Sanna |
 | Original Producer | The Children's Theatre Company |
+| Presenter | Target Stores |
 | Producer | Allen Spivak, Bernard Abrams, Bernie Abrams, EMI Music Publishing, Janet Pailet, Jonathan Reinis, MEP, Michael Speyer, Running Subway, Spark Productions, Spark Productions/Maximum Entertainment/Jonathan Reinis |
 | executive producer | James Sanna |
+| presenter | Target Stores |
 | producer | Running Subway |
 
 ## Stage Crew
@@ -1466,20 +1502,28 @@ No guest appearances recorded.
 | Associate Company Manager | Jolie Gabler |
 | Casting | Telsey + Company |
 | Company Manager | Heidi Neven |
+| Dance Captain | Kurt Kelly |
 | General Manager | David Waggett, Running Subway |
 | General Press Representative | Alison Brod, Alison Brod Public Relations, Jodi Hassan, Robin Edlow |
 | Marketing | Tomm Miller |
 | Press Representative | Alison Brod Public Relations |
 | Production Stage Manager | Michael Brunner |
+| Synthesizer Programmer | Bruce Samuels |
+| Technical Supervisor | Don S Gilmore |
 | advertising | Margeotes Fertitta Powell |
 | assistant company manager | Alyssa Mann |
 | assistant general manager | Kathryn Schwarz |
 | associate company manager | Jolie Gabler |
 | company manager | Heidi Neven |
+| dance captain | Kurt Kelly |
 | general manager | David Waggett |
 | marketing | Tomm Miller |
+| musical coordinator | "Red" Seymour Press |
 | press representative | Alison Brod Public |
 | production stage manager | Michael Brunner |
+| production supervisor | Jack O'Brien |
+| synthesizer programmer | Bruce Samuels |
+| technical supervisor | Don S Gilmore |
 
 ## Orchestra
 
@@ -1510,25 +1554,14 @@ No guest appearances recorded.
 | Based on the Production Presented at | The Old Globe Theatre |
 | Based on the book <i>How the Grinch Stole Christmas</i> by | Theodor Seuss Geisel |
 | Book | Timothy Mason |
-| Dance Captain | Kurt Kelly |
 | Lyrics | Timothy Mason |
 | Music | Mel Marvin |
 | Music Coordinator | Seymour Red Press |
 | Music Copying | Emily Grishman Music Preparation |
-| Presenter | Target Stores |
 | Production Creator and Supervisor | Jack O'Brien |
 | Puppet Design | Michael Curry |
 | Special Effects Design | Gregory Meeh |
-| Synthesizer Programmer | Bruce Samuels |
-| Technical Supervisor | Don S Gilmore |
-| conceiver (original) | Jack O'Brien |
-| dance captain | Kurt Kelly |
 | music copying | Emily Grishman Music Preparation |
-| musical coordinator | "Red" Seymour Press |
-| presenter | Target Stores |
-| production supervisor | Jack O'Brien |
-| synthesizer programmer | Bruce Samuels |
-| technical supervisor | Don S Gilmore |
 
 ## Box Office
 

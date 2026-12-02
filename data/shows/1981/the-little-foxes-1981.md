@@ -300,6 +300,9 @@ people:
     - role: "national press representative"
       name: "Charles Cinnamon"
       person_id: "16085"
+    - role: "technical supervisor"
+      name: "Jeremiah J Harris"
+      person_id: "54704"
     - role: "advertising"
       name: "Jon Wilner"
       person_id: "59077"
@@ -318,6 +321,9 @@ people:
     - role: "Stage Manager"
       name: "Brian Meister"
       person_id: "12913"
+    - role: "Technical Supervisor"
+      name: "Jeremiah J Harris"
+      person_id: "54704"
     - role: "Casting"
       name: "Hughes / Moss Casting"
       person_id: "pbp-hughesmosscasting"
@@ -643,6 +649,7 @@ No guest appearances recorded.
 | Press Associate | Patt Dale |
 | Production Stage Manager | Patrick Horrigan |
 | Stage Manager | Brian Meister |
+| Technical Supervisor | Jeremiah J Harris |
 | advertising | Jon Wilner |
 | casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Michael Lonergan |
@@ -651,6 +658,7 @@ No guest appearances recorded.
 | national press representative | Charles Cinnamon |
 | production stage manager | Patrick Horrigan |
 | stage manager | Brian Meister |
+| technical supervisor | Jeremiah J Harris |
 
 ## Orchestra
 
@@ -662,9 +670,7 @@ No orchestra credits recorded.
 | --- | --- |
 | Produced in Association with | Donald C Carter, Jon Cutler |
 | Speech Consultant | Edith Skinner |
-| Technical Supervisor | Jeremiah J Harris |
 | speech consultant | Edith Skinner |
-| technical supervisor | Jeremiah J Harris |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

@@ -149,6 +149,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Nicholas, King of Wallachia"
+      performer: "Herbert Druce"
+      person_id: "ibdbp-herbertdruce"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -167,6 +174,10 @@ people:
       person_id: "19059"
     - department: "direction"
       role: "Staging"
+      name: "Clifford Brooke"
+      person_id: "19059"
+    - department: "direction"
+      role: "Director"
       name: "Clifford Brooke"
       person_id: "19059"
   producers:
@@ -276,6 +287,7 @@ No pre-Broadway engagement recorded.
 | Katerina, Princess of Wallachia | Jessie Royce Landis |
 | Lydia Petrovic | Rose Keane |
 | Nicholas, King of Wallachia | Hubert Druce |
+| Nicholas, King of Wallachia | Herbert Druce |
 | Paul Masoch | Ivan Simpson |
 | Servant | George Haight |
 | Yana Lodoffski | Maria Ziccardi |
@@ -302,6 +314,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Clifford Brooke |
 | Staging | Clifford Brooke |
 | director (staging) | Clifford Brooke |
 
@@ -361,3 +374,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-command-performance-10733): opening-night credits, orchestra and understudies.

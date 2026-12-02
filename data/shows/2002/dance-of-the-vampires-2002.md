@@ -768,33 +768,78 @@ people:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "technical supervisor"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "assistant to michael reed"
+      name: "Adrian Werum"
+      person_id: "1181"
     - role: "press representative"
       name: "Barlow Hartman Public Relations"
       person_id: "8447"
     - role: "casting"
       name: "Inc. Bernard Telsey Casting"
       person_id: "9698"
+    - role: "production supervisor"
+      name: "Bonnie Panson"
+      person_id: "12441"
     - role: "assistant stage manager"
       name: "Bryan Scott Clark"
       person_id: "13312"
+    - role: "dialect coach"
+      name: "Claudia Hill Sparks"
+      person_id: "18844"
+    - role: "moving light programmer"
+      name: "David Arch"
+      person_id: "21499"
     - role: "associate general manager"
       name: "David Auster"
       person_id: "21510"
+    - role: "music preparation"
+      name: "Donald Oliver"
+      person_id: "24345"
     - role: "company manager"
       name: "Elie Landau"
       person_id: "29318"
     - role: "assistant company manager"
       name: "Gregg Arst"
       person_id: "41927"
+    - role: "dance captain"
+      name: "Heather McFadden"
+      person_id: "44880"
     - role: "marketing"
       name: "Hugh Hysell Communications"
       person_id: "47681"
     - role: "stage manager"
       name: "Michael J Passaro"
       person_id: "78797"
+    - role: "musical coordinator"
+      name: "Michael Keller"
+      person_id: "78841"
+    - role: "assistant dance captain"
+      name: "Nathan Peck"
+      person_id: "83941"
+    - role: "production photographer"
+      name: "Paul Kolnik"
+      person_id: "87759"
     - role: "advertising"
       name: "Inc. Spotco"
       person_id: "97728"
+    - role: "promotions"
+      name: "Scott Walton"
+      person_id: "99078"
+    - role: "fight captain"
+      name: "Timothy Warmen"
+      person_id: "105114"
+    - role: "Musical Coordinator"
+      name: "Michael Keller"
+      person_id: "78841"
+    - role: "Music Preparation"
+      name: "Chelsea Music Services, Inc."
+      person_id: "pbp-chelseamusicservicesinc"
+    - role: "Production Supervisor"
+      name: "Bonnie Panson"
+      person_id: "12441"
     - role: "Production Stage Manager"
       name: "Bonnie Panson"
       person_id: "12441"
@@ -807,9 +852,27 @@ people:
     - role: "Assistant Stage Manager"
       name: "Bryan Scott Clark"
       person_id: "13312"
+    - role: "Fight Captain"
+      name: "Brendan King"
+      person_id: "12742"
+    - role: "Fight Captain"
+      name: "Timothy Warmen"
+      person_id: "105114"
+    - role: "Technical Supervisor"
+      name: "Tech Production Services, Inc."
+      person_id: "pbp-techproductionservicesinc"
     - role: "Casting"
       name: "Bernard Telsey"
       person_id: "9697"
+    - role: "Dance Captain"
+      name: "Heather McFadden"
+      person_id: "44880"
+    - role: "Assistant Dance Captain"
+      name: "Nathan Peck"
+      person_id: "83941"
+    - role: "Dialect Coach"
+      name: "Claudia Hill Sparks"
+      person_id: "18844"
     - role: "General Manager"
       name: "101 Productions, Ltd."
       person_id: "pbp-101productionsltd"
@@ -840,10 +903,17 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Promotions"
+      name: "Scott Walton"
+      person_id: "99078"
   orchestra:
     - instrument: "keyboard 1"
       performer: "Adam Ben David"
       person_id: "756"
+      chair: null
+    - instrument: "concert master"
+      performer: "Ann Labin"
+      person_id: "5321"
       chair: null
     - instrument: "percussion"
       performer: "David Rozenblatt"
@@ -900,6 +970,10 @@ people:
     - instrument: "Keyboards"
       performer: "Jim Laev"
       person_id: "55503"
+      chair: null
+    - instrument: "Concert Master"
+      performer: "Ann Labin"
+      person_id: "5321"
       chair: null
     - instrument: "Bass"
       performer: "David Kuhn"
@@ -1321,25 +1395,46 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | SpotCo |
 | Assistant Company Manager | Gregg Arst |
+| Assistant Dance Captain | Nathan Peck |
 | Assistant Stage Manager | Bryan Scott Clark, Jason Brouillard |
 | Casting | Bernard Telsey |
 | Company Manager | Elie Landau |
+| Dance Captain | Heather McFadden |
+| Dialect Coach | Claudia Hill Sparks |
+| Fight Captain | Brendan King, Timothy Warmen |
 | General Manager | 101 Productions, Ltd. |
 | General Press Representative | Barlow Hartman |
 | Marketing | HHC Marketing |
+| Music Preparation | Chelsea Music Services, Inc. |
+| Musical Coordinator | Michael Keller |
 | Press Representative | John Barlow, Michael Hartman, Rob Finn, Wayne Wolfe |
 | Production Stage Manager | Bonnie Panson |
+| Production Supervisor | Bonnie Panson |
+| Promotions | Scott Walton |
 | Stage Manager | Michael J Passaro |
+| Technical Supervisor | Tech Production Services, Inc. |
 | advertising | Inc. Spotco |
 | assistant company manager | Gregg Arst |
+| assistant dance captain | Nathan Peck |
 | assistant stage manager | Bryan Scott Clark |
+| assistant to michael reed | Adrian Werum |
 | associate general manager | David Auster |
 | casting | Inc. Bernard Telsey Casting |
 | company manager | Elie Landau |
+| dance captain | Heather McFadden |
+| dialect coach | Claudia Hill Sparks |
+| fight captain | Timothy Warmen |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | marketing | Hugh Hysell Communications |
+| moving light programmer | David Arch |
+| music preparation | Donald Oliver |
+| musical coordinator | Michael Keller |
 | press representative | Barlow Hartman Public Relations |
+| production photographer | Paul Kolnik |
+| production supervisor | Bonnie Panson |
+| promotions | Scott Walton |
 | stage manager | Michael J Passaro |
+| technical supervisor | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Orchestra
 
@@ -1348,6 +1443,7 @@ No guest appearances recorded.
 | Bass | David Kuhn |
 | Bass Trombone | Morris Kainuma |
 | Cello | Daniel D Miller, Eileen Folson, Peter Prosser |
+| Concert Master | Ann Labin |
 | Drums | Ray Marchica |
 | Flute/Piccolo | Helen Campo |
 | French Horn | Kelly Dent, Roger Wendt, Theo Primis |
@@ -1362,6 +1458,7 @@ No guest appearances recorded.
 | Violin | Dana Ianculovici, Fritz Krakowski, Maura Giannini, Victor Heifets, Wende Namkung |
 | bass trombone | Morris Kainuma |
 | cello | Peter Prosser |
+| concert master | Ann Labin |
 | drums | Ray Marchica |
 | flute/piccolo | Helen Campo |
 | french horn | Roger Wendt |
@@ -1380,46 +1477,23 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Additional Dance Arrangements | Michael Dansicker |
-| Assistant Dance Captain | Nathan Peck |
 | Based on a Film | Roman Polanski |
 | Bat Animatronic | Jim Henson |
 | Book | David Ives, Jim Steinman, Michael Kunze |
-| Concert Master | Ann Labin |
 | Dance Arrangements | Michael Reed |
-| Dance Captain | Heather McFadden |
-| Dialect Coach | Claudia Hill Sparks |
-| Fight Captain | Brendan King, Timothy Warmen |
 | Flying Effects | Paul Rubin, ZFX, Inc. |
 | Illusionist | Rick Sordelet |
 | Lyrics | Jim Steinman |
 | Music | Jim Steinman |
-| Music Preparation | Chelsea Music Services, Inc. |
-| Musical Coordinator | Michael Keller |
 | Original German Book and Lyrics | Michael Kunze |
 | Original Production Presented in Association with | Andrew Braunsberg, Roman Polanski, Rudi Klausnitzer |
 | Original Production Presented in Vienna | Vereinigte Bühnen Wien GmbH |
 | Photographer | Paul Kolnik |
-| Production Supervisor | Bonnie Panson |
-| Promotions | Scott Walton |
 | Prosthetics | Louie Zakarian |
 | Rehearsal Pianist | Adam Ben David, Adrian Werum, Jim Laev, Michael Dansicker |
 | Special Effects | Harlan Silverstein |
-| Technical Supervisor | Tech Production Services, Inc. |
-| assistant dance captain | Nathan Peck |
-| assistant to michael reed | Adrian Werum |
 | book revisions | Jim Steinman |
-| concert master | Ann Labin |
-| dance captain | Heather McFadden |
-| dialect coach | Claudia Hill Sparks |
-| fight captain | Timothy Warmen |
 | lyrics (additional) | Don Black |
-| moving light programmer | David Arch |
-| music preparation | Donald Oliver |
-| musical coordinator | Michael Keller |
-| production photographer | Paul Kolnik |
-| production supervisor | Bonnie Panson |
-| promotions | Scott Walton |
-| technical supervisor | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner / operator | Minskoff Family |
 
 ## Box Office

@@ -487,9 +487,27 @@ people:
     - role: "casting"
       name: "Johnson Liff Associates"
       person_id: "58990"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
+    - role: "dance captain"
+      name: "Mary C Robare"
+      person_id: "75642"
+    - role: "assistant to tony stevens"
+      name: "Scott Taylor"
+      person_id: "99071"
     - role: "assistant stage manager"
       name: "Scott Waara"
       person_id: "99076"
+    - role: "music contractor"
+      name: "\"Red\" Seymour Press"
+      person_id: "99366"
+    - role: "production supervisor"
+      name: "Steven Zweigbaum"
+      person_id: "101734"
+    - role: "Production Supervisor"
+      name: "Steven Zweigbaum"
+      person_id: "101734"
     - role: "Production Stage Manager"
       name: "Jim Woolley"
       person_id: "55595"
@@ -502,6 +520,9 @@ people:
     - role: "Casting"
       name: "Johnson Liff Associates"
       person_id: "58990"
+    - role: "Dance Captain"
+      name: "Mary C Robare"
+      person_id: "75642"
     - role: "General Manager"
       name: "Weiler / Miller Associates"
       person_id: "pbp-weilermillerassociates"
@@ -790,17 +811,24 @@ No guest appearances recorded.
 | Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
 | Assistant Stage Manager | Scott Waara |
 | Casting | Johnson Liff Associates |
+| Dance Captain | Mary C Robare |
 | General Manager | Weiler / Miller Associates |
 | General Press Representative | Fred Nathan &amp; Associates, The Fred Nathan Company, Inc. |
 | Press Assistant | Dennis Crowley |
 | Production Stage Manager | Jim Woolley |
+| Production Supervisor | Steven Zweigbaum |
 | Stage Manager | Ellen Raphael |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Scott Waara |
+| assistant to tony stevens | Scott Taylor |
 | casting | Johnson Liff Associates |
+| dance captain | Mary C Robare |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| music contractor | "Red" Seymour Press |
+| production photographer | Martha Swope |
 | production stage manager | Jim Woolley |
+| production supervisor | Steven Zweigbaum |
 | stage manager | Ellen Raphael |
 
 ## Orchestra
@@ -812,19 +840,12 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Adapted from the classic | Kenneth Grahame |
-| Dance Captain | Mary C Robare |
 | Dramatized | Jane Iredale |
 | Fight Direction | Conal O'Brien |
 | Lyrics | Roger McGough, William Perry |
 | Music | William Perry |
 | Photographer | Martha Swope |
-| Production Supervisor | Steven Zweigbaum |
 | Technical Coordinator | Arthur P Siccardi |
-| assistant to tony stevens | Scott Taylor |
-| dance captain | Mary C Robare |
-| music contractor | "Red" Seymour Press |
-| production photographer | Martha Swope |
-| production supervisor | Steven Zweigbaum |
 | technical coordinator | Arthur Siccardi |
 | theatre owner / operator | The Messrs Nederlander |
 

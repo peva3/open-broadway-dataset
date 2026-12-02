@@ -383,6 +383,9 @@ people:
     - role: "Casting"
       name: "Johnson Liff Associates"
       person_id: "58990"
+    - role: "Production Assistant"
+      name: "Beverly Jenkins"
+      person_id: "10941"
     - role: "General Manager"
       name: "Alan Wasser"
       person_id: "1953"
@@ -910,6 +913,7 @@ No guest appearances recorded.
 | Company Manager | Michael Sanfilippo |
 | General Manager | Alan Wasser |
 | General Press Representative | The Publicity Office |
+| Production Assistant | Beverly Jenkins |
 | Production Stage Manager | Gwendolyn M Gilliam, Marybeth Abel |
 | Stage Manager | Beverly Jenkins, Gwendolyn M Gilliam, Roumel Reaux |
 | Technical Production Manager | Jake Bell, John H. Paull, III |
@@ -991,7 +995,6 @@ No guest appearances recorded.
 | Featured Songs with Lyrics ("What's the Use of Getting Sober") | Busby Meyers |
 | Lyrics | Louis Jordan |
 | Music | Louis Jordan |
-| Production Assistant | Beverly Jenkins |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

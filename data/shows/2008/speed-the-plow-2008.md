@@ -331,6 +331,9 @@ people:
     - role: "casting"
       name: "Inc. Bernard Telsey Casting"
       person_id: "9698"
+    - role: "production photographer"
+      name: "Brigitte Lacombe"
+      person_id: "13003"
     - role: "company manager"
       name: "Bruce Klinger"
       person_id: "13200"
@@ -343,6 +346,9 @@ people:
     - role: "associate general manager"
       name: "John E Gendron"
       person_id: "57344"
+    - role: "technical supervisor"
+      name: "Larry Morley"
+      person_id: "64758"
     - role: "production stage manager"
       name: "Matthew Silver"
       person_id: "76773"
@@ -361,6 +367,9 @@ people:
     - role: "Stage Manager"
       name: "David H Lurie"
       person_id: "21810"
+    - role: "Technical Supervisor"
+      name: "Larry Morley"
+      person_id: "64758"
     - role: "Casting"
       name: "Telsey + Company"
       person_id: "103384"
@@ -394,6 +403,9 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Production Photographer"
+      name: "Brigitte Lacombe"
+      person_id: "13003"
     - role: "Press Representative"
       name: "Jeffrey Richards Associates"
       person_id: "54339"
@@ -752,8 +764,10 @@ No music credits recorded.
 | Interactive Marketing | Situation Interactive, Situation Marketing |
 | Press Associate | Diana Rissetto, Elon Rutberg |
 | Press Representative | Irene Gandy, Jeffrey Richards Associates |
+| Production Photographer | Brigitte Lacombe |
 | Production Stage Manager | Matthew Silver |
 | Stage Manager | David H Lurie |
+| Technical Supervisor | Larry Morley |
 | advertising | Inc. Serino Coyne |
 | associate general manager | John E Gendron |
 | casting | Inc. Bernard Telsey Casting |
@@ -761,8 +775,10 @@ No music credits recorded.
 | general manager | Inc. Richards / Climan |
 | general manager richards / climan, inc. | Tamar Climan |
 | press representative | Irene Gandy |
+| production photographer | Brigitte Lacombe |
 | production stage manager | Matthew Silver |
 | stage manager | David H Lurie |
+| technical supervisor | Larry Morley |
 
 ## Orchestra
 
@@ -773,10 +789,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Presented in Association with | Atlantic Theater Company |
-| Production Photographer | Brigitte Lacombe |
-| Technical Supervisor | Larry Morley |
-| production photographer | Brigitte Lacombe |
-| technical supervisor | Larry Morley |
 
 ## Box Office
 

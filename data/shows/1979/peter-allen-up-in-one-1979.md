@@ -96,6 +96,10 @@ people:
       name: "Marc Shaiman"
       person_id: "72057"
     - department: "music"
+      role: "music arrangements (special arrangements)"
+      name: "Marvin Hamlisch"
+      person_id: "75467"
+    - department: "music"
       role: "Musical Director"
       name: "Marc Shaiman"
       person_id: "72057"
@@ -103,6 +107,26 @@ people:
       role: "Composer"
       name: "Lionello Casucci"
       person_id: "67943"
+    - department: "music"
+      role: "Music Arrangements"
+      name: "Marc Shaiman"
+      person_id: "72057"
+    - department: "writing"
+      role: "additional material"
+      name: "Bruce Vilanch"
+      person_id: "13256"
+    - department: "writing"
+      role: "additional material (music)"
+      name: "Carole Bayer Sager"
+      person_id: "14857"
+    - department: "writing"
+      role: "conceiver"
+      name: "Craig Zadan"
+      person_id: "20012"
+    - department: "writing"
+      role: "Additional material"
+      name: "Bruce Vilanch"
+      person_id: "13256"
     - department: "direction"
       role: "choreographer"
       name: "Betsy Haug"
@@ -193,15 +217,33 @@ people:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "musical coordinator"
+      name: "Earl Shendell"
+      person_id: "26438"
     - role: "associate general manager"
       name: "Gary Gunas"
       person_id: "37708"
+    - role: "production coordinator"
+      name: "Gregory Connell"
+      person_id: "41956"
+    - role: "production supervisor"
+      name: "Janet Beroza"
+      person_id: "52833"
     - role: "general manager"
       name: "Marvin A Krauss"
       person_id: "75455"
+    - role: "production photographer"
+      name: "Roger Greenawalt"
+      person_id: "95388"
     - role: "company manager"
       name: "Sam Pagliaro"
       person_id: "98168"
+    - role: "Musical Coordinator"
+      name: "Earl Shendell"
+      person_id: "26438"
+    - role: "Production Supervisor"
+      name: "Janet Beroza"
+      person_id: "52833"
     - role: "General Manager"
       name: "Marvin A Krauss"
       person_id: "75455"
@@ -328,9 +370,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Composer | Lionello Casucci |
+| Music Arrangements | Marc Shaiman |
 | Musical Director | Marc Shaiman |
 | composer/lyricist | Lionello Casucci |
 | lyricist | Adrienne Anderson |
+| music arrangements (special arrangements) | Marvin Hamlisch |
 | music arranger | Marc Shaiman |
 
 ## Direction and Choreography
@@ -378,11 +422,17 @@ No guest appearances recorded.
 | Company Manager | Sam Pagliaro |
 | General Manager | Marvin A Krauss |
 | General Press Representative | Hunt / Pucci Associates |
+| Musical Coordinator | Earl Shendell |
+| Production Supervisor | Janet Beroza |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate general manager | Gary Gunas |
 | company manager | Sam Pagliaro |
 | general manager | Marvin A Krauss |
 | general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| musical coordinator | Earl Shendell |
+| production coordinator | Gregory Connell |
+| production photographer | Roger Greenawalt |
+| production supervisor | Janet Beroza |
 
 ## Orchestra
 
@@ -394,28 +444,16 @@ No orchestra credits recorded.
 | --- | --- |
 | Additional Music Material | Adrienne Anderson, Marsha Malamet |
 | Additional Musical Material | Carole Bayer Sager |
-| Additional material | Bruce Vilanch |
 | Additional musical material | Dean Pitchford, Jeff Barry, Marvin Hamlisch |
 | Conception | Craig Zadan, Peter Allen |
 | Featured Songs | Irving Berlin, Irving Caesar |
 | Music | Peter Allen |
-| Music Arrangements | Marc Shaiman |
-| Musical Coordinator | Earl Shendell |
 | Photographer | Roger Greenawalt |
 | Playbill And Poster Art Costume | Scooter |
 | Poster Art | Ron Lieberman |
 | Production Crew | Gregory Connell |
-| Production Supervisor | Janet Beroza |
 | Special arrangements | Marvin Hamlisch |
 | Voice of Leon | Vernon Gersch |
-| additional material | Bruce Vilanch |
-| additional material (music) | Carole Bayer Sager |
-| conceiver | Craig Zadan |
-| music arrangements (special arrangements) | Marvin Hamlisch |
-| musical coordinator | Earl Shendell |
-| production coordinator | Gregory Connell |
-| production photographer | Roger Greenawalt |
-| production supervisor | Janet Beroza |
 | theatre owner / operator | David J Cogan |
 
 ## Box Office

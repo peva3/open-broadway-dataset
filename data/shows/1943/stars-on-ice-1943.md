@@ -544,6 +544,10 @@ people:
       role: "Musical Director"
       name: "David Mendoza"
       person_id: "22056"
+    - department: "music"
+      role: "Music Arrangement"
+      name: "Paul Van Loan"
+      person_id: "88061"
     - department: "direction"
       role: "director (staging)"
       name: "Catherine Littlefield"
@@ -792,6 +796,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Music Arrangement | Paul Van Loan |
 | Musical Director | David Mendoza |
 | composer | Paul McGrane |
 | lyricist | Albert Stillman |
@@ -844,7 +849,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Lyrics | Albert Stillman |
 | Music | Paul McGrane, Paul Van Loan |
-| Music Arrangement | Paul Van Loan |
 | Production Staff | Sonart Productions Inc. |
 | Skating Direction | May Judels |
 

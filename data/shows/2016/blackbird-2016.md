@@ -318,6 +318,9 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Production Photographer"
+      name: "Brigitte Lacombe"
+      person_id: "13003"
     - role: "Press Representative"
       name: "Meghan Keating"
       person_id: "pbp-meghankeating"
@@ -712,6 +715,7 @@ No music credits recorded.
 | General Press Representative | DKC/O&amp;M, Philip+Rinaldi+Publicity |
 | Press Representative | Amanda Kaus, Andy Snyder, Ashley Downey, Chris Pineda, Christopher Pineda, Jim Byk, Juliana Hannett, Maddy Ransom, Meghan Keating, Philip Rinaldi, Philip+Rinaldi+Publicity, Rick Miramontez, Scott Braun, Thomas Raynor |
 | Production Manager | Aurora Productions |
+| Production Photographer | Brigitte Lacombe |
 | Production Stage Manager | Jill Cordle |
 | Stage Manager | Morgan R Holbrook |
 
@@ -724,7 +728,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | General Management | Joey+Parnes+Productions |
-| Production Photographer | Brigitte Lacombe |
 
 ## Box Office
 

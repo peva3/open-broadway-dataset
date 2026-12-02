@@ -195,6 +195,9 @@ people:
     - role: "stage manager"
       name: "Judith Elizabeth Lowry"
       person_id: "60690"
+    - role: "production coordinator"
+      name: "Louis D Pietig"
+      person_id: "69034"
     - role: "Production Stage Manager"
       name: "Daniel Morris"
       person_id: "21012"
@@ -391,6 +394,7 @@ No music credits recorded.
 | company manager | Jim Fiore |
 | general manager | Harvey Elliott |
 | press representative | C George Willard |
+| production coordinator | Louis D Pietig |
 | production stage manager | Daniel Morris |
 | stage manager | Judith Elizabeth Lowry |
 
@@ -403,7 +407,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced in Association With | Budd Block |
-| production coordinator | Louis D Pietig |
 | theatre operator | Midtown Theatre Corporation |
 | theatre owner | The Brandt Organization |
 

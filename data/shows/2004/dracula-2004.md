@@ -312,24 +312,45 @@ people:
     - role: "casting"
       name: "Dave Clemmons"
       person_id: "21395"
+    - role: "technical supervisor"
+      name: "Don S Gilmore"
+      person_id: "24097"
     - role: "production stage manager"
       name: "Frank Hartenstein"
       person_id: "35543"
+    - role: "fight captain"
+      name: "Graham Rowat"
+      person_id: "41786"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "stage manager"
       name: "Kelly Martindale"
       person_id: "63094"
     - role: "assistant company manager"
       name: "Kelly Rach"
       person_id: "63104"
+    - role: "promotions"
+      name: "Margery Singer Company"
+      person_id: "72796"
+    - role: "dance captain"
+      name: "Megan Sikora"
+      person_id: "77974"
     - role: "company manager"
       name: "Sandra Carlson"
       person_id: "98469"
     - role: "advertising"
       name: "Inc. Serino Coyne"
       person_id: "99323"
+    - role: "dialect coach"
+      name: "Stephen Gabis"
+      person_id: "101270"
     - role: "press associate"
       name: "Susanne Tighe"
       person_id: "102256"
+    - role: "automated lighting programmer"
+      name: "Tom Celner"
+      person_id: "105328"
   orchestra:
     - instrument: "percussion"
       performer: "Barbara Merjan"
@@ -517,12 +538,19 @@ No guest appearances recorded.
 | advertising | Inc. Serino Coyne |
 | assistant company manager | Kelly Rach |
 | assistant stage manager | Alex Lyu Volckhausen |
+| automated lighting programmer | Tom Celner |
 | casting | Dave Clemmons |
 | company manager | Sandra Carlson |
+| dance captain | Megan Sikora |
+| dialect coach | Stephen Gabis |
+| fight captain | Graham Rowat |
 | press associate | Susanne Tighe |
 | press representative | Boneau  Bryan Brown |
+| production photographer | Joan Marcus |
 | production stage manager | Frank Hartenstein |
+| promotions | Margery Singer Company |
 | stage manager | Kelly Martindale |
+| technical supervisor | Don S Gilmore |
 
 ## Orchestra
 
@@ -537,18 +565,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | associate special effects | Aaron Waitz |
-| automated lighting programmer | Tom Celner |
 | company management assistant | Alissa Zulvergold |
-| dance captain | Megan Sikora |
-| dialect coach | Stephen Gabis |
-| fight captain | Graham Rowat |
 | flying effects | By Foy |
 | key i | Karl Mansfield |
 | period movement consultant | Elizabeth Keen |
-| production photographer | Joan Marcus |
-| promotions | Margery Singer Company |
 | special effects | Chic Silber |
-| technical supervisor | Don S Gilmore |
 
 ## Box Office
 

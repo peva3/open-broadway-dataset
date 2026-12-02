@@ -152,6 +152,10 @@ people:
       role: "Staging"
       name: "Worthington Miner"
       person_id: "112130"
+    - department: "direction"
+      role: "Director"
+      name: "Worthington Miner"
+      person_id: "112130"
   producers:
     - role: "producer"
       name: "Lee Shubert"
@@ -290,6 +294,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Worthington Miner |
 | Staging | Worthington Miner |
 | director (staging) | Worthington Miner |
 
@@ -350,3 +355,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Up Pops the Devil](https://en.wikipedia.org/wiki/Up_Pops_the_Devil) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/up-pops-the-devil-11142): opening-night credits, orchestra and understudies.

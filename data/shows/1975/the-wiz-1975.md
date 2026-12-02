@@ -693,6 +693,9 @@ people:
     - role: "general press representative"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "musical coordinator"
+      name: "Earl Shendell"
+      person_id: "26438"
     - role: "press"
       name: "Elizabeth Rodman"
       person_id: "29734"
@@ -705,6 +708,9 @@ people:
     - role: "casting"
       name: "Johnson Liff Associates"
       person_id: "58990"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
     - role: "advertising"
       name: "Matthew Serino"
       person_id: "76770"
@@ -720,6 +726,21 @@ people:
     - role: "wardrobe supervisor"
       name: "Yvonne Stoney"
       person_id: "112443"
+    - role: "Music Preparation Supervisor"
+      name: "Al Miller"
+      person_id: "pbp-almiller"
+    - role: "Music Preparation Supervisor"
+      name: "Mathilde Pincus"
+      person_id: "76532"
+    - role: "Assistant to Mr. Faison"
+      name: "John Parks"
+      person_id: "58302"
+    - role: "Assistant to Mr. John"
+      name: "Jack Brown"
+      person_id: "50103"
+    - role: "Assistant to Ms. Musser"
+      name: "Richard Winkler"
+      person_id: "93268"
     - role: "Production Stage Manager"
       name: "Charles Blackwell"
       person_id: "15985"
@@ -750,6 +771,9 @@ people:
     - role: "Advertising"
       name: "The Blaine Thompson Agency"
       person_id: "pbp-theblainethompsonagency"
+    - role: "Production Photographer"
+      name: "Martha Swope"
+      person_id: "75168"
     - role: "Production Stage Manager"
       name: "Thomas A Kelly"
       person_id: "104325"
@@ -1445,12 +1469,17 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Matthew Serino, The Blaine Thompson Agency |
+| Assistant to Mr. Faison | John Parks |
+| Assistant to Mr. John | Jack Brown |
+| Assistant to Ms. Musser | Richard Winkler |
 | Casting | Johnson Liff Associates |
 | Company Manager | Susan Bell |
 | General Manager | Emanuel Azenberg, Eugene V Wolsk |
 | General Press Representative | The Merlin Group, Ltd. |
+| Music Preparation Supervisor | Al Miller, Mathilde Pincus |
 | Press Associate | Patt Dale |
 | Press Representative | Sandra Manley |
+| Production Photographer | Martha Swope |
 | Production Stage Manager | Charles Blackwell, Robert D Currie, Thomas A Kelly |
 | Stage Manager | Bob Burland, Donald Christy, Henry Velez, Jerry Laws |
 | advertising | Matthew Serino |
@@ -1458,8 +1487,10 @@ No guest appearances recorded.
 | company manager | Susan Bell |
 | general manager | Eugene V Wolsk |
 | general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| musical coordinator | Earl Shendell |
 | press | Elizabeth Rodman |
 | press representative | Sandra Manley |
+| production photographer | Martha Swope |
 | production stage manager | Robert Currie |
 | stage manager | Henry Velez |
 | wardrobe supervisor | Yvonne Stoney |
@@ -1476,9 +1507,6 @@ No orchestra credits recorded.
 | "Emerald City Ballet (Pssst)" music and lyrics | George Faison |
 | "Everybody Rejoice" music and lyrics by | Luther Vandross |
 | Animal Trainer | Dawn Animal Agency, Inc. |
-| Assistant to Mr. Faison | John Parks |
-| Assistant to Mr. John | Jack Brown |
-| Assistant to Ms. Musser | Richard Winkler |
 | Based on <i>The Wonderful Wizard of Oz</i> by | L Frank Baum |
 | Book | William F Brown |
 | Dance Arrangements | Timothy Graphenreed |
@@ -1487,13 +1515,9 @@ No orchestra credits recorded.
 | Manager | Jose Véga |
 | Music | Charlie Smalls |
 | Music Coordinator | Earl Shendell |
-| Music Preparation Supervisor | Al Miller, Mathilde Pincus |
 | Poster Design | Milton Glazer |
-| Production Photographer | Martha Swope |
 | Special Effects | Ronald Vitelli |
 | manager | Jose Véga |
-| musical coordinator | Earl Shendell |
-| production photographer | Martha Swope |
 
 ## Box Office
 

@@ -272,6 +272,9 @@ people:
     - role: "advertising"
       name: "Ash  LeDonne"
       person_id: "7455"
+    - role: "production supervisor"
+      name: "Bob Borod"
+      person_id: "11940"
     - role: "press representative"
       name: "David Roggensack"
       person_id: "22206"
@@ -293,6 +296,15 @@ people:
     - role: "assistant general manager"
       name: "Nina Skriloff"
       person_id: "84980"
+    - role: "sound consultant"
+      name: "Rob Gorton"
+      person_id: "93598"
+    - role: "Sound Consultant"
+      name: "Rob Gorton"
+      person_id: "93598"
+    - role: "Production Supervisor"
+      name: "Robert L Borod"
+      person_id: "94362"
     - role: "Production Stage Manager"
       name: "Francis X Kuhn"
       person_id: "35105"
@@ -538,6 +550,8 @@ No guest appearances recorded.
 | General Manager | Howard Haines |
 | Press Representative | David Roggensack |
 | Production Stage Manager | Francis X Kuhn |
+| Production Supervisor | Robert L Borod |
+| Sound Consultant | Rob Gorton |
 | Stage Manager | Marc Schlackman |
 | advertising | Ash  LeDonne |
 | assistant general manager | Nina Skriloff |
@@ -546,6 +560,8 @@ No guest appearances recorded.
 | general manager | Howard Haines |
 | press representative | David Roggensack |
 | production stage manager | Francis X Kuhn |
+| production supervisor | Bob Borod |
+| sound consultant | Rob Gorton |
 | stage manager | Marc Schlackman |
 
 ## Orchestra
@@ -559,11 +575,7 @@ No orchestra credits recorded.
 | American Premiere was co-produced in October 1983 by | Annenberg Center, McCarter Theatre |
 | Originally Produced at | Manitoba Theatre Center |
 | Produced in Association with | Samuel Klutznick |
-| Production Supervisor | Robert L Borod |
-| Sound Consultant | Rob Gorton |
 | Technical Coordinator | Arthur P Siccardi |
-| production supervisor | Bob Borod |
-| sound consultant | Rob Gorton |
 | technical coordinator | Arthur Siccardi |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

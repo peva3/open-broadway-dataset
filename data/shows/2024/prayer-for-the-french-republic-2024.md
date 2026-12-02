@@ -265,6 +265,9 @@ people:
     - role: "Properties Supervisor"
       name: "Jessica Zivny"
       person_id: "pbp-jessicazivny"
+    - role: "Vocal Coach"
+      name: "Gigi Buffington"
+      person_id: "pbp-gigibuffington"
     - role: "Interim General Manager, Manhattan Theatre Club"
       name: "Matthew W Krawiec"
       person_id: "76787"
@@ -601,6 +604,7 @@ No music credits recorded.
 | Production Stage Manager | Richard A. Hodge |
 | Properties Supervisor | Jessica Zivny |
 | Stage Manager | Ashley-Rose Galligan |
+| Vocal Coach | Gigi Buffington |
 
 ## Orchestra
 
@@ -612,7 +616,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Artistic Advisor, Manhattan Theatre Club | Kwame Kwei Armah |
 | Production Photography | Jeremy Daniel |
-| Vocal Coach | Gigi Buffington |
 
 ## Box Office
 

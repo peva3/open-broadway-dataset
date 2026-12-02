@@ -471,12 +471,27 @@ people:
     - role: "stage manager"
       name: "Bo Metzler"
       person_id: "11911"
+    - role: "dance captain"
+      name: "Kathy Jennings"
+      person_id: "62722"
+    - role: "production associate"
+      name: "Leon Gast"
+      person_id: "66209"
     - role: "press representative"
       name: "Max Eisen"
       person_id: "77319"
+    - role: "production photographer"
+      name: "Reed Jenkins"
+      person_id: "91947"
     - role: "assistant stage manager"
       name: "Tony Berk"
       person_id: "105843"
+    - role: "production supervisor"
+      name: "Tony Conforti"
+      person_id: "105865"
+    - role: "Production Supervisor"
+      name: "Tony Conforti"
+      person_id: "105865"
     - role: "Production Stage Manager"
       name: "Alisa Adler"
       person_id: "3572"
@@ -486,6 +501,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Tony Berk"
       person_id: "105843"
+    - role: "Dance Captain"
+      name: "Kathy Jennings"
+      person_id: "62722"
     - role: "General Manager"
       name: "Weiler / Miller / Carrellas"
       person_id: "pbp-weilermillercarrellas"
@@ -749,16 +767,22 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Stage Manager | Tony Berk |
 | Company Manager | Barbara Carrellas |
+| Dance Captain | Kathy Jennings |
 | General Manager | Weiler / Miller / Carrellas |
 | Press Associate | Alan Eichler, Maria Somma |
 | Press Representative | Max Eisen |
 | Production Stage Manager | Alisa Adler |
+| Production Supervisor | Tony Conforti |
 | Stage Manager | Bo Metzler |
 | assistant stage manager | Tony Berk |
 | company manager | Barbara Carrellas |
+| dance captain | Kathy Jennings |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press representative | Max Eisen |
+| production associate | Leon Gast |
+| production photographer | Reed Jenkins |
 | production stage manager | Alisa Adler |
+| production supervisor | Tony Conforti |
 | stage manager | Bo Metzler |
 
 ## Orchestra
@@ -776,18 +800,12 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Book | Leo Rost |
-| Dance Captain | Kathy Jennings |
 | Lyrics | Jimmy Horowitz, Leo Rost |
 | Music | Jimmy Horowitz |
 | Photographer | Reed Jenkins |
 | Produced in Association with | Billy Gaff, Howard P. Effron |
-| Production Supervisor | Tony Conforti |
 | Technical Consultant | Mitch Acker |
 | Vocal Consultant | David Sorin Collyer |
-| dance captain | Kathy Jennings |
-| production associate | Leon Gast |
-| production photographer | Reed Jenkins |
-| production supervisor | Tony Conforti |
 | technical consultant | Mitch Acker |
 | theatre operator | Inc. Loubern Broadway |
 

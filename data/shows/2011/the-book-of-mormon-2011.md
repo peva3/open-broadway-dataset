@@ -1537,21 +1537,45 @@ people:
     - role: "general manager"
       name: "\"ii\" David Turner"
       person_id: "22367"
+    - role: "dance captain"
+      name: "Graham Bowen"
+      person_id: "41764"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "production stage manager"
       name: "Karen Moore"
       person_id: "61815"
+    - role: "vocal consultant/coach"
+      name: "Liz Caplan"
+      person_id: "68129"
     - role: "assistant company manager"
       name: "Megan Curren"
       person_id: "77954"
+    - role: "musical coordinator"
+      name: "Michael Keller"
+      person_id: "78841"
     - role: "assistant stage manager"
       name: "Michael P Zaleski"
       person_id: "79040"
     - role: "stage manager"
       name: "Rachel S McCutchen"
       person_id: "90873"
+    - role: "assistant dance captain"
+      name: "Scott Barnhardt"
+      person_id: "98932"
     - role: "advertising"
       name: "SpotcoDrew+Hodges"
       person_id: "100709"
+    - role: "Drum Programmer"
+      name: "Sean McDaniel"
+      person_id: "99153"
+    - role: "Electronic Music Programmer"
+      name: "Randy Cohen"
+      person_id: "91355"
+    - role: "Music Copyist"
+      name: "Emily Grishman Music Preparation"
+      person_id: "30709"
     - role: "Production Stage Manager"
       name: "Karen Moore"
       person_id: "61815"
@@ -1564,6 +1588,12 @@ people:
     - role: "Casting"
       name: "Carrie Gardner"
       person_id: "15107"
+    - role: "Resident Dance Captain"
+      name: "Graham Bowen"
+      person_id: "41764"
+    - role: "Assistant Dance Captain"
+      name: "Asmeret Ghebremichael"
+      person_id: "7506"
     - role: "Company Manager"
       name: "Adam J Miller"
       person_id: "788"
@@ -1624,12 +1654,39 @@ people:
     - role: "Assistant Stage Manager"
       name: "Robbie Young"
       person_id: "93648"
+    - role: "Dance Captain"
+      name: "Joshua Keen"
+      person_id: "pbp-joshuakeen"
+    - role: "Assistant Dance Captain"
+      name: "Joshua Keen"
+      person_id: "pbp-joshuakeen"
+    - role: "Assistant Dance Captain"
+      name: "Scott Barnhardt"
+      person_id: "98932"
+    - role: "Assistant Dance Captain"
+      name: "Jevares Myrick"
+      person_id: "pbp-jevaresmyrick"
+    - role: "Co-Dance Captain"
+      name: "Jevares Myrick"
+      person_id: "pbp-jevaresmyrick"
+    - role: "Assistant Dance Captain"
+      name: "Camille Eanga-Selenge"
+      person_id: "pbp-camilleeangaselenge"
+    - role: "Assistant Dance Captain"
+      name: "CK Edwards"
+      person_id: "13923"
+    - role: "Vocal Coach"
+      name: "Liz Caplan"
+      person_id: "68129"
     - role: "Assistant Stage Manager"
       name: "Rachel Zack"
       person_id: "90888"
     - role: "Assistant Stage Manager"
       name: "Derric Nolte"
       person_id: "23152"
+    - role: "Dance Captain"
+      name: "Corey Hummerston"
+      person_id: "pbp-coreyhummerston"
     - role: "Associate General Manager"
       name: "Adam J Miller"
       person_id: "788"
@@ -7277,33 +7334,46 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | SPOTCo, Inc., Serino Coyne |
 | Assistant Company Manager | Alexa Bishop, Brad Broman, Christopher Taggart, Jasmin Jakobsen, Megan Curren |
+| Assistant Dance Captain | Asmeret Ghebremichael, CK Edwards, Camille Eanga-Selenge, Jevares Myrick, Joshua Keen, Scott Barnhardt |
 | Assistant Stage Manager | Alex Eberle, Derric Nolte, Joyce Davidson, Mandisa Reed, Michael P Zaleski, Rachel Zack, Robbie Young, Sara Cox Bradley |
 | Associate Company Manager | Brittany Weber, James Ogden II, Jasmin Jakobsen, Kristopher Thompson-Bolden, Megan Curren |
 | Associate General Manager | Adam J Miller |
 | Casting | Carrie Gardner |
+| Co-Dance Captain | Jevares Myrick |
 | Company Manager | Adam J Miller, Adam Miller, Caitlyn Thomson, James Lawson, Justin Gleiberman, Shaun Moorman, Spencer Smith |
+| Dance Captain | Corey Hummerston, Joshua Keen |
 | Digital Advertising | SINE Digital |
+| Drum Programmer | Sean McDaniel |
+| Electronic Music Programmer | Randy Cohen |
 | General Manager | David Turner, Stuart Thompson Productions |
 | General Press Representative | Boneau  Bryan Brown |
 | Interactive Marketing | AKA |
 | Marketing | Serino Coyne |
 | Marketing Consultant | Crispin Ollington, Laura Matalon |
 | Marketing, Web Interactive | AKA |
+| Music Copyist | Emily Grishman Music Preparation |
 | Press Associate | Christine Olver, Jim Byk |
 | Press Representative | Aperture Public Relations, Chris Boneau, Christian Heino, Christine Olver, Diane Vadnal, Gerilyn Shur, Jim Byk, Kelly Guiod, Louisa Pancoast, Maddie Greenberg, Michelle Farabaugh, Nathan Souza, Nina Ward, Shane Marshall Brown, The Press Room |
 | Production Manager | Aurora Productions |
 | Production Stage Manager | Glynn David Turner, Karen Moore, Martha Donaldson, Michael P Zaleski |
+| Resident Dance Captain | Graham Bowen |
 | Stage Manager | Michael P Zaleski, Rachel S McCutchen, Sara Cox Bradley |
+| Vocal Coach | Liz Caplan |
 | advertising | SpotcoDrew+Hodges |
 | assistant company manager | Megan Curren |
+| assistant dance captain | Scott Barnhardt |
 | assistant stage manager | Michael P Zaleski |
 | casting | Carrie Gardner |
 | company manager | Adam Miller |
+| dance captain | Graham Bowen |
 | general manager | "ii" David Turner |
 | general press representative | Boneau  Bryan Brown |
+| musical coordinator | Michael Keller |
 | production manager | Aurora Productions |
+| production photographer | Joan Marcus |
 | production stage manager | Karen Moore |
 | stage manager | Rachel S McCutchen |
+| vocal consultant/coach | Liz Caplan |
 
 ## Orchestra
 
@@ -7332,31 +7402,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Dance Captain | Asmeret Ghebremichael, CK Edwards, Camille Eanga-Selenge, Jevares Myrick, Joshua Keen, Scott Barnhardt |
 | Book | Matt Stone, Robert Lopez, Trey Parker |
-| Co-Dance Captain | Jevares Myrick |
-| Dance Captain | Corey Hummerston, Joshua Keen |
 | Digital Outreach | BLT Communications, Serino Coyne |
-| Drum Programmer | Sean McDaniel |
-| Electronic Music Programmer | Randy Cohen |
 | General Management | Adam J Miller, Stuart Thompson Productions, TT Partners, Thompson Turner Productions |
 | Lyrics | Matt Stone, Robert Lopez, Trey Parker |
 | Music | Matt Stone, Robert Lopez, Trey Parker |
 | Music Coordinator | Michael Keller |
-| Music Copyist | Emily Grishman Music Preparation |
 | Music Direction | Cian McCarthy, Justin Mendoza |
 | Music Supervision | Stephen Oremus |
 | Photographer | Joan Marcus, Julieta Cervantes |
 | Production Management | Aurora Productions |
 | Rehearsal Pianist | Brian Usifer |
-| Resident Dance Captain | Graham Bowen |
-| Vocal Coach | Liz Caplan |
-| assistant dance captain | Scott Barnhardt |
-| dance captain | Graham Bowen |
-| musical coordinator | Michael Keller |
-| production photographer | Joan Marcus |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| vocal consultant/coach | Liz Caplan |
 
 ## Box Office
 

@@ -407,27 +407,51 @@ people:
     - role: "company manager"
       name: "Brig Berney"
       person_id: "12997"
+    - role: "costume supervisor (uk)"
+      name: "Claire Murphy"
+      person_id: "18397"
+    - role: "technical supervisor"
+      name: "David Benken"
+      person_id: "21536"
     - role: "casting (us)"
       name: "Jim Carnahan"
       person_id: "55454"
+    - role: "dance captain"
+      name: "Joseph P McDonnell"
+      person_id: "59901"
     - role: "press associate"
       name: "Juliana Hannett"
       person_id: "61120"
     - role: "stage manager"
       name: "Laurie Goldfeder"
       person_id: "65188"
+    - role: "production assistant"
+      name: "Melanie T Morgan"
+      person_id: "78050"
+    - role: "musical coordinator"
+      name: "Michael Keller"
+      person_id: "78841"
     - role: "advertising"
       name: "Inc. Spotco"
       person_id: "97728"
+    - role: "Musical Coordinator"
+      name: "Michael Keller"
+      person_id: "78841"
     - role: "Production Stage Manager"
       name: "Arthur Gaffin"
       person_id: "7008"
     - role: "Stage Manager"
       name: "Laurie Goldfeder"
       person_id: "65188"
+    - role: "Technical Supervisor"
+      name: "David Benken"
+      person_id: "21536"
     - role: "U.S. Casting"
       name: "Jim Carnahan"
       person_id: "55454"
+    - role: "Dance Captain"
+      name: "Joseph P McDonnell"
+      person_id: "59901"
     - role: "General Manager"
       name: "101 Productions, Ltd."
       person_id: "pbp-101productionsltd"
@@ -870,23 +894,31 @@ No guest appearances recorded.
 | Advertising | SPOTCo, Inc., SpotCo |
 | Assistant Company Manager | Bonnie Burke |
 | Company Manager | Brig Berney |
+| Dance Captain | Joseph P McDonnell |
 | General Manager | 101 Productions, Ltd. |
 | General Press Representative | Aperture Public Relations |
 | Marketing | HHC Marketing |
+| Musical Coordinator | Michael Keller |
 | Press Associate | Jim Byk, Juliana Hannett |
 | Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown |
 | Production Stage Manager | Arthur Gaffin |
 | Stage Manager | Laurie Goldfeder |
+| Technical Supervisor | David Benken |
 | U.S. Casting | Jim Carnahan |
 | advertising | Inc. Spotco |
 | assistant company manager | Bonnie Burke |
 | casting (us) | Jim Carnahan |
 | company manager | Brig Berney |
+| costume supervisor (uk) | Claire Murphy |
+| dance captain | Joseph P McDonnell |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| musical coordinator | Michael Keller |
 | press associate | Juliana Hannett |
 | press representative | Boneau  Bryan Brown |
+| production assistant | Melanie T Morgan |
 | production stage manager | Arthur Gaffin |
 | stage manager | Laurie Goldfeder |
+| technical supervisor | David Benken |
 
 ## Orchestra
 
@@ -902,16 +934,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Dance Captain | Joseph P McDonnell |
-| Musical Coordinator | Michael Keller |
 | Playbill Cover Photo | Hugo Glendinning |
-| Technical Supervisor | David Benken |
 | Video Design | Dick Straker, Mesmer, Sven Ortel |
-| costume supervisor (uk) | Claire Murphy |
-| dance captain | Joseph P McDonnell |
-| musical coordinator | Michael Keller |
-| production assistant | Melanie T Morgan |
-| technical supervisor | David Benken |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

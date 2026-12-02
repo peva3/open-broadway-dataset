@@ -284,6 +284,12 @@ people:
     - role: "production stage manager"
       name: "Susan Chase"
       person_id: "102056"
+    - role: "production coordinator"
+      name: "Tatiana Survillo"
+      person_id: "103118"
+    - role: "Production Coordinator"
+      name: "Tatiana Survillo"
+      person_id: "103118"
     - role: "Production Stage Manager"
       name: "Susan Chase"
       person_id: "102056"
@@ -457,8 +463,10 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Press Representative | Lee Solters, Milly Schoenbaum |
+| Production Coordinator | Tatiana Survillo |
 | Production Stage Manager | Susan Chase |
 | press representative | Lee Solters |
+| production coordinator | Tatiana Survillo |
 | production stage manager | Susan Chase |
 
 ## Orchestra
@@ -471,8 +479,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Based on "Medea" | Euripides |
 | Based on the version | Robinson Jeffers |
-| Production Coordinator | Tatiana Survillo |
-| production coordinator | Tatiana Survillo |
 
 ## Box Office
 

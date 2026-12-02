@@ -99,6 +99,10 @@ people:
       role: "Staging"
       name: "Jean Louis Barrault"
       person_id: "53829"
+    - department: "direction"
+      role: "Director"
+      name: "Jean Louis Barrault"
+      person_id: "53829"
     - department: "design"
       role: "scenic designer"
       name: "Jean Denis Malclés"
@@ -109,6 +113,14 @@ people:
       person_id: "53822"
     - department: "design"
       role: "Costume Design"
+      name: "Jean Denis Malclés"
+      person_id: "53822"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jean Denis Malclés"
+      person_id: "53822"
+    - department: "design"
+      role: "Costume Designer"
       name: "Jean Denis Malclés"
       person_id: "53822"
   producers:
@@ -237,6 +249,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Jean Louis Barrault |
 | Staging | Jean Louis Barrault |
 | director (staging) | Jean Louis Barrault |
 
@@ -245,7 +258,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Jean Denis Malclés |
+| Costume Designer | Jean Denis Malclés |
 | Scenic Design | Jean Denis Malclés |
+| Scenic Designer | Jean Denis Malclés |
 | scenic designer | Jean Denis Malclés |
 
 ## Producing and Management
@@ -304,3 +319,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/la-repetition-ou-lamour-puni-2364): opening-night credits, orchestra and understudies.

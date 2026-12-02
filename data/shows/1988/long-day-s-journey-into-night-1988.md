@@ -126,9 +126,17 @@ people:
       name: "Eugene O'Neill"
       person_id: "32404"
     - department: "writing"
+      role: "dramaturg"
+      name: "Gabriella Cody"
+      person_id: "37451"
+    - department: "writing"
       role: "Writer"
       name: "Eugene O'Neill"
       person_id: "32404"
+    - department: "writing"
+      role: "Dramaturg"
+      name: "Gabriella Cody"
+      person_id: "37451"
     - department: "direction"
       role: "director"
       name: "José Quintero"
@@ -234,15 +242,24 @@ people:
     - role: "casting"
       name: "Meg Simon"
       person_id: "77948"
+    - role: "technical supervisor"
+      name: "Neil A Mazzella"
+      person_id: "84093"
     - role: "press representative"
       name: "Owen Levy"
       person_id: "86420"
+    - role: "production photographer"
+      name: "Peter Cunningham"
+      person_id: "89088"
     - role: "Production Stage Manager"
       name: "Mitchell Erickson"
       person_id: "81190"
     - role: "Production Stage Manager"
       name: "John Handy"
       person_id: "57653"
+    - role: "Technical Supervisor"
+      name: "Neil A Mazzella"
+      person_id: "84093"
     - role: "Casting"
       name: "Meg Simon"
       person_id: "77948"
@@ -524,11 +541,14 @@ No music credits recorded.
 | General Manager | Barbara Carrellas |
 | Press Representative | Burnham Callaghan Associates, Owen Levy |
 | Production Stage Manager | John Handy, Mitchell Erickson |
+| Technical Supervisor | Neil A Mazzella |
 | advertising | Inc. Attisano Levine |
 | casting | Meg Simon |
 | general manager | Barbara Carrellas |
 | press representative | Owen Levy |
+| production photographer | Peter Cunningham |
 | production stage manager | John Handy |
+| technical supervisor | Neil A Mazzella |
 
 ## Orchestra
 
@@ -538,15 +558,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Dramaturg | Gabriella Cody |
 | Part of the first | New York International Festival of the Arts |
 | Photographer | Peter Cunningham |
 | Produced in Association with | Elizabeth D White, Irma Oestreicher, Richard Norton, Yale Repertory Theatre |
-| Technical Supervisor | Neil A Mazzella |
 | This production originally mounted by | Yale Repertory Theatre |
-| dramaturg | Gabriella Cody |
-| production photographer | Peter Cunningham |
-| technical supervisor | Neil A Mazzella |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

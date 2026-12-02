@@ -74,7 +74,17 @@ people:
     - role: "Press Representative"
       name: "Phillip Bloom"
       person_id: "89896"
-  orchestra: []
+    - role: "General Manager"
+      name: "Ben Boyar"
+      person_id: "9147"
+    - role: "Press Representative"
+      name: "Philip Bloom"
+      person_id: "ibdbp-philipbloom"
+  orchestra:
+    - instrument: "Drums"
+      performer: "James Crawford"
+      person_id: "ibdbp-jamescrawford"
+      chair: null
   replacements: []
   guest_appearances: []
 box_office:
@@ -116,7 +126,6 @@ flags:
 gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -198,7 +207,8 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Phillip Bloom |
+| General Manager | Ben Boyar |
+| Press Representative | Philip Bloom, Phillip Bloom |
 | Stage Manager | Barnett Owen |
 | general manager | Ben Boyar |
 | press representative | Phillip Bloom |
@@ -206,7 +216,9 @@ No design credits recorded.
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Drums | James Crawford |
 
 ## Other Credits
 
@@ -234,7 +246,6 @@ No plot summary recorded.
 
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
@@ -246,3 +257,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/ruth-draper-and-paul-draper-12575): opening-night credits, orchestra and understudies.

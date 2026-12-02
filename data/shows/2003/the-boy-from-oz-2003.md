@@ -760,24 +760,60 @@ people:
     - role: "associate company manager"
       name: "Connie Yung"
       person_id: "19481"
+    - role: "assistant to mr. long"
+      name: "Donald Sanders"
+      person_id: "24366"
     - role: "production stage manager"
       name: "Eileen F Haggerty"
       person_id: "28749"
+    - role: "promotions"
+      name: "Hugh Hysell Communications"
+      person_id: "47681"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "casting"
       name: "Joseph McConnell"
       person_id: "59833"
+    - role: "music copyist"
+      name: "Kaye Houston Music"
+      person_id: "62914"
     - role: "company manager"
       name: "Lane Marsh"
       person_id: "64572"
+    - role: "musical coordinator"
+      name: "Michael Keller"
+      person_id: "78841"
+    - role: "technical supervisor"
+      name: "Neil A Mazzella"
+      person_id: "84093"
     - role: "stage manager"
       name: "Richard Rauscher"
       person_id: "93074"
+    - role: "assistant to mr. mckinley"
+      name: "Ryan Mackey"
+      person_id: "97545"
     - role: "advertising"
       name: "Inc. Serino Coyne"
       person_id: "99323"
+    - role: "dialect coach"
+      name: "Stephen Gabis"
+      person_id: "101270"
     - role: "assistant stage manager"
       name: "Tina M Newhauser"
       person_id: "105135"
+    - role: "assistant dance captain"
+      name: "Todd Anderson"
+      person_id: "105214"
+    - role: "Musical Coordinator"
+      name: "Michael Keller"
+      person_id: "78841"
+    - role: "Synthesizer Programmer"
+      name: "Jim Abbott"
+      person_id: "55429"
+    - role: "Dance Captain"
+      name: "Jessica Hartman"
+      person_id: "55165"
     - role: "Production Stage Manager"
       name: "Eileen F Haggerty"
       person_id: "28749"
@@ -787,12 +823,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "Tina M Newhauser"
       person_id: "105135"
+    - role: "Technical Supervisor"
+      name: "Neil A Mazzella"
+      person_id: "84093"
     - role: "Casting"
       name: "Dave Clemmons"
       person_id: "21395"
     - role: "Casting"
       name: "Joseph McConnell"
       person_id: "59833"
+    - role: "Assistant Dance Captain"
+      name: "Todd Anderson"
+      person_id: "105214"
+    - role: "Dialect Coach"
+      name: "Stephen Gabis"
+      person_id: "101270"
     - role: "General Manager"
       name: "Albert Poland"
       person_id: "2197"
@@ -861,6 +906,10 @@ people:
       performer: "Jeffrey Kievit"
       person_id: "54311"
       chair: null
+    - instrument: "concert master"
+      performer: "Sylvia D'Avanzo"
+      person_id: "102628"
+      chair: null
     - instrument: "reeds"
       performer: "Ted Nash"
       person_id: "103255"
@@ -876,6 +925,10 @@ people:
     - instrument: "Keyboards"
       performer: "Jim Laev"
       person_id: "55503"
+      chair: null
+    - instrument: "Concert Master"
+      performer: "Sylvia D'Avanzo"
+      person_id: "102628"
       chair: null
     - instrument: "Bass"
       performer: "Cary Potts"
@@ -1806,25 +1859,40 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Serino Coyne, Serino Coyne, Inc. |
+| Assistant Dance Captain | Todd Anderson |
 | Assistant Stage Manager | Tina M Newhauser |
 | Associate Company Manager | Connie Yung |
 | Casting | Dave Clemmons, Dave Clemmons Casting, Joseph McConnell |
 | Company Manager | Lane Marsh, Mark Shacket |
+| Dance Captain | Jessica Hartman |
+| Dialect Coach | Stephen Gabis |
 | General Manager | Albert Poland |
 | General Press Representative | Aperture Public Relations |
 | Marketing | HHC Marketing |
+| Musical Coordinator | Michael Keller |
 | Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Jackie Green, Joe Perrotta |
 | Production Stage Manager | Eileen F Haggerty |
 | Stage Manager | Richard Rauscher |
+| Synthesizer Programmer | Jim Abbott |
+| Technical Supervisor | Neil A Mazzella |
 | advertising | Inc. Serino Coyne |
+| assistant dance captain | Todd Anderson |
 | assistant stage manager | Tina M Newhauser |
+| assistant to mr. long | Donald Sanders |
+| assistant to mr. mckinley | Ryan Mackey |
 | associate company manager | Connie Yung |
 | casting | Joseph McConnell |
 | company manager | Lane Marsh |
+| dialect coach | Stephen Gabis |
 | general manager | Albert Poland |
+| music copyist | Kaye Houston Music |
+| musical coordinator | Michael Keller |
 | press representative | Boneau  Bryan Brown |
+| production photographer | Joan Marcus |
 | production stage manager | Eileen F Haggerty |
+| promotions | Hugh Hysell Communications |
 | stage manager | Richard Rauscher |
+| technical supervisor | Neil A Mazzella |
 
 ## Orchestra
 
@@ -1832,6 +1900,7 @@ No guest appearances recorded.
 | --- | --- |
 | Bass | Cary Potts |
 | Cello | Mairi Dorman Phaneuf, Vivian Israel |
+| Concert Master | Sylvia D'Avanzo |
 | Drums | Brian Brake |
 | Guitars | J McGeehan, JJ McGeehan |
 | Keyboards | Jim Laev, Mark Berman |
@@ -1844,6 +1913,7 @@ No guest appearances recorded.
 | Violin | Cecelia Hobbs Gardner, Fritz Krakowski, Nina Evtuhov, Victor Heifets, Wende Namkung |
 | bass | Cary Potts |
 | cello | Vivian Israel |
+| concert master | Sylvia D'Avanzo |
 | drums | Brian Brake |
 | guitars | J McGeehan |
 | lead trumpet | Jeffrey Kievit |
@@ -1859,33 +1929,16 @@ No guest appearances recorded.
 | --- | --- |
 | Additional Lyrics | A.B. "Banjo" Paterson, Adrienne Anderson, Carole Bayer Sager, Dean Pitchford, Marie Cowan |
 | Additional Music | Burt Bacharach, Christopher Cross, David Foster, Jeff Barry, Marsha Malamet, Michael Callen, Tom Keane |
-| Assistant Dance Captain | Todd Anderson |
 | Book | Martin Sherman |
-| Concert Master | Sylvia D'Avanzo |
 | Consultant | Stephen MacLean |
-| Dance Captain | Jessica Hartman |
-| Dialect Coach | Stephen Gabis |
 | Lyrics | Peter Allen |
 | Music | Peter Allen |
 | Music Copying | Kaye Houston Music |
 | Musical Consultant | Carole Bayer Sager |
-| Musical Coordinator | Michael Keller |
 | Original Book | Nick Enright |
 | Photographer | Joan Marcus |
-| Synthesizer Programmer | Jim Abbott |
-| Technical Supervisor | Neil A Mazzella |
-| assistant dance captain | Todd Anderson |
-| assistant to mr. long | Donald Sanders |
-| assistant to mr. mckinley | Ryan Mackey |
 | book revisions | Martin Sherman |
-| concert master | Sylvia D'Avanzo |
 | consultant | Stephen MacLean |
-| dialect coach | Stephen Gabis |
-| music copyist | Kaye Houston Music |
-| musical coordinator | Michael Keller |
-| production photographer | Joan Marcus |
-| promotions | Hugh Hysell Communications |
-| technical supervisor | Neil A Mazzella |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

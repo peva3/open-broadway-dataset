@@ -168,6 +168,12 @@ people:
     - role: "press associate"
       name: "Madelin Blitzstein"
       person_id: "71285"
+    - role: "production assistant"
+      name: "Virginia Volland"
+      person_id: "108058"
+    - role: "Production Assistant"
+      name: "Virginia Volland"
+      person_id: "108058"
     - role: "Stage Manager"
       name: "Daniel Broun"
       person_id: "20871"
@@ -372,12 +378,14 @@ No music credits recorded.
 | Company Manager | JH Del Bondio, John H. Del Bondio |
 | Press Associate | Madelin Blitzstein |
 | Press Representative | George Ross |
+| Production Assistant | Virginia Volland |
 | Stage Manager | Daniel Broun, Daniel S Broun |
 | assistant stage manager | Bruce Savan |
 | business manager | Edward Choate |
 | company manager | JH Del Bondio |
 | press associate | Madelin Blitzstein |
 | press representative | George Ross |
+| production assistant | Virginia Volland |
 | stage manager | Daniel S Broun |
 
 ## Orchestra
@@ -389,8 +397,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced In Association with | Don Hershey |
-| Production Assistant | Virginia Volland |
-| production assistant | Virginia Volland |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

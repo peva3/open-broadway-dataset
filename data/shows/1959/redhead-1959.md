@@ -446,6 +446,36 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Ruth LaRue, Tilly"
+      performer: "Margery Beddow"
+      person_id: "72765"
+      covers: null
+      start: null
+      end: null
+    - character: "Alfy"
+      performer: "Clifford Fearl"
+      person_id: "19076"
+      covers: null
+      start: null
+      end: null
+    - character: "Jailer"
+      performer: "William Guske"
+      person_id: "110720"
+      covers: null
+      start: null
+      end: null
+    - character: "Inez"
+      performer: "Elaine King"
+      person_id: "28893"
+      covers: null
+      start: null
+      end: null
+    - character: "May"
+      performer: "Patty Wilkes"
+      person_id: "87401"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -481,10 +511,50 @@ people:
       role: "Vocal Arrangements"
       name: "Jay Blackton"
       person_id: "53245"
+    - department: "music"
+      role: "Composer"
+      name: "Albert Hague"
+      person_id: "2098"
+    - department: "music"
+      role: "Lyricist"
+      name: "Dorothy Fields"
+      person_id: "25071"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Philip J Lang"
+      person_id: "89751"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Robert Russell Bennett"
+      person_id: "94763"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Jay Blackton"
+      person_id: "53245"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Frederick Vogelgesang"
+      person_id: "37079"
     - department: "writing"
       role: "bookwriter"
       name: "Sidney Sheldon"
       person_id: "100169"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Herbert Fields"
+      person_id: "46593"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Dorothy Fields"
+      person_id: "25071"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Sidney Sheldon"
+      person_id: "100169"
+    - department: "writing"
+      role: "Book Writer"
+      name: "David Shaw"
+      person_id: "22271"
     - department: "direction"
       role: "director/choreographer"
       name: "Bob Fosse"
@@ -501,6 +571,18 @@ people:
       role: "Entire Production Choreographed"
       name: "Bob Fosse"
       person_id: "11992"
+    - department: "direction"
+      role: "Managing Director of the 46th Street Theatre"
+      name: "Louis A Lotito"
+      person_id: "68977"
+    - department: "direction"
+      role: "Entire Production Choreographed by"
+      name: "Bob Fosse"
+      person_id: "11992"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Donald McKayle"
+      person_id: "24327"
     - department: "design"
       role: "lighting designer"
       name: "Jean Rosenthal"
@@ -511,6 +593,14 @@ people:
       person_id: "53730"
     - department: "design"
       role: "Hair Styles"
+      name: "Ronald Demann"
+      person_id: "95743"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jean Rosenthal"
+      person_id: "53730"
+    - department: "design"
+      role: "Hair Styles by"
       name: "Ronald Demann"
       person_id: "95743"
   producers:
@@ -542,15 +632,30 @@ people:
     - role: "press representative"
       name: "Gertrude Kirschner"
       person_id: "40275"
+    - role: "assistant to mr. ter-arutunian (scenery)"
+      name: "Klaus Holm"
+      person_id: "64071"
+    - role: "production assistant to jean rosenthal"
+      name: "Marian Kinsella"
+      person_id: "73216"
+    - role: "assistant to mr. ter-arutunian (costumes)"
+      name: "Patton Campbell"
+      person_id: "87378"
     - role: "production manager"
       name: "Robert Linden"
       person_id: "94425"
     - role: "stage manager"
       name: "Ross Bowman"
       person_id: "96385"
+    - role: "orchestra personnel manager"
+      name: "Sol Gusikoff"
+      person_id: "100468"
     - role: "assistant stage manager"
       name: "Walter Rinner"
       person_id: "109282"
+    - role: "Orchestra Personnel Manager"
+      name: "Sol Gusikoff"
+      person_id: "100468"
     - role: "Production Manager"
       name: "Robert Linden"
       person_id: "94425"
@@ -575,6 +680,12 @@ people:
     - role: "Advertising"
       name: "Fred Golden"
       person_id: "36413"
+    - role: "Company Manager"
+      name: "David Lawlor Jr."
+      person_id: "21964"
+    - role: "Assistant Stage Manager"
+      name: "Walter Rinner"
+      person_id: "109282"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -910,15 +1021,20 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Alfy | Bob Dixon | Understudy/Swing |
+| Alfy | Clifford Fearl | Understudy/Swing |
 | Essie Whimple | Allyn Ann McLerie | Understudy/Swing |
 | Essie Whimple | Patti Karr | Understudy/Swing |
 | George Poppett | Lee Krieger | Understudy/Swing |
 | Howard Cavanaugh | John Lankston | Understudy/Swing |
+| Inez | Elaine King | Understudy/Swing |
 | Inez | Joan Fagan | Understudy/Swing |
 | Inspector White | Shev Rodgers | Understudy/Swing |
+| Jailer | William Guske | Understudy/Swing |
 | Jailer | Kevin Carlisle | Understudy/Swing |
 | Maude Simpson; Sarah Simpson | Elizabeth Kerr | Understudy/Swing |
 | May | Dee Harless | Understudy/Swing |
+| May | Patty Wilkes | Understudy/Swing |
+| Ruth LaRue, Tilly | Margery Beddow | Understudy/Swing |
 | Sir Charles Willingham | David Gold | Understudy/Swing |
 | Tilly | Liane Plane | Understudy/Swing |
 | Tom Baxter | Jerry LaZarre | Understudy/Swing |
@@ -953,9 +1069,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Frederick Vogelgesang |
+| Composer | Albert Hague |
+| Lyricist | Dorothy Fields |
 | Music Orchestrations | Philip J Lang, Robert Russell Bennett |
 | Musical Director | Jay Blackton |
+| Orchestrator | Philip J Lang, Robert Russell Bennett |
 | Vocal Arrangements | Jay Blackton |
+| Vocal arrangements by | Jay Blackton |
 | composer | Albert Hague |
 | dance music arranger | Roger Adams |
 | orchestrator | Philip J Lang |
@@ -965,8 +1086,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographer | Donald McKayle |
 | Director of Entire Production | Bob Fosse |
 | Entire Production Choreographed | Bob Fosse |
+| Entire Production Choreographed by | Bob Fosse |
+| Managing Director of the 46th Street Theatre | Louis A Lotito |
 | associate choreographer | Donald McKayle |
 | director/choreographer | Bob Fosse |
 
@@ -975,7 +1099,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Hair Styles | Ronald Demann |
+| Hair Styles by | Ronald Demann |
 | Lighting Design | Jean Rosenthal |
+| Lighting Designer | Jean Rosenthal |
 | lighting designer | Jean Rosenthal |
 
 ## Producing and Management
@@ -992,16 +1118,22 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Fred Golden |
-| Company Manager | David Lawlor |
+| Assistant Stage Manager | Walter Rinner |
+| Company Manager | David Lawlor, David Lawlor Jr. |
 | General Manager | Ben F Stein |
+| Orchestra Personnel Manager | Sol Gusikoff |
 | Press Representative | Arthur Cantor, Gertrude Kirschner, Tony Geiss |
 | Production Manager | Robert Linden |
 | Stage Manager | Ross Bowman |
 | advertising representative | Fred Golden |
 | assistant stage manager | Walter Rinner |
+| assistant to mr. ter-arutunian (costumes) | Patton Campbell |
+| assistant to mr. ter-arutunian (scenery) | Klaus Holm |
 | company manager | David Lawlor Jr. |
 | general manager | Ben F Stein |
+| orchestra personnel manager | Sol Gusikoff |
 | press representative | Gertrude Kirschner |
+| production assistant to jean rosenthal | Marian Kinsella |
 | production manager | Robert Linden |
 | stage manager | Ross Bowman |
 
@@ -1017,13 +1149,8 @@ No orchestra credits recorded.
 | Dance Arrangements | Roger Adams |
 | Lyrics | Dorothy Fields |
 | Music | Albert Hague |
-| Orchestra Personnel Manager | Sol Gusikoff |
 | Production Design | Rouben Ter Arutunian |
-| assistant to mr. ter-arutunian (costumes) | Patton Campbell |
-| assistant to mr. ter-arutunian (scenery) | Klaus Holm |
-| orchestra personnel manager | Sol Gusikoff |
 | production | Rouben Ter Arutunian |
-| production assistant to jean rosenthal | Marian Kinsella |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office
@@ -1069,4 +1196,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Redhead (musical)](https://en.wikipedia.org/wiki/Redhead_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/redhead-2071): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

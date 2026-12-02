@@ -290,6 +290,9 @@ people:
     - role: "Stage Manager"
       name: "Kelly Levy"
       person_id: "pbp-kellylevy"
+    - role: "Dialect Coach"
+      name: "Kate Wilson"
+      person_id: "62142"
     - role: "General Manager"
       name: "Seth Shepsle"
       person_id: "99347"
@@ -314,6 +317,9 @@ people:
     - role: "Advertising"
       name: "RPM"
       person_id: "pbp-rpm"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "2ST General Manager"
       name: "Seth Shepsle"
       person_id: "99347"
@@ -707,10 +713,12 @@ No music credits recorded.
 | Advertising | RPM |
 | Casting | Adam Caldwell, Adam Caldwell, CSA, Karyn Casl, Karyn Casl, CSA, Telsey + Company, William Cantler, William Cantler CSA |
 | Company Manager | Jonathan Whitton |
+| Dialect Coach | Kate Wilson |
 | General Manager | Seth Shepsle |
 | General Press Representative | Polk &amp; Co. |
 | Press Representative | Kelly Stotmeister, Lauren Murphy, Matt Polk, Polk  Co, Tom D'Ambrosio |
 | Production Manager | Bethany Weinstein Stewert |
+| Production Photographer | Joan Marcus |
 | Production Stage Manager | Barclay Stiff |
 | Stage Manager | Kelly Levy |
 | casting | Telsey + Company |
@@ -722,10 +730,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Dialect Coach | Kate Wilson |
-| Production Photographer | Joan Marcus |
+No other credits credits recorded.
 
 ## Box Office
 

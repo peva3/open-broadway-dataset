@@ -441,6 +441,9 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "Press Representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
@@ -994,6 +997,7 @@ No music credits recorded.
 | General Manager | Florie Seery |
 | General Press Representative | Aperture Public Relations |
 | Press Representative | Aaron Meier, Boneau  Bryan Brown, Chris Boneau, Melissa Cohen, Michelle Farabaugh |
+| Production Photographer | Joan Marcus |
 | Production Stage Manager | James Latus |
 | Stage Manager | Laura Wilson |
 | associate general manager | Lindsey Sag |
@@ -1011,7 +1015,6 @@ No orchestra credits recorded.
 | Fight Direction | Thomas Schall |
 | Original Music | Bill Sims, Jr. |
 | Producing Fund Partner | Andrew Martin Weber |
-| Production Photographer | Joan Marcus |
 | Production in association with | Eric Falkenstein, John Legend, Kenneth Wirth, Mike Jackson, Ron Simons |
 
 ## Box Office

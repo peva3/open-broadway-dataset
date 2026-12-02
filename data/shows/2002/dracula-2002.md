@@ -65,6 +65,10 @@ people:
       role: "lighting designer"
       name: "Howell Binkley"
       person_id: "47577"
+    - department: "design"
+      role: "settings"
+      name: "John Arnone"
+      person_id: "56788"
   producers:
     - role: "producer"
       name: "Dodger Theatricals"
@@ -200,6 +204,7 @@ No guest appearances recorded.
 | --- | --- |
 | costume designer | Catherine Zuber |
 | lighting designer | Howell Binkley |
+| settings | John Arnone |
 | sound designer | ACME Sound Partners |
 
 ## Producing and Management
@@ -218,9 +223,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| settings | John Arnone |
+No other credits credits recorded.
 
 ## Box Office
 

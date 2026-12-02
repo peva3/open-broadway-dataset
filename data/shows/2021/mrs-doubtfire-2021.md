@@ -609,12 +609,21 @@ people:
       name: "Lucas McMahon"
       person_id: "69742"
   crew:
+    - role: "Music Preparation"
+      name: "Colleen Darnall Dietz"
+      person_id: "pbp-colleendarnalldietz"
     - role: "Casting"
       name: "The Telsey Office"
       person_id: "pbp-thetelseyoffice"
     - role: "Casting"
       name: "Craig Burns"
       person_id: "pbp-craigburns"
+    - role: "Dance Captain"
+      name: "Travis Waldschmidt"
+      person_id: "106107"
+    - role: "Assistant Dance Captain"
+      name: "Laquet Sharnell Pringle"
+      person_id: "64609"
     - role: "Production Stage Manager"
       name: "Adam John Hunter"
       person_id: "794"
@@ -654,6 +663,9 @@ people:
     - role: "Marketing Consultant"
       name: "BD Productions"
       person_id: "pbp-bdproductions"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "Assistant Stage Manager"
       name: "Christine D'Amore"
       person_id: "pbp-christinedamore"
@@ -1296,13 +1308,17 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising & Marketing | RPM |
 | Assistant Company Manager | Claire Manning, Eric Rothstein |
+| Assistant Dance Captain | Laquet Sharnell Pringle |
 | Assistant Stage Manager | Christine D'Amore, Noah Silva |
 | Associate General Manager | Reeve Pierson, Susie Brant |
 | Casting | Craig Burns, Telsey + Company, The Telsey Office |
 | Company Manager | Kendall Booher, Susan Keappock |
+| Dance Captain | Travis Waldschmidt |
 | General Press Representative | Aperture Public Relations |
 | Marketing Consultant | BD Productions |
+| Music Preparation | Colleen Darnall Dietz |
 | Press Representative | Adrian Bryan Brown, Angela Yamarone, Jackie Green |
+| Production Photographer | Joan Marcus |
 | Production Stage Manager | Adam John Hunter |
 | Stage Manager | Christine D'Amore, Michael Rico Cohen |
 
@@ -1330,19 +1346,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Dance Captain | Laquet Sharnell Pringle |
 | Based on the Motion Picture | 20th Century Fox |
 | Book | Karey Kirkpatrick |
 | Dance Arrangements | Zane Mark |
-| Dance Captain | Travis Waldschmidt |
 | Diversity & Culture Partner | Tiffanie Claude |
 | Electronic Music Compositions | Matt Stine |
 | General Management | John E Gendron, Theater Matters |
 | Music & Lyrics | Karey Kirkpatrick, Wayne Kirkpatrick |
 | Music Coordinator | John Miller |
-| Music Preparation | Colleen Darnall Dietz |
 | Musical Supervision | Ethan Popp |
-| Production Photographer | Joan Marcus |
 | Technical Supervision | Hudson Theatrical Associates, SenovvA |
 
 ## Box Office

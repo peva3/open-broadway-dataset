@@ -409,6 +409,9 @@ people:
     - role: "press representative"
       name: "Louis Sica"
       person_id: "69266"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
     - role: "advertising"
       name: "Mike Mones"
       person_id: "79621"
@@ -652,6 +655,7 @@ No music credits recorded.
 | general manager | Eugene V Wolsk |
 | general press representative | John Springer Associates |
 | press representative | Louis Sica |
+| production photographer | Martha Swope |
 | production stage manager | Frank Marino |
 | stage manager | Judith Binus |
 
@@ -665,7 +669,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Based on the biography | Amos Elon |
 | Photographer | Martha Swope |
-| production photographer | Martha Swope |
 | theatre owner / operator | The Nederlander Organization |
 
 ## Box Office

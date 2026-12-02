@@ -187,6 +187,10 @@ people:
       name: "Gary William Friedman"
       person_id: "37785"
     - department: "music"
+      role: "Music Arrangements"
+      name: "Gary William Friedman"
+      person_id: "37785"
+    - department: "music"
       role: "Music orchestrated by"
       name: "Gary William Friedman"
       person_id: "37785"
@@ -270,9 +274,15 @@ people:
     - role: "press representative"
       name: "Milly Schoenbaum"
       person_id: "80027"
+    - role: "musical coordinator"
+      name: "Rhoda Levine"
+      person_id: "92384"
     - role: "stage manager"
       name: "Richard Foltz"
       person_id: "92725"
+    - role: "Musical Coordinator"
+      name: "Rhoda Levine"
+      person_id: "92384"
     - role: "Production Manager"
       name: "Bruce A Hoover"
       person_id: "13111"
@@ -434,6 +444,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Music Arrangements | Gary William Friedman |
 | Music Orchestrations | Gary William Friedman |
 | Music orchestrated by | Gary William Friedman |
 | Musical Director | Mack Schlefer |
@@ -475,9 +486,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Musical Coordinator | Rhoda Levine |
 | Press Representative | Max Eisen, Milly Schoenbaum |
 | Production Manager | Bruce A Hoover, Bruce Hoover |
 | Stage Manager | Richard Foltz |
+| musical coordinator | Rhoda Levine |
 | press representative | Milly Schoenbaum |
 | production manager | Bruce Hoover |
 | stage manager | Richard Foltz |
@@ -493,9 +506,6 @@ No orchestra credits recorded.
 | Book Adaptor | Robert Nemiroff |
 | Featured Songs | Gary William Friedman |
 | Featured Songs with Lyrics | Ray Errol Fox |
-| Music Arrangements | Gary William Friedman |
-| Musical Coordinator | Rhoda Levine |
-| musical coordinator | Rhoda Levine |
 
 ## Box Office
 

@@ -590,6 +590,9 @@ people:
     - role: "stage manager"
       name: "\"i\" Harry Clark"
       person_id: "43840"
+    - role: "music contractor"
+      name: "Herbert Harris"
+      person_id: "46623"
     - role: "advertising"
       name: "Ingram Ash"
       person_id: "48294"
@@ -608,6 +611,9 @@ people:
     - role: "production stage manager"
       name: "William Dodds"
       person_id: "110504"
+    - role: "Music Contractor"
+      name: "Herbert Harris"
+      person_id: "46623"
     - role: "Production Stage Manager"
       name: "William Dodds"
       person_id: "110504"
@@ -910,6 +916,7 @@ No guest appearances recorded.
 | Company Manager | Virginia Snow |
 | General Manager | Sherman Gross |
 | General Press Representative | Harvey B Sabinson, Lee Solters |
+| Music Contractor | Herbert Harris |
 | Press Representative | David Powers |
 | Production Stage Manager | William Dodds |
 | Stage Manager | Harry Clark |
@@ -918,6 +925,7 @@ No guest appearances recorded.
 | company manager | Virginia Snow |
 | general manager | Sherman Gross |
 | general press representative | Lee Solters |
+| music contractor | Herbert Harris |
 | press representative | David Powers |
 | production stage manager | William Dodds |
 | stage manager | "i" Harry Clark |
@@ -936,8 +944,6 @@ No orchestra credits recorded.
 | Dance arrangements | Billy Goldenberg |
 | Lyrics | Bob Merrill |
 | Music | Bob Merrill |
-| Music Contractor | Herbert Harris |
-| music contractor | Herbert Harris |
 | theatre owner / operator | The Messrs Nederlander |
 
 ## Box Office

@@ -228,6 +228,9 @@ people:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "production assistant"
+      name: "Brenda Braxton"
+      person_id: "12704"
     - role: "stage manager"
       name: "Jack Gianino"
       person_id: "50267"
@@ -240,6 +243,12 @@ people:
     - role: "general press representative"
       name: "Louise Ment"
       person_id: "69553"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
+    - role: "dance captain"
+      name: "Peter Oliver Norman"
+      person_id: "89365"
     - role: "company manager"
       name: "Sheila R Phillips"
       person_id: "99651"
@@ -249,6 +258,9 @@ people:
     - role: "Stage Manager"
       name: "Jack Gianino"
       person_id: "50267"
+    - role: "Dance Captain"
+      name: "Peter Oliver Norman"
+      person_id: "89365"
     - role: "General Manager"
       name: "James Walsh"
       person_id: "52272"
@@ -278,6 +290,26 @@ people:
       performer: "Bob Cranshaw"
       person_id: "11965"
       chair: null
+    - instrument: "musician"
+      performer: "Harold Vick"
+      person_id: "43460"
+      chair: null
+    - instrument: "Musician"
+      performer: "Julia Lema"
+      person_id: "60984"
+      chair: null
+    - instrument: "Musician"
+      performer: "Lance K. Hardy"
+      person_id: "pbp-lancekhardy"
+      chair: null
+    - instrument: "Musician"
+      performer: "Julema"
+      person_id: "pbp-julema"
+      chair: null
+    - instrument: "Musician"
+      performer: "Linda Twine"
+      person_id: "67833"
+      chair: null
     - instrument: "Bass - Lena's Trio"
       performer: "Bob Cranshaw"
       person_id: "11965"
@@ -289,6 +321,50 @@ people:
     - instrument: "Guitar - Lena's Trio"
       performer: "Steve Bargonetti"
       person_id: "101475"
+      chair: null
+    - instrument: "Musician"
+      performer: "Roger Rosenberg"
+      person_id: "95458"
+      chair: null
+    - instrument: "Musician"
+      performer: "Harold Vick"
+      person_id: "43460"
+      chair: null
+    - instrument: "Musician"
+      performer: "Warren Smith"
+      person_id: "109550"
+      chair: null
+    - instrument: "Musician"
+      performer: "Peter Gordon"
+      person_id: "89180"
+      chair: null
+    - instrument: "Musician"
+      performer: "Frank Gordon"
+      person_id: "pbp-frankgordon"
+      chair: null
+    - instrument: "Musician"
+      performer: "Glenn Drewes"
+      person_id: "40962"
+      chair: null
+    - instrument: "Musician"
+      performer: "J.D. Parran, Jr."
+      person_id: "pbp-jdparranjr"
+      chair: null
+    - instrument: "Musician"
+      performer: "Cecil Bridgewater"
+      person_id: "pbp-cecilbridgewater"
+      chair: null
+    - instrument: "Musician"
+      performer: "Craig S. Harris"
+      person_id: "pbp-craigsharris"
+      chair: null
+    - instrument: "Musician"
+      performer: "Jack Jeffers"
+      person_id: "50357"
+      chair: null
+    - instrument: "Musician"
+      performer: "Mort Silver"
+      person_id: "81907"
       chair: null
     - instrument: "Miss Horne's Wardrobe"
       performer: "Georgio Sant'Angelo"
@@ -556,14 +632,18 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
 | Company Manager | Sheila R Phillips |
+| Dance Captain | Peter Oliver Norman |
 | General Manager | James Walsh |
 | General Press Representative | Joshua Ellis, Louise Ment, Louise Weiner Ment, Solters / Roskin / Friedman, Inc. |
 | Production Stage Manager | Joe Lorden |
 | Stage Manager | Jack Gianino |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Sheila R Phillips |
+| dance captain | Peter Oliver Norman |
 | general manager | James Walsh |
 | general press representative | Louise Ment |
+| production assistant | Brenda Braxton |
+| production photographer | Martha Swope |
 | production stage manager | Joe Lorden |
 | stage manager | Jack Gianino |
 
@@ -578,22 +658,18 @@ No guest appearances recorded.
 | Miss Horne's Wardrobe | Georgio Sant'Angelo |
 | Miss Horne's Wardrobe by | Georgio Sant'Angelo |
 | Miss Horne's appearance by arrangement with | Ralph Harris, Sherman Sneed |
+| Musician | Cecil Bridgewater, Craig S. Harris, Frank Gordon, Glenn Drewes, Harold Vick, J.D. Parran, Jr., Jack Jeffers, Julema, Julia Lema, Lance K. Hardy, Linda Twine, Mort Silver, Peter Gordon, Roger Rosenberg, Warren Smith |
 | Piano by | Baldwin |
 | bass - lena's trio | Bob Cranshaw |
+| musician | Harold Vick |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
-| Dance Captain | Peter Oliver Norman |
 | Music Consultant | Luther Henderson |
-| Musician | Cecil Bridgewater, Craig S. Harris, Frank Gordon, Glenn Drewes, Harold Vick, J.D. Parran, Jr., Jack Jeffers, Julema, Julia Lema, Lance K. Hardy, Linda Twine, Mort Silver, Peter Gordon, Roger Rosenberg, Warren Smith |
 | Photographer | Martha Swope |
 | Produced in Association with | Jack Lawrence, Sherman Sneed |
-| dance captain | Peter Oliver Norman |
-| musician | Harold Vick |
-| production assistant | Brenda Braxton |
-| production photographer | Martha Swope |
 | theatre owner / operator | The Messrs Nederlander |
 
 ## Box Office

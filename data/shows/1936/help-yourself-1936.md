@@ -180,12 +180,20 @@ people:
       role: "Staging"
       name: "Lucius Moore Cook"
       person_id: "69987"
+    - department: "direction"
+      role: "Director"
+      name: "Lucius Moore Cook"
+      person_id: "69987"
     - department: "design"
       role: "scenic designer"
       name: "Tom Adrian Cracraft"
       person_id: "105272"
     - department: "design"
       role: "Scenic Design"
+      name: "Tom Adrian Cracraft"
+      person_id: "105272"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Tom Adrian Cracraft"
       person_id: "105272"
   producers:
@@ -322,6 +330,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Lucius Moore Cook |
 | Staging | Lucius Moore Cook |
 | director (staging) | Lucius Moore Cook |
 
@@ -330,6 +339,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Tom Adrian Cracraft |
+| Scenic Designer | Tom Adrian Cracraft |
 | scenic designer | Tom Adrian Cracraft |
 
 ## Producing and Management
@@ -384,3 +394,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/help-yourself-12231): opening-night credits, orchestra and understudies.

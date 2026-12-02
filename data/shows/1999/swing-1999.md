@@ -400,6 +400,22 @@ people:
       name: "Douglas Oberhamer"
       person_id: "pbp-douglasoberhamer"
     - department: "music"
+      role: "Music Arrangements"
+      name: "Ann Hampton Callaway"
+      person_id: "5285"
+    - department: "music"
+      role: "Music Arrangements"
+      name: "Casey MacGill"
+      person_id: "15241"
+    - department: "music"
+      role: "Music Arrangements"
+      name: "Jonathan Smith"
+      person_id: "59201"
+    - department: "music"
+      role: "Music Arrangements"
+      name: "Everett Bradley"
+      person_id: "33054"
+    - department: "music"
       role: "Orchestrations"
       name: "Harold Wheeler"
       person_id: "43476"
@@ -407,6 +423,30 @@ people:
       role: "Musical Supervisor"
       name: "Michael Rafter"
       person_id: "79089"
+    - department: "music"
+      role: "Music Arrangements"
+      name: "Michael Rafter"
+      person_id: "79089"
+    - department: "music"
+      role: "Music Arrangements"
+      name: "Yaron Gershovsky"
+      person_id: "112235"
+    - department: "music"
+      role: "Music Arrangements"
+      name: "Jeanine Tesori"
+      person_id: "53921"
+    - department: "music"
+      role: "Music Arrangements"
+      name: "Ian Herman"
+      person_id: "47921"
+    - department: "music"
+      role: "Music Arrangements"
+      name: "Jon C. Cowherd"
+      person_id: "pbp-jonccowherd"
+    - department: "writing"
+      role: "conceiver"
+      name: "\"i\" Paul Kelly"
+      person_id: "87746"
     - department: "direction"
       role: "director"
       name: "Lynne Taylor Corbett"
@@ -602,27 +642,45 @@ people:
       name: "Judith Marinoff"
       person_id: "pbp-judithmarinoff"
   crew:
+    - role: "technical supervisor"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "casting"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
     - role: "assistant stage manager"
       name: "Donna A Drake"
       person_id: "24428"
+    - role: "music preparation"
+      name: "Emily Grishman Music Preparation"
+      person_id: "30709"
     - role: "press representative"
       name: "Helene Davis Publicity"
       person_id: "45777"
+    - role: "production supervisor"
+      name: "Jerry Zaks"
+      person_id: "55057"
     - role: "general manager"
       name: "Joe Watson"
       person_id: "56537"
+    - role: "musical coordinator"
+      name: "John Miller"
+      person_id: "58164"
     - role: "casting consultant"
       name: "Johnson Liff Associates"
       person_id: "58990"
     - role: "production stage manager"
       name: "Karen Armstrong"
       person_id: "61756"
+    - role: "promotions"
+      name: "Keith Hurd"
+      person_id: "62987"
     - role: "company manager"
       name: "Kim Sellon"
       person_id: "63820"
+    - role: "rehearsal assistant to mr. zaks"
+      name: "Marc Bruni"
+      person_id: "71986"
     - role: "production manager"
       name: "Peter Fulbright"
       person_id: "89162"
@@ -635,9 +693,48 @@ people:
     - role: "stage manager"
       name: "Tripp Phillips"
       person_id: "106182"
+    - role: "Musical Coordinator"
+      name: "John Miller"
+      person_id: "58164"
+    - role: "Synthesizer Programmer"
+      name: "Richard Sussman"
+      person_id: "pbp-richardsussman"
+    - role: "Synthesizer Programmer"
+      name: "Andrea Pejrolo"
+      person_id: "pbp-andreapejrolo"
+    - role: "Music Preparation"
+      name: "Emily Grishman Music Preparation"
+      person_id: "30709"
+    - role: "Assistant to Ms. Taylor-Corbett"
+      name: "Rod McCune"
+      person_id: "95264"
+    - role: "Dance Captain"
+      name: "Rod McCune"
+      person_id: "95264"
+    - role: "Rehearsal Assistant to Ms. Taylor-Corbett"
+      name: "Lynn R. Camilo"
+      person_id: "pbp-lynnrcamilo"
+    - role: "Rehearsal Assistant to Mr. Zaks"
+      name: "Marc Bruni"
+      person_id: "71986"
+    - role: "Assistant to Mr. Lynch"
+      name: "Bryan Johnson"
+      person_id: "13302"
+    - role: "Assistant to Mr. Lynch"
+      name: "Matthew Bliss"
+      person_id: "pbp-matthewbliss"
+    - role: "Assistant to Mr. Lynch"
+      name: "David Blankenship"
+      person_id: "pbp-davidblankenship"
+    - role: "Assistant to Mr. Lynch"
+      name: "Jim Feng"
+      person_id: "pbp-jimfeng"
     - role: "Production Manager"
       name: "Peter Fulbright"
       person_id: "89162"
+    - role: "Production Supervisor"
+      name: "Jerry Zaks"
+      person_id: "55057"
     - role: "Production Stage Manager"
       name: "Karen Armstrong"
       person_id: "61756"
@@ -647,12 +744,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Donna A Drake"
       person_id: "24428"
+    - role: "Technical Supervisor"
+      name: "Tech Production Services, Inc."
+      person_id: "pbp-techproductionservicesinc"
     - role: "Casting"
       name: "Carol Hanzel"
       person_id: "14734"
     - role: "Casting Consultants"
       name: "Johnson Liff Associates"
       person_id: "58990"
+    - role: "Assistant Dance Captain"
+      name: "Beverly Durand"
+      person_id: "10929"
     - role: "General Manager"
       name: "Richard Frankel Productions"
       person_id: "92732"
@@ -695,12 +798,18 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Promotions"
+      name: "Leanne Schanzer Promotions"
+      person_id: "65526"
     - role: "Assistant Stage Manager"
       name: "Adam John Hunter"
       person_id: "794"
     - role: "Marketing"
       name: "The Walton Group"
       person_id: "103955"
+    - role: "Promotions"
+      name: "Keith Hurd"
+      person_id: "62987"
   orchestra:
     - instrument: "bass"
       performer: "Conrad Korsch"
@@ -1492,6 +1601,7 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Conductor | Douglas Oberhamer |
 | Conductor | Jonathan Smith |
+| Music Arrangements | Ann Hampton Callaway, Casey MacGill, Everett Bradley, Ian Herman, Jeanine Tesori, Jon C. Cowherd, Jonathan Smith, Michael Rafter, Yaron Gershovsky |
 | Musical Director | Jonathan Smith |
 | Musical Supervisor | Michael Rafter |
 | Orchestrations | Harold Wheeler |
@@ -1558,17 +1668,29 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Serino Coyne |
 | Assistant Company Manager | Adriana Sanchez |
+| Assistant Dance Captain | Beverly Durand |
 | Assistant Stage Manager | Adam John Hunter, Donna A Drake |
+| Assistant to Mr. Lynch | Bryan Johnson, David Blankenship, Jim Feng, Matthew Bliss |
+| Assistant to Ms. Taylor-Corbett | Rod McCune |
 | Casting | Carol Hanzel |
 | Casting Consultants | Johnson Liff Associates |
 | Company Manager | Kim Sellon |
+| Dance Captain | Rod McCune |
 | General Manager | David W. Caldwell, Denise Cooper, Joe Watson, Laura Green, Marc Routh, Richard Frankel, Richard Frankel Productions |
 | General Press Representative | Helene Davis Publicity |
 | Marketing | TMG - The Marketing Group, The Walton Group |
+| Music Preparation | Emily Grishman Music Preparation |
+| Musical Coordinator | John Miller |
 | Press Representative | Ash Curtis, Helene Davis |
 | Production Manager | Peter Fulbright |
 | Production Stage Manager | Karen Armstrong |
+| Production Supervisor | Jerry Zaks |
+| Promotions | Keith Hurd, Leanne Schanzer Promotions |
+| Rehearsal Assistant to Mr. Zaks | Marc Bruni |
+| Rehearsal Assistant to Ms. Taylor-Corbett | Lynn R. Camilo |
 | Stage Manager | Tripp Phillips |
+| Synthesizer Programmer | Andrea Pejrolo, Richard Sussman |
+| Technical Supervisor | Tech Production Services, Inc. |
 | advertising | Inc. Serino Coyne |
 | assistant stage manager | Donna A Drake |
 | casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -1576,10 +1698,16 @@ No guest appearances recorded.
 | company manager | Kim Sellon |
 | general manager | Joe Watson |
 | marketing | The Walton Group |
+| music preparation | Emily Grishman Music Preparation |
+| musical coordinator | John Miller |
 | press representative | Helene Davis Publicity |
 | production manager | Peter Fulbright |
 | production stage manager | Karen Armstrong |
+| production supervisor | Jerry Zaks |
+| promotions | Keith Hurd |
+| rehearsal assistant to mr. zaks | Marc Bruni |
 | stage manager | Tripp Phillips |
+| technical supervisor | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Orchestra
 
@@ -1607,11 +1735,7 @@ No guest appearances recorded.
 | Additional Lyrics ("Bli-Blip," "All of Me," "I Won't Dance" and "Stompin' at the Savoy") | Ann Hampton Callaway |
 | Additional Lyrics ("I'm Gonna Love You Tonight") | Lynne Taylor Corbett |
 | Aerial Flying | Antigravity, Inc. |
-| Assistant Dance Captain | Beverly Durand |
-| Assistant to Mr. Lynch | Bryan Johnson, David Blankenship, Jim Feng, Matthew Bliss |
-| Assistant to Ms. Taylor-Corbett | Rod McCune |
 | Band | The+Gotham+City+Gates |
-| Dance Captain | Rod McCune |
 | Featured Songs ("Air Mail Special" and "Stompin' at the Savoy") | Benny Goodman |
 | Featured Songs ("Air Mail Special") | Charles Christian, James R. Mundy |
 | Featured Songs ("All of Me") | Gerald Marks, Seymour Simons |
@@ -1644,28 +1768,12 @@ No guest appearances recorded.
 | Featured Songs ("Throw That Girl Around" and "Show Me What You Got") | Everett Bradley |
 | Featured Songs ("Throw That Girl Around") | Ilene Reid, Michael Heitzman |
 | Featured Songs ("Two and Four") | Ann Hampton Callaway |
-| Music Arrangements | Ann Hampton Callaway, Casey MacGill, Everett Bradley, Ian Herman, Jeanine Tesori, Jon C. Cowherd, Jonathan Smith, Michael Rafter, Yaron Gershovsky |
-| Music Preparation | Emily Grishman Music Preparation |
-| Musical Coordinator | John Miller |
 | Original Conception | Paul Kelly |
 | Photographer | Joan Marcus |
 | Produced in Association with | BB Promotion, Clear Channel Entertainment, Dede Harris, Douglas L. Meyer, James D Stern, Jeslo Productions, Libby Adler Mages, Mari Glick, PACE Theatrical Group, Inc. |
-| Production Supervisor | Jerry Zaks |
-| Promotions | Keith Hurd, Leanne Schanzer Promotions |
-| Rehearsal Assistant to Mr. Zaks | Marc Bruni |
-| Rehearsal Assistant to Ms. Taylor-Corbett | Lynn R. Camilo |
 | Rehearsal Pianist | Ian Herman, Jon C. Cowherd |
 | Rehearsal Pianists | Douglas Oberhamer |
-| Synthesizer Programmer | Andrea Pejrolo, Richard Sussman |
-| Technical Supervisor | Tech Production Services, Inc. |
-| conceiver | "i" Paul Kelly |
 | flying effects | Inc. Antigravity |
-| music preparation | Emily Grishman Music Preparation |
-| musical coordinator | John Miller |
-| production supervisor | Jerry Zaks |
-| promotions | Keith Hurd |
-| rehearsal assistant to mr. zaks | Marc Bruni |
-| technical supervisor | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

@@ -246,6 +246,9 @@ people:
     - role: "stage manager"
       name: "Paul Davis"
       person_id: "87542"
+    - role: "production assistant"
+      name: "Sylvia Drulie"
+      person_id: "102641"
     - role: "Production Manager"
       name: "Billy Matthews"
       person_id: "11573"
@@ -446,6 +449,7 @@ No music credits recorded.
 | Production Manager | Billy Matthews |
 | Stage Manager | Clarence Stemler, Paul Davis |
 | press representative | Ben Washer |
+| production assistant | Sylvia Drulie |
 | stage manager | Paul Davis |
 
 ## Orchestra
@@ -459,7 +463,6 @@ No orchestra credits recorded.
 | Based on the Book by | Alfred Toombs |
 | Produced by Arrangement with | Angus Equities, Ltd. |
 | Produced in Association With | William Myers |
-| production assistant | Sylvia Drulie |
 
 ## Box Office
 

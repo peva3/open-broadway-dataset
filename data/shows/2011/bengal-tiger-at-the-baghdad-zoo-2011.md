@@ -381,6 +381,12 @@ people:
     - role: "casting"
       name: "Bonnie Grisan"
       person_id: "12420"
+    - role: "technical supervisor"
+      name: "Brian Lynch"
+      person_id: "12898"
+    - role: "production photographer"
+      name: "Carol Rosegg"
+      person_id: "14815"
     - role: "company manager"
       name: "Lizbeth Cone"
       person_id: "68165"
@@ -396,12 +402,21 @@ people:
     - role: "general manager richards / climan, inc."
       name: "Tamar Climan"
       person_id: "102973"
+    - role: "Production/Technical Supervisor"
+      name: "Brian Lynch"
+      person_id: "12898"
+    - role: "Production/Technical Supervisor"
+      name: "Theatretech, Inc."
+      person_id: "pbp-theatretechinc"
     - role: "Production Stage Manager"
       name: "Beverly Jenkins"
       person_id: "10941"
     - role: "Stage Manager"
       name: "Alex Lyu Volckhausen"
       person_id: "2514"
+    - role: "Fight Captain"
+      name: "Brad Fleischer"
+      person_id: "12563"
     - role: "Casting"
       name: "Melcap Casting"
       person_id: "78067"
@@ -937,11 +952,13 @@ No guest appearances recorded.
 | Advertising | SPOTCo, Inc., SpotCo |
 | Casting | Bonnie Grisan, Melcap Casting |
 | Company Manager | Lizbeth Cone |
+| Fight Captain | Brad Fleischer |
 | General Manager | RichardsCliman Inc |
 | General Press Representative | Sam+Rudy+Media+Relations |
 | Original Casting | Bonnie Grisan |
 | Press Representative | Dale R. Heller, Sam Rudy |
 | Production Stage Manager | Beverly Jenkins |
+| Production/Technical Supervisor | Brian Lynch, Theatretech, Inc. |
 | Stage Manager | Alex Lyu Volckhausen |
 | advertising | Inc. Spotco |
 | casting | Bonnie Grisan |
@@ -949,8 +966,10 @@ No guest appearances recorded.
 | general manager | Inc. Richards / Climan |
 | general manager richards / climan, inc. | Tamar Climan |
 | general press representative | Sam+Rudy+Media+Relations |
+| production photographer | Carol Rosegg |
 | production stage manager | Beverly Jenkins |
 | stage manager | Alex Lyu Volckhausen |
+| technical supervisor | Brian Lynch |
 
 ## Orchestra
 
@@ -962,13 +981,9 @@ No orchestra credits recorded.
 | --- | --- |
 | Additional Fight Direction | Ron Piretti |
 | Developed at | Lark Play Development Center |
-| Fight Captain | Brad Fleischer |
 | General Management | RichardsCliman Inc |
 | Photographer | Carol Rosegg |
-| Production/Technical Supervisor | Brian Lynch, Theatretech, Inc. |
 | World Premiere Originally Produced by | Center Theatre Group |
-| production photographer | Carol Rosegg |
-| technical supervisor | Brian Lynch |
 
 ## Box Office
 

@@ -247,12 +247,18 @@ people:
     - role: "stage manager"
       name: "Gene Varrone"
       person_id: "38047"
+    - role: "production associate"
+      name: "Hildy Parks"
+      person_id: "47057"
     - role: "press representative"
       name: "James D Proctor"
       person_id: "51383"
     - role: "production stage manager"
       name: "Robert L Borod"
       person_id: "94362"
+    - role: "Production Associate"
+      name: "Hildy Parks"
+      person_id: "47057"
     - role: "Production Stage Manager"
       name: "Robert L Borod"
       person_id: "94362"
@@ -422,9 +428,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Press Representative | James D Proctor, Richard Hummler |
+| Production Associate | Hildy Parks |
 | Production Stage Manager | Robert L Borod |
 | Stage Manager | Gene Varrone |
 | press representative | James D Proctor |
+| production associate | Hildy Parks |
 | production stage manager | Robert L Borod |
 | stage manager | Gene Varrone |
 
@@ -437,8 +445,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Music | Mel 'n' Dee |
-| Production Associate | Hildy Parks |
-| production associate | Hildy Parks |
 
 ## Box Office
 

@@ -259,6 +259,9 @@ people:
     - role: "roundabout general manager"
       name: "Ellen Richard"
       person_id: "29995"
+    - role: "technical supervisor"
+      name: "Larry Morley"
+      person_id: "64758"
     - role: "casting"
       name: "McCorkleCole Casting"
       person_id: "77910"
@@ -268,6 +271,9 @@ people:
     - role: "Production Stage Manager"
       name: "Jay Adler"
       person_id: "53230"
+    - role: "Technical Supervisor"
+      name: "Larry Morley"
+      person_id: "64758"
     - role: "Casting"
       name: "McCorkleCole Casting"
       person_id: "77910"
@@ -509,11 +515,13 @@ No guest appearances recorded.
 | Press Representative | Aperture Public Relations, Boneau  Bryan Brown |
 | Production Stage Manager | Jay Adler |
 | Roundabout General Manager | Ellen Richard |
+| Technical Supervisor | Larry Morley |
 | advertising | Ltd. Nappi / Eliran /murphy |
 | casting | McCorkleCole Casting |
 | company manager | Denys Baker |
 | press representative | Boneau  Bryan Brown |
 | roundabout general manager | Ellen Richard |
+| technical supervisor | Larry Morley |
 
 ## Orchestra
 
@@ -524,10 +532,8 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Roundabout Artistic Associate | Gloria Muzio |
-| Technical Supervisor | Larry Morley |
 | Translator | Frank McGuinness |
 | roundabout artistic associate | Gloria Muzio |
-| technical supervisor | Larry Morley |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

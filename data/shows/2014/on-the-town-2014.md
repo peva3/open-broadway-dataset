@@ -630,6 +630,14 @@ people:
       name: "Jerome Robbins"
       person_id: "54836"
     - department: "writing"
+      role: "Additional Material"
+      name: "Robert Cary"
+      person_id: "93860"
+    - department: "writing"
+      role: "Additional Material"
+      name: "Jonathan Tolins"
+      person_id: "59209"
+    - department: "writing"
       role: "Book Writer"
       name: "Betty Comden"
       person_id: "10545"
@@ -934,6 +942,9 @@ people:
     - role: "general manager"
       name: "Foresight Theatrical"
       person_id: "34423"
+    - role: "Dance Captain"
+      name: "Chip Abbott"
+      person_id: "17629"
     - role: "Production Stage Manager"
       name: "Bonnie L Becker"
       person_id: "12426"
@@ -952,6 +963,9 @@ people:
     - role: "Casting"
       name: "Pat McCorkle"
       person_id: "86830"
+    - role: "Assistant Dance Captain"
+      name: "Paloma Garcia Lee"
+      person_id: "86586"
     - role: "Company Manager"
       name: "Carol M. Oune"
       person_id: "pbp-carolmoune"
@@ -973,6 +987,9 @@ people:
     - role: "Advertising, Marketing & Interactive"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "Production Stage Manager"
       name: "Matthew Aaron Stern"
       person_id: "76652"
@@ -985,6 +1002,12 @@ people:
     - role: "Casting"
       name: "StewartWhitley"
       person_id: "101770"
+    - role: "Dance Captain"
+      name: "Paloma Garcia Lee"
+      person_id: "86586"
+    - role: "Assistant Dance Captain"
+      name: "Mikey Winslow"
+      person_id: "79660"
     - role: "Assistant Company Manager"
       name: "Justin Gleiberman"
       person_id: "pbp-justingleiberman"
@@ -1029,6 +1052,10 @@ people:
     - instrument: "Keyboards"
       performer: "John Bell"
       person_id: "pbp-johnbell"
+      chair: null
+    - instrument: "Concert Master"
+      performer: "Una Tone"
+      person_id: "pbp-unatone"
       chair: null
     - instrument: "Bass"
       performer: "Bill Ellison"
@@ -2045,13 +2072,16 @@ No guest appearances recorded.
 | Advertising | SPOTCo, Inc. |
 | Advertising, Marketing & Interactive | SpotCo |
 | Assistant Company Manager | Allison Bressi, Justin Gleiberman, Kaitlin Boland, Reeve Pierson |
+| Assistant Dance Captain | Mikey Winslow, Paloma Garcia Lee |
 | Assistant Stage Manager | Charlene Speyerer, Julie DeVore |
 | Casting | Benton Whitley, Benton Whitley, C.S.A., Duncan Stewart, Duncan Stewart, C.S.A., Pat McCorkle, Pat McCorkle, C.S.A., StewartWhitley |
 | Company Manager | Carol M. Oune |
+| Dance Captain | Chip Abbott, Paloma Garcia Lee |
 | General Manager | Foresight Theatrical |
 | General Press Representative | Print Shop PR |
 | Marketing | SPOTCo, Inc. |
 | Press Representative | Claire Wojciechowski, Matt Ross, Matt Ross Public Relations, Nancy Alligood, Nicole Capatasto, Stacey Abeles |
+| Production Photographer | Joan Marcus |
 | Production Stage Manager | Bonnie L Becker, Matthew Aaron Stern |
 | Stage Manager | Charlene Speyerer, Scott Rowen |
 | general manager | Foresight Theatrical |
@@ -2063,6 +2093,7 @@ No guest appearances recorded.
 | Associate Keyboard Programmer | Taylor Williams, Tim Crook |
 | Bass | Bill Ellison |
 | Cello | Caryl Paisner, Katherine Cherbas, Sarah Hewitt Roth |
+| Concert Master | Una Tone |
 | Drums/Percussion | Charles Descarfino, Rich Rosenzweig, Richard Rosenzweig |
 | French Horn | Rheagan Osteen, William De Vos |
 | Keyboard Programmer | Randy Cohen |
@@ -2077,17 +2108,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Additional Material | Jonathan Tolins, Robert Cary |
-| Assistant Dance Captain | Mikey Winslow, Paloma Garcia Lee |
 | Based on an Idea by | Jerome Robbins |
 | Book and Lyrics | Adolph Green, Betty Comden |
-| Concert Master | Una Tone |
-| Dance Captain | Chip Abbott, Paloma Garcia Lee |
 | General Management | Foresight Theatrical |
 | Music | Leonard Bernstein |
 | Music Coordinator | John Miller |
 | Production Management | Juniper Street Productions |
-| Production Photographer | Joan Marcus |
 | Puppet Design | Matt Acheson |
 | book and lyrics | Adolph Green |
 | music | Leonard Bernstein |

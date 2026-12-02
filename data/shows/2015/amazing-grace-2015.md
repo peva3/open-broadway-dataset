@@ -501,6 +501,22 @@ people:
       name: "Joseph Church"
       person_id: "59488"
     - department: "writing"
+      role: "Additional Material"
+      name: "Karen Burgman"
+      person_id: "pbp-karenburgman"
+    - department: "writing"
+      role: "Additional Material"
+      name: "Joseph Ohrt"
+      person_id: "pbp-josephohrt"
+    - department: "writing"
+      role: "Additional Material"
+      name: "Alana K. Smith"
+      person_id: "pbp-alanaksmith"
+    - department: "writing"
+      role: "Additional Material"
+      name: "Sarah Gulish"
+      person_id: "pbp-sarahgulish"
+    - department: "writing"
       role: "Book Writer"
       name: "Christopher Smith"
       person_id: "18152"
@@ -753,12 +769,45 @@ people:
       name: "The Goodspeed Opera House"
       person_id: "pbp-thegoodspeedoperahouse"
   crew:
+    - role: "dialect coach"
+      name: "Gillian Lane Plescia"
+      person_id: "40559"
     - role: "general manager"
       name: "Marshall B Purdy"
       person_id: "74969"
     - role: "casting"
       name: "McCorkle Casting Ltd"
       person_id: "77908"
+    - role: "Music Preparation"
+      name: "Steven M Alper"
+      person_id: "101679"
+    - role: "Music Preparation"
+      name: "Roy Williams"
+      person_id: "pbp-roywilliams"
+    - role: "Music Preparation"
+      name: "Christopher Deschene"
+      person_id: "pbp-christopherdeschene"
+    - role: "Music Preparation"
+      name: "Leland Bond"
+      person_id: "pbp-lelandbond"
+    - role: "Music Preparation"
+      name: "Tony Finno"
+      person_id: "pbp-tonyfinno"
+    - role: "Music Preparation"
+      name: "Colleen Dietz"
+      person_id: "pbp-colleendietz"
+    - role: "Music Preparation"
+      name: "Peter Foley"
+      person_id: "pbp-peterfoley"
+    - role: "Music Preparation"
+      name: "Ed Cionek"
+      person_id: "pbp-edcionek"
+    - role: "Dance Captain"
+      name: "Oneika Phillips"
+      person_id: "86078"
+    - role: "Assistant Dance Captain"
+      name: "Bret Hanna-Shuford"
+      person_id: "pbp-brethannashuford"
     - role: "Production Stage Manager"
       name: "Paul J Smith"
       person_id: "87714"
@@ -771,6 +820,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "Don Myers"
       person_id: "24053"
+    - role: "Fight Captain"
+      name: "Vince Oddo"
+      person_id: "107384"
+    - role: "Dialect Coach"
+      name: "Gillian Lane Plescia"
+      person_id: "40559"
     - role: "General Manager"
       name: "Marshall B Purdy"
       person_id: "74969"
@@ -1257,16 +1312,22 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | SPOTCo, Inc., SpotCo |
+| Assistant Dance Captain | Bret Hanna-Shuford |
 | Assistant Stage Manager | Don Myers, Donald William Myers, Michael Rico Cohen |
 | Casting | McCorkle Casting Ltd |
 | Company Manager | Chris Aniello, Robert E. Schneider |
+| Dance Captain | Oneika Phillips |
+| Dialect Coach | Gillian Lane Plescia |
+| Fight Captain | Vince Oddo |
 | General Manager | Marshall B Purdy |
 | General Press Representative | Aperture Public Relations |
 | Marketing & Social Media | The Pekoe Group |
+| Music Preparation | Christopher Deschene, Colleen Dietz, Ed Cionek, Leland Bond, Peter Foley, Roy Williams, Steven M Alper, Tony Finno |
 | Press Representative | Aaron Meier, Amy Kass, Boneau  Bryan Brown, Chris Boneau |
 | Production Stage Manager | Paul J Smith |
 | Stage Manager | Beverly Jenkins |
 | casting | McCorkle Casting Ltd |
+| dialect coach | Gillian Lane Plescia |
 | general manager | Marshall B Purdy |
 
 ## Orchestra
@@ -1294,21 +1355,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Additional Material | Alana K. Smith, Joseph Ohrt, Karen Burgman, Sarah Gulish |
-| Assistant Dance Captain | Bret Hanna-Shuford |
 | Associate Music Coordinator | Michael Aarons |
 | Book | Arthur Giron, Christopher Smith |
 | Community Engagement | Marcia Pendelton, WTG Productions |
-| Dance Captain | Oneika Phillips |
-| Dialect Coach | Gillian Lane Plescia |
-| Fight Captain | Vince Oddo |
 | Fight and Military Movement | David S Leong |
 | Flying Supervisor | Tim Mackay |
 | Lyrics | Christopher Smith |
 | Mende Translations | Elizabeth Fadika, Zainab Jah |
 | Music | Christopher Smith |
 | Music Coordinator | Michael Keller |
-| Music Preparation | Christopher Deschene, Colleen Dietz, Ed Cionek, Leland Bond, Peter Foley, Roy Williams, Steven M Alper, Tony Finno |
 | Production Management | Aurora Productions |
 | Production Photography | Joan Marcus |
 | Sherbo Translations | Elizabeth Fadika |
@@ -1317,7 +1372,6 @@ No guest appearances recorded.
 | West African Music Consultant | Robert Levin |
 | book | Arthur Giron |
 | book, music, lyrics | Christopher Smith |
-| dialect coach | Gillian Lane Plescia |
 | fight and military movement | David Leong |
 | music coordinator | Michael Keller |
 | production management | Aurora Productions |

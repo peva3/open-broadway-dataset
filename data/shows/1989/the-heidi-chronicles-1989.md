@@ -400,12 +400,21 @@ people:
     - role: "general press representative"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "production coordinator"
+      name: "Carl Mulert"
+      person_id: "14346"
+    - role: "assistant to ms. von mayrhauser"
+      name: "Connie Singer"
+      person_id: "19476"
     - role: "casting"
       name: "Daniel Swee"
       person_id: "21074"
     - role: "company manager"
       name: "Florie Seery"
       person_id: "34349"
+    - role: "production photographer"
+      name: "Gerry Goodstein"
+      person_id: "40109"
     - role: "stage manager"
       name: "Peter B Mumford"
       person_id: "89005"
@@ -415,6 +424,15 @@ people:
     - role: "advertising"
       name: "Inc. Serino Coyne"
       person_id: "99323"
+    - role: "technical supervisor"
+      name: "Inc. Theatre Services"
+      person_id: "103993"
+    - role: "assistant to mr. lynch"
+      name: "Thomas Peter Sarr"
+      person_id: "104702"
+    - role: "Production Coordinator"
+      name: "Carl Mulert"
+      person_id: "14346"
     - role: "Production Stage Manager"
       name: "Roy Harris"
       person_id: "96547"
@@ -424,9 +442,18 @@ people:
     - role: "Stage Manager"
       name: "Peter B Mumford"
       person_id: "89005"
+    - role: "Technical Supervisor"
+      name: "Theatrical Services, Inc."
+      person_id: "pbp-theatricalservicesinc"
     - role: "Casting"
       name: "Daniel Swee"
       person_id: "21074"
+    - role: "Assistant to Mr. Lynch"
+      name: "Matthew Bliss"
+      person_id: "pbp-matthewbliss"
+    - role: "Assistant to Mr. Lynch"
+      name: "Thomas Peter Sarr"
+      person_id: "104702"
     - role: "General Manager"
       name: "James Walsh"
       person_id: "52272"
@@ -880,19 +907,27 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Serino Coyne, Serino Coyne, Inc. |
+| Assistant to Mr. Lynch | Matthew Bliss, Thomas Peter Sarr |
 | Casting | Daniel Swee |
 | Company Manager | Florie Seery |
 | General Manager | James Walsh |
 | General Press Representative | Fred Nathan &amp; Associates, The Fred Nathan Company, Inc. |
 | Press Representative | Marc Thibodeau |
+| Production Coordinator | Carl Mulert |
 | Production Stage Manager | Roy Harris |
 | Stage Manager | Mary Fran Loftus, Peter B Mumford |
+| Technical Supervisor | Theatrical Services, Inc. |
 | advertising | Inc. Serino Coyne |
+| assistant to mr. lynch | Thomas Peter Sarr |
+| assistant to ms. von mayrhauser | Connie Singer |
 | casting | Daniel Swee |
 | company manager | Florie Seery |
 | general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| production coordinator | Carl Mulert |
+| production photographer | Gerry Goodstein |
 | production stage manager | Roy Harris |
 | stage manager | Peter B Mumford |
+| technical supervisor | Inc. Theatre Services |
 
 ## Orchestra
 
@@ -902,19 +937,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant to Mr. Lynch | Matthew Bliss, Thomas Peter Sarr |
 | Associate to Wendell Harrington | Bo G Eriksson |
 | Original Workshop | Seattle Repertory Theatre |
 | Photographer | Gerry Goodstein, Peter Cunningham |
 | Produced in Association with | Playwrights Horizons |
-| Production Coordinator | Carl Mulert |
-| Technical Supervisor | Theatrical Services, Inc. |
-| assistant to mr. lynch | Thomas Peter Sarr |
-| assistant to ms. von mayrhauser | Connie Singer |
 | associate to wendell harrington | Bo G Eriksson |
-| production coordinator | Carl Mulert |
-| production photographer | Gerry Goodstein |
-| technical supervisor | Inc. Theatre Services |
 
 ## Box Office
 

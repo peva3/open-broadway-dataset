@@ -169,12 +169,20 @@ people:
       role: "Staging"
       name: "Glen Byam Shaw"
       person_id: "40912"
+    - department: "direction"
+      role: "Director"
+      name: "Glen Byam Shaw"
+      person_id: "40912"
     - department: "design"
       role: "scenic designer"
       name: "Gladys E Calthrop"
       person_id: "40763"
     - department: "design"
       role: "Scenic Design"
+      name: "Gladys E Calthrop"
+      person_id: "40763"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Gladys E Calthrop"
       person_id: "40763"
   producers:
@@ -318,6 +326,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Glen Byam Shaw |
 | Staging | Glen Byam Shaw |
 | director (staging) | Glen Byam Shaw |
 
@@ -326,6 +335,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Gladys E Calthrop |
+| Scenic Designer | Gladys E Calthrop |
 | scenic designer | Gladys E Calthrop |
 
 ## Producing and Management
@@ -383,3 +393,4 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Dear Octopus](https://en.wikipedia.org/wiki/Dear_Octopus) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/dear-octopus-broadhurst-theatre-vault-0000002124): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/dear-octopus-12415): opening-night credits, orchestra and understudies.

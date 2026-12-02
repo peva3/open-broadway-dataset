@@ -111,6 +111,10 @@ people:
       role: "Playwright"
       name: "Branden Jacobs-Jenkins"
       person_id: "pbp-brandenjacobsjenkins"
+    - department: "writing"
+      role: "Dramaturg"
+      name: "Jonathan L. Green"
+      person_id: "pbp-jonathanlgreen"
     - department: "direction"
       role: "Director"
       name: "Phylicia Rashad"
@@ -249,6 +253,12 @@ people:
     - role: "Set Decoration & Props"
       name: "Faye Armon-Troncoso"
       person_id: "pbp-fayearmontroncoso"
+    - role: "Fight Captain"
+      name: "Esau Pritchett"
+      person_id: "31698"
+    - role: "Vocal Coach"
+      name: "Kate Wilson"
+      person_id: "62142"
     - role: "Company Manager"
       name: "Mike McLinden"
       person_id: "pbp-mikemclinden"
@@ -282,6 +292,9 @@ people:
     - role: "Digital Marketing"
       name: "Situation Interactive"
       person_id: "100362"
+    - role: "Production Photographer"
+      name: "Marc J. Franklin"
+      person_id: "pbp-marcjfranklin"
     - role: "Stage Manager"
       name: "Nic Steffes"
       person_id: "pbp-nicsteffes"
@@ -866,12 +879,15 @@ No music credits recorded.
 | Company Manager | Mike McLinden |
 | Cultural Press Representative | Fifteen East Media Group, Gianni Spradley, Loren Simon |
 | Digital Marketing | Situation Interactive |
+| Fight Captain | Esau Pritchett |
 | General Press Representative | Polk &amp; Co. |
 | Original Casting | JC Clementz |
 | Press Representative | Colleen Dunn, Nicolette Carcaldi, Tom D'Ambrosio |
+| Production Photographer | Marc J. Franklin |
 | Production Stage Manager | Tiffany N. Robinson |
 | Set Decoration & Props | Faye Armon-Troncoso |
 | Stage Manager | Derric Nolte, Nic Steffes |
+| Vocal Coach | Kate Wilson |
 
 ## Orchestra
 
@@ -881,13 +897,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Dramaturg | Jonathan L. Green |
-| Fight Captain | Esau Pritchett |
 | General Management | 321 Theatrical Management |
 | Produced In Association With | Second Stage Theater |
 | Production Management | Bethany Weinstein Stewert, Stewert Productions |
-| Production Photographer | Marc J. Franklin |
-| Vocal Coach | Kate Wilson |
 
 ## Box Office
 

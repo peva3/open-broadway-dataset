@@ -462,7 +462,10 @@ people:
     - role: "Producer"
       name: "Hyman Adler"
       person_id: "47842"
-  crew: []
+  crew:
+    - role: "Production Supervisor"
+      name: "Hyman Adler"
+      person_id: "47842"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -505,7 +508,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -666,7 +668,9 @@ No guest appearances recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Supervisor | Hyman Adler |
 
 ## Orchestra
 
@@ -679,7 +683,6 @@ No orchestra credits recorded.
 | Book | Carl Bartfield |
 | Lyrics | Tom Connell, William Heagney |
 | Music | William Heagney |
-| Production Supervisor | Hyman Adler |
 
 ## Box Office
 
@@ -702,7 +705,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.

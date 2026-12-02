@@ -174,18 +174,27 @@ people:
       name: "Kermit Bloomgarden"
       person_id: "63551"
   crew:
+    - role: "production supervisor"
+      name: "Del Hughes"
+      person_id: "22821"
     - role: "assistant stage manager"
       name: "Leonard Patrick"
       person_id: "66432"
     - role: "general manager"
       name: "Max Allentuck"
       person_id: "77291"
+    - role: "assistant to mr. bay"
+      name: "May Callas"
+      person_id: "77585"
     - role: "press representative"
       name: "Richard Maney"
       person_id: "92951"
     - role: "master electrician"
       name: "Richard Raven"
       person_id: "93075"
+    - role: "Production Supervisor"
+      name: "Del Hughes"
+      person_id: "22821"
     - role: "Assistant Stage Manager"
       name: "Leonard Patrick"
       person_id: "66432"
@@ -375,10 +384,13 @@ No music credits recorded.
 | General Manager | Max Allentuck |
 | Master Electrician | Richard Raven |
 | Press Representative | Richard Maney, Sol Jacobson |
+| Production Supervisor | Del Hughes |
 | assistant stage manager | Leonard Patrick |
+| assistant to mr. bay | May Callas |
 | general manager | Max Allentuck |
 | master electrician | Richard Raven |
 | press representative | Richard Maney |
+| production supervisor | Del Hughes |
 
 ## Orchestra
 
@@ -388,9 +400,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Production Supervisor | Del Hughes |
-| assistant to mr. bay | May Callas |
-| production supervisor | Del Hughes |
 | theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

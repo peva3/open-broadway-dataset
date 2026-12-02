@@ -490,6 +490,10 @@ people:
       name: "Robert Ginzler"
       person_id: "94155"
     - department: "music"
+      role: "Music Arrangements"
+      name: "Robert Ginzler"
+      person_id: "94155"
+    - department: "music"
       role: "Dance Music Arrangements and Orchestrations"
       name: "Luther Henderson"
       person_id: "70250"
@@ -834,6 +838,7 @@ No guest appearances recorded.
 | Dance Music Arrangements and Orchestrations | Luther Henderson |
 | Dance music arranged and orchestrated by | Luther Henderson |
 | Lyricist | Ronny Graham |
+| Music Arrangements | Robert Ginzler |
 | Music Orchestrations | Robert Ginzler |
 | Music orchestrated by | Robert Ginzler |
 | Musical Director | Anton Coppola |
@@ -900,7 +905,6 @@ No orchestra credits recorded.
 | Book | A J Russell |
 | Lyrics | Ronny Graham |
 | Music | Milton Schafer |
-| Music Arrangements | Robert Ginzler |
 
 ## Box Office
 

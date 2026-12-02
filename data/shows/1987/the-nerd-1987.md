@@ -252,6 +252,9 @@ people:
     - role: "casting"
       name: "Deborah Brown"
       person_id: "22665"
+    - role: "production photographer"
+      name: "Gerry Goodstein"
+      person_id: "40109"
     - role: "general press representative"
       name: "Josh Ellis"
       person_id: "60298"
@@ -755,6 +758,7 @@ No music credits recorded.
 | company manager | Susan Gustafson |
 | general manager | Inc. Theatrepop |
 | general press representative | Josh Ellis |
+| production photographer | Gerry Goodstein |
 | production stage manager | Robert T Bennett |
 | stage manager | Daniel R Bauer |
 
@@ -769,7 +773,6 @@ No orchestra credits recorded.
 | Photographer | Gerry Goodstein |
 | Produced by arrangement with | André Ptaszynski, Bruce Hyman |
 | Produced in association with | F. Harlan Batrus, George A Schapiro, Gina Rogak |
-| production photographer | Gerry Goodstein |
 | theatre owner / operator | Donald Tick |
 
 ## Box Office

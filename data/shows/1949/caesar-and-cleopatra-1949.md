@@ -444,9 +444,18 @@ people:
     - role: "assistant stage manager"
       name: "\"ii\" Morgan James"
       person_id: "81798"
+    - role: "production assistant"
+      name: "Roy A Somlyo"
+      person_id: "96474"
+    - role: "production supervisor"
+      name: "Production Service"
+      person_id: "103991"
     - role: "press representative"
       name: "William Fields"
       person_id: "110608"
+    - role: "Production Supervisor"
+      name: "Theatre Production Service"
+      person_id: "pbp-theatreproductionservice"
     - role: "Stage Manager"
       name: "John Effrat"
       person_id: "57372"
@@ -774,10 +783,13 @@ No guest appearances recorded.
 | Assistant Stage Manager | Clem Egolf, Morgan James |
 | Company Manager | Harold L Wise |
 | Press Representative | Arthur Cantor, Walter Alford, William Fields |
+| Production Supervisor | Theatre Production Service |
 | Stage Manager | John Effrat |
 | assistant stage manager | "ii" Morgan James |
 | company manager | Harold L Wise |
 | press representative | William Fields |
+| production assistant | Roy A Somlyo |
+| production supervisor | Production Service |
 | stage manager | John Effrat |
 
 ## Orchestra
@@ -800,9 +812,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Produced In Association With | Julius Fleischmann |
-| Production Supervisor | Theatre Production Service |
-| production assistant | Roy A Somlyo |
-| production supervisor | Production Service |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

@@ -341,6 +341,9 @@ people:
     - role: "general press representative"
       name: "Seymour Krawitz"
       person_id: "99379"
+    - role: "Production Coordinator"
+      name: "Diana Shumlin"
+      person_id: "23320"
     - role: "General Manager"
       name: "Diana Shumlin"
       person_id: "23320"
@@ -694,6 +697,7 @@ No music credits recorded.
 | General Press Representative | Seymour Krawitz |
 | Morosco Theatre General Manager | Richard Horner |
 | Press Associate | Patricia Krawitz |
+| Production Coordinator | Diana Shumlin |
 | Production Stage Manager | Anne Keefe |
 | advertising | Lawrence Weiner And Associates |
 | assistant stage manager | Edwin J McDonough |
@@ -709,9 +713,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Production Coordinator | Diana Shumlin |
+No other credits credits recorded.
 
 ## Box Office
 

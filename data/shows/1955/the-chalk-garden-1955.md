@@ -167,6 +167,9 @@ people:
       name: "Irene Mayer Selznick"
       person_id: "48505"
   crew:
+    - role: "costume supervisor"
+      name: "Anna Johnstone"
+      person_id: "5583"
     - role: "press representative"
       name: "Ben Kornzweig"
       person_id: "9235"
@@ -447,6 +450,7 @@ No music credits recorded.
 | Production Stage Manager | Jose Véga |
 | Stage Manager | Stuart Vaughan |
 | company manager | Richard E French |
+| costume supervisor | Anna Johnstone |
 | press representative | Ben Kornzweig |
 | production stage manager | Jose Véga |
 | stage manager | Stuart Vaughan |
@@ -457,9 +461,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| costume supervisor | Anna Johnstone |
+No other credits credits recorded.
 
 ## Box Office
 

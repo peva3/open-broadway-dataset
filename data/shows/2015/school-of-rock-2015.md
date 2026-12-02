@@ -585,6 +585,15 @@ people:
     - role: "casting"
       name: "Tara Rubin Casting C.S.A."
       person_id: "103090"
+    - role: "V-Drum Programmer"
+      name: "Gary Seligson"
+      person_id: "37764"
+    - role: "Dance Captain"
+      name: "Patrick O'Neill"
+      person_id: "87243"
+    - role: "Assistant Dance Captain"
+      name: "Lulu Lloyd"
+      person_id: "70205"
     - role: "Production Props Supervisor"
       name: "Peter Sarafin"
       person_id: "pbp-petersarafin"
@@ -618,6 +627,21 @@ people:
     - role: "Press Representative"
       name: "Matthew Troillett"
       person_id: "pbp-matthewtroillett"
+    - role: "Production Photographer"
+      name: "Matthew Murphy"
+      person_id: "pbp-matthewmurphy"
+    - role: "Dance Captain"
+      name: "Morgan Rose"
+      person_id: "pbp-morganrose"
+    - role: "Dance Captain"
+      name: "Kara Heller"
+      person_id: "pbp-karaheller"
+    - role: "Assistant Dance Captain"
+      name: "Kara Heller"
+      person_id: "pbp-karaheller"
+    - role: "Assistant Dance Captain"
+      name: "Jason DePinto"
+      person_id: "53115"
     - role: "Assistant Stage Manager"
       name: "Jason DePinto"
       person_id: "53115"
@@ -664,6 +688,182 @@ people:
       name: "ABM"
       person_id: "pbp-abm"
   orchestra:
+    - instrument: "Musician"
+      performer: "Justin Collette"
+      person_id: "pbp-justincollette"
+      chair: null
+    - instrument: "Musician"
+      performer: "Eric Petersen"
+      person_id: "pbp-ericpetersen"
+      chair: null
+    - instrument: "Musician"
+      performer: "Jonathan Gould"
+      person_id: "59142"
+      chair: null
+    - instrument: "Musician"
+      performer: "Steven Booth"
+      person_id: "101629"
+      chair: null
+    - instrument: "Musician"
+      performer: "Lori Eve Marinacci"
+      person_id: "68642"
+      chair: null
+    - instrument: "Musician"
+      performer: "Becky Gulsvig"
+      person_id: "8982"
+      chair: null
+    - instrument: "Musician"
+      performer: "Mamie Parris"
+      person_id: "71837"
+      chair: null
+    - instrument: "Musician"
+      performer: "Katherine McLaughlin"
+      person_id: "pbp-katherinemclaughlin"
+      chair: null
+    - instrument: "Musician"
+      performer: "Analisa Leaming"
+      person_id: "4477"
+      chair: null
+    - instrument: "Musician"
+      performer: "Jenn Gambatese"
+      person_id: "54410"
+      chair: null
+    - instrument: "Musician"
+      performer: "Madison Elizabeth Lagares"
+      person_id: "pbp-madisonelizabethlagares"
+      chair: null
+    - instrument: "Musician"
+      performer: "Gabrielle Greene"
+      person_id: "pbp-gabriellegreene"
+      chair: null
+    - instrument: "Musician"
+      performer: "Gianna Harris"
+      person_id: "pbp-giannaharris"
+      chair: null
+    - instrument: "Musician"
+      performer: "Montgomery Lamb"
+      person_id: "pbp-montgomerylamb"
+      chair: null
+    - instrument: "Musician"
+      performer: "Rachel Katzke"
+      person_id: "pbp-rachelkatzke"
+      chair: null
+    - instrument: "Musician"
+      performer: "Sarah Walsh"
+      person_id: "pbp-sarahwalsh"
+      chair: null
+    - instrument: "Musician"
+      performer: "Ruth Righi"
+      person_id: "pbp-ruthrighi"
+      chair: null
+    - instrument: "Musician"
+      performer: "Annabelle Wachtel"
+      person_id: "pbp-annabellewachtel"
+      chair: null
+    - instrument: "Musician"
+      performer: "Nirvaan Pal"
+      person_id: "pbp-nirvaanpal"
+      chair: null
+    - instrument: "Musician"
+      performer: "Iggy Rosado"
+      person_id: "pbp-iggyrosado"
+      chair: null
+    - instrument: "Musician"
+      performer: "Terrance Bell, Jr."
+      person_id: "pbp-terrancebelljr"
+      chair: null
+    - instrument: "Musician"
+      performer: "Gavin Kim"
+      person_id: "pbp-gavinkim"
+      chair: null
+    - instrument: "Musician"
+      performer: "Layla Capers"
+      person_id: "pbp-laylacapers"
+      chair: null
+    - instrument: "Musician"
+      performer: "Amadi Chapata"
+      person_id: "pbp-amadichapata"
+      chair: null
+    - instrument: "Musician"
+      performer: "Levi Buksbazen"
+      person_id: "pbp-levibuksbazen"
+      chair: null
+    - instrument: "Musician"
+      performer: "Raghav Mehrotra"
+      person_id: "pbp-raghavmehrotra"
+      chair: null
+    - instrument: "Musician"
+      performer: "Matthew Jost"
+      person_id: "pbp-matthewjost"
+      chair: null
+    - instrument: "Musician"
+      performer: "Zachary Zwelling"
+      person_id: "pbp-zacharyzwelling"
+      chair: null
+    - instrument: "Musician"
+      performer: "Hudson Loverro"
+      person_id: "47624"
+      chair: null
+    - instrument: "Musician"
+      performer: "John Allyn"
+      person_id: "pbp-johnallyn"
+      chair: null
+    - instrument: "Musician"
+      performer: "Sammy Ramirez"
+      person_id: "pbp-sammyramirez"
+      chair: null
+    - instrument: "Musician"
+      performer: "Jordan Cole"
+      person_id: "pbp-jordancole"
+      chair: null
+    - instrument: "Musician"
+      performer: "Jim Kaplan"
+      person_id: "pbp-jimkaplan"
+      chair: null
+    - instrument: "Musician"
+      performer: "Walden Sullivan"
+      person_id: "pbp-waldensullivan"
+      chair: null
+    - instrument: "Musician"
+      performer: "Diego Lucano"
+      person_id: "pbp-diegolucano"
+      chair: null
+    - instrument: "Musician"
+      performer: "Ava Briglia"
+      person_id: "pbp-avabriglia"
+      chair: null
+    - instrument: "Musician"
+      performer: "Olivia Chun"
+      person_id: "86012"
+      chair: null
+    - instrument: "Musician"
+      performer: "Darrow Golub"
+      person_id: "pbp-darrowgolub"
+      chair: null
+    - instrument: "Musician"
+      performer: "Cory Logan"
+      person_id: "pbp-corylogan"
+      chair: null
+    - instrument: "Musician"
+      performer: "Madalen Yarbrough Mills"
+      person_id: "pbp-madalenyarbroughmills"
+      chair: null
+    - instrument: "Musician"
+      performer: "Demi Singleton"
+      person_id: "pbp-demisingleton"
+      chair: null
+    - instrument: "Musician"
+      performer: "Gabby Gutierrez"
+      person_id: "pbp-gabbygutierrez"
+      chair: null
+    - instrument: "Musician"
+      performer: "Katie Greendorfer"
+      person_id: "pbp-katiegreendorfer"
+      chair: null
+    - instrument: "Musician"
+      performer: "Chloé Bryan"
+      person_id: "pbp-chloebryan"
+      chair: null
     - instrument: "Keyboards"
       performer: "Brandon Ethridge"
       person_id: "pbp-brandonethridge"
@@ -1979,15 +2179,19 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Company Manager | Kaitlin Boland, Rosa Taylor |
+| Assistant Dance Captain | Jason DePinto, Kara Heller, Lulu Lloyd |
 | Assistant Stage Manager | Charlene Speyerer, Jason DePinto, Julie DeVore, Stephen Milosevich |
 | Associate Company Manager | Lisa Jaeger, Rosa Taylor |
 | Company Manager | J Anthony Magner, Kate Egan |
+| Dance Captain | Kara Heller, Morgan Rose, Patrick O'Neill |
 | Digital Marketing | ABM |
 | General Press Representative | DKC/O&amp;M |
 | Press Representative | Alana Karpoff, Andy Snyder, Brendan Charles, Emily McGill, Haley DeLuca, Matthew Troillett, Molly Barnett, Rick Miramontez, Ryan Ratelle |
+| Production Photographer | Matthew Murphy |
 | Production Props Supervisor | Peter Sarafin |
 | Production Stage Manager | Matthew Leiner |
 | Stage Manager | Charles Underhill, Julie DeVore, Matthew Leiner |
+| V-Drum Programmer | Gary Seligson |
 | casting | Tara Rubin Casting C.S.A. |
 | production stage manager | Bonnie L Becker |
 
@@ -2000,6 +2204,7 @@ No guest appearances recorded.
 | Guitars | Brian Koonin, Jeffrey Lee Campbell, Micah Burgess, Tim Quick |
 | Keyboard Programmer | Stuart Andrews |
 | Keyboards | Brandon Ethridge, Zachary Dietz |
+| Musician | Amadi Chapata, Analisa Leaming, Annabelle Wachtel, Ava Briglia, Becky Gulsvig, Chloé Bryan, Cory Logan, Darrow Golub, Demi Singleton, Diego Lucano, Eric Petersen, Gabby Gutierrez, Gabrielle Greene, Gavin Kim, Gianna Harris, Hudson Loverro, Iggy Rosado, Jenn Gambatese, Jim Kaplan, John Allyn, Jonathan Gould, Jordan Cole, Justin Collette, Katherine McLaughlin, Katie Greendorfer, Layla Capers, Levi Buksbazen, Lori Eve Marinacci, Madalen Yarbrough Mills, Madison Elizabeth Lagares, Mamie Parris, Matthew Jost, Montgomery Lamb, Nirvaan Pal, Olivia Chun, Rachel Katzke, Raghav Mehrotra, Ruth Righi, Sammy Ramirez, Sarah Walsh, Steven Booth, Terrance Bell, Jr., Walden Sullivan, Zachary Zwelling |
 
 ## Other Credits
 
@@ -2008,12 +2213,10 @@ No guest appearances recorded.
 | Additional Music Copying | Alden Terry, Emily Grishman Music Preparation |
 | Additional Physical Comedy | Cal McCrystal |
 | Album Produced by | Rob Cavallo |
-| Assistant Dance Captain | Jason DePinto, Kara Heller, Lulu Lloyd |
 | Billy | Luca Padovan |
 | Bob | Merritt David Janes |
 | Book | Julian Fellowes |
 | Cop | Merritt David Janes |
-| Dance Captain | Kara Heller, Morgan Rose, Patrick O'Neill |
 | Dewey | Alex Brightman |
 | Digital | Situation Interactive |
 | Doug | Tally Sessions |
@@ -2037,10 +2240,8 @@ No guest appearances recorded.
 | Mrs. Hathaway | Jaygee Macapugay |
 | Ms. Sheinkopf | Emily Cramer |
 | Music | Andrew Lloyd+Webber |
-| Musician | Amadi Chapata, Analisa Leaming, Annabelle Wachtel, Ava Briglia, Becky Gulsvig, Chloé Bryan, Cory Logan, Darrow Golub, Demi Singleton, Diego Lucano, Eric Petersen, Gabby Gutierrez, Gabrielle Greene, Gavin Kim, Gianna Harris, Hudson Loverro, Iggy Rosado, Jenn Gambatese, Jim Kaplan, John Allyn, Jonathan Gould, Jordan Cole, Justin Collette, Katherine McLaughlin, Katie Greendorfer, Layla Capers, Levi Buksbazen, Lori Eve Marinacci, Madalen Yarbrough Mills, Madison Elizabeth Lagares, Mamie Parris, Matthew Jost, Montgomery Lamb, Nirvaan Pal, Olivia Chun, Rachel Katzke, Raghav Mehrotra, Ruth Righi, Sammy Ramirez, Sarah Walsh, Steven Booth, Terrance Bell, Jr., Walden Sullivan, Zachary Zwelling |
 | Ned | Spencer Moses |
 | Patty | Mamie Parris |
-| Production Photographer | Matthew Murphy |
 | Rosalie | Sierra Boggess |
 | Shonelle | Taylor Caldwell |
 | Snake | Alan H Green |
@@ -2049,7 +2250,6 @@ No guest appearances recorded.
 | Summer | Isabella Russo |
 | Theo | Jeremy Woodard |
 | Tomika | Bobbi MacKenzie |
-| V-Drum Programmer | Gary Seligson |
 | Zack | Brandon Niederauer |
 | book | Julian Fellowes |
 | comedy direction | Cal McCrystal |

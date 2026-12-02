@@ -496,6 +496,24 @@ people:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "technical supervisor"
+      name: "Harris Production Services"
+      person_id: "43656"
+    - role: "production associate"
+      name: "Hillary Blanken"
+      person_id: "47063"
+    - role: "production supervisor"
+      name: "Jeremiah J Harris"
+      person_id: "54704"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
+    - role: "fight captain"
+      name: "John Lantz"
+      person_id: "57946"
+    - role: "musical coordinator"
+      name: "John Miller"
+      person_id: "58164"
     - role: "general manager"
       name: "Joseph Harris"
       person_id: "59656"
@@ -511,9 +529,21 @@ people:
     - role: "company manager"
       name: "Victoria Stevenson"
       person_id: "107317"
+    - role: "Musical Coordinator"
+      name: "John Miller"
+      person_id: "58164"
+    - role: "Production Supervisor"
+      name: "Jeremiah J Harris"
+      person_id: "54704"
     - role: "Stage Manager"
       name: "Judith Binus"
       person_id: "60673"
+    - role: "Fight Captain"
+      name: "John Lantz"
+      person_id: "57946"
+    - role: "Technical Supervisor"
+      name: "Harris Production Services"
+      person_id: "43656"
     - role: "Casting"
       name: "Hughes / Moss Casting"
       person_id: "pbp-hughesmosscasting"
@@ -1317,17 +1347,27 @@ No guest appearances recorded.
 | Advertising | LeDonne, Wilner &amp; Weiner, Inc., LeDonne, Wilner, & Weiner, Inc. |
 | Casting | Hughes / Moss Casting |
 | Company Manager | Victoria Stevenson |
+| Fight Captain | John Lantz |
 | General Manager | Joseph Harris |
 | General Press Representative | Viator Associates |
+| Musical Coordinator | John Miller |
 | Production Stage Manager | Sally Jacobs |
+| Production Supervisor | Jeremiah J Harris |
 | Stage Manager | Judith Binus |
+| Technical Supervisor | Harris Production Services |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Victoria Stevenson |
+| fight captain | John Lantz |
 | general manager | Joseph Harris |
 | general press representative | Viator Associates |
+| musical coordinator | John Miller |
+| production associate | Hillary Blanken |
+| production photographer | Joan Marcus |
 | production stage manager | Sally Jacobs |
+| production supervisor | Jeremiah J Harris |
 | stage manager | Judith Binus |
+| technical supervisor | Harris Production Services |
 
 ## Orchestra
 
@@ -1346,23 +1386,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Conducted | Terry Farrow |
-| Fight Captain | John Lantz |
 | Fight Direction | BH Barry |
-| Musical Coordinator | John Miller |
 | Photographer | Joan Marcus |
 | Produced in association with | Joseph Harris |
 | Production Stage Manage | Sally Jacobs |
-| Production Supervisor | Jeremiah J Harris |
 | Special Effects | Gregory Meeh |
-| Technical Supervisor | Harris Production Services |
 | associate to joseph harris | Nancy Simmons |
-| fight captain | John Lantz |
-| musical coordinator | John Miller |
-| production associate | Hillary Blanken |
-| production photographer | Joan Marcus |
-| production supervisor | Jeremiah J Harris |
 | rehearsal pianist | Constantine Kitsopoulos |
-| technical supervisor | Harris Production Services |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

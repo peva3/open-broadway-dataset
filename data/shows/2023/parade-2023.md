@@ -352,6 +352,10 @@ people:
       role: "Music Director"
       name: "Tom Murray"
       person_id: "105529"
+    - department: "writing"
+      role: "Dramaturg"
+      name: "Cami Rose Hancock"
+      person_id: "pbp-camirosehancock"
     - department: "direction"
       role: "Director"
       name: "Michael Arden"
@@ -556,12 +560,18 @@ people:
       name: "New York City Center"
       person_id: "pbp-newyorkcitycenter"
   crew:
+    - role: "Music Preparation"
+      name: "John Blane"
+      person_id: "pbp-johnblane"
     - role: "Casting"
       name: "The Telsey Office"
       person_id: "pbp-thetelseyoffice"
     - role: "Casting"
       name: "Craig Burns"
       person_id: "pbp-craigburns"
+    - role: "Dance Captain"
+      name: "Caroline Fairweather"
+      person_id: "pbp-carolinefairweather"
     - role: "Production Stage Manager"
       name: "Justin Scribner"
       person_id: "61599"
@@ -574,6 +584,9 @@ people:
     - role: "Production Props"
       name: "Ray Wetmore"
       person_id: "pbp-raywetmore"
+    - role: "Dialect Coach"
+      name: "Dawn-Elin Fraser"
+      person_id: "pbp-dawnelinfraser"
     - role: "General Manager"
       name: "ShowTown Theatricals"
       person_id: "pbp-showtowntheatricals"
@@ -1292,8 +1305,11 @@ No guest appearances recorded.
 | Assistant Stage Manager | Anita Shastri |
 | Casting | Craig Burns, The Telsey Office |
 | Company Manager | Joel Glassman |
+| Dance Captain | Caroline Fairweather |
+| Dialect Coach | Dawn-Elin Fraser |
 | General Manager | Nathan Gehan, Samuel Dallas, ShowTown Theatricals |
 | General Press Representative | DKC/O&amp;M |
+| Music Preparation | John Blane |
 | Press Representative | Aaron Meier, Amanda Meyer, Ellie Detweiler, Rick Miramontez |
 | Production Props | Ray Wetmore |
 | Production Stage Manager | Justin Scribner |
@@ -1325,15 +1341,11 @@ No guest appearances recorded.
 | --- | --- |
 | Book | Alfred Uhry |
 | Co-Conceived by | Harold Prince |
-| Dance Captain | Caroline Fairweather |
-| Dialect Coach | Dawn-Elin Fraser |
-| Dramaturg | Cami Rose Hancock |
 | Electronic Music Design | Adam Wiggins, Billy Jay Stein, Hiro Iida, Strange Cranium |
 | Euphonium | Nick Grinder |
 | Harmonium | Jamie Eblen |
 | Music & Lyrics | Jason Robert Brown |
 | Music Coordinator | Kimberlee Wertz |
-| Music Preparation | John Blane |
 | Physical Movement Coordinator | Lorenzo Pisoni |
 | Production Management | Juniper Street Productions |
 | Production Photography | Joan Marcus |

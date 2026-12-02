@@ -63,9 +63,15 @@ people:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "sound consultant"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "marketing"
       name: "Inc. Fourfront"
       person_id: "34472"
+    - role: "production supervisor"
+      name: "Gene O'Donovan"
+      person_id: "38003"
     - role: "company manager"
       name: "James Lawson"
       person_id: "51792"
@@ -78,6 +84,12 @@ people:
     - role: "press representative"
       name: "The Publicity Office"
       person_id: "103886"
+    - role: "Sound Consultant"
+      name: "Nelson &amp; O'Reilly Productions"
+      person_id: "pbp-nelsonamporeillyproductions"
+    - role: "Production Supervisor"
+      name: "Gene O'Donovan"
+      person_id: "38003"
     - role: "Production Manager"
       name: "Jerry Wortman"
       person_id: "55053"
@@ -321,12 +333,16 @@ No design credits recorded.
 | Marketing | FourFront, Inc. |
 | Press Representative | Bob Fennell, Marc Thibodeau, Michael S Borowski, The Publicity Office |
 | Production Manager | Jerry Wortman |
+| Production Supervisor | Gene O'Donovan |
+| Sound Consultant | Nelson &amp; O'Reilly Productions |
 | advertising | Inc. Spotco |
 | company manager | James Lawson |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | marketing | Inc. Fourfront |
 | press representative | The Publicity Office |
 | production manager | Jerry Wortman |
+| production supervisor | Gene O'Donovan |
+| sound consultant | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Orchestra
 
@@ -346,12 +362,8 @@ No design credits recorded.
 | Assistant Lighting Consultant | Kevin Lawson |
 | Gembe & Vocals | Soumaya Akaaboune |
 | Lighting Consultant | Allen Branton |
-| Production Supervisor | Gene O'Donovan |
 | Scenic Consultant | Paul Holt |
-| Sound Consultant | Nelson &amp; O'Reilly Productions |
-| production supervisor | Gene O'Donovan |
 | scenic consultant | Paul Holt |
-| sound consultant | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

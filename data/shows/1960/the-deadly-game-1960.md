@@ -188,6 +188,9 @@ people:
     - role: "advertising"
       name: "Ingram Ash"
       person_id: "48294"
+    - role: "production photographer"
+      name: "Lester Pfeffer"
+      person_id: "66862"
     - role: "company manager"
       name: "Max Gendel"
       person_id: "77334"
@@ -197,6 +200,12 @@ people:
     - role: "assistant stage manager"
       name: "Richard Everhart"
       person_id: "92699"
+    - role: "assistant to wolfgang roth"
+      name: "Richard Mason"
+      person_id: "92963"
+    - role: "Assistant to Wolfgang Roth"
+      name: "Richard Mason"
+      person_id: "92963"
     - role: "Production Stage Manager"
       name: "George Mully"
       person_id: "39164"
@@ -378,6 +387,7 @@ No music credits recorded.
 | --- | --- |
 | Advertising | Ingram Ash |
 | Assistant Stage Manager | Harvey L. Bilker, Richard Everhart |
+| Assistant to Wolfgang Roth | Richard Mason |
 | Company Manager | Max Gendel |
 | General Manager | Morris Jacobs |
 | General Press Representative | Harvey B Sabinson |
@@ -385,10 +395,12 @@ No music credits recorded.
 | Production Stage Manager | George Mully |
 | advertising | Ingram Ash |
 | assistant stage manager | Richard Everhart |
+| assistant to wolfgang roth | Richard Mason |
 | company manager | Max Gendel |
 | general manager | Morris Jacobs |
 | general press representative | Harvey B Sabinson |
 | press representative | David Powers |
+| production photographer | Lester Pfeffer |
 | production stage manager | George Mully |
 
 ## Orchestra
@@ -399,12 +411,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant to Wolfgang Roth | Richard Mason |
 | Based on a novel by | Friedrich Duerrenmatt |
 | Photographer | Lester Pfeffer |
 | Produced in association with | Emil Coleman |
-| assistant to wolfgang roth | Richard Mason |
-| production photographer | Lester Pfeffer |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

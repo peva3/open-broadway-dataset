@@ -66,6 +66,10 @@ people:
       role: "composer"
       name: "Jacques Brel"
       person_id: "51005"
+    - department: "writing"
+      role: "additional material"
+      name: "Mort Shuman"
+      person_id: "81906"
     - department: "direction"
       role: "director"
       name: "Moni Yakim"
@@ -222,7 +226,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| additional material | Mort Shuman |
 | music | Francois Rauber |
 
 ## Box Office

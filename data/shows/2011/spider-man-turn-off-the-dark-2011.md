@@ -1558,6 +1558,33 @@ people:
     - role: "casting"
       name: "Telsey + Company"
       person_id: "103384"
+    - role: "Music Copyist"
+      name: "Bettie Rossi"
+      person_id: "pbp-bettierossi"
+    - role: "Music Copyist"
+      name: "Russ Anixter"
+      person_id: "pbp-russanixter"
+    - role: "Music Copyist"
+      name: "Steven Cohen"
+      person_id: "pbp-stevencohen"
+    - role: "Music Copyist"
+      name: "Jody Jarowey"
+      person_id: "pbp-jodyjarowey"
+    - role: "Music Copyist"
+      name: "Don Rice"
+      person_id: "pbp-donrice"
+    - role: "Music Copyist"
+      name: "Roy Williams"
+      person_id: "pbp-roywilliams"
+    - role: "Music Copyist"
+      name: "David Wolfson"
+      person_id: "22433"
+    - role: "Creative Consultant"
+      name: "Philip Wm. McKinley"
+      person_id: "pbp-philipwmmckinley"
+    - role: "Assistant Creative Consultant"
+      name: "Eileen F Haggerty"
+      person_id: "28749"
     - role: "Production Stage Manager"
       name: "C Randall White"
       person_id: "13826"
@@ -1588,6 +1615,21 @@ people:
     - role: "Casting"
       name: "Telsey + Company"
       person_id: "103384"
+    - role: "Dance Captain"
+      name: "Erin Elliott"
+      person_id: "31375"
+    - role: "Dance Captain"
+      name: "Ari Loeb"
+      person_id: "6515"
+    - role: "Assistant Dance Captain"
+      name: "Marcus Bellamy"
+      person_id: "72216"
+    - role: "Vocal Coach"
+      name: "Don Lawrence"
+      person_id: "24020"
+    - role: "Dialect Coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
     - role: "General Manager"
       name: "Alan Wasser"
       person_id: "1953"
@@ -1636,6 +1678,9 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Production Photographer/Videographer"
+      name: "Jacob Cohl"
+      person_id: "pbp-jacobcohl"
     - role: "Production Stage Manager"
       name: "Theresa Bailey"
       person_id: "104230"
@@ -1669,6 +1714,18 @@ people:
     - role: "Sub Stage Manager"
       name: "Jeffrey Rodriguez"
       person_id: "pbp-jeffreyrodriguez"
+    - role: "Dance Captain"
+      name: "Natalie Lomonte"
+      person_id: "83828"
+    - role: "Dance Captain"
+      name: "Dana Marie Ingraham"
+      person_id: "20801"
+    - role: "Dance Captain"
+      name: "Ashley Adamek"
+      person_id: "pbp-ashleyadamek"
+    - role: "Assistant Dance Captain"
+      name: "Drew Heflin"
+      person_id: "pbp-drewheflin"
     - role: "Company Manager"
       name: "Doug Gaeta"
       person_id: "25579"
@@ -3312,21 +3369,29 @@ No guest appearances recorded.
 | Advertising | Serino Coyne |
 | Advertising & Marketing | AKA |
 | Assistant Company Manager | Lisa Guzman, Tammie Ward |
+| Assistant Creative Consultant | Eileen F Haggerty |
+| Assistant Dance Captain | Drew Heflin, Marcus Bellamy |
 | Assistant Stage Manager | Jason Brouillard, Jim Athens, Matthew Aaron Stern, Theresa Bailey |
 | Associate Company Manager | Thom Mitchell |
 | Casting | Telsey + Company |
 | Co-Production Stage Manager | Kathleen E Purvis |
 | Company Manager | Doug Gaeta, Marc Borsak, Ryan Conway |
+| Creative Consultant | Philip Wm. McKinley |
+| Dance Captain | Ari Loeb, Ashley Adamek, Dana Marie Ingraham, Erin Elliott, Natalie Lomonte |
+| Dialect Coach | Deborah Hecht |
 | First Assistant Stage Manager | Andrew Neal |
 | General Manager | Aaron Lustbader, Alan Wasser, Allan Williams |
 | General Press Representative | DKC/O&amp;M |
 | Marketing | Keith Hurd |
+| Music Copyist | Bettie Rossi, David Wolfson, Don Rice, Jody Jarowey, Roy Williams, Russ Anixter, Steven Cohen |
 | Press Representative | Andrew Esposito, Andy Snyder, Elizabeth Wagner, Jaron Caldwell, Michael Jorgensen, Molly Barnett, O+M Co, Rick Miramontez, Ryan Ratelle, Sam Corbett |
 | Production Manager | Juniper Street Productions, MB Productions |
+| Production Photographer/Videographer | Jacob Cohl |
 | Production Stage Manager | C Randall White, Kathleen E Purvis, Theresa Bailey |
 | Second Assistant Stage Manager | Jennifer Slattery, Jenny Slattery, Michael Wilhoite, Sandra M. Franck, Valerie Lau Kee |
 | Stage Manager | Andrew Neal |
 | Sub Stage Manager | Bonnie Panson, Jason Brouillard, Jeffrey Rodriguez, Samantha Preiss, Theresa Bailey, Valerie Lau Kee |
+| Vocal Coach | Don Lawrence |
 | Website Design & Internet Marketing | Situation Interactive |
 | casting | Telsey + Company |
 | general manager | Alan Wasser Associates |
@@ -3358,14 +3423,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Additional Direction | Philip Wm. McKinley |
-| Assistant Creative Consultant | Eileen F Haggerty |
-| Assistant Dance Captain | Drew Heflin, Marcus Bellamy |
 | Assistant Original Direction | Dodd Loomis |
 | By Arrangement with | Marvel Entertainment, LLC |
 | Cityscape Graphics | Sergei Goloshapov |
-| Creative Consultant | Philip Wm. McKinley |
-| Dance Captain | Ari Loeb, Ashley Adamek, Dana Marie Ingraham, Erin Elliott, Natalie Lomonte |
-| Dialect Coach | Deborah Hecht |
 | First Assistant Set Design | Anita La Scala |
 | General Management | Alan Wasser Associates, Foresight Theatrical |
 | Graphic Art | Rafael Kayanan, Sia Balabanova |
@@ -3374,15 +3434,12 @@ No guest appearances recorded.
 | Music & Lyrics | Bono, The Edge |
 | Music Coordinator | Antoine Silverman |
 | Music Copying Supervisor | Steven M Alper |
-| Music Copyist | Bettie Rossi, David Wolfson, Don Rice, Jody Jarowey, Roy Williams, Russ Anixter, Steven Cohen |
 | Pop-Up and Dimensional Design | Arturo Virtmanis |
 | Pop-Ups | Nathan Heverin |
 | Production Aerial Supervisor | Angela Phillips |
 | Production Management | Juniper Street Productions, MB Productions |
-| Production Photographer/Videographer | Jacob Cohl |
 | Production Staff | Actors' Equity Association |
 | Prosthetics Design | Louie Zakarian |
-| Vocal Coach | Don Lawrence |
 | theatre owner / operator | Live Nation |
 
 ## Box Office

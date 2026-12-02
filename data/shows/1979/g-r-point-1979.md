@@ -212,6 +212,12 @@ people:
     - role: "company manager"
       name: "Harris Goldman"
       person_id: "43648"
+    - role: "technical supervisor"
+      name: "Joe Golden"
+      person_id: "56332"
+    - role: "sound consultant"
+      name: "Jude Quintiere"
+      person_id: "60650"
     - role: "production stage manager"
       name: "Michael J Frank"
       person_id: "78791"
@@ -402,6 +408,8 @@ No music credits recorded.
 | company manager | Harris Goldman |
 | general press representative | Milly Schoenbaum |
 | production stage manager | Michael J Frank |
+| sound consultant | Jude Quintiere |
+| technical supervisor | Joe Golden |
 
 ## Orchestra
 
@@ -412,8 +420,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | costume coordinator | Laura J Castro |
-| sound consultant | Jude Quintiere |
-| technical supervisor | Joe Golden |
 | theatre owner / operator | Paramount Pictures Corporation |
 
 ## Box Office

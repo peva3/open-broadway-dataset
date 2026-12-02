@@ -202,6 +202,9 @@ people:
     - role: "stage manager"
       name: "Felix Jacoves"
       person_id: "33622"
+    - role: "assistant to jo mielziner"
+      name: "George Jenkins"
+      person_id: "38939"
     - role: "general manager"
       name: "Kermit Bloomgarden"
       person_id: "63551"
@@ -397,6 +400,7 @@ No guest appearances recorded.
 | General Manager | Kermit Bloomgarden |
 | Press Representative | Richard Maney, Sol Jacobson |
 | Stage Manager | Felix Jacoves |
+| assistant to jo mielziner | George Jenkins |
 | general manager | Kermit Bloomgarden |
 | press representative | Richard Maney |
 | stage manager | Felix Jacoves |
@@ -407,9 +411,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| assistant to jo mielziner | George Jenkins |
+No other credits credits recorded.
 
 ## Box Office
 

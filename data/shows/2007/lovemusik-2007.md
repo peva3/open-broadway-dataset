@@ -187,6 +187,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Understudy/Swing"
+      performer: "Jessica Wright"
+      person_id: "55216"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -242,8 +248,28 @@ people:
       role: "Additional Vocal Arrangements"
       name: "Milton Granger"
       person_id: "80078"
+    - department: "music"
+      role: "Composer"
+      name: "Kurt Weill"
+      person_id: "64241"
+    - department: "music"
+      role: "Lyricist"
+      name: "Kurt Weill"
+      person_id: "64241"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Jonathan Tunick"
+      person_id: "59210"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Kristen Blodgette"
+      person_id: "64130"
     - department: "writing"
       role: "bookwriter"
+      name: "Alfred Uhry"
+      person_id: "3070"
+    - department: "writing"
+      role: "Book Writer"
       name: "Alfred Uhry"
       person_id: "3070"
     - department: "direction"
@@ -306,6 +332,10 @@ people:
       role: "MTC Director of Artistic Operations"
       name: "Mandy Greenfield"
       person_id: "71853"
+    - department: "direction"
+      role: "MTC Director of Marketing"
+      name: "Debra A Waxman"
+      person_id: "22722"
     - department: "design"
       role: "make-up designer"
       name: "Angelina Avallone"
@@ -406,6 +436,34 @@ people:
       role: "Assistant Sound Design"
       name: "Nathaniel Hare"
       person_id: "83967"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Beowulf Boritt"
+      person_id: "9520"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Judith Dolan"
+      person_id: "60683"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Howell Binkley"
+      person_id: "47577"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Duncan Edwards"
+      person_id: "25927"
+    - department: "design"
+      role: "Wig Designer"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Brad King"
+      person_id: "ibdbp-bradking"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -447,18 +505,30 @@ people:
       name: "Ted Snowdon"
       person_id: "103282"
   crew:
+    - role: "dance captain"
+      name: "Ann Morrison"
+      person_id: "5369"
     - role: "press representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
+    - role: "music copyist"
+      name: "Emily Grishman Music Preparation"
+      person_id: "30709"
     - role: "mtc general manager"
       name: "Florie Seery"
       person_id: "34349"
     - role: "press associate"
       name: "Heath Schwartz"
       person_id: "44842"
+    - role: "moving light programmer"
+      name: "Hillary Knox"
+      person_id: "47065"
     - role: "stage manager"
       name: "Jason Brouillard"
       person_id: "53109"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "production stage manager"
       name: "Joshua Halperin"
       person_id: "60355"
@@ -474,6 +544,15 @@ people:
     - role: "company manager"
       name: "Seth Shepsle"
       person_id: "99347"
+    - role: "musical coordinator"
+      name: "\"Red\" Seymour Press"
+      person_id: "99366"
+    - role: "Musical Coordinator"
+      name: "Seymour Red Press"
+      person_id: "99389"
+    - role: "Assistant to Paul Huntley"
+      name: "Darlene Dannenfelser"
+      person_id: "21295"
     - role: "Production Manager"
       name: "Ryan McMahon"
       person_id: "97548"
@@ -486,9 +565,18 @@ people:
     - role: "Stage Manager"
       name: "Jason Brouillard"
       person_id: "53109"
+    - role: "Assistant to Mr. Prince"
+      name: "Daniel Kutner"
+      person_id: "pbp-danielkutner"
     - role: "Casting"
       name: "Mark Simon"
       person_id: "74804"
+    - role: "Dance Captain"
+      name: "Ann Morrison"
+      person_id: "5369"
+    - role: "Dialect Coach"
+      name: "Stephen Gabis"
+      person_id: "101270"
     - role: "MTC General Manager"
       name: "Florie Seery"
       person_id: "34349"
@@ -519,6 +607,30 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Production Photographer"
+      name: "Carol Rosegg"
+      person_id: "14815"
+    - role: "MTC Production Manager"
+      name: "Ryan McMahon"
+      person_id: "97548"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Press Associate"
+      name: "Jim Byk"
+      person_id: "55452"
+    - role: "Press Associate"
+      name: "Aaron Meier"
+      person_id: "491"
+    - role: "Press Associate"
+      name: "Heath Schwartz"
+      person_id: "44842"
+    - role: "Press Associate"
+      name: "Christine Olver"
+      person_id: "17961"
   orchestra:
     - instrument: "drums/percussion"
       performer: "Billy Miller"
@@ -587,6 +699,10 @@ people:
     - instrument: "Woodwinds"
       performer: "John Winder"
       person_id: "58848"
+      chair: null
+    - instrument: "Cello"
+      performer: "Mairi Dorman"
+      person_id: "71706"
       chair: null
   replacements: []
   guest_appearances: []
@@ -1081,6 +1197,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Lotte Lenya | Ann Morrison | Understudy/Swing |
 | Swing | Jessica Tyler Wright | Understudy/Swing |
 | Swing; Bertolt Brecht; Kurt Weill | Edwin Cahill | Understudy/Swing |
+| Understudy/Swing | Jessica Wright | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1096,10 +1213,13 @@ No guest appearances recorded.
 | --- | --- |
 | Additional Vocal Arrangements | Milton Granger |
 | Associate Conductor | Stan Tucker |
+| Composer | Kurt Weill |
 | Conductor | Nicholas Archer |
-| Lyricist | Maurice Magre |
+| Lyricist | Kurt Weill, Maurice Magre |
 | Music Supervisor | Kristen Allen Blodgette |
+| Musical Supervisor | Kristen Blodgette |
 | Orchestrations | Jonathan Tunick |
+| Orchestrator | Jonathan Tunick |
 | associate conductor | Stan Tucker |
 | composer | Kurt Weill |
 | conductor | Nicholas Archer |
@@ -1119,6 +1239,7 @@ No guest appearances recorded.
 | MTC Director of Artistic Development | Paige Evans |
 | MTC Director of Artistic Operations | Mandy Greenfield |
 | MTC Director of Development | Jill Turner Lloyd |
+| MTC Director of Marketing | Debra A Waxman |
 | Musical Staging | Patricia Birch |
 | assistant choreographer | Deanna Dys |
 | choreographer (musical staging) | Patricia Birch |
@@ -1133,17 +1254,23 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Costume Design | Rebecca Lustig |
-| Assistant Lighting Design | Bradley King |
+| Assistant Lighting Design | Brad King, Bradley King |
 | Assistant Scenic Design | Camille Connolly, Jason Lajka, Jessie Moore |
 | Assistant Sound Design | Nathaniel Hare |
 | Associate Lighting Design | Ryan O'Gara |
 | Associate Scenic Design | Jo Winiarski |
 | Costume Design | Judith Dolan |
+| Costume Designer | Judith Dolan |
 | Lighting Design | Howell Binkley |
+| Lighting Designer | Howell Binkley |
 | Make-Up Design | Angelina Avallone |
+| Make-up Designer | Angelina Avallone |
 | Scenic Design | Beowulf Boritt |
+| Scenic Designer | Beowulf Boritt |
 | Sound Design | Duncan Edwards |
+| Sound Designer | Duncan Edwards |
 | Wig Design | Paul Huntley |
+| Wig Designer | Paul Huntley |
 | assistant costume designer | Rebecca Lustig |
 | assistant scenic designer | Jessie Moore |
 | assistant sound designer | Nathaniel Hare |
@@ -1169,22 +1296,36 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
+| Assistant to Mr. Prince | Daniel Kutner |
+| Assistant to Paul Huntley | Darlene Dannenfelser |
 | Associate General Manager | Lindsey Sag |
 | Casting | Mark Simon |
 | Company Manager | Seth Shepsle |
+| Dance Captain | Ann Morrison |
+| Dialect Coach | Stephen Gabis |
 | General Press Representative | Aaron Meier, Aperture Public Relations, Chris Boneau, Christine Olver, Heath Schwartz, Jim Byk |
 | MTC General Manager | Florie Seery |
+| MTC Production Manager | Ryan McMahon |
+| Musical Coordinator | Seymour Red Press |
+| Press Associate | Aaron Meier, Christine Olver, Heath Schwartz, Jim Byk |
+| Press Representative | Boneau  Bryan Brown |
 | Production Manager | Bridget Markov, Ryan McMahon |
+| Production Photographer | Carol Rosegg |
 | Production Stage Manager | Joshua Halperin |
 | Stage Manager | Jason Brouillard |
 | advertising | Inc. Spotco |
 | casting | Mark Simon |
 | company manager | Seth Shepsle |
+| dance captain | Ann Morrison |
+| moving light programmer | Hillary Knox |
 | mtc general manager | Florie Seery |
+| music copyist | Emily Grishman Music Preparation |
+| musical coordinator | "Red" Seymour Press |
 | press associate | Heath Schwartz |
 | press representative | Boneau  Bryan Brown |
 | production manager | Ryan McMahon |
+| production photographer | Joan Marcus |
 | production stage manager | Joshua Halperin |
 | stage manager | Jason Brouillard |
 
@@ -1193,7 +1334,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Bass | Jeff Cooper |
-| Cello | Mairi Dorman Phaneuf |
+| Cello | Mairi Dorman, Mairi Dorman Phaneuf |
 | Drums/Percussion | Billy Miller |
 | Piano | Nicholas Archer |
 | Trumpet | Christian Jaudes |
@@ -1212,24 +1353,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant to Mr. Prince | Daniel Kutner |
-| Assistant to Paul Huntley | Darlene Dannenfelser |
 | Book | Alfred Uhry |
-| Dance Captain | Ann Morrison |
-| Dialect Coach | Stephen Gabis |
 | Lyrics | Alan Jay Lerner, Bertolt Brecht, Elmer Rice, Howard Dietz, Ira Gershwin, Kurt Weill, Langston Hughes, Maxwell Anderson, Ogden Nash, Oscar Hammerstein II, Roger Fernay |
 | Music | Kurt Weill |
 | Music Copying | Emily Grishman Music Preparation |
-| Musical Coordinator | Seymour Red Press |
-| Production Photographer | Carol Rosegg |
 | Rehearsal Pianist | Stan Tucker |
 | Suggested by the Letters of | Kurt Weill, Lotte Lenya |
-| dance captain | Ann Morrison |
 | dialect consultant | Stephen Gabis |
-| moving light programmer | Hillary Knox |
-| music copyist | Emily Grishman Music Preparation |
-| musical coordinator | "Red" Seymour Press |
-| production photographer | Joan Marcus |
 
 ## Box Office
 
@@ -1296,6 +1426,7 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [LoveMusik](https://en.wikipedia.org/wiki/LoveMusik) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/lovemusik-455498): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -788,6 +788,10 @@ people:
       role: "Vocal Arrangements"
       name: "Bobby Tucker"
       person_id: "12346"
+    - department: "writing"
+      role: "additional material"
+      name: "Fred Thompson"
+      person_id: "36666"
     - department: "direction"
       role: "choreographer"
       name: "Catherine Littlefield"
@@ -842,6 +846,9 @@ people:
       name: "Albert Borde"
       person_id: "pbp-albertborde"
   crew:
+    - role: "orchestra personnel manager"
+      name: "Albert Pearl"
+      person_id: "2191"
     - role: "stage manager"
       name: "Edward Scanlon"
       person_id: "28274"
@@ -854,6 +861,12 @@ people:
     - role: "press representative"
       name: "Zac Freedman"
       person_id: "112456"
+    - role: "Orchestra Personnel Manager"
+      name: "Albert Pearl"
+      person_id: "2191"
+    - role: "Sound Consultant"
+      name: "Saki Oura"
+      person_id: "97827"
     - role: "Stage Manager"
       name: "Edward Scanlon"
       person_id: "28274"
@@ -1390,10 +1403,13 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Stage Manager | Frank Kreig, Robert Kirland |
 | General Manager | Thomas V Bodkin |
+| Orchestra Personnel Manager | Albert Pearl |
 | Press Representative | Zac Freedman |
+| Sound Consultant | Saki Oura |
 | Stage Manager | Edward Scanlon, Paul Porter |
 | assistant stage manager | Frank Kreig |
 | general manager | Thomas V Bodkin |
+| orchestra personnel manager | Albert Pearl |
 | press representative | Zac Freedman |
 | stage manager | Edward Scanlon |
 
@@ -1412,11 +1428,7 @@ No orchestra credits recorded.
 | Fabric | Dazian's, Inc. |
 | Lyrics | Dan Shapiro, Milton Pascal, Philip Charig |
 | Music | Dan Shapiro, Milton Pascal, Philip Charig |
-| Orchestra Personnel Manager | Albert Pearl |
-| Sound Consultant | Saki Oura |
 | Theatre Operator | Affiliated Theatre Building Co., Inc. |
-| additional material | Fred Thompson |
-| orchestra personnel manager | Albert Pearl |
 | sound (consultant) | Saki Oura |
 | theatre owner / operator | The Shubert Organization |
 

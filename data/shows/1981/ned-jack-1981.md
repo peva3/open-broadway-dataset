@@ -206,6 +206,12 @@ people:
     - role: "stage manager"
       name: "Buzz Cohen"
       person_id: "13614"
+    - role: "technical supervisor"
+      name: "Jeremiah J Harris"
+      person_id: "54704"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
     - role: "general manager"
       name: "Peter T Kulok"
       person_id: "89444"
@@ -224,6 +230,9 @@ people:
     - role: "Stage Manager"
       name: "Buzz Cohen"
       person_id: "13614"
+    - role: "Technical Supervisor"
+      name: "Jeremiah J Harris"
+      person_id: "54704"
     - role: "General Manager"
       name: "Joseph P. Harris Associates"
       person_id: "pbp-josephpharrisassociates"
@@ -402,12 +411,15 @@ No music credits recorded.
 | Press Associate | Peter Cromarty, Sam Rudy |
 | Production Stage Manager | Richard Elkow |
 | Stage Manager | Buzz Cohen |
+| Technical Supervisor | Jeremiah J Harris |
 | advertising | Ash  LeDonne |
 | general manager | Peter T Kulok |
 | general press representative | Shirley+Herz+Associates |
 | press associate | Sam Rudy |
+| production photographer | Martha Swope |
 | production stage manager | Richard Elkow |
 | stage manager | Buzz Cohen |
+| technical supervisor | Jeremiah J Harris |
 
 ## Orchestra
 
@@ -420,10 +432,7 @@ No orchestra credits recorded.
 | Animals | Ernie Karpelea |
 | Original New York Production | The Hudson Guild Theatre |
 | Photographer | Martha Swope |
-| Technical Supervisor | Jeremiah J Harris |
 | associate to mr. harris | Nancy Simmons |
-| production photographer | Martha Swope |
-| technical supervisor | Jeremiah J Harris |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

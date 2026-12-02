@@ -313,6 +313,12 @@ people:
     - role: "production stage manager"
       name: "James Harker"
       person_id: "51619"
+    - role: "technical supervisor"
+      name: "Jeremiah J Harris"
+      person_id: "54704"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
     - role: "general manager"
       name: "Inc. Theatre Now"
       person_id: "103987"
@@ -322,6 +328,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Barbara Schneider"
       person_id: "8380"
+    - role: "Technical Supervisor"
+      name: "Jeremiah J Harris"
+      person_id: "54704"
     - role: "Casting"
       name: "Deborah Brown"
       person_id: "22665"
@@ -596,6 +605,7 @@ No music credits recorded.
 | General Press Representative | Fred Nathan & Associates, Fred Nathan &amp; Associates |
 | National Press Representative | Charles Cinnamon |
 | Production Stage Manager | James Harker |
+| Technical Supervisor | Jeremiah J Harris |
 | advertising | Ash  LeDonne |
 | assistant stage manager | Barbara Schneider |
 | casting | Deborah Brown |
@@ -604,7 +614,9 @@ No music credits recorded.
 | general manager | Inc. Theatre Now |
 | general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | national press representative | Charles Cinnamon |
+| production photographer | Martha Swope |
 | production stage manager | James Harker |
+| technical supervisor | Jeremiah J Harris |
 
 ## Orchestra
 
@@ -616,10 +628,7 @@ No orchestra credits recorded.
 | --- | --- |
 | Dialect Consultant | Tim Monich |
 | Photographer | Martha Swope |
-| Technical Supervisor | Jeremiah J Harris |
 | dialect consultant | Tim Monich |
-| production photographer | Martha Swope |
-| technical supervisor | Jeremiah J Harris |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

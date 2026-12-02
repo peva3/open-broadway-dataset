@@ -129,16 +129,31 @@ people:
       role: "composer"
       name: "Edward A Ziman"
       person_id: "27650"
+    - department: "music"
+      role: "Composer"
+      name: "Edward A Ziman"
+      person_id: "27650"
     - department: "writing"
       role: "playwright"
+      name: "John Howard Lawson"
+      person_id: "57756"
+    - department: "writing"
+      role: "Writer"
       name: "John Howard Lawson"
       person_id: "57756"
     - department: "direction"
       role: "director"
       name: "John Howard Lawson"
       person_id: "57756"
+    - department: "direction"
+      role: "Director"
+      name: "John Howard Lawson"
+      person_id: "57756"
   producers:
     - role: "producer"
+      name: "New Playwrights Theatre"
+      person_id: "84485"
+    - role: "Producer"
       name: "New Playwrights Theatre"
       person_id: "84485"
   crew: []
@@ -268,12 +283,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Edward A Ziman |
 | composer | Edward A Ziman |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | John Howard Lawson |
 | director | John Howard Lawson |
 
 ## Design
@@ -284,6 +301,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | New Playwrights Theatre |
 | producer | New Playwrights Theatre |
 
 ## Stage Crew
@@ -333,3 +351,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The International (play)](https://en.wikipedia.org/wiki/The_International_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-international-10552): opening-night credits, orchestra and understudies.

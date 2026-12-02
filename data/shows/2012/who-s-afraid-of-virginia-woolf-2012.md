@@ -303,6 +303,9 @@ people:
     - role: "Stage Manager"
       name: "James Latus"
       person_id: "51788"
+    - role: "Fight Captain"
+      name: "Carrie Coon"
+      person_id: "15090"
     - role: "Company Manager"
       name: "Andy Jones"
       person_id: "pbp-andyjones"
@@ -327,6 +330,9 @@ people:
     - role: "Interactive Marketing Service"
       name: "Broadway's+Best+Shows"
       person_id: "13043"
+    - role: "Production Photographer"
+      name: "Michael Brosilow"
+      person_id: "pbp-michaelbrosilow"
     - role: "Press Representative"
       name: "Laura Kaplow-Goldman"
       person_id: "pbp-laurakaplowgoldman"
@@ -852,11 +858,13 @@ No music credits recorded.
 | Advertising | Serino Coyne |
 | Casting | Erica Daniels, Erica Daniels, C.S.A. |
 | Company Manager | Andy Jones |
+| Fight Captain | Carrie Coon |
 | General Manager | RichardsCliman Inc |
 | General Press Representative | Jeffrey Richards Associates |
 | Interactive Marketing Service | Andy Drachenberg, Broadway's+Best+Shows |
 | Press Associate | Christopher Pineda, Thomas Raynor |
 | Press Representative | Alana Karpoff, Christopher Pineda, Irene Gandy, Laura Kaplow-Goldman, Thomas Raynor |
+| Production Photographer | Michael Brosilow |
 | Production Stage Manager | Malcolm Ewen |
 | Stage Manager | James Latus |
 | general manager richards / climan, inc. | Tamar Climan |
@@ -870,10 +878,8 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Digital Outreach & Website | Serino Coyne |
-| Fight Captain | Carrie Coon |
 | General Management | RichardsCliman Inc |
 | Original Production | Steppenwolf Theatre Company |
-| Production Photographer | Michael Brosilow |
 | Subsequent Production | Arena Stage |
 | Technical Supervision | Hudson Theatrical Associates, Neil A Mazzella |
 

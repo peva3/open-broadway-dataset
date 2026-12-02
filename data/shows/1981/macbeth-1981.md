@@ -459,9 +459,15 @@ people:
     - role: "stage manager"
       name: "Nancy Finn"
       person_id: "83480"
+    - role: "fight captain"
+      name: "Randy Kovitz"
+      person_id: "91377"
     - role: "production stage manager"
       name: "\"i\" Robert Bennett"
       person_id: "93760"
+    - role: "production photographer"
+      name: "Roger Greenawalt"
+      person_id: "95388"
     - role: "Production Stage Manager"
       name: "Robert Bennett"
       person_id: "93759"
@@ -471,6 +477,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Esquire Jauchem"
       person_id: "31710"
+    - role: "Fight Captain"
+      name: "Randy Kovitz"
+      person_id: "91377"
     - role: "Casting"
       name: "Johnson Liff Associates"
       person_id: "58990"
@@ -730,6 +739,7 @@ No guest appearances recorded.
 | Assistant Stage Manager | Esquire Jauchem |
 | Casting | Johnson Liff Associates |
 | Company Manager | Mario De Maria |
+| Fight Captain | Randy Kovitz |
 | Press Representative | Hunt / Pucci Associates |
 | Production Stage Manager | Robert Bennett |
 | Stage Manager | Nancy Finn, Nancy T Finn |
@@ -738,7 +748,9 @@ No guest appearances recorded.
 | assistant stage manager | Esquire Jauchem |
 | casting | Johnson Liff Associates |
 | company manager | Mario De Maria |
+| fight captain | Randy Kovitz |
 | press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| production photographer | Roger Greenawalt |
 | production stage manager | "i" Robert Bennett |
 | stage manager | Nancy Finn |
 
@@ -761,14 +773,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Fight Captain | Randy Kovitz |
 | Photographer | Roger Greenawalt |
 | Poster Design | Gilbert Lesser |
 | Poster Illustration | Ken Lubin |
 | Special Effects | Chic Silber |
 | Technical Coordinator | Jack Lines |
-| fight captain | Randy Kovitz |
-| production photographer | Roger Greenawalt |
 | technical coordinator | Jack Lines |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

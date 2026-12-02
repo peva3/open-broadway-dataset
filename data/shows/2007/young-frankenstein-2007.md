@@ -509,6 +509,10 @@ people:
       name: "Glen Kelly"
       person_id: "40925"
     - department: "music"
+      role: "Music Arrangements"
+      name: "Glen Kelly"
+      person_id: "40925"
+    - department: "music"
       role: "Vocal Arrangements"
       name: "Patrick Brady"
       person_id: "87151"
@@ -830,39 +834,96 @@ people:
     - role: "associate company manager"
       name: "Bobby Driggers"
       person_id: "12271"
+    - role: "sound programmer"
+      name: "Brian S Hsieh"
+      person_id: "12944"
     - role: "marketing"
       name: "Broadway Print And+Mail"
       person_id: "13042"
+    - role: "dance captain"
+      name: "Courtney Young"
+      person_id: "19917"
+    - role: "dialect coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
     - role: "stage manager"
       name: "Ira Mont"
       person_id: "48368"
+    - role: "musical coordinator"
+      name: "John Miller"
+      person_id: "58164"
+    - role: "moving light programmer"
+      name: "Josh Weitzman"
+      person_id: "60331"
     - role: "company manager"
       name: "Kathy Lowe"
       person_id: "62725"
+    - role: "technical supervisor"
+      name: "Neil A Mazzella"
+      person_id: "84093"
+    - role: "production photographer"
+      name: "Paul Kolnik"
+      person_id: "87759"
+    - role: "synthesizer programmer"
+      name: "Randy Cohen"
+      person_id: "91355"
     - role: "general manager"
       name: "Richard Frankel Productions"
       person_id: "92732"
     - role: "advertising"
       name: "Inc. Spotco"
       person_id: "97728"
+    - role: "associate technical supervisor"
+      name: "Sam Ellis"
+      person_id: "98076"
     - role: "casting"
       name: "Tara Rubin Casting"
       person_id: "103089"
     - role: "assistant stage manager"
       name: "Àra Marx"
       person_id: "112673"
+    - role: "Musical Coordinator"
+      name: "John Miller"
+      person_id: "58164"
+    - role: "Synthesizer Programmer"
+      name: "Randy Cohen"
+      person_id: "91355"
+    - role: "Music Preparation"
+      name: "Anixter Rice Music Services"
+      person_id: "pbp-anixterricemusicservices"
     - role: "Production Stage Manager"
       name: "Steven Zweigbaum"
       person_id: "101734"
+    - role: "Assistant to William Ivey Long"
+      name: "Donald Sanders"
+      person_id: "24366"
     - role: "Stage Manager"
       name: "Ira Mont"
       person_id: "48368"
     - role: "Assistant Stage Manager"
       name: "Àra Marx"
       person_id: "112673"
+    - role: "Technical Supervisor"
+      name: "Neil A Mazzella"
+      person_id: "84093"
+    - role: "Technical Supervisor"
+      name: "Hudson Theatrical Associates"
+      person_id: "47629"
+    - role: "Associate Technical Supervisor"
+      name: "Sam Ellis"
+      person_id: "98076"
     - role: "Casting"
       name: "The TRC Company"
       person_id: "pbp-thetrccompany"
+    - role: "Dance Captain"
+      name: "James Gray"
+      person_id: "51578"
+    - role: "Dance Captain"
+      name: "Courtney Young"
+      person_id: "19917"
+    - role: "Dialect Coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
     - role: "Production Properties Supervisor"
       name: "Laura Koch"
       person_id: "64949"
@@ -969,6 +1030,10 @@ people:
       performer: "Perry Cavari"
       person_id: "88932"
       chair: null
+    - instrument: "concert master"
+      performer: "Rick Dolan"
+      person_id: "93315"
+      chair: null
     - instrument: "trumpet"
       performer: "Scott Harrell"
       person_id: "98988"
@@ -988,6 +1053,10 @@ people:
     - instrument: "Keyboard 2"
       performer: "David Gursky"
       person_id: "21803"
+      chair: null
+    - instrument: "Concert Master"
+      performer: "Rick Dolan"
+      person_id: "93315"
       chair: null
     - instrument: "Bass Trombone"
       performer: "Mike Christianson"
@@ -2016,6 +2085,7 @@ No guest appearances recorded.
 | Composer | Mel Brooks |
 | Conductor | Patrick Brady, Patrick S Brady |
 | Lyricist | Mel Brooks |
+| Music Arrangements | Glen Kelly |
 | Musical Director | Patrick Brady, Patrick S Brady |
 | Musical Supervisor | Glen Kelly |
 | Orchestrations | Doug Besterman |
@@ -2109,24 +2179,41 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | SPOTCo, Inc., SpotCo |
 | Assistant Stage Manager | Julia P Jones, Àra Marx |
+| Assistant to William Ivey Long | Donald Sanders |
 | Associate Company Manager | Bobby Driggers |
+| Associate Technical Supervisor | Sam Ellis |
 | Casting | Tara Rubin Casting, The TRC Company |
 | Company Manager | Kathy Lowe |
+| Dance Captain | Courtney Young, James Gray |
+| Dialect Coach | Deborah Hecht |
 | General Manager | Laura Green, Richard Frankel Productions |
 | General Press Representative | Barlow Hartman |
+| Music Preparation | Anixter Rice Music Services |
+| Musical Coordinator | John Miller |
 | Press Representative | Barlow Hartman Public Relations, Dennis Crowley, John Barlow, Leslie Papa, Michael Hartman, Michelle Bergmann |
 | Production Properties Supervisor | Laura Koch |
 | Production Stage Manager | Ira Mont, Steven Zweigbaum |
 | Promotions/Marketing | Broadway Print And+Mail |
 | Stage Manager | Ira Mont, Àra Marx |
+| Synthesizer Programmer | Randy Cohen |
+| Technical Supervisor | Hudson Theatrical Associates, Neil A Mazzella |
 | advertising | Inc. Spotco |
 | assistant stage manager | Àra Marx |
 | associate company manager | Bobby Driggers |
+| associate technical supervisor | Sam Ellis |
 | casting | Tara Rubin Casting |
 | company manager | Kathy Lowe |
+| dance captain | Courtney Young |
+| dialect coach | Deborah Hecht |
 | general manager | Richard Frankel Productions |
 | marketing | Broadway Print And+Mail |
+| moving light programmer | Josh Weitzman |
+| musical coordinator | John Miller |
+| production photographer | Paul Kolnik |
+| sound programmer | Brian S Hsieh |
 | stage manager | Ira Mont |
+| synthesizer programmer | Randy Cohen |
+| technical supervisor | Neil A Mazzella |
 
 ## Orchestra
 
@@ -2134,6 +2221,7 @@ No guest appearances recorded.
 | --- | --- |
 | Bass Trombone | Mike Christianson |
 | Cello | Chungsun Kim, Laura Bontrager |
+| Concert Master | Rick Dolan |
 | Drums | Perry Cavari |
 | Drums/Percussion | Perry Cavari |
 | French Horn | Judy Yin-Chi Lee, Patrick Pridemore |
@@ -2154,6 +2242,7 @@ No guest appearances recorded.
 | Woodwinds | Charles Pillow, Christine MacDonnell, Frank Santagata, Steven J Greenfield, Vincent DellaRocca |
 | bass trombone | Mike Christianson |
 | cello | Chungsun Kim |
+| concert master | Rick Dolan |
 | drums | Perry Cavari |
 | french horn | Patrick Pridemore |
 | keyboard 1 | Gregory J Dlugos |
@@ -2171,42 +2260,22 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant to William Ivey Long | Donald Sanders |
-| Associate Technical Supervisor | Sam Ellis |
 | Based on the original motion picture by special arrangement with | 20th Century Fox |
 | Based on the story and screenplay by | Gene Wilder, Mel Brooks |
 | Book | Mel Brooks, Thomas Meehan |
 | Celli | Chungsun Kim, Laura Bontrager |
-| Concert Master | Rick Dolan |
 | Dance Assistant | Christina Marie Norrup |
-| Dance Captain | Courtney Young, James Gray |
-| Dialect Coach | Deborah Hecht |
 | Featured Songs ("Puttin' on the Ritz") | Irving Berlin |
 | Frankenstein Puppet | Michael Curry |
 | Lyrics | Mel Brooks |
 | Music | Mel Brooks |
-| Music Arrangements | Glen Kelly |
-| Music Preparation | Anixter Rice Music Services |
-| Musical Coordinator | John Miller |
 | Photographer | Paul Kolnik |
 | Produced in Association with | The RFBV Group |
 | Rehearsal Drummer | Perry Cavari |
 | Set Design | Robin Wagner |
 | Special Effects Design | Marc Brickman |
-| Synthesizer Programmer | Randy Cohen |
-| Technical Supervisor | Hudson Theatrical Associates, Neil A Mazzella |
-| associate technical supervisor | Sam Ellis |
 | book | Thomas Meehan |
-| concert master | Rick Dolan |
 | dance assistant | Christina Marie Norrup |
-| dance captain | Courtney Young |
-| dialect coach | Deborah Hecht |
-| moving light programmer | Josh Weitzman |
-| musical coordinator | John Miller |
-| production photographer | Paul Kolnik |
-| sound programmer | Brian S Hsieh |
-| synthesizer programmer | Randy Cohen |
-| technical supervisor | Neil A Mazzella |
 
 ## Box Office
 

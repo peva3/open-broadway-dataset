@@ -245,7 +245,15 @@ people:
       name: "Alfred Uhry"
       person_id: "3070"
     - department: "music"
+      role: "music arrangements"
+      name: "Robert Waldman"
+      person_id: "94954"
+    - department: "music"
       role: "composer"
+      name: "Robert Waldman"
+      person_id: "94954"
+    - department: "music"
+      role: "Music Arrangements"
       name: "Robert Waldman"
       person_id: "94954"
     - department: "music"
@@ -623,8 +631,10 @@ No guest appearances recorded.
 | --- | --- |
 | Composer | Robert Waldman |
 | Lyricist | Alfred Uhry |
+| Music Arrangements | Robert Waldman |
 | bookwriter/lyricist | Alfred Uhry |
 | composer | Robert Waldman |
+| music arrangements | Robert Waldman |
 
 ## Direction and Choreography
 
@@ -701,10 +711,8 @@ No guest appearances recorded.
 | First Performance of the Acting Company | Saratoga Performing Arts Center |
 | Lyrics | Alfred Uhry |
 | Music | Robert Waldman |
-| Music Arrangements | Robert Waldman |
 | Voice Consultant | Elizabeth Smith |
 | fiddle | Richard Shulberg |
-| music arrangements | Robert Waldman |
 | theatre owner / operator | Rebekah Harkness |
 
 ## Box Office

@@ -768,6 +768,12 @@ people:
       name: "Brian Salb"
       person_id: "pbp-briansalb"
   crew:
+    - role: "Musical Coordinator"
+      name: "Michael Keller"
+      person_id: "78841"
+    - role: "Production Supervisor"
+      name: "William Joseph Barnes"
+      person_id: "110967"
     - role: "Production Stage Manager"
       name: "C Randall White"
       person_id: "13826"
@@ -780,9 +786,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "Kathryn L McKee"
       person_id: "62646"
+    - role: "Technical Supervisor"
+      name: "Neil A Mazzella"
+      person_id: "84093"
+    - role: "Technical Supervisor"
+      name: "Hudson Theatrical Associates"
+      person_id: "47629"
     - role: "Casting"
       name: "Telsey + Company"
       person_id: "103384"
+    - role: "Dance Captain"
+      name: "Mark Myars"
+      person_id: "74743"
+    - role: "Assistant Dance Captain"
+      name: "Jennifer Balagna"
+      person_id: "54501"
     - role: "General Manager"
       name: "Nina Lannan Associates"
       person_id: "pbp-ninalannanassociates"
@@ -816,6 +834,9 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
   orchestra:
     - instrument: "keyboard 2 and organ"
       performer: "Matt Gallagher"
@@ -1576,17 +1597,23 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | SpotCo |
+| Assistant Dance Captain | Jennifer Balagna |
 | Assistant Stage Manager | Chris Zaccardi, Kathryn L McKee |
 | Associate Company Manager | Adam Jackson |
 | Casting | Telsey + Company |
 | Company Manager | Kimberly Kelley |
+| Dance Captain | Mark Myars |
 | General Manager | Nina Lannan Associates |
 | General Press Representative | Barlow Hartman |
 | Interactive Marketing | Situation Interactive |
 | Marketing | Type A Marketing |
+| Musical Coordinator | Michael Keller |
 | Press Representative | John Barlow, Melissa Bixler, Michael Hartman, Wayne Wolfe |
+| Production Photographer | Joan Marcus |
 | Production Stage Manager | C Randall White |
+| Production Supervisor | William Joseph Barnes |
 | Stage Manager | Timothy R Semon |
+| Technical Supervisor | Hudson Theatrical Associates, Neil A Mazzella |
 
 ## Orchestra
 
@@ -1613,20 +1640,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Additional Musical Arrangements | Charles duChateau, Kevin Stites |
-| Assistant Dance Captain | Jennifer Balagna |
 | Based on the Motion Picture | 20th Century Fox |
 | Book | Patricia Resnick |
-| Dance Captain | Mark Myars |
 | Imaging | Peggy Eisenhauer, Peter Nigrini |
 | Imaging Assistant | Dan Scully |
 | Imaging Associate | C. Andrew Bauer |
 | Lyrics | Dolly Parton |
 | Music | Dolly Parton |
 | Music Copying | Emily Grishman Music Preparation |
-| Musical Coordinator | Michael Keller |
-| Production Photographer | Joan Marcus |
-| Production Supervisor | William Joseph Barnes |
-| Technical Supervisor | Hudson Theatrical Associates, Neil A Mazzella |
 
 ## Box Office
 

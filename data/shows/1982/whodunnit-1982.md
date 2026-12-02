@@ -319,6 +319,9 @@ people:
     - role: "general manager"
       name: "Buckley  Urbanski"
       person_id: "13363"
+    - role: "dialect coach"
+      name: "Elizabeth Smith"
+      person_id: "29754"
     - role: "production stage manager"
       name: "Frank Marino"
       person_id: "35723"
@@ -328,9 +331,15 @@ people:
     - role: "stage manager"
       name: "Judith Binus"
       person_id: "60673"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
     - role: "company manager"
       name: "Max Allentuck"
       person_id: "77291"
+    - role: "assistant to mr. jackness"
+      name: "\"iv\" Robert Shaw"
+      person_id: "94806"
     - role: "Production Stage Manager"
       name: "Frank Marino"
       person_id: "35723"
@@ -340,6 +349,9 @@ people:
     - role: "Casting"
       name: "Johnson Liff Associates"
       person_id: "58990"
+    - role: "Dialect Coach"
+      name: "Elizabeth Smith"
+      person_id: "29754"
     - role: "General Manager"
       name: "Buckley &amp; Urbanski"
       person_id: "pbp-buckleyampurbanski"
@@ -571,15 +583,19 @@ No music credits recorded.
 | Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
 | Casting | Johnson Liff Associates |
 | Company Manager | Max Allentuck |
+| Dialect Coach | Elizabeth Smith |
 | General Manager | Buckley  Urbanski, Buckley &amp; Urbanski |
 | General Press Representative | Alpert  LeVine |
 | Production Stage Manager | Frank Marino |
 | Stage Manager | Judith Binus |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| assistant to mr. jackness | "iv" Robert Shaw |
 | casting | Johnson Liff Associates |
 | company manager | Max Allentuck |
+| dialect coach | Elizabeth Smith |
 | general manager | Buckley  Urbanski |
 | general press representative | Alpert  LeVine |
+| production photographer | Martha Swope |
 | production stage manager | Frank Marino |
 | stage manager | Judith Binus |
 
@@ -591,11 +607,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Dialect Coach | Elizabeth Smith |
 | Photographer | Martha Swope |
-| assistant to mr. jackness | "iv" Robert Shaw |
-| dialect coach | Elizabeth Smith |
-| production photographer | Martha Swope |
 | theatre operator | The Messrs Nederlander |
 | theatre owner | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

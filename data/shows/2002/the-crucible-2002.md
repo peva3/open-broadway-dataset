@@ -524,12 +524,21 @@ people:
     - role: "press representative"
       name: "Don Summa"
       person_id: "24116"
+    - role: "production photographer"
+      name: "Inge Morath"
+      person_id: "48282"
     - role: "stage manager"
       name: "Laura Brown MacKinnon"
       person_id: "64867"
     - role: "company manager"
       name: "Lisa M Poyer"
       person_id: "68022"
+    - role: "technical supervisor"
+      name: "O'Donovan  Bradford"
+      person_id: "85592"
+    - role: "moving light programmer"
+      name: "Paul J Sonnleitner"
+      person_id: "87715"
     - role: "advertising"
       name: "Inc. Spotco"
       person_id: "97728"
@@ -545,6 +554,12 @@ people:
     - role: "Stage Manager"
       name: "Laura Brown MacKinnon"
       person_id: "64867"
+    - role: "Dialect and Vocal Coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
+    - role: "Technical Supervisor"
+      name: "O'Donovan &amp; Bradford"
+      person_id: "pbp-odonovanampbradford"
     - role: "Casting"
       name: "Daniel Swee"
       person_id: "21074"
@@ -1094,20 +1109,25 @@ No music credits recorded.
 | Advertising | SPOTCo, Inc., SpotCo |
 | Casting | Daniel Swee |
 | Company Manager | Lisa M Poyer |
+| Dialect and Vocal Coach | Deborah Hecht |
 | General Manager | Robert Cole Productions, Inc. |
 | General Press Representative | Richard Kornberg &amp; Associates |
 | Marketing | The Walton Group |
 | Press Representative | Don Summa, Richard Kornberg, Richard Kornberg +Associates |
 | Production Stage Manager | Susie Cordon |
 | Stage Manager | Laura Brown MacKinnon |
+| Technical Supervisor | O'Donovan &amp; Bradford |
 | advertising | Inc. Spotco |
 | casting | Daniel Swee |
 | company manager | Lisa M Poyer |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | marketing | The Walton Group |
+| moving light programmer | Paul J Sonnleitner |
 | press representative | Don Summa |
+| production photographer | Inge Morath |
 | production stage manager | Susie Cordon |
 | stage manager | Laura Brown MacKinnon |
+| technical supervisor | O'Donovan  Bradford |
 
 ## Orchestra
 
@@ -1117,15 +1137,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Dialect and Vocal Coach | Deborah Hecht |
 | Original Music | David Van+Tieghem |
 | Photographer | Inge Morath, Joan Marcus |
 | Produced by Special Arrangement with | Roundabout Theatre Company |
 | Produced in Association with | Clear Channel Entertainment, Dede Harris, Dori Berinstein, Gene R. Korf, Jeffrey Ash, Jujamcyn Theaters, Michael Skipper, Morton Swinsky, Old Ivy Productions, Peg McFeeley Golden, Robert Cole, Roni Selig |
-| Technical Supervisor | O'Donovan &amp; Bradford |
-| moving light programmer | Paul J Sonnleitner |
-| production photographer | Inge Morath |
-| technical supervisor | O'Donovan  Bradford |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

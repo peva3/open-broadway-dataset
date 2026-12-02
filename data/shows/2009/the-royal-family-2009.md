@@ -481,6 +481,9 @@ people:
     - role: "general manager"
       name: "Florie Seery"
       person_id: "34349"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "production manager"
       name: "Kurt Gardner"
       person_id: "64216"
@@ -1038,6 +1041,7 @@ No guest appearances recorded.
 | general manager | Florie Seery |
 | general press representative | Boneau  Bryan Brown |
 | production manager | Kurt Gardner |
+| production photographer | Joan Marcus |
 | production stage manager | Rick Steiger |
 | stage manager | Elizabeth Moloney |
 
@@ -1053,7 +1057,6 @@ No orchestra credits recorded.
 | Original Music | Maury Yeston |
 | Photographer | Joan Marcus |
 | animal trainer | William Berloni |
-| production photographer | Joan Marcus |
 | theatre owner/operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

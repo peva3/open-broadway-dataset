@@ -286,6 +286,9 @@ people:
     - role: "circle in the square press representative"
       name: "Leo Stern"
       person_id: "66144"
+    - role: "sound consultant"
+      name: "Leslie R Ginsberg"
+      person_id: "66754"
     - role: "circle in the square senior press agent"
       name: "Merle Debuskey"
       person_id: "78261"
@@ -301,6 +304,9 @@ people:
     - role: "assistant stage manager"
       name: "Zoya Wyeth"
       person_id: "112642"
+    - role: "Sound Consultant"
+      name: "Leslie R Ginsberg"
+      person_id: "66754"
     - role: "Production Stage Manager"
       name: "Wm. Hare"
       person_id: "pbp-wmhare"
@@ -553,6 +559,7 @@ No guest appearances recorded.
 | Press Representative | Leo Stern |
 | Production Stage Manager | Wm. Hare |
 | Senior Press Agent | Merle Debuskey |
+| Sound Consultant | Leslie R Ginsberg |
 | advertising | The Golden Group |
 | assistant stage manager | Zoya Wyeth |
 | casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -560,6 +567,7 @@ No guest appearances recorded.
 | circle in the square senior press agent | Merle Debuskey |
 | company manager | Susan Elrod |
 | production stage manager | Hare |
+| sound consultant | Leslie R Ginsberg |
 
 ## Orchestra
 
@@ -570,9 +578,7 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Costumes Realized by | Cynthia Doty |
-| Sound Consultant | Leslie R Ginsberg |
 | Translator | Frank Dwyer, Nicholas Saunders |
-| sound consultant | Leslie R Ginsberg |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

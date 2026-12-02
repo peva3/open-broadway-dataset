@@ -235,6 +235,9 @@ people:
     - role: "2nd assistant stage manager"
       name: "Laura Beattie"
       person_id: "64854"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
     - role: "company manager"
       name: "Martin Cohen"
       person_id: "75233"
@@ -476,6 +479,7 @@ No music credits recorded.
 | general manager | Ben Rosenberg |
 | general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press representative | Fred Nathan |
+| production photographer | Martha Swope |
 
 ## Orchestra
 
@@ -487,7 +491,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Photographer | Martha Swope |
 | The song "Scottie's Unfinished" | Jack Lemmon |
-| production photographer | Martha Swope |
 | theatre owner / operator | The Messrs Nederlander |
 
 ## Box Office

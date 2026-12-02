@@ -136,6 +136,9 @@ people:
     - role: "general manager"
       name: "C Edwin Knill"
       person_id: "13730"
+    - role: "assistant to mr. oenslager"
+      name: "Klaus Holm"
+      person_id: "64071"
     - role: "production stage manager"
       name: "William Chambers"
       person_id: "110378"
@@ -304,6 +307,7 @@ No music credits recorded.
 | Production Stage Manager | William Chambers |
 | Publicity | Louis Sheaffer |
 | Stage Manager | Arthur Marlowe |
+| assistant to mr. oenslager | Klaus Holm |
 | general manager | C Edwin Knill |
 | press representative | Ben Washer |
 | production stage manager | William Chambers |
@@ -317,7 +321,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| assistant to mr. oenslager | Klaus Holm |
 | theatre operator | Select Operating Corporation |
 | theatre owner | The Shubert Organization |
 

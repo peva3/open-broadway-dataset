@@ -418,13 +418,29 @@ people:
       name: "Jonathan Tunick"
       person_id: "59210"
     - department: "writing"
+      role: "additional material"
+      name: "Hugh Wheeler"
+      person_id: "47748"
+    - department: "writing"
       role: "bookwriter"
       name: "John Weidman"
       person_id: "58806"
     - department: "writing"
+      role: "dramaturg"
+      name: "Mariko Kojima"
+      person_id: "73804"
+    - department: "writing"
+      role: "Additional Material"
+      name: "Hugh Wheeler"
+      person_id: "47748"
+    - department: "writing"
       role: "Book Writer"
       name: "John Weidman"
       person_id: "58806"
+    - department: "writing"
+      role: "Dramaturg to the Director"
+      name: "Mariko Kojima"
+      person_id: "73804"
     - department: "direction"
       role: "director"
       name: "Amon Miyamoto"
@@ -517,10 +533,6 @@ people:
       role: "Assistant Fight Director"
       name: "Yoshihisa Kuwayama"
       person_id: "112315"
-    - department: "direction"
-      role: "Dramaturg to the Director"
-      name: "Mariko Kojima"
-      person_id: "73804"
     - department: "design"
       role: "associate lighting designer"
       name: "Anne McMills"
@@ -619,6 +631,9 @@ people:
     - role: "press representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
+    - role: "moving light programmer"
+      name: "David Arch"
+      person_id: "21499"
     - role: "casting"
       name: "Jim Carnahan"
       person_id: "55454"
@@ -628,9 +643,21 @@ people:
     - role: "house manager"
       name: "LaConya Robinson"
       person_id: "64466"
+    - role: "assistant dance captain"
+      name: "Mayumi Omagari"
+      person_id: "77874"
     - role: "company manager"
       name: "Nichole Larson"
       person_id: "84633"
+    - role: "production assistant"
+      name: "Sara S Sahin"
+      person_id: "98659"
+    - role: "roundabout technical supervisor"
+      name: "Steve Beers"
+      person_id: "101481"
+    - role: "Dance Captain"
+      name: "Darren Lee"
+      person_id: "21328"
     - role: "Production Stage Manager"
       name: "Arthur Gaffin"
       person_id: "7008"
@@ -640,6 +667,12 @@ people:
     - role: "Stage Manager"
       name: "Justin Scribner"
       person_id: "61599"
+    - role: "Roundabout Technical Supervisor"
+      name: "Steve Beers"
+      person_id: "101481"
+    - role: "Assistant Dance Captain"
+      name: "Mayumi Omagari"
+      person_id: "77874"
     - role: "Roundabout General Manager"
       name: "Sydney Beers"
       person_id: "102516"
@@ -1091,7 +1124,6 @@ No guest appearances recorded.
 | Associate Choreographer | Darren Lee |
 | Choreographer | Amon Miyamoto |
 | Director | Amon Miyamoto |
-| Dramaturg to the Director | Mariko Kojima |
 | Fight Director | Kuzuki Takase |
 | Original Broadway Production Director | Harold Prince |
 | Roundabout Artistic Director | Todd Haimes |
@@ -1149,19 +1181,26 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Eliran Murphy Group |
+| Assistant Dance Captain | Mayumi Omagari |
 | Casting | Jim Carnahan |
 | Company Manager | Nichole Larson |
+| Dance Captain | Darren Lee |
 | General Press Representative | Aperture Public Relations |
 | House Manager | LaConya Robinson |
 | Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Jessica Johnson, Joe Perrotta, Matt Polk |
 | Production Stage Manager | Arthur Gaffin |
 | Roundabout General Manager | Sydney Beers |
+| Roundabout Technical Supervisor | Steve Beers |
 | Stage Manager | Justin Scribner, Kenneth J McGee, Kenneth McGee |
+| assistant dance captain | Mayumi Omagari |
 | casting | Jim Carnahan |
 | company manager | Nichole Larson |
 | house manager | LaConya Robinson |
+| moving light programmer | David Arch |
 | press representative | Boneau  Bryan Brown |
+| production assistant | Sara S Sahin |
 | production stage manager | Arthur Gaffin |
+| roundabout technical supervisor | Steve Beers |
 | stage manager | Justin Scribner |
 
 ## Orchestra
@@ -1186,10 +1225,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Additional Material | Hugh Wheeler |
-| Assistant Dance Captain | Mayumi Omagari |
 | Book | John Weidman |
-| Dance Captain | Darren Lee |
 | Lyrics | Stephen Sondheim |
 | Mask Design | Rumi Matsui |
 | Music | Stephen Sondheim |
@@ -1198,14 +1234,7 @@ No guest appearances recorded.
 | Original Production | New National Theatre, Tokyo, Japan |
 | Photographer | Joan Marcus |
 | Produced in Association with | Gorgeous Entertainment |
-| Roundabout Technical Supervisor | Steve Beers |
-| additional material | Hugh Wheeler |
-| assistant dance captain | Mayumi Omagari |
 | costume associate | Maiko Matsushima |
-| dramaturg | Mariko Kojima |
-| moving light programmer | David Arch |
-| production assistant | Sara S Sahin |
-| roundabout technical supervisor | Steve Beers |
 | synthesizer #1 | Paul Ford |
 | synthesizer #2 | Mark Mitchell |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

@@ -109,12 +109,24 @@ people:
     - role: "general press representative"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "production photographer"
+      name: "Angus McBean"
+      person_id: "5055"
+    - role: "production associate"
+      name: "Hildy Parks"
+      person_id: "47057"
     - role: "advertising"
       name: "Ingram Ash"
       person_id: "48294"
     - role: "production stage manager"
       name: "Jake Hamilton"
       person_id: "51093"
+    - role: "production assistant"
+      name: "Jan Monkhouse"
+      person_id: "52418"
+    - role: "production supervisor"
+      name: "Jerry Adler"
+      person_id: "54877"
     - role: "press representative"
       name: "Midori Tsuji"
       person_id: "79523"
@@ -127,6 +139,9 @@ people:
     - role: "company manager"
       name: "Seymour Herscher"
       person_id: "99375"
+    - role: "Production Supervisor"
+      name: "Jerry Adler"
+      person_id: "54877"
     - role: "Production Stage Manager"
       name: "Jake Hamilton"
       person_id: "51093"
@@ -312,13 +327,18 @@ No direction and choreography credits recorded.
 | General Press Representative | Bill Doll & Company, Inc., Bill Doll &amp; Company, Inc. |
 | Press Representative | Midori Tsuji, Ted Goldsmith, Virginia Holden |
 | Production Stage Manager | Jake Hamilton |
+| Production Supervisor | Jerry Adler |
 | Stage Manager | Paul Maloney |
 | advertising | Ingram Ash |
 | company manager | Seymour Herscher |
 | general manager | Roy A Somlyo |
 | general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press representative | Midori Tsuji |
+| production assistant | Jan Monkhouse |
+| production associate | Hildy Parks |
+| production photographer | Angus McBean |
 | production stage manager | Jake Hamilton |
+| production supervisor | Jerry Adler |
 | stage manager | Paul Maloney |
 
 ## Orchestra
@@ -332,11 +352,6 @@ No orchestra credits recorded.
 | Lyrics | Michael Flanders |
 | Music | Donald Swann |
 | Photographer | Angus McBean |
-| Production Supervisor | Jerry Adler |
-| production assistant | Jan Monkhouse |
-| production associate | Hildy Parks |
-| production photographer | Angus McBean |
-| production supervisor | Jerry Adler |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

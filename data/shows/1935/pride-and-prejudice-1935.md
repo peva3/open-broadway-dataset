@@ -238,6 +238,10 @@ people:
       role: "Musical Director"
       name: "Alexander Haas"
       person_id: "2634"
+    - department: "music"
+      role: "Music Arrangements"
+      name: "Alexander Haas"
+      person_id: "2634"
     - department: "writing"
       role: "Source Material"
       name: "Jane Austen"
@@ -449,6 +453,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Music Arrangements | Alexander Haas |
 | Musical Director | Alexander Haas |
 | music arranger | Alexander Haas |
 
@@ -501,7 +506,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Dramatization | Helen Jerome |
-| Music Arrangements | Alexander Haas |
 
 ## Box Office
 

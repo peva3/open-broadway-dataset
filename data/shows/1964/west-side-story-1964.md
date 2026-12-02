@@ -428,6 +428,12 @@ people:
     - role: "stage manager"
       name: "Lo Hardin"
       person_id: "68270"
+    - role: "costume supervisor"
+      name: "Stanley Simmons"
+      person_id: "100956"
+    - role: "Costume Supervisor"
+      name: "Stanley Simmons"
+      person_id: "100957"
     - role: "Production Stage Manager"
       name: "Herman Shapiro"
       person_id: "46844"
@@ -660,8 +666,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Supervisor | Stanley Simmons |
 | Production Stage Manager | Herman Shapiro |
 | Stage Manager | Lo Hardin |
+| costume supervisor | Stanley Simmons |
 | production stage manager | Herman Shapiro |
 | stage manager | Lo Hardin |
 
@@ -675,11 +683,9 @@ No orchestra credits recorded.
 | --- | --- |
 | Book | Arthur Laurents |
 | Conception | Jerome Robbins |
-| Costume Supervisor | Stanley Simmons |
 | Lyrics | Stephen Sondheim |
 | Music | Leonard Bernstein |
 | Original Scenic Production | Oliver Smith |
-| costume supervisor | Stanley Simmons |
 
 ## Box Office
 

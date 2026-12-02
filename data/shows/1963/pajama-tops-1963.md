@@ -188,6 +188,12 @@ people:
       name: "Zev Bufman"
       person_id: "112585"
   crew:
+    - role: "Production Coordinator"
+      name: "Michael Keith"
+      person_id: "pbp-michaelkeith"
+    - role: "Production Coordinator"
+      name: "Kip Cohen"
+      person_id: "63894"
     - role: "Stage Manager"
       name: "Don Whitney"
       person_id: "pbp-donwhitney"
@@ -347,6 +353,7 @@ No music credits recorded.
 | --- | --- |
 | Company Manager | Lee Hewitt |
 | General Press Representative | Maxine Keith, Samuel J Friedman |
+| Production Coordinator | Kip Cohen, Michael Keith |
 | Stage Manager | Don Whitney |
 
 ## Orchestra
@@ -358,7 +365,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Based on the French farce "Moumou" | Jean De Le Traz |
-| Production Coordinator | Kip Cohen, Michael Keith |
 
 ## Box Office
 

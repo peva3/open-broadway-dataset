@@ -115,6 +115,10 @@ people:
       role: "Playwright"
       name: "Bess Wohl"
       person_id: "10156"
+    - department: "writing"
+      role: "Dramaturg"
+      name: "Sarah Lunnie"
+      person_id: "pbp-sarahlunnie"
     - department: "direction"
       role: "director"
       name: "Leigh Silverman"
@@ -246,6 +250,9 @@ people:
     - role: "Advertising"
       name: "RPM"
       person_id: "pbp-rpm"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -535,6 +542,7 @@ No music credits recorded.
 | General Manager, Second Stage Theater | Sara Danielsen |
 | General Press Representative | Kelly Stotmeister, Lauren Murphy, Matt Polk, Polk &amp; Co., Tom D'Ambrosio |
 | Production Manager | Juniper Street Productions |
+| Production Photographer | Joan Marcus |
 | Production Stage Manager | Melanie J. Lisby |
 | Stage Manager | Rachel Gross |
 | casting | Telsey + Company |
@@ -548,8 +556,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Developed In Association With | The Williamstown Theatre Festival |
-| Dramaturg | Sarah Lunnie |
-| Production Photographer | Joan Marcus |
 | Production Staff | Casey Reitz |
 | set design | Clint Ramos |
 

@@ -48,6 +48,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Dramaturg & Voice Coach"
+      name: "De'Adre Aziza"
+      person_id: "22522"
     - department: "direction"
       role: "director"
       name: "Spike Lee"
@@ -111,6 +115,12 @@ people:
     - role: "Production Stage Manager"
       name: "Gwendolyn M Gilliam"
       person_id: "42443"
+    - role: "Technical Supervisor"
+      name: "Fred Gallo Jr."
+      person_id: "36409"
+    - role: "Technical Supervisor"
+      name: "Guy Kwan"
+      person_id: "pbp-guykwan"
     - role: "General Manager"
       name: "Niko Companies, Ltd."
       person_id: "pbp-nikocompaniesltd"
@@ -271,6 +281,7 @@ No music credits recorded.
 | General Manager | Jeffrey Chrzczon, Niko Companies, Ltd. |
 | Press Representative | Emily Fox, Ken Sunshine, Sunshine Sachs &amp; Associates |
 | Production Stage Manager | Gwendolyn M Gilliam |
+| Technical Supervisor | Fred Gallo Jr., Guy Kwan |
 
 ## Orchestra
 
@@ -281,8 +292,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Author | Kiki Tyson, Randy Johnson |
-| Dramaturg & Voice Coach | De'Adre Aziza |
-| Technical Supervisor | Fred Gallo Jr., Guy Kwan |
 | creator | Adam Steck |
 
 ## Box Office

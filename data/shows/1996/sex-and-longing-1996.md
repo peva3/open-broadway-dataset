@@ -136,6 +136,10 @@ people:
   standbys: []
   creative:
     - department: "writing"
+      role: "lct dramaturg"
+      name: "Anne Cattaneo"
+      person_id: "5791"
+    - department: "writing"
       role: "playwright"
       name: "Christopher Durang"
       person_id: "18060"
@@ -143,6 +147,10 @@ people:
       role: "Writer"
       name: "Christopher Durang"
       person_id: "18060"
+    - department: "writing"
+      role: "LCT Dramaturg"
+      name: "Anne Cattaneo"
+      person_id: "5791"
     - department: "direction"
       role: "lct casting director"
       name: "Daniel Swee"
@@ -295,6 +303,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Bob E Gasper"
       person_id: "11978"
+    - role: "Vocal / Dialect Coach"
+      name: "Elizabeth Smith"
+      person_id: "29754"
     - role: "LCT General Manager"
       name: "Steven C Callahan"
       person_id: "101633"
@@ -555,6 +566,7 @@ No music credits recorded.
 | LCT General Manager | Steven C Callahan |
 | LCT Production Manager | Jeff Hamlin |
 | Stage Manager | Dianne Trulock |
+| Vocal / Dialect Coach | Elizabeth Smith |
 | advertising | Russek Advertising |
 | assistant stage manager | Hare |
 | company manager | Rheba Flegelman |
@@ -571,11 +583,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| LCT Dramaturg | Anne Cattaneo |
 | Photographer | Joan Marcus |
 | Special Effects | Gregory Meeh |
-| Vocal / Dialect Coach | Elizabeth Smith |
-| lct dramaturg | Anne Cattaneo |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

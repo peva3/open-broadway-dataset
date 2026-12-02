@@ -316,6 +316,15 @@ people:
     - role: "casting"
       name: "Pat McCorkle"
       person_id: "86830"
+    - role: "Assistant to Mr. Dowling"
+      name: "Douglas Mercer"
+      person_id: "25715"
+    - role: "Assistant to Miss Zuber"
+      name: "Fabio Toblini"
+      person_id: "33355"
+    - role: "Assistant to Mr. Burba"
+      name: "Eric Chenault"
+      person_id: "pbp-ericchenault"
     - role: "Production Stage Manager"
       name: "Jay Adler"
       person_id: "53230"
@@ -655,6 +664,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Nappi / Eliran / Murphy, Ltd. |
+| Assistant to Miss Zuber | Fabio Toblini |
+| Assistant to Mr. Burba | Eric Chenault |
+| Assistant to Mr. Dowling | Douglas Mercer |
 | Casting | Pat McCorkle |
 | Company Manager | Denys Baker |
 | General Press Representative | Aperture Public Relations |
@@ -682,9 +694,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Set Design | Antje Ellermann |
-| Assistant to Miss Zuber | Fabio Toblini |
-| Assistant to Mr. Burba | Eric Chenault |
-| Assistant to Mr. Dowling | Douglas Mercer |
 | Photographer | Joan Marcus |
 | Roundabout Artistic Associate | Jim Carnahan |
 | Set Design | Derek McLane |

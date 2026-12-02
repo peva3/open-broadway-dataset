@@ -695,6 +695,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Fan Dancer Burlesque"
+      performer: "Mary Phillips"
+      person_id: "76180"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -735,6 +742,18 @@ people:
       role: "Additional Orchestrations"
       name: "Hans Spialek"
       person_id: "43127"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Gordon Jenkins"
+      person_id: "41298"
+    - department: "music"
+      role: "Additional orchestrations by"
+      name: "Robert Russell Bennett"
+      person_id: "94763"
+    - department: "music"
+      role: "Additional orchestrations by"
+      name: "Hans Spialek"
+      person_id: "43127"
     - department: "writing"
       role: "director (sketches director)"
       name: "Edward Clarke Lilley"
@@ -749,6 +768,14 @@ people:
       person_id: "21742"
     - department: "writing"
       role: "Sketch Direction"
+      name: "Edward Clarke Lilley"
+      person_id: "27770"
+    - department: "writing"
+      role: "Sketches by"
+      name: "David Freedman"
+      person_id: "21742"
+    - department: "writing"
+      role: "Sketches directed by"
       name: "Edward Clarke Lilley"
       person_id: "27770"
     - department: "direction"
@@ -771,6 +798,14 @@ people:
       role: "Choreographer (\"Casanova\")"
       name: "Harry Losee"
       person_id: "44189"
+    - department: "direction"
+      role: "Director"
+      name: "Vincente Minnelli"
+      person_id: "107491"
+    - department: "direction"
+      role: "\"Casanova\" choreographed by"
+      name: "Harry Losee"
+      person_id: "44189"
     - department: "design"
       role: "production designer"
       name: "Vincente Minnelli"
@@ -785,6 +820,9 @@ people:
     - role: "Producer"
       name: "JJ Shubert"
       person_id: "49938"
+    - role: "Producer"
+      name: "Messrs. Shubert (Lee and J. J.)"
+      person_id: "ibdbp-messrsshubertleeandjj"
   crew: []
   orchestra: []
   replacements: []
@@ -922,6 +960,7 @@ No pre-Broadway engagement recorded.
 | Fan Dancer | Mary Philips |
 | Fan Dancer | Peggy Thomas |
 | Fan Dancer | Sherry Stuart |
+| Fan Dancer Burlesque | Mary Phillips |
 | Fan Dancer; Page Girl; Supporting Cast; The Broth | Hazel Boffinger |
 | Fanny; Juliet; Mrs. Jackson; Supporting Cast | Marie Carroll |
 | First Girl | Jane Lane |
@@ -986,8 +1025,10 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Additional Orchestrations | Hans Spialek, Robert Russell Bennett |
+| Additional orchestrations by | Hans Spialek, Robert Russell Bennett |
 | Conductor | Gordon Jenkins |
 | Orchestrations | Gordon Jenkins |
+| Orchestrator | Gordon Jenkins |
 | composer | Arthur Schwartz |
 | composer (additional music) | Arthur Schwartz |
 | conductor | Gordon Jenkins |
@@ -998,8 +1039,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| "Casanova" choreographed by | Harry Losee |
 | Choreographer | Robert Alton |
 | Choreographer ("Casanova") | Harry Losee |
+| Director | Vincente Minnelli |
 | Staging | Vincente Minnelli |
 | choreographer | Robert Alton |
 | choreographer ("casanova") | Harry Losee |
@@ -1014,7 +1057,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | JJ Shubert, Lee Shubert |
+| Producer | JJ Shubert, Lee Shubert, Messrs. Shubert (Lee and J. J.) |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -1070,3 +1113,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-show-is-on-9749): opening-night credits, orchestra and understudies.

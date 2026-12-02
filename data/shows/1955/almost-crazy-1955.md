@@ -324,6 +324,10 @@ people:
       name: "Al Rickey"
       person_id: "1664"
     - department: "music"
+      role: "Music Arrangements"
+      name: "Ted Royal"
+      person_id: "103270"
+    - department: "music"
       role: "Composer"
       name: "Portia Nelson"
       person_id: "90358"
@@ -598,6 +602,7 @@ No guest appearances recorded.
 | --- | --- |
 | Composer | James Shelton, Portia Nelson, Raymond Taylor |
 | Lyricist | James Shelton, Portia Nelson, Raymond Taylor |
+| Music Arrangements | Ted Royal |
 | Musical Director | Al Rickey |
 | lyricist | Raymond Taylor |
 | music arranger | Ted Royal |
@@ -650,7 +655,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Lyrics | James Shelton, Portia Nelson, Raymond Taylor |
 | Music | James Shelton, Portia Nelson, Raymond Taylor |
-| Music Arrangements | Ted Royal |
 
 ## Box Office
 

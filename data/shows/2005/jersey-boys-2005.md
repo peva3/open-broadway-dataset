@@ -687,9 +687,17 @@ people:
       name: "Ron Melrose"
       person_id: "95652"
     - department: "writing"
+      role: "dramaturg"
+      name: "Allison Horsley"
+      person_id: "3867"
+    - department: "writing"
       role: "bookwriter"
       name: "Rick Elice"
       person_id: "93317"
+    - department: "writing"
+      role: "Dramaturg"
+      name: "Allison Horsley"
+      person_id: "3867"
     - department: "writing"
       role: "Book Writer"
       name: "Marshall Brickman"
@@ -1039,6 +1047,9 @@ people:
       name: "Tamara and Kevin Kinsella"
       person_id: "ibdbp-tamaraandkevinkinsella"
   crew:
+    - role: "music copyist"
+      name: "Anixter+Rice+Music+Service"
+      person_id: "5172"
     - role: "press representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
@@ -1048,6 +1059,18 @@ people:
     - role: "associate general manager"
       name: "Jennifer F Vaughan"
       person_id: "54520"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
+    - role: "musical coordinator"
+      name: "John Miller"
+      person_id: "58164"
+    - role: "assistant dance captain"
+      name: "Katie O'Toole"
+      person_id: "62772"
+    - role: "technical supervisor"
+      name: "Peter Fulbright"
+      person_id: "89162"
     - role: "assistant stage manager"
       name: "Rachel Wolff"
       person_id: "90886"
@@ -1063,12 +1086,21 @@ people:
     - role: "casting (west coast)"
       name: "Sherry Thomas"
       person_id: "99837"
+    - role: "dialect coach"
+      name: "Stephen Gabis"
+      person_id: "101270"
     - role: "casting (east coast)"
       name: "Tara Rubin Casting"
       person_id: "103089"
     - role: "assistant company manager"
       name: "Tim Sulka"
       person_id: "105002"
+    - role: "Synthesizer Programmer"
+      name: "Deborah Hurwitz"
+      person_id: "22688"
+    - role: "Synthesizer Programmer"
+      name: "Steve Orich"
+      person_id: "101563"
     - role: "Production Stage Manager"
       name: "Richard Hester"
       person_id: "92816"
@@ -1081,6 +1113,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Michelle Reupert"
       person_id: "pbp-michellereupert"
+    - role: "Fight Captain"
+      name: "Peter Gregus"
+      person_id: "89190"
+    - role: "Dance Captain"
+      name: "Peter Gregus"
+      person_id: "89190"
+    - role: "Technical Supervisor"
+      name: "Peter Fulbright"
+      person_id: "89162"
+    - role: "Technical Supervisor"
+      name: "Tech Production Services, Inc."
+      person_id: "pbp-techproductionservicesinc"
     - role: "East Coast Casting"
       name: "The TRC Company"
       person_id: "pbp-thetrccompany"
@@ -1090,6 +1134,9 @@ people:
     - role: "West Coast Casting"
       name: "Sherry Thomas"
       person_id: "99837"
+    - role: "Dialect Coach"
+      name: "Stephen Gabis"
+      person_id: "101270"
     - role: "Associate General Manager"
       name: "Jennifer F Vaughan"
       person_id: "54520"
@@ -1117,6 +1164,12 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Promotions"
+      name: "HHC Marketing"
+      person_id: "pbp-hhcmarketing"
+    - role: "Production Supervisor"
+      name: "Richard Hester"
+      person_id: "92816"
     - role: "Production Manager"
       name: "Jeff Parvin"
       person_id: "54211"
@@ -1156,9 +1209,48 @@ people:
     - role: "Assistant Stage Manager"
       name: "Jeff Siebert"
       person_id: "54224"
+    - role: "Fight Captain"
+      name: "Erik Bates"
+      person_id: "pbp-erikbates"
+    - role: "Fight Captain"
+      name: "Kristofer McNeeley"
+      person_id: "pbp-kristofermcneeley"
     - role: "East Coast Casting"
       name: "Merri Sugarman"
       person_id: "78282"
+    - role: "Dance Captain"
+      name: "Christopher Messina"
+      person_id: "pbp-christophermessina"
+    - role: "Dance Captain"
+      name: "Jared Bradshaw"
+      person_id: "53059"
+    - role: "Assistant Dance Captain"
+      name: "Jared Bradshaw"
+      person_id: "53059"
+    - role: "Fight Captain"
+      name: "Jared Bradshaw"
+      person_id: "53059"
+    - role: "Dance Captain"
+      name: "Katie O'Toole"
+      person_id: "62772"
+    - role: "Assistant Dance Captain"
+      name: "Katie O'Toole"
+      person_id: "62772"
+    - role: "Dance Captain"
+      name: "Dominic Nolfi"
+      person_id: "23876"
+    - role: "Assistant Dance Captain"
+      name: "Dominic Nolfi"
+      person_id: "23876"
+    - role: "Assistant Dance Captain"
+      name: "Candi Boyd"
+      person_id: "pbp-candiboyd"
+    - role: "Assistant Dance Captain"
+      name: "Cara Cooper"
+      person_id: "14171"
+    - role: "Assistant Dance Captain"
+      name: "Heather Ferguson"
+      person_id: "44854"
     - role: "Senior Associate General Manager"
       name: "Jennifer F Vaughan"
       person_id: "54520"
@@ -1168,6 +1260,9 @@ people:
     - role: "Associate Company Manager"
       name: "Tim Sulka"
       person_id: "105002"
+    - role: "Promotions"
+      name: "Red Rising Marketing"
+      person_id: "pbp-redrisingmarketing"
     - role: "East Coast Casting"
       name: "Tara Rubin Casting"
       person_id: "103089"
@@ -5224,31 +5319,45 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Company Manager | Tim Sulka |
+| Assistant Dance Captain | Candi Boyd, Cara Cooper, Dominic Nolfi, Heather Ferguson, Jared Bradshaw, Katie O'Toole |
 | Assistant Stage Manager | Brendan M. Fay, Jay Carey, Jeff Siebert, Michael T. Clarkston, Michelle Reupert, Molly Meg Legal, Pamela Remler, Rachel Wolff |
 | Associate Company Manager | Tim Sulka |
 | Associate General Manager | Flora Johnstone, Jennifer F Vaughan |
 | Associate Marketing | Jessica Ludwig, Jessica Morris |
 | Company Manager | Sandra Carlson |
+| Dance Captain | Christopher Messina, Dominic Nolfi, Jared Bradshaw, Katie O'Toole, Peter Gregus |
+| Dialect Coach | Stephen Gabis |
 | East Coast Casting | Merri Sugarman, Tara Rubin Casting, The TRC Company |
+| Fight Captain | Erik Bates, Jared Bradshaw, Kristofer McNeeley, Peter Gregus |
 | General Press Representative | Aperture Public Relations |
 | Marketing | Dodger Marketing |
 | Press Associate | Heath Schwartz |
 | Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Heath Schwartz, Susanne Tighe |
 | Production Manager | Jeff Parvin |
 | Production Stage Manager | Michelle Bosch, Molly Meg Legal, Richard Hester |
+| Production Supervisor | Richard Hester |
+| Promotions | HHC Marketing, Red Rising Marketing |
 | Senior Associate General Manager | Jennifer F Vaughan |
 | Stage Manager | Brendan M. Fay, Chad Lewis, Jason Brouillard, Michael T. Clarkston, Michelle Bosch |
+| Synthesizer Programmer | Deborah Hurwitz, Steve Orich |
+| Technical Supervisor | Peter Fulbright, Tech Production Services, Inc. |
 | West Coast Casting | Sharon Bialy, Sherry Thomas |
 | advertising | Inc. Serino Coyne |
 | assistant company manager | Tim Sulka |
+| assistant dance captain | Katie O'Toole |
 | assistant stage manager | Rachel Wolff |
 | associate general manager | Jennifer F Vaughan |
 | casting (east coast) | Tara Rubin Casting |
 | casting (west coast) | Sherry Thomas |
 | company manager | Sandra Carlson |
+| dialect coach | Stephen Gabis |
 | marketing | Dodger Marketing |
+| music copyist | Anixter+Rice+Music+Service |
+| musical coordinator | John Miller |
 | press representative | Boneau  Bryan Brown |
+| production photographer | Joan Marcus |
 | production stage manager | Richard Hester |
+| technical supervisor | Peter Fulbright |
 
 ## Orchestra
 
@@ -5276,12 +5385,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Dance Captain | Candi Boyd, Cara Cooper, Dominic Nolfi, Heather Ferguson, Jared Bradshaw, Katie O'Toole |
 | Book | Marshall Brickman, Rick Elice |
-| Dance Captain | Christopher Messina, Dominic Nolfi, Jared Bradshaw, Katie O'Toole, Peter Gregus |
-| Dialect Coach | Stephen Gabis |
-| Dramaturg | Allison Horsley |
-| Fight Captain | Erik Bates, Jared Bradshaw, Kristofer McNeeley, Peter Gregus |
 | In Association with | Latitude Link, Rick Steiner, The Osher, Staton, Bell Mayerson Group |
 | Lyrics | Bob Crewe |
 | Music | Bob Gaudio |
@@ -5289,17 +5393,6 @@ No guest appearances recorded.
 | Music Copying | Anixter Rice Music Services |
 | Music Technical Design | Deborah Hurwitz |
 | Photographer | Joan Marcus |
-| Production Supervisor | Richard Hester |
-| Promotions | HHC Marketing, Red Rising Marketing |
-| Synthesizer Programmer | Deborah Hurwitz, Steve Orich |
-| Technical Supervisor | Peter Fulbright, Tech Production Services, Inc. |
-| assistant dance captain | Katie O'Toole |
-| dialect coach | Stephen Gabis |
-| dramaturg | Allison Horsley |
-| music copyist | Anixter+Rice+Music+Service |
-| musical coordinator | John Miller |
-| production photographer | Joan Marcus |
-| technical supervisor | Peter Fulbright |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

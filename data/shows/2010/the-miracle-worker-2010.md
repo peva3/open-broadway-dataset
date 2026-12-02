@@ -479,12 +479,18 @@ people:
     - role: "general press representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
+    - role: "dialect coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
     - role: "production stage manager"
       name: "J Philip Bassett"
       person_id: "49691"
     - role: "casting"
       name: "Jack Bowdan"
       person_id: "50097"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "production manager"
       name: "Juniper Street Productions"
       person_id: "61541"
@@ -497,18 +503,27 @@ people:
     - role: "marketing"
       name: "Type A Marketing"
       person_id: "106356"
+    - role: "Physical Coaching & Movement"
+      name: "Lee Sher"
+      person_id: "65728"
     - role: "Production Stage Manager"
       name: "J Philip Bassett"
       person_id: "49691"
     - role: "Stage Manager"
       name: "Amber White"
       person_id: "pbp-amberwhite"
+    - role: "Fight Captain"
+      name: "Michael Izquierdo"
+      person_id: "pbp-michaelizquierdo"
     - role: "Casting"
       name: "Jay Binder"
       person_id: "53242"
     - role: "Casting"
       name: "Jack Bowdan"
       person_id: "50097"
+    - role: "Dialect Coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
     - role: "Company Manager"
       name: "Penelope Daulton"
       person_id: "88750"
@@ -814,10 +829,13 @@ No music credits recorded.
 | Advertising | SPOTCo, Inc., SpotCo |
 | Casting | Jack Bowdan, Jay Binder |
 | Company Manager | Penelope Daulton |
+| Dialect Coach | Deborah Hecht |
+| Fight Captain | Michael Izquierdo |
 | General Manager | Aaron Lustbader, Alan Wasser, Allan Williams |
 | General Press Representative | Aperture Public Relations, Boneau  Bryan Brown |
 | Marketing | Type A Marketing |
 | Marketing Direction | Type A Marketing |
+| Physical Coaching & Movement | Lee Sher |
 | Press Representative | Adrian Bryan Brown, Chris Boneau, Joe Perrotta, Kelly Guiod |
 | Production Manager | Juniper Street Productions, Kevin Broomell |
 | Production Stage Manager | J Philip Bassett |
@@ -827,10 +845,12 @@ No music credits recorded.
 | advertising | Inc. Spotco |
 | casting | Jack Bowdan |
 | company manager | Penelope Daulton |
+| dialect coach | Deborah Hecht |
 | general manager | Allan Williams |
 | general press representative | Boneau  Bryan Brown |
 | marketing | Type A Marketing |
 | production manager | Juniper Street Productions |
+| production photographer | Joan Marcus |
 | production stage manager | J Philip Bassett |
 | stage manager | Amber Wedin |
 | web design & internet marketing | Art Meets Commerce |
@@ -843,21 +863,16 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Dialect Coach | Deborah Hecht |
-| Fight Captain | Michael Izquierdo |
 | Fight Consultant | Ron Piretti |
 | General Management | Aaron Lustbader, Alan Wasser, Allan Williams |
 | Photographer | Joan Marcus |
-| Physical Coaching & Movement | Lee Sher |
 | President, Circle in the Square Theatre School | Paul Libin |
 | Produced in Association with | Connie Bartlow Kristan, Jamie deRoy, Remmel T. Dickinson |
 | Production Management | Juniper Street Productions, Kevin Broomell |
 | Production Staff | Circle in the Square Theatre School |
 | Sign Language Consultant | Anne Tomasetti |
-| dialect coach | Deborah Hecht |
 | fight consultant | Ron Piretti |
 | physical trainer | Lee Sher |
-| production photographer | Joan Marcus |
 | sign language consultant | Anne Tomasetti |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

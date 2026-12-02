@@ -123,6 +123,10 @@ people:
       name: "Tracy Letts"
       person_id: "106077"
     - department: "writing"
+      role: "Dramaturg"
+      name: "Edward Sobel"
+      person_id: "28303"
+    - department: "writing"
       role: "Writer"
       name: "Tracy Letts"
       person_id: "106077"
@@ -283,6 +287,9 @@ people:
     - role: "Props and Set Dressing"
       name: "Faye Armon-Troncoso"
       person_id: "pbp-fayearmontroncoso"
+    - role: "Vocal Coach"
+      name: "Gigi Buffington"
+      person_id: "pbp-gigibuffington"
     - role: "General Manager, Second Stage Theater"
       name: "Sara Danielsen"
       person_id: "pbp-saradanielsen"
@@ -310,6 +317,9 @@ people:
     - role: "Advertising"
       name: "RPM"
       person_id: "pbp-rpm"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "Press Representative"
       name: "Polk  Co"
       person_id: "90270"
@@ -572,9 +582,11 @@ No music credits recorded.
 | General Press Representative | Kelly Stotmeister, Lauren Murphy, Matt Polk, Polk &amp; Co., Tom D'Ambrosio |
 | Press Representative | Polk  Co |
 | Production Manager | Juniper Street Productions |
+| Production Photographer | Joan Marcus |
 | Production Stage Manager | James Harker |
 | Props and Set Dressing | Faye Armon-Troncoso |
 | Stage Manager | Kelly A Martindale |
+| Vocal Coach | Gigi Buffington |
 
 ## Orchestra
 
@@ -584,12 +596,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Dramaturg | Edward Sobel |
 | In Association With | Center Theatre Group |
 | Intimacy Consultant | Claire Warden |
 | Original Production | Steppenwolf Theatre Company |
-| Production Photographer | Joan Marcus |
-| Vocal Coach | Gigi Buffington |
 
 ## Box Office
 

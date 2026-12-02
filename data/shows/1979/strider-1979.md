@@ -333,6 +333,9 @@ people:
       name: "The Chelsea Theater Center"
       person_id: "pbp-thechelseatheatercenter"
   crew:
+    - role: "dance captain"
+      name: "Benjamin Hendrickson"
+      person_id: "9404"
     - role: "press representative"
       name: "Gail Galvani Bell"
       person_id: "37517"
@@ -345,6 +348,9 @@ people:
     - role: "casting"
       name: "Michael Fender"
       person_id: "78658"
+    - role: "production photographer"
+      name: "Peter Cunningham"
+      person_id: "89088"
     - role: "company manager"
       name: "Sam Pagliaro"
       person_id: "98168"
@@ -369,6 +375,9 @@ people:
     - role: "Casting"
       name: "Michael Doyle Fender"
       person_id: "78609"
+    - role: "Dance Captain"
+      name: "Benjamin Hendrickson"
+      person_id: "9404"
     - role: "General Manager"
       name: "Arthur Whitelaw"
       person_id: "7390"
@@ -729,6 +738,7 @@ No guest appearances recorded.
 | Advertising | Ash  LeDonne, Jon Wilner |
 | Casting | Michael Doyle Fender, Michael Fender |
 | Company Manager | Sam Pagliaro |
+| Dance Captain | Benjamin Hendrickson |
 | General Manager | Arthur Whitelaw |
 | General Press Representative | Jan Greenberg, Shirley Herz |
 | Press Assistant | Sam Rudy |
@@ -738,9 +748,11 @@ No guest appearances recorded.
 | advertising | Jon Wilner |
 | casting | Michael Fender |
 | company manager | Sam Pagliaro |
+| dance captain | Benjamin Hendrickson |
 | general press representative | Shirley Herz |
 | press assistant | Sam Rudy |
 | press representative | Gail Galvani Bell |
+| production photographer | Peter Cunningham |
 | production stage manager | Zoya Wyeth |
 | stage manager | Laurie F Stone |
 
@@ -754,7 +766,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Adapted from "Kholstomer: The Story of a Horse" by | Leo Nikolayevitch Tolstoy |
 | Based on a Translation by | Tamara Bering Sunguroff |
-| Dance Captain | Benjamin Hendrickson |
 | English Stage Version | Robert Kalfin, Steve Brown |
 | Music | Mark Rozovsky, S Vetkin |
 | New English Lyrics | Steve Brown |
@@ -764,9 +775,7 @@ No orchestra credits recorded.
 | Produced in Association with | Lita Starr |
 | Technical Staff | Sander Gossard |
 | Vocal and Instrumental Arrangements | Norman L Berman |
-| dance captain | Benjamin Hendrickson |
 | orchestra manager | John Monaco |
-| production photographer | Peter Cunningham |
 | theatre operator | Lester Osterman |
 
 ## Box Office

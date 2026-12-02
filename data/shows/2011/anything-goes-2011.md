@@ -943,15 +943,30 @@ people:
     - role: "general press representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
+    - role: "synthesizer programmer"
+      name: "Bruce Samuels"
+      person_id: "13243"
     - role: "assistant company manager"
       name: "David Solomon"
       person_id: "22299"
     - role: "company manager"
       name: "Doug Gaeta"
       person_id: "25579"
+    - role: "music preparation"
+      name: "Emily Grishman Emily Grishman Music Preparation/kathari"
+      person_id: "30712"
+    - role: "dance captain"
+      name: "Jennifer Savelli"
+      person_id: "54601"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "stage manager"
       name: "Jon Krause"
       person_id: "59039"
+    - role: "assistant dance captain"
+      name: "Justin Greer"
+      person_id: "61569"
     - role: "properties coordinator"
       name: "Kathy FabianPropstar"
       person_id: "62716"
@@ -961,12 +976,24 @@ people:
     - role: "advertising"
       name: "Inc. Spotco"
       person_id: "97728"
+    - role: "musical coordinator"
+      name: "\"Red\" Seymour Press"
+      person_id: "99366"
     - role: "interactive marketing"
       name: "Situation Interactive"
       person_id: "100362"
     - role: "casting"
       name: "Stephen Kopel"
       person_id: "101315"
+    - role: "technical supervisor"
+      name: "Steve Beers"
+      person_id: "101481"
+    - role: "Musical Coordinator"
+      name: "Seymour Red Press"
+      person_id: "99389"
+    - role: "Synthesizer Programmer"
+      name: "Bruce Samuels"
+      person_id: "13243"
     - role: "Properties Coordinator"
       name: "Kathy FabianPropstar"
       person_id: "62716"
@@ -976,12 +1003,21 @@ people:
     - role: "Stage Manager"
       name: "Jon Krause"
       person_id: "59039"
+    - role: "Roundabout Technical Supervisor"
+      name: "Steve Beers"
+      person_id: "101481"
     - role: "Casting"
       name: "Jim Carnahan"
       person_id: "55454"
     - role: "Casting"
       name: "Stephen Kopel"
       person_id: "101315"
+    - role: "Dance Captain"
+      name: "Jennifer Savelli"
+      person_id: "54601"
+    - role: "Assistant Dance Captain"
+      name: "Justin Greer"
+      person_id: "61569"
     - role: "Roundabout General Manager"
       name: "Sydney Beers"
       person_id: "102516"
@@ -2407,25 +2443,37 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | SPOTCo, Inc., SpotCo |
 | Assistant Company Manager | Dave Solomon |
+| Assistant Dance Captain | Justin Greer |
 | Assistant Stage Manager | Rachel Bauder |
 | Casting | Jim Carnahan, Stephen Kopel |
 | Company Manager | Doug Gaeta, Karl Baudendistel |
+| Dance Captain | Jennifer Savelli |
 | General Press Representative | Aperture Public Relations, Boneau  Bryan Brown |
 | Interactive Marketing | Situation Interactive |
+| Musical Coordinator | Seymour Red Press |
 | Press Representative | Adrian Bryan Brown, Amanda De Souza, Amy Kass, Jessica Johnson, Matt Polk, Seena Hodges |
 | Production Stage Manager | Peter Hanson |
 | Properties Coordinator | Kathy FabianPropstar |
 | Roundabout General Manager | Sydney Beers |
+| Roundabout Technical Supervisor | Steve Beers |
 | Stage Manager | Jon Krause |
+| Synthesizer Programmer | Bruce Samuels |
 | advertising | Inc. Spotco |
 | assistant company manager | David Solomon |
+| assistant dance captain | Justin Greer |
 | casting | Stephen Kopel |
 | company manager | Doug Gaeta |
+| dance captain | Jennifer Savelli |
 | general press representative | Boneau  Bryan Brown |
 | interactive marketing | Situation Interactive |
+| music preparation | Emily Grishman Emily Grishman Music Preparation/kathari |
+| musical coordinator | "Red" Seymour Press |
+| production photographer | Joan Marcus |
 | production stage manager | Peter Hanson |
 | properties coordinator | Kathy FabianPropstar |
 | stage manager | Jon Krause |
+| synthesizer programmer | Bruce Samuels |
+| technical supervisor | Steve Beers |
 
 ## Orchestra
 
@@ -2453,27 +2501,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Dance Captain | Justin Greer |
 | Co-author of the Original Book | Howard Lindsay, Russel Crouse |
 | Dance Arrangements | David Chase |
-| Dance Captain | Jennifer Savelli |
 | Flying | Flying by Foy |
 | Lyrics | Cole Porter |
 | Music | Cole Porter |
 | Music Copying | Emily Grishman Music Preparation |
-| Musical Coordinator | Seymour Red Press |
 | New Book | John Weidman, Timothy Crouse |
 | Original Book | Guy Bolton, P G Wodehouse |
 | Photographer | Joan Marcus |
-| Roundabout Technical Supervisor | Steve Beers |
-| Synthesizer Programmer | Bruce Samuels |
-| assistant dance captain | Justin Greer |
-| dance captain | Jennifer Savelli |
-| music preparation | Emily Grishman Emily Grishman Music Preparation/kathari |
-| musical coordinator | "Red" Seymour Press |
-| production photographer | Joan Marcus |
-| synthesizer programmer | Bruce Samuels |
-| technical supervisor | Steve Beers |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

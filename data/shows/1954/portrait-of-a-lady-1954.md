@@ -154,6 +154,18 @@ people:
       role: "Costume Design"
       name: "Cecil Beaton"
       person_id: "15567"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "William and Jean Eckart"
+      person_id: "pbp-williamandjeaneckart"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Cecil Beaton"
+      person_id: "15567"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "William and Jean Eckart"
+      person_id: "pbp-williamandjeaneckart"
   producers:
     - role: "producer"
       name: "The Producers Theatre"
@@ -177,6 +189,15 @@ people:
     - role: "production stage manager"
       name: "Elliot Martin"
       person_id: "30057"
+    - role: "production assistant"
+      name: "Joan Hassett"
+      person_id: "55923"
+    - role: "assistant to william and jean eckart"
+      name: "Klaus Holm"
+      person_id: "64071"
+    - role: "assistant to mr. quintero"
+      name: "Leigh Connell"
+      person_id: "65803"
     - role: "press representative"
       name: "Martin Shwartz"
       person_id: "75364"
@@ -189,6 +210,9 @@ people:
     - role: "casting"
       name: "Terry Fay"
       person_id: "103537"
+    - role: "Assistant to William and Jean Eckart"
+      name: "Klaus Holm"
+      person_id: "64071"
     - role: "Production Stage Manager"
       name: "Elliot Martin"
       person_id: "30057"
@@ -210,8 +234,15 @@ people:
     - role: "Press Representative"
       name: "Martin Shwartz"
       person_id: "75364"
+    - role: "General Manager"
+      name: "Oscar Olesen"
+      person_id: "86252"
   orchestra:
     - instrument: "Piano Accompanist"
+      performer: "Baldwin Bergersen"
+      person_id: "8086"
+      chair: null
+    - instrument: "Piano accompaniment"
       performer: "Baldwin Bergersen"
       person_id: "8086"
       chair: null
@@ -340,8 +371,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Cecil Beaton |
+| Costume Designer | Cecil Beaton |
 | Lighting Design | William and Jean Eckart |
+| Lighting Designer | William and Jean Eckart |
 | Scenic Design | William and Jean Eckart |
+| Scenic Designer | William and Jean Eckart |
 | costume designer | Cecil Beaton |
 | lighting designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -356,18 +390,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to William and Jean Eckart | Klaus Holm |
 | Casting | Terry Fay |
 | Company Manager | Clarence Taylor |
-| General Manager | Oscar E Olesen |
+| General Manager | Oscar E Olesen, Oscar Olesen |
 | General Press Representative | Barry Hyams |
 | Press Representative | Martin Shwartz |
 | Production Stage Manager | Elliot Martin |
 | Stage Manager | Michael Thoma |
+| assistant to mr. quintero | Leigh Connell |
+| assistant to william and jean eckart | Klaus Holm |
 | casting | Terry Fay |
 | company manager | Clarence Taylor |
 | general manager | Oscar Olesen |
 | general press representative | Barry Hyams |
 | press representative | Martin Shwartz |
+| production assistant | Joan Hassett |
 | production stage manager | Elliot Martin |
 | stage manager | Michael Thoma |
 
@@ -376,16 +414,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Piano Accompanist | Baldwin Bergersen |
+| Piano accompaniment | Baldwin Bergersen |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
-| Assistant to William and Jean Eckart | Klaus Holm |
 | Based On The Novel By | Henry James |
-| assistant to mr. quintero | Leigh Connell |
-| assistant to william and jean eckart | Klaus Holm |
-| production assistant | Joan Hassett |
 
 ## Box Office
 
@@ -418,3 +453,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/portrait-of-a-lady-2486): opening-night credits, orchestra and understudies.

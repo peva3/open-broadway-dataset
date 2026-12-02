@@ -233,7 +233,15 @@ people:
       name: "José Libertella"
       person_id: "pbp-joselibertella"
     - department: "music"
+      role: "Music Arrangements"
+      name: "José Libertella"
+      person_id: "pbp-joselibertella"
+    - department: "music"
       role: "Music Orchestrations"
+      name: "Luis Stazo"
+      person_id: "70145"
+    - department: "music"
+      role: "Music Arrangements"
       name: "Luis Stazo"
       person_id: "70145"
     - department: "music"
@@ -348,6 +356,9 @@ people:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "dance captain"
+      name: "Alicia Cruzado"
+      person_id: "3523"
     - role: "general press representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
@@ -360,12 +371,24 @@ people:
     - role: "company manager"
       name: "Julie Crosby"
       person_id: "61159"
+    - role: "production coordinator"
+      name: "Percy Gibson"
+      person_id: "88855"
+    - role: "technical supervisor"
+      name: "Val Medina"
+      person_id: "106534"
+    - role: "Production Coordinator"
+      name: "Percy Gibson"
+      person_id: "88855"
     - role: "Production Stage Manager"
       name: "Joe Lorden"
       person_id: "56387"
     - role: "Stage Manager"
       name: "Jack Gianino"
       person_id: "50267"
+    - role: "Dance Captain"
+      name: "Alicia Cruzado"
+      person_id: "3523"
     - role: "General Manager"
       name: "Norman Rothstein &amp; Associates, Inc."
       person_id: "pbp-normanrothsteinampassociatesinc"
@@ -617,6 +640,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Music Arrangements | José Libertella, Luis Stazo |
 | Music Orchestrations | José Libertella, Luis Stazo |
 | Music orchestrated by | José Libertella, Luis Stazo |
 | Musical Director | José Libertella, Luis Stazo |
@@ -663,16 +687,21 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Nappi / Eliran Advertising, Ltd. |
 | Company Manager | Julie Crosby |
+| Dance Captain | Alicia Cruzado |
 | General Manager | Norman Rothstein & Associates, Inc., Norman Rothstein &amp; Associates, Inc. |
 | General Press Representative | Aperture Public Relations, Boneau  Bryan Brown |
+| Production Coordinator | Percy Gibson |
 | Production Stage Manager | Joe Lorden |
 | Stage Manager | Jack Gianino |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Julie Crosby |
+| dance captain | Alicia Cruzado |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Boneau  Bryan Brown |
+| production coordinator | Percy Gibson |
 | production stage manager | Joe Lorden |
 | stage manager | Jack Gianino |
+| technical supervisor | Val Medina |
 
 ## Orchestra
 
@@ -695,15 +724,9 @@ No guest appearances recorded.
 | --- | --- |
 | Bandoneón | José Libertella, Luis Stazo, Tomás Giannini |
 | Conception for Entire Production | Mel Howard |
-| Dance Captain | Alicia Cruzado |
-| Music Arrangements | José Libertella, Luis Stazo |
 | Originally presented | The Coconut Grove Playhouse |
-| Production Coordinator | Percy Gibson |
 | Synthesizer | Juan Zunini |
 | Technical | Val Medina |
-| dance captain | Alicia Cruzado |
-| production coordinator | Percy Gibson |
-| technical supervisor | Val Medina |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

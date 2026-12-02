@@ -222,6 +222,10 @@ people:
       name: "HB Barnum"
       person_id: "42762"
     - department: "music"
+      role: "Music Arrangements"
+      name: "Michael Powell"
+      person_id: "79074"
+    - department: "music"
       role: "Composer"
       name: "Alex Bradford"
       person_id: "2459"
@@ -357,15 +361,24 @@ people:
     - role: "national press representative"
       name: "Burnham Callaghan Associates"
       person_id: "13515"
+    - role: "production coordinator"
+      name: "Daniel F Kearns"
+      person_id: "20913"
     - role: "stage manager"
       name: "Jonathan Weiss"
       person_id: "59220"
     - role: "assistant stage manager"
       name: "Leslie Hardesty Sisson"
       person_id: "66696"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
     - role: "general press representative"
       name: "Owen Levy"
       person_id: "86420"
+    - role: "dance captain"
+      name: "Ralf Paul Haze"
+      person_id: "90990"
     - role: "production stage manager"
       name: "Robert Borod"
       person_id: "93788"
@@ -375,6 +388,12 @@ people:
     - role: "advertising"
       name: "Inc. Winner Communications"
       person_id: "111993"
+    - role: "Dance Captain"
+      name: "Ralf Paul Haze"
+      person_id: "90990"
+    - role: "Production Coordinator"
+      name: "Daniel F Kearns"
+      person_id: "20913"
     - role: "Production Stage Manager"
       name: "Robert L Borod"
       person_id: "94362"
@@ -384,6 +403,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Leslie Hardesty Sisson"
       person_id: "66696"
+    - role: "Production Supervisor"
+      name: "Jerry R Moore"
+      person_id: "55007"
     - role: "General Manager"
       name: "Alecia Parker"
       person_id: "2406"
@@ -640,6 +662,7 @@ No guest appearances recorded.
 | Dance Music | HB Barnum |
 | Dance music by | HB Barnum |
 | Lyricist | Alex Bradford |
+| Music Arrangements | Michael Powell |
 | Music Orchestrations | HB Barnum |
 | Music orchestrated by | HB Barnum |
 | Musical Director | Michael Powell |
@@ -695,17 +718,23 @@ No guest appearances recorded.
 | Advertising | Lawrence Weiner And Associates, Winner Communications, Inc. |
 | Assistant Stage Manager | Leslie Hardesty Sisson |
 | Company Manager | Stephanie S Hughley |
+| Dance Captain | Ralf Paul Haze |
 | General Manager | Alecia Parker, Patricia M. Morinelli, Patricia Morinelli |
 | General Press Representative | Owen Levy |
 | National Press Representative | Burnham Callaghan Associates |
+| Production Coordinator | Daniel F Kearns |
 | Production Stage Manager | Robert Borod, Robert L Borod |
+| Production Supervisor | Jerry R Moore |
 | Stage Manager | Jonathan Weiss |
 | advertising | Inc. Winner Communications |
 | assistant stage manager | Leslie Hardesty Sisson |
 | company manager | Stephanie S Hughley |
+| dance captain | Ralf Paul Haze |
 | general manager | Alecia Parker |
 | general press representative | Owen Levy |
 | national press representative | Burnham Callaghan Associates |
+| production coordinator | Daniel F Kearns |
+| production photographer | Martha Swope |
 | production stage manager | Robert Borod |
 | stage manager | Jonathan Weiss |
 
@@ -739,16 +768,9 @@ No guest appearances recorded.
 | Additional Lyrics | Micki Grant |
 | Additional Music | Micki Grant |
 | Conceived from the Book of St. Matthew | Vinnette Carroll |
-| Dance Captain | Ralf Paul Haze |
 | Lyrics | Alex Bradford |
 | Music | Alex Bradford |
-| Music Arrangements | Michael Powell |
 | Photographer | Martha Swope |
-| Production Coordinator | Daniel F Kearns |
-| Production Supervisor | Jerry R Moore |
-| dance captain | Ralf Paul Haze |
-| production coordinator | Daniel F Kearns |
-| production photographer | Martha Swope |
 | theatre owner / operator | The Messrs Nederlander |
 
 ## Box Office

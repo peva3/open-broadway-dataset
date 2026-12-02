@@ -275,6 +275,9 @@ people:
     - role: "press representative"
       name: "Bill Evans"
       person_id: "11120"
+    - role: "assistant to mr. ritman"
+      name: "Carole Lee Carroll"
+      person_id: "14870"
     - role: "production stage manager"
       name: "David Taylor"
       person_id: "22335"
@@ -284,9 +287,27 @@ people:
     - role: "stage manager"
       name: "Lani Sundsten"
       person_id: "64597"
+    - role: "assistant to mr. taylor"
+      name: "Lawrence Friedman"
+      person_id: "65295"
     - role: "company manager"
       name: "Leo K Cohen"
       person_id: "66092"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
+    - role: "production supervisor"
+      name: "Martin Herzer"
+      person_id: "75273"
+    - role: "assistant to ms. musser"
+      name: "Rick Belzer"
+      person_id: "93311"
+    - role: "assistant to mr. ross"
+      name: "Tony Elmaleh"
+      person_id: "105883"
+    - role: "Production Supervisor"
+      name: "Martin Herzer"
+      person_id: "75273"
     - role: "Production Stage Manager"
       name: "Charles Blackwell"
       person_id: "15985"
@@ -604,13 +625,20 @@ No music credits recorded.
 | General Manager | Jose Véga |
 | Press Representative | Bill Evans, Howard Atlee, Mark Hunter |
 | Production Stage Manager | Charles Blackwell, David Taylor |
+| Production Supervisor | Martin Herzer |
 | Stage Manager | Beverley Randolph, Lani Sundsten |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| assistant to mr. ritman | Carole Lee Carroll |
+| assistant to mr. ross | Tony Elmaleh |
+| assistant to mr. taylor | Lawrence Friedman |
+| assistant to ms. musser | Rick Belzer |
 | casting | Barry Moss |
 | company manager | Leo K Cohen |
 | general manager | Jose Véga |
 | press representative | Bill Evans |
+| production photographer | Martha Swope |
 | production stage manager | David Taylor |
+| production supervisor | Martin Herzer |
 | stage manager | Lani Sundsten |
 
 ## Orchestra
@@ -623,14 +651,7 @@ No orchestra credits recorded.
 | --- | --- |
 | Master Propertyman | Laura Koch |
 | Photographer | Martha Swope |
-| Production Supervisor | Martin Herzer |
 | World Premiere | Center Theatre Group |
-| assistant to mr. ritman | Carole Lee Carroll |
-| assistant to mr. ross | Tony Elmaleh |
-| assistant to mr. taylor | Lawrence Friedman |
-| assistant to ms. musser | Rick Belzer |
-| production photographer | Martha Swope |
-| production supervisor | Martin Herzer |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

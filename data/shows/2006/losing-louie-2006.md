@@ -127,9 +127,17 @@ people:
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
     - department: "writing"
+      role: "dramaturg"
+      name: "Aaron Leichter"
+      person_id: "488"
+    - department: "writing"
       role: "Playwright"
       name: "Simon Mendes da Costa"
       person_id: "pbp-simonmendesdacosta"
+    - department: "writing"
+      role: "Dramaturg"
+      name: "Aaron Leichter"
+      person_id: "488"
     - department: "writing"
       role: "Writer"
       name: "Simon Mendes da Costa"
@@ -337,6 +345,9 @@ people:
     - role: "press associate"
       name: "Heath Schwartz"
       person_id: "44842"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "casting"
       name: "Nancy Piccione"
       person_id: "83565"
@@ -382,6 +393,9 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "MTC General Manager"
       name: "Florie Seery"
       person_id: "34349"
@@ -650,6 +664,7 @@ No music credits recorded.
 | MTC Production Manager | Ryan McMahon |
 | Press Associate | Aaron Meier, Heath Schwartz, Jim Byk |
 | Production Manager | Ryan McMahon |
+| Production Photographer | Joan Marcus |
 | Production Stage Manager | Barclay Stiff |
 | Stage Manager | David H Lurie |
 | advertising | Inc. Spotco |
@@ -659,6 +674,7 @@ No music credits recorded.
 | mtc general manager | Florie Seery |
 | mtc production manager | Ryan McMahon |
 | press associate | Heath Schwartz |
+| production photographer | Joan Marcus |
 | production stage manager | Barclay Stiff |
 | stage manager | David H Lurie |
 
@@ -671,12 +687,8 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | By Special Arrangement with | James L Nederlander, Michael Codron |
-| Dramaturg | Aaron Leichter |
 | First Presented at | The Hampstead Theatre |
 | First Presented in Association with | Michael Codron |
-| Production Photographer | Joan Marcus |
-| dramaturg | Aaron Leichter |
-| production photographer | Joan Marcus |
 
 ## Box Office
 

@@ -587,7 +587,27 @@ people:
     - role: "Press Representative"
       name: "Larry Belling"
       person_id: "ibdbp-larrybelling"
-  orchestra: []
+  orchestra:
+    - instrument: "musician"
+      performer: "Steve Silverman"
+      person_id: "101595"
+      chair: null
+    - instrument: "Musician"
+      performer: "Herbert Harris"
+      person_id: "46623"
+      chair: null
+    - instrument: "Musician"
+      performer: "Norman Grossman"
+      person_id: "85414"
+      chair: null
+    - instrument: "Musician"
+      performer: "Steve Silverman"
+      person_id: "101595"
+      chair: null
+    - instrument: "Musician"
+      performer: "Charles Birch"
+      person_id: "15983"
+      chair: null
   replacements: []
   guest_appearances: []
 box_office:
@@ -655,7 +675,6 @@ recordings: []
 flags:
   - "no-box-office"
 gaps:
-  - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -849,7 +868,10 @@ No guest appearances recorded.
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Musician | Charles Birch, Herbert Harris, Norman Grossman, Steve Silverman |
+| musician | Steve Silverman |
 
 ## Other Credits
 
@@ -858,13 +880,11 @@ No orchestra credits recorded.
 | Costumes executed | Ray Diffen Stage Clothes |
 | Indian Headdresses | Cynthia Scott |
 | Masks for Lament scene | John Gunther |
-| Musician | Charles Birch, Herbert Harris, Norman Grossman, Steve Silverman |
 | New York Production Supervised | Ben Edwards, George Jenkins |
 | Produced by arrangement with | Daniel Melnick, David Susskind |
 | Produced in association with | Hope Abelson |
 | Sound Effects | Marc Wilkinson |
 | Spanish armor and helmets | William Wallace Bellin |
-| musician | Steve Silverman |
 | theatre owner / operator | Inc. Anta |
 
 ## Box Office
@@ -893,7 +913,6 @@ The Spanish invade Peru, hungry for gold. After many weeks, they climb a mountai
 
 ## Data Gaps
 
-- No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.

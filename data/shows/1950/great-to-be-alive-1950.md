@@ -464,9 +464,18 @@ people:
     - role: "stage manager"
       name: "Larry Baker"
       person_id: "64642"
+    - role: "assistant to mr. chaney"
+      name: "Robert Davison"
+      person_id: "93965"
     - role: "general manager"
       name: "Robert Milford"
       person_id: "94544"
+    - role: "assistant to miss tamaris"
+      name: "Rod Alexander"
+      person_id: "95248"
+    - role: "assistant to miss hunter"
+      name: "Ruth Bedford"
+      person_id: "97054"
     - role: "assistant stage manager"
       name: "Ted Cappy"
       person_id: "103185"
@@ -698,6 +707,9 @@ No guest appearances recorded.
 | Production Stage Manager | Ben Kranz |
 | Stage Manager | Larry Baker |
 | assistant stage manager | Ted Cappy |
+| assistant to miss hunter | Ruth Bedford |
+| assistant to miss tamaris | Rod Alexander |
+| assistant to mr. chaney | Robert Davison |
 | general manager | Robert Milford |
 | general press representative | Karl N Bernstein |
 | press representative | Harvey B Sabinson |
@@ -717,9 +729,6 @@ No orchestra credits recorded.
 | Lyrics | Walter Bullock |
 | Music | Abraham Ellstein, Robert Russell Bennett |
 | Produced In Association with | Anderson Lawler, Russell Markert |
-| assistant to miss hunter | Ruth Bedford |
-| assistant to miss tamaris | Rod Alexander |
-| assistant to mr. chaney | Robert Davison |
 | theatre owner / operator | J J Shubert |
 
 ## Box Office

@@ -401,15 +401,24 @@ people:
     - role: "production stage manager"
       name: "Steven Zweigbaum"
       person_id: "101734"
+    - role: "technical supervisor"
+      name: "Unitech"
+      person_id: "106378"
     - role: "Production Stage Manager"
       name: "Steven Zweigbaum"
       person_id: "101734"
     - role: "Stage Manager"
       name: "Rolt Smith"
       person_id: "95559"
+    - role: "Technical Supervisor"
+      name: "Unitech II, Corp"
+      person_id: "pbp-unitechiicorp"
     - role: "Casting"
       name: "Jay Binder"
       person_id: "53242"
+    - role: "Dialect Coach"
+      name: "Lilene Mansell"
+      person_id: "67214"
     - role: "General Manager"
       name: "Abbie M Strassler"
       person_id: "521"
@@ -984,17 +993,20 @@ No guest appearances recorded.
 | Advertising | Serino Coyne |
 | Casting | Jay Binder |
 | Company Manager | Edward J Nelson |
+| Dialect Coach | Lilene Mansell |
 | General Manager | Abbie M Strassler |
 | General Press Representative | Aperture Public Relations |
 | Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Chris Boneau, Michael Hartman, Steven Padla |
 | Production Stage Manager | Steven Zweigbaum |
 | Stage Manager | Rolt Smith |
+| Technical Supervisor | Unitech II, Corp |
 | casting | Jay Binder |
 | company manager | Edward J Nelson |
 | general manager | Abbie M Strassler |
 | press representative | Boneau  Bryan Brown |
 | production stage manager | Steven Zweigbaum |
 | stage manager | Rolt Smith |
+| technical supervisor | Unitech |
 
 ## Orchestra
 
@@ -1005,11 +1017,8 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Based on an original production by | The Almeida Theatre |
-| Dialect Coach | Lilene Mansell |
 | Original Music | Paddy Cunneen |
 | Photographer | Joan Marcus |
-| Technical Supervisor | Unitech II, Corp |
-| technical supervisor | Unitech |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

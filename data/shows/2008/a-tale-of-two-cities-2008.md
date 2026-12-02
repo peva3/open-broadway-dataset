@@ -536,6 +536,10 @@ people:
       name: "Edward B. Kessel"
       person_id: "pbp-edwardbkessel"
     - department: "music"
+      role: "Music Arrangements"
+      name: "Edward B. Kessel"
+      person_id: "pbp-edwardbkessel"
+    - department: "music"
       role: "Musical Supervisor"
       name: "Kevin Stites"
       person_id: "63724"
@@ -555,6 +559,10 @@ people:
       role: "source material (based on novel)"
       name: "Charles Dickens"
       person_id: "16173"
+    - department: "writing"
+      role: "Dramaturg"
+      name: "Tommy McArdle"
+      person_id: "pbp-tommymcardle"
     - department: "writing"
       role: "Book Writer"
       name: "Jill Santoriello"
@@ -884,15 +892,39 @@ people:
     - role: "casting"
       name: "Barry Moss"
       person_id: "8577"
+    - role: "production photographer"
+      name: "Carol Rosegg"
+      person_id: "14815"
+    - role: "production supervisor"
+      name: "Christopher C Smith"
+      person_id: "18031"
+    - role: "synthesizer programmer"
+      name: "David Rosenthal"
+      person_id: "22214"
+    - role: "vocal coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
+    - role: "musical coordinator"
+      name: "James Neglia"
+      person_id: "51961"
+    - role: "fight captain"
+      name: "Jay Lusteck"
+      person_id: "53312"
     - role: "production stage manager"
       name: "Kim Vernace"
       person_id: "63829"
+    - role: "promotions"
+      name: "Margery Singer Company"
+      person_id: "72796"
     - role: "assistant stage manager"
       name: "Megan Schneid"
       person_id: "77973"
     - role: "stage manager"
       name: "Paul J Smith"
       person_id: "87714"
+    - role: "dance captain"
+      name: "Randy Glass"
+      person_id: "91365"
     - role: "company manager"
       name: "Robert Nolan"
       person_id: "94600"
@@ -905,6 +937,21 @@ people:
     - role: "press representative"
       name: "The Jacksina Company"
       person_id: "103802"
+    - role: "Musical Coordinator"
+      name: "James Neglia"
+      person_id: "51961"
+    - role: "Synthesizer Programmer"
+      name: "David Rosenthal"
+      person_id: "22214"
+    - role: "Music Preparation"
+      name: "Anixter Rice Music Services"
+      person_id: "pbp-anixterricemusicservices"
+    - role: "Production Supervisor"
+      name: "Christopher C Smith"
+      person_id: "18031"
+    - role: "Associate Production Supervisor"
+      name: "Donald Oberpriller"
+      person_id: "pbp-donaldoberpriller"
     - role: "Production Stage Manager"
       name: "Kim Vernace"
       person_id: "63829"
@@ -917,12 +964,24 @@ people:
     - role: "Assistant Stage Manager"
       name: "Megan Schneid"
       person_id: "77973"
+    - role: "Fight Captain"
+      name: "Jay Lusteck"
+      person_id: "53312"
+    - role: "Technical Supervisor"
+      name: "Smitty/Theatersmith, Inc."
+      person_id: "pbp-smittytheatersmithinc"
     - role: "Casting"
       name: "Barry Moss"
       person_id: "8577"
     - role: "Casting"
       name: "Bob Kale"
       person_id: "pbp-bobkale"
+    - role: "Dance Captain"
+      name: "Randy Glass"
+      person_id: "91365"
+    - role: "Dialect & Vocal Coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
     - role: "General Manager"
       name: "Donald B. Frantz"
       person_id: "pbp-donaldbfrantz"
@@ -950,6 +1009,12 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Promotions"
+      name: "Margery Singer Company"
+      person_id: "72796"
+    - role: "Production Photographer"
+      name: "Carol Rosegg"
+      person_id: "14815"
     - role: "General Manager"
       name: "Town Square Productions, Inc"
       person_id: "ibdbp-townsquareproductionsinc"
@@ -1429,6 +1494,7 @@ No guest appearances recorded.
 | Composer | Jill Santoriello |
 | Conductor | Kevin Stites |
 | Lyricist | Jill Santoriello |
+| Music Arrangements | Edward B. Kessel |
 | Music Orchestrations | Edward B. Kessel |
 | Music orchestrated by | Edward B. Kessel |
 | Musical Director | Kevin Stites |
@@ -1520,23 +1586,42 @@ No guest appearances recorded.
 | Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Company Manager | Austin Nathaniel |
 | Assistant Stage Manager | Jason A. Quinn, Megan J. Schneid, Megan Schneid |
+| Associate Production Supervisor | Donald Oberpriller |
 | Casting | Barry Moss, Bob Kale |
 | Company Manager | Robert Nolan |
+| Dance Captain | Randy Glass |
+| Dialect & Vocal Coach | Deborah Hecht |
+| Fight Captain | Jay Lusteck |
 | General Manager | Donald B. Frantz, Town Square Productions, Town Square Productions, Inc |
 | Marketing | Sharon A Fordham |
+| Music Preparation | Anixter Rice Music Services |
+| Musical Coordinator | James Neglia |
 | Press Representative | Jamie Morris, Judy Jacksina, Kaitlyn Marie Berg, The Jacksina Company, The Jacksina Company, Inc. |
+| Production Photographer | Carol Rosegg |
 | Production Stage Manager | Kim Vernace |
+| Production Supervisor | Christopher C Smith |
+| Promotions | Margery Singer Company |
 | Stage Manager | Paul J Smith |
+| Synthesizer Programmer | David Rosenthal |
+| Technical Supervisor | Smitty/Theatersmith, Inc. |
 | advertising | Inc. Serino Coyne |
 | assistant company manager | Austin Nathaniel |
 | assistant stage manager | Megan Schneid |
 | casting | Barry Moss |
 | company manager | Robert Nolan |
+| dance captain | Randy Glass |
+| fight captain | Jay Lusteck |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | marketing | Sharon A Fordham |
+| musical coordinator | James Neglia |
 | press representative | The Jacksina Company |
+| production photographer | Carol Rosegg |
 | production stage manager | Kim Vernace |
+| production supervisor | Christopher C Smith |
+| promotions | Margery Singer Company |
 | stage manager | Paul J Smith |
+| synthesizer programmer | David Rosenthal |
+| vocal coach | Deborah Hecht |
 
 ## Orchestra
 
@@ -1572,37 +1657,16 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Additional Arrangements | Bob Krogstad, Kevin Stites, Wendy Bobbitt Cavett |
-| Associate Production Supervisor | Donald Oberpriller |
 | Associate Special Effects Design | Jeremy Chernick |
 | Based on the Novel <i>A Tale Of Two Cities</i> | Charles Dickens |
 | Book | Jill Santoriello |
-| Dance Captain | Randy Glass |
-| Dialect & Vocal Coach | Deborah Hecht |
-| Dramaturg | Tommy McArdle |
-| Fight Captain | Jay Lusteck |
 | Lyrics | Jill Santoriello |
 | Music | Jill Santoriello |
-| Music Arrangements | Edward B. Kessel |
-| Music Preparation | Anixter Rice Music Services |
-| Musical Coordinator | James Neglia |
-| Production Photographer | Carol Rosegg |
-| Production Supervisor | Christopher C Smith |
-| Promotions | Margery Singer Company |
 | Rehearsal Pianist | Annbritt duChateau, Nicholas Archer, Paul Raiman |
 | Special Effects Design | Gregory Meeh |
 | Special Effects Design Assistant | James Milkey |
 | Synthesizer | Nicholas Archer, Paul Raiman |
-| Synthesizer Programmer | David Rosenthal |
-| Technical Supervisor | Smitty/Theatersmith, Inc. |
-| dance captain | Randy Glass |
-| fight captain | Jay Lusteck |
-| musical coordinator | James Neglia |
-| production photographer | Carol Rosegg |
-| production supervisor | Christopher C Smith |
-| promotions | Margery Singer Company |
-| synthesizer programmer | David Rosenthal |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| vocal coach | Deborah Hecht |
 
 ## Box Office
 

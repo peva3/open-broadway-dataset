@@ -229,6 +229,10 @@ people:
       name: "Hans Spialek"
       person_id: "43127"
     - department: "music"
+      role: "music arrangements"
+      name: "Kenneth Webb"
+      person_id: "63474"
+    - department: "music"
       role: "Musical Director"
       name: "Gene Salzer"
       person_id: "38032"
@@ -240,6 +244,22 @@ people:
       role: "Orchestration"
       name: "Hans Spialek"
       person_id: "43127"
+    - department: "music"
+      role: "Composer"
+      name: "Cole Porter"
+      person_id: "19271"
+    - department: "music"
+      role: "Lyricist"
+      name: "Cole Porter"
+      person_id: "19271"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Hans Spialek"
+      person_id: "43127"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Russell Bennett"
+      person_id: "96925"
     - department: "writing"
       role: "bookwriter"
       name: "Dwight Taylor"
@@ -260,6 +280,10 @@ people:
       role: "Source Material (unproduced play)"
       name: "J Hartley Manners"
       person_id: "49503"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Dwight Taylor"
+      person_id: "25988"
     - department: "direction"
       role: "choreographer"
       name: "Carl Randall"
@@ -292,6 +316,10 @@ people:
       role: "Costume Design Supervision"
       name: "Raymond Sovey"
       person_id: "91802"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
   producers:
     - role: "producer"
       name: "Dwight Deere Wiman"
@@ -333,6 +361,9 @@ people:
     - role: "Press Representative"
       name: "Elise Chisholm"
       person_id: "29418"
+    - role: "Company Manager"
+      name: "JH Del Bondio"
+      person_id: "49908"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -470,9 +501,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Cole Porter |
+| Lyricist | Cole Porter |
 | Musical Director | Gene Salzer |
 | Orchestration | Hans Spialek, Robert Russell Bennett |
+| Orchestrator | Hans Spialek, Russell Bennett |
 | composer | Cole Porter |
+| music arrangements | Kenneth Webb |
 | musical director | Gene Salzer |
 | orchestrator | Hans Spialek |
 
@@ -491,6 +526,7 @@ No guest appearances recorded.
 | --- | --- |
 | Costume Design Supervision | Raymond Sovey |
 | Scenic Design | Jo Mielziner |
+| Scenic Designer | Jo Mielziner |
 | scenic designer | Jo Mielziner |
 
 ## Producing and Management
@@ -505,7 +541,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Andy Anderson |
-| Company Manager | John H. Del Bondio |
+| Company Manager | JH Del Bondio, John H. Del Bondio |
 | General Manager | Forrest C Haring |
 | Press Representative | Elise Chisholm |
 | Stage Manager | Edward Mendelsohn |
@@ -527,7 +563,6 @@ No orchestra credits recorded.
 | Lyrics | Cole Porter |
 | Music | Cole Porter |
 | costumes (supervision) | Raymond Sovey |
-| music arrangements | Kenneth Webb |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
@@ -564,3 +599,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Gay Divorce](https://en.wikipedia.org/wiki/Gay_Divorce) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/gay-divorce-11688): opening-night credits, orchestra and understudies.

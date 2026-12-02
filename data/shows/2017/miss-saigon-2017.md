@@ -735,6 +735,10 @@ people:
       role: "Musical Supervisor"
       name: "Stephen Brooker"
       person_id: "101213"
+    - department: "writing"
+      role: "additional material"
+      name: "Richard Maltby Jr."
+      person_id: "92949"
     - department: "direction"
       role: "musical staging"
       name: "Bob Avian"
@@ -899,12 +903,24 @@ people:
     - role: "casting"
       name: "Merri Sugarman"
       person_id: "78282"
+    - role: "Synthesizer Programmer"
+      name: "Stuart Andrews"
+      person_id: "101804"
+    - role: "Associate Synthesizer Programmer"
+      name: "David Weiser"
+      person_id: "pbp-davidweiser"
     - role: "Casting"
       name: "The TRC Company"
       person_id: "pbp-thetrccompany"
     - role: "Casting"
       name: "Merri Sugarman"
       person_id: "78282"
+    - role: "Dance Captain"
+      name: "Charlie Williams"
+      person_id: "17246"
+    - role: "Assistant Dance Captain"
+      name: "Ericka Hunter Yang"
+      person_id: "pbp-erickahunteryang"
     - role: "Production Manager"
       name: "Kevin Broomell"
       person_id: "pbp-kevinbroomell"
@@ -920,6 +936,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Raynelle Wright"
       person_id: "pbp-raynellewright"
+    - role: "Fight Captain"
+      name: "Julius Sermonia"
+      person_id: "61360"
     - role: "Associate General Manager"
       name: "Matt Eastaugh"
       person_id: "pbp-matteastaugh"
@@ -944,6 +963,18 @@ people:
     - role: "Digital Marketing"
       name: "Situation Interactive"
       person_id: "100362"
+    - role: "Production Photographer"
+      name: "Matthew Murphy"
+      person_id: "pbp-matthewmurphy"
+    - role: "Production Photographer"
+      name: "Michael Le Poer Trench"
+      person_id: "pbp-michaellepoertrench"
+    - role: "Dance Captain"
+      name: "Carol Angeli"
+      person_id: "14662"
+    - role: "Assistant Dance Captain"
+      name: "Julius Sermonia"
+      person_id: "61360"
     - role: "Assistant Stage Manager"
       name: "Cate Agis"
       person_id: "pbp-cateagis"
@@ -1751,18 +1782,24 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising & Marketing | AKA |
 | Assistant Company Manager | Ben Finn |
+| Assistant Dance Captain | Ericka Hunter Yang, Julius Sermonia |
 | Assistant Production Manager | Andrea Torres |
 | Assistant Stage Manager | Cate Agis, Raynelle Wright |
 | Associate General Manager | Matt Eastaugh |
+| Associate Synthesizer Programmer | David Weiser |
 | Casting | Merri Sugarman, Merri Sugarman, CSA, Tara Rubin Casting, The TRC Company |
 | Company Manager | Cathy Kwon |
+| Dance Captain | Carol Angeli, Charlie Williams |
 | Digital Marketing | Situation Interactive |
+| Fight Captain | Julius Sermonia |
 | General Manager | Aaron Lustbader, Foresight Theatrical |
 | General Press Representative | The Publicity Office |
 | Press Representative | Marc Thibodeau, Michael S Borowski, The Publicity Office |
 | Production Manager | Kevin Broomell |
+| Production Photographer | Matthew Murphy, Michael Le Poer Trench |
 | Production Stage Manager | Davin De Santis |
 | Stage Manager | Michelle Heller |
+| Synthesizer Programmer | Stuart Andrews |
 | U.K. Production Manager | Jerry Donaldson |
 | casting | Merri Sugarman |
 
@@ -1792,11 +1829,7 @@ No guest appearances recorded.
 | --- | --- |
 | Adapted from the Original French text by | Alain Boublil |
 | Additional Lyrics | Michael Mahler |
-| Assistant Dance Captain | Ericka Hunter Yang, Julius Sermonia |
-| Associate Synthesizer Programmer | David Weiser |
-| Dance Captain | Carol Angeli, Charlie Williams |
 | Design Concept | Adrian Vaux |
-| Fight Captain | Julius Sermonia |
 | General Management | Aaron Lustbader, Foresight Theatrical |
 | Lyrics | Alain Boublil, Richard Maltby Jr. |
 | Music | Claude Michel Schönberg |
@@ -1804,13 +1837,10 @@ No guest appearances recorded.
 | Musical Direction | James Moore |
 | Musical Supervision | Stephen Brooker |
 | Production Design | Matt Kinley, Totie Driver |
-| Production Photographer | Matthew Murphy, Michael Le Poer Trench |
 | Social Media | Marathon Digital |
-| Synthesizer Programmer | Stuart Andrews |
 | Vietnamese Language Consultant | Christopher Vo |
 | Vocal Consultant | Liz Caplan |
 | additional lyrics | Michael Mahler |
-| additional material | Richard Maltby Jr. |
 | book | Claude Michel SchÃ¶nberg |
 | original design concept | Adrian Vaux |
 

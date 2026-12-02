@@ -531,12 +531,21 @@ people:
     - role: "associate general manager"
       name: "Charlotte W Wilcox"
       person_id: "17391"
+    - role: "orchestra personnel manager"
+      name: "Earl Shendell"
+      person_id: "26438"
     - role: "assistant stage manager"
       name: "Eric Scheps"
       person_id: "31246"
+    - role: "technical supervisor"
+      name: "Jeremiah J Harris"
+      person_id: "54704"
     - role: "advertising"
       name: "Jon Wilner"
       person_id: "59077"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
     - role: "production stage manager"
       name: "Nicholas Russiyan"
       person_id: "84610"
@@ -546,9 +555,15 @@ people:
     - role: "stage manager"
       name: "Robert O'Rourke"
       person_id: "94616"
+    - role: "dance captain"
+      name: "Steve Bourneuf"
+      person_id: "101487"
     - role: "general manager"
       name: "Inc. Theatre Now"
       person_id: "103987"
+    - role: "Orchestra Personnel Manager"
+      name: "Earl Shendell"
+      person_id: "26438"
     - role: "Production Stage Manager"
       name: "Nicholas Russiyan"
       person_id: "84610"
@@ -558,12 +573,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Eric Scheps"
       person_id: "31246"
+    - role: "Technical Supervisor"
+      name: "Jeremiah J Harris"
+      person_id: "54704"
     - role: "Casting"
       name: "Julie Hughes"
       person_id: "61193"
     - role: "Casting"
       name: "Barry Moss"
       person_id: "8577"
+    - role: "Dance Captain"
+      name: "Stephen Bourneuf"
+      person_id: "101208"
     - role: "General Manager"
       name: "Theatre Now, Inc."
       person_id: "pbp-theatrenowinc"
@@ -794,19 +815,26 @@ No guest appearances recorded.
 | Associate General Manager | Charlotte W Wilcox |
 | Casting | Barry Moss, Julie Hughes |
 | Company Manager | Robb Lady |
+| Dance Captain | Stephen Bourneuf |
 | General Manager | Theatre Now, Inc. |
 | General Press Representative | Fred Nathan & Associates, Fred Nathan &amp; Associates |
+| Orchestra Personnel Manager | Earl Shendell |
 | Production Stage Manager | Nicholas Russiyan |
 | Stage Manager | Robert O'Rourke |
+| Technical Supervisor | Jeremiah J Harris |
 | advertising | Jon Wilner |
 | assistant stage manager | Eric Scheps |
 | associate general manager | Charlotte W Wilcox |
 | casting | Barry Moss |
 | company manager | Robb Lady |
+| dance captain | Steve Bourneuf |
 | general manager | Inc. Theatre Now |
 | general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| orchestra personnel manager | Earl Shendell |
+| production photographer | Martha Swope |
 | production stage manager | Nicholas Russiyan |
 | stage manager | Robert O'Rourke |
+| technical supervisor | Jeremiah J Harris |
 
 ## Orchestra
 
@@ -818,19 +846,12 @@ No orchestra credits recorded.
 | --- | --- |
 | Book | Donald Driver |
 | Dance Arrangements | Marvin Laird |
-| Dance Captain | Stephen Bourneuf |
 | Lyrics | Donald Driver |
 | Music | Michael Valenti |
-| Orchestra Personnel Manager | Earl Shendell |
 | Photographer | Jack Buxbaum, Martha Swope |
 | Produced in Association with | Joan Cullman, Sidney Shlenker, The Fisher Theatre Foundation |
 | Suggested by <i>The Comedy of Errors</i> | William Shakespeare |
 | Suggested by the plays of | Plautus |
-| Technical Supervisor | Jeremiah J Harris |
-| dance captain | Steve Bourneuf |
-| orchestra personnel manager | Earl Shendell |
-| production photographer | Martha Swope |
-| technical supervisor | Jeremiah J Harris |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

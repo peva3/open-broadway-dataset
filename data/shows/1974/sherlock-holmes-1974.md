@@ -444,6 +444,10 @@ people:
       role: "music arranger"
       name: "Michael Lankester"
       person_id: "78878"
+    - department: "music"
+      role: "Music Arrangements"
+      name: "Michael Lankester"
+      person_id: "78878"
     - department: "writing"
       role: "playwright"
       name: "William Gillette"
@@ -1081,6 +1085,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Music Arrangements | Michael Lankester |
 | music arranger | Michael Lankester |
 
 ## Direction and Choreography
@@ -1157,7 +1162,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Music Arrangements | Michael Lankester |
 | Produced by arrangement with the Governors of the The Royal Shakespeare Theatre | The Royal Shakespeare Company |
 | Scenery and Costumes Supervised | Mason Arvold |
 | theatre owner / operator | The Shubert Organization |

@@ -414,6 +414,10 @@ people:
       role: "Orchestrations"
       name: "Christopher Jahnke"
       person_id: "18099"
+    - department: "writing"
+      role: "additional material (additional songs - 2007 broadway revival)"
+      name: "Scott J Simon"
+      person_id: "98997"
     - department: "direction"
       role: "associate choreographer"
       name: "Joyce Chittick"
@@ -600,24 +604,45 @@ people:
       name: "Terry Allen Kramer"
       person_id: "103515"
   crew:
+    - role: "dance captain"
+      name: "Amber Stone"
+      person_id: "4227"
     - role: "general press representative"
       name: "Barlow Hartman Public Relations"
       person_id: "8447"
     - role: "stage manager"
       name: "Beverly Jenkins"
       person_id: "10941"
+    - role: "moving light programmer"
+      name: "David Arch"
+      person_id: "21499"
     - role: "production stage manager"
       name: "David John O'Brien"
       person_id: "21889"
+    - role: "musical coordinator"
+      name: "Howard Joines"
+      person_id: "47447"
     - role: "company manager"
       name: "James Lawson"
       person_id: "51792"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
+    - role: "music preparation"
+      name: "Mark Cumberland"
+      person_id: "74605"
     - role: "casting"
       name: "Megan Larche"
       person_id: "77962"
     - role: "assistant company manager"
       name: "Megan Trice"
       person_id: "77975"
+    - role: "production supervisor"
+      name: "Patrick Ryan Sullivan"
+      person_id: "87253"
+    - role: "synthesizer programmer"
+      name: "Randy Cohen"
+      person_id: "91355"
     - role: "advertising"
       name: "Inc. Serino Coyne"
       person_id: "99323"
@@ -627,6 +652,15 @@ people:
     - role: "general manager"
       name: "The Charlotte Wilcox"
       person_id: "103713"
+    - role: "Synthesizer Programmer"
+      name: "Randy Cohen"
+      person_id: "91355"
+    - role: "Music Preparation Service"
+      name: "Mark Cumberland"
+      person_id: "74605"
+    - role: "Production Supervisor"
+      name: "Patrick Sullivan"
+      person_id: "87261"
     - role: "Production Stage Manager"
       name: "David O'Brien"
       person_id: "22110"
@@ -645,6 +679,9 @@ people:
     - role: "Casting"
       name: "Megan Larche Dominick"
       person_id: "pbp-meganlarchedominick"
+    - role: "Dance Captain"
+      name: "Amber Stone"
+      person_id: "4227"
     - role: "General Manager"
       name: "The Charlotte Wilcox Company"
       person_id: "pbp-thecharlottewilcoxcompany"
@@ -669,6 +706,9 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "Production Stage Manager"
       name: "John J Bonanni"
       person_id: "57788"
@@ -678,6 +718,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Colleen Danaher"
       person_id: "19350"
+    - role: "Assistant Dance Captain"
+      name: "Keven Quillon"
+      person_id: "63578"
     - role: "Company Manager"
       name: "Alexandra Agosta"
       person_id: "pbp-alexandraagosta"
@@ -1491,23 +1534,36 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Serino Coyne |
 | Assistant Company Manager | Megan Trice, Michael Bolgar |
+| Assistant Dance Captain | Keven Quillon |
 | Assistant Stage Manager | Colleen Danaher, Stephen R Gruse |
 | Casting | Jack Bowdan, Jay Binder, Megan Larche Dominick |
 | Company Manager | Alexandra Agosta, James Lawson |
+| Dance Captain | Amber Stone |
 | General Manager | The Charlotte Wilcox Company |
 | General Press Representative | Barlow Hartman |
+| Music Preparation Service | Mark Cumberland |
 | Press Representative | John Barlow, Michael Hartman, Ryan Ratelle |
+| Production Photographer | Joan Marcus |
 | Production Stage Manager | David O'Brien, John J Bonanni |
+| Production Supervisor | Patrick Sullivan |
 | Stage Manager | Beverly Jenkins, Stephen R Gruse |
+| Synthesizer Programmer | Randy Cohen |
 | advertising | Inc. Serino Coyne |
 | assistant company manager | Megan Trice |
 | assistant stage manager | Suzanne Viverito |
 | casting | Megan Larche |
 | company manager | James Lawson |
+| dance captain | Amber Stone |
 | general manager | The Charlotte Wilcox |
 | general press representative | Barlow Hartman Public Relations |
+| moving light programmer | David Arch |
+| music preparation | Mark Cumberland |
+| musical coordinator | Howard Joines |
+| production photographer | Joan Marcus |
 | production stage manager | David John O'Brien |
+| production supervisor | Patrick Ryan Sullivan |
 | stage manager | Beverly Jenkins |
+| synthesizer programmer | Randy Cohen |
 
 ## Orchestra
 
@@ -1530,33 +1586,19 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Additional Songs | Barry Gibb, John Farrar, Louis St Louis, Scott Simon |
-| Assistant Dance Captain | Keven Quillon |
 | Book | Jim Jacobs, Warren Casey |
 | Dance Arrangements | Louis St Louis |
-| Dance Captain | Amber Stone |
 | Lyrics | Jim Jacobs, Warren Casey |
 | Music | Jim Jacobs, Warren Casey |
 | Music Coordinator | Howard Joines |
-| Music Preparation Service | Mark Cumberland |
 | Produced by Arrangement with | Robert Stigwood |
 | Production Management | Arthur P Siccardi |
-| Production Photographer | Joan Marcus |
-| Production Supervisor | Patrick Sullivan |
 | Rehearsal Drummer | Joe Nero, John Clancy |
 | Rehearsal Pianist | John Samorian |
 | Synthesizer | Chris Fenwick, Henry Aronson, Kimberly Grigsby |
-| Synthesizer Programmer | Randy Cohen |
-| additional material (additional songs - 2007 broadway revival) | Scott J Simon |
 | book/music and lyrics | Warren Casey |
 | book/music and lyrics/on-air judge | Jim Jacobs |
-| dance captain | Amber Stone |
-| moving light programmer | David Arch |
-| music preparation | Mark Cumberland |
-| musical coordinator | Howard Joines |
-| production photographer | Joan Marcus |
-| production supervisor | Patrick Ryan Sullivan |
 | synthesizer | Kimberly Grigsby |
-| synthesizer programmer | Randy Cohen |
 
 ## Box Office
 

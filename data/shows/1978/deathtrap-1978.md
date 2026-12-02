@@ -269,6 +269,15 @@ people:
     - role: "company manager"
       name: "David Hedges"
       person_id: "21831"
+    - role: "assistant to mr. de liagre"
+      name: "Dorothy Spellman"
+      person_id: "25406"
+    - role: "assistant to robert moore"
+      name: "George Rondo"
+      person_id: "39327"
+    - role: "assistant to mr. stevens"
+      name: "Jean Bankier"
+      person_id: "53425"
     - role: "general press representative"
       name: "Jeffrey Richards Associates"
       person_id: "54339"
@@ -281,6 +290,9 @@ people:
     - role: "production stage manager"
       name: "Philip Cusack"
       person_id: "89695"
+    - role: "production photographer"
+      name: "Sy Friedman"
+      person_id: "102445"
     - role: "Production Stage Manager"
       name: "Philip Cusack"
       person_id: "89695"
@@ -450,7 +462,7 @@ awards:
     result: "won"
     recipient: "John Wood"
     recipient_type: "person"
-    person_id: "82765"
+    person_id: "58856"
     productions:
       - "Deathtrap"
     production_ids:
@@ -609,10 +621,14 @@ No music credits recorded.
 | Production Stage Manager | Philip Cusack |
 | Stage Manager | Lani Sundsten, Steven Shaw |
 | advertising | Ash  LeDonne |
+| assistant to mr. de liagre | Dorothy Spellman |
+| assistant to mr. stevens | Jean Bankier |
+| assistant to robert moore | George Rondo |
 | company manager | David Hedges |
 | general manager | Oscar E Olesen |
 | general press representative | Jeffrey Richards Associates |
 | press assistant | Bruce Lynn |
+| production photographer | Sy Friedman |
 | production stage manager | Philip Cusack |
 | stage manager | Lani Sundsten |
 
@@ -626,10 +642,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Logo Art | Frank Verlizzo |
 | Photographer | Sy Friedman |
-| assistant to mr. de liagre | Dorothy Spellman |
-| assistant to mr. stevens | Jean Bankier |
-| assistant to robert moore | George Rondo |
-| production photographer | Sy Friedman |
 | theatre owner / operator | Select Theatres Corporation |
 
 ## Box Office

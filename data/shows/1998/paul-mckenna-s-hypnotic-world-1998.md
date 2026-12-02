@@ -59,12 +59,21 @@ people:
       name: "Clare Staples"
       person_id: "pbp-clarestaples"
   crew:
+    - role: "production supervisor"
+      name: "Ellis Island Entertainment"
+      person_id: "30102"
     - role: "general manager"
       name: "Maria Di Dia"
       person_id: "73078"
     - role: "press representative"
       name: "Peter Cromarty"
       person_id: "89086"
+    - role: "Production Supervisor"
+      name: "Ellis Island Entertainment"
+      person_id: "30102"
+    - role: "Production Supervisor"
+      name: "Sam Ellis"
+      person_id: "98076"
     - role: "General Manager"
       name: "Maria Di Dia"
       person_id: "73078"
@@ -213,8 +222,10 @@ No design credits recorded.
 | General Manager | Maria Di Dia, Maria Productions, Inc. |
 | General Press Representative | Peter Cromarty |
 | Press Representative | Cromarty and Company |
+| Production Supervisor | Ellis Island Entertainment, Sam Ellis |
 | general manager | Maria Di Dia |
 | press representative | Peter Cromarty |
+| production supervisor | Ellis Island Entertainment |
 
 ## Orchestra
 
@@ -224,9 +235,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Production Supervisor | Ellis Island Entertainment, Sam Ellis |
 | Technical Manager | Graham Robinson |
-| production supervisor | Ellis Island Entertainment |
 
 ## Box Office
 

@@ -210,6 +210,14 @@ people:
       role: "Costume Design"
       name: "Ernest Schraps"
       person_id: "31578"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ernest Glover"
+      person_id: "31497"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ernest Schraps"
+      person_id: "31578"
   producers:
     - role: "Producer"
       name: "Frank Mandel"
@@ -386,7 +394,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Ernest Schraps |
+| Costume Designer | Ernest Schraps |
 | Scenic Design | Ernest Glover |
+| Scenic Designer | Ernest Glover |
 | costume designer | Ernest Schraps |
 | scenic designer | Ernest Glover |
 
@@ -453,3 +463,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/vickie-1219): opening-night credits, orchestra and understudies.

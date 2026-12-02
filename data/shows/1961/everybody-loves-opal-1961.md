@@ -226,9 +226,15 @@ people:
     - role: "company manager"
       name: "Charles Mooney"
       person_id: "16758"
+    - role: "assistant to mr. taylor"
+      name: "George Sullivan"
+      person_id: "39451"
     - role: "production stage manager"
       name: "Gerald O'Brien"
       person_id: "39920"
+    - role: "production assistant"
+      name: "Michael Mabry"
+      person_id: "78922"
     - role: "stage manager"
       name: "Robert Gothie"
       person_id: "94166"
@@ -433,9 +439,11 @@ No music credits recorded.
 | Press Representative | Shirley Herz |
 | Production Stage Manager | Gerald O'Brien |
 | Stage Manager | Bob Gothie, Robert Gothie |
+| assistant to mr. taylor | George Sullivan |
 | casting | Terry Fay |
 | company manager | Charles Mooney |
 | press representative | Shirley Herz |
+| production assistant | Michael Mabry |
 | production stage manager | Gerald O'Brien |
 | stage manager | Robert Gothie |
 
@@ -448,8 +456,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced in Association with | Seven Arts Productions |
-| assistant to mr. taylor | George Sullivan |
-| production assistant | Michael Mabry |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

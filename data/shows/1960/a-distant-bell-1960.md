@@ -242,6 +242,9 @@ people:
     - role: "company manager"
       name: "Roy A Somlyo"
       person_id: "96474"
+    - role: "Production Supervisor"
+      name: "Norman Twain"
+      person_id: "85512"
     - role: "Production Stage Manager"
       name: "Frederic de Wilde"
       person_id: "36846"
@@ -435,6 +438,7 @@ No music credits recorded.
 | General Manager | Roy A Somlyo |
 | Press Representative | Ben Kornzweig, Karl Bernstein, Karl N Bernstein |
 | Production Stage Manager | Frederic de Wilde |
+| Production Supervisor | Norman Twain |
 | Stage Manager | Howard Fischer |
 | advertising | Ingram Ash |
 | assistant stage manager | Michael Gleason |
@@ -450,9 +454,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Production Supervisor | Norman Twain |
+No other credits credits recorded.
 
 ## Box Office
 

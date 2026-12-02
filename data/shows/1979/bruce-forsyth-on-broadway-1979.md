@@ -84,15 +84,27 @@ people:
     - role: "stage manager"
       name: "Ian Wilson"
       person_id: "47970"
+    - role: "music contractor"
+      name: "Mel Rodnon"
+      person_id: "78022"
     - role: "general press representative"
       name: "Milly Schoenbaum"
       person_id: "80027"
+    - role: "production supervisor"
+      name: "Peter Mavoides"
+      person_id: "89327"
     - role: "press representative"
       name: "Rima Corben"
       person_id: "93414"
     - role: "general manager"
       name: "Stephen H Arnold"
       person_id: "101284"
+    - role: "Music Contractor"
+      name: "Mel Rodnon"
+      person_id: "78022"
+    - role: "Production Supervisor"
+      name: "Peter Mavoides"
+      person_id: "89327"
     - role: "Stage Manager"
       name: "Ian Wilson"
       person_id: "47970"
@@ -247,12 +259,16 @@ No direction and choreography credits recorded.
 | Advertising | Ash  LeDonne |
 | General Manager | Stephen H Arnold |
 | General Press Representative | Milly Schoenbaum, Solters & Roskin, Inc., Solters &amp; Roskin, Inc. |
+| Music Contractor | Mel Rodnon |
 | Press Representative | Rima Corben |
+| Production Supervisor | Peter Mavoides |
 | Stage Manager | Ian Wilson |
 | advertising | Ash  LeDonne |
 | general manager | Stephen H Arnold |
 | general press representative | Milly Schoenbaum |
+| music contractor | Mel Rodnon |
 | press representative | Rima Corben |
+| production supervisor | Peter Mavoides |
 | stage manager | Ian Wilson |
 
 ## Orchestra
@@ -264,11 +280,7 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Drummer | Freddie Adamson |
-| Music Contractor | Mel Rodnon |
-| Production Supervisor | Peter Mavoides |
 | drummer | Freddie Adamson |
-| music contractor | Mel Rodnon |
-| production supervisor | Peter Mavoides |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

@@ -297,9 +297,15 @@ people:
     - role: "stage manager"
       name: "Barbara Cohen"
       person_id: "8182"
+    - role: "production supervisor"
+      name: "Jerry Adler"
+      person_id: "54877"
     - role: "general manager"
       name: "Roy A Somlyo"
       person_id: "96474"
+    - role: "Production Supervisor"
+      name: "Jerry Adler"
+      person_id: "54877"
     - role: "Stage Manager"
       name: "Barbara Cohen"
       person_id: "8182"
@@ -473,8 +479,10 @@ No music credits recorded.
 | --- | --- |
 | General Manager | Roy A Somlyo |
 | General Press Representative | Richard Hummler |
+| Production Supervisor | Jerry Adler |
 | Stage Manager | Barbara Cohen |
 | general manager | Roy A Somlyo |
+| production supervisor | Jerry Adler |
 | stage manager | Barbara Cohen |
 
 ## Orchestra
@@ -483,10 +491,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Production Supervisor | Jerry Adler |
-| production supervisor | Jerry Adler |
+No other credits credits recorded.
 
 ## Box Office
 

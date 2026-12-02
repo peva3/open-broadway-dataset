@@ -1057,12 +1057,24 @@ people:
     - role: "casting"
       name: "Cindy Tolan"
       person_id: "18270"
+    - role: "musical coordinator"
+      name: "Howard Joines"
+      person_id: "47447"
+    - role: "technical supervisor"
+      name: "Hudson Theatrical Associates"
+      person_id: "47629"
     - role: "production stage manager"
       name: "Ira Mont"
       person_id: "48368"
     - role: "assistant company manager"
       name: "James Viggiano"
       person_id: "52246"
+    - role: "synthesizer programmer"
+      name: "Jeff Marder"
+      person_id: "54201"
+    - role: "dance captain"
+      name: "Kirstin Tucker"
+      person_id: "63950"
     - role: "general manager"
       name: "Inc. Richards / Climan"
       person_id: "93288"
@@ -1093,6 +1105,12 @@ people:
     - role: "Casting"
       name: "Adam Caldwell"
       person_id: "760"
+    - role: "Dance Captain"
+      name: "Drew Franklin"
+      person_id: "25818"
+    - role: "Assistant Dance Captain"
+      name: "Kirstin Tucker"
+      person_id: "63950"
     - role: "General Manager"
       name: "RichardsCliman Inc"
       person_id: "93289"
@@ -1123,6 +1141,9 @@ people:
     - role: "Interactive Marketing"
       name: "Situation Interactive"
       person_id: "100362"
+    - role: "Production Photographer"
+      name: "Carol Rosegg"
+      person_id: "14815"
     - role: "Stage Manager"
       name: "Zac Chandler"
       person_id: "pbp-zacchandler"
@@ -1135,6 +1156,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "Amy Steinman"
       person_id: "pbp-amysteinman"
+    - role: "Dance Captain"
+      name: "Kirstin Tucker"
+      person_id: "63950"
+    - role: "Assistant Dance Captain"
+      name: "Brandon Leffler"
+      person_id: "12661"
+    - role: "Assistant Dance Captain"
+      name: "Cody Davis"
+      person_id: "pbp-codydavis"
     - role: "Assistant Company Manager"
       name: "Holli Campbell"
       person_id: "pbp-hollicampbell"
@@ -2167,15 +2197,18 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | SPOTCo, Inc., SpotCo |
 | Assistant Company Manager | Holli Campbell, James Viggiano |
+| Assistant Dance Captain | Brandon Leffler, Cody Davis, Kirstin Tucker |
 | Assistant Stage Manager | Allison A Lee, Amy Steinman, Jennifer N Rogers, Zac Chandler |
 | Casting | Adam Caldwell, Cindy Tolan |
 | Company Manager | Brig Berney |
+| Dance Captain | Drew Franklin, Kirstin Tucker |
 | General Manager | RichardsCliman Inc |
 | General Press Representative | Sam+Rudy+Media+Relations |
 | Interactive Marketing | Situation Interactive |
 | Marketing and Promotions | SPOTCo, Inc., SpotCo |
 | Press Associate | Bill Coyle |
 | Press Representative | Bill Coyle, Sam Rudy, Sam+Rudy+Media+Relations, Shane Marshall Brown |
+| Production Photographer | Carol Rosegg |
 | Production Stage Manager | Ira Mont |
 | Stage Manager | Alexis Shorter, Zac Chandler |
 | advertising | Inc. Spotco |
@@ -2183,12 +2216,16 @@ No guest appearances recorded.
 | assistant stage manager | Allison A Lee |
 | casting | Cindy Tolan |
 | company manager | Brig Berney |
+| dance captain | Kirstin Tucker |
 | general manager | Inc. Richards / Climan |
 | general manager richards / climan, inc. | Tamar Climan |
 | interactive marketing | Situation Interactive |
+| musical coordinator | Howard Joines |
 | press representative | Sam+Rudy+Media+Relations |
 | production stage manager | Ira Mont |
 | stage manager | Alexis Shorter |
+| synthesizer programmer | Jeff Marder |
+| technical supervisor | Hudson Theatrical Associates |
 
 ## Orchestra
 
@@ -2236,8 +2273,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Additional Lyrics | David Chase, Douglas Carter Beane |
-| Assistant Dance Captain | Brandon Leffler, Cody Davis, Kirstin Tucker |
-| Dance Captain | Drew Franklin, Kirstin Tucker |
 | Lyrics | Oscar Hammerstein II |
 | Music | Richard Rodgers |
 | Music Assistant | Brendan Whiting |
@@ -2246,13 +2281,8 @@ No guest appearances recorded.
 | New Book | Douglas Carter Beane |
 | Original Book | Oscar Hammerstein II |
 | Produced in Association with | Center Theatre Group |
-| Production Photographer | Carol Rosegg |
 | Synthesizer Programming | Jeff Marder |
 | Technical Supervision | Hudson Theatrical Associates |
-| dance captain | Kirstin Tucker |
-| musical coordinator | Howard Joines |
-| synthesizer programmer | Jeff Marder |
-| technical supervisor | Hudson Theatrical Associates |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

@@ -666,6 +666,9 @@ people:
     - role: "press assistant"
       name: "Seymour Krawitz"
       person_id: "99379"
+    - role: "Production Supervisor"
+      name: "Leonard Sillman"
+      person_id: "66451"
     - role: "Production Stage Manager"
       name: "Mortimer V Halpern"
       person_id: "81921"
@@ -907,6 +910,7 @@ No guest appearances recorded.
 | National Press Representative | Bill Doll |
 | Press Assistant | Seymour Krawitz |
 | Production Stage Manager | Mortimer V Halpern, Morty Halpern |
+| Production Supervisor | Leonard Sillman |
 | Stage Manager | Leonard Auerbach |
 | assistant stage manager | Bill O'Brien |
 | associate press representative | Robert Ullman |
@@ -948,7 +952,6 @@ No orchestra credits recorded.
 | Music for Opening Number | Ronny Graham |
 | Orchestra Manager | Meyer Davis |
 | Produced In Association With | Yvette Schumer |
-| Production Supervisor | Leonard Sillman |
 | orchestra manager | Meyer Davis |
 | theatre owner / operator | Barrymore Theatre Corporation |
 

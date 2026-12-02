@@ -208,6 +208,9 @@ people:
     - role: "Production Props Maestro"
       name: "Christopher M. Pantuso"
       person_id: "pbp-christophermpantuso"
+    - role: "Vocal and Dialect Coach"
+      name: "Patrick Mulryan"
+      person_id: "pbp-patrickmulryan"
     - role: "Company Manager"
       name: "Rebecca F. Sherman"
       person_id: "pbp-rebeccafsherman"
@@ -484,6 +487,7 @@ No music credits recorded.
 | Production Props Maestro | Christopher M. Pantuso |
 | Production Stage Manager | Michelle Bosch |
 | Stage Manager | Noam Lautman |
+| Vocal and Dialect Coach | Patrick Mulryan |
 
 ## Orchestra
 
@@ -499,7 +503,6 @@ No orchestra credits recorded.
 | Production Photography | Joan Marcus |
 | Technical Supervision | Hudson Theatrical Associates |
 | Vocal Consultant | Liz Caplan |
-| Vocal and Dialect Coach | Patrick Mulryan |
 
 ## Box Office
 

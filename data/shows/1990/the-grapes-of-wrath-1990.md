@@ -590,6 +590,9 @@ people:
     - role: "general manager"
       name: "Albert Poland"
       person_id: "2197"
+    - role: "production supervisor"
+      name: "Arthur Siccardi"
+      person_id: "7303"
     - role: "production stage manager"
       name: "Malcolm Ewen"
       person_id: "71758"
@@ -602,6 +605,9 @@ people:
     - role: "advertising"
       name: "Inc. Serino Coyne"
       person_id: "99323"
+    - role: "Production Supervisor"
+      name: "Arthur P Siccardi"
+      person_id: "7224"
     - role: "Production Stage Manager"
       name: "Malcolm Ewen"
       person_id: "71758"
@@ -1177,12 +1183,14 @@ No guest appearances recorded.
 | General Press Representative | Fred Nathan &amp; Associates, The Fred Nathan Company, Inc. |
 | Press Representative | Ellen Levene |
 | Production Stage Manager | Malcolm Ewen |
+| Production Supervisor | Arthur P Siccardi |
 | Stage Manager | Janet Friedman, Robyn Karen Taylor |
 | advertising | Inc. Serino Coyne |
 | company manager | Mitchell A Weiss |
 | general manager | Albert Poland |
 | general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Malcolm Ewen |
+| production supervisor | Arthur Siccardi |
 | stage manager | Robyn Karen Taylor |
 
 ## Orchestra
@@ -1211,9 +1219,7 @@ No guest appearances recorded.
 | Produced in June 1989 | National Theatre |
 | Produced in May 1989 | LaJolla Playhouse |
 | Produced with permission of | Elaine Anderson |
-| Production Supervisor | Arthur P Siccardi |
 | fiddle | Miriam Sturm |
-| production supervisor | Arthur Siccardi |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

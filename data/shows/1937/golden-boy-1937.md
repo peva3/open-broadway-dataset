@@ -237,6 +237,10 @@ people:
       name: "Mordecai Gorelik"
       person_id: "81777"
     - department: "design"
+      role: "Settings"
+      name: "Mordecai Gorelik"
+      person_id: "81777"
+    - department: "design"
       role: "Scenic Designer"
       name: "Mordecai Gorelik"
       person_id: "81777"
@@ -260,6 +264,9 @@ people:
     - role: "production manager"
       name: "Michael Gordon"
       person_id: "78712"
+    - role: "assistant to mr. clurman"
+      name: "Sanford Meisner"
+      person_id: "98576"
     - role: "Production Manager"
       name: "Michael Gordon"
       person_id: "78712"
@@ -272,6 +279,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Bert Conway"
       person_id: "9835"
+    - role: "Assistant to Mr. Clurman"
+      name: "Sanford Meisner"
+      person_id: "98576"
     - role: "Stage Manager"
       name: "William Watts"
       person_id: "111685"
@@ -449,6 +459,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Designer | Mordecai Gorelik |
+| Settings | Mordecai Gorelik |
 | scenic designer | Mordecai Gorelik |
 
 ## Producing and Management
@@ -463,9 +474,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Bert Conway, Martin Ritt |
+| Assistant to Mr. Clurman | Sanford Meisner |
 | Production Manager | Michael Gordon |
 | Stage Manager | Alan Wolfson, William Watts |
 | assistant stage manager | Martin Ritt |
+| assistant to mr. clurman | Sanford Meisner |
 | production manager | Michael Gordon |
 | stage manager | Alan Wolfson |
 
@@ -475,11 +488,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Assistant to Mr. Clurman | Sanford Meisner |
-| Settings | Mordecai Gorelik |
-| assistant to mr. clurman | Sanford Meisner |
+No other credits credits recorded.
 
 ## Box Office
 

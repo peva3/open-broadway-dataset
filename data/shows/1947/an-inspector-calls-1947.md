@@ -142,6 +142,9 @@ people:
       name: "Lassor H Grosberg"
       person_id: "64840"
   crew:
+    - role: "production assistant"
+      name: "Al Checco"
+      person_id: "1550"
     - role: "general manager"
       name: "Albert H Rosen"
       person_id: "2095"
@@ -323,6 +326,7 @@ No music credits recorded.
 | Stage Manager | Frank S Stevens |
 | general manager | Albert H Rosen |
 | press representative | Phyllis Perlman |
+| production assistant | Al Checco |
 | stage manager | Frank S Stevens |
 
 ## Orchestra
@@ -334,7 +338,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Sound Effects | Masque Sound Engineering Company |
-| production assistant | Al Checco |
 
 ## Box Office
 

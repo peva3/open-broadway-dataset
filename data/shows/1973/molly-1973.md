@@ -440,21 +440,42 @@ people:
       name: "Larry Spellman"
       person_id: "64802"
   crew:
+    - role: "production photographer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "dance captain"
+      name: "Don Bonnell"
+      person_id: "23915"
+    - role: "production assistant"
+      name: "Donald Oliver"
+      person_id: "24345"
     - role: "assistant stage manager"
       name: "Gerald Teijelo"
       person_id: "39949"
     - role: "stage manager"
       name: "Jean Weigel"
       person_id: "53804"
+    - role: "assistant to mr. coronato"
+      name: "Joe Blitz"
+      person_id: "56241"
     - role: "production stage manager"
       name: "Martin Gold"
       person_id: "75259"
     - role: "advertising"
       name: "Matthew Serino"
       person_id: "76770"
+    - role: "assistant to mr. fisher"
+      name: "Maxine Glorsky Fouros"
+      person_id: "77483"
+    - role: "assistant to mr. aaron"
+      name: "Michael Zande"
+      person_id: "79309"
     - role: "general manager"
       name: "Paul B Berkowsky"
       person_id: "87439"
+    - role: "assistant to miss eck"
+      name: "Robert Hoppe"
+      person_id: "94260"
     - role: "general press representative"
       name: "Saul Richman"
       person_id: "98874"
@@ -467,6 +488,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Gerald Teijelo"
       person_id: "39949"
+    - role: "Dance Captain"
+      name: "Don Bonnell"
+      person_id: "23915"
     - role: "General Manager"
       name: "Paul B Berkowsky"
       person_id: "87439"
@@ -687,14 +711,22 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Matthew Serino, The Blaine Thompson Agency |
 | Assistant Stage Manager | Gerald Teijelo |
+| Dance Captain | Don Bonnell |
 | General Manager | Paul B Berkowsky |
 | General Press Representative | Saul Richman |
 | Production Stage Manager | Martin Gold |
 | Stage Manager | Jean Weigel |
 | advertising | Matthew Serino |
 | assistant stage manager | Gerald Teijelo |
+| assistant to miss eck | Robert Hoppe |
+| assistant to mr. aaron | Michael Zande |
+| assistant to mr. coronato | Joe Blitz |
+| assistant to mr. fisher | Maxine Glorsky Fouros |
+| dance captain | Don Bonnell |
 | general manager | Paul B Berkowsky |
 | general press representative | Saul Richman |
+| production assistant | Donald Oliver |
+| production photographer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Martin Gold |
 | stage manager | Jean Weigel |
 
@@ -709,19 +741,11 @@ No orchestra credits recorded.
 | Based on characters from "The Goldbergs" | Gertrude Berg |
 | Book | Leonard Adelson, Louis Garfinkle |
 | Dance Arrangements | Arnold Gross |
-| Dance Captain | Don Bonnell |
 | Lyrics | Leonard Adelson, Mack David |
 | Music | Jerry Livingston |
 | Music Consultant | Ronald Snyder |
 | Photographer | Zodiac |
 | Produced in association with | Complex IV |
-| assistant to miss eck | Robert Hoppe |
-| assistant to mr. aaron | Michael Zande |
-| assistant to mr. coronato | Joe Blitz |
-| assistant to mr. fisher | Maxine Glorsky Fouros |
-| dance captain | Don Bonnell |
-| production assistant | Donald Oliver |
-| production photographer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

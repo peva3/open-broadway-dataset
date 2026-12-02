@@ -703,9 +703,15 @@ people:
       name: "Feuer  Martin"
       person_id: "33736"
   crew:
+    - role: "dance captain"
+      name: "Dale Moreda"
+      person_id: "20534"
     - role: "assistant stage manager"
       name: "Darrell Notara"
       person_id: "21317"
+    - role: "orchestra personnel manager"
+      name: "Henry Topper"
+      person_id: "46418"
     - role: "production stage manager"
       name: "Herman Madigson"
       person_id: "46817"
@@ -721,12 +727,21 @@ people:
     - role: "general manager"
       name: "Marshall Young"
       person_id: "75011"
+    - role: "production supervisor"
+      name: "Phil Friedman"
+      person_id: "89573"
     - role: "46th street theatre general manager"
       name: "Richard Horner"
       person_id: "92828"
     - role: "general press representative"
       name: "Seymour Krawitz"
       person_id: "99379"
+    - role: "Orchestra Personnel Manager"
+      name: "Henry Topper"
+      person_id: "46418"
+    - role: "Head Music Copyist"
+      name: "Scott Fisher"
+      person_id: "98970"
     - role: "Based on the book <i>How To Succeed in Business Without Really Trying</i>"
       name: "Shepherd Mead"
       person_id: "99751"
@@ -745,6 +760,9 @@ people:
     - role: "Second Assistant Stage Manager"
       name: "Jack Leigh"
       person_id: "50413"
+    - role: "Dance Captain"
+      name: "Dale Moreda"
+      person_id: "20534"
     - role: "General Manager"
       name: "Marshall Young"
       person_id: "75011"
@@ -754,6 +772,9 @@ people:
     - role: "General Press Representative"
       name: "Seymour Krawitz"
       person_id: "99379"
+    - role: "Production Supervisor"
+      name: "Phil Friedman"
+      person_id: "89573"
     - role: "Production Stage Manager"
       name: "Herman Madigson"
       person_id: "46817"
@@ -1410,18 +1431,25 @@ No guest appearances recorded.
 | Assistant Stage Manager | Darrell Notara, Lanier Davis, Stuart Fleming |
 | Based on "How To Succeed in Business Without Really Trying" by | Shepherd Mead |
 | Based on the book <i>How To Succeed in Business Without Really Trying</i> | Shepherd Mead |
+| Dance Captain | Dale Moreda |
 | General Manager | Marshall Young |
 | General Press Representative | Merle Debuskey, Seymour Krawitz |
+| Head Music Copyist | Scott Fisher |
 | House Manager | Leonard Soloway |
+| Orchestra Personnel Manager | Henry Topper |
 | Press Associate | Madi Ross |
 | Production Stage Manager | Herman Madigson, Phil Friedman |
+| Production Supervisor | Phil Friedman |
 | Second Assistant Stage Manager | Jack Leigh |
 | Stage Manager | Jeffrey Longe, Lawrence Kasha, Lawrence N Kasha |
 | assistant stage manager | Darrell Notara |
+| dance captain | Dale Moreda |
 | general manager | Marshall Young |
 | general press representative | Seymour Krawitz |
 | house manager | Leonard Soloway |
+| orchestra personnel manager | Henry Topper |
 | production stage manager | Herman Madigson |
+| production supervisor | Phil Friedman |
 | second assistant stage manager | Jack Leigh |
 | stage manager | Jeffrey Longe |
 
@@ -1435,16 +1463,9 @@ No orchestra credits recorded.
 | --- | --- |
 | Additional Scoring | Elliot Lawrence |
 | Book | Abe Burrows, Jack Weinstock, Willie Gilbert |
-| Dance Captain | Dale Moreda |
-| Head Music Copyist | Scott Fisher |
 | Lyrics | Frank Loesser |
 | Music | Frank Loesser |
-| Orchestra Personnel Manager | Henry Topper |
 | Produced in Association with | Frank Productions, Inc. |
-| Production Supervisor | Phil Friedman |
-| dance captain | Dale Moreda |
-| orchestra personnel manager | Henry Topper |
-| production supervisor | Phil Friedman |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

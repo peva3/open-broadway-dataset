@@ -149,12 +149,21 @@ people:
       name: "Sidney Lanier"
       person_id: "100120"
   crew:
+    - role: "production associate"
+      name: "Hildy Parks"
+      person_id: "47057"
     - role: "production stage manager"
       name: "Jake Hamilton"
       person_id: "51093"
+    - role: "production supervisor"
+      name: "Jerry Adler"
+      person_id: "54877"
     - role: "general manager"
       name: "Roy A Somlyo"
       person_id: "96474"
+    - role: "Production Supervisor"
+      name: "Jerry Adler"
+      person_id: "54877"
     - role: "Production Stage Manager"
       name: "Jake Hamilton"
       person_id: "51093"
@@ -323,8 +332,11 @@ No music credits recorded.
 | General Manager | Roy A Somlyo |
 | Press Representative | James D Proctor, Lawrence Belling, Tom Trenkle |
 | Production Stage Manager | Jake Hamilton |
+| Production Supervisor | Jerry Adler |
 | general manager | Roy A Somlyo |
+| production associate | Hildy Parks |
 | production stage manager | Jake Hamilton |
+| production supervisor | Jerry Adler |
 
 ## Orchestra
 
@@ -332,11 +344,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Production Supervisor | Jerry Adler |
-| production associate | Hildy Parks |
-| production supervisor | Jerry Adler |
+No other credits credits recorded.
 
 ## Box Office
 

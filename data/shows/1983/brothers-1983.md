@@ -173,6 +173,12 @@ people:
     - role: "assistant stage manager"
       name: "Hugh O'Connor"
       person_id: "47721"
+    - role: "technical supervisor"
+      name: "Jeremiah Harris"
+      person_id: "54702"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
     - role: "press representative"
       name: "Robert Larkin"
       person_id: "94390"
@@ -188,6 +194,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Hugh O'Connor"
       person_id: "47721"
+    - role: "Technical Supervisor"
+      name: "Jeremiah J Harris"
+      person_id: "54704"
     - role: "Casting"
       name: "Julie Hughes"
       person_id: "61193"
@@ -363,6 +372,7 @@ No music credits recorded.
 | General Press Representative | Seymour Krawitz |
 | Press Representative | Patricia Krawitz, Robert Larkin |
 | Production Stage Manager | Bethe Ward |
+| Technical Supervisor | Jeremiah J Harris |
 | advertising | Ash  LeDonne |
 | assistant stage manager | Hugh O'Connor |
 | casting | Barry Moss |
@@ -370,7 +380,9 @@ No music credits recorded.
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Seymour Krawitz |
 | press representative | Robert Larkin |
+| production photographer | Martha Swope |
 | production stage manager | Bethe Ward |
+| technical supervisor | Jeremiah Harris |
 
 ## Orchestra
 
@@ -384,9 +396,6 @@ No orchestra credits recorded.
 | Photographer | Martha Swope |
 | Poster Art | Paul Davis |
 | Produced in Association with | Carnan Productions, Inc., Orion Television Inc |
-| Technical Supervisor | Jeremiah J Harris |
-| production photographer | Martha Swope |
-| technical supervisor | Jeremiah Harris |
 | theatre owner / operator | Irving Berlin |
 
 ## Box Office

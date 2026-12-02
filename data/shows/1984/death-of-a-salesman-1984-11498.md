@@ -263,9 +263,18 @@ people:
     - role: "assistant company manager"
       name: "Bruce Klinger"
       person_id: "13200"
+    - role: "production photographer"
+      name: "Inge Morath"
+      person_id: "48282"
     - role: "advertising"
       name: "Lawrence Weiner And Associates"
       person_id: "65401"
+    - role: "sound consultant"
+      name: "Tom Morse"
+      person_id: "105525"
+    - role: "Sound Consultant"
+      name: "Thomas Morse"
+      person_id: "104668"
     - role: "Production Stage Manager"
       name: "Thomas A Kelly"
       person_id: "104325"
@@ -560,9 +569,12 @@ No guest appearances recorded.
 | General Manager | David Hedges |
 | General Press Representative | Patricia Krawitz |
 | Production Stage Manager | Thomas A Kelly |
+| Sound Consultant | Thomas Morse |
 | Stage Manager | Charles Kindl, Patricia Fay |
 | advertising | Lawrence Weiner And Associates |
 | assistant company manager | Bruce Klinger |
+| production photographer | Inge Morath |
+| sound consultant | Tom Morse |
 
 ## Orchestra
 
@@ -573,9 +585,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Photographer | Inge Morath |
-| Sound Consultant | Thomas Morse |
-| production photographer | Inge Morath |
-| sound consultant | Tom Morse |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

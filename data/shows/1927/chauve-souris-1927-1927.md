@@ -317,6 +317,10 @@ people:
       name: "S Koran"
       person_id: "97636"
     - department: "music"
+      role: "Music Arrangements"
+      name: "Alexei Archangelsky"
+      person_id: "2787"
+    - department: "music"
       role: "Composer"
       name: "Alexei Archangelsky"
       person_id: "2787"
@@ -598,6 +602,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Composer | Alexei Archangelsky |
+| Music Arrangements | Alexei Archangelsky |
 | Musical Director | S Koran |
 | composer | Alexei Archangelsky |
 | music arranger | Alexei Archangelsky |
@@ -642,7 +647,6 @@ No orchestra credits recorded.
 | Conception | Nikita Balieff |
 | Featured Songs | Albenitz, Alexander Constantinovitch Glazunoff, Aliabieff, V. Bernardi, Varlamoff |
 | Music | Alexei Archangelsky |
-| Music Arrangements | Alexei Archangelsky |
 
 ## Box Office
 

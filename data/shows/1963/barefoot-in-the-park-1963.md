@@ -288,15 +288,36 @@ people:
       name: "Saint Subber"
       person_id: "ibdbp-saintsubber"
   crew:
+    - role: "assistant to mr. brooks"
+      name: "Bill Hargate"
+      person_id: "11143"
     - role: "general manager"
       name: "C Edwin Knill"
       person_id: "13730"
     - role: "press representative"
       name: "Harry Nigro"
       person_id: "44273"
+    - role: "production supervisor"
+      name: "Harvey Medlinsky"
+      person_id: "44587"
     - role: "advertising"
       name: "Ingram Ash"
       person_id: "48294"
+    - role: "assistant to oliver smith"
+      name: "Jack Brown"
+      person_id: "50103"
+    - role: "production assistant"
+      name: "James Turner"
+      person_id: "52235"
+    - role: "production assistant to jean rosenthal"
+      name: "Marian Kinsella"
+      person_id: "73216"
+    - role: "Production Assistant to Jean Rosenthal"
+      name: "Marian Kinsella"
+      person_id: "73216"
+    - role: "Production Assistant"
+      name: "James Turner"
+      person_id: "52235"
     - role: "Production Stage Manager"
       name: "Harvey Medlinsky"
       person_id: "44587"
@@ -315,6 +336,9 @@ people:
     - role: "Advertising"
       name: "Ingram Ash"
       person_id: "48294"
+    - role: "Production Supervisor"
+      name: "Harvey Medlinsky"
+      person_id: "44587"
     - role: "Production Stage Manager"
       name: "Robert Merriman"
       person_id: "94536"
@@ -587,11 +611,19 @@ No music credits recorded.
 | General Manager | C Edwin Knill |
 | General Press Representative | Harvey B Sabinson |
 | Press Representative | Harry Nigro |
+| Production Assistant | James Turner |
+| Production Assistant to Jean Rosenthal | Marian Kinsella |
 | Production Stage Manager | Harvey Medlinsky, Robert Merriman |
+| Production Supervisor | Harvey Medlinsky |
 | Stage Manager | Joseph Keating |
 | advertising | Ingram Ash |
+| assistant to mr. brooks | Bill Hargate |
+| assistant to oliver smith | Jack Brown |
 | general manager | C Edwin Knill |
 | press representative | Harry Nigro |
+| production assistant | James Turner |
+| production assistant to jean rosenthal | Marian Kinsella |
+| production supervisor | Harvey Medlinsky |
 
 ## Orchestra
 
@@ -602,14 +634,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced in Association with | Ellen Enterprises, Inc. |
-| Production Assistant | James Turner |
-| Production Assistant to Jean Rosenthal | Marian Kinsella |
-| Production Supervisor | Harvey Medlinsky |
-| assistant to mr. brooks | Bill Hargate |
-| assistant to oliver smith | Jack Brown |
-| production assistant | James Turner |
-| production assistant to jean rosenthal | Marian Kinsella |
-| production supervisor | Harvey Medlinsky |
 | theatre owner / operator | David J Cogan |
 
 ## Box Office

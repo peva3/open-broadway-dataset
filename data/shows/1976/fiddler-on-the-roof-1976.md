@@ -684,15 +684,27 @@ people:
     - role: "general press representative"
       name: "Maria Cristina Pucci"
       person_id: "73072"
+    - role: "production supervisor"
+      name: "Mitch Miller"
+      person_id: "81172"
+    - role: "technical supervisor"
+      name: "Peter Mavoides"
+      person_id: "89327"
     - role: "company manager"
       name: "Robb Lady"
       person_id: "93637"
     - role: "stage manager"
       name: "Val Mayer"
       person_id: "106533"
+    - role: "dance captain"
+      name: "Vito Durante"
+      person_id: "108100"
     - role: "assistant stage manager"
       name: "Wallace Munro"
       person_id: "108844"
+    - role: "Production Supervisor"
+      name: "Mitch Miller"
+      person_id: "81172"
     - role: "Production Stage Manager"
       name: "Kenneth Porter"
       person_id: "63421"
@@ -705,12 +717,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Wallace Munro"
       person_id: "108844"
+    - role: "Technical Supervisor"
+      name: "Peter Mavoides"
+      person_id: "89327"
     - role: "Casting"
       name: "TNI Casting"
       person_id: "102898"
     - role: "Casting"
       name: "Julie Hughes"
       person_id: "61193"
+    - role: "Dance Captain"
+      name: "Vito Durante"
+      person_id: "108100"
     - role: "General Manager"
       name: "Theatre Now, Inc."
       person_id: "pbp-theatrenowinc"
@@ -962,16 +980,22 @@ No guest appearances recorded.
 | Assistant Stage Manager | Wallace Munro |
 | Casting | Julie Hughes, TNI Casting |
 | Company Manager | Robb Lady |
+| Dance Captain | Vito Durante |
 | General Manager | Theatre Now, Inc. |
 | General Press Representative | Betty Lee Hunt, Maria Cristina Pucci |
 | Production Stage Manager | Kenneth Porter |
+| Production Supervisor | Mitch Miller |
 | Stage Manager | Tobias Mostel, Val Mayer |
+| Technical Supervisor | Peter Mavoides |
 | assistant stage manager | Wallace Munro |
 | casting | Julie Hughes |
 | company manager | Robb Lady |
+| dance captain | Vito Durante |
 | general press representative | Maria Cristina Pucci |
 | production stage manager | Kenneth Porter |
+| production supervisor | Mitch Miller |
 | stage manager | Val Mayer |
+| technical supervisor | Peter Mavoides |
 
 ## Orchestra
 
@@ -985,16 +1009,10 @@ No orchestra credits recorded.
 | Book | Joseph Stein |
 | By Arrangement with | Arnold Perl |
 | Dance Arrangements | Betty Walberg |
-| Dance Captain | Vito Durante |
 | Direction reproduced | Ruth Mitchell |
 | Lyrics | Sheldon Harnick |
 | Music | Jerry Bock |
 | Produced in Association with | Theatre Now, Inc. |
-| Production Supervisor | Mitch Miller |
-| Technical Supervisor | Peter Mavoides |
-| dance captain | Vito Durante |
-| production supervisor | Mitch Miller |
-| technical supervisor | Peter Mavoides |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

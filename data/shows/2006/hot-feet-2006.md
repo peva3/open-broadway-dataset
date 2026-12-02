@@ -478,6 +478,10 @@ people:
       name: "Heru Ptah"
       person_id: "46907"
     - department: "writing"
+      role: "conceiver"
+      name: "Maurice Hines"
+      person_id: "77164"
+    - department: "writing"
       role: "Book Writer"
       name: "Heru Ptah"
       person_id: "46907"
@@ -644,9 +648,21 @@ people:
     - role: "press representative"
       name: "Joe Trentacosta"
       person_id: "56527"
+    - role: "synthesizer programmer"
+      name: "Kenny Seymour"
+      person_id: "63510"
     - role: "general manager"
       name: "Leonard Soloway"
       person_id: "66452"
+    - role: "automated lighting programmer"
+      name: "Paul J Sonnleitner"
+      person_id: "87715"
+    - role: "production photographer"
+      name: "Paul Kolnik"
+      person_id: "87759"
+    - role: "music copyist"
+      name: "Robert Newman and"
+      person_id: "94593"
     - role: "General Manager"
       name: "Leonard Soloway"
       person_id: "66452"
@@ -1067,12 +1083,16 @@ No guest appearances recorded.
 | Production Stage Manager | Michael E. Harrod |
 | Stage Manager | Dan Shaheen |
 | assistant stage manager | Frances W Falcone |
+| automated lighting programmer | Paul J Sonnleitner |
 | casting | Amy Schecter |
 | company manager | Alexandra Gushin |
 | general manager | Leonard Soloway |
+| music copyist | Robert Newman and |
 | press representative | Joe Trentacosta |
 | production manager | Arthur Siccardi |
+| production photographer | Paul Kolnik |
 | stage manager | Dan Shaheen |
+| synthesizer programmer | Kenny Seymour |
 
 ## Orchestra
 
@@ -1098,12 +1118,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | artwork | Frank Verlizzo |
-| automated lighting programmer | Paul J Sonnleitner |
-| conceiver | Maurice Hines |
-| music copyist | Robert Newman and |
-| production photographer | Paul Kolnik |
 | synthesizer | Jeffrey Klitz |
-| synthesizer programmer | Kenny Seymour |
 
 ## Box Office
 

@@ -197,6 +197,9 @@ people:
     - role: "associate press representative"
       name: "David Roggensack"
       person_id: "22206"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
     - role: "company manager"
       name: "Michael Lonergan"
       person_id: "78910"
@@ -206,18 +209,30 @@ people:
     - role: "production stage manager"
       name: "Patrick Horrigan"
       person_id: "87201"
+    - role: "sound consultant"
+      name: "Peter Fitzgerald"
+      person_id: "89144"
     - role: "general manager"
       name: "Ralph Roseman"
       person_id: "91170"
     - role: "advertising"
       name: "Inc. Serino Coyne"
       person_id: "99323"
+    - role: "Costume Supervisor"
+      name: "Susan O'Donnell"
+      person_id: "102153"
+    - role: "Sound Consultant"
+      name: "Peter Fitzgerald"
+      person_id: "89144"
     - role: "Production Stage Manager"
       name: "Patrick Horrigan"
       person_id: "87201"
     - role: "Stage Manager"
       name: "Brian Meister"
       person_id: "12913"
+    - role: "Vocal Coach"
+      name: "Robert Neff Williams"
+      person_id: "pbp-robertneffwilliams"
     - role: "Casting"
       name: "Pat McCorkle"
       person_id: "86830"
@@ -537,17 +552,22 @@ No guest appearances recorded.
 | Associate Press Representative | David Roggensack |
 | Casting | Pat McCorkle |
 | Company Manager | Michael Lonergan |
+| Costume Supervisor | Susan O'Donnell |
 | General Manager | Ralph Roseman |
 | General Press Representative | David Powers |
 | Production Stage Manager | Patrick Horrigan |
+| Sound Consultant | Peter Fitzgerald |
 | Stage Manager | Brian Meister |
+| Vocal Coach | Robert Neff Williams |
 | advertising | Inc. Serino Coyne |
 | associate press representative | David Roggensack |
 | casting | Pat McCorkle |
 | company manager | Michael Lonergan |
 | general manager | Ralph Roseman |
 | general press representative | David Powers |
+| production photographer | Martha Swope |
 | production stage manager | Patrick Horrigan |
+| sound consultant | Peter Fitzgerald |
 | stage manager | Brian Meister |
 
 ## Orchestra
@@ -559,18 +579,13 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Adapted | Steven Berkoff |
-| Costume Supervisor | Susan O'Donnell |
 | From a story by | Franz Kafka |
 | Lighting Supervisor | Brian Nason |
 | Originally Produced by Duke Drama at | Duke University |
 | Photographer | Martha Swope |
 | Scenic Supervisor | Duke Durfee |
-| Sound Consultant | Peter Fitzgerald |
-| Vocal Coach | Robert Neff Williams |
 | lighting supervisor | Brian Nason |
-| production photographer | Martha Swope |
 | scenic supervisor | Durfee |
-| sound consultant | Peter Fitzgerald |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

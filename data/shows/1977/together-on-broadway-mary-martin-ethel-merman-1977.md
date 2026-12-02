@@ -125,15 +125,27 @@ people:
     - role: "press representative"
       name: "Bob Ullman"
       person_id: "12171"
+    - role: "assistant to mr. billington"
+      name: "Jeremy Johnson"
+      person_id: "54736"
     - role: "assistant stage manager"
       name: "Mark Gerolmo"
       person_id: "74636"
+    - role: "assistant to mr. saddler"
+      name: "Mercedes Ellington"
+      person_id: "78205"
     - role: "press assistant"
       name: "Richard Kornberg"
       person_id: "92887"
     - role: "stage manager"
       name: "Robert Schear"
       person_id: "94783"
+    - role: "Assistant to Mr. Billington"
+      name: "Jay Binder"
+      person_id: "53242"
+    - role: "Assistant to Mr. Billington"
+      name: "Jeremy Johnson"
+      person_id: "54736"
     - role: "Stage Manager"
       name: "Robert Schear"
       person_id: "94783"
@@ -295,10 +307,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Mark Gerolmo, Paul Diaz |
+| Assistant to Mr. Billington | Jay Binder, Jeremy Johnson |
 | Press Assistant | Richard Kornberg |
 | Press Representative | Bob Ullman, Louise Weiner Ment |
 | Stage Manager | Robert Schear |
 | assistant stage manager | Mark Gerolmo |
+| assistant to mr. billington | Jeremy Johnson |
+| assistant to mr. saddler | Mercedes Ellington |
 | press assistant | Richard Kornberg |
 | press representative | Bob Ullman |
 | stage manager | Robert Schear |
@@ -309,11 +324,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Assistant to Mr. Billington | Jay Binder, Jeremy Johnson |
-| assistant to mr. billington | Jeremy Johnson |
-| assistant to mr. saddler | Mercedes Ellington |
+No other credits credits recorded.
 
 ## Box Office
 

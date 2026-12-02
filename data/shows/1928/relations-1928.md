@@ -113,6 +113,10 @@ people:
       role: "Staging"
       name: "Edward Clark"
       person_id: "27769"
+    - department: "direction"
+      role: "Director"
+      name: "Edward Clark"
+      person_id: "27769"
   producers:
     - role: "Producer"
       name: "Edward Clark"
@@ -235,6 +239,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Edward Clark |
 | Staging | Edward Clark |
 | director (staging) | Edward Clark |
 
@@ -293,3 +298,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/relations-10658): opening-night credits, orchestra and understudies.

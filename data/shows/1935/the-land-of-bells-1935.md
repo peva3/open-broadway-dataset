@@ -442,8 +442,16 @@ people:
       role: "Composer"
       name: "Virgilio Ranzato"
       person_id: "107775"
+    - department: "music"
+      role: "Lyricist"
+      name: "Carlo Lombardo"
+      person_id: "14481"
     - department: "writing"
       role: "bookwriter"
+      name: "Carlo Lombardo"
+      person_id: "14481"
+    - department: "writing"
+      role: "Book Writer"
       name: "Carlo Lombardo"
       person_id: "14481"
     - department: "direction"
@@ -635,6 +643,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Composer | Virgilio Ranzato |
+| Lyricist | Carlo Lombardo |
 | Musical Director | Cesare Sodero |
 | composer | Virgilio Ranzato |
 | musical director | Cesare Sodero |
@@ -710,3 +719,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-land-of-bells-452708): opening-night credits, orchestra and understudies.

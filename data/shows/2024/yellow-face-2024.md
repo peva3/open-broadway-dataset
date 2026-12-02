@@ -214,6 +214,9 @@ people:
     - role: "Production Properties Supervisor"
       name: "Samantha Shoffner"
       person_id: "pbp-samanthashoffner"
+    - role: "Vocal Coach"
+      name: "Patrick Mulryan"
+      person_id: "pbp-patrickmulryan"
     - role: "General Manager"
       name: "Denise Cooper"
       person_id: "22954"
@@ -241,6 +244,9 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "Press Representative"
       name: "Jeffrey Fauver"
       person_id: "pbp-jeffreyfauver"
@@ -568,8 +574,10 @@ No music credits recorded.
 | General Manager | Denise Cooper |
 | General Press Representative | Polk &amp; Co. |
 | Press Representative | Alana Karpoff, Chaliece Dillon, Jeffrey Fauver, Jessica Johnson, Matt Polk, Nadia Delisfort |
+| Production Photographer | Joan Marcus |
 | Production Properties Supervisor | Samantha Shoffner |
 | Production Stage Manager | Charles Means |
+| Vocal Coach | Patrick Mulryan |
 
 ## Orchestra
 
@@ -585,10 +593,8 @@ No orchestra credits recorded.
 | Equity, Diversity, Inclusion and Anti-Racism Consultant | D.A.S.H. Consulting, Elizabeth Williams-Riley, Tammy Bormann, The TLB Collective |
 | President/CEO, Roundabout Theatre Company, in memoriam | Todd Haimes |
 | Production Management | Aurora Productions |
-| Production Photographer | Joan Marcus |
 | Production Videographer | DominiRican Productions, Super Awesome Friends |
 | Set Design | Arnulfo Maldonado |
-| Vocal Coach | Patrick Mulryan |
 
 ## Box Office
 

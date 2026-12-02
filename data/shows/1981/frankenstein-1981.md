@@ -356,6 +356,9 @@ people:
     - role: "advertising"
       name: "Ash  LeDonne"
       person_id: "7455"
+    - role: "musical coordinator"
+      name: "Earl Shendell"
+      person_id: "26438"
     - role: "general manager"
       name: "Gary Gunas"
       person_id: "37708"
@@ -368,6 +371,9 @@ people:
     - role: "press representative"
       name: "Leo Stern"
       person_id: "66144"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
     - role: "general press representative"
       name: "Merle Debuskey"
       person_id: "78261"
@@ -377,6 +383,9 @@ people:
     - role: "assistant stage manager"
       name: "Stephen Van Benschoten"
       person_id: "101424"
+    - role: "Musical Coordinator"
+      name: "Earl Shendell"
+      person_id: "26438"
     - role: "Production Stage Manager"
       name: "Michael Martorella"
       person_id: "78941"
@@ -645,6 +654,7 @@ No guest appearances recorded.
 | Casting | Johnson Liff Associates |
 | General Manager | Eric Angelson, Eric M. Angelson, Gary Gunas, Marvin A. Krauss Associates, Marvin A. Krauss Associates, Inc., Steven C Callahan |
 | General Press Representative | Merle Debuskey |
+| Musical Coordinator | Earl Shendell |
 | Press Representative | Leo Stern |
 | Production Stage Manager | Michael Martorella |
 | Stage Manager | John Fennessy |
@@ -653,7 +663,9 @@ No guest appearances recorded.
 | casting | Johnson Liff Associates |
 | general manager | Gary Gunas |
 | general press representative | Merle Debuskey |
+| musical coordinator | Earl Shendell |
 | press representative | Leo Stern |
+| production photographer | Martha Swope |
 | production stage manager | Michael Martorella |
 | stage manager | John Fennessy |
 
@@ -668,15 +680,12 @@ No orchestra credits recorded.
 | Arctic Sequence Puppets | Bil Baird |
 | Dog Owner and Trainer | Bill Berloni |
 | Fight Coordinator | BH Barry |
-| Musical Coordinator | Earl Shendell |
 | Photographer | Martha Swope |
 | Poster Design | Gilbert Lesser |
 | Produced in Association with | 20th Century Fox |
 | Puppet Conception | Carrie F Robbins |
 | Puppet Master | Peter Baird |
 | Special Effects | Bran Ferren |
-| musical coordinator | Earl Shendell |
-| production photographer | Martha Swope |
 | theatre owner / operator | The Messrs Nederlander |
 
 ## Box Office

@@ -161,12 +161,18 @@ people:
     - role: "stage manager"
       name: "Kate Pollock"
       person_id: "62110"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
     - role: "company manager"
       name: "Martin Cohen"
       person_id: "75233"
     - role: "general press representative"
       name: "Milly Schoenbaum"
       person_id: "80027"
+    - role: "production assistant"
+      name: "Thomas P Santopietro"
+      person_id: "104692"
     - role: "press associate"
       name: "Warren Knowlton"
       person_id: "109521"
@@ -351,6 +357,8 @@ No music credits recorded.
 | company manager | Martin Cohen |
 | general press representative | Milly Schoenbaum |
 | press associate | Warren Knowlton |
+| production assistant | Thomas P Santopietro |
+| production photographer | Martha Swope |
 | stage manager | Kate Pollock |
 
 ## Orchestra
@@ -364,8 +372,6 @@ No orchestra credits recorded.
 | Photographer | Martha Swope |
 | Produced in Association with | Thornhill Productions Inc |
 | Production Property Person | Laura Koch |
-| production assistant | Thomas P Santopietro |
-| production photographer | Martha Swope |
 | theatre owner / operator | Irving Berlin |
 
 ## Box Office

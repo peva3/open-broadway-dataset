@@ -301,18 +301,30 @@ people:
     - role: "production stage manager"
       name: "Diane DiVita"
       person_id: "23367"
+    - role: "fight captain"
+      name: "Keith Randolph Smith"
+      person_id: "63014"
     - role: "general manager"
       name: "Roger Alan Gindi"
       person_id: "95340"
     - role: "advertising"
       name: "Inc. Serino Coyne"
       person_id: "99323"
+    - role: "promotions"
+      name: "The Walton Group"
+      person_id: "103955"
+    - role: "technical supervisor"
+      name: "Unitech"
+      person_id: "106378"
     - role: "Production Stage Manager"
       name: "Diane DiVita"
       person_id: "23367"
     - role: "Stage Manager"
       name: "Cynthia Kocher"
       person_id: "20211"
+    - role: "Fight Captain"
+      name: "Keith Randolph Smith"
+      person_id: "63014"
     - role: "Casting"
       name: "Barry Moss"
       person_id: "8577"
@@ -337,6 +349,9 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Promotions"
+      name: "The Walton Group"
+      person_id: "103955"
     - role: "Press Representative"
       name: "Barlow Hartman Public Relations"
       person_id: "8447"
@@ -789,19 +804,24 @@ No music credits recorded.
 | Associate Casting | Matt Schreiber |
 | Casting | Barry Moss |
 | Company Manager | Chris Morey |
+| Fight Captain | Keith Randolph Smith |
 | General Manager | Roger Alan Gindi |
 | General Press Representative | Barlow Hartman |
 | Interactive Marketing | Cyber-NY, Damian Bazadona |
 | Press Representative | Barlow Hartman Public Relations, John Barlow, Michael Hartman, Wayne Wolfe |
 | Production Stage Manager | Diane DiVita |
+| Promotions | The Walton Group |
 | Stage Manager | Cynthia Kocher |
 | advertising | Inc. Serino Coyne |
 | casting | Barry Moss |
 | company manager | Chris Morey |
+| fight captain | Keith Randolph Smith |
 | general manager | Roger Alan Gindi |
 | press representative | Barlow Hartman Public Relations |
 | production stage manager | Diane DiVita |
+| promotions | The Walton Group |
 | stage manager | Cynthia Kocher |
+| technical supervisor | Unitech |
 
 ## Orchestra
 
@@ -812,13 +832,8 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Set Design | Jerome Martin, Robert John Andrusko |
-| Fight Captain | Keith Randolph Smith |
 | Photographer | Joan Marcus |
-| Promotions | The Walton Group |
 | Technical Supervision | Unitech II, Corp |
-| fight captain | Keith Randolph Smith |
-| promotions | The Walton Group |
-| technical supervisor | Unitech |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

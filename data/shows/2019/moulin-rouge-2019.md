@@ -641,12 +641,27 @@ people:
     - role: "casting"
       name: "Jim Simpson and"
       person_id: "55558"
+    - role: "Electronic Music Programmer"
+      name: "Taylor Williams"
+      person_id: "103146"
+    - role: "Associate Electronic Music Programmer"
+      name: "Dana Haynes"
+      person_id: "pbp-danahaynes"
+    - role: "Music Preparation Services"
+      name: "Emily Grishman Music Preparation"
+      person_id: "30709"
     - role: "Casting"
       name: "Jim Carnahan"
       person_id: "55454"
     - role: "Casting"
       name: "Stephen Kopel"
       person_id: "101315"
+    - role: "Dance Captain"
+      name: "Karli Dinardo"
+      person_id: "pbp-karlidinardo"
+    - role: "Assistant Dance Captain"
+      name: "Fredric Rodriguez Odgaard"
+      person_id: "pbp-fredricrodriguezodgaard"
     - role: "Production Stage Manager"
       name: "Michael J Passaro"
       person_id: "78797"
@@ -659,6 +674,9 @@ people:
     - role: "Production Props"
       name: "Buist Bickley"
       person_id: "13458"
+    - role: "Dialect Coach"
+      name: "Kate Wilson"
+      person_id: "62142"
     - role: "General Manager"
       name: "Foresight Theatrical"
       person_id: "34423"
@@ -692,12 +710,48 @@ people:
     - role: "Digital Marketing"
       name: "RPM"
       person_id: "pbp-rpm"
+    - role: "Production Photographer"
+      name: "Matthew Murphy"
+      person_id: "pbp-matthewmurphy"
     - role: "Star Casting"
       name: "Whitley Theatrical"
       person_id: "pbp-whitleytheatrical"
+    - role: "Dance Captain"
+      name: "Mia DeWeese"
+      person_id: "78373"
+    - role: "Dance Captain"
+      name: "Melissa Hunter McCann"
+      person_id: "pbp-melissahuntermccann"
+    - role: "Dance Captain"
+      name: "Alexa De Barr"
+      person_id: "2567"
+    - role: "Dance Captain"
+      name: "Kelsey Orem"
+      person_id: "63122"
+    - role: "Dance Captain"
+      name: "Amy Quanbeck"
+      person_id: "4418"
+    - role: "Dance Captain"
+      name: "Michael Bryan Wang"
+      person_id: "pbp-michaelbryanwang"
+    - role: "Assistant Dance Captain"
+      name: "Michael Bryan Wang"
+      person_id: "pbp-michaelbryanwang"
+    - role: "Dance Captain"
+      name: "Nick Burrage"
+      person_id: "pbp-nickburrage"
+    - role: "Assistant Dance Captain"
+      name: "Tamrin Goldberg"
+      person_id: "pbp-tamringoldberg"
     - role: "Production Props"
       name: "Colin Roche"
       person_id: "pbp-colinroche"
+    - role: "Dance Captain"
+      name: "Raúl Contreras"
+      person_id: "pbp-raulcontreras"
+    - role: "Assistant Dance Captain"
+      name: "Raúl Contreras"
+      person_id: "pbp-raulcontreras"
     - role: "Assistant Stage Manager"
       name: "Michelle Bosch"
       person_id: "79412"
@@ -734,6 +788,9 @@ people:
     - role: "Press Representative"
       name: "Michelle Farabaugh"
       person_id: "pbp-michellefarabaugh"
+    - role: "Production Photographer"
+      name: "Evan Zimmerman"
+      person_id: "pbp-evanzimmerman"
     - role: "Associate Company Manager"
       name: "Emmy Steele"
       person_id: "pbp-emmysteele"
@@ -747,6 +804,154 @@ people:
       name: "Nzinga Williams"
       person_id: "pbp-nzingawilliams"
   orchestra:
+    - instrument: "Musician"
+      performer: "Kelsie Watts"
+      person_id: "pbp-kelsiewatts"
+      chair: null
+    - instrument: "Musician"
+      performer: "Arianna Rosario"
+      person_id: "6526"
+      chair: null
+    - instrument: "Musician"
+      performer: "Meg Donnelly"
+      person_id: "pbp-megdonnelly"
+      chair: null
+    - instrument: "Musician"
+      performer: "Solea Pfeiffer"
+      person_id: "pbp-soleapfeiffer"
+      chair: null
+    - instrument: "Musician"
+      performer: "Courtney Reed"
+      person_id: "19914"
+      chair: null
+    - instrument: "Musician"
+      performer: "Joanna “JoJo” Levesque"
+      person_id: "pbp-joannajojolevesque"
+      chair: null
+    - instrument: "Musician"
+      performer: "Ashley Loren"
+      person_id: "7483"
+      chair: null
+    - instrument: "Musician"
+      performer: "Natalie Mendoza"
+      person_id: "83832"
+      chair: null
+    - instrument: "Musician"
+      performer: "Christian Douglas"
+      person_id: "pbp-christiandouglas"
+      chair: null
+    - instrument: "Musician"
+      performer: "Jordan Fisher"
+      person_id: "59253"
+      chair: null
+    - instrument: "Musician"
+      performer: "John Cardoza"
+      person_id: "57076"
+      chair: null
+    - instrument: "Musician"
+      performer: "Casey Cott"
+      person_id: "pbp-caseycott"
+      chair: null
+    - instrument: "Musician"
+      performer: "Derek Klena"
+      person_id: "23122"
+      chair: null
+    - instrument: "Musician"
+      performer: "Eric Anderson"
+      person_id: "31100"
+      chair: null
+    - instrument: "Musician"
+      performer: "Patrick Clanton"
+      person_id: "pbp-patrickclanton"
+      chair: null
+    - instrument: "Musician"
+      performer: "Bob The Drag Queen"
+      person_id: "pbp-bobthedragqueen"
+      chair: null
+    - instrument: "Musician"
+      performer: "Wayne Brady"
+      person_id: "pbp-waynebrady"
+      chair: null
+    - instrument: "Musician"
+      performer: "Robert Petkoff"
+      person_id: "94659"
+      chair: null
+    - instrument: "Musician"
+      performer: "Boy George"
+      person_id: "pbp-boygeorge"
+      chair: null
+    - instrument: "Musician"
+      performer: "Tituss Burgess"
+      person_id: "105174"
+      chair: null
+    - instrument: "Musician"
+      performer: "Austin Durant"
+      person_id: "7781"
+      chair: null
+    - instrument: "Musician"
+      performer: "Andre Ward"
+      person_id: "4559"
+      chair: null
+    - instrument: "Musician"
+      performer: "Bobby Daye"
+      person_id: "12268"
+      chair: null
+    - instrument: "Musician"
+      performer: "David Harris"
+      person_id: "21819"
+      chair: null
+    - instrument: "Musician"
+      performer: "Taye Diggs"
+      person_id: "103131"
+      chair: null
+    - instrument: "Musician"
+      performer: "Andy Karl"
+      person_id: "4877"
+      chair: null
+    - instrument: "Musician"
+      performer: "Dylan Paul"
+      person_id: "26005"
+      chair: null
+    - instrument: "Musician"
+      performer: "Declan Bennett"
+      person_id: "22754"
+      chair: null
+    - instrument: "Musician"
+      performer: "Alexander Gil Cruz"
+      person_id: "pbp-alexandergilcruz"
+      chair: null
+    - instrument: "Musician"
+      performer: "Pepe Muñoz"
+      person_id: "pbp-pepemunoz"
+      chair: null
+    - instrument: "Musician"
+      performer: "Gabe Martínez"
+      person_id: "pbp-gabemartinez"
+      chair: null
+    - instrument: "Musician"
+      performer: "Ricardo A Zayas"
+      person_id: "92413"
+      chair: null
+    - instrument: "Musician"
+      performer: "AK Naderer"
+      person_id: "pbp-aknaderer"
+      chair: null
+    - instrument: "Musician"
+      performer: "Sarah Bowden"
+      person_id: "pbp-sarahbowden"
+      chair: null
+    - instrument: "Musician"
+      performer: "Samantha Dodemaide"
+      person_id: "pbp-samanthadodemaide"
+      chair: null
+    - instrument: "Musician"
+      performer: "Sophie Carmen-Jones"
+      person_id: "pbp-sophiecarmenjones"
+      chair: null
+    - instrument: "Musician"
+      performer: "Jessica Lee Goldyn"
+      person_id: "55178"
+      chair: null
     - instrument: "Keyboard"
       performer: "Cian McCarthy"
       person_id: "pbp-cianmccarthy"
@@ -1837,16 +2042,23 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | RPM |
 | Assistant Company Manager | Allison Dufford, Stella Ji |
+| Assistant Dance Captain | Fredric Rodriguez Odgaard, Michael Bryan Wang, Raúl Contreras, Tamrin Goldberg |
 | Assistant General Manager | Nzinga Williams |
 | Assistant Stage Manager | Julie Baldauff, Kyle Largent, Michelle Bosch |
 | Associate Company Manager | Allison Dufford, Emmy Steele, Stella Ji |
+| Associate Electronic Music Programmer | Dana Haynes |
 | Associate General Manager | Nick Ginsberg |
 | Casting | Jim Carnahan, Stephen Kopel |
 | Company Manager | Allison Dufford, Kimberly Shaw, Marc Borsak |
+| Dance Captain | Alexa De Barr, Amy Quanbeck, Karli Dinardo, Kelsey Orem, Melissa Hunter McCann, Mia DeWeese, Michael Bryan Wang, Nick Burrage, Raúl Contreras |
+| Dialect Coach | Kate Wilson |
 | Digital Marketing | RPM |
+| Electronic Music Programmer | Taylor Williams |
 | General Manager | Aaron Lustbader, Foresight Theatrical, Nick Ginsberg |
 | General Press Representative | Aperture Public Relations |
+| Music Preparation Services | Emily Grishman Music Preparation |
 | Press Representative | Adrian Bryan Brown, Heath Schwartz, Jordan Goins, Kenya Williams, Melissa Cohen, Michelle Farabaugh, Susanne Tighe |
+| Production Photographer | Evan Zimmerman, Matthew Murphy |
 | Production Props | Buist Bickley, Colin Roche |
 | Production Stage Manager | Davin De Santis, Michael J Passaro |
 | Stage Manager | Davin De Santis, Jason Pacella |
@@ -1864,6 +2076,7 @@ No guest appearances recorded.
 | French Horn | Judy Yin-Chi Lee, Rachel Drehmann |
 | Guitar | Craig Magnano, Sean Driscoll |
 | Keyboard | Andrew Graham, Cian McCarthy, Jeff Tanski, Julie McBride, Lily Ling |
+| Musician | AK Naderer, Alexander Gil Cruz, Andre Ward, Andy Karl, Arianna Rosario, Ashley Loren, Austin Durant, Bob The Drag Queen, Bobby Daye, Boy George, Casey Cott, Christian Douglas, Courtney Reed, David Harris, Declan Bennett, Derek Klena, Dylan Paul, Eric Anderson, Gabe Martínez, Jessica Lee Goldyn, Joanna “JoJo” Levesque, John Cardoza, Jordan Fisher, Kelsie Watts, Meg Donnelly, Natalie Mendoza, Patrick Clanton, Pepe Muñoz, Ricardo A Zayas, Robert Petkoff, Samantha Dodemaide, Sarah Bowden, Solea Pfeiffer, Sophie Carmen-Jones, Taye Diggs, Tituss Burgess, Wayne Brady |
 | Reeds | Matt Hong |
 | Trombone/Bass Trombone | Mike Davis |
 | Trumpet/Flugelhorn/Piccolo | Manuel Ruiz, Scott Wendholt |
@@ -1878,8 +2091,6 @@ No guest appearances recorded.
 | Additional Lyrics | Justin Levine |
 | Arabia | Holly James |
 | Arrangements | Justin Levine |
-| Assistant Dance Captain | Fredric Rodriguez Odgaard, Michael Bryan Wang, Raúl Contreras, Tamrin Goldberg |
-| Associate Electronic Music Programmer | Dana Haynes |
 | Baby Doll | Jeigh Madjus |
 | Based on the 20th Century Fox Motion Picture by | Baz Luhrmann, Craig Pearce |
 | Book | John Logan |
@@ -1887,22 +2098,16 @@ No guest appearances recorded.
 | Christian | Aaron Tveit |
 | Creative Services | Baz Luhrmann, Catherine Martin |
 | Dance Arrangements | Justin Levine, Matt Stine |
-| Dance Captain | Alexa De Barr, Amy Quanbeck, Karli Dinardo, Kelsey Orem, Melissa Hunter McCann, Mia DeWeese, Michael Bryan Wang, Nick Burrage, Raúl Contreras |
-| Dialect Coach | Kate Wilson |
-| Electronic Music Programmer | Taylor Williams |
 | Ensemble | Aaron C. Finley, Bahiyah Hibah, Benjamin Rivera, Brandt Martinez, Ericka Hunter Yang, Fredric Rodriguez Odgaard, Holly James, Jacqueline B Arnold, Jeigh Madjus, Jodi McFadden, Kevyn Morrow, Khori Michelle Petinaud, Kyle Brown, Max Clayton, Morgan Marcell, Olutayo Bosede, Paloma Garcia Lee, Reed Luplau, Sam J Cahn |
 | Harold Zidler | Danny Burstein |
 | Le Chocolat | Jacqueline B Arnold |
 | Music Coordinator | Michael Aarons |
 | Music Direction | Cian McCarthy |
-| Music Preparation Services | Emily Grishman Music Preparation |
 | Music Supervision | Justin Levine |
-| Musician | AK Naderer, Alexander Gil Cruz, Andre Ward, Andy Karl, Arianna Rosario, Ashley Loren, Austin Durant, Bob The Drag Queen, Bobby Daye, Boy George, Casey Cott, Christian Douglas, Courtney Reed, David Harris, Declan Bennett, Derek Klena, Dylan Paul, Eric Anderson, Gabe Martínez, Jessica Lee Goldyn, Joanna “JoJo” Levesque, John Cardoza, Jordan Fisher, Kelsie Watts, Meg Donnelly, Natalie Mendoza, Patrick Clanton, Pepe Muñoz, Ricardo A Zayas, Robert Petkoff, Samantha Dodemaide, Sarah Bowden, Solea Pfeiffer, Sophie Carmen-Jones, Taye Diggs, Tituss Burgess, Wayne Brady |
 | Nini | Robyn Hurder |
 | Partnerships | Rose Polidoro |
 | Pierre | Reed Luplau |
 | Production Management | Juniper Street Productions |
-| Production Photographer | Evan Zimmerman, Matthew Murphy |
 | Santiago | Ricky Rojas |
 | Satine | KO |
 | The Duke of Monroth | Tam Mutu |

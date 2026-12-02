@@ -128,6 +128,22 @@ people:
       name: "Barry Humphries"
       person_id: "8542"
     - department: "writing"
+      role: "Co-Conceiver"
+      name: "Barry Humphries"
+      person_id: "8542"
+    - department: "writing"
+      role: "Co-Conceiver"
+      name: "Michael Feinstein"
+      person_id: "78656"
+    - department: "writing"
+      role: "Co-Conceiver"
+      name: "Terrence Flannery"
+      person_id: "pbp-terrenceflannery"
+    - department: "writing"
+      role: "Co-Conceiver"
+      name: "Lizzie Spender"
+      person_id: "pbp-lizziespender"
+    - department: "writing"
       role: "Writer"
       name: "Christopher Durang"
       person_id: "18060"
@@ -367,6 +383,9 @@ people:
     - role: "Casting"
       name: "Telsey + Company"
       person_id: "103384"
+    - role: "Dance Captain"
+      name: "Patrick Wetzel"
+      person_id: "87275"
     - role: "Company Manager"
       name: "Cassidy J Briggs"
       person_id: "15268"
@@ -668,6 +687,7 @@ No guest appearances recorded.
 | Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Casting | Telsey + Company |
 | Company Manager | Cassidy J Briggs |
+| Dance Captain | Patrick Wetzel |
 | General Manager | Stuart Thompson Productions |
 | General Press Representative | Alana Karpoff, Irene Gandy, Jeffrey Richards Associates |
 | Interactive Marketing | Situation Interactive |
@@ -700,9 +720,7 @@ No guest appearances recorded.
 | --- | --- |
 | Additional Arrangements | Glen Kelly |
 | Author | Barry Humphries, Christopher Durang, Michael Feinstein |
-| Co-Conceiver | Barry Humphries, Lizzie Spender, Michael Feinstein, Terrence Flannery |
 | Dame Edna's Gowns | Stephen Adnitt |
-| Dance Captain | Patrick Wetzel |
 | General Management | Stuart Thompson Productions |
 | Music Coordinator | Michael Keller |
 | Music Copying | Kaye Houston Music |

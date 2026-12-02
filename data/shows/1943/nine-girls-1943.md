@@ -137,6 +137,9 @@ people:
       name: "A H Woods"
       person_id: "211"
   crew:
+    - role: "costume supervisor"
+      name: "Bianca Stroock"
+      person_id: "10996"
     - role: "company manager"
       name: "John Tuerk"
       person_id: "58702"
@@ -149,6 +152,9 @@ people:
     - role: "associate press representative"
       name: "Sam Merin"
       person_id: "98159"
+    - role: "Costume Supervisor"
+      name: "Bianca Stroock"
+      person_id: "10996"
     - role: "Stage Manager"
       name: "Ronald T Hammond"
       person_id: "95817"
@@ -309,10 +315,12 @@ No music credits recorded.
 | --- | --- |
 | Associate Press Representative | Sam Merin |
 | Company Manager | John Tuerk |
+| Costume Supervisor | Bianca Stroock |
 | Press Representative | Nat N Dorfman |
 | Stage Manager | Ronald T Hammond |
 | associate press representative | Sam Merin |
 | company manager | John Tuerk |
+| costume supervisor | Bianca Stroock |
 | press representative | Nat N Dorfman |
 | stage manager | Ronald T Hammond |
 
@@ -324,8 +332,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Costume Supervisor | Bianca Stroock |
-| costume supervisor | Bianca Stroock |
 | theatre owner / operator | Select Operating Corporation |
 
 ## Box Office

@@ -149,6 +149,9 @@ people:
     - role: "general manager"
       name: "Jeff Evans"
       person_id: "54169"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
     - role: "Production Stage Manager"
       name: "Christine Devereux"
       person_id: "17913"
@@ -317,6 +320,7 @@ No music credits recorded.
 | company manager | Delman Hendricks |
 | general manager | Jeff Evans |
 | general press representative | Jacksina and Freedman |
+| production photographer | Martha Swope |
 | production stage manager | Christine Devereux |
 
 ## Orchestra
@@ -330,7 +334,6 @@ No orchestra credits recorded.
 | Photographer | Martha Swope |
 | Produced in Association with | Boyd Ralph, Ken Cotthoff |
 | Special Visual and Audio Effects | Tom Brumberger |
-| production photographer | Martha Swope |
 
 ## Box Office
 

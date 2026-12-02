@@ -303,6 +303,12 @@ people:
     - role: "press representative"
       name: "Richard Maney"
       person_id: "92951"
+    - role: "orchestra personnel manager"
+      name: "Sol Gusikoff"
+      person_id: "100468"
+    - role: "Orchestra Personnel Manager"
+      name: "Sol Gusikoff"
+      person_id: "100468"
     - role: "Production Stage Manager"
       name: "Miles Morgan"
       person_id: "79941"
@@ -512,10 +518,12 @@ No guest appearances recorded.
 | --- | --- |
 | Company Manager | Peter Davis |
 | General Stage Manager | Burry Frederick, Burry Fredrik |
+| Orchestra Personnel Manager | Sol Gusikoff |
 | Press Representative | Frank Goodman, Richard Maney |
 | Production Stage Manager | Miles Morgan |
 | company manager | Peter Davis |
 | general stage manager | Burry Frederick |
+| orchestra personnel manager | Sol Gusikoff |
 | press representative | Richard Maney |
 | production stage manager | Miles Morgan |
 
@@ -529,8 +537,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Lyrics | Clifford Bax |
 | Music | Leslie Bridgewater |
-| Orchestra Personnel Manager | Sol Gusikoff |
-| orchestra personnel manager | Sol Gusikoff |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

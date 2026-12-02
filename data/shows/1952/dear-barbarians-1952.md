@@ -120,7 +120,15 @@ people:
     - role: "Stage Manager"
       name: "Samuel Liff"
       person_id: "98381"
-  orchestra: []
+  orchestra:
+    - instrument: "musician"
+      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+      chair: null
+    - instrument: "Musician"
+      performer: "Cy Coleman and Trio"
+      person_id: "pbp-cycolemanandtrio"
+      chair: null
   replacements: []
   guest_appearances: []
 box_office:
@@ -166,7 +174,6 @@ flags:
 gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -267,14 +274,14 @@ No music credits recorded.
 
 ## Orchestra
 
-No orchestra credits recorded.
-
-## Other Credits
-
 | Role | Person |
 | --- | --- |
 | Musician | Cy Coleman and Trio |
 | musician | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+
+## Other Credits
+
+No other credits credits recorded.
 
 ## Box Office
 
@@ -309,7 +316,6 @@ No plot summary recorded.
 
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.

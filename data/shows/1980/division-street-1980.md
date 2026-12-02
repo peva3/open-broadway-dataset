@@ -261,6 +261,9 @@ people:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "technical supervisor"
+      name: "Arthur Siccardi"
+      person_id: "7303"
     - role: "press representative"
       name: "Bill Evans"
       person_id: "11120"
@@ -279,12 +282,21 @@ people:
     - role: "stage manager"
       name: "Mary Michele Miner"
       person_id: "76115"
+    - role: "sound consultant"
+      name: "Thomas Morse"
+      person_id: "104668"
+    - role: "Sound Consultant"
+      name: "Thomas Morse"
+      person_id: "104668"
     - role: "Production Stage Manager"
       name: "Franklin Keysar"
       person_id: "36179"
     - role: "Stage Manager"
       name: "Mary Michele Miner"
       person_id: "76115"
+    - role: "Technical Supervisor"
+      name: "Arthur P Siccardi"
+      person_id: "7224"
     - role: "Casting"
       name: "Johnson Liff Associates"
       person_id: "58990"
@@ -472,14 +484,18 @@ No music credits recorded.
 | General Manager | Jose Véga |
 | Press Representative | Bill Evans, Bruce Cohen, Howard Atlee |
 | Production Stage Manager | Franklin Keysar |
+| Sound Consultant | Thomas Morse |
 | Stage Manager | Mary Michele Miner |
+| Technical Supervisor | Arthur P Siccardi |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate general manager | Linda Cohen |
 | casting | Johnson Liff Associates |
 | general manager | Jose Véga |
 | press representative | Bill Evans |
 | production stage manager | Franklin Keysar |
+| sound consultant | Thomas Morse |
 | stage manager | Mary Michele Miner |
+| technical supervisor | Arthur Siccardi |
 
 ## Orchestra
 
@@ -489,10 +505,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Sound Consultant | Thomas Morse |
-| Technical Supervisor | Arthur P Siccardi |
-| sound consultant | Thomas Morse |
-| technical supervisor | Arthur Siccardi |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

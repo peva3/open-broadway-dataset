@@ -562,6 +562,9 @@ people:
     - role: "Casting"
       name: "Charlotte Bevan"
       person_id: "17265"
+    - role: "Dance Captain"
+      name: "Curt James"
+      person_id: "20110"
     - role: "Production Stage Manager"
       name: "Kristen Harris"
       person_id: "64135"
@@ -571,6 +574,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "Emily Hayes"
       person_id: "pbp-emilyhayes"
+    - role: "Fight Captain"
+      name: "Lee Aaron Rosen"
+      person_id: "65546"
+    - role: "Dialect & Vocal Coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
+    - role: "Kaddish Coach"
+      name: "Franny Silverman"
+      person_id: "pbp-frannysilverman"
     - role: "General Manager"
       name: "Bespoke Theatricals"
       person_id: "10137"
@@ -979,8 +991,12 @@ No music credits recorded.
 | Assistant Stage Manager | Emily Hayes |
 | Casting | Charlotte Bevan, Jim Carnahan |
 | Company Manager | Carol M. Oune |
+| Dance Captain | Curt James |
+| Dialect & Vocal Coach | Deborah Hecht |
+| Fight Captain | Lee Aaron Rosen |
 | General Manager | Bespoke Theatricals |
 | General Press Representative | DKC/O&amp;M |
+| Kaddish Coach | Franny Silverman |
 | Press Representative | Alana Karpoff, Marie Bshara, Rick Miramontez |
 | Production Stage Manager | Kristen Harris |
 | Stage Manager | Timothy R Semon |
@@ -998,12 +1014,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Dance Captain | Curt James |
-| Dialect & Vocal Coach | Deborah Hecht |
-| Fight Captain | Lee Aaron Rosen |
 | Illusions | Chris Fisher |
 | Illusions Associate | Vinny DePonto |
-| Kaddish Coach | Franny Silverman |
 | Movement Associate | Patrick McCollum |
 | Movement Consultant | Steven Hoggett |
 | Music | Adrian Sutton |

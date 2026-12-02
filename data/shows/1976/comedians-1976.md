@@ -268,6 +268,9 @@ people:
     - role: "assistant stage manager"
       name: "Brian FAIZUL Khan"
       person_id: "12851"
+    - role: "costume supervisor"
+      name: "James Tilton"
+      person_id: "52223"
     - role: "company manager"
       name: "Joel Wyman"
       person_id: "56634"
@@ -280,6 +283,12 @@ people:
     - role: "press representative"
       name: "Richard Hummler"
       person_id: "92836"
+    - role: "assistant to miss parks"
+      name: "Shelley Nadell"
+      person_id: "99717"
+    - role: "Costume Supervisor"
+      name: "James Tilton"
+      person_id: "52223"
     - role: "Production Stage Manager"
       name: "Nina Seely"
       person_id: "84976"
@@ -667,12 +676,15 @@ No music credits recorded.
 | Assistant Stage Manager | Faizul Khan |
 | Casting | Meg Simon |
 | Company Manager | Joel Wyman |
+| Costume Supervisor | James Tilton |
 | Press Representative | Richard Hummler |
 | Production Stage Manager | Nina Seely |
 | advertising | Ash  LeDonne |
 | assistant stage manager | Brian FAIZUL Khan |
+| assistant to miss parks | Shelley Nadell |
 | casting | Meg Simon |
 | company manager | Joel Wyman |
+| costume supervisor | James Tilton |
 | press representative | Richard Hummler |
 | production stage manager | Nina Seely |
 
@@ -685,12 +697,9 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Associate Manager | Seymour Herscher |
-| Costume Supervisor | James Tilton |
 | Pianist | Woody Kessler |
 | Produced in Association with | Edward L Schuman, Gabriel Katzka |
 | Scenery Supervisor | James Tilton |
-| assistant to miss parks | Shelley Nadell |
-| costume supervisor | James Tilton |
 | pianist | Woody Kessler |
 | theatre owner | Select Theatres Corporation |
 

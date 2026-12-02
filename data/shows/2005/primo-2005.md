@@ -168,9 +168,18 @@ people:
     - role: "company manager"
       name: "Brig Berney"
       person_id: "12997"
+    - role: "production supervisor"
+      name: "Ernest Hall"
+      person_id: "31508"
+    - role: "production photographer"
+      name: "Ivan Kyncl"
+      person_id: "49116"
     - role: "advertising"
       name: "Jon Bierman"
       person_id: "59010"
+    - role: "technical supervisor"
+      name: "Larry Morley"
+      person_id: "64758"
     - role: "marketing"
       name: "Leanne Schanzer Promotions"
       person_id: "65526"
@@ -183,12 +192,18 @@ people:
     - role: "stage manager"
       name: "Thomas Vowles"
       person_id: "104794"
+    - role: "Production Supervisor"
+      name: "Ernest Hall"
+      person_id: "31508"
     - role: "Stage Manager"
       name: "David Hyslop"
       person_id: "21874"
     - role: "Stage Manager"
       name: "Thomas Vowles"
       person_id: "104794"
+    - role: "Technical Supervisor"
+      name: "Larry Morley"
+      person_id: "64758"
     - role: "General Manager"
       name: "RichardsCliman Inc"
       person_id: "93289"
@@ -511,13 +526,18 @@ No guest appearances recorded.
 | General Press Representative | Philip+Rinaldi+Publicity |
 | Marketing | Leanne Schanzer Promotions |
 | Press Representative | Barbara Carroll, Philip Rinaldi, Philip+Rinaldi+Publicity |
+| Production Supervisor | Ernest Hall |
 | Stage Manager | David Hyslop, Thomas Vowles |
+| Technical Supervisor | Larry Morley |
 | advertising | Jon Bierman |
 | company manager | Brig Berney |
 | general manager richards / climan, inc. | Tamar Climan |
 | marketing | Leanne Schanzer Promotions |
 | press representative | Philip+Rinaldi+Publicity |
+| production photographer | Ivan Kyncl |
+| production supervisor | Ernest Hall |
 | stage manager | Thomas Vowles |
+| technical supervisor | Larry Morley |
 
 ## Orchestra
 
@@ -545,14 +565,9 @@ No guest appearances recorded.
 | Lighting Recreated by | David Howe |
 | Music | Jonathan Goldstein |
 | Production Photos | Ivan Kyncl |
-| Production Supervisor | Ernest Hall |
 | Sir Antony Sher and Thomas Vowles appeared with the permission of | Actors' Equity Association |
-| Technical Supervisor | Larry Morley |
 | english translation | Stuart Woolf |
 | logo & design | Frank Verlizzo |
-| production photographer | Ivan Kyncl |
-| production supervisor | Ernest Hall |
-| technical supervisor | Larry Morley |
 | theatre owner / operator | Irving Berlin |
 
 ## Box Office

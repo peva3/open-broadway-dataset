@@ -209,6 +209,9 @@ people:
     - role: "general manager"
       name: "Philip Adler"
       person_id: "89649"
+    - role: "production associate"
+      name: "Phyllis Dukore"
+      person_id: "90036"
     - role: "Production Stage Manager"
       name: "Phil Friedman"
       person_id: "89573"
@@ -466,6 +469,7 @@ No music credits recorded.
 | company manager | Joseph M Grossman |
 | general manager | Philip Adler |
 | press associate | Dick Williams |
+| production associate | Phyllis Dukore |
 | production stage manager | Phil Friedman |
 | stage manager | Gene Tyburn |
 
@@ -475,9 +479,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| production associate | Phyllis Dukore |
+No other credits credits recorded.
 
 ## Box Office
 

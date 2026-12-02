@@ -739,6 +739,15 @@ people:
     - role: "press associate"
       name: "Carol R Fineman"
       person_id: "14804"
+    - role: "technical supervisor"
+      name: "Francis A Hauser"
+      person_id: "34952"
+    - role: "musical coordinator"
+      name: "John Miller"
+      person_id: "58164"
+    - role: "dance captain"
+      name: "Ken Roberson"
+      person_id: "63223"
     - role: "press representative"
       name: "Richard Kornberg +Associates"
       person_id: "92888"
@@ -751,6 +760,9 @@ people:
     - role: "company manager"
       name: "Susan Gustafson"
       person_id: "102100"
+    - role: "Musical Coordinator"
+      name: "John Miller"
+      person_id: "58164"
     - role: "Stage Manager"
       name: "Arturo E Porazzi"
       person_id: "7435"
@@ -760,12 +772,18 @@ people:
     - role: "Stage Manager"
       name: "Bonnie L Becker"
       person_id: "12426"
+    - role: "Technical Supervisor"
+      name: "Francis A Hauser"
+      person_id: "34952"
     - role: "Casting"
       name: "Hughes / Moss Casting"
       person_id: "pbp-hughesmosscasting"
     - role: "Casting"
       name: "Stanley Soble"
       person_id: "100963"
+    - role: "Dance Captain"
+      name: "Ken Roberson"
+      person_id: "63223"
     - role: "Company Manager"
       name: "Susan Gustafson"
       person_id: "102100"
@@ -1939,19 +1957,25 @@ No guest appearances recorded.
 | Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Casting | Hughes / Moss Casting, Stanley Soble |
 | Company Manager | Susan Gustafson |
+| Dance Captain | Ken Roberson |
 | Marketing | Caroline Jones Advertising, Inc. |
+| Musical Coordinator | John Miller |
 | Press Associate | Carol R Fineman |
 | Press Representative | Richard Kornberg &amp; Associates, Richard Kornberg +Associates |
 | Production Stage Manager | Arturo E Porazzi |
 | Stage Manager | Arturo E Porazzi, Bernita Robinson, Bonnie L Becker |
+| Technical Supervisor | Francis A Hauser |
 | advertising | Inc. Serino Coyne |
 | casting | Stanley Soble |
 | company manager | Susan Gustafson |
+| dance captain | Ken Roberson |
 | marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| musical coordinator | John Miller |
 | press associate | Carol R Fineman |
 | press representative | Richard Kornberg +Associates |
 | production stage manager | Arturo E Porazzi |
 | stage manager | Bernita Robinson |
+| technical supervisor | Francis A Hauser |
 
 ## Orchestra
 
@@ -1970,18 +1994,12 @@ No guest appearances recorded.
 | --- | --- |
 | Additional Music | Luther Henderson |
 | Book | George C Wolfe |
-| Dance Captain | Ken Roberson |
 | Lyrics | Susan Birkenhead |
 | Mask Design | Barbara Pollitt |
 | Music | Jelly Roll Morton |
 | Music Adapation | Luther Henderson |
-| Musical Coordinator | John Miller |
 | Produced in Association with | 126 Second Avenue Corporation, Hal Luftig, Herb Alpert, Jujamcyn Theaters, PolyGram Diversified Entertainment, Rodger Hess, TV Asahi |
 | Puppet Design | Barbara Pollitt |
-| Technical Supervisor | Francis A Hauser |
-| dance captain | Ken Roberson |
-| musical coordinator | John Miller |
-| technical supervisor | Francis A Hauser |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

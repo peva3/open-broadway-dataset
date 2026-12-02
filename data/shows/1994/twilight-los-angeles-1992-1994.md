@@ -58,9 +58,17 @@ people:
       name: "Anna Deavere Smith"
       person_id: "5741"
     - department: "writing"
+      role: "dramaturg"
+      name: "Kimberly T Flynn"
+      person_id: "63865"
+    - department: "writing"
       role: "Writer"
       name: "Anna Deavere Smith"
       person_id: "5741"
+    - department: "writing"
+      role: "Dramaturg"
+      name: "Kimberly T Flynn"
+      person_id: "63865"
     - department: "direction"
       role: "director"
       name: "George C Wolfe"
@@ -226,12 +234,18 @@ people:
     - role: "stage manager"
       name: "Jane Gorey"
       person_id: "52585"
+    - role: "production supervisor"
+      name: "Neil A Mazzella"
+      person_id: "84093"
     - role: "advertising"
       name: "Inc. Serino Coyne"
       person_id: "99323"
     - role: "company manager"
       name: "Susan Sampliner"
       person_id: "102179"
+    - role: "Production Supervisor"
+      name: "Neil A Mazzella"
+      person_id: "84093"
     - role: "Production Stage Manager"
       name: "Jane E Neufeld"
       person_id: "52548"
@@ -615,12 +629,14 @@ No guest appearances recorded.
 | General Manager | Benjamin Mordecai, Benjamin Mordecai & Associates, Caroline F Turner, Elisabeth Ford, James Triner |
 | Press Representative | Aperture Public Relations, Boneau  Bryan Brown |
 | Production Stage Manager | Jane E Neufeld |
+| Production Supervisor | Neil A Mazzella |
 | Stage Manager | Jane Gorey |
 | advertising | Inc. Serino Coyne |
 | company manager | Susan Sampliner |
 | general manager | Caroline F Turner |
 | press representative | Boneau  Bryan Brown |
 | production stage manager | Jane E Neufeld |
+| production supervisor | Neil A Mazzella |
 | stage manager | Jane Gorey |
 
 ## Orchestra
@@ -632,11 +648,7 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Conception | Anna Deavere Smith |
-| Dramaturg | Kimberly T Flynn |
-| Production Supervisor | Neil A Mazzella |
 | Video Design | batwin + robin productions |
-| dramaturg | Kimberly T Flynn |
-| production supervisor | Neil A Mazzella |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

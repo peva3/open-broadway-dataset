@@ -180,6 +180,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Jessica R. Aguilar"
       person_id: "pbp-jessicaraguilar"
+    - role: "Vocal Coach"
+      name: "Andrea Haring"
+      person_id: "4584"
     - role: "Company Manager"
       name: "Dylan Glen"
       person_id: "pbp-dylanglen"
@@ -388,6 +391,7 @@ No music credits recorded.
 | Press Representative | Bailey Everett, Christopher Reyes, Kendall Edwards, Marie Bshara, Pete Sanders, Rick Miramontez |
 | Production Stage Manager | Gwendolyn M Gilliam |
 | Stage Manager | María De Barros |
+| Vocal Coach | Andrea Haring |
 
 ## Orchestra
 
@@ -404,7 +408,6 @@ No orchestra credits recorded.
 | Production Photography - Broadway | Emilio Madrid |
 | Production Photography - Ireland | Ros Kavanagh |
 | Production Prop Supervisor | Ray Wetmore |
-| Vocal Coach | Andrea Haring |
 
 ## Box Office
 

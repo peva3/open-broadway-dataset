@@ -328,7 +328,23 @@ people:
     - role: "General Manager"
       name: "Elizabeth I McCann"
       person_id: "29619"
-  orchestra: []
+  orchestra:
+    - instrument: "musician"
+      performer: "Michael Sachs"
+      person_id: "79141"
+      chair: null
+    - instrument: "Musician"
+      performer: "Michael Sachs"
+      person_id: "79141"
+      chair: null
+    - instrument: "Musician"
+      performer: "David Nichtern"
+      person_id: "pbp-davidnichtern"
+      chair: null
+    - instrument: "Musician"
+      performer: "Kenneth Altman"
+      person_id: "pbp-kennethaltman"
+      chair: null
   replacements: []
   guest_appearances: []
 box_office:
@@ -382,7 +398,6 @@ flags:
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -529,7 +544,10 @@ No guest appearances recorded.
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Musician | David Nichtern, Kenneth Altman, Michael Sachs |
+| musician | Michael Sachs |
 
 ## Other Credits
 
@@ -537,8 +555,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Lyrics | John Sebastian |
 | Music | John Sebastian |
-| Musician | David Nichtern, Kenneth Altman, Michael Sachs |
-| musician | Michael Sachs |
 
 ## Box Office
 
@@ -565,7 +581,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.

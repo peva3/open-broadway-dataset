@@ -890,6 +890,12 @@ people:
     - role: "casting"
       name: "Bethany Knox"
       person_id: "10359"
+    - role: "Dance Captain"
+      name: "Eric Giancola"
+      person_id: "31155"
+    - role: "Assistant Dance Captain"
+      name: "Matt Wall"
+      person_id: "76639"
     - role: "Props Supervisor"
       name: "Peter Sarafin"
       person_id: "pbp-petersarafin"
@@ -902,6 +908,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Patrick Wetzel"
       person_id: "87275"
+    - role: "Technical Supervisor"
+      name: "Juniper Street Productions"
+      person_id: "61541"
     - role: "Casting"
       name: "Telsey + Company"
       person_id: "103384"
@@ -2457,11 +2466,13 @@ No guest appearances recorded.
 | Advertising | SPOTCo, Inc. |
 | Advertising & Marketing | SpotCo |
 | Assistant Company Manager | Reeve Pierson |
+| Assistant Dance Captain | Matt Wall |
 | Assistant Stage Manager | Patrick Wetzel, Peyton Taylor Becker |
 | Associate Company Manager | Reeve Pierson |
 | Associate General Manager | Nathan Gehan |
 | Casting | Bethany Knox, Bethany Knox C.S.A., Telsey + Company |
 | Company Manager | Doug Gaeta, J Anthony Magner |
+| Dance Captain | Eric Giancola |
 | General Manager | Bespoke Theatricals |
 | General Press Representative | Aperture Public Relations |
 | Interactive Marketing | SPOTCo, Inc. |
@@ -2470,6 +2481,7 @@ No guest appearances recorded.
 | Production Stage Manager | Charles Underhill |
 | Props Supervisor | Peter Sarafin |
 | Stage Manager | Mary Kathryn Flynt |
+| Technical Supervisor | Juniper Street Productions |
 | casting | Bethany Knox |
 | general manager | Bespoke Theatricals |
 
@@ -2496,10 +2508,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Dance Captain | Matt Wall |
 | Book | John O'Farrell, Karey Kirkpatrick |
 | Conceived by | Karey Kirkpatrick, Wayne Kirkpatrick |
-| Dance Captain | Eric Giancola |
 | Developed in association with | The 5th Avenue Theatre |
 | General Management | Bespoke Theatricals |
 | Lyrics | Karey Kirkpatrick, Wayne Kirkpatrick |
@@ -2508,7 +2518,6 @@ No guest appearances recorded.
 | Music Copying | Emily Grishman, Emily Grishman Music Preparation, Katharine Edmonds |
 | Music Direction | Phil Reno |
 | Musical Arrangements | Glen Kelly |
-| Technical Supervisor | Juniper Street Productions |
 | book | John O'Farrell |
 | book, music, and lyrics | Karey Kirkpatrick |
 | music and lyrics | Wayne Kirkpatrick |

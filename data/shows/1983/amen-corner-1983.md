@@ -483,12 +483,18 @@ people:
     - role: "company manager"
       name: "Helen V Meier"
       person_id: "45663"
+    - role: "production supervisor"
+      name: "Jeremiah J Harris"
+      person_id: "54704"
     - role: "casting"
       name: "Lynda Watson"
       person_id: "70383"
     - role: "production manager"
       name: "Mortimer V Halpern"
       person_id: "81921"
+    - role: "music contractor"
+      name: "Inc. Sharp Music"
+      person_id: "99564"
     - role: "stage manager"
       name: "Sherry Lambert"
       person_id: "99822"
@@ -498,6 +504,9 @@ people:
     - role: "Production Manager"
       name: "Mortimer V Halpern"
       person_id: "81921"
+    - role: "Production Supervisor"
+      name: "Jeremiah J Harris"
+      person_id: "54704"
     - role: "Stage Manager"
       name: "Dwight R. B. Cook"
       person_id: "pbp-dwightrbcook"
@@ -756,6 +765,7 @@ No guest appearances recorded.
 | General Manager | Theatre Now, Inc. |
 | General Press Representative | Fred Nathan & Associates, Fred Nathan &amp; Associates |
 | Production Manager | Mortimer V Halpern |
+| Production Supervisor | Jeremiah J Harris |
 | Stage Manager | Dwight R. B. Cook, Sherry Lambert |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate general manager | Charlotte W Wilcox |
@@ -763,7 +773,9 @@ No guest appearances recorded.
 | company manager | Helen V Meier |
 | general manager | Inc. Theatre Now |
 | general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| music contractor | Inc. Sharp Music |
 | production manager | Mortimer V Halpern |
+| production supervisor | Jeremiah J Harris |
 | stage manager | Sherry Lambert |
 
 ## Orchestra
@@ -780,9 +792,6 @@ No orchestra credits recorded.
 | Lyrics | Peter Udell |
 | Music | Garry Sherman |
 | Musical Contractor | Sharp Music, Inc. |
-| Production Supervisor | Jeremiah J Harris |
-| music contractor | Inc. Sharp Music |
-| production supervisor | Jeremiah J Harris |
 | theatre owner / operator | The Messrs Nederlander |
 
 ## Box Office

@@ -240,6 +240,9 @@ people:
     - role: "production stage manager"
       name: "Nate Barnett"
       person_id: "83883"
+    - role: "Assistant to Mr. Moses"
+      name: "Kimako Baraka"
+      person_id: "pbp-kimakobaraka"
     - role: "Production Stage Manager"
       name: "Nate Barnett"
       person_id: "83883"
@@ -252,7 +255,39 @@ people:
     - role: "Press Representative"
       name: "Faith Greer"
       person_id: "33382"
-  orchestra: []
+  orchestra:
+    - instrument: "musician"
+      performer: "Harold Wheeler"
+      person_id: "43476"
+      chair: null
+    - instrument: "Musician"
+      performer: "Harold Wheeler"
+      person_id: "43476"
+      chair: null
+    - instrument: "Musician"
+      performer: "Richard Pratt"
+      person_id: "93055"
+      chair: null
+    - instrument: "Musician"
+      performer: "Arthur Jenkins"
+      person_id: "pbp-arthurjenkins"
+      chair: null
+    - instrument: "Musician"
+      performer: "Lloyd Davis"
+      person_id: "pbp-lloyddavis"
+      chair: null
+    - instrument: "Musician"
+      performer: "Robert Corten"
+      person_id: "pbp-robertcorten"
+      chair: null
+    - instrument: "Musician"
+      performer: "Bill Salter"
+      person_id: "pbp-billsalter"
+      chair: null
+    - instrument: "Musician"
+      performer: "Charles Sullivan"
+      person_id: "17023"
+      chair: null
   replacements:
     - role: "Replacement Performer"
       name: "Cecelia Norfleet"
@@ -469,7 +504,6 @@ flags:
   - "no-box-office"
 gaps:
   - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -602,6 +636,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Mr. Moses | Kimako Baraka |
 | Press Representative | Faith Greer, Merle Debuskey |
 | Production Stage Manager | Nate Barnett |
 | Stage Manager | Helaine Head |
@@ -611,19 +646,19 @@ No guest appearances recorded.
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Musician | Arthur Jenkins, Bill Salter, Charles Sullivan, Harold Wheeler, Lloyd Davis, Richard Pratt, Robert Corten |
+| musician | Harold Wheeler |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
-| Assistant to Mr. Moses | Kimako Baraka |
 | Book | Melvin Van Peebles |
 | Lyrics | Melvin Van Peebles |
 | Music | Melvin Van Peebles |
 | Musical direction and supervision | Harold Wheeler |
-| Musician | Arthur Jenkins, Bill Salter, Charles Sullivan, Harold Wheeler, Lloyd Davis, Richard Pratt, Robert Corten |
-| musician | Harold Wheeler |
 
 ## Box Office
 
@@ -660,7 +695,6 @@ In a poor Black neighborhood, nameless characters rail against a general malaise
 ## Data Gaps
 
 - No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.

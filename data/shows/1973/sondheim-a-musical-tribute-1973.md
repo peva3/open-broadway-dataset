@@ -630,7 +630,13 @@ people:
     - role: "Producer"
       name: "Kurt Peterson"
       person_id: "64229"
-  crew: []
+  crew:
+    - role: "musical coordinator"
+      name: "Jonathan Tunick"
+      person_id: "59210"
+    - role: "Musical Coordinator"
+      name: "Jonathan Tunick"
+      person_id: "59210"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -674,7 +680,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -844,7 +849,10 @@ No guest appearances recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Musical Coordinator | Jonathan Tunick |
+| musical coordinator | Jonathan Tunick |
 
 ## Orchestra
 
@@ -857,11 +865,9 @@ No orchestra credits recorded.
 | Costume coordination | Florence Klotz |
 | Featured Songs | Jule Styne, Leonard Bernstein, Richard Rodgers, Stephen Sondheim |
 | Featured Songs with Lyrics | Stephen Sondheim |
-| Musical Coordinator | Jonathan Tunick |
 | Produced in association with | Craig Zadan, Neil Appelbaum |
 | Special Guest | Anthony Perkins, Burt Shevelove, Diana Shumlin, George Furth, Goddard Lieberson, Harold Prince, James Goldman, Jule Styne, Leonard Bernstein, Mary Rodgers, Sheldon Harnick |
 | Special arrangements | Jonathan Tunick |
-| musical coordinator | Jonathan Tunick |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office
@@ -885,7 +891,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.

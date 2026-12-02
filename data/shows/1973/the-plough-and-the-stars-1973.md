@@ -279,6 +279,10 @@ people:
       name: "John Duffy"
       person_id: "57323"
     - department: "music"
+      role: "Music Arrangements"
+      name: "John Duffy"
+      person_id: "57323"
+    - department: "music"
       role: "Incidental Music"
       name: "John Duffy"
       person_id: "57323"
@@ -410,15 +414,36 @@ people:
     - role: "production manager"
       name: "Bruce Hoover"
       person_id: "13186"
+    - role: "assistant to miss robbins"
+      name: "David James"
+      person_id: "21883"
+    - role: "production supervisor"
+      name: "Frank Bayer"
+      person_id: "35210"
     - role: "advertising"
       name: "Hy Jacobs"
       person_id: "47829"
+    - role: "production assistant"
+      name: "Jane E Neufeld"
+      person_id: "52548"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
     - role: "production stage manager"
       name: "Patrick Horrigan"
       person_id: "87201"
+    - role: "assistant to mr. schmidt"
+      name: "Paul Zalon"
+      person_id: "88106"
+    - role: "Production Assistant"
+      name: "Jane E Neufeld"
+      person_id: "52548"
     - role: "Production Manager"
       name: "Bruce A Hoover"
       person_id: "13111"
+    - role: "Production Supervisor"
+      name: "Frank Bayer"
+      person_id: "35210"
     - role: "Production Stage Manager"
       name: "Patrick Horrigan"
       person_id: "87201"
@@ -587,6 +612,7 @@ No guest appearances recorded.
 | --- | --- |
 | Incidental Music | John Duffy |
 | Incidental music by | John Duffy |
+| Music Arrangements | John Duffy |
 | composer (incidental music) | John Duffy |
 
 ## Direction and Choreography
@@ -637,13 +663,20 @@ No guest appearances recorded.
 | Advertising | Hy Jacobs, Lawrence Weiner And Associates |
 | Casting | Frederick Brahms |
 | General Manager | Alan Mandell |
+| Production Assistant | Jane E Neufeld |
 | Production Manager | Bruce A Hoover, Bruce Hoover |
 | Production Stage Manager | Patrick Horrigan |
+| Production Supervisor | Frank Bayer |
 | Stage Manager | Barbara Mae Phillips |
 | advertising | Hy Jacobs |
+| assistant to miss robbins | David James |
+| assistant to mr. schmidt | Paul Zalon |
 | general manager | Alan Mandell |
+| production assistant | Jane E Neufeld |
 | production manager | Bruce Hoover |
+| production photographer | Martha Swope |
 | production stage manager | Patrick Horrigan |
+| production supervisor | Frank Bayer |
 | stage manager | Barbara Mae Phillips |
 
 ## Orchestra
@@ -657,15 +690,7 @@ No orchestra credits recorded.
 | Dialogue Consultant | Michael Clarke Laurence |
 | Lincoln Center Public Relations Assistant | Norman J F Lombino |
 | Lincoln Center Public Relations Associates | William Schelble |
-| Music Arrangements | John Duffy |
 | Photographer | Martha Swope |
-| Production Assistant | Jane E Neufeld |
-| Production Supervisor | Frank Bayer |
-| assistant to miss robbins | David James |
-| assistant to mr. schmidt | Paul Zalon |
-| production assistant | Jane E Neufeld |
-| production photographer | Martha Swope |
-| production supervisor | Frank Bayer |
 
 ## Box Office
 

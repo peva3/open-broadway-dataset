@@ -281,9 +281,24 @@ people:
     - role: "press representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
+    - role: "assistant to nicholas martin"
+      name: "Henry Wishcamper"
+      person_id: "46464"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "company manager"
       name: "Julie Crosby"
       person_id: "61159"
+    - role: "production supervisor"
+      name: "Kai Brothers"
+      person_id: "61690"
+    - role: "fight captain"
+      name: "Karl Bury"
+      person_id: "61883"
+    - role: "vocal coach"
+      name: "Normi Noel"
+      person_id: "85534"
     - role: "advertising"
       name: "Inc. Spotco"
       person_id: "97728"
@@ -293,12 +308,24 @@ people:
     - role: "marketing"
       name: "The Araca Group"
       person_id: "103674"
+    - role: "Production Supervisor"
+      name: "Kai Brothers"
+      person_id: "61690"
+    - role: "Production Supervisor"
+      name: "Bridget Markov"
+      person_id: "12987"
     - role: "Production Stage Manager"
       name: "Andrea J Testani"
       person_id: "4585"
     - role: "Stage Manager"
       name: "Stephen M Kaus"
       person_id: "101330"
+    - role: "Fight Captain"
+      name: "Karl Bury"
+      person_id: "61883"
+    - role: "Vocal Coach"
+      name: "Normi Noel"
+      person_id: "85534"
     - role: "Casting"
       name: "Bernard Telsey"
       person_id: "9697"
@@ -630,18 +657,26 @@ No music credits recorded.
 | Advertising | SPOTCo, Inc., SpotCo |
 | Casting | Bernard Telsey, Bernard Telsey Casting, Inc. |
 | Company Manager | Julie Crosby |
+| Fight Captain | Karl Bury |
 | General Manager | The Araca Group |
 | General Press Representative | Aperture Public Relations |
 | Marketing | The Araca Group |
 | Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Jackie Green, Joe Perrotta |
 | Production Stage Manager | Andrea J Testani |
+| Production Supervisor | Bridget Markov, Kai Brothers |
 | Stage Manager | Stephen M Kaus |
+| Vocal Coach | Normi Noel |
 | advertising | Inc. Spotco |
+| assistant to nicholas martin | Henry Wishcamper |
 | company manager | Julie Crosby |
+| fight captain | Karl Bury |
 | marketing | The Araca Group |
 | press representative | Boneau  Bryan Brown |
+| production photographer | Joan Marcus |
 | production stage manager | "Spook" Andrea Testani |
+| production supervisor | Kai Brothers |
 | stage manager | Stephen M Kaus |
+| vocal coach | Normi Noel |
 
 ## Orchestra
 
@@ -652,19 +687,11 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Dance Consultant | Nancy Bannon |
-| Fight Captain | Karl Bury |
 | Fight Direction | Rick Sordelet |
 | Photographer | Joan Marcus |
-| Production Supervisor | Bridget Markov, Kai Brothers |
 | Set Design | James Noone |
-| Vocal Coach | Normi Noel |
-| assistant to nicholas martin | Henry Wishcamper |
 | dance consultant | Nancy Bannon |
-| fight captain | Karl Bury |
-| production photographer | Joan Marcus |
-| production supervisor | Kai Brothers |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| vocal coach | Normi Noel |
 
 ## Box Office
 

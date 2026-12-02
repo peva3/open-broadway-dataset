@@ -483,6 +483,10 @@ people:
       name: "David Spear"
       person_id: "22302"
     - department: "writing"
+      role: "conceiver"
+      name: "Doug Henning"
+      person_id: "25584"
+    - department: "writing"
       role: "Book Writer"
       name: "Richard Levinson"
       person_id: "pbp-richardlevinson"
@@ -611,9 +615,24 @@ people:
     - role: "general manager"
       name: "Gary Gunas"
       person_id: "37708"
+    - role: "production supervisor"
+      name: "Jeff Hamlin"
+      person_id: "54180"
     - role: "production stage manager"
       name: "Jeff Lee"
       person_id: "54195"
+    - role: "musical coordinator"
+      name: "John Monaco"
+      person_id: "58182"
+    - role: "production photographer"
+      name: "Peter Cunningham"
+      person_id: "89088"
+    - role: "Musical Coordinator"
+      name: "John Monaco"
+      person_id: "58182"
+    - role: "Production Supervisor"
+      name: "Jeff Hamlin"
+      person_id: "54180"
     - role: "Production Stage Manager"
       name: "Jeff Lee"
       person_id: "54195"
@@ -1073,14 +1092,19 @@ No guest appearances recorded.
 | General Manager | Eric Angelson, Eric M. Angelson, Gary Gunas, Marvin A. Krauss Associates, Marvin A. Krauss Associates, Inc., Steven C Callahan |
 | General Press Representative | The Merlin Group, Ltd. |
 | Marketing | The Merlin Group, Ltd. |
+| Musical Coordinator | John Monaco |
 | Production Stage Manager | Jeff Lee |
+| Production Supervisor | Jeff Hamlin |
 | Stage Manager | Bonnie Panson |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | B J Allen |
 | casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general manager | Gary Gunas |
 | general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| musical coordinator | John Monaco |
+| production photographer | Peter Cunningham |
 | production stage manager | Jeff Lee |
+| production supervisor | Jeff Hamlin |
 | stage manager | Bonnie Panson |
 
 ## Orchestra
@@ -1102,15 +1126,9 @@ No orchestra credits recorded.
 | Magic Consultant | Charles Reynolds |
 | Magic Illusions Created | Doug Henning |
 | Music | Elmer Bernstein |
-| Musical Coordinator | John Monaco |
 | Photographer | Peter Cunningham |
-| Production Supervisor | Jeff Hamlin |
 | Pyrotechnics | Steve Kirsner |
 | Technical Coordinator | Arthur P Siccardi |
-| conceiver | Doug Henning |
-| musical coordinator | John Monaco |
-| production photographer | Peter Cunningham |
-| production supervisor | Jeff Hamlin |
 | technical coordinator | Arthur Siccardi |
 | theatre owner / operator | The Messrs Nederlander |
 

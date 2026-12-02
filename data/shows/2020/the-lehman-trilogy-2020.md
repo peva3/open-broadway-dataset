@@ -378,6 +378,9 @@ people:
       name: "The National Theatre"
       person_id: "ibdbp-thenationaltheatre"
   crew:
+    - role: "Associate Musical Coordinator"
+      name: "Kimberlee Wertz"
+      person_id: "63836"
     - role: "Casting"
       name: "Wendy Spon"
       person_id: "pbp-wendyspon"
@@ -399,6 +402,12 @@ people:
     - role: "Stage Manager"
       name: "Cynthia Cahill"
       person_id: "20184"
+    - role: "Dialect Coach"
+      name: "Kate Wilson"
+      person_id: "62142"
+    - role: "U.K. Dialect Coach"
+      name: "Charmian Hoare"
+      person_id: "17413"
     - role: "General Manager"
       name: "Wagner Johnson Productions"
       person_id: "pbp-wagnerjohnsonproductions"
@@ -429,6 +438,9 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Production Photographer"
+      name: "Julieta Cervantes"
+      person_id: "pbp-julietacervantes"
     - role: "Stage Manager"
       name: "Melissa M Spengler"
       person_id: "78105"
@@ -931,14 +943,18 @@ No guest appearances recorded.
 | Assistant Company Manager | Nicole Parlamas |
 | Associate Company Manager | Dylan Glen |
 | Associate General Manager | Lizbeth Cone, Megan Curren |
+| Associate Musical Coordinator | Kimberlee Wertz |
 | Casting | Jim Carnahan, Wendy Spon |
 | Company Manager | Deirdre Murphy |
+| Dialect Coach | Kate Wilson |
 | General Manager | Wagner Johnson Productions |
 | General Press Representative | DKC/O&amp;M |
 | Press Representative | Amanda Meyer, Caroline Weber, DKC/O&M, Gerilyn Shur, Kendall Edwards, Marie Bshara, Rick Miramontez |
 | Production Manager | Aurora Productions, Jim Leaver |
+| Production Photographer | Julieta Cervantes |
 | Production Stage Manager | David Lober |
 | Stage Manager | Cynthia Cahill, Danielle Ranno, Melissa M Spengler |
+| U.K. Dialect Coach | Charmian Hoare |
 | U.K. General Manager | Jack Bull |
 
 ## Orchestra
@@ -949,15 +965,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Musical Coordinator | Kimberlee Wertz |
-| Dialect Coach | Kate Wilson |
 | Digital Consultant | Ian Tarbert, Tyler Fowler |
 | Movement | Polly Bennett |
 | Music Coordinator | Seymour Red Press |
 | Pianist | Candida Caldicot, Gillian Berkowitz |
-| Production Photographer | Julieta Cervantes |
 | Production Videographer | David Kane |
-| U.K. Dialect Coach | Charmian Hoare |
 | Video Design | Luke Halls |
 | adaptor | Ben Power |
 | movement | Polly Bennett |

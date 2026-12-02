@@ -292,12 +292,18 @@ people:
     - role: "press assistant"
       name: "Barbara Carroll"
       person_id: "8167"
+    - role: "music contractor"
+      name: "Bernard Berger"
+      person_id: "9568"
     - role: "stage manager"
       name: "Bryan Young"
       person_id: "13320"
     - role: "casting"
       name: "Howard Feuer"
       person_id: "47405"
+    - role: "production assistant"
+      name: "Jeffrey Schissler"
+      person_id: "54346"
     - role: "general manager"
       name: "Leonard Soloway"
       person_id: "66452"
@@ -307,12 +313,18 @@ people:
     - role: "production manager"
       name: "Mortimer Halpern"
       person_id: "81912"
+    - role: "dance captain"
+      name: "Pamela Peadon"
+      person_id: "86669"
     - role: "press associate"
       name: "Patricia McLean Krawitz"
       person_id: "87053"
     - role: "general press representative"
       name: "Seymour Krawitz"
       person_id: "99379"
+    - role: "Music Contractor"
+      name: "Bernard Berger"
+      person_id: "9568"
     - role: "Press Assistant"
       name: "Barbara Carroll"
       person_id: "8167"
@@ -537,6 +549,7 @@ No guest appearances recorded.
 | Casting | Howard Feuer |
 | General Manager | Leonard Soloway |
 | General Press Representative | Seymour Krawitz |
+| Music Contractor | Bernard Berger |
 | Press Assistant | Barbara Carroll |
 | Press Associate | Patricia Krawitz |
 | Production Manager | Mortimer V Halpern |
@@ -544,10 +557,13 @@ No guest appearances recorded.
 | Stage Manager | Bryan Young, Kevin Daly |
 | advertising | Mike Mones |
 | casting | Howard Feuer |
+| dance captain | Pamela Peadon |
 | general manager | Leonard Soloway |
 | general press representative | Seymour Krawitz |
+| music contractor | Bernard Berger |
 | press assistant | Barbara Carroll |
 | press associate | Patricia McLean Krawitz |
+| production assistant | Jeffrey Schissler |
 | production manager | Mortimer Halpern |
 | stage manager | Bryan Young |
 
@@ -565,11 +581,7 @@ No guest appearances recorded.
 | Dance Arrangements | Luther Henderson |
 | Lyrics | Lorenz Hart |
 | Music | Richard Rodgers |
-| Music Contractor | Bernard Berger |
 | Produced in association with | Worldvision Enterprises, Inc. |
-| dance captain | Pamela Peadon |
-| music contractor | Bernard Berger |
-| production assistant | Jeffrey Schissler |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

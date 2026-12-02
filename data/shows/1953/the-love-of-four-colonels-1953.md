@@ -163,9 +163,18 @@ people:
     - role: "production stage manager"
       name: "Karl Nielsen"
       person_id: "61921"
+    - role: "assistant to mr. gerard"
+      name: "Paul C McGuire"
+      person_id: "87494"
     - role: "company manager"
       name: "Peter Davis"
       person_id: "89097"
+    - role: "production assistant"
+      name: "Prudence Truesdell"
+      person_id: "90465"
+    - role: "Production Assistant"
+      name: "Prudence Truesdell"
+      person_id: "90465"
     - role: "Production Stage Manager"
       name: "Karl Nielsen"
       person_id: "61921"
@@ -374,12 +383,15 @@ No music credits recorded.
 | Company Manager | Peter Davis |
 | General Manager | Chandos Sweet |
 | Press Representative | Irvin Dorfman, Nat Dorfman, Nat N Dorfman |
+| Production Assistant | Prudence Truesdell |
 | Production Stage Manager | Karl Nielsen |
 | assistant stage manager | Haim Winant |
+| assistant to mr. gerard | Paul C McGuire |
 | casting | Bettina Cerf |
 | company manager | Peter Davis |
 | general manager | Chandos Sweet |
 | press representative | Irvin Dorfman |
+| production assistant | Prudence Truesdell |
 | production stage manager | Karl Nielsen |
 
 ## Orchestra
@@ -390,9 +402,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Production Assistant | Prudence Truesdell |
-| assistant to mr. gerard | Paul C McGuire |
-| production assistant | Prudence Truesdell |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

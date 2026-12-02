@@ -105,6 +105,10 @@ people:
       name: "Jeff Bowen"
       person_id: "54144"
     - department: "music"
+      role: "Music Arrangements"
+      name: "Larry Pressgrove"
+      person_id: "64775"
+    - department: "music"
       role: "Vocal Arrangements"
       name: "Larry Pressgrove"
       person_id: "64775"
@@ -288,9 +292,15 @@ people:
     - role: "company manager"
       name: "Alexandra Gushin Agosta"
       person_id: "2749"
+    - role: "dance captain"
+      name: "Benjamin Howes"
+      person_id: "9411"
     - role: "casting"
       name: "Inc. Bernard Telsey Casting"
       person_id: "9698"
+    - role: "technical supervisor"
+      name: "Brian Lynch"
+      person_id: "12898"
     - role: "production stage manager"
       name: "Martha Donaldson"
       person_id: "75062"
@@ -306,6 +316,15 @@ people:
     - role: "stage manager"
       name: "Tom Reynolds"
       person_id: "105576"
+    - role: "Production Supervisor"
+      name: "Brian Lynch"
+      person_id: "12898"
+    - role: "Technical Supervisor"
+      name: "Brian Lynch"
+      person_id: "12898"
+    - role: "Production Supervisor"
+      name: "Theatretech, Inc."
+      person_id: "pbp-theatretechinc"
     - role: "Production Stage Manager"
       name: "Martha Donaldson"
       person_id: "75062"
@@ -315,6 +334,9 @@ people:
     - role: "Casting"
       name: "Telsey + Company"
       person_id: "103384"
+    - role: "Dance Captain"
+      name: "Benjamin Howes"
+      person_id: "9411"
     - role: "General Manager"
       name: "The Charlotte Wilcox Company"
       person_id: "pbp-thecharlottewilcoxcompany"
@@ -339,6 +361,12 @@ people:
     - role: "Advertising/Website Design"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Promotions"
+      name: "HHC Marketing"
+      person_id: "pbp-hhcmarketing"
+    - role: "Production Photographer"
+      name: "Carol Rosegg"
+      person_id: "14815"
     - role: "Company Manager"
       name: "Alexandra Gushin Agosta"
       person_id: "2749"
@@ -555,6 +583,7 @@ No guest appearances recorded.
 | --- | --- |
 | Composer | Jeff Bowen |
 | Lyricist | Jeff Bowen |
+| Music Arrangements | Larry Pressgrove |
 | Musical Director | Larry Pressgrove |
 | Vocal Arrangements | Jeff Bowen, Larry Pressgrove |
 | composer | Jeff Bowen |
@@ -611,20 +640,27 @@ No guest appearances recorded.
 | Advertising/Website Design | SpotCo |
 | Casting | Telsey + Company |
 | Company Manager | Alexandra Agosta, Alexandra Gushin Agosta |
+| Dance Captain | Benjamin Howes |
 | General Manager | The Charlotte Wilcox Company |
 | General Press Representative | Sam+Rudy+Media+Relations |
 | Marketing | Scott A Moore |
 | Press Representative | Dale R. Heller, Robert Lasko, Sam Rudy, Sam+Rudy+Media+Relations |
+| Production Photographer | Carol Rosegg |
 | Production Stage Manager | Martha Donaldson |
+| Production Supervisor | Brian Lynch, Theatretech, Inc. |
+| Promotions | HHC Marketing |
 | Stage Manager | Tom Reynolds |
+| Technical Supervisor | Brian Lynch |
 | advertising | Inc. Spotco |
 | casting | Inc. Bernard Telsey Casting |
 | company manager | Alexandra Gushin Agosta |
+| dance captain | Benjamin Howes |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | marketing | Scott A Moore |
 | press representative | Sam+Rudy+Media+Relations |
 | production stage manager | Martha Donaldson |
 | stage manager | Tom Reynolds |
+| technical supervisor | Brian Lynch |
 
 ## Orchestra
 
@@ -637,18 +673,10 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Book | Hunter Bell |
-| Dance Captain | Benjamin Howes |
 | Lyrics | Jeff Bowen |
 | Music | Jeff Bowen |
-| Music Arrangements | Larry Pressgrove |
 | Originally Presented in 2004 | New York Musical Theatre Festival |
 | Partially Developed at | The Eugene O'Neill Memorial Theatre Center |
-| Production Photographer | Carol Rosegg |
-| Production Supervisor | Brian Lynch, Theatretech, Inc. |
-| Promotions | HHC Marketing |
-| Technical Supervisor | Brian Lynch |
-| dance captain | Benjamin Howes |
-| technical supervisor | Brian Lynch |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

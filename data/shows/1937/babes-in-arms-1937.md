@@ -596,7 +596,10 @@ people:
     - role: "Producer"
       name: "Dwight Deere Wiman"
       person_id: "25974"
-  crew: []
+  crew:
+    - role: "Production Supervisor"
+      name: "Dwight Deere Wiman"
+      person_id: "25974"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -639,7 +642,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -813,7 +815,9 @@ No guest appearances recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Supervisor | Dwight Deere Wiman |
 
 ## Orchestra
 
@@ -827,7 +831,6 @@ No orchestra credits recorded.
 | Lyrics | Lorenz Hart |
 | Music | Richard Rodgers |
 | Pianist | Adam Carroll, Edgar Fairchild |
-| Production Supervisor | Dwight Deere Wiman |
 | costumes | Helene Pons |
 | pianist | Edgar Fairchild |
 
@@ -852,7 +855,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.

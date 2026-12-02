@@ -432,6 +432,10 @@ people:
       name: "Gordon Lowry Harrell"
       person_id: "41310"
     - department: "music"
+      role: "Music Arrangements"
+      name: "Gordon Lowry Harrell"
+      person_id: "41310"
+    - department: "music"
       role: "Orchestrations"
       name: "Ralph Burns"
       person_id: "91023"
@@ -455,6 +459,22 @@ people:
       role: "Conductor"
       name: "Patrick S Brady"
       person_id: "87255"
+    - department: "writing"
+      role: "conceiver"
+      name: "Chet Walker"
+      person_id: "17577"
+    - department: "writing"
+      role: "Conceiver"
+      name: "Richard Maltby Jr."
+      person_id: "92949"
+    - department: "writing"
+      role: "Conceiver"
+      name: "Chet Walker"
+      person_id: "17577"
+    - department: "writing"
+      role: "Conceiver"
+      name: "Ann Reinking"
+      person_id: "5393"
     - department: "direction"
       role: "choreographer (co-choreographer)"
       name: "Ann Reinking"
@@ -677,6 +697,15 @@ people:
     - role: "general manager"
       name: "Frank P Scardino"
       person_id: "35829"
+    - role: "musical coordinator"
+      name: "John Miller"
+      person_id: "58164"
+    - role: "promotions"
+      name: "Keith Hurd"
+      person_id: "62987"
+    - role: "dance captain"
+      name: "Lainie Sakakura"
+      person_id: "64516"
     - role: "production stage manager"
       name: "Mary Porter Hall"
       person_id: "76188"
@@ -686,6 +715,15 @@ people:
     - role: "press representative"
       name: "Wayne Wolfe"
       person_id: "109632"
+    - role: "Musical Coordinator"
+      name: "John Miller"
+      person_id: "58164"
+    - role: "Dance Captain"
+      name: "Brad Musgrove"
+      person_id: "12579"
+    - role: "Dance Captain"
+      name: "Lainie Sakakura"
+      person_id: "64516"
     - role: "Production Stage Manager"
       name: "Mary Porter Hall"
       person_id: "76188"
@@ -716,6 +754,12 @@ people:
     - role: "Marketing"
       name: "FourFront, Inc."
       person_id: "pbp-fourfrontinc"
+    - role: "Production Photographer"
+      name: "Catherine Ashmore"
+      person_id: "pbp-catherineashmore"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "Production Stage Manager"
       name: "Marybeth Abel"
       person_id: "76381"
@@ -737,6 +781,12 @@ people:
     - role: "Casting"
       name: "Howard Meltzer"
       person_id: "pbp-howardmeltzer"
+    - role: "Dance Captain"
+      name: "Bill Burns"
+      person_id: "11061"
+    - role: "Dance Captain"
+      name: "Angel Creeks"
+      person_id: "pbp-angelcreeks"
     - role: "Assistant to General Manager"
       name: "Bill Klemm"
       person_id: "11179"
@@ -2222,6 +2272,7 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Conductor | Ethyl Will |
 | Conductor | Patrick Brady, Patrick S Brady |
+| Music Arrangements | Gordon Lowry Harrell |
 | Music orchestrated by | Douglas Besterman, Ralph Burns |
 | Musical Director | Patrick Brady, Patrick S Brady |
 | Musical Supervisor | Gordon Lowry Harrell |
@@ -2306,9 +2357,12 @@ No guest appearances recorded.
 | Assistant to General Manager | Bill Klemm |
 | Casting | Amy Schecter, Arnold Mungioli, Howard Meltzer, Stuart Howard |
 | Company Manager | Steve Quinn |
+| Dance Captain | Angel Creeks, Bill Burns, Brad Musgrove, Lainie Sakakura |
 | General Manager | Frank P Scardino, Frank Scardino |
 | Marketing | FourFront, Inc. |
+| Musical Coordinator | John Miller |
 | Press Representative | Mary Bryant, Wayne Wolfe |
+| Production Photographer | Catherine Ashmore, Joan Marcus |
 | Production Stage Manager | Mary Porter Hall, Marybeth Abel |
 | Stage Manager | Lori Lundquist, Mary Harwell |
 | Vice President, Casting and Creative Development, Livent | Arnold J. Mungioli |
@@ -2316,10 +2370,13 @@ No guest appearances recorded.
 | assistant to general manager | Bill Klemm |
 | casting | Amy Schecter |
 | company manager | Steve Quinn |
+| dance captain | Lainie Sakakura |
 | general manager | Frank P Scardino |
 | marketing | Inc. Fourfront |
+| musical coordinator | John Miller |
 | press representative | Wayne Wolfe |
 | production stage manager | Mary Porter Hall |
+| promotions | Keith Hurd |
 
 ## Orchestra
 
@@ -2342,8 +2399,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Artistic Advisor | Gwen Verdon |
-| Conceiver | Ann Reinking, Chet Walker, Richard Maltby Jr. |
-| Dance Captain | Angel Creeks, Bill Burns, Brad Musgrove, Lainie Sakakura |
 | Dance Reconstructions | Brad Musgrove, Lainie Sakakura |
 | Featured Songs ("Big Noise From Winnetka") | Bob Haggart, Ray Bauduc |
 | Featured Songs ("Big Spender", "Rich Man's Frug") | Cy Coleman |
@@ -2388,14 +2443,7 @@ No guest appearances recorded.
 | Featured Songs with Lyrics ("Take Off With Us - Three Pas De Deux") | Frederick K. Tobias |
 | Featured Songs with Lyrics ("There'll Be Some Changes Made") | Billy Higgins |
 | Featured Songs with Lyrics ("Who's Sorry Now?") | Bert Kalmar, Ted Snyder |
-| Music Arrangements | Gordon Lowry Harrell |
-| Musical Coordinator | John Miller |
-| Production Photographer | Catherine Ashmore, Joan Marcus |
 | Synthesizer | Ethyl Will, Jon Werking, Seth Farber |
-| conceiver | Chet Walker |
-| dance captain | Lainie Sakakura |
-| musical coordinator | John Miller |
-| promotions | Keith Hurd |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

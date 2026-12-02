@@ -599,6 +599,9 @@ people:
     - role: "production stage manager"
       name: "Kenneth Porter"
       person_id: "63421"
+    - role: "production supervisor"
+      name: "Mitch Miller"
+      person_id: "81172"
     - role: "general manager"
       name: "Norman E Rothstein"
       person_id: "85396"
@@ -608,6 +611,15 @@ people:
     - role: "stage manager"
       name: "Robert Vandergriff"
       person_id: "94924"
+    - role: "dance captain"
+      name: "Ron Crofoot"
+      person_id: "95610"
+    - role: "Costume Supervisor"
+      name: "Robert Pusilo"
+      person_id: "94686"
+    - role: "Production Supervisor"
+      name: "Mitch Miller"
+      person_id: "81172"
     - role: "Production Stage Manager"
       name: "Kenneth Porter"
       person_id: "63421"
@@ -617,6 +629,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Richard Maxon"
       person_id: "92968"
+    - role: "Dance Captain"
+      name: "Ron Crofoot"
+      person_id: "95610"
     - role: "General Manager"
       name: "Theatre Now, Inc."
       person_id: "pbp-theatrenowinc"
@@ -857,15 +872,20 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | The Blaine Thompson Agency, The Blaine Thompson Company |
 | Assistant Stage Manager | Richard Maxon |
+| Costume Supervisor | Robert Pusilo |
+| Dance Captain | Ron Crofoot |
 | General Manager | Edward H Davis, Norman E Rothstein, Theatre Now, Inc., William C. Cohen |
 | General Press Representative | Betty Lee Hunt Associates, Inc. |
 | Production Stage Manager | Kenneth Porter |
+| Production Supervisor | Mitch Miller |
 | Stage Manager | Robert Vandergriff |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Richard Maxon |
+| dance captain | Ron Crofoot |
 | general manager | Norman E Rothstein |
 | general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Kenneth Porter |
+| production supervisor | Mitch Miller |
 | stage manager | Robert Vandergriff |
 
 ## Orchestra
@@ -878,16 +898,11 @@ No orchestra credits recorded.
 | --- | --- |
 | Based on the play "The Matchmaker" | Thornton Wilder |
 | Book | Michael Stewart |
-| Costume Supervisor | Robert Pusilo |
-| Dance Captain | Ron Crofoot |
 | Dances recreated | Jack Craig |
 | Lyrics | Jerry Herman |
 | Music | Jerry Herman |
 | Produced in Association with | Theatre Now, Inc. |
-| Production Supervisor | Mitch Miller |
 | costumes supervisor | Robert Pusilo |
-| dance captain | Ron Crofoot |
-| production supervisor | Mitch Miller |
 
 ## Box Office
 

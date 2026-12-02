@@ -280,6 +280,9 @@ people:
     - role: "general manager"
       name: "Peter Bogyo"
       person_id: "89032"
+    - role: "technical supervisor"
+      name: "Unitech"
+      person_id: "106378"
     - role: "Production Stage Manager"
       name: "John M Galo"
       person_id: "58017"
@@ -304,6 +307,9 @@ people:
     - role: "Advertising"
       name: "Wilner Advertising"
       person_id: "111871"
+    - role: "Show Promotions"
+      name: "Prism Production Services, LLC"
+      person_id: "pbp-prismproductionservicesllc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -527,11 +533,13 @@ No guest appearances recorded.
 | General Press Representative | Jeffrey Richards Associates |
 | Press Representative | Brett Kristofferson, Caral Craig |
 | Production Stage Manager | John M Galo |
+| Show Promotions | Prism Production Services, LLC |
 | Stage Manager | Kate Broderick |
 | casting | Pat McCorkle |
 | general manager | Peter Bogyo |
 | production stage manager | John M Galo |
 | stage manager | Kate Broderick |
+| technical supervisor | Unitech |
 
 ## Orchestra
 
@@ -548,11 +556,9 @@ No orchestra credits recorded.
 | Photographer | Carol Rosegg |
 | Pre-Broadway Tryout at the Rich Forum | Stamford Center for the Arts |
 | Produced in Association with | Mindy Utay, Steven Rappaport |
-| Show Promotions | Prism Production Services, LLC |
 | Special Effects Design Associate | Dominic McGill |
 | Technical Supervisior | Unitech II, Corp |
 | public relations | Jeffrey Richards Associates |
-| technical supervisor | Unitech |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

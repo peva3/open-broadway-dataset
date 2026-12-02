@@ -494,6 +494,9 @@ people:
     - role: "Associate Producer"
       name: "Joseph Harris"
       person_id: "59656"
+    - role: "Original Presenter"
+      name: "The Goodman Theatre"
+      person_id: "pbp-thegoodmantheatre"
   crew:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -510,12 +513,30 @@ people:
     - role: "company manager"
       name: "Douglas C Baker"
       person_id: "25641"
+    - role: "musical coordinator"
+      name: "Earl Shendell"
+      person_id: "26438"
+    - role: "production photographer"
+      name: "Roger Greenawalt"
+      person_id: "95388"
     - role: "stage manager"
       name: "Ruth E Rinklin"
       person_id: "97133"
     - role: "casting"
       name: "Scott Rudin"
       person_id: "99051"
+    - role: "dance captain"
+      name: "Steven Boockvor"
+      person_id: "101628"
+    - role: "Musical Coordinator"
+      name: "Earl Shendell"
+      person_id: "26438"
+    - role: "Music Preparation Supervisor"
+      name: "Al Miller"
+      person_id: "pbp-almiller"
+    - role: "Music Preparation Supervisor"
+      name: "Mathilde Pincus"
+      person_id: "76532"
     - role: "Production Stage Manager"
       name: "Alan Hall"
       person_id: "1834"
@@ -528,6 +549,9 @@ people:
     - role: "Casting"
       name: "Scott Rudin"
       person_id: "99051"
+    - role: "Dance Captain"
+      name: "Steven Boockvor"
+      person_id: "101628"
     - role: "General Manager"
       name: "Gatchell &amp; Neufeld, Ltd."
       person_id: "pbp-gatchellampneufeldltd"
@@ -537,6 +561,9 @@ people:
     - role: "General Manager"
       name: "Peter Neufeld"
       person_id: "89354"
+    - role: "Assistant to Gatchell & Neufeld"
+      name: "Steven H David"
+      person_id: "101655"
     - role: "Company Manager"
       name: "Douglas C Baker"
       person_id: "25641"
@@ -552,6 +579,9 @@ people:
     - role: "Advertising"
       name: "Ash  LeDonne"
       person_id: "7455"
+    - role: "Production Photographer"
+      name: "Roger Greenawalt"
+      person_id: "95388"
     - role: "General Manager"
       name: "Gatchell & Neufeld, Ltd."
       person_id: "ibdbp-gatchellneufeldltd"
@@ -944,6 +974,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Joseph Harris |
+| Original Presenter | The Goodman Theatre |
 | Producer | Irwin Meyer, Stephen R. Friedman |
 | producer | Irwin Meyer |
 | producer (in association with) | Joseph Harris |
@@ -954,17 +985,25 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Ash  LeDonne |
+| Assistant to Gatchell & Neufeld | Steven H David |
 | Casting | Scott Rudin |
 | Company Manager | Douglas C Baker |
+| Dance Captain | Steven Boockvor |
 | General Manager | Gatchell & Neufeld, Ltd., Gatchell &amp; Neufeld, Ltd., Peter Neufeld, R. Tyler Gatchell, Jr. |
 | General Press Representative | Betty Lee Hunt, Hunt / Pucci Associates, Maria Cristina Pucci |
+| Music Preparation Supervisor | Al Miller, Mathilde Pincus |
+| Musical Coordinator | Earl Shendell |
+| Production Photographer | Roger Greenawalt |
 | Production Stage Manager | Alan Hall |
 | Stage Manager | Richard Elkow, Ruth E Rinklin |
 | advertising | Ash  LeDonne |
 | casting | Scott Rudin |
 | company manager | Douglas C Baker |
+| dance captain | Steven Boockvor |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| musical coordinator | Earl Shendell |
+| production photographer | Roger Greenawalt |
 | production stage manager | Alan Hall |
 | stage manager | Ruth E Rinklin |
 
@@ -978,19 +1017,10 @@ No orchestra credits recorded.
 | --- | --- |
 | Adaptor | Stephen Schwartz |
 | Additional Spanish lyrics | Graciela Daniele, Matt Landers |
-| Assistant to Gatchell & Neufeld | Steven H David |
-| Dance Captain | Steven Boockvor |
 | From the book by | Studs Terkel |
-| Music Preparation Supervisor | Al Miller, Mathilde Pincus |
-| Musical Coordinator | Earl Shendell |
-| Original Presenter | The Goodman Theatre |
 | Original Songs | Craig Carnelia, James Taylor, Mary Rodgers, Micki Grant, Stephen Schwartz, Susan Birkenhead |
-| Production Photographer | Roger Greenawalt |
 | Technical Coordinator | Arthur P Siccardi |
 | associate to ms. white | Martin Allen |
-| dance captain | Steven Boockvor |
-| musical coordinator | Earl Shendell |
-| production photographer | Roger Greenawalt |
 | technical coordinator | Arthur Siccardi |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

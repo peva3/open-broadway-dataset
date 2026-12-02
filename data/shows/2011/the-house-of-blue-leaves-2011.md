@@ -354,6 +354,12 @@ people:
     - role: "company manager"
       name: "Chris Morey"
       person_id: "17745"
+    - role: "dialect coach"
+      name: "Howard Samuelsohn"
+      person_id: "47529"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "stage manager"
       name: "Kelly Beaulieu"
       person_id: "63071"
@@ -366,6 +372,9 @@ people:
     - role: "advertising"
       name: "Inc. Serino Coyne"
       person_id: "99323"
+    - role: "moving light programmer"
+      name: "Timothy F Rogers"
+      person_id: "105052"
     - role: "Production Stage Manager"
       name: "Barclay Stiff"
       person_id: "8440"
@@ -375,6 +384,9 @@ people:
     - role: "Casting"
       name: "Melcap Casting"
       person_id: "78067"
+    - role: "Dialect Coach"
+      name: "Howard Samuelsohn"
+      person_id: "47529"
     - role: "General Manager"
       name: "Marshall B Purdy"
       person_id: "74969"
@@ -751,6 +763,7 @@ No music credits recorded.
 | Advertising | Serino Coyne |
 | Casting | Melcap Casting |
 | Company Manager | Chris Morey |
+| Dialect Coach | Howard Samuelsohn |
 | Digital and Interactive Marketing | AKA |
 | General Manager | Marshall B Purdy |
 | Marketing | AKA |
@@ -760,9 +773,12 @@ No music credits recorded.
 | advertising | Inc. Serino Coyne |
 | casting | Melcap Casting |
 | company manager | Chris Morey |
+| dialect coach | Howard Samuelsohn |
 | general manager | Marshall B Purdy |
+| moving light programmer | Timothy F Rogers |
 | press representative | Boneau  Bryan Brown |
 | production manager | Aurora Productions |
+| production photographer | Joan Marcus |
 | production stage manager | Barclay Stiff |
 | stage manager | Kelly Beaulieu |
 
@@ -774,13 +790,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Dialect Coach | Howard Samuelsohn |
 | General Management | Stuart Thompson Productions |
 | Photographer | Joan Marcus |
 | Production Management | Aurora Productions |
-| dialect coach | Howard Samuelsohn |
-| moving light programmer | Timothy F Rogers |
-| production photographer | Joan Marcus |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

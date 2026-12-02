@@ -950,6 +950,10 @@ people:
       name: "Earl Rogers"
       person_id: "26430"
     - department: "writing"
+      role: "additional material"
+      name: "Beatrice Lillie"
+      person_id: "8829"
+    - department: "writing"
       role: "bookwriter"
       name: "David Rogers"
       person_id: "22205"
@@ -1078,12 +1082,30 @@ people:
     - role: "stage manager"
       name: "Bruce Laffey"
       person_id: "13201"
+    - role: "orchestra personnel manager"
+      name: "Henri Berchmann"
+      person_id: "45892"
     - role: "company manager"
       name: "Morry Efron"
       person_id: "81900"
+    - role: "assistant to mr. du bois (scenery)"
+      name: "Robert Randolph"
+      person_id: "94704"
+    - role: "assistant to mr. du bois (costumes)"
+      name: "Waldo Angelo"
+      person_id: "108780"
     - role: "assistant stage manager"
       name: "William Hellinger"
       person_id: "110837"
+    - role: "Orchestra Personnel Manager"
+      name: "Henri Berchmann"
+      person_id: "45892"
+    - role: "Assistant to Mr. Du Bois (scenery)"
+      name: "Robert Randolph"
+      person_id: "94704"
+    - role: "Assistant to Mr. Du Bois (costumes)"
+      name: "Waldo Angelo"
+      person_id: "108780"
     - role: "Production Stage Manager"
       name: "Milton Stern"
       person_id: "80149"
@@ -1417,13 +1439,19 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | William Hellinger |
+| Assistant to Mr. Du Bois (costumes) | Waldo Angelo |
+| Assistant to Mr. Du Bois (scenery) | Robert Randolph |
 | Company Manager | Morry Efron |
+| Orchestra Personnel Manager | Henri Berchmann |
 | Press Assistant | Bob Feinberg |
 | Press Representative | Anne Sloper, Karl Bernstein, Karl N Bernstein |
 | Production Stage Manager | Milton Stern |
 | Stage Manager | Bruce Laffey |
 | assistant stage manager | William Hellinger |
+| assistant to mr. du bois (costumes) | Waldo Angelo |
+| assistant to mr. du bois (scenery) | Robert Randolph |
 | company manager | Morry Efron |
+| orchestra personnel manager | Henri Berchmann |
 | press assistant | Bob Feinberg |
 | press representative | Anne Sloper |
 | stage manager | Bruce Laffey |
@@ -1437,19 +1465,12 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Additional numbers | Beatrice Lillie |
-| Assistant to Mr. Du Bois (costumes) | Waldo Angelo |
-| Assistant to Mr. Du Bois (scenery) | Robert Randolph |
 | Dance Arrangements | Rene Weigert |
 | Featured Songs | Dee Libbey, Sid Wayne |
 | Featured Songs with Lyrics | Dee Libbey |
 | Lyrics | Carolyn Leigh, Colin Romoff, David Rogers, Dean Fuller, Herman Hupfeld, Howard Dietz, Jack Lawrence, Larry Spier, Marshall Barer, Philip Springer, Richard Myers, Sammy Fain, Tony Velone, Uhpio Minucci |
 | Music | Carolyn Leigh, Colin Romoff, David Rogers, Dean Fuller, Herman Hupfeld, Howard Dietz, Jack Lawrence, Larry Spier, Marshall Barer, Philip Springer, Richard Myers, Sammy Fain, Tony Velone, Uhpio Minucci |
-| Orchestra Personnel Manager | Henri Berchmann |
-| additional material | Beatrice Lillie |
-| assistant to mr. du bois (costumes) | Waldo Angelo |
-| assistant to mr. du bois (scenery) | Robert Randolph |
 | music/lyrics | Tony Velone |
-| orchestra personnel manager | Henri Berchmann |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

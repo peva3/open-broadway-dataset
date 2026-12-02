@@ -238,6 +238,9 @@ people:
     - role: "production stage manager"
       name: "Jack Gianino"
       person_id: "50267"
+    - role: "assistant to ms. christensen"
+      name: "Jonathan Solari"
+      person_id: "59202"
     - role: "general manager"
       name: "Roy Gabay"
       person_id: "96533"
@@ -558,6 +561,7 @@ No guest appearances recorded.
 | Production Stage Manager | Jack Gianino |
 | Stage Manager | Alex Finch |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| assistant to ms. christensen | Jonathan Solari |
 | casting | Barry Moss |
 | company manager | Bruce Klinger |
 | general manager | Roy Gabay |
@@ -580,7 +584,6 @@ No orchestra credits recorded.
 | Photographer | Carol Rosegg |
 | Produced by Arrangement with | The York Theatre Company |
 | Subsequently Presented by | Berkshire Theatre Festival |
-| assistant to ms. christensen | Jonathan Solari |
 | photographer | Carol Rosegg |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

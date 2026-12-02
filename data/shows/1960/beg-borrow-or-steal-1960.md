@@ -457,6 +457,10 @@ people:
       name: "Billy Matthews"
       person_id: "11573"
     - department: "design"
+      role: "settings/costumes/lighting (concept)"
+      name: "Carter Morningstar"
+      person_id: "15198"
+    - department: "design"
       role: "Scenic Design"
       name: "Carter Morningstar"
       person_id: "15198"
@@ -702,6 +706,7 @@ No guest appearances recorded.
 | Lighting Designer | Carter Morningstar |
 | Scenic Design | Carter Morningstar |
 | Scenic Designer | Carter Morningstar |
+| settings/costumes/lighting (concept) | Carter Morningstar |
 
 ## Producing and Management
 
@@ -733,7 +738,6 @@ No orchestra credits recorded.
 | From a story by | Bud Freeman, Marvin Seiger |
 | Lyrics | Bud Freeman |
 | Music | Leon Pober |
-| settings/costumes/lighting (concept) | Carter Morningstar |
 
 ## Box Office
 

@@ -93,6 +93,9 @@ people:
     - role: "general press representative"
       name: "Daniel JP Kellachan"
       person_id: "20954"
+    - role: "assistant to mr. borge"
+      name: "Jim Colias"
+      person_id: "55461"
     - role: "production stage manager"
       name: "Kevin Hickson"
       person_id: "63646"
@@ -257,6 +260,7 @@ No direction and choreography credits recorded.
 | Press Associate | Kevin P McAnarney |
 | Production Stage Manager | Kevin Hickson, Ronald Borge |
 | advertising | Tract Advertising |
+| assistant to mr. borge | Jim Colias |
 | company manager | Dana FX Amendola |
 | general press representative | Daniel JP Kellachan |
 | press associate | Kevin P McAnarney |
@@ -273,7 +277,6 @@ No orchestra credits recorded.
 | Book | Victor Borge |
 | Exclusive Representation | Gurtman &amp; Murtha Associates |
 | Tour Manager | Ronald Borge |
-| assistant to mr. borge | Jim Colias |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

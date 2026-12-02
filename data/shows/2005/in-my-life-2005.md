@@ -477,6 +477,9 @@ people:
       name: "TBF Music Corp"
       person_id: "pbp-tbfmusiccorp"
   crew:
+    - role: "synthesizer programmer"
+      name: "Andrew Barrett"
+      person_id: "4643"
     - role: "production manager"
       name: "Arthur Siccardi"
       person_id: "7303"
@@ -492,6 +495,15 @@ people:
     - role: "assistant stage manager"
       name: "Jason J Carroll"
       person_id: "53138"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
+    - role: "dance captain"
+      name: "Jonathan Groff"
+      person_id: "59143"
+    - role: "musical coordinator"
+      name: "Michael Keller"
+      person_id: "78841"
     - role: "stage manager"
       name: "Nancy Wernick"
       person_id: "83617"
@@ -504,6 +516,15 @@ people:
     - role: "associate company manager"
       name: "Shaun W Moorman"
       person_id: "99578"
+    - role: "automated lighting programmer"
+      name: "Victor Seastone"
+      person_id: "107234"
+    - role: "Synthesizer Programmer"
+      name: "Andrew Barrett"
+      person_id: "4643"
+    - role: "Music Copyist"
+      name: "Anne Kaye"
+      person_id: "5846"
     - role: "Production Manager"
       name: "Arthur P Siccardi"
       person_id: "7224"
@@ -519,6 +540,9 @@ people:
     - role: "Casting"
       name: "Dave Clemmons"
       person_id: "21395"
+    - role: "Dance Captain"
+      name: "Jonathan Groff"
+      person_id: "59143"
     - role: "Company Manager"
       name: "Edward J Nelson"
       person_id: "28009"
@@ -901,23 +925,31 @@ No guest appearances recorded.
 | Associate Company Manager | Shaun Moorman |
 | Casting | Dave Clemmons, Dave Clemmons Casting |
 | Company Manager | Edward J Nelson, Edward Nelson |
+| Dance Captain | Jonathan Groff |
 | General Manager | Devin Keudell, Nina Lannan Associates |
 | General Press Representative | Richard Kornberg &amp; Associates |
 | Marketing | HHC Marketing |
+| Music Copyist | Anne Kaye |
 | Press Agent | Richard Kornberg +Associates |
 | Press Representative | Don Summa, Laura Kaplow-Goldman, Richard Kornberg |
 | Production Manager | Arthur P Siccardi, Arthur Siccardi |
 | Production Stage Manager | Jane Grey, Jane Grey-Jones |
 | Stage Manager | Nancy Wernick |
+| Synthesizer Programmer | Andrew Barrett |
 | advertising | Inc. Serino Coyne |
 | assistant stage manager | Jason J Carroll |
 | associate company manager | Shaun W Moorman |
+| automated lighting programmer | Victor Seastone |
 | casting | Dave Clemmons Casting |
 | company manager | Edward Nelson |
+| dance captain | Jonathan Groff |
 | general manager | Devin Keudell |
+| musical coordinator | Michael Keller |
 | press agent | Richard Kornberg +Associates |
 | production manager | Arthur Siccardi |
+| production photographer | Joan Marcus |
 | stage manager | Nancy Wernick |
+| synthesizer programmer | Andrew Barrett |
 
 ## Orchestra
 
@@ -937,19 +969,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Book | Joseph Brooks |
-| Dance Captain | Jonathan Groff |
 | General Management | Devin Keudell, Nina Lannan Associates |
 | Lyrics | Joseph Brooks |
 | Music | Joseph Brooks |
 | Music Coordinator | Michael Keller |
-| Music Copyist | Anne Kaye |
 | Photographer | Joan Marcus |
-| Synthesizer Programmer | Andrew Barrett |
-| automated lighting programmer | Victor Seastone |
-| dance captain | Jonathan Groff |
-| musical coordinator | Michael Keller |
-| production photographer | Joan Marcus |
-| synthesizer programmer | Andrew Barrett |
 | theatre owner / operator | Irving Berlin |
 
 ## Box Office

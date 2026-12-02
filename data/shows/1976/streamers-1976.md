@@ -278,6 +278,12 @@ people:
     - role: "press representative"
       name: "Faith Greer"
       person_id: "33382"
+    - role: "production photographer"
+      name: "George E Joseph"
+      person_id: "38647"
+    - role: "nysf production supervisor"
+      name: "Jason Steven Cohen"
+      person_id: "53192"
     - role: "nysf general press representative"
       name: "Merle Debuskey"
       person_id: "78261"
@@ -528,7 +534,9 @@ No music credits recorded.
 | nysf general manager | Robert Kamlot |
 | nysf general press representative | Merle Debuskey |
 | nysf production manager | Andrew Mihok |
+| nysf production supervisor | Jason Steven Cohen |
 | press representative | Faith Greer |
+| production photographer | George E Joseph |
 | production stage manager | Nina Seely |
 
 ## Orchestra
@@ -537,10 +545,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| nysf production supervisor | Jason Steven Cohen |
-| production photographer | George E Joseph |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -715,6 +715,10 @@ people:
       role: "adaptation (translation)"
       name: "Lin Manuel Miranda"
       person_id: "67693"
+    - department: "writing"
+      role: "Original Conceiver"
+      name: "Jerome Robbins"
+      person_id: "54836"
     - department: "direction"
       role: "director"
       name: "Arthur Laurents"
@@ -945,6 +949,12 @@ people:
     - role: "general press representative"
       name: "Barlow Hartman Public Relations"
       person_id: "8447"
+    - role: "technical supervisor"
+      name: "Brian Lynch"
+      person_id: "12898"
+    - role: "moving light programmer"
+      name: "David Arch"
+      person_id: "21499"
     - role: "assistant company manager"
       name: "Erica Ezold"
       person_id: "31296"
@@ -954,15 +964,30 @@ people:
     - role: "assistant stage manager"
       name: "Jason Brouillard"
       person_id: "53109"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
+    - role: "fight captain"
+      name: "Joshua Buscher"
+      person_id: "60343"
     - role: "production stage manager"
       name: "Joshua Halperin"
       person_id: "60355"
     - role: "stage manager"
       name: "Lisa Dawn Cave"
       person_id: "67973"
+    - role: "dance captain"
+      name: "Marina Lazzaretto"
+      person_id: "73905"
     - role: "press representative"
       name: "Matt Shea"
       person_id: "76628"
+    - role: "musical coordinator"
+      name: "Michael Keller"
+      person_id: "78841"
+    - role: "assistant dance captain"
+      name: "Michaeljon Slinger"
+      person_id: "79322"
     - role: "advertising"
       name: "Inc. Spotco"
       person_id: "97728"
@@ -978,6 +1003,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "Jason Brouillard"
       person_id: "53109"
+    - role: "Fight Captain"
+      name: "Joshua Buscher"
+      person_id: "60343"
+    - role: "Technical Supervisor"
+      name: "Brian Lynch"
+      person_id: "12898"
     - role: "Casting"
       name: "Stuart Howard"
       person_id: "101838"
@@ -987,6 +1018,12 @@ people:
     - role: "Casting"
       name: "Paul Hardt"
       person_id: "pbp-paulhardt"
+    - role: "Dance Captain"
+      name: "Marina Lazzaretto"
+      person_id: "73905"
+    - role: "Assistant Dance Captain"
+      name: "Michaeljon Slinger"
+      person_id: "79322"
     - role: "General Manager"
       name: "The Charlotte Wilcox Company"
       person_id: "pbp-thecharlottewilcoxcompany"
@@ -1017,6 +1054,12 @@ people:
     - role: "Advertising/Website Design"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
+    - role: "Fight Captain"
+      name: "Wes Hart"
+      person_id: "109734"
     - role: "Press Representative"
       name: "Alyssa Hart"
       person_id: "pbp-alyssahart"
@@ -2365,25 +2408,37 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising/Website Design | SpotCo |
 | Assistant Company Manager | Erica Ezold |
+| Assistant Dance Captain | Michaeljon Slinger |
 | Assistant Stage Manager | Jason Brouillard |
 | Casting | Amy Schecter, Paul Hardt, Stuart Howard |
 | Company Manager | James Lawson |
+| Dance Captain | Marina Lazzaretto |
+| Fight Captain | Joshua Buscher, Wes Hart |
 | General Manager | The Charlotte Wilcox Company |
 | Marketing | Scott A Moore |
 | Press Representative | Alyssa Hart, Barlow Hartman, John Barlow, Matt Shea, Michael Hartman, Wayne Wolfe |
+| Production Photographer | Joan Marcus |
 | Production Stage Manager | Joshua Halperin |
 | Stage Manager | Lisa Dawn Cave |
+| Technical Supervisor | Brian Lynch |
 | advertising | Inc. Spotco |
 | assistant company manager | Erica Ezold |
+| assistant dance captain | Michaeljon Slinger |
 | assistant stage manager | Jason Brouillard |
 | casting | Amy Schecter |
 | company manager | James Lawson |
+| dance captain | Marina Lazzaretto |
+| fight captain | Joshua Buscher |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Barlow Hartman Public Relations |
 | marketing | Scott A Moore |
+| moving light programmer | David Arch |
+| musical coordinator | Michael Keller |
 | press representative | Matt Shea |
+| production photographer | Joan Marcus |
 | production stage manager | Joshua Halperin |
 | stage manager | Lisa Dawn Cave |
+| technical supervisor | Brian Lynch |
 
 ## Orchestra
 
@@ -2422,35 +2477,22 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Dance Captain | Michaeljon Slinger |
 | Book | Arthur Laurents |
-| Dance Captain | Marina Lazzaretto |
-| Fight Captain | Joshua Buscher, Wes Hart |
 | Lyrics | Stephen Sondheim |
 | Music | Leonard Bernstein |
 | Music Coordinator | Michael Keller |
-| Original Conceiver | Jerome Robbins |
-| Production Photographer | Joan Marcus |
 | Production Staff | Actors' Equity Association |
 | Reed 1 | Lawrence Feldman |
 | Reed 2 | Lino Gomez |
 | Reed 3 | Dan Willis |
 | Reed 4 | Adam Kolker |
 | Reed 5 | Gilbert DeJean |
-| Technical Supervisor | Brian Lynch |
 | Translations | Lin Manuel Miranda |
-| assistant dance captain | Michaeljon Slinger |
-| dance captain | Marina Lazzaretto |
-| fight captain | Joshua Buscher |
-| moving light programmer | David Arch |
-| musical coordinator | Michael Keller |
-| production photographer | Joan Marcus |
 | reed 1 | Lawrence Feldman |
 | reed 2 | Lino Gomez |
 | reed 3 | Dan Willis |
 | reed 4 | Adam Kolker |
 | reed 5 | Gilbert DeJean |
-| technical supervisor | Brian Lynch |
 | theatre owner / operator | James M Nederlander |
 
 ## Box Office

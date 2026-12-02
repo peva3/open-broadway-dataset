@@ -143,6 +143,10 @@ people:
       role: "composer"
       name: "Frederic Cohen"
       person_id: "36788"
+    - department: "writing"
+      role: "conceiver"
+      name: "Kurt Jooss"
+      person_id: "64221"
     - department: "direction"
       role: "director"
       name: "Kurt Jooss"
@@ -323,7 +327,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Conception | Kurt Jooss |
 | Music | Frederic Cohen |
-| conceiver | Kurt Jooss |
 
 ## Box Office
 

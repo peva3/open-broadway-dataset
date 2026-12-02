@@ -171,6 +171,9 @@ people:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "technical supervisor"
+      name: "Arthur Siccardi"
+      person_id: "7303"
     - role: "press representative"
       name: "Cromarty and Company"
       person_id: "20059"
@@ -183,12 +186,21 @@ people:
     - role: "company manager"
       name: "Rick Shulman"
       person_id: "93357"
+    - role: "musical coordinator"
+      name: "William Meade"
+      person_id: "111167"
+    - role: "Musical Coordinator"
+      name: "William Meade"
+      person_id: "111167"
     - role: "Production Stage Manager"
       name: "Jim Semmelman"
       person_id: "55554"
     - role: "Stage Manager"
       name: "Marci Glotzer"
       person_id: "72140"
+    - role: "Technical Supervisor"
+      name: "Arthur P Siccardi"
+      person_id: "7224"
     - role: "General Manager"
       name: "Niko Companies, Ltd."
       person_id: "pbp-nikocompaniesltd"
@@ -428,15 +440,19 @@ No guest appearances recorded.
 | Company Manager | Rick Shulman |
 | General Manager | Niko Associates, Inc. (Manny Kladitis, Founder and President), Niko Companies, Ltd. |
 | General Press Representative | Peter Cromarty |
+| Musical Coordinator | William Meade |
 | Press Representative | Alice C. Herrick, Cromarty and Company, Dan Swartz, Peter Cromarty |
 | Production Stage Manager | Jim Semmelman |
 | Stage Manager | Marci Glotzer |
+| Technical Supervisor | Arthur P Siccardi |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Rick Shulman |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| musical coordinator | William Meade |
 | press representative | Cromarty and Company |
 | production stage manager | Jim Semmelman |
 | stage manager | Marci Glotzer |
+| technical supervisor | Arthur Siccardi |
 
 ## Orchestra
 
@@ -453,13 +469,9 @@ No guest appearances recorded.
 | --- | --- |
 | Lyrics | Jerry Herman |
 | Music | Jerry Herman |
-| Musical Coordinator | William Meade |
 | Photographer | Carol Rosegg |
 | Produced in Association with | Magicworks Entertainment, PACE Theatrical Group, Inc. |
 | Set Design | Kenneth Foy |
-| Technical Supervisor | Arthur P Siccardi |
-| musical coordinator | William Meade |
-| technical supervisor | Arthur Siccardi |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

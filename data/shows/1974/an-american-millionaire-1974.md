@@ -173,6 +173,18 @@ people:
     - role: "advertising"
       name: "Blaine Thompson"
       person_id: "11690"
+    - role: "assistant to mr. freedman"
+      name: "Bolen High"
+      person_id: "12367"
+    - role: "production associate"
+      name: "EJ Oshins"
+      person_id: "26292"
+    - role: "assistant to mr. schmidt"
+      name: "John Beatty"
+      person_id: "56872"
+    - role: "production assistant for mr. schmidt"
+      name: "Maxine Klein"
+      person_id: "77490"
     - role: "general press representative"
       name: "Merle Debuskey"
       person_id: "78261"
@@ -182,12 +194,18 @@ people:
     - role: "press representative"
       name: "Susan L Schulman"
       person_id: "102126"
+    - role: "production assistant"
+      name: "Vincent Sorrentino"
+      person_id: "107473"
     - role: "company manager"
       name: "William Conn"
       person_id: "110412"
     - role: "Production Stage Manager"
       name: "Randall Brooks"
       person_id: "91286"
+    - role: "Production Associate"
+      name: "EJ Oshins"
+      person_id: "26292"
     - role: "Company Manager"
       name: "William Conn"
       person_id: "110412"
@@ -360,12 +378,18 @@ No music credits recorded.
 | Company Manager | William Conn |
 | General Press Representative | Merle Debuskey |
 | Press Representative | Susan L Schulman |
+| Production Associate | EJ Oshins |
 | Production Stage Manager | Randall Brooks |
 | Stage Manager | Maxine Taylor |
 | advertising | Blaine Thompson |
+| assistant to mr. freedman | Bolen High |
+| assistant to mr. schmidt | John Beatty |
 | company manager | William Conn |
 | general press representative | Merle Debuskey |
 | press representative | Susan L Schulman |
+| production assistant | Vincent Sorrentino |
+| production assistant for mr. schmidt | Maxine Klein |
+| production associate | EJ Oshins |
 | production stage manager | Randall Brooks |
 
 ## Orchestra
@@ -376,13 +400,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Production Associate | EJ Oshins |
-| assistant to mr. freedman | Bolen High |
-| assistant to mr. schmidt | John Beatty |
 | associate to mr. aronstein | Lawrence Metzler |
-| production assistant | Vincent Sorrentino |
-| production assistant for mr. schmidt | Maxine Klein |
-| production associate | EJ Oshins |
 
 ## Box Office
 

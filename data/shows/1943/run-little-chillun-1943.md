@@ -614,7 +614,10 @@ people:
     - role: "Associated Producer"
       name: "George Jessel"
       person_id: "38940"
-  crew: []
+  crew:
+    - role: "Production Supervisor"
+      name: "Lew Cooper"
+      person_id: "66929"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -657,7 +660,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -834,7 +836,9 @@ No guest appearances recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Supervisor | Lew Cooper |
 
 ## Orchestra
 
@@ -845,7 +849,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Music | Hall Johnson |
-| Production Supervisor | Lew Cooper |
 
 ## Box Office
 
@@ -869,7 +872,6 @@ Run Little Chillun’ recounts the story of Jim Jones, son of a minister of the 
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.

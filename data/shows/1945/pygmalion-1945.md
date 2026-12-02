@@ -214,6 +214,12 @@ people:
     - role: "company manager"
       name: "Chandos Sweet"
       person_id: "15803"
+    - role: "assistant to donald oenslager"
+      name: "Charles Elson"
+      person_id: "16252"
+    - role: "assistant to robert woods"
+      name: "Dorothy Willard"
+      person_id: "25490"
     - role: "general stage manager"
       name: "Moe Hack"
       person_id: "81456"
@@ -432,6 +438,8 @@ No music credits recorded.
 | Production Manager | Robert Woods |
 | Stage Manager | Alfred Boylen |
 | assistant stage manager | Walter Kapp |
+| assistant to donald oenslager | Charles Elson |
+| assistant to robert woods | Dorothy Willard |
 | company manager | Chandos Sweet |
 | general stage manager | Moe Hack |
 | press representative | William Fields |
@@ -446,8 +454,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| assistant to donald oenslager | Charles Elson |
-| assistant to robert woods | Dorothy Willard |
 | theatre operator | Barrymore Theatre Corporation |
 
 ## Box Office

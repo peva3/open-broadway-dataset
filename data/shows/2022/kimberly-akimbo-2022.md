@@ -238,6 +238,18 @@ people:
       name: "Aaron Glick"
       person_id: "pbp-aaronglick"
   crew:
+    - role: "Music Preparation"
+      name: "JoAnn Kane Music Service"
+      person_id: "pbp-joannkanemusicservice"
+    - role: "Music Preparation"
+      name: "Kyle Brenn"
+      person_id: "64252"
+    - role: "Music Preparation"
+      name: "Russell Bartmus"
+      person_id: "pbp-russellbartmus"
+    - role: "Music Preparation"
+      name: "Jessie Rosso"
+      person_id: "pbp-jessierosso"
     - role: "Casting"
       name: "The Telsey Office"
       person_id: "pbp-thetelseyoffice"
@@ -286,6 +298,9 @@ people:
     - role: "Online Marketing"
       name: "Situation Interactive"
       person_id: "100362"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "Stage Manager"
       name: "Dana Williams"
       person_id: "20823"
@@ -1050,8 +1065,10 @@ No guest appearances recorded.
 | Casting | Craig Burns, The Telsey Office |
 | Company Manager | Tyler Siems |
 | General Press Representative | Polk &amp; Co. |
+| Music Preparation | Jessie Rosso, JoAnn Kane Music Service, Kyle Brenn, Russell Bartmus |
 | Online Marketing | Situation Interactive |
 | Press Representative | Emma Bird, Kathryn Weakland, Lauren Duffy, Matt Polk, Tom D'Ambrosio |
+| Production Photographer | Joan Marcus |
 | Production Props Supervisor | Ray Wetmore |
 | Production Stage Manager | Arabella Powell |
 | Stage Manager | Benjamin E.C. Pfister, Dana Williams, Mario-Mars Wolfe |
@@ -1079,9 +1096,7 @@ No guest appearances recorded.
 | Lyrics | David Lindsay Abaire |
 | Music | Jeanine Tesori |
 | Music Coordinator | Antoine Silverman |
-| Music Preparation | Jessie Rosso, JoAnn Kane Music Service, Kyle Brenn, Russell Bartmus |
 | Production Management | Juniper Street Productions |
-| Production Photographer | Joan Marcus |
 | Reed 1 | Ben Kono, Julie Pacheco |
 | Reed 2 | Greg Riley |
 | Video Design | Lucy Mackinnon |

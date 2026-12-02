@@ -482,6 +482,12 @@ people:
     - role: "general manager"
       name: "Allan Williams"
       person_id: "3730"
+    - role: "Music Preparation"
+      name: "Anixter Rice Music Services"
+      person_id: "pbp-anixterricemusicservices"
+    - role: "Dance Captain"
+      name: "Farah Alvin"
+      person_id: "33473"
     - role: "Production Stage Manager"
       name: "Bess Marie Glorioso"
       person_id: "10148"
@@ -533,6 +539,9 @@ people:
     - role: "Marketing"
       name: "Type A Marketing"
       person_id: "106356"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "Stage Manager"
       name: "Katherine Shea"
       person_id: "62381"
@@ -1118,11 +1127,14 @@ No guest appearances recorded.
 | Assistant Stage Manager | Katherine Shea, Melanie T Morgan |
 | Casting | Jay Binder, Jay Binder, CSA, Merri Sugarman, Merri Sugarman, CSA, Tara Rubin, C.S.A., The TRC Company |
 | Company Manager | Thom Clay |
+| Dance Captain | Farah Alvin |
 | General Manager | Allan Williams, Foresight Theatrical |
 | Head Properties Supervisor | Scott Monroe |
 | Marketing | Type A Marketing |
+| Music Preparation | Anixter Rice Music Services |
 | National Press Representative | DKC/O&amp;M |
 | Press Representative | Chelsea Nachman, Molly Barnett, O+M Co, Rick Miramontez, Ryan Ratelle |
+| Production Photographer | Joan Marcus |
 | Production Properties Supervisor | Christopher M. Pantuso |
 | Production Stage Manager | Bess Marie Glorioso |
 | Stage Manager | Ana M Garcia, Katherine Shea |
@@ -1151,15 +1163,12 @@ No guest appearances recorded.
 | Arrangements | Lawrence Yurman |
 | Book | Brian Hargrove |
 | Concept | Barbara Anselmi |
-| Dance Captain | Farah Alvin |
 | General Management | Aaron Lustbader, Alan Wasser, Allan Williams, Foresight Theatrical, Mark Shacket |
 | Lyrics | Brian Hargrove |
 | Music | Barbara Anselmi |
 | Music Direction | Lawrence Yurman |
-| Music Preparation | Anixter Rice Music Services |
 | Orchestra Coordinator | John Miller |
 | Originally Produced by | George Street Playhouse |
-| Production Photographer | Joan Marcus |
 | Technical Supervision | Juniper Street Productions |
 | additional lyrics | Will Randall |
 | book and lyrics | Brian Hargrove |

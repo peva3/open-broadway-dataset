@@ -223,6 +223,10 @@ people:
       role: "lighting designer"
       name: "Jules Fisher"
       person_id: "60857"
+    - department: "design"
+      role: "settings/costumes"
+      name: "Raoul Pène+Du+Bois"
+      person_id: "91409"
   producers:
     - role: "producer"
       name: "L Sladee Brown"
@@ -231,9 +235,15 @@ people:
     - role: "stage manager"
       name: "Casey Walters"
       person_id: "15247"
+    - role: "production associate"
+      name: "Mary Jean Parson"
+      person_id: "75917"
     - role: "press"
       name: "Midori Tsuji"
       person_id: "79523"
+    - role: "production supervisor"
+      name: "Robert Linden"
+      person_id: "94425"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -383,6 +393,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | lighting designer | Jules Fisher |
+| settings/costumes | Raoul Pène+Du+Bois |
 
 ## Producing and Management
 
@@ -395,6 +406,8 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | press | Midori Tsuji |
+| production associate | Mary Jean Parson |
+| production supervisor | Robert Linden |
 | stage manager | Casey Walters |
 
 ## Orchestra
@@ -403,11 +416,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| production associate | Mary Jean Parson |
-| production supervisor | Robert Linden |
-| settings/costumes | Raoul Pène+Du+Bois |
+No other credits credits recorded.
 
 ## Box Office
 

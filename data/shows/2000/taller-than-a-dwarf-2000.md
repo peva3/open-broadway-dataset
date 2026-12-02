@@ -325,6 +325,9 @@ people:
     - role: "press representative"
       name: "Jeffrey Richards Associates"
       person_id: "54339"
+    - role: "technical supervisor"
+      name: "Larry Morley"
+      person_id: "64758"
     - role: "company manager"
       name: "Matt Rimmer"
       person_id: "76620"
@@ -337,6 +340,9 @@ people:
     - role: "Stage Manager"
       name: "William Gilinsky"
       person_id: "110679"
+    - role: "Technical Supervisor"
+      name: "Larry Morley"
+      person_id: "64758"
     - role: "Casting"
       name: "Stuart Howard"
       person_id: "101838"
@@ -599,11 +605,13 @@ No music credits recorded.
 | Press Representative | Brett Kristofferson, Jeffrey Richards Associates, Matthew Brookshire |
 | Production Stage Manager | Jane Grey-Jones |
 | Stage Manager | William Gilinsky |
+| Technical Supervisor | Larry Morley |
 | casting | Amy Schecter |
 | company manager | Matt Rimmer |
 | press representative | Jeffrey Richards Associates |
 | production stage manager | Jane Grey |
 | stage manager | William Gilinsky |
+| technical supervisor | Larry Morley |
 
 ## Orchestra
 
@@ -616,8 +624,6 @@ No orchestra credits recorded.
 | Fight Consultant | Lorenzo Pisoni |
 | Photographer | Joan Marcus |
 | Special Effects | Gregory Meeh |
-| Technical Supervisor | Larry Morley |
-| technical supervisor | Larry Morley |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

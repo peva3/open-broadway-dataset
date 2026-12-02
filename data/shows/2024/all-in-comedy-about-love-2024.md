@@ -334,6 +334,12 @@ people:
       name: "Zachary Baer"
       person_id: "pbp-zacharybaer"
   crew:
+    - role: "Music Preparation"
+      name: "Danielle Gimbal"
+      person_id: "pbp-daniellegimbal"
+    - role: "Music Preparation"
+      name: "Anixter Rice Music Services"
+      person_id: "pbp-anixterricemusicservices"
     - role: "Production Manager"
       name: "Juniper Street Productions"
       person_id: "61541"
@@ -349,6 +355,9 @@ people:
     - role: "Production Props Supervisor"
       name: "JR Goodman"
       person_id: "pbp-jrgoodman"
+    - role: "Vocal Coach"
+      name: "Kate Wilson"
+      person_id: "62142"
     - role: "General Manager"
       name: "Wagner Johnson Productions"
       person_id: "pbp-wagnerjohnsonproductions"
@@ -632,11 +641,13 @@ No guest appearances recorded.
 | General Manager | Megan Curren, Wagner Johnson Productions |
 | General Press Representative | DKC/O&amp;M |
 | Marketing | SpotCo |
+| Music Preparation | Anixter Rice Music Services, Danielle Gimbal |
 | Press Representative | Bailey Everett, Kendall Edwards, Marie Bshara, Rick Miramontez |
 | Production Manager | Juniper Street Productions |
 | Production Props Supervisor | JR Goodman, Ray Wetmore |
 | Production Stage Manager | Scott Rowen |
 | Stage Manager | Sara Gammage |
+| Vocal Coach | Kate Wilson |
 
 ## Orchestra
 
@@ -655,13 +666,11 @@ No guest appearances recorded.
 | Arrangements | Kris Kukul |
 | Illustrator | Emily Flake |
 | Music Coordinator | Anja Wood, Michael Aarons, M² Music |
-| Music Preparation | Anixter Rice Music Services, Danielle Gimbal |
 | Original Music | Stephen Merritt |
 | Social Media | Marathon Digital |
 | Synthesizer Programming | Randy Cohen, Randy Cohen Keyboards |
 | Ukulele | Abigail Bengson |
 | Video Design | Lucy Mackinnon |
-| Vocal Coach | Kate Wilson |
 | Vocals | Abigail Bengson, Shaun Bengson |
 
 ## Box Office

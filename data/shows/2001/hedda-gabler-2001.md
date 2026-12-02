@@ -331,6 +331,9 @@ people:
     - role: "general manager"
       name: "Ltd. 101 Productions"
       person_id: "79"
+    - role: "technical supervisor"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "marketing and promotions"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
@@ -364,6 +367,9 @@ people:
     - role: "Stage Manager"
       name: "Alex Lyu Volckhausen"
       person_id: "2514"
+    - role: "Technical Supervisor"
+      name: "Tech Production Services, Inc."
+      person_id: "pbp-techproductionservicesinc"
     - role: "Casting"
       name: "Amy Christopher"
       person_id: "4348"
@@ -734,6 +740,7 @@ No guest appearances recorded.
 | Press Representative | Aaron Meier, Adrian Bryan Brown, Aperture Public Relations, Boneau  Bryan Brown, Ellen Levene, Jackie Green, Jim Byk |
 | Production Stage Manager | Kelley Kirkpatrick |
 | Stage Manager | Alex Lyu Volckhausen |
+| Technical Supervisor | Tech Production Services, Inc. |
 | advertising | Inc. Serino Coyne |
 | associate general manager | David Auster |
 | casting | Amy Christopher |
@@ -744,6 +751,7 @@ No guest appearances recorded.
 | press representative | Boneau  Bryan Brown |
 | production stage manager | Kelley Kirkpatrick |
 | stage manager | Alex Lyu Volckhausen |
+| technical supervisor | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Orchestra
 
@@ -755,9 +763,7 @@ No orchestra credits recorded.
 | --- | --- |
 | East Coast Premiere | Bay Street Theatre, Huntington Theatre Company, The Williamstown Theatre Festival |
 | Original Music | Peter Golub |
-| Technical Supervisor | Tech Production Services, Inc. |
 | Translation | Anne Charlotte Hanes Harvey |
-| technical supervisor | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

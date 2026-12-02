@@ -595,6 +595,12 @@ people:
       name: "The Kaplan Family Limited Partnership"
       person_id: "pbp-thekaplanfamilylimitedpartnership"
   crew:
+    - role: "Musical Coordinator"
+      name: "John Monaco"
+      person_id: "58182"
+    - role: "Music Copyist"
+      name: "Christopher Deschene"
+      person_id: "pbp-christopherdeschene"
     - role: "Production Stage Manager"
       name: "Beverly Jenkins"
       person_id: "10941"
@@ -604,9 +610,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "Johnny Milani"
       person_id: "58959"
+    - role: "Fight Captain"
+      name: "F Michael Haynie"
+      person_id: "33239"
     - role: "Casting"
       name: "Caparelliotis Casting"
       person_id: "14156"
+    - role: "Dance Captain"
+      name: "Ryan Davis"
+      person_id: "pbp-ryandavis"
+    - role: "Assistant Dance Captain"
+      name: "Mel Charlot"
+      person_id: "78003"
+    - role: "Dialect Coach"
+      name: "Kate Wilson"
+      person_id: "62142"
     - role: "General Manager"
       name: "KL Management"
       person_id: "61676"
@@ -963,13 +981,19 @@ No guest appearances recorded.
 | Advertising | AKA |
 | Advertising/Marketing | AKA |
 | Assistant Company Manager | Anthony McDonald |
+| Assistant Dance Captain | Mel Charlot |
 | Assistant Stage Manager | Johnny Milani |
 | Casting | Caparelliotis Casting |
 | Company Manager | Susan Guszynski |
+| Dance Captain | Ryan Davis |
+| Dialect Coach | Kate Wilson |
+| Fight Captain | F Michael Haynie |
 | General Manager | KL Management, Richard Martini |
 | General Press Representative | Aperture Public Relations |
 | Marketing | AKA |
 | Marketing Outreach Services | Marcia Pendelton, Walk Tall Girl Productions |
+| Music Copyist | Christopher Deschene |
+| Musical Coordinator | John Monaco |
 | Press Associate | Christine Olver |
 | Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Christine Olver, Susanne Tighe |
 | Production Manager | Theatersmith Associates |
@@ -995,16 +1019,10 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Arrangements | Daryl Waters |
-| Assistant Dance Captain | Mel Charlot |
 | Book | Todd Kreidler |
-| Dance Captain | Ryan Davis |
-| Dialect Coach | Kate Wilson |
 | Electronic Music Design | Andrew Barrett |
-| Fight Captain | F Michael Haynie |
 | Fight Direction | Rick Sordelet |
 | Lyrics | Tupac Shakur |
-| Music Copyist | Christopher Deschene |
-| Musical Coordinator | John Monaco |
 | Musical Supervision | Daryl Waters |
 | Production Photography | Joan Marcus |
 | Technical Supervision | Full Stage Productions, LLC |

@@ -487,9 +487,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "B. Bales Karlin"
       person_id: "pbp-bbaleskarlin"
+    - role: "Fight Captain"
+      name: "Daniel Jenkins"
+      person_id: "20959"
     - role: "Casting"
       name: "Daniel Swee"
       person_id: "21074"
+    - role: "Dialect Coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
     - role: "LCT General Manager"
       name: "Jessica Niebanck"
       person_id: "55188"
@@ -511,6 +517,9 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Production Photographer"
+      name: "Paul Kolnik"
+      person_id: "87759"
   orchestra:
     - instrument: "Leadership support provided by The Peter Jay Sharp Foundation's Special Fund for LCT"
       performer: "Peter Jay Sharp"
@@ -1063,6 +1072,8 @@ No music credits recorded.
 | Assistant Stage Manager | B. Bales Karlin, Lisa Ann Chernoff |
 | Casting | Daniel Swee |
 | Company Manager | Bruce Klinger |
+| Dialect Coach | Deborah Hecht |
+| Fight Captain | Daniel Jenkins |
 | LCT Associate General Manager | Meghan Lantzy |
 | LCT Associate Production Manager | Paul Smithyman |
 | LCT General Manager | Jessica Niebanck |
@@ -1070,6 +1081,7 @@ No music credits recorded.
 | LCT Press Assistant | Michael Sanders |
 | LCT Press Associate | Amanda Kaus |
 | LCT Production Manager | Jeff Hamlin |
+| Production Photographer | Paul Kolnik |
 | Stage Manager | Jennifer Rae Moore |
 | general manager | Jessica Niebanck |
 
@@ -1083,9 +1095,6 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Dialect Coach | Deborah Hecht |
-| Fight Captain | Daniel Jenkins |
-| Production Photographer | Paul Kolnik |
 | Set Design | Michael Yeargan |
 | Technical Supervision | Patrick Merryman, William Nagle |
 

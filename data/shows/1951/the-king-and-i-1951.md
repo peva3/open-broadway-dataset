@@ -1056,6 +1056,10 @@ people:
       name: "Irene Sharaff"
       person_id: "48549"
     - department: "design"
+      role: "settings/lighting"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
       role: "Scenic Design"
       name: "Jo Mielziner"
       person_id: "55771"
@@ -1094,6 +1098,9 @@ people:
       name: "Rodgers  Hammerstein"
       person_id: "95297"
   crew:
+    - role: "assistant to miss sharaff"
+      name: "Florence Klotz"
+      person_id: "34110"
     - role: "stage manager"
       name: "Jerome Whyte"
       person_id: "54862"
@@ -1103,18 +1110,36 @@ people:
     - role: "press representative"
       name: "John L Toohey"
       person_id: "57932"
+    - role: "assistant to mr. robbins"
+      name: "June Graham"
+      person_id: "61429"
     - role: "advertising"
       name: "Lawrence Weiner"
       person_id: "65400"
+    - role: "assistant to mr. rodgers"
+      name: "Margot Hopkins"
+      person_id: "72880"
+    - role: "assistant to mr. hammerstein"
+      name: "Mary Steele"
+      person_id: "76267"
     - role: "general press representative"
       name: "Michel Mok"
       person_id: "79358"
     - role: "general manager"
       name: "Morris Jacobs"
       person_id: "81864"
+    - role: "orchestra personnel manager"
+      name: "Sol Gusikoff"
+      person_id: "100468"
     - role: "company manager"
       name: "William G Norton"
       person_id: "110652"
+    - role: "Orchestra Personnel Manager"
+      name: "Sol Gusikoff"
+      person_id: "100468"
+    - role: "Assistant to Mr. Robbins"
+      name: "June Graham"
+      person_id: "61429"
     - role: "Stage Manager"
       name: "Jerome Whyte"
       person_id: "90515"
@@ -1124,6 +1149,12 @@ people:
     - role: "Stage Manager"
       name: "Ruth Mitchell"
       person_id: "97326"
+    - role: "Assistant to Mr. Hammerstein"
+      name: "Mary Steele"
+      person_id: "76267"
+    - role: "Assistant to Mr. Rodgers"
+      name: "Margot Hopkins"
+      person_id: "72880"
     - role: "General Manager"
       name: "Morris Jacobs"
       person_id: "81864"
@@ -2123,6 +2154,7 @@ No guest appearances recorded.
 | Scenic Design | Jo Mielziner |
 | Scenic Designer | Jo Mielziner |
 | costume designer | Irene Sharaff |
+| settings/lighting | Jo Mielziner |
 
 ## Producing and Management
 
@@ -2137,17 +2169,26 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Lawrence Weiner |
 | Assistant Stage Manager | Edward Preston |
+| Assistant to Mr. Hammerstein | Mary Steele |
+| Assistant to Mr. Robbins | June Graham |
+| Assistant to Mr. Rodgers | Margot Hopkins |
 | Casting | John Fearnley |
 | Company Manager | William G Norton |
 | General Manager | Morris Jacobs |
 | General Press Representative | Michel Mok |
+| Orchestra Personnel Manager | Sol Gusikoff |
 | Press Representative | Ben Kornzweig, John L Toohey, Peggy Phillips |
 | Stage Manager | Jerome Whyte, John Cornell, Ruth Mitchell |
 | advertising | Lawrence Weiner |
+| assistant to miss sharaff | Florence Klotz |
+| assistant to mr. hammerstein | Mary Steele |
+| assistant to mr. robbins | June Graham |
+| assistant to mr. rodgers | Margot Hopkins |
 | casting | John Fearnley |
 | company manager | William G Norton |
 | general manager | Morris Jacobs |
 | general press representative | Michel Mok |
+| orchestra personnel manager | Sol Gusikoff |
 | press representative | John L Toohey |
 | stage manager | Jerome Whyte |
 
@@ -2159,22 +2200,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant to Mr. Hammerstein | Mary Steele |
-| Assistant to Mr. Robbins | June Graham |
-| Assistant to Mr. Rodgers | Margot Hopkins |
 | Ballet Arrangements | Trude Rittman |
 | Based on the Novel <i>Anna and the King of Siam</i> | Margaret Landon |
 | Book | Oscar Hammerstein II |
 | Lyrics | Oscar Hammerstein II |
 | Music | Richard Rodgers |
-| Orchestra Personnel Manager | Sol Gusikoff |
-| assistant to miss sharaff | Florence Klotz |
-| assistant to mr. hammerstein | Mary Steele |
-| assistant to mr. robbins | June Graham |
-| assistant to mr. rodgers | Margot Hopkins |
 | dance arrangements (ballet) | Trude Rittman |
-| orchestra personnel manager | Sol Gusikoff |
-| settings/lighting | Jo Mielziner |
 | theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner | The Shubert Organization |
 

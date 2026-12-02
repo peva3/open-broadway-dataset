@@ -392,6 +392,10 @@ people:
       role: "Orchestrations"
       name: "Robert Ginzler"
       person_id: "94155"
+    - department: "music"
+      role: "Music Arrangements"
+      name: "Patrick Vaccariello"
+      person_id: "87266"
     - department: "direction"
       role: "Director"
       name: "Arthur Laurents"
@@ -497,7 +501,25 @@ people:
       name: "Jack Viertel"
       person_id: "50719"
   crew:
+    - role: "Musical Coordinator"
+      name: "Seymour Red Press"
+      person_id: "99389"
+    - role: "Synthesizer Programmer"
+      name: "Randy Cohen"
+      person_id: "91355"
+    - role: "Music Preparation/Music Copying"
+      name: "Anixter Rice Music Services"
+      person_id: "pbp-anixterricemusicservices"
+    - role: "Assistant to Martin Pakledinaz"
+      name: "Sarah Cubbage"
+      person_id: "98709"
+    - role: "Assistant to Martin Pakledinaz"
+      name: "Tescia Seufferlein"
+      person_id: "pbp-tesciaseufferlein"
     - role: "Production Manager"
+      name: "Juniper Street Productions"
+      person_id: "61541"
+    - role: "Technical Supervisor"
       name: "Juniper Street Productions"
       person_id: "61541"
     - role: "Production Stage Manager"
@@ -515,6 +537,9 @@ people:
     - role: "Casting"
       name: "Jay Binder"
       person_id: "53242"
+    - role: "Dance Captain"
+      name: "Bill Bateman"
+      person_id: "11036"
     - role: "General Manager"
       name: "Richard Frankel Productions"
       person_id: "92732"
@@ -1355,6 +1380,7 @@ No guest appearances recorded.
 | Associate Conductor | Jeffrey Harris |
 | Associate Musical Director | Jeffrey Harris |
 | Conductor | Patrick Vaccariello |
+| Music Arrangements | Patrick Vaccariello |
 | Musical Director | Patrick Vaccariello |
 | Orchestrations | Robert Ginzler, Sid Ramin |
 
@@ -1399,16 +1425,22 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Serino Coyne |
 | Assistant Stage Manager | Nancy Elizabeth Vest, Tom Capps |
+| Assistant to Martin Pakledinaz | Sarah Cubbage, Tescia Seufferlein |
 | Associate Company Manager | Townsend Teague |
 | Casting | Jay Binder |
 | Company Manager | Sammy Ledbetter |
+| Dance Captain | Bill Bateman |
 | General Manager | Laura Green, Richard Frankel Productions |
 | General Press Representative | Barlow Hartman |
+| Music Preparation/Music Copying | Anixter Rice Music Services |
+| Musical Coordinator | Seymour Red Press |
 | Press Representative | John Barlow, Melissa Bixler, Michael Hartman, Ryan Ratelle |
 | Production Manager | Juniper Street Productions |
 | Production Stage Manager | Craig Jacobs |
 | Promotions/Marketing | Broadway Print And+Mail |
 | Stage Manager | Gary Mickelson |
+| Synthesizer Programmer | Randy Cohen |
+| Technical Supervisor | Juniper Street Productions |
 
 ## Orchestra
 
@@ -1433,21 +1465,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant to Martin Pakledinaz | Sarah Cubbage, Tescia Seufferlein |
 | Based on the Presentation by | New York City Center Encores! |
 | Book | Arthur Laurents |
-| Dance Captain | Bill Bateman |
 | Lyrics | Stephen Sondheim |
 | Music | Jule Styne |
-| Music Arrangements | Patrick Vaccariello |
-| Music Preparation/Music Copying | Anixter Rice Music Services |
-| Musical Coordinator | Seymour Red Press |
 | Original Dance Arrangements | John Kander |
 | Photographer | Paul Kolnik |
 | Rehearsal Pianist | Jim Laev |
 | Suggested by the memoirs of | Gypsy Rose Lee |
-| Synthesizer Programmer | Randy Cohen |
-| Technical Supervisor | Juniper Street Productions |
 
 ## Box Office
 

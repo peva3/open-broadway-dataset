@@ -290,6 +290,9 @@ people:
     - role: "Properties Supervisor"
       name: "Jessica Zivny"
       person_id: "pbp-jessicazivny"
+    - role: "Dialect & Vocal Coach"
+      name: "Dawn-Elin Fraser"
+      person_id: "pbp-dawnelinfraser"
     - role: "Interim General Manager, Manhattan Theatre Club"
       name: "Matthew W Krawiec"
       person_id: "76787"
@@ -680,6 +683,7 @@ No music credits recorded.
 | Advertising | Serino Coyne |
 | Casting | Caparelliotis Casting, Erica A. Hart, Kelly Gillespie |
 | Company Manager | Michelle Tamagawa |
+| Dialect & Vocal Coach | Dawn-Elin Fraser |
 | General Press Representative | Aperture Public Relations |
 | Interim General Manager, Manhattan Theatre Club | Matthew W Krawiec |
 | Press Representative | Amy Kass, Chris Boneau, Colleen Donahue, Michelle Farabaugh |
@@ -697,7 +701,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Artistic Advisor, Manhattan Theatre Club | Kwame Kwei Armah |
-| Dialect & Vocal Coach | Dawn-Elin Fraser |
 | Intimacy Coordinator | David Anzuelo |
 | Nail Consultant | Kirk Cambridge-Del Pesche |
 | Original Music | Justin Ellington |

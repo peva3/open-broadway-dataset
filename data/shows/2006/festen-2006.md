@@ -345,15 +345,24 @@ people:
     - role: "company manager"
       name: "Brig Berney"
       person_id: "12997"
+    - role: "vocal coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
     - role: "marketing"
       name: "Hugh Hysell Communications"
       person_id: "47681"
     - role: "general manager"
       name: "Jim Brandeberry"
       person_id: "55446"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "advertising"
       name: "Jon Bierman"
       person_id: "59010"
+    - role: "technical supervisor"
+      name: "Larry Morley"
+      person_id: "64758"
     - role: "production stage manager"
       name: "Michael McGoff"
       person_id: "78968"
@@ -366,9 +375,18 @@ people:
     - role: "Production Stage Manager"
       name: "Michael McGoff"
       person_id: "78968"
+    - role: "Fight Captain"
+      name: "Michael McGoff"
+      person_id: "78968"
     - role: "Stage Manager"
       name: "Richard Rauscher"
       person_id: "93074"
+    - role: "Vocal Coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
+    - role: "Technical Supervisor"
+      name: "Larry Morley"
+      person_id: "64758"
     - role: "Casting"
       name: "Jim Carnahan"
       person_id: "55454"
@@ -396,6 +414,9 @@ people:
     - role: "Advertising"
       name: "Eliran Murphy Group"
       person_id: "pbp-eliranmurphygroup"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "General Manager"
       name: "Alan Wasser Associates"
       person_id: "1954"
@@ -664,19 +685,26 @@ No guest appearances recorded.
 | Advertising | Eliran Murphy Group, Jon Bierman, The Eliran Murphy Group, Ltd. |
 | Casting | Jim Carnahan |
 | Company Manager | Brig Berney |
+| Fight Captain | Michael McGoff |
 | General Manager | Alan Wasser Associates, Jim Brandeberry |
 | General Press Representative | The Publicity Office |
 | Marketing | HHC Marketing, Hugh Hysell Communications |
 | Press Representative | Bob Fennell, Candi Adams, Marc Thibodeau, Michael S Borowski, The Publicity Office |
+| Production Photographer | Joan Marcus |
 | Production Stage Manager | Michael McGoff |
 | Stage Manager | Richard Rauscher |
+| Technical Supervisor | Larry Morley |
+| Vocal Coach | Deborah Hecht |
 | advertising | Jon Bierman |
 | company manager | Brig Berney |
 | general manager | Jim Brandeberry |
 | marketing | Hugh Hysell Communications |
 | press representative | The Publicity Office |
+| production photographer | Joan Marcus |
 | production stage manager | Michael McGoff |
 | stage manager | Richard Rauscher |
+| technical supervisor | Larry Morley |
+| vocal coach | Deborah Hecht |
 
 ## Orchestra
 
@@ -688,21 +716,14 @@ No orchestra credits recorded.
 | --- | --- |
 | Dogme Original Film/Play | Bo Hr. Hansen, Mogens Rukov, Thomas Vinterberg |
 | Dramatization | David Eldridge |
-| Fight Captain | Michael McGoff |
 | Fight Coordinator | Michael G Chin |
 | General Management | Alan Wasser Associates, Jim Brandeberry |
 | Music | Orlando Gough |
 | Originating Theatre | The Almeida Theatre |
-| Production Photographer | Joan Marcus |
 | Production Staff | Actors' Equity Association |
 | Set Design | Ian MacNeil |
-| Technical Supervisor | Larry Morley |
-| Vocal Coach | Deborah Hecht |
 | fight coordinator | Michael G Chin |
-| production photographer | Joan Marcus |
-| technical supervisor | Larry Morley |
 | theatre owner / operator | Irving Berlin |
-| vocal coach | Deborah Hecht |
 
 ## Box Office
 

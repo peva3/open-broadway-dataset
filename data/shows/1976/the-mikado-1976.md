@@ -371,9 +371,15 @@ people:
       name: "D'Oyly Carte Opera Company"
       person_id: "pbp-doylycarteoperacompany"
   crew:
+    - role: "production supervisor"
+      name: "Ben Janney"
+      person_id: "9220"
     - role: "advertising"
       name: "Blaine Thompson"
       person_id: "11690"
+    - role: "production assistant"
+      name: "Kim Sellon"
+      person_id: "63820"
     - role: "general press representative"
       name: "Marilynn LeVine"
       person_id: "73889"
@@ -383,6 +389,15 @@ people:
     - role: "company manager"
       name: "Susan Gustafson"
       person_id: "102100"
+    - role: "Production Supervisor"
+      name: "Ben Janney"
+      person_id: "9220"
+    - role: "Production Assistant"
+      name: "Sandra Mandel"
+      person_id: "98496"
+    - role: "Production Assistant"
+      name: "Kim Sellon"
+      person_id: "63820"
     - role: "General Manager"
       name: "Nelle Nugent"
       person_id: "84247"
@@ -600,10 +615,14 @@ No guest appearances recorded.
 | General Manager | Nelle Nugent |
 | General Manager for Bridget D'Oyly Carte Ltd | Frederic Lloyd |
 | General Press Representative | Marilynn LeVine, Michael Alpert |
+| Production Assistant | Kim Sellon, Sandra Mandel |
+| Production Supervisor | Ben Janney |
 | advertising | Blaine Thompson |
 | company manager | Susan Gustafson |
 | general manager | Nelle Nugent |
 | general press representative | Marilynn LeVine |
+| production assistant | Kim Sellon |
+| production supervisor | Ben Janney |
 
 ## Orchestra
 
@@ -616,12 +635,8 @@ No orchestra credits recorded.
 | Music | Sir Arthur Sullivan |
 | Orchestra Contractor | Mel Rodnon |
 | Produced by Arrangement with | D'Oyly Carte Opera Company, Dame Bridget D'Oyly Carte |
-| Production Assistant | Kim Sellon, Sandra Mandel |
-| Production Supervisor | Ben Janney |
 | Property Man | Barry-Robert Molitch |
 | orchestra contractor | Mel Rodnon |
-| production assistant | Kim Sellon |
-| production supervisor | Ben Janney |
 | theatre owner / operator | Gerard Oestreicher |
 
 ## Box Office

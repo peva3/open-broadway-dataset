@@ -337,6 +337,14 @@ people:
       role: "Orchestrations"
       name: "Marc Blitzstein"
       person_id: "71981"
+    - department: "music"
+      role: "Composer"
+      name: "Marc Blitzstein"
+      person_id: "71981"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Marc Blitzstein"
+      person_id: "71981"
     - department: "writing"
       role: "source material (based on play)"
       name: "Lillian Hellman"
@@ -351,6 +359,14 @@ people:
       person_id: "71981"
     - department: "writing"
       role: "Libretto Based On \"The Little Foxes\""
+      name: "Lillian Hellman"
+      person_id: "67412"
+    - department: "writing"
+      role: "Libretto by"
+      name: "Marc Blitzstein"
+      person_id: "71981"
+    - department: "writing"
+      role: "Libretto based on \"The Little Foxes\" by"
       name: "Lillian Hellman"
       person_id: "67412"
     - department: "direction"
@@ -369,6 +385,10 @@ people:
       role: "Choreographer"
       name: "Anna Sokolow"
       person_id: "5696"
+    - department: "direction"
+      role: "Director"
+      name: "Robert Lewis"
+      person_id: "94419"
     - department: "design"
       role: "Scenic Design"
       name: "Horace Armistead"
@@ -379,6 +399,18 @@ people:
       person_id: "3554"
     - department: "design"
       role: "Lighting Design"
+      name: "Charles Elson"
+      person_id: "16252"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Horace Armistead"
+      person_id: "47264"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Aline Bernstein"
+      person_id: "3554"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Charles Elson"
       person_id: "16252"
   producers:
@@ -645,9 +677,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Marc Blitzstein |
 | Conductor | Maurice Abravanel |
 | Musical Director | Maurice Abravanel |
 | Orchestrations | Marc Blitzstein |
+| Orchestrator | Marc Blitzstein |
 | conductor | Maurice Abravanel |
 
 ## Direction and Choreography
@@ -655,6 +689,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | Anna Sokolow |
+| Director | Robert Lewis |
 | Staging | Robert Lewis |
 | director | Robert Lewis |
 | director (staging) | Robert Lewis |
@@ -664,8 +699,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Aline Bernstein |
+| Costume Designer | Aline Bernstein |
 | Lighting Design | Charles Elson |
+| Lighting Designer | Charles Elson |
 | Scenic Design | Horace Armistead |
+| Scenic Designer | Horace Armistead |
 
 ## Producing and Management
 
@@ -755,6 +793,7 @@ Flags: `no-understudies`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/regina-2130): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

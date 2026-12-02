@@ -124,6 +124,10 @@ people:
       name: "Joshua Logan"
       person_id: "60363"
     - department: "design"
+      role: "settings/lighting"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
       role: "costume designer"
       name: "\"ii\" Robert Mackintosh"
       person_id: "94480"
@@ -265,6 +269,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | costume designer | "ii" Robert Mackintosh |
+| settings/lighting | Jo Mielziner |
 
 ## Producing and Management
 
@@ -282,9 +287,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| settings/lighting | Jo Mielziner |
+No other credits credits recorded.
 
 ## Box Office
 

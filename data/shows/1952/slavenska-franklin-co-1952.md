@@ -254,6 +254,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Figure of Desire \"A Streetcar Named Desire\""
+      performer: "Lee Becker"
+      person_id: "ibdbp-leebecker"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -288,6 +295,14 @@ people:
       person_id: "pbp-raymondwright"
     - department: "music"
       role: "Music Orchestrator"
+      name: "Otto Frolich"
+      person_id: "86347"
+    - department: "music"
+      role: "\"A Streetcar Named Desire\" music adapted and orchestrated by"
+      name: "Raymond Wright"
+      person_id: "pbp-raymondwright"
+    - department: "music"
+      role: "Orchestrator"
       name: "Otto Frolich"
       person_id: "86347"
     - department: "direction"
@@ -326,6 +341,22 @@ people:
       role: "\"Danse Arbe\" and \"The Nutcracker Suite\" Choreographer"
       name: "Mme. La Meri"
       person_id: "pbp-mmelameri"
+    - department: "direction"
+      role: "\"Portrait of a Ballerina\" choreography by"
+      name: "Mia Slavenska"
+      person_id: "78386"
+    - department: "direction"
+      role: "\"A Streetcar Named Desire\" choreography by"
+      name: "Valerie Bettis"
+      person_id: "106579"
+    - department: "direction"
+      role: "\"The Nutcracker Suite\" choreography by"
+      name: "Lev Ivanov"
+      person_id: "pbp-levivanov"
+    - department: "direction"
+      role: "\"Danse Arbe\" from \"The Nutcracker Suite\" choreographed by"
+      name: "Mme. La Meri"
+      person_id: "pbp-mmelameri"
     - department: "design"
       role: "wig designer"
       name: "Ira Senz"
@@ -336,6 +367,10 @@ people:
       person_id: "89287"
     - department: "design"
       role: "Wig Design"
+      name: "Ira Senz"
+      person_id: "48371"
+    - department: "design"
+      role: "Wig Designer"
       name: "Ira Senz"
       person_id: "48371"
   producers:
@@ -457,6 +492,7 @@ No pre-Broadway engagement recorded.
 | Figure of Desire | Gene Gavin |
 | Figure of Desire | Lee Theodore |
 | Figure of Desire | Lolita San Miguel |
+| Figure of Desire "A Streetcar Named Desire" | Lee Becker |
 | Figure of Desire; Mask; The Man From Upstairs; Trepak | Ronald Colton |
 | Figure of Desire; Waltz of the Flowers | Sally Streets |
 | Maestro | Frederic Franklin |
@@ -494,11 +530,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | "A Streetcar Named Desire" Music Adaptation and Orchestrations | Raymond Wright |
+| "A Streetcar Named Desire" music adapted and orchestrated by | Raymond Wright |
 | Ballet Orchestra Conductor | Otto Frolich |
 | Composer "A Streetcar Named Desire" | Alex North |
 | Composer "The Nutcracker Suite" | Peter Ilyich Tchaikovsky |
 | Composer "Variations on a Nursery Rhyme" | Ernst von Dohnanyi |
 | Music Orchestrator | Otto Frolich |
+| Orchestrator | Otto Frolich |
 | composer | Ernst von Dohnanyi |
 | orchestrator | Otto Frolich |
 
@@ -507,10 +545,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | "A Streetcar Named Desire" Choreographer | Valerie Bettis |
+| "A Streetcar Named Desire" choreography by | Valerie Bettis |
 | "Danse Arbe" and "The Nutcracker Suite" Choreographer | Mme. La Meri |
+| "Danse Arbe" from "The Nutcracker Suite" choreographed by | Mme. La Meri |
 | "Portrait of a Ballerina" Choreographer | Mia Slavenska |
+| "Portrait of a Ballerina" choreography by | Mia Slavenska |
 | "The Nutcracker Suite" Choreographer | Lev Ivanov |
 | "The Nutcracker Suite" Re-Staging | Frederic Franklin, Mia Slavenska |
+| "The Nutcracker Suite" choreography by | Lev Ivanov |
 | Artistic Director | Frederic Franklin, Mia Slavenska |
 | artistic director | Mia Slavenska |
 
@@ -519,6 +561,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Wig Design | Ira Senz |
+| Wig Designer | Ira Senz |
 | production designer | Peter Larkin |
 | wig designer | Ira Senz |
 
@@ -587,3 +630,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/slavenska-franklin-co-2369): opening-night credits, orchestra and understudies.

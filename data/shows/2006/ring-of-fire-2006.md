@@ -360,6 +360,14 @@ people:
       role: "source material (based on music)"
       name: "Johnny Cash"
       person_id: "58915"
+    - department: "writing"
+      role: "conceiver"
+      name: "William Meade"
+      person_id: "111167"
+    - department: "writing"
+      role: "Conceiver"
+      name: "William Meade"
+      person_id: "111167"
     - department: "direction"
       role: "choreographer"
       name: "Lisa Shriver"
@@ -617,15 +625,27 @@ people:
     - role: "general manager"
       name: "Brannon Wiles"
       person_id: "12689"
+    - role: "technical supervisor"
+      name: "Brian Lynch"
+      person_id: "12898"
     - role: "casting"
       name: "Dave Clemmons Casting"
       person_id: "21396"
+    - role: "moving light programmer"
+      name: "David Arch"
+      person_id: "21499"
     - role: "associate general manager"
       name: "Jamie Tyrol"
       person_id: "52366"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "production stage manager"
       name: "Mark Dobrow"
       person_id: "74617"
+    - role: "associate technical supervisor"
+      name: "Matt Maraffi"
+      person_id: "76604"
     - role: "assistant stage manager"
       name: "Nancy Elizabeth Vest"
       person_id: "83471"
@@ -647,6 +667,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "Nancy Elizabeth Vest"
       person_id: "83471"
+    - role: "Technical Supervisor"
+      name: "Brian Lynch"
+      person_id: "12898"
+    - role: "Technical Supervisor"
+      name: "Theatretech, Inc."
+      person_id: "pbp-theatretechinc"
+    - role: "Associate Technical Supervisor"
+      name: "Matt Maraffi"
+      person_id: "76604"
     - role: "Casting"
       name: "Dave Clemmons"
       person_id: "21395"
@@ -1000,6 +1029,7 @@ No guest appearances recorded.
 | Associate Casting | Sara Schatz |
 | Associate Company Manager | Adam J Miller |
 | Associate General Manager | Jamie Tyrol |
+| Associate Technical Supervisor | Matt Maraffi |
 | Casting | Dave Clemmons, Dave Clemmons Casting |
 | Company Manager | Susan Bell |
 | General Manager | Brannon Wiles, Snug Harbor Productions, Steven Chaikelson |
@@ -1007,18 +1037,23 @@ No guest appearances recorded.
 | Press Representative | Aperture Public Relations, Boneau  Bryan Brown, Chris Boneau, Jessica Johnson, Matt Polk, Shanna Marcus |
 | Production Stage Manager | Mark Dobrow |
 | Stage Manager | Beverly Jenkins |
+| Technical Supervisor | Brian Lynch, Theatretech, Inc. |
 | Web Design and Online Marketing Strategy | Situation Interactive |
 | advertising | Inc. Spotco |
 | assistant stage manager | Nancy Elizabeth Vest |
 | associate casting | Sarah Schatz |
 | associate company manager | Adam Miller |
 | associate general manager | Jamie Tyrol |
+| associate technical supervisor | Matt Maraffi |
 | casting | Dave Clemmons Casting |
 | company manager | Susan Bell |
 | general manager | Brannon Wiles |
+| moving light programmer | David Arch |
 | press representative | Boneau  Bryan Brown |
+| production photographer | Joan Marcus |
 | production stage manager | Mark Dobrow |
 | stage manager | Beverly Jenkins |
+| technical supervisor | Brian Lynch |
 
 ## Orchestra
 
@@ -1029,8 +1064,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Additional Arrangements & Music Continuity | Dale M. Herr, Jeff Lisenby |
-| Associate Technical Supervisor | Matt Maraffi |
-| Conceiver | William Meade |
 | Creator | Richard Maltby Jr. |
 | First Presented at | The Studio Arena Theatre |
 | General Management | Brannon Wiles, Snug Harbor Productions, Steven Chaikelson |
@@ -1039,13 +1072,7 @@ No orchestra credits recorded.
 | Producing Associate | Doug MacArthur |
 | Rehearsal Pianist | Jo Lynn Burks |
 | Scenic Production Design | Neil Patel |
-| Technical Supervisor | Brian Lynch, Theatretech, Inc. |
-| associate technical supervisor | Matt Maraffi |
-| conceiver | William Meade |
-| moving light programmer | David Arch |
 | producing associate | Doug MacArthur |
-| production photographer | Joan Marcus |
-| technical supervisor | Brian Lynch |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

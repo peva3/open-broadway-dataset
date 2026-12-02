@@ -255,12 +255,21 @@ people:
     - role: "assistant stage manager"
       name: "Earl Sydnor"
       person_id: "26444"
+    - role: "assistant to theoni aldredge"
+      name: "Harry Curtis"
+      person_id: "43876"
     - role: "press representative"
       name: "Harry Nigro"
       person_id: "44273"
+    - role: "assistant to alan schneider"
+      name: "Joy Small"
+      person_id: "60469"
     - role: "general press representative"
       name: "Lee Solters"
       person_id: "65735"
+    - role: "assistant to mr. mielziner"
+      name: "Leor C Warner"
+      person_id: "66574"
     - role: "production stage manager"
       name: "Paul A Foley"
       person_id: "87405"
@@ -499,6 +508,9 @@ No music credits recorded.
 | Stage Manager | William Callan |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Earl Sydnor |
+| assistant to alan schneider | Joy Small |
+| assistant to mr. mielziner | Leor C Warner |
+| assistant to theoni aldredge | Harry Curtis |
 | company manager | Peter Neufeld |
 | general manager | Robert Kamlot |
 | general press representative | Lee Solters |
@@ -515,9 +527,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced in association with | Doris Vidor |
-| assistant to alan schneider | Joy Small |
-| assistant to mr. mielziner | Leor C Warner |
-| assistant to theoni aldredge | Harry Curtis |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

@@ -545,12 +545,21 @@ people:
     - role: "general manager"
       name: "Leo K Cohen"
       person_id: "66092"
+    - role: "music contractor"
+      name: "Morty Bullman"
+      person_id: "81959"
     - role: "stage manager"
       name: "Tracy Crum"
       person_id: "106066"
     - role: "casting"
       name: "Warren Pincus"
       person_id: "109544"
+    - role: "Music Contractor"
+      name: "Morty Bullman"
+      person_id: "81959"
+    - role: "Dance Captain"
+      name: "Ken Leigh Rogers"
+      person_id: "63184"
     - role: "Production Stage Manager"
       name: "Harold Goldfaden"
       person_id: "43288"
@@ -1074,9 +1083,11 @@ No guest appearances recorded.
 | Advertising | LeDonne  Wilner, LeDonne &amp; Wilner |
 | Assistant Stage Manager | Jim Semmelman |
 | Casting | Warren Pincus |
+| Dance Captain | Ken Leigh Rogers |
 | General Manager | Leo K Cohen |
 | General Press Representative | Joshua Ellis |
 | Marketing Consultant | Delphine Lester |
+| Music Contractor | Morty Bullman |
 | Production Stage Manager | Harold Goldfaden |
 | Stage Manager | Tracy Crum |
 | advertising | LeDonne  Wilner |
@@ -1085,6 +1096,7 @@ No guest appearances recorded.
 | general manager | Leo K Cohen |
 | general press representative | Joshua Ellis |
 | marketing consultant | Delphine Lester |
+| music contractor | Morty Bullman |
 | production stage manager | Harold Goldfaden |
 | stage manager | Tracy Crum |
 
@@ -1137,19 +1149,16 @@ No guest appearances recorded.
 | Conception | Dan Siretta |
 | Concert Mistress | Suzanne Ornstein |
 | Dance Arrangements | Donald Johnston |
-| Dance Captain | Ken Leigh Rogers |
 | Duo Pianist | Donald Johnston, Robert Colston |
 | Inspired by a production at | The Goodspeed Opera House |
 | Inspired by production at | Birmingham Theatre |
 | Lyrics | Ira Gershwin |
 | Music | George Gershwin |
-| Music Contractor | Morty Bullman |
 | Reed I | Les Scott |
 | Reed II | John J Moses |
 | Reed III | Rick Heckman |
 | Reed IV | Eugene Scholtens |
 | concert mistress | Suzanne Ornstein |
-| music contractor | Morty Bullman |
 | reed i | Les Scott |
 | reed ii | John J Moses |
 | reed iii | Rick Heckman |

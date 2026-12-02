@@ -635,9 +635,15 @@ people:
     - role: "associate general manager"
       name: "Charlotte W Wilcox"
       person_id: "17391"
+    - role: "assistant to miss de mille"
+      name: "\"ii\" David Evans"
+      person_id: "21714"
     - role: "assistant stage manager"
       name: "David Rosenberg"
       person_id: "22213"
+    - role: "dialect coach"
+      name: "Elizabeth Smith"
+      person_id: "29754"
     - role: "general press representative"
       name: "Fred Nathan"
       person_id: "36567"
@@ -650,9 +656,15 @@ people:
     - role: "production stage manager"
       name: "Joe Lorden"
       person_id: "56387"
+    - role: "dance captain"
+      name: "John Giffin"
+      person_id: "57552"
     - role: "press representative"
       name: "Louise Weiner Ment"
       person_id: "69656"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
     - role: "general manager"
       name: "Norman E Rothstein"
       person_id: "85396"
@@ -671,6 +683,12 @@ people:
     - role: "Casting"
       name: "Barry Moss"
       person_id: "8577"
+    - role: "Dance Captain"
+      name: "John Giffin"
+      person_id: "57552"
+    - role: "Dialect Coach"
+      name: "Elizabeth Smith"
+      person_id: "29754"
     - role: "General Manager"
       name: "Theatre Now, Inc."
       person_id: "pbp-theatrenowinc"
@@ -1003,6 +1021,8 @@ No guest appearances recorded.
 | Associate General Manager | Charlotte W Wilcox |
 | Casting | Barry Moss, Julie Hughes |
 | Company Manager | Hans Hortig |
+| Dance Captain | John Giffin |
+| Dialect Coach | Elizabeth Smith |
 | General Manager | Edward H Davis, Norman E Rothstein, Ralph Roseman, Theatre Now, Inc., William C. Cohen, William Court Cohen |
 | General Press Representative | Fred Nathan |
 | Press Representative | Louise Weiner Ment |
@@ -1010,12 +1030,16 @@ No guest appearances recorded.
 | Stage Manager | Jack Gianino |
 | advertising | Ash  LeDonne |
 | assistant stage manager | David Rosenberg |
+| assistant to miss de mille | "ii" David Evans |
 | associate general manager | Charlotte W Wilcox |
 | casting | Barry Moss |
 | company manager | Hans Hortig |
+| dance captain | John Giffin |
+| dialect coach | Elizabeth Smith |
 | general manager | Norman E Rothstein |
 | general press representative | Fred Nathan |
 | press representative | Louise Weiner Ment |
+| production photographer | Martha Swope |
 | production stage manager | Joe Lorden |
 | stage manager | Jack Gianino |
 
@@ -1028,15 +1052,9 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Book | Alan Jay Lerner |
-| Dance Captain | John Giffin |
-| Dialect Coach | Elizabeth Smith |
 | Lyrics | Alan Jay Lerner |
 | Music | Frederick Loewe |
 | Photographer | Martha Swope |
-| assistant to miss de mille | "ii" David Evans |
-| dance captain | John Giffin |
-| dialect coach | Elizabeth Smith |
-| production photographer | Martha Swope |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

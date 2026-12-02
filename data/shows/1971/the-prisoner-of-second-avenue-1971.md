@@ -228,6 +228,9 @@ people:
     - role: "advertising"
       name: "Matthew Serino"
       person_id: "76770"
+    - role: "assistant to miss musser"
+      name: "Spencer Mosse"
+      person_id: "100687"
     - role: "stage manager"
       name: "Wisner Washam"
       person_id: "112058"
@@ -538,6 +541,7 @@ No music credits recorded.
 | Production Stage Manager | Tom Porter |
 | Stage Manager | George Rondo, Wisner Washam |
 | advertising | Matthew Serino |
+| assistant to miss musser | Spencer Mosse |
 | casting | Linda Otto |
 | company manager | James Turner |
 | general manager | C Edwin Knill |
@@ -553,7 +557,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Sound Supervision | Dennis Maitland |
-| assistant to miss musser | Spencer Mosse |
 | theatre owner / operator | Inc. Nancy Enterprises |
 
 ## Box Office

@@ -330,12 +330,18 @@ people:
     - role: "general press representative"
       name: "David Powers"
       person_id: "22154"
+    - role: "technical supervisor"
+      name: "Jeremiah Harris Associates"
+      person_id: "54703"
     - role: "stage manager"
       name: "John Handy"
       person_id: "57653"
     - role: "press representative"
       name: "Leo Stern"
       person_id: "66144"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
     - role: "casting"
       name: "Meg Simon"
       person_id: "77948"
@@ -351,6 +357,9 @@ people:
     - role: "Stage Manager"
       name: "John Handy"
       person_id: "57653"
+    - role: "Technical Supervisor"
+      name: "Jeremiah Harris Associates"
+      person_id: "54703"
     - role: "Casting"
       name: "Meg Simon"
       person_id: "77948"
@@ -692,13 +701,16 @@ No music credits recorded.
 | Press Representative | Leo Stern |
 | Production Stage Manager | Mitchell Erickson |
 | Stage Manager | John Handy |
+| Technical Supervisor | Jeremiah Harris Associates |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Meg Simon |
 | general manager | Peter T Kulok |
 | general press representative | David Powers |
 | press representative | Leo Stern |
+| production photographer | Martha Swope |
 | production stage manager | Mitchell Erickson |
 | stage manager | John Handy |
+| technical supervisor | Jeremiah Harris Associates |
 
 ## Orchestra
 
@@ -709,9 +721,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Photographer | Martha Swope |
-| Technical Supervisor | Jeremiah Harris Associates |
-| production photographer | Martha Swope |
-| technical supervisor | Jeremiah Harris Associates |
 | theatre owner / operator | The Messrs Nederlander |
 
 ## Box Office

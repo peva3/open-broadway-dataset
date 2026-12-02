@@ -1112,7 +1112,13 @@ people:
     - role: "Producer"
       name: "Florenz Ziegfeld Jr."
       person_id: "82703"
-  crew: []
+  crew:
+    - role: "production supervisor"
+      name: "Florenz Ziegfeld Jr."
+      person_id: "34331"
+    - role: "Production Supervisor"
+      name: "Florenz Ziegfeld Jr."
+      person_id: "82703"
   orchestra:
     - instrument: "At the Piano"
       performer: "Constance Mering"
@@ -1162,7 +1168,6 @@ flags:
 gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -1410,7 +1415,10 @@ No guest appearances recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Supervisor | Florenz Ziegfeld Jr. |
+| production supervisor | Florenz Ziegfeld Jr. |
 
 ## Orchestra
 
@@ -1425,8 +1433,6 @@ No stage crew credits recorded.
 | Book | Frederick A. Thompson, Guy Bolton |
 | Lyrics | Joseph McCarthy |
 | Music | Harry Tierney |
-| Production Supervisor | Florenz Ziegfeld Jr. |
-| production supervisor | Florenz Ziegfeld Jr. |
 
 ## Box Office
 
@@ -1451,7 +1457,6 @@ Amid all of this intrigue, Chick Bean, a soap salesman, and Dolly, an American c
 
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.

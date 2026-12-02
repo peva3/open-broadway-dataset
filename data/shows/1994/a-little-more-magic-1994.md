@@ -284,6 +284,9 @@ people:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "production supervisor"
+      name: "Ellis Island Entertainment"
+      person_id: "30102"
     - role: "general manager"
       name: "Gindi Theatrical Management"
       person_id: "40609"
@@ -296,6 +299,9 @@ people:
     - role: "general press representative"
       name: "Shirley+Herz+Associates"
       person_id: "99919"
+    - role: "Production Supervisor"
+      name: "Ellis Island Entertainment"
+      person_id: "30102"
     - role: "Stage Manager"
       name: "Phil Chart"
       person_id: "89555"
@@ -497,11 +503,13 @@ No music credits recorded.
 | Company Manager | Peter Bogyo |
 | General Manager | Gindi Theatrical Management |
 | General Press Representative | Miller Wright, Shirley+Herz+Associates |
+| Production Supervisor | Ellis Island Entertainment |
 | Stage Manager | Phil Chart |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Peter Bogyo |
 | general manager | Gindi Theatrical Management |
 | general press representative | Shirley+Herz+Associates |
+| production supervisor | Ellis Island Entertainment |
 | stage manager | Phil Chart |
 
 ## Orchestra
@@ -514,9 +522,7 @@ No orchestra credits recorded.
 | --- | --- |
 | Conception | Diane Lynn Dupuy, C.M. |
 | Guest Celebrity-narrated Performances Written | Ralph Meyers |
-| Production Supervisor | Ellis Island Entertainment |
 | Visual Art Effects | Mary C. Thornton |
-| production supervisor | Ellis Island Entertainment |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

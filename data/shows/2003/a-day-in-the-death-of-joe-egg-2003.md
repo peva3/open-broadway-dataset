@@ -308,6 +308,9 @@ people:
       name: "Sonia Friedman Productions"
       person_id: "100523"
   crew:
+    - role: "production photographer"
+      name: "Anita Shevett"
+      person_id: "5156"
     - role: "press representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
@@ -323,6 +326,12 @@ people:
     - role: "stage manager"
       name: "Richard Costabile"
       person_id: "92620"
+    - role: "dialect coach"
+      name: "Stephen Gabis"
+      person_id: "101270"
+    - role: "roundabout technical supervisor"
+      name: "Steve Beers"
+      person_id: "101481"
     - role: "roundabout general manager"
       name: "Sydney Davolos"
       person_id: "102532"
@@ -332,6 +341,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "Leslie C Lyter"
       person_id: "66664"
+    - role: "Roundabout Technical Supervisor"
+      name: "Steve Beers"
+      person_id: "101481"
+    - role: "Dialect Coach"
+      name: "Stephen Gabis"
+      person_id: "101270"
     - role: "General Manager"
       name: "Greg Backstrom"
       person_id: "41875"
@@ -781,17 +796,22 @@ No music credits recorded.
 | Advertising | Eliran Murphy Group |
 | Assistant Stage Manager | Leslie C Lyter |
 | Company Manager | Jean Haring |
+| Dialect Coach | Stephen Gabis |
 | General Manager | Don Scott Cooper, Greg Backstrom |
 | General Press Representative | Aperture Public Relations |
 | Press Representative | Adrian Bryan Brown, Dennis Crowley, Kara Greenberg, Matt Polk |
 | Production Stage Manager | Peter Hanson |
 | Roundabout General Manager | Sydney Beers |
+| Roundabout Technical Supervisor | Steve Beers |
 | Stage Manager | Richard Costabile |
 | assistant stage manager | Leslie C Lyter |
 | company manager | Jean Haring |
+| dialect coach | Stephen Gabis |
 | general manager | Don Scott Cooper |
 | press representative | Boneau  Bryan Brown |
+| production photographer | Anita Shevett |
 | roundabout general manager | Sydney Davolos |
+| roundabout technical supervisor | Steve Beers |
 | stage manager | Richard Costabile |
 
 ## Orchestra
@@ -802,14 +822,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Dialect Coach | Stephen Gabis |
 | Photographer | Joan Marcus |
 | Produced West End Production in 2001-2002 | Adam Kenwright |
 | Produced in Association with | Sonia Friedman Productions |
-| Roundabout Technical Supervisor | Steve Beers |
-| dialect coach | Stephen Gabis |
-| production photographer | Anita Shevett |
-| roundabout technical supervisor | Steve Beers |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

@@ -516,6 +516,9 @@ people:
     - role: "stage manager"
       name: "Douglas F Goodman"
       person_id: "25659"
+    - role: "dance captain"
+      name: "Frank Cruz"
+      person_id: "35339"
     - role: "general manager"
       name: "Ltd. Grq Productions"
       person_id: "37419"
@@ -525,6 +528,9 @@ people:
     - role: "press representative"
       name: "MJ Boyer"
       person_id: "70875"
+    - role: "musical coordinator"
+      name: "Marty Grupp"
+      person_id: "75413"
     - role: "casting"
       name: "Mary Jo Slater"
       person_id: "75926"
@@ -534,6 +540,9 @@ people:
     - role: "advertising"
       name: "Inc. William Hofstetter"
       person_id: "110861"
+    - role: "Musical Coordinator"
+      name: "Martin Grupp"
+      person_id: "75266"
     - role: "Production Manager"
       name: "Nicholas Russiyan"
       person_id: "84610"
@@ -546,6 +555,9 @@ people:
     - role: "Casting"
       name: "Mary Jo Slater"
       person_id: "75926"
+    - role: "Dance Captain"
+      name: "Frank Cruz"
+      person_id: "35339"
     - role: "General Manager"
       name: "GRQ Productions, Ltd."
       person_id: "pbp-grqproductionsltd"
@@ -799,14 +811,18 @@ No guest appearances recorded.
 | Advertising | Bill Hofstetter, William Hofstetter, Inc. |
 | Assistant Stage Manager | John Brigleb |
 | Casting | Mary Jo Slater |
+| Dance Captain | Frank Cruz |
 | General Manager | GRQ Productions, Ltd., Manny Kladitis |
+| Musical Coordinator | Martin Grupp |
 | Press Representative | MJ Boyer |
 | Production Manager | Nicholas Russiyan |
 | Stage Manager | Douglas F Goodman |
 | advertising | Inc. William Hofstetter |
 | assistant stage manager | John Brigleb |
 | casting | Mary Jo Slater |
+| dance captain | Frank Cruz |
 | general manager | Ltd. Grq Productions |
+| musical coordinator | Marty Grupp |
 | press representative | MJ Boyer |
 | production manager | Nicholas Russiyan |
 | stage manager | Douglas F Goodman |
@@ -822,12 +838,8 @@ No orchestra credits recorded.
 | Based on "Dona Flor & Her Two Husbands" | Jorge Amado |
 | Book | N Richard Nash |
 | Dance Arrangements | Dom Salvador |
-| Dance Captain | Frank Cruz |
 | Lyrics | N Richard Nash |
 | Music | Mitch Leigh |
-| Musical Coordinator | Martin Grupp |
-| dance captain | Frank Cruz |
-| musical coordinator | Marty Grupp |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

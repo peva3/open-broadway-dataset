@@ -363,9 +363,17 @@ people:
       name: "Bob James"
       person_id: "12039"
     - department: "writing"
+      role: "lct dramaturg"
+      name: "Anne Cattaneo"
+      person_id: "5791"
+    - department: "writing"
       role: "Writer"
       name: "Richard Nelson"
       person_id: "93005"
+    - department: "writing"
+      role: "LCT Dramaturg"
+      name: "Anne Cattaneo"
+      person_id: "5791"
     - department: "direction"
       role: "lct director of development"
       name: "Hattie K Jutagir"
@@ -500,6 +508,9 @@ people:
     - role: "lct general manager"
       name: "Steven C Callahan"
       person_id: "101633"
+    - role: "dialect coach"
+      name: "Tim Monich"
+      person_id: "104975"
     - role: "LCT Production Manager"
       name: "Jeff Hamlin"
       person_id: "54180"
@@ -515,6 +526,9 @@ people:
     - role: "Casting"
       name: "Billy Hopkins"
       person_id: "11537"
+    - role: "Dialect Coach"
+      name: "Tim Monich"
+      person_id: "104975"
     - role: "LCT General Manager"
       name: "Steven C Callahan"
       person_id: "101633"
@@ -914,6 +928,7 @@ No guest appearances recorded.
 | Assistant Stage Manager | Eric Eligator |
 | Casting | Billy Hopkins, Risa Bramon |
 | Company Manager | Bruce Klinger |
+| Dialect Coach | Tim Monich |
 | LCT General Manager | Steven C Callahan |
 | LCT General Press Representative | Merle Debuskey |
 | LCT Production Manager | Jeff Hamlin |
@@ -922,6 +937,7 @@ No guest appearances recorded.
 | advertising | Russek Advertising |
 | casting | Billy Hopkins |
 | company manager | Bruce Klinger |
+| dialect coach | Tim Monich |
 | lct general manager | Steven C Callahan |
 | lct general press representative | Merle Debuskey |
 | lct production manager | Jeff Hamlin |
@@ -936,12 +952,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Dialect Coach | Tim Monich |
 | Fight Direction | Steve Rankin |
-| LCT Dramaturg | Anne Cattaneo |
 | Special Effects | Gregory Meeh |
-| dialect coach | Tim Monich |
-| lct dramaturg | Anne Cattaneo |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

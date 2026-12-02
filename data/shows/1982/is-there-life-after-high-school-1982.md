@@ -301,12 +301,18 @@ people:
     - role: "stage manager"
       name: "Bernard Pollock"
       person_id: "9667"
+    - role: "musical coordinator"
+      name: "Earl Shendell"
+      person_id: "26438"
     - role: "general manager"
       name: "James Walsh"
       person_id: "52272"
     - role: "general press representative"
       name: "Jeffrey Richards Associates"
       person_id: "54339"
+    - role: "production photographer"
+      name: "Peter Cunningham"
+      person_id: "89088"
     - role: "production stage manager"
       name: "Robert D Currie"
       person_id: "93951"
@@ -316,7 +322,13 @@ people:
     - role: "company manager"
       name: "Susan Bell"
       person_id: "102029"
+    - role: "Musical Coordinator"
+      name: "Earl Shendell"
+      person_id: "26438"
     - role: "Assistant Stage Manager"
+      name: "Gerald R. Teijelo, Jr."
+      person_id: "pbp-geraldrteijelojr"
+    - role: "Dance Captain"
       name: "Gerald R. Teijelo, Jr."
       person_id: "pbp-geraldrteijelojr"
     - role: "Production Stage Manager"
@@ -570,8 +582,10 @@ No guest appearances recorded.
 | Assistant Stage Manager | Gerald R. Teijelo, Jr. |
 | Casting | Shirley Rich |
 | Company Manager | Susan Bell |
+| Dance Captain | Gerald R. Teijelo, Jr. |
 | General Manager | James Walsh |
 | General Press Representative | Jeffrey Richards Associates |
+| Musical Coordinator | Earl Shendell |
 | Production Stage Manager | Robert D Currie |
 | Stage Manager | Bernard Pollock |
 | advertising | Ash  LeDonne |
@@ -580,6 +594,8 @@ No guest appearances recorded.
 | company manager | Susan Bell |
 | general manager | James Walsh |
 | general press representative | Jeffrey Richards Associates |
+| musical coordinator | Earl Shendell |
+| production photographer | Peter Cunningham |
 | production stage manager | Robert D Currie |
 | stage manager | Bernard Pollock |
 
@@ -599,15 +615,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Book | Jeffrey Kindley |
-| Dance Captain | Gerald R. Teijelo, Jr. |
 | Lyrics | Craig Carnelia |
 | Music | Craig Carnelia |
-| Musical Coordinator | Earl Shendell |
 | Photographer | Peter Cunningham |
 | Suggested by the book of | Ralph Keyes |
 | World Premiere | Hartford Stage |
-| musical coordinator | Earl Shendell |
-| production photographer | Peter Cunningham |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

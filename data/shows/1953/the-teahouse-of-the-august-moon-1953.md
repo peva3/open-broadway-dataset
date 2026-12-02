@@ -275,6 +275,10 @@ people:
       role: "Director"
       name: "Robert Lewis"
       person_id: "94419"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Judd Mathison"
+      person_id: "60646"
     - department: "design"
       role: "costume designer"
       name: "Noel Taylor"
@@ -295,6 +299,18 @@ people:
       role: "Costume Design"
       name: "Noel Taylor"
       person_id: "85110"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Peter Larkin"
+      person_id: "89287"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Peter Larkin"
+      person_id: "89287"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Noel Taylor"
+      person_id: "85110"
   producers:
     - role: "producer (in association with)"
       name: "George Schaefer"
@@ -309,12 +325,21 @@ people:
     - role: "production stage manager"
       name: "Billy Matthews"
       person_id: "11573"
+    - role: "assistant to mr. evans"
+      name: "Emmett Rogers"
+      person_id: "30968"
     - role: "advertising representative"
       name: "Fred Golden"
       person_id: "36413"
+    - role: "assistant to mr. taylor"
+      name: "George Sullivan"
+      person_id: "39451"
     - role: "assistant stage manager"
       name: "Jerry Fujikawa"
       person_id: "54927"
+    - role: "music contractor"
+      name: "Max Marlin"
+      person_id: "77367"
     - role: "general manager"
       name: "Robert Rapport"
       person_id: "94706"
@@ -324,6 +349,9 @@ people:
     - role: "stage manager"
       name: "Tom Hughes Sand"
       person_id: "105450"
+    - role: "Music Contractor"
+      name: "Max Marlin"
+      person_id: "77367"
     - role: "Assistant Stage Manager"
       name: "Yuki Shimoda"
       person_id: "112339"
@@ -346,6 +374,12 @@ people:
       name: "Lewis Harmon"
       person_id: "67025"
     - role: "Advertising"
+      name: "Fred Golden"
+      person_id: "36413"
+    - role: "General Manager for the Martin Beck Theatre"
+      name: "Louis A Lotito"
+      person_id: "68977"
+    - role: "Advertising Representative"
       name: "Fred Golden"
       person_id: "36413"
   orchestra: []
@@ -659,6 +693,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | Judd Mathison |
 | Director | Robert Lewis |
 | assistant to the director | Judd Mathison |
 | director | Robert Lewis |
@@ -668,8 +703,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Noel Taylor |
+| Costume Designer | Noel Taylor |
 | Lighting Design | Peter Larkin |
+| Lighting Designer | Peter Larkin |
 | Scenic Design | Peter Larkin |
+| Scenic Designer | Peter Larkin |
 | costume designer | Noel Taylor |
 | lighting designer | Peter Larkin |
 
@@ -686,14 +724,20 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Fred Golden |
+| Advertising Representative | Fred Golden |
 | Assistant Stage Manager | Jerry Fujikawa, Yuki Shimoda |
 | General Manager | Robert Rapport |
+| General Manager for the Martin Beck Theatre | Louis A Lotito |
+| Music Contractor | Max Marlin |
 | Press Representative | Lewis Harmon, Sol Jacobson |
 | Production Stage Manager | Billy Matthews |
 | Stage Manager | Tom Hughes Sand |
 | advertising representative | Fred Golden |
 | assistant stage manager | Jerry Fujikawa |
+| assistant to mr. evans | Emmett Rogers |
+| assistant to mr. taylor | George Sullivan |
 | general manager | Robert Rapport |
+| music contractor | Max Marlin |
 | press representative | Sol Jacobson |
 | production stage manager | Billy Matthews |
 | stage manager | Tom Hughes Sand |
@@ -708,11 +752,7 @@ No orchestra credits recorded.
 | --- | --- |
 | Based on the novel by | Vernon J Sneider |
 | Miss Niki\'s dance | Yuki Shimoda |
-| Music Contractor | Max Marlin |
 | Produced in association with | George Schaefer |
-| assistant to mr. evans | Emmett Rogers |
-| assistant to mr. taylor | George Sullivan |
-| music contractor | Max Marlin |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
@@ -761,5 +801,6 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Teahouse of the August Moon (play)](https://en.wikipedia.org/wiki/The_Teahouse_of_the_August_Moon_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-teahouse-of-the-august-moon-2377): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

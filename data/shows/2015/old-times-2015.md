@@ -308,6 +308,9 @@ people:
     - role: "Stage Manager"
       name: "Janet Takami"
       person_id: "52955"
+    - role: "Dialect Coach"
+      name: "Kate Wilson"
+      person_id: "62142"
     - role: "Casting"
       name: "Jim Carnahan"
       person_id: "55454"
@@ -595,6 +598,7 @@ No guest appearances recorded.
 | Advertising | SPOTCo, Inc. |
 | Casting | Carrie Gardner, Carrie Gardner C.S.A., Jim Carnahan, Jim Carnahan C.S.A. |
 | Company Manager | Carly DiFulvio Allen |
+| Dialect Coach | Kate Wilson |
 | General Manager | Denise Cooper |
 | General Manager, Roundabout Theatre Company | Sydney Beers |
 | General Press Representative | Polk &amp; Co. |
@@ -615,7 +619,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Dialect Coach | Kate Wilson |
 | Music | Thom Yorke |
 | Production Management | Aurora Productions |
 | original music | Thom Yorke |

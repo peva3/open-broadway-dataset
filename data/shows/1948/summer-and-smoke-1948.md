@@ -225,9 +225,15 @@ people:
     - role: "assistant stage manager"
       name: "Dan Levin"
       person_id: "20683"
+    - role: "production assistant"
+      name: "Ethel Winant"
+      person_id: "32237"
     - role: "stage manager"
       name: "Henri Caubisens"
       person_id: "45897"
+    - role: "assistant to mr. mielziner"
+      name: "John Harvey"
+      person_id: "57667"
     - role: "general manager"
       name: "Manning Gurian"
       person_id: "71876"
@@ -237,6 +243,9 @@ people:
     - role: "press representative"
       name: "Sol Jacobson"
       person_id: "100469"
+    - role: "Assistant to Mr. Mielziner"
+      name: "John Harvey"
+      person_id: "57667"
     - role: "Stage Manager"
       name: "Henri Caubisens"
       person_id: "45897"
@@ -482,14 +491,17 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Dan Levin, Spencer James |
+| Assistant to Mr. Mielziner | John Harvey |
 | Company Manager | Morry Efron |
 | General Manager | Manning Gurian |
 | Press Representative | Sol Jacobson |
 | Stage Manager | Henri Caubisens |
 | assistant stage manager | Dan Levin |
+| assistant to mr. mielziner | John Harvey |
 | company manager | Morry Efron |
 | general manager | Manning Gurian |
 | press representative | Sol Jacobson |
+| production assistant | Ethel Winant |
 | stage manager | Henri Caubisens |
 
 ## Orchestra
@@ -498,11 +510,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Assistant to Mr. Mielziner | John Harvey |
-| assistant to mr. mielziner | John Harvey |
-| production assistant | Ethel Winant |
+No other credits credits recorded.
 
 ## Box Office
 

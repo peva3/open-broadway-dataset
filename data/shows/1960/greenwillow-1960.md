@@ -640,9 +640,18 @@ people:
     - role: "stage manager"
       name: "Arthur Rubin"
       person_id: "7274"
+    - role: "assistant to mr. feder"
+      name: "Blanche Roth"
+      person_id: "11850"
+    - role: "sound consultant"
+      name: "C Robert Fine"
+      person_id: "13827"
     - role: "press representative"
       name: "David Lipsky"
       person_id: "21997"
+    - role: "music contractor"
+      name: "Emory Davis"
+      person_id: "30988"
     - role: "press assistant"
       name: "Fred Weterick"
       person_id: "36711"
@@ -652,15 +661,27 @@ people:
     - role: "general manager"
       name: "Joseph Harris"
       person_id: "59656"
+    - role: "production assistant to mr. hill"
+      name: "Nora Ahern"
+      person_id: "85170"
     - role: "general press representative"
       name: "Phillip Bloom"
       person_id: "89896"
     - role: "assistant stage manager"
       name: "Ralph Linn"
       person_id: "91110"
+    - role: "assistant to mr. colt"
+      name: "Stanley Simmons"
+      person_id: "100956"
     - role: "production stage manager"
       name: "Terence Little"
       person_id: "103420"
+    - role: "Music Contractor"
+      name: "Emory Davis"
+      person_id: "30988"
+    - role: "Sound Consultant"
+      name: "C Robert Fine"
+      person_id: "13827"
     - role: "Stage Manager"
       name: "Arthur Rubin"
       person_id: "7274"
@@ -1014,16 +1035,23 @@ No guest appearances recorded.
 | --- | --- |
 | General Manager | Joseph Harris |
 | General Press Representative | Phillip Bloom |
+| Music Contractor | Emory Davis |
 | Press Assistant | Fred Weterick |
 | Press Representative | David Lipsky |
+| Sound Consultant | C Robert Fine |
 | Stage Manager | Arthur Rubin |
 | assistant stage manager | Ralph Linn |
+| assistant to mr. colt | Stanley Simmons |
+| assistant to mr. feder | Blanche Roth |
 | general manager | Joseph Harris |
 | general press representative | Phillip Bloom |
 | master electrician | James Orr |
+| music contractor | Emory Davis |
 | press assistant | Fred Weterick |
 | press representative | David Lipsky |
+| production assistant to mr. hill | Nora Ahern |
 | production stage manager | Terence Little |
+| sound consultant | C Robert Fine |
 | stage manager | Arthur Rubin |
 
 ## Orchestra
@@ -1040,18 +1068,11 @@ No orchestra credits recorded.
 | Copyist Supervisor | Mathilde Pincus |
 | Lyrics | Frank Loesser |
 | Music | Frank Loesser |
-| Music Contractor | Emory Davis |
 | Orchestra Manager | Jacques Rabiroff |
 | President of Frank Productions, Inc. | Allen Whitehead |
 | Produced in association with | Frank Productions, Inc. |
-| Sound Consultant | C Robert Fine |
-| assistant to mr. colt | Stanley Simmons |
-| assistant to mr. feder | Blanche Roth |
 | copyist supervisor | Mathilde Pincus |
-| music contractor | Emory Davis |
 | orchestra manager | Jacques Rabiroff |
-| production assistant to mr. hill | Nora Ahern |
-| sound consultant | C Robert Fine |
 
 ## Box Office
 

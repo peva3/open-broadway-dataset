@@ -214,6 +214,9 @@ people:
     - role: "general stage manager"
       name: "Arthur Barkow"
       person_id: "6840"
+    - role: "assistant to stager"
+      name: "Robert Downing"
+      person_id: "93998"
     - role: "Stage Manager"
       name: "Arthur Barkow"
       person_id: "6840"
@@ -394,6 +397,7 @@ No guest appearances recorded.
 | Company Manager | Clifford Hayman |
 | General Press Representative | Betty Lee Hunt, Bill Doll, Bob Ullman, Robert Ullman, Seymour Krawitz |
 | Stage Manager | Arthur Barkow, Lew Shoskes |
+| assistant to stager | Robert Downing |
 | general stage manager | Arthur Barkow |
 
 ## Orchestra
@@ -406,7 +410,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Music | Jule Styne, Leo Robin |
 | Produced in Association with | Lee Segall, Richard Cook |
-| assistant to stager | Robert Downing |
 
 ## Box Office
 

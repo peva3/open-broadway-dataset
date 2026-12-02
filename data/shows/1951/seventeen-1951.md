@@ -429,6 +429,10 @@ people:
       name: "Kim Gannon"
       person_id: "pbp-kimgannon"
     - department: "music"
+      role: "Music Arrangements"
+      name: "Ted Royal"
+      person_id: "103270"
+    - department: "music"
       role: "Dance Musical Arrangements"
       name: "Jesse Meeker"
       person_id: "pbp-jessemeeker"
@@ -515,24 +519,48 @@ people:
       name: "Bernie Foyer"
       person_id: "pbp-berniefoyer"
   crew:
+    - role: "assistant to mr. ffolkes"
+      name: "Frank Thompson"
+      person_id: "36014"
+    - role: "music contractor"
+      name: "Jack Maisell"
+      person_id: "50456"
     - role: "stage manager"
       name: "Jerry Adler"
       person_id: "54877"
+    - role: "assistant to mr. chaney"
+      name: "Melvin Bourne"
+      person_id: "78164"
     - role: "general manager"
       name: "Nick Holde"
       person_id: "84668"
+    - role: "assistant to miss krupska"
+      name: "Rex Cooper"
+      person_id: "92311"
+    - role: "dance captain"
+      name: "Richard France"
+      person_id: "92728"
     - role: "press representative"
       name: "Richard Maney"
       person_id: "92951"
     - role: "production stage manager"
       name: "Robert Downing"
       person_id: "93998"
+    - role: "assistant to mr. short"
+      name: "William Strahlman"
+      person_id: "111546"
+    - role: "Assistant to Mr. Ffolkes"
+      name: "Frank Thompson"
+      person_id: "36014"
     - role: "Production Stage Manager"
       name: "Robert Downing"
       person_id: "93998"
     - role: "Stage Manager"
       name: "Jerry Adler"
       person_id: "54877"
+    - role: "Dance Captain"
+      name: "Richard France"
+      person_id: "92728"
     - role: "General Manager"
       name: "Nick Holde"
       person_id: "84668"
@@ -826,6 +854,7 @@ No guest appearances recorded.
 | Dance Musical Arrangements | Jesse Meeker |
 | Dance Musical Arrangements by | Jesse Meeker |
 | Lyricist | Kim Gannon |
+| Music Arrangements | Ted Royal |
 | Musical Director | Vincent Travers |
 | dance music arranger | Jess Meeker |
 | music arranger | Ted Royal |
@@ -863,11 +892,19 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Mr. Ffolkes | Frank Thompson |
+| Dance Captain | Richard France |
 | General Manager | Nick Holde |
 | Press Representative | Frank Goodman, Richard Maney |
 | Production Stage Manager | Robert Downing |
 | Stage Manager | Jerry Adler |
+| assistant to miss krupska | Rex Cooper |
+| assistant to mr. chaney | Melvin Bourne |
+| assistant to mr. ffolkes | Frank Thompson |
+| assistant to mr. short | William Strahlman |
+| dance captain | Richard France |
 | general manager | Nick Holde |
+| music contractor | Jack Maisell |
 | press representative | Richard Maney |
 | production stage manager | Robert Downing |
 | stage manager | Jerry Adler |
@@ -880,21 +917,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant to Mr. Ffolkes | Frank Thompson |
 | Based on the Novel | Booth Tarkington |
 | Book | Sally Benson |
 | Book Direction | Richard Whorf |
-| Dance Captain | Richard France |
 | Dances and Musical Numbers | Dania Krupska |
 | Music | Walter Kent |
-| Music Arrangements | Ted Royal |
 | Musical Contractor | Jack Maisell |
-| assistant to miss krupska | Rex Cooper |
-| assistant to mr. chaney | Melvin Bourne |
-| assistant to mr. ffolkes | Frank Thompson |
-| assistant to mr. short | William Strahlman |
-| dance captain | Richard France |
-| music contractor | Jack Maisell |
 | theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner | The Shubert Organization |
 

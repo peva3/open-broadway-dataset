@@ -579,6 +579,9 @@ people:
     - role: "stage manager"
       name: "Dennis Murray"
       person_id: "23058"
+    - role: "assistant to mr. ayers (costumes)"
+      name: "Frank Thompson"
+      person_id: "36014"
     - role: "casting"
       name: "Mary Wharton"
       person_id: "76332"
@@ -588,6 +591,18 @@ people:
     - role: "company manager"
       name: "Richard Horner"
       person_id: "92828"
+    - role: "assistant to mr. ayers (scenery)"
+      name: "Robert O'Hearn"
+      person_id: "94613"
+    - role: "music contractor"
+      name: "Sol Gusikoff"
+      person_id: "100468"
+    - role: "assistant to mr. fosse"
+      name: "Zoya Leporska"
+      person_id: "112640"
+    - role: "Music Contractor"
+      name: "Sol Gusikoff"
+      person_id: "100468"
     - role: "Stage Manager"
       name: "Jean Barrere"
       person_id: "53430"
@@ -1058,11 +1073,16 @@ No guest appearances recorded.
 | Casting | Judith Abbott, Mary Wharton |
 | Company Manager | Richard Horner |
 | General Manager | Carl Fisher |
+| Music Contractor | Sol Gusikoff |
 | Press Representative | Howard Newman, Reuben Rabinovitch |
 | Stage Manager | Dennis Murray, Fred Hebert, Jean Barrere |
+| assistant to mr. ayers (costumes) | Frank Thompson |
+| assistant to mr. ayers (scenery) | Robert O'Hearn |
+| assistant to mr. fosse | Zoya Leporska |
 | casting | Mary Wharton |
 | company manager | Richard Horner |
 | general manager | Carl Fisher |
+| music contractor | Sol Gusikoff |
 | press representative | Reuben Rabinovitch |
 | stage manager | Dennis Murray |
 
@@ -1079,11 +1099,6 @@ No orchestra credits recorded.
 | Dance Arrangements | Roger Adams |
 | Lyrics | Jerry Ross, Richard Adler |
 | Music | Jerry Ross, Richard Adler |
-| Music Contractor | Sol Gusikoff |
-| assistant to mr. ayers (costumes) | Frank Thompson |
-| assistant to mr. ayers (scenery) | Robert O'Hearn |
-| assistant to mr. fosse | Zoya Leporska |
-| music contractor | Sol Gusikoff |
 | theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner | The Shubert Organization |
 

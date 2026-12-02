@@ -697,12 +697,21 @@ people:
       name: "Alan Jay Lerner"
       person_id: "1849"
   crew:
+    - role: "dance captain"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "general press representative"
       name: "Barry Kobrin"
       person_id: "8554"
     - role: "assistant stage manager"
       name: "Bill Siegler"
       person_id: "11277"
+    - role: "music copyist"
+      name: "Bob Haring Jr."
+      person_id: "12018"
+    - role: "assistant to mr. smith"
+      name: "David Guthrie"
+      person_id: "21804"
     - role: "stage manager"
       name: "Edward Preston"
       person_id: "28222"
@@ -712,12 +721,33 @@ people:
     - role: "advertising"
       name: "Lawrence Weiner And Associates"
       person_id: "65401"
+    - role: "assistant to mr. wittop"
+      name: "Mary McKinley"
+      person_id: "76093"
+    - role: "assistant to mr. feder"
+      name: "Rae Meltzer"
+      person_id: "90924"
     - role: "business manager"
       name: "Ronald Lee"
       person_id: "95779"
     - role: "production stage manager"
       name: "Ross Bowman"
       person_id: "96385"
+    - role: "music contractor"
+      name: "Sol Gusikoff"
+      person_id: "100468"
+    - role: "production supervisor"
+      name: "Stone Widney"
+      person_id: "101784"
+    - role: "Music Contractor"
+      name: "Sol Gusikoff"
+      person_id: "100468"
+    - role: "Music Copyist"
+      name: "Bob Haring Jr."
+      person_id: "12018"
+    - role: "Production Supervisor"
+      name: "Stone Widney"
+      person_id: "101784"
     - role: "Production Stage Manager"
       name: "Ross Bowman"
       person_id: "96385"
@@ -727,6 +757,9 @@ people:
     - role: "Stage Manager"
       name: "Edward Preston"
       person_id: "28222"
+    - role: "Dance Captain"
+      name: "Gerald M. Teijelo Jr."
+      person_id: "39904"
     - role: "General Manager"
       name: "Irving Squires"
       person_id: "48807"
@@ -1112,16 +1145,27 @@ No guest appearances recorded.
 | Advertising | Lawrence Weiner And Associates |
 | Assistant Stage Manager | Bill Siegler, Louis Kosman |
 | Business Manager | Ronald Lee, Ronald S Lee |
+| Dance Captain | Gerald M. Teijelo Jr. |
 | General Manager | Barry Kobrin, Irving Squires |
 | General Press Representative | Barry Kobrin, The Mike Merrick Company |
+| Music Contractor | Sol Gusikoff |
+| Music Copyist | Bob Haring Jr. |
 | Production Stage Manager | Ross Bowman |
+| Production Supervisor | Stone Widney |
 | Stage Manager | Edward Preston, Pat Chandler |
 | advertising | Lawrence Weiner And Associates |
 | assistant stage manager | Bill Siegler |
+| assistant to mr. feder | Rae Meltzer |
+| assistant to mr. smith | David Guthrie |
+| assistant to mr. wittop | Mary McKinley |
 | business manager | Ronald Lee |
+| dance captain | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general manager | Irving Squires |
 | general press representative | Barry Kobrin |
+| music contractor | Sol Gusikoff |
+| music copyist | Bob Haring Jr. |
 | production stage manager | Ross Bowman |
+| production supervisor | Stone Widney |
 | stage manager | Edward Preston |
 
 ## Orchestra
@@ -1133,23 +1177,12 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Book | Alan Jay Lerner |
-| Dance Captain | Gerald M. Teijelo Jr. |
 | Lyrics | Alan Jay Lerner |
 | Miss Harris' modern clothes | Donald Brooks |
 | Music | Burton Lane |
-| Music Contractor | Sol Gusikoff |
-| Music Copyist | Bob Haring Jr. |
 | Music continuity and vocals | Trude Rittman |
 | Produced in association with | Rogo Productions |
-| Production Supervisor | Stone Widney |
-| assistant to mr. feder | Rae Meltzer |
-| assistant to mr. smith | David Guthrie |
-| assistant to mr. wittop | Mary McKinley |
 | costumes (additional) | Donald Brooks |
-| dance captain | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| music contractor | Sol Gusikoff |
-| music copyist | Bob Haring Jr. |
-| production supervisor | Stone Widney |
 | theatre owner / operator | Stanley Stahl |
 | vocal/incidental arrangements | Trude Rittman |
 

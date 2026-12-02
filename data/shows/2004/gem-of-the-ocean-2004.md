@@ -160,6 +160,10 @@ people:
       name: "Kathryn Bostic"
       person_id: "62585"
     - department: "music"
+      role: "Music Arrangements"
+      name: "Kathryn Bostic"
+      person_id: "62585"
+    - department: "music"
       role: "Original music composition and vocal arrangements by"
       name: "Kathryn Bostic"
       person_id: "62585"
@@ -168,9 +172,17 @@ people:
       name: "August Wilson"
       person_id: "7678"
     - department: "writing"
+      role: "dramaturg"
+      name: "Todd Kreidler"
+      person_id: "105237"
+    - department: "writing"
       role: "Playwright"
       name: "August Wilson"
       person_id: "7678"
+    - department: "writing"
+      role: "Dramaturg"
+      name: "Todd Kreidler"
+      person_id: "105237"
     - department: "writing"
       role: "Writer"
       name: "August Wilson"
@@ -392,6 +404,12 @@ people:
     - role: "company manager"
       name: "Chris Morey"
       person_id: "17745"
+    - role: "assistant to mr. wilson"
+      name: "Dana Levitin"
+      person_id: "20797"
+    - role: "production supervisor"
+      name: "Gene O'Donovan"
+      person_id: "38003"
     - role: "casting"
       name: "Harriet Bass"
       person_id: "43508"
@@ -410,7 +428,13 @@ people:
     - role: "advertising"
       name: "Inc. Spotco"
       person_id: "97728"
+    - role: "production photographer"
+      name: "T Charles Erickson"
+      person_id: "102765"
     - role: "Production Manager"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "Technical Supervisor"
       name: "Aurora Productions"
       person_id: "7773"
     - role: "Production Stage Manager"
@@ -419,6 +443,12 @@ people:
     - role: "Stage Manager"
       name: "Neveen Mahmoud"
       person_id: "84467"
+    - role: "Technical Supervisor"
+      name: "Neil A Mazzella"
+      person_id: "84093"
+    - role: "Technical Supervisor"
+      name: "Gene O'Donovan"
+      person_id: "38003"
     - role: "Casting"
       name: "Harriet Bass"
       person_id: "43508"
@@ -763,6 +793,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Composer | Kathryn Bostic |
+| Music Arrangements | Kathryn Bostic |
 | Original music composition and vocal arrangements by | Kathryn Bostic |
 
 ## Direction and Choreography
@@ -834,14 +865,18 @@ No guest appearances recorded.
 | Production Manager | Aurora Productions |
 | Production Stage Manager | Narda Alcorn |
 | Stage Manager | Neveen Mahmoud |
+| Technical Supervisor | Aurora Productions, Gene O'Donovan, Neil A Mazzella |
 | advertising | Inc. Spotco |
 | assistant general manager | Ryan Smith |
+| assistant to mr. wilson | Dana Levitin |
 | associate general manager | Caroline Prugh |
 | casting | Harriet Bass |
 | company manager | Chris Morey |
 | general manager | James Triner |
 | press representative | Barlow Hartman Public Relations |
+| production photographer | T Charles Erickson |
 | production stage manager | Narda Alcorn |
+| production supervisor | Gene O'Donovan |
 | stage manager | Neveen Mahmoud |
 
 ## Orchestra
@@ -852,17 +887,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Dramaturg | Todd Kreidler |
-| Music Arrangements | Kathryn Bostic |
 | Photographer | T Charles Erickson |
 | Presented at | Huntington Theatre Company |
 | Production Staff | Actors' Equity Association |
-| Technical Supervisor | Aurora Productions, Gene O'Donovan, Neil A Mazzella |
 | World Premiere | Mark Taper Forum, The Goodman Theatre |
-| assistant to mr. wilson | Dana Levitin |
-| dramaturg | Todd Kreidler |
-| production photographer | T Charles Erickson |
-| production supervisor | Gene O'Donovan |
 
 ## Box Office
 

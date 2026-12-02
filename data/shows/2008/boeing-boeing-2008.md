@@ -398,9 +398,15 @@ people:
     - role: "company manager"
       name: "Cassidy J Briggs"
       person_id: "15268"
+    - role: "dialect coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
     - role: "casting (us)"
       name: "Jim Carnahan"
       person_id: "55454"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "uk general manager (for sonia friedman productions)"
       name: "Matthew Gordon"
       person_id: "76697"
@@ -416,6 +422,9 @@ people:
     - role: "general manager"
       name: "Stuart Thompson Productions"
       person_id: "101875"
+    - role: "Assistant to Ms. Marshall"
+      name: "Jennifer Savelli"
+      person_id: "54601"
     - role: "Production Manager"
       name: "Aurora Productions"
       person_id: "7773"
@@ -428,6 +437,9 @@ people:
     - role: "U.S. Casting"
       name: "Jim Carnahan"
       person_id: "55454"
+    - role: "Dialect Coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
     - role: "General Manager"
       name: "Stuart Thompson Productions"
       person_id: "101875"
@@ -1028,7 +1040,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | SPOTCo, Inc., SpotCo |
+| Assistant to Ms. Marshall | Jennifer Savelli |
 | Company Manager | Cassidy J Briggs |
+| Dialect Coach | Deborah Hecht |
 | General Manager | Stuart Thompson Productions |
 | General Press Representative | Barlow Hartman |
 | Press Representative | Barlow Hartman Public Relations, Dennis Crowley, John Barlow, Michael Hartman, Michelle Bergmann |
@@ -1040,9 +1054,11 @@ No guest appearances recorded.
 | advertising | Inc. Spotco |
 | casting (us) | Jim Carnahan |
 | company manager | Cassidy J Briggs |
+| dialect coach | Deborah Hecht |
 | general manager | Stuart Thompson Productions |
 | press representative | Barlow Hartman Public Relations |
 | production manager | Aurora Productions |
+| production photographer | Joan Marcus |
 | production stage manager | Robert Witherow |
 | sales and marketing | On the Rialto |
 | stage manager | Carolyn Kelson |
@@ -1056,15 +1072,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant to Ms. Marshall | Jennifer Savelli |
-| Dialect Coach | Deborah Hecht |
 | Literal Translation | Chris Campbell |
 | Original Music | Claire van+Kampen |
 | Photographer | Joan Marcus |
 | Translation | Beverley Cross, Francis Evans |
 | UK General Management for SFP | Diane Benjamin, Matthew Gordon |
-| dialect coach | Deborah Hecht |
-| production photographer | Joan Marcus |
 | translator (literal play translation) | Christ Cambell |
 | translator (play translation) | Francis Evans |
 

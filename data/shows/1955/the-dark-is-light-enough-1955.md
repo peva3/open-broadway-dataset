@@ -211,6 +211,9 @@ people:
     - role: "press assistant"
       name: "Betty Burkhalter"
       person_id: "10518"
+    - role: "assistant to mr. messel"
+      name: "Carl Toms"
+      person_id: "14402"
     - role: "business manager"
       name: "Gertrude Macy"
       person_id: "40294"
@@ -226,6 +229,12 @@ people:
     - role: "press representative"
       name: "William Fields"
       person_id: "110608"
+    - role: "Assistant to Mr. Messel"
+      name: "Robert O'Hearn"
+      person_id: "94613"
+    - role: "Assistant to Mr. Messel"
+      name: "Carl Toms"
+      person_id: "14402"
     - role: "Production Stage Manager"
       name: "Keene Curtis"
       person_id: "62943"
@@ -424,12 +433,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Mr. Messel | Carl Toms, Robert O'Hearn |
 | Business Manager | Gertrude Macy |
 | Company Manager | Richard Horner |
 | Press Assistant | Betty Burkhalter |
 | Press Representative | Walter Alford, William Fields |
 | Production Stage Manager | Keene Curtis |
 | Stage Manager | Ross Hertz |
+| assistant to mr. messel | Carl Toms |
 | business manager | Gertrude Macy |
 | company manager | Richard Horner |
 | press assistant | Betty Burkhalter |
@@ -445,9 +456,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant to Mr. Messel | Carl Toms, Robert O'Hearn |
 | Produced by Arrangement With | H.M. Tennent, Ltd. |
-| assistant to mr. messel | Carl Toms |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

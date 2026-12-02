@@ -699,6 +699,9 @@ people:
     - role: "stage manager"
       name: "Charles Blackwell"
       person_id: "15985"
+    - role: "assistant to mr. merrick"
+      name: "David M Pelham"
+      person_id: "22018"
     - role: "press representative"
       name: "David Powers"
       person_id: "22154"
@@ -714,9 +717,30 @@ people:
     - role: "assistant stage manager"
       name: "James E Wall"
       person_id: "51458"
+    - role: "assistant to mr. lewis"
+      name: "Judd Mathison"
+      person_id: "60646"
+    - role: "assistant to miles white"
+      name: "Michael Travis"
+      person_id: "79240"
     - role: "production stage manager"
       name: "Neil Hartley"
       person_id: "84128"
+    - role: "assistant to ernest adler"
+      name: "Paul Penzo"
+      person_id: "87903"
+    - role: "assistant to oliver smith"
+      name: "Robert O'Hearn"
+      person_id: "94613"
+    - role: "orchestra personnel manager"
+      name: "Sol Gusikoff"
+      person_id: "100468"
+    - role: "assistant to jack cole"
+      name: "Walter Nicks"
+      person_id: "109229"
+    - role: "Orchestra Personnel Manager"
+      name: "Sol Gusikoff"
+      person_id: "100468"
     - role: "Production Stage Manager"
       name: "Neil C Hartley"
       person_id: "84107"
@@ -1145,13 +1169,21 @@ No guest appearances recorded.
 | Company Manager | Vince McKnight |
 | General Manager | Jack Schlissel |
 | General Press Representative | Harvey B Sabinson |
+| Orchestra Personnel Manager | Sol Gusikoff |
 | Press Representative | David Powers |
 | Production Stage Manager | Neil C Hartley, Neil Hartley |
 | Stage Manager | Charles Blackwell |
 | advertising | Fred Golden |
 | assistant stage manager | James E Wall |
+| assistant to ernest adler | Paul Penzo |
+| assistant to jack cole | Walter Nicks |
+| assistant to miles white | Michael Travis |
+| assistant to mr. lewis | Judd Mathison |
+| assistant to mr. merrick | David M Pelham |
+| assistant to oliver smith | Robert O'Hearn |
 | general manager | Jack Schlissel |
 | general press representative | Harvey B Sabinson |
+| orchestra personnel manager | Sol Gusikoff |
 | press representative | David Powers |
 | production stage manager | Neil Hartley |
 | stage manager | Charles Blackwell |
@@ -1168,14 +1200,6 @@ No orchestra credits recorded.
 | Lyrics | EY Harburg |
 | Music | Harold Arlen |
 | Musical Direction, Continuity, and Vocals | Lehman Engel |
-| Orchestra Personnel Manager | Sol Gusikoff |
-| assistant to ernest adler | Paul Penzo |
-| assistant to jack cole | Walter Nicks |
-| assistant to miles white | Michael Travis |
-| assistant to mr. lewis | Judd Mathison |
-| assistant to mr. merrick | David M Pelham |
-| assistant to oliver smith | Robert O'Hearn |
-| orchestra personnel manager | Sol Gusikoff |
 
 ## Box Office
 

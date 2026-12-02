@@ -465,6 +465,12 @@ people:
     - role: "nysf at lincoln center press representative"
       name: "Faith Geer"
       person_id: "33381"
+    - role: "production photographer"
+      name: "George E Joseph"
+      person_id: "38647"
+    - role: "nysf production supervisor"
+      name: "Jason Steven Cohen"
+      person_id: "53192"
     - role: "production stage manager"
       name: "Julia Gillett"
       person_id: "60955"
@@ -922,6 +928,8 @@ No guest appearances recorded.
 | nysf general manager | Robert Kamlot |
 | nysf general press representative | Merle Debuskey |
 | nysf production manager | Andrew Mihok |
+| nysf production supervisor | Jason Steven Cohen |
+| production photographer | George E Joseph |
 | production stage manager | Julia Gillett |
 | stage manager | Stephen McCorkle |
 
@@ -937,8 +945,6 @@ No orchestra credits recorded.
 | Photographer | George E Joseph |
 | Poster Artist | Paul Davis |
 | Translator | Jean-Claude van Itallie |
-| nysf production supervisor | Jason Steven Cohen |
-| production photographer | George E Joseph |
 
 ## Box Office
 

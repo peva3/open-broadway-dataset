@@ -254,15 +254,27 @@ people:
     - role: "company manager"
       name: "Jean Haring"
       person_id: "53582"
+    - role: "dialect coach"
+      name: "Kate Wilson"
+      person_id: "62142"
+    - role: "production coordinator"
+      name: "Kelly A Saxon"
+      person_id: "63069"
     - role: "roundabout general manager"
       name: "Sydney Davolos"
       person_id: "102532"
+    - role: "Production Coordinator"
+      name: "Kelly A Saxon"
+      person_id: "63069"
     - role: "Production Stage Manager"
       name: "Arthur Gaffin"
       person_id: "7008"
     - role: "Stage Manager"
       name: "Bradley McCormick"
       person_id: "12618"
+    - role: "Dialect Coach"
+      name: "Kate Wilson"
+      person_id: "62142"
     - role: "Roundabout General Manager"
       name: "Sydney Beers"
       person_id: "102516"
@@ -281,6 +293,9 @@ people:
     - role: "Advertising"
       name: "Eliran Murphy Group"
       person_id: "pbp-eliranmurphygroup"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "Roundabout General Manager"
       name: "Sydney Davolos"
       person_id: "102532"
@@ -644,16 +659,21 @@ No music credits recorded.
 | --- | --- |
 | Advertising | Eliran Murphy Group, The Eliran Murphy Group, Ltd. |
 | Company Manager | Jean Haring |
+| Dialect Coach | Kate Wilson |
 | General Press Representative | Aperture Public Relations |
 | Press Associate | Amy Jacobs, Kel Christofferson |
 | Press Representative | Adrian Bryan Brown, Amy Jacobs, Boneau  Bryan Brown |
+| Production Coordinator | Kelly A Saxon |
+| Production Photographer | Joan Marcus |
 | Production Stage Manager | Arthur Gaffin |
 | Roundabout General Manager | Sydney Beers, Sydney Davolos |
 | Stage Manager | Bradley McCormick |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Jean Haring |
+| dialect coach | Kate Wilson |
 | press associate | Amy Jacobs |
 | press representative | Boneau  Bryan Brown |
+| production coordinator | Kelly A Saxon |
 | production stage manager | Arthur Gaffin |
 | roundabout general manager | Sydney Davolos |
 | stage manager | Bradley McCormick |
@@ -666,11 +686,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Dialect Coach | Kate Wilson |
-| Production Coordinator | Kelly A Saxon |
-| Production Photographer | Joan Marcus |
-| dialect coach | Kate Wilson |
-| production coordinator | Kelly A Saxon |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

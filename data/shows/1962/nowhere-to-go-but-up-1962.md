@@ -495,6 +495,10 @@ people:
       name: "Robert Ginzler"
       person_id: "94155"
     - department: "music"
+      role: "Music Arrangements"
+      name: "Robert Ginzler"
+      person_id: "94155"
+    - department: "music"
       role: "Vocal Arrangements"
       name: "Herbert Greene"
       person_id: "46612"
@@ -812,6 +816,7 @@ No guest appearances recorded.
 | --- | --- |
 | Composer | Sol Berkowitz |
 | Lyricist | James Lipton |
+| Music Arrangements | Robert Ginzler |
 | Music Orchestrations | Robert Ginzler |
 | Music orchestrated by | Robert Ginzler |
 | Musical Director | Herbert Greene |
@@ -879,7 +884,6 @@ No orchestra credits recorded.
 | Book | James Lipton |
 | Lyrics | James Lipton |
 | Music | Sol Berkowitz |
-| Music Arrangements | Robert Ginzler |
 | Produced in Association with | Steven H. Scheuer |
 
 ## Box Office

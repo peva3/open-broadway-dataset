@@ -663,15 +663,27 @@ people:
     - role: "press representative"
       name: "Barlow Hartman Public Relations"
       person_id: "8447"
+    - role: "production assistant"
+      name: "Chris McGriff"
+      person_id: "17737"
     - role: "production stage manager"
       name: "David Hyslop"
       person_id: "21874"
     - role: "associate company manager"
       name: "Janice Jacobson"
       person_id: "52988"
+    - role: "music copyist"
+      name: "Kaye Houston Music"
+      person_id: "62914"
+    - role: "musical coordinator"
+      name: "Michael Keller"
+      person_id: "78841"
     - role: "stage manager"
       name: "Michael Pule"
       person_id: "79082"
+    - role: "dance captain"
+      name: "Nathan Peck"
+      person_id: "83941"
     - role: "production manager"
       name: "Patrick Sullivan"
       person_id: "87261"
@@ -684,9 +696,21 @@ people:
     - role: "website design/online marketing"
       name: "Situation Marketing"
       person_id: "100363"
+    - role: "production supervisor"
+      name: "Steven Beckler"
+      person_id: "101619"
     - role: "assistant stage manager"
       name: "Travis Milliken"
       person_id: "106105"
+    - role: "Musical Coordinator"
+      name: "Michael Keller"
+      person_id: "78841"
+    - role: "Synthesizer Programmer"
+      name: "Bruce Samuels"
+      person_id: "13243"
+    - role: "Production Supervisor"
+      name: "Steven Beckler"
+      person_id: "101619"
     - role: "Production Stage Manager"
       name: "Steven Beckler"
       person_id: "101619"
@@ -705,6 +729,9 @@ people:
     - role: "Casting"
       name: "Jim Carnahan"
       person_id: "55454"
+    - role: "Dance Captain"
+      name: "Nathan Peck"
+      person_id: "83941"
     - role: "General Manager"
       name: "101 Productions, Ltd."
       person_id: "pbp-101productionsltd"
@@ -773,6 +800,10 @@ people:
       performer: "Michael Seltzer"
       person_id: "79159"
       chair: null
+    - instrument: "concert master"
+      performer: "Paul Woodiel"
+      person_id: "88100"
+      chair: null
     - instrument: "cello"
       performer: "Peter Prosser"
       person_id: "89385"
@@ -796,6 +827,10 @@ people:
     - instrument: "Keyboard 1"
       performer: "Jim Laev"
       person_id: "55503"
+      chair: null
+    - instrument: "Concert Master"
+      performer: "Paul Woodiel"
+      person_id: "88100"
       chair: null
     - instrument: "Bass"
       performer: "William Sloat"
@@ -1440,23 +1475,32 @@ No guest appearances recorded.
 | Associate Company Manager | Janice Jacobson |
 | Casting | Jim Carnahan |
 | Company Manager | Penelope Daulton |
+| Dance Captain | Nathan Peck |
 | General Manager | 101 Productions, Ltd. |
 | General Press Representative | Barlow Hartman |
 | Marketing | Clear Channel Entertainment |
+| Musical Coordinator | Michael Keller |
 | Press Representative | Andy Snyder, John Barlow, Michael Hartman, Wayne Wolfe |
 | Production Manager | Arthur P Siccardi, Patrick Sullivan |
 | Production Stage Manager | David Hyslop, Steven Beckler |
+| Production Supervisor | Steven Beckler |
 | Second Assistant Stage Manager | Andrew Neal |
 | Stage Manager | Michael Pule |
+| Synthesizer Programmer | Bruce Samuels |
 | Website Design/Online Marketing | Situation Interactive |
 | advertising | Inc. Spotco |
 | assistant stage manager | Travis Milliken |
 | associate company manager | Janice Jacobson |
 | company manager | Penelope Daulton |
+| dance captain | Nathan Peck |
 | general manager | Ltd. 101 Productions |
+| music copyist | Kaye Houston Music |
+| musical coordinator | Michael Keller |
 | press representative | Barlow Hartman Public Relations |
+| production assistant | Chris McGriff |
 | production manager | Patrick Sullivan |
 | production stage manager | David Hyslop |
+| production supervisor | Steven Beckler |
 | second assistant stage manager | Andrew Neal |
 | stage manager | Michael Pule |
 | website design/online marketing | Situation Marketing |
@@ -1468,6 +1512,7 @@ No guest appearances recorded.
 | Accordion | Jim Laev |
 | Bass | William Sloat |
 | Cello | Peter Prosser, Vivian Israel |
+| Concert Master | Paul Woodiel |
 | Drums | Ron Tierno |
 | French Horn | Roger Wendt |
 | Guitar/ Banjo | JJ McGeehan |
@@ -1480,6 +1525,7 @@ No guest appearances recorded.
 | Violin | Dana Ianculovici, Mary Whitaker, Victor Heifets |
 | bass | Bill Sloat |
 | cello | Peter Prosser |
+| concert master | Paul Woodiel |
 | drums | Ron Tierno |
 | french horn | Roger Wendt |
 | keyboard 2 | Maggie Torre |
@@ -1495,26 +1541,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Book | Harvey Fierstein |
-| Concert Master | Paul Woodiel |
-| Dance Captain | Nathan Peck |
 | Lyrics | Jerry Herman |
 | Music | Jerry Herman |
 | Music Copying | Kaye Houston Music |
-| Musical Coordinator | Michael Keller |
 | Photographer | Carol Rosegg |
-| Production Supervisor | Steven Beckler |
 | Reed | Ben Kono, David Young, Ronald Jannelli |
 | Set Design | Scott Pask |
 | Special Effects | Chic Silber |
-| Synthesizer Programmer | Bruce Samuels |
-| concert master | Paul Woodiel |
 | dance arrangements (additional) | David Krane |
-| dance captain | Nathan Peck |
-| music copyist | Kaye Houston Music |
-| musical coordinator | Michael Keller |
 | photographer | Carol Rosegg |
-| production assistant | Chris McGriff |
-| production supervisor | Steven Beckler |
 
 ## Box Office
 

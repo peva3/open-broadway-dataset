@@ -156,9 +156,18 @@ people:
     - role: "company manager"
       name: "Gino Giglio"
       person_id: "40644"
+    - role: "musical coordinator"
+      name: "Jim Steinmeyer"
+      person_id: "55566"
+    - role: "production photographer"
+      name: "John Zimmerman"
+      person_id: "58881"
     - role: "stage manager"
       name: "Michael McGiveney"
       person_id: "78967"
+    - role: "Musical Coordinator"
+      name: "Jim Steinmeyer"
+      person_id: "55566"
     - role: "Stage Manager"
       name: "Michael McGiveney"
       person_id: "78967"
@@ -324,13 +333,16 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Ash / LeDonne / Fisher |
 | Company Manager | Gino Giglio |
+| Musical Coordinator | Jim Steinmeyer |
 | NY General Manager | Camille Ranson |
 | Press Representative | Michael Alpert Public Relations |
 | Stage Manager | Michael McGiveney |
 | Tour General Manager | Steve Kirsner |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Gino Giglio |
+| musical coordinator | Jim Steinmeyer |
 | press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| production photographer | John Zimmerman |
 | stage manager | Michael McGiveney |
 
 ## Orchestra
@@ -344,12 +356,9 @@ No orchestra credits recorded.
 | Additional Costumes | Bill Hargate |
 | Animal Trainer | Rick Glassey |
 | Conception | Doug Henning |
-| Musical Coordinator | Jim Steinmeyer |
 | Personal Manager to Mr. Henning | Jerry Goldstein |
 | Photographer | Allan S. Adler, ITC Entertainment, Jim Ward, John Zimmerman, NBC Photo Department, Peter Cunningham, Zox |
 | Sound Engineer | Bud Beauchamp |
-| musical coordinator | Jim Steinmeyer |
-| production photographer | John Zimmerman |
 | theatre owner / operator | The Messrs Nederlander |
 
 ## Box Office

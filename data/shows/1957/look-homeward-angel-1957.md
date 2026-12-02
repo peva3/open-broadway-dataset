@@ -382,6 +382,9 @@ people:
       name: "Theatre 200 Inc."
       person_id: "pbp-theatre200inc"
   crew:
+    - role: "assistant to motley"
+      name: "Betty Coe Armstrong"
+      person_id: "10540"
     - role: "company manager"
       name: "Chandos Sweet"
       person_id: "15803"
@@ -827,6 +830,7 @@ No music credits recorded.
 | Production Stage Manager | Kermit Kegley |
 | Stage Manager | Clifford Cothren |
 | assistant stage manager | Lionel Kranitz |
+| assistant to motley | Betty Coe Armstrong |
 | casting | Vaughan Bellaver |
 | company manager | Chandos Sweet |
 | general manager | Max Allentuck |
@@ -843,7 +847,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Based on the novel by | Thomas Wolfe |
-| assistant to motley | Betty Coe Armstrong |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

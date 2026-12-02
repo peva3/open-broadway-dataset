@@ -298,15 +298,24 @@ people:
     - role: "assistant stage manager"
       name: "James Mountcastle"
       person_id: "51947"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "casting"
       name: "Johnson Liff Associates"
       person_id: "58990"
+    - role: "technical supervisor"
+      name: "Larry Morley"
+      person_id: "64758"
     - role: "general manager"
       name: "Roy Gabay+Theatrical Management"
       person_id: "96535"
     - role: "advertising"
       name: "Inc. Spotco"
       person_id: "97728"
+    - role: "dialect coach"
+      name: "Stephen Gabis"
+      person_id: "101270"
     - role: "company manager"
       name: "William Cannon"
       person_id: "110355"
@@ -322,6 +331,9 @@ people:
     - role: "Casting"
       name: "Johnson Liff Associates"
       person_id: "58990"
+    - role: "Dialect Coach"
+      name: "Stephen Gabis"
+      person_id: "101270"
     - role: "General Manager"
       name: "Roy Gabay"
       person_id: "96533"
@@ -580,6 +592,7 @@ No music credits recorded.
 | Assistant Stage Manager | James Mountcastle |
 | Casting | Johnson Liff Associates |
 | Company Manager | William Cannon |
+| Dialect Coach | Stephen Gabis |
 | General Manager | Roy Gabay, Roy Gabay+Theatrical Management |
 | General Press Representative | Aperture Public Relations, Boneau  Bryan Brown |
 | Press Associate | Martine Sainvil |
@@ -590,9 +603,12 @@ No music credits recorded.
 | assistant stage manager | James Mountcastle |
 | casting | Johnson Liff Associates |
 | company manager | William Cannon |
+| dialect coach | Stephen Gabis |
 | general manager | Roy Gabay+Theatrical Management |
 | general press representative | Boneau  Bryan Brown |
+| production photographer | Joan Marcus |
 | production stage manager | David Hyslop |
+| technical supervisor | Larry Morley |
 
 ## Orchestra
 
@@ -602,14 +618,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Dialect Coach | Stephen Gabis |
 | Literary Manager | Gaydon Phillips |
 | Original Music | Dan Moses Schreier |
 | Photographer | Joan Marcus |
 | Technical Supervision | United Staging |
-| dialect coach | Stephen Gabis |
-| production photographer | Joan Marcus |
-| technical supervisor | Larry Morley |
 | theatre owner / operator | Donald Tick |
 
 ## Box Office

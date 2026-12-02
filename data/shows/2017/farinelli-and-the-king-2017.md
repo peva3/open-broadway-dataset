@@ -372,6 +372,9 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "Production Manager"
       name: "Aurora Productions"
       person_id: "7773"
@@ -412,6 +415,26 @@ people:
     - instrument: "Bass"
       performer: "Pippa Macmillan"
       person_id: "pbp-pippamacmillan"
+      chair: null
+    - instrument: "Cover Musician"
+      performer: "Wen Yang"
+      person_id: "pbp-wenyang"
+      chair: null
+    - instrument: "Cover Musician"
+      performer: "Hideki Yamaya"
+      person_id: "pbp-hidekiyamaya"
+      chair: null
+    - instrument: "Cover Musician"
+      performer: "Maureen Murchie"
+      person_id: "pbp-maureenmurchie"
+      chair: null
+    - instrument: "Cover Musician"
+      performer: "Elliot Figg"
+      person_id: "pbp-elliotfigg"
+      chair: null
+    - instrument: "Cover Musician"
+      performer: "Aaron Brown"
+      person_id: "pbp-aaronbrown"
       chair: null
     - instrument: "Violin"
       performer: "Ūla Kinderytė"
@@ -866,6 +889,7 @@ No guest appearances recorded.
 | General Press Representative | Sam+Rudy+Media+Relations |
 | Press Representative | Jim Byk, Joe Trentacosta, Miguel Mendiola, Sam Rudy, Sam+Rudy+Media+Relations, Shane Marshall Brown |
 | Production Manager | Aurora Productions |
+| Production Photographer | Joan Marcus |
 | Production Properties | Ray Wetmore |
 | Production Stage Manager | Evangeline Rose Whitlock |
 | Stage Manager | James Latus |
@@ -883,6 +907,7 @@ No guest appearances recorded.
 | --- | --- |
 | Bass | Nathaniel Chase, Pippa Macmillan |
 | Cello | Jonathan Byers |
+| Cover Musician | Aaron Brown, Elliot Figg, Hideki Yamaya, Maureen Murchie, Wen Yang |
 | Harpsichord | Robert Howarth |
 | Theorbo, Baroque Guitar | Daniel Swenberg |
 | Viola | Kyle Miller |
@@ -892,10 +917,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Cover Musician | Aaron Brown, Elliot Figg, Hideki Yamaya, Maureen Murchie, Wen Yang |
 | Music Coordinator | David Titcomb |
 | Production Management | Aurora Productions |
-| Production Photographer | Joan Marcus |
 | UK Costume Coordinator | Lorraine Ebdon-Price |
 | UK General Management | Sonia Friedman Productions |
 | US General Management | Bespoke Theatricals |

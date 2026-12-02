@@ -421,6 +421,14 @@ people:
       name: "Ann Duquesnay"
       person_id: "5255"
     - department: "writing"
+      role: "nysf dramaturg"
+      name: "Shelby Jiggetts"
+      person_id: "99672"
+    - department: "writing"
+      role: "NYSF Dramaturg"
+      name: "John Dias"
+      person_id: "57272"
+    - department: "writing"
       role: "Book Writer"
       name: "Reg E. Gaines"
       person_id: "pbp-regegaines"
@@ -577,6 +585,9 @@ people:
       name: "Wiley Hausam"
       person_id: "109858"
   crew:
+    - role: "dance captain"
+      name: "Baakari Wilder"
+      person_id: "8017"
     - role: "nysf production manager"
       name: "Bonnie Metzgar"
       person_id: "12436"
@@ -589,6 +600,9 @@ people:
     - role: "nysf marketing"
       name: "Evan Shapiro"
       person_id: "32726"
+    - role: "assistant dance captain"
+      name: "Jason Samuels"
+      person_id: "53186"
     - role: "nysf casting"
       name: "Jordan Thaler"
       person_id: "59268"
@@ -604,6 +618,12 @@ people:
     - role: "advertising"
       name: "Inc. Serino Coyne"
       person_id: "99323"
+    - role: "musical coordinator"
+      name: "\"Red\" Seymour Press"
+      person_id: "99366"
+    - role: "Musical Coordinator"
+      name: "Seymour Red Press"
+      person_id: "99389"
     - role: "NYSF Production Manager"
       name: "Bonnie Metzgar"
       person_id: "12436"
@@ -622,6 +642,12 @@ people:
     - role: "NYSF Casting"
       name: "Heidi Griffiths"
       person_id: "pbp-heidigriffiths"
+    - role: "Dance Captain"
+      name: "Baakari Wilder"
+      person_id: "8017"
+    - role: "Dance Captain"
+      name: "Derick K Grant"
+      person_id: "23141"
     - role: "Company Manager"
       name: "Kim Sellon"
       person_id: "63820"
@@ -646,6 +672,12 @@ people:
     - role: "Stage Manager"
       name: "Morris Beasley"
       person_id: "pbp-morrisbeasley"
+    - role: "Assistant Dance Captain"
+      name: "Marshall L. Davis Jr."
+      person_id: "pbp-marshallldavisjr"
+    - role: "Assistant Dance Captain"
+      name: "Jason Samuels"
+      person_id: "53186"
     - role: "Company Manager"
       name: "Judith Drasner"
       person_id: "60687"
@@ -1940,7 +1972,10 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Company Manager | James King |
+| Assistant Dance Captain | Jason Samuels, Marshall L. Davis Jr. |
 | Company Manager | Judith Drasner, Kim Sellon |
+| Dance Captain | Baakari Wilder, Derick K Grant |
+| Musical Coordinator | Seymour Red Press |
 | NYSF Casting | Heidi Griffiths, Heidi Griffiths, C.S.A., Jordan Thaler |
 | NYSF General Press Representative | Carol R Fineman |
 | NYSF Marketing | Evan Shapiro |
@@ -1950,7 +1985,10 @@ No guest appearances recorded.
 | Stage Manager | Gwendolyn M Gilliam, Kenneth J McGee, Morris Beasley, Rick Steiger |
 | advertising | Inc. Serino Coyne |
 | assistant company manager | Percy Gibson |
+| assistant dance captain | Jason Samuels |
 | company manager | Kim Sellon |
+| dance captain | Baakari Wilder |
+| musical coordinator | "Red" Seymour Press |
 | nysf casting | Jordan Thaler |
 | nysf general press representative | Carol R Fineman |
 | nysf marketing | Evan Shapiro |
@@ -1974,24 +2012,16 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Artistic Associate | Kevin Kline |
-| Assistant Dance Captain | Jason Samuels, Marshall L. Davis Jr. |
 | Based on an idea by | George C Wolfe, Savion Glover |
 | Book | Reg E. Gaines |
 | Conception | George C Wolfe |
-| Dance Captain | Baakari Wilder, Derick K Grant |
 | Lyrics | Ann Duquesnay, George C Wolfe, Reg E. Gaines |
 | Music | Ann Duquesnay, Daryl Waters, Zane Mark |
-| Musical Coordinator | Seymour Red Press |
-| NYSF Dramaturg | John Dias |
 | NYSF Literary Manager | Shelby Jiggetts |
 | Photographer | Carol Rosegg, Martha Swope and Associates, Michal Daniel |
 | Rehearsal Drummer | Leroy Clouden |
 | Rehearsal Pianist | Lafayette Harris |
-| assistant dance captain | Jason Samuels |
-| dance captain | Baakari Wilder |
-| musical coordinator | "Red" Seymour Press |
 | nysf artistic associate | Kevin Kline |
-| nysf dramaturg | Shelby Jiggetts |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

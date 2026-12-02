@@ -240,6 +240,12 @@ people:
     - role: "production stage manager"
       name: "Ben Janney"
       person_id: "9220"
+    - role: "assistant to mr. jampolis"
+      name: "Carole Lee Carroll"
+      person_id: "14870"
+    - role: "assistant to miss greenwood"
+      name: "David Charles"
+      person_id: "21614"
     - role: "assistant stage manager"
       name: "Jeff Rubin"
       person_id: "54220"
@@ -600,6 +606,8 @@ No music credits recorded.
 | Production Stage Manager | Ben Janney |
 | advertising | Mike Mones |
 | assistant stage manager | Jeff Rubin |
+| assistant to miss greenwood | David Charles |
+| assistant to mr. jampolis | Carole Lee Carroll |
 | company manager | Susan Gustafson |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press associate | Warren Knowlton |
@@ -615,8 +623,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Management Assistant | Veronica Claypool |
-| assistant to miss greenwood | David Charles |
-| assistant to mr. jampolis | Carole Lee Carroll |
 | management assistant | Veronica Claypool |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

@@ -266,6 +266,14 @@ people:
       role: "lyricist"
       name: "Rowland Leigh"
       person_id: "96455"
+    - department: "music"
+      role: "Lyricist"
+      name: "Irving Caesar"
+      person_id: "48728"
+    - department: "music"
+      role: "Composer"
+      name: "Robert Katscher"
+      person_id: "94330"
     - department: "writing"
       role: "bookwriter"
       name: "Aben Kandel"
@@ -294,6 +302,10 @@ people:
       role: "Staging"
       name: "William Mollison"
       person_id: "111192"
+    - department: "direction"
+      role: "Director"
+      name: "William Mollison"
+      person_id: "111192"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -310,6 +322,9 @@ people:
     - role: "Associated Producer"
       name: "Morris Gest"
       person_id: "81857"
+    - role: "Producer"
+      name: "Messrs. Shubert (Lee and J. J.)"
+      person_id: "ibdbp-messrsshubertleeandjj"
   crew: []
   orchestra: []
   replacements: []
@@ -447,6 +462,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Robert Katscher |
+| Lyricist | Irving Caesar |
 | composer (additional music) | Manuel M Ponce |
 | lyricist | Rowland Leigh |
 
@@ -454,6 +471,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | William Mollison |
 | Staging | William Mollison |
 | director (staging) | William Mollison |
 
@@ -466,7 +484,7 @@ No design credits recorded.
 | Role | Person |
 | --- | --- |
 | Associated Producer | Morris Gest |
-| Producer | JJ Shubert, Lee Shubert |
+| Producer | JJ Shubert, Lee Shubert, Messrs. Shubert (Lee and J. J.) |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (in association with) | Morris Gest |
 
@@ -520,3 +538,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-wonder-bar-11341): opening-night credits, orchestra and understudies.

@@ -497,12 +497,42 @@ people:
       name: "LaJolla Playhouse"
       person_id: "64469"
   crew:
+    - role: "Musical Coordinator"
+      name: "John Miller"
+      person_id: "58164"
+    - role: "Music Preparation"
+      name: "Donald Oliver"
+      person_id: "24345"
+    - role: "Music Preparation"
+      name: "Evan Morris"
+      person_id: "pbp-evanmorris"
+    - role: "Music Preparation"
+      name: "Chelsea Music Services, Inc."
+      person_id: "pbp-chelseamusicservicesinc"
+    - role: "Synthesizer Programmer"
+      name: "Ted Baker"
+      person_id: "103173"
     - role: "Company Manager"
       name: "Sandra Carlson"
       person_id: "98469"
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Assistant to Mr. Arnone"
+      name: "Paul Kelly"
+      person_id: "87745"
+    - role: "Assistant to Mr. Arnone"
+      name: "David Gallo"
+      person_id: "21753"
+    - role: "Assistant to Mr. Woolard"
+      name: "Kim Krumm Sorenson"
+      person_id: "pbp-kimkrummsorenson"
+    - role: "Assistant to Mr. Woolard"
+      name: "Daniele Hollywood"
+      person_id: "21107"
+    - role: "Assistant to Mr. Lawrence"
+      name: "Linda Rice"
+      person_id: "67813"
     - role: "Production Stage Manager"
       name: "Frank Hartenstein"
       person_id: "35543"
@@ -515,6 +545,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "Jill Larmett"
       person_id: "pbp-jilllarmett"
+    - role: "Technical Supervisor"
+      name: "Gene O'Donovan"
+      person_id: "38003"
+    - role: "Technical Supervisor"
+      name: "Neil A Mazzella"
+      person_id: "84093"
     - role: "Casting (L.A.)"
       name: "Mary Margiotta"
       person_id: "pbp-marymargiotta"
@@ -524,6 +560,12 @@ people:
     - role: "Casting (NY)"
       name: "Hughes / Moss Casting"
       person_id: "pbp-hughesmosscasting"
+    - role: "Dance Captain"
+      name: "Lisa Leguillou"
+      person_id: "68013"
+    - role: "Dialect Coach"
+      name: "Elizabeth Smith"
+      person_id: "29754"
     - role: "General Manager"
       name: "David, Strong, Warner, Inc."
       person_id: "pbp-davidstrongwarnerinc"
@@ -545,6 +587,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Donna A Drake"
       person_id: "24428"
+    - role: "Assistant Dance Captain"
+      name: "Joyce Chittick"
+      person_id: "60497"
     - role: "Assistant Company Manager"
       name: "Joshua Rosenblum"
       person_id: "60370"
@@ -1220,15 +1265,25 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Serino Coyne |
 | Assistant Company Manager | Joshua Rosenblum, Karl Baudendistel |
+| Assistant Dance Captain | Joyce Chittick |
 | Assistant Stage Manager | Donna A Drake, Jill Larmett, Kelly A Martindale |
+| Assistant to Mr. Arnone | David Gallo, Paul Kelly |
+| Assistant to Mr. Lawrence | Linda Rice |
+| Assistant to Mr. Woolard | Daniele Hollywood, Kim Krumm Sorenson |
 | Casting (L.A.) | Brian Chavanne, Mary Margiotta |
 | Casting (NY) | Hughes / Moss Casting |
 | Company Manager | Sandra Carlson |
+| Dance Captain | Lisa Leguillou |
+| Dialect Coach | Elizabeth Smith |
 | General Manager | David, Strong, Warner, Inc. |
 | Marketing Consultant | Margery Singer |
+| Music Preparation | Chelsea Music Services, Inc., Donald Oliver, Evan Morris |
+| Musical Coordinator | John Miller |
 | Press Representative | Aperture Public Relations |
 | Production Stage Manager | Frank Hartenstein, Karen Armstrong |
 | Stage Manager | Dan Hild, Karen Armstrong |
+| Synthesizer Programmer | Ted Baker |
+| Technical Supervisor | Gene O'Donovan, Neil A Mazzella |
 
 ## Orchestra
 
@@ -1249,24 +1304,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Additional music and lyrics | John Entwistle, Keith Moon |
-| Assistant Dance Captain | Joyce Chittick |
-| Assistant to Mr. Arnone | David Gallo, Paul Kelly |
-| Assistant to Mr. Lawrence | Linda Rice |
-| Assistant to Mr. Woolard | Daniele Hollywood, Kim Krumm Sorenson |
 | Book | Des McAnuff, Pete Townshend |
-| Dance Captain | Lisa Leguillou |
-| Dialect Coach | Elizabeth Smith |
 | Featured Songs | Sonny Boy Williamson |
 | Fight Direction | Steve Rankin |
 | Flying Effects | Flying by Foy |
 | Lyrics | Pete Townshend |
 | Music | Pete Townshend |
-| Music Preparation | Chelsea Music Services, Inc., Donald Oliver, Evan Morris |
-| Musical Coordinator | John Miller |
 | Photographer | Joan Marcus, Marc Bryan Brown |
 | Special Effects | Gregory Meeh |
-| Synthesizer Programmer | Ted Baker |
-| Technical Supervisor | Gene O'Donovan, Neil A Mazzella |
 | Video Design | batwin + robin productions |
 
 ## Box Office

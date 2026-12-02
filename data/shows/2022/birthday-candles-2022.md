@@ -266,6 +266,9 @@ people:
     - role: "Production Properties Supervisor"
       name: "Andrew Diaz"
       person_id: "pbp-andrewdiaz"
+    - role: "Vocal Coach"
+      name: "Kate Wilson"
+      person_id: "62142"
     - role: "General Manager"
       name: "Denise Cooper"
       person_id: "22954"
@@ -296,6 +299,9 @@ people:
     - role: "Digital Marketing"
       name: "Situation Interactive"
       person_id: "100362"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "General Manager, Roundabout Theatre Company"
       name: "Sydney Beers"
       person_id: "102516"
@@ -601,8 +607,10 @@ No music credits recorded.
 | General Manager | Denise Cooper |
 | General Manager, Roundabout Theatre Company | Sydney Beers |
 | Press Representative | Alana Karpoff, Chaliece Dillon, Jeffrey Fauver, Jessica Johnson, Matt Polk, Polk &amp; Co. |
+| Production Photographer | Joan Marcus |
 | Production Properties Supervisor | Andrew Diaz |
 | Production Stage Manager | Jennifer Rae Moore |
+| Vocal Coach | Kate Wilson |
 
 ## Orchestra
 
@@ -615,8 +623,6 @@ No orchestra credits recorded.
 | Chief Administrative Officer, Roundabout Theatre Company | Steve Dow |
 | Original Music | Kate Hopgood |
 | Production Management | Aurora Productions |
-| Production Photographer | Joan Marcus |
-| Vocal Coach | Kate Wilson |
 | original music | Kate Hopgood |
 | set design | Christine Jones |
 

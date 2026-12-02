@@ -562,6 +562,10 @@ people:
       name: "John Wyckham"
       person_id: "58866"
     - department: "design"
+      role: "settings/costumes"
+      name: "Sean Kenny"
+      person_id: "99145"
+    - department: "design"
       role: "Scenic Design"
       name: "Sean Kenny"
       person_id: "99145"
@@ -599,6 +603,12 @@ people:
     - role: "production stage manager"
       name: "Ben D Kranz"
       person_id: "9162"
+    - role: "assistant to mr. schlissel"
+      name: "David Payne"
+      person_id: "22129"
+    - role: "technical supervisor"
+      name: "Ian Albery"
+      person_id: "47891"
     - role: "general manager"
       name: "Jack Schlissel"
       person_id: "50635"
@@ -608,9 +618,27 @@ people:
     - role: "general press representative"
       name: "Lee Solters"
       person_id: "65735"
+    - role: "assistant to mr. liff"
+      name: "Linda Otto"
+      person_id: "67805"
     - role: "casting"
       name: "Michael Shurtleff"
       person_id: "79177"
+    - role: "dance captain"
+      name: "Moose Peting"
+      person_id: "81770"
+    - role: "music contractor"
+      name: "Morris Stonzek"
+      person_id: "81885"
+    - role: "production supervisor"
+      name: "Samuel Liff"
+      person_id: "98381"
+    - role: "Music Contractor"
+      name: "Morris Stonzek"
+      person_id: "81885"
+    - role: "Production Supervisor"
+      name: "Samuel Liff"
+      person_id: "98381"
     - role: "Production Stage Manager"
       name: "Ben Kranz"
       person_id: "9237"
@@ -620,6 +648,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "Moose Peting"
       person_id: "81770"
+    - role: "Dance Captain"
+      name: "Moose Peting"
+      person_id: "81770"
+    - role: "Technical Supervisor"
+      name: "Ian Albery"
+      person_id: "47891"
     - role: "Casting"
       name: "Michael Shurtleff"
       person_id: "79177"
@@ -859,6 +893,7 @@ No guest appearances recorded.
 | Scenic Design | Sean Kenny |
 | Scenic Designer | Sean Kenny |
 | lighting designer | John Wyckham |
+| settings/costumes | Sean Kenny |
 
 ## Producing and Management
 
@@ -873,17 +908,27 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Stage Manager | Moose Peting |
 | Casting | Alan Shayne, Michael Shurtleff |
+| Dance Captain | Moose Peting |
 | General Manager | Jack Schlissel |
 | General Press Representative | Harvey B Sabinson, Lee Solters |
 | Martin Beck General Manager | Louis A Lotito |
+| Music Contractor | Morris Stonzek |
 | Press Representative | Jay Russell |
 | Production Stage Manager | Ben D Kranz, Ben Kranz |
+| Production Supervisor | Samuel Liff |
 | Stage Manager | Geoffrey Johnson |
+| Technical Supervisor | Ian Albery |
+| assistant to mr. liff | Linda Otto |
+| assistant to mr. schlissel | David Payne |
 | casting | Michael Shurtleff |
+| dance captain | Moose Peting |
 | general manager | Jack Schlissel |
 | general press representative | Lee Solters |
+| music contractor | Morris Stonzek |
 | press representative | Jay Russell |
 | production stage manager | Ben D Kranz |
+| production supervisor | Samuel Liff |
+| technical supervisor | Ian Albery |
 
 ## Orchestra
 
@@ -894,22 +939,11 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Book | Lionel Bart |
-| Dance Captain | Moose Peting |
 | Dog Handler | Linda Fisher |
 | Freely adapted from "Oliver Twist" | Charles Dickens |
 | Lyrics | Lionel Bart |
 | Manager | Irving Cone |
 | Music | Lionel Bart |
-| Music Contractor | Morris Stonzek |
-| Production Supervisor | Samuel Liff |
-| Technical Supervisor | Ian Albery |
-| assistant to mr. liff | Linda Otto |
-| assistant to mr. schlissel | David Payne |
-| dance captain | Moose Peting |
-| music contractor | Morris Stonzek |
-| production supervisor | Samuel Liff |
-| settings/costumes | Sean Kenny |
-| technical supervisor | Ian Albery |
 
 ## Box Office
 

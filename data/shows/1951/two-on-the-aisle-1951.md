@@ -782,12 +782,40 @@ people:
       role: "Vocal Arrangements"
       name: "Herbert Greene"
       person_id: "46612"
+    - department: "music"
+      role: "Composer"
+      name: "Jule Styne"
+      person_id: "60836"
+    - department: "music"
+      role: "Lyricist"
+      name: "Betty Comden"
+      person_id: "10545"
+    - department: "music"
+      role: "Lyricist"
+      name: "Adolph Green"
+      person_id: "1121"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Philip Lang"
+      person_id: "89765"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Herbert Greene"
+      person_id: "46612"
     - department: "writing"
       role: "Sketches"
       name: "Betty Comden"
       person_id: "10545"
     - department: "writing"
       role: "Sketches"
+      name: "Adolph Green"
+      person_id: "1121"
+    - department: "writing"
+      role: "Sketches by"
+      name: "Betty Comden"
+      person_id: "10545"
+    - department: "writing"
+      role: "Sketches by"
       name: "Adolph Green"
       person_id: "1121"
     - department: "direction"
@@ -806,10 +834,18 @@ people:
       role: "\"Dog Show\" choreographed"
       name: "Ruthanna Boris"
       person_id: "97503"
+    - department: "direction"
+      role: "\"Dog Show\" choreographed by"
+      name: "Ruthanna Boris"
+      person_id: "97503"
     - department: "design"
       role: "make-up designer"
       name: "Ernest Adler"
       person_id: "31438"
+    - department: "design"
+      role: "settings/lighting"
+      name: "Howard Bay"
+      person_id: "47356"
     - department: "design"
       role: "Scenic Design"
       name: "Howard Bay"
@@ -830,6 +866,26 @@ people:
       role: "Make-Up Design"
       name: "Ernest Adler"
       person_id: "31438"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Joan Personette"
+      person_id: "56003"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Ernest Adler"
+      person_id: "31438"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Ernest Adler"
+      person_id: "31438"
   producers:
     - role: "Producer"
       name: "Arthur Lesser"
@@ -838,6 +894,15 @@ people:
     - role: "general manager"
       name: "BH Segal"
       person_id: "7996"
+    - role: "assistant to mr. burrows"
+      name: "Carin Burrows"
+      person_id: "14207"
+    - role: "assistant to miss lutyens"
+      name: "Evelyn Erb"
+      person_id: "32864"
+    - role: "assistant to miss personnette"
+      name: "Florence Klotz"
+      person_id: "34110"
     - role: "associate press representative"
       name: "Irvin Dorfman"
       person_id: "48704"
@@ -850,6 +915,12 @@ people:
     - role: "advertising"
       name: "Lawrence Weiner"
       person_id: "65400"
+    - role: "assistant to mr. bay"
+      name: "May Callas"
+      person_id: "77585"
+    - role: "music contractor"
+      name: "Morris Lefkowitz"
+      person_id: "81871"
     - role: "press representative"
       name: "Nat Dorfman"
       person_id: "83717"
@@ -859,6 +930,12 @@ people:
     - role: "assistant stage manager"
       name: "Richard Gray"
       person_id: "92774"
+    - role: "Assistant to Mr. Bay"
+      name: "May Callas"
+      person_id: "77585"
+    - role: "Assistant to Miss Personnette"
+      name: "Florence Klotz"
+      person_id: "34110"
     - role: "General Stage Manager"
       name: "John E Sola"
       person_id: "57357"
@@ -883,6 +960,12 @@ people:
     - role: "Advertising"
       name: "Lawrence Weiner"
       person_id: "65400"
+    - role: "General Stage Manager"
+      name: "John Sola"
+      person_id: "58574"
+    - role: "Press Representative"
+      name: "Nat Dorfman"
+      person_id: "83717"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1324,8 +1407,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Jule Styne |
+| Lyricist | Adolph Green, Betty Comden |
 | Musical Director | Herbert Greene |
+| Orchestrator | Philip Lang |
 | Vocal Arrangements | Herbert Greene |
+| Vocal arrangements by | Herbert Greene |
 | lyricist | Adolph Green |
 | orchestrator | Philip Lang |
 
@@ -1334,6 +1421,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | "Dog Show" choreographed | Ruthanna Boris |
+| "Dog Show" choreographed by | Ruthanna Boris |
 | Director | Abe Burrows |
 | Musical Staging | Ted Cappy |
 | choreographer (musical staging) | Ted Cappy |
@@ -1343,11 +1431,17 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Joan Personette |
+| Costume Designer | Joan Personette |
 | Hair Design | Ernest Adler |
+| Hair Designer | Ernest Adler |
 | Lighting Design | Howard Bay |
+| Lighting Designer | Howard Bay |
 | Make-Up Design | Ernest Adler |
+| Make-up Designer | Ernest Adler |
 | Scenic Design | Howard Bay |
+| Scenic Designer | Howard Bay |
 | make-up designer | Ernest Adler |
+| settings/lighting | Howard Bay |
 
 ## Producing and Management
 
@@ -1361,18 +1455,25 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Lawrence Weiner |
 | Assistant Stage Manager | Richard Gray |
+| Assistant to Miss Personnette | Florence Klotz |
+| Assistant to Mr. Bay | May Callas |
 | Associate Press Representative | Irvin Dorfman |
 | Company Manager | Joseph Harris |
 | General Manager | BH Segal |
-| General Stage Manager | John E Sola |
-| Press Representative | Nat N Dorfman |
+| General Stage Manager | John E Sola, John Sola |
+| Press Representative | Nat Dorfman, Nat N Dorfman |
 | Stage Manager | Perry Bruskin |
 | advertising | Lawrence Weiner |
 | assistant stage manager | Richard Gray |
+| assistant to miss lutyens | Evelyn Erb |
+| assistant to miss personnette | Florence Klotz |
+| assistant to mr. bay | May Callas |
+| assistant to mr. burrows | Carin Burrows |
 | associate press representative | Irvin Dorfman |
 | company manager | Joseph Harris |
 | general manager | BH Segal |
 | general stage manager | John Sola |
+| music contractor | Morris Lefkowitz |
 | press representative | Nat Dorfman |
 | stage manager | Perry Bruskin |
 
@@ -1385,19 +1486,11 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | "Schneider's Miracle" by | Nat Hiken, William Friedberg |
-| Assistant to Miss Personnette | Florence Klotz |
-| Assistant to Mr. Bay | May Callas |
 | Costume Execution | Edith Lutyens |
 | Dance Arrangements | Genevieve Pitot |
 | Lyrics | Adolph Green, Betty Comden |
 | Music | Jule Styne |
 | Musical Contractor | Morris Lefkowitz |
-| assistant to miss lutyens | Evelyn Erb |
-| assistant to miss personnette | Florence Klotz |
-| assistant to mr. bay | May Callas |
-| assistant to mr. burrows | Carin Burrows |
-| music contractor | Morris Lefkowitz |
-| settings/lighting | Howard Bay |
 | theatre owner / operator | Anthony B Farrell |
 
 ## Box Office
@@ -1442,4 +1535,5 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Two on the Aisle](https://en.wikipedia.org/wiki/Two_on_the_Aisle) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/two-on-the-aisle-1952): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.

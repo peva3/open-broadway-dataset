@@ -489,6 +489,9 @@ people:
     - role: "Group Sales and Marketing"
       name: "Donna Walker-Kuhne"
       person_id: "pbp-donnawalkerkuhne"
+    - role: "Production Photographer"
+      name: "Ken Howard"
+      person_id: "63167"
     - role: "Casting"
       name: "Will Cantler, CSA"
       person_id: "ibdbp-willcantlercsa"
@@ -843,6 +846,7 @@ No music credits recorded.
 | House Props | Laura Koch |
 | Marketing | AKA |
 | Press Representative | Gary Springer, Joe Trentacosta, Springer Associates PR |
+| Production Photographer | Ken Howard |
 | Production Stage Manager | Lloyd Davis Jr. |
 
 ## Orchestra
@@ -856,7 +860,6 @@ No orchestra credits recorded.
 | Music | Terence Blanchard |
 | Presented by Special Arrangement with | The University of the South, Sewanee, Tennessee |
 | Produced in Association with | Theatre Venture Inc. |
-| Production Photographer | Ken Howard |
 | Production Supervision | Jake Bell |
 | Set Design | Eugene Lee |
 

@@ -577,6 +577,10 @@ people:
       name: "Robert Russell Bennett"
       person_id: "94763"
     - department: "music"
+      role: "Incidental Ballet Music Arrangements"
+      name: "Genevieve Pitot"
+      person_id: "38123"
+    - department: "music"
       role: "Composer"
       name: "Cole Porter"
       person_id: "19271"
@@ -692,15 +696,36 @@ people:
     - role: "stage manager"
       name: "Don Mayo"
       person_id: "24034"
+    - role: "assistant to mr. ayers (costumes)"
+      name: "Forrest Thayer"
+      person_id: "34450"
     - role: "press representative"
       name: "George Ross"
       person_id: "39330"
+    - role: "dance captain"
+      name: "Glen Tetley"
+      person_id: "40937"
     - role: "press assistant"
       name: "Madelin Blitzstein"
       person_id: "71285"
+    - role: "music contractor"
+      name: "Morris Stonzek"
+      person_id: "81885"
+    - role: "assistant to mr. ayers (scenery)"
+      name: "Peter Wolf"
+      person_id: "89484"
     - role: "production stage manager"
       name: "Ward Bishop"
       person_id: "109429"
+    - role: "Music Contractor"
+      name: "Morris Stonzek"
+      person_id: "81885"
+    - role: "Assistant to Mr. Ayers (Scenery)"
+      name: "Peter Wolf"
+      person_id: "89484"
+    - role: "Assistant to Mr. Ayers (Costumes)"
+      name: "Forrest Thayer"
+      person_id: "34450"
     - role: "Production Stage Manager"
       name: "Ward Bishop"
       person_id: "109429"
@@ -710,6 +735,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "William Lilling"
       person_id: "111077"
+    - role: "Dance Captain"
+      name: "Glen Tetley"
+      person_id: "40937"
     - role: "General Manager"
       name: "C Edwin Knill"
       person_id: "13730"
@@ -1408,6 +1436,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Composer | Cole Porter |
+| Incidental Ballet Music Arrangements | Genevieve Pitot |
 | Lyricist | Cole Porter |
 | Music Orchestrations | Robert Russell Bennett |
 | Musical Director | Pembroke Davenport |
@@ -1454,13 +1483,21 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Bill Lilling, Dan Brennan, William Lilling |
+| Assistant to Mr. Ayers (Costumes) | Forrest Thayer |
+| Assistant to Mr. Ayers (Scenery) | Peter Wolf |
+| Dance Captain | Glen Tetley |
 | General Manager | C Edwin Knill |
+| Music Contractor | Morris Stonzek |
 | Press Assistant | Madelin Blitzstein |
 | Press Representative | Dorothy Ross, George Ross |
 | Production Stage Manager | Ward Bishop |
 | Stage Manager | Don Mayo |
 | assistant stage manager | Bill Lilling |
+| assistant to mr. ayers (costumes) | Forrest Thayer |
+| assistant to mr. ayers (scenery) | Peter Wolf |
+| dance captain | Glen Tetley |
 | general manager | C Edwin Knill |
+| music contractor | Morris Stonzek |
 | press assistant | Madelin Blitzstein |
 | press representative | George Ross |
 | production stage manager | Ward Bishop |
@@ -1474,20 +1511,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant to Mr. Ayers (Costumes) | Forrest Thayer |
-| Assistant to Mr. Ayers (Scenery) | Peter Wolf |
 | Based on "The Taming of the Shrew" | William Shakespeare |
 | Book | Bella Spewack, Sam Spewack |
-| Dance Captain | Glen Tetley |
-| Incidental Ballet Music Arrangements | Genevieve Pitot |
 | Lyrics | Cole Porter |
 | Music | Cole Porter |
-| Music Contractor | Morris Stonzek |
-| assistant to mr. ayers (costumes) | Forrest Thayer |
-| assistant to mr. ayers (scenery) | Peter Wolf |
 | dance arrangements (ballet) | Genevieve Pitot |
-| dance captain | Glen Tetley |
-| music contractor | Morris Stonzek |
 | theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner | The Shubert Organization |
 

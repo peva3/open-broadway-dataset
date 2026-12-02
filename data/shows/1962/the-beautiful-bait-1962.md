@@ -270,6 +270,9 @@ people:
       name: "Wang Chen tsu"
       person_id: "109419"
   crew:
+    - role: "American Production Supervisor"
+      name: "Thomas R Skelton"
+      person_id: "104719"
     - role: "Stage Manager"
       name: "Dan Butt"
       person_id: "pbp-danbutt"
@@ -441,6 +444,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| American Production Supervisor | Thomas R Skelton |
 | Company Manager | John H. Wilson |
 | Press Representative | Barry Hyams, Robert Larkin |
 | Stage Manager | Dan Butt, Lin Hua-ming |
@@ -451,9 +455,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| American Production Supervisor | Thomas R Skelton |
+No other credits credits recorded.
 
 ## Box Office
 

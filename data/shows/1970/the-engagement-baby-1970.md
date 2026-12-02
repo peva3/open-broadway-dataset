@@ -255,6 +255,9 @@ people:
       name: "JI Rodale"
       person_id: "49923"
   crew:
+    - role: "production associate"
+      name: "Joseph Beruh"
+      person_id: "59423"
     - role: "Production Stage Manager"
       name: "William Dodds"
       person_id: "110504"
@@ -427,6 +430,7 @@ No guest appearances recorded.
 | General Press Representative | Max Eisen |
 | Press Representative | Warren Pincus |
 | Production Stage Manager | William Dodds |
+| production associate | Joseph Beruh |
 
 ## Orchestra
 
@@ -438,7 +442,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Produced in association with | Nan Pearlman |
 | Sound Created | Gigi Cascio |
-| production associate | Joseph Beruh |
 
 ## Box Office
 

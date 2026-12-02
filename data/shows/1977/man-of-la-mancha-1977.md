@@ -310,6 +310,10 @@ people:
       name: "Robert Brandzel"
       person_id: "93792"
     - department: "music"
+      role: "Music Arrangements"
+      name: "Music Makers, Inc."
+      person_id: "pbp-musicmakersinc"
+    - department: "music"
       role: "Composer"
       name: "Mitch Leigh"
       person_id: "81171"
@@ -341,6 +345,10 @@ people:
       role: "Assistant to the Director"
       name: "Gregory Allen Hirsch"
       person_id: "41946"
+    - department: "design"
+      role: "settings/lighting"
+      name: "Howard Bay"
+      person_id: "47356"
     - department: "design"
       role: "costume designer"
       name: "Patton Campbell"
@@ -388,6 +396,9 @@ people:
     - role: "company manager"
       name: "Chuck Eisler"
       person_id: "18213"
+    - role: "musical coordinator"
+      name: "Earl Shendell"
+      person_id: "26438"
     - role: "stage manager"
       name: "Gregory Allen Hirsch"
       person_id: "41946"
@@ -400,6 +411,9 @@ people:
     - role: "production stage manager"
       name: "Patrick Horrigan"
       person_id: "87201"
+    - role: "Musical Coordinator"
+      name: "Earl Shendell"
+      person_id: "26438"
     - role: "Production Stage Manager"
       name: "Patrick Horrigan"
       person_id: "87201"
@@ -603,6 +617,7 @@ No guest appearances recorded.
 | --- | --- |
 | Composer | Mitch Leigh |
 | Lyricist | Joe Darion |
+| Music Arrangements | Music Makers, Inc. |
 | Musical Director | Robert Brandzel |
 | music arranger | Inc. Music Makers |
 | musical director | Robert Brandzel |
@@ -627,6 +642,7 @@ No guest appearances recorded.
 | Scenic Design | Howard Bay |
 | Scenic Designer | Howard Bay |
 | costume designer | Patton Campbell |
+| settings/lighting | Howard Bay |
 
 ## Producing and Management
 
@@ -643,12 +659,14 @@ No guest appearances recorded.
 | Assistant Stage Manager | Kay Vance |
 | Casting Assistant | Kay Vance |
 | Company Manager | Charles Eisler, Chuck Eisler |
+| Musical Coordinator | Earl Shendell |
 | National Advertising | The Blaine Thompson Company |
 | National Press Representative | John A Prescott |
 | Production Stage Manager | Patrick Horrigan |
 | Stage Manager | Gregory Allen Hirsch |
 | assistant stage manager | Kay Vance |
 | company manager | Chuck Eisler |
+| musical coordinator | Earl Shendell |
 | national press representative | John A Prescott |
 | production stage manager | Patrick Horrigan |
 | stage manager | Gregory Allen Hirsch |
@@ -667,10 +685,6 @@ No guest appearances recorded.
 | Based On The Novel | Miguel de Cervantes |
 | Lyrics | Joe Darion |
 | Music | Mitch Leigh |
-| Music Arrangements | Music Makers, Inc. |
-| Musical Coordinator | Earl Shendell |
-| musical coordinator | Earl Shendell |
-| settings/lighting | Howard Bay |
 | theatre owner / operator | The Messrs Nederlander |
 
 ## Box Office

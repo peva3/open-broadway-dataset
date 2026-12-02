@@ -352,6 +352,9 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "Stage Manager"
       name: "Catherine Lynch"
       person_id: "pbp-catherinelynch"
@@ -641,6 +644,7 @@ No music credits recorded.
 | Press Associate | Christine Olver |
 | Press Representative | Aaron Meier, Boneau  Bryan Brown, Chris Boneau, Christine Olver, Emily Meagher |
 | Production Manager | Joshua Helman |
+| Production Photographer | Joan Marcus |
 | Production Stage Manager | Barclay Stiff |
 | Stage Manager | Catherine Lynch, Kelly Beaulieu |
 
@@ -654,7 +658,6 @@ No orchestra credits recorded.
 | --- | --- |
 | <i>The Other Place</i> was Initially Developed in Association with | Matt Olin |
 | Produced by Special Arrangement with | MCC Theater |
-| Production Photographer | Joan Marcus |
 | Production Support Provided by | Alfred P. Sloan Foundation |
 | World Premiere on March 11, 2011 at | MCC Theater |
 

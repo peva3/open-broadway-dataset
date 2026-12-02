@@ -260,6 +260,9 @@ people:
       name: "Beverley Landau"
       person_id: "10914"
   crew:
+    - role: "production associate"
+      name: "Alan Heyman"
+      person_id: "1840"
     - role: "stage manager"
       name: "Kenneth Geist"
       person_id: "63344"
@@ -495,6 +498,7 @@ No music credits recorded.
 | casting | Shirley Rich |
 | general press representative | Seymour Krawitz |
 | press representative | Ted Goldsmith |
+| production associate | Alan Heyman |
 | production stage manager | Stephen Gardner |
 | stage manager | Kenneth Geist |
 
@@ -504,9 +508,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| production associate | Alan Heyman |
+No other credits credits recorded.
 
 ## Box Office
 

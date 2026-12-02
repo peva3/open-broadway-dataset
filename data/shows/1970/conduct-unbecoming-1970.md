@@ -362,6 +362,9 @@ people:
       name: "Nobuko Morris"
       person_id: "85073"
   crew:
+    - role: "production assistant"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "production stage manager"
       name: "Frederic de Wilde"
       person_id: "36846"
@@ -374,9 +377,15 @@ people:
     - role: "assistant stage manager"
       name: "James Leggi"
       person_id: "51800"
+    - role: "assistant to mr. stevens"
+      name: "Jean Bankier"
+      person_id: "53425"
     - role: "general press representative"
       name: "Lee Solters"
       person_id: "65735"
+    - role: "production supervisor"
+      name: "Paul Morrison"
+      person_id: "87854"
     - role: "press representative"
       name: "Ted Goldsmith"
       person_id: "103209"
@@ -386,6 +395,15 @@ people:
     - role: "general manager"
       name: "Victor Samrock"
       person_id: "107230"
+    - role: "Production Assistant"
+      name: "William E. Becker"
+      person_id: "pbp-williamebecker"
+    - role: "Production Supervisor"
+      name: "Paul Morrison"
+      person_id: "87854"
+    - role: "Assistant Production Assistant"
+      name: "Doris Blum"
+      person_id: "24626"
     - role: "Production Stage Manager"
       name: "Frederic de Wilde"
       person_id: "36846"
@@ -645,20 +663,26 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Hy Jacobs |
+| Assistant Production Assistant | Doris Blum |
 | Assistant Stage Manager | James Leggi |
 | Casting | Terry Fay |
 | General Manager | Victor Samrock |
 | General Press Representative | Harvey B Sabinson, Lee Solters |
 | Press Representative | Ted Goldsmith |
+| Production Assistant | William E. Becker |
 | Production Stage Manager | Frederic de Wilde |
+| Production Supervisor | Paul Morrison |
 | Stage Manager | Howard Fischer |
 | advertising | Hy Jacobs |
 | assistant stage manager | James Leggi |
+| assistant to mr. stevens | Jean Bankier |
 | casting | Terry Fay |
 | general manager | Victor Samrock |
 | general press representative | Lee Solters |
 | press representative | Ted Goldsmith |
+| production assistant | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Frederic de Wilde |
+| production supervisor | Paul Morrison |
 | stage manager | Howard Fischer |
 
 ## Orchestra
@@ -669,14 +693,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Production Assistant | Doris Blum |
-| Production Assistant | William E. Becker |
 | Production Crew | Jean Bankier |
 | Production Design | Finlay James |
-| Production Supervisor | Paul Morrison |
-| assistant to mr. stevens | Jean Bankier |
-| production assistant | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| production supervisor | Paul Morrison |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

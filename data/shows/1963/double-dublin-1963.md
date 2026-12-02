@@ -140,12 +140,18 @@ people:
     - role: "press representative"
       name: "Diane Judge"
       person_id: "23385"
+    - role: "production supervisor"
+      name: "Gus Schirmer"
+      person_id: "42213"
     - role: "stage manager"
       name: "Michael Foley"
       person_id: "78667"
     - role: "production stage manager"
       name: "Robert Linden"
       person_id: "94425"
+    - role: "Production Supervisor"
+      name: "Gus Schirmer"
+      person_id: "42213"
     - role: "Production Stage Manager"
       name: "Robert Linden"
       person_id: "94425"
@@ -298,9 +304,11 @@ No direction and choreography credits recorded.
 | Press | Diane Judge |
 | Press Representative | Betty Lee Hunt, Diane Judge |
 | Production Stage Manager | Robert Linden |
+| Production Supervisor | Gus Schirmer |
 | Stage Manager | Michael Foley |
 | press representative | Diane Judge |
 | production stage manager | Robert Linden |
+| production supervisor | Gus Schirmer |
 | stage manager | Michael Foley |
 
 ## Orchestra
@@ -312,8 +320,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Musical numbers edited | David Nillo |
-| Production Supervisor | Gus Schirmer |
-| production supervisor | Gus Schirmer |
 
 ## Box Office
 

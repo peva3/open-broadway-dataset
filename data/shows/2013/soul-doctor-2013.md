@@ -443,6 +443,22 @@ people:
       name: "Daniel S Wise"
       person_id: "21056"
     - department: "writing"
+      role: "associate director / dramaturg"
+      name: "Gina Rattan"
+      person_id: "40600"
+    - department: "writing"
+      role: "additional material"
+      name: "Neshama Carlebach"
+      person_id: "84424"
+    - department: "writing"
+      role: "Additional Material"
+      name: "Neshama Carlebach"
+      person_id: "84424"
+    - department: "writing"
+      role: "Dramaturg"
+      name: "Gina Rattan"
+      person_id: "40600"
+    - department: "writing"
       role: "Book Writer"
       name: "Daniel S Wise"
       person_id: "21056"
@@ -454,10 +470,6 @@ people:
       role: "author / director"
       name: "Daniel S Wise"
       person_id: "21056"
-    - department: "direction"
-      role: "associate director / dramaturg"
-      name: "Gina Rattan"
-      person_id: "40600"
     - department: "direction"
       role: "casting director"
       name: "Joy Dewing CSA"
@@ -679,6 +691,21 @@ people:
     - role: "production stage manager"
       name: "Peter Wolf"
       person_id: "89484"
+    - role: "Synthesizer Programmer"
+      name: "Randy Cohen"
+      person_id: "91355"
+    - role: "Music Preparation"
+      name: "Donald Oliver"
+      person_id: "24345"
+    - role: "Music Preparation"
+      name: "Paul Holderbaum"
+      person_id: "pbp-paulholderbaum"
+    - role: "Music Preparation"
+      name: "Chelsea Music Services, Inc."
+      person_id: "pbp-chelseamusicservicesinc"
+    - role: "Creative Consultant"
+      name: "Michael Balderrama"
+      person_id: "78437"
     - role: "Production Stage Manager"
       name: "Peter Wolf"
       person_id: "89484"
@@ -688,6 +715,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "Lisa Buxbaum"
       person_id: "67966"
+    - role: "Vocal Coach"
+      name: "Andrea Green"
+      person_id: "4580"
+    - role: "Dance Captain"
+      name: "Afra Hines"
+      person_id: "1255"
     - role: "General Manager"
       name: "Bespoke Theatricals"
       person_id: "10137"
@@ -721,6 +754,9 @@ people:
     - role: "Website/Interactive Marketing"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Promotions"
+      name: "Leanne Schanzer Promotions"
+      person_id: "65526"
     - role: "General Manager, Circle in the Square"
       name: "Susan Frankel"
       person_id: "pbp-susanfrankel"
@@ -1031,7 +1067,6 @@ No guest appearances recorded.
 | Choreographer | Benoit Swan Pouffer |
 | Director | Daniel S Wise |
 | associate choreographer / creative consultant | Michael Balderrama |
-| associate director / dramaturg | Gina Rattan |
 | author / director | Daniel S Wise |
 | casting director | Joy Dewing CSA |
 | choreographer | Benoit Swan Pouffer |
@@ -1092,14 +1127,20 @@ No guest appearances recorded.
 | Assistant Stage Manager | Lisa Buxbaum, Sarah Testerman |
 | Casting | Joy Dewing Casting |
 | Company Manager | Kate Egan |
+| Creative Consultant | Michael Balderrama |
+| Dance Captain | Afra Hines |
 | General Manager | Bespoke Theatricals, Steve Dow |
 | General Manager, Circle in the Square | Susan Frankel |
 | General Press Representative | Richard Kornberg &amp; Associates |
 | Marketing | SPOTCo, Inc. |
+| Music Preparation | Chelsea Music Services, Inc., Donald Oliver, Paul Holderbaum |
 | Press Representative | Billy Zavelson, Danielle McGarry, Don Summa, Richard Kornberg |
 | Production Manager | Aurora Productions |
 | Production Stage Manager | Brian Bogin, Peter Wolf |
+| Promotions | Leanne Schanzer Promotions |
 | Stage Manager | Brian Bogin, Lisa Buxbaum |
+| Synthesizer Programmer | Randy Cohen |
+| Vocal Coach | Andrea Green |
 | Website/Interactive Marketing | SPOTCo, Inc., SpotCo |
 | assistant stage manager | Lisa Buxbaum |
 | production stage manager | Peter Wolf |
@@ -1121,7 +1162,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Additional Lyrics | Shlomo Carlebach |
-| Additional Material | Neshama Carlebach |
 | Archival Photography | Matthew Dunivan |
 | Arrangements | Seth Farber |
 | Based on the real life story of | Shlomo Carlebach |
@@ -1129,14 +1169,10 @@ No guest appearances recorded.
 | Co-Creator | Daniel S Wise, David Schechter |
 | Conceived by | Jeremy Chess |
 | Creative Advisor | Wendy C Goldberg |
-| Creative Consultant | Michael Balderrama |
-| Dance Captain | Afra Hines |
 | Dialect Consultant | Stephen Gabis |
-| Dramaturg | Gina Rattan |
 | Lyrics | David Schechter |
 | Music | Shlomo Carlebach |
 | Music Coordinator | Antoine Silverman |
-| Music Preparation | Chelsea Music Services, Inc., Donald Oliver, Paul Holderbaum |
 | Music Supervision/Arrangements | Brian Koonin |
 | Original New York workshop production presented by | The National Yiddish Theatre – Folksbiene |
 | President of Circle in the Square Theatre and Theatre School | Paul Libin |
@@ -1144,10 +1180,6 @@ No guest appearances recorded.
 | Production Management | Aurora Productions |
 | Production Photography | Carol Rosegg |
 | Production Staff | Circle in the Square Theatre School |
-| Promotions | Leanne Schanzer Promotions |
-| Synthesizer Programmer | Randy Cohen |
-| Vocal Coach | Andrea Green |
-| additional material | Neshama Carlebach |
 | creative advisor | Wendy C Goldberg |
 | music coordinator | Antoine Silverman |
 | production consultant | Production+Core |

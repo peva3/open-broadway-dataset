@@ -108,6 +108,9 @@ people:
     - role: "production manager"
       name: "Sam Ellis"
       person_id: "98076"
+    - role: "Production Supervisor"
+      name: "Christopher Chadman"
+      person_id: "18039"
     - role: "Production Manager"
       name: "Sam Ellis"
       person_id: "98076"
@@ -315,6 +318,7 @@ No guest appearances recorded.
 | Press Representative | Aperture Public Relations, Boneau  Bryan Brown |
 | Production Manager | Sam Ellis |
 | Production Stage Manager | Peter Glazer |
+| Production Supervisor | Christopher Chadman |
 | advertising | LeDonne  Wilner |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press representative | Boneau  Bryan Brown |
@@ -337,7 +341,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Johnny Mercer Material Arrangements | Stan Freeman |
-| Production Supervisor | Christopher Chadman |
 | Special Material | Bruce Vilanch |
 | Xylophone | Ian Finkel |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

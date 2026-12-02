@@ -228,6 +228,9 @@ people:
     - role: "company manager"
       name: "Thomas Bodkin"
       person_id: "104362"
+    - role: "production associate"
+      name: "Virginia Bolen"
+      person_id: "107802"
     - role: "Stage Manager"
       name: "Jus Addiss"
       person_id: "61551"
@@ -569,6 +572,7 @@ No music credits recorded.
 | casting | Terry Fay |
 | company manager | Thomas Bodkin |
 | press representative | Barry Hyams |
+| production associate | Virginia Bolen |
 | stage manager | Jus Addiss |
 
 ## Orchestra
@@ -581,7 +585,6 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| production associate | Virginia Bolen |
 | theatre owner / operator | Al Hayman |
 
 ## Box Office

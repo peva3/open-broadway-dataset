@@ -649,6 +649,12 @@ people:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "dance captain"
+      name: "Bob Becker"
+      person_id: "11930"
+    - role: "production supervisor"
+      name: "Busby Berkeley"
+      person_id: "13591"
     - role: "casting"
       name: "Buster Davis"
       person_id: "13598"
@@ -667,12 +673,21 @@ people:
     - role: "general press representative"
       name: "Merle Debuskey"
       person_id: "78261"
+    - role: "music contractor"
+      name: "Morris Stonzek"
+      person_id: "81885"
     - role: "stage manager"
       name: "Robert Schear"
       person_id: "94783"
+    - role: "Music Contractor"
+      name: "Morris Stonzek"
+      person_id: "81885"
     - role: "Assistant Company Manager"
       name: "James Mennen"
       person_id: "51914"
+    - role: "Production Supervisor"
+      name: "Busby Berkeley"
+      person_id: "13591"
     - role: "Casting"
       name: "Buster Davis"
       person_id: "13598"
@@ -685,6 +700,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "John H. Lowe III"
       person_id: "pbp-johnhloweiii"
+    - role: "Dance Captain"
+      name: "Bob Becker"
+      person_id: "11930"
     - role: "General Manager"
       name: "Gatchell &amp; Neufeld, Ltd."
       person_id: "pbp-gatchellampneufeldltd"
@@ -1213,22 +1231,28 @@ No guest appearances recorded.
 | Assistant Company Manager | James Mennen |
 | Assistant Stage Manager | John H. Lowe III |
 | Casting | Buster Davis |
+| Dance Captain | Bob Becker |
 | General Manager | Gatchell & Neufeld, Ltd., Gatchell &amp; Neufeld, Ltd. |
 | General Manager for the 46th Street Theatre | Richard Horner |
 | General Press Representative | Merle Debuskey |
+| Music Contractor | Morris Stonzek |
 | Press Associate | Faith Geer |
 | Press Representative | MJ Boyer |
 | Production Manager | May Muth |
+| Production Supervisor | Busby Berkeley |
 | Stage Manager | John H. Lowe III, Robert Schear |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant company manager | James Mennen |
 | assistant stage manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Buster Davis |
+| dance captain | Bob Becker |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Merle Debuskey |
+| music contractor | Morris Stonzek |
 | press associate | Faith Geer |
 | press representative | MJ Boyer |
 | production manager | May Muth |
+| production supervisor | Busby Berkeley |
 | stage manager | Robert Schear |
 
 ## Orchestra
@@ -1246,24 +1270,18 @@ No guest appearances recorded.
 | Copyist | Lilette Hindin |
 | Costume Assistant | David Toser |
 | Dance Arrangements | Luther Henderson |
-| Dance Captain | Bob Becker |
 | Lyrics | Irving Caesar, Otto Harbach |
 | Music | Vincent Youmans |
 | Music Consultant | Robert Lissauer |
-| Music Contractor | Morris Stonzek |
 | Principals' Coiffures | Vidal Sassoon |
 | Produced by | Pyxidium, Ltd. |
 | Production Design | Raoul Pène+Du+Bois |
-| Production Supervisor | Busby Berkeley |
 | Revival originally conceived for production | Harry Rigby |
 | Scenic Assistant | Mason Arvold |
 | Tap Supervisor | Mary Ann Niles, Ted Cappy |
 | The Berkeley Girls' Coiffures | Bruce Steier |
 | copyist | Lilette Hindin |
 | costume assistant | David Toser |
-| dance captain | Bob Becker |
-| music contractor | Morris Stonzek |
-| production supervisor | Busby Berkeley |
 | scenic assistant | Mason Arvold |
 
 ## Box Office

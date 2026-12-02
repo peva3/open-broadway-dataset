@@ -699,6 +699,12 @@ people:
       name: "Megan Larche"
       person_id: "77962"
   crew:
+    - role: "Music Preparation"
+      name: "Emily Grishman Music Preparation"
+      person_id: "30709"
+    - role: "Production Supervisor"
+      name: "Lisa Dawn Cave"
+      person_id: "67973"
     - role: "Production Stage Manager"
       name: "Bonnie Panson"
       person_id: "12441"
@@ -708,12 +714,24 @@ people:
     - role: "Assistant Stage Manager"
       name: "RL Campbell"
       person_id: "pbp-rlcampbell"
+    - role: "Technical Supervisor"
+      name: "Jake Bell"
+      person_id: "51083"
     - role: "Casting"
       name: "Telsey + Company"
       person_id: "103384"
     - role: "Casting"
       name: "Rachel Hoffman"
       person_id: "90846"
+    - role: "Dance and Stunt Captain"
+      name: "Rod Harrelson"
+      person_id: "95256"
+    - role: "Assistant Dance Captain"
+      name: "Adrianna Parson"
+      person_id: "1191"
+    - role: "Assistant Stunt Captain"
+      name: "Billie Sue Roe"
+      person_id: "11421"
     - role: "Company Manager"
       name: "Michael Bolgar"
       person_id: "78479"
@@ -750,6 +768,12 @@ people:
     - role: "Digital Marketing"
       name: "Situation Interactive"
       person_id: "100362"
+    - role: "Dance Captain"
+      name: "Adrianna Parson"
+      person_id: "1191"
+    - role: "Stunt Captain"
+      name: "Billie Sue Roe"
+      person_id: "11421"
     - role: "General Manager"
       name: "321 Theatrical Management"
       person_id: "88"
@@ -760,6 +784,10 @@ people:
       name: "Rachel Hoffman CSA"
       person_id: "90847"
   orchestra:
+    - instrument: "Musician"
+      performer: "Nikki Bohne"
+      person_id: "84842"
+      chair: null
     - instrument: "Keyboard"
       performer: "Dave Pepin"
       person_id: "pbp-davepepin"
@@ -1325,16 +1353,24 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Serino Coyne |
 | Assistant Company Manager | Tammie Ward |
+| Assistant Dance Captain | Adrianna Parson |
 | Assistant Stage Manager | RL Campbell |
+| Assistant Stunt Captain | Billie Sue Roe |
 | Casting | Rachel Hoffman, Rachel Hoffman CSA, Telsey + Company |
 | Company Manager | Michael Bolgar |
+| Dance Captain | Adrianna Parson |
+| Dance and Stunt Captain | Rod Harrelson |
 | Digital Marketing | Situation Interactive |
 | General Manager | 321 Theatrical Management |
 | General Press Representative | The Hartman Group |
 | Marketing Direction | Anne Rippey, Type A Marketing |
+| Music Preparation | Emily Grishman Music Preparation |
 | Press Representative | Leslie Papa, Matt Ross, Michael Hartman, Nicole Capatasto, The Hartman Group, Whitney Holden Gore |
 | Production Stage Manager | Bonnie Panson |
+| Production Supervisor | Lisa Dawn Cave |
 | Stage Manager | Ryan J. Bell |
+| Stunt Captain | Billie Sue Roe |
+| Technical Supervisor | Jake Bell |
 
 ## Orchestra
 
@@ -1344,6 +1380,7 @@ No guest appearances recorded.
 | Drums | Andres Forero |
 | Guitar | Josh Weinstein, Ralph Agresta |
 | Keyboard | Dave Pepin, Kurt Crowley |
+| Musician | Nikki Bohne |
 | Percussion | Trey Files |
 
 ## Other Credits
@@ -1352,8 +1389,6 @@ No guest appearances recorded.
 | --- | --- |
 | "Cross the Line" Soloist [Announcer Voice] | Joshua Henry |
 | "Legendary" Soloist [Announcer Voice] | Alysha Umphress |
-| Assistant Dance Captain | Adrianna Parson |
-| Assistant Stunt Captain | Billie Sue Roe |
 | Bridget | Ryann Redmond |
 | Burger Pagoda Girl | Calli Alden, Haley Hannah |
 | Cameron | Dominique Johnson |
@@ -1361,8 +1396,6 @@ No guest appearances recorded.
 | Cheer & Stunt Coordinator | Jessica Colombo |
 | Cheer Camp Leader | Michael Mindlin |
 | Cheerleading Consultant | Varsity - We Are Cheerleading |
-| Dance Captain | Adrianna Parson |
-| Dance and Stunt Captain | Rod Harrelson |
 | Danielle | Adrienne Warren |
 | Ensemble | Antwan Bethea, Bettis Richardson, Brooklyn Alexis Freitag, Calli Alden, Courtney Corbeille, David Ranck, Dexter Carr, Haley Hannah, Lauren Whitt, Melody Mills, Michael Mindlin, Michael Naone Carter, Sheldon Tucker, Shonica Gooden |
 | Eva | Elle McLemore |
@@ -1373,18 +1406,13 @@ No guest appearances recorded.
 | Lyrics | Amanda Green, Lin Manuel Miranda |
 | Music | Lin Manuel Miranda, Tom Kitt |
 | Music Coordinator | Michael Keller |
-| Music Preparation | Emily Grishman Music Preparation |
 | Music Supervision & Dance Arrangements | Alex Lacamoire |
-| Musician | Nikki Bohne |
 | Nautica | Ariana DeBose |
 | Production Photography | Craig Schwartz, Joan Marcus, Michael Lamont, Paul Aresu |
-| Production Supervisor | Lisa Dawn Cave |
 | Randall | Jason Gotay |
 | Skylar | Kate Rockwell |
 | Steven | Neil Haskell |
-| Stunt Captain | Billie Sue Roe |
 | Synthesizer Programming | Randy Cohen |
-| Technical Supervisor | Jake Bell |
 | Video Design | Jeff Sugg |
 | World Premiere Produced by | Alliance Theatre |
 

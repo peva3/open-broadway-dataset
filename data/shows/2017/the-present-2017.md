@@ -378,6 +378,12 @@ people:
     - role: "Stage Manager"
       name: "Glynn David Turner"
       person_id: "41180"
+    - role: "Fight Captain"
+      name: "Daniel Frith"
+      person_id: "20926"
+    - role: "Voice & Text Coach"
+      name: "Charmian Gradwell"
+      person_id: "pbp-charmiangradwell"
     - role: "General Manager"
       name: "David Turner"
       person_id: "22366"
@@ -399,6 +405,9 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "General Manager"
       name: "Thompson Turner Productions"
       person_id: "104838"
@@ -711,13 +720,16 @@ No guest appearances recorded.
 | Australian Casting | Serena Hill |
 | Casting | Camille Hickman, Daniel Swee, C.S.A., Serena Hill |
 | Company Manager | Susan Brumley |
+| Fight Captain | Daniel Frith |
 | General Manager | David Turner, Thompson Turner Productions, Toni Marie Davis |
 | General Press Representative | Aperture Public Relations |
 | Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Kelly Guiod, Susanne Tighe |
 | Production Manager | Aurora Productions |
+| Production Photographer | Joan Marcus |
 | Production Stage Manager | Kristen Harris |
 | Stage Manager | Glynn David Turner |
 | U.S. Casting | Daniel Swee |
+| Voice & Text Coach | Charmian Gradwell |
 | company manager | Susan Brumley |
 | general manager | Thompson Turner Productions |
 
@@ -732,13 +744,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Fight Captain | Daniel Frith |
 | From <i>Platonov</i>, written by | Anton Chekhov |
 | General Management | Thompson Turner Productions, Toni Marie Davis |
 | Production Management | Aurora Productions |
-| Production Photographer | Joan Marcus |
 | Stage Management Consultant | Georgia Gilbert |
-| Voice & Text Coach | Charmian Gradwell |
 | author | Andrew Upton |
 
 ## Box Office

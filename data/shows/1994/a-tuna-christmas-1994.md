@@ -192,6 +192,9 @@ people:
     - role: "advertising"
       name: "Inc. Serino Coyne"
       person_id: "99323"
+    - role: "production associate"
+      name: "Shyrl Ponder"
+      person_id: "100006"
     - role: "Production Manager"
       name: "J A Reedquist"
       person_id: "49229"
@@ -437,6 +440,7 @@ No music credits recorded.
 | company manager | Carla McQueen |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| production associate | Shyrl Ponder |
 | production manager | J A Reedquist |
 | production stage manager | Peter A Still |
 
@@ -448,7 +452,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| production associate | Shyrl Ponder |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

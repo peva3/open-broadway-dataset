@@ -439,6 +439,10 @@ people:
       name: "Taj Mahal"
       person_id: "102941"
     - department: "writing"
+      role: "lct dramaturg"
+      name: "Anne Cattaneo"
+      person_id: "5791"
+    - department: "writing"
       role: "bookwriter"
       name: "Zora Neale Hurston"
       person_id: "112636"
@@ -450,6 +454,10 @@ people:
       role: "Writer"
       name: "Zora Neale Hurston"
       person_id: "112636"
+    - department: "writing"
+      role: "LCT Dramaturg"
+      name: "Anne Cattaneo"
+      person_id: "5791"
     - department: "direction"
       role: "casting director"
       name: "Aisha Coley"
@@ -955,11 +963,9 @@ No orchestra credits recorded.
 | --- | --- |
 | A staged reading was presented in November 1989 at | Rites &amp; Reason Theatre |
 | Dances Staged | Dianne McIntyre |
-| LCT Dramaturg | Anne Cattaneo |
 | Movement Consultant | Guy Davis |
 | Prologue and Epilogue | George Houston Bass |
 | consultant | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| lct dramaturg | Anne Cattaneo |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

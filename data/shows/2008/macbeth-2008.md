@@ -519,6 +519,12 @@ people:
     - role: "stage manager"
       name: "Lorna Seymour"
       person_id: "68699"
+    - role: "automated lighting programmer"
+      name: "Marc Polimeni"
+      person_id: "72042"
+    - role: "technical supervisor"
+      name: "Neil A Mazzella"
+      person_id: "84093"
     - role: "advertising"
       name: "Inc. Serino Coyne"
       person_id: "99323"
@@ -968,12 +974,14 @@ No guest appearances recorded.
 | UK Production Manager | Dan Watkins, The Production Desk, Ltd. |
 | advertising | Inc. Serino Coyne |
 | assistant stage manager | Laura Levis |
+| automated lighting programmer | Marc Polimeni |
 | company manager | John E Gendron |
 | general manager | Abbie M Strassler |
 | press representative | Barlow Hartman Public Relations |
 | production manager (uk) | Dan Watkins |
 | production stage manager | Jane Pole |
 | stage manager | Lorna Seymour |
+| technical supervisor | Neil A Mazzella |
 
 ## Orchestra
 
@@ -987,8 +995,6 @@ No orchestra credits recorded.
 | Production Staff | Actors' Equity Association |
 | Set Design | Anthony Ward |
 | Technical Supervision | Hudson Theatrical Associates, Neil A Mazzella, Sam Ellis |
-| automated lighting programmer | Marc Polimeni |
-| technical supervisor | Neil A Mazzella |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

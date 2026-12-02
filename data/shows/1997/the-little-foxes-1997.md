@@ -239,6 +239,10 @@ people:
       name: "Lillian Hellman"
       person_id: "67412"
     - department: "writing"
+      role: "Dramaturg"
+      name: "Anne Cattaneo"
+      person_id: "5791"
+    - department: "writing"
       role: "Writer"
       name: "Lillian Hellman"
       person_id: "67412"
@@ -369,6 +373,9 @@ people:
     - role: "lct casting"
       name: "Daniel Swee"
       person_id: "21074"
+    - role: "dialect/vocal coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
     - role: "company manager"
       name: "Edward J Nelson"
       person_id: "28009"
@@ -399,6 +406,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "Deirdre McCrane"
       person_id: "22803"
+    - role: "Vocal Coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
+    - role: "Dialect Coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
     - role: "LCT Casting"
       name: "Daniel Swee"
       person_id: "21074"
@@ -784,15 +797,18 @@ No guest appearances recorded.
 | Advertising | Russek Advertising |
 | Assistant Stage Manager | Deirdre McCrane, Julie Baldauff |
 | Company Manager | Edward J Nelson, Nina Skriloff |
+| Dialect Coach | Deborah Hecht |
 | LCT Assistant General Manager | Andrew Flatt |
 | LCT Casting | Daniel Swee |
 | LCT General Manager | Steven C Callahan |
 | LCT General Press Agent | Philip Rinaldi |
 | LCT Production Manager | Jeff Hamlin |
 | Stage Manager | Jeff Lee, Julie Baldauff |
+| Vocal Coach | Deborah Hecht |
 | advertising | Russek Advertising |
 | assistant stage manager | Julie Baldauff |
 | company manager | Edward J Nelson |
+| dialect/vocal coach | Deborah Hecht |
 | lct casting | Daniel Swee |
 | lct general manager | Steven C Callahan |
 | lct general press agent | Philip Rinaldi |
@@ -808,14 +824,10 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Associate Set Design | Eric Renschler, Shelley Barclay |
-| Dialect Coach | Deborah Hecht |
-| Dramaturg | Anne Cattaneo |
 | Fight Consultant | Thomas Schall |
 | Original Music | Bob James |
 | Photographer | Joan Marcus |
 | Set Design | John Lee Beatty |
-| Vocal Coach | Deborah Hecht |
-| dialect/vocal coach | Deborah Hecht |
 | production consultant | Joan Houseman |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

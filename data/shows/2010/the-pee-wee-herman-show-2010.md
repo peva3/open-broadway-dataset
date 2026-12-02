@@ -250,13 +250,25 @@ people:
       name: "Bill Steinkellner"
       person_id: "11292"
     - department: "writing"
+      role: "conceiver"
+      name: "Paul Reubens"
+      person_id: "87937"
+    - department: "writing"
       role: "Playwright"
+      name: "Paul Reubens"
+      person_id: "87937"
+    - department: "writing"
+      role: "Creator and Conceiver"
       name: "Paul Reubens"
       person_id: "87937"
     - department: "writing"
       role: "Playwright"
       name: "Bill Steinkellner"
       person_id: "11292"
+    - department: "writing"
+      role: "Additional Material"
+      name: "John Paragon"
+      person_id: "58299"
     - department: "writing"
       role: "Writer"
       name: "Paul Reubens"
@@ -501,6 +513,9 @@ people:
       name: "Scott Sanders Productions"
       person_id: "ibdbp-scottsandersproductions"
   crew:
+    - role: "puppet captain"
+      name: "Adam Pagdon"
+      person_id: "809"
     - role: "casting (ny)"
       name: "Carrie Gardner C.S.A."
       person_id: "15108"
@@ -510,6 +525,9 @@ people:
     - role: "stage manager"
       name: "James D Latus"
       person_id: "51382"
+    - role: "technical supervisor"
+      name: "Larry Morley"
+      person_id: "64758"
     - role: "production stage manager"
       name: "Lois L Griffing"
       person_id: "68347"
@@ -534,9 +552,18 @@ people:
     - role: "Stage Manager"
       name: "James Latus"
       person_id: "51788"
+    - role: "Technical Supervisor"
+      name: "Larry Morley"
+      person_id: "64758"
+    - role: "Technical Supervisor"
+      name: "Sam Ellis"
+      person_id: "98076"
     - role: "NY Casting"
       name: "Carrie Gardner"
       person_id: "15107"
+    - role: "Puppet Captain"
+      name: "Adam Pagdon"
+      person_id: "809"
     - role: "General Manager"
       name: "RichardsCliman Inc"
       person_id: "93289"
@@ -843,7 +870,9 @@ No guest appearances recorded.
 | NY Casting | Carrie Gardner, Carrie Gardner C.S.A. |
 | Press Representative | Michael Hartman, Michelle Bergmann, Tom D'Ambrosio |
 | Production Stage Manager | Lois Griffing, Lois L Griffing |
+| Puppet Captain | Adam Pagdon |
 | Stage Manager | James D Latus, James Latus |
+| Technical Supervisor | Larry Morley, Sam Ellis |
 | advertising | Inc. Spotco |
 | casting (ny) | Carrie Gardner C.S.A. |
 | company manager | Doug Gaeta |
@@ -852,7 +881,9 @@ No guest appearances recorded.
 | general press representative | The Hartman Group |
 | marketing and promotions | TEAM Services |
 | production stage manager | Lois L Griffing |
+| puppet captain | Adam Pagdon |
 | stage manager | James D Latus |
+| technical supervisor | Larry Morley |
 
 ## Orchestra
 
@@ -862,23 +893,16 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Additional Material | John Paragon |
 | Cartoon and Film Consultant | Prudence Fenton |
-| Creator and Conceiver | Paul Reubens |
 | Design Consultant | Jimmy Cuomo |
 | Key Art | Mixed Business |
 | Music | Jay Cotton |
-| Puppet Captain | Adam Pagdon |
 | Puppet Company | Chiodo Bros. Productions, Inc. |
 | Puppetry | Basil Twist |
-| Technical Supervisor | Larry Morley, Sam Ellis |
 | cartoon & film consultant | Prudence Fenton |
-| conceiver | Paul Reubens |
 | design consultant | Jimmy Cuomo |
 | key art | Mixed Business Group |
-| puppet captain | Adam Pagdon |
 | special material | John Paragon |
-| technical supervisor | Larry Morley |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

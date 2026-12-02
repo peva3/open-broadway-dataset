@@ -234,6 +234,9 @@ people:
     - role: "general manager"
       name: "Oscar Olesen"
       person_id: "86252"
+    - role: "assistant to mr. edwards"
+      name: "Robin Wagner"
+      person_id: "95189"
     - role: "casting"
       name: "Terry Fay"
       person_id: "103537"
@@ -519,6 +522,7 @@ No music credits recorded.
 | Press Representative | David Powers, Lila Glaser, Lila Glaser King, Ted Goldsmith |
 | Stage Manager | Ben Morse |
 | advertising | Lawrence Weiner |
+| assistant to mr. edwards | Robin Wagner |
 | casting | Terry Fay |
 | general manager | Oscar Olesen |
 | general press representative | Harvey B Sabinson |
@@ -536,7 +540,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Mr. Allen is producing for | Allen-Hodgdon, Inc. |
 | Produced in Association with | Joseph I Levine |
-| assistant to mr. edwards | Robin Wagner |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

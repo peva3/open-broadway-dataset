@@ -518,6 +518,10 @@ people:
       name: "Milton Aborn"
       person_id: "80047"
     - department: "design"
+      role: "settings"
+      name: "John C Baatz"
+      person_id: "57012"
+    - department: "design"
       role: "Costume Design"
       name: "Eaves Costume Company"
       person_id: "26502"
@@ -713,6 +717,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Eaves Costume Company |
+| settings | John C Baatz |
 
 ## Producing and Management
 
@@ -735,7 +740,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Art Direction | John C Baatz |
 | Music | Sir Arthur Sullivan |
-| settings | John C Baatz |
 
 ## Box Office
 

@@ -162,9 +162,21 @@ people:
     - role: "press representative"
       name: "Martin Feinstein"
       person_id: "75249"
+    - role: "production supervisor"
+      name: "Michael Lombardi"
+      person_id: "78908"
     - role: "general manager"
       name: "Walter Prude"
       person_id: "109267"
+    - role: "Production Supervisor"
+      name: "Hirosi Kawazoe"
+      person_id: "pbp-hirosikawazoe"
+    - role: "Production Supervisor"
+      name: "Yuji Ito"
+      person_id: "pbp-yujiito"
+    - role: "Production Supervisor"
+      name: "Michael Lombardi"
+      person_id: "78908"
     - role: "Production Stage Manager"
       name: "Dale Wasserman"
       person_id: "20547"
@@ -202,6 +214,22 @@ people:
     - instrument: "flute, large hand drum"
       performer: "Tatsuichiro Mochizuki"
       person_id: "103120"
+      chair: null
+    - instrument: "Musician"
+      performer: "Umetaro Kiyomoto"
+      person_id: "pbp-umetarokiyomoto"
+      chair: null
+    - instrument: "Musician"
+      performer: "Katsuyoshiro Kineya"
+      person_id: "pbp-katsuyoshirokineya"
+      chair: null
+    - instrument: "Musician"
+      performer: "Katsumaru Kineya"
+      person_id: "pbp-katsumarukineya"
+      chair: null
+    - instrument: "Musician"
+      performer: "Katsutoji Kineya"
+      person_id: "62792"
       chair: null
     - instrument: "Bass Drum"
       performer: "Shozaburo Matsushima"
@@ -413,11 +441,13 @@ No music credits recorded.
 | General Manager | Mae Frohman, Walter Prude |
 | Press Representative | Martin Feinstein |
 | Production Stage Manager | Dale Wasserman |
+| Production Supervisor | Hirosi Kawazoe, Michael Lombardi, Yuji Ito |
 | advertising | Lawrence Weiner And Associates |
 | company manager | Edward Haas |
 | general manager | Walter Prude |
 | press representative | Martin Feinstein |
 | production stage manager | Dale Wasserman |
+| production supervisor | Michael Lombardi |
 
 ## Orchestra
 
@@ -427,6 +457,7 @@ No music credits recorded.
 | Bass Samisen, Big Bass Drum, 17 Reed Pipe | Koshu Tosha |
 | Flute and 7 Opening Reed | Shusei Tosha |
 | Flute, Large Hand Drum | Tatsuichiro Mochizuki |
+| Musician | Katsumaru Kineya, Katsutoji Kineya, Katsuyoshiro Kineya, Umetaro Kiyomoto |
 | bass drum | Shozaburo Matsushima |
 | bass samisen, big bass drum, 17 reed pipe | Koshu Tosha |
 | flute and 7 opening reed | Shusei Tosha |
@@ -462,9 +493,7 @@ No music credits recorded.
 | Master of Ceremonies | Kitsusaburo Bando |
 | Matsuyama | Tokuho Azuma |
 | Monk | Harukiyo Azuma, Isami Hanayagi, Kikusume Onoe, Wakana Hanayagi, Yukiko Azuma |
-| Musician | Katsumaru Kineya, Katsutoji Kineya, Katsuyoshiro Kineya, Umetaro Kiyomoto |
 | Produced by arrangement with | HIH Prince Takamatsu, The Japanese Ministry of Foreign Affairs |
-| Production Supervisor | Hirosi Kawazoe, Michael Lombardi, Yuji Ito |
 | Rear of Dragon | Kitsusaburo Bando |
 | Samba | Kikunojo Onoe |
 | Scenic Consultant | Wolfgang Roth |
@@ -481,7 +510,6 @@ No music credits recorded.
 | Young Lover | Kikunojo Onoe |
 | bell | Tomisaburo Wakayama |
 | costume consultant | Michi Weglyn |
-| production supervisor | Michael Lombardi |
 | samisen | Katsutoji Kineya |
 | theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner | The Shubert Organization |

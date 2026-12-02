@@ -985,6 +985,18 @@ people:
     - role: "stage manager"
       name: "Jay McLeod"
       person_id: "53322"
+    - role: "Synthesizer Programmer"
+      name: "Bruce Samuels"
+      person_id: "13243"
+    - role: "Music Preparation"
+      name: "Chelsea Music Services, Inc."
+      person_id: "pbp-chelseamusicservicesinc"
+    - role: "Dance Captain"
+      name: "Sara Brians"
+      person_id: "98609"
+    - role: "Assistant Dance Captain"
+      name: "Mary Giattino"
+      person_id: "75804"
     - role: "Production Stage Manager"
       name: "Michael J Passaro"
       person_id: "78797"
@@ -994,6 +1006,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "Jim Athens"
       person_id: "pbp-jimathens"
+    - role: "Technical Supervisor"
+      name: "Brian Lynch"
+      person_id: "12898"
+    - role: "Technical Supervisor"
+      name: "Theatretech, Inc."
+      person_id: "pbp-theatretechinc"
     - role: "Casting"
       name: "Jay Binder"
       person_id: "53242"
@@ -1509,16 +1527,21 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | SPOTCo, Inc., SpotCo |
+| Assistant Dance Captain | Mary Giattino |
 | Assistant Stage Manager | Jim Athens |
 | Associate Company Manager | Andy Jones |
 | Casting | Jay Binder, Nikole Vallins |
 | Company Manager | Barbara Crompton |
+| Dance Captain | Sara Brians |
 | General Manager | Barbara Crompton, John S Corker |
 | General Press Representative | Boneau  Bryan Brown |
 | Marketing | Scott A Moore, Scott Moore |
+| Music Preparation | Chelsea Music Services, Inc. |
 | Press Representative | Aperture Public Relations, Chris Boneau, Joe Perrotta, Kelly Guiod |
 | Production Stage Manager | Michael J Passaro, Peter Wolf |
 | Stage Manager | Jack McLeod, Jay McLeod |
+| Synthesizer Programmer | Bruce Samuels |
+| Technical Supervisor | Brian Lynch, Theatretech, Inc. |
 | casting | Jay Binder |
 | stage manager | Jay McLeod |
 
@@ -1541,21 +1564,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Dance Captain | Mary Giattino |
 | Based upon the Paramount Pictures film written for the screen | Melvin Frank, Norman Panama |
 | Based upon the Paramount Pictures film written for the screen by | Norman Krasna |
 | Book | David Ives, Paul Blake |
-| Dance Captain | Sara Brians |
 | In Association with | Paramount Pictures Corporation |
 | Licensor | Paramount Pictures Corporation, The Rodgers &amp; Hammerstein Organization |
 | Lyrics | Irving Berlin |
 | Music | Irving Berlin |
 | Music Coordinator | Seymour Red Press |
-| Music Preparation | Chelsea Music Services, Inc. |
 | Rehearsal Pianist | Matthew Antonio Perri, Paul Masse |
 | Set Design | Anna Louizos |
-| Synthesizer Programmer | Bruce Samuels |
-| Technical Supervisor | Brian Lynch, Theatretech, Inc. |
 
 ## Box Office
 

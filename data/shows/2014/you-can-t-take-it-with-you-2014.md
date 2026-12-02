@@ -552,9 +552,15 @@ people:
     - role: "Stage Manager"
       name: "Martha Donaldson"
       person_id: "75062"
+    - role: "Technical Supervisor"
+      name: "Hudson Theatrical Associates"
+      person_id: "47629"
     - role: "Casting"
       name: "Jim Carnahan"
       person_id: "55454"
+    - role: "Dialect Coach"
+      name: "Kate Wilson"
+      person_id: "62142"
     - role: "General Manager"
       name: "RichardsCliman Inc"
       person_id: "93289"
@@ -588,6 +594,9 @@ people:
     - role: "Interactive Marketing"
       name: "Broadway's+Best+Shows"
       person_id: "13043"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "Roundabout General Manager"
       name: "Sydney Beers"
       person_id: "102516"
@@ -1144,15 +1153,18 @@ No music credits recorded.
 | Assistant Company Manager | Katie Titley |
 | Casting | Jim Carnahan, Jim Carnahan C.S.A. |
 | Company Manager | Bruce Klinger |
+| Dialect Coach | Kate Wilson |
 | General Manager | RichardsCliman Inc |
 | General Press Representative | Jeffrey Richards Associates |
 | Interactive Marketing | Broadway's+Best+Shows |
 | Marketing and Promotions | Jeffrey Richards Associates |
 | Press Associate | Christopher Pineda |
 | Press Representative | Alana Karpoff, Christopher Pineda, Irene Gandy, Thomas Raynor |
+| Production Photographer | Joan Marcus |
 | Production Stage Manager | Jennifer Rae Moore, Lori M Doyle |
 | Roundabout General Manager | Sydney Beers |
 | Stage Manager | Martha Donaldson |
+| Technical Supervisor | Hudson Theatrical Associates |
 | general manager | RichardsCliman Inc |
 | general manager richards / climan, inc. | Tamar Climan |
 
@@ -1166,14 +1178,11 @@ No orchestra credits recorded.
 | --- | --- |
 | Animal Trainer | Lydia DesRoche |
 | Dance Consultant | Nathan Peck |
-| Dialect Coach | Kate Wilson |
 | Digital & Interactive | Serino Coyne |
 | Original Music | Jason Robert Brown |
 | Produced by Special Arrangement with | Roundabout Theatre Company |
-| Production Photographer | Joan Marcus |
 | Rose Byrne is appearing with the support of | Actors' Equity Association |
 | Special Effects Design Consultant | Jeremy Chernick |
-| Technical Supervisor | Hudson Theatrical Associates |
 | original music | Jason Robert Brown |
 | set design | David Rockwell |
 

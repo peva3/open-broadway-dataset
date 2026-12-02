@@ -637,7 +637,27 @@ people:
     - role: "Press Representative"
       name: "Susan Bloch"
       person_id: "102039"
-  orchestra: []
+  orchestra:
+    - instrument: "musician"
+      performer: "Jeffrey Levine"
+      person_id: "54322"
+      chair: null
+    - instrument: "Musician"
+      performer: "Richard Fitz"
+      person_id: "92719"
+      chair: null
+    - instrument: "Musician"
+      performer: "Martha Gerhart"
+      person_id: "pbp-marthagerhart"
+      chair: null
+    - instrument: "Musician"
+      performer: "Howard Collins"
+      person_id: "47381"
+      chair: null
+    - instrument: "Musician"
+      performer: "Jeffrey Levine"
+      person_id: "54322"
+      chair: null
   replacements: []
   guest_appearances: []
 box_office:
@@ -675,7 +695,6 @@ recordings: []
 flags:
   - "no-box-office"
 gaps:
-  - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -870,14 +889,14 @@ No guest appearances recorded.
 
 ## Orchestra
 
-No orchestra credits recorded.
-
-## Other Credits
-
 | Role | Person |
 | --- | --- |
 | Musician | Howard Collins, Jeffrey Levine, Martha Gerhart, Richard Fitz |
 | musician | Jeffrey Levine |
+
+## Other Credits
+
+No other credits credits recorded.
 
 ## Box Office
 
@@ -897,7 +916,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.

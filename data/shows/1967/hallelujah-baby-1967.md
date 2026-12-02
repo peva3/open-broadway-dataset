@@ -425,6 +425,10 @@ people:
       name: "Kevin Carlisle"
       person_id: "63606"
     - department: "design"
+      role: "settings"
+      name: "Jean Eckart"
+      person_id: "53529"
+    - department: "design"
       role: "hair designer"
       name: "Ronald De Mann"
       person_id: "95742"
@@ -488,6 +492,12 @@ people:
       name: "Albert W Selden"
       person_id: "2276"
   crew:
+    - role: "dance captain"
+      name: "Alan Weeks"
+      person_id: "1956"
+    - role: "assistant to mr. shevelove"
+      name: "Bill Schelble"
+      person_id: "11267"
     - role: "stage manager"
       name: "Ernest Austin"
       person_id: "31444"
@@ -497,6 +507,12 @@ people:
     - role: "production stage manager"
       name: "James Gelb"
       person_id: "51555"
+    - role: "assistant to miss sharaff"
+      name: "Joseph E Miller"
+      person_id: "59563"
+    - role: "assistant to the eckarts"
+      name: "Richard Casler"
+      person_id: "92584"
     - role: "press representative"
       name: "Violet Welles"
       person_id: "107733"
@@ -509,6 +525,9 @@ people:
     - role: "Stage Manager"
       name: "Ernest Austin"
       person_id: "31444"
+    - role: "Dance Captain"
+      name: "Alan Weeks"
+      person_id: "1956"
     - role: "General Manager"
       name: "Walter Fried"
       person_id: "109066"
@@ -991,6 +1010,7 @@ No guest appearances recorded.
 | hair designer | Ronald De Mann |
 | lighting designer | Tharon Musser |
 | scenic designer | William Eckart |
+| settings | Jean Eckart |
 
 ## Producing and Management
 
@@ -1004,11 +1024,16 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Company Manager | James Awe |
+| Dance Captain | Alan Weeks |
 | General Manager | Walter Fried |
 | Press Representative | Faith Geer, Merle Debuskey, Violet Welles |
 | Production Stage Manager | James Gelb, James S Gelb |
 | Stage Manager | Ernest Austin |
+| assistant to miss sharaff | Joseph E Miller |
+| assistant to mr. shevelove | Bill Schelble |
+| assistant to the eckarts | Richard Casler |
 | company manager | James Awe |
+| dance captain | Alan Weeks |
 | general manager | Walter Fried |
 | press representative | Violet Welles |
 | production stage manager | James Gelb |
@@ -1024,17 +1049,11 @@ No orchestra credits recorded.
 | --- | --- |
 | Book | Arthur Laurents |
 | Dance Arrangements | Luther Henderson |
-| Dance Captain | Alan Weeks |
 | Head Copyist | Bill Forman |
 | Lyrics | Adolph Green, Betty Comden |
 | Music | Jule Styne |
 | Technical Advisor | John Higgins |
-| assistant to miss sharaff | Joseph E Miller |
-| assistant to mr. shevelove | Bill Schelble |
-| assistant to the eckarts | Richard Casler |
 | costumes | Irene Sharaff |
-| dance captain | Alan Weeks |
-| settings | Jean Eckart |
 | technical advisor | John Higgins |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

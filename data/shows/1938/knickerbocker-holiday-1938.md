@@ -395,6 +395,10 @@ people:
       name: "Kurt Weill"
       person_id: "64241"
     - department: "music"
+      role: "Music Arrangements"
+      name: "Kurt Weill"
+      person_id: "64241"
+    - department: "music"
       role: "Composer"
       name: "Kurt Weill"
       person_id: "64241"
@@ -663,6 +667,7 @@ No guest appearances recorded.
 | --- | --- |
 | Composer | Kurt Weill |
 | Lyricist | Maxwell Anderson |
+| Music Arrangements | Kurt Weill |
 | Musical Director | Maurice Abravanel, Maurice de+Abravanel |
 | Orchestrations | Kurt Weill |
 | Orchestrator | Kurt Weill |
@@ -721,7 +726,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Lyrics | Maxwell Anderson |
 | Music | Kurt Weill |
-| Music Arrangements | Kurt Weill |
 
 ## Box Office
 

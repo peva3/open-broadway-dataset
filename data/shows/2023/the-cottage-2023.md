@@ -284,9 +284,15 @@ people:
     - role: "Stage Manager"
       name: "Brant Sennett"
       person_id: "pbp-brantsennett"
+    - role: "Stunt Captain"
+      name: "Brant Sennett"
+      person_id: "pbp-brantsennett"
     - role: "Production Properties Supervisor"
       name: "Matthew Frew"
       person_id: "pbp-matthewfrew"
+    - role: "Dialect Coach"
+      name: "Jerome Butler"
+      person_id: "pbp-jeromebutler"
     - role: "General Manager"
       name: "Martian Entertainment"
       person_id: "pbp-martianentertainment"
@@ -609,6 +615,7 @@ No music credits recorded.
 | Associate General Manager | Jim Brady |
 | Casting | Laura Stanczyk |
 | Company Manager | Susan Keappock |
+| Dialect Coach | Jerome Butler |
 | General Manager | Carl D White, Gregory Rae, Martian Entertainment |
 | General Press Representative | Aperture Public Relations |
 | Press Representative | Chris Boneau, Faith Maciolek, Jackie Green |
@@ -617,6 +624,7 @@ No music credits recorded.
 | Production Stage Manager | lark hackshaw |
 | Social Media & Influencer Marketing | YesBroadway Productions |
 | Stage Manager | Brant Sennett |
+| Stunt Captain | Brant Sennett |
 
 ## Orchestra
 
@@ -626,9 +634,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Dialect Coach | Jerome Butler |
 | Production Photography | Joan Marcus |
-| Stunt Captain | Brant Sennett |
 
 ## Box Office
 

@@ -195,6 +195,9 @@ people:
       name: "Theron Bamberger"
       person_id: "104292"
   crew:
+    - role: "costume supervisor"
+      name: "Bianca Stroock"
+      person_id: "10996"
     - role: "business manager"
       name: "Chandos Sweet"
       person_id: "15803"
@@ -204,6 +207,9 @@ people:
     - role: "stage manager"
       name: "Paul Porter"
       person_id: "87919"
+    - role: "Costume Supervisor"
+      name: "Bianca Stroock"
+      person_id: "10996"
     - role: "Stage Manager"
       name: "Paul Porter"
       person_id: "87919"
@@ -370,9 +376,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Business Manager | Chandos Sweet |
+| Costume Supervisor | Bianca Stroock |
 | Press Representative | June Greenwall, Leo Freedman |
 | Stage Manager | Paul Porter |
 | business manager | Chandos Sweet |
+| costume supervisor | Bianca Stroock |
 | press representative | June Greenwall |
 | stage manager | Paul Porter |
 
@@ -384,9 +392,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Costume Supervisor | Bianca Stroock |
 | Production Design | Raymond Sovey |
-| costume supervisor | Bianca Stroock |
 | theatre operator | Barrymore Theatre Corporation |
 | theatre owner | The Shubert Organization |
 

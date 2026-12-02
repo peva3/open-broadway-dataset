@@ -303,6 +303,76 @@ people:
       start: null
       end: null
       note: null
+    - character: "Motorist's Child"
+      performer: "Ruby Asquith"
+      person_id: "96709"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Rich Girl"
+      performer: "Gisella Caccialanza"
+      person_id: "40675"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Motorist's Wife"
+      performer: "Anne Campbell"
+      person_id: "ibdbp-annecampbell"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Motorist"
+      performer: "Harold Christensen"
+      person_id: "43233"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mac Filling Station Attendant"
+      performer: "Lew Christensen"
+      person_id: "66926"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Rich Boy"
+      performer: "Fred Danieli"
+      person_id: "36369"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Roy Truck Driver"
+      performer: "Erick Hawkins"
+      person_id: "ibdbp-erickhawkins"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Gangster"
+      performer: "Michael Kidd"
+      person_id: "78848"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ray Truck Driver"
+      performer: "Eugene Loring"
+      person_id: "32387"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "State Trooper"
+      performer: "Ray Weamer"
+      person_id: "91648"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -327,6 +397,14 @@ people:
       role: "Choral Director"
       name: "May Valentine"
       person_id: "pbp-mayvalentine"
+    - department: "music"
+      role: "Musical Director"
+      name: "Fritz Litzinger"
+      person_id: "ibdbp-fritzlitzinger"
+    - department: "writing"
+      role: "Writer"
+      name: "Virgil Thomson"
+      person_id: "107771"
     - department: "direction"
       role: "Staging"
       name: "John Houseman"
@@ -335,6 +413,14 @@ people:
       role: "Choreographer"
       name: "Eugene Loring"
       person_id: "32387"
+    - department: "direction"
+      role: "Director"
+      name: "Lincoln Kirstein"
+      person_id: "67710"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Lew Christiensen"
+      person_id: "ibdbp-lewchristiensen"
     - department: "design"
       role: "Scenic Design"
       name: "Robert Edmond Jones"
@@ -343,6 +429,10 @@ people:
       role: "Lighting Design"
       name: "Robert Edmond Jones"
       person_id: "94044"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Paul Cadmus"
+      person_id: "ibdbp-paulcadmus"
   producers:
     - role: "Producer"
       name: "American Lyric Theatre"
@@ -353,6 +443,9 @@ people:
     - role: "Associate Producer"
       name: "Richard Aldrich"
       person_id: "92464"
+    - role: "Producer"
+      name: "American Lyric Theatre (Robert Edmond Jones, Managing Director)"
+      person_id: "ibdbp-americanlyrictheatrerobertedmondjonesmanagingdirector"
   crew: []
   orchestra: []
   replacements: []
@@ -467,14 +560,24 @@ No pre-Broadway engagement recorded.
 | Juryman | Frank Chamberlain |
 | Justice Hathorne | Clair Kramer |
 | King Philip | Philip Whitfield |
+| Mac Filling Station Attendant | Lew Christensen |
 | Mary Stone | Nancy McCord |
 | Morton | James Chartrand |
+| Motorist | Harold Christensen |
+| Motorist's Child | Ruby Asquith |
+| Motorist's Wife | Anne Campbell |
 | Mr. Scratch | George Rasely |
 | Old Man | Lee Couch |
 | Old Woman | Alice Tobin |
+| Ray Truck Driver | Eugene Loring |
+| Roy Truck Driver | Erick Hawkins |
 | School Teacher | Telete Lester |
 | Simon Girty | Ernice Lawrence |
+| State Trooper | Ray Weamer |
 | Teach | Larry Siegle |
+| The Gangster | Michael Kidd |
+| The Rich Boy | Fred Danieli |
+| The Rich Girl | Gisella Caccialanza |
 | Unnamed role | Bettina Hall |
 | Unnamed role | Richard Hale |
 | Walter Butler | Don Lee |
@@ -498,7 +601,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choral Director | May Valentine |
-| Musical Director | Fritz Reiner, Lee Pattison |
+| Musical Director | Fritz Litzinger, Fritz Reiner, Lee Pattison |
 | bookwriter/lyricist | Stephen Vincent Benet |
 | composer | Douglas Moore |
 
@@ -506,13 +609,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Choreographer | Eugene Loring |
+| Choreographer | Eugene Loring, Lew Christiensen |
+| Director | Lincoln Kirstein |
 | Staging | John Houseman |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Designer | Paul Cadmus |
 | Lighting Design | Robert Edmond Jones |
 | Scenic Design | Robert Edmond Jones |
 
@@ -522,7 +627,7 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Producer | Richard Aldrich |
 | Associated Producer | The League of Composers |
-| Producer | American Lyric Theatre |
+| Producer | American Lyric Theatre, American Lyric Theatre (Robert Edmond Jones, Managing Director) |
 
 ## Stage Crew
 
@@ -571,3 +676,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-devil-and-daniel-webster-12453): opening-night credits, orchestra and understudies.

@@ -271,9 +271,15 @@ people:
     - role: "casting"
       name: "Amy Schecter"
       person_id: "4431"
+    - role: "vocal coach"
+      name: "Andrea Haring"
+      person_id: "4584"
     - role: "stage manager"
       name: "Cheryl Zoldowski"
       person_id: "17522"
+    - role: "production supervisor"
+      name: "Christopher D Buckley"
+      person_id: "18054"
     - role: "circle in the square general manager"
       name: "Don Roe"
       person_id: "24090"
@@ -283,15 +289,24 @@ people:
     - role: "general press representative"
       name: "Jeffrey Richards Associates"
       person_id: "54339"
+    - role: "production assistant"
+      name: "Lisa Luongo"
+      person_id: "68021"
     - role: "production stage manager"
       name: "Hare"
       person_id: "112063"
+    - role: "Production Supervisor"
+      name: "Christopher D Buckley"
+      person_id: "18054"
     - role: "Production Stage Manager"
       name: "Wm. Hare"
       person_id: "pbp-wmhare"
     - role: "Stage Manager"
       name: "Cheryl Zoldowski"
       person_id: "17522"
+    - role: "Vocal Coach"
+      name: "Andrea Haring"
+      person_id: "4584"
     - role: "Casting"
       name: "Stuart Howard"
       person_id: "101838"
@@ -536,15 +551,20 @@ No guest appearances recorded.
 | General Manager | Don Roe |
 | General Press Representative | Jeffrey Richards Associates |
 | Production Stage Manager | Wm. Hare |
+| Production Supervisor | Christopher D Buckley |
 | Properties | Vera Aman |
 | Stage Manager | Cheryl Zoldowski |
+| Vocal Coach | Andrea Haring |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Amy Schecter |
 | circle in the square general manager | Don Roe |
 | company manager | Gordon G Forbes |
 | general press representative | Jeffrey Richards Associates |
+| production assistant | Lisa Luongo |
 | production stage manager | Hare |
+| production supervisor | Christopher D Buckley |
 | stage manager | Cheryl Zoldowski |
+| vocal coach | Andrea Haring |
 
 ## Orchestra
 
@@ -554,13 +574,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Production Supervisor | Christopher D Buckley |
 | Translator | Jean-Claude van Itallie |
-| Vocal Coach | Andrea Haring |
-| production assistant | Lisa Luongo |
-| production supervisor | Christopher D Buckley |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| vocal coach | Andrea Haring |
 
 ## Box Office
 

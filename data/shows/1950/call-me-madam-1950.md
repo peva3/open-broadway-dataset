@@ -817,6 +817,24 @@ people:
     - role: "press representative"
       name: "Robert Ullman"
       person_id: "94916"
+    - role: "music contractor"
+      name: "Sol Gusikoff"
+      person_id: "100468"
+    - role: "assistant to mr. du bois"
+      name: "Willa Kim"
+      person_id: "110069"
+    - role: "Music Contractor"
+      name: "Sol Gusikoff"
+      person_id: "100468"
+    - role: "Assistant to Mr. Du Bois"
+      name: "Mason Arvold"
+      person_id: "76426"
+    - role: "Assistant to Mr. Du Bois"
+      name: "Willa Kim"
+      person_id: "110069"
+    - role: "Assistant to Mr. Du Bois"
+      name: "Waldo Angelo"
+      person_id: "108780"
     - role: "Production Stage Manager"
       name: "Robert E Griffith"
       person_id: "94023"
@@ -1517,16 +1535,20 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Fred Golden, The Blaine Thompson Agency |
 | Assistant Stage Manager | Fred Hearn, Harold Prince, Stowe Phelps |
+| Assistant to Mr. Du Bois | Mason Arvold, Waldo Angelo, Willa Kim |
 | Company Manager | Carl Fisher |
 | General Manager | Herman Bernstein |
+| Music Contractor | Sol Gusikoff |
 | Press Representative | Abner D Klipstein, Bob Ullman, Leo Freedman |
 | Production Stage Manager | Robert E Griffith |
 | Stage Manager | Don Hershey |
 | advertising | Fred Golden |
 | assistant stage manager | Harold Prince |
+| assistant to mr. du bois | Willa Kim |
 | company manager | Carl Fisher |
 | general manager | Herman Bernstein |
 | master carpenter | Pete Feller |
+| music contractor | Sol Gusikoff |
 | press representative | Robert Ullman |
 | production stage manager | Robert Griffith |
 | stage manager | Don Hershey |
@@ -1541,16 +1563,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant to Mr. Du Bois | Mason Arvold, Waldo Angelo, Willa Kim |
 | Book | Howard Lindsay, Russel Crouse |
 | Dance Arrangements | Genevieve Pitot, Jesse Meeker |
 | Dances and Musical Numbers Stage | Jerome Robbins |
 | Lyrics | Irving Berlin |
 | Miss Merman's dresses | Mainbocher |
 | Music | Irving Berlin |
-| Music Contractor | Sol Gusikoff |
-| assistant to mr. du bois | Willa Kim |
-| music contractor | Sol Gusikoff |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

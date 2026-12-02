@@ -729,6 +729,12 @@ people:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "dance captain"
+      name: "Anthony Galde"
+      person_id: "6170"
+    - role: "production supervisor"
+      name: "Bonnie Panson"
+      person_id: "12441"
     - role: "casting"
       name: "Dave Clemmons"
       person_id: "21395"
@@ -741,6 +747,12 @@ people:
     - role: "assistant stage manager"
       name: "Jason Brouillard"
       person_id: "53109"
+    - role: "musical coordinator"
+      name: "John Miller"
+      person_id: "58164"
+    - role: "fight captain"
+      name: "Matt Bogart"
+      person_id: "76553"
     - role: "marketing"
       name: "Norman Zagier"
       person_id: "85530"
@@ -750,6 +762,15 @@ people:
     - role: "stage manager"
       name: "Rick Steiger"
       person_id: "93363"
+    - role: "Musical Coordinator"
+      name: "John Miller"
+      person_id: "58164"
+    - role: "Synthesizer Programmer"
+      name: "Brett Alan Sommer"
+      person_id: "12774"
+    - role: "Production Supervisor"
+      name: "Bonnie Panson"
+      person_id: "12441"
     - role: "Production Manager"
       name: "Peter Fulbright"
       person_id: "89162"
@@ -759,9 +780,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "Jason Brouillard"
       person_id: "53109"
+    - role: "Fight Captain"
+      name: "Matt Bogart"
+      person_id: "76553"
     - role: "Casting"
       name: "Dave Clemmons"
       person_id: "21395"
+    - role: "Dance Captain"
+      name: "Anthony Galde"
+      person_id: "6170"
     - role: "General Manager"
       name: "101 Productions, Ltd."
       person_id: "pbp-101productionsltd"
@@ -780,6 +807,9 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Promotions"
+      name: "The Nancy Richards Group"
+      person_id: "pbp-thenancyrichardsgroup"
   orchestra:
     - instrument: "trumpet"
       performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -1458,18 +1488,28 @@ No guest appearances recorded.
 | Associate Company Manager | Elie Landau |
 | Casting | Dave Clemmons |
 | Company Manager | David Auster |
+| Dance Captain | Anthony Galde |
+| Fight Captain | Matt Bogart |
 | General Manager | 101 Productions, Ltd. |
 | Marketing | Norman Zagier |
+| Musical Coordinator | John Miller |
 | Press Representative | Norman Zagier |
 | Production Manager | Peter Fulbright |
+| Production Supervisor | Bonnie Panson |
+| Promotions | The Nancy Richards Group |
 | Stage Manager | Rick Steiger |
+| Synthesizer Programmer | Brett Alan Sommer |
 | assistant stage manager | Jason Brouillard |
 | associate company manager | Elie Landau |
 | associate general manager | David Auster |
 | casting | Dave Clemmons |
+| dance captain | Anthony Galde |
+| fight captain | Matt Bogart |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | marketing | Norman Zagier |
+| musical coordinator | John Miller |
 | production manager | Peter Fulbright |
+| production supervisor | Bonnie Panson |
 | stage manager | Rick Steiger |
 
 ## Orchestra
@@ -1507,25 +1547,15 @@ No guest appearances recorded.
 | --- | --- |
 | Battles | David S Leong |
 | Book | Frank Wildhorn, Gregory Boyd |
-| Dance Captain | Anthony Galde |
-| Fight Captain | Matt Bogart |
 | Historical Consultant | Professor Eric Foner |
 | Lyrics | Jack Murphy |
 | Music | Frank Wildhorn |
 | Music Copying | Miller Music Services |
-| Musical Coordinator | John Miller |
 | Originally Commissioned and Produced | The Alley Theatre |
 | Photographer | Carol Rosegg, Joan Marcus |
-| Production Supervisor | Bonnie Panson |
-| Promotions | The Nancy Richards Group |
 | Rehearsal Pianist | Eddie Rabin |
 | Special Effects | Chic Silber |
-| Synthesizer Programmer | Brett Alan Sommer |
 | Technical Supervision | Tech Production Services, Inc. |
-| dance captain | Anthony Galde |
-| fight captain | Matt Bogart |
-| musical coordinator | John Miller |
-| production supervisor | Bonnie Panson |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

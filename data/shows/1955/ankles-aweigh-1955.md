@@ -599,15 +599,39 @@ people:
       name: "Reginald Hammerstein"
       person_id: "92043"
   crew:
+    - role: "assistant to mr. hoyt"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "assistant to mr. finklehoffe"
+      name: "Edward Clarke Lilley"
+      person_id: "27770"
+    - role: "assistant to mr. white"
+      name: "Elinor Robbins"
+      person_id: "29358"
     - role: "general press representative"
       name: "George Ross"
       person_id: "39330"
+    - role: "assistant to mr. charmoli"
+      name: "Gloria Hamilton"
+      person_id: "41075"
     - role: "stage manager"
       name: "Herman Shapiro"
       person_id: "46844"
     - role: "general manager"
       name: "Jesse Long"
       person_id: "55119"
+    - role: "production assistant"
+      name: "Martin Cohen"
+      person_id: "75233"
+    - role: "assistant to mr. walker"
+      name: "Seymour Ginzler"
+      person_id: "99373"
+    - role: "orchestra personnel manager"
+      name: "Sol Gusikoff"
+      person_id: "100468"
+    - role: "Orchestra Personnel Manager"
+      name: "Sol Gusikoff"
+      person_id: "100468"
     - role: "Stage Manager"
       name: "Herman Shapiro"
       person_id: "46844"
@@ -892,9 +916,17 @@ No guest appearances recorded.
 | --- | --- |
 | General Manager | Jesse Long |
 | General Press Representative | George Ross |
+| Orchestra Personnel Manager | Sol Gusikoff |
 | Stage Manager | Herman Shapiro, Neil Hartley |
+| assistant to mr. charmoli | Gloria Hamilton |
+| assistant to mr. finklehoffe | Edward Clarke Lilley |
+| assistant to mr. hoyt | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| assistant to mr. walker | Seymour Ginzler |
+| assistant to mr. white | Elinor Robbins |
 | general manager | Jesse Long |
 | general press representative | George Ross |
+| orchestra personnel manager | Sol Gusikoff |
+| production assistant | Martin Cohen |
 | stage manager | Herman Shapiro |
 
 ## Orchestra
@@ -908,16 +940,8 @@ No orchestra credits recorded.
 | Book | Eddie Davis, Guy Bolton |
 | Lyrics | Dan Shapiro |
 | Music | Sammy Fain |
-| Orchestra Personnel Manager | Sol Gusikoff |
 | Uncredited Show Doctoring | Jerome Robbins |
 | Vocal and Orchestral Arrangements | Don Walker |
-| assistant to mr. charmoli | Gloria Hamilton |
-| assistant to mr. finklehoffe | Edward Clarke Lilley |
-| assistant to mr. hoyt | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| assistant to mr. walker | Seymour Ginzler |
-| assistant to mr. white | Elinor Robbins |
-| orchestra personnel manager | Sol Gusikoff |
-| production assistant | Martin Cohen |
 | theatre owner / operator | Anthony Brady Farrell |
 
 ## Box Office

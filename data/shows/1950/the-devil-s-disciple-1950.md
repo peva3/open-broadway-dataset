@@ -392,6 +392,9 @@ people:
     - role: "company manager"
       name: "Jack Schlissel"
       person_id: "50635"
+    - role: "production assistant"
+      name: "Roy Somlyo"
+      person_id: "96634"
     - role: "press representative"
       name: "Sol Jacobson"
       person_id: "100469"
@@ -649,6 +652,7 @@ No music credits recorded.
 | Stage Manager | Billy Matthews, Hugh Rennie, Ralph Edington |
 | company manager | Jack Schlissel |
 | press representative | Sol Jacobson |
+| production assistant | Roy Somlyo |
 | stage manager | Hugh Rennie |
 
 ## Orchestra
@@ -659,7 +663,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| production assistant | Roy Somlyo |
 | theatre operator | Magoro Operating Corporation |
 | theatre owner | The Shubert Organization |
 

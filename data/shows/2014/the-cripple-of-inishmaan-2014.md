@@ -339,6 +339,9 @@ people:
     - role: "casting"
       name: "Anne McNulty CDG"
       person_id: "5873"
+    - role: "voice and dialect coach"
+      name: "Penny Dyer"
+      person_id: "88775"
     - role: "Production Stage Manager"
       name: "Peter Wolf"
       person_id: "89484"
@@ -351,6 +354,9 @@ people:
     - role: "U.S. Casting Consultant"
       name: "Telsey + Company"
       person_id: "103384"
+    - role: "Voice and Dialect Coach"
+      name: "Penny Dyer"
+      person_id: "88775"
     - role: "Company Manager"
       name: "Thom Clay"
       person_id: "104303"
@@ -870,8 +876,10 @@ No guest appearances recorded.
 | Stage Manager | Lisa Buxbaum |
 | U.K. Casting | Anne McNulty, Anne McNulty CDG |
 | U.S. Casting Consultant | Telsey + Company |
+| Voice and Dialect Coach | Penny Dyer |
 | casting | Anne McNulty CDG |
 | general manager | Ltd. 101 Productions |
+| voice and dialect coach | Penny Dyer |
 
 ## Orchestra
 
@@ -888,8 +896,6 @@ No guest appearances recorded.
 | General Management | 101 Productions, Ltd. |
 | Production Management | Aurora Productions |
 | Production Photography | Hugo Glendinning, Johan Persson |
-| Voice and Dialect Coach | Penny Dyer |
-| voice and dialect coach | Penny Dyer |
 
 ## Box Office
 

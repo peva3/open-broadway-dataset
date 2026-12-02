@@ -401,6 +401,9 @@ people:
       name: "Bernard Gersten"
       person_id: "9601"
   crew:
+    - role: "vocal coach"
+      name: "Elizabeth Smith"
+      person_id: "29754"
     - role: "stage manager"
       name: "Frank Hartenstein"
       person_id: "35543"
@@ -422,6 +425,12 @@ people:
     - role: "LCT Production Manager"
       name: "Jeff Hamlin"
       person_id: "54180"
+    - role: "Production Supervisor, Carpentry"
+      name: "Walter Murphy"
+      person_id: "109218"
+    - role: "Production Supervisor, Electrics"
+      name: "Patrick Merryman"
+      person_id: "pbp-patrickmerryman"
     - role: "Production Supervisor, Props"
       name: "George G. Green, III"
       person_id: "pbp-georgeggreeniii"
@@ -431,6 +440,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Tripp Phillips"
       person_id: "106182"
+    - role: "Vocal Coach"
+      name: "Elizabeth Smith"
+      person_id: "29754"
     - role: "LCT General Manager"
       name: "Steven C Callahan"
       person_id: "101633"
@@ -835,14 +847,18 @@ No guest appearances recorded.
 | LCT General Press Agent | Philip Rinaldi |
 | LCT General Press Representative | Philip Rinaldi |
 | LCT Production Manager | Jeff Hamlin |
+| Production Supervisor, Carpentry | Walter Murphy |
+| Production Supervisor, Electrics | Patrick Merryman |
 | Production Supervisor, Props | George G. Green, III |
 | Stage Manager | Frank Hartenstein |
+| Vocal Coach | Elizabeth Smith |
 | assistant stage manager | Tripp Phillips |
 | company manager | Susan Sampliner |
 | lct general manager | Steven C Callahan |
 | lct general press representative | Philip Rinaldi |
 | lct production manager | Jeff Hamlin |
 | stage manager | Frank Hartenstein |
+| vocal coach | Elizabeth Smith |
 
 ## Orchestra
 
@@ -860,12 +876,8 @@ No guest appearances recorded.
 | Music | Francis Poulenc |
 | Photographer | Joan Marcus, T Charles Erickson |
 | Produced in Association with | The Laura Pels International Foundation |
-| Production Supervisor, Carpentry | Walter Murphy |
-| Production Supervisor, Electrics | Patrick Merryman |
 | Set Design | John Lee Beatty |
-| Vocal Coach | Elizabeth Smith |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| vocal coach | Elizabeth Smith |
 
 ## Box Office
 

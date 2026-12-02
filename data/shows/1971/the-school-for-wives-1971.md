@@ -258,6 +258,9 @@ people:
     - role: "press associate"
       name: "Ruth D Smuckler"
       person_id: "97115"
+    - role: "production photographer"
+      name: "Van Williams"
+      person_id: "106690"
     - role: "Production Stage Manager"
       name: "Bob Beard"
       person_id: "11929"
@@ -566,6 +569,7 @@ No guest appearances recorded.
 | assistant stage manager | Anthony Manionis |
 | general manager | Marilyn S Miller |
 | press associate | Ruth D Smuckler |
+| production photographer | Van Williams |
 | production stage manager | Bob Beard |
 
 ## Orchestra
@@ -579,7 +583,6 @@ No orchestra credits recorded.
 | Assistant Manager | June Renfrow |
 | New English verse translation | Richard Wilbur |
 | Photographer | Van Williams |
-| production photographer | Van Williams |
 
 ## Box Office
 

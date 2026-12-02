@@ -642,6 +642,9 @@ people:
     - role: "assistant stage manager"
       name: "Charles Millang"
       person_id: "16751"
+    - role: "assistant to miss tamaris"
+      name: "Daniel Nagrin"
+      person_id: "21019"
     - role: "associate press representative"
       name: "David Powers"
       person_id: "22154"
@@ -651,15 +654,30 @@ people:
     - role: "general manager"
       name: "Jack Schlissel"
       person_id: "50635"
+    - role: "assistant to mr. melziner"
+      name: "John Harvey"
+      person_id: "57667"
     - role: "stage manager"
       name: "Len Bedsow"
       person_id: "65918"
+    - role: "assistant to mr. blackton"
+      name: "Morton Kahn"
+      person_id: "81937"
     - role: "press"
       name: "Phyllis Perlman"
       person_id: "90091"
     - role: "production stage manager"
       name: "Samuel Liff"
       person_id: "98381"
+    - role: "production associate"
+      name: "Simon P Herman"
+      person_id: "100298"
+    - role: "music contractor"
+      name: "Sol Gusikoff"
+      person_id: "100468"
+    - role: "Music Contractor"
+      name: "Sol Gusikoff"
+      person_id: "100468"
     - role: "Production Stage Manager"
       name: "Samuel Liff"
       person_id: "98381"
@@ -669,6 +687,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Charles Millang"
       person_id: "16751"
+    - role: "Production Associate"
+      name: "Simon P Herman"
+      person_id: "100298"
     - role: "General Manager"
       name: "Jack Schlissel"
       person_id: "50635"
@@ -1010,14 +1031,21 @@ No guest appearances recorded.
 | Assistant Stage Manager | Charles Millang |
 | Associate Press Representative | David Powers |
 | General Manager | Jack Schlissel |
+| Music Contractor | Sol Gusikoff |
 | Press Representative | Marian Byram, Phyllis Perlman |
+| Production Associate | Simon P Herman |
 | Production Stage Manager | Samuel Liff |
 | Stage Manager | Len Bedsow |
 | advertising | Fred Golden |
 | assistant stage manager | Charles Millang |
+| assistant to miss tamaris | Daniel Nagrin |
+| assistant to mr. blackton | Morton Kahn |
+| assistant to mr. melziner | John Harvey |
 | associate press representative | David Powers |
 | general manager | Jack Schlissel |
+| music contractor | Sol Gusikoff |
 | press | Phyllis Perlman |
+| production associate | Simon P Herman |
 | production stage manager | Samuel Liff |
 | stage manager | Len Bedsow |
 
@@ -1033,15 +1061,8 @@ No orchestra credits recorded.
 | Head Copyist | Mathilde Pincus |
 | Lyrics | Dorothy Fields |
 | Music | Arthur Schwartz |
-| Music Contractor | Sol Gusikoff |
-| Production Associate | Simon P Herman |
 | Radio-TV Representative | Maxine Keith |
-| assistant to miss tamaris | Daniel Nagrin |
-| assistant to mr. blackton | Morton Kahn |
-| assistant to mr. melziner | John Harvey |
 | costumes | Irene Sharaff |
-| music contractor | Sol Gusikoff |
-| production associate | Simon P Herman |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

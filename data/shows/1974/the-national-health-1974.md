@@ -294,9 +294,15 @@ people:
     - role: "advertising"
       name: "Blaine Thompson"
       person_id: "11690"
+    - role: "dialect coach"
+      name: "Elizabeth Smith"
+      person_id: "29754"
     - role: "press representative"
       name: "Leo Stern"
       person_id: "66144"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
     - role: "general press representative"
       name: "Merle Debuskey"
       person_id: "78261"
@@ -309,6 +315,9 @@ people:
     - role: "Stage Manager"
       name: "Randall Brooks"
       person_id: "91286"
+    - role: "Dialect Coach"
+      name: "Elizabeth Smith"
+      person_id: "29754"
     - role: "Company Manager"
       name: "William Conn"
       person_id: "110412"
@@ -595,6 +604,7 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Blaine Thompson, Don Josephson, The Blaine Thompson Agency |
 | Company Manager | William Conn |
+| Dialect Coach | Elizabeth Smith |
 | General Press Representative | Merle Debuskey |
 | Press | Leo Stern |
 | Press Representative | Leo Stern |
@@ -603,8 +613,10 @@ No guest appearances recorded.
 | Stage Manager | Randall Brooks |
 | advertising | Blaine Thompson |
 | company manager | William Conn |
+| dialect coach | Elizabeth Smith |
 | general press representative | Merle Debuskey |
 | press representative | Leo Stern |
+| production photographer | Martha Swope |
 | production stage manager | Anne Keefe |
 
 ## Orchestra
@@ -615,11 +627,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Dialect Coach | Elizabeth Smith |
 | Original Music | Terrence Sherman |
 | Photographer | Martha Swope |
-| dialect coach | Elizabeth Smith |
-| production photographer | Martha Swope |
 
 ## Box Office
 

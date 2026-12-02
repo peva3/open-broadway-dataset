@@ -127,6 +127,9 @@ people:
     - role: "stage manager"
       name: "Lisa Ledwich"
       person_id: "68012"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
     - role: "advertising"
       name: "Inc. Serino Coyne"
       person_id: "99323"
@@ -339,6 +342,7 @@ No music credits recorded.
 | company manager | Daniel Kearns |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| production photographer | Martha Swope |
 | stage manager | Lisa Ledwich |
 
 ## Orchestra
@@ -351,7 +355,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Originally Produced at the Public Theatre | New York Shakespeare Festival |
 | Photographer | Martha Swope |
-| production photographer | Martha Swope |
 | theatre owner / operator | Donald Tick |
 
 ## Box Office

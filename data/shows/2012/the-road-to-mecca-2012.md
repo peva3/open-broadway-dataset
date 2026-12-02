@@ -284,6 +284,9 @@ people:
     - role: "Casting"
       name: "Stephen Kopel"
       person_id: "101315"
+    - role: "Dialect Coach"
+      name: "Barbara Rubin"
+      person_id: "8372"
     - role: "General Manager"
       name: "Denise Cooper"
       person_id: "22954"
@@ -314,6 +317,9 @@ people:
     - role: "Interactive Marketing"
       name: "Situation Interactive"
       person_id: "100362"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "General Manager, American Airlines Theatre"
       name: "Denise Cooper"
       person_id: "22954"
@@ -603,12 +609,14 @@ No music credits recorded.
 | Advertising | SPOTCo, Inc., SpotCo |
 | Casting | Jim Carnahan, Stephen Kopel |
 | Company Manager | Carly DiFulvio, Carly DiFulvio Allen |
+| Dialect Coach | Barbara Rubin |
 | General Manager | Denise Cooper |
 | General Manager, American Airlines Theatre | Denise Cooper |
 | General Press Representative | Aperture Public Relations |
 | Interactive Marketing | Situation Interactive |
 | Press Representative | Adrian Bryan Brown, Amy Kass, Boneau  Bryan Brown, Jessica Johnson, Matt Polk |
 | Production Manager | Aurora Productions |
+| Production Photographer | Joan Marcus |
 | Production Properties Supervisor | Peter Sarafin |
 | Production Stage Manager | Roy Harris |
 | Roundabout General Manager | Sydney Beers |
@@ -622,10 +630,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Dialect Coach | Barbara Rubin |
 | Produced by Special Arrangement with | Signature Theatre Company |
 | Production Management | Aurora Productions |
-| Production Photographer | Joan Marcus |
 | Set Design | Michael Yeargan |
 
 ## Box Office

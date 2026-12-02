@@ -308,9 +308,18 @@ people:
     - role: "stage manager"
       name: "Barbara Schneider"
       person_id: "8380"
+    - role: "production supervisor"
+      name: "Ethel R Bayer"
+      person_id: "32165"
+    - role: "technical supervisor"
+      name: "Jeremiah Harris Associates"
+      person_id: "54703"
     - role: "casting"
       name: "Mark Reiner"
       person_id: "74772"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
     - role: "production stage manager"
       name: "Patrick Horrigan"
       person_id: "87201"
@@ -326,6 +335,12 @@ people:
     - role: "general manager"
       name: "Inc. Theatre Now"
       person_id: "103987"
+    - role: "Dance Captain"
+      name: "Mark Hummel"
+      person_id: "74669"
+    - role: "Production Supervisor"
+      name: "Ethel R Bayer"
+      person_id: "32165"
     - role: "Production Stage Manager"
       name: "Patrick Horrigan"
       person_id: "87201"
@@ -338,6 +353,9 @@ people:
     - role: "Stage Manager"
       name: "Barbara Schneider"
       person_id: "8380"
+    - role: "Technical Supervisor"
+      name: "Jeremiah Harris Associates"
+      person_id: "54703"
     - role: "Casting"
       name: "Mark Reiner"
       person_id: "74772"
@@ -572,19 +590,25 @@ No guest appearances recorded.
 | Advertising | Fisher / Feld, Inc. |
 | Casting | Mark Reiner |
 | Company Manager | Sally Campbell, Sally Campbell Morse |
+| Dance Captain | Mark Hummel |
 | General Manager | Theatre Now, Inc. |
 | General Press Representative | Shirley Herz, Shirley+Herz+Associates |
 | Press Associate | David Roggensack, Pete Sanders, Peter Cromarty |
 | Production Stage Manager | Patrick Horrigan |
+| Production Supervisor | Ethel R Bayer |
 | Stage Manager | Barbara Schneider, Brenna Krupa, Brenna Krupa Holden, Larry Bussard |
+| Technical Supervisor | Jeremiah Harris Associates |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Mark Reiner |
 | company manager | Sally Campbell |
 | general manager | Inc. Theatre Now |
 | general press representative | Shirley+Herz+Associates |
 | press associate | Pete Sanders |
+| production photographer | Martha Swope |
 | production stage manager | Patrick Horrigan |
+| production supervisor | Ethel R Bayer |
 | stage manager | Barbara Schneider |
+| technical supervisor | Jeremiah Harris Associates |
 
 ## Orchestra
 
@@ -596,16 +620,10 @@ No orchestra credits recorded.
 | --- | --- |
 | Conception | Jerry Herman, Larry Alford, Wayne Cilento |
 | Dance Arrangements | Mark Hummel |
-| Dance Captain | Mark Hummel |
 | Lyrics | Jerry Herman |
 | Music | Jerry Herman |
 | Onstage Pianist | Sue Anderson |
 | Photographer | Marc Raboy, Martha Swope |
-| Production Supervisor | Ethel R Bayer |
-| Technical Supervisor | Jeremiah Harris Associates |
-| production photographer | Martha Swope |
-| production supervisor | Ethel R Bayer |
-| technical supervisor | Jeremiah Harris Associates |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

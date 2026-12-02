@@ -204,6 +204,10 @@ people:
       name: "Craig Lucas"
       person_id: "19977"
     - department: "writing"
+      role: "Consulting Dramaturg"
+      name: "Jerry Patch"
+      person_id: "55004"
+    - department: "writing"
       role: "Writer"
       name: "Craig Lucas"
       person_id: "19977"
@@ -397,6 +401,9 @@ people:
     - role: "general press representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "stage manager"
       name: "Jonathan Donahue"
       person_id: "59121"
@@ -409,6 +416,9 @@ people:
     - role: "company manager"
       name: "Nichole Jennino"
       person_id: "84632"
+    - role: "roundabout technical supervisor"
+      name: "Steve Beers"
+      person_id: "101481"
     - role: "roundabout general manager"
       name: "Sydney Beers"
       person_id: "102516"
@@ -421,6 +431,12 @@ people:
     - role: "Stage Manager"
       name: "Jonathan Donahue"
       person_id: "59121"
+    - role: "Roundabout Technical Supervisor"
+      name: "Steve Beers"
+      person_id: "101481"
+    - role: "Assistant Technical Supervisor"
+      name: "Elisa Kuhar"
+      person_id: "29384"
     - role: "Casting"
       name: "Mele Nagler"
       person_id: "78071"
@@ -451,6 +467,9 @@ people:
     - role: "Advertising"
       name: "Eliran Murphy Group"
       person_id: "pbp-eliranmurphygroup"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "General Press Representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
@@ -724,20 +743,25 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Eliran Murphy Group, The Eliran Murphy Group, Ltd. |
+| Assistant Technical Supervisor | Elisa Kuhar |
 | Associate General Manager | Greg Backstrom |
 | Casting | Mele Nagler |
 | Company Manager | Nichole Jennino |
 | General Press Representative | Adrian Bryan Brown, Amy Kass, Aperture Public Relations, Boneau  Bryan Brown, Jessica Johnson, Matt Polk |
+| Production Photographer | Joan Marcus |
 | Production Stage Manager | Leslie C Lyter |
 | Properties Coordinator | Kathy FabianPropstar |
 | Roundabout General Manager | Sydney Beers |
+| Roundabout Technical Supervisor | Steve Beers |
 | Stage Manager | Jonathan Donahue |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Mele Nagler |
 | company manager | Nichole Jennino |
 | general press representative | Boneau  Bryan Brown |
+| production photographer | Joan Marcus |
 | production stage manager | Leslie C Lyter |
 | roundabout general manager | Sydney Beers |
+| roundabout technical supervisor | Steve Beers |
 | stage manager | Jonathan Donahue |
 
 ## Orchestra
@@ -748,15 +772,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Technical Supervisor | Elisa Kuhar |
-| Consulting Dramaturg | Jerry Patch |
 | Fight Consultant | J Steven White |
 | Original Music | John Gromada |
-| Production Photographer | Joan Marcus |
-| Roundabout Technical Supervisor | Steve Beers |
 | Set Design | Santo Loquasto |
-| production photographer | Joan Marcus |
-| roundabout technical supervisor | Steve Beers |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

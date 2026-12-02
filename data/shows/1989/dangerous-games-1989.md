@@ -350,6 +350,14 @@ people:
       name: "James Kowal"
       person_id: "51763"
     - department: "music"
+      role: "Music Arrangements"
+      name: "James Kowal"
+      person_id: "51763"
+    - department: "music"
+      role: "Music Arrangements"
+      name: "Rodolfo Alchourron"
+      person_id: "pbp-rodolfoalchourron"
+    - department: "music"
       role: "Composer"
       name: "Astor Piazzolla"
       person_id: "7515"
@@ -485,9 +493,18 @@ people:
     - role: "company manager"
       name: "Beth Fremgen"
       person_id: "10300"
+    - role: "fight captain"
+      name: "Gregory Mitchell"
+      person_id: "41993"
     - role: "general manager"
       name: "Joey Parnes"
       person_id: "56665"
+    - role: "dance captain"
+      name: "John Mineo"
+      person_id: "58173"
+    - role: "musical coordinator"
+      name: "John Monaco"
+      person_id: "58182"
     - role: "casting"
       name: "Julie Mossberg"
       person_id: "61221"
@@ -497,24 +514,39 @@ people:
     - role: "stage manager"
       name: "Paula Gray"
       person_id: "88132"
+    - role: "technical supervisor"
+      name: "Peter Fulbright"
+      person_id: "89162"
     - role: "production stage manager"
       name: "Robert Mark Kalfin"
       person_id: "94496"
     - role: "general press representative"
       name: "Shirley+Herz+Associates"
       person_id: "99919"
+    - role: "Musical Coordinator"
+      name: "John Monaco"
+      person_id: "58182"
     - role: "Production Stage Manager"
       name: "Robert Mark Kalfin"
       person_id: "94496"
     - role: "Stage Manager"
       name: "Paula Gray"
       person_id: "88132"
+    - role: "Fight Captain"
+      name: "Gregory Mitchell"
+      person_id: "41993"
+    - role: "Technical Supervisor"
+      name: "Peter Fulbright"
+      person_id: "89162"
     - role: "Casting"
       name: "Brian Chavanne"
       person_id: "pbp-brianchavanne"
     - role: "Casting"
       name: "Julie Mossberg"
       person_id: "61221"
+    - role: "Dance Captain"
+      name: "John Mineo"
+      person_id: "58173"
     - role: "General Manager"
       name: "Marvin A Krauss"
       person_id: "75455"
@@ -787,6 +819,7 @@ No guest appearances recorded.
 | Composer | Astor Piazzolla |
 | Conductor | James Kowal |
 | Lyricist | William Finn |
+| Music Arrangements | James Kowal, Rodolfo Alchourron |
 | Musical Director | James Kowal |
 | composer | Astor Piazzolla |
 | lyricist | William Finn |
@@ -839,18 +872,26 @@ No guest appearances recorded.
 | Advertising | LeDonne  Wilner, LeDonne &amp; Wilner |
 | Casting | Brian Chavanne, Julie Mossberg |
 | Company Manager | Beth Fremgen, Beth Williams |
+| Dance Captain | John Mineo |
+| Fight Captain | Gregory Mitchell |
 | General Manager | Joey Parnes, Marvin A Krauss |
 | General Press Representative | Shirley+Herz+Associates |
+| Musical Coordinator | John Monaco |
 | Press Representative | Robert W Larkin |
 | Production Stage Manager | Robert Mark Kalfin |
 | Stage Manager | Paula Gray |
+| Technical Supervisor | Peter Fulbright |
 | advertising | LeDonne  Wilner |
 | casting | Julie Mossberg |
 | company manager | Beth Fremgen |
+| dance captain | John Mineo |
+| fight captain | Gregory Mitchell |
 | general manager | Joey Parnes |
 | general press representative | Shirley+Herz+Associates |
+| musical coordinator | John Monaco |
 | production stage manager | Robert Mark Kalfin |
 | stage manager | Paula Gray |
+| technical supervisor | Peter Fulbright |
 
 ## Orchestra
 
@@ -871,21 +912,12 @@ No guest appearances recorded.
 | Bombo | Adrian Brito |
 | Book | Graciela Daniele, Jim Lewis |
 | Conception | Graciela Daniele |
-| Dance Captain | John Mineo |
-| Fight Captain | Gregory Mitchell |
 | Fight Direction (Orfeo) | Luis Perez |
 | Fight Direction (Tango) | BH Barry |
 | In Association with | Mary Kantor |
 | Lyrics | William Finn |
 | Music | Astor Piazzolla |
-| Music Arrangements | James Kowal, Rodolfo Alchourron |
 | Musical Consultant | Rodolfo Alchourron |
-| Musical Coordinator | John Monaco |
-| Technical Supervisor | Peter Fulbright |
-| dance captain | John Mineo |
-| fight captain | Gregory Mitchell |
-| musical coordinator | John Monaco |
-| technical supervisor | Peter Fulbright |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

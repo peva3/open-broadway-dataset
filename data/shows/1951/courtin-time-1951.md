@@ -523,9 +523,15 @@ people:
       name: "Alexander H Cohen"
       person_id: "2633"
   crew:
+    - role: "dance captain"
+      name: "Audrey Keane"
+      person_id: "7621"
     - role: "stage manager"
       name: "James Gelb"
       person_id: "51555"
+    - role: "Dance Captain"
+      name: "Audrey Keane"
+      person_id: "7621"
     - role: "Stage Manager"
       name: "James Gelb"
       person_id: "51555"
@@ -769,7 +775,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Dance Captain | Audrey Keane |
 | Stage Manager | James Gelb |
+| dance captain | Audrey Keane |
 | stage manager | James Gelb |
 
 ## Orchestra
@@ -783,10 +791,8 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Book | William Roos |
-| Dance Captain | Audrey Keane |
 | Lyrics | Don Walker, Jack Lawrence |
 | Music | Don Walker, Jack Lawrence |
-| dance captain | Audrey Keane |
 | vocal/incidental arrangements | Don Walker |
 
 ## Box Office

@@ -264,6 +264,9 @@ people:
     - role: "advertising"
       name: "Inc. Serino Coyne"
       person_id: "99323"
+    - role: "technical supervisor"
+      name: "Inc. Theatrical Services"
+      person_id: "104001"
     - role: "Production Manager"
       name: "Peter Lawrence"
       person_id: "89290"
@@ -273,6 +276,9 @@ people:
     - role: "Stage Manager"
       name: "Don Judge"
       person_id: "24002"
+    - role: "Technical Supervisor"
+      name: "Theatrical Services, Inc."
+      person_id: "pbp-theatricalservicesinc"
     - role: "Casting"
       name: "Meg Simon"
       person_id: "77948"
@@ -541,6 +547,7 @@ No guest appearances recorded.
 | Production Manager | Peter Lawrence |
 | Production Stage Manager | Peter Lawrence |
 | Stage Manager | Don Judge |
+| Technical Supervisor | Theatrical Services, Inc. |
 | advertising | Inc. Serino Coyne |
 | casting | Meg Simon |
 | company manager | Abby Evans |
@@ -548,6 +555,7 @@ No guest appearances recorded.
 | general press representative | Bill Evans +Associates |
 | production manager | Peter Lawrence |
 | stage manager | Don Judge |
+| technical supervisor | Inc. Theatrical Services |
 
 ## Orchestra
 
@@ -563,9 +571,7 @@ No orchestra credits recorded.
 | Originally Performed at | Duke University |
 | Originally commissioned and transmitted as a radio play by | British Broadcasting Corporation |
 | Sound Effects | Kevin Malpass |
-| Technical Supervisor | Theatrical Services, Inc. |
 | Visual Consultant | Wendall K Harrington |
-| technical supervisor | Inc. Theatrical Services |
 | theatre owner / operator | Donald Tick |
 
 ## Box Office

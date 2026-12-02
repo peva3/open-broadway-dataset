@@ -184,9 +184,15 @@ people:
     - role: "company manager"
       name: "Ben Rosenberg"
       person_id: "9282"
+    - role: "assistant to mr. smith"
+      name: "David Guthrie"
+      person_id: "21804"
     - role: "production stage manager"
       name: "John Drew Devereaux"
       person_id: "57310"
+    - role: "production assistant"
+      name: "Martha Wadsworth"
+      person_id: "75177"
     - role: "general press representative"
       name: "Samuel Lurie"
       person_id: "98384"
@@ -199,6 +205,9 @@ people:
     - role: "stage manager"
       name: "Wayne Carson"
       person_id: "109591"
+    - role: "Production Assistant"
+      name: "Martha Wadsworth"
+      person_id: "75177"
     - role: "Production Stage Manager"
       name: "John Drew Devereaux"
       person_id: "57310"
@@ -391,12 +400,15 @@ No music credits recorded.
 | Company Manager | Ben Rosenberg |
 | General Press Representative | Samuel Lurie, Warren Pincus |
 | Press Assistant | Stanley F Kamkinsky, Stanley F. Kaminsky |
+| Production Assistant | Martha Wadsworth |
 | Production Stage Manager | John Drew Devereaux |
 | Stage Manager | Wayne Carson |
+| assistant to mr. smith | David Guthrie |
 | casting | Terry Fay |
 | company manager | Ben Rosenberg |
 | general press representative | Samuel Lurie |
 | press assistant | Stanley F Kamkinsky |
+| production assistant | Martha Wadsworth |
 | production stage manager | John Drew Devereaux |
 | stage manager | Wayne Carson |
 
@@ -406,11 +418,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Production Assistant | Martha Wadsworth |
-| assistant to mr. smith | David Guthrie |
-| production assistant | Martha Wadsworth |
+No other credits credits recorded.
 
 ## Box Office
 

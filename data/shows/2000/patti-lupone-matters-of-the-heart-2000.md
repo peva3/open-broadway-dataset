@@ -53,6 +53,10 @@ people:
       role: "bookwriter (additional dialogue)"
       name: "John Weidman"
       person_id: "58806"
+    - department: "writing"
+      role: "conceiver"
+      name: "Scott Wittman"
+      person_id: "99090"
     - department: "direction"
       role: "lct director of development"
       name: "Hattie K Jutagir"
@@ -88,6 +92,9 @@ people:
     - role: "lct production manager"
       name: "Jeff Hamlin"
       person_id: "54180"
+    - role: "production supervisor"
+      name: "Richard Hester"
+      person_id: "92816"
     - role: "lct general manager"
       name: "Steven C Callahan"
       person_id: "101633"
@@ -242,6 +249,7 @@ No guest appearances recorded.
 | company manager | Adam Siegel |
 | lct general manager | Steven C Callahan |
 | lct production manager | Jeff Hamlin |
+| production supervisor | Richard Hester |
 
 ## Orchestra
 
@@ -254,10 +262,7 @@ No guest appearances recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| conceiver | Scott Wittman |
-| production supervisor | Richard Hester |
+No other credits credits recorded.
 
 ## Box Office
 

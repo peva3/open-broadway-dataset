@@ -371,6 +371,9 @@ people:
     - role: "Press Representative"
       name: "Amy Kass"
       person_id: "pbp-amykass"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "General Manager"
       name: "Florie Seery"
       person_id: "34349"
@@ -658,6 +661,7 @@ No guest appearances recorded.
 | Original Casting by | Gabrielle Dawes |
 | Press Representative | Amy Kass, Boneau  Bryan Brown, Chris Boneau, Melissa Cohen, Michelle Farabaugh |
 | Production Manager | Celeste Lagrotteria |
+| Production Photographer | Joan Marcus |
 | Production Stage Manager | James FitzSimmons |
 | Stage Manager | Jereme Kyle Lewis |
 
@@ -670,7 +674,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Original Music | Gary Yershon |
-| Production Photographer | Joan Marcus |
 | Translator | Christopher Hampton |
 
 ## Box Office

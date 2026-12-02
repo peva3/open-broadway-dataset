@@ -711,6 +711,10 @@ people:
       name: "Alvin Colt"
       person_id: "4089"
     - department: "design"
+      role: "settings/lighting"
+      name: "George Jenkins"
+      person_id: "38939"
+    - department: "design"
       role: "hair designer"
       name: "Ronald De Mann"
       person_id: "95742"
@@ -754,12 +758,18 @@ people:
       name: "Jack H Silverman"
       person_id: "50295"
   crew:
+    - role: "production supervisor"
+      name: "Carl Sawyer"
+      person_id: "14375"
     - role: "stage manager"
       name: "Joseph Dooley"
       person_id: "59549"
     - role: "press representative"
       name: "Phillip Bloom"
       person_id: "89896"
+    - role: "Production Supervisor"
+      name: "Carl Sawyer"
+      person_id: "14375"
     - role: "Stage Manager"
       name: "Joseph Dooley"
       person_id: "59549"
@@ -1033,6 +1043,7 @@ No guest appearances recorded.
 | Scenic Designer | George Jenkins |
 | costume designer | Alvin Colt |
 | hair designer | Ronald De Mann |
+| settings/lighting | George Jenkins |
 
 ## Producing and Management
 
@@ -1046,8 +1057,10 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Press Representative | Philip Bloom, Phillip Bloom |
+| Production Supervisor | Carl Sawyer |
 | Stage Manager | Joseph Dooley |
 | press representative | Phillip Bloom |
+| production supervisor | Carl Sawyer |
 | stage manager | Joseph Dooley |
 
 ## Orchestra
@@ -1063,9 +1076,6 @@ No orchestra credits recorded.
 | Dance Arrangements | Robert Atwood |
 | Lyrics | Eaton Magoon Jr. |
 | Music | Eaton Magoon Jr. |
-| Production Supervisor | Carl Sawyer |
-| production supervisor | Carl Sawyer |
-| settings/lighting | George Jenkins |
 
 ## Box Office
 

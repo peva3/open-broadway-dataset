@@ -562,6 +562,10 @@ people:
       name: "Roland Petit"
       person_id: "95513"
     - department: "design"
+      role: "settings"
+      name: "David Mitchell"
+      person_id: "22071"
+    - department: "design"
       role: "costume designer"
       name: "Franca Squarciapino"
       person_id: "34512"
@@ -652,6 +656,9 @@ people:
     - role: "company manager"
       name: "Kant"
       person_id: "25904"
+    - role: "music contractor"
+      name: "Earl Shendell"
+      person_id: "26438"
     - role: "advertising"
       name: "Lawrence Weiner And Associates"
       person_id: "65401"
@@ -664,12 +671,21 @@ people:
     - role: "stage manager"
       name: "Nate Barnett"
       person_id: "83883"
+    - role: "costume supervisor"
+      name: "Patricia Adshead"
+      person_id: "86912"
     - role: "casting"
       name: "Richard Vos"
       person_id: "93228"
     - role: "assistant stage manager"
       name: "Sherry Lambert"
       person_id: "99822"
+    - role: "Music Contractor"
+      name: "Earl Shendell"
+      person_id: "26438"
+    - role: "Costume Supervisor"
+      name: "Patricia Adshead"
+      person_id: "86912"
     - role: "Production Stage Manager"
       name: "Mortimer V Halpern"
       person_id: "81921"
@@ -968,6 +984,7 @@ No guest appearances recorded.
 | costume designer | Franca Squarciapino |
 | hair designer | Ronald De Mann |
 | lighting designer | Thomas Skelton |
+| settings | David Mitchell |
 | sound designer | Larry Spurgeon |
 
 ## Producing and Management
@@ -985,16 +1002,20 @@ No guest appearances recorded.
 | Assistant Stage Manager | Sherry Lambert |
 | Casting | Richard Vos, The Nederlander Organization |
 | Company Manager | Duke Kant |
+| Costume Supervisor | Patricia Adshead |
 | General Manager | Marvin A Krauss, Marvin A. Krauss Associates, Marvin A. Krauss Associates, Inc. |
 | General Press Representative | The Merlin Group, Ltd. |
+| Music Contractor | Earl Shendell |
 | Production Stage Manager | Mortimer Halpern, Mortimer V Halpern |
 | Stage Manager | Nate Barnett |
 | advertising | Lawrence Weiner And Associates |
 | assistant stage manager | Sherry Lambert |
 | casting | Richard Vos |
 | company manager | Kant |
+| costume supervisor | Patricia Adshead |
 | general manager | Marvin A Krauss |
 | general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| music contractor | Earl Shendell |
 | production stage manager | Mortimer Halpern |
 | stage manager | Nate Barnett |
 
@@ -1007,15 +1028,10 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Book | Abe Burrows |
-| Costume Supervisor | Patricia Adshead |
 | Lyrics | Cole Porter |
 | Miss Jeanmaire's dresses | Denise Fougerolle, Hector Pasquale |
 | Music | Cole Porter |
-| Music Contractor | Earl Shendell |
-| costume supervisor | Patricia Adshead |
 | costumes (additional) | Hector Pasquale |
-| music contractor | Earl Shendell |
-| settings | David Mitchell |
 | theatre operator | The Nederlander Organization |
 | theatre owner / operator | Minskoff Organization |
 

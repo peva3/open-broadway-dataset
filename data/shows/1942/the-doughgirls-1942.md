@@ -358,6 +358,9 @@ people:
     - role: "stage manager"
       name: "Bernard Hart"
       person_id: "9612"
+    - role: "costume supervisor"
+      name: "Bianca Stroock"
+      person_id: "10996"
     - role: "press representative"
       name: "John Peter Toohey"
       person_id: "58333"
@@ -370,6 +373,9 @@ people:
     - role: "casting"
       name: "Myra Hampton Streger"
       person_id: "83130"
+    - role: "Costume Supervisor"
+      name: "Bianca Stroock"
+      person_id: "10996"
     - role: "Stage Manager"
       name: "Bernard Hart"
       person_id: "9612"
@@ -601,12 +607,14 @@ No music credits recorded.
 | Advertising | Kenneth Gray |
 | Assistant Stage Manager | Joseph Olney |
 | Casting | Myra Hampton Streger |
+| Costume Supervisor | Bianca Stroock |
 | General Manager | Ben A Boyar |
 | Press Representative | John Peter Toohey |
 | Stage Manager | Bernard Hart |
 | advertising | Kenneth Gray |
 | assistant stage manager | Joseph Olney |
 | casting | Myra Hampton Streger |
+| costume supervisor | Bianca Stroock |
 | general manager | Ben A Boyar |
 | press representative | John Peter Toohey |
 | stage manager | Bernard Hart |
@@ -619,8 +627,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Costume Supervisor | Bianca Stroock |
-| costume supervisor | Bianca Stroock |
 | theatre operator | Moss Hart |
 
 ## Box Office

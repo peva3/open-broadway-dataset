@@ -1124,27 +1124,63 @@ people:
     - role: "company manager"
       name: "Bruce Klinger"
       person_id: "13200"
+    - role: "production photographer"
+      name: "Carol Rosegg"
+      person_id: "14815"
+    - role: "moving light programmer"
+      name: "David Arch"
+      person_id: "21499"
     - role: "production stage manager"
       name: "David John O'Brien"
       person_id: "21889"
+    - role: "music copyist"
+      name: "Emily Grishman Music Preparation"
+      person_id: "30709"
     - role: "production manager"
       name: "Gene O'Donovan"
       person_id: "38003"
     - role: "associate company manager"
       name: "Gregg Arst"
       person_id: "41927"
+    - role: "production assistant"
+      name: "James Valletti"
+      person_id: "52241"
+    - role: "assistant to mr. macdevitt"
+      name: "Jennifer Schriever"
+      person_id: "54603"
     - role: "stage manager"
       name: "Jenny Dewar"
       person_id: "54645"
     - role: "casting"
       name: "Jim Carnahan"
       person_id: "55454"
+    - role: "assistant to mr. pye"
+      name: "Joanie Schlafer"
+      person_id: "56071"
+    - role: "dialect coach"
+      name: "Kate Wilson"
+      person_id: "62142"
+    - role: "assistant to ms. mortimer"
+      name: "Lynette Mauro"
+      person_id: "70399"
+    - role: "assistant dance captain"
+      name: "Mark Moreau"
+      person_id: "74737"
     - role: "assistant stage manager"
       name: "Matthew Aaron Stern"
       person_id: "76652"
+    - role: "musical coordinator"
+      name: "Michael Keller"
+      person_id: "78841"
     - role: "advertising"
       name: "Inc. Serino Coyne"
       person_id: "99323"
+    - role: "dance captain"
+      name: "Thomas Titone"
+      person_id: "104774"
+    - role: "Musical Coordinator"
+      name: "Michael Keller"
+      person_id: "78841"
     - role: "Production Stage Manager"
       name: "David O'Brien"
       person_id: "22110"
@@ -1157,6 +1193,12 @@ people:
     - role: "Casting"
       name: "Jim Carnahan"
       person_id: "55454"
+    - role: "Dance Captain"
+      name: "Thomas Titone"
+      person_id: "104774"
+    - role: "Dialect Coach"
+      name: "Kate Wilson"
+      person_id: "62142"
     - role: "General Manager"
       name: "101 Productions, Ltd."
       person_id: "pbp-101productionsltd"
@@ -1190,6 +1232,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "Jon Krause"
       person_id: "59039"
+    - role: "Dance Captain"
+      name: "Roger Rosen"
+      person_id: "95457"
+    - role: "Assistant Dance Captain"
+      name: "Mark Moreau"
+      person_id: "74737"
     - role: "Company Manager"
       name: "Gregg Arst"
       person_id: "41927"
@@ -1245,6 +1293,10 @@ people:
     - instrument: "bassoon"
       performer: "Marc Goldberg"
       person_id: "72001"
+      chair: null
+    - instrument: "concert master"
+      performer: "Martin Agee"
+      person_id: "75206"
       chair: null
     - instrument: "oboe"
       performer: "Matthew Dine"
@@ -2606,25 +2658,40 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Serino Coyne, Serino Coyne, Inc. |
+| Assistant Dance Captain | Mark Moreau |
 | Assistant Stage Manager | Jon Krause, Matthew Aaron Stern |
 | Associate Company Manager | Gregg Arst |
 | Casting | Jim Carnahan |
 | Company Manager | Bruce Klinger, Gregg Arst |
+| Dance Captain | Roger Rosen, Thomas Titone |
+| Dialect Coach | Kate Wilson |
 | General Manager | 101 Productions, Ltd. |
 | General Press Representative | Barlow Hartman, Barlow Hartman Public Relations |
 | Marketing | Wade Kirby |
+| Musical Coordinator | Michael Keller |
 | Press Representative | Candi Adams, John Barlow, Michael Hartman, Wayne Wolfe |
 | Production Manager | Gene O'Donovan |
 | Production Stage Manager | David John O'Brien, David O'Brien |
 | Stage Manager | Jenny Dewar |
 | advertising | Inc. Serino Coyne |
+| assistant dance captain | Mark Moreau |
 | assistant stage manager | Matthew Aaron Stern |
+| assistant to mr. macdevitt | Jennifer Schriever |
+| assistant to mr. pye | Joanie Schlafer |
+| assistant to ms. mortimer | Lynette Mauro |
 | associate company manager | Gregg Arst |
 | casting | Jim Carnahan |
 | company manager | Bruce Klinger |
+| dance captain | Thomas Titone |
+| dialect coach | Kate Wilson |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Barlow Hartman Public Relations |
+| moving light programmer | David Arch |
+| music copyist | Emily Grishman Music Preparation |
+| musical coordinator | Michael Keller |
+| production assistant | James Valletti |
 | production manager | Gene O'Donovan |
+| production photographer | Carol Rosegg |
 | production stage manager | David John O'Brien |
 | stage manager | Jenny Dewar |
 
@@ -2654,6 +2721,7 @@ No guest appearances recorded.
 | bassoon | Marc Goldberg |
 | cello | Peter Sachon |
 | clarinet/flute | Jonathan Levine |
+| concert master | Martin Agee |
 | drums/percussion | Billy Miller |
 | flute | Brian Miller |
 | french horn | Peter Schoettler |
@@ -2669,31 +2737,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Dance Captain | Mark Moreau |
 | Based on stories by | Sholom Aleichem |
 | Based on the Sholom Aleichem stories by special permission of | Arnold Perl |
 | Book | Joseph Stein |
-| Dance Captain | Roger Rosen, Thomas Titone |
-| Dialect Coach | Kate Wilson |
 | Flying Effects | Paul Rubin, ZFX, Inc. |
 | Lyrics | Sheldon Harnick |
 | Music | Jerry Bock |
 | Music Copying | Emily Grishman Music Preparation |
-| Musical Coordinator | Michael Keller |
 | Photographer | Carol Rosegg |
 | Production Management | Aurora Productions, Gene O'Donovan |
-| assistant dance captain | Mark Moreau |
-| assistant to mr. macdevitt | Jennifer Schriever |
-| assistant to mr. pye | Joanie Schlafer |
-| assistant to ms. mortimer | Lynette Mauro |
-| concert master | Martin Agee |
-| dance captain | Thomas Titone |
-| dialect coach | Kate Wilson |
-| moving light programmer | David Arch |
-| music copyist | Emily Grishman Music Preparation |
-| musical coordinator | Michael Keller |
-| production assistant | James Valletti |
-| production photographer | Carol Rosegg |
 | theatre owner / operator | James M Nederlander |
 
 ## Box Office

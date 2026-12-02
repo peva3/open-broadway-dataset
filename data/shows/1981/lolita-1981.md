@@ -283,6 +283,9 @@ people:
     - role: "advertising"
       name: "Jon Wilner"
       person_id: "59077"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
     - role: "assistant stage manager"
       name: "Norman Abrams"
       person_id: "85352"
@@ -497,6 +500,7 @@ No music credits recorded.
 | assistant stage manager | Norman Abrams |
 | general manager | Soloway  Francis |
 | general press representative | Henry Luhrman Associates |
+| production photographer | Martha Swope |
 | production stage manager | Jon R Hand |
 | stage manager | Sally Hassenfelt |
 
@@ -512,7 +516,6 @@ No orchestra credits recorded.
 | Cover Photograph of Donald Sutherland | Herb Ritts |
 | Photographer | Martha Swope |
 | Stunt Coordinator | Colette Alexander |
-| production photographer | Martha Swope |
 | theatre owner / operator | The Messrs Nederlander |
 
 ## Box Office

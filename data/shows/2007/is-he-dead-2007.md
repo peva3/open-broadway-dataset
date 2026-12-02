@@ -425,6 +425,9 @@ people:
     - role: "stage manager"
       name: "Alexander Libby"
       person_id: "2655"
+    - role: "technical supervisor"
+      name: "Aurora Productions"
+      person_id: "7773"
     - role: "press representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
@@ -434,10 +437,25 @@ people:
     - role: "casting"
       name: "Jack Bowdan"
       person_id: "50097"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "advertising"
       name: "Inc. Spotco"
       person_id: "97728"
+    - role: "production supervisor"
+      name: "Steven Beckler"
+      person_id: "101619"
+    - role: "Assistant to Mr. Pakledinaz"
+      name: "Tescia Seufferlein"
+      person_id: "pbp-tesciaseufferlein"
+    - role: "Production Supervisor"
+      name: "Steven Beckler"
+      person_id: "101619"
     - role: "Production Manager"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "Technical Supervisor"
       name: "Aurora Productions"
       person_id: "7773"
     - role: "Stage Manager"
@@ -797,19 +815,25 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | SPOTCo, Inc., SpotCo |
+| Assistant to Mr. Pakledinaz | Tescia Seufferlein |
 | Casting | Jack Bowdan, Jay Binder |
 | Company Manager | Gregg Arst |
 | General Press Representative | Aperture Public Relations |
 | Marketing | HHC Marketing |
 | Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Heath Schwartz, Steven Padla |
 | Production Manager | Aurora Productions |
+| Production Supervisor | Steven Beckler |
 | Stage Manager | Alexander Libby |
+| Technical Supervisor | Aurora Productions |
 | advertising | Inc. Spotco |
 | casting | Jack Bowdan |
 | company manager | Gregg Arst |
 | general manager | Ltd. 101 Productions |
 | press representative | Boneau  Bryan Brown |
+| production photographer | Joan Marcus |
+| production supervisor | Steven Beckler |
 | stage manager | Alexander Libby |
+| technical supervisor | Aurora Productions |
 
 ## Orchestra
 
@@ -820,19 +844,13 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Adapter | David Ives |
-| Assistant to Mr. Pakledinaz | Tescia Seufferlein |
 | Dance Sequences | Pamela Remler |
 | General Management | 101 Productions, Ltd. |
 | Music | David Van+Tieghem |
 | Photographer | Joan Marcus |
 | Produced in Association with | Shelley Fisher Fishkin |
 | Production Staff | Mark Twain Foundation |
-| Production Supervisor | Steven Beckler |
-| Technical Supervisor | Aurora Productions |
 | dance sequences | Pamela Remler |
-| production photographer | Joan Marcus |
-| production supervisor | Steven Beckler |
-| technical supervisor | Aurora Productions |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

@@ -1024,6 +1024,18 @@ people:
     - role: "general manager"
       name: "Foresight Theatrical"
       person_id: "34423"
+    - role: "Music Preparation"
+      name: "Anixter Rice Music Services"
+      person_id: "pbp-anixterricemusicservices"
+    - role: "Dance Captain"
+      name: "Ashley Andrews"
+      person_id: "7465"
+    - role: "Assistant Dance Captain"
+      name: "Eliza Ohman"
+      person_id: "29471"
+    - role: "Technical Supervisor"
+      name: "Richard Martin"
+      person_id: "92961"
     - role: "Production Manager"
       name: "Juniper Street Productions"
       person_id: "61541"
@@ -1045,6 +1057,12 @@ people:
     - role: "Production Props"
       name: "Eric Reynolds"
       person_id: "pbp-ericreynolds"
+    - role: "Kong Captain"
+      name: "Jacob Williams"
+      person_id: "50907"
+    - role: "Performance Coach"
+      name: "Gigi Buffington"
+      person_id: "pbp-gigibuffington"
     - role: "General Manager"
       name: "Foresight Theatrical"
       person_id: "34423"
@@ -1075,6 +1093,12 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Production Photographer"
+      name: "Matthew Murphy"
+      person_id: "pbp-matthewmurphy"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "Production Stage Manager"
       name: "Bonnie L Becker"
       person_id: "12426"
@@ -1087,6 +1111,12 @@ people:
     - role: "2nd Assistant Stage Manager"
       name: "Jason DePinto"
       person_id: "53115"
+    - role: "Kong Voodoo Captain"
+      name: "Jacob Williams"
+      person_id: "50907"
+    - role: "Kong Onstage Company Captain"
+      name: "Lauren Yalango Grant"
+      person_id: "65107"
     - role: "Press Representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
@@ -1990,15 +2020,24 @@ No guest appearances recorded.
 | 2nd Assistant Stage Manager | Alice M. Pollitt, Jason DePinto |
 | Advertising | SPOTCo, Inc., SpotCo |
 | Assistant Company Manager | Allison Dufford, Carrie Jablansky |
+| Assistant Dance Captain | Eliza Ohman |
 | Assistant Stage Manager | Alice M. Pollitt, Matthew Leiner |
 | Company Manager | Cathy Kwon |
+| Dance Captain | Ashley Andrews |
 | General Manager | Foresight Theatrical, Mark Shacket |
 | General Press Representative | Aperture Public Relations |
+| Kong Captain | Jacob Williams |
+| Kong Onstage Company Captain | Lauren Yalango Grant |
+| Kong Voodoo Captain | Jacob Williams |
+| Music Preparation | Anixter Rice Music Services |
+| Performance Coach | Gigi Buffington |
 | Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Melissa Cohen, Susanne Tighe |
 | Production Manager | Juniper Street Productions |
+| Production Photographer | Joan Marcus, Matthew Murphy |
 | Production Props | Eric Reynolds, Mike Pilipski |
 | Production Stage Manager | Bonnie L Becker, Kathleen E Purvis |
 | Stage Manager | Andrew Neal, Matthew Leiner |
+| Technical Supervisor | Richard Martin |
 | general manager | Foresight Theatrical |
 
 ## Orchestra
@@ -2033,22 +2072,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Additional Arrangements | Michael Gacetta |
-| Assistant Dance Captain | Eliza Ohman |
 | Australian Scenic Associate | Nicholas Dare |
-| Dance Captain | Ashley Andrews |
 | Electronic Music Design | Isaac Hayward, Midiomatic LLC |
-| Kong Captain | Jacob Williams |
-| Kong Onstage Company Captain | Lauren Yalango Grant |
-| Kong Voodoo Captain | Jacob Williams |
 | Music Coordinator | David Lai |
 | Music Direction | Michael Gacetta |
-| Music Preparation | Anixter Rice Music Services |
-| Performance Coach | Gigi Buffington |
-| Production Photographer | Joan Marcus, Matthew Murphy |
 | Score Composed and Produced by | Marius de Vries |
 | Script Consultant | Sydné Mahone |
 | Songs by | Eddie Perfect |
-| Technical Supervisor | Richard Martin |
 | Vocal Consultant | Liz Caplan |
 | Written by | Jack Thorne |
 

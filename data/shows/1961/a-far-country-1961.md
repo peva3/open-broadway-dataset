@@ -247,6 +247,9 @@ people:
     - role: "production stage manager"
       name: "Gerald O'Brien"
       person_id: "39920"
+    - role: "assistant to mr. oenslager"
+      name: "Klaus Holm"
+      person_id: "64071"
     - role: "press representative"
       name: "Seymour Krawitz"
       person_id: "99379"
@@ -463,6 +466,7 @@ No music credits recorded.
 | Press Representative | Merle Debuskey, Seymour Krawitz |
 | Production Stage Manager | Gerald O'Brien |
 | Stage Manager | Wayne Carson |
+| assistant to mr. oenslager | Klaus Holm |
 | casting | Terry Fay |
 | company manager | Arthur Waxman |
 | press representative | Seymour Krawitz |
@@ -477,7 +481,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| assistant to mr. oenslager | Klaus Holm |
 | theatre owner / operator | J J Shubert |
 
 ## Box Office

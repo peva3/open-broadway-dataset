@@ -163,6 +163,10 @@ people:
       name: "Digby Wolfe"
       person_id: "23575"
     - department: "writing"
+      role: "Additional Material"
+      name: "Jackie Mason"
+      person_id: "50820"
+    - department: "writing"
       role: "Book Writer"
       name: "Dennis Blair"
       person_id: "pbp-dennisblair"
@@ -331,15 +335,30 @@ people:
       name: "James Scibelli"
       person_id: "pbp-jamesscibelli"
   crew:
+    - role: "production photographer"
+      name: "Bill Milne"
+      person_id: "11214"
     - role: "production stage manager"
       name: "C Randall White"
       person_id: "13826"
+    - role: "dance captain"
+      name: "Danette Holden"
+      person_id: "20841"
+    - role: "music copyist"
+      name: "David Wolfson"
+      person_id: "22433"
     - role: "assistant stage manager"
       name: "Don Myers"
       person_id: "24053"
+    - role: "production assistant"
+      name: "Jennifer Marik"
+      person_id: "54568"
     - role: "general press representative"
       name: "Larry Weinberg"
       person_id: "64822"
+    - role: "technical supervisor"
+      name: "Michael W Kelly"
+      person_id: "79269"
     - role: "casting"
       name: "Norman Meranus"
       person_id: "85453"
@@ -361,9 +380,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "Sandra M. Franck"
       person_id: "pbp-sandramfranck"
+    - role: "Technical Supervisor"
+      name: "Michael W Kelly"
+      person_id: "79269"
     - role: "Casting"
       name: "Norman Meranus"
       person_id: "85453"
+    - role: "Dance Captain"
+      name: "Danette Holden"
+      person_id: "20841"
     - role: "General Manager"
       name: "Theatre Production Group"
       person_id: "pbp-theatreproductiongroup"
@@ -376,6 +401,12 @@ people:
     - role: "Advertising/Marketing"
       name: "Echo Advertising"
       person_id: "26516"
+    - role: "Executive Assistant to Jackie Mason and Jyll Rosenfeld"
+      name: "Karen Maman"
+      person_id: "pbp-karenmaman"
+    - role: "Personal Assistant to Jackie Mason and Jyll Rosenfeld"
+      name: "Melissa Flores"
+      person_id: "pbp-melissaflores"
     - role: "Advertising / Marketing"
       name: "Echo Advertising"
       person_id: "26516"
@@ -630,16 +661,25 @@ No guest appearances recorded.
 | Assistant to the General Manager | Tegan Meyer |
 | Casting | Norman Meranus |
 | Company Manager | Randy Meyer |
+| Dance Captain | Danette Holden |
+| Executive Assistant to Jackie Mason and Jyll Rosenfeld | Karen Maman |
 | General Manager | Theatre Production Group |
 | General Press Representative | Larry Weinberg |
+| Personal Assistant to Jackie Mason and Jyll Rosenfeld | Melissa Flores |
 | Production Stage Manager | C Randall White |
+| Technical Supervisor | Michael W Kelly |
 | assistant stage manager | Don Myers |
 | assistant to the general manager | Tegan Meyer |
 | casting | Norman Meranus |
 | company manager | Randy Meyer |
+| dance captain | Danette Holden |
 | general manager | Production Group |
 | general press representative | Larry Weinberg |
+| music copyist | David Wolfson |
+| production assistant | Jennifer Marik |
+| production photographer | Bill Milne |
 | production stage manager | C Randall White |
+| technical supervisor | Michael W Kelly |
 
 ## Orchestra
 
@@ -657,24 +697,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Additional Material | Jackie Mason |
 | Book | Dennis Blair, Digby Wolfe |
 | Dance Arrangements | Ian Herman |
-| Dance Captain | Danette Holden |
-| Executive Assistant to Jackie Mason and Jyll Rosenfeld | Karen Maman |
 | In Association with | John Morgan, Sidney Kimmel, The Helen Hayes Theatre Company |
 | Legal Counsel | Donald Kaplan, Gil Karson, Grubman, Indursky, and Schindler, P.C. |
 | Lyrics | Doug Katsaros |
 | Music | Doug Katsaros |
 | Music Copying | David Wolfson, Howard Levitsky, Jody Jarowey, Steven M Alper |
-| Personal Assistant to Jackie Mason and Jyll Rosenfeld | Melissa Flores |
 | Photographer | Bill Milne |
-| Technical Supervisor | Michael W Kelly |
-| dance captain | Danette Holden |
-| music copyist | David Wolfson |
-| production assistant | Jennifer Marik |
-| production photographer | Bill Milne |
-| technical supervisor | Michael W Kelly |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

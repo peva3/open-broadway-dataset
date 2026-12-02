@@ -334,12 +334,18 @@ people:
     - role: "casting"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "technical supervisor"
+      name: "Arthur Siccardi"
+      person_id: "7303"
     - role: "assistant stage manager"
       name: "CJay Hardy"
       person_id: "13953"
     - role: "company manager"
       name: "Dave Harris"
       person_id: "21407"
+    - role: "dance captain"
+      name: "Debra Walton"
+      person_id: "22748"
     - role: "stage manager"
       name: "Jimmie Lee Smith"
       person_id: "55618"
@@ -352,6 +358,18 @@ people:
     - role: "advertising"
       name: "Inc. Serino Coyne"
       person_id: "99323"
+    - role: "musical coordinator"
+      name: "\"Red\" Seymour Press"
+      person_id: "99366"
+    - role: "Musical Coordinator"
+      name: "Seymour Red Press"
+      person_id: "99389"
+    - role: "Synthesizer Programmer"
+      name: "Zane Mark"
+      person_id: "112516"
+    - role: "Music Preparation"
+      name: "Miller Music Services"
+      person_id: "79963"
     - role: "Production Stage Manager"
       name: "Robert Mark Kalfin"
       person_id: "94496"
@@ -364,6 +382,9 @@ people:
     - role: "Casting"
       name: "Peter Wise"
       person_id: "pbp-peterwise"
+    - role: "Dance Captain"
+      name: "Debra Walton"
+      person_id: "22748"
     - role: "General Manager"
       name: "The Charlotte Wilcox Company"
       person_id: "pbp-thecharlottewilcoxcompany"
@@ -678,22 +699,29 @@ No guest appearances recorded.
 | Assistant Stage Manager | CJay Hardy, CJay Philip |
 | Casting | Peter Wise, Peter Wise & Associates |
 | Company Manager | Dave Harris |
+| Dance Captain | Debra Walton |
 | General Manager | The Charlotte Wilcox Company |
 | General Press Representative | The Pete Sanders Group |
 | Marketing | Nancy Richards |
+| Music Preparation | Miller Music Services |
+| Musical Coordinator | Seymour Red Press |
 | Press Associate | Glenna Freedman |
 | Press Representative | Helene Davis, Pete Sanders, The Pete Sanders Group |
 | Production Stage Manager | Robert Mark Kalfin |
 | Stage Manager | Jimmie Lee Smith |
+| Synthesizer Programmer | Zane Mark |
 | advertising | Inc. Serino Coyne |
 | assistant stage manager | CJay Hardy |
 | casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Dave Harris |
+| dance captain | Debra Walton |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | marketing | Nancy Richards |
+| musical coordinator | "Red" Seymour Press |
 | press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Robert Mark Kalfin |
 | stage manager | Jimmie Lee Smith |
+| technical supervisor | Arthur Siccardi |
 
 ## Orchestra
 
@@ -712,18 +740,11 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Set Design | Carole Lee Carroll |
 | Conception | Marion J Caffey |
-| Dance Captain | Debra Walton |
 | Featured Songs | Alan Bergman, Alex North, Alonzo Tucker, Antonio Reid, Barney Perkins, Barrett Strong, Bill Withers, Brian Holland, Cary Gilbert, Daryl Simmons, David Porter, Don McLean, Edward Holland, Jr., Eugene Record, Frederick J. Perren, Gerald Goldstein, Greg Perry, Hal Davis, Harvey Schmidt, Herman Griffith, Hy Zaret, Isaac Hayes, Ivy Joe Hunter, Jackie Wilson, James Brown, James D. Weatherly, Jimi Hendrix, Jimmy Campbell, John Fogerty, Johnny Terry, Kenneth Gamble, Kenneth St. Lewis, Kenny "Babyface" Edmonds, Lamont Dozier, Leon Huff, Les Carter, Linda Creed, Marilyn Bergman, Marvin Gaye, Marvin Hamlisch, Marvin Tarplin, Neil Young, Norman J. Whitfield, Norman Johnson, Reg Connelly, Robert Feldman, Rudy Clark, Stevie Wonder, Susan Carter, Sylvester Stewart, Thomas Bell, Tom Jones, Warren Moore, William Stevenson |
-| Music Preparation | Miller Music Services |
-| Musical Coordinator | Seymour Red Press |
 | Set Design | Neil Peter Jampolis |
 | Special Photography | Patrick Demarchelier |
 | Synthesizer | Lon Hoyt, Ronald Metcalfe |
-| Synthesizer Programmer | Zane Mark |
 | Technical Supervision | Arthur P Siccardi, Neil A Mazzella |
-| dance captain | Debra Walton |
-| musical coordinator | "Red" Seymour Press |
-| technical supervisor | Arthur Siccardi |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

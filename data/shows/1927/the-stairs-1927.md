@@ -239,6 +239,10 @@ people:
       role: "Staging"
       name: "James Light"
       person_id: "51810"
+    - department: "direction"
+      role: "Director"
+      name: "James Light"
+      person_id: "51810"
   producers:
     - role: "producer"
       name: "Cleon Throckmorton"
@@ -249,6 +253,9 @@ people:
     - role: "Producer"
       name: "Light &amp; Rockmore"
       person_id: "pbp-lightamprockmore"
+    - role: "Producer"
+      name: "Light & Rockmore"
+      person_id: "ibdbp-lightrockmore"
   crew: []
   orchestra: []
   replacements: []
@@ -395,6 +402,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | James Light |
 | Staging | James Light |
 | director (staging) | James Light |
 
@@ -406,7 +414,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Cleon Throckmorton, Light &amp; Rockmore |
+| Producer | Cleon Throckmorton, Light & Rockmore, Light &amp; Rockmore |
 | producer | Cleon Throckmorton |
 
 ## Stage Crew
@@ -457,3 +465,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Stairs](https://en.wikipedia.org/wiki/The_Stairs) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-stairs-10483): opening-night credits, orchestra and understudies.

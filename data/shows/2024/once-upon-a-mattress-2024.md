@@ -378,6 +378,21 @@ people:
       name: "Dodger Management Group"
       person_id: "23691"
   crew:
+    - role: "Synthesizer Programmer"
+      name: "Bruce Samuels"
+      person_id: "13243"
+    - role: "Music Preparation"
+      name: "Peter Miller"
+      person_id: "pbp-petermiller"
+    - role: "Assistant to Ms. Gennaro"
+      name: "Bill Badolato"
+      person_id: "11029"
+    - role: "Assistant to Ms. Greenwood"
+      name: "Milan Shahani"
+      person_id: "79684"
+    - role: "Production Supervisor"
+      name: "Steven Beckler"
+      person_id: "101619"
     - role: "Production Stage Manager"
       name: "Steven Beckler"
       person_id: "101619"
@@ -390,9 +405,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "Tracy Burns"
       person_id: "106064"
+    - role: "Assistant Technical Supervisor"
+      name: "Robert W. Schuck"
+      person_id: "pbp-robertwschuck"
     - role: "Casting"
       name: "Jay Binder"
       person_id: "53242"
+    - role: "Dance Captain"
+      name: "Thomas Titone"
+      person_id: "104774"
     - role: "General Manager"
       name: "David, Strong, Warner, Inc."
       person_id: "pbp-davidstrongwarnerinc"
@@ -427,6 +448,10 @@ people:
     - instrument: "Keyboards"
       performer: "Todd Ellison"
       person_id: "105223"
+      chair: null
+    - instrument: "Concert Master"
+      performer: "Michael Roth"
+      person_id: "79129"
       chair: null
     - instrument: "Bass"
       performer: "Richard Sarpola"
@@ -917,15 +942,22 @@ No guest appearances recorded.
 | Advertising | Serino Coyne |
 | Assistant Company Manager | Brian Sumby |
 | Assistant Stage Manager | Tracy Burns |
+| Assistant Technical Supervisor | Robert W. Schuck |
+| Assistant to Ms. Gennaro | Bill Badolato |
+| Assistant to Ms. Greenwood | Milan Shahani |
 | Associate General Manager | Steven H David |
 | Casting | Jay Binder |
 | Company Manager | Marcia Goldberg |
+| Dance Captain | Thomas Titone |
 | General Manager | David, Strong, Warner, Inc. |
 | Marketing Consultant | Margery Singer |
+| Music Preparation | Peter Miller |
 | Press Representative | Adrian Bryan Brown, Amy Jacobs, Aperture Public Relations, Susanne Tighe |
 | Production Manager | Peter Fulbright |
 | Production Stage Manager | Steven Beckler |
+| Production Supervisor | Steven Beckler |
 | Stage Manager | Brian Meister |
+| Synthesizer Programmer | Bruce Samuels |
 
 ## Orchestra
 
@@ -933,6 +965,7 @@ No guest appearances recorded.
 | --- | --- |
 | Bass | Richard Sarpola |
 | Cello | Daniel D Miller, Laura Bontrager |
+| Concert Master | Michael Roth |
 | Drums/Percussion | John Meyers |
 | Keyboards | Adam Ben David, Todd Ellison |
 | Trombone | Keith O'Quinn |
@@ -944,21 +977,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Technical Supervisor | Robert W. Schuck |
-| Assistant to Ms. Gennaro | Bill Badolato |
-| Assistant to Ms. Greenwood | Milan Shahani |
 | Based on "The Princess and the Pea" | Hans Christian Andersen |
 | Book | Dean Fuller, Jay Thompson, Marshall Barer |
-| Concert Master | Michael Roth |
 | Dance Arrangements | Tom Fay |
-| Dance Captain | Thomas Titone |
 | Lyrics | Marshall Barer |
 | Music | Mary Rodgers |
 | Music Coordinator | John Miller |
-| Music Preparation | Peter Miller |
 | Princess Pratfall Coordinator | Rick Sordelet |
-| Production Supervisor | Steven Beckler |
-| Synthesizer Programmer | Bruce Samuels |
 
 ## Box Office
 

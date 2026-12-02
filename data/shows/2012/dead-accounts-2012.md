@@ -327,6 +327,9 @@ people:
     - role: "Advertising & Marketing"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "General Manager"
       name: "101 Productions, Ltd."
       person_id: "pbp-101productionsltd"
@@ -569,6 +572,7 @@ No music credits recorded.
 | Marketing | Serino Coyne |
 | Press Representative | Aaron Meier, Boneau  Bryan Brown, Chris Boneau, Kelly Guiod |
 | Production Manager | Peter Fulbright, Tech Production Services, Inc. |
+| Production Photographer | Joan Marcus |
 | Production Stage Manager | Rolt Smith |
 | Stage Manager | Julia P Jones |
 | general manager | Ltd. 101 Productions |
@@ -588,7 +592,6 @@ No music credits recorded.
 | Composition Associate | Curtis Moore |
 | Digital Outreach & Website | Serino Coyne |
 | General Management | 101 Productions, Ltd. |
-| Production Photographer | Joan Marcus |
 
 ## Box Office
 

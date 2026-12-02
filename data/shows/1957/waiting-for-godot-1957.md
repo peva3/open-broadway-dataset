@@ -126,6 +126,9 @@ people:
       name: "Michael Myerberg"
       person_id: "79007"
   crew:
+    - role: "production assistant"
+      name: "Frank Baldwin"
+      person_id: "35203"
     - role: "assistant stage manager"
       name: "Philip Dean"
       person_id: "89699"
@@ -150,6 +153,9 @@ people:
     - role: "Press Representative"
       name: "Bob Ullman"
       person_id: "12171"
+    - role: "Production Assistant"
+      name: "Frank Baldwin"
+      person_id: "35203"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -298,9 +304,11 @@ No music credits recorded.
 | --- | --- |
 | Company Manager | Milton Pollack |
 | Press Representative | Bill Doll, Bob Ullman, Robert Ganshaw, Seymour Krawitz |
+| Production Assistant | Frank Baldwin |
 | Stage Manager | Philip Hayes Dean |
 | assistant stage manager | Philip Dean |
 | press representative | Robert Ullman |
+| production assistant | Frank Baldwin |
 
 ## Orchestra
 
@@ -311,9 +319,7 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Production Arrangement | Independent Plays Limited |
-| Production Assistant | Frank Baldwin |
 | Production Crew | Frank Baldwin |
-| production assistant | Frank Baldwin |
 
 ## Box Office
 

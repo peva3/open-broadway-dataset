@@ -218,6 +218,9 @@ people:
     - role: "production stage manager"
       name: "David Hyslop"
       person_id: "21874"
+    - role: "dialect coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
     - role: "stage manager"
       name: "Deirdre McCrane"
       person_id: "22803"
@@ -227,6 +230,9 @@ people:
     - role: "production manager"
       name: "Gene O'Donovan"
       person_id: "38003"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "casting"
       name: "Ltd. Mccorkle Casting"
       person_id: "77909"
@@ -254,6 +260,9 @@ people:
     - role: "Casting"
       name: "Pat McCorkle"
       person_id: "86830"
+    - role: "Dialect Coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
     - role: "General Manager"
       name: "Robert Cole Productions, Inc."
       person_id: "pbp-robertcoleproductionsinc"
@@ -453,6 +462,7 @@ No music credits recorded.
 | Advertising | SpotCo |
 | Casting | Pat McCorkle |
 | Company Manager | Penelope Daulton |
+| Dialect Coach | Deborah Hecht |
 | General Manager | Lisa M Poyer, Robert Cole Productions, Inc. |
 | General Press Representative | Richard Kornberg &amp; Associates |
 | Marketing | The Nancy Richards Group |
@@ -463,10 +473,12 @@ No music credits recorded.
 | advertising | Inc. Spotco |
 | casting | Ltd. Mccorkle Casting |
 | company manager | Penelope Daulton |
+| dialect coach | Deborah Hecht |
 | general manager | Robert Cole Productions |
 | marketing | The Richards Group |
 | press representative | Don Summa |
 | production manager | Gene O'Donovan |
+| production photographer | Joan Marcus |
 | production stage manager | David Hyslop |
 | stage manager | Deirdre McCrane |
 
@@ -478,12 +490,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Dialect Coach | Deborah Hecht |
 | Pageant Consultant | Ann Willis Ratray |
 | Photographer | Joan Marcus |
-| dialect coach | Deborah Hecht |
 | pageant consultant | Ann Willis Ratray |
-| production photographer | Joan Marcus |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

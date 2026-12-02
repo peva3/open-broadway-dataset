@@ -305,6 +305,10 @@ people:
       role: "conductor"
       name: "Morris Gedzel"
       person_id: "81855"
+    - department: "music"
+      role: "Music Arrangements"
+      name: "Lehman Engel"
+      person_id: "65787"
     - department: "writing"
       role: "playwright"
       name: "Michael Myerberg"
@@ -495,6 +499,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Music Arrangements | Lehman Engel |
 | composer | Johann Sebastian Bach |
 | conductor | Morris Gedzel |
 | music arranger | Lehman Engel |
@@ -539,7 +544,6 @@ No orchestra credits recorded.
 | Conducted | Morris Gedzel |
 | From The Work By | Robinson Jeffers |
 | Music | Johann Sebastian Bach |
-| Music Arrangements | Lehman Engel |
 
 ## Box Office
 

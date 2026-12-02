@@ -272,6 +272,9 @@ people:
     - role: "stage manager"
       name: "Edward McHugh"
       person_id: "28128"
+    - role: "assistant to mr. chaney"
+      name: "O L Raineri"
+      person_id: "85613"
     - role: "company manager"
       name: "Tom Powers"
       person_id: "105570"
@@ -458,6 +461,7 @@ No music credits recorded.
 | Company Manager | Tom Powers |
 | General Press Representative | Alfred H Tamarin |
 | Stage Manager | Edward McHugh |
+| assistant to mr. chaney | O L Raineri |
 | company manager | Tom Powers |
 | general press representative | Alfred H Tamarin |
 | stage manager | Edward McHugh |
@@ -475,7 +479,6 @@ No music credits recorded.
 | --- | --- |
 | Based on the Novel | Franz Werfel |
 | Production Design | Stewart Chaney |
-| assistant to mr. chaney | O L Raineri |
 
 ## Box Office
 

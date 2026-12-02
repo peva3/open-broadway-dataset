@@ -378,6 +378,9 @@ people:
     - role: "Interactive Marketing"
       name: "Situation Interactive"
       person_id: "100362"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "\"The Big Knife\" General Manager"
       name: "Denise Cooper"
       person_id: "22954"
@@ -699,6 +702,7 @@ No guest appearances recorded.
 | Interactive Marketing | Situation Interactive |
 | Press Representative | Jessica Johnson, Layne McNish, Matt Polk, Polk  Co, Steven Pipps |
 | Production Manager | Aurora Productions |
+| Production Photographer | Joan Marcus |
 | Production Stage Manager | Winnie Y Lok |
 | Properties Supervisor | Matthew Hodges |
 | Roundabout General Manager | Sydney Beers |
@@ -714,7 +718,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Fight Consultant | J David Brimmer |
 | Production Management | Aurora Productions |
-| Production Photographer | Joan Marcus |
 | Set Design | John Lee Beatty |
 
 ## Box Office

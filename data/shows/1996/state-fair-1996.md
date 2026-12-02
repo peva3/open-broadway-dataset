@@ -723,6 +723,15 @@ people:
     - role: "marketing"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
+    - role: "technical supervisor"
+      name: "Gene O'Donovan"
+      person_id: "38003"
+    - role: "musical coordinator"
+      name: "John Miller"
+      person_id: "58164"
+    - role: "dance captain"
+      name: "Kelli Barclay"
+      person_id: "63053"
     - role: "casting"
       name: "Pat McCorkle"
       person_id: "86830"
@@ -741,6 +750,24 @@ people:
     - role: "production stage manager"
       name: "Warren Crane"
       person_id: "109491"
+    - role: "Musical Coordinator"
+      name: "John Miller"
+      person_id: "58164"
+    - role: "Music Preparation"
+      name: "Chelsea Music Services, Inc."
+      person_id: "pbp-chelseamusicservicesinc"
+    - role: "Dance Captain"
+      name: "Kelli Barclay"
+      person_id: "63053"
+    - role: "Assistant to James Leonard Joy"
+      name: "Tom Baker"
+      person_id: "pbp-tombaker"
+    - role: "Assistant to Natasha Katz"
+      name: "Jeffrey Whitsett"
+      person_id: "54368"
+    - role: "Assistant to Brian Ronan"
+      name: "Kurt Fischer"
+      person_id: "64212"
     - role: "Production Stage Manager"
       name: "Warren Crane"
       person_id: "109491"
@@ -750,6 +777,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Anita Ross"
       person_id: "5152"
+    - role: "Technical Supervisor"
+      name: "Gene O'Donovan"
+      person_id: "38003"
     - role: "Casting"
       name: "Caro Jones"
       person_id: "pbp-carojones"
@@ -774,6 +804,9 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Promotions"
+      name: "Leanne Schanzer Promotions"
+      person_id: "65526"
     - role: "Stage Manager"
       name: "Anita Ross"
       person_id: "5152"
@@ -1330,21 +1363,32 @@ No guest appearances recorded.
 | Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Company Manager | Joka Kops |
 | Assistant Stage Manager | Anita Ross |
+| Assistant to Brian Ronan | Kurt Fischer |
+| Assistant to James Leonard Joy | Tom Baker |
+| Assistant to Natasha Katz | Jeffrey Whitsett |
 | Casting | Caro Jones, Pat McCorkle |
 | Company Manager | Tom Domenici |
+| Dance Captain | Kelli Barclay |
 | General Manager | Ralph Roseman |
 | General Press Representative | Susan L Schulman |
 | Marketing | Aperture Public Relations, Boneau  Bryan Brown |
+| Music Preparation | Chelsea Music Services, Inc. |
+| Musical Coordinator | John Miller |
 | Production Stage Manager | Warren Crane |
+| Promotions | Leanne Schanzer Promotions |
 | Stage Manager | Anita Ross, Donald Christy |
+| Technical Supervisor | Gene O'Donovan |
 | advertising | Inc. Serino Coyne |
 | casting | Pat McCorkle |
 | company manager | Tom Domenici |
+| dance captain | Kelli Barclay |
 | general manager | Ralph Roseman |
 | general press representative | Susan L Schulman |
 | marketing | Boneau  Bryan Brown |
+| musical coordinator | John Miller |
 | production stage manager | Warren Crane |
 | stage manager | Anita Ross |
+| technical supervisor | Gene O'Donovan |
 
 ## Orchestra
 
@@ -1371,27 +1415,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant to Brian Ronan | Kurt Fischer |
-| Assistant to James Leonard Joy | Tom Baker |
-| Assistant to Natasha Katz | Jeffrey Whitsett |
 | Based on the novel by | Phil Stong |
 | Based on the screenplay by | Oscar Hammerstein II |
 | Book | Louis Mattioli, Tom Briggs |
 | Dance Arrangements | Scot Woolley |
-| Dance Captain | Kelli Barclay |
 | Lyrics | Oscar Hammerstein II |
 | Music | Richard Rodgers |
-| Music Preparation | Chelsea Music Services, Inc. |
-| Musical Coordinator | John Miller |
 | Photographer | Carol Rosegg |
 | Presented Through Special Arrangement with | The Rodgers and Hammerstein Theatre Library |
-| Promotions | Leanne Schanzer Promotions |
 | Rehearsal Pianist | Pam Sumner, Robert Berman |
-| Technical Supervisor | Gene O'Donovan |
 | Tour Management | Tour de Force International, Inc. |
-| dance captain | Kelli Barclay |
-| musical coordinator | John Miller |
-| technical supervisor | Gene O'Donovan |
 | theatre owner / operator | Irving Berlin |
 
 ## Box Office

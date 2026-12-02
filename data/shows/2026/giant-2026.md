@@ -257,6 +257,9 @@ people:
     - role: "Production Props"
       name: "JR Goodman"
       person_id: "pbp-jrgoodman"
+    - role: "Voice and Dialect Coach"
+      name: "Andrew Wade"
+      person_id: "4817"
     - role: "General Manager"
       name: "Mattea Cogliano-Benedict"
       person_id: "pbp-matteacoglianobenedict"
@@ -671,6 +674,7 @@ No music credits recorded.
 | Press Representative | Alex Seeley, Lilly Claar, Matt Polk, Molly Higgins |
 | Production Props | JR Goodman, Ray Wetmore |
 | Production Stage Manager | Michael J Passaro |
+| Voice and Dialect Coach | Andrew Wade |
 
 ## Orchestra
 
@@ -682,7 +686,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Digital Content & Social Media | Marathon Digital |
 | Production Management | Juniper Street Productions |
-| Voice and Dialect Coach | Andrew Wade |
 
 ## Box Office
 

@@ -145,9 +145,24 @@ people:
       name: "Alan Hamel"
       person_id: "1835"
   crew:
+    - role: "production assistant"
+      name: "Cyrille Blackburn"
+      person_id: "20286"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
+    - role: "musical coordinator"
+      name: "John Miller"
+      person_id: "58164"
+    - role: "technical supervisor"
+      name: "Overlap Productions"
+      person_id: "86391"
     - role: "production stage manager"
       name: "\"i\" Robert Bennett"
       person_id: "93760"
+    - role: "production supervisor"
+      name: "Roger Ball"
+      person_id: "95348"
     - role: "advertising"
       name: "Inc. Serino Coyne"
       person_id: "99323"
@@ -157,6 +172,9 @@ people:
     - role: "general manager"
       name: "The Sprecher Organization"
       person_id: "103921"
+    - role: "Production Supervisor"
+      name: "Roger Ball"
+      person_id: "95348"
     - role: "Production Stage Manager"
       name: "Robert Bennett"
       person_id: "93759"
@@ -363,10 +381,16 @@ No guest appearances recorded.
 | General Press Representative | The Publicity Office |
 | Press Representative | Bob Fennell, Candi Adams, Marc Thibodeau, Michael S Borowski, The Publicity Office |
 | Production Stage Manager | Robert Bennett |
+| Production Supervisor | Roger Ball |
 | advertising | Inc. Serino Coyne |
 | general manager | The Sprecher Organization |
+| musical coordinator | John Miller |
 | press representative | The Publicity Office |
+| production assistant | Cyrille Blackburn |
+| production photographer | Joan Marcus |
 | production stage manager | "i" Robert Bennett |
+| production supervisor | Roger Ball |
+| technical supervisor | Overlap Productions |
 
 ## Orchestra
 
@@ -383,13 +407,7 @@ No orchestra credits recorded.
 | Music Direction | Doug Walter |
 | Original Music and Lyrics | Ken Welch, Mitzie Welch |
 | Production Photography | Joan Marcus |
-| Production Supervisor | Roger Ball |
 | Technical Supervision | Overlap Productions, Tony Hauser |
-| musical coordinator | John Miller |
-| production assistant | Cyrille Blackburn |
-| production photographer | Joan Marcus |
-| production supervisor | Roger Ball |
-| technical supervisor | Overlap Productions |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

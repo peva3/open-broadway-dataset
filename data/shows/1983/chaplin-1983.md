@@ -257,6 +257,10 @@ people:
       role: "director"
       name: "Joe Layton"
       person_id: "56380"
+    - department: "design"
+      role: "settings/costumes"
+      name: "Tony Walton"
+      person_id: "105987"
   producers:
     - role: "producer"
       name: "Don Gregory"
@@ -414,7 +418,9 @@ No guest appearances recorded.
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| settings/costumes | Tony Walton |
 
 ## Producing and Management
 
@@ -432,9 +438,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| settings/costumes | Tony Walton |
+No other credits credits recorded.
 
 ## Box Office
 

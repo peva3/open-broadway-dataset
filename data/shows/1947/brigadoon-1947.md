@@ -683,9 +683,15 @@ people:
       name: "Cheryl Crawford"
       person_id: "17495"
   crew:
+    - role: "production assistant"
+      name: "Bea Lawrence"
+      person_id: "8715"
     - role: "casting"
       name: "Dick Lamarr"
       person_id: "23490"
+    - role: "assistant to mr. ffolkes"
+      name: "Frank Thompson"
+      person_id: "36014"
     - role: "assistant stage manager"
       name: "John Herman"
       person_id: "57709"
@@ -704,6 +710,12 @@ people:
     - role: "company manager"
       name: "William T Blair"
       person_id: "111567"
+    - role: "Assistant to Mr. Ffolkes"
+      name: "Frank Thompson"
+      person_id: "36014"
+    - role: "Musical Assistant to Miss de Mille"
+      name: "Trude Rittman"
+      person_id: "106238"
     - role: "Production Stage Manager"
       name: "Ward Bishop"
       person_id: "109429"
@@ -1158,17 +1170,21 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | John Herman |
+| Assistant to Mr. Ffolkes | Frank Thompson |
 | Casting | Dick Lamarr |
 | Company Manager | William T Blair |
 | General Manager | John Yorke |
+| Musical Assistant to Miss de Mille | Trude Rittman |
 | Press Representative | Mary Ward |
 | Production Stage Manager | Ward Bishop |
 | Stage Manager | Jules Racine |
 | assistant stage manager | John Herman |
+| assistant to mr. ffolkes | Frank Thompson |
 | casting | Dick Lamarr |
 | company manager | William T Blair |
 | general manager | John Yorke |
 | press representative | Mary Ward |
+| production assistant | Bea Lawrence |
 | production stage manager | Ward Bishop |
 | stage manager | Jules Racine |
 
@@ -1180,15 +1196,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant to Mr. Ffolkes | Frank Thompson |
 | Book | Alan Jay Lerner |
 | Lyrics | Alan Jay Lerner |
 | Music | Frederick Loewe |
-| Musical Assistant to Miss de Mille | Trude Rittman |
 | Orchestra Manager | Sol Gusikoff |
-| assistant to mr. ffolkes | Frank Thompson |
 | orchestra manager | Sol Gusikoff |
-| production assistant | Bea Lawrence |
 
 ## Box Office
 

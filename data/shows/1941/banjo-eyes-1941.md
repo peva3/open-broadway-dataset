@@ -576,6 +576,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Boy"
+      performer: "Bill Skipper"
+      person_id: "ibdbp-billskipper"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -604,10 +611,34 @@ people:
       role: "Vocal Arrangements"
       name: "Buck Warnick"
       person_id: "13361"
+    - department: "music"
+      role: "Composer"
+      name: "Vernon Duke"
+      person_id: "106998"
+    - department: "music"
+      role: "Lyricist"
+      name: "John Latouche"
+      person_id: "57953"
+    - department: "music"
+      role: "Orchestrations supervised by"
+      name: "Domenico Savino"
+      person_id: "23862"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Buck Warnick"
+      person_id: "13361"
     - department: "writing"
       role: "bookwriter"
       name: "Joe Quillan"
       person_id: "56474"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Joseph Quillan"
+      person_id: "pbp-josephquillan"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Izzy Ellinson"
+      person_id: "pbp-izzyellinson"
     - department: "direction"
       role: "director (book direction)"
       name: "Albert Lewis"
@@ -636,6 +667,10 @@ people:
       role: "Musical Staging"
       name: "Hassard Short"
       person_id: "44615"
+    - department: "direction"
+      role: "Director"
+      name: "Hassard Short"
+      person_id: "44615"
     - department: "design"
       role: "scenic designer"
       name: "Harry Horner"
@@ -656,6 +691,18 @@ people:
       role: "Costume Design"
       name: "Irene Sharaff"
       person_id: "48549"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Harry Horner"
+      person_id: "99427"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Irene Sharaff"
+      person_id: "48549"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Hassard Short"
+      person_id: "44615"
   producers:
     - role: "Producer"
       name: "Albert Lewis"
@@ -664,6 +711,9 @@ people:
     - role: "general manager"
       name: "A L Berman"
       person_id: "250"
+    - role: "music contractor"
+      name: "Alexander Haas"
+      person_id: "2634"
     - role: "associate press representative"
       name: "Alfred H Tamarin"
       person_id: "2953"
@@ -682,6 +732,9 @@ people:
     - role: "company manager"
       name: "Leon Spachner"
       person_id: "66276"
+    - role: "Music Contractor"
+      name: "Alexander Haas"
+      person_id: "2634"
     - role: "General Stage Manager"
       name: "Frank Hall"
       person_id: "35527"
@@ -706,10 +759,21 @@ people:
     - role: "Associate Press Representative"
       name: "Alfred H Tamarin"
       person_id: "2953"
+    - role: "Press Representative"
+      name: "Karl Bernstein"
+      person_id: "61881"
   orchestra:
     - instrument: "assistant to mr. horner"
       performer: "Arne Lundborg"
       person_id: "6682"
+      chair: null
+    - instrument: "Assistant to Mr. Horner"
+      performer: "Arne Lundborg"
+      person_id: "6682"
+      chair: null
+    - instrument: "Assistant to Mr. Horner"
+      performer: "Carl Kent"
+      person_id: "14318"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -827,6 +891,7 @@ No pre-Broadway engagement recorded.
 | Boy | Ray Weamer |
 | Boy | Rayford Malone |
 | Boy | Remi Martell |
+| Boy | Bill Skipper |
 | Charlie | Bill Johnson |
 | Dancing Girl | Betty Boyce |
 | Dancing Girl | Tina Rigat |
@@ -906,8 +971,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Vernon Duke |
+| Lyricist | John Latouche |
 | Orchestrations Supervisor | Domenico Savino |
+| Orchestrations supervised by | Domenico Savino |
 | Vocal Arrangements | Buck Warnick |
+| Vocal arrangements by | Buck Warnick |
 | composer | Vernon Duke |
 | lyricist | John La Touche |
 | music arranger | Domenico Savino |
@@ -918,6 +987,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Book Director | Albert Lewis |
+| Director | Hassard Short |
 | Musical Staging | Hassard Short |
 | Orchestra Director | Ray Sinatra |
 | Staging | Hassard Short |
@@ -930,8 +1000,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Irene Sharaff |
+| Costume Designer | Irene Sharaff |
 | Lighting Design | Hassard Short |
+| Lighting Designer | Hassard Short |
 | Scenic Design | Harry Horner |
+| Scenic Designer | Harry Horner |
 | costume designer | Irene Sharaff |
 | scenic designer | Harry Horner |
 
@@ -950,13 +1023,15 @@ No guest appearances recorded.
 | Company Manager | Leon Spachner |
 | General Manager | A L Berman |
 | General Stage Manager | Frank Hall |
-| Press Representative | Karl N Bernstein |
+| Music Contractor | Alexander Haas |
+| Press Representative | Karl Bernstein, Karl N Bernstein |
 | Stage Manager | Frank Coletti |
 | assistant stage manager | Bob Sidney |
 | associate press representative | Alfred H Tamarin |
 | company manager | Leon Spachner |
 | general manager | A L Berman |
 | general stage manager | Frank Hall |
+| music contractor | Alexander Haas |
 | press representative | Karl Bernstein |
 | stage manager | Frank Coletti |
 
@@ -964,6 +1039,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Mr. Horner | Arne Lundborg, Carl Kent |
 | assistant to mr. horner | Arne Lundborg |
 
 ## Other Credits
@@ -978,10 +1054,8 @@ No guest appearances recorded.
 | Featured Songs | George Sumner |
 | Lyrics | John Latouche |
 | Music | Vernon Duke |
-| Music Contractor | Alexander Haas |
 | Musical Arrangements | Charles L Cooke, Domenico Savino |
 | The De Marcos' Arrangements | Alan Moran |
-| music contractor | Alexander Haas |
 
 ## Box Office
 
@@ -1015,3 +1089,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Banjo Eyes](https://en.wikipedia.org/wiki/Banjo_Eyes) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/banjo-eyes-1150): opening-night credits, orchestra and understudies.

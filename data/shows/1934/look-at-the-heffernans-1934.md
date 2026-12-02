@@ -123,9 +123,18 @@ people:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "presenter"
+      name: "Elbert A Wickes"
+      person_id: "28947"
+    - role: "Presenter"
+      name: "Elbert A Wickes"
+      person_id: "28947"
     - role: "Producer"
       name: "The Abbey Theatre of Dublin"
       person_id: "pbp-theabbeytheatreofdublin"
+    - role: "Producer"
+      name: "The Abbey Theatre Irish Players"
+      person_id: "ibdbp-theabbeytheatreirishplayers"
   crew: []
   orchestra: []
   replacements: []
@@ -254,7 +263,9 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | The Abbey Theatre of Dublin |
+| Presenter | Elbert A Wickes |
+| Producer | The Abbey Theatre Irish Players, The Abbey Theatre of Dublin |
+| presenter | Elbert A Wickes |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -267,10 +278,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Presenter | Elbert A Wickes |
-| presenter | Elbert A Wickes |
+No other credits credits recorded.
 
 ## Box Office
 
@@ -305,3 +313,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/look-at-the-heffernans-10423): opening-night credits, orchestra and understudies.

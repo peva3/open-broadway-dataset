@@ -624,12 +624,27 @@ people:
     - role: "stage manager"
       name: "Jim Woolley"
       person_id: "55595"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
     - role: "production stage manager"
       name: "Peter Lawrence"
       person_id: "89290"
     - role: "assistant stage manager"
       name: "Sarah Whitman"
       person_id: "98825"
+    - role: "dance captain"
+      name: "Steven Boockvor"
+      person_id: "101628"
+    - role: "music contractor"
+      name: "Ted Sommer"
+      person_id: "103284"
+    - role: "Music Contractor"
+      name: "Ted Sommer"
+      person_id: "103284"
+    - role: "Music Contractor"
+      name: "Martin Grupp"
+      person_id: "75266"
     - role: "Production Stage Manager"
       name: "Peter Lawrence"
       person_id: "89290"
@@ -645,6 +660,9 @@ people:
     - role: "Casting"
       name: "Simon &amp; Kumin Casting, Inc."
       person_id: "pbp-simonampkumincastinginc"
+    - role: "Dance Captain"
+      name: "Steven Boockvor"
+      person_id: "101628"
     - role: "General Manager"
       name: "Gatchell &amp; Neufeld, Ltd."
       person_id: "pbp-gatchellampneufeldltd"
@@ -1103,16 +1121,21 @@ No guest appearances recorded.
 | Assistant Stage Manager | David Blackwell, Sarah Whitham, Sarah Whitman |
 | Casting | Simon & Kumin Casting, Inc., Simon &amp; Kumin Casting, Inc. |
 | Company Manager | James G Mennen, James Mennen |
+| Dance Captain | Steven Boockvor |
 | General Manager | Gatchell & Neufeld, Ltd., Gatchell &amp; Neufeld, Ltd. |
 | General Press Representative | Fred Nathan & Associates, Fred Nathan &amp; Associates |
+| Music Contractor | Martin Grupp, Ted Sommer |
 | Production Stage Manager | Peter Lawrence |
 | Stage Manager | Jim Woolley |
 | advertising | Ash  LeDonne |
 | assistant stage manager | Sarah Whitman |
 | casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | James G Mennen |
+| dance captain | Steven Boockvor |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| music contractor | Ted Sommer |
+| production photographer | Martha Swope |
 | production stage manager | Peter Lawrence |
 | stage manager | Jim Woolley |
 
@@ -1147,16 +1170,11 @@ No guest appearances recorded.
 | Book | Joel Siegel |
 | Consultant | Rachel Robinson |
 | Dance Arrangements | Luther Henderson |
-| Dance Captain | Steven Boockvor |
 | Lyrics | Martin Charnin |
 | Music | Bob Brush |
-| Music Contractor | Martin Grupp, Ted Sommer |
 | Photographer | Martha Swope |
 | Written in collaboration with | Martin Charnin |
 | consultant | Rachel Robinson |
-| dance captain | Steven Boockvor |
-| music contractor | Ted Sommer |
-| production photographer | Martha Swope |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

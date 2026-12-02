@@ -634,6 +634,12 @@ people:
     - role: "Casting"
       name: "The TRC Company"
       person_id: "pbp-thetrccompany"
+    - role: "Dance Captain"
+      name: "Karen Hyland"
+      person_id: "61791"
+    - role: "Dialect Coach"
+      name: "Stephen Gabis"
+      person_id: "101270"
     - role: "Company Manager"
       name: "Cathy Kwon"
       person_id: "15521"
@@ -661,6 +667,9 @@ people:
     - role: "Marketing"
       name: "Anne Rippey"
       person_id: "5904"
+    - role: "Production Photographer"
+      name: "Jeremy Daniel"
+      person_id: "pbp-jeremydaniel"
     - role: "General Manager"
       name: "Alan Wasser"
       person_id: "1953"
@@ -1070,10 +1079,13 @@ No guest appearances recorded.
 | Associate Company Manager | Daniel Hoyos |
 | Casting | Tara Rubin Casting, The TRC Company |
 | Company Manager | Cathy Kwon |
+| Dance Captain | Karen Hyland |
+| Dialect Coach | Stephen Gabis |
 | General Manager | Alan Wasser, Allan Williams, Mark D Shacket |
 | Marketing | Anne Rippey, Type A Marketing |
 | Press Representative | Jeremy Shaffer, Marc Thibodeau, Michael S Borowski, The Publicity Office |
 | Production Manager | Juniper Street Productions |
+| Production Photographer | Jeremy Daniel |
 | Production Stage Manager | Amber White |
 | Stage Manager | Kevin Bertolacci |
 
@@ -1102,8 +1114,6 @@ No guest appearances recorded.
 | --- | --- |
 | Additional Music | Kathie Lee Gifford |
 | Book | Kathie Lee Gifford |
-| Dance Captain | Karen Hyland |
-| Dialect Coach | Stephen Gabis |
 | Digital Outreach & Website | Serino Coyne |
 | General Management | Foresight Theatrical, Mark Shacket |
 | Lyrics | Kathie Lee Gifford |
@@ -1114,7 +1124,6 @@ No guest appearances recorded.
 | Original Production | Signature Theatre |
 | Produced in Association with | The 5th Avenue Theatre |
 | Production Management | Juniper Street Productions |
-| Production Photographer | Jeremy Daniel |
 
 ## Box Office
 

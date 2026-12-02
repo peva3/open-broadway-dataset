@@ -251,6 +251,9 @@ people:
     - role: "Casting"
       name: "Stephen Kopel"
       person_id: "101315"
+    - role: "Dance Captain"
+      name: "Sam Hartley"
+      person_id: "pbp-samhartley"
     - role: "Production Stage Manager"
       name: "Rachel Sterner"
       person_id: "pbp-rachelsterner"
@@ -293,6 +296,9 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Production Photographer"
+      name: "Matthew Murphy"
+      person_id: "pbp-matthewmurphy"
     - role: "2nd Assistant Stage Manager"
       name: "Emma Ramsay-Saxon"
       person_id: "pbp-emmaramsaysaxon"
@@ -657,8 +663,10 @@ No guest appearances recorded.
 | Associate General Manager | Jovan Kala Hannah |
 | Casting | C12 Casting, Carrie Gardner, Stephen Kopel |
 | Company Manager | Joy Sims |
+| Dance Captain | Sam Hartley |
 | General Press Representative | DKC/O&amp;M |
 | Press Representative | Aaron Meier, Briana Sanchez, Morgan Zysman, Rick Miramontez |
+| Production Photographer | Matthew Murphy |
 | Production Props Supervisor | JR Goodman, Ray Wetmore |
 | Production Stage Manager | Rachel Sterner |
 | Stage Manager | McKenzie Murphy |
@@ -680,7 +688,6 @@ No guest appearances recorded.
 | Arrangements | TO Sterrett |
 | Book | Anthony King, Scott Brown |
 | Bud | Josh Gad |
-| Dance Captain | Sam Hartley |
 | Digital Media | Situation Interactive |
 | Doug | Andrew Rannells |
 | General Management | 321 Theatrical Management |
@@ -690,7 +697,6 @@ No guest appearances recorded.
 | Music Copying | Adriana Grace, Emily Grishman Music Preparation |
 | Music Supervision | TO Sterrett |
 | Production Management | Juniper Street Productions |
-| Production Photographer | Matthew Murphy |
 | Social | SpotCo |
 | Synthesizer Programming | Randy Cohen Keyboards |
 | Vocal Supervisor | Liz Caplan |

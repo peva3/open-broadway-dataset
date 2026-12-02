@@ -486,30 +486,63 @@ people:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "assistant to mr. mauceri"
+      name: "Adam Guettel"
+      person_id: "784"
+    - role: "assistant to mr. levan"
+      name: "Cynthia J Hawkins"
+      person_id: "20209"
+    - role: "dance captain"
+      name: "Cynthia Onrubia"
+      person_id: "20226"
     - role: "casting"
       name: "Johnson Liff Associates"
       person_id: "58990"
+    - role: "music contractor"
+      name: "Mel Rodnon"
+      person_id: "78022"
     - role: "assistant stage manager"
       name: "Mitchell Lemsky"
       person_id: "81201"
+    - role: "assistant to mr. fisher"
+      name: "Peggy Eisenhauer"
+      person_id: "88542"
     - role: "stage manager"
       name: "Richard Jay Alexander"
       person_id: "92855"
+    - role: "assistant to ms. kim"
+      name: "Richard Schurkamp"
+      person_id: "93127"
     - role: "company manager"
       name: "Roger Gindi"
       person_id: "95384"
     - role: "production stage manager"
       name: "Sam Stickler"
       person_id: "98209"
+    - role: "assistant to mr. maltby"
+      name: "Stephen Helper"
+      person_id: "101292"
+    - role: "technical supervisor"
+      name: "Inc. Theatrical Services"
+      person_id: "104001"
+    - role: "assistant to mr. wagner"
+      name: "Thomas Peter Sarr"
+      person_id: "104702"
     - role: "Production Stage Manager"
       name: "Sam Stickler"
       person_id: "98209"
     - role: "Stage Manager"
       name: "Richard Jay Alexander"
       person_id: "92855"
+    - role: "Technical Supervisor"
+      name: "Theatrical Services, Inc."
+      person_id: "pbp-theatricalservicesinc"
     - role: "Casting"
       name: "Johnson Liff Associates"
       person_id: "58990"
+    - role: "Dance Captain"
+      name: "Cynthia Onrubia"
+      person_id: "20226"
     - role: "General Manager"
       name: "Gatchell &amp; Neufeld, Ltd."
       person_id: "pbp-gatchellampneufeldltd"
@@ -1123,19 +1156,30 @@ No guest appearances recorded.
 | Assistant Stage Manager | Mitchell Lemsky |
 | Casting | Johnson Liff Associates |
 | Company Manager | Roger Alan Gindi, Roger Gindi |
+| Dance Captain | Cynthia Onrubia |
 | General Manager | Gatchell & Neufeld, Ltd., Gatchell &amp; Neufeld, Ltd. |
 | General Press Representative | Fred Nathan &amp; Associates, The Fred Nathan Company, Inc. |
 | Press Assistant | Dennis Crowley |
 | Production Stage Manager | Sam Stickler |
 | Stage Manager | Richard Jay Alexander |
+| Technical Supervisor | Theatrical Services, Inc. |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Mitchell Lemsky |
+| assistant to mr. fisher | Peggy Eisenhauer |
+| assistant to mr. levan | Cynthia J Hawkins |
+| assistant to mr. maltby | Stephen Helper |
+| assistant to mr. mauceri | Adam Guettel |
+| assistant to mr. wagner | Thomas Peter Sarr |
+| assistant to ms. kim | Richard Schurkamp |
 | casting | Johnson Liff Associates |
 | company manager | Roger Gindi |
+| dance captain | Cynthia Onrubia |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| music contractor | Mel Rodnon |
 | production stage manager | Sam Stickler |
 | stage manager | Richard Jay Alexander |
+| technical supervisor | Inc. Theatrical Services |
 
 ## Orchestra
 
@@ -1146,20 +1190,9 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Additional lyrics | Richard Maltby Jr. |
-| Dance Captain | Cynthia Onrubia |
 | Lyrics | Don Black |
 | Music | Andrew Lloyd+Webber |
 | Produced by arrangement with | LW Entertainment |
-| Technical Supervisor | Theatrical Services, Inc. |
-| assistant to mr. fisher | Peggy Eisenhauer |
-| assistant to mr. levan | Cynthia J Hawkins |
-| assistant to mr. maltby | Stephen Helper |
-| assistant to mr. mauceri | Adam Guettel |
-| assistant to mr. wagner | Thomas Peter Sarr |
-| assistant to ms. kim | Richard Schurkamp |
-| dance captain | Cynthia Onrubia |
-| music contractor | Mel Rodnon |
-| technical supervisor | Inc. Theatrical Services |
 
 ## Box Office
 

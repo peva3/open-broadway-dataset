@@ -156,6 +156,10 @@ people:
       name: "John Morris"
       person_id: "58197"
     - department: "writing"
+      role: "conceiver"
+      name: "Martin Charnin"
+      person_id: "75230"
+    - department: "writing"
       role: "Book Writer"
       name: "Ogden Nash"
       person_id: "85683"
@@ -232,6 +236,9 @@ people:
     - role: "stage manager"
       name: "Mary Porter Hall"
       person_id: "76188"
+    - role: "production associate"
+      name: "Michael Hoover"
+      person_id: "78777"
     - role: "general manager"
       name: "Sherman Gross"
       person_id: "99789"
@@ -256,6 +263,9 @@ people:
     - role: "Advertising"
       name: "The Blaine Thompson Agency"
       person_id: "pbp-theblainethompsonagency"
+    - role: "Production Associate"
+      name: "Michael Hoover"
+      person_id: "78777"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -417,12 +427,14 @@ No guest appearances recorded.
 | General Manager | Sherman Gross |
 | Press Associate | Arlene Wolf, Susan L Schulman |
 | Press Representative | Frank Goodman |
+| Production Associate | Michael Hoover |
 | Production Stage Manager | Janet Beroza |
 | Stage Manager | Mary Porter Hall |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general manager | Sherman Gross |
 | press associate | Arlene Wolf |
 | press representative | Frank Goodman |
+| production associate | Michael Hoover |
 | production stage manager | Janet Beroza |
 | stage manager | Mary Porter Hall |
 
@@ -439,9 +451,6 @@ No orchestra credits recorded.
 | Lyrics | Ogden Nash |
 | Music | Milton Rosenstock |
 | Produced in association with | Arnold Levy, SRO Enterprises |
-| Production Associate | Michael Hoover |
-| conceiver | Martin Charnin |
-| production associate | Michael Hoover |
 
 ## Box Office
 

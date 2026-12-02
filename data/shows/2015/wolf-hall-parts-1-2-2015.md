@@ -629,6 +629,9 @@ people:
     - role: "Social Media/Interactive Marketing"
       name: "Broadway's+Best+Shows"
       person_id: "13043"
+    - role: "Production Photographer"
+      name: "Jonah Persson"
+      person_id: "pbp-jonahpersson"
   orchestra:
     - instrument: "producer (chairman, the shubert organization)"
       performer: "Philip J Smith"
@@ -1168,6 +1171,7 @@ No guest appearances recorded.
 | General Manager | James Triner, James Triner Theatricals |
 | General Press Representative | Jeffrey Richards Associates |
 | Press Representative | Alana Karpoff, Christopher Pineda, Irene Gandy, Thomas Raynor |
+| Production Photographer | Jonah Persson |
 | Production Props | Eric Stewart |
 | Production Stage Manager | Michael J Passaro |
 | Social Media/Interactive Marketing | Broadway's+Best+Shows |
@@ -1190,7 +1194,6 @@ No guest appearances recorded.
 | Management Assistant | Carly Baron |
 | Novelist | Hilary Mantel |
 | Production Management | Aurora Productions |
-| Production Photographer | Jonah Persson |
 | Stunt Coordinator | Christian Kelly Sordelet |
 | adaptor | Mike Poulton |
 | music design | Stephen Warbeck |

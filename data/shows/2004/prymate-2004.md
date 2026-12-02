@@ -273,6 +273,9 @@ people:
     - role: "stage manager"
       name: "Andrea O Saraffian"
       person_id: "4598"
+    - role: "production photographer"
+      name: "Paul Kolnik"
+      person_id: "87759"
     - role: "company manager"
       name: "Rob Wallner"
       person_id: "93631"
@@ -537,6 +540,7 @@ No guest appearances recorded.
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Rob Wallner |
 | press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| production photographer | Paul Kolnik |
 | stage manager | Andrea O Saraffian |
 
 ## Orchestra
@@ -557,7 +561,6 @@ No orchestra credits recorded.
 | interpreter | Robert Steinberg |
 | logo art | Frank Verlizzo |
 | primate behavioral specialist | Garon Michael |
-| production photographer | Paul Kolnik |
 | tattoo artist | Randy Mercer |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

@@ -193,6 +193,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Additional Material"
+      name: "Kevin Zak"
+      person_id: "pbp-kevinzak"
     - department: "design"
       role: "Wig/Hair Consultant"
       name: "Ashley Rae Callahan"
@@ -258,6 +262,15 @@ people:
       name: "Jillian Robbins"
       person_id: "55428"
   crew:
+    - role: "Sound Consultant"
+      name: "Mike Tracey"
+      person_id: "pbp-miketracey"
+    - role: "Creative Consultant"
+      name: "Bethany Samuelson Pettigrew"
+      person_id: "pbp-bethanysamuelsonpettigrew"
+    - role: "Puppet Captain"
+      name: "Peter Linz"
+      person_id: "89300"
     - role: "Production Manager"
       name: "what iF we Productions"
       person_id: "pbp-whatifweproductions"
@@ -309,6 +322,12 @@ people:
     - role: "Social Media & Influencer Marketing"
       name: "Our Time Influence"
       person_id: "pbp-ourtimeinfluence"
+    - role: "Production Photographer"
+      name: "Evan Zimmerman"
+      person_id: "pbp-evanzimmerman"
+    - role: "Production Photographer"
+      name: "MurphyMade"
+      person_id: "pbp-murphymade"
   orchestra:
     - instrument: "Marketing Dirctor, Organic Social Media & Partnerships"
       performer: "Table 7 Strategy"
@@ -482,13 +501,17 @@ No direction and choreography credits recorded.
 | Associate Company Manager | Mikayla Bump |
 | Associate General Manager | Dylan Glen |
 | Company Manager | Weiyi Liang |
+| Creative Consultant | Bethany Samuelson Pettigrew |
 | General Manager | Megan Curren, Wagner Johnson Productions |
 | General Press Representative | DKC/O&amp;M |
 | House Properties | Robert W. Dowling II |
 | Press Representative | Briana Sanchez, Elda Kahssay, Rick Miramontez |
 | Production Manager | Luke Ricca, what iF we Productions |
+| Production Photographer | Evan Zimmerman, MurphyMade |
 | Production Stage Manager | Thomas Recktenwald |
+| Puppet Captain | Peter Linz |
 | Social Media & Influencer Marketing | Our Time Influence |
+| Sound Consultant | Mike Tracey |
 | Stage Manager | Derek Michael DiGregorio |
 
 ## Orchestra
@@ -501,17 +524,12 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Additional Material | Kevin Zak |
 | Costume Consultant | Christine Meyers |
 | Costume Consultant Assistant | Drew Myers-Regulinski |
-| Creative Consultant | Bethany Samuelson Pettigrew |
 | Creator | Rob Lake |
 | Illusion Performance Supervisor | Joshua Thompson |
 | Lighting Consultant | Nick Solyom |
 | Lighting Consultant Associate | Sarah Woods |
-| Production Photographer | Evan Zimmerman, MurphyMade |
-| Puppet Captain | Peter Linz |
-| Sound Consultant | Mike Tracey |
 | Video Consultant | Kate Ducey |
 | Video Consultant Associate | Zoey Crow |
 

@@ -643,9 +643,18 @@ people:
     - role: "production stage manager"
       name: "George Thorn"
       person_id: "39476"
+    - role: "production associate"
+      name: "Hildy Parks"
+      person_id: "47057"
+    - role: "production supervisor"
+      name: "Jerry Adler"
+      person_id: "54877"
     - role: "general manager"
       name: "Roy A Somlyo"
       person_id: "96474"
+    - role: "Production Supervisor"
+      name: "Jerry Adler"
+      person_id: "54877"
     - role: "Production Stage Manager"
       name: "Jake Hamilton"
       person_id: "51093"
@@ -896,8 +905,11 @@ No guest appearances recorded.
 | General Manager | Roy A Somlyo |
 | General Press Representative | James D Proctor, Robert Larkin, Robert W Larkin |
 | Production Stage Manager | George Thorn, Jake Hamilton |
+| Production Supervisor | Jerry Adler |
 | general manager | Roy A Somlyo |
+| production associate | Hildy Parks |
 | production stage manager | George Thorn |
+| production supervisor | Jerry Adler |
 
 ## Orchestra
 
@@ -912,9 +924,6 @@ No orchestra credits recorded.
 | Lyrics | Gerald Freedman, John Morris |
 | Music | John Morris |
 | Produced in association with | Joseph Wishy |
-| Production Supervisor | Jerry Adler |
-| production associate | Hildy Parks |
-| production supervisor | Jerry Adler |
 
 ## Box Office
 

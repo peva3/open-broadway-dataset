@@ -553,6 +553,9 @@ people:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "dance captain"
+      name: "Bill Bateman"
+      person_id: "11036"
     - role: "company manager"
       name: "David Jannone"
       person_id: "21884"
@@ -562,6 +565,9 @@ people:
     - role: "production stage manager"
       name: "Frank Hartenstein"
       person_id: "35543"
+    - role: "fight captain"
+      name: "Jim Alexander"
+      person_id: "55431"
     - role: "assistant stage manager"
       name: "Jim Dawson"
       person_id: "55470"
@@ -571,6 +577,9 @@ people:
     - role: "general press representative"
       name: "Shirley+Herz+Associates"
       person_id: "99919"
+    - role: "Dance Captain"
+      name: "Bill Bateman"
+      person_id: "11036"
     - role: "Production Stage Manager"
       name: "Frank Hartenstein"
       person_id: "35543"
@@ -580,6 +589,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Jim Dawson"
       person_id: "55470"
+    - role: "Fight Captain"
+      name: "Jim Alexander"
+      person_id: "55431"
     - role: "General Manager"
       name: "Lonn Entertainment, Ltd."
       person_id: "pbp-lonnentertainmentltd"
@@ -907,6 +919,8 @@ No guest appearances recorded.
 | Advertising | LeDonne, Wilner &amp; Weiner, Inc., LeDonne, Wilner, & Weiner, Inc. |
 | Assistant Stage Manager | Jim Dawson |
 | Company Manager | David Jannone |
+| Dance Captain | Bill Bateman |
+| Fight Captain | Jim Alexander |
 | General Manager | Lonn Entertainment, Ltd. |
 | General Press Representative | Shirley Herz, Shirley+Herz+Associates |
 | National Press Representative | Lonn Entertainment, Ltd. |
@@ -915,6 +929,8 @@ No guest appearances recorded.
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Jim Dawson |
 | company manager | David Jannone |
+| dance captain | Bill Bateman |
+| fight captain | Jim Alexander |
 | general press representative | Shirley+Herz+Associates |
 | national press representative | Ltd. Lonn Entertainment |
 | production stage manager | Frank Hartenstein |
@@ -932,8 +948,6 @@ No orchestra credits recorded.
 | Additional Music | Jule Styne |
 | Additional lyrics | Adolph Green, Betty Comden |
 | Conducted | Brian Tidwell |
-| Dance Captain | Bill Bateman |
-| Fight Captain | Jim Alexander |
 | Flying Illusions | Flying by Foy |
 | Lyrics | Carolyn Leigh |
 | Music | Mark Charlap |
@@ -941,8 +955,6 @@ No orchestra credits recorded.
 | Original Production Conception | Jerome Robbins |
 | Produced in association with | Jon B Platt, P. P. Investments, Inc |
 | Re-staged | Bill Bateman |
-| dance captain | Bill Bateman |
-| fight captain | Jim Alexander |
 | flying effects | By Foy |
 | neverland scenery designed by | Gary Leonard Bell |
 | theatre owner / operator | Minskoff Organization |

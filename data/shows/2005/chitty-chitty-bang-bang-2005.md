@@ -689,6 +689,10 @@ people:
       name: "Kristen Blodgette"
       person_id: "64130"
     - department: "writing"
+      role: "additional material"
+      name: "Ivan Menchell"
+      person_id: "49120"
+    - department: "writing"
       role: "bookwriter"
       name: "Jeremy Sams"
       person_id: "54751"
@@ -696,6 +700,10 @@ people:
       role: "source material (based on film)"
       name: "lan Fleming"
       person_id: "112668"
+    - department: "writing"
+      role: "Additional Material"
+      name: "Ivan Menchell"
+      person_id: "49120"
     - department: "direction"
       role: "director"
       name: "Adrian Noble"
@@ -975,12 +983,33 @@ people:
     - role: "assistant stage manager"
       name: "Charles Underhill"
       person_id: "17069"
+    - role: "technical supervisor"
+      name: "David Benken"
+      person_id: "21536"
+    - role: "dialect coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
+    - role: "assistant dance and fight captain"
+      name: "Jeff Siebert"
+      person_id: "54224"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
+    - role: "dance captain"
+      name: "Joanne Manning"
+      person_id: "56135"
     - role: "production stage manager"
       name: "Peter von+Mayrhauser"
       person_id: "89497"
+    - role: "musical coordinator"
+      name: "Sam Lutfiyya"
+      person_id: "98150"
     - role: "advertising"
       name: "Inc. Serino Coyne"
       person_id: "99323"
+    - role: "moving light programmer"
+      name: "Stuart Porter"
+      person_id: "101863"
     - role: "company manager"
       name: "Thomas Schlenk"
       person_id: "104743"
@@ -1002,9 +1031,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "Seth Sklar Heyn"
       person_id: "99351"
+    - role: "Fight Captain"
+      name: "Jeff Siebert"
+      person_id: "54224"
+    - role: "Assistant Dance Captain"
+      name: "Jeff Siebert"
+      person_id: "54224"
     - role: "Casting"
       name: "Jim Carnahan"
       person_id: "55454"
+    - role: "Dance Captain"
+      name: "Joanne Manning"
+      person_id: "56135"
+    - role: "Dialect Coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
     - role: "General Manager"
       name: "Alan Wasser Associates"
       person_id: "1954"
@@ -1035,6 +1076,9 @@ people:
     - role: "Advertising (UK)"
       name: "Dewynters, Limited"
       person_id: "pbp-dewynterslimited"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "Production Stage Manager"
       name: "Michael J Passaro"
       person_id: "78797"
@@ -1109,6 +1153,10 @@ people:
     - instrument: "Keyboard II"
       performer: "Stan Tucker"
       person_id: "100815"
+      chair: null
+    - instrument: "Concert Master"
+      performer: "Victor Costanzi"
+      person_id: "107149"
       chair: null
     - instrument: "Bass/Tuba"
       performer: "Patrick Glynn"
@@ -2022,23 +2070,35 @@ No guest appearances recorded.
 | Advertising | Dewynters, Limited, Serino Coyne, Inc. |
 | Advertising (UK) | Dewynters, Limited |
 | Advertising (US) | Serino Coyne |
+| Assistant Dance Captain | Jeff Siebert |
 | Assistant Stage Manager | Charles Underhill, Jack McLeod, Seth Sklar Heyn |
 | Associate Company Manager | Adam J Miller |
 | Casting | Jim Carnahan |
 | Company Manager | Thomas Schlenk |
+| Dance Captain | Joanne Manning |
+| Dialect Coach | Deborah Hecht |
+| Fight Captain | Jeff Siebert |
 | General Manager | Alan Wasser Associates |
 | General Press Representative | Barlow Hartman |
 | Press Representative | Barlow Hartman Public Relations, Carol R Fineman, John Barlow, Leslie Papa, Michael Hartman |
 | Production Manager | David Benken, Jake Bell |
+| Production Photographer | Joan Marcus |
 | Production Stage Manager | Michael J Passaro, Peter von+Mayrhauser |
 | Stage Manager | Charles Underhill, Michael J Passaro |
 | advertising | Inc. Serino Coyne |
+| assistant dance and fight captain | Jeff Siebert |
 | assistant stage manager | Charles Underhill |
 | associate company manager | Adam Miller |
 | company manager | Thomas Schlenk |
+| dance captain | Joanne Manning |
+| dialect coach | Deborah Hecht |
 | general manager | Alan Wasser Associates |
+| moving light programmer | Stuart Porter |
+| musical coordinator | Sam Lutfiyya |
 | press representative | Barlow Hartman Public Relations |
+| production photographer | Joan Marcus |
 | production stage manager | Peter von+Mayrhauser |
+| technical supervisor | David Benken |
 
 ## Orchestra
 
@@ -2046,6 +2106,7 @@ No guest appearances recorded.
 | --- | --- |
 | Bass/Tuba | Patrick Glynn |
 | Cello | Mairi Dorman Phaneuf |
+| Concert Master | Victor Costanzi |
 | French Horn | Jeff Nelsen, Jeffrey Nelson |
 | Guitar/Banjo/Mandolin | Justin Quinn |
 | Keyboard I | Milton Granger |
@@ -2077,17 +2138,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Additional Material | Ivan Menchell |
 | Animal Trainer | Bill Berloni |
-| Assistant Dance Captain | Jeff Siebert |
 | Based on the Motion Picture by | MGM/United Artists Home Entertainment Group, Inc. |
 | Book | Jeremy Sams |
-| Concert Master | Victor Costanzi |
 | Dance Arrangements | Chris Walker |
-| Dance Captain | Joanne Manning |
-| Dialect Coach | Deborah Hecht |
 | Drum Set | Edward Fast |
-| Fight Captain | Jeff Siebert |
 | For MGM On Stage | Darcie Denkert, Dean Stolber |
 | Lyrics | Richard M Sherman, Robert B Sherman |
 | Music | Richard M Sherman, Robert B Sherman |
@@ -2095,18 +2150,9 @@ No guest appearances recorded.
 | Music Copying | Emily Grishman Music Preparation |
 | Original Author | Ian Fleming |
 | Produced by Special Arrangement with | MGM On Stage |
-| Production Photographer | Joan Marcus |
-| additional material | Ivan Menchell |
 | animal trainer | William Berloni |
-| assistant dance and fight captain | Jeff Siebert |
-| dance captain | Joanne Manning |
-| dialect coach | Deborah Hecht |
 | drum set | Edward Fast |
-| moving light programmer | Stuart Porter |
 | music copying | Emily Grishman Music Preparation |
-| musical coordinator | Sam Lutfiyya |
-| production photographer | Joan Marcus |
-| technical supervisor | David Benken |
 | theatre owner / operator | Clear Channel Entertainment |
 
 ## Box Office

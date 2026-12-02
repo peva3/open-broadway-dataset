@@ -478,6 +478,26 @@ people:
       role: "Orchestration"
       name: "Domenico Savino"
       person_id: "23862"
+    - department: "music"
+      role: "Composer"
+      name: "Jay Gorney"
+      person_id: "53280"
+    - department: "music"
+      role: "Composer"
+      name: "Harold Arlen"
+      person_id: "43203"
+    - department: "music"
+      role: "Lyricist"
+      name: "EY Harburg"
+      person_id: "26327"
+    - department: "music"
+      role: "Lyricist"
+      name: "Ted Keohler"
+      person_id: "103229"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Domenico Savino"
+      person_id: "23862"
     - department: "writing"
       role: "bookwriter"
       name: "Eddie Welch"
@@ -510,6 +530,10 @@ people:
       role: "Choreography"
       name: "LeRoy Prinz"
       person_id: "65462"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Leroy J Prinz"
+      person_id: "66588"
     - department: "design"
       role: "scenic designer"
       name: "Hugh Willoughby"
@@ -530,6 +554,18 @@ people:
       role: "Costume Design"
       name: "Charles LeMaire"
       person_id: "16631"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Hugh Willoughby"
+      person_id: "47753"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Charles LeMaire"
+      person_id: "16631"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Vincente Minnelli"
+      person_id: "107491"
   producers:
     - role: "Producer"
       name: "Earl Carroll"
@@ -699,8 +735,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Harold Arlen, Jay Gorney |
+| Lyricist | EY Harburg, Ted Keohler |
 | Musical Director | Ray Kavanaugh |
 | Orchestration | Domenico Savino |
+| Orchestrator | Domenico Savino |
 | composer | Jay Gorney |
 | lyricist | Ted Keohler |
 | musical director | Ray Kavanaugh |
@@ -710,6 +749,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Leroy J Prinz |
 | Choreography | LeRoy Prinz |
 | Director | Earl Carroll, Priestly Morrison |
 | choreographer | Leroy J Prinz |
@@ -720,7 +760,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Charles LeMaire, Vincente Minnelli |
+| Costume Designer | Charles LeMaire, Vincente Minnelli |
 | Scenic Design | Hugh Willoughby |
+| Scenic Designer | Hugh Willoughby |
 | costume designer | Vincente Minnelli |
 | scenic designer | Hugh Willoughby |
 
@@ -779,3 +821,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/earl-carrolls-vanities-1930-11131): opening-night credits, orchestra and understudies.

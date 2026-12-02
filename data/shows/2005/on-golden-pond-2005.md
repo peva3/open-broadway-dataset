@@ -286,12 +286,18 @@ people:
     - role: "casting"
       name: "Amy Schecter"
       person_id: "4431"
+    - role: "technical supervisor"
+      name: "Christopher C Smith"
+      person_id: "18031"
     - role: "general manager"
       name: "James Triner"
       person_id: "52228"
     - role: "company manager"
       name: "Julie Crosby"
       person_id: "61159"
+    - role: "dialect coach"
+      name: "Kate Maré"
+      person_id: "62080"
     - role: "production stage manager"
       name: "Kelley Kirkpatrick"
       person_id: "63048"
@@ -301,6 +307,9 @@ people:
     - role: "advertising"
       name: "Inc. Spotco"
       person_id: "97728"
+    - role: "production photographer"
+      name: "Scott Suchman"
+      person_id: "99068"
     - role: "press representative"
       name: "The Publicity Office"
       person_id: "103886"
@@ -310,6 +319,12 @@ people:
     - role: "Stage Manager"
       name: "Marti McIntosh"
       person_id: "75194"
+    - role: "Technical Supervisor"
+      name: "Full Stage Productions, LLC"
+      person_id: "pbp-fullstageproductionsllc"
+    - role: "Technical Supervisor"
+      name: "Christopher C Smith"
+      person_id: "18031"
     - role: "Casting"
       name: "Stuart Howard"
       person_id: "101838"
@@ -319,6 +334,9 @@ people:
     - role: "Casting"
       name: "Paul Hardt"
       person_id: "pbp-paulhardt"
+    - role: "Dialect Coach"
+      name: "Kate Wilson"
+      person_id: "62142"
     - role: "General Manager"
       name: "Stuart Thompson Productions"
       person_id: "101875"
@@ -641,19 +659,24 @@ No guest appearances recorded.
 | Advertising | SPOTCo, Inc., SpotCo |
 | Casting | Amy Schecter, Paul Hardt, Stuart Howard |
 | Company Manager | Julie Crosby |
+| Dialect Coach | Kate Wilson |
 | General Manager | James Triner, Stuart Thompson Productions |
 | General Press Representative | The Publicity Office |
 | Marketing | TMG - The Marketing Group |
 | Press Representative | The Publicity Office |
 | Production Stage Manager | Kelley Kirkpatrick |
 | Stage Manager | Marti McIntosh |
+| Technical Supervisor | Christopher C Smith, Full Stage Productions, LLC |
 | advertising | Inc. Spotco |
 | casting | Amy Schecter |
 | company manager | Julie Crosby |
+| dialect coach | Kate Maré |
 | general manager | James Triner |
 | press representative | The Publicity Office |
+| production photographer | Scott Suchman |
 | production stage manager | Kelley Kirkpatrick |
 | stage manager | Marti McIntosh |
+| technical supervisor | Christopher C Smith |
 
 ## Orchestra
 
@@ -663,14 +686,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Dialect Coach | Kate Wilson |
 | Original Music | Dan Moses Schreier |
 | Photographer | Joan Marcus, Scott Suchman |
-| Technical Supervisor | Christopher C Smith, Full Stage Productions, LLC |
 | assistant (to stuart thompson) | Caroline Prugh |
-| dialect coach | Kate Maré |
-| production photographer | Scott Suchman |
-| technical supervisor | Christopher C Smith |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

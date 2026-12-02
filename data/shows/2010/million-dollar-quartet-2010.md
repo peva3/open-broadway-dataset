@@ -466,6 +466,9 @@ people:
     - role: "Producer"
       name: "James L Nederlander"
       person_id: "51770"
+    - role: "Original Presenter"
+      name: "Seaside Music Theater"
+      person_id: "pbp-seasidemusictheater"
     - role: "Associate Producer for Broadway Across America"
       name: "Jennifer Costello"
       person_id: "54511"
@@ -491,6 +494,12 @@ people:
     - role: "assistant stage manager"
       name: "Carolyn Kelson"
       person_id: "15026"
+    - role: "moving light programmer"
+      name: "David Arch"
+      person_id: "21499"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "company manager"
       name: "Jolie Gabler"
       person_id: "59002"
@@ -506,6 +515,9 @@ people:
     - role: "casting"
       name: "Telsey + Company"
       person_id: "103384"
+    - role: "Music Contractor"
+      name: "Michael Keller"
+      person_id: "78841"
     - role: "Production Stage Manager"
       name: "Robert Witherow"
       person_id: "95008"
@@ -1234,6 +1246,7 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Producer for Broadway Across America | Jennifer Costello, Sara Skolnick |
 | Japan Consulting Producer | TBS Services, Inc. |
+| Original Presenter | Seaside Music Theater |
 | Producer | American Pop Anthology, Broadway+Across+America, James L Nederlander, John Cossette Productions, Relevant Theatricals |
 | UK Consulting Producers | Michael McCabeJoseph Smith |
 | producer | Relevant Theatricals |
@@ -1251,6 +1264,7 @@ No guest appearances recorded.
 | General Manager | Alan Wasser, Allan Williams |
 | General Press Representative | Aperture Public Relations |
 | Marketing | Allied Live |
+| Music Contractor | Michael Keller |
 | Press Representative | Aaron Meier, Adrian Bryan Brown, Amy Kass, Boneau  Bryan Brown |
 | Production Manager | Juniper Street Productions |
 | Production Stage Manager | Robert Witherow |
@@ -1261,7 +1275,9 @@ No guest appearances recorded.
 | general manager | Alan Williams |
 | general press representative | Boneau  Bryan Brown |
 | marketing | Allied Live |
+| moving light programmer | David Arch |
 | production manager | Juniper Street Productions |
+| production photographer | Joan Marcus |
 | production stage manager | Robert Witherow |
 
 ## Orchestra
@@ -1281,16 +1297,12 @@ No guest appearances recorded.
 | Drummer | Larry Lelli |
 | General Management | Alan Wasser, Allan Williams |
 | Inspired by | Carl Perkins, Elvis Presley, Jerry Lee Lewis, Johnny Cash |
-| Music Contractor | Michael Keller |
 | Musical Arrangements and Supervision | Chuck Mead |
 | Original Concept | Floyd Mutrux |
 | Original Direction | Floyd Mutrux |
-| Original Presenter | Seaside Music Theater |
 | Photographer | Joan Marcus |
 | Production Management | Juniper Street Productions |
 | drummer | Larry Lelli |
-| moving light programmer | David Arch |
-| production photographer | Joan Marcus |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

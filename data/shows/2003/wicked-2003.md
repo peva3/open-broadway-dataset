@@ -2643,6 +2643,14 @@ people:
       name: "William David Brohn"
       person_id: "110475"
     - department: "music"
+      role: "Music Arrangements"
+      name: "Stephen Oremus"
+      person_id: "101358"
+    - department: "music"
+      role: "Music Arrangements"
+      name: "Alex Lacamoire"
+      person_id: "2509"
+    - department: "music"
       role: "Musical Supervisor"
       name: "Stephen Oremus"
       person_id: "101358"
@@ -3076,12 +3084,30 @@ people:
     - role: "stage manager"
       name: "Erica Lynn Schwartz"
       person_id: "31302"
+    - role: "dance captain"
+      name: "Jonathan Warren"
+      person_id: "59217"
+    - role: "musical coordinator"
+      name: "Michael Keller"
+      person_id: "78841"
+    - role: "music preparation supervisor"
+      name: "Miller Music Services"
+      person_id: "79963"
     - role: "advertising"
       name: "Inc. Serino Coyne"
       person_id: "99323"
     - role: "company manager"
       name: "Susan Sampliner"
       person_id: "102179"
+    - role: "Music Preparation Supervisor"
+      name: "Miller Music Services"
+      person_id: "79963"
+    - role: "Music Preparation"
+      name: "Anixter Rice Music Services"
+      person_id: "pbp-anixterricemusicservices"
+    - role: "Production Supervisor"
+      name: "Steven Beckler"
+      person_id: "101619"
     - role: "Production Stage Manager"
       name: "Steven Beckler"
       person_id: "101619"
@@ -3094,12 +3120,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "Bess Marie Glorioso"
       person_id: "10148"
+    - role: "Technical Supervisor"
+      name: "Jake Bell"
+      person_id: "51083"
     - role: "Casting"
       name: "Telsey + Company"
       person_id: "103384"
     - role: "Casting"
       name: "Craig Burns"
       person_id: "pbp-craigburns"
+    - role: "Dance Captain"
+      name: "Mark Myars"
+      person_id: "74743"
+    - role: "Assistant Dance Captain"
+      name: "Kristen Leigh Gorski"
+      person_id: "64138"
     - role: "Company Manager"
       name: "Susan Sampliner"
       person_id: "102179"
@@ -3127,6 +3162,9 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Production Supervisor"
+      name: "Thom Widmann"
+      person_id: "104316"
     - role: "Production Stage Manager"
       name: "Thom Widmann"
       person_id: "104316"
@@ -3247,9 +3285,93 @@ people:
     - role: "Stage Manager"
       name: "Saori Yokoo"
       person_id: "pbp-saoriyokoo"
+    - role: "Fight Captain"
+      name: "Antonette Cohen"
+      person_id: "pbp-antonettecohen"
+    - role: "Dance Captain"
+      name: "Antonette Cohen"
+      person_id: "pbp-antonettecohen"
+    - role: "Fight Captain"
+      name: "Lauren Sambataro"
+      person_id: "pbp-laurensambataro"
+    - role: "Dance Captain"
+      name: "Lauren Sambataro"
+      person_id: "pbp-laurensambataro"
+    - role: "Fight Captain"
+      name: "Lisa Finegold"
+      person_id: "67982"
+    - role: "Dance Captain"
+      name: "Lisa Finegold"
+      person_id: "67982"
+    - role: "Fight Captain"
+      name: "Sterling Masters"
+      person_id: "pbp-sterlingmasters"
+    - role: "Dance Captain"
+      name: "Sterling Masters"
+      person_id: "pbp-sterlingmasters"
+    - role: "Assistant Dance Captain"
+      name: "Sterling Masters"
+      person_id: "pbp-sterlingmasters"
+    - role: "Fight Captain"
+      name: "Alicia L. Albright"
+      person_id: "pbp-alicialalbright"
+    - role: "Dance Captain"
+      name: "Alicia L. Albright"
+      person_id: "pbp-alicialalbright"
+    - role: "Fight Captain"
+      name: "Jonathan Warren"
+      person_id: "59217"
+    - role: "Dance Captain"
+      name: "Jonathan Warren"
+      person_id: "59217"
+    - role: "Fight Captain"
+      name: "Kristen Leigh Gorski"
+      person_id: "64138"
+    - role: "Dance Captain"
+      name: "Kristen Leigh Gorski"
+      person_id: "64138"
     - role: "Production Manager"
       name: "Franklin Swann"
       person_id: "pbp-franklinswann"
+    - role: "Dance Captain"
+      name: "Spencer Jones"
+      person_id: "pbp-spencerjones"
+    - role: "Assistant Dance Captain"
+      name: "Spencer Jones"
+      person_id: "pbp-spencerjones"
+    - role: "Dance Captain"
+      name: "Lindsay Wood"
+      person_id: "pbp-lindsaywood"
+    - role: "Dance Captain"
+      name: "Lindsay Janisse"
+      person_id: "pbp-lindsayjanisse"
+    - role: "Assistant Dance Captain"
+      name: "Lindsay Janisse"
+      person_id: "pbp-lindsayjanisse"
+    - role: "Dance Captain"
+      name: "Clyde Alves"
+      person_id: "19197"
+    - role: "Dance Captain"
+      name: "Kristina Fernandez"
+      person_id: "pbp-kristinafernandez"
+    - role: "Dance Captain"
+      name: "Dominic Giudici"
+      person_id: "pbp-dominicgiudici"
+    - role: "Dance Captain"
+      name: "Alison Jantzie"
+      person_id: "3594"
+    - role: "Dance Captain"
+      name: "Dashi' Mitchell"
+      person_id: "pbp-dashimitchell"
+    - role: "Dance Captain"
+      name: "Nicky Venditti"
+      person_id: "pbp-nickyvenditti"
+    - role: "Dance Captain"
+      name: "Colby Q. Lindeman"
+      person_id: "pbp-colbyqlindeman"
+    - role: "Assistant Dance Captain"
+      name: "Colby Q. Lindeman"
+      person_id: "pbp-colbyqlindeman"
     - role: "Assistant Stage Manager"
       name: "Victoria Navarro"
       person_id: "pbp-victorianavarro"
@@ -3412,6 +3534,10 @@ people:
     - instrument: "french horn"
       performer: "Chad Yarbrough"
       person_id: "15781"
+      chair: null
+    - instrument: "concert master"
+      performer: "Christian Hebel"
+      person_id: "17822"
       chair: null
     - instrument: "cello"
       performer: "Daniel D Miller"
@@ -11659,6 +11785,7 @@ No guest appearances recorded.
 | Composer | Stephen Schwartz |
 | Conductor | Alex Lacamoire, Ben Cohn, Bryan Perri, Dan Micciche, David Pepin, Dominick Amendum, Robert Billig, Stephen Oremus |
 | Lyricist | Stephen Schwartz |
+| Music Arrangements | Alex Lacamoire, Stephen Oremus |
 | Music Director | Alex Lacamoire, Ben Cohn, Bryan Perri, Dan Micciche, Dominick Amendum, Robert Billig, Stephen Oremus |
 | Music orchestrated by | William David Brohn |
 | Musical Director | Stephen Oremus |
@@ -11766,27 +11893,37 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Greg Corradetti, Serino Coyne, Serino Coyne, Inc. |
 | Assistant Company Manager | Abi Steinberg, Adam Jackson, Caleigh Holmes, Deborah Barrigan, Elizabeth M Talmadge, Tyler Siems |
+| Assistant Dance Captain | Colby Q. Lindeman, Kristen Leigh Gorski, Lindsay Janisse, Spencer Jones, Sterling Masters |
 | Assistant General Manager | Jovan Kala Hannah |
 | Assistant Stage Manager | Alex Lyu Volckhausen, Anne McPherson, Bess Marie Glorioso, Brian Bogin, Chris Jamros, Chris Zaccardi, Christy Ney, Deanna Weiner, E. Cameron Holsinger, Emma Ramsay-Saxon, Gregg N Kirsopp, Haley Wilson, J E Nash, J. Jason Daunter, Jason Trubitt, Jennifer Marik, Jillian M Oliver, Jonathan Bach, Julie DeVore, Mark Gordon, Matt J. Bur, Matthew Aaron Stern, Matthew Leiner, Noam Lautman, Patrick Wetzel, Saori Yokoo, Shawn Pennington, Timothy R Semon, Victoria Navarro |
 | Associate Company Manager | Adam Jackson, Alexa Bishop, Barbara Crompton, Caleigh Holmes, Claire Manning, Deborah Barrigan, Eric Cornell, Jason Haft, Kendall Booher, Kevin Beebee, Rachel Scheer, Robert Brinkerhoff, Susan Keappock |
 | Associate General Manager | Jovan Kala Hannah |
 | Casting | Bernard Telsey Casting, Inc., Craig Burns, Telsey + Company |
 | Company Manager | Erica Norgaard, Jason Haft, Rachel Scheer, Susan Sampliner |
+| Dance Captain | Alicia L. Albright, Alison Jantzie, Antonette Cohen, Clyde Alves, Colby Q. Lindeman, Dashi' Mitchell, Dominic Giudici, Jonathan Warren, Kristen Leigh Gorski, Kristina Fernandez, Lauren Sambataro, Lindsay Janisse, Lindsay Wood, Lisa Finegold, Mark Myars, Nicky Venditti, Spencer Jones, Sterling Masters |
+| Fight Captain | Alicia L. Albright, Antonette Cohen, Jonathan Warren, Kristen Leigh Gorski, Lauren Sambataro, Lisa Finegold, Sterling Masters |
 | General Manager | EGS |
 | General Press Representative | Barlow Hartman, Polk &amp; Co., The Hartman Group, The Publicity Office |
 | Marketing | Betsy Bernstein, TMG - The Marketing Group, Uma McCrosson, bdb+marketing |
+| Music Preparation | Anixter Rice Music Services |
+| Music Preparation Supervisor | Miller Music Services |
 | Online Marketing | Situation Interactive |
 | Press Representative | Bob Fennell, Colleen Dunn, Emma Bird, Frances White, Kathryn Weakland, Kelly Stotmeister, Lauren Duffy, Lauren Murphy, Marc Thibodeau, Marly Leighton, Matt Polk, Michael Hartman, Michael S Borowski, Nicolette Carcaldi, Ryan Ratelle, The Publicity Office, Tom D'Ambrosio |
 | Production Manager | Franklin Swann |
 | Production Stage Manager | Chris Jamros, Jennifer Marik, Kristen Harris, Marybeth Abel, Peyton Taylor Becker, Steven Beckler, Thom Widmann |
+| Production Supervisor | Steven Beckler, Thom Widmann |
 | Second Assistant Stage Manager | Andrew Neal |
 | Stage Manager | Bryan Landrine, Chris Jamros, Christy Ney, Erica Schwartz, Gregg N Kirsopp, Jennifer Marik, Saori Yokoo, Stephen Milosevich, Theresa Flanagan |
+| Technical Supervisor | Jake Bell |
 | Website/Internet Marketing | Late August Design |
 | advertising | Inc. Serino Coyne |
 | associate company manager | Barbara Crompton |
 | casting | Inc. Bernard Telsey Casting |
 | company manager | Susan Sampliner |
+| dance captain | Jonathan Warren |
 | marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| music preparation supervisor | Miller Music Services |
+| musical coordinator | Michael Keller |
 | press representative | Barlow Hartman Public Relations |
 | second assistant stage manager | Andrew Neal |
 | stage manager | Erica Lynn Schwartz |
@@ -11828,6 +11965,7 @@ No guest appearances recorded.
 | bassoon/baritone sax/clarinet/bass clarinet/flute | John Campo |
 | cello | Daniel D Miller |
 | clarinet/eb clarinet/bass clarinet/soprano sax | John J Moses |
+| concert master | Christian Hebel |
 | drums | Matt VanderEnde |
 | flute/piccolo/alto flute/recorder/whistle | Helen Campo |
 | french horn | Chad Yarbrough |
@@ -11848,35 +11986,23 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Dance Captain | Colby Q. Lindeman, Kristen Leigh Gorski, Lindsay Janisse, Spencer Jones, Sterling Masters |
 | Author of Original Novel | Gregory Maguire |
 | Book | Winnie Holzman |
 | Dance Arrangements | Jim Abbott |
-| Dance Captain | Alicia L. Albright, Alison Jantzie, Antonette Cohen, Clyde Alves, Colby Q. Lindeman, Dashi' Mitchell, Dominic Giudici, Jonathan Warren, Kristen Leigh Gorski, Kristina Fernandez, Lauren Sambataro, Lindsay Janisse, Lindsay Wood, Lisa Finegold, Mark Myars, Nicky Venditti, Spencer Jones, Sterling Masters |
 | Draftsman | Ted LeFevre |
-| Fight Captain | Alicia L. Albright, Antonette Cohen, Jonathan Warren, Kristen Leigh Gorski, Lauren Sambataro, Lisa Finegold, Sterling Masters |
 | Flying Sequences | Paul Rubin, ZFX, Inc. |
 | General Management | 321 Theatrical Management |
 | Lyrics | Stephen Schwartz |
 | Music | Stephen Schwartz |
-| Music Arrangements | Alex Lacamoire, Stephen Oremus |
 | Music Coordinator | Michael Keller |
-| Music Preparation | Anixter Rice Music Services |
-| Music Preparation Supervisor | Miller Music Services |
-| Production Supervisor | Steven Beckler, Thom Widmann |
 | Rehearsal Drummer | Gary Seligson |
 | Special Effects | Chic Silber |
 | Special Effects Associate | Aaron Waitz |
 | Synthesizer Programming | Andrew Barrett |
-| Technical Supervisor | Jake Bell |
 | author of original novel | Gregory Maguire |
 | book | Winnie Holzman |
-| concert master | Christian Hebel |
-| dance captain | Jonathan Warren |
 | draftsman | Edmund A. Lefevre Jr. |
 | flying effects | Paul Rubin |
-| music preparation supervisor | Miller Music Services |
-| musical coordinator | Michael Keller |
 | special effects associate | Aaron Waitz |
 | synthesizer programming | Andrew Barrett |
 

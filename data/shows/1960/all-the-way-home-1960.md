@@ -345,12 +345,21 @@ people:
       name: "Fred Coe"
       person_id: "36352"
   crew:
+    - role: "assistant to mr. sovey"
+      name: "Domingo Rodriguez"
+      person_id: "23865"
+    - role: "creative consultant"
+      name: "Emma Agee Liss"
+      person_id: "30818"
     - role: "press representative"
       name: "Gertrude Kirschner"
       person_id: "40275"
     - role: "general manager"
       name: "Joseph Harris"
       person_id: "59656"
+    - role: "production assistant to mr. hays"
+      name: "Marshall Spiller"
+      person_id: "75001"
     - role: "company manager"
       name: "Mitchell Brower"
       person_id: "81187"
@@ -378,6 +387,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Charles Gerald"
       person_id: "16342"
+    - role: "Creative Consultant"
+      name: "Emma Agee Liss"
+      person_id: "30818"
     - role: "General Manager"
       name: "Joseph Harris"
       person_id: "59656"
@@ -686,6 +698,7 @@ No music credits recorded.
 | --- | --- |
 | Assistant Stage Manager | Charles Gerald, Richard Mulligan |
 | Company Manager | Mitchell Brower |
+| Creative Consultant | Emma Agee Liss |
 | General Manager | Joseph Harris |
 | General Press Representative | Arthur Cantor |
 | Press Assistant | Violet Welles |
@@ -693,10 +706,13 @@ No music credits recorded.
 | Production Stage Manager | Porter Van Zandt |
 | Stage Manager | William Armitage |
 | assistant stage manager | Richard Mulligan |
+| assistant to mr. sovey | Domingo Rodriguez |
 | company manager | Mitchell Brower |
+| creative consultant | Emma Agee Liss |
 | general manager | Joseph Harris |
 | press assistant | Violet Welles |
 | press representative | Gertrude Kirschner |
+| production assistant to mr. hays | Marshall Spiller |
 | production stage manager | Porter Van Zandt |
 | stage manager | William Armitage |
 
@@ -709,11 +725,7 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Based on the Pulitzer Prize novel <i>A Death in the Family</i> | James Agee |
-| Creative Consultant | Emma Agee Liss |
 | Produced in Association with | Arthur Cantor |
-| assistant to mr. sovey | Domingo Rodriguez |
-| creative consultant | Emma Agee Liss |
-| production assistant to mr. hays | Marshall Spiller |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

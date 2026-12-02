@@ -481,6 +481,15 @@ people:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "dance captain"
+      name: "Denny Martin Flinn"
+      person_id: "23095"
+    - role: "musical coordinator"
+      name: "Earl Shendell"
+      person_id: "26438"
+    - role: "production photographer"
+      name: "Inge Morath"
+      person_id: "48282"
     - role: "stage manager"
       name: "Randall Brooks"
       person_id: "91286"
@@ -490,12 +499,18 @@ people:
     - role: "company manager"
       name: "William Conn"
       person_id: "110412"
+    - role: "Musical Coordinator"
+      name: "Earl Shendell"
+      person_id: "26438"
     - role: "Production Stage Manager"
       name: "Randall Brooks"
       person_id: "91286"
     - role: "Stage Manager"
       name: "James Bernardi"
       person_id: "51218"
+    - role: "Dance Captain"
+      name: "Denny Martin Flinn"
+      person_id: "23095"
     - role: "Company Manager"
       name: "William Conn"
       person_id: "110412"
@@ -737,11 +752,16 @@ No guest appearances recorded.
 | Circle in the Square General Press Representative | Merle Debuskey |
 | Circle in the Square Press Representative | Susan L Schulman |
 | Company Manager | William Conn |
+| Dance Captain | Denny Martin Flinn |
+| Musical Coordinator | Earl Shendell |
 | Production Stage Manager | Randall Brooks |
 | Stage Manager | James Bernardi |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | William Conn |
+| dance captain | Denny Martin Flinn |
+| musical coordinator | Earl Shendell |
 | press | Susan L Schulman |
+| production photographer | Inge Morath |
 | stage manager | Randall Brooks |
 
 ## Orchestra
@@ -754,14 +774,9 @@ No orchestra credits recorded.
 | --- | --- |
 | Additional Dance Arrangements | Scott Oakley |
 | Book | John O'Hara |
-| Dance Captain | Denny Martin Flinn |
 | Lyrics | Lorenz Hart |
 | Music | Richard Rodgers |
-| Musical Coordinator | Earl Shendell |
 | Photographer | Inge Morath |
-| dance captain | Denny Martin Flinn |
-| musical coordinator | Earl Shendell |
-| production photographer | Inge Morath |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

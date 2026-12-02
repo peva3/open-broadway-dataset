@@ -185,6 +185,10 @@ people:
       name: "Steve Reinhardt"
       person_id: "101576"
     - department: "writing"
+      role: "conceiver"
+      name: "John Michael Tebelak"
+      person_id: "58887"
+    - department: "writing"
       role: "source material (original author)"
       name: "St Matthew"
       person_id: "100734"
@@ -267,6 +271,12 @@ people:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "production coordinator"
+      name: "Bob Skerry"
+      person_id: "12152"
+    - role: "musical coordinator"
+      name: "Earl Shendell"
+      person_id: "26438"
     - role: "company manager"
       name: "Gail Galvani Bell"
       person_id: "37517"
@@ -276,9 +286,27 @@ people:
     - role: "assistant stage manager"
       name: "Kitty Rea"
       person_id: "64044"
+    - role: "production supervisor"
+      name: "Nina Faso"
+      person_id: "84924"
+    - role: "production photographer"
+      name: "Sy Friedman"
+      person_id: "102445"
     - role: "press"
       name: "Tom Trenkle"
       person_id: "105650"
+    - role: "Musical Coordinator"
+      name: "Earl Shendell"
+      person_id: "26438"
+    - role: "Production Supervisor"
+      name: "Nina Faso"
+      person_id: "84924"
+    - role: "Production Coordinator"
+      name: "Ron Bunker"
+      person_id: "pbp-ronbunker"
+    - role: "Production Coordinator"
+      name: "Bob Skerry"
+      person_id: "12152"
     - role: "Stage Manager"
       name: "Michael J Frank"
       person_id: "78791"
@@ -559,13 +587,20 @@ No guest appearances recorded.
 | Company Manager | Gail Bell |
 | General Manager | Marvin A. Krauss Associates, Marvin A. Krauss Associates, Inc. |
 | General Press Representative | Gifford / Wallace, Inc. |
+| Musical Coordinator | Earl Shendell |
+| Production Coordinator | Bob Skerry, Ron Bunker |
+| Production Supervisor | Nina Faso |
 | Stage Manager | Michael J Frank |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Kitty Rea |
 | company manager | Gail Galvani Bell |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Inc. Gifford / Wallace |
+| musical coordinator | Earl Shendell |
 | press | Tom Trenkle |
+| production coordinator | Bob Skerry |
+| production photographer | Sy Friedman |
+| production supervisor | Nina Faso |
 
 ## Orchestra
 
@@ -593,17 +628,9 @@ No guest appearances recorded.
 | Music Published | New Cadenza Music Corp., New York Times Publishing Co. |
 | Music Publisher | New York Times Publishing Co. |
 | Music for "By My Side" | Peggy Gordon |
-| Musical Coordinator | Earl Shendell |
 | New Lyrics | Stephen Schwartz |
 | Opened May 17, 1971 | Cherry Lane Theatre |
 | Photographer | Sy Friedman |
-| Production Coordinator | Bob Skerry, Ron Bunker |
-| Production Supervisor | Nina Faso |
-| conceiver | John Michael Tebelak |
-| musical coordinator | Earl Shendell |
-| production coordinator | Bob Skerry |
-| production photographer | Sy Friedman |
-| production supervisor | Nina Faso |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

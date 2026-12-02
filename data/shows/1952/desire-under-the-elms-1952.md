@@ -241,6 +241,9 @@ people:
     - role: "press representative"
       name: "Barry Hyams"
       person_id: "8543"
+    - role: "production assistant"
+      name: "Elwyn Dearborn"
+      person_id: "30509"
     - role: "company manager"
       name: "Harold Kusell"
       person_id: "43339"
@@ -451,6 +454,7 @@ No music credits recorded.
 | company manager | Harold Kusell |
 | general manager | Walter Fried |
 | press representative | Barry Hyams |
+| production assistant | Elwyn Dearborn |
 | stage manager | James Gelb |
 
 ## Orchestra
@@ -459,9 +463,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| production assistant | Elwyn Dearborn |
+No other credits credits recorded.
 
 ## Box Office
 

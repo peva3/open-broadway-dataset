@@ -316,6 +316,10 @@ people:
       name: "Joseph Moncure March"
       person_id: "59863"
     - department: "writing"
+      role: "NYSF Dramaturg"
+      name: "Wiley Hausam"
+      person_id: "109858"
+    - department: "writing"
       role: "Book Writer"
       name: "Michael John LaChiusa"
       person_id: "78818"
@@ -543,12 +547,21 @@ people:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "dance captain"
+      name: "Adrian Bailey"
+      person_id: "1153"
     - role: "press representative"
       name: "Barlow Hartman Public Relations"
       person_id: "8447"
     - role: "company manager"
       name: "Charles Underhill"
       person_id: "17069"
+    - role: "technical supervisor"
+      name: "David Benken"
+      person_id: "21536"
+    - role: "music copyist"
+      name: "Emily Grishman Music Preparation"
+      person_id: "30709"
     - role: "production stage manager"
       name: "Gwendolyn M Gilliam"
       person_id: "42443"
@@ -564,18 +577,27 @@ people:
     - role: "nysf general manager"
       name: "Michael Hurst"
       person_id: "78782"
+    - role: "moving light programmer"
+      name: "Richard Tyndall"
+      person_id: "93215"
     - role: "stage manager"
       name: "Rick Steiger"
       person_id: "93363"
     - role: "associate general manager"
       name: "Ron Gubin"
       person_id: "95629"
+    - role: "musical coordinator"
+      name: "\"Red\" Seymour Press"
+      person_id: "99366"
     - role: "marketing"
       name: "The Karpel Group"
       person_id: "103808"
     - role: "nysf press representative"
       name: "Thomas V Naro"
       person_id: "104787"
+    - role: "Musical Coordinator"
+      name: "Seymour Red Press"
+      person_id: "99389"
     - role: "Production Stage Manager"
       name: "Gwendolyn M Gilliam"
       person_id: "42443"
@@ -585,12 +607,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Lisa Dawn Cave"
       person_id: "67973"
+    - role: "Technical Supervisor"
+      name: "David Benken"
+      person_id: "21536"
     - role: "NYSF Casting"
       name: "Jordan Thaler"
       person_id: "59268"
     - role: "NYSF Casting"
       name: "Heidi Griffiths"
       person_id: "pbp-heidigriffiths"
+    - role: "Dance Captain"
+      name: "Adrian Bailey"
+      person_id: "1153"
     - role: "General Manager"
       name: "101 Productions, Ltd."
       person_id: "pbp-101productionsltd"
@@ -1254,8 +1282,10 @@ No guest appearances recorded.
 | Assistant to the General Managers | Gregg Arst, Todd Shotz |
 | Associate General Manager | David Auster, Ron Gubin |
 | Company Manager | Charles Underhill |
+| Dance Captain | Adrian Bailey |
 | General Manager | 101 Productions, Ltd. |
 | Marketing | The Karpel Group |
+| Musical Coordinator | Seymour Red Press |
 | NYSF Casting | Heidi Griffiths, Heidi Griffiths, C.S.A., Jordan Thaler |
 | NYSF General Manager | Michael Hurst |
 | NYSF Press Representative | Carol R Fineman, Thomas V Naro |
@@ -1263,18 +1293,24 @@ No guest appearances recorded.
 | Press Representative | Andy Shearer, Barlow Hartman, Barlow Hartman Public Relations, John Barlow, Michael Hartman |
 | Production Stage Manager | Gwendolyn M Gilliam |
 | Stage Manager | Rick Steiger |
+| Technical Supervisor | David Benken |
 | assistant company manager | Karl Baudendistel |
 | assistant stage manager | Lisa Dawn Cave |
 | associate general manager | Ron Gubin |
 | company manager | Charles Underhill |
+| dance captain | Adrian Bailey |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | marketing | The Karpel Group |
+| moving light programmer | Richard Tyndall |
+| music copyist | Emily Grishman Music Preparation |
+| musical coordinator | "Red" Seymour Press |
 | nysf casting | Jordan Thaler |
 | nysf general manager | Michael Hurst |
 | nysf press representative | Thomas V Naro |
 | press representative | Barlow Hartman Public Relations |
 | production stage manager | Gwendolyn M Gilliam |
 | stage manager | Rick Steiger |
+| technical supervisor | David Benken |
 
 ## Orchestra
 
@@ -1305,18 +1341,9 @@ No guest appearances recorded.
 | --- | --- |
 | Based on the Poem | Joseph Moncure March |
 | Book | George C Wolfe, Michael John LaChiusa |
-| Dance Captain | Adrian Bailey |
 | Lyrics | Michael John LaChiusa |
 | Music | Michael John LaChiusa |
 | Music Copying | Emily Grishman Music Preparation |
-| Musical Coordinator | Seymour Red Press |
-| NYSF Dramaturg | Wiley Hausam |
-| Technical Supervisor | David Benken |
-| dance captain | Adrian Bailey |
-| moving light programmer | Richard Tyndall |
-| music copyist | Emily Grishman Music Preparation |
-| musical coordinator | "Red" Seymour Press |
-| technical supervisor | David Benken |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

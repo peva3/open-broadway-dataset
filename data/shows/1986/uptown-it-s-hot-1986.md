@@ -322,6 +322,10 @@ people:
       role: "bookwriter"
       name: "Marion Ramsey"
       person_id: "74179"
+    - department: "writing"
+      role: "conceiver"
+      name: "Maurice Hines"
+      person_id: "77164"
     - department: "direction"
       role: "director/choreographer"
       name: "Maurice Hines"
@@ -406,6 +410,12 @@ people:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "promotions"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "production supervisor"
+      name: "Beverley Randolph"
+      person_id: "10917"
     - role: "production stage manager"
       name: "Gwendolyn M Gilliam"
       person_id: "42443"
@@ -415,24 +425,36 @@ people:
     - role: "company manager"
       name: "Jodi Moss"
       person_id: "56193"
+    - role: "sound consultant"
+      name: "Otts Munderloh"
+      person_id: "86389"
     - role: "general manager"
       name: "Roy A Somlyo"
       person_id: "96474"
     - role: "general press representative"
       name: "Ruth Jaffe"
       person_id: "97236"
+    - role: "dance captain"
+      name: "Sheila D Barker"
+      person_id: "99623"
     - role: "Featuring Songs (\"Cotton Club Stomp\", \"Daybreak Express\")"
       name: "Duke Ellington"
       person_id: "pbp-dukeellington"
     - role: "Featuring songs \"Express\""
       name: "B. T. Express"
       person_id: "pbp-btexpress"
+    - role: "Production Supervisor"
+      name: "Beverley Randolph"
+      person_id: "10917"
     - role: "Production Stage Manager"
       name: "Gwendolyn M Gilliam"
       person_id: "42443"
     - role: "Stage Manager"
       name: "Jerry Cleveland"
       person_id: "54904"
+    - role: "Dance Captain"
+      name: "Sheila D Barker"
+      person_id: "99623"
     - role: "General Manager"
       name: "Roy A Somlyo"
       person_id: "96474"
@@ -448,6 +470,9 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
+    - role: "Promotions"
+      name: "Marketing Entertainment Group of America, Inc."
+      person_id: "pbp-marketingentertainmentgroupofamericainc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -686,17 +711,24 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Serino, Coyne &amp; Nappi |
 | Company Manager | Jodi Moss |
+| Dance Captain | Sheila D Barker |
 | Featuring Songs ("Cotton Club Stomp", "Daybreak Express") | Duke Ellington |
 | Featuring songs "Express" | B. T. Express |
 | General Manager | Roy A Somlyo |
 | General Press Representative | Michael Alpert, Ruth Jaffe |
 | Production Stage Manager | Gwendolyn M Gilliam |
+| Production Supervisor | Beverley Randolph |
+| Promotions | Marketing Entertainment Group of America, Inc. |
 | Stage Manager | Jerry Cleveland |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Jodi Moss |
+| dance captain | Sheila D Barker |
 | general manager | Roy A Somlyo |
 | general press representative | Ruth Jaffe |
 | production stage manager | Gwendolyn M Gilliam |
+| production supervisor | Beverley Randolph |
+| promotions | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| sound consultant | Otts Munderloh |
 | stage manager | Jerry Cleveland |
 
 ## Orchestra
@@ -709,7 +741,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Conception | Maurice Hines |
 | Dance Arrangements | Frank Owens, Thom Bridwell |
-| Dance Captain | Sheila D Barker |
 | Featured Songs "Tutti Frutti" | Little Richard |
 | Featured Songs ("Body & Soul") | John W Green |
 | Featured Songs ("Dinah") | Harry Akst |
@@ -743,13 +774,6 @@ No orchestra credits recorded.
 | Featuring songs with lyrics "Dinah" | Joseph Young, Samuel M. Lewis |
 | Featuring songs with lyrics "Ill Wind", "Stormy Weather" | Ted Koehler |
 | Narrations written | Jeffery V Thompson, Marion Ramsey |
-| Production Supervisor | Beverley Randolph |
-| Promotions | Marketing Entertainment Group of America, Inc. |
-| conceiver | Maurice Hines |
-| dance captain | Sheila D Barker |
-| production supervisor | Beverley Randolph |
-| promotions | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| sound consultant | Otts Munderloh |
 | theatre owner / operator | The Messrs Nederlander |
 
 ## Box Office

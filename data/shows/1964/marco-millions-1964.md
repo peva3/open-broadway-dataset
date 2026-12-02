@@ -134,6 +134,14 @@ people:
       name: "Doris Schwerin"
       person_id: "24749"
     - department: "music"
+      role: "Music Arrangements"
+      name: "Doris Schwerin"
+      person_id: "24749"
+    - department: "music"
+      role: "Music Arrangements"
+      name: "La Noue Davenport"
+      person_id: "pbp-lanouedavenport"
+    - department: "music"
       role: "Incidental music by"
       name: "Doris Schwerin"
       person_id: "24749"
@@ -392,6 +400,7 @@ No guest appearances recorded.
 | --- | --- |
 | Incidental Music | Doris Schwerin |
 | Incidental music by | Doris Schwerin |
+| Music Arrangements | Doris Schwerin, La Noue Davenport |
 | composer (incidental music) | Doris Schwerin |
 
 ## Direction and Choreography
@@ -441,9 +450,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Music Arrangements | Doris Schwerin, La Noue Davenport |
+No other credits credits recorded.
 
 ## Box Office
 

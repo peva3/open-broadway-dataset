@@ -110,6 +110,9 @@ people:
     - role: "general press representative"
       name: "Jeffrey Richards Associates"
       person_id: "54339"
+    - role: "production photographer"
+      name: "Jennifer Girard"
+      person_id: "54529"
     - role: "Production Stage Manager"
       name: "Annette Jops"
       person_id: "5979"
@@ -262,6 +265,7 @@ No music credits recorded.
 | advertising | Ash  LeDonne |
 | general manager | Frank Scardino |
 | general press representative | Jeffrey Richards Associates |
+| production photographer | Jennifer Girard |
 | production stage manager | Annette Jops |
 
 ## Orchestra
@@ -276,7 +280,6 @@ No orchestra credits recorded.
 | Photographer | Jennifer Girard |
 | Produced in Association with | Jeffrey Wachtel |
 | Written in collaboration with | Milton Kramer |
-| production photographer | Jennifer Girard |
 
 ## Box Office
 

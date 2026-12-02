@@ -213,6 +213,9 @@ people:
     - role: "production stage manager"
       name: "Ben Janney"
       person_id: "9220"
+    - role: "assistant to mr. jampolis"
+      name: "Karen Roston"
+      person_id: "61830"
     - role: "general manager"
       name: "Leonard Soloway"
       person_id: "66452"
@@ -424,6 +427,7 @@ No music credits recorded.
 | Press Representative | Patricia Krawitz, Patricia McLean Krawitz, Seymour Krawitz |
 | Production Stage Manager | Ben Janney |
 | Stage Manager | Richard Sterne |
+| assistant to mr. jampolis | Karen Roston |
 | general manager | Leonard Soloway |
 | press representative | Patricia McLean Krawitz |
 | production stage manager | Ben Janney |
@@ -439,7 +443,6 @@ No orchestra credits recorded.
 | --- | --- |
 | American Production Design Supervised | Neil Peter Jampolis |
 | Produced in association with | Michael Codron |
-| assistant to mr. jampolis | Karen Roston |
 
 ## Box Office
 

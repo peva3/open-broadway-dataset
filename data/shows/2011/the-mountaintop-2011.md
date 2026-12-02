@@ -348,6 +348,12 @@ people:
     - role: "production stage manager"
       name: "Jimmie Lee Smith"
       person_id: "55618"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
+    - role: "dialect coach"
+      name: "Kate Wilson"
+      person_id: "62142"
     - role: "stage manager"
       name: "Kenneth J McGee"
       person_id: "63364"
@@ -372,6 +378,9 @@ people:
     - role: "Casting"
       name: "Jim Carnahan"
       person_id: "55454"
+    - role: "Dialect Coach"
+      name: "Kate Wilson"
+      person_id: "62142"
     - role: "General Manager"
       name: "RichardsCliman Inc"
       person_id: "93289"
@@ -715,6 +724,7 @@ No guest appearances recorded.
 | Advertising | SPOTCo, Inc., SpotCo |
 | Casting | Jim Carnahan, Jim Carnahan C.S.A. |
 | Company Manager | Brig Berney, Bruce Kagel |
+| Dialect Coach | Kate Wilson |
 | General Manager | RichardsCliman Inc |
 | Marketing | SPOTCo, Inc., SpotCo |
 | Press Representative | Andy Snyder, DKC/O&amp;M, Molly Barnett, O+M Co, Philip Carrubba, Rick Miramontez, Sam Corbett |
@@ -724,11 +734,13 @@ No guest appearances recorded.
 | Website Design and Online Marketing | SPOTCo, Inc. |
 | casting | Jim Carnahan C.S.A. |
 | company manager | Brig Berney |
+| dialect coach | Kate Wilson |
 | general manager | Inc. Richards / Climan |
 | general manager richards / climan, inc. | Tamar Climan |
 | marketing | Inc. Spotco |
 | press representative | OM Co |
 | production manager | Aurora Productions |
+| production photographer | Joan Marcus |
 | production stage manager | Jimmie Lee Smith |
 | stage manager | Kenneth J McGee |
 
@@ -740,7 +752,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Dialect Coach | Kate Wilson |
 | Original Music | Branford Marsalis |
 | Photographer | Joan Marcus |
 | Produced in Association with | Scott M. Delman |
@@ -748,8 +759,6 @@ No orchestra credits recorded.
 | Set Design | David Gallo |
 | Special Effects | Jeremy Chernick |
 | animation | Steve Channon |
-| dialect coach | Kate Wilson |
-| production photographer | Joan Marcus |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

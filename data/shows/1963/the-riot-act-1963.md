@@ -175,6 +175,10 @@ people:
       name: "George Becker"
       person_id: "38364"
     - department: "music"
+      role: "Music Arrangements"
+      name: "George Becker"
+      person_id: "38364"
+    - department: "music"
       role: "Incidental music by"
       name: "George Becker"
       person_id: "38364"
@@ -241,6 +245,9 @@ people:
     - role: "advertising"
       name: "Fred Golden"
       person_id: "36413"
+    - role: "assistant to mr. taylor"
+      name: "George Sullivan"
+      person_id: "39451"
     - role: "general manager"
       name: "Herman Bernstein"
       person_id: "46776"
@@ -259,6 +266,9 @@ people:
     - role: "stage manager"
       name: "Wisner Washam"
       person_id: "112058"
+    - role: "Assistant to Mr. Taylor"
+      name: "George Sullivan"
+      person_id: "39451"
     - role: "Production Stage Manager"
       name: "Richard Evans"
       person_id: "92697"
@@ -405,6 +415,7 @@ No guest appearances recorded.
 | --- | --- |
 | Incidental Music | George Becker |
 | Incidental music by | George Becker |
+| Music Arrangements | George Becker |
 | composer | George Becker |
 | music arranger | George Becker |
 
@@ -441,6 +452,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Fred Golden |
+| Assistant to Mr. Taylor | George Sullivan |
 | Company Manager | Robert Kamlot |
 | General Manager | Herman Bernstein |
 | Press Associate | Madi Ross |
@@ -448,6 +460,7 @@ No guest appearances recorded.
 | Production Stage Manager | Richard Evans |
 | Stage Manager | Wisner Washam |
 | advertising | Fred Golden |
+| assistant to mr. taylor | George Sullivan |
 | company manager | Robert Kamlot |
 | general manager | Herman Bernstein |
 | press associate | Madi Ross |
@@ -463,11 +476,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant to Mr. Taylor | George Sullivan |
-| Music Arrangements | George Becker |
 | Produced in Association with | W Clement Stone |
 | The George Becker Quartet | Corinna Manetto, Dean Parker, James Tushar, Joyce De Young |
-| assistant to mr. taylor | George Sullivan |
 
 ## Box Office
 

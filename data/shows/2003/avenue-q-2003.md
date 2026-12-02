@@ -514,6 +514,10 @@ people:
       name: "Stephen Oremus"
       person_id: "101358"
     - department: "music"
+      role: "Music Arrangements"
+      name: "Stephen Oremus"
+      person_id: "101358"
+    - department: "music"
       role: "Incidental Music"
       name: "Gary Adler"
       person_id: "37668"
@@ -545,6 +549,10 @@ people:
       role: "bookwriter"
       name: "Jeff Whitty"
       person_id: "54242"
+    - department: "writing"
+      role: "Puppet Conceiver/Designer"
+      name: "Rick Lyon"
+      person_id: "93337"
     - department: "writing"
       role: "Book Writer"
       name: "Jeff Whitty"
@@ -617,10 +625,6 @@ people:
       role: "associate scenic designer"
       name: "Todd Potter"
       person_id: "105247"
-    - department: "design"
-      role: "Puppet Conceiver/Designer"
-      name: "Rick Lyon"
-      person_id: "93337"
     - department: "design"
       role: "Costume Design"
       name: "Mirena Rada"
@@ -725,9 +729,18 @@ people:
     - role: "marketing"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "music copyist"
+      name: "Alex Lacamoire"
+      person_id: "2509"
     - role: "assistant stage manager"
       name: "Aymee Garcia"
       person_id: "7876"
+    - role: "technical supervisor"
+      name: "Brian Lynch"
+      person_id: "12898"
+    - role: "production photographer"
+      name: "Carol Rosegg"
+      person_id: "14815"
     - role: "stage manager"
       name: "Christine M Daly"
       person_id: "17942"
@@ -740,6 +753,9 @@ people:
     - role: "company manager"
       name: "Mary K Witte"
       person_id: "75940"
+    - role: "musical coordinator"
+      name: "Michael Keller"
+      person_id: "78841"
     - role: "assistant company manager"
       name: "Nick Lugo"
       person_id: "84688"
@@ -752,6 +768,9 @@ people:
     - role: "press representative"
       name: "Sam+Rudy+Media+Relations"
       person_id: "98185"
+    - role: "Musical Coordinator"
+      name: "Michael Keller"
+      person_id: "78841"
     - role: "Production Stage Manager"
       name: "Evan Ensign"
       person_id: "32703"
@@ -761,6 +780,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "Aymee Garcia"
       person_id: "7876"
+    - role: "Technical Supervisor"
+      name: "Brian Lynch"
+      person_id: "12898"
+    - role: "Technical Supervisor"
+      name: "Theatretech, Inc."
+      person_id: "pbp-theatretechinc"
     - role: "Casting"
       name: "Cindy Tolan"
       person_id: "18270"
@@ -800,9 +825,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "Sharon Wheatley"
       person_id: "99558"
+    - role: "Dance Captain"
+      name: "Sharon Wheatley"
+      person_id: "99558"
     - role: "Assistant Stage Manager"
       name: "Matt Schreiber"
       person_id: "76626"
+    - role: "Dance Captain"
+      name: "Aymee Garcia"
+      person_id: "7876"
+    - role: "Dance Captain"
+      name: "Seth Rettberg"
+      person_id: "pbp-sethrettberg"
+    - role: "Dance Captain"
+      name: "Christine M Daly"
+      person_id: "17942"
     - role: "Company Manager"
       name: "Nick Lugo"
       person_id: "84688"
@@ -3065,6 +3102,7 @@ No guest appearances recorded.
 | Incidental Music | Gary Adler |
 | Incidental music by | Gary Adler |
 | Lyricist | Jeff Marx, Robert Lopez |
+| Music Arrangements | Stephen Oremus |
 | Music Orchestrations | Stephen Oremus |
 | Music orchestrated by | Stephen Oremus |
 | Musical Director | Gary Adler |
@@ -3099,7 +3137,6 @@ No guest appearances recorded.
 | Costume Designer | Mirena Rada |
 | Lighting Design | Frances Aronson, Howell Binkley |
 | Lighting Designer | Howell Binkley |
-| Puppet Conceiver/Designer | Rick Lyon |
 | Scenic Designer | Anna Louizos |
 | Sound Design | ACME Sound Partners |
 | Sound Designer | ACME Sound Partners, Nevin Steinberg |
@@ -3133,12 +3170,15 @@ No guest appearances recorded.
 | Assistant Stage Manager | Amber White, Aymee Garcia, Matt Schreiber, Sharon Wheatley |
 | Casting | Cindy Tolan |
 | Company Manager | Mary K Witte, Nick Lugo |
+| Dance Captain | Aymee Garcia, Christine M Daly, Seth Rettberg, Sharon Wheatley |
 | General Manager | John S Corker |
 | General Press Representative | Sam+Rudy+Media+Relations |
 | Marketing | TMG - The Marketing Group |
+| Musical Coordinator | Michael Keller |
 | Press Representative | Robert Lasko, Sam Rudy, Sam+Rudy+Media+Relations |
 | Production Stage Manager | Beverly Jenkins, Evan Ensign, Robert Witherow |
 | Stage Manager | Christine M Daly |
+| Technical Supervisor | Brian Lynch, Theatretech, Inc. |
 | advertising | Inc. Spotco |
 | assistant company manager | Nick Lugo |
 | assistant stage manager | Aymee Garcia |
@@ -3146,9 +3186,13 @@ No guest appearances recorded.
 | company manager | Mary K Witte |
 | general manager | John S Corker |
 | marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| music copyist | Alex Lacamoire |
+| musical coordinator | Michael Keller |
 | press representative | Sam+Rudy+Media+Relations |
+| production photographer | Carol Rosegg |
 | production stage manager | Robert Witherow |
 | stage manager | Christine M Daly |
+| technical supervisor | Brian Lynch |
 
 ## Orchestra
 
@@ -3177,26 +3221,18 @@ No guest appearances recorded.
 | Animation Design | Robert Lopez |
 | Based on an Original Concept by | Jeff Marx, Robert Lopez |
 | Book | Jeff Whitty |
-| Dance Captain | Aymee Garcia, Christine M Daly, Seth Rettberg, Sharon Wheatley |
 | Lyrics | Jeff Marx, Robert Lopez |
 | Music | Jeff Marx, Robert Lopez |
-| Music Arrangements | Stephen Oremus |
 | Music Copying | Alex Lacamoire, Emily Grishman |
-| Musical Coordinator | Michael Keller |
 | Photographer | Carol Rosegg, Nicholas Reuchel |
 | Set Design | Anna Louizos |
 | Sound and Video Design Effects | Brett Jarvis |
 | Supported by a residency and public staged reading at the 2002 O'Neill Music Theatre Conference at | The Eugene O'Neill Memorial Theatre Center |
 | Synthesizer Program Consultant | Andrew Barrett |
-| Technical Supervisor | Brian Lynch, Theatretech, Inc. |
 | Web Design | Situation Interactive |
 | book | Jeff Whitty |
-| music copyist | Alex Lacamoire |
-| musical coordinator | Michael Keller |
-| production photographer | Carol Rosegg |
 | puppet builder | Michael Latini |
 | synthesizer program consultant | Andrew Barrett |
-| technical supervisor | Brian Lynch |
 
 ## Box Office
 

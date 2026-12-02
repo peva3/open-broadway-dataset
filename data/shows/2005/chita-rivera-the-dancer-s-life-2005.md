@@ -223,6 +223,10 @@ people:
       name: "Gary Adler"
       person_id: "37668"
     - department: "music"
+      role: "Music Arrangements"
+      name: "Mark Hummel"
+      person_id: "74669"
+    - department: "music"
       role: "Orchestrations"
       name: "Danny Troob"
       person_id: "21214"
@@ -521,6 +525,9 @@ people:
     - role: "general manager"
       name: "Alan Wasser Associates"
       person_id: "1954"
+    - role: "synthesizer programmer"
+      name: "Andrew Barrett"
+      person_id: "4643"
     - role: "production stage manager"
       name: "Arturo E Porazzi"
       person_id: "7435"
@@ -530,6 +537,9 @@ people:
     - role: "press representative"
       name: "Barlow Hartman Public Relations"
       person_id: "8447"
+    - role: "assistant dance captain"
+      name: "Cleve Asbury"
+      person_id: "19007"
     - role: "assistant stage manager"
       name: "David M Beris"
       person_id: "22014"
@@ -539,12 +549,33 @@ people:
     - role: "company manager"
       name: "Judi Wilfore"
       person_id: "60657"
+    - role: "music copyist"
+      name: "Kaye Houston Music"
+      person_id: "62914"
+    - role: "dance captain"
+      name: "Madeleine Kelly"
+      person_id: "71258"
     - role: "casting"
       name: "Mark Simon"
       person_id: "74804"
+    - role: "musical coordinator"
+      name: "Michael Keller"
+      person_id: "78841"
+    - role: "production photographer"
+      name: "Paul Kolnik"
+      person_id: "87759"
     - role: "advertising"
       name: "Inc. Spotco"
       person_id: "97728"
+    - role: "moving light programmer"
+      name: "Thomas Celner"
+      person_id: "104393"
+    - role: "Synthesizer Programmer"
+      name: "Andrew Barrett"
+      person_id: "4643"
+    - role: "Dance Captain"
+      name: "Madeleine Kelly"
+      person_id: "71258"
     - role: "Production Manager"
       name: "Aurora Productions"
       person_id: "7773"
@@ -557,6 +588,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "David M Beris"
       person_id: "22014"
+    - role: "Assistant Dance Captain"
+      name: "Cleve Asbury"
+      person_id: "19007"
     - role: "General Manager"
       name: "Alan Wasser"
       person_id: "1953"
@@ -584,6 +618,9 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Production Photographer"
+      name: "Paul Kolnik"
+      person_id: "87759"
     - role: "General Manager"
       name: "Alan Wasser Associates"
       person_id: "1954"
@@ -905,6 +942,7 @@ No guest appearances recorded.
 | Additional Orchestrations | Larry Hochman |
 | Associate Conductor | Gary Adler |
 | Conductor | Mark Hummel |
+| Music Arrangements | Mark Hummel |
 | Musical Director | Mark Hummel |
 | Orchestrations | Danny Troob |
 | Orchestrator | Danny Troob |
@@ -986,26 +1024,37 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | SPOTCo, Inc., SpotCo |
+| Assistant Dance Captain | Cleve Asbury |
 | Assistant Stage Manager | David M Beris |
 | Casting | Mark Simon |
 | Company Manager | Judi Wilfore |
+| Dance Captain | Madeleine Kelly |
 | General Manager | Alan Wasser, Alan Wasser Associates |
 | General Press Representative | Barlow Hartman |
 | Marketing | TMG - The Marketing Group |
 | Press Representative | Barlow Hartman Public Relations, John Barlow, Jon Dimond, Michael Hartman, Rick Miramontez |
 | Production Manager | Aurora Productions |
+| Production Photographer | Paul Kolnik |
 | Production Stage Manager | Arturo E Porazzi |
 | Stage Manager | Gary Mickelson |
+| Synthesizer Programmer | Andrew Barrett |
 | advertising | Inc. Spotco |
+| assistant dance captain | Cleve Asbury |
 | assistant stage manager | David M Beris |
 | casting | Mark Simon |
 | company manager | Judi Wilfore |
+| dance captain | Madeleine Kelly |
 | general manager | Alan Wasser Associates |
 | marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| moving light programmer | Thomas Celner |
+| music copyist | Kaye Houston Music |
+| musical coordinator | Michael Keller |
 | press representative | Barlow Hartman Public Relations |
 | production manager | Aurora Productions |
+| production photographer | Paul Kolnik |
 | production stage manager | Arturo E Porazzi |
 | stage manager | Gary Mickelson |
+| synthesizer programmer | Andrew Barrett |
 
 ## Orchestra
 
@@ -1037,28 +1086,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Dance Captain | Cleve Asbury |
 | Biographical Research | Patrick Pacheco |
 | Dance Arrangements for "Where You Are" | David Krane |
-| Dance Captain | Madeleine Kelly |
-| Music Arrangements | Mark Hummel |
 | Music Coordinator | Michael Keller |
 | Music Copying | Kaye Houston Music |
 | Musical Concepts | Mark Hummel |
 | Musical Direction | Mark Hummel |
 | Original Songs | Lynn Ahrens, Stephen Flaherty |
-| Production Photographer | Paul Kolnik |
 | Regional Production | The Old Globe Theatre |
-| Synthesizer Programmer | Andrew Barrett |
-| assistant dance captain | Cleve Asbury |
 | biographical research | Patrick Pacheco |
-| dance captain | Madeleine Kelly |
-| moving light programmer | Thomas Celner |
-| music copyist | Kaye Houston Music |
 | musical concepts | Mark Hummel |
-| musical coordinator | Michael Keller |
-| production photographer | Paul Kolnik |
-| synthesizer programmer | Andrew Barrett |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

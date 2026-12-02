@@ -231,12 +231,21 @@ people:
     - role: "stage manager"
       name: "Mark Schorr"
       person_id: "74794"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
+    - role: "production coordinator"
+      name: "Mary T Nealon"
+      person_id: "76285"
     - role: "production stage manager"
       name: "Ruth E Rinklin"
       person_id: "97133"
     - role: "company manager"
       name: "Susan Gustafson"
       person_id: "102100"
+    - role: "Production Coordinator"
+      name: "Mary T Nealon"
+      person_id: "76285"
     - role: "Production Stage Manager"
       name: "Ruth E Rinklin"
       person_id: "97133"
@@ -428,6 +437,7 @@ No guest appearances recorded.
 | Company Manager | Susan Gustafson |
 | General Manager | McCann & Nugent Productions, Inc., McCann &amp; Nugent Productions, Inc. |
 | General Press Representative | David LeShay, Joshua Ellis, Solters / Roskin / Friedman, Inc. |
+| Production Coordinator | Mary T Nealon |
 | Production Stage Manager | Ruth E Rinklin |
 | Stage Manager | Mark Schorr |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -435,6 +445,8 @@ No guest appearances recorded.
 | company manager | Susan Gustafson |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | David LeShay |
+| production coordinator | Mary T Nealon |
+| production photographer | Martha Swope |
 | production stage manager | Ruth E Rinklin |
 | stage manager | Mark Schorr |
 
@@ -449,10 +461,7 @@ No orchestra credits recorded.
 | A Perry Street Theatre production, developed with members of this production team, was funded by | Disney Theatrical Productions |
 | Photographer | Martha Swope |
 | Poster Design | Frank Verlizzo |
-| Production Coordinator | Mary T Nealon |
 | Speech Consultant | Tim Monich |
-| production coordinator | Mary T Nealon |
-| production photographer | Martha Swope |
 | speech consultant | Timothy Monich |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

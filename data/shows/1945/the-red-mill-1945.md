@@ -698,6 +698,12 @@ people:
     - role: "stage manager"
       name: "Marvin Kline"
       person_id: "75470"
+    - role: "music contractor"
+      name: "Morris Stonzek"
+      person_id: "81885"
+    - role: "Music Contractor"
+      name: "Morris Stonzek"
+      person_id: "81885"
     - role: "Stage Manager"
       name: "Marvin Kline"
       person_id: "75470"
@@ -950,11 +956,13 @@ No guest appearances recorded.
 | Assistant Stage Manager | Erle Waltman |
 | Company Manager | John Tuerk |
 | General Manager | Irving Cooper |
+| Music Contractor | Morris Stonzek |
 | Press Representative | Bernard Simon, Dorothy Ross |
 | Stage Manager | Marvin Kline |
 | assistant stage manager | Erle Waltman |
 | company manager | John Tuerk |
 | general manager | Irving Cooper |
+| music contractor | Morris Stonzek |
 | press representative | Bernard Simon |
 | stage manager | Marvin Kline |
 
@@ -970,10 +978,8 @@ No orchestra credits recorded.
 | Book | Henry Blossom |
 | Lyrics | Henry Blossom |
 | Music | Victor Herbert |
-| Music Contractor | Morris Stonzek |
 | Orchestra Under the Direction Of | Edward Ward |
 | lyrics (additional) | Forman Brown |
-| music contractor | Morris Stonzek |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

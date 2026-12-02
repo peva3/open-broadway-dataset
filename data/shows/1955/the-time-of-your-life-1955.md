@@ -255,6 +255,14 @@ people:
       role: "music arranger"
       name: "Max Marlin"
       person_id: "77367"
+    - department: "music"
+      role: "Music Arrangements"
+      name: "Max Marlin"
+      person_id: "77367"
+    - department: "music"
+      role: "Music Arrangements"
+      name: "Eddie Barefield"
+      person_id: "pbp-eddiebarefield"
     - department: "writing"
       role: "playwright"
       name: "William Saroyan"
@@ -459,6 +467,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Music Arrangements | Eddie Barefield, Max Marlin |
 | music arranger | Max Marlin |
 
 ## Direction and Choreography
@@ -504,7 +513,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Music | Eddie Barefield, Max Marlin |
-| Music Arrangements | Eddie Barefield, Max Marlin |
 
 ## Box Office
 

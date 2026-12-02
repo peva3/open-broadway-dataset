@@ -176,6 +176,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Music Arrangements"
+      name: "Dorothea Freitag"
+      person_id: "24805"
     - department: "writing"
       role: "playwright"
       name: "Alan Bennett"
@@ -274,6 +278,12 @@ people:
     - role: "general manager"
       name: "Nelle Nugent"
       person_id: "84247"
+    - role: "music contractor"
+      name: "Seymour Press"
+      person_id: "99388"
+    - role: "Music Contractor"
+      name: "Seymour Red Press"
+      person_id: "99389"
     - role: "Production Stage Manager"
       name: "Frank Bayer"
       person_id: "35210"
@@ -307,7 +317,23 @@ people:
     - role: "Advertising"
       name: "The Blaine Thompson Company"
       person_id: "ibdbp-theblainethompsoncompany"
-  orchestra: []
+  orchestra:
+    - instrument: "musician"
+      performer: "Judith Martin"
+      person_id: "60716"
+      chair: null
+    - instrument: "Musician"
+      performer: "Judith Martin"
+      person_id: "60716"
+      chair: null
+    - instrument: "Musician"
+      performer: "Roberta Hankin"
+      person_id: "pbp-robertahankin"
+      chair: null
+    - instrument: "Musician"
+      performer: "Dorothea Freitag"
+      person_id: "24805"
+      chair: null
   replacements:
     - role: "Replacement Performer"
       name: "Tom Everett"
@@ -394,7 +420,6 @@ recordings: []
 flags:
   - "no-box-office"
 gaps:
-  - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -491,7 +516,9 @@ No guest appearances recorded.
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Music Arrangements | Dorothea Freitag |
 
 ## Direction and Choreography
 
@@ -532,6 +559,7 @@ No music credits recorded.
 | Company Manager | James Turner |
 | General Manager | Nelle Nugent |
 | General Press Representative | Marilynn LeVine, Michael Alpert |
+| Music Contractor | Seymour Red Press |
 | Press Representative | Joshua Ellis |
 | Production Stage Manager | Frank Bayer |
 | Stage Manager | Louis Pulvino |
@@ -540,23 +568,22 @@ No music credits recorded.
 | company manager | James Turner |
 | general manager | Nelle Nugent |
 | general press representative | Marilynn LeVine |
+| music contractor | Seymour Press |
 | press representative | Joshua Ellis |
 | production stage manager | Frank Bayer |
 | stage manager | Louis Pulvino |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Musician | Dorothea Freitag, Judith Martin, Roberta Hankin |
+| musician | Judith Martin |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
-| Music Arrangements | Dorothea Freitag |
-| Music Contractor | Seymour Red Press |
-| Musician | Dorothea Freitag, Judith Martin, Roberta Hankin |
-| music contractor | Seymour Press |
-| musician | Judith Martin |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
@@ -588,7 +615,6 @@ Act Two continues the action from the same point. Lady Rumpers removes Felicity,
 
 ## Data Gaps
 
-- No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.

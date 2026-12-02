@@ -516,7 +516,10 @@ people:
     - role: "Producer"
       name: "William Berney"
       person_id: "pbp-williamberney"
-  crew: []
+  crew:
+    - role: "production associate"
+      name: "David Lowe"
+      person_id: "22009"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -559,7 +562,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -729,7 +731,9 @@ No guest appearances recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| production associate | David Lowe |
 
 ## Orchestra
 
@@ -742,7 +746,6 @@ No orchestra credits recorded.
 | Book | Guy Bolton |
 | Lyrics | Clifford Grey, P G Wodehouse |
 | Music | Jerome Kern |
-| production associate | David Lowe |
 
 ## Box Office
 
@@ -765,7 +768,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.

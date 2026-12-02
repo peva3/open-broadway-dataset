@@ -507,6 +507,10 @@ people:
       name: "Robert Ginzler"
       person_id: "94155"
     - department: "music"
+      role: "Music Arrangements"
+      name: "Robert Ginzler"
+      person_id: "94155"
+    - department: "music"
       role: "Ballet Music Arrangements and Orchestrations"
       name: "Laurence Rosenthal"
       person_id: "65140"
@@ -566,6 +570,10 @@ people:
       role: "lighting designer"
       name: "Klaus Holm"
       person_id: "64071"
+    - department: "design"
+      role: "settings/costumes"
+      name: "Rouben Ter Arutunian"
+      person_id: "96433"
     - department: "design"
       role: "Scenic Design"
       name: "Rouben Ter Arutunian"
@@ -803,6 +811,7 @@ No guest appearances recorded.
 | Ballet music arranged and orchestrated by | Laurence Rosenthal |
 | Composer | Johnny Burke |
 | Lyricist | Johnny Burke |
+| Music Arrangements | Robert Ginzler |
 | Music Orchestrations | Robert Ginzler |
 | Musical Director | Clay Warnick, H Clay Warnick |
 | Orchestrator | Robert Ginzler |
@@ -832,6 +841,7 @@ No guest appearances recorded.
 | Scenic Design | Rouben Ter Arutunian |
 | Scenic Designer | Rouben Ter Arutunian |
 | lighting designer | Klaus Holm |
+| settings/costumes | Rouben Ter Arutunian |
 
 ## Producing and Management
 
@@ -863,8 +873,6 @@ No orchestra credits recorded.
 | Book | Robert E McEnroe |
 | Lyrics | Johnny Burke |
 | Music | Johnny Burke |
-| Music Arrangements | Robert Ginzler |
-| settings/costumes | Rouben Ter Arutunian |
 
 ## Box Office
 

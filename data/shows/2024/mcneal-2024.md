@@ -230,6 +230,9 @@ people:
     - role: "Props Supervisor"
       name: "Rachel M. F. Kenner"
       person_id: "pbp-rachelmfkenner"
+    - role: "Vocal Coach"
+      name: "Kate Wilson"
+      person_id: "62142"
     - role: "General Manager"
       name: "Jessica Niebanck"
       person_id: "55188"
@@ -251,6 +254,12 @@ people:
     - role: "Advertising/Marketing/Social"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Production Photographer"
+      name: "Matthew Murphy"
+      person_id: "pbp-matthewmurphy"
+    - role: "Production Photographer"
+      name: "Evan Zimmerman"
+      person_id: "pbp-evanzimmerman"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -506,8 +515,10 @@ No music credits recorded.
 | General Press Agent | Juliana Hannett |
 | Press Associate | Nicholas Buchholz |
 | Production Manager | Paul Smithyman |
+| Production Photographer | Evan Zimmerman, Matthew Murphy |
 | Props Supervisor | Rachel M. F. Kenner |
 | Stage Manager | Jennifer Rae Moore |
+| Vocal Coach | Kate Wilson |
 
 ## Orchestra
 
@@ -522,10 +533,8 @@ No orchestra credits recorded.
 | Jacob McNeal Digital Composite | AGBO |
 | Lighting | Donald Holder |
 | Produced in Association with | Team Downey |
-| Production Photographer | Evan Zimmerman, Matthew Murphy |
 | Sets | Jake Barton, Michael Yeargan |
 | Sound | Beth Lake, Justin Ellington |
-| Vocal Coach | Kate Wilson |
 
 ## Box Office
 

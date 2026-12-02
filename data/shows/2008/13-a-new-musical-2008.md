@@ -265,9 +265,21 @@ people:
     - role: "assistant company manager"
       name: "Christopher D'Angelo"
       person_id: "18053"
+    - role: "moving light programmer"
+      name: "David Arch"
+      person_id: "21499"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "stage manager"
       name: "Karen Armstrong"
       person_id: "61756"
+    - role: "vocal coach"
+      name: "Liz Caplan"
+      person_id: "68129"
+    - role: "technical supervisor"
+      name: "Peter Fulbright"
+      person_id: "89162"
     - role: "production stage manager"
       name: "Rick Steiger"
       person_id: "93363"
@@ -458,9 +470,13 @@ No guest appearances recorded.
 | assistant company manager | Christopher D'Angelo |
 | assistant stage manager | Alex Libby |
 | company manager | Sean Free |
+| moving light programmer | David Arch |
 | press representative | Barlow Hartman Public Relations |
+| production photographer | Joan Marcus |
 | production stage manager | Rick Steiger |
 | stage manager | Karen Armstrong |
+| technical supervisor | Peter Fulbright |
+| vocal coach | Liz Caplan |
 
 ## Orchestra
 
@@ -473,12 +489,7 @@ No guest appearances recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| moving light programmer | David Arch |
-| production photographer | Joan Marcus |
-| technical supervisor | Peter Fulbright |
-| vocal coach | Liz Caplan |
+No other credits credits recorded.
 
 ## Box Office
 

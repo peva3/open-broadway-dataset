@@ -213,6 +213,9 @@ people:
     - role: "press representative"
       name: "Leonard Traube"
       person_id: "66465"
+    - role: "Production Supervisor"
+      name: "Max Allentuck"
+      person_id: "77291"
     - role: "Stage Manager"
       name: "Alan Leichtling"
       person_id: "1863"
@@ -408,6 +411,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Press Representative | Lenny Traube, Leonard Traube, Michael O'Shea |
+| Production Supervisor | Max Allentuck |
 | Stage Manager | Alan Leichtling |
 | press representative | Leonard Traube |
 | stage manager | Alan Leichtling |
@@ -421,7 +425,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced in association with | Hugh O'Brien, The John F. Kennedy Center for the Performing Arts |
-| Production Supervisor | Max Allentuck |
 
 ## Box Office
 

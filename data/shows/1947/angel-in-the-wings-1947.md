@@ -236,6 +236,10 @@ people:
       name: "Carl Sigman"
       person_id: "14386"
     - department: "music"
+      role: "music arrangements"
+      name: "David Mann"
+      person_id: "22031"
+    - department: "music"
       role: "music arranger"
       name: "David Mann"
       person_id: "22032"
@@ -247,6 +251,14 @@ people:
       role: "Musical Director"
       name: "Phil Ingalls"
       person_id: "89583"
+    - department: "music"
+      role: "Music Arrangements"
+      name: "David Mann"
+      person_id: "22032"
+    - department: "music"
+      role: "Music Arrangements"
+      name: "Fred Barovick"
+      person_id: "pbp-fredbarovick"
     - department: "music"
       role: "Composer"
       name: "Bob Hilliard"
@@ -374,6 +386,9 @@ people:
     - role: "stage manager"
       name: "Herman Glazer"
       person_id: "46786"
+    - role: "music contractor"
+      name: "Murray Shusterman"
+      person_id: "83063"
     - role: "assistant stage manager"
       name: "Ralph Douglas"
       person_id: "91045"
@@ -678,8 +693,10 @@ No guest appearances recorded.
 | --- | --- |
 | Composer | Bob Hilliard, Carl Sigman |
 | Lyricist | Bob Hilliard, Carl Sigman |
+| Music Arrangements | David Mann, Fred Barovick |
 | Musical Director | Phil Ingalls |
 | lyricist | Carl Sigman |
+| music arrangements | David Mann |
 | music arranger | David Mann |
 | musical director | Phil Ingalls |
 
@@ -727,6 +744,7 @@ No guest appearances recorded.
 | company manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general manager | William Herz Jr. |
 | general press representative | Bill Doll |
+| music contractor | Murray Shusterman |
 | press representative | Dick Williams |
 | stage manager | Herman Glazer |
 
@@ -740,10 +758,7 @@ No orchestra credits recorded.
 | --- | --- |
 | Lyrics | Bob Hilliard, Carl Sigman |
 | Music | Bob Hilliard, Carl Sigman |
-| Music Arrangements | David Mann, Fred Barovick |
 | Musical Contractor | Murray Shusterman |
-| music arrangements | David Mann |
-| music contractor | Murray Shusterman |
 | theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

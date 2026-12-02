@@ -576,9 +576,15 @@ people:
     - role: "press representative"
       name: "Arthur Solomon"
       person_id: "7311"
+    - role: "assistant to mr. smith"
+      name: "Jack Brown"
+      person_id: "50103"
     - role: "stage manager"
       name: "Michael Sinclair"
       person_id: "79182"
+    - role: "orchestra personnel manager"
+      name: "Morris Stonzek"
+      person_id: "81885"
     - role: "production stage manager"
       name: "Phil Friedman"
       person_id: "89573"
@@ -591,6 +597,12 @@ people:
     - role: "general manager"
       name: "Victor Samrock"
       person_id: "107230"
+    - role: "assistant to mr. du bois"
+      name: "Waldo Angelo"
+      person_id: "108780"
+    - role: "Orchestra Personnel Manager"
+      name: "Morris Stonzek"
+      person_id: "81885"
     - role: "Production Stage Manager"
       name: "Phil Friedman"
       person_id: "89573"
@@ -869,12 +881,16 @@ No guest appearances recorded.
 | Casting Consultant | Ruth Kramer |
 | Company Manager | Ralph Roseman |
 | General Manager | Victor Samrock |
+| Orchestra Personnel Manager | Morris Stonzek |
 | Press Representative | Arthur Cantor, Arthur Solomon |
 | Production Stage Manager | Phil Friedman |
 | Stage Manager | Michael Sinclair, Phil King |
+| assistant to mr. du bois | Waldo Angelo |
+| assistant to mr. smith | Jack Brown |
 | casting consultant | Ruth Kramer |
 | company manager | Ralph Roseman |
 | general manager | Victor Samrock |
+| orchestra personnel manager | Morris Stonzek |
 | press representative | Arthur Solomon |
 | production stage manager | Phil Friedman |
 | stage manager | Michael Sinclair |
@@ -892,10 +908,6 @@ No orchestra credits recorded.
 | From the plays "Buried Alive" & "The Great Adventure" | Arnold Bennett |
 | Lyrics | EY Harburg |
 | Music | Jule Styne |
-| Orchestra Personnel Manager | Morris Stonzek |
-| assistant to mr. du bois | Waldo Angelo |
-| assistant to mr. smith | Jack Brown |
-| orchestra personnel manager | Morris Stonzek |
 
 ## Box Office
 

@@ -241,6 +241,9 @@ people:
     - role: "company manager"
       name: "Alan R Markinson"
       person_id: "1911"
+    - role: "production supervisor"
+      name: "Aurora Productions"
+      person_id: "7773"
     - role: "press representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
@@ -256,6 +259,12 @@ people:
     - role: "Production Stage Manager"
       name: "William Joseph Barnes"
       person_id: "110967"
+    - role: "Production Supervisor"
+      name: "Gene O'Donovan"
+      person_id: "38003"
+    - role: "Production Supervisor"
+      name: "Aurora Productions"
+      person_id: "7773"
     - role: "Stage Manager"
       name: "Jill Cordle"
       person_id: "55376"
@@ -758,11 +767,13 @@ No guest appearances recorded.
 | General Press Representative | Aperture Public Relations |
 | Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Brian Rubin, Johnny Woodnal |
 | Production Stage Manager | William Joseph Barnes |
+| Production Supervisor | Aurora Productions, Gene O'Donovan |
 | Stage Manager | Jill Cordle |
 | casting | Jim Carnahan |
 | company manager | Alan R Markinson |
 | general manager | Roy Gabay |
 | press representative | Boneau  Bryan Brown |
+| production supervisor | Aurora Productions |
 | stage manager | Jill Cordle |
 
 ## Orchestra
@@ -775,8 +786,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Fight Direction | Rick Sordelet |
 | Photographer | Joan Marcus |
-| Production Supervisor | Aurora Productions, Gene O'Donovan |
-| production supervisor | Aurora Productions |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

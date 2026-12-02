@@ -89,6 +89,9 @@ people:
     - role: "marketing"
       name: "Dodger Marketing"
       person_id: "23692"
+    - role: "production photographer"
+      name: "Randee St Nicholas"
+      person_id: "91312"
     - role: "advertising"
       name: "Inc. Serino Coyne"
       person_id: "99323"
@@ -122,7 +125,15 @@ people:
     - role: "Advertising"
       name: "Serino Coyne, Inc."
       person_id: "ibdbp-serinocoyneinc"
-  orchestra: []
+  orchestra:
+    - instrument: "musician"
+      performer: "Paul Ford"
+      person_id: "87607"
+      chair: null
+    - instrument: "Musician"
+      performer: "Paul Ford"
+      person_id: "87607"
+      chair: null
   replacements: []
   guest_appearances: []
 box_office:
@@ -164,7 +175,6 @@ flags:
 gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -264,22 +274,23 @@ No direction and choreography credits recorded.
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Boneau  Bryan Brown |
 | marketing | Dodger Marketing |
+| production photographer | Randee St Nicholas |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Musician | Paul Ford |
+| musician | Paul Ford |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | Exclusive Tour Direction | Dodger Touring Limited |
-| Musician | Paul Ford |
 | Photographer | Randee St Nicholas |
 | Puppet Design | Jim Nadeaux |
 | Tour Manager | Staci Levine |
-| musician | Paul Ford |
-| production photographer | Randee St Nicholas |
 
 ## Box Office
 
@@ -301,7 +312,6 @@ No plot summary recorded.
 
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.

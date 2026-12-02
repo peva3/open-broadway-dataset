@@ -528,6 +528,9 @@ people:
       name: "Nat Shapiro"
       person_id: "83752"
   crew:
+    - role: "production associate"
+      name: "Arthur Gorton"
+      person_id: "7024"
     - role: "stage manager"
       name: "Marnel Sumner"
       person_id: "74908"
@@ -537,6 +540,9 @@ people:
     - role: "production stage manager"
       name: "William Dodds"
       person_id: "110504"
+    - role: "Production Associate"
+      name: "Arthur Gorton"
+      person_id: "7024"
     - role: "Production Stage Manager"
       name: "William Dodds"
       person_id: "110504"
@@ -764,9 +770,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Press Representative | Sandra Manley, Solters / Sabinson / Roskin Inc. |
+| Production Associate | Arthur Gorton |
 | Production Stage Manager | William Dodds |
 | Stage Manager | Marnel Sumner |
 | press representative | Sandra Manley |
+| production associate | Arthur Gorton |
 | production stage manager | William Dodds |
 | stage manager | Marnel Sumner |
 
@@ -783,8 +791,6 @@ No orchestra credits recorded.
 | Ensemble movement | George Faison |
 | Lyrics | Christopher Gore |
 | Music | Galt MacDermot |
-| Production Associate | Arthur Gorton |
-| production associate | Arthur Gorton |
 
 ## Box Office
 

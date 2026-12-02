@@ -428,6 +428,9 @@ people:
     - role: "casting"
       name: "Anne McNulty"
       person_id: "5872"
+    - role: "technical supervisor (u.s.)"
+      name: "Aurora Productions"
+      person_id: "7773"
     - role: "company manager"
       name: "Beverly Edwards"
       person_id: "10930"
@@ -446,6 +449,12 @@ people:
     - role: "press associate"
       name: "Jim Byk"
       person_id: "55452"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
+    - role: "technical supervisor (u.k.)"
+      name: "Patrick Molony"
+      person_id: "87236"
     - role: "advertising"
       name: "Inc. Spotco"
       person_id: "97728"
@@ -455,6 +464,12 @@ people:
     - role: "Stage Manager"
       name: "Diane DiVita"
       person_id: "23367"
+    - role: "U.S. Technical Supervisor"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "U.K. Technical Supervisor"
+      name: "Patrick Molony"
+      person_id: "87236"
     - role: "Casting"
       name: "Anne McNulty"
       person_id: "5872"
@@ -792,6 +807,8 @@ No guest appearances recorded.
 | Press Representative | Adrian Bryan Brown, Christine Olver, Jim Byk |
 | Production Stage Manager | Frank Lombardi |
 | Stage Manager | Diane DiVita |
+| U.K. Technical Supervisor | Patrick Molony |
+| U.S. Technical Supervisor | Aurora Productions |
 | advertising | Inc. Spotco |
 | casting | Anne McNulty |
 | company manager | Beverly Edwards |
@@ -799,8 +816,11 @@ No guest appearances recorded.
 | general press representative | Boneau  Bryan Brown |
 | marketing | Eric Schnall |
 | press associate | Jim Byk |
+| production photographer | Joan Marcus |
 | production stage manager | Frank Lombardi |
 | stage manager | Diane DiVita |
+| technical supervisor (u.k.) | Patrick Molony |
+| technical supervisor (u.s.) | Aurora Productions |
 
 ## Orchestra
 
@@ -814,11 +834,6 @@ No orchestra credits recorded.
 | Photographer | Joan Marcus |
 | Set Design | Christopher Oram |
 | The company of <i>Hamlet</i> appeared with the permission of | Actors' Equity Association |
-| U.K. Technical Supervisor | Patrick Molony |
-| U.S. Technical Supervisor | Aurora Productions |
-| production photographer | Joan Marcus |
-| technical supervisor (u.k.) | Patrick Molony |
-| technical supervisor (u.s.) | Aurora Productions |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

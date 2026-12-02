@@ -947,12 +947,33 @@ people:
     - role: "production manager"
       name: "Aurora Productions"
       person_id: "7773"
+    - role: "production supervisor"
+      name: "Beverly Randolph"
+      person_id: "10957"
     - role: "associate company manager"
       name: "Chris D'Angelo"
       person_id: "17691"
+    - role: "puppet performance captain"
+      name: "Colin Cunliffe"
+      person_id: "19308"
+    - role: "creative consultant"
+      name: "Jerry Zaks"
+      person_id: "55057"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
+    - role: "music copyist"
+      name: "Kaye Houston Music"
+      person_id: "62914"
+    - role: "dance captain"
+      name: "Liz Ramos"
+      person_id: "68141"
     - role: "general press representative"
       name: "Marc Thibodeau"
       person_id: "72062"
+    - role: "musical coordinator"
+      name: "Michael Keller"
+      person_id: "78841"
     - role: "stage manager"
       name: "Scott Taylor Rollison"
       person_id: "99072"
@@ -971,6 +992,15 @@ people:
     - role: "marketing"
       name: "Type A Marketing"
       person_id: "106356"
+    - role: "Electronic Music Programmer"
+      name: "Jim Abbott"
+      person_id: "55429"
+    - role: "Creative Consultant"
+      name: "Jerry Zaks"
+      person_id: "55057"
+    - role: "Production Supervisor"
+      name: "Beverley Randolph"
+      person_id: "10917"
     - role: "Production Manager"
       name: "Aurora Productions"
       person_id: "7773"
@@ -983,6 +1013,15 @@ people:
     - role: "Casting"
       name: "Telsey + Company"
       person_id: "103384"
+    - role: "Dance Captain"
+      name: "Liz Ramos"
+      person_id: "68141"
+    - role: "Assistant Dance Captain"
+      name: "Colin Cunliffe"
+      person_id: "19308"
+    - role: "Puppet Performance Captain"
+      name: "Colin Cunliffe"
+      person_id: "19308"
     - role: "General Manager"
       name: "101 Productions, Ltd."
       person_id: "pbp-101productionsltd"
@@ -1025,6 +1064,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "Zac Chandler"
       person_id: "pbp-zacchandler"
+    - role: "Dance Captain"
+      name: "Colin Cunliffe"
+      person_id: "19308"
+    - role: "Dance Captain"
+      name: "Reed Kelly"
+      person_id: "91950"
+    - role: "Assistant Dance Captain"
+      name: "Samantha Sturm"
+      person_id: "98257"
+    - role: "Assistant Dance Captain"
+      name: "Mike Cannon"
+      person_id: "79575"
+    - role: "Puppet Performance Captain"
+      name: "Mike Cannon"
+      person_id: "79575"
     - role: "Company Manager"
       name: "Tracy Geltman"
       person_id: "106071"
@@ -1080,6 +1134,10 @@ people:
     - instrument: "lead trumpet"
       performer: "Tony Kadleck"
       person_id: "105910"
+      chair: null
+    - instrument: "concert master"
+      performer: "Victoria Paterson"
+      person_id: "107309"
       chair: null
     - instrument: "keyboard 2"
       performer: "Will Van+Dyke"
@@ -2304,10 +2362,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Serino Coyne, Serino Coyne, Inc. |
+| Assistant Dance Captain | Colin Cunliffe, Mike Cannon, Samantha Sturm |
 | Assistant Stage Manager | Allison A Lee, Zac Chandler |
 | Associate Company Manager | Aaron Quintana, Ashley Berman, Christopher A. Recker, Christopher D'Angelo |
 | Casting | Telsey + Company |
 | Company Manager | Sean Free, Tracy Geltman |
+| Creative Consultant | Jerry Zaks |
+| Dance Captain | Colin Cunliffe, Liz Ramos, Reed Kelly |
+| Electronic Music Programmer | Jim Abbott |
 | General Manager | 101 Productions, Ltd. |
 | General Press Representative | The Publicity Office |
 | Interactive Marketing | Situation Interactive |
@@ -2315,17 +2377,26 @@ No guest appearances recorded.
 | Press Representative | Jeremy Shaffer, Marc Thibodeau, Matthew Fasano, Michael S Borowski |
 | Production Manager | Aurora Productions |
 | Production Stage Manager | Scott Taylor Rollison |
+| Production Supervisor | Beverley Randolph |
+| Puppet Performance Captain | Colin Cunliffe, Mike Cannon |
 | Stage Manager | Allison A Lee, Scott Taylor Rollison |
 | advertising | Inc. Serino Coyne |
 | assistant stage manager | Allison A Lee |
 | associate company manager | Chris D'Angelo |
 | casting | Telsey + Company |
 | company manager | Tracy Geltman |
+| creative consultant | Jerry Zaks |
+| dance captain | Liz Ramos |
 | general manager | Ltd. 101 Productions |
 | general press representative | Marc Thibodeau |
 | interactive marketing | Situation Interactive |
 | marketing | Type A Marketing |
+| music copyist | Kaye Houston Music |
+| musical coordinator | Michael Keller |
 | production manager | Aurora Productions |
+| production photographer | Joan Marcus |
+| production supervisor | Beverly Randolph |
+| puppet performance captain | Colin Cunliffe |
 | stage manager | Scott Taylor Rollison |
 
 ## Orchestra
@@ -2349,6 +2420,7 @@ No guest appearances recorded.
 | Violin | Sean Carney |
 | bass | Dave Kuhn |
 | cello | Allison Seidner |
+| concert master | Victoria Paterson |
 | drums/percussion (additional percussion arrangements) | Damien Bassman |
 | french horn | Zohar Schondorf |
 | guitars | Jim Hershman |
@@ -2364,13 +2436,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Dance Captain | Colin Cunliffe, Mike Cannon, Samantha Sturm |
 | Based on Characters Created by | Charles Addams |
 | Book | Marshall Brickman, Rick Elice |
-| Creative Consultant | Jerry Zaks |
 | Dance Arrangements | August Eriksmoen |
-| Dance Captain | Colin Cunliffe, Liz Ramos, Reed Kelly |
-| Electronic Music Programmer | Jim Abbott |
 | Lyrics | Andrew Lippa |
 | Music | Andrew Lippa |
 | Music Coordinator | Michael Keller |
@@ -2378,21 +2446,11 @@ No guest appearances recorded.
 | Photographer | Jeremy Daniel, Joan Marcus |
 | Produced by Special Arrangement with | Elephant Eye Theatrical |
 | Production Design | Julian Crouch, Phelim McDermott |
-| Production Supervisor | Beverley Randolph |
-| Puppet Performance Captain | Colin Cunliffe, Mike Cannon |
 | Puppetry | Basil Twist |
 | Reed 1 | Erica Von+Kleist |
 | Reed 2 | Charles Pillow |
 | Reed 3 | Frank Santagata, Mark Thrasher |
 | Special Effects Design | Gregory Meeh |
-| concert master | Victoria Paterson |
-| creative consultant | Jerry Zaks |
-| dance captain | Liz Ramos |
-| music copyist | Kaye Houston Music |
-| musical coordinator | Michael Keller |
-| production photographer | Joan Marcus |
-| production supervisor | Beverly Randolph |
-| puppet performance captain | Colin Cunliffe |
 | reed 1 | Erica Von+Kleist |
 | reed 2 | Charles Pillow |
 | reed 3 | Mark Thrasher |

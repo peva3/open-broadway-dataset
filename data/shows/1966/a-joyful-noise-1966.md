@@ -550,6 +550,10 @@ people:
       name: "Peter Joseph"
       person_id: "89258"
     - department: "design"
+      role: "settings/lighting"
+      name: "Peter Wexler"
+      person_id: "89474"
+    - department: "design"
       role: "Scenic Design"
       name: "Peter Wexler"
       person_id: "89474"
@@ -587,9 +591,15 @@ people:
     - role: "stage manager"
       name: "Howard Perloff"
       person_id: "47508"
+    - role: "production supervisor"
+      name: "Jeb Schary"
+      person_id: "54119"
     - role: "press representative"
       name: "Sol Jacobson"
       person_id: "100469"
+    - role: "Production Supervisor"
+      name: "Jeb Schary"
+      person_id: "54119"
     - role: "Production Stage Manager"
       name: "Edward Julien"
       person_id: "28029"
@@ -852,6 +862,7 @@ No guest appearances recorded.
 | Scenic Design | Peter Wexler |
 | Scenic Designer | Peter Wexler |
 | costume designer | Peter Joseph |
+| settings/lighting | Peter Wexler |
 
 ## Producing and Management
 
@@ -865,9 +876,11 @@ No guest appearances recorded.
 | --- | --- |
 | Press Representative | Lewis Harmon, Sol Jacobson |
 | Production Stage Manager | Edward Julien |
+| Production Supervisor | Jeb Schary |
 | Stage Manager | Howard Perloff |
 | press representative | Sol Jacobson |
 | production stage manager | Edward Julien |
+| production supervisor | Jeb Schary |
 | stage manager | Howard Perloff |
 
 ## Orchestra
@@ -882,9 +895,6 @@ No orchestra credits recorded.
 | Book | Edward Padula |
 | Lyrics | Oscar Brand, Paul Nassau |
 | Music | Oscar Brand, Paul Nassau |
-| Production Supervisor | Jeb Schary |
-| production supervisor | Jeb Schary |
-| settings/lighting | Peter Wexler |
 
 ## Box Office
 

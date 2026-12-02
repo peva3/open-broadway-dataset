@@ -147,6 +147,10 @@ people:
       role: "Playwright"
       name: "Ntozake Shange"
       person_id: "85569"
+    - department: "writing"
+      role: "Dramaturg"
+      name: "Talvin Wilks"
+      person_id: "pbp-talvinwilks"
     - department: "direction"
       role: "Director"
       name: "Camille A Brown"
@@ -314,6 +318,15 @@ people:
       name: "One Community"
       person_id: "pbp-onecommunity"
   crew:
+    - role: "Synthesizer Programmer"
+      name: "Randy Cohen Keyboards"
+      person_id: "pbp-randycohenkeyboards"
+    - role: "Music Copyist"
+      name: "Andrew Griffin"
+      person_id: "pbp-andrewgriffin"
+    - role: "Music Contractor"
+      name: "Tia Allen"
+      person_id: "pbp-tiaallen"
     - role: "Casting"
       name: "Calleri Jensen Davis"
       person_id: "pbp-callerijensendavis"
@@ -326,12 +339,18 @@ people:
     - role: "Public Theater Casting"
       name: "Heidi Griffiths"
       person_id: "pbp-heidigriffiths"
+    - role: "Dance Captain"
+      name: "D. Woods"
+      person_id: "pbp-dwoods"
     - role: "Production Stage Manager"
       name: "Bernita Robinson"
       person_id: "9805"
     - role: "Assistant Stage Manager"
       name: "lark hackshaw"
       person_id: "pbp-larkhackshaw"
+    - role: "Vocal Coach"
+      name: "Kate Wilson"
+      person_id: "62142"
     - role: "General Manager"
       name: "101 Productions, Ltd."
       person_id: "pbp-101productionsltd"
@@ -374,6 +393,9 @@ people:
     - role: "Diversity Marketing"
       name: "REALEMN Productions"
       person_id: "pbp-realemnproductions"
+    - role: "Production Photographer"
+      name: "Marc J. Franklin"
+      person_id: "pbp-marcjfranklin"
   orchestra:
     - instrument: "Electric Keyboard"
       performer: "Noriko Sunamoto"
@@ -900,13 +922,19 @@ No guest appearances recorded.
 | Casting | Calleri Jensen Davis, Erica Jensen |
 | Company Manager | Lizbeth Cone |
 | Cultural Press | Cheryl Duncan &amp; Company |
+| Dance Captain | D. Woods |
 | Digital Marketing | Situation Interactive |
 | Diversity Marketing | REALEMN Productions |
 | General Manager | 101 Productions, Ltd. |
 | General Press Representative | Polk &amp; Co. |
+| Music Contractor | Tia Allen |
+| Music Copyist | Andrew Griffin |
 | Press Representative | Alimah Boyd, Cheryl Duncan, Kelly Stotmeister, Lilly Claar, Matt Polk, Nina Chae-Gordon |
+| Production Photographer | Marc J. Franklin |
 | Production Stage Manager | Bernita Robinson |
 | Public Theater Casting | Heidi Griffiths, Kate Murray |
+| Synthesizer Programmer | Randy Cohen Keyboards |
+| Vocal Coach | Kate Wilson |
 
 ## Orchestra
 
@@ -921,17 +949,10 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Arrangements | Redbone and Whitby |
-| Dance Captain | D. Woods |
-| Dramaturg | Talvin Wilks |
 | Drum Arrangements | Jaylen Petinaud |
-| Music Contractor | Tia Allen |
 | Music Coordinator | Tia Allen |
-| Music Copyist | Andrew Griffin |
 | Original Music | Redbone and Whitby |
-| Production Photographer | Marc J. Franklin |
 | Production Supervision | Hudson Theatrical Associates |
-| Synthesizer Programmer | Randy Cohen Keyboards |
-| Vocal Coach | Kate Wilson |
 
 ## Box Office
 

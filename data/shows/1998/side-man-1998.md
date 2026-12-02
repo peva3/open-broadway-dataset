@@ -412,9 +412,15 @@ people:
     - role: "production stage manager"
       name: "Andrea J Testani"
       person_id: "4585"
+    - role: "production supervisor"
+      name: "Aurora Productions"
+      person_id: "7773"
     - role: "stage manager"
       name: "Brendan Smith"
       person_id: "12744"
+    - role: "technical supervisor"
+      name: "Gene O'Donovan"
+      person_id: "38003"
     - role: "casting"
       name: "Matt Messinger"
       person_id: "76612"
@@ -433,6 +439,9 @@ people:
     - role: "Production Manager"
       name: "Michael Curry"
       person_id: "78569"
+    - role: "Production Supervisor"
+      name: "Jay Adler"
+      person_id: "53230"
     - role: "Production Stage Manager"
       name: "Andrea J Testani"
       person_id: "4585"
@@ -460,9 +469,15 @@ people:
     - role: "Roundabout General Manager"
       name: "Ellen Richard"
       person_id: "29995"
+    - role: "Production Supervisor"
+      name: "Aurora Productions"
+      person_id: "7773"
     - role: "Stage Manager"
       name: "Brendan Smith"
       person_id: "12744"
+    - role: "Technical Supervisor"
+      name: "Gene O'Donovan"
+      person_id: "38003"
     - role: "General Manager"
       name: "Roy Gabay"
       person_id: "96533"
@@ -1116,9 +1131,11 @@ No music credits recorded.
 | Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Erin Dunn, SpringerChicoine Public Relations |
 | Production Manager | Michael Curry |
 | Production Stage Manager | Andrea J Testani |
+| Production Supervisor | Aurora Productions, Jay Adler |
 | Roundabout Business Manager | Laurie F Stone |
 | Roundabout General Manager | Ellen Richard |
 | Stage Manager | Brendan Smith |
+| Technical Supervisor | Gene O'Donovan |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Matt Messinger |
 | company manager | Alan R Markinson |
@@ -1127,7 +1144,9 @@ No music credits recorded.
 | press representative | SpringerChicoine Public Relations |
 | production manager | Michael Curry |
 | production stage manager | Andrea J Testani |
+| production supervisor | Aurora Productions |
 | stage manager | Brendan Smith |
+| technical supervisor | Gene O'Donovan |
 
 ## Orchestra
 
@@ -1139,11 +1158,7 @@ No orchestra credits recorded.
 | --- | --- |
 | Originally Produced in Association with | RJK Productions |
 | Photographer | Carol Rosegg |
-| Production Supervisor | Aurora Productions, Jay Adler |
 | Roundabout Artistic Associate | Jim Carnahan |
-| Technical Supervisor | Gene O'Donovan |
-| production supervisor | Aurora Productions |
-| technical supervisor | Gene O'Donovan |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

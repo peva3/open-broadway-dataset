@@ -321,6 +321,9 @@ people:
       name: "David C Paulin"
       person_id: "21583"
   producers:
+    - role: "presenter"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "producer"
       name: "\"iii\" David Wood"
       person_id: "22435"
@@ -333,6 +336,12 @@ people:
     - role: "Producer"
       name: "David Wood"
       person_id: "pbp-davidwood"
+    - role: "Presenter"
+      name: "God's Love We Deliver"
+      person_id: "pbp-godslovewedeliver"
+    - role: "Presenter"
+      name: "Friends in Deed"
+      person_id: "pbp-friendsindeed"
   crew:
     - role: "press representative"
       name: "Marc Thibodeau"
@@ -535,7 +544,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Presenter | Friends in Deed, God's Love We Deliver |
 | Producer | Andrew Kato, David Wood, Jenny Winer |
+| presenter | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | "iii" David Wood |
 
 ## Stage Crew
@@ -560,8 +571,6 @@ No orchestra credits recorded.
 | Friends In Deed President | Cynthia O'Neal |
 | Lyrics | Stephen Sondheim |
 | Music | Stephen Sondheim |
-| Presenter | Friends in Deed, God's Love We Deliver |
-| presenter | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

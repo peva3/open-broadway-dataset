@@ -342,6 +342,10 @@ people:
       name: "Tennessee Williams"
       person_id: "103405"
     - department: "writing"
+      role: "Dramaturg"
+      name: "Travis Mader"
+      person_id: "pbp-travismader"
+    - department: "writing"
       role: "Writer"
       name: "Tennessee Williams"
       person_id: "103405"
@@ -511,6 +515,9 @@ people:
       name: "The Royal National Theatre (Trevor Nunn, Director)"
       person_id: "ibdbp-theroyalnationaltheatretrevornunndirector"
   crew:
+    - role: "technical supervisor"
+      name: "Aurora Productions"
+      person_id: "7773"
     - role: "company manager"
       name: "Bruce Klinger"
       person_id: "13200"
@@ -535,9 +542,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Lisa Iacucci"
       person_id: "67999"
+    - role: "Technical Supervisor"
+      name: "Aurora Productions"
+      person_id: "7773"
     - role: "Casting"
       name: "Elizabeth R Woodman"
       person_id: "29720"
+    - role: "NY Dialect Coach"
+      name: "Brooks Baldwin"
+      person_id: "13087"
+    - role: "London Dialect Coach"
+      name: "Joan Washington"
+      person_id: "56055"
     - role: "General Manager"
       name: "Florie Seery"
       person_id: "34349"
@@ -1163,14 +1179,18 @@ No guest appearances recorded.
 | Company Manager | Bruce Klinger |
 | General Manager | Florie Seery, Stuart Thompson Productions |
 | General Press Representative | Philip+Rinaldi+Publicity |
+| London Dialect Coach | Joan Washington |
+| NY Dialect Coach | Brooks Baldwin |
 | Press Representative | Barbara Carroll, Philip Rinaldi, Philip+Rinaldi+Publicity |
 | Production Stage Manager | Michael Brunner |
+| Technical Supervisor | Aurora Productions |
 | advertising | Inc. Spotco |
 | casting | Elizabeth R Woodman |
 | company manager | Bruce Klinger |
 | general manager | Florie Seery |
 | press representative | Philip+Rinaldi+Publicity |
 | production stage manager | Michael Brunner |
+| technical supervisor | Aurora Productions |
 
 ## Orchestra
 
@@ -1180,15 +1200,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Dramaturg | Travis Mader |
-| London Dialect Coach | Joan Washington |
 | London Photographer | Donald Cooper |
 | Music | Steven Edis |
-| NY Dialect Coach | Brooks Baldwin |
 | NY Photographer | Joan Marcus |
 | Produced By Arrangement With | The University of the South, Sewanee, Tennessee |
-| Technical Supervisor | Aurora Productions |
-| technical supervisor | Aurora Productions |
 
 ## Box Office
 

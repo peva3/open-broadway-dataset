@@ -275,6 +275,9 @@ people:
     - role: "casting"
       name: "Meg Simon"
       person_id: "77948"
+    - role: "production supervisor"
+      name: "Neil Mazzella"
+      person_id: "84144"
     - role: "stage manager"
       name: "Russell W Johnson"
       person_id: "97009"
@@ -284,6 +287,9 @@ people:
     - role: "advertising"
       name: "Inc. Serino Coyne"
       person_id: "99323"
+    - role: "Production Supervisor"
+      name: "Neil A Mazzella"
+      person_id: "84093"
     - role: "Production Stage Manager"
       name: "Karen L Carpenter"
       person_id: "61800"
@@ -976,6 +982,7 @@ No guest appearances recorded.
 | Marketing Consultant | Delphine Lester |
 | Press Representative | David LeShay |
 | Production Stage Manager | Karen L Carpenter |
+| Production Supervisor | Neil A Mazzella |
 | Stage Manager | Russell W Johnson |
 | advertising | Inc. Serino Coyne |
 | casting | Meg Simon |
@@ -984,6 +991,7 @@ No guest appearances recorded.
 | general press representative | Jeffrey Richards Associates |
 | marketing consultant | Delphine Lester |
 | production stage manager | Karen L Carpenter |
+| production supervisor | Neil Mazzella |
 | stage manager | Russell W Johnson |
 
 ## Orchestra
@@ -996,8 +1004,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Originally Mounted in 1987 | Huntington Theatre Company, Yale Repertory Theatre |
 | Produced in Association with | Huntington Theatre Company, Manhattan+Theatre+Club, The Eugene O'Neill Memorial Theatre Center, The Goodman Theatre, The Old Globe Theatre |
-| Production Supervisor | Neil A Mazzella |
-| production supervisor | Neil Mazzella |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

@@ -452,21 +452,39 @@ people:
     - role: "stage manager"
       name: "Gary Mickelson"
       person_id: "37743"
+    - role: "moving light programmer"
+      name: "Jason Marin"
+      person_id: "53158"
     - role: "company manager"
       name: "Jim Brandeberry"
       person_id: "55446"
     - role: "production manager"
       name: "Juniper Street Productions"
       person_id: "61541"
+    - role: "dance captain"
+      name: "Kevin Kern"
+      person_id: "63653"
     - role: "assistant stage manager"
       name: "Laura Wilson"
       person_id: "65036"
+    - role: "musical coordinator"
+      name: "Michael Keller"
+      person_id: "78841"
     - role: "casting"
       name: "Rachel Hoffman CSA"
       person_id: "90847"
+    - role: "music copyist"
+      name: "Ryan Driscoll"
+      person_id: "97527"
     - role: "general press representative"
       name: "The Hartman Group"
       person_id: "103794"
+    - role: "Music Preparation"
+      name: "Zach Redler"
+      person_id: "pbp-zachredler"
+    - role: "Music Preparation"
+      name: "Ryan Driscoll"
+      person_id: "97527"
     - role: "Production Stage Manager"
       name: "Arturo E Porazzi"
       person_id: "7435"
@@ -482,6 +500,9 @@ people:
     - role: "Casting"
       name: "Rachel Hoffman"
       person_id: "90846"
+    - role: "Dance Captain"
+      name: "Kevin Kern"
+      person_id: "63653"
     - role: "General Manager"
       name: "Alchemy Production Group LLC"
       person_id: "pbp-alchemyproductiongroupllc"
@@ -944,9 +965,11 @@ No guest appearances recorded.
 | Assistant Stage Manager | Laura Wilson |
 | Casting | Rachel Hoffman, Rachel Hoffman CSA, Telsey + Company |
 | Company Manager | Jim Brandeberry |
+| Dance Captain | Kevin Kern |
 | General Manager | Alchemy Production Group LLC, Carl Pasbjerg, Frank Scardino |
 | General Press Representative | The Hartman Group |
 | Marketing | AKA |
+| Music Preparation | Ryan Driscoll, Zach Redler |
 | Press Representative | Emily McGill, Michael Hartman, Wayne Wolfe |
 | Production Manager | Juniper Street Productions |
 | Production Stage Manager | Arturo E Porazzi |
@@ -955,8 +978,12 @@ No guest appearances recorded.
 | assistant stage manager | Laura Wilson |
 | casting | Rachel Hoffman CSA |
 | company manager | Jim Brandeberry |
+| dance captain | Kevin Kern |
 | general manager | Frank Scardino |
 | general press representative | The Hartman Group |
+| moving light programmer | Jason Marin |
+| music copyist | Ryan Driscoll |
+| musical coordinator | Michael Keller |
 | production manager | Juniper Street Productions |
 | production stage manager | Arturo E Porazzi |
 | stage manager | Gary Mickelson |
@@ -985,19 +1012,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Book | Austin Winsberg |
-| Dance Captain | Kevin Kern |
 | Music Coordinator | Michael Keller |
-| Music Preparation | Ryan Driscoll, Zach Redler |
 | Music Supervision | Dominick Amendum |
 | Music and Lyrics | Alan Zachary, Michael Weiner |
 | Originally co-produced by | ACT Theatre, The 5th Avenue Theatre |
 | Produced in Association with | Alhadeff Productions, Edward and Mimi Kirsch, Frank and Denise Phillips, Jeff and Julie Goldstein, John Yonover, Kevin and Lynn Foley, Land Line Productions, Laura Little Productions, Pat Halloran, Remmel T. Dickinson, ShadowCatcher Entertainment, Sheri Biller &amp; Les Biller, Steve &amp; Paula Reynolds, Tom and Connie Walsh, Tony Meola, Vijay and Sita Vashee, Yasuhiro Kawana |
 | Production Management | Juniper Street Productions |
 | Scenic and Media Design | David Gallo |
-| dance captain | Kevin Kern |
-| moving light programmer | Jason Marin |
-| music copyist | Ryan Driscoll |
-| musical coordinator | Michael Keller |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

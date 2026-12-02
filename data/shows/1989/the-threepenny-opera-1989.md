@@ -285,6 +285,9 @@ people:
     - role: "production stage manager"
       name: "Bob Borod"
       person_id: "11940"
+    - role: "technical supervisor"
+      name: "Jeremiah Harris Associates"
+      person_id: "54703"
     - role: "casting"
       name: "Johnson Liff  Zerman"
       person_id: "58989"
@@ -294,6 +297,12 @@ people:
     - role: "advertising"
       name: "LeDonne  Wilner"
       person_id: "65444"
+    - role: "dialect coach"
+      name: "Nadia Chigerovitch"
+      person_id: "83292"
+    - role: "production photographer"
+      name: "Nancy Ellison"
+      person_id: "83473"
     - role: "general manager"
       name: "Peter T Kulok"
       person_id: "89444"
@@ -548,10 +557,13 @@ No guest appearances recorded.
 | advertising | LeDonne  Wilner |
 | casting | Johnson Liff  Zerman |
 | company manager | Kathleen Lowe |
+| dialect coach | Nadia Chigerovitch |
 | general manager | Peter T Kulok |
 | general press representative | Shirley+Herz+Associates |
+| production photographer | Nancy Ellison |
 | production stage manager | Bob Borod |
 | stage manager | Artie Gaffin |
+| technical supervisor | Jeremiah Harris Associates |
 
 ## Orchestra
 
@@ -561,10 +573,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| dialect coach | Nadia Chigerovitch |
 | orchestra contractor | Michael Feldman |
-| production photographer | Nancy Ellison |
-| technical supervisor | Jeremiah Harris Associates |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | translation | Michael Feingold |
 

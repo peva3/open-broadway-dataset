@@ -367,6 +367,10 @@ people:
       name: "John Beal"
       person_id: "56869"
     - department: "writing"
+      role: "additional material"
+      name: "Roger Price"
+      person_id: "95448"
+    - department: "writing"
       role: "sketches"
       name: "Ronny Graham"
       person_id: "95883"
@@ -455,6 +459,9 @@ people:
     - role: "national press representative"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "assistant to mr. becher"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "production stage manager"
       name: "Arthur Barkow"
       person_id: "6840"
@@ -464,9 +471,24 @@ people:
     - role: "general manager"
       name: "Elias Goldin"
       person_id: "29311"
+    - role: "production supervisor"
+      name: "Leonard Sillman"
+      person_id: "66451"
+    - role: "assistant to mr. du bois"
+      name: "Mason Arvold"
+      person_id: "76426"
     - role: "stage manager"
       name: "Morty Halpern"
       person_id: "81961"
+    - role: "Assistant to Mr. du Bois"
+      name: "Mason Arvold"
+      person_id: "76426"
+    - role: "Assistant to Mr. Becher"
+      name: "Jocelyn"
+      person_id: "pbp-jocelyn"
+    - role: "Production Supervisor"
+      name: "Leonard Sillman"
+      person_id: "66451"
     - role: "Production Stage Manager"
       name: "Arthur Barkow"
       person_id: "6840"
@@ -706,14 +728,20 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Clark Ranger |
+| Assistant to Mr. Becher | Jocelyn |
+| Assistant to Mr. du Bois | Mason Arvold |
 | General Manager | Elias Goldin |
 | National Press Representative | Bill Doll & Company, Inc., Bill Doll &amp; Company, Inc. |
 | Production Stage Manager | Arthur Barkow |
+| Production Supervisor | Leonard Sillman |
 | Stage Manager | Mortimer V Halpern, Morty Halpern |
 | assistant stage manager | Clark Ranger |
+| assistant to mr. becher | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| assistant to mr. du bois | Mason Arvold |
 | general manager | Elias Goldin |
 | national press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Arthur Barkow |
+| production supervisor | Leonard Sillman |
 | stage manager | Morty Halpern |
 
 ## Orchestra
@@ -725,20 +753,13 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Additional text | Alan Melville, John Cleveland, Luther Davis, Paul Lynde, Peter DeVries, Roger Price |
-| Assistant to Mr. Becher | Jocelyn |
-| Assistant to Mr. du Bois | Mason Arvold |
 | Conception | John Murray Anderson |
 | Featured Songs | Arthur Siegel, Francis Lemarque, June Carroll, Michael Brown, Murray Grand, Ronny Graham, Sheldon Harnick |
 | Featured Songs with Lyrics | Alan Melville, Arthur Siegel, Elisse Boyd, Francis Lemarque, Herbert Farjeon, June Carroll, Michael Brown, Peter DeVries, Ronny Graham, Sheldon Harnick |
 | Orchestra Manager | Meyer Davis |
-| Production Supervisor | Leonard Sillman |
-| additional material | Roger Price |
-| assistant to mr. becher | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| assistant to mr. du bois | Mason Arvold |
 | concept | John Murray Anderson |
 | music | Arthur Siegel |
 | orchestra manager | Meyer Davis |
-| production supervisor | Leonard Sillman |
 | theatre operator | Magoro Operating Corporation |
 | theatre owner | The Shubert Organization |
 

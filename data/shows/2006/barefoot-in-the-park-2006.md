@@ -314,6 +314,9 @@ people:
       name: "Ed Frankel"
       person_id: "ibdbp-edfrankel"
   crew:
+    - role: "production photographer"
+      name: "Carol Rosegg"
+      person_id: "14815"
     - role: "company manager"
       name: "Cheryl Dennis"
       person_id: "17497"
@@ -335,6 +338,9 @@ people:
     - role: "advertising"
       name: "Inc. Spotco"
       person_id: "97728"
+    - role: "production assistant"
+      name: "Sara S Sahin"
+      person_id: "98659"
     - role: "production manager"
       name: "Showman Fabricators"
       person_id: "100000"
@@ -671,7 +677,9 @@ No music credits recorded.
 | company manager | Cheryl Dennis |
 | general manager | Roy Gabay |
 | marketing | Margery Singer |
+| production assistant | Sara S Sahin |
 | production manager | Showman Fabricators |
+| production photographer | Carol Rosegg |
 | production stage manager | Valerie A Peterson |
 | props coordinator | Kathy Fabian |
 | stage manager | Neil Krasnow |
@@ -687,8 +695,6 @@ No orchestra credits recorded.
 | Photographer | Carol Rosegg |
 | Produced in Association with | Paramount Pictures Corporation |
 | Set Design | Derek McLane |
-| production assistant | Sara S Sahin |
-| production photographer | Carol Rosegg |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

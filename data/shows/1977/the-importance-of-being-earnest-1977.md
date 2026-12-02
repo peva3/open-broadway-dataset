@@ -226,6 +226,9 @@ people:
     - role: "advertising"
       name: "Cathy Perry"
       person_id: "15525"
+    - role: "assistant to ann roth"
+      name: "Clifford Capone"
+      person_id: "19063"
     - role: "circle in the square press representative"
       name: "David Roggensack"
       person_id: "22206"
@@ -235,6 +238,9 @@ people:
     - role: "casting"
       name: "Lynn Kressel"
       person_id: "70446"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
     - role: "circle in the square general press representative"
       name: "Merle Debuskey"
       person_id: "78261"
@@ -468,11 +474,13 @@ No music credits recorded.
 | Production Stage Manager | Randall Brooks |
 | Stage Manager | James Bernardi |
 | advertising | Cathy Perry |
+| assistant to ann roth | Clifford Capone |
 | associate company manager | Alan C Wasser |
 | casting | Lynn Kressel |
 | circle in the square general press representative | Merle Debuskey |
 | circle in the square press representative | David Roggensack |
 | company manager | William Conn |
+| production photographer | Martha Swope |
 | production stage manager | Randall Brooks |
 | stage manager | James Bernardi |
 
@@ -485,8 +493,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Photographer | Martha Swope |
-| assistant to ann roth | Clifford Capone |
-| production photographer | Martha Swope |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

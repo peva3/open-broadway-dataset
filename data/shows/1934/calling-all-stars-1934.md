@@ -934,7 +934,10 @@ people:
     - role: "Producer"
       name: "Lew Brown"
       person_id: "66922"
-  crew: []
+  crew:
+    - role: "Production Supervisor"
+      name: "Lew Brown"
+      person_id: "66922"
   orchestra:
     - instrument: "At the Piano"
       performer: "Robert Lindholm"
@@ -984,7 +987,6 @@ flags:
 gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -1199,7 +1201,9 @@ No guest appearances recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Supervisor | Lew Brown |
 
 ## Orchestra
 
@@ -1213,7 +1217,6 @@ No stage crew credits recorded.
 | --- | --- |
 | Lyrics | Lew Brown |
 | Music | Harry Akst |
-| Production Supervisor | Lew Brown |
 
 ## Box Office
 
@@ -1235,7 +1238,6 @@ No plot summary recorded.
 
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.

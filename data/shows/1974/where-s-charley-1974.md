@@ -240,6 +240,10 @@ people:
       role: "Music Director"
       name: "Thomas Pierson"
       person_id: "104705"
+    - department: "music"
+      role: "Music Arrangements"
+      name: "Thomas Pierson"
+      person_id: "104705"
     - department: "writing"
       role: "source material (based on play)"
       name: "Brandon Thomas"
@@ -308,18 +312,33 @@ people:
       name: "Circle in the Square"
       person_id: "pbp-circleinthesquare"
   crew:
+    - role: "production associate"
+      name: "EJ Oshins"
+      person_id: "26292"
+    - role: "music contractor"
+      name: "Earl Shindell"
+      person_id: "26439"
     - role: "stage manager"
       name: "James Bernardi"
       person_id: "51218"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
     - role: "production stage manager"
       name: "Randall Brooks"
       person_id: "91286"
+    - role: "assistant to mr. skelton"
+      name: "Shirley Prendergast"
+      person_id: "99946"
     - role: "press representative"
       name: "Susan L Schulman"
       person_id: "102126"
     - role: "company manager"
       name: "William Conn"
       person_id: "110412"
+    - role: "Assistant to Mr. Skelton"
+      name: "Shirley Prendergast"
+      person_id: "99946"
     - role: "Stage Manager"
       name: "Randall Brooks"
       person_id: "91286"
@@ -663,6 +682,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Music Arrangements | Thomas Pierson |
 | Music Director | Thomas Pierson |
 | lyricist | Frank Loesser |
 | musical director | Tom Pierson |
@@ -701,11 +721,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Mr. Skelton | Shirley Prendergast |
 | Company Manager | William Conn |
 | Press Representative | Susan L Schulman |
 | Stage Manager | James Bernardi, Randall Brooks |
+| assistant to mr. skelton | Shirley Prendergast |
 | company manager | William Conn |
+| music contractor | Earl Shindell |
 | press representative | Susan L Schulman |
+| production associate | EJ Oshins |
+| production photographer | Martha Swope |
 | production stage manager | Randall Brooks |
 | stage manager | James Bernardi |
 
@@ -727,19 +752,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant to Mr. Skelton | Shirley Prendergast |
 | Book | George Abbott |
 | From the play "Charley's Aunt" | Brandon Thomas |
 | Lyrics | Frank Loesser |
 | Music | Frank Loesser |
-| Music Arrangements | Thomas Pierson |
 | Musical Contractor | Earl Shindell |
 | Photographer | Martha Swope |
 | Production Crew | EJ Oshins |
-| assistant to mr. skelton | Shirley Prendergast |
-| music contractor | Earl Shindell |
-| production associate | EJ Oshins |
-| production photographer | Martha Swope |
 
 ## Box Office
 

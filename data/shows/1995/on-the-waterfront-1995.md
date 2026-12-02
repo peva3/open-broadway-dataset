@@ -484,6 +484,9 @@ people:
     - role: "general manager"
       name: "Charlotte W Wilcox"
       person_id: "17391"
+    - role: "technical supervisor"
+      name: "Christopher C Smith"
+      person_id: "18031"
     - role: "stage manager"
       name: "Debora F Porazzi"
       person_id: "22654"
@@ -493,6 +496,9 @@ people:
     - role: "casting"
       name: "Jay Binder"
       person_id: "53242"
+    - role: "production supervisor"
+      name: "Maureen F Gibson"
+      person_id: "77067"
     - role: "company manager"
       name: "Mitchell Weiss"
       person_id: "81215"
@@ -502,6 +508,15 @@ people:
     - role: "associate general manager"
       name: "Susan Sampliner"
       person_id: "102179"
+    - role: "musical coordinator"
+      name: "William Meade"
+      person_id: "111167"
+    - role: "Musical Coordinator"
+      name: "William Meade"
+      person_id: "111167"
+    - role: "Production Supervisor"
+      name: "Maureen F Gibson"
+      person_id: "77067"
     - role: "Production Stage Manager"
       name: "Franklin Keysar"
       person_id: "36179"
@@ -511,6 +526,9 @@ people:
     - role: "Stage Manager"
       name: "Debora F Porazzi"
       person_id: "22654"
+    - role: "Technical Supervisor"
+      name: "Christopher C Smith"
+      person_id: "18031"
     - role: "Casting"
       name: "Jay Binder"
       person_id: "53242"
@@ -738,18 +756,24 @@ No guest appearances recorded.
 | Casting | Jay Binder |
 | Company Manager | Mitchell Weiss |
 | General Manager | Charlotte W Wilcox |
+| Musical Coordinator | William Meade |
 | Press Representative | Peter Cromarty |
 | Production Stage Manager | Franklin Keysar |
+| Production Supervisor | Maureen F Gibson |
 | Stage Manager | David Hyslop, Debora F Porazzi |
+| Technical Supervisor | Christopher C Smith |
 | advertising | Russek Advertising |
 | associate general manager | Susan Sampliner |
 | casting | Jay Binder |
 | company manager | Mitchell Weiss |
 | general manager | Charlotte W Wilcox |
+| musical coordinator | William Meade |
 | national press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press assistant | Bill Klemm |
 | production stage manager | Franklin Keysar |
+| production supervisor | Maureen F Gibson |
 | stage manager | Debora F Porazzi |
+| technical supervisor | Christopher C Smith |
 
 ## Orchestra
 
@@ -760,13 +784,7 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | In Association with | Alan Schuster, Fred H. Krones, Hugh Hayes |
-| Musical Coordinator | William Meade |
-| Production Supervisor | Maureen F Gibson |
 | Stunt and Fight Coordinator | Michael Giansanti |
-| Technical Supervisor | Christopher C Smith |
-| musical coordinator | William Meade |
-| production supervisor | Maureen F Gibson |
-| technical supervisor | Christopher C Smith |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

@@ -365,7 +365,8 @@ def _producers(
 ) -> list[dict]:
     result = []
     for role, person_id in other.get("production", []):
-        if "producer" in role.lower():
+        lowered = role.lower()
+        if "producer" in lowered or "presenter" in lowered:
             result.append(
                 {
                     "role": role,

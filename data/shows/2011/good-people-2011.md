@@ -332,6 +332,9 @@ people:
     - role: "general press representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
+    - role: "dialect coach"
+      name: "Charlotte Fleck"
+      person_id: "17304"
     - role: "casting"
       name: "David Caparelliotis"
       person_id: "21599"
@@ -341,6 +344,9 @@ people:
     - role: "general manager"
       name: "Florie Seery"
       person_id: "34349"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "production stage manager"
       name: "Roy Harris"
       person_id: "96547"
@@ -362,6 +368,9 @@ people:
     - role: "Casting"
       name: "David Caparelliotis"
       person_id: "21599"
+    - role: "Dialect Coach"
+      name: "Charlotte Fleck"
+      person_id: "17304"
     - role: "MTC General Manager"
       name: "Florie Seery"
       person_id: "34349"
@@ -838,6 +847,7 @@ No music credits recorded.
 | Advertising | SPOTCo, Inc., SpotCo |
 | Casting | David Caparelliotis, Melcap Casting |
 | Company Manager | Seth Shepsle |
+| Dialect Coach | Charlotte Fleck |
 | General Press Representative | Aperture Public Relations, Boneau  Bryan Brown |
 | MTC General Manager | Florie Seery |
 | Press Associate | Christine Olver |
@@ -847,8 +857,10 @@ No music credits recorded.
 | advertising | Inc. Spotco |
 | casting | David Caparelliotis |
 | company manager | Seth Shepsle |
+| dialect coach | Charlotte Fleck |
 | general manager | Florie Seery |
 | general press representative | Boneau  Bryan Brown |
+| production photographer | Joan Marcus |
 | production stage manager | Roy Harris |
 | stage manager | Denise Yaney |
 
@@ -860,10 +872,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Dialect Coach | Charlotte Fleck |
 | Photographer | Joan Marcus |
-| dialect coach | Charlotte Fleck |
-| production photographer | Joan Marcus |
 
 ## Box Office
 

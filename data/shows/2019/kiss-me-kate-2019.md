@@ -456,6 +456,10 @@ people:
       name: "Paul Gemignani"
       person_id: "87628"
     - department: "writing"
+      role: "additional material"
+      name: "Amanda Green"
+      person_id: "4179"
+    - department: "writing"
       role: "bookwriter"
       name: "Sam Spewack"
       person_id: "98206"
@@ -463,6 +467,10 @@ people:
       role: "source material (based on play)"
       name: "William Shakespeare"
       person_id: "111483"
+    - department: "writing"
+      role: "Additional Material"
+      name: "Amanda Green"
+      person_id: "4179"
     - department: "writing"
       role: "Book Writer"
       name: "Sam Spewack"
@@ -688,12 +696,21 @@ people:
       name: "Sydney Beers"
       person_id: "102516"
   crew:
+    - role: "Music Copyist"
+      name: "Katharine Edmonds"
+      person_id: "62160"
+    - role: "Music Copyist"
+      name: "Emily Grishman Music Preparation"
+      person_id: "30709"
     - role: "Casting"
       name: "Jim Carnahan"
       person_id: "55454"
     - role: "Casting"
       name: "Stephen Kopel"
       person_id: "101315"
+    - role: "Dance Captain"
+      name: "Erica Mansfield"
+      person_id: "31305"
     - role: "Production Stage Manager"
       name: "Jeffrey Rodriguez"
       person_id: "pbp-jeffreyrodriguez"
@@ -703,6 +720,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Pamela Remler"
       person_id: "86677"
+    - role: "Fight Captain"
+      name: "Preston Truman Boyd"
+      person_id: "90393"
     - role: "Company Manager"
       name: "Penelope Daulton"
       person_id: "88750"
@@ -1503,8 +1523,11 @@ No guest appearances recorded.
 | Assistant Stage Manager | Pamela Remler |
 | Casting | Jim Carnahan, Jim Carnahan C.S.A., Stephen Kopel, Stephen Kopel C.S.A. |
 | Company Manager | Penelope Daulton |
+| Dance Captain | Erica Mansfield |
+| Fight Captain | Preston Truman Boyd |
 | General Manager, Roundabout Theatre Company | Sydney Beers |
 | General Press Representative | Polk &amp; Co. |
+| Music Copyist | Emily Grishman Music Preparation, Katharine Edmonds |
 | Press Representative | Jeffrey Fauver, Jessica Johnson, Maral Chouljian, Matt Polk, Polk  Co |
 | Production Stage Manager | Jeffrey Rodriguez |
 | Stage Manager | Larry Smiglewski |
@@ -1544,15 +1567,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Additional Material | Amanda Green |
 | Book | Bella Spewack, Sam Spewack |
 | Chief Administrative Officer, Roundabout Theatre Company | Steve Dow |
 | Dance Arrangements | David Chase |
-| Dance Captain | Erica Mansfield |
-| Fight Captain | Preston Truman Boyd |
-| Music Copyist | Emily Grishman Music Preparation, Katharine Edmonds |
 | Music and Lyrics | Cole Porter |
-| additional material | Amanda Green |
 | costumes | Jeff Mahshie |
 | dance arrangments | David Chase |
 | lighting | Donald Holder |

@@ -404,12 +404,18 @@ people:
     - role: "marketing"
       name: "The Karpel Group"
       person_id: "103808"
+    - role: "technical supervisor"
+      name: "Unitech"
+      person_id: "106378"
     - role: "Production Stage Manager"
       name: "James Harker"
       person_id: "51619"
     - role: "Stage Manager"
       name: "Heather Cousens"
       person_id: "44851"
+    - role: "Technical Supervisor"
+      name: "Unitech II, Corp"
+      person_id: "pbp-unitechiicorp"
     - role: "Casting"
       name: "Jay Binder"
       person_id: "53242"
@@ -684,6 +690,7 @@ No music credits recorded.
 | Press Representative | Adrian Bryan Brown, Amy Jacobs, Boneau  Bryan Brown, Susanne Tighe |
 | Production Stage Manager | James Harker |
 | Stage Manager | Heather Cousens |
+| Technical Supervisor | Unitech II, Corp |
 | casting | Jay Binder |
 | company manager | Mary Miller |
 | general manager | Robert C Strickstein |
@@ -692,6 +699,7 @@ No music credits recorded.
 | press representative | Boneau  Bryan Brown |
 | production stage manager | James Harker |
 | stage manager | Heather Cousens |
+| technical supervisor | Unitech |
 
 ## Orchestra
 
@@ -702,8 +710,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Photographer | Joan Marcus |
-| Technical Supervisor | Unitech II, Corp |
-| technical supervisor | Unitech |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

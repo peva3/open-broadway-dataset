@@ -212,6 +212,9 @@ people:
     - role: "general manager"
       name: "Ben Rosenberg"
       person_id: "9282"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
     - role: "company manager"
       name: "Martin Cohen"
       person_id: "75233"
@@ -416,6 +419,7 @@ No music credits recorded.
 | company manager | Martin Cohen |
 | general manager | Ben Rosenberg |
 | general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| production photographer | Martha Swope |
 | stage manager | Wayne Carson |
 
 ## Orchestra
@@ -428,7 +432,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Photographer | Martha Swope |
 | Produced in association with | Thornhill Productions Inc |
-| production photographer | Martha Swope |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

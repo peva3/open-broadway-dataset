@@ -372,6 +372,9 @@ people:
     - role: "stage manager"
       name: "Roger Johnson Jr."
       person_id: "95402"
+    - role: "production photographer"
+      name: "Wallace Litwin"
+      person_id: "108837"
     - role: "production stage manager"
       name: "William Dodds"
       person_id: "110504"
@@ -661,6 +664,7 @@ No guest appearances recorded.
 | general manager | Carl Fisher |
 | general press representative | Lee Solters |
 | press representative | Mel Kopp |
+| production photographer | Wallace Litwin |
 | production stage manager | William Dodds |
 | stage manager | Roger Johnson Jr. |
 
@@ -673,7 +677,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Photographer | Wallace Litwin |
-| production photographer | Wallace Litwin |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

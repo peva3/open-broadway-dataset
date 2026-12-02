@@ -248,6 +248,15 @@ people:
     - role: "press representative"
       name: "Alana Karpoff"
       person_id: "1973"
+    - role: "production photographer"
+      name: "Brigitte Lacombe"
+      person_id: "13003"
+    - role: "dialect coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
+    - role: "technical supervisor"
+      name: "Hudson Theatrical Associates"
+      person_id: "47629"
     - role: "stage manager"
       name: "Jillian M Oliver"
       person_id: "55426"
@@ -281,6 +290,9 @@ people:
     - role: "Casting"
       name: "Telsey + Company"
       person_id: "103384"
+    - role: "Dialect Coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
     - role: "General Manager"
       name: "RichardsCliman Inc"
       person_id: "93289"
@@ -525,6 +537,7 @@ No music credits recorded.
 | Advertising | Serino Coyne |
 | Casting | Telsey + Company |
 | Company Manager | Mary Miller |
+| Dialect Coach | Deborah Hecht |
 | General Manager | RichardsCliman Inc |
 | General Press Representative | Jeffrey Richards Associates |
 | Interactive Marketing Agency | Situation Interactive |
@@ -535,12 +548,15 @@ No music credits recorded.
 | advertising | Inc. Serino Coyne |
 | casting | Telsey + Company |
 | company manager | Mary Miller |
+| dialect coach | Deborah Hecht |
 | general manager | Inc. Richards / Climan |
 | general manager richards / climan, inc. | Tamar Climan |
 | interactive marketing | Situation Marketing |
 | press representative | Alana Karpoff |
+| production photographer | Brigitte Lacombe |
 | production stage manager | Matthew Silver |
 | stage manager | Jillian M Oliver |
+| technical supervisor | Hudson Theatrical Associates |
 
 ## Orchestra
 
@@ -550,14 +566,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Dialect Coach | Deborah Hecht |
 | Original Music | Obadiah Eaves |
 | Photographer | Carol Rosegg |
 | Technical Supervision | Hudson Theatrical Associates, Neil A Mazzella |
 | World Premiere Presented in February 1977 by | The Goodman Theatre |
-| dialect coach | Deborah Hecht |
-| production photographer | Brigitte Lacombe |
-| technical supervisor | Hudson Theatrical Associates |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

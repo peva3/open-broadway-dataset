@@ -168,6 +168,9 @@ people:
       name: "Roundabout Theatre Company"
       person_id: "96436"
   crew:
+    - role: "dialect coach"
+      name: "Elizabeth Smith"
+      person_id: "29754"
     - role: "roundabout general manager"
       name: "Ellen Richard"
       person_id: "29995"
@@ -192,6 +195,9 @@ people:
     - role: "Casting"
       name: "McCorkleCole Casting"
       person_id: "77910"
+    - role: "Dialect Coach"
+      name: "Elizabeth Smith"
+      person_id: "29754"
     - role: "Roundabout General Manager"
       name: "Ellen Richard"
       person_id: "29995"
@@ -399,11 +405,13 @@ No music credits recorded.
 | --- | --- |
 | Advertising | Grey Entertainment, Inc. |
 | Casting | McCorkleCole Casting |
+| Dialect Coach | Elizabeth Smith |
 | Production Stage Manager | Kathy J Faul |
 | Roundabout General Manager | Ellen Richard |
 | Stage Manager | Matthew T Mundinger |
 | advertising | Grey Entertainment & Media |
 | casting | McCorkleCole Casting |
+| dialect coach | Elizabeth Smith |
 | production stage manager | Kathy J Faul |
 | roundabout general manager | Ellen Richard |
 | stage manager | Matthew T Mundinger |
@@ -416,9 +424,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Dialect Coach | Elizabeth Smith |
 | Fight Direction | David S Leong |
-| dialect coach | Elizabeth Smith |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

@@ -374,6 +374,9 @@ people:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "technical supervisor"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "production stage manager"
       name: "Arthur Gaffin"
       person_id: "7008"
@@ -389,12 +392,21 @@ people:
     - role: "company manager"
       name: "Elie Landau"
       person_id: "29318"
+    - role: "dialect coach"
+      name: "Elizabeth A Smith"
+      person_id: "29475"
     - role: "associate company manager"
       name: "Heidi Neven"
       person_id: "44931"
     - role: "casting"
       name: "Ilene Starger"
       person_id: "48133"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
+    - role: "assistant to mr. aukin"
+      name: "Kelly McGrath"
+      person_id: "63099"
     - role: "advertising"
       name: "Inc. Serino Coyne"
       person_id: "99323"
@@ -407,9 +419,15 @@ people:
     - role: "Stage Manager"
       name: "David Sugarman"
       person_id: "22327"
+    - role: "Technical Supervisor"
+      name: "Tech Production Services, Inc."
+      person_id: "pbp-techproductionservicesinc"
     - role: "Casting"
       name: "Ilene Starger"
       person_id: "48133"
+    - role: "Dialect Coach"
+      name: "Elizabeth Smith"
+      person_id: "29754"
     - role: "General Manager"
       name: "101 Productions, Ltd."
       person_id: "pbp-101productionsltd"
@@ -775,21 +793,27 @@ No guest appearances recorded.
 | Associate General Manager | David Auster |
 | Casting | Ilene Starger, Ilene Starger C.S.A. |
 | Company Manager | Elie Landau |
+| Dialect Coach | Elizabeth Smith |
 | General Manager | 101 Productions, Ltd. |
 | General Press Representative | Aperture Public Relations |
 | Press Representative | Adrian Bryan Brown, Adriana Douzos, Boneau  Bryan Brown, Susanne Tighe |
 | Production Stage Manager | Arthur Gaffin |
 | Stage Manager | David Sugarman |
+| Technical Supervisor | Tech Production Services, Inc. |
 | advertising | Inc. Serino Coyne |
 | assistant company manager | Stuart Levy |
+| assistant to mr. aukin | Kelly McGrath |
 | associate company manager | Heidi Neven |
 | associate general manager | David Auster |
 | casting | Ilene Starger |
 | company manager | Elie Landau |
+| dialect coach | Elizabeth A Smith |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press representative | Boneau  Bryan Brown |
+| production photographer | Joan Marcus |
 | production stage manager | Arthur Gaffin |
 | stage manager | David Sugarman |
+| technical supervisor | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Orchestra
 
@@ -800,15 +824,9 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Drector | Barbara Rubin |
-| Dialect Coach | Elizabeth Smith |
 | In Association with | Boston Court Theatre, Daniel H. Cohen, Eileen T'Kaye, Helen Ward, Hot Springs Ventures, Inc., June Curtis |
 | Original Music | Philip Glass |
 | Photographer | Joan Marcus |
-| Technical Supervisor | Tech Production Services, Inc. |
-| assistant to mr. aukin | Kelly McGrath |
-| dialect coach | Elizabeth A Smith |
-| production photographer | Joan Marcus |
-| technical supervisor | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

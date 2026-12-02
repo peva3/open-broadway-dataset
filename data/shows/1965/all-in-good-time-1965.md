@@ -219,6 +219,9 @@ people:
     - role: "stage manager"
       name: "Walter Plinge"
       person_id: "109260"
+    - role: "Lighting and American Production Supervisor"
+      name: "Tharon Musser"
+      person_id: "103653"
     - role: "Production Stage Manager"
       name: "Marnel Sumner"
       person_id: "74908"
@@ -421,6 +424,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Lighting and American Production Supervisor | Tharon Musser |
 | Press Representative | Irvin Dorfman, Nat Dorfman, Nat N Dorfman |
 | Production Stage Manager | Marnel Sumner |
 | Stage Manager | Walter Plinge |
@@ -436,7 +440,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Lighting and American Production Supervisor | Tharon Musser |
 | Produced In Association With | John Boulting, Roy Boulting |
 
 ## Box Office

@@ -902,6 +902,18 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Marjorie Taylor, Grandma Taylor"
+      performer: "Charlotte Howard"
+      person_id: "17317"
+      covers: null
+      start: null
+      end: null
+    - character: "Dot"
+      performer: "Davidia Stewart"
+      person_id: "pbp-davidiastewart"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -941,8 +953,24 @@ people:
       role: "Director Of Choral Speech"
       name: "Josephine Callan"
       person_id: "pbp-josephinecallan"
+    - department: "music"
+      role: "Composer"
+      name: "Richard Rodgers"
+      person_id: "93093"
+    - department: "music"
+      role: "Lyricist"
+      name: "Oscar Hammerstein II"
+      person_id: "86224"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Russell Bennett"
+      person_id: "96925"
     - department: "writing"
       role: "bookwriter"
+      name: "Oscar Hammerstein II"
+      person_id: "86224"
+    - department: "writing"
+      role: "Book Writer"
       name: "Oscar Hammerstein II"
       person_id: "86224"
     - department: "direction"
@@ -1001,6 +1029,18 @@ people:
       role: "Assistant Designer to Mrs. Ballard"
       name: "Ellen Freeman"
       person_id: "29928"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Lucinda Ballard"
+      person_id: "69975"
   producers:
     - role: "producer"
       name: "Guild"
@@ -1009,6 +1049,9 @@ people:
       name: "The Theatre Guild"
       person_id: "pbp-thetheatreguild"
   crew:
+    - role: "assistant to miss de mille"
+      name: "Dania Krupska"
+      person_id: "20848"
     - role: "assistant stage manager"
       name: "Glenn Scandur"
       person_id: "40994"
@@ -1024,9 +1067,27 @@ people:
     - role: "press representative"
       name: "Joseph Heidt"
       person_id: "59664"
+    - role: "production supervisor"
+      name: "Lawrence Langner"
+      person_id: "65337"
+    - role: "assistant to mr. rodgers"
+      name: "Margot Hopkins"
+      person_id: "72880"
     - role: "company manager"
       name: "Peter Davis"
       person_id: "89097"
+    - role: "music contractor"
+      name: "Sol Gusikoff"
+      person_id: "100468"
+    - role: "Music Contractor"
+      name: "Sol Gusikoff"
+      person_id: "100468"
+    - role: "Production Supervisor"
+      name: "Lawrence Langner"
+      person_id: "65337"
+    - role: "Production Supervisor"
+      name: "Theresa Helburn"
+      person_id: "104241"
     - role: "Production Manager"
       name: "Jerome Whyte"
       person_id: "90515"
@@ -1354,6 +1415,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Buckley; Coach | Robert Byrn | Understudy/Swing |
 | Charlie Townsend | Robert Reeves | Understudy/Swing |
 | Dot | Christina Lind | Understudy/Swing |
+| Dot | Davidia Stewart | Understudy/Swing |
 | Dr. Bigby Denby; Minister | Blake Ritter | Understudy/Swing |
 | Dr. Joseph Taylor | Wilson Smith | Understudy/Swing |
 | Emily; Grandma Taylor; Marjorie Taylor | Julie Humphries | Understudy/Swing |
@@ -1363,6 +1425,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Hazel | Ruth Ostrander | Understudy/Swing |
 | Jennie Brinker | Katrina Van Oss | Understudy/Swing |
 | Joseph Taylor, Jr. | James Jewell | Understudy/Swing |
+| Marjorie Taylor, Grandma Taylor | Charlotte Howard | Understudy/Swing |
 | Ned Brinker | David Collyer | Understudy/Swing |
 | Philosophy Professor | Ralph Patterson | Understudy/Swing |
 
@@ -1382,9 +1445,12 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choral Director | Crane Calder |
+| Composer | Richard Rodgers |
 | Conductor | Salvatore Dell'Isola |
 | Director Of Choral Speech | Josephine Callan |
+| Lyricist | Oscar Hammerstein II |
 | Musical Director | Salvatore Dell'Isola |
+| Orchestrator | Russell Bennett |
 | choral director | Crane Calder |
 | composer | Richard Rodgers |
 | dance music arranger | Trudi Rittman |
@@ -1409,8 +1475,11 @@ No guest appearances recorded.
 | Assistant Designer to Mr. Mielziner | Arthur Ross, John Harvey |
 | Assistant Designer to Mrs. Ballard | Ellen Freeman |
 | Costume Design | Lucinda Ballard |
+| Costume Designer | Lucinda Ballard |
 | Lighting Design | Jo Mielziner |
+| Lighting Designer | Jo Mielziner |
 | Scenic Design | Jo Mielziner |
+| Scenic Designer | Jo Mielziner |
 | costume designer | Lucinda Ballard |
 | lighting designer | Jo Mielziner |
 
@@ -1429,14 +1498,20 @@ No guest appearances recorded.
 | Assistant Stage Manager | Glenn Scandur |
 | Casting | John Fearnley |
 | Company Manager | Peter Davis |
+| Music Contractor | Sol Gusikoff |
 | Press Representative | Joseph Heidt |
 | Production Manager | Jerome Whyte |
+| Production Supervisor | Lawrence Langner, Theresa Helburn |
 | Stage Manager | Herman Kantor, Robert Calley |
 | assistant stage manager | Glenn Scandur |
+| assistant to miss de mille | Dania Krupska |
+| assistant to mr. rodgers | Margot Hopkins |
 | casting | John Fearnley |
 | company manager | Peter Davis |
+| music contractor | Sol Gusikoff |
 | press representative | Joseph Heidt |
 | production manager | Jerome Whyte |
+| production supervisor | Lawrence Langner |
 | stage manager | Herman Kantor |
 
 ## Orchestra
@@ -1450,12 +1525,6 @@ No orchestra credits recorded.
 | Book | Oscar Hammerstein II |
 | Lyrics | Oscar Hammerstein II |
 | Music | Richard Rodgers |
-| Music Contractor | Sol Gusikoff |
-| Production Supervisor | Lawrence Langner, Theresa Helburn |
-| assistant to miss de mille | Dania Krupska |
-| assistant to mr. rodgers | Margot Hopkins |
-| music contractor | Sol Gusikoff |
-| production supervisor | Lawrence Langner |
 | theatre operator | Magoro Operating Corporation |
 | theatre owner / operator | The Shubert Organization |
 
@@ -1507,4 +1576,5 @@ Joe accepts the job, and sadly leaves his father.  He soon finds himself ministe
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Allegro (musical)](https://en.wikipedia.org/wiki/Allegro_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/allegro-majestic-theatre-vault-0000007857): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/allegro-1787): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.

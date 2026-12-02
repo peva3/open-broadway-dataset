@@ -121,6 +121,10 @@ people:
       name: "Theresa Rebeck"
       person_id: "104260"
     - department: "writing"
+      role: "Research Dramaturg"
+      name: "Ilana M. Brownstein"
+      person_id: "pbp-ilanambrownstein"
+    - department: "writing"
       role: "Writer"
       name: "Theresa Rebeck"
       person_id: "104260"
@@ -329,6 +333,9 @@ people:
     - role: "press associate"
       name: "Aaron Meier"
       person_id: "491"
+    - role: "production supervisor"
+      name: "Bridget Markov"
+      person_id: "12987"
     - role: "production stage manager"
       name: "Charles Means"
       person_id: "16737"
@@ -350,9 +357,15 @@ people:
     - role: "company manager"
       name: "Seth Shepsle"
       person_id: "99347"
+    - role: "Assistant to Mr. Gallo"
+      name: "Travis Sawyer"
+      person_id: "pbp-travissawyer"
     - role: "Production Manager"
       name: "Kurt Gardner"
       person_id: "64216"
+    - role: "Production Supervisor"
+      name: "Bridget Markov"
+      person_id: "12987"
     - role: "Production Stage Manager"
       name: "Charles Means"
       person_id: "16737"
@@ -389,6 +402,12 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
+    - role: "Production Photographer"
+      name: "Bruce Glikas"
+      person_id: "pbp-bruceglikas"
     - role: "MTC General Manager"
       name: "Florie Seery"
       person_id: "34349"
@@ -657,6 +676,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | SpotCo |
+| Assistant to Mr. Gallo | Travis Sawyer |
 | Casting | David Caparelliotis |
 | Company Manager | Seth Shepsle |
 | General Manager | Florie Seery |
@@ -664,7 +684,9 @@ No guest appearances recorded.
 | MTC General Manager | Florie Seery |
 | Press Representative | Aaron Meier, Boneau  Bryan Brown, Chris Boneau, Christine Olver, Heath Schwartz, Steven Padla |
 | Production Manager | Kurt Gardner |
+| Production Photographer | Bruce Glikas, Joan Marcus |
 | Production Stage Manager | Charles Means |
+| Production Supervisor | Bridget Markov |
 | Stage Manager | Elizabeth Moloney |
 | casting | David Caparelliotis |
 | company manager | Seth Shepsle |
@@ -673,6 +695,7 @@ No guest appearances recorded.
 | press representative | Heath Schwartz |
 | production manager | Kurt Gardner |
 | production stage manager | Charles Means |
+| production supervisor | Bridget Markov |
 | stage manager | Elizabeth Moloney |
 
 ## Orchestra
@@ -683,13 +706,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant to Mr. Gallo | Travis Sawyer |
 | Fight Direction | Rick Sordelet |
 | Original Music | David Van+Tieghem |
-| Production Photographer | Bruce Glikas, Joan Marcus |
-| Production Supervisor | Bridget Markov |
-| Research Dramaturg | Ilana M. Brownstein |
-| production supervisor | Bridget Markov |
 
 ## Box Office
 

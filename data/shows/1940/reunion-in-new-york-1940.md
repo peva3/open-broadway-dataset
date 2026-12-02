@@ -323,7 +323,19 @@ people:
     - role: "Producer"
       name: "The American Viennese Group, Inc."
       person_id: "pbp-theamericanviennesegroupinc"
-  crew: []
+  crew:
+    - role: "production supervisor"
+      name: "Ezra Stone"
+      person_id: "33123"
+    - role: "Production Supervisor"
+      name: "Ezra Stone"
+      person_id: "99419"
+    - role: "Production Supervisor"
+      name: "Marc Daniels"
+      person_id: "71993"
+    - role: "Vocal Coach"
+      name: "Arthur Lessac"
+      person_id: "pbp-arthurlessac"
   orchestra:
     - instrument: "violin"
       performer: "Bert Silving"
@@ -390,7 +402,6 @@ flags:
 gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -508,7 +519,11 @@ No guest appearances recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Supervisor | Ezra Stone, Marc Daniels |
+| Vocal Coach | Arthur Lessac |
+| production supervisor | Ezra Stone |
 
 ## Orchestra
 
@@ -531,9 +546,6 @@ No stage crew credits recorded.
 | Lyrics for "Stars in Your Eyes" | Dorothy Fields |
 | Music | André Singer, Werner Michel |
 | Music for "Stars in Your Eyes" | Fritz Kreisler |
-| Production Supervisor | Ezra Stone, Marc Daniels |
-| Vocal Coach | Arthur Lessac |
-| production supervisor | Ezra Stone |
 
 ## Box Office
 
@@ -555,7 +567,6 @@ No plot summary recorded.
 
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.

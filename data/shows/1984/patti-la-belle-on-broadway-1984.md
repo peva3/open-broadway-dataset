@@ -114,6 +114,9 @@ people:
     - role: "general press representative"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "music contractor"
+      name: "Earl Shendell"
+      person_id: "26438"
     - role: "production manager"
       name: "Marc Silag"
       person_id: "72058"
@@ -279,6 +282,7 @@ No guest appearances recorded.
 | advertising | Tract Advertising |
 | company manager | Peter H Russell |
 | general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| music contractor | Earl Shendell |
 | production manager | Marc Silag |
 
 ## Orchestra
@@ -292,7 +296,6 @@ No orchestra credits recorded.
 | Conception | James "Budd" Ellison, Patti LaBelle |
 | Miss La Belle's Costumes | Larry Le Gaspi |
 | Tour Manager | H.F. "Ted" Cammann |
-| music contractor | Earl Shendell |
 | public relations | Burnham Callaghan Associates |
 | theatre owner / operator | Gerard Oestreicher |
 

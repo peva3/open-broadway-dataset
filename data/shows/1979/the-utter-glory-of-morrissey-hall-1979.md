@@ -493,6 +493,9 @@ people:
     - role: "general manager"
       name: "Jack Schlissel"
       person_id: "50635"
+    - role: "dialect coach"
+      name: "Joan White"
+      person_id: "56062"
     - role: "advertising"
       name: "Jon Wilner"
       person_id: "59077"
@@ -514,6 +517,9 @@ people:
     - role: "Casting"
       name: "Elizabeth R Woodman"
       person_id: "29720"
+    - role: "Dialect Coach"
+      name: "Joan White"
+      person_id: "56062"
     - role: "General Manager"
       name: "Jack Schlissel"
       person_id: "50635"
@@ -739,6 +745,7 @@ No guest appearances recorded.
 | Advertising | Ash  LeDonne, Jon Wilner |
 | Assistant Stage Manager | Gail Pearson |
 | Casting | Elizabeth R Woodman |
+| Dialect Coach | Joan White |
 | General Manager | Jack Schlissel, Jay Kingwill |
 | General Press Representative | Betty Lee Hunt, Maria Cristina Pucci |
 | Production Stage Manager | Mark S Krause |
@@ -746,6 +753,7 @@ No guest appearances recorded.
 | advertising | Jon Wilner |
 | assistant stage manager | Gail Pearson |
 | casting | Elizabeth R Woodman |
+| dialect coach | Joan White |
 | general manager | Jack Schlissel |
 | general press representative | Maria Cristina Pucci |
 | production stage manager | Mark S Krause |
@@ -761,12 +769,10 @@ No orchestra credits recorded.
 | --- | --- |
 | Book | Clark Gesner, Nagle Jackson |
 | Dance Arrangements | Allen Cohen |
-| Dialect Coach | Joan White |
 | Lyrics | Clark Gesner |
 | Music | Clark Gesner |
 | Musical Numbers and Dances Staged | Buddy Schwab |
 | Produced in Association with | Marc Howard |
-| dialect coach | Joan White |
 | theatre owner / operator | The Messrs Nederlander |
 
 ## Box Office

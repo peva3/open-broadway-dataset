@@ -320,6 +320,10 @@ people:
       role: "Incidental Music"
       name: "Herbert Menges"
       person_id: "46674"
+    - department: "music"
+      role: "Music Arrangements"
+      name: "Rupert Graves"
+      person_id: "96876"
     - department: "writing"
       role: "playwright"
       name: "William Shakespeare"
@@ -527,6 +531,7 @@ No guest appearances recorded.
 | --- | --- |
 | Conductor | George Leonard |
 | Incidental Music | Herbert Menges |
+| Music Arrangements | Rupert Graves |
 | composer (incidental music) | Herbert Menges |
 | conductor | George Leonard |
 | music arranger | Rupert Graves |
@@ -573,7 +578,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Music Arrangements | Rupert Graves |
 | theatre owner / operator | Maurice Evans Productions |
 
 ## Box Office

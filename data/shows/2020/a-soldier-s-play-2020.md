@@ -389,6 +389,12 @@ people:
     - role: "Production Properties Supervisor"
       name: "Matthew Frew"
       person_id: "pbp-matthewfrew"
+    - role: "Fight Captain"
+      name: "Howard W Overshown"
+      person_id: "47558"
+    - role: "Dialect Coach"
+      name: "Kate Wilson"
+      person_id: "62142"
     - role: "General Manager"
       name: "Denise Cooper"
       person_id: "22954"
@@ -416,6 +422,9 @@ people:
     - role: "Digital Marketing"
       name: "Situation Interactive"
       person_id: "100362"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "General Manager, Roundabout Theatre Company"
       name: "Sydney Beers"
       person_id: "102516"
@@ -891,12 +900,15 @@ No music credits recorded.
 | Associate House Manager | Zipporah Aguasvivas |
 | Casting | Jim Carnahan, Jim Carnahan C.S.A. |
 | Company Manager | Kathryn McCumber |
+| Dialect Coach | Kate Wilson |
 | Digital Marketing | Situation Interactive |
+| Fight Captain | Howard W Overshown |
 | General Manager | Denise Cooper |
 | General Manager, Roundabout Theatre Company | Sydney Beers |
 | General Press Representative | Polk &amp; Co. |
 | House Manager | Bobby Wolf |
 | Press Representative | Jeffrey Fauver, Jessica Johnson, Maral Chouljian, Matt Polk, Polk  Co |
+| Production Photographer | Joan Marcus |
 | Production Properties Supervisor | Matthew Frew |
 | Production Stage Manager | lark hackshaw |
 
@@ -909,10 +921,7 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Chief Administrative Officer, Roundabout Theatre Company | Steve Dow |
-| Dialect Coach | Kate Wilson |
-| Fight Captain | Howard W Overshown |
 | Production Management | Aurora Productions |
-| Production Photographer | Joan Marcus |
 | set design | Derek McLane |
 
 ## Box Office

@@ -301,9 +301,15 @@ people:
       name: "Sharon Carr"
       person_id: "ibdbp-sharoncarr"
   crew:
+    - role: "production photographer"
+      name: "Carol Rosegg"
+      person_id: "14815"
     - role: "stage manager"
       name: "Denise Yaney"
       person_id: "22988"
+    - role: "technical supervisor"
+      name: "Larry Morley"
+      person_id: "64758"
     - role: "marketing"
       name: "Leanne Schanzer Promotions"
       person_id: "65526"
@@ -325,6 +331,12 @@ people:
     - role: "advertising"
       name: "Inc. Serino Coyne"
       person_id: "99323"
+    - role: "Sound Consultant"
+      name: "Carl Casella"
+      person_id: "14242"
+    - role: "Associate Sound Consultant"
+      name: "Wallace Flores"
+      person_id: "108824"
     - role: "Properties Coordinator"
       name: "Kathy FabianPropstar"
       person_id: "62716"
@@ -334,9 +346,15 @@ people:
     - role: "Stage Manager"
       name: "Denise Yaney"
       person_id: "22988"
+    - role: "Technical Supervisor"
+      name: "Larry Morley"
+      person_id: "64758"
     - role: "Casting"
       name: "Marjorie Martin"
       person_id: "74444"
+    - role: "Dialect Coach"
+      name: "Kate Wilson"
+      person_id: "62142"
     - role: "General Manager"
       name: "Peter Bogyo"
       person_id: "89032"
@@ -379,6 +397,9 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Production Photographer"
+      name: "Carol Rosegg"
+      person_id: "14815"
     - role: "Press Representative"
       name: "Richard Kornberg +Associates"
       person_id: "92888"
@@ -576,14 +597,19 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Serino Coyne, Serino Coyne, Inc. |
+| Associate Sound Consultant | Wallace Flores |
 | Casting | Marjorie Martin |
 | Company Manager | Lisa M Poyer |
+| Dialect Coach | Kate Wilson |
 | General Manager | Peter Bogyo |
 | Marketing | Blanca Lasalle, Creative Link, Creativelink Inc., Leanne Schanzer Promotions, Marcia Pendelton, Walk Tall Girl Productions |
 | Press Representative | Alyssa Hart, Billy Zavelson, Don Summa, Richard Kornberg, Richard Kornberg &amp; Associates, Richard Kornberg +Associates |
+| Production Photographer | Carol Rosegg |
 | Production Stage Manager | Robert Bennett |
 | Properties Coordinator | Kathy FabianPropstar |
+| Sound Consultant | Carl Casella |
 | Stage Manager | Denise Yaney |
+| Technical Supervisor | Larry Morley |
 | Website Design and Internet Marketing | Bay+Bridge+Productions |
 | advertising | Inc. Serino Coyne |
 | casting | Marjorie Martin |
@@ -591,8 +617,10 @@ No music credits recorded.
 | general manager | Peter Bogyo |
 | marketing | Leanne Schanzer Promotions |
 | press representative | Richard Kornberg +Associates |
+| production photographer | Carol Rosegg |
 | production stage manager | "i" Robert Bennett |
 | stage manager | Denise Yaney |
+| technical supervisor | Larry Morley |
 
 ## Orchestra
 
@@ -602,16 +630,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Sound Consultant | Wallace Flores |
-| Dialect Coach | Kate Wilson |
 | House Property Person | Laura Koch |
-| Production Photographer | Carol Rosegg |
 | Set Design | Santo Loquasto |
-| Sound Consultant | Carl Casella |
 | Special Effects | Gregory Meeh |
-| Technical Supervisor | Larry Morley |
-| production photographer | Carol Rosegg |
-| technical supervisor | Larry Morley |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

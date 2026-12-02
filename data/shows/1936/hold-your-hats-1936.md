@@ -38,6 +38,10 @@ people:
       role: "sketches/composer/lyricist"
       name: "Charles Gaynor"
       person_id: "16339"
+    - department: "writing"
+      role: "additional material"
+      name: "Nancy Hamilton"
+      person_id: "83492"
   producers: []
   crew: []
   orchestra: []
@@ -175,9 +179,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| additional material | Nancy Hamilton |
+No other credits credits recorded.
 
 ## Box Office
 

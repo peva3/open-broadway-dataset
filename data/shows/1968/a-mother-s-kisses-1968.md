@@ -158,6 +158,10 @@ people:
       name: "Alvin Colt"
       person_id: "4089"
     - department: "design"
+      role: "settings"
+      name: "Jean Eckart"
+      person_id: "53529"
+    - department: "design"
       role: "lighting designer"
       name: "Tharon Musser"
       person_id: "103653"
@@ -319,6 +323,7 @@ No guest appearances recorded.
 | costume designer | Alvin Colt |
 | lighting designer | Tharon Musser |
 | scenic designer | William Eckart |
+| settings | Jean Eckart |
 
 ## Producing and Management
 
@@ -337,9 +342,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| settings | Jean Eckart |
+No other credits credits recorded.
 
 ## Box Office
 

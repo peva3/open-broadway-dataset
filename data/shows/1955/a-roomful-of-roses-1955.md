@@ -157,9 +157,18 @@ people:
     - role: "assistant stage manager"
       name: "Gene Sultan"
       person_id: "38041"
+    - role: "production assistant"
+      name: "Gertrude Applebaum"
+      person_id: "40159"
+    - role: "assistant to mr. oenslager"
+      name: "Klaus Holm"
+      person_id: "64071"
     - role: "press representative"
       name: "Sol Jacobson"
       person_id: "100469"
+    - role: "Costume Supervisor"
+      name: "Audré"
+      person_id: "pbp-audre"
     - role: "Stage Manager"
       name: "Charles Forsythe"
       person_id: "16294"
@@ -324,13 +333,16 @@ No music credits recorded.
 | Advertising | Fred Golden |
 | Assistant Stage Manager | Gene Sultan |
 | Company Manager | Chandos Sweet |
+| Costume Supervisor | Audré |
 | Press Representative | Lewis Harmon, Sol Jacobson |
 | Stage Manager | Charles Forsythe |
 | The Playhouse General Manager | Ben A Boyar |
 | advertising | Fred Golden |
 | assistant stage manager | Gene Sultan |
+| assistant to mr. oenslager | Klaus Holm |
 | company manager | Chandos Sweet |
 | press representative | Sol Jacobson |
+| production assistant | Gertrude Applebaum |
 | stage manager | Charles Forsythe |
 
 ## Orchestra
@@ -341,9 +353,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Costume Supervisor | Audré |
-| assistant to mr. oenslager | Klaus Holm |
-| production assistant | Gertrude Applebaum |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

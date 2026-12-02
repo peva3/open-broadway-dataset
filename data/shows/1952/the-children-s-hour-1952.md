@@ -212,6 +212,9 @@ people:
       name: "Peter Glenn"
       person_id: "89172"
   crew:
+    - role: "production supervisor"
+      name: "Del Hughes"
+      person_id: "22821"
     - role: "assistant stage manager"
       name: "Gordon Russell"
       person_id: "41345"
@@ -224,6 +227,9 @@ people:
     - role: "press representative"
       name: "Richard Maney"
       person_id: "92951"
+    - role: "Production Supervisor"
+      name: "Del Hughes"
+      person_id: "22821"
     - role: "Production Stage Manager"
       name: "Jose Véga"
       person_id: "59334"
@@ -404,10 +410,12 @@ No music credits recorded.
 | Business Manager | Jack Schlissel |
 | Press Representative | Frank Goodman, Richard Maney |
 | Production Stage Manager | Jose Véga |
+| Production Supervisor | Del Hughes |
 | assistant stage manager | Gordon Russell |
 | business manager | Jack Schlissel |
 | press representative | Richard Maney |
 | production stage manager | Jose Véga |
+| production supervisor | Del Hughes |
 
 ## Orchestra
 
@@ -417,9 +425,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Production Supervisor | Del Hughes |
 | Radio and TV Representative | Maxine Keith |
-| production supervisor | Del Hughes |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

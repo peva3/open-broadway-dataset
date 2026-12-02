@@ -705,9 +705,15 @@ people:
     - role: "general press representative"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "assistant to mr. colt"
+      name: "Ben Benson"
+      person_id: "9138"
     - role: "assistant stage manager"
       name: "David Neuman"
       person_id: "22097"
+    - role: "orchestra personnel manager"
+      name: "Earl Shendell"
+      person_id: "26438"
     - role: "stage manager"
       name: "George Boyd"
       person_id: "38409"
@@ -717,6 +723,15 @@ people:
     - role: "general manager"
       name: "Joseph Harris"
       person_id: "59656"
+    - role: "assistant to mr. gleason"
+      name: "Judy Binus"
+      person_id: "60762"
+    - role: "dance captain"
+      name: "Linda Lee MacArthur"
+      person_id: "67781"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
     - role: "press representative"
       name: "Milly Schoenbaum"
       person_id: "80027"
@@ -729,6 +744,9 @@ people:
     - role: "production stage manager"
       name: "Tom Porter"
       person_id: "105566"
+    - role: "Orchestra Personnel Manager"
+      name: "Earl Shendell"
+      person_id: "26438"
     - role: "Production Stage Manager"
       name: "Ben Kranz"
       person_id: "9237"
@@ -741,6 +759,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Jamie Haskins"
       person_id: "52346"
+    - role: "Dance Captain"
+      name: "Robert Fitch"
+      person_id: "94102"
     - role: "General Manager"
       name: "Joseph Harris"
       person_id: "59656"
@@ -762,9 +783,15 @@ people:
     - role: "Advertising"
       name: "Jim McCormick"
       person_id: "55515"
+    - role: "Assistant to Mr. Gleason"
+      name: "Arden Fingerhut"
+      person_id: "6499"
     - role: "Production Stage Manager"
       name: "Tom Porter"
       person_id: "105566"
+    - role: "Dance Captain"
+      name: "Linda Lee MacArthur"
+      person_id: "67781"
     - role: "Company Manager"
       name: "David Lawlor"
       person_id: "21963"
@@ -1118,19 +1145,27 @@ No guest appearances recorded.
 | Advertising | Jim McCormick, Tract Advertising |
 | Assistant Stage Manager | David Neuman, Jamie Haskins |
 | Assistant to General Managers | Nancy Simmons |
+| Assistant to Mr. Gleason | Arden Fingerhut |
 | Company Manager | David Lawlor, Milton M Pollack, Milton Pollack |
+| Dance Captain | Linda Lee MacArthur, Robert Fitch |
 | General Manager | Ira Bernstein, Joseph Harris |
 | General Press Representative | Solters / Sabinson / Roskin Inc. |
+| Orchestra Personnel Manager | Earl Shendell |
 | Press Representative | Milly Schoenbaum |
 | Production Stage Manager | Ben D Kranz, Ben Kranz, Tom Porter |
 | Stage Manager | George Boyd |
 | advertising | Jim McCormick |
 | assistant stage manager | David Neuman |
 | assistant to general managers | Nancy Simmons |
+| assistant to mr. colt | Ben Benson |
+| assistant to mr. gleason | Judy Binus |
 | company manager | Milton M Pollack |
+| dance captain | Linda Lee MacArthur |
 | general manager | Joseph Harris |
 | general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| orchestra personnel manager | Earl Shendell |
 | press representative | Milly Schoenbaum |
+| production photographer | Martha Swope |
 | production stage manager | Tom Porter |
 | stage manager | George Boyd |
 
@@ -1144,25 +1179,17 @@ No orchestra credits recorded.
 | --- | --- |
 | "Men" Dance Supervisor | Robert Tucker |
 | Assistant Property Master | Barry-Robert Molitch |
-| Assistant to Mr. Gleason | Arden Fingerhut |
 | Based on the musical "Gentlemen Prefer Blondes" | Anita Loos |
 | Based on the musical "Gentlemen Prefer Blondes" by | Joseph A Fields |
 | Dance Arrangements | Jay Thompson |
-| Dance Captain | Linda Lee MacArthur, Robert Fitch |
 | Lyrics | Leo Robin |
 | Miss Channing\'s costumes | Bob Mackie, Ray Aghayan |
 | Music | Jule Styne |
 | Music Copying Service | Thomas Brown |
 | New lyrics | Adolph Green, Betty Comden |
-| Orchestra Personnel Manager | Earl Shendell |
 | Photographer | Martha Swope |
 | Produced in association with | Charles Lowe Productions, Inc. |
 | Property Master | Irving Pasternack |
-| assistant to mr. colt | Ben Benson |
-| assistant to mr. gleason | Judy Binus |
-| dance captain | Linda Lee MacArthur |
-| orchestra personnel manager | Earl Shendell |
-| production photographer | Martha Swope |
 | theatre owner / operator | The Messrs Nederlander |
 
 ## Box Office

@@ -334,6 +334,9 @@ people:
     - role: "Interactive Marketing"
       name: "Situation Interactive"
       person_id: "100362"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "Stage Manager"
       name: "Davin De Santis"
       person_id: "pbp-davindesantis"
@@ -680,6 +683,7 @@ No music credits recorded.
 | Interactive Marketing | Situation Interactive |
 | Press Representative | Adrian Bryan Brown, Amy Kass, Boneau  Bryan Brown, Jessica Johnson, Matt Polk |
 | Production Manager | Aurora Productions |
+| Production Photographer | Joan Marcus |
 | Production Stage Manager | Barclay Stiff |
 | Properties Supervisor | Peter Sarafin |
 | Roundabout General Manager | Sydney Beers |
@@ -695,7 +699,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Produced in Association with | Damian Arnold |
 | Production Management | Aurora Productions |
-| Production Photographer | Joan Marcus |
 | adaptor | Robin Hawdon |
 
 ## Box Office

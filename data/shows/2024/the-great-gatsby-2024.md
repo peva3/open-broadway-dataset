@@ -592,6 +592,15 @@ people:
       name: "Joe Quenqua"
       person_id: "pbp-joequenqua"
   crew:
+    - role: "Music Copyist"
+      name: "Jacob Fjeldheim"
+      person_id: "pbp-jacobfjeldheim"
+    - role: "Music Copyist"
+      name: "Russell Bartmus"
+      person_id: "pbp-russellbartmus"
+    - role: "Music Copyist"
+      name: "7th Avenue Music Service"
+      person_id: "pbp-7thavenuemusicservice"
     - role: "Casting"
       name: "C12 Casting"
       person_id: "pbp-c12casting"
@@ -601,6 +610,12 @@ people:
     - role: "Casting"
       name: "Jillian Cimini"
       person_id: "55422"
+    - role: "Dance Captain"
+      name: "Mariah Reives"
+      person_id: "pbp-mariahreives"
+    - role: "Assistant Dance Captain"
+      name: "Kurt Csolak"
+      person_id: "pbp-kurtcsolak"
     - role: "Production Stage Manager"
       name: "Brian Bogin"
       person_id: "12805"
@@ -616,6 +631,12 @@ people:
     - role: "Production Props"
       name: "JR Goodman"
       person_id: "pbp-jrgoodman"
+    - role: "Fight Captain"
+      name: "Dan Rosales"
+      person_id: "pbp-danrosales"
+    - role: "Dialect Coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
     - role: "Associate General Manager"
       name: "Cathy Kwon"
       person_id: "15521"
@@ -649,6 +670,21 @@ people:
     - role: "Marketing Direction"
       name: "The GROner Group"
       person_id: "pbp-thegronergroup"
+    - role: "Production Photographer"
+      name: "Matthew Murphy"
+      person_id: "pbp-matthewmurphy"
+    - role: "Production Photographer"
+      name: "Evan Zimmerman"
+      person_id: "pbp-evanzimmerman"
+    - role: "Dance Captain"
+      name: "Kurt Csolak"
+      person_id: "pbp-kurtcsolak"
+    - role: "Assistant Dance Captain"
+      name: "Emily Anne Nester"
+      person_id: "pbp-emilyannenester"
+    - role: "Assistant Dance Captain"
+      name: "Morgan Harrison"
+      person_id: "pbd-morganharrison"
     - role: "Production Stage Manager"
       name: "Michael Wilhoite"
       person_id: "79293"
@@ -1921,14 +1957,20 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | SpotCo |
 | Assistant Company Manager | Michael Tang, Zhiwei Ma |
+| Assistant Dance Captain | Emily Anne Nester, Kurt Csolak, Morgan Harrison |
 | Assistant Stage Manager | Caroline Duffin, Julia Bates, Kalen Sierra Hughes, Katie Kennedy, Kelsey Tippins, Lauren Goldman, Lisa Buxbaum |
 | Associate Company Manager | Bria Woodyard, Carrie Jablansky |
 | Associate General Manager | Cathy Kwon |
 | Casting | C12 Casting, Jillian Cimini, Stephen Kopel |
 | Company Manager | Allison Dufford, Elizabeth M Talmadge |
+| Dance Captain | Kurt Csolak, Mariah Reives |
+| Dialect Coach | Deborah Hecht |
+| Fight Captain | Dan Rosales |
 | General Press Representative | Vivacity Media Group |
 | Marketing Direction | The GROner Group |
+| Music Copyist | 7th Avenue Music Service, Jacob Fjeldheim, Russell Bartmus |
 | Press Representative | Caitlin Brightman, Caroline Meredith, Danaley Silan, Elizabeth Erb, Leslie Papa, Whitney Holden Gore |
+| Production Photographer | Evan Zimmerman, Matthew Murphy |
 | Production Props | JR Goodman, Ray Wetmore |
 | Production Stage Manager | Brian Bogin, Michael Wilhoite |
 | Stage Manager | Katie Kennedy, Michael Wilhoite |
@@ -1957,24 +1999,18 @@ No guest appearances recorded.
 | --- | --- |
 | Additional Arrangements | Daniel Edmonds |
 | Arrangements | Jason Howland |
-| Assistant Dance Captain | Emily Anne Nester, Kurt Csolak, Morgan Harrison |
 | Based on the novel by | F Scott Fitzgerald |
 | Book | Kait Kerrigan |
-| Dance Captain | Kurt Csolak, Mariah Reives |
-| Dialect Coach | Deborah Hecht |
 | Drum Arrangements | Chris Jago |
 | Electronic Music Design | Billy Jay Stein, Hiro Iida, Strange Cranium |
 | Fight & Intimacy Coordinator | Rocio Mendez |
-| Fight Captain | Dan Rosales |
 | General Management | Andrew Joy, Foresight Theatrical, Mark Shacket |
 | Lyrics | Nathan Tysen |
 | MainBrain/Ableton Programming | Chris Petti |
 | Music | Jason Howland |
 | Music Coordinator | John Miller |
-| Music Copyist | 7th Avenue Music Service, Jacob Fjeldheim, Russell Bartmus |
 | Produced in association with | Paper Mill Playhouse |
 | Production Management | Juniper Street Productions |
-| Production Photographer | Evan Zimmerman, Matthew Murphy |
 | Social Media | And That's Strategy, Katharine Quinn |
 | World Premiere | Paper Mill Playhouse |
 

@@ -679,12 +679,18 @@ people:
     - role: "production stage manager"
       name: "Alan Hall"
       person_id: "1834"
+    - role: "musical coordinator"
+      name: "Robert Kreis"
+      person_id: "94359"
     - role: "press representative"
       name: "Seymour Krawitz"
       person_id: "99379"
     - role: "stage manager"
       name: "Steven Adler"
       person_id: "101615"
+    - role: "Musical Coordinator"
+      name: "Robert Kreis"
+      person_id: "94359"
     - role: "Production Stage Manager"
       name: "Alan Hall"
       person_id: "1834"
@@ -984,9 +990,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Musical Coordinator | Robert Kreis |
 | Press Representative | Patricia Krawitz, Patricia McLean Krawitz, Seymour Krawitz |
 | Production Stage Manager | Alan Hall |
 | Stage Manager | Steven Adler |
+| musical coordinator | Robert Kreis |
 | press representative | Seymour Krawitz |
 | production stage manager | Alan Hall |
 | stage manager | Steven Adler |
@@ -1004,9 +1012,7 @@ No orchestra credits recorded.
 | Book | Alan Jay Lerner |
 | Lyrics | Alan Jay Lerner |
 | Music | Frederick Loewe |
-| Musical Coordinator | Robert Kreis |
 | Original New York Production Staged | Moss Hart |
-| musical coordinator | Robert Kreis |
 
 ## Box Office
 

@@ -517,6 +517,9 @@ people:
     - role: "assistant stage manager"
       name: "Donnis Honeycutt"
       person_id: "24501"
+    - role: "music contractor"
+      name: "Harvey Estrin"
+      person_id: "44562"
     - role: "stage manager"
       name: "Jay Adler"
       person_id: "53230"
@@ -526,6 +529,9 @@ people:
     - role: "advertising"
       name: "Lawrence Weiner And Associates"
       person_id: "65401"
+    - role: "dance captain"
+      name: "Liza Gennaro"
+      person_id: "68152"
     - role: "general manager"
       name: "Oscar E Olesen"
       person_id: "86216"
@@ -535,6 +541,9 @@ people:
     - role: "production stage manager"
       name: "William Dodds"
       person_id: "110504"
+    - role: "Music Contractor"
+      name: "Harvey Estrin"
+      person_id: "44562"
     - role: "Production Stage Manager"
       name: "William Dodds"
       person_id: "110504"
@@ -547,6 +556,9 @@ people:
     - role: "Casting"
       name: "Terry Fay"
       person_id: "103537"
+    - role: "Dance Captain"
+      name: "Liza Gennaro"
+      person_id: "68152"
     - role: "General Manager"
       name: "Oscar E Olesen"
       person_id: "86216"
@@ -808,16 +820,20 @@ No guest appearances recorded.
 | Assistant Stage Manager | Donnis Honeycutt |
 | Casting | Terry Fay |
 | Company Manager | David Hedges |
+| Dance Captain | Liza Gennaro |
 | General Manager | Oscar E Olesen |
 | General Press Representative | Jeffrey Richards Associates |
+| Music Contractor | Harvey Estrin |
 | Production Stage Manager | William Dodds |
 | Stage Manager | Jay Adler |
 | advertising | Lawrence Weiner And Associates |
 | assistant stage manager | Donnis Honeycutt |
 | casting | Terry Fay |
 | company manager | David Hedges |
+| dance captain | Liza Gennaro |
 | general manager | Oscar E Olesen |
 | general press representative | Jeffrey Richards Associates |
+| music contractor | Harvey Estrin |
 | production stage manager | William Dodds |
 | stage manager | Jay Adler |
 
@@ -833,12 +849,8 @@ No guest appearances recorded.
 | --- | --- |
 | Book | Alan Jay Lerner, Joseph Stein |
 | Dance Arrangements | David Krane |
-| Dance Captain | Liza Gennaro |
 | Lyrics | Alan Jay Lerner |
 | Music | Burton Lane |
-| Music Contractor | Harvey Estrin |
-| dance captain | Liza Gennaro |
-| music contractor | Harvey Estrin |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

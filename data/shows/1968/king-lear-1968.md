@@ -529,9 +529,18 @@ people:
     - role: "stage manager"
       name: "Barbara Mae Phillips"
       person_id: "8431"
+    - role: "assistant to ms. aldredge"
+      name: "Donald Foote"
+      person_id: "24240"
+    - role: "assistant to mr. lee"
+      name: "Marjorie Kellogg"
+      person_id: "74422"
     - role: "assistant stage manager"
       name: "Patrick Horrigan"
       person_id: "87201"
+    - role: "assistant to mr. gleason"
+      name: "Spencer Mosse"
+      person_id: "100687"
     - role: "press representative"
       name: "Susan Bloch"
       person_id: "102039"
@@ -766,6 +775,9 @@ No guest appearances recorded.
 | Production Stage Manager | Tim Ward |
 | Stage Manager | Barbara Mae Phillips |
 | assistant stage manager | Patrick Horrigan |
+| assistant to mr. gleason | Spencer Mosse |
+| assistant to mr. lee | Marjorie Kellogg |
+| assistant to ms. aldredge | Donald Foote |
 | press representative | Susan Bloch |
 | production stage manager | Tim Ward |
 | stage manager | Barbara Mae Phillips |
@@ -776,11 +788,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| assistant to mr. gleason | Spencer Mosse |
-| assistant to mr. lee | Marjorie Kellogg |
-| assistant to ms. aldredge | Donald Foote |
+No other credits credits recorded.
 
 ## Box Office
 

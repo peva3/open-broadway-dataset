@@ -151,6 +151,10 @@ people:
       name: "David Henry Hwang"
       person_id: "21838"
     - department: "writing"
+      role: "Dramaturg"
+      name: "Oskar Eustis"
+      person_id: "86284"
+    - department: "writing"
       role: "Writer"
       name: "David Henry Hwang"
       person_id: "21838"
@@ -441,15 +445,27 @@ people:
     - role: "interactive marketing"
       name: "Broadway's+Best+Shows"
       person_id: "13043"
+    - role: "production assistant"
+      name: "Carly J Price"
+      person_id: "14578"
     - role: "company manager"
       name: "Elizabeth M Talmage"
       person_id: "29664"
+    - role: "technical supervisor"
+      name: "Hudson Theatrical Associates"
+      person_id: "47629"
     - role: "stage manager"
       name: "Jillian M Oliver"
       person_id: "55426"
     - role: "casting"
       name: "Jordan Thaler"
       person_id: "59268"
+    - role: "dialect coach"
+      name: "Kate Wilson"
+      person_id: "62142"
+    - role: "production photographer"
+      name: "Michael McCabe"
+      person_id: "78954"
     - role: "general manager"
       name: "Inc. Richards / Climan"
       person_id: "93288"
@@ -480,6 +496,9 @@ people:
     - role: "Casting"
       name: "Adam Belcuore"
       person_id: "pbp-adambelcuore"
+    - role: "Dialect Coach"
+      name: "Kate Wilson"
+      person_id: "62142"
     - role: "General Manager"
       name: "RichardsCliman Inc"
       person_id: "93289"
@@ -863,6 +882,7 @@ No music credits recorded.
 | Advertising | Serino Coyne |
 | Casting | Adam Belcuore, Heidi Griffiths, Heidi Griffiths, C.S.A., Jordan Thaler, Telsey + Company |
 | Company Manager | Elizabeth M Talmadge |
+| Dialect Coach | Kate Wilson |
 | General Manager | RichardsCliman Inc |
 | General Press Representative | Alana Karpoff, Irene Gandy, Jeffrey Richards Associates |
 | Interactive Marketing | Andy Drachenberg, Broadway's+Best+Shows, Christopher Pineda |
@@ -873,13 +893,17 @@ No music credits recorded.
 | Stage Manager | Jillian M Oliver |
 | casting | Jordan Thaler |
 | company manager | Elizabeth M Talmage |
+| dialect coach | Kate Wilson |
 | general manager | Inc. Richards / Climan |
 | general manager richards / climan, inc. | Tamar Climan |
 | general press representative | Alana Karpoff |
 | interactive marketing | Broadway's+Best+Shows |
 | online marketing | Inc. Serino Coyne |
+| production assistant | Carly J Price |
+| production photographer | Michael McCabe |
 | production stage manager | Stephen M Kaus |
 | stage manager | Jillian M Oliver |
+| technical supervisor | Hudson Theatrical Associates |
 
 ## Orchestra
 
@@ -891,8 +915,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Cultural Advisor | Joanna C. Lee, Ken Smith |
 | Developed in Association with | The Public Theater |
-| Dialect Coach | Kate Wilson |
-| Dramaturg | Oskar Eustis |
 | First Developed in New York City at | Lark Play Development Center |
 | First Presented in Chicago on June 18, 2011 by | The Goodman Theatre |
 | Mandarin Chinese Translations | Candace Chong |
@@ -901,10 +923,6 @@ No orchestra credits recorded.
 | Stephen Pucci is appearing with the permission of | Actors' Equity Association |
 | Technical Supervision | Hudson Theatrical Associates, Neil A Mazzella |
 | cultural advisor | Ken Smith |
-| dialect coach | Kate Wilson |
-| production assistant | Carly J Price |
-| production photographer | Michael McCabe |
-| technical supervisor | Hudson Theatrical Associates |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | translator (mandarin chinese) | Candace Chong |
 

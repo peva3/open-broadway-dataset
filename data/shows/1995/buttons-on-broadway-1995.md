@@ -92,6 +92,9 @@ people:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "production coordinator"
+      name: "Alexander Fraser"
+      person_id: "2620"
     - role: "press representative"
       name: "Bill Evans +Associates"
       person_id: "11121"
@@ -101,6 +104,9 @@ people:
     - role: "production stage manager"
       name: "J P Elins"
       person_id: "49666"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "stage manager"
       name: "K Dale White"
       person_id: "61648"
@@ -110,12 +116,21 @@ people:
     - role: "advertising"
       name: "Linda Lehman"
       person_id: "67783"
+    - role: "technical supervisor"
+      name: "Peter Fulbright"
+      person_id: "89162"
+    - role: "Production Coordinator"
+      name: "Alexander Fraser"
+      person_id: "2620"
     - role: "Production Stage Manager"
       name: "J P Elins"
       person_id: "49666"
     - role: "Stage Manager"
       name: "K Dale White"
       person_id: "61648"
+    - role: "Technical Supervisor"
+      name: "Peter Fulbright"
+      person_id: "89162"
     - role: "General Manager"
       name: "101 Productions, Ltd."
       person_id: "pbp-101productionsltd"
@@ -314,15 +329,20 @@ No direction and choreography credits recorded.
 | General Press Representative | Bill Evans |
 | Marketing | Leanne Schanzer Promotions |
 | Press Representative | Jim Randolph, Terry M. Lilly, Tom D'Ambrosio |
+| Production Coordinator | Alexander Fraser |
 | Production Stage Manager | J P Elins |
 | Stage Manager | K Dale White |
+| Technical Supervisor | Peter Fulbright |
 | advertising | Linda Lehman |
 | company manager | David Auster |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | marketing | Leanne Schanzer Promotions |
 | press representative | Bill Evans +Associates |
+| production coordinator | Alexander Fraser |
+| production photographer | Joan Marcus |
 | production stage manager | J P Elins |
 | stage manager | K Dale White |
+| technical supervisor | Peter Fulbright |
 
 ## Orchestra
 
@@ -334,13 +354,8 @@ No orchestra credits recorded.
 | --- | --- |
 | Music Compilation | Dan Glosser |
 | Photographer | Joan Marcus |
-| Production Coordinator | Alexander Fraser |
 | Promotional Assistance | Grey Entertainment, Inc. |
 | Stand-by Pianist | David Gross |
-| Technical Supervisor | Peter Fulbright |
-| production coordinator | Alexander Fraser |
-| production photographer | Joan Marcus |
-| technical supervisor | Peter Fulbright |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

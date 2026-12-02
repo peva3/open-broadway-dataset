@@ -245,6 +245,9 @@ people:
       name: "National Theatre"
       person_id: "pbp-nationaltheatre"
   crew:
+    - role: "technical supervisor"
+      name: "Aurora Productions"
+      person_id: "7773"
     - role: "press representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
@@ -254,6 +257,9 @@ people:
     - role: "casting"
       name: "Ilene Starger"
       person_id: "48133"
+    - role: "vocal coach"
+      name: "Mark Enright"
+      person_id: "74623"
     - role: "production stage manager"
       name: "R Wade Jackson"
       person_id: "90763"
@@ -275,6 +281,12 @@ people:
     - role: "Stage Manager"
       name: "Deirdre McCrane"
       person_id: "22803"
+    - role: "Vocal Coach"
+      name: "Mark Enright"
+      person_id: "74623"
+    - role: "Technical Supervisor"
+      name: "Aurora Productions"
+      person_id: "7773"
     - role: "Casting"
       name: "Ilene Starger"
       person_id: "48133"
@@ -856,6 +868,8 @@ No guest appearances recorded.
 | Press Representative | Adrian Bryan Brown, Amy Jacobs, Boneau  Bryan Brown, John Barlow |
 | Production Stage Manager | R Wade Jackson |
 | Stage Manager | Deirdre McCrane |
+| Technical Supervisor | Aurora Productions |
+| Vocal Coach | Mark Enright |
 | advertising | Inc. Spotco |
 | casting | Ilene Starger |
 | company manager | Sean Free |
@@ -864,6 +878,8 @@ No guest appearances recorded.
 | press representative | Boneau  Bryan Brown |
 | production stage manager | R Wade Jackson |
 | stage manager | Deirdre McCrane |
+| technical supervisor | Aurora Productions |
+| vocal coach | Mark Enright |
 
 ## Orchestra
 
@@ -876,11 +892,7 @@ No orchestra credits recorded.
 | Fight | Thomas Schall |
 | Original Music | Paddy Cunneen |
 | Photographer | Joan Marcus |
-| Technical Supervisor | Aurora Productions |
-| Vocal Coach | Mark Enright |
-| technical supervisor | Aurora Productions |
 | theatre owner / operator | Irving Berlin |
-| vocal coach | Mark Enright |
 
 ## Box Office
 

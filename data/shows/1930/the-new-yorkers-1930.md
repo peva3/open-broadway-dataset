@@ -894,6 +894,9 @@ people:
       name: "E Ray Goetz"
       person_id: "26210"
   crew:
+    - role: "technical supervisor"
+      name: "Albert Rights"
+      person_id: "2214"
     - role: "assistant stage manager"
       name: "Billy Culloo"
       person_id: "11490"
@@ -903,6 +906,9 @@ people:
     - role: "stage manager"
       name: "Murray Jay Queen"
       person_id: "83041"
+    - role: "Production Supervisor"
+      name: "E Ray Goetz"
+      person_id: "26210"
     - role: "Stage Manager"
       name: "Murray Jay Queen"
       person_id: "83041"
@@ -912,6 +918,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "William Culloo"
       person_id: "110453"
+    - role: "Technical Supervisor"
+      name: "Albert Rights"
+      person_id: "2214"
     - role: "Business Manager"
       name: "Leon Spachner"
       person_id: "66276"
@@ -1180,11 +1189,14 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Stage Manager | Billy Culloo, Ward Arnold, William Culloo |
 | Business Manager | Leon Spachner |
+| Production Supervisor | E Ray Goetz |
 | Publicity Representative | Marc Lachmann |
 | Stage Manager | Murray Jay Queen |
+| Technical Supervisor | Albert Rights |
 | assistant stage manager | Billy Culloo |
 | business manager | Leon Spachner |
 | stage manager | Murray Jay Queen |
+| technical supervisor | Albert Rights |
 
 ## Orchestra
 
@@ -1197,9 +1209,6 @@ No orchestra credits recorded.
 | Book | Herbert Fields |
 | Lyrics | Cole Porter |
 | Music | Cole Porter |
-| Production Supervisor | E Ray Goetz |
-| Technical Supervisor | Albert Rights |
-| technical supervisor | Albert Rights |
 | theatre owner / operator | BS Moss |
 
 ## Box Office

@@ -335,9 +335,15 @@ people:
     - role: "press associate"
       name: "Aaron Meier"
       person_id: "491"
+    - role: "production assistant"
+      name: "Anne Michelson"
+      person_id: "5879"
     - role: "press representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
+    - role: "dialect coach"
+      name: "Charlotte Fleck"
+      person_id: "17304"
     - role: "company manager"
       name: "Denise Cooper"
       person_id: "22954"
@@ -347,6 +353,9 @@ people:
     - role: "general manager"
       name: "Florie Seery"
       person_id: "34349"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "casting"
       name: "Nancy Piccione"
       person_id: "83565"
@@ -371,6 +380,9 @@ people:
     - role: "Stage Manager"
       name: "Neil Krasnow"
       person_id: "84137"
+    - role: "Dialect Coach"
+      name: "Charlotte Fleck"
+      person_id: "17304"
     - role: "MTC General Manager"
       name: "Florie Seery"
       person_id: "34349"
@@ -667,6 +679,7 @@ No music credits recorded.
 | Advertising | SPOTCo, Inc., SpotCo |
 | Casting | David Caparelliotis, Nancy Piccione |
 | Company Manager | Denise Cooper |
+| Dialect Coach | Charlotte Fleck |
 | General Manager | Florie Seery |
 | General Press Representative | Aperture Public Relations |
 | MTC Associate General Manager | Seth Shepsle |
@@ -680,11 +693,14 @@ No music credits recorded.
 | advertising | Inc. Spotco |
 | casting | Nancy Piccione |
 | company manager | Denise Cooper |
+| dialect coach | Charlotte Fleck |
 | general manager | Florie Seery |
 | mtc associate general manager | Seth Shepsle |
 | mtc production manager | Ryan McMahon |
 | press associate | Aaron Meier |
 | press representative | Boneau  Bryan Brown |
+| production assistant | Anne Michelson |
+| production photographer | Joan Marcus |
 | production stage manager | Diane DiVita |
 | stage manager | Neil Krasnow |
 
@@ -696,11 +712,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Dialect Coach | Charlotte Fleck |
 | Photographer | Joan Marcus |
-| dialect coach | Charlotte Fleck |
-| production assistant | Anne Michelson |
-| production photographer | Joan Marcus |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

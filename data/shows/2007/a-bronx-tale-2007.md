@@ -196,12 +196,18 @@ people:
     - role: "company manager"
       name: "Cassidy J Briggs"
       person_id: "15268"
+    - role: "moving light programmer"
+      name: "David Arch"
+      person_id: "21499"
     - role: "production stage manager"
       name: "James Harker"
       person_id: "51619"
     - role: "general manager"
       name: "James Triner"
       person_id: "52228"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "general press representative"
       name: "Matt Ross"
       person_id: "76622"
@@ -214,7 +220,16 @@ people:
     - role: "Wardrobe"
       name: "ISAIA"
       person_id: "pbp-isaia"
+    - role: "Assistant to Mr. Zaks"
+      name: "Cat Parker"
+      person_id: "pbp-catparker"
+    - role: "Assistant to Mr. Gallo"
+      name: "Travis Sawyer"
+      person_id: "pbp-travissawyer"
     - role: "Production Manager"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "Technical Supervisor"
       name: "Aurora Productions"
       person_id: "7773"
     - role: "Production Stage Manager"
@@ -247,6 +262,9 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Promotions"
+      name: "HHC Marketing"
+      person_id: "pbp-hhcmarketing"
     - role: "Wardrobe Provided By"
       name: "ISAIA"
       person_id: "pbp-isaia"
@@ -570,20 +588,26 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | SPOTCo, Inc., SpotCo |
+| Assistant to Mr. Gallo | Travis Sawyer |
+| Assistant to Mr. Zaks | Cat Parker |
 | Company Manager | Cassidy J Briggs |
 | General Manager | Caroline Prugh, James Triner, Stuart Thompson Productions |
 | General Press Representative | Aperture Public Relations, Boneau  Bryan Brown, Jackie Green, Matt Ross |
 | Press Representative | Adrian Bryan Brown, Jackie Green, Matt Ross |
 | Production Manager | Asia Evans, Aurora Productions, John Horsman, Melissa Mazdra |
 | Production Stage Manager | James Harker |
+| Promotions | HHC Marketing |
 | Stage Manager | Thea Bradshaw Scott |
+| Technical Supervisor | Aurora Productions |
 | Wardrobe | ISAIA |
 | Wardrobe Provided By | ISAIA |
 | advertising | Inc. Spotco |
 | company manager | Cassidy J Briggs |
 | general manager | James Triner |
 | general press representative | Matt Ross |
+| moving light programmer | David Arch |
 | production manager | Bethany Weinstein |
+| production photographer | Joan Marcus |
 | production stage manager | James Harker |
 | stage manager | Thea Bradshaw Scott |
 
@@ -595,14 +619,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant to Mr. Gallo | Travis Sawyer |
-| Assistant to Mr. Zaks | Cat Parker |
 | Original Music | John Gromada |
 | Photographer | Joan Marcus |
-| Promotions | HHC Marketing |
-| Technical Supervisor | Aurora Productions |
-| moving light programmer | David Arch |
-| production photographer | Joan Marcus |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

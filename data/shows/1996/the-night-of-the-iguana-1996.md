@@ -416,12 +416,18 @@ people:
     - role: "production stage manager"
       name: "Janet Beroza"
       person_id: "52833"
+    - role: "production supervisor"
+      name: "Jay Adler"
+      person_id: "53230"
     - role: "stage manager"
       name: "Matthew T Mundinger"
       person_id: "76783"
     - role: "casting"
       name: "Pat McCorkle"
       person_id: "86830"
+    - role: "Production Supervisor"
+      name: "Jay Adler"
+      person_id: "53230"
     - role: "Production Stage Manager"
       name: "Janet Beroza"
       person_id: "52833"
@@ -461,6 +467,9 @@ people:
     - role: "Advertising"
       name: "Nappi / Eliran / Murphy, Ltd."
       person_id: "pbp-nappieliranmurphyltd"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "General Manager"
       name: "Ellen Richard"
       person_id: "29995"
@@ -724,7 +733,9 @@ No music credits recorded.
 | General Manager | Ellen Richard |
 | General Press Representative | Aperture Public Relations |
 | Press Representative | Adrian Bryan Brown, Andy Shearer, Boneau  Bryan Brown, Patty Onagan |
+| Production Photographer | Joan Marcus |
 | Production Stage Manager | Janet Beroza |
+| Production Supervisor | Jay Adler |
 | Roundabout Business Manager | Amy McPherson |
 | Roundabout General Manager | Ellen Richard |
 | Stage Manager | Matthew T Mundinger |
@@ -734,6 +745,7 @@ No music credits recorded.
 | general manager | Ellen Richard |
 | press representative | Boneau  Bryan Brown |
 | production stage manager | Janet Beroza |
+| production supervisor | Jay Adler |
 | stage manager | Matthew T Mundinger |
 
 ## Orchestra
@@ -744,11 +756,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Production Photographer | Joan Marcus |
-| Production Supervisor | Jay Adler |
 | Roundabout Artistic Associate | Jim Carnahan |
 | Special Effects Design | Jeff Muskavan |
-| production supervisor | Jay Adler |
 | roundabout artistic associate | Jim Carnahan |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

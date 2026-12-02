@@ -169,6 +169,9 @@ people:
     - role: "general manager"
       name: "Ltd. 101 Productions"
       person_id: "79"
+    - role: "Technical Supervisor"
+      name: "Hudson Theatrical Associates"
+      person_id: "47629"
     - role: "Production Stage Manager"
       name: "Lisa Iacucci"
       person_id: "67999"
@@ -211,6 +214,9 @@ people:
     - role: "Digital Marketing"
       name: "Situation Interactive"
       person_id: "100362"
+    - role: "Production Photographer"
+      name: "Matthew Murphy"
+      person_id: "pbp-matthewmurphy"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -471,8 +477,10 @@ No music credits recorded.
 | General Manager | 101 Productions, Ltd. |
 | General Press Representative | Polk &amp; Co. |
 | Press Representative | Carly Berkenblit, Kelly Stotmeister, Matt Polk, Tom D'Ambrosio |
+| Production Photographer | Matthew Murphy |
 | Production Stage Manager | Lisa Iacucci |
 | Publicity | Blanca Lasalle, Creative Link |
+| Technical Supervisor | Hudson Theatrical Associates |
 | general manager | Ltd. 101 Productions |
 
 ## Orchestra
@@ -484,8 +492,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced in association with | Jose Mendez / Katie Graziano, Melissa and Dan Berger, Morwin Schmookler, Stefany Bergson, Willette Murphy Klausner |
-| Production Photographer | Matthew Murphy |
-| Technical Supervisor | Hudson Theatrical Associates |
 
 ## Box Office
 

@@ -385,6 +385,10 @@ people:
       role: "Writer"
       name: "William Shakespeare"
       person_id: "111483"
+    - department: "writing"
+      role: "LCT Dramaturg"
+      name: "Anne Cattaneo"
+      person_id: "5791"
     - department: "direction"
       role: "lct director of marketing"
       name: "Andrew Flatt"
@@ -559,9 +563,15 @@ people:
     - role: "advertising"
       name: "James Russek"
       person_id: "52107"
+    - role: "fight captain"
+      name: "Jay Edwards"
+      person_id: "53267"
     - role: "lct production manager"
       name: "Jeff Hamlin"
       person_id: "54180"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "assistant company manager"
       name: "Josh Lowenthal"
       person_id: "60313"
@@ -580,6 +590,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Julie Baldauff"
       person_id: "61136"
+    - role: "Fight Captain"
+      name: "Jay Edwards"
+      person_id: "53267"
     - role: "U.S. Casting"
       name: "Daniel Swee"
       person_id: "21074"
@@ -933,6 +946,7 @@ No guest appearances recorded.
 | Assistant Company Manager | Josh Lowenthal |
 | Assistant Stage Manager | Julie Baldauff |
 | Company Manager | Gillian Roth |
+| Fight Captain | Jay Edwards |
 | LCT Assistant General Manager | Melanie Weinraub |
 | LCT Associate Production Manager | Paul Smithyman |
 | LCT General Manager | Adam Siegel |
@@ -943,9 +957,11 @@ No guest appearances recorded.
 | advertising | James Russek |
 | assistant company manager | Josh Lowenthal |
 | company manager | Gillian Roth |
+| fight captain | Jay Edwards |
 | lct general manager | Adam Siegel |
 | lct general press agent | Philip Rinaldi |
 | lct production manager | Jeff Hamlin |
+| production photographer | Joan Marcus |
 | stage manager | Brian Scott |
 
 ## Orchestra
@@ -956,12 +972,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Fight Captain | Jay Edwards |
 | In Association with | The Stratford Festival of Canada |
-| LCT Dramaturg | Anne Cattaneo |
 | Photographer | Joan Marcus, V. Tony Hauser |
-| fight captain | Jay Edwards |
-| production photographer | Joan Marcus |
 
 ## Box Office
 

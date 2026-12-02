@@ -180,12 +180,18 @@ people:
     - role: "press assistant"
       name: "Lila Glaser"
       person_id: "67196"
+    - role: "assistant to mr. aronson"
+      name: "Lisa Jalowetz"
+      person_id: "68001"
     - role: "company manager"
       name: "Oscar Olesen"
       person_id: "86252"
     - role: "casting"
       name: "Terry Fay"
       person_id: "103537"
+    - role: "Assistant to Mr. Aronson"
+      name: "Lisa Jalowetz"
+      person_id: "68001"
     - role: "Production Stage Manager"
       name: "Frederic de Wilde"
       person_id: "36846"
@@ -474,6 +480,7 @@ No music credits recorded.
 | --- | --- |
 | Advertising | Fred Golden |
 | Assistant Stage Manager | Howard Fischer |
+| Assistant to Mr. Aronson | Lisa Jalowetz |
 | Casting | Terry Fay |
 | Company Manager | Oscar E Olesen |
 | General Manager | Oscar E Olesen |
@@ -483,6 +490,7 @@ No music credits recorded.
 | Production Stage Manager | Frederic de Wilde |
 | advertising | Fred Golden |
 | assistant stage manager | Howard Fischer |
+| assistant to mr. aronson | Lisa Jalowetz |
 | casting | Terry Fay |
 | company manager | Oscar Olesen |
 | general press representative | Barry Hyams |
@@ -497,8 +505,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant to Mr. Aronson | Lisa Jalowetz |
-| assistant to mr. aronson | Lisa Jalowetz |
 | theatre owner / operator | J J Shubert |
 
 ## Box Office

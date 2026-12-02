@@ -420,6 +420,12 @@ people:
     - role: "stage manager"
       name: "Henry Velez"
       person_id: "46426"
+    - role: "technical supervisor"
+      name: "Jeremiah J Harris"
+      person_id: "54704"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
     - role: "Production Stage Manager"
       name: "Charles Blackwell"
       person_id: "15985"
@@ -429,6 +435,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Connie Roderick"
       person_id: "19468"
+    - role: "Technical Supervisor"
+      name: "Jeremiah J Harris"
+      person_id: "54704"
     - role: "Casting"
       name: "Hughes / Moss Casting"
       person_id: "pbp-hughesmosscasting"
@@ -657,6 +666,7 @@ No guest appearances recorded.
 | Press Representative for Elizabeth Theatre Group | Chen Sam & Associates, Chen Sam &amp; Associates |
 | Production Stage Manager | Charles Blackwell |
 | Stage Manager | Henry Velez |
+| Technical Supervisor | Jeremiah J Harris |
 | advertising | Ash  LeDonne |
 | assistant stage manager | Connie Roderick |
 | casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -664,8 +674,10 @@ No guest appearances recorded.
 | general manager | Alexander Morr |
 | national press representative | Charles Cinnamon |
 | press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| production photographer | Martha Swope |
 | production stage manager | Charles Blackwell |
 | stage manager | Henry Velez |
+| technical supervisor | Jeremiah J Harris |
 
 ## Orchestra
 
@@ -677,10 +689,7 @@ No orchestra credits recorded.
 | --- | --- |
 | Photographer | Martha Swope |
 | Speech Consultant | Kristin Linklater |
-| Technical Supervisor | Jeremiah J Harris |
-| production photographer | Martha Swope |
 | speech consultant | Kristin Linklater |
-| technical supervisor | Jeremiah J Harris |
 | theatre owner / operator | The Messrs Nederlander |
 
 ## Box Office

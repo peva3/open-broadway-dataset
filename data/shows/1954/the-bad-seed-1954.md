@@ -175,6 +175,9 @@ people:
     - role: "press assistant"
       name: "Betty Burkhalter"
       person_id: "10518"
+    - role: "production assistant"
+      name: "Malcolm Wells"
+      person_id: "71793"
     - role: "production stage manager"
       name: "Porter Van Zandt"
       person_id: "90351"
@@ -384,6 +387,7 @@ No music credits recorded.
 | company manager | Ben Rosenberg |
 | press assistant | Betty Burkhalter |
 | press representative | William Fields |
+| production assistant | Malcolm Wells |
 | production stage manager | Porter Van Zandt |
 
 ## Orchestra
@@ -395,7 +399,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | From the Novel by | William March |
-| production assistant | Malcolm Wells |
 | theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner | The Shubert Organization |
 

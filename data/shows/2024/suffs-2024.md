@@ -535,12 +535,24 @@ people:
       name: "Bryan McCaffrey"
       person_id: "pbp-bryanmccaffrey"
   crew:
+    - role: "Music Preparation"
+      name: "Adriana Grace"
+      person_id: "pbp-adrianagrace"
+    - role: "Music Preparation"
+      name: "Alden Terry"
+      person_id: "pbp-aldenterry"
     - role: "Casting"
       name: "Heidi Griffiths"
       person_id: "pbp-heidigriffiths"
     - role: "Casting"
       name: "Kate Murray"
       person_id: "pbp-katemurray"
+    - role: "Dance Captain"
+      name: "Hawley Gould"
+      person_id: "pbp-hawleygould"
+    - role: "Technical Supervisor"
+      name: "Hudson Theatrical Associates"
+      person_id: "47629"
     - role: "Production Stage Manager"
       name: "Lisa Iacucci"
       person_id: "67999"
@@ -556,6 +568,15 @@ people:
     - role: "Production Props"
       name: "Denise J. Grillo"
       person_id: "pbp-denisejgrillo"
+    - role: "Dialect Coach"
+      name: "Dawn-Elin Fraser"
+      person_id: "pbp-dawnelinfraser"
+    - role: "Vocal Coach to Shaina Taub"
+      name: "Liz Caplan"
+      person_id: "68129"
+    - role: "Vocal Coach"
+      name: "Mike Ruckles"
+      person_id: "79637"
     - role: "General Manager"
       name: "101 Productions, Ltd."
       person_id: "pbp-101productionsltd"
@@ -598,6 +619,9 @@ people:
     - role: "Digital Marketing"
       name: "Situation Interactive"
       person_id: "100362"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "Associate General Manager"
       name: "Jessica Fried"
       person_id: "55162"
@@ -1444,15 +1468,22 @@ No guest appearances recorded.
 | Associate General Manager | Jessica Fried, Susie Brant |
 | Casting | Heidi Griffiths, Kate Murray |
 | Company Manager | Jenny Peek |
+| Dance Captain | Hawley Gould |
+| Dialect Coach | Dawn-Elin Fraser |
 | Digital Marketing | Situation Interactive |
 | General Manager | 101 Productions, Ltd. |
 | General Press Representative | Rubenstein |
 | Marketing | SpotCo |
 | Marketing Supervisor | Brand Nexus, Michele Groner |
+| Music Preparation | Adriana Grace, Alden Terry |
 | Press Representative | Amy Jacobs, Andy Jacobson, Anna Chichester, Marta Gryb, Nicole Suder |
+| Production Photographer | Joan Marcus |
 | Production Props | Denise J. Grillo |
 | Production Stage Manager | Lisa Iacucci |
 | Stage Manager | David Lurie-Perret |
+| Technical Supervisor | Hudson Theatrical Associates |
+| Vocal Coach | Mike Ruckles |
+| Vocal Coach to Shaina Taub | Liz Caplan |
 
 ## Orchestra
 
@@ -1477,23 +1508,16 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Book | Shaina Taub |
-| Dance Captain | Hawley Gould |
 | Development Consultant | Raja Feather Kelly |
-| Dialect Coach | Dawn-Elin Fraser |
 | Euphonium | Matt Melore, Sara Jacovino |
 | Lyrics | Shaina Taub |
 | Music | Shaina Taub |
 | Music Coordinator | Kristy Norter |
 | Music Copying | Emily Grishman |
 | Music Direction | Andrea Grody |
-| Music Preparation | Adriana Grace, Alden Terry |
 | Music Supervision | Andrea Grody |
-| Production Photographer | Joan Marcus |
 | Reed 1 | Brian Krock, Emily Pecoraro |
 | Reed 2 | Chris MacDonnell |
-| Technical Supervisor | Hudson Theatrical Associates |
-| Vocal Coach | Mike Ruckles |
-| Vocal Coach to Shaina Taub | Liz Caplan |
 
 ## Box Office
 

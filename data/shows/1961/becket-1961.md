@@ -421,12 +421,18 @@ people:
     - role: "production stage manager"
       name: "Lucia Victor"
       person_id: "69772"
+    - role: "production supervisor"
+      name: "Neil Hartley"
+      person_id: "84128"
     - role: "company manager"
       name: "Oliver W Nicoll"
       person_id: "86000"
     - role: "assistant stage manager"
       name: "Val Wrenne"
       person_id: "106543"
+    - role: "Production Supervisor"
+      name: "Neil C Hartley"
+      person_id: "84107"
     - role: "Production Stage Manager"
       name: "Lucia Victor"
       person_id: "69772"
@@ -732,12 +738,14 @@ No guest appearances recorded.
 | General Manager | Jack Schlissel |
 | Press Representative | James D Proctor |
 | Production Stage Manager | Lucia Victor |
+| Production Supervisor | Neil C Hartley |
 | Stage Manager | Frank Dudley |
 | assistant stage manager | Val Wrenne |
 | company manager | Oliver W Nicoll |
 | general manager | Jack Schlissel |
 | press representative | James D Proctor |
 | production stage manager | Lucia Victor |
+| production supervisor | Neil Hartley |
 | stage manager | Frank Dudley |
 
 ## Orchestra
@@ -748,9 +756,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Production Supervisor | Neil C Hartley |
 | Translator | Lucienne Hill |
-| production supervisor | Neil Hartley |
 
 ## Box Office
 

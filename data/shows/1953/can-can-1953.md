@@ -736,18 +736,27 @@ people:
     - role: "production stage manager"
       name: "Henri Caubisens"
       person_id: "45897"
+    - role: "music contractor"
+      name: "Henry Topper"
+      person_id: "46418"
     - role: "stage manager"
       name: "Herman Magidson"
       person_id: "46818"
     - role: "casting"
       name: "Ira Bernstein"
       person_id: "48351"
+    - role: "assistant to mr. mielziner"
+      name: "John Harvey"
+      person_id: "57667"
     - role: "company manager"
       name: "Joseph Harris"
       person_id: "59656"
     - role: "general press representative"
       name: "Karl Bernstein"
       person_id: "61881"
+    - role: "Music Contractor"
+      name: "Henry Topper"
+      person_id: "46418"
     - role: "Production Stage Manager"
       name: "Henri Caubisens"
       person_id: "45897"
@@ -1169,13 +1178,16 @@ No guest appearances recorded.
 | Casting | Ira Bernstein |
 | Company Manager | Joseph Harris |
 | General Press Representative | Karl Bernstein, Karl N Bernstein |
+| Music Contractor | Henry Topper |
 | Press Representative | Harvey B Sabinson |
 | Production Stage Manager | Henri Caubisens |
 | Stage Manager | Herman Magidson |
 | assistant stage manager | David Collyer |
+| assistant to mr. mielziner | John Harvey |
 | casting | Ira Bernstein |
 | company manager | Joseph Harris |
 | general press representative | Karl Bernstein |
+| music contractor | Henry Topper |
 | press representative | Harvey B Sabinson |
 | production stage manager | Henri Caubisens |
 | stage manager | Herman Magidson |
@@ -1193,9 +1205,6 @@ No orchestra credits recorded.
 | Lyrics | Cole Porter |
 | Managing Executive | Monty Shaff |
 | Music | Cole Porter |
-| Music Contractor | Henry Topper |
-| assistant to mr. mielziner | John Harvey |
-| music contractor | Henry Topper |
 | theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

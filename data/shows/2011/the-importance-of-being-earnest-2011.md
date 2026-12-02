@@ -367,6 +367,9 @@ people:
     - role: "Producer"
       name: "Roundabout Theatre Company"
       person_id: "96436"
+    - role: "Original Presenter"
+      name: "The+Stratford+Shakespeare+Festival"
+      person_id: "103927"
   crew:
     - role: "production manager"
       name: "Aurora Productions"
@@ -383,6 +386,9 @@ people:
     - role: "casting"
       name: "Jim Carnahan C.S.A."
       person_id: "55455"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "general manager"
       name: "Rebecca Habel"
       person_id: "91870"
@@ -954,6 +960,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Original Presenter | The+Stratford+Shakespeare+Festival |
 | Producer | Roundabout Theatre Company |
 | producer (original) | The+Stratford+Shakespeare+Festival |
 
@@ -978,6 +985,7 @@ No guest appearances recorded.
 | general press representative | Boneau  Bryan Brown |
 | interactive marketing | Situation Interactive |
 | production manager | Aurora Productions |
+| production photographer | Joan Marcus |
 | production stage manager | Robyn Henry |
 | stage manager | Bryce McDonald |
 
@@ -991,13 +999,11 @@ No orchestra credits recorded.
 | --- | --- |
 | Dialect Consultant | Elizabeth Smith |
 | Original Music | Berthold Carrière |
-| Original Presenter | The+Stratford+Shakespeare+Festival |
 | Photographer | Joan Marcus |
 | Production Management | Aurora Productions |
 | Production Prop Coordinator | Peter Sarafin |
 | Set Design | Desmond Heeley |
 | dialect consultant | Elizabeth Smith |
-| production photographer | Joan Marcus |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

@@ -233,6 +233,10 @@ people:
       name: "Bert Shefter"
       person_id: "9914"
     - department: "music"
+      role: "Music Arrangements"
+      name: "AM Courage"
+      person_id: "423"
+    - department: "music"
       role: "Composer"
       name: "Charles Henderson"
       person_id: "16465"
@@ -277,9 +281,15 @@ people:
       name: "Ben Tipton"
       person_id: "9320"
   producers:
+    - role: "presenter"
+      name: "David W Siegel"
+      person_id: "22392"
     - role: "Producer"
       name: "Ken Murray"
       person_id: "63202"
+    - role: "Presenter"
+      name: "David W Siegel"
+      person_id: "22392"
   crew: []
   orchestra: []
   replacements: []
@@ -413,6 +423,7 @@ No guest appearances recorded.
 | --- | --- |
 | Composer | Charles Henderson, Royal Foster |
 | Lyricist | Charles Henderson, Royal Foster |
+| Music Arrangements | AM Courage |
 | Musical Director | Bert Shefter |
 | lyricist | Charles Henderson |
 | music arranger | AM Courage |
@@ -437,7 +448,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Presenter | David W Siegel |
 | Producer | Ken Murray |
+| presenter | David W Siegel |
 
 ## Stage Crew
 
@@ -456,10 +469,7 @@ No orchestra credits recorded.
 | Gowns Design | Betty Colburn Kreisel |
 | Lyrics | Charles Henderson, Royal Foster |
 | Music | Charles Henderson, Royal Foster |
-| Music Arrangements | AM Courage |
-| Presenter | David W Siegel |
 | Special Dialogue And Comedy Material | Royal Foster |
-| presenter | David W Siegel |
 
 ## Box Office
 

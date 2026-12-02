@@ -229,6 +229,12 @@ people:
     - role: "general press representative"
       name: "Carl Samrock"
       person_id: "14373"
+    - role: "assistant to mr. burlingame"
+      name: "Fred Allison"
+      person_id: "36286"
+    - role: "production photographer"
+      name: "Henry Grossman"
+      person_id: "46158"
     - role: "press representative"
       name: "Jeanne Gibson Merrick"
       person_id: "53975"
@@ -463,10 +469,12 @@ No guest appearances recorded.
 | Production Stage Manager | Ben Janney |
 | Stage Manager | Nelle Nugent |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| assistant to mr. burlingame | Fred Allison |
 | company manager | Leonard Mulhern |
 | general manager | Robert Weiner |
 | general press representative | Carl Samrock |
 | press representative | Jeanne Gibson Merrick |
+| production photographer | Henry Grossman |
 | production stage manager | Ben Janney |
 | stage manager | Nelle Nugent |
 
@@ -485,8 +493,6 @@ No guest appearances recorded.
 | --- | --- |
 | Conducted | Billy Dennison |
 | Photographer | Henry Grossman |
-| assistant to mr. burlingame | Fred Allison |
-| production photographer | Henry Grossman |
 | theatre owner / operator | James M Nederlander |
 
 ## Box Office

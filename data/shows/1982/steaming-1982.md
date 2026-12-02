@@ -162,9 +162,15 @@ people:
       name: "Carol Cogan"
       person_id: "pbp-carolcogan"
   crew:
+    - role: "dialect coach"
+      name: "Elizabeth Smith"
+      person_id: "29754"
     - role: "advertising"
       name: "Jon Wilner"
       person_id: "59077"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
     - role: "casting"
       name: "Mary Colquhoun"
       person_id: "75677"
@@ -186,6 +192,9 @@ people:
     - role: "company manager"
       name: "Susan Bell"
       person_id: "102029"
+    - role: "production associate"
+      name: "Vivian Dreifuss"
+      person_id: "108141"
     - role: "Production Stage Manager"
       name: "Steven Zweigbaum"
       person_id: "101734"
@@ -195,6 +204,9 @@ people:
     - role: "Casting"
       name: "Mary Colquhoun"
       person_id: "75677"
+    - role: "Dialect Coach"
+      name: "Elizabeth Smith"
+      person_id: "29754"
     - role: "General Manager"
       name: "Robert S Fishko"
       person_id: "94768"
@@ -435,6 +447,7 @@ No guest appearances recorded.
 | Advertising | Ash  LeDonne, Jon Wilner |
 | Casting | Mary Colquhoun |
 | Company Manager | Susan Bell |
+| Dialect Coach | Elizabeth Smith |
 | General Manager | Robert S Fishko |
 | General Press Representative | Seymour Krawitz |
 | Press Representative | Patricia Krawitz |
@@ -443,9 +456,12 @@ No guest appearances recorded.
 | advertising | Jon Wilner |
 | casting | Mary Colquhoun |
 | company manager | Susan Bell |
+| dialect coach | Elizabeth Smith |
 | general manager | Robert S Fishko |
 | general press representative | Seymour Krawitz |
 | press representative | Patricia Krawitz |
+| production associate | Vivian Dreifuss |
+| production photographer | Martha Swope |
 | production stage manager | Steve Zweigbaum |
 | stage manager | Scott Glenn |
 
@@ -459,7 +475,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Bill | John Messenger |
 | Dawn | Lisa Jane Persky |
-| Dialect Coach | Elizabeth Smith |
 | Jane | Margaret Whitton |
 | Josie | Judith Ivey |
 | Mrs. Meadow | Polly Rowles |
@@ -467,9 +482,6 @@ No orchestra credits recorded.
 | Photographer | Martha Swope |
 | Produced by Arrangement with | Christopher Malcolm, Eddie Kulukundis, John Wallbank |
 | Violet | Pauline Flanagan |
-| dialect coach | Elizabeth Smith |
-| production associate | Vivian Dreifuss |
-| production photographer | Martha Swope |
 | theatre owner / operator | The Nederlander Organization |
 
 ## Box Office

@@ -177,6 +177,9 @@ people:
     - role: "company manager"
       name: "Linda Cohen"
       person_id: "67729"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
     - role: "casting"
       name: "Meg Simon"
       person_id: "77948"
@@ -186,12 +189,18 @@ people:
     - role: "stage manager"
       name: "Sally J Greenhut"
       person_id: "97937"
+    - role: "technical supervisor"
+      name: "Inc. Theatrical Services"
+      person_id: "104001"
     - role: "Production Stage Manager"
       name: "Neal Ann Stephens"
       person_id: "84000"
     - role: "Stage Manager"
       name: "Sally Jacobs"
       person_id: "97939"
+    - role: "Technical Supervisor"
+      name: "Theatrical Services, Inc."
+      person_id: "pbp-theatricalservicesinc"
     - role: "Casting"
       name: "Meg Simon"
       person_id: "77948"
@@ -532,13 +541,16 @@ No music credits recorded.
 | General Press Representative | Bill Evans &amp; Associates |
 | Production Stage Manager | Neal Ann Stephens |
 | Stage Manager | Karen Azenberg, Sally Jacobs |
+| Technical Supervisor | Theatrical Services, Inc. |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Meg Simon |
 | company manager | Linda Cohen |
 | general manager | Jose Véga |
 | general press representative | Bill Evans +Associates |
+| production photographer | Martha Swope |
 | production stage manager | Neal Ann Stephens |
 | stage manager | Sally J Greenhut |
+| technical supervisor | Inc. Theatrical Services |
 
 ## Orchestra
 
@@ -549,9 +561,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Photographer | Martha Swope |
-| Technical Supervisor | Theatrical Services, Inc. |
-| production photographer | Martha Swope |
-| technical supervisor | Inc. Theatrical Services |
 
 ## Box Office
 

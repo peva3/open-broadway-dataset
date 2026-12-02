@@ -150,6 +150,10 @@ people:
   standbys: []
   creative:
     - department: "writing"
+      role: "dramaturgy"
+      name: "Amauta Marston Firmino"
+      person_id: "4216"
+    - department: "writing"
       role: "playwright"
       name: "Jeremy O Harris"
       person_id: "54744"
@@ -157,6 +161,10 @@ people:
       role: "Playwright"
       name: "Jeremy O Harris"
       person_id: "54744"
+    - department: "writing"
+      role: "Dramaturg"
+      name: "Amauta Marston Firmino"
+      person_id: "4216"
     - department: "writing"
       role: "Developed during a residency at the National Playwrights Conference in 2018 at the"
       name: "The Eugene O'Neill Theatre Center"
@@ -403,6 +411,9 @@ people:
     - role: "Production Properties"
       name: "Samantha Shoffner"
       person_id: "pbp-samanthashoffner"
+    - role: "Dialect Coach"
+      name: "Dawn-Elin Fraser"
+      person_id: "pbp-dawnelinfraser"
     - role: "Associate General Manager"
       name: "Andrew Joy"
       person_id: "pbp-andrewjoy"
@@ -430,6 +441,9 @@ people:
     - role: "Public Relations and Strategic Marketing"
       name: "The Chamber Group"
       person_id: "pbp-thechambergroup"
+    - role: "Production Photographer"
+      name: "Matthew Murphy"
+      person_id: "pbp-matthewmurphy"
     - role: "Marketing Consultant"
       name: "Damien Hewitt"
       person_id: "pbp-damienhewitt"
@@ -990,11 +1004,13 @@ No music credits recorded.
 | Associate General Manager | Andrew Joy, Lisa Guzman |
 | Casting | Taylor Williams |
 | Company Manager | Brian Tucker |
+| Dialect Coach | Dawn-Elin Fraser |
 | General Manager | Foresight Theatrical, Mark Shacket |
 | General Press Representative | DKC/O&amp;M |
 | Marketing Consultant | Damien Hewitt |
 | Press Representative | Aaron Meier, Briana Sanchez, DKC/O&M, Rick Miramontez |
 | Production Manager | Juniper Street Productions |
+| Production Photographer | Matthew Murphy |
 | Production Properties | Samantha Shoffner |
 | Production Stage Manager | Gwendolyn M Gilliam |
 | Public Relations & Strategic Marketing | The Chamber Group |
@@ -1010,16 +1026,12 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Developed At | The Eugene O'Neill Memorial Theatre Center |
-| Dialect Coach | Dawn-Elin Fraser |
-| Dramaturg | Amauta Marston Firmino |
 | General Management | Foresight Theatrical, Mark Shacket |
 | Movement | Byron Easley |
 | Production Counsel | Nevin Law Group |
 | Production Management | Juniper Street Productions |
-| Production Photographer | Matthew Murphy |
 | Social Media | Marathon Digital |
 | author | Jeremy O Harris |
-| dramaturgy | Amauta Marston Firmino |
 | production counsel | Doug Nevin |
 
 ## Box Office

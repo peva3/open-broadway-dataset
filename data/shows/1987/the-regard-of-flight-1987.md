@@ -117,6 +117,9 @@ people:
     - role: "lct production manager"
       name: "Jeff Hamlin"
       person_id: "54180"
+    - role: "production supervisor"
+      name: "Joseph Busheme"
+      person_id: "59450"
     - role: "company manager"
       name: "Lynn Landis"
       person_id: "70447"
@@ -138,6 +141,9 @@ people:
     - role: "LCT Production Manager"
       name: "Jeff Hamlin"
       person_id: "54180"
+    - role: "Production Supervisor"
+      name: "Joseph Busheme"
+      person_id: "59450"
     - role: "Assistant Stage Manager"
       name: "Scott Allison"
       person_id: "98926"
@@ -310,12 +316,14 @@ No guest appearances recorded.
 | LCT General Press Representative | Merle Debuskey |
 | LCT Production Manager | Jeff Hamlin |
 | Production Stage Manager | Nancy Harrington |
+| Production Supervisor | Joseph Busheme |
 | assistant stage manager | Scott Allison |
 | company manager | Lynn Landis |
 | lct general manager | Steven C Callahan |
 | lct general press representative | Merle Debuskey |
 | lct production manager | Jeff Hamlin |
 | production stage manager | Nancy Harrington |
+| production supervisor | Joseph Busheme |
 
 ## Orchestra
 
@@ -325,9 +333,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Production Supervisor | Joseph Busheme |
 | Written in Collaboration with | Doug Skinner, MC O'Connor, Nancy Harrington |
-| production supervisor | Joseph Busheme |
 
 ## Box Office
 

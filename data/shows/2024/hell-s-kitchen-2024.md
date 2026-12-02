@@ -616,12 +616,33 @@ people:
       name: "Ana Lara"
       person_id: "pbp-analara"
   crew:
+    - role: "Music Contractor"
+      name: "Kristy Norter"
+      person_id: "64192"
+    - role: "Ableton Programmer"
+      name: "Enrico de Trizio"
+      person_id: "pbp-enricodetrizio"
+    - role: "Electronic Music Programmer"
+      name: "Randy Cohen"
+      person_id: "91355"
     - role: "Casting"
       name: "Kate Murray"
       person_id: "pbp-katemurray"
     - role: "Casting"
       name: "Heidi Griffiths"
       person_id: "pbp-heidigriffiths"
+    - role: "Dance Captain"
+      name: "Chloe Davis"
+      person_id: "pbp-chloedavis"
+    - role: "Assistant Dance Captain"
+      name: "Raechelle Manalo"
+      person_id: "pbp-raechellemanalo"
+    - role: "Assistant Dance Captain"
+      name: "William Roberson"
+      person_id: "pbp-williamroberson"
+    - role: "Fight Captain"
+      name: "William Roberson"
+      person_id: "pbp-williamroberson"
     - role: "Production Stage Manager"
       name: "Danny Maly"
       person_id: "21190"
@@ -640,6 +661,12 @@ people:
     - role: "Production Props"
       name: "JR Goodman"
       person_id: "pbp-jrgoodman"
+    - role: "Vocal Captain"
+      name: "Vanessa Ferguson"
+      person_id: "pbp-vanessaferguson"
+    - role: "Vocal Captain"
+      name: "Chris Lee"
+      person_id: "17731"
     - role: "Company Manager"
       name: "Steve Greer"
       person_id: "101522"
@@ -676,6 +703,21 @@ people:
     - role: "Digital Advertising"
       name: "ttg:digital"
       person_id: "pbp-ttgdigital"
+    - role: "Production Photographer"
+      name: "Marc J. Franklin"
+      person_id: "pbp-marcjfranklin"
+    - role: "Production Photographer"
+      name: "Ramon Rivas"
+      person_id: "pbp-ramonrivas"
+    - role: "Dance Captain"
+      name: "Nico DeJesus"
+      person_id: "84744"
+    - role: "Assistant Dance Captain"
+      name: "Nico DeJesus"
+      person_id: "84744"
+    - role: "Dance Captain"
+      name: "Raechelle Manalo"
+      person_id: "pbp-raechellemanalo"
     - role: "Production Stage Manager"
       name: "Mary Macleod"
       person_id: "76042"
@@ -2052,20 +2094,28 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Ableton Programmer | Enrico de Trizio |
 | Advertising/Marketing | AKA |
 | Assistant Company Manager | Abri Berg, Clarissa Po |
+| Assistant Dance Captain | Nico DeJesus, Raechelle Manalo, William Roberson |
 | Assistant Stage Manager | Anthony Rigaglia, Luisa Sánchez Colón |
 | Associate Company Manager | Anabel Franklin, Ariana Z. Garcia |
 | Casting | Heidi Griffiths, Kate Murray |
 | Company Manager | Justin Gleiberman, Miguel Ortiz, Steve Greer |
 | Cultural Press/Media Representative | Fifteen East Media Group, Gianni Spradley, Loren Simon, Ragini Subramanian |
+| Dance Captain | Chloe Davis, Nico DeJesus, Raechelle Manalo |
 | Digital Advertising | ARTHOUSE, ttg:digital |
+| Electronic Music Programmer | Randy Cohen |
+| Fight Captain | William Roberson |
 | General Press Representative | Polk &amp; Co. |
 | Marketing Supervision | Brand Nexus, Michele Groner |
+| Music Contractor | Kristy Norter |
 | Press Representative | Chaliece Dillon, Hannah Wallace, Kelly Stotmeister, Matt Polk, Meredith Foster, Nina Chae-Gordon |
+| Production Photographer | Marc J. Franklin, Ramon Rivas |
 | Production Props | JR Goodman, Ray Wetmore |
 | Production Stage Manager | Danny Maly, Mary Macleod |
 | Stage Manager | Becky Fleming, Roxana Khan, Tiffany N. Robinson |
+| Vocal Captain | Chris Lee, Vanessa Ferguson |
 
 ## Orchestra
 
@@ -2094,27 +2144,19 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Ableton Programmer | Enrico de Trizio |
 | Arrangements | Adam Blackstone, Alicia Keys |
-| Assistant Dance Captain | Nico DeJesus, Raechelle Manalo, William Roberson |
 | Book | Kristoffer Diaz |
-| Dance Captain | Chloe Davis, Nico DeJesus, Raechelle Manalo |
 | Drum Programming | Chris Sutherland |
-| Electronic Music Programmer | Randy Cohen |
-| Fight Captain | William Roberson |
 | Fight Coordinator | Thomas Schall |
 | Flugel | John Walsh |
 | General Management | Aaron Lustbader, Devon Miller, Foresight Theatrical, Lane Marsh |
 | Intimacy Coordinator | Kelsey Rainwater |
 | Music & Lyrics | Alicia Keys |
 | Music Consulting | Tom Kitt |
-| Music Contractor | Kristy Norter |
 | Music Copying | Emily Grishman Music Preparation, Timothy Hanson |
 | Music Supervision | Adam Blackstone |
 | Originating Theater | The Public Theater |
 | Production Management | Juniper Street Productions |
-| Production Photographer | Marc J. Franklin, Ramon Rivas |
-| Vocal Captain | Chris Lee, Vanessa Ferguson |
 
 ## Box Office
 

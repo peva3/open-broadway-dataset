@@ -385,6 +385,10 @@ people:
       role: "costume designer"
       name: "Edith Lutyens"
       person_id: "27129"
+    - department: "design"
+      role: "settings/lighting"
+      name: "Jack Blackman"
+      person_id: "50087"
   producers:
     - role: "producer"
       name: "Robert B Nemiroff"
@@ -565,6 +569,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | costume designer | Edith Lutyens |
+| settings/lighting | Jack Blackman |
 
 ## Producing and Management
 
@@ -582,9 +587,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| settings/lighting | Jack Blackman |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -665,6 +665,10 @@ people:
       name: "Paul Bogaev"
       person_id: "87468"
     - department: "music"
+      role: "Original Additional Music Arrangements"
+      name: "Chris Nightingale"
+      person_id: "pbp-chrisnightingale"
+    - department: "music"
       role: "Composer"
       name: "AR Rahman"
       person_id: "430"
@@ -990,6 +994,15 @@ people:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "technical supervisor"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "synthesizer programmer"
+      name: "Andrew Barrett"
+      person_id: "4643"
+    - role: "moving light programmer"
+      name: "Andrew Voller"
+      person_id: "4816"
     - role: "press representative"
       name: "Barlow Hartman Public Relations"
       person_id: "8447"
@@ -1002,12 +1015,27 @@ people:
     - role: "associate company manager"
       name: "Ellen Szorady"
       person_id: "30012"
+    - role: "assistant to farah khan"
+      name: "Geeta Kapur"
+      person_id: "37871"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
+    - role: "production assistant"
+      name: "Kelly Stillwell"
+      person_id: "63109"
     - role: "marketing"
       name: "Margery Singer Company"
       person_id: "72796"
+    - role: "musical coordinator"
+      name: "Michael Keller"
+      person_id: "78841"
     - role: "production manager"
       name: "Peter Fulbright"
       person_id: "89162"
+    - role: "fight captain"
+      name: "Rommy Sandhu"
+      person_id: "95588"
     - role: "advertising"
       name: "Inc. Spotco"
       person_id: "97728"
@@ -1017,6 +1045,18 @@ people:
     - role: "casting"
       name: "Tara Rubin Casting"
       person_id: "103089"
+    - role: "Musical Coordinator"
+      name: "Michael Keller"
+      person_id: "78841"
+    - role: "Synthesizer Programmer"
+      name: "Phij Adams"
+      person_id: "89544"
+    - role: "Synthesizer Programmer"
+      name: "Andrew Barrett"
+      person_id: "4643"
+    - role: "Dance Captain"
+      name: "Lisa Stevens"
+      person_id: "68058"
     - role: "Production Manager"
       name: "Peter Fulbright"
       person_id: "89162"
@@ -1029,9 +1069,18 @@ people:
     - role: "Second Assistant Stage Manager"
       name: "Charles Underhill"
       person_id: "17069"
+    - role: "Fight Captain"
+      name: "Rommy Sandhu"
+      person_id: "95588"
+    - role: "Technical Supervisor"
+      name: "Tech Production Services, Inc."
+      person_id: "pbp-techproductionservicesinc"
     - role: "Casting"
       name: "The TRC Company"
       person_id: "pbp-thetrccompany"
+    - role: "Dialect Coach"
+      name: "Ariane Brandt"
+      person_id: "pbp-arianebrandt"
     - role: "General Manager"
       name: "The Charlotte Wilcox Company"
       person_id: "pbp-thecharlottewilcoxcompany"
@@ -1103,6 +1152,10 @@ people:
     - instrument: "cello"
       performer: "Roger Shell"
       person_id: "95462"
+      chair: null
+    - instrument: "concert master"
+      performer: "Sylvia D'Avanzo"
+      person_id: "102628"
       chair: null
     - instrument: "Keyboard"
       performer: "Dan Riddle"
@@ -1824,6 +1877,7 @@ No guest appearances recorded.
 | Musical Director | James Abbott, Jim Abbott |
 | Musical Supervisor | Paul Bogaev |
 | Orchestrator | Paul Bogaev |
+| Original Additional Music Arrangements | Chris Nightingale |
 | Vocal and Incidental Music Arrangements | Paul Bogaev |
 | Vocal and Incidental Music Arrangements by | Paul Bogaev |
 | assistant conductor | Adam Ben David |
@@ -1914,24 +1968,38 @@ No guest appearances recorded.
 | Associate Company Manager | Adam J Miller, Ellen Szorady |
 | Casting | Tara Rubin Casting, The TRC Company |
 | Company Manager | Susan Bell |
+| Dance Captain | Lisa Stevens |
+| Dialect Coach | Ariane Brandt |
+| Fight Captain | Rommy Sandhu |
 | First Assistant Stage Manager | J Philip Bassett |
 | General Manager | The Charlotte Wilcox Company |
 | General Press Representative | Barlow Hartman |
 | Marketing | Margery Singer Company |
+| Musical Coordinator | Michael Keller |
 | Press Representative | Barlow Hartman Public Relations, Jeremy Shaffer, John Barlow, Michael Hartman |
 | Production Manager | Peter Fulbright |
 | Production Stage Manager | Bonnie L Becker |
 | Second Assistant Stage Manager | Charles Underhill |
+| Synthesizer Programmer | Andrew Barrett, Phij Adams |
+| Technical Supervisor | Tech Production Services, Inc. |
 | advertising | Inc. Spotco |
+| assistant to farah khan | Geeta Kapur |
 | associate company manager | Ellen Szorady |
 | casting | Tara Rubin Casting |
 | company manager | Susan Bell |
+| fight captain | Rommy Sandhu |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | marketing | Margery Singer Company |
+| moving light programmer | Andrew Voller |
+| musical coordinator | Michael Keller |
 | press representative | Barlow Hartman Public Relations |
+| production assistant | Kelly Stillwell |
 | production manager | Peter Fulbright |
+| production photographer | Joan Marcus |
 | production stage manager | Bonnie L Becker |
 | second assistant stage manager | Charles Underhill |
+| synthesizer programmer | Andrew Barrett |
+| technical supervisor | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Orchestra
 
@@ -1949,6 +2017,7 @@ No guest appearances recorded.
 | Violin | Ming Yeh, Nina Evtuhov, Pauline Kim, Sean Carney |
 | bass | Randy Landau |
 | cello | Roger Shell |
+| concert master | Sylvia D'Avanzo |
 | drums | Raymond Grappone |
 | flute | Anders Bostrom |
 | keyboard | Dan Riddle |
@@ -1965,31 +2034,15 @@ No guest appearances recorded.
 | Based on an Idea by | Andrew Lloyd+Webber, Shekhar Kapur |
 | Book | Meera Syal, Thomas Meehan |
 | Dance Arrangements | Jim Abbott |
-| Dance Captain | Lisa Stevens |
-| Dialect Coach | Ariane Brandt |
-| Fight Captain | Rommy Sandhu |
 | Hindi Lyric on "Chaiyya Chaiyya" | Gulzar |
 | In Association with | AD Prods., Danny Seraphine, Denise Rich, Harold Thau, Independent Presenters Network, Max Cooper, Ralph Williams, Scott Prisand |
 | Lyrics | Don Black |
 | Music | AR Rahman |
-| Musical Coordinator | Michael Keller |
-| Original Additional Music Arrangements | Chris Nightingale |
 | Photographer | Joan Marcus |
 | Punjabi Lyric on "Wedding Qawali" | Sukwinder Singh |
 | Sponsorship | Rhino Enterprises |
-| Synthesizer Programmer | Andrew Barrett, Phij Adams |
-| Technical Supervisor | Tech Production Services, Inc. |
-| assistant to farah khan | Geeta Kapur |
 | book revisions | Thomas Meehan |
-| concert master | Sylvia D'Avanzo |
-| fight captain | Rommy Sandhu |
 | lyrics (additional) | David Yazbek |
-| moving light programmer | Andrew Voller |
-| musical coordinator | Michael Keller |
-| production assistant | Kelly Stillwell |
-| production photographer | Joan Marcus |
-| synthesizer programmer | Andrew Barrett |
-| technical supervisor | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

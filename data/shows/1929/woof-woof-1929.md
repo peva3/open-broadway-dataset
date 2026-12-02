@@ -559,6 +559,10 @@ people:
       name: "Ernest Cutting"
       person_id: "31476"
     - department: "music"
+      role: "Music Arrangements"
+      name: "Ken Macomber"
+      person_id: "63189"
+    - department: "music"
       role: "Composer"
       name: "Edward Pola"
       person_id: "28213"
@@ -822,6 +826,7 @@ No guest appearances recorded.
 | --- | --- |
 | Composer | Edward Pola |
 | Lyricist | Eddie Brandt |
+| Music Arrangements | Ken Macomber |
 | Musical Director | Ernest Cutting |
 | composer | Edward Pola |
 | lyricist | Eddie Brandt |
@@ -873,7 +878,6 @@ No orchestra credits recorded.
 | Book | Cyrus Wood, Estelle Hunt, Sam Summers |
 | Lyrics | Eddie Brandt |
 | Music | Edward Pola |
-| Music Arrangements | Ken Macomber |
 
 ## Box Office
 

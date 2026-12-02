@@ -195,6 +195,10 @@ people:
       name: "Alfred Newman"
       person_id: "3020"
     - department: "music"
+      role: "Music Arrangements"
+      name: "Robert Russell Bennett"
+      person_id: "94763"
+    - department: "music"
       role: "Composer"
       name: "Richard Rodgers"
       person_id: "93093"
@@ -384,6 +388,7 @@ No guest appearances recorded.
 | --- | --- |
 | Composer | Richard Rodgers |
 | Lyricist | Lorenz Hart |
+| Music Arrangements | Robert Russell Bennett |
 | Musical Director | Alfred Newman |
 | music arranger | Robert Russell Bennett |
 | musical director | Alfred Newman |
@@ -428,7 +433,6 @@ No orchestra credits recorded.
 | Book | Paul Gerard Smith |
 | Lyrics | Lorenz Hart |
 | Music | Richard Rodgers |
-| Music Arrangements | Robert Russell Bennett |
 
 ## Box Office
 

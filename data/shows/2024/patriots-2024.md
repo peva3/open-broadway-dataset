@@ -340,6 +340,12 @@ people:
     - role: "Props Supervisor"
       name: "Emiliano Pares"
       person_id: "pbp-emilianopares"
+    - role: "Dialect Coach"
+      name: "Kate Wilson"
+      person_id: "62142"
+    - role: "Vocal Coach"
+      name: "Kurt Crowley"
+      person_id: "pbp-kurtcrowley"
     - role: "General Manager"
       name: "Rebecca Habel"
       person_id: "91870"
@@ -382,6 +388,9 @@ people:
     - role: "Digital Marketing"
       name: "SINE Digital"
       person_id: "pbp-sinedigital"
+    - role: "Production Photographer"
+      name: "Matthew Murphy"
+      person_id: "pbp-matthewmurphy"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -775,14 +784,17 @@ No guest appearances recorded.
 | Associate General Manager | Jessie Douglas |
 | Casting | Jim Carnahan, Liz Fraser |
 | Company Manager | Carrie Jablansky |
+| Dialect Coach | Kate Wilson |
 | Digital Marketing | SINE Digital |
 | General Manager | David Turner, Rebecca Habel |
 | General Press Representative | The Press Room |
 | Press Representative | Christian Heino, Jim Byk, Kelly Guiod, Louisa Pancoast |
+| Production Photographer | Matthew Murphy |
 | Production Stage Manager | Scott Taylor Rollison |
 | Props Supervisor | Emiliano Pares |
 | UK Casting | Robert Sterne |
 | UK General Manager for Sonia Friedman Productions | David Adkin |
+| Vocal Coach | Kurt Crowley |
 
 ## Orchestra
 
@@ -793,12 +805,9 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Design Supervisor | Edward Pierce |
-| Dialect Coach | Kate Wilson |
 | Movement | Polly Bennett |
 | Production Management | Aurora Productions |
-| Production Photographer | Matthew Murphy |
 | US General Management | TT Partners |
-| Vocal Coach | Kurt Crowley |
 
 ## Box Office
 

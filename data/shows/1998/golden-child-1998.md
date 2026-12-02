@@ -375,12 +375,21 @@ people:
     - role: "marketing"
       name: "The Richards Group"
       person_id: "103895"
+    - role: "technical supervisor"
+      name: "Unitech"
+      person_id: "106378"
     - role: "Production Stage Manager"
       name: "Allison Sommers"
       person_id: "3884"
     - role: "Stage Manager"
       name: "Brendan Smith"
       person_id: "12744"
+    - role: "Fight Captain"
+      name: "Julyana Soelistyo"
+      person_id: "61370"
+    - role: "Technical Supervisor"
+      name: "Unitech II, Corp"
+      person_id: "pbp-unitechiicorp"
     - role: "Casting"
       name: "Jay Binder"
       person_id: "53242"
@@ -764,12 +773,14 @@ No guest appearances recorded.
 | Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Casting | Jay Binder |
 | Company Manager | Heather Hamilton, Mitchell Weiss |
+| Fight Captain | Julyana Soelistyo |
 | General Manager | Kathryn Frawley |
 | Marketing | The Nancy Richards Group, The Richards Group |
 | NYSF Casting | Heidi Griffiths, Heidi Griffiths, C.S.A., Jordan Thaler |
 | Press Representative | Don Summa, Jim Byk, Richard Kornberg &amp; Associates, Richard Kornberg +Associates, Rick Miramontez |
 | Production Stage Manager | Allison Sommers |
 | Stage Manager | Brendan Smith |
+| Technical Supervisor | Unitech II, Corp |
 | advertising | Inc. Serino Coyne |
 | casting | Jay Binder |
 | company manager | Heather Hamilton |
@@ -779,6 +790,7 @@ No guest appearances recorded.
 | press representative | Don Summa |
 | production stage manager | Allison Sommers |
 | stage manager | Brendan Smith |
+| technical supervisor | Unitech |
 
 ## Orchestra
 
@@ -789,12 +801,9 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Set Design | Peter Cabuay |
-| Fight Captain | Julyana Soelistyo |
 | Movement Consultant | Jamie H. J. Guan |
 | Produced in Association with | American Conservatory Theatre, South Coast Repertory, The Joseph Papp Public Theater / New York Shakespeare Festival |
-| Technical Supervisor | Unitech II, Corp |
 | Voice and Speech | Deborah Hecht |
-| technical supervisor | Unitech |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

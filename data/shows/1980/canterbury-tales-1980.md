@@ -465,6 +465,9 @@ people:
     - role: "general manager"
       name: "David Lawlor"
       person_id: "21963"
+    - role: "production photographer"
+      name: "Gary Wheeler"
+      person_id: "37784"
     - role: "stage manager"
       name: "Jim R Sprague"
       person_id: "55540"
@@ -738,6 +741,7 @@ No guest appearances recorded.
 | advertising | Ash  LeDonne |
 | general manager | David Lawlor |
 | general press representative | Shirley Herz |
+| production photographer | Gary Wheeler |
 | production stage manager | M R Jacobs |
 | stage manager | Jim R Sprague |
 
@@ -765,7 +769,6 @@ No guest appearances recorded.
 | Photographer | Gary Wheeler |
 | Presented Through Special Arrangement with | Music Theatre International |
 | This Production Originally Produced | Equity Library Theatre |
-| production photographer | Gary Wheeler |
 | theatre operator | Inc. Loubern Broadway |
 
 ## Box Office

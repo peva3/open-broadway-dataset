@@ -841,18 +841,57 @@ people:
     - role: "production stage manager"
       name: "Bill O'Brien"
       person_id: "11231"
+    - role: "production coordinator"
+      name: "Charlotte Dicker"
+      person_id: "17296"
+    - role: "assistant to miss sharaff"
+      name: "Constance Ross"
+      person_id: "19602"
     - role: "advertising"
       name: "Fred Golden"
       person_id: "36413"
+    - role: "production supervisor"
+      name: "Jerome Robbins"
+      person_id: "54836"
     - role: "company manager"
       name: "John Larson"
       person_id: "57950"
+    - role: "assistant to mr. randolph"
+      name: "Larry Reehling"
+      person_id: "64779"
     - role: "press representative"
       name: "Martin Shwartz"
       person_id: "75364"
+    - role: "orchestra personnel manager"
+      name: "Morris Stonzek"
+      person_id: "81885"
     - role: "stage manager"
       name: "Tom Stone"
       person_id: "105627"
+    - role: "Orchestra Personnel Manager"
+      name: "Morris Stonzek"
+      person_id: "81885"
+    - role: "Head Music Copyist"
+      name: "Mathilde Pincus"
+      person_id: "76532"
+    - role: "Production Supervisor"
+      name: "Jerome Robbins"
+      person_id: "54836"
+    - role: "Assistant to Miss Haney"
+      name: "Bud Spencer"
+      person_id: "13389"
+    - role: "Assistant to Mr. Randolph"
+      name: "Richard Burns"
+      person_id: "92565"
+    - role: "Assistant to Mr. Randolph"
+      name: "Larry Reehling"
+      person_id: "64779"
+    - role: "Assistant to Miss Sharaff"
+      name: "Constance Ross"
+      person_id: "19602"
+    - role: "Production Coordinator"
+      name: "Charlotte Dicker"
+      person_id: "17296"
     - role: "Production Stage Manager"
       name: "Richard Evans"
       person_id: "92697"
@@ -865,6 +904,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "Robert Howard"
       person_id: "94267"
+    - role: "Dance Captain"
+      name: "Larry Fuller"
+      person_id: "64698"
+    - role: "Assistant to Mr. Styne"
+      name: "Dorothy Dicker"
+      person_id: "pbp-dorothydicker"
     - role: "General Manager"
       name: "Al Goldin"
       person_id: "1585"
@@ -892,6 +937,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Bill Letters"
       person_id: "11187"
+    - role: "Dance Captain"
+      name: "Bud Spencer"
+      person_id: "13389"
     - role: "Press Representative"
       name: "Frank Goodman"
       person_id: "35496"
@@ -1505,18 +1553,32 @@ No guest appearances recorded.
 | Advertising Representative | Fred Golden |
 | Advertising/Publicity Consultant | Edward S. Feldman |
 | Assistant Stage Manager | Bill Letters, Joseph Dooley, Robert Howard |
+| Assistant to Miss Haney | Bud Spencer |
+| Assistant to Miss Sharaff | Constance Ross |
+| Assistant to Mr. Randolph | Larry Reehling, Richard Burns |
+| Assistant to Mr. Styne | Dorothy Dicker |
 | Company Manager | John Larson |
+| Dance Captain | Bud Spencer, Larry Fuller |
 | General Manager | Al Goldin |
 | General Press Representative | Frank Goodman, Walter Alford |
+| Head Music Copyist | Mathilde Pincus |
+| Orchestra Personnel Manager | Morris Stonzek |
 | Press Representative | Frank Goodman, Martin Shwartz |
+| Production Coordinator | Charlotte Dicker |
 | Production Stage Manager | Bill O'Brien, Richard Evans |
+| Production Supervisor | Jerome Robbins |
 | Stage Manager | Daniel Broun, Tom Stone |
 | advertising | Fred Golden |
 | assistant stage manager | Bill Letters |
+| assistant to miss sharaff | Constance Ross |
+| assistant to mr. randolph | Larry Reehling |
 | company manager | John Larson |
 | general manager | Al Goldin |
+| orchestra personnel manager | Morris Stonzek |
 | press representative | Martin Shwartz |
+| production coordinator | Charlotte Dicker |
 | production stage manager | Bill O'Brien |
+| production supervisor | Jerome Robbins |
 | stage manager | Tom Stone |
 
 ## Orchestra
@@ -1529,24 +1591,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant to Miss Haney | Bud Spencer |
-| Assistant to Miss Sharaff | Constance Ross |
-| Assistant to Mr. Randolph | Larry Reehling, Richard Burns |
-| Assistant to Mr. Styne | Dorothy Dicker |
 | Book | Isobel Lennart |
-| Dance Captain | Bud Spencer, Larry Fuller |
-| Head Music Copyist | Mathilde Pincus |
 | Lyrics | Bob Merrill |
 | Music | Jule Styne |
-| Orchestra Personnel Manager | Morris Stonzek |
 | Produced in Association with | Seven Arts Productions |
-| Production Coordinator | Charlotte Dicker |
-| Production Supervisor | Jerome Robbins |
-| assistant to miss sharaff | Constance Ross |
-| assistant to mr. randolph | Larry Reehling |
-| orchestra personnel manager | Morris Stonzek |
-| production coordinator | Charlotte Dicker |
-| production supervisor | Jerome Robbins |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

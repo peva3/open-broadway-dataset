@@ -137,6 +137,9 @@ people:
     - role: "assistant stage manager"
       name: "Lena Losey"
       person_id: "65947"
+    - role: "technical supervisor"
+      name: "Neil A Mazzella"
+      person_id: "84093"
     - role: "associate company manager"
       name: "Robert Brinkerhoff"
       person_id: "93800"
@@ -152,6 +155,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Lena Losey"
       person_id: "65947"
+    - role: "Technical Supervisor"
+      name: "Neil A Mazzella"
+      person_id: "84093"
     - role: "General Manager"
       name: "Steven Chaikelson"
       person_id: "101637"
@@ -414,6 +420,7 @@ No guest appearances recorded.
 | Marketing | The Walton Group |
 | Press Representative | Brett Oberman, Dan Fortune, Keith Sherman Associates, Miller Wright, Peter Kindlon |
 | Production Stage Manager | Arthur Gaffin |
+| Technical Supervisor | Neil A Mazzella |
 | Wardrobe provided by | Kenneth Cole |
 | advertising | Jon Bierman |
 | assistant stage manager | Lena Losey |
@@ -422,6 +429,7 @@ No guest appearances recorded.
 | marketing | The Walton Group |
 | press representative | Keith Sherman +Associates |
 | production stage manager | Arthur Gaffin |
+| technical supervisor | Neil A Mazzella |
 
 ## Orchestra
 
@@ -437,8 +445,6 @@ No guest appearances recorded.
 | Music | George Gershwin, Ira Gershwin |
 | Originally Developed in Los Angeles at | Tiffany Theatre |
 | Photographer | Carol Rosegg |
-| Technical Supervisor | Neil A Mazzella |
-| technical supervisor | Neil A Mazzella |
 | theatre owner / operator | Donald Tick |
 
 ## Box Office

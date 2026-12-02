@@ -140,6 +140,18 @@ people:
       role: "Costume Design"
       name: "John Boyt"
       person_id: "56949"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Costume Designer"
+      name: "John Boyt"
+      person_id: "56949"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Donald Oenslager"
+      person_id: "24343"
   producers:
     - role: "producer"
       name: "Armand Deutsch"
@@ -148,6 +160,9 @@ people:
       name: "Armand Deutsch"
       person_id: "6639"
   crew:
+    - role: "assistant to mr. calhern"
+      name: "Carol Wheeler"
+      person_id: "14840"
     - role: "production stage manager"
       name: "Edward McHugh"
       person_id: "28128"
@@ -160,6 +175,9 @@ people:
     - role: "assistant stage manager"
       name: "Joseph L Graham"
       person_id: "59741"
+    - role: "assistant to mr. oenslager"
+      name: "Klaus Holm"
+      person_id: "64071"
     - role: "general manager"
       name: "Thomas Hammond"
       person_id: "104516"
@@ -178,7 +196,15 @@ people:
     - role: "Press Representative"
       name: "Frank Goodman"
       person_id: "35496"
-  orchestra: []
+  orchestra:
+    - instrument: "musician"
+      performer: "Max Hamlisch"
+      person_id: "77342"
+      chair: null
+    - instrument: "Musician"
+      performer: "Max Hamlisch"
+      person_id: "77342"
+      chair: null
   replacements: []
   guest_appearances: []
 box_office:
@@ -220,7 +246,6 @@ flags:
 gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -303,8 +328,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | John Boyt |
+| Costume Designer | John Boyt |
 | Lighting Design | Donald Oenslager |
+| Lighting Designer | Donald Oenslager |
 | Scenic Design | Donald Oenslager |
+| Scenic Designer | Donald Oenslager |
 | costume designer | John Boyt |
 | scenic designer | Donald Oenslager |
 
@@ -325,6 +353,8 @@ No music credits recorded.
 | Press Representative | Frank Goodman |
 | Production Stage Manager | Edward McHugh |
 | assistant stage manager | Joseph L Graham |
+| assistant to mr. calhern | Carol Wheeler |
+| assistant to mr. oenslager | Klaus Holm |
 | company manager | Joseph Cohne |
 | general manager | Thomas Hammond |
 | press representative | Frank Goodman |
@@ -332,16 +362,14 @@ No music credits recorded.
 
 ## Orchestra
 
-No orchestra credits recorded.
-
-## Other Credits
-
 | Role | Person |
 | --- | --- |
 | Musician | Max Hamlisch |
-| assistant to mr. calhern | Carol Wheeler |
-| assistant to mr. oenslager | Klaus Holm |
 | musician | Max Hamlisch |
+
+## Other Credits
+
+No other credits credits recorded.
 
 ## Box Office
 
@@ -363,7 +391,6 @@ No plot summary recorded.
 
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
@@ -375,3 +402,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-wooden-dish-2535): opening-night credits, orchestra and understudies.

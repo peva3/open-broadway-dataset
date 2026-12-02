@@ -327,6 +327,9 @@ people:
     - role: "stage manager"
       name: "Jim Woolley"
       person_id: "55595"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "advertising"
       name: "Inc. Spotco"
       person_id: "97728"
@@ -366,6 +369,9 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "General Manager"
       name: "STP"
       person_id: "ibdbp-stp"
@@ -835,6 +841,7 @@ No guest appearances recorded.
 | Press Associate | Christine Olver |
 | Press Representative | Chris Boneau, Christine Olver, Susanne Tighe |
 | Production Manager | Aurora Productions |
+| Production Photographer | Joan Marcus |
 | Production Stage Manager | Evan Ensign |
 | Stage Manager | Jim Woolley |
 | advertising | Inc. Spotco |
@@ -843,6 +850,7 @@ No guest appearances recorded.
 | general manager | Dana Sherman |
 | general press representative | Boneau  Bryan Brown |
 | production manager | Aurora Productions |
+| production photographer | Joan Marcus |
 | production stage manager | Evan Ensign |
 | stage manager | Jim Woolley |
 
@@ -859,8 +867,6 @@ No guest appearances recorded.
 | --- | --- |
 | Adaptor | Geoffrey Rush, Neil Armfield |
 | Originating Theatre | Company B, Malthouse Melbourne |
-| Production Photographer | Joan Marcus |
-| production photographer | Joan Marcus |
 
 ## Box Office
 

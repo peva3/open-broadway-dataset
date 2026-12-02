@@ -837,6 +837,12 @@ people:
     - role: "assistant stage manager"
       name: "Beau Tilden"
       person_id: "8943"
+    - role: "dance captain"
+      name: "Bob Bakanic"
+      person_id: "11921"
+    - role: "assistant to miss aldredge"
+      name: "Connie Ross"
+      person_id: "19469"
     - role: "stage manager"
       name: "Fred Hearn"
       person_id: "36440"
@@ -852,6 +858,9 @@ people:
     - role: "company manager"
       name: "Warren O'Hara"
       person_id: "109539"
+    - role: "Music Copyist"
+      name: "Thomas Brown"
+      person_id: "104372"
     - role: "Production Stage Manager"
       name: "Howard Whitfield"
       person_id: "47567"
@@ -864,6 +873,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Bob LaCrosse"
       person_id: "12059"
+    - role: "Dance Captain"
+      name: "Robert Bakanic"
+      person_id: "93732"
     - role: "General Manager"
       name: "Herman Bernstein"
       person_id: "46776"
@@ -1226,12 +1238,16 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Stage Manager | Beau Tilden, Bob LaCrosse |
 | Company Manager | Warren O'Hara |
+| Dance Captain | Robert Bakanic |
 | General Manager | Herman Bernstein |
+| Music Copyist | Thomas Brown |
 | Press Representative | Martin Shwartz, Richard Maney |
 | Production Stage Manager | Howard Whitfield |
 | Stage Manager | Fred Hearn |
 | assistant stage manager | Beau Tilden |
+| assistant to miss aldredge | Connie Ross |
 | company manager | Warren O'Hara |
+| dance captain | Bob Bakanic |
 | general manager | Herman Bernstein |
 | press representative | Martin Shwartz |
 | production stage manager | Howard Whitfield |
@@ -1247,15 +1263,11 @@ No orchestra credits recorded.
 | --- | --- |
 | Book | Howard Lindsay, Russel Crouse |
 | Dance Arrangements | Jack Elliott |
-| Dance Captain | Robert Bakanic |
 | Lyrics | Irving Berlin |
 | Music | Irving Berlin |
-| Music Copyist | Thomas Brown |
 | Musical Underscoring | Jay Blackton |
 | Orchestra Supervisor | Sol Gusikoff |
-| assistant to miss aldredge | Connie Ross |
 | copyist | Tom Brown |
-| dance captain | Bob Bakanic |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

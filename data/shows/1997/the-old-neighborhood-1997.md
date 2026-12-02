@@ -220,6 +220,9 @@ people:
     - role: "marketing"
       name: "Inc. Fourfront"
       person_id: "34472"
+    - role: "production supervisor"
+      name: "Gene O'Donovan"
+      person_id: "38003"
     - role: "casting"
       name: "Laura Richin"
       person_id: "64998"
@@ -235,12 +238,18 @@ people:
     - role: "general manager"
       name: "Stuart Thompson Productions"
       person_id: "101875"
+    - role: "Production Supervisor"
+      name: "Gene O'Donovan"
+      person_id: "38003"
     - role: "Production Stage Manager"
       name: "Richard Hester"
       person_id: "92816"
     - role: "Assistant Stage Manager"
       name: "Tara M. Galvin"
       person_id: "pbp-taramgalvin"
+    - role: "Technical Supervisor"
+      name: "Aurora Productions"
+      person_id: "7773"
     - role: "Casting"
       name: "Laura Richin"
       person_id: "64998"
@@ -265,6 +274,12 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
+    - role: "Production Photographer"
+      name: "Brigitte Lacombe"
+      person_id: "13003"
     - role: "Press Representative"
       name: "Philip+Rinaldi+Publicity"
       person_id: "89827"
@@ -593,7 +608,10 @@ No music credits recorded.
 | General Press Representative | Philip+Rinaldi+Publicity |
 | Marketing | FourFront, Inc. |
 | Press Representative | Barbara Carroll, Philip Rinaldi, Philip+Rinaldi+Publicity |
+| Production Photographer | Brigitte Lacombe, Joan Marcus |
 | Production Stage Manager | Richard Hester |
+| Production Supervisor | Gene O'Donovan |
+| Technical Supervisor | Aurora Productions |
 | advertising | Inc. Spotco |
 | casting | Laura Richin |
 | company manager | Alan R Markinson |
@@ -601,6 +619,7 @@ No music credits recorded.
 | marketing | Inc. Fourfront |
 | press representative | Philip+Rinaldi+Publicity |
 | production stage manager | Richard Hester |
+| production supervisor | Gene O'Donovan |
 
 ## Orchestra
 
@@ -610,10 +629,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Production Photographer | Brigitte Lacombe, Joan Marcus |
-| Production Supervisor | Gene O'Donovan |
-| Technical Supervisor | Aurora Productions |
-| production supervisor | Gene O'Donovan |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

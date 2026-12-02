@@ -194,7 +194,16 @@ people:
     - role: "Producer"
       name: "Brock Pemberton"
       person_id: "13045"
-  crew: []
+  crew:
+    - role: "production assistant"
+      name: "Archer King"
+      person_id: "6444"
+    - role: "costume supervisor"
+      name: "Margaret Pemberton"
+      person_id: "72608"
+    - role: "Costume Supervisor"
+      name: "Margaret Pemberton"
+      person_id: "72608"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -242,7 +251,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -345,7 +353,11 @@ No music credits recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Costume Supervisor | Margaret Pemberton |
+| costume supervisor | Margaret Pemberton |
+| production assistant | Archer King |
 
 ## Orchestra
 
@@ -353,11 +365,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Costume Supervisor | Margaret Pemberton |
-| costume supervisor | Margaret Pemberton |
-| production assistant | Archer King |
+No other credits credits recorded.
 
 ## Box Office
 
@@ -393,7 +401,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.

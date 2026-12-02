@@ -342,9 +342,15 @@ people:
     - role: "stage manager"
       name: "Don Gilliland"
       person_id: "23971"
+    - role: "assistant to mr. allen"
+      name: "Elinor Wright"
+      person_id: "29367"
     - role: "assistant stage manager"
       name: "Ernest Austin"
       person_id: "31444"
+    - role: "production associate"
+      name: "Harry Rigby"
+      person_id: "44342"
     - role: "general press representative"
       name: "Howard Atlee"
       person_id: "47351"
@@ -357,9 +363,15 @@ people:
     - role: "business manager"
       name: "Oscar Olesen"
       person_id: "86252"
+    - role: "assistant to mr. edwards"
+      name: "Richard Burns"
+      person_id: "92565"
     - role: "company manager"
       name: "Thomas Bodkin"
       person_id: "104362"
+    - role: "Production Associate"
+      name: "Harry Rigby"
+      person_id: "44342"
     - role: "Production Stage Manager"
       name: "John Maxtone Graham"
       person_id: "58082"
@@ -727,13 +739,17 @@ No guest appearances recorded.
 | General Press Representative | Howard Atlee |
 | Press | Howard Atlee |
 | Press Associate | Michael O'Shea, Robert Larkin |
+| Production Associate | Harry Rigby |
 | Production Stage Manager | John Maxtone Graham |
 | Stage Manager | Don Gilliland |
 | assistant stage manager | Ernest Austin |
+| assistant to mr. allen | Elinor Wright |
+| assistant to mr. edwards | Richard Burns |
 | business manager | Oscar Olesen |
 | company manager | Thomas Bodkin |
 | general press representative | Howard Atlee |
 | press associate | Michael O'Shea |
+| production associate | Harry Rigby |
 | production stage manager | John Maxtone Graham |
 | stage manager | Don Gilliland |
 
@@ -760,10 +776,6 @@ No guest appearances recorded.
 | --- | --- |
 | Based on the story | Carson McCullers |
 | Conducted | Samuel Baron |
-| Production Associate | Harry Rigby |
-| assistant to mr. allen | Elinor Wright |
-| assistant to mr. edwards | Richard Burns |
-| production associate | Harry Rigby |
 
 ## Box Office
 

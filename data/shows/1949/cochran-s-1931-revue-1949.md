@@ -34,7 +34,11 @@ people:
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "writing"
+      role: "conceiver"
+      name: "Ken Murray"
+      person_id: "63202"
   producers: []
   crew: []
   orchestra: []
@@ -162,9 +166,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| conceiver | Ken Murray |
+No other credits credits recorded.
 
 ## Box Office
 

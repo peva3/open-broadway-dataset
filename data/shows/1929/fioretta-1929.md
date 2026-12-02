@@ -951,7 +951,13 @@ people:
     - role: "Producer"
       name: "Earl Carroll"
       person_id: "26358"
-  crew: []
+  crew:
+    - role: "production supervisor"
+      name: "Earl Carroll"
+      person_id: "26358"
+    - role: "Production Supervisor"
+      name: "Earl Carroll"
+      person_id: "26358"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -995,7 +1001,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -1209,7 +1214,10 @@ No guest appearances recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Supervisor | Earl Carroll |
+| production supervisor | Earl Carroll |
 
 ## Orchestra
 
@@ -1224,8 +1232,6 @@ No orchestra credits recorded.
 | Book Adaptor | Charlton Andrews |
 | Lyrics | G Romilli, George Babgy |
 | Music | G Romilli, George Babgy |
-| Production Supervisor | Earl Carroll |
-| production supervisor | Earl Carroll |
 
 ## Box Office
 
@@ -1248,7 +1254,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.

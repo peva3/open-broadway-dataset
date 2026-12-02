@@ -260,18 +260,30 @@ people:
     - role: "general manager"
       name: "Jay Kingwill"
       person_id: "53299"
+    - role: "technical supervisor"
+      name: "Mitch Miller"
+      person_id: "81172"
+    - role: "music contractor"
+      name: "Norman Bergen"
+      person_id: "85360"
     - role: "stage manager"
       name: "Robert Walter"
       person_id: "94959"
     - role: "general press representative"
       name: "Saul Richman"
       person_id: "98874"
+    - role: "Music Contractor"
+      name: "Norman Bergen"
+      person_id: "85360"
     - role: "Production Stage Manager"
       name: "Duane F Mazey"
       person_id: "25862"
     - role: "Stage Manager"
       name: "Robert Walter"
       person_id: "94959"
+    - role: "Technical Supervisor"
+      name: "Mitch Miller"
+      person_id: "81172"
     - role: "General Manager"
       name: "Jay Kingwill"
       person_id: "53299"
@@ -448,15 +460,19 @@ No producing and management credits recorded.
 | Role | Person |
 | --- | --- |
 | General Manager | Jay Kingwill |
+| Music Contractor | Norman Bergen |
 | Press | Saul Richman |
 | Production Stage Manager | Duane F Mazey |
 | Stage Manager | Robert Walter |
+| Technical Supervisor | Mitch Miller |
 | advertising | Great Scott Advertising |
 | assistant stage manager | Bob Blume |
 | general manager | Jay Kingwill |
 | general press representative | Saul Richman |
+| music contractor | Norman Bergen |
 | production stage manager | Duane F Mazey |
 | stage manager | Robert Walter |
+| technical supervisor | Mitch Miller |
 
 ## Orchestra
 
@@ -471,12 +487,8 @@ No orchestra credits recorded.
 | Lighting Supervisor | John Gleason |
 | Lyrics | Earl Wilson Jr. |
 | Music | Earl Wilson Jr. |
-| Music Contractor | Norman Bergen |
 | Set Supervisor | Douglas W Schmidt |
-| Technical Supervisor | Mitch Miller |
 | lighting supervisor | John Gleason |
-| music contractor | Norman Bergen |
-| technical supervisor | Mitch Miller |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

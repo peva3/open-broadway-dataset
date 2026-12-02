@@ -393,6 +393,10 @@ people:
       name: "John McDaniel"
       person_id: "58107"
     - department: "music"
+      role: "Music Arrangements"
+      name: "John McDaniel"
+      person_id: "58107"
+    - department: "music"
       role: "Lyricist"
       name: "Don Black"
       person_id: "23912"
@@ -692,6 +696,15 @@ people:
       name: "Bazinet & Company"
       person_id: "ibdbp-bazinetcompany"
   crew:
+    - role: "Synthesizer Programmer"
+      name: "Randy Cohen"
+      person_id: "91355"
+    - role: "Music Contractor"
+      name: "David Lai"
+      person_id: "21949"
+    - role: "Music Preparation"
+      name: "Music Ink"
+      person_id: "pbp-musicink"
     - role: "Production Stage Manager"
       name: "Paul J Smith"
       person_id: "87714"
@@ -701,6 +714,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Jason Brouillard"
       person_id: "53109"
+    - role: "Fight Captain"
+      name: "Daniel Cooney"
+      person_id: "pbp-danielcooney"
     - role: "Casting"
       name: "Telsey + Company"
       person_id: "103384"
@@ -1180,6 +1196,7 @@ No guest appearances recorded.
 | Composer | Frank Wildhorn |
 | Conductor | Jason Howland |
 | Lyricist | Don Black |
+| Music Arrangements | John McDaniel |
 | Music Director | Jason Howland |
 | Music Orchestrations | John McDaniel |
 | Music orchestrated by | John McDaniel |
@@ -1258,13 +1275,17 @@ No guest appearances recorded.
 | Associate Company Manager | Roseanna Sharrow |
 | Casting | Telsey + Company |
 | Company Manager | Doug Gaeta |
+| Fight Captain | Daniel Cooney |
 | General Manager | Bespoke Theatricals |
 | General Press Representative | Alana Karpoff, Irene Gandy, Jeffrey Richards Associates |
 | Interactive Marketing Service | Andy Drachenberg, Broadway's+Best+Shows, Christopher Pineda |
 | Marketing | Alana Karpoff, Irene Gandy, Jeffrey Richards Associates |
+| Music Contractor | David Lai |
+| Music Preparation | Music Ink |
 | Press Representative | Elon Rutberg, Ryan Hallett |
 | Production Stage Manager | Paul J Smith |
 | Stage Manager | Megan J. Schneid, Megan Schneid |
+| Synthesizer Programmer | Randy Cohen |
 | Website Design/Online Marketing Strategy | Situation Interactive |
 
 ## Orchestra
@@ -1285,20 +1306,15 @@ No guest appearances recorded.
 | --- | --- |
 | Book | Ivan Menchell |
 | Dialect Consultant | Shane Ann Younts |
-| Fight Captain | Daniel Cooney |
 | Fight Direction | Steve Rankin |
 | General Management | Bespoke Theatricals |
 | Lyrics | Don Black |
 | Music | Frank Wildhorn |
-| Music Arrangements | John McDaniel |
-| Music Contractor | David Lai |
-| Music Preparation | Music Ink |
 | Music Supervision | John McDaniel |
 | Photographer | Nathan Johnson |
 | Produced in Association with | ATG Entertainment, BGM, Broadway+Across+America, Bruce Robert Harris, Cynthia Stroum, DSM/Gabriel Kamel, INFINITY Stages, Irving Welzer, Jack W. Batman, Lloyd Fruge, Mary Cossette, Michael D. Coit, Robert G Bartner, Ronald Frankel, Stage Ventures |
 | Subsequently Produced at | Asolo Repertory Theatre |
 | Synthesizer | Jeff Tanski |
-| Synthesizer Programmer | Randy Cohen |
 | Technical Supervision | Hudson Theatrical Associates, Neil A Mazzella |
 | World Premiere Produced by | LaJolla Playhouse |
 

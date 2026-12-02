@@ -140,12 +140,20 @@ people:
       role: "Playwright"
       name: "Roger MacDougall"
       person_id: "95418"
+    - department: "writing"
+      role: "Writer"
+      name: "Roger MacDougall"
+      person_id: "95418"
     - department: "direction"
       role: "director (staging)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
     - department: "direction"
       role: "Staging"
+      name: "Alfred De Liagre, Jr."
+      person_id: "pbp-alfreddeliagrejr"
+    - department: "direction"
+      role: "Director"
       name: "Alfred De Liagre, Jr."
       person_id: "pbp-alfreddeliagrejr"
     - department: "design"
@@ -299,6 +307,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Alfred De Liagre, Jr. |
 | Staging | Alfred De Liagre, Jr. |
 | director (staging) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -366,3 +375,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Escapade (play)](https://en.wikipedia.org/wiki/Escapade_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/escapade-2388): opening-night credits, orchestra and understudies.

@@ -471,9 +471,21 @@ people:
     - role: "casting"
       name: "June Archibald"
       person_id: "61377"
+    - role: "production photographer"
+      name: "Michael Morse"
+      person_id: "79004"
     - role: "assistant stage manager"
       name: "Paul Harman"
       person_id: "87672"
+    - role: "music contractor"
+      name: "Rudy Stevenson"
+      person_id: "96827"
+    - role: "dance captain"
+      name: "Steiv Semien"
+      person_id: "101028"
+    - role: "Music Contractor"
+      name: "Rudy Stevenson"
+      person_id: "96827"
     - role: "Production Stage Manager"
       name: "Jack Gianino"
       person_id: "50267"
@@ -486,6 +498,9 @@ people:
     - role: "Casting"
       name: "June Archibald"
       person_id: "61377"
+    - role: "Dance Captain"
+      name: "Steiv Semien"
+      person_id: "101028"
     - role: "Company Manager"
       name: "John Larson"
       person_id: "57950"
@@ -714,7 +729,9 @@ No guest appearances recorded.
 | Assistant Stage Manager | Paul Harman |
 | Casting | June Archibald |
 | Company Manager | John Larson |
+| Dance Captain | Steiv Semien |
 | General Press Representative | The Merlin Group, Ltd. |
+| Music Contractor | Rudy Stevenson |
 | Press Representative | Cheryl Sue Dolby, Eileen McMahon, Glen Gary, Marguerite Wolfe, Sandra Manley |
 | Production Stage Manager | Jack Gianino |
 | Stage Manager | Carolyn Greer |
@@ -722,7 +739,10 @@ No guest appearances recorded.
 | assistant stage manager | Paul Harman |
 | casting | June Archibald |
 | company manager | John Larson |
+| dance captain | Steiv Semien |
 | general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| music contractor | Rudy Stevenson |
+| production photographer | Michael Morse |
 | production stage manager | Jack Gianino |
 | stage manager | Carolyn Greer |
 
@@ -737,15 +757,10 @@ No orchestra credits recorded.
 | Based on a showcase originally produced at | AMAS Musical Theatre, Inc. |
 | Book | Micki Grant |
 | Dance Arrangements | Carl Maultsby |
-| Dance Captain | Steiv Semien |
 | Lyrics | Micki Grant |
 | Music | Micki Grant |
-| Music Contractor | Rudy Stevenson |
 | Photographer | Michael Morse |
 | Scenery and Visuals | Charles E Hoefler |
-| dance captain | Steiv Semien |
-| music contractor | Rudy Stevenson |
-| production photographer | Michael Morse |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

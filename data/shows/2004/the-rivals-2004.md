@@ -229,6 +229,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Music Arrangements"
+      name: "Robert Waldman"
+      person_id: "94954"
+    - department: "writing"
+      role: "lct dramaturg"
+      name: "Anne Cattaneo"
+      person_id: "5791"
     - department: "writing"
       role: "playwright"
       name: "Richard Brinsley Sheridan"
@@ -237,6 +245,10 @@ people:
       role: "Writer"
       name: "Richard Brinsley Sheridan"
       person_id: "92556"
+    - department: "writing"
+      role: "LCT Dramaturg"
+      name: "Anne Cattaneo"
+      person_id: "5791"
     - department: "direction"
       role: "lct director of marketing"
       name: "Andrew Flatt"
@@ -415,9 +427,15 @@ people:
     - role: "assistant stage manager"
       name: "Claudia Lynch"
       person_id: "18849"
+    - role: "dialect coach"
+      name: "Elizabeth A Smith"
+      person_id: "29475"
     - role: "lct production manager"
       name: "Jeff Hamlin"
       person_id: "54180"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "associate company manager"
       name: "Josh Lowenthal"
       person_id: "60313"
@@ -430,6 +448,9 @@ people:
     - role: "lct general press agent"
       name: "Philip Rinaldi"
       person_id: "89826"
+    - role: "dance captain"
+      name: "Sarah Zimmerman"
+      person_id: "98828"
     - role: "LCT Associate Production Manager"
       name: "Paul Smithyman"
       person_id: "87999"
@@ -442,6 +463,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "Claudia Lynch"
       person_id: "18849"
+    - role: "Period Movement Coach"
+      name: "Thomas Baird"
+      person_id: "pbp-thomasbaird"
+    - role: "Dance Captain"
+      name: "Sarah Zimmerman"
+      person_id: "98828"
+    - role: "Dialect Coach"
+      name: "Elizabeth Smith"
+      person_id: "29754"
     - role: "LCT General Manager"
       name: "Adam Siegel"
       person_id: "824"
@@ -705,7 +735,9 @@ No guest appearances recorded.
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Music Arrangements | Robert Waldman |
 
 ## Direction and Choreography
 
@@ -773,18 +805,24 @@ No music credits recorded.
 | Assistant Stage Manager | Claudia Lynch |
 | Associate Company Manager | Josh Lowenthal |
 | Company Manager | Matthew Markoff |
+| Dance Captain | Sarah Zimmerman |
+| Dialect Coach | Elizabeth Smith |
 | LCT Assistant General Manager | Melanie Weinraub |
 | LCT Associate Production Manager | Paul Smithyman |
 | LCT General Manager | Adam Siegel |
 | LCT General Press Agent | Philip Rinaldi, Serino Coyne, Inc. |
 | LCT Production Manager | Jeff Hamlin |
+| Period Movement Coach | Thomas Baird |
 | Stage Manager | Michael McGoff |
 | assistant stage manager | Claudia Lynch |
 | associate company manager | Josh Lowenthal |
 | company manager | Matthew Markoff |
+| dance captain | Sarah Zimmerman |
+| dialect coach | Elizabeth A Smith |
 | lct general manager | Adam Siegel |
 | lct general press agent | Philip Rinaldi |
 | lct production manager | Jeff Hamlin |
+| production photographer | Joan Marcus |
 | stage manager | Michael McGoff |
 
 ## Orchestra
@@ -806,19 +844,10 @@ No music credits recorded.
 | Assistant Set Design | Yoshinori Tanokura |
 | Associate Set Design | Eric Renschler |
 | Contractor | John Miller |
-| Dance Captain | Sarah Zimmerman |
-| Dialect Coach | Elizabeth Smith |
-| LCT Dramaturg | Anne Cattaneo |
-| Music Arrangements | Robert Waldman |
 | Original Music | Robert Waldman |
-| Period Movement Coach | Thomas Baird |
 | Photographer | Joan Marcus |
 | Production Staff | Peter Jay Sharp |
 | Set Design | John Lee Beatty |
-| dance captain | Sarah Zimmerman |
-| dialect coach | Elizabeth A Smith |
-| lct dramaturg | Anne Cattaneo |
-| production photographer | Joan Marcus |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

@@ -579,6 +579,9 @@ people:
     - role: "business manager"
       name: "Donald Loze"
       person_id: "24304"
+    - role: "production photographer"
+      name: "Frank Derbas"
+      person_id: "35383"
     - role: "stage manager"
       name: "Jack Leigh"
       person_id: "50413"
@@ -949,6 +952,7 @@ No guest appearances recorded.
 | company manager | Milton M Pollack |
 | general press representative | Merle Debuskey |
 | press representative | Violet Welles |
+| production photographer | Frank Derbas |
 | production stage manager | Phil Friedman |
 | stage manager | Jack Leigh |
 
@@ -969,7 +973,6 @@ No orchestra credits recorded.
 | Music | James Van+Heusen |
 | Orchestra Personnel | Henry Topper |
 | Photographer | Frank Derbas |
-| production photographer | Frank Derbas |
 | theatre owner / operator | Stanley Stahl |
 
 ## Box Office

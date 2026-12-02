@@ -188,6 +188,9 @@ people:
     - role: "Marketing"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Production Photographer"
+      name: "Paul Kolnik"
+      person_id: "87759"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -480,6 +483,7 @@ No guest appearances recorded.
 | Company Manager | Michael Bolgar |
 | Marketing | Serino Coyne |
 | Press Representative | Amanda Kaus, Philip Rinaldi, Ryan Hallett, Zoe Tarmy |
+| Production Photographer | Paul Kolnik |
 | Production Stage Manager | Michael J Passaro |
 | Stage Manager | Pat Sosnow |
 | general manager | Marshall B Purdy |
@@ -497,7 +501,6 @@ No orchestra credits recorded.
 | Fiona Shaw is appearing with the permission of | Actors' Equity Association |
 | General Management | Marshall B Purdy, Stuart Thompson Productions |
 | Production Management | Aurora Productions |
-| Production Photographer | Paul Kolnik |
 | Set Design | Tom Pye |
 
 ## Box Office

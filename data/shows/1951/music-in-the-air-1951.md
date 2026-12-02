@@ -467,6 +467,9 @@ people:
       name: "Reginald Hammerstein"
       person_id: "92043"
   crew:
+    - role: "assistant to mr. ayers"
+      name: "Forrest Thayer"
+      person_id: "34450"
     - role: "assistant stage manager"
       name: "James Hammerstein"
       person_id: "51616"
@@ -741,6 +744,7 @@ No guest appearances recorded.
 | Press Representative | John L Toohey, Michel Mok |
 | Stage Manager | Walter Russell |
 | assistant stage manager | James Hammerstein |
+| assistant to mr. ayers | Forrest Thayer |
 | company manager | Rube Bernstein |
 | general stage manager | Paul Shiers |
 | press representative | John L Toohey |
@@ -788,7 +792,6 @@ No orchestra credits recorded.
 | Willi | James Beni |
 | Woman | Biruta Ramoska, Grace Olsen, Helen Stanton, Jean Ellsperman, Joan Keenan, Julie Kelety, Madelaine Chambers, Marjorie Samsel, Rosemary Kuhlmann, Shelia Mathews, Susan Steell |
 | Zoo Attendant | Waldorf |
-| assistant to mr. ayers | Forrest Thayer |
 | book revisions | Oscar Hammerstein II |
 | production | Lemuel Ayers |
 

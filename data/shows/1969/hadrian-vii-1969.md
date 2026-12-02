@@ -443,6 +443,9 @@ people:
     - role: "general manager"
       name: "Richard Horner"
       person_id: "92828"
+    - role: "vocal coach"
+      name: "Robert Shattuck"
+      person_id: "94802"
     - role: "stage manager"
       name: "Wayne Carson"
       person_id: "109591"
@@ -455,6 +458,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Joe Hanrahan"
       person_id: "pbp-joehanrahan"
+    - role: "Vocal Coach"
+      name: "Robert Shattuck"
+      person_id: "94802"
     - role: "General Manager"
       name: "Richard Horner"
       person_id: "92828"
@@ -815,6 +821,7 @@ No music credits recorded.
 | Press Representative | David Powers |
 | Production Stage Manager | Ben Janney |
 | Stage Manager | Charles Gray, Wayne Carson |
+| Vocal Coach | Robert Shattuck |
 | advertising | Ingram Ash |
 | assistant stage manager | John Holzman |
 | company manager | Leonard Soloway |
@@ -823,6 +830,7 @@ No music credits recorded.
 | press representative | David Powers |
 | production stage manager | Ben Janney |
 | stage manager | Wayne Carson |
+| vocal coach | Robert Shattuck |
 
 ## Orchestra
 
@@ -833,9 +841,7 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Based on "Hadrian the Seventh" and other works by | Fr. Rolfe |
-| Vocal Coach | Robert Shattuck |
 | theatre owner / operator | Lester Osterman |
-| vocal coach | Robert Shattuck |
 
 ## Box Office
 

@@ -650,6 +650,10 @@ people:
       name: "Howell Binkley"
       person_id: "47577"
     - department: "design"
+      role: "settings"
+      name: "John Arnone"
+      person_id: "56788"
+    - department: "design"
       role: "sound designer"
       name: "Steve Canyon Kennedy"
       person_id: "101493"
@@ -738,6 +742,9 @@ people:
       name: "Dodger Productions"
       person_id: "ibdbp-dodgerproductions"
   crew:
+    - role: "dance captain"
+      name: "Aiko Nakasone"
+      person_id: "1444"
     - role: "casting"
       name: "Barry Moss"
       person_id: "8577"
@@ -750,6 +757,12 @@ people:
     - role: "production stage manager"
       name: "Frank Hartenstein"
       person_id: "35543"
+    - role: "technical supervisor"
+      name: "Gene O'Donovan"
+      person_id: "38003"
+    - role: "musical coordinator"
+      name: "John Miller"
+      person_id: "58164"
     - role: "company manager"
       name: "Marcia Goldberg"
       person_id: "72150"
@@ -762,12 +775,24 @@ people:
     - role: "press associate"
       name: "Susanne Tighe"
       person_id: "102256"
+    - role: "production assistant"
+      name: "Tripp Phillips"
+      person_id: "106182"
+    - role: "Musical Coordinator"
+      name: "John Miller"
+      person_id: "58164"
     - role: "Production Stage Manager"
       name: "Frank Hartenstein"
       person_id: "35543"
     - role: "Stage Manager"
       name: "Diane DiVita"
       person_id: "23367"
+    - role: "Production Assistant"
+      name: "Tripp Phillips"
+      person_id: "106182"
+    - role: "Technical Supervisor"
+      name: "Gene O'Donovan"
+      person_id: "38003"
     - role: "Casting"
       name: "Barry Moss"
       person_id: "8577"
@@ -780,6 +805,9 @@ people:
     - role: "Casting"
       name: "Karen Margiotta"
       person_id: "pbp-karenmargiotta"
+    - role: "Dance Captain"
+      name: "Aiko Nakasone"
+      person_id: "1444"
     - role: "Company Manager"
       name: "Marcia Goldberg"
       person_id: "72150"
@@ -837,6 +865,10 @@ people:
       performer: "Chuck Wilson"
       person_id: "18236"
       chair: null
+    - instrument: "concert master"
+      performer: "Diane Monroe"
+      person_id: "23398"
+      chair: null
     - instrument: "harp"
       performer: "Grace Paradise"
       person_id: "41657"
@@ -868,6 +900,10 @@ people:
     - instrument: "Keyboards"
       performer: "Todd Ellison"
       person_id: "105223"
+      chair: null
+    - instrument: "Concert Master"
+      performer: "Diane Monroe"
+      person_id: "23398"
       chair: null
     - instrument: "Bass"
       performer: "John Babich"
@@ -1747,6 +1783,7 @@ No guest appearances recorded.
 | costume designer | Susan Hilferty |
 | hair designer | David H Lawrence |
 | lighting designer | Howell Binkley |
+| settings | John Arnone |
 | sound designer | Steve Canyon Kennedy |
 | video designer | Inc. Batwin & Robin Productions |
 
@@ -1772,21 +1809,29 @@ No guest appearances recorded.
 | Assistant Stage Manager | Terrence J Witter |
 | Casting | Barry Moss, Julie Hughes, Karen Margiotta, Mary Margiotta |
 | Company Manager | Marcia Goldberg |
+| Dance Captain | Aiko Nakasone |
 | Marketing | Margery Singer |
 | Marketing Consultant | Margery Singer |
+| Musical Coordinator | John Miller |
 | Press Associate | John Barlow, Susanne Tighe |
 | Press Representative | Aperture Public Relations, Boneau  Bryan Brown |
+| Production Assistant | Tripp Phillips |
 | Production Stage Manager | Frank Hartenstein |
 | Stage Manager | Diane DiVita |
+| Technical Supervisor | Gene O'Donovan |
 | West Coast casting by | Karen Margiotta, Mary Margiotta |
 | advertising | Inc. Serino Coyne |
 | casting | Barry Moss |
 | company manager | Marcia Goldberg |
+| dance captain | Aiko Nakasone |
 | marketing consultant | Margery Singer |
+| musical coordinator | John Miller |
 | press associate | Susanne Tighe |
 | press representative | Boneau  Bryan Brown |
+| production assistant | Tripp Phillips |
 | production stage manager | Frank Hartenstein |
 | stage manager | Diane DiVita |
+| technical supervisor | Gene O'Donovan |
 
 ## Orchestra
 
@@ -1794,6 +1839,7 @@ No guest appearances recorded.
 | --- | --- |
 | Bass | John Babich |
 | Cello | Adam Grabois, Susannah Chapman |
+| Concert Master | Diane Monroe |
 | Drums | Ray Marchica |
 | French Horn | Chris Komer |
 | Guitar | Scott Kuney |
@@ -1806,6 +1852,7 @@ No guest appearances recorded.
 | Woodwinds | Chuck Wilson, Ken Hitchcock, Michael Migliore, Mike Migliore, Rick Heckman, Roger Rosenberg |
 | bass | John Babich |
 | cello | Adam Grabois |
+| concert master | Diane Monroe |
 | drums | Ray Marchica |
 | french horn | Chris Komer |
 | guitar | Scott Kuney |
@@ -1823,22 +1870,11 @@ No guest appearances recorded.
 | --- | --- |
 | Based on a book by | Shepherd Mead |
 | Book | Abe Burrows, Jack Weinstock, Willie Gilbert |
-| Concert Master | Diane Monroe |
 | Dance Arrangements | Jeanine Tesori |
-| Dance Captain | Aiko Nakasone |
 | For indispensible services in connection with the production | Greg Smith |
 | Lyrics | Frank Loesser |
 | Music | Frank Loesser |
-| Musical Coordinator | John Miller |
-| Production Assistant | Tripp Phillips |
-| Technical Supervisor | Gene O'Donovan |
 | Video Design | batwin + robin productions |
-| concert master | Diane Monroe |
-| dance captain | Aiko Nakasone |
-| musical coordinator | John Miller |
-| production assistant | Tripp Phillips |
-| settings | John Arnone |
-| technical supervisor | Gene O'Donovan |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

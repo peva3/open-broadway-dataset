@@ -503,12 +503,18 @@ people:
     - role: "advertising"
       name: "Fred Golden"
       person_id: "36413"
+    - role: "assistant to mr. merrick"
+      name: "Helen Nickerson"
+      person_id: "45489"
     - role: "general manager"
       name: "Jack Schlissel"
       person_id: "50635"
     - role: "assistant stage manager"
       name: "John Handy"
       person_id: "57653"
+    - role: "production associate"
+      name: "Juliet Taylor"
+      person_id: "61290"
     - role: "press representative"
       name: "Leo Stern"
       person_id: "66144"
@@ -566,7 +572,27 @@ people:
     - role: "Press Representative"
       name: "Leo Stern"
       person_id: "66144"
-  orchestra: []
+  orchestra:
+    - instrument: "musician"
+      performer: "Bruce Levine"
+      person_id: "13206"
+      chair: null
+    - instrument: "Musician"
+      performer: "Jack Knitzer"
+      person_id: "pbp-jackknitzer"
+      chair: null
+    - instrument: "Musician"
+      performer: "Bruce Levine"
+      person_id: "13206"
+      chair: null
+    - instrument: "Musician"
+      performer: "Don Arol"
+      person_id: "pbp-donarol"
+      chair: null
+    - instrument: "Musician"
+      performer: "Bernard Karl"
+      person_id: "9626"
+      chair: null
   replacements:
     - role: "Replacement Performer"
       name: "Stephen Bernstein"
@@ -802,7 +828,6 @@ recordings: []
 flags:
   - "no-box-office"
 gaps:
-  - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -1001,28 +1026,29 @@ No guest appearances recorded.
 | Stage Manager | Andre St John, Charles Blackwell |
 | advertising | Fred Golden |
 | assistant stage manager | John Handy |
+| assistant to mr. merrick | Helen Nickerson |
 | casting | Michael Shurtleff |
 | company manager | Richard Osorio |
 | general manager | Jack Schlissel |
 | press representative | Leo Stern |
+| production associate | Juliet Taylor |
 | production stage manager | Mitchell Erickson |
 | stage manager | Andre St John |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Musician | Bernard Karl, Bruce Levine, Don Arol, Jack Knitzer |
+| musician | Bruce Levine |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
-| Musician | Bernard Karl, Bruce Levine, Don Arol, Jack Knitzer |
 | Produced by arrangement with | National Theatre |
 | Production Sound | Robert Maybaum |
 | Tragedians Masks | Randy Echols |
-| assistant to mr. merrick | Helen Nickerson |
-| musician | Bruce Levine |
-| production associate | Juliet Taylor |
 
 ## Box Office
 
@@ -1068,7 +1094,6 @@ Rosencrantz and Guildenstern find themselves on a ship that has already set sail
 
 ## Data Gaps
 
-- No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.

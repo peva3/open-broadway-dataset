@@ -402,12 +402,18 @@ people:
     - role: "general press representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "associate company manager"
       name: "John E Gendron"
       person_id: "57344"
     - role: "company manager"
       name: "Kimberly Kelley"
       person_id: "63855"
+    - role: "technical supervisor"
+      name: "Nick Schwartz Hall"
+      person_id: "84713"
     - role: "general manager"
       name: "Inc. Richards / Climan"
       person_id: "93288"
@@ -423,6 +429,9 @@ people:
     - role: "Production Manager"
       name: "Nick Schwartz Hall"
       person_id: "84713"
+    - role: "Technical Supervisor"
+      name: "Nick Schwartz Hall"
+      person_id: "84713"
     - role: "Production Stage Manager"
       name: "Andrea J Testani"
       person_id: "4585"
@@ -432,6 +441,9 @@ people:
     - role: "Stage Manager"
       name: "Dan Shaheen"
       person_id: "20746"
+    - role: "Fight Captain"
+      name: "Clark Jackson"
+      person_id: "18715"
     - role: "General Manager"
       name: "RichardsCliman Inc"
       person_id: "93289"
@@ -459,6 +471,9 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "General Press Representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
@@ -740,14 +755,17 @@ No music credits recorded.
 | Advertising | SPOTCo, Inc., SpotCo |
 | Associate General Manager | John E Gendron |
 | Company Manager | Kimberly Kelley |
+| Fight Captain | Clark Jackson |
 | General Manager | RichardsCliman Inc |
 | General Press Representative | Boneau  Bryan Brown |
 | Marketing | Type A Marketing |
 | Marketing Associate | Abigail Rose Solomon |
 | Press Representative | Adrian Bryan Brown, Aperture Public Relations, Jackie Green, Kelly Guiod |
 | Production Manager | Nick Schwartz Hall |
+| Production Photographer | Joan Marcus |
 | Production Stage Manager | Andrea J Testani |
 | Stage Manager | Alex Lyu Volckhausen, Dan Shaheen |
+| Technical Supervisor | Nick Schwartz Hall |
 | advertising | Inc. Spotco |
 | associate company manager | John E Gendron |
 | company manager | Kimberly Kelley |
@@ -755,8 +773,10 @@ No music credits recorded.
 | general manager richards / climan, inc. | Tamar Climan |
 | general press representative | Boneau  Bryan Brown |
 | marketing | Type A Marketing |
+| production photographer | Joan Marcus |
 | production stage manager | "Spook" Andrea Testani |
 | stage manager | Alex Lyu Volckhausen |
+| technical supervisor | Nick Schwartz Hall |
 
 ## Orchestra
 
@@ -767,12 +787,7 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Associate Set Design | Frank McCullough, Lauren Alvarez |
-| Fight Captain | Clark Jackson |
-| Production Photographer | Joan Marcus |
-| Technical Supervisor | Nick Schwartz Hall |
 | UK Associate Set Design | James Humphrey |
-| production photographer | Joan Marcus |
-| technical supervisor | Nick Schwartz Hall |
 
 ## Box Office
 

@@ -507,6 +507,10 @@ people:
       name: "Paul Brown"
       person_id: "87481"
     - department: "design"
+      role: "settings/costumes"
+      name: "\"ii\" Paul Brown"
+      person_id: "87483"
+    - department: "design"
       role: "associate lighting designer"
       name: "Philip S Rosenberg"
       person_id: "89837"
@@ -651,21 +655,36 @@ people:
     - role: "stage manager"
       name: "Bernita Robinson"
       person_id: "9805"
+    - role: "music copyist"
+      name: "Emily Grishman Music Preparation"
+      person_id: "30709"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "production stage manager"
       name: "Mahlon Kruse"
       person_id: "71668"
+    - role: "musical coordinator"
+      name: "Michael Keller"
+      person_id: "78841"
     - role: "production manager"
       name: "O'Donovan  Bradford"
       person_id: "85592"
     - role: "company manager"
       name: "Penelope Daulton"
       person_id: "88750"
+    - role: "fight captain"
+      name: "Richard Montoya"
+      person_id: "92989"
     - role: "advertising"
       name: "Inc. Spotco"
       person_id: "97728"
     - role: "press representative"
       name: "The Publicity Office"
       person_id: "103886"
+    - role: "Musical Coordinator"
+      name: "Michael Keller"
+      person_id: "78841"
     - role: "Production Manager"
       name: "O'Donovan &amp; Bradford"
       person_id: "pbp-odonovanampbradford"
@@ -678,6 +697,12 @@ people:
     - role: "Stage Manager"
       name: "Bernita Robinson"
       person_id: "9805"
+    - role: "Fight Captain"
+      name: "Richard Montoya"
+      person_id: "92989"
+    - role: "Dance Captain"
+      name: "Richard Montoya"
+      person_id: "92989"
     - role: "Casting"
       name: "Bernard Telsey"
       person_id: "9697"
@@ -706,6 +731,9 @@ people:
       name: "Michael S Borowski"
       person_id: "79137"
     - role: "Marketing"
+      name: "TMG - The Marketing Group"
+      person_id: "pbp-tmgthemarketinggroup"
+    - role: "Promotions"
       name: "TMG - The Marketing Group"
       person_id: "pbp-tmgthemarketinggroup"
     - role: "Advertising"
@@ -1448,6 +1476,7 @@ No guest appearances recorded.
 | costume designer | Paul Brown |
 | make-up designer | Christie Kelly |
 | projection designer | Elaine J McCarthy |
+| settings/costumes | "ii" Paul Brown |
 | sound designer | Tony Meola |
 
 ## Producing and Management
@@ -1469,20 +1498,28 @@ No guest appearances recorded.
 | Associate Company Manager | Amy Merlino |
 | Casting | Bernard Telsey, Bernard Telsey Casting, Inc. |
 | Company Manager | Penelope Daulton |
+| Dance Captain | Richard Montoya |
+| Fight Captain | Richard Montoya |
 | General Manager | 321 Theatrical Management, EGS |
 | General Press Representative | The Publicity Office |
 | Marketing | TMG - The Marketing Group |
+| Musical Coordinator | Michael Keller |
 | Press Representative | Bob Fennell, Candi Adams, Marc Thibodeau, Michael S Borowski, The Publicity Office |
 | Production Manager | O'Donovan  Bradford, O'Donovan &amp; Bradford |
 | Production Stage Manager | Mahlon Kruse |
+| Promotions | TMG - The Marketing Group |
 | Stage Manager | Bernita Robinson, Michael John Egan |
 | advertising | Inc. Spotco |
 | associate company manager | Amy Merlino |
 | casting | Inc. Bernard Telsey Casting |
 | company manager | Penelope Daulton |
+| fight captain | Richard Montoya |
 | marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| music copyist | Emily Grishman Music Preparation |
+| musical coordinator | Michael Keller |
 | press representative | The Publicity Office |
 | production manager | O'Donovan  Bradford |
+| production photographer | Joan Marcus |
 | production stage manager | Mahlon Kruse |
 | stage manager | Bernita Robinson |
 
@@ -1526,22 +1563,13 @@ No guest appearances recorded.
 | Associate Set Design | Brian Webb |
 | Based on the novel "Don Quixote" | Miguel de Cervantes |
 | Costume Assistant | Rachel Attridge |
-| Dance Captain | Richard Montoya |
-| Fight Captain | Richard Montoya |
 | Lyrics | Joe Darion |
 | Music | Mitch Leigh |
 | Music Copying | Emily Grishman Music Preparation |
-| Musical Coordinator | Michael Keller |
 | Photographer | Joan Marcus |
-| Promotions | TMG - The Marketing Group |
 | Rehearsal Pianist | Cherie Rosen, John Mulcahy |
 | Tympani | Michael Hinton |
 | costume assistant | Rachel Attridge |
-| fight captain | Richard Montoya |
-| music copyist | Emily Grishman Music Preparation |
-| musical coordinator | Michael Keller |
-| production photographer | Joan Marcus |
-| settings/costumes | "ii" Paul Brown |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

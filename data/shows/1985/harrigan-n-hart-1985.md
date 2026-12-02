@@ -281,6 +281,10 @@ people:
       name: "John McKinney"
       person_id: "58125"
     - department: "music"
+      role: "Music Arrangements"
+      name: "John McKinney"
+      person_id: "58125"
+    - department: "music"
       role: "Vocal Arrangements"
       name: "John McKinney"
       person_id: "58125"
@@ -385,15 +389,27 @@ people:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "production photographer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "technical supervisor"
+      name: "Jeremiah Harris Associates"
+      person_id: "54703"
     - role: "stage manager"
       name: "Marc Schlackman"
       person_id: "72054"
     - role: "production stage manager"
       name: "Mary Porter Hall"
       person_id: "76188"
+    - role: "dance captain"
+      name: "Michael Gorman"
+      person_id: "78714"
     - role: "company manager"
       name: "Mitzi Harder"
       person_id: "81233"
+    - role: "music contractor"
+      name: "Peter Howard"
+      person_id: "89231"
     - role: "assistant stage manager"
       name: "Rita Calabro"
       person_id: "93450"
@@ -409,12 +425,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Rita Calabro"
       person_id: "93450"
+    - role: "Technical Supervisor"
+      name: "Jeremiah Harris Associates"
+      person_id: "54703"
     - role: "Casting"
       name: "Warren Pincus"
       person_id: "109544"
     - role: "Casting"
       name: "Marjorie Martin"
       person_id: "74444"
+    - role: "Dance Captain"
+      name: "Michael Gorman"
+      person_id: "78714"
     - role: "General Manager"
       name: "Joseph P. Harris Associates"
       person_id: "pbp-josephpharrisassociates"
@@ -686,6 +708,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Music Arrangements | John McKinney |
 | Music Orchestrations | John McKinney |
 | Musical Director | Peter Howard |
 | Musical Supervisor | John McKinney |
@@ -738,18 +761,24 @@ No guest appearances recorded.
 | Assistant Stage Manager | Rita Calabro |
 | Casting | Marjorie Martin, Warren Pincus |
 | Company Manager | Mitzi C Harder |
+| Dance Captain | Michael Gorman |
 | General Manager | Joseph P. Harris Associates |
 | General Press Representative | Fred Nathan &amp; Associates |
 | Production Stage Manager | Mary Porter Hall |
 | Stage Manager | Marc Schlackman |
+| Technical Supervisor | Jeremiah Harris Associates |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Rita Calabro |
 | casting | Warren Pincus |
 | company manager | Mitzi Harder |
+| dance captain | Michael Gorman |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| music contractor | Peter Howard |
+| production photographer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Mary Porter Hall |
 | stage manager | Marc Schlackman |
+| technical supervisor | Jeremiah Harris Associates |
 
 ## Orchestra
 
@@ -782,17 +811,10 @@ No guest appearances recorded.
 | Based on material compiled | Nedda Harrigan |
 | Book | Michael Stewart |
 | Dance Arrangements | John McKinney |
-| Dance Captain | Michael Gorman |
 | Featuring songs of the period | David Braham, Edward Harrigan |
 | Lyrics | Peter Walker |
 | Music | Max Showalter |
-| Music Arrangements | John McKinney |
 | Photographer | Martha Swope and Associates |
-| Technical Supervisor | Jeremiah Harris Associates |
-| dance captain | Michael Gorman |
-| music contractor | Peter Howard |
-| production photographer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| technical supervisor | Jeremiah Harris Associates |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

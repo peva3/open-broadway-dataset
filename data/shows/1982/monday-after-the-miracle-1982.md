@@ -212,6 +212,9 @@ people:
     - role: "general press representative"
       name: "David LeShay"
       person_id: "21971"
+    - role: "technical supervisor"
+      name: "Jeremiah Harris"
+      person_id: "54702"
     - role: "casting"
       name: "Jeremy Ritzer"
       person_id: "54749"
@@ -239,6 +242,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Paul Haggard"
       person_id: "87665"
+    - role: "Technical Supervisor"
+      name: "Jeremiah J Harris"
+      person_id: "54704"
     - role: "Casting"
       name: "Howard Feuer"
       person_id: "47405"
@@ -448,6 +454,7 @@ No guest appearances recorded.
 | General Press Representative | David LeShay, Joshua Ellis, Solters / Roskin / Friedman, Inc. |
 | Production Stage Manager | Susie Cordon |
 | Stage Manager | Laura deBuys |
+| Technical Supervisor | Jeremiah J Harris |
 | advertising | Ash  LeDonne |
 | assistant stage manager | Paul Haggard |
 | associate general manager | Peter T Kulok |
@@ -456,6 +463,7 @@ No guest appearances recorded.
 | general press representative | David LeShay |
 | production stage manager | Susie Cordon |
 | stage manager | Laura deBuys |
+| technical supervisor | Jeremiah Harris |
 
 ## Orchestra
 
@@ -466,9 +474,7 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Finger Spelling, Orientation and Mobility Consultant | Julie K. Balassa |
-| Technical Supervisor | Jeremiah J Harris |
 | associate to mr. harris | Nancy Simmons |
-| technical supervisor | Jeremiah Harris |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

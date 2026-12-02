@@ -509,6 +509,9 @@ people:
       name: "Jillian Robbins"
       person_id: "55428"
   crew:
+    - role: "Musical Coordinator"
+      name: "David Lai"
+      person_id: "21949"
     - role: "Casting"
       name: "The TRC Company"
       person_id: "pbp-thetrccompany"
@@ -518,6 +521,15 @@ people:
     - role: "Casting"
       name: "Kevin Metzger-Timson"
       person_id: "pbp-kevinmetzgertimson"
+    - role: "Dance Captain"
+      name: "Robin Masella"
+      person_id: "95157"
+    - role: "Assistant Dance Captain"
+      name: "Dave Schoonover"
+      person_id: "pbp-daveschoonover"
+    - role: "Fight Captain"
+      name: "Dave Schoonover"
+      person_id: "pbp-daveschoonover"
     - role: "Production Stage Manager"
       name: "Bonnie L Becker"
       person_id: "12426"
@@ -959,13 +971,17 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | RPM, SpotCo |
+| Assistant Dance Captain | Dave Schoonover |
 | Assistant Stage Manager | Adriana Guerrero, Alfredo Macias |
 | Associate Company Manager | Dylan Glen |
 | Casting | Claire Burke, Kevin Metzger-Timson, The TRC Company |
 | Company Manager | Kimberly Shaw |
+| Dance Captain | Robin Masella |
+| Fight Captain | Dave Schoonover |
 | General Manager | Megan Curren |
 | General Press Representative | DKC/O&amp;M |
 | Marketing | RPM |
+| Musical Coordinator | David Lai |
 | Press Representative | Bailey Everett, Kendall Edwards, Marie Bshara, Rick Miramontez |
 | Production Stage Manager | Bonnie L Becker |
 | Stage Manager | Julie DeVore |
@@ -1002,18 +1018,14 @@ No guest appearances recorded.
 | --- | --- |
 | Additional Book Material | Alexis Scheer |
 | Alto Sax | Justin Vance |
-| Assistant Dance Captain | Dave Schoonover |
 | Assistant Music Coordinator | Susannah Karron |
 | Baritone Sax | Deborah Avery |
 | Book | Emerald Fennell |
-| Dance Captain | Robin Masella |
 | EDI Consultant | K+K Reset |
-| Fight Captain | Dave Schoonover |
 | General Management | Wagner Johnson Productions |
 | Lyrics | David Zippel |
 | Music | Andrew Lloyd+Webber |
 | Music Copying | Adriana Grace, Alden Terry, Emily Grishman Music Preparation |
-| Musical Coordinator | David Lai |
 | Production Management | Juniper Street Productions |
 | Production Prop Supervisor | Ray Wetmore |
 | U.K. Music Supervision | David Andrew Wilson |

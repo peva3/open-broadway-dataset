@@ -471,6 +471,9 @@ people:
       name: "Lord Lew Grade"
       person_id: "ibdbp-lordlewgrade"
   crew:
+    - role: "production coordinator"
+      name: "Arthur Masella"
+      person_id: "7174"
     - role: "advertising"
       name: "Ash  LeDonne"
       person_id: "7455"
@@ -486,15 +489,27 @@ people:
     - role: "general manager"
       name: "Howard Haines"
       person_id: "47424"
+    - role: "dance captain"
+      name: "Janie Gleason"
+      person_id: "53013"
     - role: "casting"
       name: "Joanna Merlin"
       person_id: "56093"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
     - role: "press representative"
       name: "Mary Bryant"
       person_id: "75633"
     - role: "stage manager"
       name: "Richard Evans"
       person_id: "92697"
+    - role: "Dance Captain"
+      name: "Janie Gleason"
+      person_id: "53013"
+    - role: "Production Coordinator"
+      name: "Arthur Masella"
+      person_id: "7174"
     - role: "Production Stage Manager"
       name: "Beverley Randolph"
       person_id: "10917"
@@ -798,16 +813,21 @@ No guest appearances recorded.
 | Assistant Company Manager | David Musselman |
 | Assistant Stage Manager | Brenna Krupa, Steve Knox |
 | Casting | Joanna Merlin |
+| Dance Captain | Janie Gleason |
 | General Manager | Howard Haines |
 | Press Representative | Mary Bryant |
+| Production Coordinator | Arthur Masella |
 | Production Stage Manager | Beverley Randolph |
 | Stage Manager | Richard Evans |
 | advertising | Ash  LeDonne |
 | assistant company manager | David Musselman |
 | assistant stage manager | Brenna Krupa |
 | casting | Joanna Merlin |
+| dance captain | Janie Gleason |
 | general manager | Howard Haines |
 | press representative | Mary Bryant |
+| production coordinator | Arthur Masella |
+| production photographer | Martha Swope |
 | production stage manager | Beverley Randolph |
 | stage manager | Richard Evans |
 
@@ -820,15 +840,10 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Book | George Furth |
-| Dance Captain | Janie Gleason |
 | From the play by | George S Kaufman, Moss Hart |
 | Lyrics | Stephen Sondheim |
 | Music | Stephen Sondheim |
 | Photographer | Martha Swope |
-| Production Coordinator | Arthur Masella |
-| dance captain | Janie Gleason |
-| production coordinator | Arthur Masella |
-| production photographer | Martha Swope |
 | theatre owner / operator | The Messrs Nederlander |
 
 ## Box Office

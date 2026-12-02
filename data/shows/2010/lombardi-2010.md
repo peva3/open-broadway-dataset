@@ -351,6 +351,9 @@ people:
     - role: "associate producer"
       name: "Lauren Stevens"
       person_id: "65099"
+    - role: "presenter (original production)"
+      name: "Mahaiwe+Performing+Arts+Center"
+      person_id: "71666"
     - role: "producer (in association with)"
       name: "Football League"
       person_id: "83984"
@@ -421,12 +424,33 @@ people:
     - role: "stage manager"
       name: "Diane DiVita"
       person_id: "23367"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "casting"
       name: "Laura Stanczyk"
       person_id: "65013"
+    - role: "technical supervisor"
+      name: "Peter Fulbright"
+      person_id: "89162"
+    - role: "moving light programmer"
+      name: "Sean Beach"
+      person_id: "99115"
+    - role: "dialect coach"
+      name: "Stephen Gabis"
+      person_id: "101270"
     - role: "production stage manager"
       name: "Tripp Phillips"
       person_id: "106182"
+    - role: "Assistant to Mr. Korins"
+      name: "Sarah Miles"
+      person_id: "98774"
+    - role: "Assistant to Mr. Korins"
+      name: "Amanda Stephens"
+      person_id: "pbp-amandastephens"
+    - role: "Assistant to Mr. LaPointe"
+      name: "Leah J Loukas"
+      person_id: "65498"
     - role: "Production Stage Manager"
       name: "Tripp Phillips"
       person_id: "106182"
@@ -436,6 +460,9 @@ people:
     - role: "Casting"
       name: "Laura Stanczyk"
       person_id: "65013"
+    - role: "Dialect Coach"
+      name: "Stephen Gabis"
+      person_id: "101270"
     - role: "General Manager"
       name: "101 Productions, Ltd."
       person_id: "pbp-101productionsltd"
@@ -912,6 +939,7 @@ No music credits recorded.
 | Producer | Fran Kirmser, Friends of Lombardi, Tony Ponturo |
 | associate producer | Lauren Stevens |
 | executive producer | Red Awning |
+| presenter (original production) | Mahaiwe+Performing+Arts+Center |
 | producer | Tony Ponturo |
 | producer (in association with) | Football League |
 
@@ -921,8 +949,11 @@ No music credits recorded.
 | --- | --- |
 | Advertising & New Media Marketing | Art Meets Commerce |
 | Advertising and New Media Marketing | Art Meets Commerce |
+| Assistant to Mr. Korins | Amanda Stephens, Sarah Miles |
+| Assistant to Mr. LaPointe | Leah J Loukas |
 | Casting | Laura Stanczyk |
 | Company Manager | Barbara Crompton |
+| Dialect Coach | Stephen Gabis |
 | General Manager | 101 Productions, Ltd. |
 | General Press Representative | Aperture Public Relations |
 | Marketing | HHC Marketing |
@@ -932,10 +963,14 @@ No music credits recorded.
 | advertising | Art Meets Commerce |
 | casting | Laura Stanczyk |
 | company manager | Barbara Crompton |
+| dialect coach | Stephen Gabis |
 | general manager | Ltd. 101 Productions |
 | general press representative | Boneau  Bryan Brown |
+| moving light programmer | Sean Beach |
+| production photographer | Joan Marcus |
 | production stage manager | Tripp Phillips |
 | stage manager | Diane DiVita |
+| technical supervisor | Peter Fulbright |
 
 ## Orchestra
 
@@ -945,19 +980,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant to Mr. Korins | Amanda Stephens, Sarah Miles |
-| Assistant to Mr. LaPointe | Leah J Loukas |
 | Based on the book <i>When Pride Still Mattered: A Life of Vince Lombardi</i> by | David Maraniss |
-| Dialect Coach | Stephen Gabis |
 | First Performed at | The Mahaiwe Performing Arts Center |
 | Photographer | Joan Marcus |
 | Produced in Association with | The National Football League |
 | Technical Supervision | Peter Fulbright |
-| dialect coach | Stephen Gabis |
-| moving light programmer | Sean Beach |
-| presenter (original production) | Mahaiwe+Performing+Arts+Center |
-| production photographer | Joan Marcus |
-| technical supervisor | Peter Fulbright |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

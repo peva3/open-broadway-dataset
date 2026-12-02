@@ -164,12 +164,21 @@ people:
     - role: "general manager"
       name: "C Edwin Knill"
       person_id: "13730"
+    - role: "production assistant to miss rosenthal"
+      name: "Candace Kling"
+      person_id: "14119"
+    - role: "production assistant to mr. smith"
+      name: "David Guthrie"
+      person_id: "21804"
     - role: "press representative"
       name: "Harry Nigro"
       person_id: "44273"
     - role: "advertising"
       name: "Ingram Ash"
       person_id: "48294"
+    - role: "assistant to oliver smith"
+      name: "Jack Lindsay"
+      person_id: "50425"
     - role: "general press representative"
       name: "Lee Solters"
       person_id: "65735"
@@ -403,10 +412,13 @@ No music credits recorded.
 | Production Stage Manager | William Dodds |
 | Stage Manager | Wisner Washam |
 | advertising | Ingram Ash |
+| assistant to oliver smith | Jack Lindsay |
 | company manager | William Craver |
 | general manager | C Edwin Knill |
 | general press representative | Lee Solters |
 | press representative | Harry Nigro |
+| production assistant to miss rosenthal | Candace Kling |
+| production assistant to mr. smith | David Guthrie |
 | production stage manager | William Dodds |
 | stage manager | Wisner Washam |
 
@@ -418,9 +430,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| assistant to oliver smith | Jack Lindsay |
-| production assistant to miss rosenthal | Candace Kling |
-| production assistant to mr. smith | David Guthrie |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

@@ -502,12 +502,27 @@ people:
     - role: "general press representative"
       name: "David A Powers"
       person_id: "21469"
+    - role: "production supervisor"
+      name: "Jerry Adler"
+      person_id: "54877"
+    - role: "music contractor"
+      name: "John Monaco"
+      person_id: "58182"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
     - role: "casting"
       name: "Meg Simon"
       person_id: "77948"
     - role: "stage manager"
       name: "\"i\" Robert Bennett"
       person_id: "93760"
+    - role: "Music Contractor"
+      name: "John Monaco"
+      person_id: "58182"
+    - role: "Production Supervisor"
+      name: "Jerry Adler"
+      person_id: "54877"
     - role: "Stage Manager"
       name: "Robert Bennett"
       person_id: "93759"
@@ -759,12 +774,17 @@ No guest appearances recorded.
 | Casting | Meg Simon |
 | Company Manager | Charles Willard |
 | General Press Representative | David A Powers, David Powers |
+| Music Contractor | John Monaco |
+| Production Supervisor | Jerry Adler |
 | Stage Manager | Robert Bennett |
 | advertising | Ash  LeDonne |
 | assistant stage manager | Christopher Cohen |
 | casting | Meg Simon |
 | company manager | Charles Willard |
 | general press representative | David A Powers |
+| music contractor | John Monaco |
+| production photographer | Martha Swope |
+| production supervisor | Jerry Adler |
 | stage manager | "i" Robert Bennett |
 
 ## Orchestra
@@ -783,13 +803,8 @@ No orchestra credits recorded.
 | Dance Arrangements | Allen Cohen, Jay Blackton, Uel Wade |
 | Lyrics | Martin Charnin |
 | Music | Richard Rodgers |
-| Music Contractor | John Monaco |
 | Photographer | Martha Swope |
-| Production Supervisor | Jerry Adler |
 | Technical Coordinator | Arthur P Siccardi |
-| music contractor | John Monaco |
-| production photographer | Martha Swope |
-| production supervisor | Jerry Adler |
 | technical coordinator | Arthur Siccardi |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

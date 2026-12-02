@@ -630,12 +630,24 @@ people:
     - role: "casting"
       name: "Telsey + Company"
       person_id: "103384"
+    - role: "Music Preparations"
+      name: "JoAnn Kane Music Service"
+      person_id: "pbp-joannkanemusicservice"
+    - role: "Music Preparations"
+      name: "Russell Bartmus"
+      person_id: "pbp-russellbartmus"
     - role: "Casting"
       name: "The Telsey Office"
       person_id: "pbp-thetelseyoffice"
     - role: "Casting"
       name: "Rachel Hoffman"
       person_id: "90846"
+    - role: "Dance Captain"
+      name: "Richard Gatta"
+      person_id: "92755"
+    - role: "Assistant Dance Captain"
+      name: "Bethany Ann Tesarck"
+      person_id: "10355"
     - role: "Production Stage Manager"
       name: "Martha Donaldson"
       person_id: "75062"
@@ -681,6 +693,12 @@ people:
     - role: "Marketing Direction"
       name: "Bond Theatrical Group"
       person_id: "pbp-bondtheatricalgroup"
+    - role: "Production Photographer"
+      name: "Matthew Murphy"
+      person_id: "pbp-matthewmurphy"
+    - role: "Production Photographer for MurphyMade"
+      name: "Evan Zimmerman"
+      person_id: "pbp-evanzimmerman"
     - role: "Casting"
       name: "Telsey + Company"
       person_id: "103384"
@@ -1054,13 +1072,18 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Serino Coyne |
 | Assistant Company Manager | Carrie Jablansky |
+| Assistant Dance Captain | Bethany Ann Tesarck |
 | Assistant Stage Manager | Jennifer Kozumplik, Sherry Cohen |
 | Associate General Manager | Andrew Joy |
 | Casting | Rachel Hoffman, Telsey + Company, The Telsey Office |
 | Company Manager | Cathy Kwon, Kimberly Shaw |
+| Dance Captain | Richard Gatta |
 | General Press Representative | DKC/O&amp;M |
 | Marketing Direction | Bond Theatrical Group |
+| Music Preparations | JoAnn Kane Music Service, Russell Bartmus |
 | Press Representative | Alana Karpoff, Amanda Meyer, Briana Sanchez, Morgan Zysman, Pete Sanders, Rick Miramontez |
+| Production Photographer | Matthew Murphy |
+| Production Photographer for MurphyMade | Evan Zimmerman |
 | Production Props | Ray Wetmore |
 | Production Stage Manager | Martha Donaldson |
 | Stage Manager | Mark Dobrow |
@@ -1084,19 +1107,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Arrangements | Ian Eisendrath |
-| Assistant Dance Captain | Bethany Ann Tesarck |
 | Book and Lyrics | Joe DiPietro |
-| Dance Captain | Richard Gatta |
 | Electronic Music Design | Billy Jay Stein, Hiro Iida, Scott Wasserman, Strange Cranium |
 | General Management | Allan Williams, Foresight Theatrical, Lane Marsh |
 | Music Coordinator | Michael Aarons |
 | Music Direction | Ian Eisendrath, Ted Arthur |
-| Music Preparations | JoAnn Kane Music Service, Russell Bartmus |
 | Music Supervision | Ian Eisendrath |
 | Music and Lyrics | David Bryan |
 | Production Management | Juniper Street Productions |
-| Production Photographer | Matthew Murphy |
-| Production Photographer for MurphyMade | Evan Zimmerman |
 | Social Media | Marathon Digital |
 
 ## Box Office

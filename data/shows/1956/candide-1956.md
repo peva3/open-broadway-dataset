@@ -716,6 +716,9 @@ people:
     - role: "production stage manager"
       name: "Peter Zeisler"
       person_id: "89495"
+    - role: "production associate"
+      name: "Thomas Hammond"
+      person_id: "104516"
     - role: "Production Stage Manager"
       name: "Peter Zeisler"
       person_id: "89495"
@@ -1068,6 +1071,7 @@ No guest appearances recorded.
 | Production Stage Manager | Peter Zeisler |
 | Stage Manager | Jack Merigold, Joseph Bernard |
 | press representative | Howard Newman |
+| production associate | Thomas Hammond |
 | production stage manager | Peter Zeisler |
 | stage manager | Jack Merigold |
 
@@ -1083,7 +1087,6 @@ No orchestra credits recorded.
 | Book | Lillian Hellman |
 | Lyrics | Dorothy Parker, John Latouche, Richard Wilbur |
 | Music | Leonard Bernstein |
-| production associate | Thomas Hammond |
 
 ## Box Office
 

@@ -84,6 +84,10 @@ people:
       role: "Playwright"
       name: "Samuel D. Hunter"
       person_id: "pbp-samueldhunter"
+    - department: "writing"
+      role: "Dramaturg"
+      name: "John Baker"
+      person_id: "pbp-johnbaker"
     - department: "direction"
       role: "Director"
       name: "Joe Mantello"
@@ -169,6 +173,9 @@ people:
     - role: "Marketing"
       name: "ARTHOUSE"
       person_id: "pbp-arthouse"
+    - role: "Production Photographer"
+      name: "Julieta Cervantes"
+      person_id: "pbp-julietacervantes"
     - role: "Company Manager"
       name: "Dave Ehle"
       person_id: "21401"
@@ -459,6 +466,7 @@ No music credits recorded.
 | General Press Representative | DKC/O&amp;M |
 | Marketing | ARTHOUSE |
 | Press Representative | Abby Kelley, Ellie Detweiler, Rick Miramontez |
+| Production Photographer | Julieta Cervantes |
 | Production Props | Matthew Frew |
 | Production Stage Manager | William Joseph Barnes |
 | Stage Manager | Lisa Buxbaum |
@@ -472,11 +480,9 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Diversity & HR Consultant | Tiffanie Claude |
-| Dramaturg | John Baker |
 | General Management | Alchemy Production Group LLC |
 | Originating Theatre | Steppenwolf Theatre Company |
 | Production Management | Aurora Productions |
-| Production Photographer | Julieta Cervantes |
 
 ## Box Office
 

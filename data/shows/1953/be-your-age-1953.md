@@ -224,6 +224,9 @@ people:
     - role: "assistant stage manager"
       name: "Bill Story"
       person_id: "11294"
+    - role: "production assistant"
+      name: "Florence Lowe"
+      person_id: "34136"
     - role: "stage manager"
       name: "Gerald O'Brien"
       person_id: "39920"
@@ -233,6 +236,9 @@ people:
     - role: "general manager"
       name: "Philip Adler"
       person_id: "89649"
+    - role: "Production Assistant"
+      name: "Florence Lowe"
+      person_id: "34136"
     - role: "Stage Manager"
       name: "Gerald O'Brien"
       person_id: "39920"
@@ -407,10 +413,12 @@ No music credits recorded.
 | Assistant Stage Manager | Bill Story |
 | General Manager | Philip Adler |
 | Press Representative | Lenny Traube |
+| Production Assistant | Florence Lowe |
 | Stage Manager | Gerald O'Brien |
 | assistant stage manager | Bill Story |
 | general manager | Philip Adler |
 | press representative | Lenny Traube |
+| production assistant | Florence Lowe |
 | stage manager | Gerald O'Brien |
 
 ## Orchestra
@@ -423,8 +431,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Orchestra | Roland Haas |
 | Produced In Association With | Morris K Bauer |
-| Production Assistant | Florence Lowe |
-| production assistant | Florence Lowe |
 
 ## Box Office
 

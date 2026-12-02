@@ -512,6 +512,10 @@ people:
       name: "Harold Wheeler"
       person_id: "43476"
     - department: "music"
+      role: "Music Arrangements"
+      name: "Harold Wheeler"
+      person_id: "43476"
+    - department: "music"
       role: "Vocal Arrangements"
       name: "Harold Wheeler"
       person_id: "43476"
@@ -655,15 +659,33 @@ people:
     - role: "general press representative"
       name: "Jacksina and Freedman"
       person_id: "50842"
+    - role: "technical supervisor"
+      name: "Jeremiah Harris"
+      person_id: "54702"
     - role: "production stage manager"
       name: "Joe Lorden"
       person_id: "56387"
+    - role: "dance captain"
+      name: "Leah Bass"
+      person_id: "65484"
+    - role: "production photographer"
+      name: "Marc Raboy"
+      person_id: "72045"
     - role: "company manager"
       name: "Mark A Schweppe"
       person_id: "74551"
+    - role: "production associate"
+      name: "Roberta Haze"
+      person_id: "95059"
+    - role: "music contractor"
+      name: "\"Red\" Seymour Press"
+      person_id: "99366"
     - role: "general manager"
       name: "Inc. Theatre Now"
       person_id: "103987"
+    - role: "Music Contractor"
+      name: "Seymour Red Press"
+      person_id: "99389"
     - role: "Production Stage Manager"
       name: "Joe Lorden"
       person_id: "56387"
@@ -673,12 +695,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Ed Fitzgerald"
       person_id: "26559"
+    - role: "Technical Supervisor"
+      name: "Jeremiah J Harris"
+      person_id: "54704"
     - role: "Casting"
       name: "Julie Hughes"
       person_id: "61193"
     - role: "Casting"
       name: "Barry Moss"
       person_id: "8577"
+    - role: "Dance Captain"
+      name: "Leah Bass"
+      person_id: "65484"
     - role: "General Manager"
       name: "Theatre Now, Inc."
       person_id: "pbp-theatrenowinc"
@@ -1070,6 +1098,7 @@ No guest appearances recorded.
 | Assistant Conductor | Jerry Sternbach |
 | Composer | Henry Krieger |
 | Lyricist | Robert Lorick |
+| Music Arrangements | Harold Wheeler |
 | Musical Supervisor | Harold Wheeler |
 | Vocal Arrangements | Harold Wheeler |
 | Vocal arrangements by | Harold Wheeler |
@@ -1126,18 +1155,26 @@ No guest appearances recorded.
 | Assistant Stage Manager | Ed Fitzgerald |
 | Casting | Barry Moss, Julie Hughes |
 | Company Manager | Mark A Schweppe |
+| Dance Captain | Leah Bass |
 | General Manager | Theatre Now, Inc. |
 | General Press Representative | Jacksina and Freedman |
+| Music Contractor | Seymour Red Press |
 | Production Stage Manager | Joe Lorden |
 | Stage Manager | Jack Gianino |
+| Technical Supervisor | Jeremiah J Harris |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Ed Fitzgerald |
 | casting | Barry Moss |
 | company manager | Mark A Schweppe |
+| dance captain | Leah Bass |
 | general manager | Inc. Theatre Now |
 | general press representative | Jacksina and Freedman |
+| music contractor | "Red" Seymour Press |
+| production associate | Roberta Haze |
+| production photographer | Marc Raboy |
 | production stage manager | Joe Lorden |
 | stage manager | Jack Gianino |
+| technical supervisor | Jeremiah Harris |
 
 ## Orchestra
 
@@ -1151,21 +1188,12 @@ No orchestra credits recorded.
 | Based on the novel <i>Nobody's Family is Going to Change</i> | Louise Fitzhugh |
 | Book | Charles Blackwell |
 | Dance Arrangements | Peter Howard |
-| Dance Captain | Leah Bass |
 | Lyrics | Robert Lorick |
 | Music | Henry Krieger |
-| Music Arrangements | Harold Wheeler |
-| Music Contractor | Seymour Red Press |
 | Photographer | Kenn Duncan, Marc Raboy |
 | Produced in Association with | Michael Kleinman Productions |
 | Scenic Photography | Mark Feldstein |
 | Scenic Production | Michael J Hotopp, Paul dePass |
-| Technical Supervisor | Jeremiah J Harris |
-| dance captain | Leah Bass |
-| music contractor | "Red" Seymour Press |
-| production associate | Roberta Haze |
-| production photographer | Marc Raboy |
-| technical supervisor | Jeremiah Harris |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

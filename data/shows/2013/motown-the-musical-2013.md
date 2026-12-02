@@ -898,6 +898,9 @@ people:
     - role: "press representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
+    - role: "creative consultant"
+      name: "Christie Burton"
+      person_id: "17847"
     - role: "assistant stage manager"
       name: "Cody Renard Richard"
       person_id: "19253"
@@ -907,6 +910,15 @@ people:
     - role: "associate general manager"
       name: "\"ii\" David Roth"
       person_id: "22219"
+    - role: "music preparation"
+      name: "Emily Grishman Music Preparation"
+      person_id: "30709"
+    - role: "dance captain"
+      name: "Jamal Story"
+      person_id: "51118"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "production stage manager"
       name: "Julia P Jones"
       person_id: "61008"
@@ -916,6 +928,9 @@ people:
     - role: "stage manager"
       name: "Matthew Lacey"
       person_id: "76722"
+    - role: "musical coordinator"
+      name: "Michael Keller"
+      person_id: "78841"
     - role: "associate company manager"
       name: "Michelle H Tamagawa"
       person_id: "79422"
@@ -925,6 +940,18 @@ people:
     - role: "marketing"
       name: "Inc. Spotco"
       person_id: "97728"
+    - role: "moving light programmer"
+      name: "Sean Beach"
+      person_id: "99115"
+    - role: "Music Preparation"
+      name: "Emily Grishman Music Preparation"
+      person_id: "30709"
+    - role: "Creative Consultant"
+      name: "Christie Burton"
+      person_id: "17847"
+    - role: "Technical Supervisor"
+      name: "David Benken"
+      person_id: "21536"
     - role: "Production Stage Manager"
       name: "Julia P Jones"
       person_id: "61008"
@@ -943,6 +970,12 @@ people:
     - role: "Casting"
       name: "Bethany Knox"
       person_id: "10359"
+    - role: "Dance Captain"
+      name: "Jamal Story"
+      person_id: "51118"
+    - role: "Assistant Dance Captain"
+      name: "Dionne Figgins"
+      person_id: "23634"
     - role: "Associate General Manager"
       name: "David Roth"
       person_id: "pbp-davidroth"
@@ -973,6 +1006,9 @@ people:
     - role: "Marketing Outreach"
       name: "Marcia Pendelton"
       person_id: "72182"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "Production Stage Manager"
       name: "Mary Macleod"
       person_id: "76042"
@@ -982,6 +1018,21 @@ people:
     - role: "Stage Manager"
       name: "Joe Bowerman"
       person_id: "56246"
+    - role: "Dance Captain"
+      name: "Dionne Figgins"
+      person_id: "23634"
+    - role: "Dance Captain"
+      name: "Afra Hines"
+      person_id: "1255"
+    - role: "Assistant Dance Captain"
+      name: "Preston W. Dugger III"
+      person_id: "90395"
+    - role: "Assistant Dance Captain"
+      name: "Darius Crenshaw"
+      person_id: "21276"
+    - role: "Assistant Dance Captain"
+      name: "Jaquez"
+      person_id: "pbp-jaquez"
     - role: "Associate General Manager"
       name: "Nathan Gehan"
       person_id: "83920"
@@ -1060,6 +1111,18 @@ people:
     - instrument: "reeds"
       performer: "Todd Groves"
       person_id: "105229"
+      chair: null
+    - instrument: "Musician"
+      performer: "Josh Tower"
+      person_id: "pbp-joshtower"
+      chair: null
+    - instrument: "Musician"
+      performer: "Krystal Joy Brown"
+      person_id: "64197"
+      chair: null
+    - instrument: "Musician"
+      performer: "Felicia Boswell"
+      person_id: "pbp-feliciaboswell"
       chair: null
     - instrument: "Keyboard 1"
       performer: "Jason Michael Webb"
@@ -2304,29 +2367,41 @@ No guest appearances recorded.
 | Advertising | SPOTCo, Inc. |
 | Advertising & Marketing | SpotCo |
 | Assistant Company Manager | Johnny Lloyd |
+| Assistant Dance Captain | Darius Crenshaw, Dionne Figgins, Jaquez, Preston W. Dugger III |
 | Assistant Stage Manager | Amber Dickerson, Cody Renard Richard, Mary Macleod |
 | Associate Company Manager | Michelle Tamagawa |
 | Associate General Manager | David Roth, Nathan Gehan |
 | Casting | Bethany Knox, Bethany Knox C.S.A., Telsey + Company |
 | Company Manager | Megan Curren, Michelle Tamagawa, Nathan Gehan |
+| Creative Consultant | Christie Burton |
+| Dance Captain | Afra Hines, Dionne Figgins, Jamal Story |
 | General Manager | Bespoke Theatricals |
 | General Press Representative | Aperture Public Relations |
 | Marketing | SPOTCo, Inc. |
 | Marketing Outreach | Marcia Pendelton, Walk Tall Girl Productions |
+| Music Preparation | Emily Grishman Music Preparation |
 | Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Joe Perrotta, Michael Strassheim |
 | Production Manager | David Benken |
+| Production Photographer | Joan Marcus |
 | Production Stage Manager | Julia P Jones, Mary Macleod |
 | Stage Manager | Joe Bowerman, Matthew Lacey |
+| Technical Supervisor | David Benken |
 | assistant stage manager | Cody Renard Richard |
 | associate company manager | Michelle H Tamagawa |
 | associate general manager | "ii" David Roth |
 | casting | Bethany Knox C.S.A. |
 | company manager | Nathan Gehan |
+| creative consultant | Christie Burton |
+| dance captain | Jamal Story |
 | general manager | Bespoke Theatricals |
 | marketing | Inc. Spotco |
 | marketing outreach | Marcia Pendelton |
+| moving light programmer | Sean Beach |
+| music preparation | Emily Grishman Music Preparation |
+| musical coordinator | Michael Keller |
 | press representative | Boneau  Bryan Brown |
 | production manager | David Benken |
+| production photographer | Joan Marcus |
 | production stage manager | Julia P Jones |
 | stage manager | Matthew Lacey |
 
@@ -2342,6 +2417,7 @@ No guest appearances recorded.
 | Keyboard 1 | Jason Michael Webb |
 | Keyboard 2 | Alvin Hough, Alvin Hough Jr. |
 | Keyboard Programmer | Randy Cohen |
+| Musician | Felicia Boswell, Josh Tower, Krystal Joy Brown |
 | Percussion | Gary Seligson, Roger Squitero |
 | Reeds | Alden Banta, Alden C. Banta, Jack Bashkow, Michael Migliore, Todd Groves |
 | Trombone | Bruce Eidem, Jason Jackson |
@@ -2370,7 +2446,6 @@ No guest appearances recorded.
 | Additional Arrangements | Bryan Crook |
 | Anna Gordy, Marvelette | Tiffany Evariste |
 | Arrangements | Ethan Popp |
-| Assistant Dance Captain | Darius Crenshaw, Dionne Figgins, Jaquez, Preston W. Dugger III |
 | Barney Ales | Dominic Nolfi |
 | Based upon the book <i>To Be Loved: The Music, The Magic, The Memories of Motown</i> by | Berry Gordy |
 | Berry Gordy | Brandon Victor Dixon |
@@ -2378,8 +2453,6 @@ No guest appearances recorded.
 | Claudette Robinson, Billie Jean Brown, Marvelette | Sasha Hutchings |
 | Contour, Eddie Holland | Daniel J Watts |
 | Contour, Hitsville Employee | Jamal Story |
-| Creative Consultant | Christie Burton |
-| Dance Captain | Afra Hines, Dionne Figgins, Jamal Story |
 | Dennis Edwards, Miracle, Jr. Walker, Commodore | Maurice Murphy |
 | Diana Ross | Valisia LeKae |
 | Ed Sullivan, Shelly Berger, Dudley Buell | John Jellison |
@@ -2402,31 +2475,21 @@ No guest appearances recorded.
 | Mary Wilson | Ariana DeBose |
 | Melvin Franklin, Miracle, Commodore | Jawan M Jackson |
 | Music Coordinator | Michael Keller |
-| Music Preparation | Emily Grishman Music Preparation |
 | Music Supervision | Ethan Popp |
 | Music by Arrangement with | SonyATV+Music+Publishing |
-| Musician | Felicia Boswell, Josh Tower, Krystal Joy Brown |
 | Online/Digital Interactive | SpotCo |
 | Pop Gordy, Commodore, Pip | Milton Craig Nealy |
 | Production Management | David Benken, Rose Palombo |
-| Production Photographer | Joan Marcus |
 | Roger Campbell, Tom Clay, Pirate DJ | Timothy J Alex |
 | Script Consultant | David Goldsmith, Dick Scanlan |
 | Smokey Robinson | Charl Brown |
 | Stevie Wonder, Levi Stubbs, Miracle, Pip | Ryan Shaw |
 | Suzanne de Passe | Andrea Dora |
-| Technical Supervisor | David Benken |
 | Temptation, Magnificent Montague, Commodore | Jesse Nager |
 | Temptation, Robert Gordy, Contour, Jackson 5 | Ephraim Sykes |
 | Temptation, Wiley, Mickey Stevenson, Martin Luther King Jr., Commodore | Donald Webber Jr. |
 | Young Berry Gordy, Michael Jackson, Stevie Wonder | Jibreel Mawry, Raymond Luke Jr. |
-| creative consultant | Christie Burton |
-| dance captain | Jamal Story |
-| moving light programmer | Sean Beach |
 | music licensing | SonyATV+Music+Publishing |
-| music preparation | Emily Grishman Music Preparation |
-| musical coordinator | Michael Keller |
-| production photographer | Joan Marcus |
 | script consultant | Dick Scanlan |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

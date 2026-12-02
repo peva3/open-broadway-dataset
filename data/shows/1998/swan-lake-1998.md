@@ -731,6 +731,15 @@ people:
     - role: "stage manager"
       name: "Maximo Torres"
       person_id: "77462"
+    - role: "production supervisor"
+      name: "Peter Lawrence"
+      person_id: "89290"
+    - role: "dance captain"
+      name: "Ruthlyn Salomons"
+      person_id: "97517"
+    - role: "musical coordinator"
+      name: "Sam Lutfiyya"
+      person_id: "98150"
     - role: "marketing"
       name: "Scott Walton Communications"
       person_id: "99079"
@@ -740,6 +749,15 @@ people:
     - role: "general press representative"
       name: "The Publicity Office"
       person_id: "103886"
+    - role: "Musical Coordinator"
+      name: "Sam Lutfiyya"
+      person_id: "98150"
+    - role: "Music Preparation Supervisor"
+      name: "Chelsea Music Services, Inc."
+      person_id: "pbp-chelseamusicservicesinc"
+    - role: "Production Supervisor"
+      name: "Peter Lawrence"
+      person_id: "89290"
     - role: "Production Stage Manager"
       name: "Kate Elliott"
       person_id: "62027"
@@ -758,6 +776,12 @@ people:
     - role: "Technical Production Manager"
       name: "Jake Bell"
       person_id: "51083"
+    - role: "Dance Captain"
+      name: "Isabel Mortimer"
+      person_id: "48927"
+    - role: "Dance Captain"
+      name: "Ruthlyn Salomons"
+      person_id: "97517"
     - role: "General Manager"
       name: "Alan Wasser"
       person_id: "1953"
@@ -1441,11 +1465,15 @@ No guest appearances recorded.
 | Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Associate General Manager | Allan Williams |
 | Company Manager | Adam Siegel |
+| Dance Captain | Isabel Mortimer, Ruthlyn Salomons |
 | General Manager | Alan Wasser, Martin McCallum |
 | General Press Representative | The Publicity Office |
 | Marketing | Scott Walton Communications |
+| Music Preparation Supervisor | Chelsea Music Services, Inc. |
+| Musical Coordinator | Sam Lutfiyya |
 | Press Representative | Marc Thibodeau |
 | Production Stage Manager | Kate Elliott |
+| Production Supervisor | Peter Lawrence |
 | Stage Manager | Maximo Torres |
 | Technical Production Manager | Jake Bell, John H. Paull, III |
 | U.K. Rehearsal Company Manager | Simon Lacey |
@@ -1453,10 +1481,13 @@ No guest appearances recorded.
 | advertising | Inc. Serino Coyne |
 | associate general manager | Allan Williams |
 | company manager | Adam Siegel |
+| dance captain | Ruthlyn Salomons |
 | general manager | Alan Wasser |
 | general press representative | The Publicity Office |
 | marketing | Scott Walton Communications |
+| musical coordinator | Sam Lutfiyya |
 | production stage manager | Kate Elliott |
+| production supervisor | Peter Lawrence |
 | stage manager | Maximo Torres |
 
 ## Orchestra
@@ -1487,15 +1518,8 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Conducted | David Frame |
-| Dance Captain | Isabel Mortimer, Ruthlyn Salomons |
 | Music | Peter Ilyich Tchaikovsky |
-| Music Preparation Supervisor | Chelsea Music Services, Inc. |
-| Musical Coordinator | Sam Lutfiyya |
 | Photographer | Bill Cooper, Joan Marcus |
-| Production Supervisor | Peter Lawrence |
-| dance captain | Ruthlyn Salomons |
-| musical coordinator | Sam Lutfiyya |
-| production supervisor | Peter Lawrence |
 | scenery/costumes | Lez Brotherston |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

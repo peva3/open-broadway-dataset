@@ -232,6 +232,9 @@ people:
       name: "Frederick Brisson"
       person_id: "36879"
   crew:
+    - role: "assistant to mr. burlingame"
+      name: "Betty Williams"
+      person_id: "10862"
     - role: "production stage manager"
       name: "Charles Forsythe"
       person_id: "16294"
@@ -431,6 +434,7 @@ No music credits recorded.
 | Press Representative | Leo Stern |
 | Production Stage Manager | Charles Forsythe |
 | assistant stage manager | Hugh Alexander |
+| assistant to mr. burlingame | Betty Williams |
 | casting | Terry Fay |
 | company manager | Ralph Roseman |
 | general press representative | Lee Solters |
@@ -447,7 +451,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Produced By Arrangement With | Mermaid Theatre Trust, Peter Saunders |
 | Production Design | Lloyd Burlingame |
-| assistant to mr. burlingame | Betty Williams |
 
 ## Box Office
 

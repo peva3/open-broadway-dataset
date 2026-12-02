@@ -546,6 +546,12 @@ people:
     - role: "general press representative"
       name: "Lee Solters"
       person_id: "65735"
+    - role: "assistant to ming cho lee"
+      name: "Marjorie Kellogg"
+      person_id: "74422"
+    - role: "orchestra personnel manager"
+      name: "Martin Grupp"
+      person_id: "75266"
     - role: "assistant stage manager"
       name: "Pascual Vaquer"
       person_id: "86756"
@@ -555,6 +561,12 @@ people:
     - role: "stage manager"
       name: "Tom Porter"
       person_id: "105566"
+    - role: "Orchestra Personnel Manager"
+      name: "Martin Grupp"
+      person_id: "75266"
+    - role: "Head Music Copyist"
+      name: "Ervin Moser"
+      person_id: "pbp-ervinmoser"
     - role: "Production Stage Manager"
       name: "Frank Rembach"
       person_id: "35891"
@@ -567,6 +579,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Pascual Vaquer"
       person_id: "86756"
+    - role: "Dance Captain"
+      name: "Steven Boockvor"
+      person_id: "101628"
     - role: "General Manager"
       name: "Allentuck, Azenberg, and Wolsk"
       person_id: "ibdbp-allentuckazenbergandwolsk"
@@ -872,16 +887,21 @@ No guest appearances recorded.
 | Advertising | The Blaine Thompson Agency, The Blaine Thompson Company |
 | Assistant Stage Manager | Pascual Vaquer, Simm Landres |
 | Company Manager | Peter Neufeld |
+| Dance Captain | Steven Boockvor |
 | General Manager | Allentuck, Azenberg, and Wolsk |
 | General Press Representative | Harvey B Sabinson, Lee Solters |
+| Head Music Copyist | Ervin Moser |
+| Orchestra Personnel Manager | Martin Grupp |
 | Press Representative | David Powers |
 | Production Stage Manager | Frank Rembach |
 | Stage Manager | Tom Porter |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Pascual Vaquer |
+| assistant to ming cho lee | Marjorie Kellogg |
 | company manager | Peter Neufeld |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Lee Solters |
+| orchestra personnel manager | Martin Grupp |
 | press representative | David Powers |
 | production stage manager | Frank Rembach |
 | stage manager | Tom Porter |
@@ -895,18 +915,13 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Book | Stephen Glassman |
-| Dance Captain | Steven Boockvor |
 | Dance arrangements | Coleridge Taylor Perkinson |
-| Head Music Copyist | Ervin Moser |
 | Lyrics | Gene Allan, Ron Dante |
 | Music | Gene Allan, Ron Dante |
-| Orchestra Personnel Manager | Martin Grupp |
 | Produced in association with | Joseph H Shoctor |
 | Suggested by "Billy Budd" by | Herman Melville |
-| assistant to ming cho lee | Marjorie Kellogg |
 | associate to miss aldredge | Don Foote |
 | associate to mr. aronstein | Lawrence Metzler |
-| orchestra personnel manager | Martin Grupp |
 
 ## Box Office
 

@@ -761,6 +761,10 @@ people:
       name: "Cole Porter"
       person_id: "19271"
     - department: "music"
+      role: "music arrangements"
+      name: "Donald J Walker"
+      person_id: "24283"
+    - department: "music"
       role: "musical director"
       name: "Max Meth"
       person_id: "77372"
@@ -1113,6 +1117,7 @@ No guest appearances recorded.
 | Orchestrations | Don Walker |
 | Orchestrator | Donald J Walker |
 | composer | Cole Porter |
+| music arrangements | Donald J Walker |
 | musical director | Max Meth |
 
 ## Direction and Choreography
@@ -1167,7 +1172,6 @@ No orchestra credits recorded.
 | Book | Bella Spewack, Sam Spewack |
 | Lyrics | Cole Porter |
 | Music | Cole Porter |
-| music arrangements | Donald J Walker |
 | theatre owner / operator | Imperial Theatre Corporation |
 
 ## Box Office

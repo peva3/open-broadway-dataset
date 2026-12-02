@@ -149,7 +149,13 @@ people:
     - role: "Producer"
       name: "Katharine Cornell"
       person_id: "62156"
-  crew: []
+  crew:
+    - role: "production supervisor"
+      name: "Guthrie McClintic"
+      person_id: "42299"
+    - role: "Production Supervisor"
+      name: "Guthrie McClintic"
+      person_id: "42299"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -196,7 +202,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -303,7 +308,10 @@ No music credits recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Supervisor | Guthrie McClintic |
+| production supervisor | Guthrie McClintic |
 
 ## Orchestra
 
@@ -311,10 +319,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Production Supervisor | Guthrie McClintic |
-| production supervisor | Guthrie McClintic |
+No other credits credits recorded.
 
 ## Box Office
 
@@ -337,7 +342,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.

@@ -221,6 +221,10 @@ people:
       name: "Robert Waldman"
       person_id: "94954"
     - department: "music"
+      role: "Music Arrangements"
+      name: "Robert Waldman"
+      person_id: "94954"
+    - department: "music"
       role: "Lyricist"
       name: "Alfred Uhry"
       person_id: "3070"
@@ -738,6 +742,7 @@ No guest appearances recorded.
 | --- | --- |
 | Composer | Robert Waldman |
 | Lyricist | Alfred Uhry |
+| Music Arrangements | Robert Waldman |
 | bookwriter/lyricist | Alfred Uhry |
 | composer | Robert Waldman |
 | music arranger | Robert Waldman |
@@ -818,7 +823,6 @@ No guest appearances recorded.
 | Fiddle | Evan Stover |
 | Lyrics | Alfred Uhry |
 | Music | Robert Waldman |
-| Music Arrangements | Robert Waldman |
 | Music Consultant | Seymour Red Press |
 | Originally Staged by the Musical Theatre Lab | St. Clement's Church |
 | Produced by Arrangement with | The Acting Company |

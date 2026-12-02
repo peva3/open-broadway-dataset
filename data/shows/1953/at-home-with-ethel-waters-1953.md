@@ -45,6 +45,10 @@ people:
       role: "Staging"
       name: "Richard Barr"
       person_id: "92496"
+    - department: "direction"
+      role: "Director"
+      name: "Richard Barr"
+      person_id: "92496"
     - department: "design"
       role: "costume designer"
       name: "\"ii\" Robert Mackintosh"
@@ -55,6 +59,14 @@ people:
       person_id: "85993"
     - department: "design"
       role: "Costume Design"
+      name: "Robert Mackintosh"
+      person_id: "pbp-robertmackintosh"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Designer"
       name: "Robert Mackintosh"
       person_id: "pbp-robertmackintosh"
   producers:
@@ -185,6 +197,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Richard Barr |
 | Staging | Richard Barr |
 
 ## Design
@@ -192,7 +205,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Robert Mackintosh |
+| Costume Designer | Robert Mackintosh |
 | Scenic Design | Oliver Smith |
+| Scenic Designer | Oliver Smith |
 | costume designer | "ii" Robert Mackintosh |
 
 ## Producing and Management
@@ -284,3 +299,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/at-home-with-ethel-waters-2241): opening-night credits, orchestra and understudies.

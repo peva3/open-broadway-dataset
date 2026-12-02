@@ -1115,15 +1115,27 @@ people:
     - role: "production stage manager"
       name: "Judith Schoenfeld"
       person_id: "60736"
+    - role: "technical supervisor"
+      name: "Juniper Street Productions"
+      person_id: "61541"
     - role: "casting"
       name: "Tara Rubin Casting"
       person_id: "103089"
+    - role: "Ableton Programmer"
+      name: "Enrico de Trizio"
+      person_id: "pbp-enricodetrizio"
+    - role: "Ableton Programmer"
+      name: "Scott Wasserman"
+      person_id: "pbp-scottwasserman"
     - role: "Casting"
       name: "The TRC Company"
       person_id: "pbp-thetrccompany"
     - role: "Casting"
       name: "Lindsay Levine"
       person_id: "pbp-lindsaylevine"
+    - role: "Dance Captain"
+      name: "Olivia Puckett"
+      person_id: "86022"
     - role: "Production Stage Manager"
       name: "Judith Schoenfeld"
       person_id: "60736"
@@ -1169,9 +1181,18 @@ people:
     - role: "Marketing Partnerships"
       name: "Rose Polidoro"
       person_id: "96210"
+    - role: "Production Photographer"
+      name: "Matthew Murphy"
+      person_id: "pbp-matthewmurphy"
     - role: "Casting"
       name: "Kevin Metzger-Timson"
       person_id: "pbp-kevinmetzgertimson"
+    - role: "Dance Captain"
+      name: "Jane Pfitsch"
+      person_id: "52718"
+    - role: "Dance Captain"
+      name: "Dan Macke"
+      person_id: "pbp-danmacke"
     - role: "Assistant Stage Manager"
       name: "J E Nash"
       person_id: "49379"
@@ -1187,6 +1208,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Melissa M Spengler"
       person_id: "78105"
+    - role: "Vocal Coach"
+      name: "Matt Farnsworth Vocal Studio"
+      person_id: "pbp-mattfarnsworthvocalstudio"
     - role: "General Manager"
       name: "Chris Morey"
       person_id: "17745"
@@ -1217,6 +1241,9 @@ people:
     - role: "Advertising & Marketing"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Production Photographer"
+      name: "Jenny Anderson"
+      person_id: "pbp-jennyanderson"
     - role: "Company Manager"
       name: "Holly Sutton"
       person_id: "47160"
@@ -2969,6 +2996,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Ableton Programmer | Enrico de Trizio, Scott Wasserman |
 | Advertising | Serino Coyne |
 | Advertising & Marketing | Serino Coyne |
 | Assistant Company Manager | Bryana Barry, Katie Titley, Michael Leibring |
@@ -2977,6 +3005,7 @@ No guest appearances recorded.
 | Associate General Manager | Chris Morey |
 | Casting | Kevin Metzger-Timson, Lindsay Levine, Lindsay Levine, CSA, Tara Rubin Casting, The TRC Company, Xavier Rubiano |
 | Company Manager | Holly Sutton, Katrina Elliott, Michael Leibring |
+| Dance Captain | Dan Macke, Jane Pfitsch, Olivia Puckett |
 | Digital Marketing | Situation Interactive |
 | General Manager | 101 Productions, Ltd., Chris Morey |
 | General Press Representative | DKC/O&amp;M |
@@ -2985,11 +3014,14 @@ No guest appearances recorded.
 | Marketing Partnerships | Rose Polidoro |
 | Press Representative | Chelsea Nachman, DKC/O&M, Kendall Edwards, Molly Barnett, Rick Miramontez, Sammy Wolfin, grapevine pr |
 | Production Manager | Juniper Street Productions |
+| Production Photographer | Jenny Anderson, Matthew Murphy |
 | Production Properties Supervisor | Buist Bickley |
 | Production Stage Manager | Judith Schoenfeld |
 | Stage Manager | Brendan M. Fay, Kelly Stillwell, Michael McGoff |
+| Vocal Coach | Matt Farnsworth Vocal Studio |
 | casting | Tara Rubin Casting |
 | production stage manager | Judith Schoenfeld |
+| technical supervisor | Juniper Street Productions |
 
 ## Orchestra
 
@@ -3010,9 +3042,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Ableton Programmer | Enrico de Trizio, Scott Wasserman |
 | Book | Steven Levenson |
-| Dance Captain | Dan Macke, Jane Pfitsch, Olivia Puckett |
 | Directing Associate | Adrienne Campbell-Holt |
 | Lyrics | Benj Pasek, Justin Paul |
 | Music | Benj Pasek, Justin Paul |
@@ -3022,14 +3052,11 @@ No guest appearances recorded.
 | Produced in association with | Arena Stage, Second Stage Theater |
 | Production B-Roll | HMS Media |
 | Production Management | Juniper Street Productions |
-| Production Photographer | Jenny Anderson, Matthew Murphy |
 | Social Media | Marathon Digital |
-| Vocal Coach | Matt Farnsworth Vocal Studio |
 | Vocal Consultant | Liz Caplan Vocal Studios, LLC |
 | book | Steven Levenson |
 | music and lyrics | Justin Paul |
 | music coordinator | Michael Keller |
-| technical supervisor | Juniper Street Productions |
 
 ## Box Office
 

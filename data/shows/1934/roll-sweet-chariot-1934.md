@@ -406,6 +406,10 @@ people:
       role: "Incidental Music"
       name: "Dolphe Martin"
       person_id: "23849"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Dolphe Martin"
+      person_id: "23849"
     - department: "writing"
       role: "playwright"
       name: "Paul Green"
@@ -428,6 +432,18 @@ people:
       person_id: "30815"
     - department: "direction"
       role: "Staging"
+      name: "Stanley Pratt"
+      person_id: "100934"
+    - department: "direction"
+      role: "Director"
+      name: "Margaret Hewes"
+      person_id: "72461"
+    - department: "direction"
+      role: "Director"
+      name: "Emjo Basshe"
+      person_id: "30815"
+    - department: "direction"
+      role: "Director"
       name: "Stanley Pratt"
       person_id: "100934"
     - department: "design"
@@ -454,6 +470,18 @@ people:
     - instrument: "Clarinet"
       performer: "Samuel Harris"
       person_id: "98349"
+      chair: null
+    - instrument: "Musician"
+      performer: "Virginia Criscuoli"
+      person_id: "pbp-virginiacriscuoli"
+      chair: null
+    - instrument: "Musician"
+      performer: "Everett L. Westcott"
+      person_id: "pbp-everettlwestcott"
+      chair: null
+    - instrument: "Tuba"
+      performer: "Virginia Criscuoli"
+      person_id: "pbp-virginiacriscuoli"
       chair: null
   replacements: []
   guest_appearances: []
@@ -610,12 +638,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Dolphe Martin |
+| Incidental music by | Dolphe Martin |
 | composer (incidental music) | Dolphe Martin |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Emjo Basshe, Margaret Hewes, Stanley Pratt |
 | Staging | Emjo Basshe, Margaret Hewes, Stanley Pratt |
 | director (staging) | Stanley Pratt |
 
@@ -642,13 +672,14 @@ No stage crew credits recorded.
 | Role | Person |
 | --- | --- |
 | Clarinet | Samuel Harris |
+| Musician | Everett L. Westcott, Virginia Criscuoli |
+| Tuba | Virginia Criscuoli |
 | clarinet | Samuel Harris |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
-| Musician | Everett L. Westcott, Virginia Criscuoli |
 | Orchestral Choir conducted | Dolphe Martin |
 
 ## Box Office
@@ -683,3 +714,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/roll-sweet-chariot-10682): opening-night credits, orchestra and understudies.

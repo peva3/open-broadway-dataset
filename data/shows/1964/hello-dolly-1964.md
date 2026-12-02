@@ -1096,6 +1096,9 @@ people:
       name: "Champion Five Inc"
       person_id: "15790"
   crew:
+    - role: "assistant to mr. schlissel"
+      name: "David Payne"
+      person_id: "22129"
     - role: "assistant stage manager"
       name: "E B Smith"
       person_id: "26040"
@@ -1120,12 +1123,54 @@ people:
     - role: "press representative"
       name: "Leo Stern"
       person_id: "66144"
+    - role: "dance captain"
+      name: "Lowell Purvis"
+      person_id: "69696"
+    - role: "assistant to mr. wittop"
+      name: "Mary McKinley"
+      person_id: "76093"
+    - role: "production assistant"
+      name: "Mickey Kinsella"
+      person_id: "79490"
+    - role: "music contractor"
+      name: "Morris Stonzek"
+      person_id: "81885"
     - role: "stage manager"
       name: "Pat Tolson"
       person_id: "86875"
     - role: "company manager"
       name: "Richard Highley"
       person_id: "92819"
+    - role: "assistant to mr. smith"
+      name: "Robin Wagner"
+      person_id: "95189"
+    - role: "production supervisor"
+      name: "Samuel Liff"
+      person_id: "98381"
+    - role: "music copyist"
+      name: "Thomas Brown"
+      person_id: "104372"
+    - role: "Music Contractor"
+      name: "Morris Stonzek"
+      person_id: "81885"
+    - role: "Music Copyist"
+      name: "Thomas Brown"
+      person_id: "104372"
+    - role: "Assistant to Mr. Smith"
+      name: "Robin Wagner"
+      person_id: "95189"
+    - role: "Assistant to Mr. Smith"
+      name: "David Guthrie"
+      person_id: "21804"
+    - role: "Assistant to Mr. Wittop"
+      name: "Mary McKinley"
+      person_id: "76093"
+    - role: "Production Assistant to Miss Rosenthal"
+      name: "Marian Kinsella"
+      person_id: "73216"
+    - role: "Production Supervisor"
+      name: "Neil C Hartley"
+      person_id: "84107"
     - role: "General Stage Manager"
       name: "Frank Dudley"
       person_id: "35402"
@@ -1135,12 +1180,24 @@ people:
     - role: "Assistant Stage Manager"
       name: "David Hartman"
       person_id: "21823"
+    - role: "Assistant to Mr. Hartley"
+      name: "Warren Lyons"
+      person_id: "109525"
+    - role: "Dance Assistant to Mr. Champion"
+      name: "Ed Kresley"
+      person_id: "26588"
+    - role: "Dance Captain"
+      name: "Lowell Purvis"
+      person_id: "69696"
     - role: "General Manager"
       name: "Jack Schlissel"
       person_id: "50635"
     - role: "Company Manager"
       name: "Richard Highley"
       person_id: "92819"
+    - role: "Assistant to Mr. Schlissel"
+      name: "David Payne"
+      person_id: "22129"
     - role: "General Press Representative"
       name: "Lee Solters"
       person_id: "65735"
@@ -1153,6 +1210,9 @@ people:
     - role: "Advertising Representative"
       name: "Fred Golden"
       person_id: "36413"
+    - role: "Production Supervisor"
+      name: "Samuel Liff"
+      person_id: "98381"
     - role: "Production Stage Manager"
       name: "Jack Timmers"
       person_id: "50707"
@@ -1174,6 +1234,21 @@ people:
     - role: "Casting"
       name: "Joel Thurm"
       person_id: "56624"
+    - role: "Dance Captain"
+      name: "Jack Craig"
+      person_id: "50163"
+    - role: "Dance Captain"
+      name: "Joe Helms"
+      person_id: "56342"
+    - role: "Dance Captain"
+      name: "Julius C Fields"
+      person_id: "61332"
+    - role: "Assistant to Mr. Schlissel"
+      name: "Robert Greenwald"
+      person_id: "94174"
+    - role: "Assistant to Mr. Schlissel"
+      name: "Jay Kingwill"
+      person_id: "53299"
     - role: "Press Representative"
       name: "Leo Stern"
       person_id: "66144"
@@ -2475,23 +2550,41 @@ No guest appearances recorded.
 | Advertising | Fred Golden |
 | Advertising Representative | Fred Golden |
 | Assistant Stage Manager | David Hartman, E B Smith, Walter P Brown |
+| Assistant to Mr. Hartley | Warren Lyons |
+| Assistant to Mr. Schlissel | David Payne, Jay Kingwill, Robert Greenwald |
+| Assistant to Mr. Smith | David Guthrie, Robin Wagner |
+| Assistant to Mr. Wittop | Mary McKinley |
 | Casting | Joel Thurm, Mitchell Erickson |
 | Company Manager | Richard Highley |
+| Dance Assistant to Mr. Champion | Ed Kresley |
+| Dance Captain | Jack Craig, Joe Helms, Julius C Fields, Lowell Purvis |
 | General Manager | Jack Schlissel |
 | General Press Representative | Harvey B Sabinson, Lee Solters |
 | General Stage Manager | Frank Dudley |
+| Music Contractor | Morris Stonzek |
+| Music Copyist | Thomas Brown |
 | Press Representative | David Powers, Leo Stern, Lila Glaser King |
+| Production Assistant to Miss Rosenthal | Marian Kinsella |
 | Production Stage Manager | Jack Timmers |
+| Production Supervisor | Neil C Hartley, Samuel Liff |
 | Stage Manager | Bob D Bernard, Pat Tolson, Tony Manzi |
 | advertising | Fred Golden |
 | assistant stage manager | E B Smith |
+| assistant to mr. schlissel | David Payne |
+| assistant to mr. smith | Robin Wagner |
+| assistant to mr. wittop | Mary McKinley |
 | casting | Joel Thurm |
 | company manager | Richard Highley |
+| dance captain | Lowell Purvis |
 | general manager | Jack Schlissel |
 | general press representative | Lee Solters |
 | general stage manager | Frank Dudley |
+| music contractor | Morris Stonzek |
+| music copyist | Thomas Brown |
 | press representative | Leo Stern |
+| production assistant | Mickey Kinsella |
 | production stage manager | Jack Timmers |
+| production supervisor | Samuel Liff |
 | stage manager | Pat Tolson |
 
 ## Orchestra
@@ -2502,32 +2595,14 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant to Mr. Hartley | Warren Lyons |
-| Assistant to Mr. Schlissel | David Payne, Jay Kingwill, Robert Greenwald |
-| Assistant to Mr. Smith | David Guthrie, Robin Wagner |
-| Assistant to Mr. Wittop | Mary McKinley |
 | Book | Michael Stewart |
 | Coiffures | Hector Garcia, Robert Lattin |
 | Dance Assistant | Jack Craig |
-| Dance Assistant to Mr. Champion | Ed Kresley |
-| Dance Captain | Jack Craig, Joe Helms, Julius C Fields, Lowell Purvis |
 | Lyrics | Jerry Herman |
 | Music | Jerry Herman |
-| Music Contractor | Morris Stonzek |
-| Music Copyist | Thomas Brown |
-| Production Assistant to Miss Rosenthal | Marian Kinsella |
-| Production Supervisor | Neil C Hartley, Samuel Liff |
 | Re-Staged | Lucia Victor |
 | Special Assistant | Marge Champion |
 | Suggested by <i>The Matchmaker</i> | Thornton Wilder |
-| assistant to mr. schlissel | David Payne |
-| assistant to mr. smith | Robin Wagner |
-| assistant to mr. wittop | Mary McKinley |
-| dance captain | Lowell Purvis |
-| music contractor | Morris Stonzek |
-| music copyist | Thomas Brown |
-| production assistant | Mickey Kinsella |
-| production supervisor | Samuel Liff |
 | staff associate | Juliet Taylor |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

@@ -462,6 +462,12 @@ people:
       name: "Zachary Baer"
       person_id: "pbp-zacharybaer"
   crew:
+    - role: "Music Copyist"
+      name: "Josephine Bearden"
+      person_id: "pbp-josephinebearden"
+    - role: "Music Copyist"
+      name: "J&amp;J Music Preparation"
+      person_id: "pbp-jampjmusicpreparation"
     - role: "Casting"
       name: "Caparelliotis Casting"
       person_id: "14156"
@@ -952,6 +958,7 @@ No guest appearances recorded.
 | Digital Marketing | SINE Digital |
 | General Manager | Megan Curren |
 | General Press Representative | DKC/O&amp;M |
+| Music Copyist | J&amp;J Music Preparation, Josephine Bearden |
 | Press Representative | Bailey Everett, Kendall Edwards, Marie Bshara, Rick Miramontez |
 | Production Props Supervisor | JR Goodman, Ray Wetmore |
 | Production Stage Manager | Richard A. Hodge |
@@ -976,7 +983,6 @@ No guest appearances recorded.
 | General Management | Wagner Johnson Productions |
 | Keys | Joe Block |
 | Music Coordinator | Kimberlee Wertz |
-| Music Copyist | J&amp;J Music Preparation, Josephine Bearden |
 | Music Direction | Bryan Carter |
 | Music Supervision | Bryan Carter, Daniel Kluger |
 | Production Management | Juniper Street Productions |

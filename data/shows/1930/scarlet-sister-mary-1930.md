@@ -327,6 +327,10 @@ people:
       role: "Director"
       name: "Ethel Barrymore"
       person_id: "31938"
+    - department: "direction"
+      role: "Director"
+      name: "E M Blyth"
+      person_id: "26163"
     - department: "design"
       role: "costume designer"
       name: "Orry Kelly"
@@ -341,6 +345,14 @@ people:
       person_id: "109569"
     - department: "design"
       role: "Costume Design"
+      name: "Orry Kelly"
+      person_id: "86174"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Watson Barratt"
+      person_id: "109569"
+    - department: "design"
+      role: "Costume Designer"
       name: "Orry Kelly"
       person_id: "86174"
   producers:
@@ -367,6 +379,9 @@ people:
       name: "William Frank"
       person_id: "110630"
     - role: "Press Representative"
+      name: "Ray Henderson"
+      person_id: "91535"
+    - role: "Company Press Representative"
       name: "Ray Henderson"
       person_id: "91535"
   orchestra: []
@@ -523,7 +538,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Director | Ethel Barrymore |
+| Director | E M Blyth, Ethel Barrymore |
 | director | E M Blyth |
 
 ## Design
@@ -531,7 +546,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Orry Kelly |
+| Costume Designer | Orry Kelly |
 | Scenic Design | Watson Barratt |
+| Scenic Designer | Watson Barratt |
 | costume designer | Orry Kelly |
 | scenic designer | Watson Barratt |
 
@@ -547,6 +564,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Company Manager | William Frank |
+| Company Press Representative | Ray Henderson |
 | Press Representative | Ray Henderson |
 | Stage Manager | Ed A McHugh |
 | company manager | William Frank |
@@ -595,3 +613,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Scarlet Sister Mary](https://en.wikipedia.org/wiki/Scarlet_Sister_Mary) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/scarlet-sister-mary-11274): opening-night credits, orchestra and understudies.

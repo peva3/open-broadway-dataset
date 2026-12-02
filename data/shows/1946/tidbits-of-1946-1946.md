@@ -192,7 +192,13 @@ people:
     - role: "Producer"
       name: "Arthur Klein"
       person_id: "7114"
+    - role: "Presenter"
+      name: "The Youth Theatre"
+      person_id: "103961"
   crew:
+    - role: "Production Supervisor"
+      name: "Arthur Klein"
+      person_id: "7114"
     - role: "Stage Manager"
       name: "Robert Sharron"
       person_id: "94801"
@@ -340,6 +346,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Presenter | The Youth Theatre |
 | Producer | Arthur Klein |
 | producer | Arthur Klein |
 | producer (in association with) | The Youth Theatre |
@@ -350,6 +357,7 @@ No design credits recorded.
 | --- | --- |
 | Company Manager | Sam Handelsman |
 | Press Representative | Karl N Bernstein |
+| Production Supervisor | Arthur Klein |
 | Stage Manager | Robert Sharron |
 
 ## Orchestra
@@ -361,9 +369,7 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Featured Songs ("Never Kill Your Mother on Mother's Day") | Mel Tokin |
-| Presenter | The Youth Theatre |
 | Produced in Association with | Harry Schumer |
-| Production Supervisor | Arthur Klein |
 
 ## Box Office
 

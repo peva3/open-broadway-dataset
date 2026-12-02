@@ -415,6 +415,9 @@ people:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "production associate"
+      name: "Joel Brykman"
+      person_id: "56566"
     - role: "stage manager"
       name: "Jonathan Penzner"
       person_id: "59176"
@@ -424,6 +427,9 @@ people:
     - role: "casting"
       name: "Mervyn Nelson"
       person_id: "78319"
+    - role: "production photographer"
+      name: "Roger Greenawalt"
+      person_id: "95388"
     - role: "production stage manager"
       name: "Steve Zweigbaum"
       person_id: "101613"
@@ -685,6 +691,8 @@ No music credits recorded.
 | company manager | Leo K Cohen |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| production associate | Joel Brykman |
+| production photographer | Roger Greenawalt |
 | production stage manager | Steve Zweigbaum |
 | stage manager | Jonathan Penzner |
 
@@ -699,8 +707,6 @@ No orchestra credits recorded.
 | Photographer | Roger Greenawalt |
 | Produced in Association With | Allen Litke |
 | Produced in Association with | Sam Crothers |
-| production associate | Joel Brykman |
-| production photographer | Roger Greenawalt |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

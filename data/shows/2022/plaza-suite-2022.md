@@ -259,6 +259,9 @@ people:
     - role: "Casting"
       name: "Alexandre Bleau"
       person_id: "pbp-alexandrebleau"
+    - role: "Production Supervisor"
+      name: "Tripp Phillips"
+      person_id: "106182"
     - role: "Production Stage Manager"
       name: "Jason Hindelang"
       person_id: "53129"
@@ -298,6 +301,9 @@ people:
     - role: "Marketing/ATG"
       name: "Robert Jones"
       person_id: "94315"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "Press Representative"
       name: "Timmy Boyko"
       person_id: "pbp-timmyboyko"
@@ -605,7 +611,9 @@ No music credits recorded.
 | General Press Representative | DKC/O&amp;M |
 | Marketing/ATG | Robert Jones |
 | Press Representative | Aaron Meier, Briana Sanchez, Rick Miramontez, Timmy Boyko |
+| Production Photographer | Joan Marcus |
 | Production Stage Manager | Jason Hindelang |
+| Production Supervisor | Tripp Phillips |
 | Properties Supervisor | Christopher Kavanah |
 | Stage Manager | Diane DiVita |
 
@@ -619,8 +627,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Original Music | Marc Shaiman |
 | Production Management | Aurora Productions |
-| Production Photographer | Joan Marcus |
-| Production Supervisor | Tripp Phillips |
 | Social Media | Super Awesome Friends |
 | music | Marc Shaiman |
 | set design | John Lee Beatty |

@@ -673,9 +673,15 @@ people:
     - role: "general manager"
       name: "C Edwin Knill"
       person_id: "13730"
+    - role: "assistant to mr. de liagre"
+      name: "Dorothy Spellman"
+      person_id: "25406"
     - role: "company manager"
       name: "Edwin Blacker"
       person_id: "28436"
+    - role: "production associate"
+      name: "Jean Bankier"
+      person_id: "53425"
     - role: "general press representative"
       name: "Jeffrey Richards Associates"
       person_id: "54339"
@@ -685,6 +691,9 @@ people:
     - role: "production stage manager"
       name: "William Dodds"
       person_id: "110504"
+    - role: "Music Contractor"
+      name: "John Kim Bell"
+      person_id: "pbp-johnkimbell"
     - role: "Production Stage Manager"
       name: "William Dodds"
       person_id: "110504"
@@ -697,6 +706,12 @@ people:
     - role: "Casting"
       name: "Hughes / Moss Casting"
       person_id: "pbp-hughesmosscasting"
+    - role: "Dance Captain"
+      name: "Dirk Lumbard"
+      person_id: "23641"
+    - role: "Ballet Dance Captain"
+      name: "Alexander Filipov"
+      person_id: "2616"
     - role: "General Manager"
       name: "Charlene Harrington"
       person_id: "pbp-charleneharrington"
@@ -1229,18 +1244,23 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Ash  LeDonne, Don Josephson, Fred Golden |
 | Assistant Stage Manager | Donnis Honeycutt, Sarah Whitham |
+| Ballet Dance Captain | Alexander Filipov |
 | Casting | Hughes / Moss Casting |
 | Company Manager | Edwin Blacker |
+| Dance Captain | Dirk Lumbard |
 | General Manager | C Edwin Knill, Charlene Harrington |
 | General Press Representative | Jeffrey Richards Associates |
+| Music Contractor | John Kim Bell |
 | Production Stage Manager | William Dodds |
 | Stage Manager | Amy Pell |
 | advertising | Ash  LeDonne |
 | assistant stage manager | Sarah Whitham |
+| assistant to mr. de liagre | Dorothy Spellman |
 | casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Edwin Blacker |
 | general manager | C Edwin Knill |
 | general press representative | Jeffrey Richards Associates |
+| production associate | Jean Bankier |
 | production stage manager | William Dodds |
 | stage manager | Amy Pell |
 
@@ -1254,18 +1274,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Ballet Dance Captain | Alexander Filipov |
 | Ballet Mistress | Susan Hendl, Susan Pilarre |
 | Book | George Abbott, Lorenz Hart, Richard Rodgers |
 | Coordination of Music Materials | John A. McGlinn |
-| Dance Captain | Dirk Lumbard |
 | Lyrics | Lorenz Hart |
 | Music | Richard Rodgers |
-| Music Contractor | John Kim Bell |
 | Production Design | Zack Brown |
 | Production Soundman | Jan Nebozenko |
-| assistant to mr. de liagre | Dorothy Spellman |
-| production associate | Jean Bankier |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

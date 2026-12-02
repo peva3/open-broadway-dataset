@@ -715,33 +715,69 @@ people:
     - role: "casting"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "production photographer"
+      name: "Carol Rosegg"
+      person_id: "14815"
     - role: "company manager"
       name: "David R Richards"
       person_id: "22170"
+    - role: "musical coordinator"
+      name: "John Miller"
+      person_id: "58164"
     - role: "marketing"
       name: "Leanne Schanzer Promotions"
       person_id: "65526"
+    - role: "dance captain"
+      name: "Lynn Sterling"
+      person_id: "70475"
+    - role: "production assistant"
+      name: "Patrick Janson"
+      person_id: "87205"
     - role: "assistant stage manager"
       name: "Rolt Smith"
       person_id: "95559"
     - role: "advertising"
       name: "Inc. Serino Coyne"
       person_id: "99323"
+    - role: "production supervisor"
+      name: "Steven Zweigbaum"
+      person_id: "101734"
+    - role: "production associate"
+      name: "Stuart Zimberg"
+      person_id: "101886"
     - role: "stage manager"
       name: "Àra Marx"
       person_id: "112673"
+    - role: "Musical Coordinator"
+      name: "John Miller"
+      person_id: "58164"
+    - role: "Synthesizer Programmer"
+      name: "Joseph Baker"
+      person_id: "59403"
+    - role: "Vari*Lite Programmer"
+      name: "David Arch"
+      person_id: "21499"
+    - role: "Production Supervisor"
+      name: "Steven Zweigbaum"
+      person_id: "101734"
     - role: "Stage Manager"
       name: "Àra Marx"
       person_id: "112673"
     - role: "Assistant Stage Manager"
       name: "Rolt Smith"
       person_id: "95559"
+    - role: "Technical Supervisor"
+      name: "Neil A Mazzella"
+      person_id: "84093"
     - role: "Casting"
       name: "Julie Hughes"
       person_id: "61193"
     - role: "Casting"
       name: "Barry Moss"
       person_id: "8577"
+    - role: "Dance Captain"
+      name: "Lynn Sterling"
+      person_id: "70475"
     - role: "General Manager"
       name: "Marvin A. Krauss Associates"
       person_id: "pbp-marvinakraussassociates"
@@ -1993,18 +2029,30 @@ No guest appearances recorded.
 | Assistant Stage Manager | Rolt Smith |
 | Casting | Barry Moss, Hughes / Moss Casting, Julie Hughes |
 | Company Manager | Barbara Crompton, David R Richards, David Richards |
+| Dance Captain | Lynn Sterling |
 | General Manager | Marvin A Krauss, Marvin A. Krauss Associates, Marvin A. Krauss Associates, Inc. |
 | General Press Representative | The Jacksina Company, Inc. |
 | Marketing | Leanne Schanzer Promotions |
+| Musical Coordinator | John Miller |
 | Press Agent | The Jacksina Company |
 | Press Representative | Darrell Shipley, Elsa Wolthausen, Judy Jacksina, Kevin Blanchette, Laura Williams |
+| Production Supervisor | Steven Zweigbaum |
 | Stage Manager | Àra Marx |
+| Synthesizer Programmer | Joseph Baker |
+| Technical Supervisor | Neil A Mazzella |
+| Vari*Lite Programmer | David Arch |
 | advertising | Inc. Serino Coyne |
 | assistant stage manager | Rolt Smith |
 | casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | David R Richards |
+| dance captain | Lynn Sterling |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | marketing | Leanne Schanzer Promotions |
+| musical coordinator | John Miller |
+| production assistant | Patrick Janson |
+| production associate | Stuart Zimberg |
+| production photographer | Carol Rosegg |
+| production supervisor | Steven Zweigbaum |
 | stage manager | Àra Marx |
 
 ## Orchestra
@@ -2032,25 +2080,13 @@ No guest appearances recorded.
 | --- | --- |
 | Based on an original idea by | Ira Gasman |
 | Book | Cy Coleman, David Newman, Ira Gasman |
-| Dance Captain | Lynn Sterling |
 | Dance Supervisor | Marisha Ploski |
 | Lyrics | Ira Gasman |
 | Music | Cy Coleman |
 | Music Copying | A Notable Company Ltd., Katharine Edmonds |
-| Musical Coordinator | John Miller |
 | Originally Produced in New York City | WestBeth Entertainment |
 | Photographer | Carol Rosegg |
 | Producing Associate | Adam Epstein, Jeffrey Solis, Michael Milton, Stuart Zimberg |
-| Production Supervisor | Steven Zweigbaum |
-| Synthesizer Programmer | Joseph Baker |
-| Technical Supervisor | Neil A Mazzella |
-| Vari*Lite Programmer | David Arch |
-| dance captain | Lynn Sterling |
-| musical coordinator | John Miller |
-| production assistant | Patrick Janson |
-| production associate | Stuart Zimberg |
-| production photographer | Carol Rosegg |
-| production supervisor | Steven Zweigbaum |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

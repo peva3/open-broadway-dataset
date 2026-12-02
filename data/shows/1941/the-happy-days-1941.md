@@ -129,7 +129,13 @@ people:
     - role: "Producer"
       name: "Robert Hakim"
       person_id: "pbp-roberthakim"
-  crew: []
+  crew:
+    - role: "production supervisor"
+      name: "Raphael Hakim"
+      person_id: "91413"
+    - role: "Production Supervisor"
+      name: "Raphael Hakim"
+      person_id: "91413"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -173,7 +179,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -266,7 +271,10 @@ No music credits recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Supervisor | Raphael Hakim |
+| production supervisor | Raphael Hakim |
 
 ## Orchestra
 
@@ -274,10 +282,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Production Supervisor | Raphael Hakim |
-| production supervisor | Raphael Hakim |
+No other credits credits recorded.
 
 ## Box Office
 
@@ -300,7 +305,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.

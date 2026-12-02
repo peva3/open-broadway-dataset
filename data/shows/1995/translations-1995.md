@@ -281,6 +281,15 @@ people:
     - role: "stage manager"
       name: "Allison Sommers"
       person_id: "3884"
+    - role: "dialect coach"
+      name: "Brendan Gunn"
+      person_id: "12741"
+    - role: "technical supervisor"
+      name: "Harris Production Services"
+      person_id: "43656"
+    - role: "production supervisor"
+      name: "John Wolf"
+      person_id: "58855"
     - role: "company manager"
       name: "Kathleen Lowe"
       person_id: "62509"
@@ -290,15 +299,27 @@ people:
     - role: "production stage manager"
       name: "Susie Cordon"
       person_id: "102263"
+    - role: "Production Supervisor"
+      name: "Fred Gallo Jr."
+      person_id: "36409"
+    - role: "Production Supervisor"
+      name: "John Wolf"
+      person_id: "58855"
     - role: "Production Stage Manager"
       name: "Susie Cordon"
       person_id: "102263"
     - role: "Stage Manager"
       name: "Allison Sommers"
       person_id: "3884"
+    - role: "Technical Supervisor"
+      name: "Harris Production Services"
+      person_id: "43656"
     - role: "Casting"
       name: "Hughes / Moss Casting"
       person_id: "pbp-hughesmosscasting"
+    - role: "Dialect Coach"
+      name: "Brendan Gunn"
+      person_id: "12741"
     - role: "General Manager"
       name: "Joseph Harris"
       person_id: "59656"
@@ -537,16 +558,22 @@ No music credits recorded.
 | Advertising | LeDonne, Wilner &amp; Weiner, Inc., LeDonne, Wilner, & Weiner, Inc. |
 | Casting | Hughes / Moss Casting |
 | Company Manager | Kathleen Lowe, Kathy Lowe |
+| Dialect Coach | Brendan Gunn |
 | General Manager | Joseph Harris |
 | Press Representative | Miller Wright, Shirley+Herz+Associates |
 | Production Stage Manager | Susie Cordon |
+| Production Supervisor | Fred Gallo Jr., John Wolf |
 | Stage Manager | Allison Sommers |
+| Technical Supervisor | Harris Production Services |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Kathleen Lowe |
+| dialect coach | Brendan Gunn |
 | press representative | Shirley+Herz+Associates |
 | production stage manager | Susie Cordon |
+| production supervisor | John Wolf |
 | stage manager | Allison Sommers |
+| technical supervisor | Harris Production Services |
 
 ## Orchestra
 
@@ -556,14 +583,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Dialect Coach | Brendan Gunn |
 | In Association with | Joseph Harris |
-| Production Supervisor | Fred Gallo Jr., John Wolf |
 | Special Effects | Gregory Meeh |
-| Technical Supervisor | Harris Production Services |
-| dialect coach | Brendan Gunn |
-| production supervisor | John Wolf |
-| technical supervisor | Harris Production Services |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

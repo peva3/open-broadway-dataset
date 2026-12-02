@@ -351,9 +351,18 @@ people:
     - role: "company manager"
       name: "Jolie Gabler"
       person_id: "59002"
+    - role: "technical supervisor"
+      name: "Larry Morley"
+      person_id: "64758"
+    - role: "production photographer"
+      name: "Liz Lauren"
+      person_id: "68133"
     - role: "stage manager"
       name: "Lois Griffing"
       person_id: "68329"
+    - role: "dialect coach"
+      name: "Patricia Fletcher"
+      person_id: "86980"
     - role: "general manager"
       name: "Inc. Richards / Climan"
       person_id: "93288"
@@ -375,9 +384,15 @@ people:
     - role: "Stage Manager"
       name: "Lois Griffing"
       person_id: "68329"
+    - role: "Technical Supervisor"
+      name: "Larry Morley"
+      person_id: "64758"
     - role: "Casting"
       name: "Telsey + Company"
       person_id: "103384"
+    - role: "Dialect Coach"
+      name: "Patricia Fletcher"
+      person_id: "86980"
     - role: "General Manager"
       name: "RichardsCliman Inc"
       person_id: "93289"
@@ -411,6 +426,9 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Production Photographer"
+      name: "Liz Lauren"
+      person_id: "68133"
     - role: "Advertising"
       name: "SPOTCo, Inc."
       person_id: "ibdbp-spotcoinc"
@@ -701,21 +719,27 @@ No guest appearances recorded.
 | Associate General Manager | John E Gendron |
 | Casting | Telsey + Company |
 | Company Manager | Jolie Gabler |
+| Dialect Coach | Patricia Fletcher |
 | General Manager | RichardsCliman Inc |
 | General Press Representative | Jeffrey Richards Associates |
 | Interactive Marketing | Situation Interactive |
 | Press Representative | Alana Karpoff, Diana Rissetto, Elon Rutberg, Irene Gandy, Shane Marshall Brown |
+| Production Photographer | Liz Lauren |
 | Production Stage Manager | Robert Bennett |
 | Stage Manager | Lois Griffing |
+| Technical Supervisor | Larry Morley |
 | advertising | Inc. Spotco |
 | associate general manager | John E Gendron |
 | casting | Telsey + Company |
 | company manager | Jolie Gabler |
+| dialect coach | Patricia Fletcher |
 | general manager | Inc. Richards / Climan |
 | general manager richards / climan, inc. | Tamar Climan |
 | general press representative | Jeffrey Richards Associates |
+| production photographer | Liz Lauren |
 | production stage manager | "i" Robert Bennett |
 | stage manager | Lois Griffing |
+| technical supervisor | Larry Morley |
 
 ## Orchestra
 
@@ -725,17 +749,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Dialect Coach | Patricia Fletcher |
 | General Management Assistant | Cesar Hawas |
 | General Management Associate | Jeromy Smith |
 | In Association with | JAM Theatricals, Jamie deRoy, Jujamcyn Theaters, Terri B. Childs, Timothy Childs |
 | Original Music | Richard Woodbury |
 | Previously Produced | The Goodman Theatre |
-| Production Photographer | Liz Lauren |
-| Technical Supervisor | Larry Morley |
-| dialect coach | Patricia Fletcher |
-| production photographer | Liz Lauren |
-| technical supervisor | Larry Morley |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

@@ -452,6 +452,9 @@ people:
     - role: "advertising"
       name: "Scott Mauro"
       person_id: "99021"
+    - role: "production associate"
+      name: "Seymour Herscher"
+      person_id: "99375"
     - role: "Production Stage Manager"
       name: "Robert L Borod"
       person_id: "94362"
@@ -709,6 +712,7 @@ No guest appearances recorded.
 | casting consultant | Inc. Columbia Artist Theatricals |
 | company manager | Jodi Moss |
 | press representative | David Roggensack |
+| production associate | Seymour Herscher |
 | production stage manager | Robert L Borod |
 | stage manager | Christopher A Cohen |
 
@@ -726,7 +730,6 @@ No orchestra credits recorded.
 | Music | Georges Bizet |
 | Produced in Association with | Arthur Rubin, James L Nederlander |
 | Technical Coordinator | Arthur P Siccardi |
-| production associate | Seymour Herscher |
 | technical coordinator | Arthur Siccardi |
 
 ## Box Office

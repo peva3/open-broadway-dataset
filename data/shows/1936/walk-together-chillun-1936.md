@@ -501,7 +501,27 @@ people:
       name: "Negro Theatre Unit of the Federal Theatre Project of the WPA"
       person_id: "pbp-negrotheatreunitofthefederaltheatreprojectofthewpa"
   crew: []
-  orchestra: []
+  orchestra:
+    - instrument: "musician"
+      performer: "Roy Holland"
+      person_id: "96549"
+      chair: null
+    - instrument: "Musician"
+      performer: "Joseph N. Breen"
+      person_id: "pbp-josephnbreen"
+      chair: null
+    - instrument: "Musician"
+      performer: "Gabriel Brown"
+      person_id: "pbp-gabrielbrown"
+      chair: null
+    - instrument: "Musician"
+      performer: "Roy Holland"
+      person_id: "96549"
+      chair: null
+    - instrument: "Musician"
+      performer: "Virgil Van Clive"
+      person_id: "pbp-virgilvanclive"
+      chair: null
   replacements: []
   guest_appearances: []
 box_office:
@@ -543,7 +563,6 @@ flags:
 gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -695,15 +714,16 @@ No stage crew credits recorded.
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Musician | Gabriel Brown, Joseph N. Breen, Roy Holland, Virgil Van Clive |
+| musician | Roy Holland |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | Directing Supervisor | John Houseman |
-| Musician | Gabriel Brown, Joseph N. Breen, Roy Holland, Virgil Van Clive |
-| musician | Roy Holland |
 
 ## Box Office
 
@@ -725,7 +745,6 @@ No plot summary recorded.
 
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
 - No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.

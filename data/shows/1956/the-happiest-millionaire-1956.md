@@ -224,6 +224,9 @@ people:
     - role: "press assistant"
       name: "Howard Atlee"
       person_id: "47351"
+    - role: "music contractor"
+      name: "Jack Eaton"
+      person_id: "50217"
     - role: "stage manager"
       name: "Joe Bishop"
       person_id: "56238"
@@ -233,9 +236,15 @@ people:
     - role: "press representative"
       name: "Phyllis Perlman"
       person_id: "90091"
+    - role: "assistant to mr. jenkins"
+      name: "Robert Randolph"
+      person_id: "94704"
     - role: "production stage manager"
       name: "William Weaver"
       person_id: "111687"
+    - role: "Music Contractor"
+      name: "Jack Eaton"
+      person_id: "50217"
     - role: "Production Stage Manager"
       name: "William Weaver"
       person_id: "111687"
@@ -475,14 +484,17 @@ No music credits recorded.
 | Casting | Gertrude Applebaum |
 | Company Manager | Clayre Ribner |
 | General Manager | C Edwin Knill |
+| Music Contractor | Jack Eaton |
 | Press Assistant | Howard Atlee |
 | Press Representative | Marian Byram, Phyllis Perlman |
 | Production Stage Manager | William Weaver |
 | Stage Manager | Joe Bishop |
 | assistant stage manager | Neil B Smith |
+| assistant to mr. jenkins | Robert Randolph |
 | casting | Gertrude Applebaum |
 | company manager | Clayre Ribner |
 | general manager | C Edwin Knill |
+| music contractor | Jack Eaton |
 | press assistant | Howard Atlee |
 | press representative | Phyllis Perlman |
 | production stage manager | William Weaver |
@@ -496,10 +508,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Music Contractor | Jack Eaton |
 | Suggested by "My Philadelphia Father" | Cordelia Biddle, Kyle Crichton |
-| assistant to mr. jenkins | Robert Randolph |
-| music contractor | Jack Eaton |
 
 ## Box Office
 

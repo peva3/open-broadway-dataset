@@ -234,6 +234,10 @@ people:
       role: "Incidental Music"
       name: "Walter Hendl"
       person_id: "pbp-walterhendl"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Walter Hendl"
+      person_id: "pbp-walterhendl"
     - department: "writing"
       role: "playwright"
       name: "Howard Richardson"
@@ -254,6 +258,14 @@ people:
       role: "Staging"
       name: "Robert E Perry"
       person_id: "94032"
+    - department: "direction"
+      role: "Director"
+      name: "Robert E Perry"
+      person_id: "94032"
+    - department: "direction"
+      role: "Dances and Special Staging by"
+      name: "Esther Junger"
+      person_id: "31855"
     - department: "design"
       role: "scenic designer"
       name: "George Jenkins"
@@ -274,6 +286,18 @@ people:
       role: "Costume Design"
       name: "Peggy Clark"
       person_id: "88510"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "George Jenkins"
+      person_id: "38939"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Peggy Clark"
+      person_id: "88510"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "George Jenkins"
+      person_id: "38939"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -281,7 +305,34 @@ people:
     - role: "Producer"
       name: "Messrs Shubert"
       person_id: "78339"
-  crew: []
+    - role: "Producer"
+      name: "Messrs. Shubert (Lee and J. J.)"
+      person_id: "ibdbp-messrsshubertleeandjj"
+  crew:
+    - role: "production supervisor"
+      name: "John Huntington"
+      person_id: "57772"
+    - role: "Production Supervisor"
+      name: "John Huntington"
+      person_id: "57772"
+    - role: "Company Manager"
+      name: "Gilman Haskell"
+      person_id: "40570"
+    - role: "Stage Manager"
+      name: "Ross Hertz"
+      person_id: "96397"
+    - role: "Assistant Stage Manager"
+      name: "Robert Pryor"
+      person_id: "94684"
+    - role: "Assistant Stage Manager"
+      name: "John Gerstad"
+      person_id: "57545"
+    - role: "General Press Representative"
+      name: "CP Greneker"
+      person_id: "13932"
+    - role: "Associate Press Representative"
+      name: "Walter Alford"
+      person_id: "108912"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -324,7 +375,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -426,11 +476,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Walter Hendl |
+| Incidental music by | Walter Hendl |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Dances and Special Staging by | Esther Junger |
+| Director | Robert E Perry |
 | Staging | Robert E Perry |
 | director (staging) | Robert E Perry |
 
@@ -439,8 +492,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Peggy Clark |
+| Costume Designer | Peggy Clark |
 | Lighting Design | George Jenkins |
+| Lighting Designer | George Jenkins |
 | Scenic Design | George Jenkins |
+| Scenic Designer | George Jenkins |
 | costume designer | Peggy Clark |
 | scenic designer | George Jenkins |
 
@@ -448,12 +504,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Messrs Shubert |
+| Producer | Messrs Shubert, Messrs. Shubert (Lee and J. J.) |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | John Gerstad, Robert Pryor |
+| Associate Press Representative | Walter Alford |
+| Company Manager | Gilman Haskell |
+| General Press Representative | CP Greneker |
+| Production Supervisor | John Huntington |
+| Stage Manager | Ross Hertz |
+| production supervisor | John Huntington |
 
 ## Orchestra
 
@@ -461,10 +525,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Production Supervisor | John Huntington |
-| production supervisor | John Huntington |
+No other credits credits recorded.
 
 ## Box Office
 
@@ -487,7 +548,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
@@ -500,3 +560,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Dark of the Moon (play)](https://en.wikipedia.org/wiki/Dark_of_the_Moon_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/dark-of-the-moon-1681): opening-night credits, orchestra and understudies.

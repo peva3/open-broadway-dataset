@@ -281,6 +281,9 @@ people:
     - role: "general manager"
       name: "Belbrook Management"
       person_id: "9021"
+    - role: "assistant to mr. mason"
+      name: "Bruce McCarty"
+      person_id: "13215"
     - role: "production stage manager"
       name: "Fred Reinglas"
       person_id: "36607"
@@ -290,9 +293,27 @@ people:
     - role: "assistant stage manager"
       name: "Jody Boese"
       person_id: "56201"
+    - role: "assistant to ms. crow"
+      name: "JuliAnne De Chaine"
+      person_id: "60899"
     - role: "press associate"
       name: "Lenny Traube"
       person_id: "65982"
+    - role: "production assistant"
+      name: "Liz Rothberg"
+      person_id: "68143"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
+    - role: "assistant to mr. london"
+      name: "Rick Santiago"
+      person_id: "93354"
+    - role: "assistant to mr. beatty"
+      name: "Ron Placzek"
+      person_id: "95674"
+    - role: "assistant to mr. parichy"
+      name: "Stephen Ross"
+      person_id: "101390"
     - role: "company manager"
       name: "Thomas Shovestull"
       person_id: "104754"
@@ -722,10 +743,17 @@ No music credits recorded.
 | Production Stage Manager | Fred Reinglas |
 | advertising | Great Scott Advertising |
 | assistant stage manager | Jody Boese |
+| assistant to mr. beatty | Ron Placzek |
+| assistant to mr. london | Rick Santiago |
+| assistant to mr. mason | Bruce McCarty |
+| assistant to mr. parichy | Stephen Ross |
+| assistant to ms. crow | JuliAnne De Chaine |
 | company manager | Thomas Shovestull |
 | general manager | Belbrook Management |
 | general press representative | Barbara Glenn |
 | press associate | Lenny Traube |
+| production assistant | Liz Rothberg |
+| production photographer | Martha Swope |
 | production stage manager | Fred Reinglas |
 
 ## Orchestra
@@ -740,13 +768,6 @@ No orchestra credits recorded.
 | Photographer | Albert N. Bray, Martha Swope |
 | Song "Your Loving Eyes" by | Jonathan Hogan |
 | Technical Consultant | Michael Sulsona |
-| assistant to mr. beatty | Ron Placzek |
-| assistant to mr. london | Rick Santiago |
-| assistant to mr. mason | Bruce McCarty |
-| assistant to mr. parichy | Stephen Ross |
-| assistant to ms. crow | JuliAnne De Chaine |
-| production assistant | Liz Rothberg |
-| production photographer | Martha Swope |
 | technical consultant | Michael Sulsona |
 | theatre owner / operator | Midtown Theatre Corporation |
 

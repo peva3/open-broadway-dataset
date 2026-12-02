@@ -524,6 +524,10 @@ people:
       name: "Desmond Heeley"
       person_id: "23182"
     - department: "design"
+      role: "settings"
+      name: "John Jensen"
+      person_id: "57841"
+    - department: "design"
       role: "Scenic Design"
       name: "John T. Jensen, Jr."
       person_id: "pbp-johntjensenjr"
@@ -845,6 +849,7 @@ No guest appearances recorded.
 | Scenic Designer | John Jensen |
 | Sound Designer | Abe Jacob |
 | costume designer | Desmond Heeley |
+| settings | John Jensen |
 
 ## Producing and Management
 
@@ -875,7 +880,6 @@ No orchestra credits recorded.
 | Book | Anthony Burgess |
 | From the novel | Edmond Rostand |
 | Lyrics | Anthony Burgess |
-| settings | John Jensen |
 
 ## Box Office
 

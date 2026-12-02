@@ -208,6 +208,10 @@ people:
       name: "Bill Byers"
       person_id: "11063"
     - department: "writing"
+      role: "conceiver"
+      name: "Kenny Solms"
+      person_id: "63512"
+    - department: "writing"
       role: "Book Writer"
       name: "Kenny Solms"
       person_id: "63512"
@@ -310,6 +314,12 @@ people:
     - role: "casting"
       name: "Amos Abrams"
       person_id: "4319"
+    - role: "production photographer"
+      name: "Jay Thompson"
+      person_id: "53360"
+    - role: "music contractor"
+      name: "Joel Kaye"
+      person_id: "56589"
     - role: "advertising"
       name: "Jon Wilner"
       person_id: "59077"
@@ -322,6 +332,9 @@ people:
     - role: "company manager"
       name: "Michael O'Rand"
       person_id: "79025"
+    - role: "dance captain"
+      name: "Robert Brubach"
+      person_id: "93810"
     - role: "press associate"
       name: "Sam Rudy"
       person_id: "98184"
@@ -334,6 +347,9 @@ people:
     - role: "stage manager"
       name: "TL Boston"
       person_id: "102893"
+    - role: "Music Contractor"
+      name: "Joel Kaye"
+      person_id: "56589"
     - role: "Production Stage Manager"
       name: "Lani Ball"
       person_id: "64594"
@@ -346,6 +362,9 @@ people:
     - role: "Casting"
       name: "Amos Abrams"
       person_id: "4319"
+    - role: "Dance Captain"
+      name: "Robert Brubach"
+      person_id: "93810"
     - role: "General Manager"
       name: "Soloway  Francis"
       person_id: "100504"
@@ -562,8 +581,10 @@ No guest appearances recorded.
 | Assistant Stage Manager | Michael Byers |
 | Casting | Amos Abrams |
 | Company Manager | Michael O'Rand |
+| Dance Captain | Robert Brubach |
 | General Manager | Soloway  Francis |
 | General Press Representative | Shirley+Herz+Associates |
+| Music Contractor | Joel Kaye |
 | Press Associate | Sam Rudy |
 | Production Stage Manager | A. Robert Altshuler, Lani Ball |
 | Stage Manager | TL Boston |
@@ -571,9 +592,12 @@ No guest appearances recorded.
 | assistant stage manager | Michael Byers |
 | casting | Amos Abrams |
 | company manager | Michael O'Rand |
+| dance captain | Robert Brubach |
 | general manager | Soloway  Francis |
 | general press representative | Shirley+Herz+Associates |
+| music contractor | Joel Kaye |
 | press associate | Sam Rudy |
+| production photographer | Jay Thompson |
 | production stage manager | Lani Ball |
 | stage manager | TL Boston |
 
@@ -586,18 +610,12 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Dance Arrangements | Ron Melrose |
-| Dance Captain | Robert Brubach |
 | Featured Songs | Alfred Newman, Arthur Schwartz, Burton Lane, Frederick Hollander, Gene Krupa, Hoagy Carmichael, Jimmy McHugh, Joseph J Lilley, Joseph Meyer, Jule Styne, Lawrence Welk, Louis Alter, Manning Sherwin, Matt Malneck, Milton Delug, Remo Biondi, Victor Schertzinger |
 | Lyrics | Frank Loesser |
 | Music | Frank Loesser |
 | Music Consultant | Larry Grossman |
-| Music Contractor | Joel Kaye |
 | Photographer | Jay Thompson, Martha Swope |
 | Produced in Association with | Emhan, Inc. |
-| conceiver | Kenny Solms |
-| dance captain | Robert Brubach |
-| music contractor | Joel Kaye |
-| production photographer | Jay Thompson |
 | scenery/costumes | John Falabella |
 | theatre operator | Lester Osterman |
 

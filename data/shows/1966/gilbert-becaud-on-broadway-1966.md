@@ -88,6 +88,9 @@ people:
     - role: "press assistant"
       name: "Carl Samrock"
       person_id: "14373"
+    - role: "production coordinator"
+      name: "Jean Silly"
+      person_id: "53751"
     - role: "production stage manager"
       name: "Martin Gold"
       person_id: "75259"
@@ -100,6 +103,9 @@ people:
     - role: "company manager"
       name: "Virginia Snow"
       person_id: "108031"
+    - role: "Production Coordinator"
+      name: "Jean Silly"
+      person_id: "53751"
     - role: "Production Stage Manager"
       name: "Martin Gold"
       person_id: "75259"
@@ -271,11 +277,13 @@ No direction and choreography credits recorded.
 | General Manager | Sherman Gross |
 | Press Assistant | Carl Samrock |
 | Press Representative | Max Eisen |
+| Production Coordinator | Jean Silly |
 | Production Stage Manager | Martin Gold |
 | company manager | Virginia Snow |
 | general manager | Sherman Gross |
 | press assistant | Carl Samrock |
 | press representative | Max Eisen |
+| production coordinator | Jean Silly |
 | production stage manager | Martin Gold |
 
 ## Orchestra
@@ -297,10 +305,8 @@ No direction and choreography credits recorded.
 | Lyrics for selections | Carl Sigman, Charles Aznavour, Gilbert Becaud, Jean Broussolle, Louis Amade, Mack David, Maurice Vidalin, Pierre Delanoe |
 | Music | Gilbert Becaud |
 | Pianist | Gilbert Sigrist |
-| Production Coordinator | Jean Silly |
 | drummer | Pierre Lemarchand |
 | pianist | Gilbert Sigrist |
-| production coordinator | Jean Silly |
 
 ## Box Office
 

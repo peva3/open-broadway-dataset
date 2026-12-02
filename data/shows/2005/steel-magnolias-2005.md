@@ -323,6 +323,9 @@ people:
     - role: "production stage manager"
       name: "James FitzSimmons"
       person_id: "51515"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "properties coordinator"
       name: "Kathy Fabian"
       person_id: "62715"
@@ -338,9 +341,15 @@ people:
     - role: "production manager"
       name: "Showman Fabricators"
       person_id: "100000"
+    - role: "dialect coach"
+      name: "Stephen Gabis"
+      person_id: "101270"
     - role: "Props Coordinator"
       name: "Kathy FabianPropstar"
       person_id: "62716"
+    - role: "Production Supervisor"
+      name: "Showman Fabricators"
+      person_id: "100000"
     - role: "Production Stage Manager"
       name: "James FitzSimmons"
       person_id: "51515"
@@ -350,6 +359,9 @@ people:
     - role: "Casting"
       name: "Bernard Telsey"
       person_id: "9697"
+    - role: "Dialect Coach"
+      name: "Stephen Gabis"
+      person_id: "101270"
     - role: "General Manager"
       name: "Roy Gabay"
       person_id: "96533"
@@ -676,20 +688,24 @@ No music credits recorded.
 | Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Casting | Bernard Telsey, Bernard Telsey Casting, Inc. |
 | Company Manager | Cheryl Dennis |
+| Dialect Coach | Stephen Gabis |
 | General Manager | Roy Gabay |
 | General Press Representative | Aperture Public Relations |
 | Press Associate | Heath Schwartz |
 | Press Representative | Boneau  Bryan Brown |
 | Production Manager | Showman Fabricators |
 | Production Stage Manager | James FitzSimmons |
+| Production Supervisor | Showman Fabricators |
 | Props Coordinator | Kathy Fabian, Kathy FabianPropstar |
 | Stage Manager | Neil Krasnow |
 | advertising | Inc. Serino Coyne |
 | casting | Inc. Bernard Telsey Casting |
 | company manager | Cheryl Dennis |
+| dialect coach | Stephen Gabis |
 | general manager | Roy Gabay |
 | press representative | Boneau  Bryan Brown |
 | production manager | Showman Fabricators |
+| production photographer | Joan Marcus |
 | production stage manager | James FitzSimmons |
 | properties coordinator | Kathy Fabian |
 | stage manager | Neil Krasnow |
@@ -704,13 +720,9 @@ No orchestra credits recorded.
 | --- | --- |
 | Assistant Set Design | Heather Dunbar, Michael Carnahan |
 | Associate Set Design | Donyale Werle |
-| Dialect Coach | Stephen Gabis |
 | Originally Produced in 1987 by | WPA Theatre |
 | Photographer | Joan Marcus |
-| Production Supervisor | Showman Fabricators |
 | Set Design | Anna Louizos |
-| dialect coach | Stephen Gabis |
-| production photographer | Joan Marcus |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

@@ -201,6 +201,9 @@ people:
       name: "Lester Osterman"
       person_id: "66856"
   crew:
+    - role: "production supervisor"
+      name: "Anne Keefe"
+      person_id: "5847"
     - role: "advertising"
       name: "Ash  LeDonne"
       person_id: "7455"
@@ -213,6 +216,9 @@ people:
     - role: "general manager"
       name: "Soloway  Francis"
       person_id: "100504"
+    - role: "Production Supervisor"
+      name: "Anne Keefe"
+      person_id: "5847"
     - role: "Assistant Stage Manager"
       name: "Leon Gagliardi"
       person_id: "66207"
@@ -416,10 +422,12 @@ No music credits recorded.
 | Assistant Stage Manager | Leon Gagliardi |
 | General Manager | Soloway  Francis |
 | General Press Representative | Alan Eichler, Helen Stern, Jeffrey Richards Associates, Robert Ganshaw, Warren Knowlton |
+| Production Supervisor | Anne Keefe |
 | advertising | Ash  LeDonne |
 | assistant stage manager | Leon Gagliardi |
 | general manager | Soloway  Francis |
 | general press representative | Jeffrey Richards Associates |
+| production supervisor | Anne Keefe |
 
 ## Orchestra
 
@@ -432,9 +440,7 @@ No orchestra credits recorded.
 | "Soldier's Song" composed by | Tom Fay |
 | Dialect Consultant | Elizabeth Smith |
 | Produced in association with | Spencer H Berlin |
-| Production Supervisor | Anne Keefe |
 | dialect consultant | Elizabeth Smith |
-| production supervisor | Anne Keefe |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

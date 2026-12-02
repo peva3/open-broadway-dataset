@@ -524,12 +524,18 @@ people:
     - role: "stage manager"
       name: "Edwin H Morse"
       person_id: "28496"
+    - role: "costume supervisor"
+      name: "Frances Waite"
+      person_id: "34865"
     - role: "assistant stage manager"
       name: "Frank Waldecker"
       person_id: "36066"
     - role: "general manager"
       name: "Nick Holde"
       person_id: "84668"
+    - role: "Costume Supervisor"
+      name: "Frances Waite"
+      person_id: "34865"
     - role: "Stage Manager"
       name: "Edwin H Morse"
       person_id: "28496"
@@ -545,6 +551,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "Frank Waldecker"
       person_id: "36066"
+    - role: "Assistant Stage Manager"
+      name: "Edward P Goodnow"
+      person_id: "28189"
+    - role: "Assistant Stage Manager"
+      name: "Marc Daniels"
+      person_id: "71993"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -915,11 +927,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Stage Manager | Frank Waldecker |
+| Assistant Stage Manager | Edward P Goodnow, Frank Waldecker, Marc Daniels |
+| Costume Supervisor | Frances Waite |
 | General Manager | Nick Holde |
 | Press Representative | Ben Washer |
 | Stage Manager | Edward P Goodnow, Edwin H Morse |
 | assistant stage manager | Frank Waldecker |
+| costume supervisor | Frances Waite |
 | general manager | Nick Holde |
 | press representative | Ben Washer |
 | stage manager | Edwin H Morse |
@@ -932,10 +946,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Costume Supervisor | Frances Waite |
 | Scenic Supervisor | Robert Barnhart |
 | Sound Engineer | August Lynch |
-| costume supervisor | Frances Waite |
 | scenic supervisor | Robert Barnhart |
 
 ## Box Office
@@ -973,3 +985,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Dead End (play)](https://en.wikipedia.org/wiki/Dead_End_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/dead-end-12012): opening-night credits, orchestra and understudies.

@@ -308,6 +308,9 @@ people:
     - role: "Casting"
       name: "Melcap Casting"
       person_id: "78067"
+    - role: "Dialect Coach"
+      name: "Charlotte Fleck"
+      person_id: "17304"
     - role: "MTC General Manager"
       name: "Florie Seery"
       person_id: "34349"
@@ -335,6 +338,9 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "MTC Company Manager"
       name: "Erin Moeller"
       person_id: "31384"
@@ -645,6 +651,7 @@ No music credits recorded.
 | Advertising | SPOTCo, Inc., SpotCo |
 | Casting | David Caparelliotis, Melcap Casting |
 | Company Manager | Erin Moeller |
+| Dialect Coach | Charlotte Fleck |
 | General Press Representative | Aperture Public Relations |
 | MTC Associate General Manager | Lindsey Brooks Sag, Lindsey Sag |
 | MTC Associate Production Manager | Bethany Weinstein Stewert |
@@ -654,6 +661,7 @@ No music credits recorded.
 | Press Associate | Christine Olver |
 | Press Representative | Aaron Meier, Boneau  Bryan Brown, Chris Boneau, Christine Olver, Emily Meagher |
 | Production Manager | Joshua Helman |
+| Production Photographer | Joan Marcus |
 | Production Stage Manager | Jane Grey, Jane Grey-Jones |
 | Stage Manager | Denise Yaney |
 | press representative | Boneau  Bryan Brown |
@@ -666,9 +674,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Dialect Coach | Charlotte Fleck |
 | MTC Producing Fund Partner | Andrew Martin Weber |
-| Production Photographer | Joan Marcus |
 
 ## Box Office
 

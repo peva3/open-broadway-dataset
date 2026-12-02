@@ -888,27 +888,57 @@ people:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "assistant to mr. barcelo"
+      name: "Frank Palinski"
+      person_id: "35832"
     - role: "company manager"
       name: "John Corkill"
       person_id: "57167"
     - role: "press representative"
       name: "Leo Stern"
       person_id: "66144"
+    - role: "assistant to mr. fisher"
+      name: "Lydia Winslow"
+      person_id: "70328"
     - role: "assistant company manager"
       name: "Maribeth Gilbert"
       person_id: "73300"
+    - role: "music preparation"
+      name: "Mathilde Pincus"
+      person_id: "76532"
+    - role: "music contractor"
+      name: "Mel Rodnon"
+      person_id: "78022"
     - role: "general press representative"
       name: "Merle Debuskey"
       person_id: "78261"
     - role: "casting"
       name: "Michael Shurtleff"
       person_id: "79177"
+    - role: "assistant to mr. wagner"
+      name: "Paula Kauffman"
+      person_id: "88140"
     - role: "assistant stage manager"
       name: "Robert W Pitman"
       person_id: "94947"
+    - role: "dance captain"
+      name: "Tom Stovall"
+      person_id: "105629"
     - role: "stage manager"
       name: "William Schill"
       person_id: "111460"
+    - role: "Music Contractor"
+      name: "Mel Rodnon"
+      person_id: "78022"
+    - role: "Music Preparation"
+      name: "Mathilde Pincus"
+      person_id: "76532"
+    - role: "Music Preparation"
+      name: "Al Miller"
+      person_id: "pbp-almiller"
+    - role: "Production Supervisor"
+      name: "Charles Gray"
+      person_id: "16370"
     - role: "Stage Manager"
       name: "Galen McKinley"
       person_id: "37554"
@@ -918,6 +948,9 @@ people:
     - role: "Casting"
       name: "Michael Shurtleff"
       person_id: "79177"
+    - role: "Dance Captain"
+      name: "Tom Stovall"
+      person_id: "105629"
     - role: "General Manager"
       name: "Gatchell &amp; Neufeld, Ltd."
       person_id: "pbp-gatchellampneufeldltd"
@@ -936,6 +969,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "Robert W Pitman"
       person_id: "94947"
+    - role: "Dance Captain"
+      name: "David Allen Jones"
+      person_id: "pbp-davidallenjones"
+    - role: "Production Supervisor"
+      name: "Galen McKinley"
+      person_id: "37554"
     - role: "Stage Manager"
       name: "William Schill"
       person_id: "111460"
@@ -954,7 +993,15 @@ people:
     - role: "Advertising"
       name: "The Blaine Thompson Company"
       person_id: "ibdbp-theblainethompsoncompany"
-  orchestra: []
+  orchestra:
+    - instrument: "musician"
+      performer: "Randall's Island"
+      person_id: "91309"
+      chair: null
+    - instrument: "Musician"
+      performer: "Randall's Island"
+      person_id: "91309"
+      chair: null
   replacements:
     - role: "Replacement Performer"
       name: "William Daniel Grey"
@@ -1242,7 +1289,6 @@ flags:
   - "no-box-office"
 gaps:
   - "Preview start is known but the number of previews is not recorded."
-  - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -1518,46 +1564,47 @@ No guest appearances recorded.
 | Assistant Stage Manager | Frank Marino, Robert W Pitman |
 | Casting | Michael Shurtleff |
 | Company Manager | John Corkill |
+| Dance Captain | David Allen Jones, Tom Stovall |
 | General Manager | Gatchell & Neufeld, Ltd., Gatchell &amp; Neufeld, Ltd. |
 | General Press Representative | Merle Debuskey |
 | General Press Representative for Robert Stigwood | Solters / Sabinson / Roskin Inc. |
 | Mark Hellinger General Manager | Arthur Rubin |
+| Music Contractor | Mel Rodnon |
+| Music Preparation | Al Miller, Mathilde Pincus |
 | Press Representative | Leo Stern |
+| Production Supervisor | Charles Gray, Galen McKinley |
 | Stage Manager | Galen McKinley, William Schill |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant company manager | Maribeth Gilbert |
 | assistant stage manager | Robert W Pitman |
+| assistant to mr. barcelo | Frank Palinski |
+| assistant to mr. fisher | Lydia Winslow |
+| assistant to mr. wagner | Paula Kauffman |
 | casting | Michael Shurtleff |
 | company manager | John Corkill |
+| dance captain | Tom Stovall |
 | general press representative | Merle Debuskey |
+| music contractor | Mel Rodnon |
+| music preparation | Mathilde Pincus |
 | press representative | Leo Stern |
 | stage manager | William Schill |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Musician | Randall's Island |
+| musician | Randall's Island |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | Conception for the Stage | Tom O'Horgan |
-| Dance Captain | David Allen Jones, Tom Stovall |
 | Lyrics | Tim Rice |
 | Music | Andrew Lloyd+Webber |
-| Music Contractor | Mel Rodnon |
-| Music Preparation | Al Miller, Mathilde Pincus |
-| Musician | Randall's Island |
 | Produced by arrangement with | David Land |
 | Produced in association with | MCA, Inc. |
-| Production Supervisor | Charles Gray, Galen McKinley |
-| assistant to mr. barcelo | Frank Palinski |
-| assistant to mr. fisher | Lydia Winslow |
-| assistant to mr. wagner | Paula Kauffman |
-| dance captain | Tom Stovall |
-| music contractor | Mel Rodnon |
-| music preparation | Mathilde Pincus |
-| musician | Randall's Island |
 | sound (stereo design) | Taplin Productions |
 
 ## Box Office
@@ -1599,7 +1646,6 @@ The remaining apostles fall asleep as Jesus retreats to the Garden of Gethsemane
 ## Data Gaps
 
 - Preview start is known but the number of previews is not recorded.
-- No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.

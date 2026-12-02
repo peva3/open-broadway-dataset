@@ -957,9 +957,15 @@ people:
     - role: "general press representative"
       name: "Milly Schoenbaum"
       person_id: "80027"
+    - role: "technical supervisor"
+      name: "Mitch Miller"
+      person_id: "81172"
     - role: "company manager"
       name: "Robb Lady"
       person_id: "93637"
+    - role: "dance captain"
+      name: "Susan Kikuchi"
+      person_id: "102120"
     - role: "casting"
       name: "TNI Casting"
       person_id: "102898"
@@ -972,6 +978,12 @@ people:
     - role: "Stage Manager"
       name: "Thomas J Rees"
       person_id: "104564"
+    - role: "Technical Supervisor"
+      name: "Mitch Miller"
+      person_id: "81172"
+    - role: "Dance Captain"
+      name: "Susan Kikuchi"
+      person_id: "102120"
     - role: "General Press Representative"
       name: "Milly Schoenbaum"
       person_id: "80027"
@@ -1395,17 +1407,21 @@ No guest appearances recorded.
 | Advertising | Matthew Serino, Stuart Roeder, The Blaine Thompson Company |
 | Casting | TNI Casting |
 | Company Manager | Robb Lady |
+| Dance Captain | Susan Kikuchi |
 | General Manager | Theatre Now, Inc. |
 | General Press Representative | Joshua Ellis, Milly Schoenbaum, Solters & Roskin, Inc. |
 | Production Stage Manager | Ed Preston |
 | Stage Manager | Conwell Worthington II, Thomas J Rees |
+| Technical Supervisor | Mitch Miller |
 | advertising | Matthew Serino |
 | casting | TNI Casting |
 | company manager | Robb Lady |
+| dance captain | Susan Kikuchi |
 | general manager | Inc. Theatre Now |
 | general press representative | Milly Schoenbaum |
 | production stage manager | Ed Preston |
 | stage manager | Thomas J Rees |
+| technical supervisor | Mitch Miller |
 
 ## Orchestra
 
@@ -1417,14 +1433,10 @@ No orchestra credits recorded.
 | --- | --- |
 | Based on original designs | Irene Sharaff |
 | Book | Oscar Hammerstein II |
-| Dance Captain | Susan Kikuchi |
 | Lyrics | Oscar Hammerstein II |
 | Manager | Robb Lady |
 | Music | Richard Rodgers |
-| Technical Supervisor | Mitch Miller |
 | costumes (original designs) | Irene Sharaff |
-| dance captain | Susan Kikuchi |
-| technical supervisor | Mitch Miller |
 | theatre owner / operator | Gerald Oestreicher |
 
 ## Box Office

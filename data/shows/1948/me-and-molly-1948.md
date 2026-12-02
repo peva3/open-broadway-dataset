@@ -185,6 +185,10 @@ people:
       role: "music arranger"
       name: "Lehman Engel"
       person_id: "65787"
+    - department: "music"
+      role: "Music Arrangements"
+      name: "Lehman Engel"
+      person_id: "65787"
     - department: "writing"
       role: "playwright"
       name: "Gertrude Berg"
@@ -494,6 +498,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Music Arrangements | Lehman Engel |
 | music arranger | Lehman Engel |
 
 ## Direction and Choreography
@@ -549,9 +554,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Music Arrangements | Lehman Engel |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -380,6 +380,9 @@ people:
     - role: "stage manager"
       name: "Bill Weston"
       person_id: "11318"
+    - role: "production supervisor"
+      name: "David M Pardoll"
+      person_id: "22017"
     - role: "general press representative"
       name: "James D Proctor"
       person_id: "51383"
@@ -395,6 +398,9 @@ people:
     - role: "Miss Baker's Wardrobe"
       name: "Oleg Cassini"
       person_id: "85710"
+    - role: "Production Supervisor"
+      name: "David M Pardoll"
+      person_id: "22017"
     - role: "Stage Manager"
       name: "Bill Weston"
       person_id: "11318"
@@ -608,12 +614,14 @@ No music credits recorded.
 | Miss Baker's Wardrobe by | Oleg Cassini |
 | Press Assistant | Louise Weiner |
 | Press Associate | Leo Stern, Walter Alford |
+| Production Supervisor | David M Pardoll |
 | Stage Manager | Bill Weston |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Warren Lyons |
 | general press representative | James D Proctor |
 | press assistant | Louise Weiner |
 | press associate | Leo Stern |
+| production supervisor | David M Pardoll |
 | stage manager | Bill Weston |
 
 ## Orchestra
@@ -624,9 +632,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Production Supervisor | David M Pardoll |
 | Title Song | James Van+Heusen, Sammy Cahn |
-| production supervisor | David M Pardoll |
 
 ## Box Office
 

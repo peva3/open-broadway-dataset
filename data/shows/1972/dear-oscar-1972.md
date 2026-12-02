@@ -262,6 +262,10 @@ people:
       name: "Harold Hastings"
       person_id: "43306"
     - department: "music"
+      role: "Music Arrangements"
+      name: "Harold Hastings"
+      person_id: "43306"
+    - department: "music"
       role: "Composer"
       name: "Addy O Fieger"
       person_id: "869"
@@ -320,12 +324,18 @@ people:
     - role: "production stage manager"
       name: "Ben Janney"
       person_id: "9220"
+    - role: "production supervisor"
+      name: "John Allen"
+      person_id: "56762"
     - role: "press representative"
       name: "Saul Richman"
       person_id: "98874"
     - role: "stage manager"
       name: "William Dolive"
       person_id: "110505"
+    - role: "Production Supervisor"
+      name: "John Allen"
+      person_id: "56762"
     - role: "Production Stage Manager"
       name: "Ben Janney"
       person_id: "9220"
@@ -468,6 +478,7 @@ No guest appearances recorded.
 | --- | --- |
 | Composer | Addy O Fieger |
 | Lyricist | Caryl Gabrielle Young |
+| Music Arrangements | Harold Hastings |
 | Musical Director | Arnold Gross |
 | Musical Supervisor | Harold Hastings |
 | composer | Addy O Fieger |
@@ -506,9 +517,11 @@ No direction and choreography credits recorded.
 | --- | --- |
 | Press Representative | Saul Richman |
 | Production Stage Manager | Ben Janney |
+| Production Supervisor | John Allen |
 | Stage Manager | William Dolive |
 | press representative | Saul Richman |
 | production stage manager | Ben Janney |
+| production supervisor | John Allen |
 | stage manager | William Dolive |
 
 ## Orchestra
@@ -522,9 +535,6 @@ No orchestra credits recorded.
 | Book | Caryl Gabrielle Young |
 | Lyrics | Caryl Gabrielle Young |
 | Music | Addy O Fieger |
-| Music Arrangements | Harold Hastings |
-| Production Supervisor | John Allen |
-| production supervisor | John Allen |
 
 ## Box Office
 

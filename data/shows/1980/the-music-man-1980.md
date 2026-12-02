@@ -564,15 +564,24 @@ people:
     - role: "general press representative"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "assistant to mr. kidd"
+      name: "Bonnie Evans"
+      person_id: "12411"
     - role: "production stage manager"
       name: "Conwell S. Worthington II"
       person_id: "19659"
     - role: "company manager"
       name: "David Hedges"
       person_id: "21831"
+    - role: "dance captain"
+      name: "Dennis Batutis"
+      person_id: "23001"
     - role: "general manager"
       name: "James Walsh"
       person_id: "52272"
+    - role: "production assistant"
+      name: "Jay Binder"
+      person_id: "53242"
     - role: "stage manager"
       name: "John M Galo"
       person_id: "58017"
@@ -582,6 +591,9 @@ people:
     - role: "Stage Manager"
       name: "John M Galo"
       person_id: "58017"
+    - role: "Dance Captain"
+      name: "Dennis Batutis"
+      person_id: "23001"
     - role: "General Manager"
       name: "Jack Schlissel"
       person_id: "50635"
@@ -844,14 +856,18 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Company Manager | David Hedges |
+| Dance Captain | Dennis Batutis |
 | General Manager | Jack Schlissel, James Walsh |
 | General Press Representative | Solters / Roskin / Friedman, Inc. |
 | Press Representative | Anne Obert Weinberg, Kevin Patterson, Milly Schoenbaum |
 | Production Stage Manager | Conwell S. Worthington II |
 | Stage Manager | John M Galo |
+| assistant to mr. kidd | Bonnie Evans |
 | company manager | David Hedges |
+| dance captain | Dennis Batutis |
 | general manager | James Walsh |
 | general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| production assistant | Jay Binder |
 | production stage manager | Conwell S. Worthington II |
 | stage manager | John M Galo |
 
@@ -870,7 +886,6 @@ No guest appearances recorded.
 | Book | Meredith Willson |
 | Charlie Cowell | Jay Stuart |
 | Constable Locke | Dennis Holland |
-| Dance Captain | Dennis Batutis |
 | Ethel Toffelmier | P J Nelson |
 | Eulalie Mackecknie Shinn | Jen Jones |
 | Ewart Dunlop | Larry Cahn |
@@ -892,9 +907,6 @@ No guest appearances recorded.
 | Winthrop Paroo | Christian Slater |
 | Written in Collaboration with | Franklin Lacey |
 | Zaneeta Shinn | Christina Saffran |
-| assistant to mr. kidd | Bonnie Evans |
-| dance captain | Dennis Batutis |
-| production assistant | Jay Binder |
 
 ## Box Office
 

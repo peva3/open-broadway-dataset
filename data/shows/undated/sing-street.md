@@ -163,6 +163,9 @@ people:
       person_id: "49556"
   producers: []
   crew:
+    - role: "dialect coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
     - role: "casting"
       name: "Tara Rubin Casting"
       person_id: "103089"
@@ -322,6 +325,7 @@ No producing and management credits recorded.
 | Role | Person |
 | --- | --- |
 | casting | Tara Rubin Casting |
+| dialect coach | Deborah Hecht |
 
 ## Orchestra
 
@@ -329,9 +333,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| dialect coach | Deborah Hecht |
+No other credits credits recorded.
 
 ## Box Office
 

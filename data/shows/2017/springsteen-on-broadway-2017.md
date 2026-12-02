@@ -155,6 +155,12 @@ people:
     - role: "Publicity/Media Relations"
       name: "Shore Fire Media"
       person_id: "pbp-shorefiremedia"
+    - role: "Production Photographer"
+      name: "Danny Clinch"
+      person_id: "pbp-dannyclinch"
+    - role: "Production Photographer"
+      name: "Rob DeMartin"
+      person_id: "pbp-robdemartin"
     - role: "General Manager"
       name: "Thrill Hill Productions"
       person_id: "pbp-thrillhillproductions"
@@ -581,6 +587,7 @@ No music credits recorded.
 | General Press Representative | DKC/O&amp;M |
 | Press Representative | DKC/O&M, Marie Bshara, Rick Miramontez |
 | Production Manager | Aurora Productions |
+| Production Photographer | Danny Clinch, Rob DeMartin |
 | Publicity/Media Relations | Shore Fire Media |
 | general manager | Benjamin Travis |
 
@@ -595,7 +602,6 @@ No orchestra credits recorded.
 | General Management | Thrill Hill Productions |
 | General Management Consultant | Thompson Turner Productions |
 | Production Management | Aurora Productions |
-| Production Photographer | Danny Clinch, Rob DeMartin |
 | Written by | Bruce Springsteen |
 | general management consultant | Thompson Turner Productions |
 | music and lyrics | Bruce Springsteen |

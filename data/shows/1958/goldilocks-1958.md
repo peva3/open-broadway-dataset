@@ -589,12 +589,27 @@ people:
     - role: "production stage manager"
       name: "James Gelb"
       person_id: "51555"
+    - role: "production associate"
+      name: "Joseph I Levine"
+      person_id: "59684"
+    - role: "assistant to mr. castillo"
+      name: "Joy Small"
+      person_id: "60469"
+    - role: "assistant to mr. engel"
+      name: "Karen Gustafson"
+      person_id: "61786"
     - role: "advertising"
       name: "Lawrence Weiner"
       person_id: "65400"
     - role: "associate press representative"
       name: "Lila Glaser"
       person_id: "67196"
+    - role: "assistant to miss de mille"
+      name: "Mavis Ray"
+      person_id: "77282"
+    - role: "music contractor"
+      name: "Morris Stonzek"
+      person_id: "81885"
     - role: "general manager"
       name: "Oscar Olesen"
       person_id: "86252"
@@ -604,6 +619,9 @@ people:
     - role: "casting"
       name: "Terry Fay"
       person_id: "103537"
+    - role: "Music Contractor"
+      name: "Morris Stonzek"
+      person_id: "81885"
     - role: "Production Stage Manager"
       name: "James S Gelb"
       person_id: "52116"
@@ -646,6 +664,9 @@ people:
     - role: "Advertising"
       name: "Lawrence Weiner"
       person_id: "65400"
+    - role: "Production Associate"
+      name: "Joseph I Levine"
+      person_id: "59684"
     - role: "Production Stage Manager"
       name: "Frederic de Wilde"
       person_id: "36846"
@@ -972,19 +993,26 @@ No guest appearances recorded.
 | Casting | Terry Fay |
 | Company Manager | Richard Horner |
 | General Manager | Oscar E Olesen, Oscar Olesen |
+| Music Contractor | Morris Stonzek |
 | Press Associate | Theatrical Interests Plan, Inc. |
 | Press Representative | Barry Hyams, Bob Ullman |
 | Press Secretary | Edith L. Kean |
+| Production Associate | Joseph I Levine |
 | Production Stage Manager | Frederic de Wilde, James Gelb, James S Gelb |
 | Stage Manager | Frederic de Wilde, Jonathan Anderson |
 | advertising | Lawrence Weiner |
 | assistant stage manager | Beau Tilden |
+| assistant to miss de mille | Mavis Ray |
+| assistant to mr. castillo | Joy Small |
+| assistant to mr. engel | Karen Gustafson |
 | associate press representative | Lila Glaser |
 | casting | Terry Fay |
 | company manager | Richard Horner |
 | general manager | Oscar Olesen |
+| music contractor | Morris Stonzek |
 | press associate | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press representative | Bob Ullman |
+| production associate | Joseph I Levine |
 | production stage manager | James Gelb |
 | stage manager | Frederic de Wilde |
 
@@ -1000,13 +1028,6 @@ No orchestra credits recorded.
 | Dance Arrangements | Laurence Rosenthal |
 | Lyrics | Jean Kerr, Joan Ford, Walter Kerr |
 | Music | Leroy Anderson |
-| Music Contractor | Morris Stonzek |
-| Production Associate | Joseph I Levine |
-| assistant to miss de mille | Mavis Ray |
-| assistant to mr. castillo | Joy Small |
-| assistant to mr. engel | Karen Gustafson |
-| music contractor | Morris Stonzek |
-| production associate | Joseph I Levine |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

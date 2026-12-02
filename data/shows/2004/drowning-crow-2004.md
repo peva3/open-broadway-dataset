@@ -475,18 +475,27 @@ people:
     - role: "mtc general manager"
       name: "Harold Wolpert"
       person_id: "43485"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "casting"
       name: "Nancy Piccione"
       person_id: "83565"
     - role: "advertising"
       name: "Inc. Spotco"
       person_id: "97728"
+    - role: "dance captain"
+      name: "Stephanie Berry"
+      person_id: "101120"
     - role: "Production Stage Manager"
       name: "Diane DiVita"
       person_id: "23367"
     - role: "Stage Manager"
       name: "Cynthia Kocher"
       person_id: "20211"
+    - role: "Dance Captain"
+      name: "Stephanie Berry"
+      person_id: "101120"
     - role: "MTC General Manager"
       name: "Harold Wolpert"
       person_id: "43485"
@@ -786,6 +795,7 @@ No guest appearances recorded.
 | Associate General Manager | Gilbert Medina |
 | Casting | David Caparelliotis, Nancy Piccione |
 | Company Manager | Denise Cooper |
+| Dance Captain | Stephanie Berry |
 | MTC Business Manager | Jeffrey Bledsoe |
 | MTC General Manager | Harold Wolpert |
 | Press Associate | Aaron Meier, Chris Boneau, Jim Byk, Karalee Dawn |
@@ -795,9 +805,11 @@ No guest appearances recorded.
 | advertising | Inc. Spotco |
 | casting | Nancy Piccione |
 | company manager | Denise Cooper |
+| dance captain | Stephanie Berry |
 | mtc general manager | Harold Wolpert |
 | press associate | Aaron Meier |
 | press representative | Boneau  Bryan Brown |
+| production photographer | Joan Marcus |
 | production stage manager | Diane DiVita |
 | stage manager | Cynthia Kocher |
 
@@ -810,15 +822,12 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | "The Seagull" Translation | Curt Columbus |
-| Dance Captain | Stephanie Berry |
 | Inspired by "The Seagull" | Anton Chekhov |
 | MTC Literary Manager | Elizabeth Bennett |
 | Original Music | Daryl Waters |
 | Photographer | Jean Marie Guyaux, Joan Marcus |
 | Video Design | Wendall K Harrington |
 | cover photography | Jean Marie Guyaux |
-| dance captain | Stephanie Berry |
-| production photographer | Joan Marcus |
 
 ## Box Office
 

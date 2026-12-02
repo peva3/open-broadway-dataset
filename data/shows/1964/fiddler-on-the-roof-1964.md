@@ -1640,6 +1640,12 @@ people:
       name: "Harold Prince"
       person_id: "43400"
   crew:
+    - role: "assistant to miss zipprodt"
+      name: "Albert Wolsky"
+      person_id: "2293"
+    - role: "assistant to mr. prince"
+      name: "Annette Brafman Meyers"
+      person_id: "5966"
     - role: "general manager"
       name: "Carl Fisher"
       person_id: "14270"
@@ -1649,6 +1655,9 @@ people:
     - role: "advertising"
       name: "Ingram Ash"
       person_id: "48294"
+    - role: "assistant to mr. aronson"
+      name: "Lisa Jalowetz"
+      person_id: "68001"
     - role: "stage manager"
       name: "Paul Waigner"
       person_id: "88071"
@@ -1661,6 +1670,9 @@ people:
     - role: "press representative"
       name: "Sol Jacobson"
       person_id: "100469"
+    - role: "dance captain"
+      name: "Steve Bohm"
+      person_id: "101485"
     - role: "company manager"
       name: "Warren O'Hara"
       person_id: "109539"
@@ -1691,6 +1703,9 @@ people:
     - role: "Casting"
       name: "Jack Leigh"
       person_id: "50413"
+    - role: "Dance Captain"
+      name: "Sammy Bayes"
+      person_id: "98269"
     - role: "General Manager"
       name: "Carl Fisher"
       person_id: "14270"
@@ -1718,6 +1733,12 @@ people:
     - role: "Casting"
       name: "Joanna Merlin"
       person_id: "56093"
+    - role: "Dance Captain"
+      name: "Kip Andrews"
+      person_id: "63893"
+    - role: "Dance Captain"
+      name: "Steve Bohm"
+      person_id: "101485"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -2508,14 +2529,19 @@ No guest appearances recorded.
 | Assistant Stage Manager | David Wolf, Edward Preston, Robert D Currie, Steve Bohm |
 | Casting | Jack Leigh, Joanna Merlin, Shirley Rich |
 | Company Manager | Clarence Jacobson, Warren O'Hara |
+| Dance Captain | Kip Andrews, Sammy Bayes, Steve Bohm |
 | General Manager | Carl Fisher |
 | Press Representative | Lewis Harmon, Sol Jacobson |
 | Production Stage Manager | Ruth Mitchell |
 | Stage Manager | Edmund Baylies, James Bronson, Jay B Jacobson, Paul Waigner |
 | advertising | Ingram Ash |
 | assistant stage manager | David Wolf |
+| assistant to miss zipprodt | Albert Wolsky |
+| assistant to mr. aronson | Lisa Jalowetz |
+| assistant to mr. prince | Annette Brafman Meyers |
 | casting | Shirley Rich |
 | company manager | Warren O'Hara |
+| dance captain | Steve Bohm |
 | general manager | Carl Fisher |
 | press representative | Sol Jacobson |
 | production stage manager | Ruth Mitchell |
@@ -2533,14 +2559,9 @@ No orchestra credits recorded.
 | Book | Joseph Stein |
 | Copyist Supervisor | Mathilde Pincus |
 | Dance Arrangements | Betty Walberg |
-| Dance Captain | Kip Andrews, Sammy Bayes, Steve Bohm |
 | Lyrics | Sheldon Harnick |
 | Music | Jerry Bock |
-| assistant to miss zipprodt | Albert Wolsky |
-| assistant to mr. aronson | Lisa Jalowetz |
-| assistant to mr. prince | Annette Brafman Meyers |
 | copyist supervisor | Mathilde Pincus |
-| dance captain | Steve Bohm |
 
 ## Box Office
 

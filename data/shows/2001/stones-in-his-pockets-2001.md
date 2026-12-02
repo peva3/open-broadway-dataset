@@ -194,6 +194,9 @@ people:
     - role: "casting"
       name: "Jay Binder"
       person_id: "53242"
+    - role: "dialect coach"
+      name: "Lilene Mansell"
+      person_id: "67214"
     - role: "production manager"
       name: "Patrick Molony"
       person_id: "87236"
@@ -203,6 +206,9 @@ people:
     - role: "assistant stage manager"
       name: "Tom Taylor"
       person_id: "105634"
+    - role: "technical supervisor"
+      name: "Inc. Unitech Productions"
+      person_id: "106429"
     - role: "Production Manager"
       name: "Patrick Molony"
       person_id: "87236"
@@ -215,6 +221,9 @@ people:
     - role: "Casting"
       name: "Jay Binder"
       person_id: "53242"
+    - role: "Dialect Coach"
+      name: "Lilene Mansell"
+      person_id: "67214"
     - role: "General Manager"
       name: "Abbie M Strassler"
       person_id: "521"
@@ -677,6 +686,7 @@ No music credits recorded.
 | Assistant Stage Manager | Tom Taylor |
 | Casting | Jay Binder |
 | Company Manager | Bob Reilly, Sean Free |
+| Dialect Coach | Lilene Mansell |
 | General Manager | Abbie M Strassler |
 | General Press Representative | Aperture Public Relations |
 | Press Associate | Martine Sainvil |
@@ -687,10 +697,12 @@ No music credits recorded.
 | advertising | Inc. Serino Coyne |
 | assistant stage manager | Tom Taylor |
 | casting | Jay Binder |
+| dialect coach | Lilene Mansell |
 | general manager | Abbie M Strassler |
 | press representative | Boneau  Bryan Brown |
 | production manager | Patrick Molony |
 | production stage manager | David O'Brien |
+| technical supervisor | Inc. Unitech Productions |
 
 ## Orchestra
 
@@ -702,14 +714,11 @@ No orchestra credits recorded.
 | --- | --- |
 | "She" Lyrics | Herbert Kretzmer |
 | "She" Music | Charles Aznavour |
-| Dialect Coach | Lilene Mansell |
 | Featured Songs ("Ain't No Wheels on This Ship (We Can't Roll)") | W.S. Stevenson, Wayland Chandler |
 | Featured Songs ("Walking After Midnight") | Alan W. Block, Don Hecht |
 | Photographer | Joan Marcus |
 | Production Staff | The Lyric Theatre |
 | Technical Supervision | Unitech II, Corp |
-| dialect coach | Lilene Mansell |
-| technical supervisor | Inc. Unitech Productions |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

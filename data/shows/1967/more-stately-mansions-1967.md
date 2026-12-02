@@ -254,6 +254,9 @@ people:
     - role: "general press representative"
       name: "Irvin Dorfman"
       person_id: "48704"
+    - role: "production associate"
+      name: "Marjorie Martin"
+      person_id: "74444"
     - role: "production stage manager"
       name: "William Weaver"
       person_id: "111687"
@@ -491,6 +494,7 @@ No music credits recorded.
 | Stage Manager | Alfred Hinckley |
 | general manager | Al Goldin |
 | general press representative | Irvin Dorfman |
+| production associate | Marjorie Martin |
 | production stage manager | William Weaver |
 | stage manager | Alfred Hinckley |
 
@@ -504,7 +508,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Produced by arrangement with | Quinto Productions, Inc. |
 | Produced in association with | Center Theatre Group |
-| production associate | Marjorie Martin |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

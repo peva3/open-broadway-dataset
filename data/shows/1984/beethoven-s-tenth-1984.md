@@ -275,6 +275,12 @@ people:
     - role: "stage manager"
       name: "Joe Cappelli"
       person_id: "56265"
+    - role: "production associate"
+      name: "Karen Leahy"
+      person_id: "61804"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
     - role: "Production Stage Manager"
       name: "Jake Hamilton"
       person_id: "51093"
@@ -471,6 +477,8 @@ No music credits recorded.
 | company manager | G Warren McClane |
 | general manager | Buckley  Urbanski |
 | general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| production associate | Karen Leahy |
+| production photographer | Martha Swope |
 | production stage manager | Jake Hamilton |
 | stage manager | Joe Cappelli |
 
@@ -488,8 +496,6 @@ No orchestra credits recorded.
 | Originally Produced in the U.S. | Center Theatre Group |
 | Photographer | Martha Swope |
 | Produced in Association with | The Baltimore Center for the Performing Arts, Inc. |
-| production associate | Karen Leahy |
-| production photographer | Martha Swope |
 | theatre owner / operator | The Messrs Nederlander |
 
 ## Box Office

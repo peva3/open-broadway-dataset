@@ -595,9 +595,15 @@ people:
     - role: "company manager"
       name: "Sally Campbell"
       person_id: "97899"
+    - role: "music contractor"
+      name: "\"Red\" Seymour Press"
+      person_id: "99366"
     - role: "casting"
       name: "Shirley Rich"
       person_id: "99948"
+    - role: "Music Contractor"
+      name: "Seymour Red Press"
+      person_id: "99389"
     - role: "Production Stage Manager"
       name: "Jeff Hamlin"
       person_id: "54180"
@@ -1098,6 +1104,7 @@ No guest appearances recorded.
 | Company Manager | Sally Campbell Morse |
 | General Manager | Maurice Schaded |
 | General Press Representative | Merle Debuskey |
+| Music Contractor | Seymour Red Press |
 | Press Representative | Leo Stern |
 | Production Stage Manager | Jeff Hamlin |
 | Stage Manager | David Taylor |
@@ -1107,6 +1114,7 @@ No guest appearances recorded.
 | company manager | Sally Campbell |
 | general manager | Maurice Schaded |
 | general press representative | Merle Debuskey |
+| music contractor | "Red" Seymour Press |
 | press representative | Leo Stern |
 | production stage manager | Jeff Hamlin |
 | stage manager | David Taylor |
@@ -1124,9 +1132,7 @@ No guest appearances recorded.
 | Book | Jerome Kass |
 | Lyrics | Alan Bergman, Marilyn Bergman |
 | Music | Billy Goldenberg |
-| Music Contractor | Seymour Red Press |
 | Technical Coordinator | Arthur P Siccardi |
-| music contractor | "Red" Seymour Press |
 | technical coordinator | Arthur Siccardi |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

@@ -464,21 +464,39 @@ people:
     - role: "advertising"
       name: "Ash  LeDonne"
       person_id: "7455"
+    - role: "production coordinator"
+      name: "Barbara Mae Phillips"
+      person_id: "8431"
     - role: "casting"
       name: "Barry Moss"
       person_id: "8577"
+    - role: "dance captain"
+      name: "Calvin McRae"
+      person_id: "14022"
     - role: "production stage manager"
       name: "David Rubenstein"
       person_id: "22224"
+    - role: "production supervisor"
+      name: "Gower Champion"
+      person_id: "41384"
     - role: "stage manager"
       name: "Judy Binus"
       person_id: "60762"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
     - role: "assistant stage manager"
       name: "Sherry Cohen"
       person_id: "99814"
     - role: "general press representative"
       name: "Warren Knowlton"
       person_id: "109521"
+    - role: "Production Supervisor"
+      name: "Gower Champion"
+      person_id: "41384"
+    - role: "Production Coordinator"
+      name: "Barbara Mae Phillips"
+      person_id: "8431"
     - role: "Production Stage Manager"
       name: "David Rubenstein"
       person_id: "22224"
@@ -494,6 +512,9 @@ people:
     - role: "Casting"
       name: "Barry Moss"
       person_id: "8577"
+    - role: "Dance Captain"
+      name: "Calvin McRae"
+      person_id: "14022"
     - role: "General Manager"
       name: "Weiler / Miller Associates"
       person_id: "pbp-weilermillerassociates"
@@ -728,16 +749,23 @@ No guest appearances recorded.
 | Advertising | Ash  LeDonne |
 | Assistant Stage Manager | Sherry Cohen |
 | Casting | Barry Moss, Julie Hughes |
+| Dance Captain | Calvin McRae |
 | General Manager | Weiler / Miller Associates |
 | General Press Representative | Jeffrey Richards Associates, Warren Knowlton |
+| Production Coordinator | Barbara Mae Phillips |
 | Production Stage Manager | David Rubenstein, David Rubinstein |
+| Production Supervisor | Gower Champion |
 | Stage Manager | Judith Binus, Judy Binus |
 | advertising | Ash  LeDonne |
 | assistant stage manager | Sherry Cohen |
 | casting | Barry Moss |
+| dance captain | Calvin McRae |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Warren Knowlton |
+| production coordinator | Barbara Mae Phillips |
+| production photographer | Martha Swope |
 | production stage manager | David Rubenstein |
+| production supervisor | Gower Champion |
 | stage manager | Judy Binus |
 
 ## Orchestra
@@ -754,7 +782,6 @@ No guest appearances recorded.
 | Big Jake | Albert Stephenson |
 | Book | William F Brown |
 | Dance Arrangements | Donald Johnston |
-| Dance Captain | Calvin McRae |
 | Eddie Bell | Warren Berlinger |
 | Ensemble | Albert Stephenson, Brad Witsger, Carleton Jones, Don Edward Detrick, Gwen Arment, Jackée Harry, Jo Ann Ogawa, Karen Paskow, Leon Jackson, Loretta Devine, Maggy Gorrill, Marilynn Winbush, Maris Clement, Martin Rabbett, Michael Gallagher, Michael Kubala, Nate Barnett, Prudence Darby, Reggie Jackson, Robert Melvin, Scott Geralds, Sharon Ferrol, Sydney Anderson |
 | Jake | Martin Rabbett |
@@ -775,8 +802,6 @@ No guest appearances recorded.
 | Originally Presented At | Theatre of the Riverside Church |
 | Photographer | Martha Swope |
 | Policeman | Nate Barnett |
-| Production Coordinator | Barbara Mae Phillips |
-| Production Supervisor | Gower Champion |
 | Rehearsal Pianist | Gwen Arment |
 | Richie Taylor | Larry Marshall |
 | Richie Taylor's Lawyer | Michael Gallagher, Sydney Anderson |
@@ -787,10 +812,6 @@ No guest appearances recorded.
 | Stephanie Bell | Gwyda DonHowe |
 | Sylvester Lee | Tiger Haynes |
 | Theatre Party Associate | Loretta Devine, Maris Clement, Sydney Anderson |
-| dance captain | Calvin McRae |
-| production coordinator | Barbara Mae Phillips |
-| production photographer | Martha Swope |
-| production supervisor | Gower Champion |
 | theatre owner / operator | The Messrs Nederlander |
 
 ## Box Office

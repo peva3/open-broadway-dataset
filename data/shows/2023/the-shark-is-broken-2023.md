@@ -242,6 +242,12 @@ people:
     - role: "Production Properties"
       name: "Emily Scanlan"
       person_id: "pbp-emilyscanlan"
+    - role: "Fight Captain"
+      name: "Coby Getzug"
+      person_id: "pbp-cobygetzug"
+    - role: "Dialect Coach"
+      name: "Kate Wilson"
+      person_id: "62142"
     - role: "General Manager"
       name: "Rebecca Habel"
       person_id: "91870"
@@ -278,6 +284,9 @@ people:
     - role: "Marketing"
       name: "AKA"
       person_id: "pbp-aka"
+    - role: "Production Photographer"
+      name: "Matthew Murphy"
+      person_id: "pbp-matthewmurphy"
     - role: "Assistant Stage Manager"
       name: "Norman Anthony Small"
       person_id: "pbp-normananthonysmall"
@@ -559,12 +568,15 @@ No music credits recorded.
 | Associate General Manager | Jessie Douglas |
 | Casting | Alexandre Bleau, Jim Carnahan |
 | Company Manager | Justin Gleiberman, Rebecca F. Sherman |
+| Dialect Coach | Kate Wilson |
 | Digital Advertising | Situation Interactive |
+| Fight Captain | Coby Getzug |
 | General Manager | Rebecca Habel |
 | General Press Representative | Polk &amp; Co. |
 | Marketing | AKA |
 | Press Representative | Lilly Claar, Matt Polk, Nina Chae-Gordon, Wayne Wolfe |
 | Production Manager | Aurora Productions |
+| Production Photographer | Matthew Murphy |
 | Production Properties | Emily Scanlan |
 | Production Stage Manager | Timothy R Semon |
 | Stage Manager | Jessica R. Aguilar |
@@ -577,11 +589,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Dialect Coach | Kate Wilson |
-| Fight Captain | Coby Getzug |
 | General Management | TT Partners |
 | Original Music | Adam Cork |
-| Production Photographer | Matthew Murphy |
 | Set Design | Duncan Henderson |
 | Video Design | Nina Dunn |
 

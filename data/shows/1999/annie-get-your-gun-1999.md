@@ -907,6 +907,10 @@ people:
       name: "Herbert Fields"
       person_id: "46592"
     - department: "writing"
+      role: "New Book/Additional Material"
+      name: "Peter Stone"
+      person_id: "89439"
+    - department: "writing"
       role: "Book Writer"
       name: "Herbert Fields"
       person_id: "46593"
@@ -1128,33 +1132,90 @@ people:
     - role: "production manager"
       name: "Arthur Siccardi"
       person_id: "7303"
+    - role: "assistant to mr. long"
+      name: "Brian Russman"
+      person_id: "12943"
+    - role: "synthesizer programmer"
+      name: "Bruce Samuels"
+      person_id: "13243"
+    - role: "music copyist"
+      name: "Emily Grishman Music Preparation"
+      person_id: "30709"
     - role: "stage manager"
       name: "Jim Woolley"
       person_id: "55595"
+    - role: "musical coordinator"
+      name: "John Monaco"
+      person_id: "58182"
+    - role: "assistant to mr. walton"
+      name: "Joshua Sherman"
+      person_id: "60373"
+    - role: "moving light programmer"
+      name: "Laura Frank"
+      person_id: "64907"
     - role: "company manager"
       name: "Michael Gill"
       person_id: "78698"
     - role: "general manager"
       name: "Nina Lannan"
       person_id: "84947"
+    - role: "production supervisor"
+      name: "Peter Lawrence"
+      person_id: "89290"
     - role: "production stage manager"
       name: "Richard Hester"
       person_id: "92816"
+    - role: "Synthesizer Programmer"
+      name: "Bruce Samuels"
+      person_id: "13243"
+    - role: "Music Copyist"
+      name: "Emily Grishman Music Preparation"
+      person_id: "30709"
+    - role: "Dance Captain"
+      name: "Patti D'Beck"
+      person_id: "87343"
     - role: "Production Manager"
       name: "Arthur P Siccardi"
       person_id: "7224"
+    - role: "Technical Supervisor"
+      name: "Arthur P Siccardi"
+      person_id: "7224"
+    - role: "Production Supervisor"
+      name: "Peter Lawrence"
+      person_id: "89290"
     - role: "Stage Manager"
       name: "Richard Hester"
       person_id: "92816"
     - role: "Stage Manager"
       name: "Jim Woolley"
       person_id: "55595"
+    - role: "Moving Lights Programmer"
+      name: "Laura Frank"
+      person_id: "64907"
     - role: "Casting"
       name: "Betsy Dollinger"
       person_id: "pbp-betsydollinger"
     - role: "Casting"
       name: "Howie Cherpakov"
       person_id: "47579"
+    - role: "Assistant to Mr. Long"
+      name: "Brian Russman"
+      person_id: "12943"
+    - role: "Assistant to Mr. Long"
+      name: "Karl Ruckdeschel"
+      person_id: "61927"
+    - role: "Assistant to Mr. Walton"
+      name: "Sonja Kloevekorn"
+      person_id: "pbp-sonjakloevekorn"
+    - role: "Assistant to Mr. Walton"
+      name: "Joanie Schlafer"
+      person_id: "56071"
+    - role: "Assistant to Mr. Walton"
+      name: "Joshua Sherman"
+      person_id: "60373"
+    - role: "Assistant to Mr. Walton"
+      name: "Daniela Salgado Galli"
+      person_id: "pbp-danielasalgadogalli"
     - role: "General Manager"
       name: "Nina Lannan Associates"
       person_id: "pbp-ninalannanassociates"
@@ -1312,6 +1373,10 @@ people:
     - instrument: "woodwinds iv"
       performer: "Terrence Cook"
       person_id: "103487"
+      chair: null
+    - instrument: "concert master"
+      performer: "Todd Reynolds"
+      person_id: "105248"
       chair: null
     - instrument: "violin ii"
       performer: "Victor Schultz"
@@ -2730,23 +2795,38 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | SpotCo |
 | Assistant Company Manager | Maggie Edelman |
+| Assistant to Mr. Long | Brian Russman, Karl Ruckdeschel |
+| Assistant to Mr. Walton | Daniela Salgado Galli, Joanie Schlafer, Joshua Sherman, Sonja Kloevekorn |
 | Associate Company Manager | Henry Kolenko |
 | Casting | Amy Schecter, Betsy D. Bernstein, Betsy Dollinger, Howard Meltzer, Howie Cherpakov, Stuart Howard |
 | Company Manager | J Anthony Magner, Michael Gill, Richard Biederman |
+| Dance Captain | Patti D'Beck |
 | General Manager | Nina Lannan, Nina Lannan Associates |
+| Moving Lights Programmer | Laura Frank |
+| Music Copyist | Emily Grishman Music Preparation |
 | National Press Representative | The Pete Sanders Group |
 | Press Associate | Bill Coyle, Glenna Freedman |
 | Press Representative | Bill Coyle, Glenna Freedman, Miguel Tuason, Pete Sanders, The Pete Sanders Group |
 | Production Manager | Arthur P Siccardi, Arthur Siccardi |
 | Production Stage Manager | Kristen Harris, Richard Hester |
+| Production Supervisor | Peter Lawrence |
 | Stage Manager | Henry Kolenko, Jim Woolley, Lora K. Powell, Michelle Bosch, Richard Hester, Rick Steiger |
+| Synthesizer Programmer | Bruce Samuels |
+| Technical Supervisor | Arthur P Siccardi |
+| assistant to mr. long | Brian Russman |
+| assistant to mr. walton | Joshua Sherman |
 | casting | Amy Schecter |
 | company manager | Michael Gill |
 | general manager | Nina Lannan |
+| moving light programmer | Laura Frank |
+| music copyist | Emily Grishman Music Preparation |
+| musical coordinator | John Monaco |
 | press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production manager | Arthur Siccardi |
 | production stage manager | Richard Hester |
+| production supervisor | Peter Lawrence |
 | stage manager | Jim Woolley |
+| synthesizer programmer | Bruce Samuels |
 
 ## Orchestra
 
@@ -2779,6 +2859,7 @@ No guest appearances recorded.
 | bass trombone/tuba | Morris Kianuma |
 | cello i | Clay Reude |
 | cello ii | Marisol Espada |
+| concert master | Todd Reynolds |
 | drums | Cubby O'Brien |
 | french horn | Roger Wendt |
 | guitar/banjo | Ed Hamilton |
@@ -2801,34 +2882,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant to Mr. Long | Brian Russman, Karl Ruckdeschel |
-| Assistant to Mr. Walton | Daniela Salgado Galli, Joanie Schlafer, Joshua Sherman, Sonja Kloevekorn |
 | Circus Rigging & Special Effects | Chic Silber |
 | Dance Arrangements | Marvin Laird |
-| Dance Captain | Patti D'Beck |
 | Lyrics | Irving Berlin |
-| Moving Lights Programmer | Laura Frank |
 | Music | Irving Berlin |
 | Music Coordinator | John Monaco |
-| Music Copyist | Emily Grishman Music Preparation |
-| New Book/Additional Material | Peter Stone |
 | Original Book | Dorothy Fields, Herbert Fields |
 | Photographer | Junichi Takahashi |
-| Production Supervisor | Peter Lawrence |
 | Rehearsal Pianist | Matthew Sklar |
 | Synthesizer | Nicholas Archer |
-| Synthesizer Programmer | Bruce Samuels |
-| Technical Supervisor | Arthur P Siccardi |
-| assistant to mr. long | Brian Russman |
-| assistant to mr. walton | Joshua Sherman |
 | book revisions | Peter Stone |
-| concert master | Todd Reynolds |
-| moving light programmer | Laura Frank |
-| music copyist | Emily Grishman Music Preparation |
-| musical coordinator | John Monaco |
-| production supervisor | Peter Lawrence |
 | rehearsal pianist | Matthew Sklar |
-| synthesizer programmer | Bruce Samuels |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | vocal/incidental arrangements | John McDaniel |
 

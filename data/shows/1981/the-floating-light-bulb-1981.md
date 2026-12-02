@@ -222,6 +222,9 @@ people:
     - role: "company manager"
       name: "Mario De Maria"
       person_id: "73921"
+    - role: "production photographer"
+      name: "Roger Greenawalt"
+      person_id: "95388"
     - role: "stage manager"
       name: "Wendy Chapin"
       person_id: "109688"
@@ -503,6 +506,7 @@ No music credits recorded.
 | casting | Johnson Liff Associates |
 | company manager | Mario De Maria |
 | press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| production photographer | Roger Greenawalt |
 | production stage manager | Franklin Keysar |
 | stage manager | Wendy Chapin |
 
@@ -516,7 +520,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Magic Design | Robert Aberdeen |
 | Photographer | Roger Greenawalt |
-| production photographer | Roger Greenawalt |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

@@ -1214,6 +1214,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "Amy Marsico"
       person_id: "4401"
+    - role: "Fight Captain"
+      name: "Ian Lassiter"
+      person_id: "47931"
+    - role: "Dialect Coach"
+      name: "Gillian Lane Plescia"
+      person_id: "40559"
+    - role: "Vocal Coach"
+      name: "Kate Wilson"
+      person_id: "62142"
     - role: "LCT General Manager"
       name: "Adam Siegel"
       person_id: "824"
@@ -1250,6 +1259,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Christopher Munnell"
       person_id: "pbp-christophermunnell"
+    - role: "Fight Captain"
+      name: "Elliot Villar"
+      person_id: "30066"
     - role: "LCT General Manager"
       name: "Jessica Niebanck"
       person_id: "55188"
@@ -2627,6 +2639,8 @@ No guest appearances recorded.
 | Assistant Stage Manager | Amy Marsico, Brian Bogin, Christopher Munnell, Lisa Iacucci |
 | Associate Company Manager | Jessica Perlmeter Cochrane, Josh Lowenthal |
 | Company Manager | Jessica Perlmeter Cochrane, Josh Lowenthal, Lizbeth Cone, Matthew Markoff |
+| Dialect Coach | Gillian Lane Plescia |
+| Fight Captain | Elliot Villar, Ian Lassiter |
 | General Press Representative | Philip Rinaldi, The Hartman Group |
 | LCT Associate General Manager | Jessica Niebanck, Meghan Lantzy |
 | LCT Associate Production Manager | Paul Smithyman |
@@ -2641,6 +2655,7 @@ No guest appearances recorded.
 | Production Manager | Jeff Hamlin |
 | Production Stage Manager | Rick Steiger |
 | Stage Manager | Rick Steiger |
+| Vocal Coach | Kate Wilson |
 | advertising | Inc. Serino Coyne |
 | casting | Daniel Swee |
 | general manager | Adam Siegel |
@@ -2658,9 +2673,7 @@ No orchestra credits recorded.
 | Artistic Associate | Samuel Adamson |
 | Author | Michael Morpurgo |
 | Costumes | Rae Smith |
-| Dialect Coach | Gillian Lane Plescia |
 | Drawings | Rae Smith |
-| Fight Captain | Elliot Villar, Ian Lassiter |
 | Lighting | Paule Constable |
 | Music | Adrian Sutton |
 | Photographer | Paul Kolnik |
@@ -2671,7 +2684,6 @@ No orchestra credits recorded.
 | Sets | Rae Smith |
 | Songmaker | John Tams |
 | Sound | Christopher Shutt |
-| Vocal Coach | Kate Wilson |
 | videographer | Leo Warner |
 
 ## Box Office

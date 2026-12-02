@@ -192,9 +192,15 @@ people:
     - role: "general press representative"
       name: "Burnham Callaghan Associates"
       person_id: "13515"
+    - role: "production photographer"
+      name: "Carol Rosegg"
+      person_id: "14815"
     - role: "production stage manager"
       name: "Frank Marino"
       person_id: "35723"
+    - role: "production supervisor"
+      name: "Jeremiah Harris"
+      person_id: "54702"
     - role: "stage manager"
       name: "John Actman"
       person_id: "56735"
@@ -204,6 +210,9 @@ people:
     - role: "general manager"
       name: "Inc. Theatre Now"
       person_id: "103987"
+    - role: "Production Supervisor"
+      name: "Jeremiah J Harris"
+      person_id: "54704"
     - role: "Production Stage Manager"
       name: "Frank Marino"
       person_id: "35723"
@@ -380,12 +389,15 @@ No music credits recorded.
 | General Manager | Theatre Now, Inc. |
 | General Press Representative | Burnham Callaghan Associates |
 | Production Stage Manager | Frank Marino |
+| Production Supervisor | Jeremiah J Harris |
 | Stage Manager | John Actman |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Laura Gleason |
 | general manager | Inc. Theatre Now |
 | general press representative | Burnham Callaghan Associates |
+| production photographer | Carol Rosegg |
 | production stage manager | Frank Marino |
+| production supervisor | Jeremiah Harris |
 | stage manager | John Actman |
 
 ## Orchestra
@@ -399,9 +411,6 @@ No orchestra credits recorded.
 | First Produced | The American Theatre of Actors |
 | Photographer | Carol Rosegg |
 | Production Property Person | Laura Koch |
-| Production Supervisor | Jeremiah J Harris |
-| production photographer | Carol Rosegg |
-| production supervisor | Jeremiah Harris |
 | theatre operator | Midtown Theatre Corporation |
 
 ## Box Office

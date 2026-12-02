@@ -441,6 +441,10 @@ people:
       role: "costume designer"
       name: "Miles White"
       person_id: "79944"
+    - department: "design"
+      role: "settings/lighting"
+      name: "Paul C McGuire"
+      person_id: "87494"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -629,6 +633,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | costume designer | Miles White |
+| settings/lighting | Paul C McGuire |
 
 ## Producing and Management
 
@@ -646,9 +651,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| settings/lighting | Paul C McGuire |
+No other credits credits recorded.
 
 ## Box Office
 

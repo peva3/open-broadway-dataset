@@ -688,6 +688,10 @@ people:
       name: "Tharon Musser"
       person_id: "103653"
     - department: "design"
+      role: "settings/costumes"
+      name: "William Eckart"
+      person_id: "110556"
+    - department: "design"
       role: "Scenic Design"
       name: "William and Jean Eckart"
       person_id: "pbp-williamandjeaneckart"
@@ -737,6 +741,12 @@ people:
     - role: "general manager"
       name: "Carl Fisher"
       person_id: "14270"
+    - role: "dance captain"
+      name: "David Neuman"
+      person_id: "22097"
+    - role: "assistant to the eckarts (costumes)"
+      name: "Hazel Roy"
+      person_id: "44804"
     - role: "production stage manager"
       name: "John Allen"
       person_id: "56762"
@@ -749,6 +759,12 @@ people:
     - role: "company manager"
       name: "Nathan Parnes"
       person_id: "83939"
+    - role: "assistant to the manager"
+      name: "Paul B Berkowsky"
+      person_id: "87439"
+    - role: "assistant to the eckarts (scenery)"
+      name: "Peter Harvey"
+      person_id: "89213"
     - role: "press representative"
       name: "Robert Ganshaw"
       person_id: "94139"
@@ -761,6 +777,9 @@ people:
     - role: "Casting"
       name: "Judith Abbott"
       person_id: "60666"
+    - role: "Dance Captain"
+      name: "Gloria Stevens"
+      person_id: "41139"
     - role: "General Manager"
       name: "Carl Fisher"
       person_id: "14270"
@@ -776,6 +795,9 @@ people:
     - role: "Stage Manager"
       name: "Jack Sydow"
       person_id: "50695"
+    - role: "Dance Captain"
+      name: "David Neuman"
+      person_id: "22097"
     - role: "Company Manager"
       name: "Harry Essex"
       person_id: "43945"
@@ -1193,6 +1215,7 @@ No guest appearances recorded.
 | Scenic Design | William and Jean Eckart |
 | Scenic Designer | William and Jean Eckart |
 | lighting designer | Tharon Musser |
+| settings/costumes | William Eckart |
 
 ## Producing and Management
 
@@ -1210,14 +1233,19 @@ No guest appearances recorded.
 | Assistant Press Representative | Eugene Secunda, Lawrence Witchel |
 | Casting | Judith Abbott |
 | Company Manager | Harry Essex, Nathan Parnes |
+| Dance Captain | David Neuman, Gloria Stevens |
 | General Manager | Carl Fisher |
 | Press Associate | Robert E Feinberg |
 | Press Representative | Robert Ganshaw |
 | Production Stage Manager | John Allen |
 | Stage Manager | George Quick, Jack Sydow, John Allen |
 | assistant press representative | Lawrence Witchel |
+| assistant to the eckarts (costumes) | Hazel Roy |
+| assistant to the eckarts (scenery) | Peter Harvey |
+| assistant to the manager | Paul B Berkowsky |
 | casting | Judith Abbott |
 | company manager | Nathan Parnes |
+| dance captain | David Neuman |
 | general manager | Carl Fisher |
 | press representative | Robert Ganshaw |
 | production stage manager | John Allen |
@@ -1232,14 +1260,8 @@ No orchestra credits recorded.
 | --- | --- |
 | Book | Dean Fuller, Jay Thompson, Marshall Barer |
 | Dance Arrangements | Roger Adams |
-| Dance Captain | David Neuman, Gloria Stevens |
 | Lyrics | Marshall Barer |
 | Music | Mary Rodgers |
-| assistant to the eckarts (costumes) | Hazel Roy |
-| assistant to the eckarts (scenery) | Peter Harvey |
-| assistant to the manager | Paul B Berkowsky |
-| dance captain | David Neuman |
-| settings/costumes | William Eckart |
 | theatre owner / operator | Herman Bernstein |
 
 ## Box Office

@@ -93,6 +93,9 @@ people:
       name: "Runyonland Productions"
       person_id: "pbp-runyonlandproductions"
   crew:
+    - role: "Tour Production Supervisor"
+      name: "Jeff Boguski"
+      person_id: "pbp-jeffboguski"
     - role: "Broadway Production Manager"
       name: "XYZ Live"
       person_id: "pbp-xyzlive"
@@ -319,6 +322,7 @@ No guest appearances recorded.
 | Influencer Marketing | AKA, ArtsInsider |
 | Press Representative | Aaron Meier, Briana Sanchez, Morgan Zysman, Rick Miramontez |
 | Tour Production Manager | Pierce Scott, Profusion Productions |
+| Tour Production Supervisor | Jeff Boguski |
 
 ## Orchestra
 
@@ -338,7 +342,6 @@ No guest appearances recorded.
 | Keys | Rashad McPherson |
 | Music Direction | Chase Foster |
 | Social Media | Interscope Geffen A&amp;M |
-| Tour Production Supervisor | Jeff Boguski |
 | Vocal Consultant | Liz Caplan |
 
 ## Box Office

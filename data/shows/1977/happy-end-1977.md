@@ -389,6 +389,12 @@ people:
     - role: "production stage manager"
       name: "Mark Wright"
       person_id: "74847"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
+    - role: "technical supervisor"
+      name: "Mitch Miller"
+      person_id: "81172"
     - role: "general press representative"
       name: "Susan Bloch"
       person_id: "102039"
@@ -401,6 +407,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Christopher Cara"
       person_id: "18035"
+    - role: "Technical Supervisor"
+      name: "Mitch Miller"
+      person_id: "81172"
     - role: "General Manager"
       name: "Jack Schlissel"
       person_id: "50635"
@@ -684,13 +693,16 @@ No guest appearances recorded.
 | General Press Representative | Susan Bloch |
 | Production Stage Manager | Mark Wright |
 | Stage Manager | Charles Kindl |
+| Technical Supervisor | Mitch Miller |
 | advertising | Great Scott Advertising |
 | assistant stage manager | Christopher Cara |
 | company manager | Albert Poland |
 | general manager | Jack Schlissel |
 | general press representative | Susan Bloch |
+| production photographer | Martha Swope |
 | production stage manager | Mark Wright |
 | stage manager | Charles Kindl |
+| technical supervisor | Mitch Miller |
 
 ## Orchestra
 
@@ -705,9 +717,6 @@ No orchestra credits recorded.
 | Music | Kurt Weill |
 | Original German Play | Elisabeth Hauptmann |
 | Photographer | Martha Swope |
-| Technical Supervisor | Mitch Miller |
-| production photographer | Martha Swope |
-| technical supervisor | Mitch Miller |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

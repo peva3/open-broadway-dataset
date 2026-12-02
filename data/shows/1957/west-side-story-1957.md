@@ -1014,9 +1014,18 @@ people:
     - role: "advertising"
       name: "Ingram Ash"
       person_id: "48294"
+    - role: "assistant to miss rosenthal"
+      name: "Mickey Kinsella"
+      person_id: "79490"
+    - role: "assistant to oliver smith"
+      name: "Robert O'Hearn"
+      person_id: "94613"
     - role: "production stage manager"
       name: "Ruth Mitchell"
       person_id: "97326"
+    - role: "production associate"
+      name: "Sylvia Drulie"
+      person_id: "102641"
     - role: "Production Stage Manager"
       name: "Ruth Mitchell"
       person_id: "97326"
@@ -1769,10 +1778,13 @@ No guest appearances recorded.
 | Stage Manager | Harry Howell, Joe Hill, Lo Hardin |
 | advertising | Ingram Ash |
 | assistant stage manager | George Lake |
+| assistant to miss rosenthal | Mickey Kinsella |
+| assistant to oliver smith | Robert O'Hearn |
 | casting | Betty Wharton |
 | company manager | Clarence Jacobson |
 | general manager | Carl Fisher |
 | press representative | Helen Richards |
+| production associate | Sylvia Drulie |
 | production stage manager | Ruth Mitchell |
 | stage manager | Harry Howell |
 
@@ -1790,10 +1802,7 @@ No orchestra credits recorded.
 | Lyrics | Stephen Sondheim |
 | Music | Leonard Bernstein |
 | Produced by Arrangement With | Roger L Stevens |
-| assistant to miss rosenthal | Mickey Kinsella |
-| assistant to oliver smith | Robert O'Hearn |
 | copyist supervisor | Arnold Arnstein |
-| production associate | Sylvia Drulie |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

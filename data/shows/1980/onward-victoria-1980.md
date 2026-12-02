@@ -503,6 +503,9 @@ people:
     - role: "production stage manager"
       name: "Ed Aldridge"
       person_id: "26521"
+    - role: "technical supervisor"
+      name: "Jeremiah J Harris"
+      person_id: "54704"
     - role: "advertising"
       name: "Jon Wilner"
       person_id: "59077"
@@ -512,6 +515,12 @@ people:
     - role: "general manager"
       name: "Joseph Harris"
       person_id: "59656"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
+    - role: "assistant to messrs. harris / bernstein"
+      name: "Nancy Simmons"
+      person_id: "83590"
     - role: "associate general manager"
       name: "Peter T Kulok"
       person_id: "89444"
@@ -536,6 +545,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Renee F Lutz"
       person_id: "92190"
+    - role: "Technical Supervisor"
+      name: "Jeremiah J Harris"
+      person_id: "54704"
     - role: "Casting"
       name: "TNI Casting"
       person_id: "102898"
@@ -809,15 +821,19 @@ No guest appearances recorded.
 | Production Stage Manager | Ed Aldridge, Edwin Aldridge |
 | Special Set Props Made by | Henry Moore |
 | Stage Manager | Joseph Corby |
+| Technical Supervisor | Jeremiah J Harris |
 | advertising | Jon Wilner |
 | assistant stage manager | Renee F Lutz |
+| assistant to messrs. harris / bernstein | Nancy Simmons |
 | associate general manager | Peter T Kulok |
 | casting | Barry Moss |
 | general manager | Joseph Harris |
 | general press representative | Shirley+Herz+Associates |
 | press assistant | Sam Rudy |
+| production photographer | Martha Swope |
 | production stage manager | Ed Aldridge |
 | stage manager | Joseph Corby |
+| technical supervisor | Jeremiah J Harris |
 
 ## Orchestra
 
@@ -835,11 +851,7 @@ No orchestra credits recorded.
 | Originally Produced in 1979 | The Joseph Jefferson Theatre Company |
 | Photographer | Martha Swope |
 | Produced in Association with | Hugh J Hubbard, Robert M. Browne |
-| Technical Supervisor | Jeremiah J Harris |
-| assistant to messrs. harris / bernstein | Nancy Simmons |
 | orchestra manager | John Monaco |
-| production photographer | Martha Swope |
-| technical supervisor | Jeremiah J Harris |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

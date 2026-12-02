@@ -428,6 +428,9 @@ people:
     - role: "mtc general manager"
       name: "Florie Seery"
       person_id: "34349"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "production manager"
       name: "Kurt Gardner"
       person_id: "64216"
@@ -476,6 +479,9 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "Assistant Production Manager"
       name: "Kelsey Martinez"
       person_id: "pbp-kelseymartinez"
@@ -774,6 +780,7 @@ No guest appearances recorded.
 | Press Associate | Christine Olver |
 | Press Representative | Aaron Meier, Boneau  Bryan Brown, Chris Boneau, Christine Olver |
 | Production Manager | Kurt Gardner |
+| Production Photographer | Joan Marcus |
 | Production Stage Manager | Roy Harris |
 | Stage Manager | Denise Yaney |
 | advertising | Inc. Spotco |
@@ -781,6 +788,7 @@ No guest appearances recorded.
 | mtc general manager | Florie Seery |
 | press representative | Boneau  Bryan Brown |
 | production manager | Kurt Gardner |
+| production photographer | Joan Marcus |
 | production stage manager | Roy Harris |
 | stage manager | Denise Yaney |
 
@@ -793,8 +801,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Original Music | Obadiah Eaves |
-| Production Photographer | Joan Marcus |
-| production photographer | Joan Marcus |
 
 ## Box Office
 

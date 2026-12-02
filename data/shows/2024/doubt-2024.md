@@ -195,6 +195,9 @@ people:
     - role: "Casting"
       name: "David Caparelliotis"
       person_id: "21599"
+    - role: "Dialect Coach"
+      name: "Stephen Gabis"
+      person_id: "101270"
     - role: "General Manager"
       name: "Stuart Thompson Productions"
       person_id: "101875"
@@ -474,6 +477,7 @@ No music credits recorded.
 | Advertising | SpotCo |
 | Casting | David Caparelliotis, Nancy Piccione |
 | Company Manager | Bobby Driggers |
+| Dialect Coach | Stephen Gabis |
 | General Manager | James Triner, Stuart Thompson Productions |
 | General Press Representative | Aperture Public Relations |
 | Marketing | TMG - The Marketing Group |
@@ -492,7 +496,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Assistant Set Design | Yoshinori Tanakura |
 | Associate Set Design | Eric Renschler |
-| Dialect Coach | Stephen Gabis |
 | Original Music | David Van+Tieghem |
 | Photographer | Joan Marcus |
 | Set Design | John Lee Beatty |

@@ -279,6 +279,9 @@ people:
     - role: "general press representative"
       name: "\"i\" Bruce Cohen"
       person_id: "13144"
+    - role: "production photographer"
+      name: "Carol Rosegg"
+      person_id: "14815"
     - role: "general manager"
       name: "Helen Richards"
       person_id: "45551"
@@ -298,6 +301,9 @@ people:
       name: "Arturo E Porazzi"
       person_id: "7435"
     - role: "Stage Manager"
+      name: "Brenda Gardner"
+      person_id: "12715"
+    - role: "Dance Captain"
       name: "Brenda Gardner"
       person_id: "12715"
     - role: "Casting"
@@ -547,6 +553,7 @@ No guest appearances recorded.
 | Advertising | Ash  LeDonne, Jon Wilner |
 | Casting | Lynda Watson |
 | Company Manager | Jean Rocco |
+| Dance Captain | Brenda Gardner |
 | General Manager | Helen Richards |
 | General Press Representative | Bruce Cohen |
 | Press Representative | Jan Greenberg, Shirley Herz |
@@ -558,6 +565,7 @@ No guest appearances recorded.
 | general manager | Helen Richards |
 | general press representative | "i" Bruce Cohen |
 | press representative | Shirley Herz |
+| production photographer | Carol Rosegg |
 | production stage manager | Arturo E Porazzi |
 | stage manager | Brenda Gardner |
 
@@ -575,13 +583,11 @@ No guest appearances recorded.
 | --- | --- |
 | Book | Mel Mandel, Norman Sachs |
 | Conducted | Larry Hochman |
-| Dance Captain | Brenda Gardner |
 | Lyrics | Mel Mandel, Norman Sachs |
 | Music | Mel Mandel, Norman Sachs |
 | Photographer | Carol Rosegg |
 | Poster Design | Mel Mandel, Norman Sachs |
 | Produced in Association with | Belwin Mills Publishing Corporation |
-| production photographer | Carol Rosegg |
 | theatre owner / operator | Vaudetron Ltd |
 
 ## Box Office

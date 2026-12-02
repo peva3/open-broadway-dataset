@@ -260,6 +260,9 @@ people:
     - role: "general stage manager"
       name: "William McFadden"
       person_id: "111148"
+    - role: "Techncial Assistant to Mr. Oenslager"
+      name: "Isaac Benesch"
+      person_id: "48851"
     - role: "General Stage Manager"
       name: "William McFadden"
       person_id: "111148"
@@ -474,6 +477,7 @@ No music credits recorded.
 | General Stage Manager | William McFadden |
 | Press Representative | John Peter Toohey |
 | Stage Manager | Franklin Heller |
+| Techncial Assistant to Mr. Oenslager | Isaac Benesch |
 | assistant press representative | Ben Kornzweig |
 | company manager | Morris Jacobs |
 | general stage manager | William McFadden |
@@ -488,7 +492,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Techncial Assistant to Mr. Oenslager | Isaac Benesch |
 | Theatre Owner/Operator | Imperial Theatre Corporation |
 | theatre owner / operator | Imperial Theatre Corporation |
 

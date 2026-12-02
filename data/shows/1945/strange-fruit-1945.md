@@ -338,7 +338,13 @@ people:
     - role: "Producer"
       name: "José Ferrer"
       person_id: "60417"
-  crew: []
+  crew:
+    - role: "production supervisor"
+      name: "Arthur S Friend"
+      person_id: "7278"
+    - role: "Production Supervisor"
+      name: "Arthur S Friend"
+      person_id: "7278"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -382,7 +388,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -507,7 +512,10 @@ No music credits recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Supervisor | Arthur S Friend |
+| production supervisor | Arthur S Friend |
 
 ## Orchestra
 
@@ -518,8 +526,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Based on the novel | Lillian Smith |
-| Production Supervisor | Arthur S Friend |
-| production supervisor | Arthur S Friend |
 
 ## Box Office
 
@@ -542,7 +548,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.

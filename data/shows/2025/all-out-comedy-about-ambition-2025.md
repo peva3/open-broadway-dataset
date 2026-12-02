@@ -351,6 +351,33 @@ people:
       name: "Jillian Robbins"
       person_id: "55428"
   crew:
+    - role: "Electronic Music Design/Electronic Music Programmer"
+      name: "Jordan Cohen"
+      person_id: "pbp-jordancohen"
+    - role: "Electronic Music Design/Electronic Music Programmer"
+      name: "Jonny Koh"
+      person_id: "pbp-jonnykoh"
+    - role: "Electronic Music Design/Electronic Music Programmer"
+      name: "Andy Highmore"
+      person_id: "pbp-andyhighmore"
+    - role: "Electronic Music Design/Electronic Music Programmer"
+      name: "The Diner"
+      person_id: "pbp-thediner"
+    - role: "Music Preparation"
+      name: "Anixter Rice Music Services"
+      person_id: "pbp-anixterricemusicservices"
+    - role: "Music Preparation"
+      name: "Danielle Gimbal"
+      person_id: "pbp-daniellegimbal"
+    - role: "Music Preparation"
+      name: "Russ Anixter"
+      person_id: "pbp-russanixter"
+    - role: "Music Preparation"
+      name: "Richard Rockage"
+      person_id: "pbp-richardrockage"
+    - role: "Music Preparation"
+      name: "Jonathan Bauerfeld"
+      person_id: "pbp-jonathanbauerfeld"
     - role: "Casting"
       name: "Taylor Williams"
       person_id: "103146"
@@ -363,6 +390,9 @@ people:
     - role: "Stage Manager"
       name: "Sheryl Polancos"
       person_id: "pbp-sherylpolancos"
+    - role: "Vocal Coach"
+      name: "Kate Wilson"
+      person_id: "62142"
     - role: "General Manager"
       name: "Celina Lam"
       person_id: "pbp-celinalam"
@@ -728,13 +758,16 @@ No guest appearances recorded.
 | Casting | Taylor Williams |
 | Company Manager | Nicole Parlamas |
 | Digital Marketing | SINE Digital |
+| Electronic Music Design/Electronic Music Programmer | Andy Highmore, Jonny Koh, Jordan Cohen, The Diner |
 | General Manager | Celina Lam |
 | General Press Representative | DKC/O&amp;M |
 | Marketing | SpotCo |
+| Music Preparation | Anixter Rice Music Services, Danielle Gimbal, Jonathan Bauerfeld, Richard Rockage, Russ Anixter |
 | Press Representative | Imani Punch, Maddy Regrut, Marie Bshara, Rick Miramontez |
 | Production Manager | Juniper Street Productions |
 | Production Stage Manager | Stephen Milosevich |
 | Stage Manager | Sheryl Polancos |
+| Vocal Coach | Kate Wilson |
 
 ## Orchestra
 
@@ -758,19 +791,16 @@ No guest appearances recorded.
 | --- | --- |
 | Alto Sax | Sumner Becker |
 | Arrangements | Clyde Lawrence |
-| Electronic Music Design/Electronic Music Programmer | Andy Highmore, Jonny Koh, Jordan Cohen, The Diner |
 | Executive Produer | Sue Wagner |
 | General Management | Wagner Johnson Productions |
 | Illustrator | Emily Flake |
 | Movement Consultant | Nancy Renee Braun |
 | Music Coordinator | Anja Wood, Michael Aarons, M² Music |
-| Music Preparation | Anixter Rice Music Services, Danielle Gimbal, Jonathan Bauerfeld, Richard Rockage, Russ Anixter |
 | Production Photography | Matthew Murphy |
 | Production Prop Supervisor | JR Goodman, Ray Wetmore |
 | Social Media | Marathon Digital |
 | Tenor Sax | Jordan Cohen |
 | Video Design | Lucy Mackinnon |
-| Vocal Coach | Kate Wilson |
 | Vocals | Clyde Lawrence, Gracie Lawrence |
 
 ## Box Office

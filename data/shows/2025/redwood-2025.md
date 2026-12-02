@@ -121,6 +121,10 @@ people:
       role: "Associate Music Director"
       name: "Mike Pettry"
       person_id: "pbp-mikepettry"
+    - department: "writing"
+      role: "Dramaturg"
+      name: "Ken Cerniglia"
+      person_id: "63147"
     - department: "direction"
       role: "Director"
       name: "Tina Landau"
@@ -354,6 +358,9 @@ people:
       name: "LaJolla Playhouse"
       person_id: "64469"
   crew:
+    - role: "Music Contractor"
+      name: "Kristy Norter"
+      person_id: "64192"
     - role: "Casting"
       name: "The Telsey Office"
       person_id: "pbp-thetelseyoffice"
@@ -772,6 +779,7 @@ No guest appearances recorded.
 | Company Manager | Dave Ehle |
 | General Manager | Alchemy Production Group LLC, Carl Flanigan, MEP |
 | General Press Representative | grapevine pr |
+| Music Contractor | Kristy Norter |
 | Press Representative | Amanda Marie Miller, Chelsea Nachman, Molly Barnett |
 | Production Manager | Aurora Productions, Liza Luxenberg |
 | Production Props Supervisor | Claire M. Kavanah |
@@ -801,11 +809,9 @@ No guest appearances recorded.
 | Additional Contributions | Idina Menzel |
 | Book | Tina Landau |
 | Concept | Idina Menzel, Tina Landau |
-| Dramaturg | Ken Cerniglia |
 | Keys | Mike Pettry |
 | Lyrics | Kate Diaz, Tina Landau |
 | Music | Kate Diaz |
-| Music Contractor | Kristy Norter |
 | Music Copying | 7th Avenue Music Service, Jacob Fjeldheim, Russell Bartmus |
 | Music Production | Kate Diaz |
 | Originally Developed and Produced by | LaJolla Playhouse |

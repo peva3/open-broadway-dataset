@@ -545,12 +545,21 @@ people:
     - role: "stage manager"
       name: "Bruce W Stark"
       person_id: "13259"
+    - role: "assistant to willa kim"
+      name: "David Toser"
+      person_id: "22355"
+    - role: "assistant to mr. ter-artunian"
+      name: "Joel Cook"
+      person_id: "56569"
     - role: "press assistant"
       name: "Judy Jacksina"
       person_id: "60793"
     - role: "company manager"
       name: "Ken Myers"
       person_id: "63203"
+    - role: "music preparation"
+      name: "Mathilde Pincus"
+      person_id: "76532"
     - role: "general press representative"
       name: "Max Eisen"
       person_id: "77319"
@@ -563,6 +572,12 @@ people:
     - role: "general manager"
       name: "Ralph Roseman"
       person_id: "91170"
+    - role: "Music Preparation"
+      name: "Mathilde Pincus"
+      person_id: "76532"
+    - role: "Music Preparation"
+      name: "Al Miller"
+      person_id: "pbp-almiller"
     - role: "Production Stage Manager"
       name: "Peter Stern"
       person_id: "89438"
@@ -1022,14 +1037,18 @@ No guest appearances recorded.
 | Company Manager | Ken Myers |
 | General Manager | Ralph Roseman |
 | General Press Representative | Max Eisen |
+| Music Preparation | Al Miller, Mathilde Pincus |
 | Press Assistant | Judy Jacksina |
 | Press Representative | Barbara Glenn |
 | Production Stage Manager | Peter Stern |
 | Stage Manager | Bruce W Stark, Lee Murray |
 | advertising | Mike Mones |
+| assistant to mr. ter-artunian | Joel Cook |
+| assistant to willa kim | David Toser |
 | company manager | Ken Myers |
 | general manager | Ralph Roseman |
 | general press representative | Max Eisen |
+| music preparation | Mathilde Pincus |
 | press assistant | Judy Jacksina |
 | press representative | Barbara Glenn |
 | production stage manager | Peter Stern |
@@ -1048,11 +1067,7 @@ No orchestra credits recorded.
 | Dance Arrangements | Danny Troob |
 | Lyrics | Hal Hackady |
 | Music | Larry Grossman |
-| Music Preparation | Al Miller, Mathilde Pincus |
 | Produced in association with | Robert Victor, Stone Widney |
-| assistant to mr. ter-artunian | Joel Cook |
-| assistant to willa kim | David Toser |
-| music preparation | Mathilde Pincus |
 | theatre owner / operator | The Nederlander Organization |
 
 ## Box Office

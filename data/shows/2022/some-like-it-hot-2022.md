@@ -314,6 +314,14 @@ people:
       role: "Assistant Music Director"
       name: "Austin Cook"
       person_id: "pbp-austincook"
+    - department: "writing"
+      role: "Additional Material"
+      name: "Christian Borle"
+      person_id: "17807"
+    - department: "writing"
+      role: "Additional Material"
+      name: "Joe Farrell"
+      person_id: "pbp-joefarrell"
     - department: "direction"
       role: "Director"
       name: "Casey Nicholaw"
@@ -495,12 +503,30 @@ people:
       name: "D.S. Moynihan"
       person_id: "pbp-dsmoynihan"
   crew:
+    - role: "Music Preparation"
+      name: "Russell Bartmus"
+      person_id: "pbp-russellbartmus"
+    - role: "Music Preparation"
+      name: "Charlie Savage"
+      person_id: "pbp-charliesavage"
+    - role: "Music Preparation"
+      name: "Nathan Serot"
+      person_id: "pbp-nathanserot"
+    - role: "Music Preparation"
+      name: "JoAnn Kane Music Service"
+      person_id: "pbp-joannkanemusicservice"
     - role: "Casting"
       name: "The Telsey Office"
       person_id: "pbp-thetelseyoffice"
     - role: "Casting"
       name: "Bethany Knox"
       person_id: "10359"
+    - role: "Dance Captain"
+      name: "Ashley Elizabeth Hale"
+      person_id: "7476"
+    - role: "Assistant Dance Captain"
+      name: "Julius Williams"
+      person_id: "pbp-juliuswilliams"
     - role: "Production Stage Manager"
       name: "Karen Moore"
       person_id: "61815"
@@ -549,6 +575,18 @@ people:
     - role: "Digital Marketing"
       name: "Situation Interactive"
       person_id: "100362"
+    - role: "Production Photographer"
+      name: "Marc J. Franklin"
+      person_id: "pbp-marcjfranklin"
+    - role: "Assistant Dance Captain"
+      name: "Ian Campayno"
+      person_id: "pbp-iancampayno"
+    - role: "Dance Captain"
+      name: "Ian Campayno"
+      person_id: "pbp-iancampayno"
+    - role: "Assistant Dance Captain"
+      name: "Devon Hadsell"
+      person_id: "23206"
     - role: "Assistant Company Manager"
       name: "Thomas Bertron"
       person_id: "pbp-thomasbertron"
@@ -1859,14 +1897,18 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising & Marketing | Serino Coyne |
 | Assistant Company Manager | Thomas Bertron |
+| Assistant Dance Captain | Devon Hadsell, Ian Campayno, Julius Williams |
 | Assistant Stage Manager | Beau Lettieri, Danielle Teague-Daniels |
 | Associate Company Manager | Andy Lieberman |
 | Casting | Bethany Knox, The Telsey Office |
 | Company Manager | Jenny Peek |
+| Dance Captain | Ashley Elizabeth Hale, Ian Campayno |
 | Digital Marketing | Situation Interactive |
 | General Manager | 101 Productions, Ltd., Jeff Klein |
 | General Press Representative | Polk &amp; Co. |
+| Music Preparation | Charlie Savage, JoAnn Kane Music Service, Nathan Serot, Russell Bartmus |
 | Press Representative | Kelly Stotmeister, Lilly Claar, Matt Polk, Nina Chae-Gordon |
+| Production Photographer | Marc J. Franklin |
 | Production Properties Supervisor | Buist Bickley |
 | Production Stage Manager | Karen Moore |
 | Stage Manager | Matthew Kurtis Lutz |
@@ -1893,11 +1935,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Additional Material | Christian Borle, Joe Farrell |
-| Assistant Dance Captain | Devon Hadsell, Ian Campayno, Julius Williams |
 | Based on the Metro-Goldwyn-Mayer Motion Picture "Some Like It Hot" | Metro-Goldwyn-Mayer Inc. |
 | Book | Amber Ruffin, Matthew López |
-| Dance Captain | Ashley Elizabeth Hale, Ian Campayno |
 | Dance Consultant | Ashley Elizabeth Hale |
 | Drum Pad Programming | Sean McDaniel |
 | Key 1 | Austin Cook |
@@ -1905,9 +1944,7 @@ No guest appearances recorded.
 | Lyrics | Marc Shaiman, Scott Wittman |
 | Music | Marc Shaiman |
 | Music Coordinator | Kristy Norter |
-| Music Preparation | Charlie Savage, JoAnn Kane Music Service, Nathan Serot, Russell Bartmus |
 | Production Management | Juniper Street Productions |
-| Production Photographer | Marc J. Franklin |
 | Reed 1 | Kristy Norter |
 | Reed 2 | Ansy Francois |
 | Reed 3 | Neil Johnson, Noelle Reuschman |

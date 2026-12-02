@@ -467,6 +467,12 @@ people:
     - role: "production stage manager"
       name: "Gregory Meeh"
       person_id: "41991"
+    - role: "nysf production supervisor"
+      name: "Jason Steven Cohen"
+      person_id: "53192"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
     - role: "general press representative"
       name: "Merle Debuskey"
       person_id: "78261"
@@ -479,6 +485,9 @@ people:
     - role: "nysf general manager"
       name: "Robert Kamlot"
       person_id: "94327"
+    - role: "NYSF Production Supervisor"
+      name: "Jason Steven Cohen"
+      person_id: "53192"
     - role: "NYSF Production Manager"
       name: "Andrew Mihok"
       person_id: "4766"
@@ -889,6 +898,7 @@ No guest appearances recorded.
 | General Press Representative | Merle Debuskey |
 | NYSF General Manager | Robert Kamlot |
 | NYSF Production Manager | Andrew Mihok |
+| NYSF Production Supervisor | Jason Steven Cohen |
 | Press Representative | Richard Kornberg |
 | Production Stage Manager | Gregory Meeh |
 | Stage Manager | Patricia Morinelli, Peter Glazer |
@@ -896,7 +906,9 @@ No guest appearances recorded.
 | general press representative | Merle Debuskey |
 | nysf general manager | Robert Kamlot |
 | nysf production manager | Andrew Mihok |
+| nysf production supervisor | Jason Steven Cohen |
 | press representative | Richard Kornberg |
+| production photographer | Martha Swope |
 | production stage manager | Gregory Meeh |
 | stage manager | Patricia Morinelli |
 
@@ -929,11 +941,8 @@ No guest appearances recorded.
 | English-Spanish Translations | Josie de+Guzman |
 | Lyrics | Elizabeth Swados |
 | Music | Elizabeth Swados |
-| NYSF Production Supervisor | Jason Steven Cohen |
 | Photographer | Martha Swope |
 | Trap Set, Triangle, Glass and Ratchet | David Sawyer |
-| nysf production supervisor | Jason Steven Cohen |
-| production photographer | Martha Swope |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

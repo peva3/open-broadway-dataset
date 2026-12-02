@@ -454,6 +454,9 @@ people:
     - role: "production stage manager"
       name: "Alan Hall"
       person_id: "1834"
+    - role: "dance captain"
+      name: "Charles Goeddertz"
+      person_id: "16357"
     - role: "advertising"
       name: "Hy Jacobs"
       person_id: "47829"
@@ -481,6 +484,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Karen Kristin"
       person_id: "61799"
+    - role: "Dance Captain"
+      name: "Charles Goeddertz"
+      person_id: "16357"
     - role: "General Manager"
       name: "Sherman Gross"
       person_id: "99789"
@@ -697,6 +703,7 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Hy Jacobs, Lawrence Weiner, Lawrence Weiner And Associates |
 | Assistant Stage Manager | Karen Kristin |
+| Dance Captain | Charles Goeddertz |
 | General Manager | Sherman Gross |
 | General Press Representative | Max Eisen |
 | Press Representative | Milly Schoenbaum |
@@ -704,6 +711,7 @@ No guest appearances recorded.
 | Stage Manager | Jack Craig |
 | advertising | Hy Jacobs |
 | assistant stage manager | Karen Kristin |
+| dance captain | Charles Goeddertz |
 | general manager | Sherman Gross |
 | general press representative | Max Eisen |
 | press representative | Milly Schoenbaum |
@@ -721,11 +729,9 @@ No orchestra credits recorded.
 | Book | Eaton Magoon Jr. |
 | Book by | Robert Helpmann |
 | Dance Arrangements | Mel Marvin |
-| Dance Captain | Charles Goeddertz |
 | Lyrics | Eaton Magoon Jr. |
 | Music | Eaton Magoon Jr. |
 | Produced in association with | R Paul Woodville |
-| dance captain | Charles Goeddertz |
 
 ## Box Office
 

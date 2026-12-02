@@ -428,6 +428,12 @@ people:
       name: "Hunter Arnold"
       person_id: "pbp-hunterarnold"
   crew:
+    - role: "U.K. Synthesizer Programmer"
+      name: "Mark Dickman"
+      person_id: "pbp-markdickman"
+    - role: "MainBrain/Ableton Programmer"
+      name: "Chris Petti"
+      person_id: "pbp-chrispetti"
     - role: "Casting"
       name: "C12 Casting"
       person_id: "pbp-c12casting"
@@ -437,6 +443,12 @@ people:
     - role: "Casting"
       name: "Jillian Cimini"
       person_id: "55422"
+    - role: "Dance Captain"
+      name: "Brittany Nicholas"
+      person_id: "13029"
+    - role: "Assistant Dance Captain"
+      name: "Keven Quillon"
+      person_id: "63578"
     - role: "Production Stage Manager"
       name: "Timothy R Semon"
       person_id: "105093"
@@ -452,6 +464,9 @@ people:
     - role: "Production Props Supervisor"
       name: "Dan Brown"
       person_id: "pbp-danbrown"
+    - role: "Dialect Coach"
+      name: "Kate Wilson"
+      person_id: "62142"
     - role: "General Manager"
       name: "Amy Jacobs"
       person_id: "4379"
@@ -488,6 +503,9 @@ people:
     - role: "Advertising & Marketing"
       name: "AKA"
       person_id: "pbp-aka"
+    - role: "Production Photographer"
+      name: "Matthew Murphy"
+      person_id: "pbp-matthewmurphy"
   orchestra:
     - instrument: "Trumpet 1"
       performer: "Matt Owens"
@@ -764,16 +782,22 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising & Marketing | AKA |
 | Assistant Company Manager | Mikayla Bump |
+| Assistant Dance Captain | Keven Quillon |
 | Assistant Stage Manager | Fatimah Amill, Nic Steffes |
 | Associate General Manager | Lisa Jaeger, Michael Demniak |
 | Casting | C12 Casting, Carrie Gardner, Jillian Cimini |
 | Company Manager | Miguel Ortiz |
+| Dance Captain | Brittany Nicholas |
+| Dialect Coach | Kate Wilson |
 | General Manager | Amy Jacobs, Devin Keudell |
 | General Press Representative | Polk &amp; Co. |
+| MainBrain/Ableton Programmer | Chris Petti |
 | Press Representative | Kathryn Weakland, Lauren Duffy, Matt Polk, Tom D'Ambrosio |
+| Production Photographer | Matthew Murphy |
 | Production Props Supervisor | Dan Brown |
 | Production Stage Manager | Timothy R Semon |
 | Stage Manager | Joanne Pan |
+| U.K. Synthesizer Programmer | Mark Dickman |
 
 ## Orchestra
 
@@ -799,27 +823,21 @@ No guest appearances recorded.
 | --- | --- |
 | Additional Music | Tom Deering |
 | Arrangements | Tom Deering |
-| Assistant Dance Captain | Keven Quillon |
 | Book | James Graham |
-| Dance Captain | Brittany Nicholas |
-| Dialect Coach | Kate Wilson |
 | Electronic Music Design | Billy Jay Stein, Hiro Iida, Strange Cranium |
 | General Management | Bespoke Theatricals |
 | Keys 1 | Chris Fenwick |
 | Keys 2 | Jodie Moore |
 | Lyrics | Jake Shears |
-| MainBrain/Ableton Programmer | Chris Petti |
 | Music | Elton John |
 | Music Coordinator | Michael Aarons, M² Music |
 | Music Copying | Adriana Grace, Alden Terry, Emily Grishman Music Preparation, Timothy Hanson |
 | Music Supervision | Tom Deering |
 | Original Theatre | The Almeida Theatre |
 | Production Management | Aurora Productions |
-| Production Photographer | Matthew Murphy |
 | Reed 1 | Aaron Heick |
 | Reed 2 | Ansy Francois |
 | Reed 3 | Mark Thrasher |
-| U.K. Synthesizer Programmer | Mark Dickman |
 | Video Design | Finn Ross |
 
 ## Box Office

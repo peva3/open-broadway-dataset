@@ -132,6 +132,9 @@ people:
     - role: "assistant stage manager"
       name: "Charles Summers"
       person_id: "17024"
+    - role: "assistant to mr. steinbeck"
+      name: "Elaine Anderson"
+      person_id: "28842"
     - role: "press representative"
       name: "John L Toohey"
       person_id: "57932"
@@ -171,6 +174,9 @@ people:
     - role: "Advertising"
       name: "Lawrence Weiner"
       person_id: "65400"
+    - role: "Assistant to Mr. Steinbeck"
+      name: "Elaine Anderson"
+      person_id: "28842"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -343,6 +349,7 @@ No music credits recorded.
 | --- | --- |
 | Advertising | Lawrence Weiner |
 | Assistant Stage Manager | Charles Summers |
+| Assistant to Mr. Steinbeck | Elaine Anderson |
 | Company Manager | Paul Groll |
 | General Manager | Morris Jacobs |
 | General Press Representative | Michel Mok |
@@ -350,6 +357,7 @@ No music credits recorded.
 | Stage Manager | Windsor Lewis |
 | advertising | Lawrence Weiner |
 | assistant stage manager | Charles Summers |
+| assistant to mr. steinbeck | Elaine Anderson |
 | company manager | Paul Groll |
 | general manager | Morris Jacobs |
 | general press representative | Michel Mok |
@@ -362,10 +370,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Assistant to Mr. Steinbeck | Elaine Anderson |
-| assistant to mr. steinbeck | Elaine Anderson |
+No other credits credits recorded.
 
 ## Box Office
 

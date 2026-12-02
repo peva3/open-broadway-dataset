@@ -734,6 +734,10 @@ people:
   standbys: []
   creative:
     - department: "music"
+      role: "music arrangements"
+      name: "Charles L Cooke"
+      person_id: "16590"
+    - department: "music"
       role: "lyricist"
       name: "W S Gilbert"
       person_id: "108590"
@@ -1019,6 +1023,7 @@ No guest appearances recorded.
 | Lyricist | W S Gilbert |
 | bookwriter/lyricist | William S Gilbert |
 | lyricist | W S Gilbert |
+| music arrangements | Charles L Cooke |
 
 ## Direction and Choreography
 
@@ -1062,7 +1067,6 @@ No orchestra credits recorded.
 | Book | W S Gilbert |
 | Lyrics | W S Gilbert |
 | Music | Sir Arthur Sullivan |
-| music arrangements | Charles L Cooke |
 
 ## Box Office
 

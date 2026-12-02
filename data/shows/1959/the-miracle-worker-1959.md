@@ -399,6 +399,12 @@ people:
     - role: "production stage manager"
       name: "Porter Van Zandt"
       person_id: "90351"
+    - role: "sound consultant"
+      name: "Tony Schwartz"
+      person_id: "105964"
+    - role: "Sound Consultant"
+      name: "Tony Schwartz"
+      person_id: "105964"
     - role: "Production Stage Manager"
       name: "Porter Van Zandt"
       person_id: "90351"
@@ -780,6 +786,7 @@ No music credits recorded.
 | Master Carpenter | John Walters |
 | Press Representative | Arthur Cantor |
 | Production Stage Manager | Porter Van Zandt |
+| Sound Consultant | Tony Schwartz |
 | Stage Manager | Dick Via |
 | assistant stage manager | John Marriott |
 | associate press representative | Gertrude Kirschner |
@@ -788,6 +795,7 @@ No music credits recorded.
 | master carpenter | John Walters |
 | press representative | Arthur Cantor |
 | production stage manager | Porter Van Zandt |
+| sound consultant | Tony Schwartz |
 | stage manager | Dick Via |
 
 ## Orchestra
@@ -798,8 +806,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Sound Consultant | Tony Schwartz |
-| sound consultant | Tony Schwartz |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

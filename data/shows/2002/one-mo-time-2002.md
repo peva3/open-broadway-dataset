@@ -126,6 +126,14 @@ people:
       name: "Orange Kellin"
       person_id: "86107"
     - department: "music"
+      role: "Music Arrangements"
+      name: "Orange Kellin"
+      person_id: "86107"
+    - department: "music"
+      role: "Music Arrangements"
+      name: "Lars Edegran"
+      person_id: "pbp-larsedegran"
+    - department: "music"
       role: "Vocal Arrangements"
       name: "Lars Edegran"
       person_id: "pbp-larsedegran"
@@ -297,6 +305,12 @@ people:
     - role: "casting"
       name: "Amy Christopher"
       person_id: "4348"
+    - role: "production photographer"
+      name: "Carol Rosegg"
+      person_id: "14815"
+    - role: "dance captain"
+      name: "Enga Davis"
+      person_id: "31016"
     - role: "production stage manager"
       name: "Grayson Meritt"
       person_id: "41857"
@@ -306,6 +320,12 @@ people:
     - role: "stage manager"
       name: "Leila Knox"
       person_id: "65846"
+    - role: "technical supervisor"
+      name: "Neil Mazzella"
+      person_id: "84144"
+    - role: "creative consultant"
+      name: "Pepsi Bethel"
+      person_id: "88809"
     - role: "company manager"
       name: "Rick Shulman"
       person_id: "93357"
@@ -324,9 +344,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "John Ahlin"
       person_id: "56746"
+    - role: "Technical Supervisor"
+      name: "Neil A Mazzella"
+      person_id: "84093"
+    - role: "Assistant Technical Supervisor"
+      name: "David Howe"
+      person_id: "21861"
+    - role: "Creative Consultant"
+      name: "Pepsi Bethel"
+      person_id: "88809"
     - role: "Casting"
       name: "Amy Christopher"
       person_id: "4348"
+    - role: "Dance Captain"
+      name: "Enga Davis"
+      person_id: "31016"
     - role: "General Manager"
       name: "Albert Poland"
       person_id: "2197"
@@ -545,6 +577,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Music Arrangements | Lars Edegran, Orange Kellin |
 | Musical Supervisor | Orange Kellin |
 | Vocal Arrangements | Lars Edegran, Topsy Chapman |
 | Vocal arrangements by | Lars Edegran, Topsy Chapman |
@@ -604,8 +637,11 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Stage Manager | John Ahlin |
+| Assistant Technical Supervisor | David Howe |
 | Casting | Amy Christopher |
 | Company Manager | Rick Shulman |
+| Creative Consultant | Pepsi Bethel |
+| Dance Captain | Enga Davis |
 | General Manager | Albert Poland |
 | General Press Representative | The Pete Sanders Group |
 | Marketing | The Walton Group |
@@ -614,15 +650,20 @@ No guest appearances recorded.
 | Production Stage Manager | Grayson Meritt |
 | Special Marketing | Irene Gandy |
 | Stage Manager | Leila Knox |
+| Technical Supervisor | Neil A Mazzella |
 | advertising | Inc. Serino Coyne |
 | assistant stage manager | John Ahlin |
 | casting | Amy Christopher |
 | company manager | Rick Shulman |
+| creative consultant | Pepsi Bethel |
+| dance captain | Enga Davis |
 | general manager | Albert Poland |
 | marketing | The Walton Group |
 | press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| production photographer | Carol Rosegg |
 | production stage manager | Grayson Meritt |
 | stage manager | Leila Knox |
+| technical supervisor | Neil Mazzella |
 
 ## Orchestra
 
@@ -642,19 +683,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Technical Supervisor | David Howe |
 | Book | Vernel Bagneris |
-| Creative Consultant | Pepsi Bethel |
-| Dance Captain | Enga Davis |
 | In Association with | Bob Boyett |
-| Music Arrangements | Lars Edegran, Orange Kellin |
 | Music Performed by | The New Orleans Blue Serenaders |
 | Photographer | Carol Rosegg |
-| Technical Supervisor | Neil A Mazzella |
-| creative consultant | Pepsi Bethel |
-| dance captain | Enga Davis |
-| production photographer | Carol Rosegg |
-| technical supervisor | Neil Mazzella |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

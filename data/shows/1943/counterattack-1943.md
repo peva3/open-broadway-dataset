@@ -214,6 +214,9 @@ people:
     - role: "stage manager"
       name: "Barbara Adams"
       person_id: "8104"
+    - role: "production assistant"
+      name: "Bily Lindenauer"
+      person_id: "11643"
     - role: "general stage manager"
       name: "Franklin Heller"
       person_id: "36174"
@@ -223,12 +226,21 @@ people:
     - role: "company manager"
       name: "Leo Rose"
       person_id: "66135"
+    - role: "costume supervisor"
+      name: "Peggy Clark"
+      person_id: "88510"
     - role: "assistant stage manager"
       name: "Phillip Pine"
       person_id: "89929"
+    - role: "assistant to miss webster"
+      name: "Thelma Chandler"
+      person_id: "104016"
     - role: "general manager"
       name: "Walter Fried"
       person_id: "109066"
+    - role: "Costume Supervisor"
+      name: "Peggy Clark"
+      person_id: "88510"
     - role: "General Stage Manager"
       name: "Franklin Heller"
       person_id: "36174"
@@ -238,6 +250,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Phillip Pine"
       person_id: "89929"
+    - role: "Production Assistant"
+      name: "Bily Lindenauer"
+      person_id: "11643"
     - role: "General Manager"
       name: "Walter Fried"
       person_id: "109066"
@@ -396,15 +411,20 @@ No music credits recorded.
 | --- | --- |
 | Assistant Stage Manager | Phillip Pine |
 | Company Manager | Leo Rose |
+| Costume Supervisor | Peggy Clark |
 | General Manager | Walter Fried |
 | General Stage Manager | Franklin Heller |
 | Press Representative | Gerald Goode |
+| Production Assistant | Bily Lindenauer |
 | Stage Manager | Barbara Adams |
 | assistant stage manager | Phillip Pine |
+| assistant to miss webster | Thelma Chandler |
 | company manager | Leo Rose |
+| costume supervisor | Peggy Clark |
 | general manager | Walter Fried |
 | general stage manager | Franklin Heller |
 | press representative | Gerald Goode |
+| production assistant | Bily Lindenauer |
 | stage manager | Barbara Adams |
 
 ## Orchestra
@@ -413,13 +433,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Costume Supervisor | Peggy Clark |
-| Production Assistant | Bily Lindenauer |
-| assistant to miss webster | Thelma Chandler |
-| costume supervisor | Peggy Clark |
-| production assistant | Bily Lindenauer |
+No other credits credits recorded.
 
 ## Box Office
 

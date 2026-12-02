@@ -467,6 +467,10 @@ people:
       name: "Lynne Shankel"
       person_id: "70517"
     - department: "music"
+      role: "Music Arrangements"
+      name: "Lynne Shankel"
+      person_id: "70517"
+    - department: "music"
       role: "Composer"
       name: "David Javerbaum"
       person_id: "21885"
@@ -783,27 +787,60 @@ people:
     - role: "casting"
       name: "Inc. Bernard Telsey Casting"
       person_id: "9698"
+    - role: "fight captain"
+      name: "Brendan King"
+      person_id: "12742"
     - role: "associate company manager"
       name: "Christopher D'Angelo"
       person_id: "18053"
+    - role: "assistant dance captain"
+      name: "Courtney Laine Mazza"
+      person_id: "19907"
     - role: "general press representative"
       name: "Don Summa"
       person_id: "24116"
     - role: "assistant stage manager"
       name: "Jenny Slattery"
       person_id: "54674"
+    - role: "musical coordinator"
+      name: "John Miller"
+      person_id: "58164"
+    - role: "creative consultant"
+      name: "John Waters"
+      person_id: "58794"
     - role: "production manager"
       name: "Juniper Street Productions"
       person_id: "61541"
+    - role: "music copyist"
+      name: "Kaye Houston Music"
+      person_id: "62914"
     - role: "company manager"
       name: "Laura Kirspel"
       person_id: "64947"
+    - role: "synthesizer programmer"
+      name: "Randy Cohen"
+      person_id: "91355"
     - role: "production stage manager"
       name: "Rolt Smith"
       person_id: "95559"
     - role: "advertising"
       name: "Inc. Serino Coyne"
       person_id: "99323"
+    - role: "dance captain"
+      name: "Spencer Liff"
+      person_id: "100685"
+    - role: "Musical Coordinator"
+      name: "John Miller"
+      person_id: "58164"
+    - role: "Synthesizer Programmer"
+      name: "Randy Cohen"
+      person_id: "91355"
+    - role: "Creative Consultant"
+      name: "John Waters"
+      person_id: "58794"
+    - role: "Dance Captain"
+      name: "Spencer Liff"
+      person_id: "100685"
     - role: "Production Manager"
       name: "Juniper Street Productions"
       person_id: "61541"
@@ -816,9 +853,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "Jennifer Slattery"
       person_id: "pbp-jenniferslattery"
+    - role: "Fight Captain"
+      name: "Brendan King"
+      person_id: "12742"
     - role: "Casting"
       name: "Telsey + Company"
       person_id: "103384"
+    - role: "Assistant Dance Captain"
+      name: "Courtney Laine Mazza"
+      person_id: "19907"
     - role: "General Manager"
       name: "Alan Wasser"
       person_id: "1953"
@@ -1428,6 +1471,7 @@ No guest appearances recorded.
 | Incidental Music | Lynne Shankel |
 | Incidental music by | Lynne Shankel |
 | Lyricist | Adam Schlesinger, David Javerbaum |
+| Music Arrangements | Lynne Shankel |
 | Music Orchestrations | Christopher Jahnke |
 | Music orchestrated by | Christopher Jahnke |
 | Musical Director | Lynne Shankel |
@@ -1512,27 +1556,40 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Serino Coyne, Serino Coyne, Inc. |
+| Assistant Dance Captain | Courtney Laine Mazza |
 | Assistant Stage Manager | Jennifer Slattery, Jenny Slattery |
 | Associate Company Manager | Christopher D'Angelo |
 | Casting | Telsey + Company |
 | Company Manager | Laura Kirspel |
+| Creative Consultant | John Waters |
+| Dance Captain | Spencer Liff |
+| Fight Captain | Brendan King |
 | General Manager | Alan Wasser, Allan Williams |
 | General Press Representative | Don Summa, Richard Kornberg, Richard Kornberg &amp; Associates |
 | Marketing | HHC Marketing |
+| Musical Coordinator | John Miller |
 | Press Representative | Alyssa Hart, Billy Zavelson, Don Summa, Richard Kornberg |
 | Production Manager | Juniper Street Productions |
 | Production Stage Manager | Rolt Smith |
 | Stage Manager | Andrea O Saraffian, Andrea Saraffian |
+| Synthesizer Programmer | Randy Cohen |
 | advertising | Inc. Serino Coyne |
+| assistant dance captain | Courtney Laine Mazza |
 | assistant stage manager | Jenny Slattery |
 | associate company manager | Christopher D'Angelo |
 | casting | Inc. Bernard Telsey Casting |
 | company manager | Laura Kirspel |
+| creative consultant | John Waters |
+| dance captain | Spencer Liff |
+| fight captain | Brendan King |
 | general manager | Allan Williams |
 | general press representative | Don Summa |
+| music copyist | Kaye Houston Music |
+| musical coordinator | John Miller |
 | production manager | Juniper Street Productions |
 | production stage manager | Rolt Smith |
 | stage manager | Andrea O Saraffian |
+| synthesizer programmer | Randy Cohen |
 
 ## Orchestra
 
@@ -1577,28 +1634,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Dance Captain | Courtney Laine Mazza |
 | Based on the Universal Pictures film written and directed by | John Waters |
 | Book | Mark O'Donnell, Thomas Meehan |
-| Creative Consultant | John Waters |
 | Dance Arrangements | David Chase |
-| Dance Captain | Spencer Liff |
-| Fight Captain | Brendan King |
-| Music Arrangements | Lynne Shankel |
 | Music Copying | Kaye Houston Music |
-| Musical Coordinator | John Miller |
 | Photographer | Joan Marcus |
 | Produced in Association with | Andrew Farber, Philip Morgaman, Richard Mishaan |
 | Rehearsal Pianist | Henry Aronson |
-| Synthesizer Programmer | Randy Cohen |
 | World Premiere Produced | LaJolla Playhouse |
-| assistant dance captain | Courtney Laine Mazza |
-| creative consultant | John Waters |
-| dance captain | Spencer Liff |
-| fight captain | Brendan King |
-| music copyist | Kaye Houston Music |
-| musical coordinator | John Miller |
-| synthesizer programmer | Randy Cohen |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

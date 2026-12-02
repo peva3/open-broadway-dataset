@@ -489,6 +489,10 @@ people:
       name: "Danny Troob"
       person_id: "21214"
     - department: "music"
+      role: "music arrangements"
+      name: "Eric Stern"
+      person_id: "31258"
+    - department: "music"
       role: "composer"
       name: "Lucy Simon"
       person_id: "70056"
@@ -516,6 +520,10 @@ people:
       role: "Orchestrations"
       name: "Danny Troob"
       person_id: "21214"
+    - department: "music"
+      role: "Music Arrangements"
+      name: "Eric Stern"
+      person_id: "31258"
     - department: "music"
       role: "Composer"
       name: "Lucy Simon"
@@ -556,6 +564,10 @@ people:
       role: "Musical Supervisor"
       name: "Ron Melrose"
       person_id: "95652"
+    - department: "writing"
+      role: "Dramaturg"
+      name: "Allison Horsley"
+      person_id: "3867"
     - department: "writing"
       role: "Book Writer"
       name: "Michael Weller"
@@ -952,6 +964,12 @@ people:
     - role: "general manager"
       name: "Abbie M Strassler"
       person_id: "521"
+    - role: "Music Contractor"
+      name: "John Miller"
+      person_id: "58164"
+    - role: "Dance Captain"
+      name: "Julius Sermonia"
+      person_id: "61360"
     - role: "Production Stage Manager"
       name: "James Harker"
       person_id: "51619"
@@ -967,6 +985,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "Matthew Aaron Stern"
       person_id: "76652"
+    - role: "Fight Captain"
+      name: "Jacob Smith"
+      person_id: "50903"
+    - role: "Fight Captain"
+      name: "Denis Lambert"
+      person_id: "22943"
+    - role: "Dialect Coach"
+      name: "Stephen Gabis"
+      person_id: "101270"
+    - role: "Vocal Coach"
+      name: "Katie Agresta"
+      person_id: "pbp-katieagresta"
+    - role: "Etiquette Coach"
+      name: "Charlie Oates"
+      person_id: "pbp-charlieoates"
     - role: "Casting"
       name: "The TRC Company"
       person_id: "pbp-thetrccompany"
@@ -997,6 +1030,9 @@ people:
     - role: "Digital Advertising & Marketing"
       name: "87AM"
       person_id: "pbp-87am"
+    - role: "Production Photographer"
+      name: "Matthew Murphy"
+      person_id: "pbp-matthewmurphy"
     - role: "General Manager"
       name: "Alchemy Production Group"
       person_id: "2346"
@@ -1378,6 +1414,7 @@ No guest appearances recorded.
 | Composer | Lucy Simon |
 | Conductor | Rick Fox |
 | Lyricist | Amy Powers, Michael Korie |
+| Music Arrangements | Eric Stern |
 | Music Director | Ron Melrose |
 | Music Supervisor | Ron Melrose |
 | Music orchestrated by | Danny Troob |
@@ -1387,6 +1424,7 @@ No guest appearances recorded.
 | Orchestrations for "Ashes and Tears" and "Nowhere to Hide" by | Steve Margoshes |
 | associate conductor | Matt Gallagher |
 | composer | Lucy Simon |
+| music arrangements | Eric Stern |
 | orchestrations | Danny Troob |
 
 ## Direction and Choreography
@@ -1467,15 +1505,22 @@ No guest appearances recorded.
 | Assistant Stage Manager | Bethany Russell, Matthew Aaron Stern |
 | Casting | Tara Rubin Casting, The TRC Company |
 | Company Manager | Barbara Crompton |
+| Dance Captain | Julius Sermonia |
+| Dialect Coach | Stephen Gabis |
 | Digital Advertising & Marketing | 87AM |
+| Etiquette Coach | Charlie Oates |
+| Fight Captain | Denis Lambert, Jacob Smith |
 | General Manager | Alchemy Production Group, Carl Pasbjerg & Abbie M. Strassler |
 | General Press Representative | Polk &amp; Co. |
 | Marketing | Serino Coyne |
+| Music Contractor | John Miller |
 | Press Representative | Colgan McNeil, Matt Polk, Polk  Co, Wayne Wolfe |
 | Production Manager | Juniper Street Productions |
+| Production Photographer | Matthew Murphy |
 | Production Stage Manager | James Harker |
 | Stage Manager | Gary Mickelson, Kelly A Martindale |
 | Strategic Marketing | On the Rialto |
+| Vocal Coach | Katie Agresta |
 | general manager | Abbie M Strassler |
 
 ## Orchestra
@@ -1510,29 +1555,19 @@ No guest appearances recorded.
 | Aerial Effects Design | Paul Rubin |
 | Based on the novel by | Boris Pasternak |
 | Book | Michael Weller |
-| Dance Captain | Julius Sermonia |
-| Dialect Coach | Stephen Gabis |
-| Dramaturg | Allison Horsley |
-| Etiquette Coach | Charlie Oates |
-| Fight Captain | Denis Lambert, Jacob Smith |
 | General Management | Abbie M Strassler, Alchemy Production Group LLC, Carl Pasbjerg, Marshall B Purdy |
 | Lyrics | Amy Powers, Michael Korie |
 | Management Consultant | Aruba Productions, Ken Denison |
 | Music | Lucy Simon |
-| Music Arrangements | Eric Stern |
-| Music Contractor | John Miller |
 | Music Coordinator | John Miller |
 | Music Copying | Anixter Rice Music Services, Ben Lively, Donald Rice, Patti Wyss, Russ Anixter |
 | Production Management | Juniper Street Productions |
-| Production Photographer | Matthew Murphy |
 | Production Property Master | Mike Pilipski |
 | Production Staff | Lisa &amp; Bill Glenn |
 | Special Effects Design | Gregory Meeh |
-| Vocal Coach | Katie Agresta |
 | book | Michael Weller |
 | lyrics | Amy Powers |
 | music | Lucy Simon |
-| music arrangements | Eric Stern |
 | musical supervision | Ron Melrose |
 
 ## Box Office

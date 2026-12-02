@@ -653,6 +653,9 @@ people:
     - role: "production stage manager"
       name: "Charles Blackwell"
       person_id: "15985"
+    - role: "assistant to mr. colt"
+      name: "Domingo Rodriguez"
+      person_id: "23865"
     - role: "advertising"
       name: "Fred Golden"
       person_id: "36413"
@@ -662,15 +665,39 @@ people:
     - role: "press representative"
       name: "Harvey B Sabinson"
       person_id: "44551"
+    - role: "assistant to mr. merrick"
+      name: "Helen Nickerson"
+      person_id: "45489"
     - role: "stage manager"
       name: "Henry Velez"
       person_id: "46426"
     - role: "general manager"
       name: "Jack Schlissel"
       person_id: "50635"
+    - role: "assistant to mr. aronstein"
+      name: "Lawrence Metzler"
+      person_id: "65355"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
+    - role: "production associate"
+      name: "Samuel Liff"
+      person_id: "98381"
+    - role: "dance captain"
+      name: "Sandra Brewer"
+      person_id: "98466"
     - role: "company manager"
       name: "Vince McKnight"
       person_id: "107382"
+    - role: "Music Contractor"
+      name: "Elliot Lawrence"
+      person_id: "30056"
+    - role: "Supervisor Music Copyist"
+      name: "Thomas Brown"
+      person_id: "104372"
+    - role: "Production Associate"
+      name: "Samuel Liff"
+      person_id: "98381"
     - role: "Production Stage Manager"
       name: "Charles Blackwell"
       person_id: "15985"
@@ -683,6 +710,9 @@ people:
     - role: "Casting"
       name: "Geri Windsor"
       person_id: "40064"
+    - role: "Dance Captain"
+      name: "Sandra Brewer"
+      person_id: "98466"
     - role: "General Manager"
       name: "Jack Schlissel"
       person_id: "50635"
@@ -1115,16 +1145,26 @@ No guest appearances recorded.
 | Assistant Stage Manager | Bob St Clair, Robert St Clair |
 | Casting | Geri Windsor |
 | Company Manager | Vince McKnight |
+| Dance Captain | Sandra Brewer |
 | General Manager | Jack Schlissel |
+| Music Contractor | Elliot Lawrence |
 | Press Representative | Harvey B Sabinson, Sandra Manley |
+| Production Associate | Samuel Liff |
 | Production Stage Manager | Charles Blackwell |
 | Stage Manager | Henry Velez |
+| Supervisor Music Copyist | Thomas Brown |
 | advertising | Fred Golden |
 | assistant stage manager | Bob St Clair |
+| assistant to mr. aronstein | Lawrence Metzler |
+| assistant to mr. colt | Domingo Rodriguez |
+| assistant to mr. merrick | Helen Nickerson |
 | casting | Geri Windsor |
 | company manager | Vince McKnight |
+| dance captain | Sandra Brewer |
 | general manager | Jack Schlissel |
 | press representative | Harvey B Sabinson |
+| production associate | Samuel Liff |
+| production photographer | Martha Swope |
 | production stage manager | Charles Blackwell |
 | stage manager | Henry Velez |
 
@@ -1140,20 +1180,10 @@ No guest appearances recorded.
 | --- | --- |
 | Based on a story by | Robert Thoeren |
 | Dance Arrangements | John Berkman |
-| Dance Captain | Sandra Brewer |
 | From the screenplay "Some Like It Hot" | Billy Wilder, I.A.L. Diamond |
 | Lyrics | Bob Merrill |
 | Music | Jule Styne |
-| Music Contractor | Elliot Lawrence |
 | Photographer | Martha Swope |
-| Production Associate | Samuel Liff |
-| Supervisor Music Copyist | Thomas Brown |
-| assistant to mr. aronstein | Lawrence Metzler |
-| assistant to mr. colt | Domingo Rodriguez |
-| assistant to mr. merrick | Helen Nickerson |
-| dance captain | Sandra Brewer |
-| production associate | Samuel Liff |
-| production photographer | Martha Swope |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

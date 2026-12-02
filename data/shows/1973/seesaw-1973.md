@@ -664,18 +664,36 @@ people:
       name: "Lorin E Price"
       person_id: "68667"
   crew:
+    - role: "assistant to mr. dale"
+      name: "Anita Morris"
+      person_id: "5144"
+    - role: "dance captain"
+      name: "Baayork Lee"
+      person_id: "8018"
+    - role: "production photographer"
+      name: "Bert Andrews"
+      person_id: "9814"
+    - role: "production associate"
+      name: "Charlotte Dicker"
+      person_id: "17296"
     - role: "press representative"
       name: "Dick Williams"
       person_id: "23544"
     - role: "assistant stage manager"
       name: "Gerry O'Hara"
       person_id: "40121"
+    - role: "music preparation"
+      name: "John Mical"
+      person_id: "58154"
     - role: "stage manager"
       name: "Marc B Weiss"
       person_id: "71979"
     - role: "company manager"
       name: "Max Allentuck"
       person_id: "77291"
+    - role: "assistant to mr. fisher"
+      name: "Maxine Glorsky"
+      person_id: "77482"
     - role: "advertising"
       name: "Mike Mones"
       person_id: "79621"
@@ -685,6 +703,18 @@ people:
     - role: "production stage manager"
       name: "Robert L Borod"
       person_id: "94362"
+    - role: "assistant to miss roth"
+      name: "Robert Pusilo"
+      person_id: "94686"
+    - role: "assistant to mr. wagner"
+      name: "William Stabile"
+      person_id: "111526"
+    - role: "Music Preparation"
+      name: "John Mical"
+      person_id: "58154"
+    - role: "Production Associate"
+      name: "Charlotte Dicker"
+      person_id: "17296"
     - role: "Production Stage Manager"
       name: "Robert L Borod"
       person_id: "94362"
@@ -697,6 +727,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Gerry O'Hara"
       person_id: "40121"
+    - role: "Dance Captain"
+      name: "Baayork Lee"
+      person_id: "8018"
     - role: "General Manager"
       name: "Philip Adler"
       person_id: "89649"
@@ -1266,16 +1299,27 @@ No guest appearances recorded.
 | Advertising | Mike Mones, The Blaine Thompson Agency, The Blaine Thompson Company |
 | Assistant Stage Manager | Gerry O'Hara |
 | Company Manager | Max Allentuck |
+| Dance Captain | Baayork Lee |
 | General Manager | Phil Adler, Philip Adler |
 | General Manager for the Uris Theatre | Paul Vroom |
+| Music Preparation | John Mical |
 | Press Representative | Bill Doll & Company, Inc., Bill Doll &amp; Company, Inc., Dick Williams, Virginia Holden |
+| Production Associate | Charlotte Dicker |
 | Production Stage Manager | Robert Borod, Robert L Borod |
 | Stage Manager | Marc B Weiss, Nicholas Russiyan, Tony Manzi |
 | advertising | Mike Mones |
 | assistant stage manager | Gerry O'Hara |
+| assistant to miss roth | Robert Pusilo |
+| assistant to mr. dale | Anita Morris |
+| assistant to mr. fisher | Maxine Glorsky |
+| assistant to mr. wagner | William Stabile |
 | company manager | Max Allentuck |
+| dance captain | Baayork Lee |
 | general manager | Phil Adler |
+| music preparation | John Mical |
 | press representative | Dick Williams |
+| production associate | Charlotte Dicker |
+| production photographer | Bert Andrews |
 | production stage manager | Robert L Borod |
 | stage manager | Marc B Weiss |
 
@@ -1291,23 +1335,12 @@ No orchestra credits recorded.
 | Book | Michael Bennett |
 | Dance Arrangement supervision | Cy Coleman |
 | Dance Arrangements | Cy Coleman, Elman Anderson, Marvin Hamlisch |
-| Dance Captain | Baayork Lee |
 | Lyrics | Dorothy Fields |
 | Media Designs and Photography | Sheppard Kerman |
 | Music | Cy Coleman |
-| Music Preparation | John Mical |
 | Musical Contractor | Felix Giglio |
 | Photographer | Bert Andrews |
-| Production Associate | Charlotte Dicker |
-| assistant to miss roth | Robert Pusilo |
-| assistant to mr. dale | Anita Morris |
-| assistant to mr. fisher | Maxine Glorsky |
-| assistant to mr. wagner | William Stabile |
-| dance captain | Baayork Lee |
-| music preparation | John Mical |
 | orchestra contractor | Felix Giglio |
-| production associate | Charlotte Dicker |
-| production photographer | Bert Andrews |
 | theatre owner / operator | Gerard Oestreicher |
 
 ## Box Office

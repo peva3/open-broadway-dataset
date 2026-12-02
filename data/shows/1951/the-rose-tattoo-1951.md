@@ -281,12 +281,18 @@ people:
     - role: "stage manager"
       name: "Albert Lipton"
       person_id: "2148"
+    - role: "production associate"
+      name: "Bea Lawrence"
+      person_id: "8715"
     - role: "general manager"
       name: "John Yorke"
       person_id: "58876"
     - role: "press assistant"
       name: "Merle Debuskey"
       person_id: "78261"
+    - role: "production assistant"
+      name: "Paul Bigelow"
+      person_id: "87461"
     - role: "press representative"
       name: "Wolfe Kaufman"
       person_id: "112078"
@@ -306,6 +312,10 @@ people:
       name: "Merle Debuskey"
       person_id: "78261"
   orchestra:
+    - instrument: "musician"
+      performer: "Jack Linx"
+      person_id: "50428"
+      chair: null
     - instrument: "conductor and harpist"
       performer: "Nettie Druzinsky"
       person_id: "84443"
@@ -313,6 +323,18 @@ people:
     - instrument: "Conductor and harpist"
       performer: "Nettie Druzinsky"
       person_id: "84443"
+      chair: null
+    - instrument: "Musician"
+      performer: "Michael Danzi"
+      person_id: "pbp-michaeldanzi"
+      chair: null
+    - instrument: "Musician"
+      performer: "Frank Kutak"
+      person_id: "pbp-frankkutak"
+      chair: null
+    - instrument: "Musician"
+      performer: "Jack Linx"
+      person_id: "50428"
       chair: null
   replacements: []
   guest_appearances: []
@@ -605,6 +627,8 @@ No guest appearances recorded.
 | general manager | John Yorke |
 | press assistant | Merle Debuskey |
 | press representative | Wolfe Kaufman |
+| production assistant | Paul Bigelow |
+| production associate | Bea Lawrence |
 | stage manager | Albert Lipton |
 
 ## Orchestra
@@ -612,16 +636,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Conductor and harpist | Nettie Druzinsky |
+| Musician | Frank Kutak, Jack Linx, Michael Danzi |
 | conductor and harpist | Nettie Druzinsky |
+| musician | Jack Linx |
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Musician | Frank Kutak, Jack Linx, Michael Danzi |
-| musician | Jack Linx |
-| production assistant | Paul Bigelow |
-| production associate | Bea Lawrence |
+No other credits credits recorded.
 
 ## Box Office
 

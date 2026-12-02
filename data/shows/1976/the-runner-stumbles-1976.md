@@ -211,6 +211,9 @@ people:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "production photographer"
+      name: "Bert Andrews"
+      person_id: "9814"
     - role: "assistant stage manager"
       name: "David Lile"
       person_id: "21993"
@@ -411,6 +414,7 @@ No music credits recorded.
 | assistant stage manager | David Lile |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Howard Atlee |
+| production photographer | Bert Andrews |
 | production stage manager | Peggy Peterson |
 
 ## Orchestra
@@ -425,7 +429,6 @@ No orchestra credits recorded.
 | Photographer | Bert Andrews |
 | Produced by Arrangement with | Hartman Theatre Company |
 | World Premiere on December 30, 1975 | Hartman Theatre Company |
-| production photographer | Bert Andrews |
 
 ## Box Office
 

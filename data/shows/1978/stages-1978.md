@@ -381,6 +381,9 @@ people:
     - role: "general press representative"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "sound consultant"
+      name: "Abe Jacob"
+      person_id: "562"
     - role: "production stage manager"
       name: "D W Koehler"
       person_id: "20376"
@@ -396,9 +399,15 @@ people:
     - role: "company manager"
       name: "Nancy Simmons"
       person_id: "83590"
+    - role: "production photographer"
+      name: "Roger Greenawalt"
+      person_id: "95388"
     - role: "casting"
       name: "Scott Rudin"
       person_id: "99051"
+    - role: "Sound Consultant"
+      name: "Abe Jacob"
+      person_id: "562"
     - role: "Stage Manager"
       name: "D W Koehler"
       person_id: "20376"
@@ -614,13 +623,16 @@ No guest appearances recorded.
 | General Manager | Ira Bernstein, Joseph Harris |
 | General Press Representative | Hunt / Pucci Associates |
 | Production Stage Manager | D W Koehler |
+| Sound Consultant | Abe Jacob |
 | Stage Manager | D W Koehler, Frank di Filia |
 | advertising | Jon Wilner |
 | casting | Scott Rudin |
 | company manager | Nancy Simmons |
 | general manager | Joseph Harris |
 | general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| production photographer | Roger Greenawalt |
 | production stage manager | D W Koehler |
+| sound consultant | Abe Jacob |
 | stage manager | Frank di Filia |
 
 ## Orchestra
@@ -633,9 +645,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Photographer | Roger Greenawalt |
 | Poster Design | Maurice Sendak |
-| Sound Consultant | Abe Jacob |
-| production photographer | Roger Greenawalt |
-| sound consultant | Abe Jacob |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

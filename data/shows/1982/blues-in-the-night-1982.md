@@ -127,6 +127,10 @@ people:
       name: "Sy Johnson"
       person_id: "102446"
     - department: "music"
+      role: "Music Arrangements"
+      name: "Sy Johnson"
+      person_id: "102446"
+    - department: "music"
       role: "Additional Vocal Arrangements"
       name: "Sy Johnson"
       person_id: "102446"
@@ -158,6 +162,10 @@ people:
       role: "Conductor"
       name: "Charles Coleman"
       person_id: "16100"
+    - department: "writing"
+      role: "conceiver"
+      name: "Sheldon Epps"
+      person_id: "99678"
     - department: "direction"
       role: "assistant to the director"
       name: "Gary Easterling"
@@ -453,6 +461,7 @@ No guest appearances recorded.
 | Additional Vocal Arrangements by | Sy Johnson |
 | Co-Musical Director | Sy Johnson |
 | Conductor | Charles Coleman, Charles H Coleman |
+| Music Arrangements | Sy Johnson |
 | Music Orchestrations | Sy Johnson |
 | Musical Director | Chapman Roberts, Sy Johnson |
 | Musical Supervisor | Chapman Roberts |
@@ -530,9 +539,7 @@ No orchestra credits recorded.
 | Conception | Sheldon Epps |
 | Featured Songs | Alberta Hunter, Andy Razaf, Ann Ronell, Ben Oakland, Bernard Hanighen, Bessie Smith, Charlie Davis, Edna Belle Alexander, Geo. W. Thomas, Gordon Jenkins, H. Grey, Harold Arlen, Harry Akst, Harry Link, Harry Revel, Holt Marvell, Ida Cox, Jack Strachey, James Cox, Jimmy Davis, Jimmy Sherman, Leola Wilson, Mack Gordon, Milton Drake, Roger "Ram" Ramirez, Vernon Duke, Wesley Wilson, Willard Robison |
 | Featured Songs with Lyrics | Grant Drake, Johnny Mercer, Ted Koehler |
-| Music Arrangements | Sy Johnson |
 | Poster and Graphics | Todd Ruff |
-| conceiver | Sheldon Epps |
 | theatre operator | Inc. Loubern Broadway |
 
 ## Box Office

@@ -226,6 +226,10 @@ people:
       role: "Vocal arrangements by"
       name: "Jeffrey Gutcheon"
       person_id: "54296"
+    - department: "writing"
+      role: "conceiver"
+      name: "Richard Maltby Jr."
+      person_id: "92949"
     - department: "direction"
       role: "choreographer (musical staging)"
       name: "Arthur Faria"
@@ -318,21 +322,42 @@ people:
     - role: "press representative"
       name: "Bill Evans"
       person_id: "11120"
+    - role: "production supervisor"
+      name: "Clint Spencer"
+      person_id: "19148"
     - role: "stage manager"
       name: "D W Koehler"
       person_id: "20376"
+    - role: "assistant to mr. beatty"
+      name: "David Potts"
+      person_id: "22152"
+    - role: "musical coordinator"
+      name: "Earl Shendell"
+      person_id: "26438"
+    - role: "assistant to ms. collins"
+      name: "Jeremy Johnson"
+      person_id: "54736"
     - role: "casting"
       name: "Johnson Liff Associates"
       person_id: "58990"
     - role: "general manager"
       name: "Jose Véga"
       person_id: "59334"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
     - role: "company manager"
       name: "Maurice Schaded"
       person_id: "77222"
     - role: "production stage manager"
       name: "Richard Evans"
       person_id: "92697"
+    - role: "dance captain"
+      name: "Wendy Stuart"
+      person_id: "109713"
+    - role: "Musical Coordinator"
+      name: "Earl Shendell"
+      person_id: "26438"
     - role: "Production Stage Manager"
       name: "Richard Evans"
       person_id: "92697"
@@ -354,6 +379,12 @@ people:
     - role: "Advertising"
       name: "Ash  LeDonne"
       person_id: "7455"
+    - role: "Production Supervisor"
+      name: "Clint Spencer"
+      person_id: "19148"
+    - role: "Dance Captain"
+      name: "Wendy Stuart"
+      person_id: "109713"
     - role: "Press"
       name: "Howard Atlee"
       person_id: "47351"
@@ -870,17 +901,26 @@ No guest appearances recorded.
 | Advertising | Ash  LeDonne |
 | Casting | Johnson Liff Associates |
 | Company Manager | Maurice Schaded |
+| Dance Captain | Wendy Stuart |
 | General Manager | Jose Véga |
+| Musical Coordinator | Earl Shendell |
 | Press | Bill Evans, Howard Atlee |
 | Press Representative | Bill Evans, Mark Hunter |
 | Production Stage Manager | Richard Evans |
+| Production Supervisor | Clint Spencer |
 | Stage Manager | D W Koehler |
 | advertising | Ash  LeDonne |
+| assistant to mr. beatty | David Potts |
+| assistant to ms. collins | Jeremy Johnson |
 | casting | Johnson Liff Associates |
 | company manager | Maurice Schaded |
+| dance captain | Wendy Stuart |
 | general manager | Jose Véga |
+| musical coordinator | Earl Shendell |
 | press representative | Bill Evans |
+| production photographer | Martha Swope |
 | production stage manager | Richard Evans |
+| production supervisor | Clint Spencer |
 | stage manager | D W Koehler |
 
 ## Orchestra
@@ -894,7 +934,6 @@ No orchestra credits recorded.
 | Assistant Manager | Bruce Birkenhead |
 | Based on an idea | Murray Horwitz, Richard Maltby Jr. |
 | Conception and Direction | Richard Maltby Jr. |
-| Dance Captain | Wendy Stuart |
 | Featured Songs | Ada Benson, Billy Mayhew, Charlie Johnson, Everett Robbins, Fred E. Ahlert, Fred Fisher, Harry Link, Herman Autry, Jimmy McHugh, Lester A. Santly, Nat "King" Cole, Porter Grainger, Roy Turk |
 | Featured Songs with Additional Lyrics | Murray Horwitz |
 | Featured Songs with Lyrics | Ada Benson, Andy Razaf, Billy Mayhew, Billy Rose, Charlie Johnson, Clarence Williams, Dorothy Fields, Ed Kirkeby, Everett Robbins, Frank Loesser, Fred E. Ahlert, Fred Fisher, George Marion Jr., J C Johnson, Nat "King" Cole, Porter Grainger, Richard Maltby Jr., Roy Turk, Ted Koehler |
@@ -902,18 +941,9 @@ No orchestra credits recorded.
 | Featuring songs (with Waller) | Harry Brooks |
 | Music | Thomas "Fats" Waller |
 | Music Supervision and Arrangements | Luther Henderson |
-| Musical Coordinator | Earl Shendell |
 | Photographer | Martha Swope |
-| Production Supervisor | Clint Spencer |
 | Technical Coordinator | Arthur P Siccardi |
 | assistant manager | Bruce Birkenhead |
-| assistant to mr. beatty | David Potts |
-| assistant to ms. collins | Jeremy Johnson |
-| conceiver | Richard Maltby Jr. |
-| dance captain | Wendy Stuart |
-| musical coordinator | Earl Shendell |
-| production photographer | Martha Swope |
-| production supervisor | Clint Spencer |
 | technical coordinator | Arthur Siccardi |
 
 ## Box Office

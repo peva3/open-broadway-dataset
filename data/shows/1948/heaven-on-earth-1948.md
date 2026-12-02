@@ -502,6 +502,10 @@ people:
       name: "Clay Warnick"
       person_id: "18917"
     - department: "music"
+      role: "music arrangements"
+      name: "Don Walker"
+      person_id: "24133"
+    - department: "music"
       role: "vocal music arranger"
       name: "Hugh Martin"
       person_id: "47705"
@@ -518,11 +522,43 @@ people:
       name: "H Clay Warnick"
       person_id: "42547"
     - department: "music"
+      role: "Music Arrangements"
+      name: "Robert Russell Bennett"
+      person_id: "94763"
+    - department: "music"
+      role: "Music Arrangements"
+      name: "Don Walker"
+      person_id: "24133"
+    - department: "music"
       role: "Vocal Arrangements and Direction"
       name: "Hugh Martin"
       person_id: "47705"
+    - department: "music"
+      role: "Composer"
+      name: "Jay Gorney"
+      person_id: "53280"
+    - department: "music"
+      role: "Lyricist"
+      name: "Barry Trivers"
+      person_id: "8604"
+    - department: "music"
+      role: "Vocal Arrangements and direction by"
+      name: "Hugh Martin"
+      person_id: "47705"
+    - department: "music"
+      role: "Musical Director"
+      name: "Clay Warnick"
+      person_id: "18917"
     - department: "writing"
       role: "Musical Adaptation for Dances"
+      name: "Alan Morand"
+      person_id: "1886"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Barry Trivers"
+      person_id: "8604"
+    - department: "writing"
+      role: "Musical adaptation for dances by"
       name: "Alan Morand"
       person_id: "1886"
     - department: "direction"
@@ -553,6 +589,10 @@ people:
       role: "Costume Design"
       name: "Raoul Pène+Du+Bois"
       person_id: "91409"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "John Murray Anderson"
+      person_id: "58216"
   producers:
     - role: "producer"
       name: "Monte Proser"
@@ -563,7 +603,10 @@ people:
     - role: "Producer"
       name: "Monte Proser"
       person_id: "81743"
-  crew: []
+  crew:
+    - role: "Production Supervisor"
+      name: "Eddie Dowling"
+      person_id: "pbp-eddiedowling"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -616,7 +659,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -744,12 +786,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Musical Director | H Clay Warnick |
+| Composer | Jay Gorney |
+| Lyricist | Barry Trivers |
+| Music Arrangements | Don Walker, Robert Russell Bennett |
+| Musical Director | Clay Warnick, H Clay Warnick |
 | Vocal Arrangements and Direction | Hugh Martin |
+| Vocal Arrangements and direction by | Hugh Martin |
 | bookwriter/lyricist | Barry Trivers |
 | composer | Jay Gorney |
 | dance music arranger | Alan Morand |
 | lyricist (additional) | Norman Zeno |
+| music arrangements | Don Walker |
 | musical director | Clay Warnick |
 | vocal music arranger | Hugh Martin |
 
@@ -768,6 +815,7 @@ No guest appearances recorded.
 | --- | --- |
 | Costume Design | Raoul Pène+Du+Bois |
 | Lighting Design | John Murray Anderson |
+| Lighting Designer | John Murray Anderson |
 | Scenic Design | Raoul Pène+Du+Bois |
 
 ## Producing and Management
@@ -780,7 +828,9 @@ No guest appearances recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Supervisor | Eddie Dowling |
 
 ## Orchestra
 
@@ -794,9 +844,6 @@ No orchestra credits recorded.
 | Book | Barry Trivers |
 | Lyrics | Barry Trivers |
 | Music | Jay Gorney |
-| Music Arrangements | Don Walker, Robert Russell Bennett |
-| Production Supervisor | Eddie Dowling |
-| music arrangements | Don Walker |
 | scenery/costumes | Raoul Pène+Du+Bois |
 
 ## Box Office
@@ -833,7 +880,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
@@ -844,4 +890,5 @@ Flags: `no-understudies`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/heaven-on-earth-2017): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.

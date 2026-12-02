@@ -246,6 +246,9 @@ people:
     - role: "Casting"
       name: "Destiny Lilly"
       person_id: "pbp-destinylilly"
+    - role: "Technical Supervisor"
+      name: "Hudson Theatrical Associates"
+      person_id: "47629"
     - role: "Production Stage Manager"
       name: "Jill Cordle"
       person_id: "55376"
@@ -255,6 +258,9 @@ people:
     - role: "Props Supervisor"
       name: "Kathy FabianPropstar"
       person_id: "62716"
+    - role: "Dialect Coach"
+      name: "Kate Wilson"
+      person_id: "62142"
     - role: "General Manager"
       name: "RCI Theatricals"
       person_id: "90812"
@@ -520,12 +526,14 @@ No music credits recorded.
 | Assistant Stage Manager | John Bantay |
 | Casting | Adam Caldwell, Destiny Lilly, The Telsey Office, William Cantler |
 | Company Manager | Brian Tucker |
+| Dialect Coach | Kate Wilson |
 | Digital Marketing | Situation Interactive |
 | General Manager | RCI Theatricals |
 | General Press Representative | Polk &amp; Co. |
 | Press Representative | Alana Karpoff, Lilly Claar, Matt Polk, Nicolette Carcaldi |
 | Production Stage Manager | Jill Cordle |
 | Props Supervisor | Kathy FabianPropstar |
+| Technical Supervisor | Hudson Theatrical Associates |
 
 ## Orchestra
 
@@ -536,13 +544,11 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Content and Community | Super Awesome Friends |
-| Dialect Coach | Kate Wilson |
 | Memoirist | Larry Sultan |
 | Music Supervision | Janet Billig Rich, Lisa Moberly |
 | Photographer | Larry Sultan |
 | Producing Consultant | Carl Moellenberg |
 | Production Photography | Julieta Cervantes |
-| Technical Supervisor | Hudson Theatrical Associates |
 
 ## Box Office
 

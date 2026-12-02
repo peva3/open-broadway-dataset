@@ -314,6 +314,10 @@ people:
       role: "Music orchestrated by"
       name: "Dick Lieb"
       person_id: "23497"
+    - department: "writing"
+      role: "conceiver"
+      name: "Jack Wrangler"
+      person_id: "50767"
     - department: "direction"
       role: "assistant choreographer"
       name: "Aiko Nakasone"
@@ -504,12 +508,21 @@ people:
     - role: "marketing"
       name: "Inc. Fourfront"
       person_id: "34472"
+    - role: "technical supervisor"
+      name: "Harris Production Services"
+      person_id: "43656"
     - role: "company manager"
       name: "Joka Kops"
       person_id: "58996"
+    - role: "musical coordinator"
+      name: "Mel Rodnon"
+      person_id: "78022"
     - role: "general manager"
       name: "Ralph Roseman"
       person_id: "91170"
+    - role: "production supervisor"
+      name: "Roy Sears"
+      person_id: "96627"
     - role: "advertising"
       name: "Inc. Serino Coyne"
       person_id: "99323"
@@ -519,9 +532,24 @@ people:
     - role: "stage manager"
       name: "Tripp Phillips"
       person_id: "106182"
+    - role: "Musical Coordinator"
+      name: "Mel Rodnon"
+      person_id: "78022"
+    - role: "Synthesizer Programmer"
+      name: "Brett Alan Sommer"
+      person_id: "12774"
+    - role: "Music Preparation Supervisor"
+      name: "Larry H. Abel"
+      person_id: "pbp-larryhabel"
+    - role: "Production Coordinator"
+      name: "Tripp Phillips"
+      person_id: "106182"
     - role: "Stage Manager"
       name: "Tripp Phillips"
       person_id: "106182"
+    - role: "Production Supervisor"
+      name: "Roy Sears"
+      person_id: "96627"
     - role: "Production Stage Manager"
       name: "Diane DiVita"
       person_id: "23367"
@@ -531,9 +559,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Rachel Swenson"
       person_id: "pbp-rachelswenson"
+    - role: "Technical Supervisor"
+      name: "Harris Production Services"
+      person_id: "43656"
     - role: "Casting"
       name: "Hughes / Moss Casting"
       person_id: "pbp-hughesmosscasting"
+    - role: "Dance Captain"
+      name: "Jeffry Denman"
+      person_id: "54374"
+    - role: "Dance Captain"
+      name: "Jody Ripplinger"
+      person_id: "56211"
     - role: "General Manager"
       name: "Ralph Roseman"
       person_id: "91170"
@@ -1042,19 +1079,29 @@ No guest appearances recorded.
 | Assistant Stage Manager | Jack Gianino, Rachel Swenson |
 | Casting | Hughes / Moss Casting |
 | Company Manager | Joka Kops |
+| Dance Captain | Jeffry Denman, Jody Ripplinger |
 | General Manager | Ralph Roseman |
 | General Press Representative | Susan L Schulman |
 | Marketing | FourFront, Inc. |
+| Music Preparation Supervisor | Larry H. Abel |
+| Musical Coordinator | Mel Rodnon |
+| Production Coordinator | Tripp Phillips |
 | Production Stage Manager | Diane DiVita |
+| Production Supervisor | Roy Sears |
 | Stage Manager | Tripp Phillips |
+| Synthesizer Programmer | Brett Alan Sommer |
+| Technical Supervisor | Harris Production Services |
 | advertising | Inc. Serino Coyne |
 | casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Joka Kops |
 | general manager | Ralph Roseman |
 | general press representative | Susan L Schulman |
 | marketing | Inc. Fourfront |
+| musical coordinator | Mel Rodnon |
 | production stage manager | Diane DiVita |
+| production supervisor | Roy Sears |
 | stage manager | Tripp Phillips |
+| technical supervisor | Harris Production Services |
 
 ## Orchestra
 
@@ -1093,27 +1140,16 @@ No guest appearances recorded.
 | Conceived and Mercer Visualization | Jack Wrangler |
 | Conception | Louise Westergaard |
 | Dance Arrangements | Jeanine Tesori |
-| Dance Captain | Jeffry Denman, Jody Ripplinger |
 | Dance Supervisor | Jerome Vivona |
 | Featured Songs | Bernard Hanighen, Billy Strayhorn, David Raksin, Duke Ellington, Harold Arlen, Harry Warren, Henry Mancini, Hoagy Carmichael, James Van+Heusen, Jerome Kern, Johnny Mercer, Matt Malneck, Richard A Whiting, Rube Bloom, Victor Schertzinger, Walter Donaldson, Ziggy Elman |
 | Furs | Ben Kahn Furs |
 | Men's Formal Wear | Brioni |
 | Mercer Song Titles Arrangements | Jeanine Tesori |
-| Music Preparation Supervisor | Larry H. Abel |
-| Musical Coordinator | Mel Rodnon |
 | Originally Staged and Developed | Tennessee Repertory Theatre |
 | Photographer | Carol Rosegg |
-| Production Coordinator | Tripp Phillips |
-| Production Supervisor | Roy Sears |
 | Rehearsal Pianist | David Gursky |
 | Special Musical Arrangements | The John Pizzarelli Trio |
-| Synthesizer Programmer | Brett Alan Sommer |
-| Technical Supervisor | Harris Production Services |
-| conceiver | Jack Wrangler |
-| musical coordinator | Mel Rodnon |
-| production supervisor | Roy Sears |
 | rehearsal pianist | David Gursky |
-| technical supervisor | Harris Production Services |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

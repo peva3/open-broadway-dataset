@@ -615,6 +615,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Matthew Lacey"
       person_id: "76722"
+    - role: "Fight Captain"
+      name: "James Brown III"
+      person_id: "51260"
+    - role: "Dance Captain"
+      name: "James Brown III"
+      person_id: "51260"
+    - role: "Assistant Dance Captain"
+      name: "Afra Hines"
+      person_id: "1255"
+    - role: "Vocal Coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
     - role: "Associate General Manager"
       name: "Steve Dow"
       person_id: "101508"
@@ -639,6 +651,9 @@ people:
     - role: "Advertising & Marketing"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "Assistant Stage Manager"
       name: "Kate Croasdale"
       person_id: "pbp-katecroasdale"
@@ -1232,19 +1247,24 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | SPOTCo, Inc. |
 | Advertising & Marketing | SpotCo |
+| Assistant Dance Captain | Afra Hines |
 | Assistant Stage Manager | Kate Croasdale, Matthew Lacey |
 | Associate Company Manager | Roseanna Sharrow |
 | Associate General Manager | Steve Dow |
 | Company Manager | Shaun Moorman |
+| Dance Captain | James Brown III |
+| Fight Captain | James Brown III |
 | General Manager | Bespoke Theatricals |
 | General Press Representative | The Hartman Group |
 | Marketing | SPOTCo, Inc. |
 | Press Representative | Emily McGill, Juliana Hannett, Michael Hartman |
 | Production Manager | Aurora Productions |
+| Production Photographer | Joan Marcus |
 | Production Stage Manager | Ira Mont |
 | Stage Manager | Julia P Jones |
 | UK Casting | David Grindrod |
 | US Casting | Tara Rubin Casting |
+| Vocal Coach | Deborah Hecht |
 
 ## Orchestra
 
@@ -1272,7 +1292,6 @@ No guest appearances recorded.
 | --- | --- |
 | "Unchained Melody" written by | Alex North, Hy Zaret |
 | Additional Movement Sequences | Liam Steel |
-| Assistant Dance Captain | Afra Hines |
 | Associate Illusionist | Joanie Spina |
 | Bank Assistant | Jennifer Noble |
 | Bank Officer | Alison Luff |
@@ -1280,10 +1299,8 @@ No guest appearances recorded.
 | Book & Lyrics | Bruce Joel Rubin |
 | Carl Bruner | Bryce Pinkham |
 | Clara | Moya Angela |
-| Dance Captain | James Brown III |
 | Detective Beiderman | Jason Babinsky |
 | Ensemble | Afra Hines, Albert Guerzon, Alison Luff, Carly Hughes, Constantine Rousouli, Daniel J Watts, Jason Babinsky, Jennifer Noble, Jennifer Sanchez, Jeremy Davis, Joe Aaron Reid, Josh Franklin, Lance Roberts, Moya Angela, Sharona D'Ornellas, Tyler McGee, Vasthy Mompoint |
-| Fight Captain | James Brown III |
 | General Management | Bespoke Theatricals |
 | Hospital Ghost | Lance Roberts |
 | Illusionist | Paul Kieve |
@@ -1306,10 +1323,8 @@ No guest appearances recorded.
 | Produced by Special Arrangement with | Paramount Pictures Corporation |
 | Produced in Association with | Antonio Marion, Bruce Carnegie-Brown, Fin Gray/Michael Melnick, Fresh Glory Productions, Gilbert Productions, Hauser/Tysoe, Jeffrey B. Hecktman, Land Line Productions, Linda Bewick, Louise Withers, Mayerson/Gould, Michael Coppel, Michael Watt, Richard A. Chaifetz &amp; Jill Chaifetz, Shahar Productions |
 | Production Management | Aurora Productions |
-| Production Photographer | Joan Marcus |
 | Sam Wheat | Richard Fleeshman |
 | Subway Ghost | Tyler McGee |
-| Vocal Coach | Deborah Hecht |
 | Willie Lopez | Michael Balderrama |
 | video technician | Jason Lindahl |
 

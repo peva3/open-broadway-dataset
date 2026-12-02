@@ -221,6 +221,10 @@ people:
       name: "Billy Byers"
       person_id: "11476"
     - department: "music"
+      role: "music arrangements"
+      name: "Ian Fraser"
+      person_id: "47915"
+    - department: "music"
       role: "bookwriter/composer/lyricist"
       name: "Leslie Bricusse"
       person_id: "66657"
@@ -394,6 +398,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | bookwriter/composer/lyricist | Leslie Bricusse |
+| music arrangements | Ian Fraser |
 | musical director | Milton Rosenstock |
 | orchestrator | Billy Byers |
 
@@ -430,7 +435,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| music arrangements | Ian Fraser |
 | scenery/lighting | Neil Peter Jampolis |
 
 ## Box Office

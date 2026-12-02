@@ -732,12 +732,18 @@ people:
     - role: "casting"
       name: "Edward Blum"
       person_id: "27709"
+    - role: "assistant to miss ballard"
+      name: "Florence Klotz"
+      person_id: "34110"
     - role: "general manager"
       name: "Herman Bernstein"
       person_id: "46776"
     - role: "advertising"
       name: "Lawrence Weiner"
       person_id: "65400"
+    - role: "production assistant to miss rosenthal"
+      name: "Marian Kinsella"
+      person_id: "73216"
     - role: "production stage manager"
       name: "Peter Zeisler"
       person_id: "89495"
@@ -747,9 +753,30 @@ people:
     - role: "assistant stage manager"
       name: "Richard Via"
       person_id: "93220"
+    - role: "music contractor"
+      name: "Sol Gusikoff"
+      person_id: "100468"
     - role: "company manager"
       name: "Warren O'Hara"
       person_id: "109539"
+    - role: "assistant to mr. smith"
+      name: "William Pitkin"
+      person_id: "111320"
+    - role: "chorus captain"
+      name: "Zoya Leporska"
+      person_id: "112640"
+    - role: "Captain Georg von Trapp"
+      name: "Theodore Bikel"
+      person_id: "104118"
+    - role: "Music Contractor"
+      name: "Sol Gusikoff"
+      person_id: "100468"
+    - role: "Assistant to Mr. Smith"
+      name: "William Pitkin"
+      person_id: "111320"
+    - role: "Assistant to Miss Ballard"
+      name: "Florence Klotz"
+      person_id: "34110"
     - role: "Production Stage Manager"
       name: "Peter Zeisler"
       person_id: "89495"
@@ -786,10 +813,41 @@ people:
     - role: "Assistant Stage Manager"
       name: "Richard Via"
       person_id: "93220"
+    - role: "Chorus Captain"
+      name: "Zoya Leporska"
+      person_id: "112640"
     - role: "General Manager"
       name: "Marshall Young"
       person_id: "75011"
-  orchestra: []
+  orchestra:
+    - instrument: "Musician"
+      performer: "Martha Wright"
+      person_id: "75188"
+      chair: null
+    - instrument: "Musician"
+      performer: "Nancy Dussault"
+      person_id: "83467"
+      chair: null
+    - instrument: "Musician"
+      performer: "Jeannie Carson"
+      person_id: "54105"
+      chair: null
+    - instrument: "Musician"
+      performer: "Donald Scott"
+      person_id: "pbp-donaldscott"
+      chair: null
+    - instrument: "Musician"
+      performer: "Lois Hunt"
+      person_id: "68337"
+      chair: null
+    - instrument: "Musician"
+      performer: "Elizabeth Howell"
+      person_id: "29612"
+      chair: null
+    - instrument: "Musician"
+      performer: "Lizabeth Pritchett"
+      person_id: "68162"
+      chair: null
   replacements:
     - role: "Replacement Performer"
       name: "Sara Letton"
@@ -1140,7 +1198,6 @@ flags:
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -1384,25 +1441,37 @@ No guest appearances recorded.
 | Advertising | Lawrence Weiner |
 | Assistant Company Manager | Clayton Cootes |
 | Assistant Stage Manager | Richard Via, Steven Meyer, Tom Millott |
+| Assistant to Miss Ballard | Florence Klotz |
+| Assistant to Mr. Smith | William Pitkin |
+| Captain Georg von Trapp | Theodore Bikel |
 | Casting | Edward Blum |
+| Chorus Captain | Zoya Leporska |
 | Company Manager | Warren O'Hara |
 | General Manager | Herman Bernstein, Marshall Young |
+| Music Contractor | Sol Gusikoff |
 | Press Representative | Ben Washer, Frank Goodman |
 | Production Stage Manager | Peter Zeisler |
 | Stage Manager | Randall Brooks |
 | advertising | Lawrence Weiner |
 | assistant company manager | Clayton Cootes |
 | assistant stage manager | Richard Via |
+| assistant to miss ballard | Florence Klotz |
+| assistant to mr. smith | William Pitkin |
 | casting | Edward Blum |
+| chorus captain | Zoya Leporska |
 | company manager | Warren O'Hara |
 | general manager | Herman Bernstein |
+| music contractor | Sol Gusikoff |
 | press representative | Ben Washer |
+| production assistant to miss rosenthal | Marian Kinsella |
 | production stage manager | Peter Zeisler |
 | stage manager | Randall Brooks |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Musician | Donald Scott, Elizabeth Howell, Jeannie Carson, Lizabeth Pritchett, Lois Hunt, Martha Wright, Nancy Dussault |
 
 ## Other Credits
 
@@ -1410,14 +1479,10 @@ No orchestra credits recorded.
 | --- | --- |
 | A Postulant | Sue Yaeger |
 | Admiral von Schreiber | Michael Gorrin |
-| Assistant to Miss Ballard | Florence Klotz |
-| Assistant to Mr. Smith | William Pitkin |
 | Baron Elberfeld | Kirby Smith |
 | Based on "The Trapp Family Singers" by | Maria Augusta Trapp |
 | Book | Howard Lindsay, Russel Crouse |
 | Brigitta von Trapp | Marilyn Rogers |
-| Captain Georg von Trapp | Theodore Bikel |
-| Chorus Captain | Zoya Leporska |
 | Elsa Schraeder | Marion Marlowe |
 | Ensemble | Barbara George, Bernice Saunders, Ceil Delli, Cleo Fry, Connie Sharman, Dorothy Dallas, Gloria Stevens, Joanne Birks, June Card, Kathy Miller, Keith Prentice, Lorna Nash, Lucas Hoving, Luce Ennis, Maria Kova, Mimi Vondra, Nancy Reeves, Patricia Brooks, Patricia Kelly, Shirley Mendonca, Tatiana Troyanos |
 | Franz | John Randolph |
@@ -1434,19 +1499,12 @@ No orchestra credits recorded.
 | Mary Martin's clothes by | Mainbocher |
 | Max Detweiler | Kurt Kasznar |
 | Music | Richard Rodgers |
-| Music Contractor | Sol Gusikoff |
-| Musician | Donald Scott, Elizabeth Howell, Jeannie Carson, Lizabeth Pritchett, Lois Hunt, Martha Wright, Nancy Dussault |
 | Rolf Gruber | Brian Davies |
 | Sister Berthe | Elizabeth Howell |
 | Sister Margaretta | Muriel O'Malley |
 | Sister Sophia | Karen Shepard |
 | The Mother Abbess | Patricia Neway |
 | Ursula | Luce Ennis |
-| assistant to miss ballard | Florence Klotz |
-| assistant to mr. smith | William Pitkin |
-| chorus captain | Zoya Leporska |
-| music contractor | Sol Gusikoff |
-| production assistant to miss rosenthal | Marian Kinsella |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
@@ -1492,7 +1550,6 @@ Max teaches the children how to sing on …
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.

@@ -518,12 +518,21 @@ people:
     - role: "assistant stage manager"
       name: "James Lockhart"
       person_id: "51822"
+    - role: "technical supervisor"
+      name: "Jeremiah Harris"
+      person_id: "54702"
     - role: "casting"
       name: "Johnson Liff Associates"
       person_id: "58990"
+    - role: "music contractor"
+      name: "Mel Rodnon"
+      person_id: "78022"
     - role: "company manager"
       name: "Susan Bell"
       person_id: "102029"
+    - role: "Music Contractor"
+      name: "Mel Rodnon"
+      person_id: "78022"
     - role: "Production Stage Manager"
       name: "Edwin Aldridge"
       person_id: "28422"
@@ -533,6 +542,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "James Lockhart"
       person_id: "51822"
+    - role: "Technical Supervisor"
+      name: "Jeremiah J Harris"
+      person_id: "54704"
     - role: "Casting"
       name: "Johnson Liff Associates"
       person_id: "58990"
@@ -873,16 +885,20 @@ No guest appearances recorded.
 | Company Manager | Susan Bell |
 | General Manager | Frank Scardino |
 | General Press Representative | The Merlin Group, Ltd. |
+| Music Contractor | Mel Rodnon |
 | Production Stage Manager | Ed Aldridge, Edwin Aldridge |
 | Stage Manager | Craig Jacobs |
+| Technical Supervisor | Jeremiah J Harris |
 | advertising | J Walter Thompson |
 | assistant stage manager | James Lockhart |
 | casting | Johnson Liff Associates |
 | company manager | Susan Bell |
 | general manager | Frank Scardino |
 | general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| music contractor | Mel Rodnon |
 | production stage manager | Ed Aldridge |
 | stage manager | Craig Jacobs |
+| technical supervisor | Jeremiah Harris |
 
 ## Orchestra
 
@@ -894,11 +910,7 @@ No orchestra credits recorded.
 | --- | --- |
 | Conception | Carol Lees, Walton Jones |
 | Featured Songs | Bobby Troupe, Garth Montgomery, Len Mackenzie, William Wirges |
-| Music Contractor | Mel Rodnon |
 | Poster Art | Paul dePass |
-| Technical Supervisor | Jeremiah J Harris |
-| music contractor | Mel Rodnon |
-| technical supervisor | Jeremiah Harris |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

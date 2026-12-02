@@ -588,6 +588,9 @@ people:
       name: "Square+1+Theatrics"
       person_id: "100717"
   crew:
+    - role: "Music Preparation"
+      name: "Anixter Rice Music Services"
+      person_id: "pbp-anixterricemusicservices"
     - role: "Casting"
       name: "Telsey + Company"
       person_id: "103384"
@@ -597,6 +600,12 @@ people:
     - role: "Casting"
       name: "Adam Caldwell"
       person_id: "760"
+    - role: "Dance Captain"
+      name: "Demetia Hopkins Greene"
+      person_id: "22911"
+    - role: "Technical Supervisor"
+      name: "Hudson Theatrical Associates"
+      person_id: "47629"
     - role: "Production Stage Manager"
       name: "James Latus"
       person_id: "51788"
@@ -606,6 +615,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Veronica Lee"
       person_id: "pbp-veronicalee"
+    - role: "Vocal Coach"
+      name: "Barbara Maier Gustern"
+      person_id: "pbp-barbaramaiergustern"
     - role: "General Manager"
       name: "RCI Theatricals"
       person_id: "90812"
@@ -1465,13 +1477,17 @@ No guest appearances recorded.
 | Casting | Adam Caldwell, Adam Caldwell, CSA, Telsey + Company, William Cantler, William Cantler CSA |
 | Circle in the Square Theatre General Manager | Cheryl Dennis |
 | Company Manager | Jason Haft |
+| Dance Captain | Demetia Hopkins Greene |
 | General Manager | RCI Theatricals |
 | General Manager, Circle in the Square | Susan Frankel |
 | General Press Representative | DKC/O&amp;M |
 | Interactive Marketing | Situation Interactive |
+| Music Preparation | Anixter Rice Music Services |
 | Press Representative | Alana Karpoff, DKC/O&M, Pete Sanders, Rick Miramontez |
 | Production Stage Manager | James D Latus, James Latus |
 | Stage Manager | Jason Kaiser |
+| Technical Supervisor | Hudson Theatrical Associates |
+| Vocal Coach | Barbara Maier Gustern |
 
 ## Orchestra
 
@@ -1494,17 +1510,13 @@ No guest appearances recorded.
 | Arrangements | Daniel Kluger |
 | Associate Special Effects | Lillis Meeh |
 | Book | Oscar Hammerstein II |
-| Dance Captain | Demetia Hopkins Greene |
 | Lyrics | Oscar Hammerstein II |
 | Music | Richard Rodgers |
 | Music Coordinator | John Miller |
-| Music Preparation | Anixter Rice Music Services |
 | Music Supervision | Daniel Kluger |
 | President of Circle in the Square Theatre and Theatre School | Paul Libin |
 | Production Photography | Little Fang |
 | Special Effects | Jeremy Chernick |
-| Technical Supervisor | Hudson Theatrical Associates |
-| Vocal Coach | Barbara Maier Gustern |
 | original chorepgrapher | Agnes de+Mille |
 
 ## Box Office

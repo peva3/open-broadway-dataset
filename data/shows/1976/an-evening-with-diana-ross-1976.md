@@ -123,6 +123,14 @@ people:
       role: "bookwriter"
       name: "Billy Goldenberg"
       person_id: "11523"
+    - department: "writing"
+      role: "additional material"
+      name: "Bruce Vilanch"
+      person_id: "13256"
+    - department: "writing"
+      role: "Additional material"
+      name: "Bruce Vilanch"
+      person_id: "13256"
     - department: "direction"
       role: "director"
       name: "Joe Layton"
@@ -169,6 +177,12 @@ people:
     - role: "stage manager"
       name: "Michael Coyte"
       person_id: "78550"
+    - role: "sound consultant"
+      name: "Trevor Jordan"
+      person_id: "106141"
+    - role: "Sound Consultant"
+      name: "Trevor Jordan"
+      person_id: "106141"
     - role: "Stage Manager"
       name: "Michael Coyte"
       person_id: "78550"
@@ -361,12 +375,14 @@ No guest appearances recorded.
 | General Manager | Marvin A Krauss, Marvin A. Krauss Associates, Inc. |
 | General Press Representative | Solters & Roskin, Inc., Solters &amp; Roskin, Inc. |
 | Personal Press Representative for Miss Ross | Lee Solters, Sheldon Roskin |
+| Sound Consultant | Trevor Jordan |
 | Stage Manager | Michael Coyte |
 | advertising | Matthew Serino |
 | company manager | David Wyler |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press | Bud Westman |
+| sound consultant | Trevor Jordan |
 | stage manager | Michael Coyte |
 
 ## Orchestra
@@ -377,12 +393,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Additional material | Bruce Vilanch |
 | Presented | Danny O'Donovan, Sagittarius Entertainment |
-| Sound Consultant | Trevor Jordan |
 | Special material | Bill Dyer, Billy Goldenberg |
-| additional material | Bruce Vilanch |
-| sound consultant | Trevor Jordan |
 | special material | Bill Goldenberg |
 | theatre owner / operator | The Messrs Nederlander |
 

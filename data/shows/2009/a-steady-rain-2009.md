@@ -218,6 +218,12 @@ people:
     - role: "Producer"
       name: "Robert Cole"
       person_id: "pbp-robertcole"
+    - role: "Original Presenter"
+      name: "New York Stage and Film Company"
+      person_id: "pbp-newyorkstageandfilmcompany"
+    - role: "Original Presenter"
+      name: "Powerhouse Theater"
+      person_id: "pbp-powerhousetheater"
   crew:
     - role: "production manager"
       name: "Aurora Productions"
@@ -225,9 +231,15 @@ people:
     - role: "general manager"
       name: "Cole Productions LLC"
       person_id: "19272"
+    - role: "dialect coach"
+      name: "Jess Platt"
+      person_id: "55084"
     - role: "casting"
       name: "Jim Carnahan"
       person_id: "55454"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "company manager"
       name: "Lisa M Poyer"
       person_id: "68022"
@@ -255,6 +267,9 @@ people:
     - role: "New York Casting"
       name: "Jim Carnahan"
       person_id: "55454"
+    - role: "Dialect Coach"
+      name: "Jess Platt"
+      person_id: "55084"
     - role: "General Manager"
       name: "Robert Cole Productions, Inc."
       person_id: "pbp-robertcoleproductionsinc"
@@ -505,6 +520,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Original Presenter | New York Stage and Film Company, Powerhouse Theater |
 | Producer | Barbara Broccoli, Cheryl Wiesenfeld, Frank Gero, Frederick Zollo, Jeffrey A. Sine, Michael G. Wilson, Michael Rose Limited, Ray Gaspard, Robert Cole, The Shubert Organization |
 | producer | Frederick Zollo |
 | producer (original) | Powerhouse Theatre |
@@ -517,6 +533,7 @@ No guest appearances recorded.
 | Advertising | SpotCo |
 | Assistant Company Manager | Kyle Christopher |
 | Company Manager | Lisa M Poyer |
+| Dialect Coach | Jess Platt |
 | General Manager | Robert Cole Productions, Inc. |
 | New York Casting | Jim Carnahan |
 | Press Representative | Matt Ross, Michael Hartman, The Hartman Group, Wayne Wolfe |
@@ -526,9 +543,11 @@ No guest appearances recorded.
 | advertising | Inc. Spotco |
 | casting | Jim Carnahan |
 | company manager | Lisa M Poyer |
+| dialect coach | Jess Platt |
 | general manager | Cole Productions LLC |
 | general press representative | The Hartman Group |
 | production manager | Aurora Productions |
+| production photographer | Joan Marcus |
 | production stage manager | Michael J Passaro |
 | stage manager | Pat Sosnow |
 
@@ -543,13 +562,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Dialect Coach | Jess Platt |
 | Original Music | Mark Bennett |
-| Original Presenter | New York Stage and Film Company, Powerhouse Theater |
 | Originating Theatre | Chicago Dramatists |
 | Photographer | Joan Marcus |
-| dialect coach | Jess Platt |
-| production photographer | Joan Marcus |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

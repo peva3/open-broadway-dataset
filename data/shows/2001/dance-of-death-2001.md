@@ -294,13 +294,22 @@ people:
     - role: "casting"
       name: "Ilene Starger"
       person_id: "48133"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "company manager"
       name: "Lane Marsh"
       person_id: "64572"
+    - role: "technical supervisor"
+      name: "O'Donovan  Bradford"
+      person_id: "85592"
     - role: "general manager"
       name: "Stuart Thompson"
       person_id: "101874"
     - role: "Production Manager"
+      name: "O'Donovan &amp; Bradford"
+      person_id: "pbp-odonovanampbradford"
+    - role: "Technical Supervisor"
       name: "O'Donovan &amp; Bradford"
       person_id: "pbp-odonovanampbradford"
     - role: "Production Stage Manager"
@@ -331,6 +340,9 @@ people:
       name: "Bill Coyle"
       person_id: "ibdbp-billcoyle"
     - role: "Marketing"
+      name: "The Nancy Richards Group"
+      person_id: "pbp-thenancyrichardsgroup"
+    - role: "Promotions"
       name: "The Nancy Richards Group"
       person_id: "pbp-thenancyrichardsgroup"
     - role: "Advertising"
@@ -665,14 +677,18 @@ No guest appearances recorded.
 | Press Representative | Bill Coyle, John Barlow, Michael Hartman |
 | Production Manager | O'Donovan &amp; Bradford |
 | Production Stage Manager | Arthur Gaffin |
+| Promotions | The Nancy Richards Group |
 | Stage Manager | David Sugarman |
+| Technical Supervisor | O'Donovan &amp; Bradford |
 | casting | Ilene Starger |
 | company manager | Lane Marsh |
 | general manager | Stuart Thompson |
 | marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press representative | Barlow Hartman Public Relations |
+| production photographer | Joan Marcus |
 | production stage manager | Arthur Gaffin |
 | stage manager | David Sugarman |
+| technical supervisor | O'Donovan  Bradford |
 
 ## Orchestra
 
@@ -688,11 +704,7 @@ No guest appearances recorded.
 | Kundalini Yoga Instructor | Sat Jivan Kaur Khalsa |
 | Original Music | Dan Moses Schreier |
 | Photographer | Joan Marcus |
-| Promotions | The Nancy Richards Group |
 | Special Effects | Chic Silber |
-| Technical Supervisor | O'Donovan &amp; Bradford |
-| production photographer | Joan Marcus |
-| technical supervisor | O'Donovan  Bradford |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

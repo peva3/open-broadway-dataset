@@ -237,8 +237,28 @@ people:
       role: "Orchestration"
       name: "Charles L Cooke"
       person_id: "16590"
+    - department: "music"
+      role: "Composer"
+      name: "Joe Jordan"
+      person_id: "56356"
+    - department: "music"
+      role: "Lyricist"
+      name: "Millard Thomas"
+      person_id: "79958"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Joe Jordan"
+      person_id: "56356"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Charles L Cooke"
+      person_id: "16590"
     - department: "writing"
       role: "bookwriter"
+      name: "Carl Rickman"
+      person_id: "14366"
+    - department: "writing"
+      role: "Book Writer"
       name: "Carl Rickman"
       person_id: "14366"
     - department: "direction"
@@ -261,6 +281,10 @@ people:
       role: "Musical Staging"
       name: "Charles Davis"
       person_id: "16154"
+    - department: "direction"
+      role: "Director"
+      name: "Ralph Rose"
+      person_id: "91169"
     - department: "design"
       role: "scenic designer"
       name: "Edward Sundquist"
@@ -285,6 +309,22 @@ people:
       role: "Costume Design"
       name: "Brooks"
       person_id: "82660"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Theodore Kahn"
+      person_id: "104153"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Edward Sundquist"
+      person_id: "28322"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Brooks"
+      person_id: "82660"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ida Bell"
+      person_id: "47985"
   producers:
     - role: "producer"
       name: "Padrae Inc"
@@ -433,8 +473,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Joe Jordan |
+| Lyricist | Millard Thomas |
 | Musical Director | Charles L Cooke |
 | Orchestration | Charles L Cooke, Joe Jordan |
+| Orchestrator | Charles L Cooke, Joe Jordan |
 | composer | Joe Jordan |
 | lyricist | Millard Thomas |
 | musical director | Charles L Cooke |
@@ -444,6 +487,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Ralph Rose |
 | Musical Staging | Addison Carey, Charles Davis |
 | Staging | Ralph Rose |
 | choreographer (musical staging) | Charles Davis |
@@ -454,7 +498,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Brooks, Ida Bell |
+| Costume Designer | Brooks, Ida Bell |
 | Scenic Design | Edward Sundquist, Theodore Kahn |
+| Scenic Designer | Edward Sundquist, Theodore Kahn |
 | costume designer | Ida Bell |
 | scenic designer | Edward Sundquist |
 
@@ -516,3 +562,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Brown Buddies](https://en.wikipedia.org/wiki/Brown_Buddies) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/brown-buddies-11159): opening-night credits, orchestra and understudies.

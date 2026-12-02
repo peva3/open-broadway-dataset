@@ -617,6 +617,10 @@ people:
       name: "Phil Lang"
       person_id: "89592"
     - department: "music"
+      role: "music arrangements"
+      name: "\"ii\" Phil Lang"
+      person_id: "89593"
+    - department: "music"
       role: "conductor"
       name: "Robert Kreis"
       person_id: "94359"
@@ -632,6 +636,14 @@ people:
       role: "Conductor"
       name: "Robert Kreis"
       person_id: "94359"
+    - department: "music"
+      role: "Music Arrangements"
+      name: "Robert Russell Bennett"
+      person_id: "94763"
+    - department: "music"
+      role: "Music Arrangements"
+      name: "Philip J Lang"
+      person_id: "89751"
     - department: "music"
       role: "Lyricist"
       name: "Alan Jay Lerner"
@@ -769,6 +781,9 @@ people:
     - role: "general manager"
       name: "Arthur Anagnostou"
       person_id: "6820"
+    - role: "technical supervisor"
+      name: "Arthur Siccardi"
+      person_id: "7303"
     - role: "casting"
       name: "Barry Moss"
       person_id: "8577"
@@ -781,6 +796,9 @@ people:
     - role: "advertising"
       name: "Lawrence Weiner And Associates"
       person_id: "65401"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
     - role: "company manager"
       name: "Martin Cohen"
       person_id: "75233"
@@ -805,6 +823,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "Scott Harris"
       person_id: "98989"
+    - role: "Dance Captain"
+      name: "Scott Harris"
+      person_id: "98989"
+    - role: "Technical Supervisor"
+      name: "Arthur P Siccardi"
+      person_id: "7224"
     - role: "Casting"
       name: "Julie Hughes"
       person_id: "61193"
@@ -1044,10 +1068,12 @@ No guest appearances recorded.
 | Composer | Frederick Loewe |
 | Conductor | Robert Kreis |
 | Lyricist | Alan Jay Lerner |
+| Music Arrangements | Philip J Lang, Robert Russell Bennett |
 | Musical Director | Franz Allers |
 | composer | Frederick Loewe |
 | conductor | Robert Kreis |
 | lyricist | Alan Jay Lerner |
+| music arrangements | "ii" Phil Lang |
 | music arranger | Phil Lang |
 | musical director | Theodore Saidenberg |
 
@@ -1103,10 +1129,12 @@ No guest appearances recorded.
 | Assistant Stage Manager | Paul Schneeberger, Scott Harris |
 | Casting | Barry Moss, Julie Hughes |
 | Company Manager | Martin Cohen |
+| Dance Captain | Scott Harris |
 | General Manager | Arthur Anagnostou |
 | General Press Representative | Seymour Krawitz |
 | Press Representative | Patricia Krawitz, Patricia McLean Krawitz |
 | Stage Manager | Jack Welles, William Weaver |
+| Technical Supervisor | Arthur P Siccardi |
 | advertising | Lawrence Weiner And Associates |
 | assistant company manager | Kathryn Frawley |
 | assistant stage manager | Paul Schneeberger |
@@ -1115,7 +1143,9 @@ No guest appearances recorded.
 | general manager | Arthur Anagnostou |
 | general press representative | Seymour Krawitz |
 | press representative | Patricia McLean Krawitz |
+| production photographer | Martha Swope |
 | stage manager | Jack Welles |
+| technical supervisor | Arthur Siccardi |
 
 ## Orchestra
 
@@ -1127,16 +1157,10 @@ No orchestra credits recorded.
 | --- | --- |
 | Based on the play <i>Pygmalion</i> by | George Bernard Shaw |
 | Book | Alan Jay Lerner |
-| Dance Captain | Scott Harris |
 | Lyrics | Alan Jay Lerner |
 | Music | Frederick Loewe |
-| Music Arrangements | Philip J Lang, Robert Russell Bennett |
 | Original New York Production Staged | Moss Hart |
 | Photographer | Martha Swope |
-| Technical Supervisor | Arthur P Siccardi |
-| music arrangements | "ii" Phil Lang |
-| production photographer | Martha Swope |
-| technical supervisor | Arthur Siccardi |
 | theatre owner / operator | The Nederlander Organization |
 
 ## Box Office

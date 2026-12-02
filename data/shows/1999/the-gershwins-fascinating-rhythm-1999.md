@@ -160,6 +160,10 @@ people:
       name: "Ira Gershwin"
       person_id: "48353"
     - department: "music"
+      role: "music arrangements (additional)"
+      name: "Joseph Church"
+      person_id: "59488"
+    - department: "music"
       role: "orchestrator"
       name: "Larry Hochman"
       person_id: "64720"
@@ -183,6 +187,10 @@ people:
       role: "Associate Conductor"
       name: "Paul Hostetter"
       person_id: "87703"
+    - department: "music"
+      role: "Music Arrangements"
+      name: "Mel Marvin"
+      person_id: "78018"
     - department: "music"
       role: "Vocal Arrangements"
       name: "Mel Marvin"
@@ -267,6 +275,18 @@ people:
       role: "source material"
       name: "Deena Rosenberg"
       person_id: "22789"
+    - department: "writing"
+      role: "conceiver"
+      name: "Mel Marvin"
+      person_id: "78018"
+    - department: "writing"
+      role: "Co-Conceiver"
+      name: "Mark Lamos"
+      person_id: "74697"
+    - department: "writing"
+      role: "Co-Conceiver"
+      name: "Mel Marvin"
+      person_id: "78018"
     - department: "writing"
       role: "Source Material"
       name: "Deena Rosenberg"
@@ -435,6 +455,12 @@ people:
     - role: "general manager"
       name: "Carl Pasbjerg"
       person_id: "14356"
+    - role: "production supervisor"
+      name: "Fred Gallo Jr."
+      person_id: "36409"
+    - role: "musical coordinator"
+      name: "Michael Keller"
+      person_id: "78841"
     - role: "stage manager"
       name: "Ruth E Rinklin"
       person_id: "97133"
@@ -444,6 +470,18 @@ people:
     - role: "assistant stage manager"
       name: "Tracy Burns"
       person_id: "106064"
+    - role: "Musical Coordinator"
+      name: "Michael Keller"
+      person_id: "78841"
+    - role: "Music Preparation"
+      name: "Holly Carroll"
+      person_id: "pbp-hollycarroll"
+    - role: "Production Supervisor"
+      name: "Fred Gallo Jr."
+      person_id: "36409"
+    - role: "Technical Supervisor"
+      name: "Fred Gallo Jr."
+      person_id: "36409"
     - role: "Production Stage Manager"
       name: "Alan Hall"
       person_id: "1834"
@@ -456,6 +494,9 @@ people:
     - role: "Casting"
       name: "Bernard Telsey"
       person_id: "9697"
+    - role: "Dance Captain"
+      name: "Brian J Marcum"
+      person_id: "12879"
     - role: "General Manager"
       name: "Niko Companies, Ltd."
       person_id: "pbp-nikocompaniesltd"
@@ -745,6 +786,7 @@ No guest appearances recorded.
 | Composer | George Gershwin |
 | Conductor | Cynthia Kortman, Cynthia Kortman Westphal |
 | Lyricist | Ira Gershwin |
+| Music Arrangements | Mel Marvin |
 | Music orchestrated by | Larry Hochman |
 | Musical Director | Cynthia Kortman, Cynthia Kortman Westphal |
 | Musical Supervisor | Cynthia Kortman, Cynthia Kortman Westphal |
@@ -753,6 +795,7 @@ No guest appearances recorded.
 | composer | George Gershwin |
 | composer/lyricist | Ira Gershwin |
 | lyricist | Ira Gershwin |
+| music arrangements (additional) | Joseph Church |
 | musical director | Cynthia Kortman |
 | musical/vocal arrangements | Mel Marvin |
 | orchestrator | Larry Hochman |
@@ -811,19 +854,26 @@ No guest appearances recorded.
 | Assistant Stage Manager | Tracy Burns |
 | Casting | Bernard Telsey, Bernard Telsey Casting, Inc. |
 | Company Manager | James Lawson |
+| Dance Captain | Brian J Marcum |
 | General Manager | Carl Pasbjerg, Niko Associates, Inc. (Manny Kladitis, Founder and President), Niko Companies, Ltd. |
 | General Press Representative | Aperture Public Relations |
 | Marketing | The Karpel Group |
+| Music Preparation | Holly Carroll |
+| Musical Coordinator | Michael Keller |
 | Press Representative | Adrian Bryan Brown, Amy Jacobs, Boneau  Bryan Brown, Chris Boneau, Erin Dunn, Matt Polk |
 | Production Stage Manager | Alan Hall |
+| Production Supervisor | Fred Gallo Jr. |
 | Stage Manager | Ruth E Rinklin |
+| Technical Supervisor | Fred Gallo Jr. |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Tracy Burns |
 | casting | Inc. Bernard Telsey Casting |
 | general manager | Carl Pasbjerg |
 | marketing | The Karpel Group |
+| musical coordinator | Michael Keller |
 | press representative | Boneau  Bryan Brown |
 | production stage manager | Alan Hall |
+| production supervisor | Fred Gallo Jr. |
 | stage manager | Ruth E Rinklin |
 
 ## Orchestra
@@ -854,24 +904,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Additional Arrangements | Joseph Church, Paul J. Ascenzo |
-| Co-Conceiver | Mark Lamos, Mel Marvin |
-| Dance Captain | Brian J Marcum |
 | Lyrics | Ira Gershwin |
 | Music | George Gershwin |
-| Music Arrangements | Mel Marvin |
-| Music Preparation | Holly Carroll |
-| Musical Coordinator | Michael Keller |
 | Original Production | Hartford Stage |
-| Production Supervisor | Fred Gallo Jr. |
 | Reed 1 | Dennis Anderson |
 | Reed 2 | Edward Salkin |
 | Reed 3 | Frank Santagata |
 | Subsequent Development Production | Arizona Theatre Company |
-| Technical Supervisor | Fred Gallo Jr. |
-| conceiver | Mel Marvin |
-| music arrangements (additional) | Joseph Church |
-| musical coordinator | Michael Keller |
-| production supervisor | Fred Gallo Jr. |
 | reed 1 | Dennis Anderson |
 | reed 2 | Edward Salkin |
 | reed 3 | Frank Santagata |

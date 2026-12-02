@@ -71,6 +71,10 @@ people:
       name: "Joseph Lamb"
       person_id: "59745"
     - department: "music"
+      role: "Music Arrangement"
+      name: "David E Bourne"
+      person_id: "21687"
+    - department: "music"
       role: "Composer"
       name: "Franz Joseph Haydn"
       person_id: "ibdbp-franzjosephhaydn"
@@ -224,6 +228,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Composer | Franz Joseph Haydn, Joseph Lamb |
+| Music Arrangement | David E Bourne |
 | composer | Joseph Lamb |
 | music arranger | David E Bourne |
 
@@ -264,7 +269,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Music | Joseph Haydn, Joseph Lamb |
-| Music Arrangement | David E Bourne |
 
 ## Box Office
 

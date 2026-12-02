@@ -212,12 +212,21 @@ people:
     - role: "press representative"
       name: "Richard Gersh"
       person_id: "92759"
+    - role: "production coordinator"
+      name: "Robert Kernen"
+      person_id: "94344"
     - role: "production stage manager"
       name: "Thom Schilling"
       person_id: "104313"
     - role: "stage manager"
       name: "Todd Gajdusek"
       person_id: "105224"
+    - role: "Production Supervisor"
+      name: "Fred Allen"
+      person_id: "36285"
+    - role: "Production Coordinator"
+      name: "Robert Kernen"
+      person_id: "94344"
     - role: "Production Stage Manager"
       name: "Thom Schilling"
       person_id: "104313"
@@ -389,10 +398,13 @@ No guest appearances recorded.
 | --- | --- |
 | General Manager | Elizabeth I McCann, Roy Gabay |
 | Press Representative | Richard Gersh |
+| Production Coordinator | Robert Kernen |
 | Production Stage Manager | Thom Schilling |
+| Production Supervisor | Fred Allen |
 | Stage Manager | Todd Gajdusek |
 | general manager | Elizabeth I McCann |
 | press representative | Richard Gersh |
+| production coordinator | Robert Kernen |
 | production stage manager | Thom Schilling |
 | stage manager | Todd Gajdusek |
 
@@ -409,10 +421,7 @@ No orchestra credits recorded.
 | Conducted | Stormy Sacks |
 | Lyrics | Rob Battan |
 | Music | Stormy Sacks |
-| Production Coordinator | Robert Kernen |
-| Production Supervisor | Fred Allen |
 | Puppet Characters & Costumes Created | Pat Brymer |
-| production coordinator | Robert Kernen |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

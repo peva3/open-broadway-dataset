@@ -311,9 +311,15 @@ people:
       name: "Noel Gilmore"
       person_id: "85094"
   crew:
+    - role: "production associate"
+      name: "Dona D Vaughn"
+      person_id: "24146"
     - role: "production stage manager"
       name: "Frederic de Wilde"
       person_id: "36846"
+    - role: "production photographer"
+      name: "Frederick Ohringer"
+      person_id: "37007"
     - role: "stage manager"
       name: "Harry Young"
       person_id: "44530"
@@ -338,6 +344,9 @@ people:
     - role: "assistant stage manager"
       name: "Timothy Farmer"
       person_id: "105053"
+    - role: "Production Associate"
+      name: "Dona D Vaughn"
+      person_id: "24146"
     - role: "Production Stage Manager"
       name: "Frederic de Wilde"
       person_id: "36846"
@@ -374,7 +383,23 @@ people:
     - role: "General Press Representative"
       name: "John Springer Associates"
       person_id: "58589"
-  orchestra: []
+  orchestra:
+    - instrument: "musician"
+      performer: "Stanley Wietrzychowski"
+      person_id: "100979"
+      chair: null
+    - instrument: "Musician"
+      performer: "Stanley Wietrzychowski"
+      person_id: "100979"
+      chair: null
+    - instrument: "Musician"
+      performer: "Alfonso Schiapano"
+      person_id: "pbp-alfonsoschiapano"
+      chair: null
+    - instrument: "Musician"
+      performer: "Brian Koonin"
+      person_id: "12891"
+      chair: null
   replacements: []
   guest_appearances: []
 box_office:
@@ -412,7 +437,6 @@ recordings: []
 flags:
   - "no-box-office"
 gaps:
-  - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -559,6 +583,7 @@ No guest appearances recorded.
 | General Press Representative | John Springer Associates |
 | Press | John Springer |
 | Press Representative | Louis Sica |
+| Production Associate | Dona D Vaughn |
 | Production Stage Manager | Frederic de Wilde, Frederick A. De Wilde |
 | Stage Manager | Harry Young |
 | advertising | Matthew Serino |
@@ -568,12 +593,17 @@ No guest appearances recorded.
 | general manager | Max Allentuck |
 | general press representative | John Springer Associates |
 | press representative | Louis Sica |
+| production associate | Dona D Vaughn |
+| production photographer | Frederick Ohringer |
 | production stage manager | Frederic de Wilde |
 | stage manager | Harry Young |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Musician | Alfonso Schiapano, Brian Koonin, Stanley Wietrzychowski |
+| musician | Stanley Wietrzychowski |
 
 ## Other Credits
 
@@ -582,14 +612,9 @@ No orchestra credits recorded.
 | Based On THe 1902 Short Story "Msyl" ("Thought") | Leonid Andreyev |
 | Graphic Design | Gilbert Lesser |
 | Literary Advisor | Micky Levy |
-| Musician | Alfonso Schiapano, Brian Koonin, Stanley Wietrzychowski |
 | Photographer | Frederic Ohringer |
 | Produced in Association with | Don Mark Enterprises |
-| Production Associate | Dona D Vaughn |
 | Translated from Kohout's Czech play and the German version of G. and A. Baumrucker | Herbert Berghof, Laurence Luckinbill |
-| musician | Stanley Wietrzychowski |
-| production associate | Dona D Vaughn |
-| production photographer | Frederick Ohringer |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
@@ -610,7 +635,6 @@ The show follows a famous actor under treatment in a mental institution who wond
 
 ## Data Gaps
 
-- No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.

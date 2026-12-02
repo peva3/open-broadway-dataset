@@ -319,6 +319,9 @@ people:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "production photographer"
+      name: "Bert Andrews"
+      person_id: "9814"
     - role: "press representative"
       name: "Jeffrey Richards Associates"
       person_id: "54339"
@@ -367,7 +370,11 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne & Nappi"
       person_id: "ibdbp-serinocoynenappi"
-  orchestra: []
+  orchestra:
+    - instrument: "Musician"
+      performer: "Angela Bassett"
+      person_id: "4939"
+      chair: null
   replacements: []
   guest_appearances: []
 box_office:
@@ -510,7 +517,6 @@ recordings: []
 flags:
   - "no-box-office"
 gaps:
-  - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -665,12 +671,15 @@ No guest appearances recorded.
 | casting | Meg Simon |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press representative | Jeffrey Richards Associates |
+| production photographer | Bert Andrews |
 | production stage manager | Mortimer Halpern |
 | stage manager | K White |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Musician | Angela Bassett |
 
 ## Other Credits
 
@@ -681,10 +690,8 @@ No orchestra credits recorded.
 | Featuring "Hear Me Talking to You" written | Louis Armstrong |
 | Featuring "Ma Rainey's Black Bottom" and "See See Rider" written by | Ma Rainey |
 | Featuring "Trust No Man" written by | Lillian Hardeway Henderson |
-| Musician | Angela Bassett |
 | Photographer | Bert Andrews |
 | associate to the production | Georgianne Walken |
-| production photographer | Bert Andrews |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
@@ -718,7 +725,6 @@ By the time Ma Rainey arrives with entourage in tow, recording has fallen badly 
 
 ## Data Gaps
 
-- No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.

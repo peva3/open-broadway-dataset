@@ -590,6 +590,10 @@ people:
       name: "Doug Besterman"
       person_id: "25574"
     - department: "music"
+      role: "Music Arrangements"
+      name: "David Chase"
+      person_id: "21615"
+    - department: "music"
       role: "Composer"
       name: "Frank Loesser"
       person_id: "35685"
@@ -922,6 +926,12 @@ people:
       name: "Stageventures 2010 Limited Partnership"
       person_id: "100778"
   crew:
+    - role: "Music Preparation"
+      name: "Anixter Rice Music Services"
+      person_id: "pbp-anixterricemusicservices"
+    - role: "Dance Captain"
+      name: "Sarah O’Gleby"
+      person_id: "98781"
     - role: "Production Manager"
       name: "Juniper Street Productions"
       person_id: "61541"
@@ -937,6 +947,9 @@ people:
     - role: "Casting"
       name: "The TRC Company"
       person_id: "pbp-thetrccompany"
+    - role: "Assistant Dance Captain"
+      name: "Matt Wall"
+      person_id: "76639"
     - role: "General Manager"
       name: "Alan Wasser"
       person_id: "1953"
@@ -991,6 +1004,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "Jeff Siebert"
       person_id: "54224"
+    - role: "Assistant Dance Captain"
+      name: "Charlie Williams"
+      person_id: "17246"
+    - role: "Assistant Dance Captain"
+      name: "J Austin Eyer"
+      person_id: "49265"
     - role: "Associate Company Manager"
       name: "Cathy Kwon"
       person_id: "15521"
@@ -2104,6 +2123,7 @@ No guest appearances recorded.
 | Composer | Frank Loesser |
 | Conductor | David Chase, Matthew Antonio Perri |
 | Lyricist | Frank Loesser |
+| Music Arrangements | David Chase |
 | Music Director | David Chase |
 | Music orchestrated by | Doug Besterman |
 | Musical Director | David Chase |
@@ -2176,13 +2196,16 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Serino Coyne |
 | Assistant Company Manager | Cathy Kwon, Katrina Elliott |
+| Assistant Dance Captain | Charlie Williams, J Austin Eyer, Matt Wall |
 | Assistant Stage Manager | Jeff Siebert, Jim Athens, Shannon Hammons |
 | Associate Company Manager | Cathy Kwon |
 | Casting | Tara Rubin Casting, The TRC Company |
 | Company Manager | Penelope Daulton, Penny Daulton |
+| Dance Captain | Sarah O’Gleby |
 | General Manager | Alan Wasser, Allan Williams, Mark D Shacket, Mark Shacket |
 | General Press Representative | The Hartman Group |
 | Marketing | Anne Rippey, Type A Marketing |
+| Music Preparation | Anixter Rice Music Services |
 | Press Representative | Matt Ross, Michael Hartman, Nicole Capatasto, Wayne Wolfe |
 | Production Manager | Juniper Street Productions |
 | Production Stage Manager | Kristen Harris, Michael J Passaro |
@@ -2213,14 +2236,10 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Aerial Design | Sonja Rzepski |
-| Assistant Dance Captain | Charlie Williams, J Austin Eyer, Matt Wall |
 | Book | Abe Burrows, Jack Weinstock, Willie Gilbert |
-| Dance Captain | Sarah O’Gleby |
 | Lyrics | Frank Loesser |
 | Music | Frank Loesser |
-| Music Arrangements | David Chase |
 | Music Coordinator | Howard Joines |
-| Music Preparation | Anixter Rice Music Services |
 | Original Author | Shepherd Mead |
 | Photographer | Ari Mintz |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

@@ -147,6 +147,10 @@ people:
       role: "Conductor"
       name: "Alexander Haas"
       person_id: "2634"
+    - department: "music"
+      role: "Music Arrangement"
+      name: "Alexander Haas"
+      person_id: "2634"
     - department: "writing"
       role: "playwright"
       name: "Norman Krasna"
@@ -189,6 +193,9 @@ people:
     - role: "general manager"
       name: "Al Goldin"
       person_id: "1585"
+    - role: "costume supervisor"
+      name: "Bianca Stroock"
+      person_id: "10996"
     - role: "advertising"
       name: "Lawrence Weiner"
       person_id: "65400"
@@ -201,6 +208,9 @@ people:
     - role: "assistant stage manager"
       name: "Sterling Mace"
       person_id: "101455"
+    - role: "Costume Supervisor"
+      name: "Bianca Stroock"
+      person_id: "10996"
     - role: "Stage Manager"
       name: "Paul Roberts"
       person_id: "87946"
@@ -346,6 +356,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Conductor | Alexander Haas |
+| Music Arrangement | Alexander Haas |
 | music arranger | Alexander Haas |
 
 ## Direction and Choreography
@@ -376,11 +387,13 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Lawrence Weiner |
 | Assistant Stage Manager | Sterling Mace |
+| Costume Supervisor | Bianca Stroock |
 | General Manager | Al Goldin |
 | Press Representative | Mary Ward, Michel Mok |
 | Stage Manager | Paul Roberts |
 | advertising | Lawrence Weiner |
 | assistant stage manager | Sterling Mace |
+| costume supervisor | Bianca Stroock |
 | general manager | Al Goldin |
 | press representative | Mary Ward |
 | stage manager | Paul Roberts |
@@ -393,9 +406,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Costume Supervisor | Bianca Stroock |
-| Music Arrangement | Alexander Haas |
-| costume supervisor | Bianca Stroock |
 | theatre owner / operator | Gilbert Miller |
 
 ## Box Office

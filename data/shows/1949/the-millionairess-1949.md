@@ -141,6 +141,9 @@ people:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Presenter"
+      name: "Dramatic Workshop of the New School at the President Theatre"
+      person_id: "pbp-dramaticworkshopofthenewschoolatthepresidenttheatre"
     - role: "Producer"
       name: "Dramatic Workshop of The New School"
       person_id: "ibdbp-dramaticworkshopofthenewschool"
@@ -293,6 +296,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Presenter | Dramatic Workshop of the New School at the President Theatre |
 | Producer | Dramatic Workshop of The New School |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -309,9 +313,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Presenter | Dramatic Workshop of the New School at the President Theatre |
+No other credits credits recorded.
 
 ## Box Office
 

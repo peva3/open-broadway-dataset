@@ -807,6 +807,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ensemble"
+      performer: "Nora Puntin"
+      person_id: "85212"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -819,10 +826,30 @@ people:
       role: "Musical Director"
       name: "Max Steiner"
       person_id: "77421"
+    - department: "music"
+      role: "Composer"
+      name: "J Fred Coots"
+      person_id: "49434"
+    - department: "music"
+      role: "Lyricist"
+      name: "Arthur Swanstrom"
+      person_id: "7336"
+    - department: "music"
+      role: "Lyricist"
+      name: "Benny Davis"
+      person_id: "9495"
     - department: "writing"
       role: "bookwriter"
       name: "Fred Thompson"
       person_id: "36666"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Fred Thompson"
+      person_id: "36666"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Jack Donahue"
+      person_id: "50199"
     - department: "direction"
       role: "choreographer"
       name: "Albertina Rasch"
@@ -839,6 +866,10 @@ people:
       role: "Choreographer"
       name: "Albertina Rasch"
       person_id: "2325"
+    - department: "direction"
+      role: "Director"
+      name: "Bobby Connolly"
+      person_id: "12262"
     - department: "design"
       role: "costume designer"
       name: "Charles LeMaire"
@@ -855,6 +886,14 @@ people:
       role: "Costume Design"
       name: "Charles LeMaire"
       person_id: "16631"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Joseph Urban"
+      person_id: "60074"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Charles LeMaire"
+      person_id: "16631"
   producers:
     - role: "producer"
       name: "Connolly  Swanstrom"
@@ -862,6 +901,9 @@ people:
     - role: "Producer"
       name: "Connolly &amp; Swanstrom"
       person_id: "pbp-connollyampswanstrom"
+    - role: "Producer"
+      name: "Connolly  Swanstrom"
+      person_id: "19482"
   crew: []
   orchestra: []
   replacements: []
@@ -1039,6 +1081,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Muriel Hoey |
 | Ensemble | Nora Kildare |
 | Ensemble | Nora Pontin |
+| Ensemble | Nora Puntin |
 | Ensemble | Paul Bristbois |
 | Ensemble | Preston Lewis |
 | Ensemble | Ray Prescott |
@@ -1085,6 +1128,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | J Fred Coots |
+| Lyricist | Arthur Swanstrom, Benny Davis |
 | Musical Director | Max Steiner |
 | musical director | Max Steiner |
 
@@ -1093,6 +1138,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | Albertina Rasch |
+| Director | Bobby Connolly |
 | Staging | Bobby Connelly |
 | choreographer | Albertina Rasch |
 | director (staging) | Bobby Connelly |
@@ -1102,7 +1148,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Charles LeMaire |
+| Costume Designer | Charles LeMaire |
 | Scenic Design | Joseph Urban |
+| Scenic Designer | Joseph Urban |
 | costume designer | Charles LeMaire |
 | scenic designer | Joseph Urban |
 
@@ -1110,7 +1158,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Connolly &amp; Swanstrom |
+| Producer | Connolly  Swanstrom, Connolly &amp; Swanstrom |
 | producer | Connolly  Swanstrom |
 
 ## Stage Crew
@@ -1163,3 +1211,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Sons O' Guns](https://en.wikipedia.org/wiki/Sons_O%27_Guns) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/sons-o-guns-10993): opening-night credits, orchestra and understudies.

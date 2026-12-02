@@ -371,6 +371,9 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "General Manager"
       name: "Florie Seery"
       person_id: "34349"
@@ -818,6 +821,7 @@ No music credits recorded.
 | Press Associate | Christine Olver |
 | Press Representative | Aaron Meier, Boneau  Bryan Brown, Chris Boneau, Christine Olver, Emily Meagher |
 | Production Manager | Joshua Helman |
+| Production Photographer | Joan Marcus |
 | Production Stage Manager | Barclay Stiff |
 | Stage Manager | Kelly Beaulieu |
 | production stage manager | Barclay Stiff |
@@ -829,9 +833,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Production Photographer | Joan Marcus |
+No other credits credits recorded.
 
 ## Box Office
 

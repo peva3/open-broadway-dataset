@@ -199,12 +199,33 @@ people:
       name: "Lee Strasberg"
       person_id: "65741"
   crew:
+    - role: "production supervisor"
+      name: "Forrest C Haring"
+      person_id: "34433"
     - role: "stage manager"
       name: "John E Sola"
       person_id: "57357"
+    - role: "assistant to mr. wiman"
+      name: "Lina Abarbanell"
+      person_id: "67695"
+    - role: "assistant to mr. aronson"
+      name: "Lisa Jalowetz"
+      person_id: "68001"
+    - role: "assistant to mr. odets"
+      name: "Peter Kass"
+      person_id: "89262"
     - role: "press representative"
       name: "Tom Weatherly"
       person_id: "105669"
+    - role: "Assistant to Mr. Odets"
+      name: "Peter Kass"
+      person_id: "89262"
+    - role: "Assistant to Mr. Aronson"
+      name: "Lisa Jalowetz"
+      person_id: "68001"
+    - role: "Production Supervisor"
+      name: "Forrest C Haring"
+      person_id: "34433"
     - role: "Business Manager"
       name: "Forrest C Haring"
       person_id: "34433"
@@ -217,6 +238,9 @@ people:
     - role: "Press Representative"
       name: "Tom Weatherly"
       person_id: "105669"
+    - role: "Assistant to Mr. Wiman"
+      name: "Lina Abarbanell"
+      person_id: "67695"
     - role: "Stage Manager"
       name: "Tony Albert"
       person_id: "105831"
@@ -535,10 +559,18 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Peter Kass |
+| Assistant to Mr. Aronson | Lisa Jalowetz |
+| Assistant to Mr. Odets | Peter Kass |
+| Assistant to Mr. Wiman | Lina Abarbanell |
 | Business Manager | Forrest C Haring, JH Del Bondio, John H. Del Bondio |
 | Press Representative | Tom Weatherly |
+| Production Supervisor | Forrest C Haring |
 | Stage Manager | John E Sola, Tony Albert |
+| assistant to mr. aronson | Lisa Jalowetz |
+| assistant to mr. odets | Peter Kass |
+| assistant to mr. wiman | Lina Abarbanell |
 | press representative | Tom Weatherly |
+| production supervisor | Forrest C Haring |
 | stage manager | John E Sola |
 
 ## Orchestra
@@ -549,14 +581,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant to Mr. Aronson | Lisa Jalowetz |
-| Assistant to Mr. Odets | Peter Kass |
-| Assistant to Mr. Wiman | Lina Abarbanell |
-| Production Supervisor | Forrest C Haring |
-| assistant to mr. aronson | Lisa Jalowetz |
-| assistant to mr. odets | Peter Kass |
-| assistant to mr. wiman | Lina Abarbanell |
-| production supervisor | Forrest C Haring |
 | theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner | Lee Shubert |
 

@@ -250,6 +250,9 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Production Photographer"
+      name: "Matthew Murphy"
+      person_id: "pbp-matthewmurphy"
     - role: "Production Stage Manager"
       name: "Denise Yaney"
       person_id: "22988"
@@ -512,6 +515,7 @@ No music credits recorded.
 | General Press Representative | Aperture Public Relations |
 | Press Representative | Amy Kass, Boneau  Bryan Brown, Chris Boneau, Melissa Cohen, Michelle Farabaugh |
 | Production Manager | Celeste Lagrotteria |
+| Production Photographer | Matthew Murphy |
 | Production Stage Manager | Denise Yaney, Roy Harris |
 | Stage Manager | Denise Yaney, Kelly Levy |
 
@@ -524,7 +528,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Adapter | Rona Munro |
-| Production Photographer | Matthew Murphy |
 | Video Design | Luke Halls |
 | playwrite | Elizabeth Stroute |
 

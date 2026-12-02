@@ -758,6 +758,9 @@ people:
     - role: "stage manager"
       name: "Arturo E Porazzi"
       person_id: "7435"
+    - role: "dance captain"
+      name: "Debra Pigliavento"
+      person_id: "22744"
     - role: "casting"
       name: "Feuer  Ritzer"
       person_id: "33737"
@@ -806,6 +809,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Barry Kearsley"
       person_id: "8549"
+    - role: "Dance Captain"
+      name: "Debra Pigliavento"
+      person_id: "22744"
   orchestra:
     - instrument: "Drums"
       performer: "Ted Sommer"
@@ -2236,6 +2242,7 @@ No guest appearances recorded.
 | Assistant Stage Manager | Barry Kearsley, Jane E Neufeld |
 | Casting | Feuer &amp; Ritzer |
 | Company Manager | Louise M Bayer |
+| Dance Captain | Debra Pigliavento |
 | General Press Representative | Fred Nathan, Joshua Ellis, Louise Weiner Ment, Milly Schoenbaum |
 | Production Stage Manager | Steven Zweigbaum |
 | Stage Manager | Arturo E Porazzi |
@@ -2243,6 +2250,7 @@ No guest appearances recorded.
 | assistant stage manager | Jane E Neufeld |
 | casting | Feuer  Ritzer |
 | company manager | Louise M Bayer |
+| dance captain | Debra Pigliavento |
 | general press representative | Fred Nathan |
 | production stage manager | Steve Zweigbaum |
 | stage manager | Arturo E Porazzi |
@@ -2262,11 +2270,9 @@ No guest appearances recorded.
 | Book | Mark Bramble |
 | Dance Arrangements | Donald Johnston |
 | Dance Assistant | Karin Baker, Randy Skinner |
-| Dance Captain | Debra Pigliavento |
 | Lead Ins and Crossovers | Bradford Ropes, Mark Bramble, Michael Stewart |
 | Lyrics | Al Dubin |
 | Music | Harry Warren |
-| dance captain | Debra Pigliavento |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

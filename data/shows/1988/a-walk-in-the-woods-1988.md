@@ -91,9 +91,17 @@ people:
       name: "Lee Blessing"
       person_id: "65569"
     - department: "writing"
+      role: "dramaturg"
+      name: "Walter Bilderback"
+      person_id: "108937"
+    - department: "writing"
       role: "Writer"
       name: "Lee Blessing"
       person_id: "65569"
+    - department: "writing"
+      role: "Dramaturg"
+      name: "Walter Bilderback"
+      person_id: "108937"
     - department: "writing"
       role: "First presented as a staged reading during the 1986 National Playwrights Conference"
       name: "The Eugene O'Neill Memorial Theatre Center"
@@ -210,12 +218,21 @@ people:
     - role: "casting"
       name: "Meg Simon"
       person_id: "77948"
+    - role: "production photographer"
+      name: "Peter Cunningham"
+      person_id: "89088"
+    - role: "technical supervisor"
+      name: "Inc. Theatrical Services"
+      person_id: "104001"
     - role: "Production Stage Manager"
       name: "Maureen F Gibson"
       person_id: "77067"
     - role: "Stage Manager"
       name: "Jim Woolley"
       person_id: "55595"
+    - role: "Technical Supervisor"
+      name: "Theatrical Services, Inc."
+      person_id: "pbp-theatricalservicesinc"
     - role: "Casting"
       name: "Meg Simon"
       person_id: "77948"
@@ -570,13 +587,16 @@ No guest appearances recorded.
 | General Press Representative | Jeffrey Richards, Jeffrey Richards Associates |
 | Production Stage Manager | Maureen F Gibson |
 | Stage Manager | Jim Woolley |
+| Technical Supervisor | Theatrical Services, Inc. |
 | West Coast Casting | Richard Pagano, Sharon Bialy |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Meg Simon |
 | general manager | Leonard Soloway |
 | general press representative | Jeffrey Richards Associates |
+| production photographer | Peter Cunningham |
 | production stage manager | Maureen F Gibson |
 | stage manager | Jim Woolley |
+| technical supervisor | Inc. Theatrical Services |
 
 ## Orchestra
 
@@ -586,15 +606,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Dramaturg | Walter Bilderback |
 | Photographer | Peter Cunningham |
 | Produced in Association with | Yale Repertory Theatre |
 | Produced in association with | American Playhouse Theatre Productions |
-| Technical Supervisor | Theatrical Services, Inc. |
 | dialect consultant | Tim Monich |
-| dramaturg | Walter Bilderback |
-| production photographer | Peter Cunningham |
-| technical supervisor | Inc. Theatrical Services |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

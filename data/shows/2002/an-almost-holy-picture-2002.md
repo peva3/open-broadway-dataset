@@ -244,6 +244,9 @@ people:
     - role: "production stage manager"
       name: "Roy Harris"
       person_id: "96547"
+    - role: "technical supervisor"
+      name: "Steve Beers"
+      person_id: "101481"
     - role: "roundabout general manager"
       name: "Sydney Davolos"
       person_id: "102532"
@@ -253,6 +256,9 @@ people:
     - role: "Stage Manager"
       name: "Kimberly Russell"
       person_id: "63860"
+    - role: "Roundabout Technical Supervisor"
+      name: "Steve Beers"
+      person_id: "101481"
     - role: "Roundabout General Manager"
       name: "Sydney Beers"
       person_id: "102516"
@@ -514,6 +520,7 @@ No guest appearances recorded.
 | Press Representative | Aperture Public Relations, Boneau  Bryan Brown |
 | Production Stage Manager | Roy Harris |
 | Roundabout General Manager | Sydney Beers, Sydney Davolos |
+| Roundabout Technical Supervisor | Steve Beers |
 | Stage Manager | Kimberly Russell |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Jean Haring |
@@ -521,6 +528,7 @@ No guest appearances recorded.
 | production stage manager | Roy Harris |
 | roundabout general manager | Sydney Davolos |
 | stage manager | Kimberly Russell |
+| technical supervisor | Steve Beers |
 
 ## Orchestra
 
@@ -531,8 +539,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced by Arrangement with | Karalee Dawn, Roy Gabay |
-| Roundabout Technical Supervisor | Steve Beers |
-| technical supervisor | Steve Beers |
 
 ## Box Office
 

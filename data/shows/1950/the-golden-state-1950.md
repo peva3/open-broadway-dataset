@@ -127,6 +127,10 @@ people:
       role: "Staging"
       name: "Sam Spewack"
       person_id: "98206"
+    - department: "direction"
+      role: "Director"
+      name: "Sam Spewack"
+      person_id: "98206"
     - department: "design"
       role: "costume designer"
       name: "Grace Houston"
@@ -141,6 +145,14 @@ people:
       person_id: "66863"
     - department: "design"
       role: "Costume Design"
+      name: "Grace Houston"
+      person_id: "41564"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Lester Polakov"
+      person_id: "66863"
+    - department: "design"
+      role: "Costume Designer"
       name: "Grace Houston"
       person_id: "41564"
   producers:
@@ -291,6 +303,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Sam Spewack |
 | Staging | Sam Spewack |
 | director (staging) | Sam Spewack |
 
@@ -299,7 +312,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Grace Houston |
+| Costume Designer | Grace Houston |
 | Scenic Design | Lester Polakov |
+| Scenic Designer | Lester Polakov |
 | costume designer | Grace Houston |
 | scenic designer | Lester Polakov |
 
@@ -369,4 +384,5 @@ Flags: `no-understudies`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-golden-state-1893): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.

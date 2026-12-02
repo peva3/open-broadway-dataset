@@ -589,6 +589,9 @@ people:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "dance captain"
+      name: "Bill Badolato"
+      person_id: "11029"
     - role: "general press representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
@@ -598,9 +601,15 @@ people:
     - role: "company manager"
       name: "Erich Hamner"
       person_id: "31318"
+    - role: "technical supervisor"
+      name: "Harris Production Services"
+      person_id: "43656"
     - role: "production manager"
       name: "Jeremiah J Harris"
       person_id: "54704"
+    - role: "dialect coach"
+      name: "KC Ligon"
+      person_id: "61670"
     - role: "production stage manager"
       name: "Kathy J Faul"
       person_id: "62721"
@@ -616,15 +625,30 @@ people:
     - role: "assistant stage manager"
       name: "Michael A Clarke"
       person_id: "78401"
+    - role: "musical coordinator"
+      name: "\"Red\" Seymour Press"
+      person_id: "99366"
+    - role: "Musical Coordinator"
+      name: "Seymour Red Press"
+      person_id: "99389"
     - role: "Production Stage Manager"
       name: "Kathy J Faul"
       person_id: "62721"
     - role: "Stage Manager"
       name: "Matthew T Mundinger"
       person_id: "76783"
+    - role: "Technical Supervisor"
+      name: "Sam Gossard"
+      person_id: "98090"
     - role: "Casting"
       name: "McCorkleCole Casting"
       person_id: "77910"
+    - role: "Dance Captain"
+      name: "Bill Badolato"
+      person_id: "11029"
+    - role: "Dialect Coach"
+      name: "KC Ligon"
+      person_id: "61670"
     - role: "Roundabout General Manager"
       name: "Ellen Richard"
       person_id: "29995"
@@ -640,6 +664,9 @@ people:
     - role: "Production Manager"
       name: "Jeremiah J Harris"
       person_id: "54704"
+    - role: "Technical Supervisor"
+      name: "Harris Production Services"
+      person_id: "43656"
     - role: "General Manager"
       name: "Niko Companies, Ltd."
       person_id: "pbp-nikocompaniesltd"
@@ -1512,24 +1539,32 @@ No guest appearances recorded.
 | Advertising | LeDonne, Wilner &amp; Weiner, Inc., Nappi / Eliran Advertising, Ltd. |
 | Casting | McCorkleCole Casting |
 | Company Manager | Erich Hamner |
+| Dance Captain | Bill Badolato |
+| Dialect Coach | KC Ligon |
 | General Manager | Niko Companies, Ltd. |
 | General Press Representative | Aperture Public Relations, Boneau  Bryan Brown |
 | Marketing Consultant | Margery Singer |
+| Musical Coordinator | Seymour Red Press |
 | Production Manager | Jeremiah J Harris |
 | Production Stage Manager | Kathy J Faul |
 | Roundabout General Manager | Ellen Richard |
 | Stage Manager | Matthew T Mundinger |
+| Technical Supervisor | Harris Production Services, Sam Gossard |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Michael A Clarke |
 | casting | McCorkleCole Casting |
 | company manager | Erich Hamner |
+| dance captain | Bill Badolato |
+| dialect coach | KC Ligon |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Boneau  Bryan Brown |
 | marketing consultant | Margery Singer |
+| musical coordinator | "Red" Seymour Press |
 | production manager | Jeremiah J Harris |
 | production stage manager | Kathy J Faul |
 | roundabout general manager | Ellen Richard |
 | stage manager | Matthew T Mundinger |
+| technical supervisor | Harris Production Services |
 
 ## Orchestra
 
@@ -1555,20 +1590,12 @@ No guest appearances recorded.
 | Additional Synthesizer Programming | Andrew Barrett |
 | Based on a play by | Miklos Laszlo |
 | Book | Joe Masteroff |
-| Dance Captain | Bill Badolato |
-| Dialect Coach | KC Ligon |
 | Lyrics | Sheldon Harnick |
 | Music | Jerry Bock |
-| Musical Coordinator | Seymour Red Press |
 | Produced in Association with | Freddy Bienstock, Herbert Wasserman, Roger L Stevens |
 | Roundabout Artistic Associate | Gloria Muzio |
 | Special Effects | Sebastian Schulherr |
 | Synthesizer | David Loud, Todd Ellison |
-| Technical Supervisor | Harris Production Services, Sam Gossard |
-| dance captain | Bill Badolato |
-| dialect coach | KC Ligon |
-| musical coordinator | "Red" Seymour Press |
-| technical supervisor | Harris Production Services |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

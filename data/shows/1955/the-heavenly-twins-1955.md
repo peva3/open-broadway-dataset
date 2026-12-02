@@ -158,6 +158,9 @@ people:
     - role: "press representative"
       name: "Irvin Dorfman"
       person_id: "48704"
+    - role: "assistant to mr. elder"
+      name: "Pat Campbell"
+      person_id: "86771"
     - role: "Press Representative"
       name: "Nat N Dorfman"
       person_id: "83740"
@@ -329,6 +332,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Press Representative | Irvin Dorfman, Nat N Dorfman |
+| assistant to mr. elder | Pat Campbell |
 | press representative | Irvin Dorfman |
 
 ## Orchestra
@@ -340,7 +344,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Adapted from the French comedy "Les Pavés du Ciel" by | Albert Husson |
-| assistant to mr. elder | Pat Campbell |
 
 ## Box Office
 

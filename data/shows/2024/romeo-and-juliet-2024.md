@@ -150,6 +150,14 @@ people:
       role: "Playwright"
       name: "William Shakespeare"
       person_id: "111483"
+    - department: "writing"
+      role: "Dramaturgy and Text Consultant"
+      name: "Michael Sexton"
+      person_id: "79164"
+    - department: "writing"
+      role: "Dramaturgy and Text Consultant"
+      name: "Ayanna Thompson"
+      person_id: "pbp-ayannathompson"
     - department: "direction"
       role: "Director"
       name: "Sam Gold"
@@ -312,6 +320,12 @@ people:
     - role: "Casting"
       name: "Taylor Williams"
       person_id: "103146"
+    - role: "Dance Captain"
+      name: "Timothy Oh"
+      person_id: "pbp-timothyoh"
+    - role: "Fight Captain"
+      name: "Timothy Oh"
+      person_id: "pbp-timothyoh"
     - role: "Production Manager"
       name: "Juniper Street Productions"
       person_id: "61541"
@@ -324,6 +338,9 @@ people:
     - role: "Production Props"
       name: "Andrew Diaz"
       person_id: "pbp-andrewdiaz"
+    - role: "Voice and Text Coach"
+      name: "Gigi Buffington"
+      person_id: "pbp-gigibuffington"
     - role: "General Manager"
       name: "101 Productions, Ltd."
       person_id: "pbp-101productionsltd"
@@ -363,7 +380,11 @@ people:
     - role: "Assistant General Manager"
       name: "Tyler Siems"
       person_id: "pbp-tylersiems"
-  orchestra: []
+  orchestra:
+    - instrument: "Musician"
+      performer: "Sarah Goldstone"
+      person_id: "pbp-sarahgoldstone"
+      chair: null
   replacements:
     - role: "Replacement Performer"
       name: "Daniel Bravo Hernández"
@@ -602,7 +623,6 @@ flags:
   - "discovered-from-box-office"
 gaps:
   - "Preview start is known but the number of previews is not recorded."
-  - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification."
@@ -727,7 +747,9 @@ No music credits recorded.
 | Associate Company Manager | Bria Woodyard |
 | Casting | Taylor Williams |
 | Company Manager | James Viggiano, Tyler Siems |
+| Dance Captain | Timothy Oh |
 | Digital Marketing | SINE Digital |
+| Fight Captain | Timothy Oh |
 | General Manager | 101 Productions, Ltd., Christopher Taggart |
 | General Press Representative | Polk &amp; Co. |
 | Press Representative | Alex Seeley, Colgan McNeil, Matt Polk, Nicolette Carcaldi |
@@ -735,10 +757,13 @@ No music credits recorded.
 | Production Props | Andrew Diaz |
 | Production Stage Manager | Rachel Bauder |
 | Stage Manager | Emily Hayes |
+| Voice and Text Coach | Gigi Buffington |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Musician | Sarah Goldstone |
 
 ## Other Credits
 
@@ -746,19 +771,14 @@ No orchestra credits recorded.
 | --- | --- |
 | Associate Special Effects | Gabrielle Irving |
 | Chief Executive Officer & Theatre Operator, Circle in the Square Theatre and Theatre School | Susan Frankel |
-| Dance Captain | Timothy Oh |
-| Dramaturgy and Text Consultant | Ayanna Thompson, Michael Sexton |
-| Fight Captain | Timothy Oh |
 | HR/DEI Consulting | K+K Reset |
 | Movement Associate | Mia DeWeese |
 | Music | Jack Antonoff |
 | Music Consultant | Kristy Norter |
-| Musician | Sarah Goldstone |
 | President of Circle in the Square Theatre and Theatre School | Paul Libin |
 | Production Photography | Evan Zimmerman, Matthew Murphy |
 | Special Effects | Lillis Meeh |
 | Violence | Drew Leary |
-| Voice and Text Coach | Gigi Buffington |
 
 ## Box Office
 
@@ -805,7 +825,6 @@ Two young lovers with feuding families navigate their budding relationship as un
 ## Data Gaps
 
 - Preview start is known but the number of previews is not recorded.
-- No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification.

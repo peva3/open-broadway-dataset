@@ -504,12 +504,27 @@ people:
     - role: "casting"
       name: "Telsey + Company"
       person_id: "103384"
+    - role: "Ableton Programmer/Electronic Drum Programmer"
+      name: "Sammy Merendino"
+      person_id: "98283"
+    - role: "Music Preparation"
+      name: "Emily Grishman Music Preparation"
+      person_id: "30709"
     - role: "Casting"
       name: "Telsey + Company"
       person_id: "103384"
     - role: "Casting"
       name: "Craig Burns"
       person_id: "pbp-craigburns"
+    - role: "Dance Captain"
+      name: "Renee Marino"
+      person_id: "92210"
+    - role: "Assistant Dance Captain"
+      name: "Nico DeJesus"
+      person_id: "84744"
+    - role: "Technical Supervisor"
+      name: "Full Stage Productions, LLC"
+      person_id: "pbp-fullstageproductionsllc"
     - role: "Production Stage Manager"
       name: "Thomas Recktenwald"
       person_id: "104724"
@@ -525,6 +540,9 @@ people:
     - role: "Associate Props Supervisor"
       name: "John Estep"
       person_id: "pbp-johnestep"
+    - role: "Fight Captain"
+      name: "Alex Michael Stoll"
+      person_id: "2522"
     - role: "General Manager"
       name: "101 Productions, Ltd."
       person_id: "pbp-101productionsltd"
@@ -561,9 +579,18 @@ people:
     - role: "Digital Marketing"
       name: "Situation Interactive"
       person_id: "100362"
+    - role: "Production Photographer"
+      name: "Matthew Murphy"
+      person_id: "pbp-matthewmurphy"
+    - role: "Dance Captain"
+      name: "Shannon Mullen"
+      person_id: "pbp-shannonmullen"
     - role: "Assistant Stage Manager"
       name: "Haley Wilson"
       person_id: "pbp-haleywilson"
+    - role: "Fight Captain"
+      name: "Nico DeJesus"
+      person_id: "84744"
     - role: "Company Manager"
       name: "Jenny Peek"
       person_id: "pbp-jennypeek"
@@ -574,6 +601,26 @@ people:
       name: "Alex Seeley"
       person_id: "pbp-alexseeley"
   orchestra:
+    - instrument: "Musician"
+      performer: "Jillian Mueller"
+      person_id: "55427"
+      chair: null
+    - instrument: "Musician"
+      performer: "Brennin Hunt"
+      person_id: "12750"
+      chair: null
+    - instrument: "Musician"
+      performer: "Adam Pascal"
+      person_id: "811"
+      chair: null
+    - instrument: "Musician"
+      performer: "Charlie Pollock"
+      person_id: "17229"
+      chair: null
+    - instrument: "Musician"
+      performer: "Kingsley Leggs"
+      person_id: "63890"
+      chair: null
     - instrument: "Keyboard 1"
       performer: "Will Van+Dyke"
       person_id: "110057"
@@ -870,8 +917,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Ableton Programmer/Electronic Drum Programmer | Sammy Merendino |
 | Advertising & Marketing | SpotCo |
 | Assistant Company Manager | James Robert Collins |
+| Assistant Dance Captain | Nico DeJesus |
 | Assistant General Manager | Kathy Kim |
 | Assistant Stage Manager | Andrew Morton, Haley Wilson |
 | Associate Company Manager | Jenny Peek |
@@ -879,13 +928,18 @@ No guest appearances recorded.
 | Associate Props Supervisor | John Estep |
 | Casting | Craig Burns, Telsey + Company |
 | Company Manager | Jenny Peek, Michael Altbaum |
+| Dance Captain | Renee Marino, Shannon Mullen |
 | Digital Marketing | Situation Interactive |
+| Fight Captain | Alex Michael Stoll, Nico DeJesus |
 | General Manager | 101 Productions, Ltd. |
 | General Press Representative | Polk &amp; Co. |
+| Music Preparation | Emily Grishman Music Preparation |
 | Press Representative | Alex Seeley, Alexander Kaufman, Matt Polk, Molly Wyatt, Wayne Wolfe |
+| Production Photographer | Matthew Murphy |
 | Production Stage Manager | Thomas Recktenwald |
 | Props Supervisor | Kathy FabianPropstar |
 | Stage Manager | Shannon Hammons |
+| Technical Supervisor | Full Stage Productions, LLC |
 | casting | Telsey + Company |
 | general manager | Ltd. 101 Productions |
 
@@ -904,25 +958,22 @@ No guest appearances recorded.
 | Keyboard 1 | Will Van+Dyke |
 | Keyboard 2 | Patrick Sulken |
 | Keyboard Programmer | Randy Cohen |
+| Musician | Adam Pascal, Brennin Hunt, Charlie Pollock, Jillian Mueller, Kingsley Leggs |
 | Viola | Jocelin Pan |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
-| Ableton Programmer/Electronic Drum Programmer | Sammy Merendino |
 | Alfredo | Brian Cali |
 | Amanda | Ellyn Marie Marsh |
 | Arrangements | Will Van+Dyke |
-| Assistant Dance Captain | Nico DeJesus |
 | Based on the Touchstone Pictures motion picture written by | J.F. Lawton |
 | Book | Garry Marshall, J.F. Lawton |
-| Dance Captain | Renee Marino, Shannon Mullen |
 | David Morse | Robby Clater |
 | Edward Lewis | Andy Karl |
 | Ensemble | Alan Wiggins, Alex Michael Stoll, Allison Blackwell, Anna Eilinsfeld, Brian Cali, Darius Wright, Ellyn Marie Marsh, Jake Odmark, Jennifer Sanchez, Jillian Mueller, Lauren Lim Jackson, Matthew Stocke, Renee Marino, Robby Clater, Tommy Bracco |
 | Erica | Jennifer Sanchez |
-| Fight Captain | Alex Michael Stoll, Nico DeJesus |
 | Fred | Brian Cali |
 | Giulio | Tommy Bracco |
 | Happy Man | Eric Anderson |
@@ -933,17 +984,13 @@ No guest appearances recorded.
 | Mr. Hollister | Jake Odmark |
 | Mr. Thompson | Eric Anderson |
 | Music Coordinator | Michael Aarons, Michael Keller |
-| Music Preparation | Emily Grishman Music Preparation |
 | Music Supervision | Will Van+Dyke |
 | Music and Lyrics | Bryan Adams, Jim Vallance |
-| Musician | Adam Pascal, Brennin Hunt, Charlie Pollock, Jillian Mueller, Kingsley Leggs |
 | Philip Stuckey | Jason Danieley |
-| Production Photographer | Matthew Murphy |
 | Rachel | Jennifer Sanchez |
 | Scarlett | Anna Eilinsfeld |
 | Senator Adams | Alan Wiggins |
 | Susan | Anna Eilinsfeld |
-| Technical Supervisor | Full Stage Productions, LLC |
 | Violetta | Allison Blackwell |
 | Vivian Ward | Samantha Barks |
 

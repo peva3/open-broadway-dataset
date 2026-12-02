@@ -578,6 +578,9 @@ people:
     - role: "production stage manager"
       name: "John Allen"
       person_id: "56762"
+    - role: "production associate"
+      name: "Kip Cohen"
+      person_id: "63894"
     - role: "stage manager"
       name: "William Krot"
       person_id: "111014"
@@ -590,6 +593,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Donald Wesley"
       person_id: "24403"
+    - role: "Production Associate"
+      name: "Kip Cohen"
+      person_id: "63894"
     - role: "Company Manager"
       name: "Harold Kusell"
       person_id: "43339"
@@ -825,6 +831,7 @@ No guest appearances recorded.
 | Company Manager | Harold Kusell |
 | Press Assistant | Angela Nardelli |
 | Press Representative | Arthur Solomon, Tony Geiss |
+| Production Associate | Kip Cohen |
 | Production Stage Manager | John Allen |
 | Stage Manager | William Krot |
 | advertising | Brownstone Associates |
@@ -832,6 +839,7 @@ No guest appearances recorded.
 | company manager | Harold Kussell |
 | press assistant | Angela Nardelli |
 | press representative | Arthur Solomon |
+| production associate | Kip Cohen |
 | production stage manager | John Allen |
 | stage manager | William Krot |
 
@@ -845,8 +853,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Language Consultant | Nicholas Saunders |
 | Produced in Association with | Carnegie Productions, Inc., Mark L. Enterprises, Santa Fe Productions, Inc. |
-| Production Associate | Kip Cohen |
-| production associate | Kip Cohen |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

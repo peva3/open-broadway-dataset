@@ -303,6 +303,10 @@ people:
       role: "Musical Director"
       name: "Norman Bergen"
       person_id: "85360"
+    - department: "writing"
+      role: "conceiver"
+      name: "Kenneth Tynan"
+      person_id: "63465"
     - department: "direction"
       role: "director"
       name: "Jacques Levy"
@@ -378,6 +382,12 @@ people:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "production associate"
+      name: "Bill Liberman"
+      person_id: "11191"
+    - role: "assistant to mr. tilton"
+      name: "Eoin Sprott"
+      person_id: "31079"
     - role: "stage manager"
       name: "Greg Taylor"
       person_id: "41917"
@@ -387,6 +397,15 @@ people:
     - role: "press associate"
       name: "Louise Weiner Ment"
       person_id: "69656"
+    - role: "dance captain"
+      name: "Mel Auston"
+      person_id: "77999"
+    - role: "production supervisor"
+      name: "Michael Thoma"
+      person_id: "79226"
+    - role: "Production Supervisor"
+      name: "Michael Thoma"
+      person_id: "79226"
     - role: "Stage Manager"
       name: "John Actman"
       person_id: "56735"
@@ -399,6 +418,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Janet Beroza"
       person_id: "52833"
+    - role: "Dance Captain"
+      name: "Mel Auston"
+      person_id: "77999"
     - role: "General Manager"
       name: "Edmonstone F. Thompson, Jr."
       person_id: "pbp-edmonstonefthompsonjr"
@@ -622,14 +644,20 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Janet Beroza |
+| Dance Captain | Mel Auston |
 | General Manager | Edmonstone F. Thompson, Jr. |
 | General Press Representative | Samuel J Friedman |
 | Press Associate | Louise Weiner Ment, Samuel J Friedman, Shirley Herz |
 | Press Representative | Shirley Herz |
+| Production Supervisor | Michael Thoma |
 | Stage Manager | Greg Taylor, Harry Chittenden, Janet Beroza, John Actman |
 | assistant stage manager | Janet Beroza |
+| assistant to mr. tilton | Eoin Sprott |
+| dance captain | Mel Auston |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press associate | Louise Weiner Ment |
+| production associate | Bill Liberman |
+| production supervisor | Michael Thoma |
 | stage manager | Greg Taylor |
 
 ## Orchestra
@@ -643,17 +671,10 @@ No orchestra credits recorded.
 | Audio Design | Robert Liftin |
 | Conception | Kenneth Tynan |
 | Contributions | Clovis Trouille, Dan Greenburg, David Newman, Jacques Levy, John Lennon, Jules Feiffer, Kenneth Tynan, Leonard Melfi, Robert Benton, Sam Shepard, Samuel Beckett, Sherman Yellen |
-| Dance Captain | Mel Auston |
 | Music and Lyrics, The Open Window | Peter Schickele, Robert Dennis, Stanley Walden |
 | Produced in association with | George Platt, Gordon Crowe, Michael White |
-| Production Supervisor | Michael Thoma |
 | Projected Media Design | Emile Ardolino, Gardner Compton |
 | Still Photography | Michael Childers |
-| assistant to mr. tilton | Eoin Sprott |
-| conceiver | Kenneth Tynan |
-| dance captain | Mel Auston |
-| production associate | Bill Liberman |
-| production supervisor | Michael Thoma |
 
 ## Box Office
 

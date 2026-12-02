@@ -414,6 +414,12 @@ people:
       name: "Jordan Roth"
       person_id: "59264"
   crew:
+    - role: "Musical Coordinator"
+      name: "John Miller"
+      person_id: "58164"
+    - role: "Music Preparation"
+      name: "Emily Grishman Music Preparation"
+      person_id: "30709"
     - role: "Production Stage Manager"
       name: "Brian Meister"
       person_id: "12913"
@@ -423,9 +429,18 @@ people:
     - role: "Stage Manager"
       name: "Marisha Ploski"
       person_id: "74269"
+    - role: "Technical Supervisor"
+      name: "Peter Fulbright"
+      person_id: "89162"
+    - role: "Technical Supervisor"
+      name: "Tech Production Services, Inc."
+      person_id: "pbp-techproductionservicesinc"
     - role: "Casting"
       name: "Bernard Telsey"
       person_id: "9697"
+    - role: "Dance Captain"
+      name: "Mark Price"
+      person_id: "74766"
     - role: "General Manager"
       name: "Richard Frankel Productions"
       person_id: "92732"
@@ -456,6 +471,9 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Promotions"
+      name: "Leanne Schanzer Promotions"
+      person_id: "65526"
     - role: "Production Stage Manager"
       name: "David Hyslop"
       person_id: "21874"
@@ -1109,12 +1127,17 @@ No guest appearances recorded.
 | Associate Company Manager | Jackie Newman |
 | Casting | Bernard Telsey |
 | Company Manager | Eric Muratalla, Penelope Daulton |
+| Dance Captain | Mark Price |
 | General Manager | David W. Caldwell, Richard Frankel Productions |
 | General Press Representative | The Jacksina Company, Inc. |
+| Music Preparation | Emily Grishman Music Preparation |
+| Musical Coordinator | John Miller |
 | Press Representative | Heather Prince, Judy Jacksina, Laura Williams |
 | Production Stage Manager | Brian Meister, David Hyslop |
+| Promotions | Leanne Schanzer Promotions |
 | Promotions/Marketing | TMG - The Marketing Group |
 | Stage Manager | Brendan Smith, Marisha Ploski |
+| Technical Supervisor | Peter Fulbright, Tech Production Services, Inc. |
 
 ## Orchestra
 
@@ -1130,21 +1153,16 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Book | Richard O'Brien |
-| Dance Captain | Mark Price |
 | Flying Effects | Antigravity, Inc. |
 | Licensor | The Rocky Horror Company Ltd. |
 | Lyrics | Richard O'Brien |
 | Music | Richard O'Brien |
-| Music Preparation | Emily Grishman Music Preparation |
-| Musical Coordinator | John Miller |
 | Photographer | Carol Rosegg, Joseph Cultice |
 | Produced by Arrangement with The Rocky Horror Company Ltd. | Christopher Malcolm, Howard Panter, Richard O'Brien |
-| Promotions | Leanne Schanzer Promotions |
 | Rehearsal Pianist | John Korba, Lon Hoyt |
 | Sets and Effects | Showmotion, Inc. |
 | Synthesizer | John Korba |
 | Synthesizer Programming | Henry Aronson |
-| Technical Supervisor | Peter Fulbright, Tech Production Services, Inc. |
 | Video Design | batwin + robin productions |
 
 ## Box Office

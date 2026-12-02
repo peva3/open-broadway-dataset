@@ -472,12 +472,27 @@ people:
     - role: "general manager richards / climan, inc."
       name: "Tamar Climan"
       person_id: "102973"
+    - role: "creative consultant"
+      name: "Tony Taccone"
+      person_id: "105977"
+    - role: "Music Copyist"
+      name: "Russell Bartmus"
+      person_id: "pbp-russellbartmus"
+    - role: "Music Copyist"
+      name: "JoAnn Kane Music Service"
+      person_id: "pbp-joannkanemusicservice"
+    - role: "Creative Consultant"
+      name: "Tony Taccone"
+      person_id: "105977"
     - role: "Casting"
       name: "Stephen Kopel"
       person_id: "101315"
     - role: "Casting"
       name: "Jim Carnahan"
       person_id: "55454"
+    - role: "Dance Captain"
+      name: "Emily Afton"
+      person_id: "30661"
     - role: "Production Stage Manager"
       name: "James Harker"
       person_id: "51619"
@@ -508,6 +523,9 @@ people:
     - role: "Advertising & Marketing"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
   orchestra:
     - instrument: "Keyboard"
       performer: "Kimberly Grigsby"
@@ -776,13 +794,18 @@ No guest appearances recorded.
 | Assistant Stage Manager | Kelly A Martindale |
 | Casting | Jim Carnahan, Stephen Kopel |
 | Company Manager | Kimberly Shaw |
+| Creative Consultant | Tony Taccone |
+| Dance Captain | Emily Afton |
 | General Press Representative | Polk &amp; Co. |
+| Music Copyist | JoAnn Kane Music Service, Russell Bartmus |
 | Press Representative | Jeffrey Fauver, Kelly Stotmeister, Matt Polk |
+| Production Photographer | Joan Marcus |
 | Production Stage Manager | James Harker |
 | Stage Manager | Cherie B. Tay |
 | advertising & marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Stephen Kopel C.S.A. |
 | company manager | Kimberly Shaw |
+| creative consultant | Tony Taccone |
 | general manager richards / climan, inc. | Tamar Climan |
 | press | Polk  Co |
 | production stage manager | James Harker |
@@ -816,8 +839,6 @@ No guest appearances recorded.
 | Collignon | Tony Sheldon |
 | Collignon's Father | Paul Whitty |
 | Collignon's Mother | Alyse Alan Louis |
-| Creative Consultant | Tony Taccone |
-| Dance Captain | Emily Afton |
 | Dialect Consultant | Kate Wilson |
 | Dufayel | Tony Sheldon |
 | Electronic Music Design | Billy Jay Stein, Hiro Iida |
@@ -832,12 +853,10 @@ No guest appearances recorded.
 | Lyrics | Daniel Messe, Nathan Tysen |
 | Music | Daniel Messe |
 | Music Coordinator | Dean Sharenow |
-| Music Copyist | JoAnn Kane Music Service, Russell Bartmus |
 | Mysterious Man | Heath Calvert |
 | Nino | Adam Chanler Berat |
 | Philomene | Alison Cimmet |
 | Production Management | Aurora Productions |
-| Production Photographer | Joan Marcus |
 | Puppet Design | Amanda Villalobos |
 | Raphael | Manoel Felciano |
 | Rock Star | Randy Blair |
@@ -845,7 +864,6 @@ No guest appearances recorded.
 | Sylvie | Alyse Alan Louis |
 | Young Amélie | Savvy Crawford |
 | book | Craig Lucas |
-| creative consultant | Tony Taccone |
 | general management | RichardsCliman Inc |
 | lyrics | Nathan Tysen |
 | music and lyrics | Daniel Messe |

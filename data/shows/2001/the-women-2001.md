@@ -357,6 +357,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Music Arrangements"
+      name: "Douglas J Cuomo"
+      person_id: "25697"
     - department: "writing"
       role: "playwright"
       name: "Clare Boothe Luce"
@@ -578,6 +582,12 @@ people:
     - role: "production stage manager"
       name: "Peter Hanson"
       person_id: "89208"
+    - role: "dialect coach"
+      name: "Stephen Gabis"
+      person_id: "101270"
+    - role: "technical supervisor"
+      name: "Steve Beers"
+      person_id: "101481"
     - role: "roundabout general manager"
       name: "Sydney Davolos"
       person_id: "102532"
@@ -590,6 +600,15 @@ people:
     - role: "Stage Manager"
       name: "Valerie A Peterson"
       person_id: "106574"
+    - role: "Fight Captain"
+      name: "Valerie A Peterson"
+      person_id: "106574"
+    - role: "Roundabout Technical Supervisor"
+      name: "Steve Beers"
+      person_id: "101481"
+    - role: "Dialect Coach"
+      name: "Stephen Gabis"
+      person_id: "101270"
     - role: "Roundabout General Manager"
       name: "Sydney Beers"
       person_id: "102516"
@@ -900,7 +919,9 @@ No guest appearances recorded.
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Music Arrangements | Douglas J Cuomo |
 
 ## Direction and Choreography
 
@@ -973,16 +994,21 @@ No music credits recorded.
 | --- | --- |
 | Advertising | Eliran Murphy Group |
 | Company Manager | Jean Haring |
+| Dialect Coach | Stephen Gabis |
+| Fight Captain | Valerie A Peterson |
 | General Press Representative | Aperture Public Relations |
 | Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Cindy Valk, Karalee Dawn, Matt Polk |
 | Production Stage Manager | Peter Hanson |
 | Roundabout General Manager | Sydney Beers, Sydney Davolos |
+| Roundabout Technical Supervisor | Steve Beers |
 | Stage Manager | Valerie A Peterson |
 | company manager | Jean Haring |
+| dialect coach | Stephen Gabis |
 | press representative | Boneau  Bryan Brown |
 | production stage manager | Peter Hanson |
 | roundabout general manager | Sydney Davolos |
 | stage manager | Valerie A Peterson |
+| technical supervisor | Steve Beers |
 
 ## Orchestra
 
@@ -992,12 +1018,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Dialect Coach | Stephen Gabis |
-| Fight Captain | Valerie A Peterson |
-| Music Arrangements | Douglas J Cuomo |
-| Roundabout Technical Supervisor | Steve Beers |
-| dialect coach | Stephen Gabis |
-| technical supervisor | Steve Beers |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

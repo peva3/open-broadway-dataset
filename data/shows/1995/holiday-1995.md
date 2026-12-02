@@ -279,6 +279,9 @@ people:
     - role: "circle in the square company manager"
       name: "Don Roe"
       person_id: "24090"
+    - role: "production supervisor"
+      name: "Frank Marino"
+      person_id: "35723"
     - role: "press representative"
       name: "Jeffrey Richards Associates"
       person_id: "54339"
@@ -288,6 +291,24 @@ people:
     - role: "casting"
       name: "Rosalie Joseph"
       person_id: "95948"
+    - role: "Assistant to Mr. Warren"
+      name: "Marcus Geduld"
+      person_id: "pbp-marcusgeduld"
+    - role: "Assistant to Mr. McLane"
+      name: "Blake Burba"
+      person_id: "11708"
+    - role: "Assistant to Mr. Pakledinaz"
+      name: "Michael Zecker"
+      person_id: "79311"
+    - role: "Assistant to Mr. Pakledinaz"
+      name: "Michelle Sampson"
+      person_id: "pbp-michellesampson"
+    - role: "Assistant to Mr. Holder"
+      name: "Karen Spahn"
+      person_id: "61836"
+    - role: "Production Supervisor"
+      name: "Frank Marino"
+      person_id: "35723"
     - role: "Production Stage Manager"
       name: "Frank Marino"
       person_id: "35723"
@@ -574,16 +595,22 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | LeDonne, Wilner &amp; Weiner, Inc., LeDonne, Wilner, & Weiner, Inc. |
+| Assistant to Mr. Holder | Karen Spahn |
+| Assistant to Mr. McLane | Blake Burba |
+| Assistant to Mr. Pakledinaz | Michael Zecker, Michelle Sampson |
+| Assistant to Mr. Warren | Marcus Geduld |
 | Casting | Rosalie Joseph |
 | Circle in the Square Company Manager | Don Roe, Gordon G Forbes |
 | General Press Representative | Jeffrey Richards Associates |
 | Press Representative | Irene Gandy, Jeffrey Richards Associates, Kevin Rehac |
 | Production Stage Manager | Frank Marino |
+| Production Supervisor | Frank Marino |
 | Stage Manager | Lori Lundquist |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Rosalie Joseph |
 | circle in the square company manager | Don Roe |
 | press representative | Jeffrey Richards Associates |
+| production supervisor | Frank Marino |
 | stage manager | Lori Lundquist |
 
 ## Orchestra
@@ -594,17 +621,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant to Mr. Holder | Karen Spahn |
-| Assistant to Mr. McLane | Blake Burba |
-| Assistant to Mr. Pakledinaz | Michael Zecker, Michelle Sampson |
-| Assistant to Mr. Warren | Marcus Geduld |
 | Dialects | KC Ligon |
 | Originally a Concert Reading by | The American Project |
 | Photographer | Carol Rosegg |
-| Production Supervisor | Frank Marino |
 | Score | John Gromada |
 | Style/Movement | Loyd Williamson |
-| production supervisor | Frank Marino |
 
 ## Box Office
 

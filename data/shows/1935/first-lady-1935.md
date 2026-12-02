@@ -345,6 +345,12 @@ people:
     - role: "stage manager"
       name: "William McFadden"
       person_id: "111148"
+    - role: "Costume Supervisor"
+      name: "John Hambleton"
+      person_id: "57643"
+    - role: "Technical assistant to Mr. Oenslager"
+      name: "Isaac Benesch"
+      person_id: "48851"
     - role: "Stage Manager"
       name: "William McFadden"
       person_id: "111148"
@@ -537,8 +543,10 @@ No music credits recorded.
 | Assistant Press Representative | Ben Kornzweig |
 | Assistant Stage Manager | Armand Cortes |
 | Company Manager | William G Norton |
+| Costume Supervisor | John Hambleton |
 | Press Representative | John Peter Toohey |
 | Stage Manager | William McFadden |
+| Technical assistant to Mr. Oenslager | Isaac Benesch |
 | assistant press representative | Ben Kornzweig |
 | assistant stage manager | Armand Cortes |
 | company manager | William G Norton |
@@ -551,10 +559,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Costume Supervisor | John Hambleton |
-| Technical assistant to Mr. Oenslager | Isaac Benesch |
+No other credits credits recorded.
 
 ## Box Office
 

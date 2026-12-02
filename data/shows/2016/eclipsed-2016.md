@@ -329,6 +329,9 @@ people:
     - role: "Stage Manager"
       name: "Gwendolyn M Gilliam"
       person_id: "42443"
+    - role: "Voice & Dialect Coach"
+      name: "Beth McGuire"
+      person_id: "10317"
     - role: "Casting"
       name: "Jordan Thaler"
       person_id: "59268"
@@ -365,6 +368,12 @@ people:
     - role: "Marketing & Social Media"
       name: "The Pekoe Group"
       person_id: "103860"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
+    - role: "Fight Captain"
+      name: "Adeola Role"
+      person_id: "1087"
     - role: "Associate General Manager"
       name: "Jeff Klein"
       person_id: "54190"
@@ -874,13 +883,16 @@ No music credits recorded.
 | Associate General Manager | Jeff Klein |
 | Casting | Heidi Griffiths, Heidi Griffiths, C.S.A., Jordan Thaler, Jordan Thaler, C.S.A., Laura Schutzel, Laura Schutzel, C.S.A. |
 | Company Manager | Jennifer Graves, Jennifer R. Graves |
+| Fight Captain | Adeola Role |
 | General Manager | 101 Productions, Ltd. |
 | General Press Representative | DKC/O&amp;M |
 | Marketing & Social Media | The Pekoe Group |
 | Press Representative | DKC/O&M, Jaron Caldwell, Michael Jorgensen, Rick Miramontez, Scott Braun |
 | Production Manager | Aurora Productions, Tech Production Services, Inc. |
+| Production Photographer | Joan Marcus |
 | Production Stage Manager | Diane DiVita |
 | Stage Manager | Gwendolyn M Gilliam |
+| Voice & Dialect Coach | Beth McGuire |
 | general manager | Ltd. 101 Productions |
 
 ## Orchestra
@@ -891,12 +903,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Fight Captain | Adeola Role |
 | Original Production | The Public Theater |
 | Produced in association with | Randolph Sturrup |
 | Production Management | Aurora Productions, Tech Production Services, Inc. |
-| Production Photographer | Joan Marcus |
-| Voice & Dialect Coach | Beth McGuire |
 
 ## Box Office
 

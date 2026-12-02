@@ -681,6 +681,9 @@ people:
     - role: "associate general manager"
       name: "David Auster"
       person_id: "21510"
+    - role: "technical supervisor"
+      name: "David Benken"
+      person_id: "21536"
     - role: "marketing"
       name: "Inc. Fourfront"
       person_id: "34472"
@@ -702,6 +705,9 @@ people:
     - role: "company manager"
       name: "Robert Tevyaw"
       person_id: "94889"
+    - role: "dance captain"
+      name: "William Alan Coats"
+      person_id: "110170"
     - role: "Production Manager"
       name: "David Benken"
       person_id: "21536"
@@ -714,6 +720,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "Gina Farina"
       person_id: "40582"
+    - role: "Fight Captain"
+      name: "Sam Zeller"
+      person_id: "98240"
+    - role: "Dance Captain"
+      name: "William Alan Coats"
+      person_id: "110170"
+    - role: "Dialect Coach"
+      name: "Anne McVey"
+      person_id: "5874"
     - role: "General Manager"
       name: "101 Productions, Ltd."
       person_id: "pbp-101productionsltd"
@@ -1289,6 +1304,9 @@ No guest appearances recorded.
 | Boston Advertising | Stevens Advertising |
 | Casting | Julia Flores |
 | Company Manager | Robert Tevyaw |
+| Dance Captain | William Alan Coats |
+| Dialect Coach | Anne McVey |
+| Fight Captain | Sam Zeller |
 | General Manager | 101 Productions, Ltd., Frank Scardino |
 | General Press Representative | The Pete Sanders Group |
 | Marketing | FourFront, Inc. |
@@ -1306,11 +1324,13 @@ No guest appearances recorded.
 | associate general manager | David Auster |
 | casting | Julia Flores |
 | company manager | Robert Tevyaw |
+| dance captain | William Alan Coats |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | marketing | Inc. Fourfront |
 | national press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Michael McEowen |
 | stage manager | Nevin Hedley |
+| technical supervisor | David Benken |
 
 ## Orchestra
 
@@ -1351,10 +1371,7 @@ No guest appearances recorded.
 | Additional Lyrics | Adolph Green, Betty Comden |
 | Additional Music | Jule Styne |
 | Based on the play "Peter Pan; or The Boy Who Wouldn't Grow Up" | James M Barrie |
-| Dance Captain | William Alan Coats |
-| Dialect Coach | Anne McVey |
 | Exclusive Tour Direction | Dodger Touring Limited |
-| Fight Captain | Sam Zeller |
 | Flying Illusions | ZFX, Inc. |
 | Lyrics | Carolyn Leigh |
 | Master ZFX Flying Illusionist | Paul Rubin |
@@ -1364,10 +1381,8 @@ No guest appearances recorded.
 | Photographer | Craig Schwartz, Michael Lamont |
 | Rehearsal Pianist | Bruce Barnes |
 | Special Effects | Bear Burge, Dark Hoffman |
-| dance captain | William Alan Coats |
 | flying effects | Inc. Zfx |
 | reed | David Wechsler |
-| technical supervisor | David Benken |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

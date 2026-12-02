@@ -395,6 +395,12 @@ people:
     - role: "Original Props Supervision"
       name: "Sean Frank"
       person_id: "pbp-seanfrank"
+    - role: "Fight Captain"
+      name: "Andrew R. Butler"
+      person_id: "pbp-andrewrbutler"
+    - role: "Vocal, Text & Dialect Coach"
+      name: "Gigi Buffington"
+      person_id: "pbp-gigibuffington"
     - role: "General Manager"
       name: "Wagner Johnson Productions"
       person_id: "pbp-wagnerjohnsonproductions"
@@ -1504,6 +1510,7 @@ No guest appearances recorded.
 | Associate General Manager | Celina Lam, Dylan Glen |
 | Casting | Alaine Alldaffer, Taylor Williams |
 | Company Manager | Celina Lam, Lizbeth Cone |
+| Fight Captain | Andrew R. Butler |
 | General Manager | Megan Curren, Wagner Johnson Productions |
 | General Press Representative | DKC/O&amp;M |
 | Original Props Supervision | Matt Carlin, Sean Frank |
@@ -1511,6 +1518,7 @@ No guest appearances recorded.
 | Production Properties | JR Goodman, Ray Wetmore |
 | Production Stage Manager | Cynthia Cahill, Erin Gioia Albrecht |
 | Stage Manager | Andie Burns |
+| Vocal, Text & Dialect Coach | Gigi Buffington |
 
 ## Orchestra
 
@@ -1520,14 +1528,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Fight Captain | Andrew R. Butler |
 | HR/EDI Consultants | K+K Reset |
 | Music Coordinator | Kimberlee Wertz |
 | Original Songs | Will Butler |
 | Originating Theatre | Playwrights Horizons |
 | Production Management | Juniper Street Productions |
 | Social Media | Marathon Digital |
-| Vocal, Text & Dialect Coach | Gigi Buffington |
 
 ## Box Office
 

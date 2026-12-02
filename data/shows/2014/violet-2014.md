@@ -494,9 +494,18 @@ people:
       name: "Roundabout Theatre Company"
       person_id: "96436"
   crew:
+    - role: "dialect coach"
+      name: "Kate Wilson"
+      person_id: "62142"
     - role: "production stage manager"
       name: "Kristen Harris"
       person_id: "64135"
+    - role: "musical coordinator"
+      name: "Seymour Red Press"
+      person_id: "99389"
+    - role: "Synthesizer Programmer"
+      name: "Rick Bassett"
+      person_id: "93309"
     - role: "Production Stage Manager"
       name: "Kristen Harris"
       person_id: "64135"
@@ -512,6 +521,12 @@ people:
     - role: "Casting"
       name: "Stephen Kopel"
       person_id: "101315"
+    - role: "Dance Captain"
+      name: "Anastacia McCleskey"
+      person_id: "4481"
+    - role: "Dialect Coach"
+      name: "Kate Wilson"
+      person_id: "62142"
     - role: "Production Props"
       name: "Julie Sandy"
       person_id: "pbp-juliesandy"
@@ -545,6 +560,9 @@ people:
     - role: "Interactive Marketing"
       name: "Situation Interactive"
       person_id: "100362"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "Production Stage Manager"
       name: "Robert Witherow"
       person_id: "95008"
@@ -1139,14 +1157,20 @@ No guest appearances recorded.
 | Advertising | SPOTCo, Inc., SpotCo |
 | Casting | Carrie Gardner, Carrie Gardner C.S.A., Jim Carnahan, Jim Carnahan C.S.A., Stephen Kopel, Stephen Kopel C.S.A. |
 | Company Manager | Carly DiFulvio Allen |
+| Dance Captain | Anastacia McCleskey |
+| Dialect Coach | Kate Wilson |
 | General Press Representative | Polk &amp; Co. |
 | Interactive Marketing | Situation Interactive |
 | Press Representative | Jessica Johnson, Layne McNish, Matt Polk, Michelle Bergmann, Polk  Co |
 | Production Manager | Aurora Productions |
+| Production Photographer | Joan Marcus |
 | Production Props | Julie Sandy |
 | Production Stage Manager | Kristen Harris, Robert Witherow |
 | Roundabout General Manager | Sydney Beers |
 | Stage Manager | Robert Witherow, Shelley Miles |
+| Synthesizer Programmer | Rick Bassett |
+| dialect coach | Kate Wilson |
+| musical coordinator | Seymour Red Press |
 | production stage manager | Kristen Harris |
 
 ## Orchestra
@@ -1167,8 +1191,6 @@ No guest appearances recorded.
 | Based on "The Ugliest Pilgrim" by | Doris Betts |
 | Based on the concert production by | New York City Center Encores! Off-Center |
 | Book | Brian Crawley |
-| Dance Captain | Anastacia McCleskey |
-| Dialect Coach | Kate Wilson |
 | Lyrics | Brian Crawley |
 | Music | Jeanine Tesori |
 | Music Coordinator | Seymour Red Press |
@@ -1176,12 +1198,8 @@ No guest appearances recorded.
 | Produced Off-Broadway in 1997 | Playwrights Horizons |
 | Produced in Association with | Amy Sherman-Palladino, Barry &amp; Fran Weissler, Daniel Palladino, David Mirvish, Elizabeth Armstrong, Mary Jo and Ted Shen |
 | Production Management | Aurora Productions |
-| Production Photographer | Joan Marcus |
 | Set Design | David Zinn |
 | Synthesizer | Jason Michael Webb, Shawn Gough |
-| Synthesizer Programmer | Rick Bassett |
-| dialect coach | Kate Wilson |
-| musical coordinator | Seymour Red Press |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

@@ -157,6 +157,9 @@ people:
     - role: "general manager"
       name: "Oscar E Olesen"
       person_id: "86216"
+    - role: "assistant to mr. morrison"
+      name: "Richard Burns"
+      person_id: "92565"
     - role: "assistant stage manager"
       name: "Stuart Vaughan"
       person_id: "101876"
@@ -166,6 +169,9 @@ people:
     - role: "company manager"
       name: "Thomas Bodkin"
       person_id: "104362"
+    - role: "Assistant to Mr. Morrison"
+      name: "Richard Burns"
+      person_id: "92565"
     - role: "Production Stage Manager"
       name: "Del Hughes"
       person_id: "22821"
@@ -342,6 +348,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Stuart Vaughan |
+| Assistant to Mr. Morrison | Richard Burns |
 | Casting | Terry Fay |
 | Company Manager | Thomas Bodkin, Thomas V Bodkin |
 | General Manager | Oscar E Olesen |
@@ -350,6 +357,7 @@ No music credits recorded.
 | Press Representative | Martin Shwartz |
 | Production Stage Manager | Del Hughes |
 | assistant stage manager | Stuart Vaughan |
+| assistant to mr. morrison | Richard Burns |
 | casting | Terry Fay |
 | company manager | Thomas Bodkin |
 | general manager | Oscar E Olesen |
@@ -365,8 +373,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant to Mr. Morrison | Richard Burns |
-| assistant to mr. morrison | Richard Burns |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

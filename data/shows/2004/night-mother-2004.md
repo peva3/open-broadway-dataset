@@ -253,9 +253,15 @@ people:
     - role: "company manager"
       name: "Cheryl Dennis"
       person_id: "17497"
+    - role: "dialect coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
     - role: "stage manager"
       name: "Heather Cousens"
       person_id: "44851"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "production manager"
       name: "Kai Brothers"
       person_id: "61690"
@@ -280,6 +286,9 @@ people:
     - role: "Casting"
       name: "Jim Carnahan"
       person_id: "55454"
+    - role: "Dialect Coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
     - role: "General Manager"
       name: "Roy Gabay"
       person_id: "96533"
@@ -544,6 +553,7 @@ No music credits recorded.
 | Advertising | SPOTCo, Inc., SpotCo |
 | Casting | Jim Carnahan |
 | Company Manager | Cheryl Dennis |
+| Dialect Coach | Deborah Hecht |
 | General Manager | Roy Gabay |
 | Marketing | The Araca Group |
 | Press Associate | Amy Jacobs, Juliana Hannett |
@@ -553,11 +563,13 @@ No music credits recorded.
 | Stage Manager | Heather Cousens |
 | advertising | Inc. Spotco |
 | company manager | Cheryl Dennis |
+| dialect coach | Deborah Hecht |
 | general manager | Roy Gabay |
 | marketing | The Araca Group |
 | press associate | Amy Jacobs |
 | press representative | Boneau  Bryan Brown |
 | production manager | Kai Brothers |
+| production photographer | Joan Marcus |
 | stage manager | Heather Cousens |
 
 ## Orchestra
@@ -568,10 +580,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Dialect Coach | Deborah Hecht |
 | Photographer | Joan Marcus |
-| dialect coach | Deborah Hecht |
-| production photographer | Joan Marcus |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

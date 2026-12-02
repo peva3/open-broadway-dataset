@@ -307,6 +307,9 @@ people:
     - role: "Casting"
       name: "Destiny Lilly"
       person_id: "pbp-destinylilly"
+    - role: "Technical Supervisor"
+      name: "Hudson Theatrical Associates"
+      person_id: "47629"
     - role: "Production Stage Manager"
       name: "Kamra A. Jacobs"
       person_id: "pbp-kamraajacobs"
@@ -316,6 +319,9 @@ people:
     - role: "Production Properties Supervisor"
       name: "Kathy FabianPropstar"
       person_id: "62716"
+    - role: "Dialect and Vocal Coach"
+      name: "Tré Cotten"
+      person_id: "pbp-trecotten"
     - role: "Company Manager"
       name: "Steven Lukens"
       person_id: "101676"
@@ -343,6 +349,9 @@ people:
     - role: "Digital Advertising"
       name: "Situation Interactive"
       person_id: "100362"
+    - role: "Production Photographer"
+      name: "Marc J. Franklin"
+      person_id: "pbp-marcjfranklin"
     - role: "Stage Manager"
       name: "Giselle Raphaela"
       person_id: "pbp-giselleraphaela"
@@ -907,12 +916,15 @@ No music credits recorded.
 | Assistant Company Manager | Jayla Pollock, Zhiwei Ma |
 | Casting | Destiny Lilly, The Telsey Office, William Cantler |
 | Company Manager | Steven Lukens |
+| Dialect and Vocal Coach | Tré Cotten |
 | Digital Advertising | Situation Interactive |
 | General Press Representative | Polk &amp; Co. |
 | Press Representative | Alana Karpoff, Chaliece Dillon, Lilly Claar, Matt Polk |
+| Production Photographer | Marc J. Franklin |
 | Production Properties Supervisor | Kathy FabianPropstar |
 | Production Stage Manager | Kamra A. Jacobs |
 | Stage Manager | Benjamin E.C. Pfister, Giselle Raphaela |
+| Technical Supervisor | Hudson Theatrical Associates |
 
 ## Orchestra
 
@@ -922,12 +934,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Dialect and Vocal Coach | Tré Cotten |
 | Digital Content & Community | Super Awesome Friends |
 | General Management | Allan Williams, Andrew Joy, Foresight Theatrical |
 | Original Music | Guy Davis |
-| Production Photographer | Marc J. Franklin |
-| Technical Supervisor | Hudson Theatrical Associates |
 
 ## Box Office
 

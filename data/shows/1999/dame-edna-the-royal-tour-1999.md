@@ -119,6 +119,10 @@ people:
       role: "Writer"
       name: "Barry Humphries"
       person_id: "8542"
+    - department: "writing"
+      role: "Additional Material"
+      name: "Ian Davidson"
+      person_id: "pbp-iandavidson"
     - department: "design"
       role: "lighting designer"
       name: "Jason Kantrowitz"
@@ -242,6 +246,9 @@ people:
     - role: "marketing"
       name: "The Karpel Group"
       person_id: "103808"
+    - role: "Assistant to Mr. Kantrowitz"
+      name: "John Demous"
+      person_id: "57259"
     - role: "Production Manager"
       name: "Arthur P Siccardi"
       person_id: "7224"
@@ -677,6 +684,7 @@ No direction and choreography credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Nappi / Eliran / Murphy, Ltd. |
+| Assistant to Mr. Kantrowitz | John Demous |
 | General Manager | Leonard Soloway, Soloway  Levy, Steven M Levy |
 | Marketing | The Karpel Group |
 | Press Representative | Kevin P McAnarney |
@@ -701,9 +709,7 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Additional Material | Ian Davidson |
 | Artistic Associate | Cynthia Onrubia |
-| Assistant to Mr. Kantrowitz | John Demous |
 | Devised by | Barry Humphries |
 | Musical Arrangements | Andrew Ross |
 | Photographer | Joan Marcus |

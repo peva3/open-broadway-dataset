@@ -409,6 +409,15 @@ people:
     - role: "casting"
       name: "Stephanie Klapper Casting"
       person_id: "101146"
+    - role: "Music Preparation"
+      name: "Donald Oliver"
+      person_id: "24345"
+    - role: "Music Preparation"
+      name: "Paul Holderbaum"
+      person_id: "pbp-paulholderbaum"
+    - role: "Music Preparation"
+      name: "Chelsea Music Services, Inc."
+      person_id: "pbp-chelseamusicservicesinc"
     - role: "Production Stage Manager"
       name: "Peter Wolf"
       person_id: "89484"
@@ -418,9 +427,24 @@ people:
     - role: "Assistant Stage Manager"
       name: "Jenn McNeil"
       person_id: "54413"
+    - role: "Fight Captain"
+      name: "Mathew de Guzman"
+      person_id: "76521"
+    - role: "Assistant Dance Captain"
+      name: "Mathew de Guzman"
+      person_id: "76521"
+    - role: "Technical Supervisor"
+      name: "Fred Gallo Jr."
+      person_id: "36409"
+    - role: "Associate Technical Supervisor"
+      name: "Chad Woerner"
+      person_id: "pbp-chadwoerner"
     - role: "Casting"
       name: "Stephanie Klapper"
       person_id: "101145"
+    - role: "Dance Captain"
+      name: "Mara Newbery"
+      person_id: "pbp-maranewbery"
     - role: "Company Manager"
       name: "Barbara Crompton"
       person_id: "8189"
@@ -940,13 +964,19 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising & Marketing | AKA |
 | Assistant Company Manager | Jim Brady |
+| Assistant Dance Captain | Mathew de Guzman |
 | Assistant Stage Manager | Jenn McNeil |
+| Associate Technical Supervisor | Chad Woerner |
 | Casting | Stephanie Klapper |
 | Company Manager | Barbara Crompton |
+| Dance Captain | Mara Newbery |
+| Fight Captain | Mathew de Guzman |
 | General Press Representative | Keith Sherman &amp; Associates |
+| Music Preparation | Chelsea Music Services, Inc., Donald Oliver, Paul Holderbaum |
 | Press Representative | Brett Oberman, Chuck Mirarchi, Logan Metzler, Scott Klein |
 | Production Stage Manager | Peter Wolf |
 | Stage Manager | Amy Gornet |
+| Technical Supervisor | Fred Gallo Jr. |
 | casting | Stephanie Klapper Casting |
 
 ## Orchestra
@@ -969,20 +999,16 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Animal Trainer | Bill Berloni |
-| Assistant Dance Captain | Mathew de Guzman |
-| Associate Technical Supervisor | Chad Woerner |
 | Based upon the motion picture "A Christmas Story" | Turner Entertainment Co |
 | Based upon the motion picture distributed by | Warner Brothers Theatre Ventures |
 | Book | Joseph Robinette |
 | Can Can Girlfriend | Beatrice Tulchin |
 | Chief Elf | Andrew Cristi, Kirsten Wyatt |
-| Dance Captain | Mara Newbery |
 | Delivery Man | Mark Ledbetter, Thay Floyd |
 | Doctor | Eddie Korbich |
 | Ensemble | Analise Scarpaci, Andrew Cristi, Beatrice Tulchin, Charissa Bertels, Eddie Korbich, Grace Capeless, JD Rodriguez, Jack Mastrianni, Jeremy Shinder, John Babbo, Jose Luaces, Kirsten Wyatt, Lara Seibert Young, Lindsay O'Neil, Luke Spring, Mark Ledbetter, Nick Gaswirth, Sarah Min-Kyung Park, Thay Floyd, Tia Altinay |
 | Esther Jane | Analise Scarpaci |
 | Fantasy Villain | Mark Ledbetter |
-| Fight Captain | Mathew de Guzman |
 | Fireman | Thay Floyd |
 | Flick | Jeremy Shinder |
 | Flick's Mother | Lindsay O'Neil |
@@ -999,7 +1025,6 @@ No guest appearances recorded.
 | Mrs. Schwartz | Kirsten Wyatt |
 | Music | Benj Pasek, Justin Paul |
 | Music Coordinator | Talitha Fehr |
-| Music Preparation | Chelsea Music Services, Inc., Donald Oliver, Paul Holderbaum |
 | Nancy | Grace Capeless |
 | Nurse | Kirsten Wyatt |
 | Originating Author | Jean Shepherd |
@@ -1014,7 +1039,6 @@ No guest appearances recorded.
 | Schwartz | JD Rodriguez |
 | Scut Farkus | Jack Mastrianni |
 | Subsequently produced by | The 5th Avenue Theatre |
-| Technical Supervisor | Fred Gallo Jr. |
 | The Bumpus Hounds | Pete and Lily |
 | The Old Man | John Bolton |
 | Waiter | Andrew Cristi |

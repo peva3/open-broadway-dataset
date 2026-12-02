@@ -374,6 +374,9 @@ people:
     - role: "production stage manager"
       name: "James FitzSimmons"
       person_id: "51515"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "company manager"
       name: "Kim Sellon"
       person_id: "63820"
@@ -383,9 +386,15 @@ people:
     - role: "advertising"
       name: "Inc. Spotco"
       person_id: "97728"
+    - role: "dialect coach"
+      name: "Stephen Gabis"
+      person_id: "101270"
     - role: "Production Manager"
       name: "BD White"
       person_id: "7989"
+    - role: "Production Supervisor"
+      name: "Arthur P Siccardi"
+      person_id: "7224"
     - role: "Production Stage Manager"
       name: "James FitzSimmons"
       person_id: "51515"
@@ -398,6 +407,9 @@ people:
     - role: "Casting"
       name: "Bernard Telsey"
       person_id: "9697"
+    - role: "Dialect Coach"
+      name: "Stephen Gabis"
+      person_id: "101270"
     - role: "General Manager"
       name: "Roy Gabay"
       person_id: "96533"
@@ -812,20 +824,24 @@ No guest appearances recorded.
 | Assistant Stage Manager | Elizabeth Moloney, Neil Krasnow |
 | Casting | Bernard Telsey, Bernard Telsey Casting, Inc. |
 | Company Manager | Kim Sellon |
+| Dialect Coach | Stephen Gabis |
 | General Manager | Roy Gabay |
 | General Press Representative | Aperture Public Relations |
 | Marketing | TMG - The Marketing Group |
 | Press Representative | Adriana Douzos, Boneau  Bryan Brown, Chris Boneau |
 | Production Manager | BD White |
 | Production Stage Manager | James FitzSimmons |
+| Production Supervisor | Arthur P Siccardi |
 | advertising | Inc. Spotco |
 | assistant stage manager | Elizabeth Moloney |
 | casting | Inc. Bernard Telsey Casting |
 | company manager | Kim Sellon |
+| dialect coach | Stephen Gabis |
 | general manager | Roy Gabay |
 | marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press representative | Boneau  Bryan Brown |
 | production manager | BD White |
+| production photographer | Joan Marcus |
 | production stage manager | James FitzSimmons |
 
 ## Orchestra
@@ -836,12 +852,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Dialect Coach | Stephen Gabis |
 | MCC Literary Manager | Stephen Willems |
 | Photographer | Joan Marcus |
-| Production Supervisor | Arthur P Siccardi |
-| dialect coach | Stephen Gabis |
-| production photographer | Joan Marcus |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

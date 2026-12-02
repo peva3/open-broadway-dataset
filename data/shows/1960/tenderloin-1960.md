@@ -735,6 +735,10 @@ people:
       name: "Lester Osterman"
       person_id: "66856"
     - department: "design"
+      role: "settings/costumes"
+      name: "Cecil Beaton"
+      person_id: "15567"
+    - department: "design"
       role: "hair designer"
       name: "Ronald De Mann"
       person_id: "95742"
@@ -776,6 +780,12 @@ people:
       name: "Harold S Prince"
       person_id: "43416"
   crew:
+    - role: "assistant to hal hastings"
+      name: "Arthur Wagner"
+      person_id: "7374"
+    - role: "assistant to mr. beaton (scenery)"
+      name: "Bob Randolph"
+      person_id: "12121"
     - role: "general manager"
       name: "Carl Fisher"
       person_id: "14270"
@@ -788,18 +798,30 @@ people:
     - role: "stage manager"
       name: "John Allen"
       person_id: "56762"
+    - role: "assistant to mr. layton"
+      name: "John Smolko"
+      person_id: "58572"
     - role: "casting"
       name: "Judith Abbott"
       person_id: "60666"
     - role: "assistant press representative"
       name: "Mary Bryant"
       person_id: "75633"
+    - role: "assistant to mr. beaton (costumes)"
+      name: "Patton Campbell"
+      person_id: "87378"
     - role: "production stage manager"
       name: "Ruth Mitchell"
       person_id: "97326"
     - role: "press representative"
       name: "Sol Jacobson"
       person_id: "100469"
+    - role: "Assistant to Mr. Beaton [Scenery]"
+      name: "Robert Randolph"
+      person_id: "94704"
+    - role: "Assistant to Mr. Beaton [Costumes]"
+      name: "Patton Campbell"
+      person_id: "87378"
     - role: "Production Stage Manager"
       name: "Ruth Mitchell"
       person_id: "97326"
@@ -1172,6 +1194,7 @@ No guest appearances recorded.
 | Scenic Design | Cecil Beaton |
 | Scenic Designer | Cecil Beaton |
 | hair designer | Ronald De Mann |
+| settings/costumes | Cecil Beaton |
 
 ## Producing and Management
 
@@ -1188,6 +1211,8 @@ No guest appearances recorded.
 | Advertising | Ingram Ash |
 | Assistant Press Representative | Mary Bryant |
 | Assistant Stage Manager | Jack Leigh, Jack Warren Konzal |
+| Assistant to Mr. Beaton [Costumes] | Patton Campbell |
+| Assistant to Mr. Beaton [Scenery] | Robert Randolph |
 | Casting | Judith Abbott |
 | General Manager | Carl Fisher |
 | Press Representative | Lewis Harmon, Sol Jacobson |
@@ -1196,6 +1221,10 @@ No guest appearances recorded.
 | advertising | Ingram Ash |
 | assistant press representative | Mary Bryant |
 | assistant stage manager | Jack Leigh |
+| assistant to hal hastings | Arthur Wagner |
+| assistant to mr. beaton (costumes) | Patton Campbell |
+| assistant to mr. beaton (scenery) | Bob Randolph |
+| assistant to mr. layton | John Smolko |
 | casting | Judith Abbott |
 | general manager | Carl Fisher |
 | press representative | Sol Jacobson |
@@ -1210,20 +1239,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant to Mr. Beaton [Costumes] | Patton Campbell |
-| Assistant to Mr. Beaton [Scenery] | Robert Randolph |
 | Based on the novel by | Samuel Hopkins Adams |
 | Book | George Abbott, Jerome Weidman |
 | Copyist Supervisor | Mathilde Pincus |
 | Dance Arrangements | Jack Elliott |
 | Lyrics | Sheldon Harnick |
 | Music | Jerry Bock |
-| assistant to hal hastings | Arthur Wagner |
-| assistant to mr. beaton (costumes) | Patton Campbell |
-| assistant to mr. beaton (scenery) | Bob Randolph |
-| assistant to mr. layton | John Smolko |
 | copyist supervisor | Mathilde Pincus |
-| settings/costumes | Cecil Beaton |
 | theatre owner | The Shubert Organization |
 
 ## Box Office

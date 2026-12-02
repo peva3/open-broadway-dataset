@@ -241,6 +241,12 @@ people:
     - role: "general press representative"
       name: "Dick Weaver"
       person_id: "23542"
+    - role: "assistant to mr. bay"
+      name: "Ellen Myers"
+      person_id: "29983"
+    - role: "assistant to miss morley"
+      name: "Florence Klotz"
+      person_id: "34110"
     - role: "casting consultant"
       name: "Jane Broder"
       person_id: "52490"
@@ -569,6 +575,8 @@ No music credits recorded.
 | Production Stage Manager | Kermit Kegley |
 | Stage Manager | Clifford Cothren |
 | assistant stage manager | William Hawley |
+| assistant to miss morley | Florence Klotz |
+| assistant to mr. bay | Ellen Myers |
 | casting consultant | Jane Broder |
 | company manager | Richard Seader |
 | general press representative | Dick Weaver |
@@ -586,8 +594,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | "French Lessons in Songs" and "Bernier Day" | Marc Blitzstein |
-| assistant to miss morley | Florence Klotz |
-| assistant to mr. bay | Ellen Myers |
 
 ## Box Office
 

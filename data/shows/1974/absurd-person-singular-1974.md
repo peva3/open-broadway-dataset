@@ -253,6 +253,9 @@ people:
       name: "The Theatre Guild (Philip Langner and Armina Marshall)"
       person_id: "ibdbp-thetheatreguildphiliplangnerandarminamarshall"
   crew:
+    - role: "production assistant"
+      name: "Eva Langner"
+      person_id: "32622"
     - role: "production stage manager"
       name: "Frederic de Wilde"
       person_id: "36846"
@@ -262,6 +265,9 @@ people:
     - role: "press representative"
       name: "Joe Wolhandler Associates"
       person_id: "56554"
+    - role: "production assistant to mr. skelton"
+      name: "Robert Cohn"
+      person_id: "93894"
     - role: "casting"
       name: "Terry Fay"
       person_id: "103537"
@@ -596,6 +602,8 @@ No music credits recorded.
 | casting | Terry Fay |
 | general manager | Victor Samrock |
 | press representative | Joe Wolhandler Associates |
+| production assistant | Eva Langner |
+| production assistant to mr. skelton | Robert Cohn |
 | production stage manager | Frederic de Wilde |
 | stage manager | Wayne Carson |
 
@@ -609,8 +617,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Produced in Association with | Michael Codron |
 | Production Crew | Eva Langner, Lola Langner |
-| production assistant | Eva Langner |
-| production assistant to mr. skelton | Robert Cohn |
 | theatre owner / operator | Select Theatres Corporation |
 
 ## Box Office

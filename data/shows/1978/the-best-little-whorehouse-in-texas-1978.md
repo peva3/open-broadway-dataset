@@ -797,6 +797,9 @@ people:
     - role: "advertising"
       name: "Ash  LeDonne"
       person_id: "7455"
+    - role: "assistant to ms. roth"
+      name: "Gary Jones"
+      person_id: "37720"
     - role: "assistant stage manager"
       name: "Gina Ramsel"
       person_id: "40599"
@@ -809,12 +812,18 @@ people:
     - role: "general press representative"
       name: "Jeffrey Richards Associates"
       person_id: "54339"
+    - role: "dance captain"
+      name: "Jerry Yoder"
+      person_id: "55055"
     - role: "company manager"
       name: "Leonard A Mulhern"
       person_id: "66332"
     - role: "production stage manager"
       name: "Paul Phillips"
       person_id: "87907"
+    - role: "assistant to mr. parichy"
+      name: "Toni Goldin"
+      person_id: "105797"
     - role: "press representative"
       name: "Warren Knowlton"
       person_id: "109521"
@@ -855,6 +864,10 @@ people:
       name: "Jeffrey Richards Associates"
       person_id: "54339"
   orchestra:
+    - instrument: "on stage musician"
+      performer: "Ed Xiques"
+      person_id: "26650"
+      chair: null
     - instrument: "bass"
       performer: "Pinada"
       person_id: "60574"
@@ -878,6 +891,18 @@ people:
     - instrument: "Drums"
       performer: "Michael Holleman"
       person_id: "78772"
+      chair: null
+    - instrument: "Musician"
+      performer: "Dave Glenn"
+      person_id: "pbp-daveglenn"
+      chair: null
+    - instrument: "On Stage Musician"
+      performer: "Gene Citronbaum"
+      person_id: "pbp-genecitronbaum"
+      chair: null
+    - instrument: "On Stage Musician"
+      performer: "Ed Xiques"
+      person_id: "26650"
       chair: null
     - instrument: "Piano"
       performer: "Pete Blue"
@@ -1530,7 +1555,10 @@ No guest appearances recorded.
 | Stage Manager | Jay Schlossberg Cohen |
 | advertising | Ash  LeDonne |
 | assistant stage manager | Gina Ramsel |
+| assistant to mr. parichy | Toni Goldin |
+| assistant to ms. roth | Gary Jones |
 | company manager | Leonard A Mulhern |
+| dance captain | Jerry Yoder |
 | general manager | Jack Schlissel |
 | general press representative | Jeffrey Richards Associates |
 | press representative | Warren Knowlton |
@@ -1543,10 +1571,13 @@ No guest appearances recorded.
 | --- | --- |
 | Bass | Jr. Pinada |
 | Drums | Michael Holleman |
+| Musician | Dave Glenn |
+| On Stage Musician | Ed Xiques, Gene Citronbaum |
 | Piano | Pete Blue |
 | Steel Guitar | Lynn Frazier |
 | bass | Pinada |
 | drums | Michael Holleman |
+| on stage musician | Ed Xiques |
 | piano | Pete Blue |
 | steel guitar | Lynn Frazier |
 
@@ -1561,15 +1592,9 @@ No guest appearances recorded.
 | Lyrics | Carol Hall |
 | Music | Carol Hall |
 | Musical Numbers Staged | Tommy Tune |
-| Musician | Dave Glenn |
-| On Stage Musician | Ed Xiques, Gene Citronbaum |
 | Rio Grande Band Leader | Craig Chambers |
-| assistant to mr. parichy | Toni Goldin |
-| assistant to ms. roth | Gary Jones |
 | band member | Chuck Zeuren |
-| dance captain | Jerry Yoder |
 | fiddle | Ernie Reed |
-| on stage musician | Ed Xiques |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

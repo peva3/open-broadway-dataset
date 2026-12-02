@@ -719,6 +719,9 @@ people:
       name: "Arthur Rubin"
       person_id: "7274"
   crew:
+    - role: "musical coordinator"
+      name: "Bill Meade"
+      person_id: "11209"
     - role: "press"
       name: "Fred Nathan"
       person_id: "36567"
@@ -731,6 +734,12 @@ people:
     - role: "general manager"
       name: "Peter H Russell"
       person_id: "89199"
+    - role: "Musical Coordinator"
+      name: "Bill Meade"
+      person_id: "11209"
+    - role: "Production Supervisor"
+      name: "Jeremiah J Harris"
+      person_id: "54704"
     - role: "Production Stage Manager"
       name: "Frank Marino"
       person_id: "35723"
@@ -740,6 +749,9 @@ people:
     - role: "Casting"
       name: "Gayle Kenerson"
       person_id: "37845"
+    - role: "Dance Captain"
+      name: "Kelli Barclay"
+      person_id: "63053"
     - role: "General Manager"
       name: "Peter H Russell"
       person_id: "89199"
@@ -1084,12 +1096,16 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | LeDonne, Wilner &amp; Weiner, Inc., LeDonne, Wilner, & Weiner, Inc. |
 | Casting | Gayle Kenerson |
+| Dance Captain | Kelli Barclay |
 | General Manager | Peter H Russell |
+| Musical Coordinator | Bill Meade |
 | Press Representative | Fred Nathan |
 | Production Stage Manager | Frank Marino |
+| Production Supervisor | Jeremiah J Harris |
 | Stage Manager | John Actman |
 | casting | Gayle Kenerson |
 | general manager | Peter H Russell |
+| musical coordinator | Bill Meade |
 | press | Fred Nathan |
 | stage manager | John Actman |
 
@@ -1105,13 +1121,9 @@ No guest appearances recorded.
 | --- | --- |
 | Book | Lee Adams, Thomas Meehan |
 | Dance Arrangements | Scot Woolley |
-| Dance Captain | Kelli Barclay |
 | Lyrics | Lee Adams |
 | Music | Mitch Leigh |
-| Musical Coordinator | Bill Meade |
 | Produced by | Tra La La, Inc. |
-| Production Supervisor | Jeremiah J Harris |
-| musical coordinator | Bill Meade |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

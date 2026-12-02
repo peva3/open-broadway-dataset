@@ -178,6 +178,9 @@ people:
       name: "Ben Segal"
       person_id: "9293"
   crew:
+    - role: "production associate"
+      name: "Ann Noyes"
+      person_id: "5377"
     - role: "assistant stage manager"
       name: "Donald Keyes"
       person_id: "24292"
@@ -366,6 +369,7 @@ No music credits recorded.
 | associate press representative | Irvin Dorfman |
 | general manager | Paul Groll |
 | press representative | Nat Dorfman |
+| production associate | Ann Noyes |
 | stage manager | Joseph Olney |
 
 ## Orchestra
@@ -376,7 +380,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| production associate | Ann Noyes |
 | theatre owner / operator | Magoro Operating Corporation |
 
 ## Box Office

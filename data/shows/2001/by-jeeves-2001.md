@@ -221,7 +221,15 @@ people:
       name: "F Wade Russo"
       person_id: "33301"
     - department: "music"
+      role: "Music Arrangements"
+      name: "Andrew Lloyd+Webber"
+      person_id: "4750"
+    - department: "music"
       role: "Orchestrations"
+      name: "David Cullen"
+      person_id: "21650"
+    - department: "music"
+      role: "Music Arrangements"
       name: "David Cullen"
       person_id: "21650"
     - department: "music"
@@ -359,21 +367,45 @@ people:
     - role: "production stage manager"
       name: "Daniel S Rosokoff"
       person_id: "21055"
+    - role: "dance captain"
+      name: "Ian Knauer"
+      person_id: "47930"
     - role: "assistant stage manager"
       name: "Jamison Stern"
       person_id: "52376"
+    - role: "musical coordinator"
+      name: "John Miller"
+      person_id: "58164"
     - role: "stage manager"
       name: "Nancy Elizabeth Vest"
       person_id: "83471"
+    - role: "production supervisor"
+      name: "O'Donovan  Bradford"
+      person_id: "85592"
     - role: "advertising"
       name: "Inc. Serino Coyne"
       person_id: "99323"
+    - role: "production photographer"
+      name: "Suellen Fitzsimmons"
+      person_id: "101959"
     - role: "marketing"
       name: "The Walton Group"
       person_id: "103955"
+    - role: "production assistant"
+      name: "Timothy Hugh Barker"
+      person_id: "105064"
     - role: "casting"
       name: "Warren Pincus"
       person_id: "109544"
+    - role: "Musical Coordinator"
+      name: "John Miller"
+      person_id: "58164"
+    - role: "Production Supervisor"
+      name: "O'Donovan &amp; Bradford"
+      person_id: "pbp-odonovanampbradford"
+    - role: "Technical Supervisor"
+      name: "O'Donovan &amp; Bradford"
+      person_id: "pbp-odonovanampbradford"
     - role: "Production Stage Manager"
       name: "Daniel S Rosokoff"
       person_id: "21055"
@@ -389,6 +421,9 @@ people:
     - role: "Casting"
       name: "Warren Pincus"
       person_id: "109544"
+    - role: "Dance Captain"
+      name: "Ian Knauer"
+      person_id: "47930"
     - role: "General Manager"
       name: "The Charlotte Wilcox Company"
       person_id: "pbp-thecharlottewilcoxcompany"
@@ -673,6 +708,7 @@ No guest appearances recorded.
 | Composer | Andrew Lloyd+Webber |
 | Conductor | Michael O'Flaherty |
 | Lyricist | Alan Ayckbourn |
+| Music Arrangements | Andrew Lloyd+Webber, David Cullen |
 | Musical Director | Michael O'Flaherty |
 | Musical Supervisor | Michael O'Flaherty |
 | Orchestrations | David Cullen |
@@ -728,20 +764,29 @@ No guest appearances recorded.
 | Assistant Stage Manager | Jamison Stern |
 | Casting | Sarah Hughes, Warren Pincus |
 | Company Manager | Bruce Kagel |
+| Dance Captain | Ian Knauer |
 | General Manager | The Charlotte Wilcox Company |
 | General Press Representative | Barlow Hartman |
 | Marketing | The Walton Group |
+| Musical Coordinator | John Miller |
 | Press Representative | Barlow Hartman Public Relations, Jeremy Shaffer, John Barlow, Michael Hartman |
 | Production Stage Manager | Daniel S Rosokoff |
+| Production Supervisor | O'Donovan &amp; Bradford |
 | Stage Manager | Nancy Elizabeth Vest |
+| Technical Supervisor | O'Donovan &amp; Bradford |
 | advertising | Inc. Serino Coyne |
 | assistant stage manager | Jamison Stern |
 | casting | Warren Pincus |
 | company manager | Bruce Kagel |
+| dance captain | Ian Knauer |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | marketing | The Walton Group |
+| musical coordinator | John Miller |
 | press representative | Barlow Hartman Public Relations |
+| production assistant | Timothy Hugh Barker |
+| production photographer | Suellen Fitzsimmons |
 | production stage manager | Daniel S Rosokoff |
+| production supervisor | O'Donovan  Bradford |
 | stage manager | Nancy Elizabeth Vest |
 
 ## Orchestra
@@ -766,23 +811,13 @@ No guest appearances recorded.
 | Based on the "Jeeves" Stories | P G Wodehouse |
 | Book | Alan Ayckbourn |
 | Conducted | Michael O'Flaherty |
-| Dance Captain | Ian Knauer |
 | First Performance in May 1996 | The Stephen Joseph Theatre |
 | Lyrics | Alan Ayckbourn |
 | Music | Andrew Lloyd+Webber |
-| Music Arrangements | Andrew Lloyd+Webber, David Cullen |
-| Musical Coordinator | John Miller |
 | Photographer | Suellen Fitzsimmons |
 | Previously Produced | Geffen Playhouse, The Goodspeed Opera House, The John F. Kennedy Center for the Performing Arts |
 | Produced Original London Production | The Really Useful White Company, Inc. |
 | Production Originated | The Pittsburgh Public Theatre |
-| Production Supervisor | O'Donovan &amp; Bradford |
-| Technical Supervisor | O'Donovan &amp; Bradford |
-| dance captain | Ian Knauer |
-| musical coordinator | John Miller |
-| production assistant | Timothy Hugh Barker |
-| production photographer | Suellen Fitzsimmons |
-| production supervisor | O'Donovan  Bradford |
 | theatre owner / operator | Donald Tick |
 
 ## Box Office

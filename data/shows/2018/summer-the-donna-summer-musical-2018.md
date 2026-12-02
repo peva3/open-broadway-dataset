@@ -460,9 +460,27 @@ people:
     - role: "general manager"
       name: "Dodger Management Group"
       person_id: "23691"
+    - role: "Synthesizer Programmer"
+      name: "Randy Cohen"
+      person_id: "91355"
+    - role: "Music Preparation"
+      name: "Anixter Rice Music Services"
+      person_id: "pbp-anixterricemusicservices"
     - role: "Casting"
       name: "The TRC Company"
       person_id: "pbp-thetrccompany"
+    - role: "Creative Consultant for Disco/Hustle"
+      name: "Maria Torres"
+      person_id: "73162"
+    - role: "Dance Captain"
+      name: "Jenny Laroche"
+      person_id: "54661"
+    - role: "Assistant Dance Captain"
+      name: "Aurelia Michael"
+      person_id: "7761"
+    - role: "Production Supervisor"
+      name: "Richard Hester"
+      person_id: "92816"
     - role: "Production Stage Manager"
       name: "Andrew Neal"
       person_id: "4769"
@@ -472,6 +490,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "Samantha Preiss"
       person_id: "pbp-samanthapreiss"
+    - role: "Fight Captain"
+      name: "Drew Wildman Foster"
+      person_id: "pbp-drewwildmanfoster"
+    - role: "Dialect Coach"
+      name: "Charley Layton"
+      person_id: "pbp-charleylayton"
     - role: "Company Manager"
       name: "Miguel Ortiz"
       person_id: "pbp-miguelortiz"
@@ -493,6 +517,12 @@ people:
     - role: "Advertising"
       name: "AKA"
       person_id: "pbp-aka"
+    - role: "Promotions"
+      name: "Red Rising Marketing"
+      person_id: "pbp-redrisingmarketing"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "Production Stage Manager"
       name: "Beverly Jenkins"
       person_id: "10941"
@@ -1168,14 +1198,24 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | AKA |
+| Assistant Dance Captain | Aurelia Michael |
 | Assistant Stage Manager | Ayisha Hunt, Samantha Preiss |
 | Associate Company Manager | Kelly Ann Gray |
 | Casting | The TRC Company |
 | Company Manager | Miguel Ortiz |
+| Creative Consultant for Disco/Hustle | Maria Torres |
+| Dance Captain | Jenny Laroche |
+| Dialect Coach | Charley Layton |
+| Fight Captain | Drew Wildman Foster |
 | General Press Representative | Aperture Public Relations |
+| Music Preparation | Anixter Rice Music Services |
 | Press Representative | Adrian Bryan Brown, Melissa Cohen, Susanne Tighe |
+| Production Photographer | Joan Marcus |
 | Production Stage Manager | Andrew Neal, Beverly Jenkins |
+| Production Supervisor | Richard Hester |
+| Promotions | Red Rising Marketing |
 | Stage Manager | Lucy Kennedy |
+| Synthesizer Programmer | Randy Cohen |
 | general manager | Dodger Management Group |
 
 ## Orchestra
@@ -1200,24 +1240,19 @@ No guest appearances recorded.
 | Amanda | Kimberly Dodson |
 | Andrew Gaines | Ken Robinson |
 | Arrangements | Ron Melrose |
-| Assistant Dance Captain | Aurelia Michael |
 | Bob | Rebecca Riker |
 | Book | Colman Domingo, Des McAnuff, Robert Cary |
 | Brian | Drew Wildman Foster |
 | Brooklyn | Wonu Ogunfowora |
 | Bruce Sudano | Jared Zirilli |
-| Creative Consultant for Disco/Hustle | Maria Torres |
-| Dance Captain | Jenny Laroche |
 | David Geffen | Mackenzie Bell |
 | Detective | Mackenzie Bell |
-| Dialect Coach | Charley Layton |
 | Disco Donna | Ariana DeBose |
 | Diva Donna | LaChanze |
 | Doctor | Ken Robinson |
 | Don Engel | Kendal Hartse |
 | Duckling Donna | Storm Lever |
 | Ensemble | Afra Hines, Angelica Beliard, Anissa Felix, Christina Acosta Robinson, Drew Wildman Foster, Harris Matthew, Jenny Laroche, Jessica Rush, Kaleigh Cronin, Kendal Hartse, Kimberly Dodson, Mackenzie Bell, Rebecca Riker, Wonu Ogunfowora |
-| Fight Captain | Drew Wildman Foster |
 | General Management | Dodger Management Group |
 | Giorgio Moroder | Kaleigh Cronin |
 | Gunther | Aaron Krohn |
@@ -1228,19 +1263,14 @@ No guest appearances recorded.
 | Michael | Afra Hines |
 | Mimi | Storm Lever |
 | Music Coordinator | John Miller |
-| Music Preparation | Anixter Rice Music Services |
 | Music Supervision | Ron Melrose |
 | Neil Bogart | Aaron Krohn |
 | Norman Brokaw | Jenny Laroche |
 | Pastor | Harris Matthew |
 | Pete Bellotte | Kendal Hartse |
-| Production Photographer | Joan Marcus |
-| Production Supervisor | Richard Hester |
-| Promotions | Red Rising Marketing |
 | Sommelier | Aaron Krohn |
 | Songs by | Donna Summer, Giorgio Moroder, Paul Jabara |
 | Story Consultant | Bruce Sudano |
-| Synthesizer Programmer | Randy Cohen |
 | Technical Supervision | Hudson Theatrical Associates |
 | Young Dara | Kimberly Dodson |
 | Young Mary Ellen | Wonu Ogunfowora |

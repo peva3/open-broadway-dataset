@@ -346,9 +346,21 @@ people:
     - role: "general manager"
       name: "Marvin A Krauss"
       person_id: "75455"
+    - role: "vocal coach"
+      name: "Paula Jean Eisenbarth"
+      person_id: "88137"
+    - role: "production supervisor"
+      name: "Robert Socha"
+      person_id: "94827"
+    - role: "Production Supervisor"
+      name: "Robert Socha"
+      person_id: "94827"
     - role: "Stage Manager"
       name: "Jon Wismer"
       person_id: "59078"
+    - role: "Vocal Coach"
+      name: "Paula Jean Eisenbarth"
+      person_id: "88137"
     - role: "General Manager"
       name: "Marvin A Krauss"
       person_id: "75455"
@@ -558,10 +570,14 @@ No guest appearances recorded.
 | Company Manager | Brian Cooper |
 | General Manager | Marvin A Krauss |
 | New York Press Representative | Peter Cromarty |
+| Production Supervisor | Robert Socha |
 | Stage Manager | Jon Wismer |
+| Vocal Coach | Paula Jean Eisenbarth |
 | company manager | Brian Cooper |
 | general manager | Marvin A Krauss |
+| production supervisor | Robert Socha |
 | stage manager | Jon Wismer |
+| vocal coach | Paula Jean Eisenbarth |
 
 ## Orchestra
 
@@ -573,11 +589,7 @@ No orchestra credits recorded.
 | --- | --- |
 | Book | Bob Bejan |
 | Music | Bobby Previte |
-| Production Supervisor | Robert Socha |
-| Vocal Coach | Paula Jean Eisenbarth |
-| production supervisor | Robert Socha |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| vocal coach | Paula Jean Eisenbarth |
 
 ## Box Office
 

@@ -538,6 +538,10 @@ people:
       name: "Donald Brooks"
       person_id: "24181"
     - department: "design"
+      role: "settings"
+      name: "Jean Eckart"
+      person_id: "53529"
+    - department: "design"
       role: "lighting designer"
       name: "Tharon Musser"
       person_id: "103653"
@@ -793,6 +797,7 @@ No guest appearances recorded.
 | costume designer | Donald Brooks |
 | lighting designer | Tharon Musser |
 | scenic designer | William Eckart |
+| settings | Jean Eckart |
 
 ## Producing and Management
 
@@ -825,7 +830,6 @@ No orchestra credits recorded.
 | Dance Arrangements | David Baker |
 | Lyrics | Fred Ebb |
 | Music | John Kander |
-| settings | Jean Eckart |
 
 ## Box Office
 

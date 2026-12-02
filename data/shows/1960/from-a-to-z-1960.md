@@ -403,6 +403,12 @@ people:
     - role: "stage manager"
       name: "Joseph Olney"
       person_id: "59894"
+    - role: "music contractor"
+      name: "Morris Stonzek"
+      person_id: "81885"
+    - role: "Music Contractor"
+      name: "Morris Stonzek"
+      person_id: "81885"
     - role: "Production Stage Manager"
       name: "Fred Hearn"
       person_id: "36440"
@@ -613,12 +619,14 @@ No guest appearances recorded.
 | Assistant Stage Manager | Edwin Aldridge |
 | General Manager | Al Goldin |
 | General Press Representative | Irvin Dorfman |
+| Music Contractor | Morris Stonzek |
 | Press Representative | Jane Randall |
 | Production Stage Manager | Fred Hearn |
 | Stage Manager | Joseph Olney |
 | assistant stage manager | Edwin Aldridge |
 | general manager | Al Goldin |
 | general press representative | Irvin Dorfman |
+| music contractor | Morris Stonzek |
 | press representative | Jane Randall |
 | production stage manager | Fred Hearn |
 | stage manager | Joseph Olney |
@@ -637,8 +645,6 @@ No orchestra credits recorded.
 | Featured Songs | Charles Zwar, Dickson Hughes, Everett Sloane, Fred Ebb, Jack Holmes, Jay Thompson, Jerry Herman, Mary Rodgers, Norman L. Martin, Paul Klein, William Dyer |
 | Featured Songs with Lyrics | Alan Melville, Dickson Hughes, Don Parks, Everett Sloane, Fred Ebb, Jack Holmes, Jay Thompson, Jerry Herman, Lee Goldsmith, Marshall Barer, Norman L. Martin |
 | Miss Gingold's Couturier Gowns | Scaasi |
-| Music Contractor | Morris Stonzek |
-| music contractor | Morris Stonzek |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

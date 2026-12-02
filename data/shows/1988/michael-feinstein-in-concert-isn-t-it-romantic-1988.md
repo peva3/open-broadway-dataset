@@ -183,6 +183,9 @@ people:
     - role: "production manager"
       name: "Sam Ellis"
       person_id: "98076"
+    - role: "Production Supervisor"
+      name: "Christopher Chadman"
+      person_id: "18039"
     - role: "Production Manager"
       name: "Sam Ellis"
       person_id: "98076"
@@ -421,6 +424,7 @@ No guest appearances recorded.
 | Press Representative | Adrian Bryan Brown, Jackie Green |
 | Production Manager | Sam Ellis |
 | Production Stage Manager | Kenneth Cox |
+| Production Supervisor | Christopher Chadman |
 | advertising | LeDonne  Wilner |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -446,7 +450,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Manager | C. Winston Simone |
-| Production Supervisor | Christopher Chadman |
 | Special Arrangements | Joel Silberman, Stan Freeman |
 | Special Material | Bruce Vilanch |
 | Xylophone | Ian Finkel |

@@ -103,6 +103,10 @@ people:
       name: "Neil LaBute"
       person_id: "84138"
     - department: "writing"
+      role: "Dramaturg"
+      name: "Stephen Willems"
+      person_id: "pbp-stephenwillems"
+    - department: "writing"
       role: "Writer"
       name: "Neil LaBute"
       person_id: "84138"
@@ -291,12 +295,21 @@ people:
     - role: "general manager"
       name: "Daniel Kuney"
       person_id: "20974"
+    - role: "technical supervisor"
+      name: "Hudson Theatrical Associates"
+      person_id: "47629"
     - role: "stage manager"
       name: "Matthew Farrell"
       person_id: "76688"
+    - role: "fight captain"
+      name: "Michael D Dempsey"
+      person_id: "78574"
     - role: "general press representative"
       name: "OM Co"
       person_id: "85590"
+    - role: "production photographer"
+      name: "Robert J Saferstein"
+      person_id: "94294"
     - role: "advertising"
       name: "Inc. Spotco"
       person_id: "97728"
@@ -309,6 +322,18 @@ people:
     - role: "Stage Manager"
       name: "Matthew Farrell"
       person_id: "76688"
+    - role: "Fight Captain"
+      name: "Michael Dempsey"
+      person_id: "78602"
+    - role: "Technical Supervisor"
+      name: "Hudson Theatrical Associates"
+      person_id: "47629"
+    - role: "Technical Supervisor"
+      name: "Sam Ellis"
+      person_id: "98076"
+    - role: "Associate Technical Supervisor"
+      name: "BD White"
+      person_id: "7989"
     - role: "Casting"
       name: "Telsey + Company"
       person_id: "103384"
@@ -336,6 +361,9 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Production Photographer"
+      name: "Robert J Saferstein"
+      person_id: "94294"
     - role: "General Press Representative"
       name: "O+M Co"
       person_id: "85596"
@@ -702,19 +730,26 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | SPOTCo, Inc., SpotCo |
+| Associate Technical Supervisor | BD White |
 | Casting | Telsey + Company |
 | Company Manager | Christopher D'Angelo |
+| Fight Captain | Michael Dempsey |
 | General Manager | Daniel Kuney |
 | General Press Representative | Amanda Kaus, DKC/O&amp;M, Jon Dimond, O+M Co, Rick Miramontez |
 | Interactive Marketing | Situation Interactive |
+| Production Photographer | Robert J Saferstein |
 | Production Stage Manager | Christine Lemme |
 | Stage Manager | Matthew Farrell |
+| Technical Supervisor | Hudson Theatrical Associates, Sam Ellis |
 | advertising | Inc. Spotco |
 | casting | Telsey + Company |
+| fight captain | Michael D Dempsey |
 | general manager | Daniel Kuney |
 | general press representative | OM Co |
+| production photographer | Robert J Saferstein |
 | production stage manager | Christine Lemme |
 | stage manager | Matthew Farrell |
+| technical supervisor | Hudson Theatrical Associates |
 
 ## Orchestra
 
@@ -724,16 +759,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Technical Supervisor | BD White |
 | Associate to Jeffrey Richards | Jeremy Scott Blaustein |
-| Dramaturg | Stephen Willems |
-| Fight Captain | Michael Dempsey |
-| Production Photographer | Robert J Saferstein |
 | Sound and Music Design | Michael Bodeen, Rob Milburn |
-| Technical Supervisor | Hudson Theatrical Associates, Sam Ellis |
-| fight captain | Michael D Dempsey |
-| production photographer | Robert J Saferstein |
-| technical supervisor | Hudson Theatrical Associates |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

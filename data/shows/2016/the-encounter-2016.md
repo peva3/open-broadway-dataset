@@ -265,6 +265,9 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "General Manager"
       name: "FGTM/Joe Watson"
       person_id: "ibdbp-fgtmjoewatson"
@@ -603,6 +606,7 @@ No music credits recorded.
 | General Press Representative | Aperture Public Relations, Boneau  Bryan Brown |
 | Press Representative | Chris Boneau, Jackie Green, Melissa Cohen |
 | Production Manager | Niall Black |
+| Production Photographer | Joan Marcus |
 | Production Stage Manager | Adam John Hunter |
 | Stage Manager | William H Lang |
 | Touring Production Manager | Thomas Pattullo |
@@ -624,7 +628,6 @@ No orchestra credits recorded.
 | General Management | FGTM, Joe Watson |
 | Inspired by the book <i>Amazon Beaming</i> by | Petru Popescu |
 | Lighting Associate | Laurence Russell |
-| Production Photographer | Joan Marcus |
 | Sound Operator | Amir Sherhan, Benjamin Grant, Ella Wahlström, Guy Coletta, Helen Skiera |
 | Technical Supervision | Hudson Theatrical Associates |
 

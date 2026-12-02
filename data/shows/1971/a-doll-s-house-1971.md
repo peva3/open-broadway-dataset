@@ -133,9 +133,15 @@ people:
       name: "George Platt"
       person_id: "39251"
   crew:
+    - role: "production supervisor"
+      name: "Michael Thoma"
+      person_id: "79226"
     - role: "press representative"
       name: "Shirley Herz"
       person_id: "99918"
+    - role: "Production Supervisor"
+      name: "Michael Thoma"
+      person_id: "79226"
     - role: "Press Representative"
       name: "Samuel J Friedman"
       person_id: "98353"
@@ -324,7 +330,9 @@ No music credits recorded.
 | --- | --- |
 | Press | Shirley Herz |
 | Press Representative | Samuel J Friedman |
+| Production Supervisor | Michael Thoma |
 | press representative | Shirley Herz |
+| production supervisor | Michael Thoma |
 
 ## Orchestra
 
@@ -332,10 +340,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Production Supervisor | Michael Thoma |
-| production supervisor | Michael Thoma |
+No other credits credits recorded.
 
 ## Box Office
 

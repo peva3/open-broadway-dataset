@@ -204,6 +204,10 @@ people:
       role: "Playwright"
       name: "Arthur Miller"
       person_id: "7189"
+    - department: "writing"
+      role: "Dramaturg"
+      name: "Tom Creamer"
+      person_id: "105341"
     - department: "direction"
       role: "Director"
       name: "Robert Falls"
@@ -302,12 +306,21 @@ people:
       name: "PACE Theatrical Group, Inc."
       person_id: "pbp-pacetheatricalgroupinc"
   crew:
+    - role: "Production Supervisor"
+      name: "Martin Gold"
+      person_id: "75259"
     - role: "Production Stage Manager"
       name: "Joseph Drummond"
       person_id: "59553"
     - role: "Stage Manager"
       name: "Robert Kellogg"
       person_id: "94342"
+    - role: "Technical Supervisor"
+      name: "Neil A Mazzella"
+      person_id: "84093"
+    - role: "Technical Supervisor"
+      name: "Gene O'Donovan"
+      person_id: "38003"
     - role: "Casting"
       name: "Bernard Telsey"
       person_id: "9697"
@@ -781,7 +794,9 @@ No guest appearances recorded.
 | Marketing | Scott Walton Communications |
 | Press Representative | Don Summa, Jim Byk, Richard Kornberg, Rick Miramontez |
 | Production Stage Manager | Jane Grey-Jones, Joseph Drummond |
+| Production Supervisor | Martin Gold |
 | Stage Manager | Philip Cusack, Robert Kellogg |
+| Technical Supervisor | Gene O'Donovan, Neil A Mazzella |
 
 ## Orchestra
 
@@ -791,12 +806,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Dramaturg | Tom Creamer |
 | Jujamcyn Theaters President | Rocco Landesman |
 | Original Production | The Goodman Theatre |
 | Photographer | Eric Y. Exit |
-| Production Supervisor | Martin Gold |
-| Technical Supervisor | Gene O'Donovan, Neil A Mazzella |
 
 ## Box Office
 

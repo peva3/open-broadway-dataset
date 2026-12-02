@@ -204,6 +204,9 @@ people:
     - role: "Marketing Consultant"
       name: "Keith Hurd"
       person_id: "62987"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -391,6 +394,7 @@ No guest appearances recorded.
 | National Publicity | DKC |
 | National Publicity Representative | Brett Gold, Dayana Alvarado, Jeff Klein |
 | Press Representative | Adrian Bryan Brown, Lana Picciano, Michelle Farabaugh |
+| Production Photographer | Joan Marcus |
 | Production Stage Manager | Julia P Jones |
 
 ## Orchestra
@@ -403,7 +407,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Engagement Management | Alchemy Production Group LLC |
 | New York Technical Coordination | Juniper Street Productions |
-| Production Photographer | Joan Marcus |
 
 ## Box Office
 

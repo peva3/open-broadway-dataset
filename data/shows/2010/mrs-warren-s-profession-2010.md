@@ -305,6 +305,9 @@ people:
     - role: "company manager"
       name: "Carly DiFulvio"
       person_id: "14574"
+    - role: "production photographer"
+      name: "Carol Rosegg"
+      person_id: "14815"
     - role: "production stage manager"
       name: "James FitzSimmons"
       person_id: "51515"
@@ -326,6 +329,9 @@ people:
     - role: "Stage Manager"
       name: "Bryce McDonald"
       person_id: "13334"
+    - role: "Additional Dialect Coaching"
+      name: "Deborah Hecht"
+      person_id: "22686"
     - role: "General Manager"
       name: "Rebecca Habel"
       person_id: "91870"
@@ -601,6 +607,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Dialect Coaching | Deborah Hecht |
 | Advertising | SpotCo |
 | Company Manager | Carly DiFulvio Allen |
 | General Manager | Rebecca Habel |
@@ -617,6 +624,7 @@ No music credits recorded.
 | general press representative | Boneau  Bryan Brown |
 | interactive marketing | Situation Interactive |
 | production manager | Aurora Productions |
+| production photographer | Carol Rosegg |
 | production stage manager | James FitzSimmons |
 | stage manager | Bryce McDonald |
 
@@ -628,7 +636,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Additional Dialect Coaching | Deborah Hecht |
 | Dialect Consultant | Elizabeth Smith |
 | Original Music | David Van+Tieghem |
 | Photographer | Carol Rosegg |
@@ -637,7 +644,6 @@ No orchestra credits recorded.
 | Roundabout Literary Manager | Jill Rafson |
 | Set Design | Scott Pask |
 | dialect consultant | Elizabeth Smith |
-| production photographer | Carol Rosegg |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

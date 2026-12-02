@@ -232,12 +232,18 @@ people:
     - role: "stage manager"
       name: "Bernard Pollack"
       person_id: "9666"
+    - role: "production assistant"
+      name: "Harriet Slaughter"
+      person_id: "43594"
     - role: "press representative"
       name: "John L Toohey"
       person_id: "57932"
     - role: "production stage manager"
       name: "Perry Bruskin"
       person_id: "88929"
+    - role: "Production Supervisor"
+      name: "Bill Ross"
+      person_id: "11259"
     - role: "Production Stage Manager"
       name: "Perry Bruskin"
       person_id: "88929"
@@ -445,8 +451,10 @@ No music credits recorded.
 | --- | --- |
 | Press Representative | Abner D Klipstein, John L Toohey |
 | Production Stage Manager | Perry Bruskin |
+| Production Supervisor | Bill Ross |
 | Stage Manager | Bernard Pollack |
 | press representative | John L Toohey |
+| production assistant | Harriet Slaughter |
 | production stage manager | Perry Bruskin |
 | stage manager | Bernard Pollack |
 
@@ -459,8 +467,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced by Arrangement with | Donald Albery, Oscar Lewenstein |
-| Production Supervisor | Bill Ross |
-| production assistant | Harriet Slaughter |
 
 ## Box Office
 

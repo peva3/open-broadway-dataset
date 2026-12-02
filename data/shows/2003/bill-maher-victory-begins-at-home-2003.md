@@ -159,12 +159,30 @@ people:
     - role: "general press representative"
       name: "Bill Evans +Associates"
       person_id: "11121"
+    - role: "production coordinator"
+      name: "David Hatton"
+      person_id: "21825"
     - role: "general manager"
       name: "Jonathan Shulman"
       person_id: "59199"
     - role: "assistant company manager"
       name: "Orin Wolf"
       person_id: "86137"
+    - role: "production supervisor"
+      name: "PRF Productions"
+      person_id: "86527"
+    - role: "Production Supervisor"
+      name: "Peter R Feuchtwanger"
+      person_id: "89389"
+    - role: "Assistant Production Supervisor"
+      name: "Michael Matthews"
+      person_id: "78945"
+    - role: "Production Supervisor"
+      name: "PRF Productions"
+      person_id: "86527"
+    - role: "Production Coordinator"
+      name: "David Hatton"
+      person_id: "21825"
     - role: "General Manager"
       name: "Eric Krebs"
       person_id: "31183"
@@ -356,13 +374,18 @@ No music credits recorded.
 | --- | --- |
 | Advertising | Rave Advertising, rave! |
 | Assistant Company Manager | Orin Wolf |
+| Assistant Production Supervisor | Michael Matthews |
 | Company Manager | Jonathan Shulman |
 | General Manager | Eric Krebs, Eric Krebs Theatrical Management, Inc., Jonathan Shulman |
 | General Press Representative | Bill Evans, Bill Evans +Associates |
 | Press Representative | Jim Randolph |
+| Production Coordinator | David Hatton |
+| Production Supervisor | PRF Productions, Peter R Feuchtwanger |
 | assistant company manager | Orin Wolf |
 | general manager | Jonathan Shulman |
 | general press representative | Bill Evans +Associates |
+| production coordinator | David Hatton |
+| production supervisor | PRF Productions |
 
 ## Orchestra
 
@@ -372,14 +395,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Production Supervisor | Michael Matthews |
 | Assistant Set Design | Michael Matthews |
 | Creator | Bill Maher |
 | Photographer | Bruce Glikas |
-| Production Coordinator | David Hatton |
-| Production Supervisor | PRF Productions, Peter R Feuchtwanger |
-| production coordinator | David Hatton |
-| production supervisor | PRF Productions |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

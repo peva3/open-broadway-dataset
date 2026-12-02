@@ -238,9 +238,15 @@ people:
     - role: "stage manager"
       name: "Robert F Simon"
       person_id: "94080"
+    - role: "Production Supervisor"
+      name: "Lem Ward"
+      person_id: "65910"
     - role: "Production Stage Manager"
       name: "Moe Hack"
       person_id: "81456"
+    - role: "Technical Assistant to Howard Bay"
+      name: "Albert A Ostrander"
+      person_id: "1992"
     - role: "Stage Manager"
       name: "Robert F Simon"
       person_id: "94080"
@@ -414,7 +420,9 @@ No music credits recorded.
 | General Manager | Milton Baron |
 | Press Representative | J D Proctor, James D Proctor, Peggy Phillips |
 | Production Stage Manager | Moe Hack |
+| Production Supervisor | Lem Ward |
 | Stage Manager | Robert F Simon |
+| Technical Assistant to Howard Bay | Albert A Ostrander |
 | general manager | Milton Baron |
 | press representative | J D Proctor |
 | production stage manager | Moe Hack |
@@ -428,8 +436,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Production Supervisor | Lem Ward |
-| Technical Assistant to Howard Bay | Albert A Ostrander |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

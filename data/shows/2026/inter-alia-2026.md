@@ -135,6 +135,10 @@ people:
       role: "Writer"
       name: "Suzie Miller"
       person_id: "pbp-suziemiller"
+    - department: "writing"
+      role: "Dramaturg"
+      name: "Nina Steiger"
+      person_id: "pbp-ninasteiger"
     - department: "direction"
       role: "Director"
       name: "Justin Martin"
@@ -334,6 +338,9 @@ people:
       name: "Taylor Tranfaglia"
       person_id: "pbp-taylortranfaglia"
   crew:
+    - role: "Drum Programmer/Technician"
+      name: "Nahshon Seville"
+      person_id: "pbp-nahshonseville"
     - role: "U.K. Casting"
       name: "Alastair Coomer+CDG"
       person_id: "1978"
@@ -364,6 +371,9 @@ people:
     - role: "U.K. Props Supervisor"
       name: "Mary Halliday"
       person_id: "75829"
+    - role: "Dialect Coach"
+      name: "William Conacher"
+      person_id: "110408"
     - role: "General Manager"
       name: "Wagner Johnson Productions"
       person_id: "pbp-wagnerjohnsonproductions"
@@ -567,6 +577,8 @@ No guest appearances recorded.
 | Assistant Company Manager | Kalen Sakima |
 | Associate General Manager | Allison Kupfer |
 | Company Manager | Weiyi Liang |
+| Dialect Coach | William Conacher |
+| Drum Programmer/Technician | Nahshon Seville |
 | General Manager | Dylan Glen, Wagner Johnson Productions |
 | Press Representative | Briana Sanchez, Haley Herman, Marie Bshara, Rick Miramontez |
 | Production Manager | Juniper Street Productions |
@@ -587,9 +599,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Dialect Coach | William Conacher |
-| Dramaturg | Nina Steiger |
-| Drum Programmer/Technician | Nahshon Seville |
 | Music Coordinator | Kimberlee Wertz |
 | Public Relations | DKC/O&amp;M |
 | Special Effects/Pyro Consultant | Markus Maurette |

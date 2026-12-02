@@ -400,6 +400,9 @@ people:
     - role: "associate press representative"
       name: "Lila Glaser"
       person_id: "67196"
+    - role: "production assistant"
+      name: "Malcolm Wells"
+      person_id: "71793"
     - role: "general manager"
       name: "Oscar Olesen"
       person_id: "86252"
@@ -654,6 +657,7 @@ No design credits recorded.
 | casting | Terry Fay |
 | general manager | Oscar Olesen |
 | general press representative | Barry Hyams |
+| production assistant | Malcolm Wells |
 | production stage manager | Keene Curtis |
 
 ## Orchestra
@@ -672,7 +676,6 @@ No orchestra credits recorded.
 | Scenery from the designs of | Mariano Andreu |
 | Supervision and lighting | Paul Morrison |
 | This production first produced during the 1949 season at | Shakespeare Memorial Theatre |
-| production assistant | Malcolm Wells |
 
 ## Box Office
 

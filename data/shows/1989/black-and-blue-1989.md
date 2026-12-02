@@ -424,6 +424,10 @@ people:
       role: "Conductor"
       name: "Leonard Oxley"
       person_id: "66430"
+    - department: "writing"
+      role: "conceiver"
+      name: "Claudio Segovia"
+      person_id: "18880"
     - department: "direction"
       role: "director"
       name: "Claudio Segovia"
@@ -554,21 +558,42 @@ people:
     - role: "production stage manager"
       name: "Alan Hall"
       person_id: "1834"
+    - role: "production assistant"
+      name: "Amanda Sutton"
+      person_id: "4204"
+    - role: "assistant to technical supervisor"
+      name: "C Barrack Evans"
+      person_id: "13684"
+    - role: "assistant to mr. jacobs"
+      name: "Jonathan Weston"
+      person_id: "59221"
     - role: "associate general manager"
       name: "Julie Crosby"
       person_id: "61159"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
     - role: "general manager"
       name: "Norman E Rothstein"
       person_id: "85396"
     - role: "press representative"
       name: "PR Partners"
       person_id: "86519"
+    - role: "technical supervisor"
+      name: "Peter Fulbright"
+      person_id: "89162"
+    - role: "musical coordinator"
+      name: "Red Press"
+      person_id: "91932"
     - role: "stage manager"
       name: "Ruth E Rinklin"
       person_id: "97133"
     - role: "assistant stage manager"
       name: "Tamara K Heeschen"
       person_id: "102989"
+    - role: "Musical Coordinator"
+      name: "Seymour Red Press"
+      person_id: "99389"
     - role: "Production Stage Manager"
       name: "Alan Hall"
       person_id: "1834"
@@ -584,6 +609,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Jim Badrak"
       person_id: "pbp-jimbadrak"
+    - role: "Technical Supervisor"
+      name: "Peter Fulbright"
+      person_id: "89162"
     - role: "Casting"
       name: "Hughes / Moss Casting"
       person_id: "pbp-hughesmosscasting"
@@ -1434,17 +1462,25 @@ No guest appearances recorded.
 | Casting | Hughes / Moss Casting |
 | Casting Associate | Jessica Gilburne |
 | General Manager | Norman E Rothstein, Norman Rothstein, Robert A Buckley |
+| Musical Coordinator | Seymour Red Press |
 | Press Representative | PR Partners |
 | Production Stage Manager | Alan Hall |
 | Stage Manager | Ruth E Rinklin |
+| Technical Supervisor | Peter Fulbright |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Tamara K Heeschen |
+| assistant to mr. jacobs | Jonathan Weston |
+| assistant to technical supervisor | C Barrack Evans |
 | associate general manager | Julie Crosby |
 | casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general manager | Norman E Rothstein |
+| musical coordinator | Red Press |
 | press representative | PR Partners |
+| production assistant | Amanda Sutton |
+| production photographer | Martha Swope |
 | production stage manager | Alan Hall |
 | stage manager | Ruth E Rinklin |
+| technical supervisor | Peter Fulbright |
 
 ## Orchestra
 
@@ -1481,20 +1517,11 @@ No guest appearances recorded.
 | Featured Songs with Lyrics | Al J. Nieburg, Dorothy Fields, Edward Heyman, Frank Eyton, Grant Clarke, Henry Creamer, Irving Mills, Manny Curtis, Robert Sour, Sammy Cahn, Ted Koehler |
 | Lighting Conception | Claudio Segovia, Hector Orezzoli |
 | Musical Arrangements | Sy Johnson |
-| Musical Coordinator | Seymour Red Press |
 | Originally Created at | Theatre Musical de Paris |
 | Photographer | Ken Howard, Martha Swope |
 | Scenery Conception | Claudio Segovia, Hector Orezzoli |
 | Scenic Assistant | Laura Brock, Mina Albergo |
-| Technical Supervisor | Peter Fulbright |
-| assistant to mr. jacobs | Jonathan Weston |
-| assistant to technical supervisor | C Barrack Evans |
-| conceiver | Claudio Segovia |
-| musical coordinator | Red Press |
-| production assistant | Amanda Sutton |
-| production photographer | Martha Swope |
 | scenic assistant | Laura Brock |
-| technical supervisor | Peter Fulbright |
 | theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner / operator | Minskoff Organization |
 

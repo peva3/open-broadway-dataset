@@ -443,6 +443,46 @@ people:
       name: "Linda Twine"
       person_id: "67833"
     - department: "music"
+      role: "Music Arrangements"
+      name: "Charles Strouse"
+      person_id: "17016"
+    - department: "music"
+      role: "Music Arrangements"
+      name: "Ralph Burns"
+      person_id: "91023"
+    - department: "music"
+      role: "Music Arrangements"
+      name: "Stanley Applebaum"
+      person_id: "pbp-stanleyapplebaum"
+    - department: "music"
+      role: "Music Arrangements"
+      name: "Danny Troob"
+      person_id: "21214"
+    - department: "music"
+      role: "Music Arrangements"
+      name: "Philip J Lang"
+      person_id: "89751"
+    - department: "music"
+      role: "Music Arrangements"
+      name: "Jim Tyler"
+      person_id: "55579"
+    - department: "music"
+      role: "Music Arrangements"
+      name: "Gary Anderson"
+      person_id: "pbp-garyanderson"
+    - department: "music"
+      role: "Music Arrangements"
+      name: "Gerald Alters"
+      person_id: "39846"
+    - department: "music"
+      role: "Music Arrangements"
+      name: "Scott Kuney"
+      person_id: "99009"
+    - department: "music"
+      role: "Music Arrangements"
+      name: "Coleridge Taylor Perkinson"
+      person_id: "19281"
+    - department: "music"
       role: "Vocal Arrangements"
       name: "Mark Hummel"
       person_id: "74669"
@@ -528,6 +568,12 @@ people:
     - role: "advertising"
       name: "Ash  LeDonne"
       person_id: "7455"
+    - role: "production photographer"
+      name: "Barbara J Rossi"
+      person_id: "8261"
+    - role: "assistant to mr. mitchell"
+      name: "John Kasarda"
+      person_id: "57861"
     - role: "casting"
       name: "Mary Jo Slater"
       person_id: "75926"
@@ -537,6 +583,9 @@ people:
     - role: "assistant stage manager"
       name: "Robert O'Rourke"
       person_id: "94616"
+    - role: "music contractor"
+      name: "Seymour Press"
+      person_id: "99388"
     - role: "company manager"
       name: "Stephen Arnold"
       person_id: "101192"
@@ -546,6 +595,12 @@ people:
     - role: "stage manager"
       name: "Tony Manzi"
       person_id: "105924"
+    - role: "dance captain"
+      name: "Zoya Leporska"
+      person_id: "112640"
+    - role: "Music Contractor"
+      name: "Seymour Red Press"
+      person_id: "99389"
     - role: "Production Stage Manager"
       name: "Nicholas Russiyan"
       person_id: "84610"
@@ -558,6 +613,9 @@ people:
     - role: "Casting"
       name: "Mary Jo Slater"
       person_id: "75926"
+    - role: "Dance Captain"
+      name: "Zoya Leporska"
+      person_id: "112640"
     - role: "General Manager"
       name: "Theatre Now, Inc."
       person_id: "pbp-theatrenowinc"
@@ -770,6 +828,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Conductor | Linda Twine |
+| Music Arrangements | Charles Strouse, Coleridge Taylor Perkinson, Danny Troob, Gary Anderson, Gerald Alters, Jim Tyler, Philip J Lang, Ralph Burns, Scott Kuney, Stanley Applebaum |
 | Musical Director | Mark Hummel |
 | Vocal Arrangements | Mark Hummel |
 | assistant conductor | Linda Twine |
@@ -821,16 +880,22 @@ No guest appearances recorded.
 | Assistant Stage Manager | Robert O'Rourke |
 | Casting | Mary Jo Slater |
 | Company Manager | Stephen H Arnold |
+| Dance Captain | Zoya Leporska |
 | General Manager | Theatre Now, Inc. |
 | General Press Representative | Solters / Roskin / Friedman, Inc. |
+| Music Contractor | Seymour Red Press |
 | Production Stage Manager | Nicholas Russiyan |
 | Stage Manager | Tony Manzi |
 | advertising | Ash  LeDonne |
 | assistant stage manager | Robert O'Rourke |
+| assistant to mr. mitchell | John Kasarda |
 | casting | Mary Jo Slater |
 | company manager | Stephen Arnold |
+| dance captain | Zoya Leporska |
 | general manager | Inc. Theatre Now |
 | general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| music contractor | Seymour Press |
+| production photographer | Barbara J Rossi |
 | production stage manager | Nicholas Russiyan |
 | stage manager | Tony Manzi |
 
@@ -846,20 +911,13 @@ No orchestra credits recorded.
 | Book | Michael Stewart |
 | Conception | Joe Layton |
 | Dance Arrangements | Danny Troob |
-| Dance Captain | Zoya Leporska |
 | Lyrics | Lee Adams |
 | Men's Boots, Western Wear and Jogging Wear by | Wrangler |
 | Music | Charles Strouse |
-| Music Arrangements | Charles Strouse, Coleridge Taylor Perkinson, Danny Troob, Gary Anderson, Gerald Alters, Jim Tyler, Philip J Lang, Ralph Burns, Scott Kuney, Stanley Applebaum |
-| Music Contractor | Seymour Red Press |
 | Musical Consultant | Barbara Strouse |
 | Still Photographs | Barbara J Rossi |
 | Video Consultant | Lee M. Erdman |
 | Video Sequences Created | Frank O'Dowd, Wakefield Poole |
-| assistant to mr. mitchell | John Kasarda |
-| dance captain | Zoya Leporska |
-| music contractor | Seymour Press |
-| production photographer | Barbara J Rossi |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | video | Wakefield Poole |
 

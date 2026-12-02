@@ -334,6 +334,9 @@ people:
     - role: "Associate Props Supervisor"
       name: "John Estep"
       person_id: "pbp-johnestep"
+    - role: "Voice Coach"
+      name: "Kate Wilson"
+      person_id: "62142"
     - role: "Company Manager"
       name: "Sammy Ledbetter"
       person_id: "98281"
@@ -355,6 +358,9 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Production Photographer"
+      name: "Matthew Murphy"
+      person_id: "pbp-matthewmurphy"
     - role: "General Manager"
       name: "FGTM/Joe Watson"
       person_id: "ibdbp-fgtmjoewatson"
@@ -654,9 +660,11 @@ No music credits recorded.
 | General Manager | FGTM/Joe Watson |
 | General Press Representative | Aperture Public Relations, Boneau  Bryan Brown, Chris Boneau, Jackie Green, Michelle Farabaugh |
 | Interactive Marketing | Serino Coyne |
+| Production Photographer | Matthew Murphy |
 | Production Stage Manager | Charles M. Turner III |
 | Props Supervisor | Kathy Fabian, Kathy FabianPropstar, Propstar |
 | Stage Manager | William H Lang |
+| Voice Coach | Kate Wilson |
 
 ## Orchestra
 
@@ -669,9 +677,7 @@ No orchestra credits recorded.
 | General Management | FGTM, Joe Watson |
 | Inspired by La Parisienne, by | Henri Becque |
 | Produced in association with | Andy Okoskyn/Ivanna de Benito, Cecelia Joyce Johnson/Deep End Productions, Joe Watson, Lucille Werlinich, Marvin S. Rosen, Peggy Hill, Peter and Susan Crampton Davis, Terence and Lori Street, Thomas Kranz/Robert Shelley |
-| Production Photographer | Matthew Murphy |
 | Technical Supervision | Hudson Theatrical Associates |
-| Voice Coach | Kate Wilson |
 
 ## Box Office
 

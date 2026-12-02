@@ -1122,12 +1122,24 @@ people:
     - role: "assistant company manager"
       name: "Daniel Hoyos"
       person_id: "20949"
+    - role: "musical coordinator"
+      name: "David Lai"
+      person_id: "21949"
+    - role: "music copyist"
+      name: "Katharine Edmonds Emily Grishman Music Preparation/emily G"
+      person_id: "30711"
+    - role: "assistant dance captain"
+      name: "George Psomas"
+      person_id: "39264"
     - role: "lct production manager"
       name: "Jeff Hamlin"
       person_id: "54180"
     - role: "associate general manager"
       name: "Jessica Niebanck"
       person_id: "55188"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "company manager"
       name: "Matthew Markoff"
       person_id: "76734"
@@ -1146,6 +1158,12 @@ people:
     - role: "casting"
       name: "Telsey + Company"
       person_id: "103384"
+    - role: "Musical Coordinator"
+      name: "David Lai"
+      person_id: "21949"
+    - role: "Music Copyist"
+      name: "Emily Grishman Music Preparation"
+      person_id: "30709"
     - role: "LCT Production Manager"
       name: "Jeff Hamlin"
       person_id: "54180"
@@ -1161,9 +1179,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Samantha Greene"
       person_id: "pbp-samanthagreene"
+    - role: "Vocal Coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
     - role: "Casting"
       name: "Telsey + Company"
       person_id: "103384"
+    - role: "Dance Captain"
+      name: "Wendi Bergamini"
+      person_id: "109679"
+    - role: "Assistant Dance Captain"
+      name: "Grady McLeod Bowman"
+      person_id: "41753"
     - role: "LCT General Manager"
       name: "Adam Siegel"
       person_id: "824"
@@ -1191,6 +1218,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "Dana Williams"
       person_id: "20823"
+    - role: "Dance Captain"
+      name: "George Psomas"
+      person_id: "39264"
+    - role: "Assistant Dance Captain"
+      name: "George Psomas"
+      person_id: "39264"
+    - role: "Assistant Dance Captain"
+      name: "Margot de+la+Barre"
+      person_id: "72900"
     - role: "Company Manager"
       name: "Jessica Perlmeter Cochrane"
       person_id: "55195"
@@ -1210,6 +1246,10 @@ people:
       name: "Philip+Rinaldi+Publicity"
       person_id: "89827"
   orchestra:
+    - instrument: "concert master"
+      performer: "Belinda Whitney"
+      person_id: "9025"
+      chair: null
     - instrument: "drums/percussion"
       performer: "Bill Lanham"
       person_id: "11183"
@@ -2842,20 +2882,26 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Company Manager | Daniel Hoyos, Jessica Perlmeter Cochrane |
+| Assistant Dance Captain | George Psomas, Grady McLeod Bowman, Margot de+la+Barre |
 | Assistant Stage Manager | Dana Williams, David Sugarman, Samantha Greene |
 | Associate General Manager | Jessica Niebanck |
 | Associate Production Manager | Paul Smithyman |
 | Casting | Telsey + Company |
 | Company Manager | Jessica Perlmeter Cochrane, Josh Lowenthal, Matthew Markoff |
+| Dance Captain | George Psomas, Wendi Bergamini |
 | General Manager | Adam Siegel |
 | LCT General Manager | Adam Siegel |
 | LCT General Press Agent | Philip Rinaldi |
 | LCT Press Associate | Barbara Carroll |
 | LCT Production Manager | Jeff Hamlin |
+| Music Copyist | Emily Grishman Music Preparation |
+| Musical Coordinator | David Lai |
 | Press Representative | Philip+Rinaldi+Publicity |
 | Production Stage Manager | Michael Brunner, Rolt Smith |
+| Vocal Coach | Deborah Hecht |
 | advertising | Inc. Serino Coyne |
 | assistant company manager | Daniel Hoyos |
+| assistant dance captain | George Psomas |
 | assistant stage manager | Dana Williams |
 | assistant stage manager (replacement) | Paul J Smith |
 | associate general manager | Jessica Niebanck |
@@ -2863,7 +2909,10 @@ No guest appearances recorded.
 | company manager | Matthew Markoff |
 | general manager | Adam Siegel |
 | lct production manager | Jeff Hamlin |
+| music copyist | Katharine Edmonds Emily Grishman Music Preparation/emily G |
+| musical coordinator | David Lai |
 | press representative | Philip+Rinaldi+Publicity |
+| production photographer | Joan Marcus |
 | production stage manager | Rolt Smith |
 
 ## Orchestra
@@ -2891,6 +2940,7 @@ No guest appearances recorded.
 | bassoon | Damian Primis |
 | cello | Peter Sachon |
 | clarinet | Todd Palmer |
+| concert master | Belinda Whitney |
 | drums/percussion | Bill Lanham |
 | flute/piccolo | Liz Mann |
 | french horn | Chris Komer |
@@ -2905,25 +2955,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Dance Captain | George Psomas, Grady McLeod Bowman, Margot de+la+Barre |
 | Based on <i>Tales of the South Pacific</i> by | James A Michener |
 | Book | Joshua Logan, Oscar Hammerstein II |
-| Dance Captain | George Psomas, Wendi Bergamini |
 | In Association with | Bob Boyett |
 | Lyrics | Oscar Hammerstein II |
 | Music | Richard Rodgers |
-| Music Copyist | Emily Grishman Music Preparation |
-| Musical Coordinator | David Lai |
 | Photographer | Joan Marcus |
 | Production Staff | Actors' Equity Association |
 | Rehearsal Pianist | Jonathan Rose |
 | Set Design | Michael Yeargan |
-| Vocal Coach | Deborah Hecht |
-| assistant dance captain | George Psomas |
-| concert master | Belinda Whitney |
-| music copyist | Katharine Edmonds Emily Grishman Music Preparation/emily G |
-| musical coordinator | David Lai |
-| production photographer | Joan Marcus |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | videographer | Fresh Produce Productions |
 

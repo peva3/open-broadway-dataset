@@ -319,6 +319,9 @@ people:
       name: "Foresight Theatrical"
       person_id: "34423"
   crew:
+    - role: "Music Copyist"
+      name: "Mark Graham"
+      person_id: "pbp-markgraham"
     - role: "Casting"
       name: "The TRC Company"
       person_id: "pbp-thetrccompany"
@@ -331,6 +334,9 @@ people:
     - role: "Casting"
       name: "Peter Van Dam"
       person_id: "pbp-petervandam"
+    - role: "Dance Captain"
+      name: "Paige Faure"
+      person_id: "86565"
     - role: "Production Stage Manager"
       name: "David Lober"
       person_id: "22000"
@@ -763,8 +769,10 @@ No guest appearances recorded.
 | Casting | Peter Van Dam, Tara Rubin, The TRC Company, Xavier Rubiano |
 | Chief Marketing Officer, Manhattan Theatre Club | Debra Waxman Pilla |
 | Company Manager | Lady del Castillo |
+| Dance Captain | Paige Faure |
 | General Manager, Manhattan Theatre Club | Robert Carroll |
 | General Press Representative | The Press Room |
+| Music Copyist | Mark Graham |
 | Press Representative | Jim Byk, Shane Marshall Brown |
 | Production Stage Manager | David Lober |
 | Stage Manager | Anna Belle Gilbert, Michelle Blair |
@@ -800,11 +808,9 @@ No guest appearances recorded.
 | Associate Music Coordinator | Anja Wood |
 | Chief Development Officer, Manhattan Theatre Club | Kate Nogueira |
 | Chief Strategy and Communications Officer, Manhattan Theatre Club | Amy Gilkes Loe |
-| Dance Captain | Paige Faure |
 | Deviser | Cameron Mackintosh |
 | Music & Lyrics | Stephen Sondheim |
 | Music Coordinator | Michael Aarons, M² Music |
-| Music Copyist | Mark Graham |
 | Music Supervision | Alfonso Casado Trigo |
 | Musical Arrangements | Stephen Metcalfe |
 | Producing Partner | Barbara and Rodgin Cohen |

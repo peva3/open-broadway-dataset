@@ -933,6 +933,9 @@ people:
     - role: "press representative"
       name: "Abner D Klipstein"
       person_id: "598"
+    - role: "music copyist"
+      name: "Carl Pagano"
+      person_id: "14353"
     - role: "company manager"
       name: "Emmett R Callahan"
       person_id: "30966"
@@ -942,9 +945,21 @@ people:
     - role: "stage manager"
       name: "John Scott"
       person_id: "58522"
+    - role: "assistant to irene sharaff"
+      name: "Patricia Zipprodt"
+      person_id: "87134"
+    - role: "production assistant"
+      name: "Paul Libin"
+      person_id: "87782"
     - role: "production stage manager"
       name: "Robert Downing"
       person_id: "93998"
+    - role: "Music Copyist"
+      name: "Carl Pagano"
+      person_id: "14353"
+    - role: "Assistant to Irene Sharaff"
+      name: "Patricia Zipprodt"
+      person_id: "87134"
     - role: "Production Stage Manager"
       name: "Robert Downing"
       person_id: "93998"
@@ -1452,15 +1467,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Irene Sharaff | Patricia Zipprodt |
 | Casting | Word Baker |
 | Company Manager | Emmett R Callahan |
 | General Manager | Herman Bernstein |
+| Music Copyist | Carl Pagano |
 | Press Representative | Abner D Klipstein, Leo Freedman, Reginald Denenholz, Walter Alford, William Fields |
 | Production Stage Manager | Robert Downing |
 | Stage Manager | John Scott, Lo Hardin, Paul Libin, Word Baker |
+| assistant to irene sharaff | Patricia Zipprodt |
 | company manager | Emmett R Callahan |
 | general manager | Herman Bernstein |
+| music copyist | Carl Pagano |
 | press representative | Abner D Klipstein |
+| production assistant | Paul Libin |
 | production stage manager | Robert Downing |
 | stage manager | John Scott |
 
@@ -1472,17 +1492,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant to Irene Sharaff | Patricia Zipprodt |
 | Book | Howard Lindsay, Russel Crouse |
 | Dance Arrangements | Roger Adams |
 | Lyrics | Matt Dubey |
 | Music | Harold Karr |
-| Music Copyist | Carl Pagano |
 | Orchestra Personnel | Sol Gusikoff |
 | Technical Assistant | Harry Kardeman, Ming Cho Lee |
-| assistant to irene sharaff | Patricia Zipprodt |
-| music copyist | Carl Pagano |
-| production assistant | Paul Libin |
 | theatre operator | Magoro Operating Corporation |
 | theatre owner / operator | The Shubert Organization |
 

@@ -274,6 +274,9 @@ people:
       name: "Michael Flatley"
       person_id: "78665"
   crew:
+    - role: "costume supervisor"
+      name: "Debbie Bennett"
+      person_id: "22626"
     - role: "general manager"
       name: "Giles Baxendale"
       person_id: "40537"
@@ -570,6 +573,7 @@ No guest appearances recorded.
 | Marketing & Promotion Agent | Artist Group International |
 | Press Representative | Andy Snyder, O+M Co, Philip Carrubba, Rick Miramontez, Scott Braun |
 | Production Manager | Ben Isaac |
+| costume supervisor | Debbie Bennett |
 | general manager | Giles Baxendale |
 
 ## Orchestra
@@ -596,7 +600,6 @@ No guest appearances recorded.
 | Music | Gerard Fahy |
 | Photography | Brian Doherty |
 | Production Consultant | David Benken |
-| costume supervisor | Debbie Bennett |
 | creator | Michael Flatley |
 | video creation & content | JA Digital |
 

@@ -362,6 +362,14 @@ people:
       name: "David Geist"
       person_id: "21763"
     - department: "writing"
+      role: "dramaturg"
+      name: "Nancy Bosco"
+      person_id: "83430"
+    - department: "writing"
+      role: "Dramaturg"
+      name: "Nancy Bosco"
+      person_id: "83430"
+    - department: "writing"
       role: "Book Writer"
       name: "Peter Kellogg"
       person_id: "89266"
@@ -475,6 +483,9 @@ people:
     - role: "circle in the square press agent"
       name: "Maria Somma"
       person_id: "73151"
+    - role: "musical coordinator"
+      name: "\"Red\" Seymour Press"
+      person_id: "99366"
     - role: "company manager"
       name: "Susan Elrod"
       person_id: "102082"
@@ -484,6 +495,12 @@ people:
     - role: "production stage manager"
       name: "Hare"
       person_id: "112063"
+    - role: "Musical Coordinator"
+      name: "Seymour Red Press"
+      person_id: "99389"
+    - role: "Dance Captain"
+      name: "Jonathan Cerullo"
+      person_id: "pbp-jonathancerullo"
     - role: "Production Stage Manager"
       name: "Wm. Hare"
       person_id: "pbp-wmhare"
@@ -838,12 +855,15 @@ No guest appearances recorded.
 | Circle in the Square Advertising | The Golden Group |
 | Circle in the Square Press Agent | Maria Somma |
 | Company Manager | Susan Elrod |
+| Dance Captain | Jonathan Cerullo |
+| Musical Coordinator | Seymour Red Press |
 | Production Stage Manager | Wm. Hare |
 | Stage Manager | Jack Gianino |
 | casting | Judy Henderson |
 | circle in the square advertising | The Golden Group |
 | circle in the square press agent | Maria Somma |
 | company manager | Susan Elrod |
+| musical coordinator | "Red" Seymour Press |
 | production stage manager | Hare |
 | stage manager | Jack Gianino |
 
@@ -858,13 +878,8 @@ No orchestra credits recorded.
 | Adapted from the novel by | Leo Nikolayevitch Tolstoy |
 | Book | Peter Kellogg |
 | Dance Arrangements | Nicholas Archer |
-| Dance Captain | Jonathan Cerullo |
-| Dramaturg | Nancy Bosco |
 | Lyrics | Peter Kellogg |
 | Music | Daniel Levine |
-| Musical Coordinator | Seymour Red Press |
-| dramaturg | Nancy Bosco |
-| musical coordinator | "Red" Seymour Press |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

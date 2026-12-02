@@ -858,12 +858,21 @@ people:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "music preparation"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "company manager"
       name: "Abbie M Strassler"
       person_id: "521"
     - role: "general press representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
+    - role: "assistant to the sound deisgner"
+      name: "Carole McLane"
+      person_id: "14872"
+    - role: "dance captain"
+      name: "Darlene Wilson"
+      person_id: "21300"
     - role: "stage manager"
       name: "Jim Woolley"
       person_id: "55595"
@@ -873,12 +882,27 @@ people:
     - role: "casting"
       name: "Johnson Liff Associates"
       person_id: "58990"
+    - role: "technical supervisor"
+      name: "Peter Feller Sr."
+      person_id: "89138"
+    - role: "production supervisor"
+      name: "Peter Lawrence"
+      person_id: "89290"
     - role: "assistant company manager"
       name: "Robert Marlin"
       person_id: "94499"
     - role: "advertising"
       name: "Inc. Serino Coyne"
       person_id: "99323"
+    - role: "Music Preparation"
+      name: "JoAnn Kane Music Service"
+      person_id: "pbp-joannkanemusicservice"
+    - role: "Music Preparation (NY)"
+      name: "Chelsea Music Services, Inc."
+      person_id: "pbp-chelseamusicservicesinc"
+    - role: "Production Supervisor"
+      name: "Peter Lawrence"
+      person_id: "89290"
     - role: "Production Stage Manager"
       name: "Peter Lawrence"
       person_id: "89290"
@@ -891,9 +915,18 @@ people:
     - role: "Stage Manager"
       name: "Lynda J. Fox"
       person_id: "pbp-lyndajfox"
+    - role: "Technical Supervisor"
+      name: "Pete Feller"
+      person_id: "88970"
+    - role: "Technical Supervisor"
+      name: "Arthur P Siccardi"
+      person_id: "7224"
     - role: "Casting"
       name: "Johnson Liff Associates"
       person_id: "58990"
+    - role: "Dance Captain"
+      name: "Darlene Wilson"
+      person_id: "21300"
     - role: "General Manager"
       name: "Nina Lannan Associates"
       person_id: "pbp-ninalannanassociates"
@@ -927,6 +960,9 @@ people:
     - role: "Stage Manager"
       name: "Tracy Crum"
       person_id: "106066"
+    - role: "Dance Captain"
+      name: "Peter Kapetan"
+      person_id: "89261"
     - role: "Company Manager"
       name: "Devin Keudell"
       person_id: "23202"
@@ -995,6 +1031,10 @@ people:
     - instrument: "Keyboards (3)"
       performer: "James May"
       person_id: "51880"
+      chair: null
+    - instrument: "Concert Master"
+      performer: "Sanford Allen"
+      person_id: "98568"
       chair: null
     - instrument: "Alto Sax, Clarinet, Bass Clarinet"
       performer: "Andrew Sterman"
@@ -2388,19 +2428,29 @@ No guest appearances recorded.
 | Assistant Company Manager | Kristen Coury, Robert Marlin, Sean Free |
 | Casting | Johnson Liff Associates |
 | Company Manager | Abbie M Strassler, Devin Keudell |
+| Dance Captain | Darlene Wilson, Peter Kapetan |
 | General Manager | Nina Lannan Associates |
 | General Press Representative | Aperture Public Relations, Boneau  Bryan Brown |
+| Music Preparation | JoAnn Kane Music Service |
+| Music Preparation (NY) | Chelsea Music Services, Inc. |
 | Press Associate | John Barlow |
 | Production Stage Manager | John Brigleb, Peter Lawrence |
+| Production Supervisor | Peter Lawrence |
 | Stage Manager | Jim Woolley, John Brigleb, Lynda J. Fox, Pamela Singer, Scott Klier, Tracy Crum |
+| Technical Supervisor | Arthur P Siccardi, Pete Feller |
 | advertising | Inc. Serino Coyne |
 | assistant company manager | Robert Marlin |
+| assistant to the sound deisgner | Carole McLane |
 | casting | Johnson Liff Associates |
 | company manager | Abbie M Strassler |
+| dance captain | Darlene Wilson |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Boneau  Bryan Brown |
+| music preparation | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press associate | John Barlow |
+| production supervisor | Peter Lawrence |
 | stage manager | Jim Woolley |
+| technical supervisor | Peter Feller Sr. |
 
 ## Orchestra
 
@@ -2410,6 +2460,7 @@ No guest appearances recorded.
 | Bass Trombone | Jeffrey Nelson |
 | Bass, Electric Bass | Douglas Romoff |
 | Cello (1) | Francesca Vanasco |
+| Concert Master | Sanford Allen |
 | Drums, Percussion | James Saporito |
 | Flute, Piccolo, Alto Flute | M Bernard Phillips |
 | French Horn (2) | Steve Zimmerman, Theresa MacDonnell |
@@ -2441,23 +2492,12 @@ No guest appearances recorded.
 | Associate Production Design | Peter David Gould |
 | Based on the film | Billy Wilder |
 | Book | Christopher Hampton, Don Black |
-| Concert Master | Sanford Allen |
-| Dance Captain | Darlene Wilson, Peter Kapetan |
 | Lyrics | Christopher Hampton, Don Black |
 | Music | Andrew Lloyd+Webber |
-| Music Preparation | JoAnn Kane Music Service |
-| Music Preparation (NY) | Chelsea Music Services, Inc. |
 | Production Design | John Napier |
-| Production Supervisor | Peter Lawrence |
 | Rehearsal Pianist | Beth Williams |
-| Technical Supervisor | Arthur P Siccardi, Pete Feller |
-| assistant to the sound deisgner | Carole McLane |
-| dance captain | Darlene Wilson |
-| music preparation | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | orchestra manager | Mel Rodnon |
-| production supervisor | Peter Lawrence |
 | rehearsal pianist | Beth Fremgen |
-| technical supervisor | Peter Feller Sr. |
 | theatre owner / operator | James M Nederlander |
 
 ## Box Office

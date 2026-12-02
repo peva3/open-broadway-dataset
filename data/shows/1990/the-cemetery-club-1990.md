@@ -231,18 +231,33 @@ people:
     - role: "general manager"
       name: "Charlotte W Wilcox"
       person_id: "17391"
+    - role: "technical supervisor"
+      name: "Jeremiah Harris Associates"
+      person_id: "54703"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
+    - role: "production supervisor"
+      name: "Mortimer Halpern"
+      person_id: "81912"
     - role: "company manager"
       name: "Robb Lady"
       person_id: "93637"
     - role: "advertising"
       name: "Inc. Serino Coyne"
       person_id: "99323"
+    - role: "Production Supervisor"
+      name: "Mortimer V Halpern"
+      person_id: "81921"
     - role: "Production Stage Manager"
       name: "Barbara Mae Phillips"
       person_id: "8431"
     - role: "Stage Manager"
       name: "Charles Kindl"
       person_id: "16567"
+    - role: "Technical Supervisor"
+      name: "Jeremiah Harris Associates"
+      person_id: "54703"
     - role: "General Manager"
       name: "Charlotte W Wilcox"
       person_id: "17391"
@@ -448,13 +463,18 @@ No guest appearances recorded.
 | General Manager | Charlotte W Wilcox, Charlotte Wilcox |
 | Press Representative | Jackie Green, The Joshua Ellis Office |
 | Production Stage Manager | Barbara Mae Phillips |
+| Production Supervisor | Mortimer V Halpern |
 | Stage Manager | Charles Kindl |
+| Technical Supervisor | Jeremiah Harris Associates |
 | advertising | Inc. Serino Coyne |
 | company manager | Robb Lady |
 | general manager | Charlotte W Wilcox |
 | press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| production photographer | Joan Marcus |
 | production stage manager | Barbara Mae Phillips |
+| production supervisor | Mortimer Halpern |
 | stage manager | Charles Kindl |
+| technical supervisor | Jeremiah Harris Associates |
 
 ## Orchestra
 
@@ -467,12 +487,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Photographer | Joan Marcus |
-| Production Supervisor | Mortimer V Halpern |
 | Subsequently Produced | Cleveland Play House |
-| Technical Supervisor | Jeremiah Harris Associates |
-| production photographer | Joan Marcus |
-| production supervisor | Mortimer Halpern |
-| technical supervisor | Jeremiah Harris Associates |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

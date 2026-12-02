@@ -642,7 +642,13 @@ people:
     - role: "Producer"
       name: "Messrs. Shubert (Lee and J. J.)"
       person_id: "ibdbp-messrsshubertleeandjj"
-  crew: []
+  crew:
+    - role: "production supervisor"
+      name: "J J Shubert"
+      person_id: "49550"
+    - role: "Production Supervisor"
+      name: "JJ Shubert"
+      person_id: "49938"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -686,7 +692,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -857,7 +862,10 @@ No guest appearances recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Supervisor | JJ Shubert |
+| production supervisor | J J Shubert |
 
 ## Orchestra
 
@@ -870,8 +878,6 @@ No orchestra credits recorded.
 | Book | Guy Bolton |
 | Lyrics | Clifford Grey, P G Wodehouse |
 | Music | Armand Vecsey |
-| Production Supervisor | JJ Shubert |
-| production supervisor | J J Shubert |
 
 ## Box Office
 
@@ -894,7 +900,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.

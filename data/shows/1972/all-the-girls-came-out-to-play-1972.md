@@ -259,6 +259,12 @@ people:
     - role: "press representative"
       name: "Stanley F Kamkinsky"
       person_id: "100866"
+    - role: "production supervisor"
+      name: "Wally Peterson"
+      person_id: "108881"
+    - role: "Production Supervisor"
+      name: "Wally Peterson"
+      person_id: "108881"
     - role: "Stage Manager"
       name: "Don Simms"
       person_id: "24107"
@@ -427,8 +433,10 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Press Representative | Mary Bryant, Stanley F Kamkinsky, Stanley F. Kaminsky |
+| Production Supervisor | Wally Peterson |
 | Stage Manager | Don Simms |
 | press representative | Stanley F Kamkinsky |
+| production supervisor | Wally Peterson |
 | stage manager | Don Simms |
 
 ## Orchestra
@@ -437,10 +445,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Production Supervisor | Wally Peterson |
-| production supervisor | Wally Peterson |
+No other credits credits recorded.
 
 ## Box Office
 

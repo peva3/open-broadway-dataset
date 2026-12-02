@@ -81,6 +81,10 @@ people:
       role: "Staging"
       name: "Sam Wanamaker"
       person_id: "98223"
+    - department: "direction"
+      role: "Director"
+      name: "Sam Wanamaker"
+      person_id: "98223"
     - department: "design"
       role: "scenic designer"
       name: "Howard Bay"
@@ -95,6 +99,14 @@ people:
       person_id: "47356"
     - department: "design"
       role: "Costume Design"
+      name: "Paul Du+Pont"
+      person_id: "87569"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Costume Designer"
       name: "Paul Du+Pont"
       person_id: "87569"
   producers:
@@ -241,6 +253,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Sam Wanamaker |
 | Staging | Sam Wanamaker |
 
 ## Design
@@ -248,7 +261,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Paul Du+Pont |
+| Costume Designer | Paul Du+Pont |
 | Scenic Design | Howard Bay |
+| Scenic Designer | Howard Bay |
 | costume designer | Paul Du+Pont |
 | scenic designer | Howard Bay |
 
@@ -322,4 +337,5 @@ Flags: `no-understudies`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/parisienne-2152): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.

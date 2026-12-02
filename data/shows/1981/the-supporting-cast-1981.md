@@ -176,9 +176,15 @@ people:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "technical supervisor"
+      name: "Arthur Siccardi"
+      person_id: "7303"
     - role: "general press representative"
       name: "Bill Evans +Associates"
       person_id: "11121"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
     - role: "production stage manager"
       name: "Martin Herzer"
       person_id: "75273"
@@ -194,6 +200,9 @@ people:
     - role: "Stage Manager"
       name: "Wayne Carson"
       person_id: "109591"
+    - role: "Technical Supervisor"
+      name: "Arthur P Siccardi"
+      person_id: "7224"
     - role: "General Manager"
       name: "Max Allentuck"
       person_id: "77291"
@@ -364,11 +373,14 @@ No music credits recorded.
 | General Press Representative | Bill Evans &amp; Associates, Bill Evans +Associates, Howard Atlee, Sandra Manley |
 | Production Stage Manager | Martin Herzer |
 | Stage Manager | Wayne Carson |
+| Technical Supervisor | Arthur P Siccardi |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general manager | Max Allentuck |
 | general press representative | Bill Evans +Associates |
+| production photographer | Martha Swope |
 | production stage manager | Martin Herzer |
 | stage manager | Wayne Carson |
+| technical supervisor | Arthur Siccardi |
 
 ## Orchestra
 
@@ -379,9 +391,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Photographer | Martha Swope |
-| Technical Supervisor | Arthur P Siccardi |
-| production photographer | Martha Swope |
-| technical supervisor | Arthur Siccardi |
 | theatre operator | The Messrs Nederlander |
 | theatre owner | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

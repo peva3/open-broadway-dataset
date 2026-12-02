@@ -377,6 +377,9 @@ people:
     - role: "Advertising"
       name: "RPM"
       person_id: "pbp-rpm"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "Production Stage Manager"
       name: "J Philip Bassett"
       person_id: "49691"
@@ -738,6 +741,7 @@ No guest appearances recorded.
 | General Manager | Baseline Theatrical |
 | General Press Representative | Candi Adams |
 | Press Representative | Candi Adams PR, Maggie Montalto |
+| Production Photographer | Joan Marcus |
 | Production Stage Manager | Cody Renard Richard, J Philip Bassett |
 | Stage Manager | McKenzie Murphy |
 
@@ -756,7 +760,6 @@ No guest appearances recorded.
 | General Management | Baseline Theatrical |
 | Key 1 | Arthur Lewis |
 | Key 2 | Bill Sherman |
-| Production Photographer | Joan Marcus |
 | Social Media | Marathon Digital |
 | Technical Supervision | Hudson Theatrical Associates |
 | Technical Supervision Consultant | SenovvA |

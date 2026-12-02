@@ -199,6 +199,10 @@ people:
       role: "composer"
       name: "Katina Paxinou"
       person_id: "62779"
+    - department: "music"
+      role: "Composer"
+      name: "Katina Paxinou"
+      person_id: "62779"
     - department: "writing"
       role: "playwright"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -223,6 +227,10 @@ people:
       role: "Choreographer"
       name: "Agapi Evangelidou"
       person_id: "1260"
+    - department: "direction"
+      role: "Director"
+      name: "Alexis Minotis"
+      person_id: "2815"
     - department: "design"
       role: "costume designer"
       name: "Antonios Phocas"
@@ -239,6 +247,14 @@ people:
       role: "Costume Design"
       name: "Antonios Phocas"
       person_id: "6385"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Antonios Phocas"
+      person_id: "6385"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "C Clonis"
+      person_id: "13705"
   producers:
     - role: "producer"
       name: "Guthrie McClintic"
@@ -249,7 +265,25 @@ people:
     - role: "Producer"
       name: "Guthrie McClintic"
       person_id: "42299"
-  crew: []
+    - role: "Producer"
+      name: "The National Theatre of Greece"
+      person_id: "ibdbp-thenationaltheatreofgreece"
+  crew:
+    - role: "Company Manager"
+      name: "Robert C Schnitzer"
+      person_id: "93837"
+    - role: "Stage Manager"
+      name: "Haralambos Plakoudis"
+      person_id: "ibdbp-haralambosplakoudis"
+    - role: "Press Representative"
+      name: "Sol Jacobson"
+      person_id: "100469"
+    - role: "Press Representative"
+      name: "Lewis Harmon"
+      person_id: "67025"
+    - role: "Press Representative"
+      name: "David Powers"
+      person_id: "22154"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -293,7 +327,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -377,6 +410,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Katina Paxinou |
 | composer | Katina Paxinou |
 
 ## Direction and Choreography
@@ -384,6 +418,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | Agapi Evangelidou |
+| Director | Alexis Minotis |
 | Staging | Alexis Minotis |
 | choreographer | Agapi Evangelidou |
 | director (staging) | Alexis Minotis |
@@ -393,7 +428,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Antonios Phocas |
+| Costume Designer | Antonios Phocas |
 | Scenic Design | C Clonis |
+| Scenic Designer | C Clonis |
 | costume designer | Antonios Phocas |
 | scenic designer | C Clonis |
 
@@ -401,12 +438,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Guthrie McClintic, National Theatre of Greece |
+| Producer | Guthrie McClintic, National Theatre of Greece, The National Theatre of Greece |
 | producer | Guthrie McClintic |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Company Manager | Robert C Schnitzer |
+| Press Representative | David Powers, Lewis Harmon, Sol Jacobson |
+| Stage Manager | Haralambos Plakoudis |
 
 ## Orchestra
 
@@ -441,7 +482,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
@@ -453,3 +493,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/oedipus-tyrannus-2361): opening-night credits, orchestra and understudies.

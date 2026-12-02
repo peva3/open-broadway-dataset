@@ -262,6 +262,9 @@ people:
     - role: "Stage Manager"
       name: "Laurie Goldfeder"
       person_id: "65188"
+    - role: "Vocal Coach"
+      name: "Kate Wilson"
+      person_id: "62142"
     - role: "Casting"
       name: "Jim Carnahan"
       person_id: "55454"
@@ -730,6 +733,7 @@ No guest appearances recorded.
 | Production Manager | Aurora Productions |
 | Production Stage Manager | William Joseph Barnes |
 | Stage Manager | Laurie Goldfeder |
+| Vocal Coach | Kate Wilson |
 
 ## Orchestra
 
@@ -743,7 +747,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | General Management | Joey+Parnes+Productions |
-| Vocal Coach | Kate Wilson |
 | original music | Paul Englishby |
 
 ## Box Office

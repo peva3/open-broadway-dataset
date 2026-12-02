@@ -95,12 +95,18 @@ people:
     - role: "lct production manager"
       name: "Jeff Hamlin"
       person_id: "54180"
+    - role: "creative consultant"
+      name: "Paul Spencer"
+      person_id: "88009"
     - role: "lct general press agent"
       name: "Philip Rinaldi"
       person_id: "89826"
     - role: "lct general manager"
       name: "Steven C Callahan"
       person_id: "101633"
+    - role: "Creative Consultant"
+      name: "Paul Spencer"
+      person_id: "88009"
     - role: "LCT Production Manager"
       name: "Jeff Hamlin"
       person_id: "54180"
@@ -314,10 +320,12 @@ No music credits recorded.
 | Assistant General Manager | Andrew Flatt |
 | Assistant to the Production Manager | Paul Smithyman |
 | Company Manager | Edward J Nelson |
+| Creative Consultant | Paul Spencer |
 | LCT General Manager | Steven C Callahan |
 | LCT General Press Agent | Philip Rinaldi |
 | LCT Production Manager | Jeff Hamlin |
 | company manager | Edward J Nelson |
+| creative consultant | Paul Spencer |
 | lct general manager | Steven C Callahan |
 | lct general press agent | Philip Rinaldi |
 | lct production manager | Jeff Hamlin |
@@ -331,10 +339,8 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Commissioned by | The John F. Kennedy Center for the Performing Arts |
-| Creative Consultant | Paul Spencer |
 | First performed as a work in progress at | Vineyard Playhouse |
 | Photographer | Joan Marcus |
-| creative consultant | Paul Spencer |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

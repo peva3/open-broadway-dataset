@@ -691,6 +691,9 @@ people:
     - role: "production manager"
       name: "Gene O'Donovan"
       person_id: "38003"
+    - role: "musical coordinator"
+      name: "John Miller"
+      person_id: "58164"
     - role: "casting"
       name: "Jordan Thaler"
       person_id: "59268"
@@ -700,15 +703,27 @@ people:
     - role: "stage manager"
       name: "Lisa Dawn Cave"
       person_id: "67973"
+    - role: "production photographer"
+      name: "Michal Daniel"
+      person_id: "79325"
     - role: "production stage manager"
       name: "Rick Steiger"
       person_id: "93363"
     - role: "advertising"
       name: "Inc. Serino Coyne"
       person_id: "99323"
+    - role: "music copyist"
+      name: "Steven Alper"
+      person_id: "101617"
     - role: "general manager"
       name: "Stuart Thompson Productions"
       person_id: "101875"
+    - role: "Musical Coordinator"
+      name: "John Miller"
+      person_id: "58164"
+    - role: "Music Copyist"
+      name: "Steven M Alper"
+      person_id: "101679"
     - role: "Production Manager"
       name: "Gene O'Donovan"
       person_id: "38003"
@@ -716,6 +731,9 @@ people:
       name: "Rick Steiger"
       person_id: "93363"
     - role: "Stage Manager"
+      name: "Lisa Dawn Cave"
+      person_id: "67973"
+    - role: "Dance Captain"
       name: "Lisa Dawn Cave"
       person_id: "67973"
     - role: "Assistant Stage Manager"
@@ -1442,9 +1460,12 @@ No guest appearances recorded.
 | Assistant Stage Manager | Kevin Bertolacci |
 | Associate Company Manager | Bess Eckstein |
 | Casting | Heidi Griffiths, Heidi Griffiths, C.S.A., Jordan Thaler |
+| Dance Captain | Lisa Dawn Cave |
 | General Manager | Stuart Thompson Productions |
 | General Press Representative | Aperture Public Relations, Boneau  Bryan Brown |
 | Marketing | TMG - The Marketing Group |
+| Music Copyist | Steven M Alper |
+| Musical Coordinator | John Miller |
 | Press Associate | Amy Jacobs, Juliana Hannett |
 | Press Representative | Amy Jacobs, Chris Boneau, Juliana Hannett |
 | Production Manager | Gene O'Donovan |
@@ -1457,8 +1478,11 @@ No guest appearances recorded.
 | general manager | Stuart Thompson Productions |
 | general press representative | Boneau  Bryan Brown |
 | marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| music copyist | Steven Alper |
+| musical coordinator | John Miller |
 | press associate | Amy Jacobs |
 | production manager | Gene O'Donovan |
+| production photographer | Michal Daniel |
 | production stage manager | Rick Steiger |
 | stage manager | Lisa Dawn Cave |
 
@@ -1481,17 +1505,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Book | Tony Kushner |
-| Dance Captain | Lisa Dawn Cave |
 | General Management Associate | Caroline Prugh |
 | In Association with | The Public Theater |
 | Lyrics | Tony Kushner |
 | Music | Jeanine Tesori |
-| Music Copyist | Steven M Alper |
-| Musical Coordinator | John Miller |
 | Photographer | Michal Daniel |
-| music copyist | Steven Alper |
-| musical coordinator | John Miller |
-| production photographer | Michal Daniel |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

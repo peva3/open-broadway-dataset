@@ -374,9 +374,21 @@ people:
       name: "ZKM Media"
       person_id: "pbp-zkmmedia"
   crew:
+    - role: "Music Preparation"
+      name: "JoAnn Kane Music Service"
+      person_id: "pbp-joannkanemusicservice"
+    - role: "Music Preparation"
+      name: "Russell Bartmus"
+      person_id: "pbp-russellbartmus"
+    - role: "Music Preparation"
+      name: "Megan Sperger"
+      person_id: "pbp-megansperger"
     - role: "Casting"
       name: "C12 Casting"
       person_id: "pbp-c12casting"
+    - role: "Dance Captain"
+      name: "Alan Wiggins"
+      person_id: "1959"
     - role: "Production Stage Manager"
       name: "Michael J Passaro"
       person_id: "78797"
@@ -413,6 +425,15 @@ people:
     - role: "Advertising & Marketing"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Production Photographer"
+      name: "Matthew Murphy"
+      person_id: "pbp-matthewmurphy"
+    - role: "Assistant Dance Captain"
+      name: "Traci Elaine Lee"
+      person_id: "pbp-tracielainelee"
+    - role: "Production Supervisor"
+      name: "Michael J Passaro"
+      person_id: "78797"
     - role: "Production Stage Manager"
       name: "Michelle Bosch"
       person_id: "79412"
@@ -1465,15 +1486,20 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising & Marketing | RPM, Serino Coyne |
 | Assistant Company Manager | Luca Fontes |
+| Assistant Dance Captain | Traci Elaine Lee |
 | Assistant Stage Manager | Matthew Henao |
 | Associate General Manager | Kyle Christopher |
 | Casting | C12 Casting |
 | Company Manager | Claire Trempe |
+| Dance Captain | Alan Wiggins |
 | Digital Advertising | ARTHOUSE |
 | General Press Representative | DKC/O&amp;M |
+| Music Preparation | JoAnn Kane Music Service, Megan Sperger, Russell Bartmus |
 | Press Representative | Aaron Meier, Briana Sanchez, Morgan Zysman, Rick Miramontez, Timmy Boyko |
+| Production Photographer | Matthew Murphy |
 | Production Props Supervisor | Buist Bickley |
 | Production Stage Manager | Michael J Passaro, Michelle Bosch |
+| Production Supervisor | Michael J Passaro |
 | Stage Manager | Michelle Bosch, Noam Lautman |
 
 ## Orchestra
@@ -1494,10 +1520,8 @@ No guest appearances recorded.
 | --- | --- |
 | Additional Drum Arrangements | Chris Jago |
 | Arrangements | Jason Howland |
-| Assistant Dance Captain | Traci Elaine Lee |
 | Book | Robert Horn |
 | DEI + Human Resources Partner | Hummingbird Humanity |
-| Dance Captain | Alan Wiggins |
 | Developmental Theatre | Pioneer Theatre Company |
 | Electronic Music Design | Billy Jay Stein, Hiro Iida, Strange Cranium |
 | Fiddle | Antoine Silverman |
@@ -1505,12 +1529,9 @@ No guest appearances recorded.
 | Music & Lyrics | Brandy Clark, Shane McAnally |
 | Music Coordinator | John Miller |
 | Music Direction | Jason Howland |
-| Music Preparation | JoAnn Kane Music Service, Megan Sperger, Russell Bartmus |
 | Music Supervision | Jason Howland |
 | Produced by Special Arrangement with | Opry Entertainment |
 | Production Management | Juniper Street Productions |
-| Production Photographer | Matthew Murphy |
-| Production Supervisor | Michael J Passaro |
 | Social Media | Marathon Digital |
 
 ## Box Office

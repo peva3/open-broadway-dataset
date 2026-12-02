@@ -652,9 +652,27 @@ people:
       name: "Mariano Tolentino Jr."
       person_id: "73297"
   crew:
+    - role: "technical supervisor"
+      name: "Brian Lynch"
+      person_id: "12898"
+    - role: "music copyist"
+      name: "Emily Grishman Music Preparation"
+      person_id: "30709"
+    - role: "synthesizer programmer"
+      name: "Jim Abbott"
+      person_id: "55429"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "general manager"
       name: "John S Corker"
       person_id: "58481"
+    - role: "musical coordinator"
+      name: "Michael Keller"
+      person_id: "78841"
+    - role: "dance captain"
+      name: "Paul Castree"
+      person_id: "87505"
     - role: "associate general manager"
       name: "R Erin Craig"
       person_id: "90655"
@@ -670,6 +688,18 @@ people:
     - role: "assistant stage manager"
       name: "Timothy Semon"
       person_id: "105099"
+    - role: "Musical Coordinator"
+      name: "Michael Keller"
+      person_id: "78841"
+    - role: "Synthesizer Programmer"
+      name: "Jim Abbott"
+      person_id: "55429"
+    - role: "Associate Synthesizer Programmer"
+      name: "Randy Cohen"
+      person_id: "91355"
+    - role: "Production Supervisor"
+      name: "Steven Beckler"
+      person_id: "101619"
     - role: "Production Stage Manager"
       name: "Steven Beckler"
       person_id: "101619"
@@ -679,9 +709,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Timothy R Semon"
       person_id: "105093"
+    - role: "Technical Supervisor"
+      name: "Brian Lynch"
+      person_id: "12898"
+    - role: "Associate Technical Supervisor"
+      name: "Chris Kluth"
+      person_id: "pbp-chriskluth"
     - role: "Casting"
       name: "Telsey + Company"
       person_id: "103384"
+    - role: "Dance Captain"
+      name: "Paul Castree"
+      person_id: "87505"
     - role: "General Manager"
       name: "John S Corker"
       person_id: "58481"
@@ -703,6 +742,9 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "Stage Manager"
       name: "Thomas Gates"
       person_id: "104480"
@@ -1070,20 +1112,34 @@ No guest appearances recorded.
 | Advertising | SPOTCo, Inc., SpotCo |
 | Assistant Stage Manager | Timothy R Semon, Timothy Semon |
 | Associate General Manager | R Erin Craig |
+| Associate Synthesizer Programmer | Randy Cohen |
+| Associate Technical Supervisor | Chris Kluth |
 | Casting | Telsey + Company |
 | Company Manager | Brig Berney |
+| Dance Captain | Paul Castree |
 | General Manager | John S Corker |
 | General Press Representative | Dale R. Heller, Robert Lasko, Sam+Rudy+Media+Relations |
 | Marketing | Scott A Moore |
+| Musical Coordinator | Michael Keller |
 | Press Representative | Sam+Rudy+Media+Relations |
+| Production Photographer | Joan Marcus |
 | Production Stage Manager | Steven Beckler |
+| Production Supervisor | Steven Beckler |
 | Stage Manager | Thomas Gates, Thomas J Gates |
+| Synthesizer Programmer | Jim Abbott |
+| Technical Supervisor | Brian Lynch |
 | advertising | Inc. Spotco |
 | assistant stage manager | Timothy Semon |
 | associate general manager | R Erin Craig |
+| dance captain | Paul Castree |
 | general manager | John S Corker |
+| music copyist | Emily Grishman Music Preparation |
+| musical coordinator | Michael Keller |
 | press representative | Sam+Rudy+Media+Relations |
+| production photographer | Joan Marcus |
 | production stage manager | Steven Beckler |
+| synthesizer programmer | Jim Abbott |
+| technical supervisor | Brian Lynch |
 
 ## Orchestra
 
@@ -1113,27 +1169,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Additional Drum Arrangements | Damien Bassman |
-| Associate Synthesizer Programmer | Randy Cohen |
-| Associate Technical Supervisor | Chris Kluth |
 | Based on the Film | Touchstone Pictures |
 | Based on the Novel <i>High Fidelity</i> by | Nick Hornby |
 | Book | David Lindsay Abaire |
-| Dance Captain | Paul Castree |
 | Lyrics | Amanda Green |
 | Music | Tom Kitt |
 | Music Copying | Emily Grishman Music Preparation |
-| Musical Coordinator | Michael Keller |
-| Production Photographer | Joan Marcus |
-| Production Supervisor | Steven Beckler |
-| Synthesizer Programmer | Jim Abbott |
-| Technical Supervisor | Brian Lynch |
 | comapny manager | Brig Berney |
-| dance captain | Paul Castree |
-| music copyist | Emily Grishman Music Preparation |
-| musical coordinator | Michael Keller |
-| production photographer | Joan Marcus |
-| synthesizer programmer | Jim Abbott |
-| technical supervisor | Brian Lynch |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

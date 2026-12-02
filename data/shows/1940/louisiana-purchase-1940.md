@@ -692,6 +692,9 @@ people:
       name: "BG DeSylva"
       person_id: "7993"
   crew:
+    - role: "assistant to tom lee"
+      name: "Anna Hill Johnstone"
+      person_id: "5570"
     - role: "company manager"
       name: "Charles Harris"
       person_id: "16448"
@@ -963,6 +966,7 @@ No guest appearances recorded.
 | General Press Representative | Nat Dorfman, Nat N Dorfman |
 | Stage Manager | Paul Porter |
 | assistant stage manager | Ned Coupland |
+| assistant to tom lee | Anna Hill Johnstone |
 | company manager | Charles Harris |
 | general press representative | Nat Dorfman |
 | stage manager | Paul Porter |
@@ -982,7 +986,6 @@ No orchestra credits recorded.
 | Lyrics | Irving Berlin |
 | Music | Irving Berlin |
 | Technical Advisor for Production | Albert A Ostrander |
-| assistant to tom lee | Anna Hill Johnstone |
 | theatre owner / operator | Imperial Theatre Corporation |
 
 ## Box Office

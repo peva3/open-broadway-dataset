@@ -289,6 +289,12 @@ people:
     - role: "general press representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
+    - role: "technical supervisor"
+      name: "Larry Morley"
+      person_id: "64758"
     - role: "general manager"
       name: "Peter Bogyo"
       person_id: "89032"
@@ -337,6 +343,9 @@ people:
     - role: "Stage Manager"
       name: "Denise Yaney"
       person_id: "22988"
+    - role: "Technical Supervisor"
+      name: "Larry Morley"
+      person_id: "64758"
     - role: "General Manager"
       name: "Peter Bogyo"
       person_id: "89032"
@@ -736,10 +745,13 @@ No guest appearances recorded.
 | Press Representative | Aaron Meier, Chris Boneau, Christine Olver, Emily Meagher |
 | Production Stage Manager | Robert Bennett |
 | Stage Manager | Denise Yaney, Shanna Spinello |
+| Technical Supervisor | Larry Morley |
 | Website Design/New Media Marketing | Art Meets Commerce |
 | advertising | Inc. Spotco |
 | general manager | Peter Bogyo |
 | general press representative | Boneau  Bryan Brown |
+| production photographer | Joan Marcus |
+| technical supervisor | Larry Morley |
 
 ## Orchestra
 
@@ -755,9 +767,6 @@ No orchestra credits recorded.
 | Photographer | Joan Marcus |
 | Produced by Special Arrangement with | Nelle Nugent, Wendy Federman |
 | Produced in Association with | Elisabeth Morten, Jack M. Dalgleish, Joe Sirola, Sharon A. Carr |
-| Technical Supervisor | Larry Morley |
-| production photographer | Joan Marcus |
-| technical supervisor | Larry Morley |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

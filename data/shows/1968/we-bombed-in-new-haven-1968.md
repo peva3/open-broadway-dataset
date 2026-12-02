@@ -295,6 +295,9 @@ people:
     - role: "company manager"
       name: "Ben Rosenberg"
       person_id: "9282"
+    - role: "production photographer"
+      name: "Bert Andrews"
+      person_id: "9814"
     - role: "assistant stage manager"
       name: "David Piel"
       person_id: "22140"
@@ -313,6 +316,9 @@ people:
     - role: "press associate"
       name: "Ruth D Smuckler"
       person_id: "97115"
+    - role: "assistant to mr. stein"
+      name: "Sadie Stein"
+      person_id: "97797"
     - role: "production stage manager"
       name: "Warren Crane"
       person_id: "109491"
@@ -557,10 +563,12 @@ No music credits recorded.
 | Stage Manager | Lewis Rosen |
 | advertising | Ingram Ash |
 | assistant stage manager | David Piel |
+| assistant to mr. stein | Sadie Stein |
 | company manager | Ben Rosenberg |
 | general manager | Richard Seader |
 | general press representative | Dorothy Ross |
 | press associate | Ruth D Smuckler |
+| production photographer | Bert Andrews |
 | production stage manager | Warren Crane |
 | stage manager | Lewis Rosen |
 
@@ -575,8 +583,6 @@ No orchestra credits recorded.
 | Lyrics for the song "Bomb, Bomb, Bombing Along" | Joseph Heller |
 | Music for the song "Bomb, Bomb, Bombing Along" | Burton Lane |
 | Photographer | Bert Andrews |
-| assistant to mr. stein | Sadie Stein |
-| production photographer | Bert Andrews |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

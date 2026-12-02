@@ -385,12 +385,24 @@ people:
     - role: "stage manager"
       name: "Alexis Shorter"
       person_id: "2820"
+    - role: "technical supervisor"
+      name: "Aurora Productions"
+      person_id: "7773"
     - role: "press representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
+    - role: "dialect coach"
+      name: "Elizabeth Smith"
+      person_id: "29754"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "casting (uk)"
       name: "Lisa Makin"
       person_id: "68023"
+    - role: "automated lighting programmer"
+      name: "Marc Polimeni"
+      person_id: "72042"
     - role: "press associate"
       name: "Matt Ross"
       person_id: "76622"
@@ -418,12 +430,18 @@ people:
     - role: "Stage Manager"
       name: "Alexis Shorter"
       person_id: "2820"
+    - role: "Technical Supervisor"
+      name: "Aurora Productions"
+      person_id: "7773"
     - role: "U.S. Casting"
       name: "The TRC Company"
       person_id: "pbp-thetrccompany"
     - role: "U.K. Casting"
       name: "Lisa Makin"
       person_id: "68023"
+    - role: "Dialect Coach"
+      name: "Elizabeth Smith"
+      person_id: "29754"
     - role: "U.S. General Manager"
       name: "101 Productions, Ltd."
       person_id: "pbp-101productionsltd"
@@ -889,23 +907,29 @@ No music credits recorded.
 | --- | --- |
 | Advertising | SpotCo |
 | Company Manager | Penelope Daulton |
+| Dialect Coach | Elizabeth Smith |
 | General Press Representative | Aperture Public Relations |
 | Press Representative | Adrian Bryan Brown, Jim Byk, Matt Ross |
 | Production Manager | Paul Handley |
 | Production Stage Manager | Rick Steiger |
 | Stage Manager | Alexis Shorter |
+| Technical Supervisor | Aurora Productions |
 | U.K. Casting | Lisa Makin |
 | U.S. Casting | The TRC Company |
 | U.S. General Manager | 101 Productions, Ltd. |
 | advertising | Inc. Spotco |
+| automated lighting programmer | Marc Polimeni |
 | casting (ted lefevre) | Tara Rubin Casting |
 | casting (uk) | Lisa Makin |
 | company manager | Penelope Daulton |
+| dialect coach | Elizabeth Smith |
 | general manager (u.s.) | Ltd. 101 Productions |
 | press associate | Matt Ross |
 | press representative | Boneau  Bryan Brown |
+| production photographer | Joan Marcus |
 | production stage manager | Rick Steiger |
 | stage manager | Alexis Shorter |
+| technical supervisor | Aurora Productions |
 | uk general manager (for sonia friedman productions) | Matthew Gordon |
 
 ## Orchestra
@@ -916,16 +940,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Dialect Coach | Elizabeth Smith |
 | Photographer | Joan Marcus |
 | Produced in Association with | Lincoln Center Theater |
 | Production Staff | Actors' Equity Association |
-| Technical Supervisor | Aurora Productions |
 | U.K. General Management for SFP | Diane Benjamin, Matthew Gordon |
-| automated lighting programmer | Marc Polimeni |
-| dialect coach | Elizabeth Smith |
-| production photographer | Joan Marcus |
-| technical supervisor | Aurora Productions |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

@@ -251,6 +251,9 @@ people:
     - role: "advertising"
       name: "Inc. Serino Coyne"
       person_id: "99323"
+    - role: "promotions"
+      name: "Seth L Schapiro"
+      person_id: "99341"
     - role: "UK Production Manager"
       name: "Front Row Productions"
       person_id: "pbp-frontrowproductions"
@@ -263,6 +266,12 @@ people:
     - role: "Stage Manager"
       name: "Pamela Edington"
       person_id: "86630"
+    - role: "Vocal Coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
+    - role: "Technical Supervisor"
+      name: "Tech Production Services, Inc."
+      person_id: "pbp-techproductionservicesinc"
     - role: "UK Casting"
       name: "Lisa Makin"
       person_id: "68023"
@@ -299,6 +308,9 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Promotions"
+      name: "Leanne Schanzer Promotions"
+      person_id: "65526"
     - role: "General Manager"
       name: "Richard Frankel Productions"
       person_id: "92732"
@@ -698,17 +710,21 @@ No music credits recorded.
 | Marketing | Scott Walton Communications, TMG - The Marketing Group, TMG Marketing & Publicity |
 | Press Representative | Beth Stevens, Helene Davis |
 | Production Stage Manager | Brian Meister |
+| Promotions | Leanne Schanzer Promotions |
 | Stage Manager | Pamela Edington |
+| Technical Supervisor | Tech Production Services, Inc. |
 | U.S. Casting | Charlotte Moore, Ciaran O'Reilly |
 | UK Casting | Lisa Makin |
 | UK Production Manager | Ed Wilson, Front Row Productions |
 | US Production Manager | Elliot Bertoni, Peter Fulbright, Tech Production Services, Inc. |
+| Vocal Coach | Deborah Hecht |
 | advertising | Inc. Serino Coyne |
 | company manager | Marc Borsak |
 | general manager | Richard Frankel Productions |
 | marketing | Scott Walton Communications |
 | press representative | Helene Davis |
 | production stage manager | Brian Meister |
+| promotions | Seth L Schapiro |
 
 ## Orchestra
 
@@ -721,11 +737,7 @@ No orchestra credits recorded.
 | Author | Conor McPherson |
 | Jujamcyn Theaters President | Rocco Landesman |
 | Photographer | Ivan Kynl |
-| Promotions | Leanne Schanzer Promotions |
 | Special Effects | Bill McComb, Chic Silber |
-| Technical Supervisor | Tech Production Services, Inc. |
-| Vocal Coach | Deborah Hecht |
-| promotions | Seth L Schapiro |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

@@ -452,6 +452,9 @@ people:
       name: "The Old Vic Theatre"
       person_id: "pbp-theoldvictheatre"
   crew:
+    - role: "costume supervisor"
+      name: "Elizabeth Montgomery"
+      person_id: "29684"
     - role: "assistant stage manager"
       name: "Joe Scott Parkinson"
       person_id: "56504"
@@ -470,6 +473,9 @@ people:
     - role: "company manager"
       name: "Roy Jones"
       person_id: "96558"
+    - role: "Costume Supervisor"
+      name: "Elizabeth Montgomery"
+      person_id: "29684"
     - role: "Stage Manager"
       name: "John Wayne"
       person_id: "58799"
@@ -693,6 +699,7 @@ No guest appearances recorded.
 | Assistant Stage Manager | Joe Scott Parkinson |
 | Associate Press Representative | Michael Sweeley |
 | Company Manager | Roy Jones |
+| Costume Supervisor | Elizabeth Montgomery |
 | General Press Representative | Martin Feinstein, Patrick Ide |
 | Old Vic Theatre Production Manager | J.A. Titcombe |
 | Old Vic Theatre Publicity Manager | Patrick Ide |
@@ -701,6 +708,7 @@ No guest appearances recorded.
 | assistant stage manager | Joe Scott Parkinson |
 | associate press representative | Michael Sweeley |
 | company manager | Roy Jones |
+| costume supervisor | Elizabeth Montgomery |
 | general press representative | Martin Feinstein |
 | stage manager | John Wayne |
 
@@ -712,12 +720,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Costume Supervisor | Elizabeth Montgomery |
 | Produced under the management of | S Hurok |
 | Scenic Supervisor | Mordecai Gorelik |
 | This production first presented on January 18, 1955 | The Old Vic Theatre |
 | Tour Manager | Douglas Morris |
-| costume supervisor | Elizabeth Montgomery |
 | scenic supervisor | Mordecai Gorelik |
 | theatre owner / operator | The Shubert Organization |
 

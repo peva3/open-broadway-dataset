@@ -416,7 +416,13 @@ people:
     - role: "Producer"
       name: "Adrian S Perrin"
       person_id: "1174"
-  crew: []
+  crew:
+    - role: "production supervisor"
+      name: "Adrian S Perrin"
+      person_id: "1174"
+    - role: "Production Supervisor"
+      name: "Adrian S Perrin"
+      person_id: "1174"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -460,7 +466,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -597,7 +602,10 @@ No guest appearances recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Supervisor | Adrian S Perrin |
+| production supervisor | Adrian S Perrin |
 
 ## Orchestra
 
@@ -610,8 +618,6 @@ No orchestra credits recorded.
 | Book | Kenyon Scott |
 | Lyrics | Kenyon Scott |
 | Music | Kenyon Scott |
-| Production Supervisor | Adrian S Perrin |
-| production supervisor | Adrian S Perrin |
 
 ## Box Office
 
@@ -634,7 +640,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.

@@ -237,6 +237,9 @@ people:
       name: "The Theatre Guild"
       person_id: "pbp-thetheatreguild"
   crew:
+    - role: "production supervisor"
+      name: "David Merrick"
+      person_id: "22057"
     - role: "general press representative"
       name: "Dick Weaver"
       person_id: "23542"
@@ -261,6 +264,9 @@ people:
     - role: "company manager"
       name: "Tom Powers"
       person_id: "105570"
+    - role: "Production Supervisor"
+      name: "David Merrick"
+      person_id: "22057"
     - role: "Production Stage Manager"
       name: "Samuel Liff"
       person_id: "98381"
@@ -538,6 +544,7 @@ No music credits recorded.
 | General Press Representative | Dick Weaver |
 | Press Representative | Harvey B Sabinson, Max Eisen |
 | Production Stage Manager | Rex Partington, Samuel Liff |
+| Production Supervisor | David Merrick |
 | Stage Manager | Earl Simmons, Edward Diamond, Howard Stone, Rex Partington |
 | advertising | Fred Golden |
 | assistant company manager | Roy A Somlyo |
@@ -546,6 +553,7 @@ No music credits recorded.
 | general press representative | Dick Weaver |
 | press representative | Harvey B Sabinson |
 | production stage manager | Samuel Liff |
+| production supervisor | David Merrick |
 | stage manager | Rex Partington |
 
 ## Orchestra
@@ -558,8 +566,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Based on "Einen Jux Will Sich Machen" by | Johann Nestroy |
 | Nestroy's play based on "A Day Well Spent" by | John Oxenford |
-| Production Supervisor | David Merrick |
-| production supervisor | David Merrick |
 | theatre owner / operator | Magoro Operating Corporation |
 
 ## Box Office

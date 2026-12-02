@@ -715,6 +715,12 @@ people:
       name: "DreamWorks Theatricals"
       person_id: "25809"
   crew:
+    - role: "Captain of the Guard"
+      name: "Chris Hoch"
+      person_id: "17717"
+    - role: "Musical Coordinator"
+      name: "Michael Keller"
+      person_id: "78841"
     - role: "Production Stage Manager"
       name: "Peter Lawrence"
       person_id: "89290"
@@ -733,6 +739,15 @@ people:
     - role: "Casting"
       name: "The TRC Company"
       person_id: "pbp-thetrccompany"
+    - role: "Dance Captain"
+      name: "Justin Greer"
+      person_id: "61569"
+    - role: "Puppet Captain"
+      name: "John Tartaglia"
+      person_id: "58667"
+    - role: "Dialect Coach"
+      name: "Stephen Gabis"
+      person_id: "101270"
     - role: "General Manager"
       name: "Stuart Thompson Productions"
       person_id: "101875"
@@ -782,9 +797,21 @@ people:
       name: "Christine Olver"
       person_id: "17961"
   orchestra:
+    - instrument: "Musician"
+      performer: "Ben Crawford"
+      person_id: "9160"
+      chair: null
+    - instrument: "Musician"
+      performer: "Robb Sapp"
+      person_id: "pbp-robbsapp"
+      chair: null
     - instrument: "Keyboards"
       performer: "Jason DeBord"
       person_id: "53114"
+      chair: null
+    - instrument: "Concert Master"
+      performer: "Antoine Silverman"
+      person_id: "6293"
       chair: null
     - instrument: "Acoustic Bass"
       performer: "Bill Ellison"
@@ -2010,13 +2037,18 @@ No guest appearances recorded.
 | Assistant Company Manager | Scott Armstrong |
 | Assistant Stage Manager | Chad Lewis, Stacey Zaloga |
 | Associate Company Manager | Doug Gaeta |
+| Captain of the Guard | Chris Hoch |
 | Casting | Tara Rubin Casting, The TRC Company |
 | Company Manager | Roeya Banuazizi |
+| Dance Captain | Justin Greer |
+| Dialect Coach | Stephen Gabis |
 | General Manager | James Triner, Stuart Thompson Productions |
+| Musical Coordinator | Michael Keller |
 | Press Associate | Christine Olver |
 | Press Representative | Adrian Bryan Brown, Aperture Public Relations, Boneau  Bryan Brown, Christine Olver, Heath Schwartz, Matt Polk |
 | Production Manager | Aurora Productions |
 | Production Stage Manager | Beverly Jenkins, Peter Lawrence |
+| Puppet Captain | John Tartaglia |
 | Stage Manager | Rachel Wolff |
 
 ## Orchestra
@@ -2025,6 +2057,7 @@ No guest appearances recorded.
 | --- | --- |
 | Acoustic Bass | Bill Ellison |
 | Cello | Anja Wood, Jeanne LeBlanc |
+| Concert Master | Antoine Silverman |
 | Drums | Warren Odze |
 | Electric Bass | Luico Hopper |
 | Flute | Anders Bostrom |
@@ -2032,6 +2065,7 @@ No guest appearances recorded.
 | French Horn | Adam Krauthamer |
 | Guitar | Bobby Baxmeyer, Kenny Brescia |
 | Keyboards | Jason DeBord, John Deley |
+| Musician | Ben Crawford, Robb Sapp |
 | Percussion | Shane Shanahan |
 | Reeds | Charles Pillow, Jack Bashkow, Ronald Jannelli |
 | Rehearsal Percussion | Warren Odze |
@@ -2053,10 +2087,6 @@ No guest appearances recorded.
 | Bluebird | Danette Holden |
 | Book | David Lindsay Abaire |
 | Bricks | Ryan Duncan |
-| Captain of the Guard | Chris Hoch |
-| Concert Master | Antoine Silverman |
-| Dance Captain | Justin Greer |
-| Dialect Coach | Stephen Gabis |
 | Donkey | Daniel Breaker |
 | Dragon Puppeteer | John Tartaglia |
 | Dragon and Travel Song puppets | Rick Lazzarini |
@@ -2078,8 +2108,6 @@ No guest appearances recorded.
 | Mama Ogre | Rachel Stern |
 | Music | Jeanine Tesori |
 | Music Copying | Kaye Houston Music |
-| Musical Coordinator | Michael Keller |
-| Musician | Ben Crawford, Robb Sapp |
 | Papa Bear | Dennis Stowe |
 | Papa Ogre | Jacob Ming Trent |
 | Peter Pan | Denny Paschall |
@@ -2087,7 +2115,6 @@ No guest appearances recorded.
 | Pied Piper | Greg Reuter |
 | Pinocchio | John Tartaglia |
 | Princess Fiona | Sutton Foster |
-| Puppet Captain | John Tartaglia |
 | Puppet Design | Tim Hatley |
 | Queen Lillian | Jennifer Simard |
 | Rehearsal Pianist | Jodie Moore, John Deley, Matthew Antonio Perri |

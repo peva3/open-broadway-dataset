@@ -211,9 +211,17 @@ people:
       name: "Lorraine Hansberry"
       person_id: "68732"
     - department: "writing"
+      role: "dramaturg"
+      name: "Michael Friedman"
+      person_id: "78676"
+    - department: "writing"
       role: "Playwright"
       name: "Lorraine Hansberry"
       person_id: "68732"
+    - department: "writing"
+      role: "Dramaturg"
+      name: "Michael Friedman"
+      person_id: "78676"
     - department: "writing"
       role: "Writer"
       name: "Lorraine Hansberry"
@@ -429,6 +437,12 @@ people:
     - role: "casting"
       name: "James Calleri"
       person_id: "51304"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
+    - role: "dialect and vocal coach"
+      name: "Kate Wilson"
+      person_id: "62142"
     - role: "production stage manager"
       name: "Michael Brunner"
       person_id: "78496"
@@ -450,12 +464,21 @@ people:
     - role: "Production Manager"
       name: "Aurora Productions"
       person_id: "7773"
+    - role: "Technical Supervisor"
+      name: "Aurora Productions"
+      person_id: "7773"
     - role: "Production Stage Manager"
       name: "Michael Brunner"
       person_id: "78496"
     - role: "Stage Manager"
       name: "Narda Alcorn"
       person_id: "83699"
+    - role: "Vocal Coach"
+      name: "Kate Wilson"
+      person_id: "62142"
+    - role: "Dialect Coach"
+      name: "Kate Wilson"
+      person_id: "62142"
     - role: "Casting"
       name: "James Calleri"
       person_id: "51304"
@@ -990,19 +1013,24 @@ No guest appearances recorded.
 | Business Development | Gary Kaplan |
 | Casting | James Calleri |
 | Company Manager | Eric Muratalla, G Eric Muratalla |
+| Dialect Coach | Kate Wilson |
 | General Manager | Lisa M Poyer, Robert Cole, Robert Cole Productions, Inc. |
 | General Press Representative | The Publicity Office |
 | Press Representative | Bob Fennell, Marc Thibodeau, Michael S Borowski, The Publicity Office |
 | Production Manager | Aurora Productions, Gene O'Donovan |
 | Production Stage Manager | Michael Brunner |
 | Stage Manager | Narda Alcorn |
+| Technical Supervisor | Aurora Productions |
+| Vocal Coach | Kate Wilson |
 | advertising | Inc. Spotco |
 | business development | Gary Kaplan |
 | casting | James Calleri |
 | company manager | G Eric Muratalla |
+| dialect and vocal coach | Kate Wilson |
 | general manager | Robert Cole Productions |
 | press representative | The Publicity Office |
 | production manager | Gene O'Donovan |
+| production photographer | Joan Marcus |
 | production stage manager | Michael Brunner |
 | stage manager | Narda Alcorn |
 
@@ -1014,14 +1042,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Dialect Coach | Kate Wilson |
-| Dramaturg | Michael Friedman |
 | Photographer | Joan Marcus |
-| Technical Supervisor | Aurora Productions |
-| Vocal Coach | Kate Wilson |
-| dialect and vocal coach | Kate Wilson |
-| dramaturg | Michael Friedman |
-| production photographer | Joan Marcus |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | website and interactive services | Situation Marketing |
 

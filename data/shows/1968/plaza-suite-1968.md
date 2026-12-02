@@ -342,12 +342,21 @@ people:
     - role: "advertising"
       name: "Ingram Ash"
       person_id: "48294"
+    - role: "assistant to mr. smith"
+      name: "Jack Brown"
+      person_id: "50103"
     - role: "company manager"
       name: "James Turner"
       person_id: "52235"
     - role: "general press representative"
       name: "Lee Solters"
       person_id: "65735"
+    - role: "assistant to miss zipprodt"
+      name: "Patricia Quinn Stuart"
+      person_id: "87092"
+    - role: "assistant to miss rosenthal"
+      name: "William H Batchelder"
+      person_id: "110724"
     - role: "production stage manager"
       name: "Wisner Washam"
       person_id: "112058"
@@ -645,6 +654,9 @@ No music credits recorded.
 | Production Stage Manager | Harvey Medlinsky, Wisner Washam |
 | Stage Manager | Gary Barton, Ronn Cummins, Wisner Washam |
 | advertising | Ingram Ash |
+| assistant to miss rosenthal | William H Batchelder |
+| assistant to miss zipprodt | Patricia Quinn Stuart |
+| assistant to mr. smith | Jack Brown |
 | company manager | James Turner |
 | general manager | C Edwin Knill |
 | general press representative | Lee Solters |
@@ -659,9 +671,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| assistant to miss rosenthal | William H Batchelder |
-| assistant to miss zipprodt | Patricia Quinn Stuart |
-| assistant to mr. smith | Jack Brown |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

@@ -296,6 +296,10 @@ people:
       name: "Judy Dearing"
       person_id: "60773"
     - department: "design"
+      role: "settings"
+      name: "Loy Arcenas"
+      person_id: "69701"
+    - department: "design"
       role: "sound designer"
       name: "Scott Lehrer"
       person_id: "99012"
@@ -351,12 +355,18 @@ people:
     - role: "casting"
       name: "Daniel Swee"
       person_id: "21074"
+    - role: "music copyist"
+      name: "Emily Grishman"
+      person_id: "30708"
     - role: "company manager"
       name: "Florie Seery"
       person_id: "34349"
     - role: "stage manager"
       name: "Fred Tyson"
       person_id: "36676"
+    - role: "dance captain"
+      name: "Gerry McIntyre"
+      person_id: "40117"
     - role: "production stage manager"
       name: "Leslie Loeb"
       person_id: "66721"
@@ -369,6 +379,12 @@ people:
     - role: "advertising"
       name: "Inc. Serino Coyne"
       person_id: "99323"
+    - role: "musical coordinator"
+      name: "\"Red\" Seymour Press"
+      person_id: "99366"
+    - role: "Musical Coordinator"
+      name: "Seymour Red Press"
+      person_id: "99389"
     - role: "Production Stage Manager"
       name: "Leslie Loeb"
       person_id: "66721"
@@ -384,6 +400,9 @@ people:
     - role: "Casting"
       name: "Daniel Swee"
       person_id: "21074"
+    - role: "Dance Captain"
+      name: "Gerry McIntyre"
+      person_id: "40117"
     - role: "General Manager"
       name: "James Walsh"
       person_id: "52272"
@@ -1076,6 +1095,7 @@ No guest appearances recorded.
 | Sound Designer | Scott Lehrer |
 | costume designer | Judy Dearing |
 | lighting designer | Allen Lee Hughes |
+| settings | Loy Arcenas |
 | sound designer | Scott Lehrer |
 
 ## Producing and Management
@@ -1093,15 +1113,20 @@ No guest appearances recorded.
 | Assistant Stage Manager | PaSean Wilson |
 | Casting | Alan Filderman, Daniel Swee |
 | Company Manager | Florie Seery |
+| Dance Captain | Gerry McIntyre |
 | General Manager | James Walsh |
 | General Press Representative | Philip Rinaldi |
+| Musical Coordinator | Seymour Red Press |
 | Production Stage Manager | Leslie Loeb |
 | Stage Manager | Fred Tyson |
 | advertising | Inc. Serino Coyne |
 | assistant stage manager | PaSean Wilson |
 | casting | Daniel Swee |
 | company manager | Florie Seery |
+| dance captain | Gerry McIntyre |
 | general press representative | Philip Rinaldi |
+| music copyist | Emily Grishman |
+| musical coordinator | "Red" Seymour Press |
 | production stage manager | Leslie Loeb |
 | stage manager | Fred Tyson |
 
@@ -1119,16 +1144,10 @@ No guest appearances recorded.
 | Based on the novel <i>My Love, My Love</i> | Rosa Guy |
 | Book | Lynn Ahrens |
 | Dance Arrangements | Stephen Flaherty |
-| Dance Captain | Gerry McIntyre |
 | Lyrics | Lynn Ahrens |
 | Music | Stephen Flaherty |
 | Music Copying | Emily Grishman |
-| Musical Coordinator | Seymour Red Press |
 | Produced in Association with | Playwrights Horizons |
-| dance captain | Gerry McIntyre |
-| music copyist | Emily Grishman |
-| musical coordinator | "Red" Seymour Press |
-| settings | Loy Arcenas |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

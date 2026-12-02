@@ -409,6 +409,9 @@ people:
     - role: "general manager"
       name: "Brent Peek"
       person_id: "12761"
+    - role: "production supervisor"
+      name: "Gene O'Donovan"
+      person_id: "38003"
     - role: "production stage manager"
       name: "James Harker"
       person_id: "51619"
@@ -424,6 +427,9 @@ people:
     - role: "advertising"
       name: "Russek Advertising"
       person_id: "96911"
+    - role: "Production Supervisor"
+      name: "Aurora Productions"
+      person_id: "7773"
     - role: "Production Stage Manager"
       name: "James Harker"
       person_id: "51619"
@@ -452,6 +458,9 @@ people:
       name: "Clint Bond Jr."
       person_id: "19141"
     - role: "Marketing"
+      name: "The Nancy Richards Group"
+      person_id: "pbp-thenancyrichardsgroup"
+    - role: "Promotions"
       name: "The Nancy Richards Group"
       person_id: "pbp-thenancyrichardsgroup"
     - role: "Advertising"
@@ -807,6 +816,8 @@ No music credits recorded.
 | Press Associate | Glenna Freedman |
 | Press Representative | Clint Bond Jr., Pete Sanders, The Pete Sanders Group |
 | Production Stage Manager | James Harker |
+| Production Supervisor | Aurora Productions |
+| Promotions | The Nancy Richards Group |
 | Stage Manager | Lindsey Ferguson |
 | advertising | Russek Advertising |
 | assistant stage manager | Kent Adams |
@@ -816,6 +827,7 @@ No music credits recorded.
 | marketing | Nancy Richards |
 | press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | James Harker |
+| production supervisor | Gene O'Donovan |
 | stage manager | Lindsey Ferguson |
 
 ## Orchestra
@@ -829,12 +841,9 @@ No orchestra credits recorded.
 | Management Associate | John Forbes |
 | Photographer | Carol Rosegg |
 | Production Consultant | Christopher Ashley |
-| Production Supervisor | Aurora Productions |
-| Promotions | The Nancy Richards Group |
 | Puppet Design | The Big Nazo Studio |
 | Set Design | David Gallo |
 | production consultant | Christopher Ashley |
-| production supervisor | Gene O'Donovan |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

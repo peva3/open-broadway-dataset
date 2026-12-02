@@ -51,6 +51,10 @@ people:
       role: "Playwright"
       name: "Jamie Wax"
       person_id: "pbp-jamiewax"
+    - department: "writing"
+      role: "Dramaturg"
+      name: "Chelsea Marcantel"
+      person_id: "pbp-chelseamarcantel"
     - department: "direction"
       role: "Director"
       name: "Sarna Lapine"
@@ -200,6 +204,9 @@ people:
     - role: "Casting"
       name: "Joe Gery"
       person_id: "pbp-joegery"
+    - role: "Technical Supervisor"
+      name: "Juniper Street Productions"
+      person_id: "61541"
     - role: "Production Stage Manager"
       name: "Howard Tilkin"
       person_id: "pbp-howardtilkin"
@@ -209,6 +216,12 @@ people:
     - role: "Production Props Supervisor"
       name: "Kathy FabianPropstar"
       person_id: "62716"
+    - role: "Dialect Coach"
+      name: "Susanne Sulby"
+      person_id: "pbp-susannesulby"
+    - role: "Voice and Speech Coach"
+      name: "Kate Wilson"
+      person_id: "62142"
     - role: "General Manager"
       name: "Chris Aniello"
       person_id: "17670"
@@ -495,12 +508,15 @@ No music credits recorded.
 | Associate General Manager | Andrew Fick |
 | Casting | Caparelliotis Casting, David Caparelliotis, Joe Gery |
 | Company Manager | Bobby Driggers |
+| Dialect Coach | Susanne Sulby |
 | Digital Marketing | SINE Digital |
 | General Manager | Chris Aniello |
 | General Press Representative | Vivacity Media Group |
 | Press Representative | Caitlin Brightman, Danaley Silan, Elizabeth Erb, Leslie Papa, Whitney Holden Gore |
 | Production Props Supervisor | Kathy FabianPropstar |
 | Production Stage Manager | Howard Tilkin |
+| Technical Supervisor | Juniper Street Productions |
+| Voice and Speech Coach | Kate Wilson |
 
 ## Orchestra
 
@@ -510,13 +526,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Dialect Coach | Susanne Sulby |
-| Dramaturg | Chelsea Marcantel |
 | General Management | Live Wire Theatrical |
 | Original Music Composition | David Mansfield, T Bone Burnett |
 | Production Photography | Emilio Madrid |
-| Technical Supervisor | Juniper Street Productions |
-| Voice and Speech Coach | Kate Wilson |
 
 ## Box Office
 

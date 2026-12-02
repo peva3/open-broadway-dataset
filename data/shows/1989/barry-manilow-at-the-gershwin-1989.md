@@ -146,6 +146,15 @@ people:
     - role: "advertising"
       name: "LeDonne  Wilner"
       person_id: "65444"
+    - role: "sound consultant"
+      name: "Michael DeLugg"
+      person_id: "78595"
+    - role: "production associate"
+      name: "Randy Doney"
+      person_id: "91361"
+    - role: "Sound Consultant"
+      name: "Michael DeLugg"
+      person_id: "78595"
     - role: "Production Manager"
       name: "Gary Speakman"
       person_id: "37771"
@@ -362,10 +371,13 @@ No guest appearances recorded.
 | Advertising | LeDonne  Wilner, LeDonne &amp; Wilner |
 | General Press Representative | Solters / Roskin / Friedman, Inc. |
 | Production Manager | Gary Speakman |
+| Sound Consultant | Michael DeLugg |
 | Stage Manager | Jed DeFillipis |
 | advertising | LeDonne  Wilner |
 | general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| production associate | Randy Doney |
 | production manager | Gary Speakman |
+| sound consultant | Michael DeLugg |
 | stage manager | Jed DeFillipis |
 
 ## Orchestra
@@ -395,12 +407,9 @@ No guest appearances recorded.
 | Original Production Created | Joe Gannon |
 | Original Production Produced | Joe Gannon |
 | Production Design | Jeremy Railton |
-| Sound Consultant | Michael DeLugg |
 | Tour Manager | Les Joyce |
 | Video Design | Transformedia , Inc. |
 | Vocals | Debra Byrd |
-| production associate | Randy Doney |
-| sound consultant | Michael DeLugg |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

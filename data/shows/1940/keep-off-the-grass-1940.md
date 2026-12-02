@@ -723,6 +723,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer"
+      performer: "La Motte Dodson's Monkeys"
+      person_id: "ibdbp-lamottedodsonsmonkeys"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bootblack The Fountain"
+      performer: "Saint Subber"
+      person_id: "ibdbp-saintsubber"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joe DiMaggio Misinformation, Please"
+      performer: "Tony"
+      person_id: "ibdbp-tony"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -763,6 +784,26 @@ people:
       role: "Vocal Arrangements"
       name: "Anthony R Morelli"
       person_id: "6245"
+    - department: "music"
+      role: "Composer"
+      name: "James McHugh"
+      person_id: "ibdbp-jamesmchugh"
+    - department: "music"
+      role: "Lyricist"
+      name: "Al Dubin"
+      person_id: "1562"
+    - department: "music"
+      role: "Lyricist"
+      name: "Howard Dietz"
+      person_id: "47391"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Anthony R Morelli"
+      person_id: "6245"
+    - department: "music"
+      role: "Conductor"
+      name: "John McManus"
+      person_id: "58129"
     - department: "writing"
       role: "bookwriter"
       name: "Alan Lipscott"
@@ -787,6 +828,26 @@ people:
       role: "Sketches"
       name: "Panama &amp; Frank"
       person_id: "pbp-panamaampfrank"
+    - department: "writing"
+      role: "Sketches by"
+      name: "Mort Lewis"
+      person_id: "pbp-mortlewis"
+    - department: "writing"
+      role: "Sketches by"
+      name: "Parke Levy"
+      person_id: "pbp-parkelevy"
+    - department: "writing"
+      role: "Sketches by"
+      name: "Alan Lipscott"
+      person_id: "1866"
+    - department: "writing"
+      role: "Sketches by"
+      name: "S Jay Kaufman"
+      person_id: "97624"
+    - department: "writing"
+      role: "Sketches by"
+      name: "Panama & Frank"
+      person_id: "ibdbp-panamafrank"
     - department: "direction"
       role: "director (book direction)"
       name: "Edward Duryea Dowling"
@@ -823,6 +884,18 @@ people:
       role: "Costume Design"
       name: "Nat Karson"
       person_id: "83728"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Nat Karson"
+      person_id: "83728"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Nat Karson"
+      person_id: "83728"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Edward Duryea Dowling"
+      person_id: "27831"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -830,6 +903,9 @@ people:
     - role: "Producer"
       name: "Messrs Shubert"
       person_id: "78339"
+    - role: "Producer"
+      name: "Messrs. Shubert (Lee and J. J.)"
+      person_id: "ibdbp-messrsshubertleeandjj"
   crew:
     - role: "general press representative"
       name: "C P Greneker"
@@ -837,6 +913,9 @@ people:
     - role: "stage manager"
       name: "Chet O'Brien"
       person_id: "17575"
+    - role: "assistant to mr. balancine"
+      name: "Edward Sinclair"
+      person_id: "28299"
     - role: "company manager"
       name: "John J Garrity"
       person_id: "57800"
@@ -1004,6 +1083,7 @@ No pre-Broadway engagement recorded.
 | Bird Lover; Park Stroller; The Morelli Singers | Imogen Carpenter |
 | Bird Lover; Park Stroller; The Morelli Singers | Lynn Lawrence |
 | Bird Lover; The Morelli Singers | Martha Burnett |
+| Bootblack The Fountain | Saint Subber |
 | Commissioner | Hal Neiman |
 | Dancing Young Lady | Billie Bernice |
 | Dancing Young Lady | Gloria Clare |
@@ -1032,6 +1112,7 @@ No pre-Broadway engagement recorded.
 | Dr. Cyclops | Sid Walker |
 | F.P.A | Jiggs |
 | Gypsy Rose Lee | Percy |
+| Joe DiMaggio Misinformation, Please | Tony |
 | John Kieran | Slats |
 | Juliet | Ilka Chase |
 | Oscar Levant | Louie |
@@ -1044,6 +1125,7 @@ No pre-Broadway engagement recorded.
 | Performer | Virginia O'Brien |
 | Performer | Jose Limon |
 | Performer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Performer | La Motte Dodson's Monkeys |
 | Playgoer | Maude Davis |
 | Playgoer; The Interloper | Maude Davis |
 | The Boy | Robert Shackleton |
@@ -1073,9 +1155,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Conductor | John L McManus |
+| Composer | James McHugh |
+| Conductor | John L McManus, John McManus |
+| Lyricist | Al Dubin, Howard Dietz |
 | Orchestrator | Don Walker, Hans Spialek |
 | Vocal Arrangements | Anthony R Morelli |
+| Vocal arrangements by | Anthony R Morelli |
 | composer | Jimmy McHugh |
 | conductor | John McManus |
 | lyricist | Al Dubin |
@@ -1097,15 +1182,18 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Nat Karson |
+| Costume Designer | Nat Karson |
 | Lighting Design | Edward D Dowling |
+| Lighting Designer | Edward Duryea Dowling |
 | Scenic Design | Nat Karson |
+| Scenic Designer | Nat Karson |
 | scenic designer | Nat Karson |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
-| Producer | Messrs Shubert |
+| Producer | Messrs Shubert, Messrs. Shubert (Lee and J. J.) |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -1118,6 +1206,7 @@ No guest appearances recorded.
 | Press Representative | Reuben Rabinovitch |
 | Stage Manager | Chet O'Brien |
 | assistant stage manager | Leslie Vines |
+| assistant to mr. balancine | Edward Sinclair |
 | company manager | John J Garrity |
 | general press representative | C P Greneker |
 | press representative | Reuben Rabinovitch |
@@ -1135,7 +1224,6 @@ No orchestra credits recorded.
 | Lyrics | Al Dubin, Howard Dietz |
 | Miss O'Brien's Arrangements | Arthur Wilson |
 | Music | Jimmy McHugh |
-| assistant to mr. balancine | Edward Sinclair |
 
 ## Box Office
 
@@ -1170,3 +1258,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Keep Off the Grass](https://en.wikipedia.org/wiki/Keep_Off_the_Grass) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/keep-off-the-grass-12988): opening-night credits, orchestra and understudies.

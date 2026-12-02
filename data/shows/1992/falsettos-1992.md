@@ -217,6 +217,10 @@ people:
       name: "Alison Fraser"
       person_id: "3592"
     - department: "music"
+      role: "music arrangements"
+      name: "Michael Starobin"
+      person_id: "79203"
+    - department: "music"
       role: "associate conductor"
       name: "Ted Sperling"
       person_id: "103286"
@@ -256,6 +260,10 @@ people:
       role: "Associate Conductor"
       name: "Joshua Rosenblum"
       person_id: "60370"
+    - department: "music"
+      role: "Music Arrangements"
+      name: "Michael Starobin"
+      person_id: "79203"
     - department: "music"
       role: "Additional Vocal Arrangements"
       name: "Alison Fraser"
@@ -408,18 +416,39 @@ people:
     - role: "press representative"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "assistant to mr. stein"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "casting"
       name: "Amy Schecter"
       person_id: "4431"
+    - role: "technical supervisor"
+      name: "Arthur Siccardi"
+      person_id: "7303"
     - role: "production stage manager"
       name: "Beverley Randolph"
       person_id: "10917"
+    - role: "production photographer"
+      name: "Carol Rosegg"
+      person_id: "14815"
+    - role: "assistant to ms. hould-ward"
+      name: "Claudia Stephens"
+      person_id: "18863"
+    - role: "production supervisor"
+      name: "Craig Jacobs"
+      person_id: "19971"
+    - role: "music preparation"
+      name: "Emily Grishman"
+      person_id: "30708"
     - role: "advertising"
       name: "Grey Entertainment & Media"
       person_id: "42110"
     - role: "marketing consultant"
       name: "Hayley Sumner"
       person_id: "44691"
+    - role: "music contractor"
+      name: "John Monaco"
+      person_id: "58182"
     - role: "company manager"
       name: "Kim Sellon"
       person_id: "63820"
@@ -429,9 +458,21 @@ people:
     - role: "stage manager"
       name: "Rick Steiger"
       person_id: "93363"
+    - role: "Music Contractor"
+      name: "John Monaco"
+      person_id: "58182"
+    - role: "Music Preparation"
+      name: "Emily Grishman"
+      person_id: "30708"
+    - role: "Production Supervisor"
+      name: "Craig Jacobs"
+      person_id: "19971"
     - role: "Stage Manager"
       name: "Karen Armstrong"
       person_id: "61756"
+    - role: "Technical Supervisor"
+      name: "Arthur P Siccardi"
+      person_id: "7224"
     - role: "Casting"
       name: "Wendy Ettinger"
       person_id: "109691"
@@ -1152,9 +1193,11 @@ No guest appearances recorded.
 | Composer | William Finn |
 | Conductor | Joshua Rosenblum, Scott Frankel, Steve Margoshes |
 | Lyricist | William Finn |
+| Music Arrangements | Michael Starobin |
 | Musical Director | Joshua Rosenblum, Scott Frankel, Steve Margoshes |
 | associate conductor | Ted Sperling |
 | lyricist | William Finn |
+| music arrangements | Michael Starobin |
 | vocal music arranger (additional arrangements) | Alison Fraser |
 
 ## Direction and Choreography
@@ -1211,17 +1254,28 @@ No guest appearances recorded.
 | Company Manager | Kim Sellon, Robb Lady |
 | General Manager | Barbara Darwall, Lynn Landis |
 | Marketing Consultant | Dan Klores Associates, Inc., Hayley Sumner |
+| Music Contractor | John Monaco |
+| Music Preparation | Emily Grishman |
 | Press Representative | The Pete Sanders Group |
 | Production Stage Manager | Beverley Randolph, Maureen F Gibson |
+| Production Supervisor | Craig Jacobs |
 | Stage Manager | Karen Armstrong, Kate Riddle, Rick Steiger |
+| Technical Supervisor | Arthur P Siccardi |
 | advertising | Grey Entertainment & Media |
+| assistant to mr. stein | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| assistant to ms. hould-ward | Claudia Stephens |
 | casting | Amy Schecter |
 | company manager | Kim Sellon |
 | general manager | Lynn Landis |
 | marketing consultant | Hayley Sumner |
+| music contractor | John Monaco |
+| music preparation | Emily Grishman |
 | press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| production photographer | Carol Rosegg |
 | production stage manager | Beverley Randolph |
+| production supervisor | Craig Jacobs |
 | stage manager | Rick Steiger |
+| technical supervisor | Arthur Siccardi |
 
 ## Orchestra
 
@@ -1242,24 +1296,11 @@ No guest appearances recorded.
 | FALSETTOLAND was produced off-Broadway by | Lois F Rosenfield, Maurice Rosenfield, Steven Suskin |
 | Lyrics | William Finn |
 | Music | William Finn |
-| Music Arrangements | Michael Starobin |
-| Music Contractor | John Monaco |
-| Music Preparation | Emily Grishman |
 | Photographer | Carol Rosegg, Martha Swope and Associates |
 | Produced in Association with | Broadway Pacific, James Cushing, Masakazu Shibaoka, Maureen O'Sullivan |
-| Production Supervisor | Craig Jacobs |
 | Rehearsal Pianist | Paul Ford |
 | Synthesizer | Joshua Rosenblum, Ted Sperling |
-| Technical Supervisor | Arthur P Siccardi |
-| assistant to mr. stein | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| assistant to ms. hould-ward | Claudia Stephens |
-| music arrangements | Michael Starobin |
-| music contractor | John Monaco |
-| music preparation | Emily Grishman |
-| production photographer | Carol Rosegg |
-| production supervisor | Craig Jacobs |
 | rehearsal pianist | Paul Ford |
-| technical supervisor | Arthur Siccardi |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

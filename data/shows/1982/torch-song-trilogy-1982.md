@@ -224,6 +224,10 @@ people:
       name: "Ada Janik"
       person_id: "690"
     - department: "music"
+      role: "Music Arrangements"
+      name: "Ned Levy"
+      person_id: "84049"
+    - department: "music"
       role: "Incidental music by"
       name: "Ada Janik"
       person_id: "690"
@@ -343,6 +347,9 @@ people:
     - role: "production stage manager"
       name: "Herb Vogler"
       person_id: "46505"
+    - role: "technical supervisor"
+      name: "Jeremiah J Harris"
+      person_id: "54704"
     - role: "general manager"
       name: "Inc. Theatre Now"
       person_id: "103987"
@@ -352,6 +359,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Billie McBride"
       person_id: "11394"
+    - role: "Technical Supervisor"
+      name: "Jeremiah J Harris"
+      person_id: "54704"
     - role: "Casting"
       name: "Hughes / Moss Casting"
       person_id: "pbp-hughesmosscasting"
@@ -659,6 +669,7 @@ No guest appearances recorded.
 | --- | --- |
 | Incidental Music | Ada Janik |
 | Incidental music by | Ada Janik |
+| Music Arrangements | Ned Levy |
 | Musical Director | Ned Levy |
 | composer (incidental music) | Ada Janik |
 | music arranger | Ned Levy |
@@ -710,12 +721,14 @@ No guest appearances recorded.
 | General Manager | Edward H Davis, Theatre Now, Inc. |
 | Press Representative | Hunt / Pucci Associates |
 | Production Stage Manager | Herb Vogler |
+| Technical Supervisor | Jeremiah J Harris |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Billie McBride |
 | casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general manager | Inc. Theatre Now |
 | press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Herb Vogler |
+| technical supervisor | Jeremiah J Harris |
 
 ## Orchestra
 
@@ -725,12 +738,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Music Arrangements | Ned Levy |
 | Produced in Association with | Betty Lee Hunt, Donald Tick, Maria Cristina Pucci |
 | Stage Design | Bill Stabile |
-| Technical Supervisor | Jeremiah J Harris |
 | World Premiere in 1978 | La+Mama Experimental+Theatre+Club |
-| technical supervisor | Jeremiah J Harris |
 | theatre owner / operator | Donald Tick |
 
 ## Box Office

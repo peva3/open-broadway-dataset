@@ -231,6 +231,9 @@ people:
       name: "Brannigan-Eisler Performing Arts International"
       person_id: "pbp-branniganeislerperformingartsinternational"
   crew:
+    - role: "production assistant"
+      name: "Betsy Ross"
+      person_id: "10403"
     - role: "stage manager"
       name: "Jimmy McDonnell"
       person_id: "55681"
@@ -258,7 +261,35 @@ people:
     - role: "Advertising"
       name: "Ronald Pine"
       person_id: "95792"
-  orchestra: []
+  orchestra:
+    - instrument: "musician"
+      performer: "Timmy O'Shea"
+      person_id: "105025"
+      chair: null
+    - instrument: "Musician"
+      performer: "Pierce Heaslip"
+      person_id: "pbp-pierceheaslip"
+      chair: null
+    - instrument: "Musician"
+      performer: "Audrey O'Carroll"
+      person_id: "pbp-audreyocarroll"
+      chair: null
+    - instrument: "Musician"
+      performer: "Timmy O'Shea"
+      person_id: "105025"
+      chair: null
+    - instrument: "Musician"
+      performer: "Nicholas McAuliffe"
+      person_id: "pbp-nicholasmcauliffe"
+      chair: null
+    - instrument: "Musician"
+      performer: "Pat Kennington"
+      person_id: "pbp-patkennington"
+      chair: null
+    - instrument: "Musician"
+      performer: "Gerard Buckley"
+      person_id: "pbp-gerardbuckley"
+      chair: null
   replacements: []
   guest_appearances: []
 box_office:
@@ -300,7 +331,6 @@ flags:
 gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -418,11 +448,15 @@ No design credits recorded.
 | advertising | Ronald Pine |
 | company manager | Martin Whelan |
 | press representative | Langan Communications |
+| production assistant | Betsy Ross |
 | stage manager | Jimmy McDonnell |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Musician | Audrey O'Carroll, Gerard Buckley, Nicholas McAuliffe, Pat Kennington, Pierce Heaslip, Timmy O'Shea |
+| musician | Timmy O'Shea |
 
 ## Other Credits
 
@@ -430,9 +464,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Design Consultant | Lona Moran |
 | Devised by | Pat Ahern |
-| Musician | Audrey O'Carroll, Gerard Buckley, Nicholas McAuliffe, Pat Kennington, Pierce Heaslip, Timmy O'Shea |
-| musician | Timmy O'Shea |
-| production assistant | Betsy Ross |
 | theatre owner / operator | The Nederlander Organization |
 
 ## Box Office
@@ -455,7 +486,6 @@ No plot summary recorded.
 
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.

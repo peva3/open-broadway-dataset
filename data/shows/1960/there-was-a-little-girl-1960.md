@@ -297,6 +297,9 @@ people:
     - role: "stage manager"
       name: "Howard Whitfield"
       person_id: "47567"
+    - role: "assistant to mr. logan"
+      name: "Joseph Curtis"
+      person_id: "59518"
     - role: "production manager"
       name: "Robert Linden"
       person_id: "94425"
@@ -539,6 +542,7 @@ No guest appearances recorded.
 | Stage Manager | Howard Whitfield |
 | advertising | Don Josephson |
 | assistant stage manager | Val Ruffino |
+| assistant to mr. logan | Joseph Curtis |
 | company manager | David Lawlor |
 | general manager | Ben F Stein |
 | press representative | Betty Lee Hunt |
@@ -553,7 +557,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| assistant to mr. logan | Joseph Curtis |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

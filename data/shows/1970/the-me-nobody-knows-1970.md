@@ -209,6 +209,10 @@ people:
       name: "Gary William Friedman"
       person_id: "37785"
     - department: "music"
+      role: "Music Arrangements"
+      name: "Gary William Friedman"
+      person_id: "37785"
+    - department: "music"
       role: "Composer"
       name: "Gary William Friedman"
       person_id: "37785"
@@ -224,6 +228,10 @@ people:
       role: "bookwriter"
       name: "Herb Schapiro"
       person_id: "46499"
+    - department: "writing"
+      role: "conceiver"
+      name: "Herb Shapiro"
+      person_id: "46501"
     - department: "writing"
       role: "source material (based on book)"
       name: "Stephen M Joseph"
@@ -260,6 +268,10 @@ people:
       role: "Assistant. to the Choreographer"
       name: "Gerri Dean"
       person_id: "40083"
+    - department: "design"
+      role: "settings/lighting"
+      name: "Clarke Dunham"
+      person_id: "18736"
     - department: "design"
       role: "costume designer"
       name: "Patricia Quinn Stuart"
@@ -314,6 +326,9 @@ people:
       name: "Erlinda Zetlin"
       person_id: "31407"
   crew:
+    - role: "production photographer"
+      name: "Bert Andrews"
+      person_id: "9814"
     - role: "assistant stage manager"
       name: "G Dean"
       person_id: "37291"
@@ -332,6 +347,15 @@ people:
     - role: "advertising"
       name: "Matthew Serino"
       person_id: "76770"
+    - role: "assistant to mr. dunham"
+      name: "Sandi Marks"
+      person_id: "98452"
+    - role: "music preparation"
+      name: "Scott Fisher"
+      person_id: "98970"
+    - role: "Music Preparation"
+      name: "Scott Fisher"
+      person_id: "98970"
     - role: "Production Stage Manager"
       name: "Martha Knight"
       person_id: "75109"
@@ -673,6 +697,7 @@ No guest appearances recorded.
 | --- | --- |
 | Composer | Gary William Friedman |
 | Lyricist | Will Holt |
+| Music Arrangements | Gary William Friedman |
 | Music Orchestrations | Gary William Friedman |
 | Musical Director | Edward Strauss |
 | Orchestrator | Gary William Friedman |
@@ -703,6 +728,7 @@ No guest appearances recorded.
 | Scenic Design | Clarke Dunham |
 | Scenic Designer | Clarke Dunham |
 | costume designer | Patricia Quinn Stuart |
+| settings/lighting | Clarke Dunham |
 
 ## Producing and Management
 
@@ -724,13 +750,17 @@ No guest appearances recorded.
 | Advertising | Ingram Ash, Matthew Serino, The Blaine Thompson Agency, The Blaine Thompson Company |
 | Casting | Erlinda Zetlin |
 | General Manager | Jose Véga, Malcolm Allen |
+| Music Preparation | Scott Fisher |
 | Press Representative | Louise Ment, Louise Weiner Ment |
 | Production Stage Manager | Martha Knight |
 | Stage Manager | G Dean, Jason Travis |
 | advertising | Matthew Serino |
 | assistant stage manager | G Dean |
+| assistant to mr. dunham | Sandi Marks |
 | general manager | Jose Véga |
+| music preparation | Scott Fisher |
 | press representative | Louise Ment |
+| production photographer | Bert Andrews |
 | production stage manager | Martha Knight |
 | stage manager | Jason Travis |
 
@@ -748,19 +778,12 @@ No orchestra credits recorded.
 | Lyrics | Will Holt |
 | Media Design and Photography | Jean Livingston, Stan Goldberg |
 | Music | Gary William Friedman |
-| Music Arrangements | Gary William Friedman |
-| Music Preparation | Scott Fisher |
 | Music published | Tommy Valando |
 | Musical Numbers Staged | Patricia Birch |
 | Original idea | Herb Schapiro |
 | Photographer | Bert Andrews |
 | Produced in association with | Sagittarius Productions, Inc. |
-| assistant to mr. dunham | Sandi Marks |
-| conceiver | Herb Shapiro |
 | multimedia (media/photography) | Stan Goldberg |
-| music preparation | Scott Fisher |
-| production photographer | Bert Andrews |
-| settings/lighting | Clarke Dunham |
 
 ## Box Office
 

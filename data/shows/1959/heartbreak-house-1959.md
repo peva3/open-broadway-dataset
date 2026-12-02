@@ -194,6 +194,18 @@ people:
     - role: "company manager"
       name: "Lee Martinec"
       person_id: "65665"
+    - role: "production assistant"
+      name: "Marianne MacKay"
+      person_id: "73284"
+    - role: "assistant to ben edwards"
+      name: "Robert Randolph"
+      person_id: "94704"
+    - role: "Assistant to Ben Edwards"
+      name: "Richard Burns"
+      person_id: "92565"
+    - role: "Assistant to Ben Edwards"
+      name: "Robert Randolph"
+      person_id: "94704"
     - role: "Production Stage Manager"
       name: "Harry Young"
       person_id: "44530"
@@ -378,6 +390,7 @@ No music credits recorded.
 | Advertising | Lawrence Weiner And Associates |
 | Assistant Company Manager | Richard Grayson |
 | Assistant Stage Manager | Joanne Taylor |
+| Assistant to Ben Edwards | Richard Burns, Robert Randolph |
 | Company Manager | Lee Martinec |
 | General Manager for Maurice Evans and Robert L. Joseph | Richard Grayson |
 | General Press Representative | Harvey B Sabinson |
@@ -385,9 +398,11 @@ No music credits recorded.
 | Production Stage Manager | Harry Young |
 | advertising | Lawrence Weiner And Associates |
 | assistant stage manager | Joanne Taylor |
+| assistant to ben edwards | Robert Randolph |
 | company manager | Lee Martinec |
 | general press representative | Harvey B Sabinson |
 | press representative | David Powers |
+| production assistant | Marianne MacKay |
 | production stage manager | Harry Young |
 
 ## Orchestra
@@ -398,9 +413,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant to Ben Edwards | Richard Burns, Robert Randolph |
-| assistant to ben edwards | Robert Randolph |
-| production assistant | Marianne MacKay |
 | theatre manager | Saul Abraham |
 
 ## Box Office

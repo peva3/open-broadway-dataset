@@ -476,6 +476,10 @@ people:
       role: "bookwriter"
       name: "Michael John LaChiusa"
       person_id: "78818"
+    - department: "writing"
+      role: "Dramaturg"
+      name: "Anne Cattaneo"
+      person_id: "5791"
     - department: "direction"
       role: "assistant to the choreographer"
       name: "Donna Dunmire"
@@ -618,6 +622,9 @@ people:
     - role: "stage manager"
       name: "Arturo E Porazzi"
       person_id: "7435"
+    - role: "music copyist"
+      name: "Emily Grishman Music Preparation"
+      person_id: "30709"
     - role: "lct production manager"
       name: "Jeff Hamlin"
       person_id: "54180"
@@ -627,12 +634,30 @@ people:
     - role: "lct general press representative"
       name: "Philip Rinaldi"
       person_id: "89826"
+    - role: "production assistant"
+      name: "Stephen R Gruse"
+      person_id: "101378"
     - role: "lct general manager"
       name: "Steven C Callahan"
       person_id: "101633"
     - role: "company manager"
       name: "Susan Sampliner"
       person_id: "102179"
+    - role: "Musical Coordinator"
+      name: "Seymour Red Press"
+      person_id: "99389"
+    - role: "Synthesizer Programmer"
+      name: "Bruce Samuels"
+      person_id: "13243"
+    - role: "Assistant to Mr. Barreca"
+      name: "Nancy Thun"
+      person_id: "83600"
+    - role: "Assistant to Ms. James"
+      name: "Bonnie McCoy"
+      person_id: "12435"
+    - role: "Assistant to Ms. James"
+      name: "Veronica Worts"
+      person_id: "107047"
     - role: "LCT Production Manager"
       name: "Jeff Hamlin"
       person_id: "54180"
@@ -645,6 +670,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "Casey Aileen Rafter"
       person_id: "pbp-caseyaileenrafter"
+    - role: "Vocal Coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
+    - role: "Dialect Coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
     - role: "Casting"
       name: "Alan Filderman"
       person_id: "1812"
@@ -1153,19 +1184,27 @@ No guest appearances recorded.
 | Assistant Company Manager | Manjit Kapany |
 | Assistant General Manager | Mala Yee Mosher |
 | Assistant Stage Manager | Alexis Shorter, Casey Aileen Rafter |
+| Assistant to Mr. Barreca | Nancy Thun |
+| Assistant to Ms. James | Bonnie McCoy, Veronica Worts |
 | Casting | Alan Filderman |
 | Company Manager | Susan Sampliner |
+| Dialect Coach | Deborah Hecht |
 | LCT General Manager | Steven C Callahan |
 | LCT General Press Representative | Philip Rinaldi |
 | LCT Production Manager | Jeff Hamlin |
 | Marketing Consultant | Monique Martin |
+| Musical Coordinator | Seymour Red Press |
 | Stage Manager | Arturo E Porazzi |
+| Synthesizer Programmer | Bruce Samuels |
+| Vocal Coach | Deborah Hecht |
 | assistant company manager | Manjit Kapany |
 | casting | Alan Filderman |
 | company manager | Susan Sampliner |
 | lct general manager | Steven C Callahan |
 | lct general press representative | Philip Rinaldi |
 | lct production manager | Jeff Hamlin |
+| music copyist | Emily Grishman Music Preparation |
+| production assistant | Stephen R Gruse |
 | stage manager | Arturo E Porazzi |
 
 ## Orchestra
@@ -1196,21 +1235,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant to Mr. Barreca | Nancy Thun |
-| Assistant to Ms. James | Bonnie McCoy, Veronica Worts |
 | Book | Michael John LaChiusa |
-| Dialect Coach | Deborah Hecht |
-| Dramaturg | Anne Cattaneo |
 | Lyrics | Michael John LaChiusa |
 | Music | Michael John LaChiusa |
 | Music Copying | Emily Grishman Music Preparation |
-| Musical Coordinator | Seymour Red Press |
 | Photographer | Joan Marcus |
 | Rehearsal Pianist | Dan Lipton |
-| Synthesizer Programmer | Bruce Samuels |
-| Vocal Coach | Deborah Hecht |
-| music copyist | Emily Grishman Music Preparation |
-| production assistant | Stephen R Gruse |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

@@ -239,6 +239,9 @@ people:
     - role: "press representative"
       name: "Gertrude Bromberg"
       person_id: "40184"
+    - role: "costume supervisor"
+      name: "Jane Greenwood"
+      person_id: "52592"
     - role: "stage manager"
       name: "Joe Hill"
       person_id: "56345"
@@ -251,6 +254,9 @@ people:
     - role: "assistant stage manager"
       name: "Sigourney Weaver"
       person_id: "100233"
+    - role: "Costume Supervisor"
+      name: "Jane Greenwood"
+      person_id: "52592"
     - role: "Production Manager"
       name: "Mitchell Erickson"
       person_id: "81190"
@@ -456,6 +462,7 @@ No music credits recorded.
 | Advertising | The Blaine Thompson Agency |
 | Assistant Stage Manager | Sigourney Weaver |
 | Company Manager | Marshall Young |
+| Costume Supervisor | Jane Greenwood |
 | Press Representative | Gertrude Bromberg |
 | Production Manager | Mitchell Erickson |
 | Production Stage Manager | David Taylor |
@@ -463,6 +470,7 @@ No music credits recorded.
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Sigourney Weaver |
 | company manager | Marshall Young |
+| costume supervisor | Jane Greenwood |
 | press representative | Gertrude Bromberg |
 | production manager | Mitchell Erickson |
 | production stage manager | David Taylor |
@@ -477,9 +485,7 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | American Scenic Production Supervised | H R Poindexter |
-| Costume Supervisor | Jane Greenwood |
 | Produced by arrangement with | H.M. Tennent, Ltd. |
-| costume supervisor | Jane Greenwood |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

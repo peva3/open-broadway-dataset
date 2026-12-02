@@ -325,15 +325,27 @@ people:
     - role: "roundabout general manager"
       name: "Ellen Richard"
       person_id: "29995"
+    - role: "production supervisor"
+      name: "Jay Adler"
+      person_id: "53230"
+    - role: "technical supervisor"
+      name: "Larry Morley"
+      person_id: "64758"
     - role: "production stage manager"
       name: "Lori M Doyle"
       person_id: "68648"
     - role: "casting"
       name: "McCorkleCole Casting"
       person_id: "77910"
+    - role: "Production Supervisor"
+      name: "Jay Adler"
+      person_id: "53230"
     - role: "Production Stage Manager"
       name: "Lori M Doyle"
       person_id: "68648"
+    - role: "Technical Supervisor"
+      name: "Larry Morley"
+      person_id: "64758"
     - role: "Casting"
       name: "McCorkleCole Casting"
       person_id: "77910"
@@ -589,13 +601,17 @@ No music credits recorded.
 | Company Manager | Denys Baker |
 | Press Representative | Aperture Public Relations, Boneau  Bryan Brown |
 | Production Stage Manager | Lori M Doyle |
+| Production Supervisor | Jay Adler |
 | Roundabout General Manager | Ellen Richard |
+| Technical Supervisor | Larry Morley |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | McCorkleCole Casting |
 | company manager | Denys Baker |
 | press representative | Boneau  Bryan Brown |
 | production stage manager | Lori M Doyle |
+| production supervisor | Jay Adler |
 | roundabout general manager | Ellen Richard |
+| technical supervisor | Larry Morley |
 
 ## Orchestra
 
@@ -605,10 +621,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Production Supervisor | Jay Adler |
-| Technical Supervisor | Larry Morley |
-| production supervisor | Jay Adler |
-| technical supervisor | Larry Morley |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

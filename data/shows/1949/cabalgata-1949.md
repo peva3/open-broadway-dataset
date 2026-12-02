@@ -373,6 +373,10 @@ people:
       name: "Ramon Bastida"
       person_id: "91240"
     - department: "music"
+      role: "Music Arrangements"
+      name: "Ramon Bastida"
+      person_id: "91240"
+    - department: "music"
       role: "Composer"
       name: "Ramon Bastida"
       person_id: "91240"
@@ -413,9 +417,15 @@ people:
       name: "Daniel Cordoba"
       person_id: "20882"
   producers:
+    - role: "presenter"
+      name: "S Hurok"
+      person_id: "97617"
     - role: "Producer"
       name: "Daniel Cordoba"
       person_id: "20882"
+    - role: "Presenter"
+      name: "S Hurok"
+      person_id: "97617"
   crew:
     - role: "stage manager"
       name: "Miguel del Castillo"
@@ -594,6 +604,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Composer | Ramon Bastida |
+| Music Arrangements | Ramon Bastida |
 | Musical Director | Ramon Bastida |
 | Orchestrations | Ramon Bastida |
 | Orchestrator | Ramon Bastida |
@@ -622,7 +633,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Presenter | S Hurok |
 | Producer | Daniel Cordoba |
+| presenter | S Hurok |
 
 ## Stage Crew
 
@@ -640,9 +653,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Music | Ramon Bastida |
-| Music Arrangements | Ramon Bastida |
-| Presenter | S Hurok |
-| presenter | S Hurok |
 
 ## Box Office
 

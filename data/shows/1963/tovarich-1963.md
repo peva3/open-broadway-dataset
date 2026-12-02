@@ -771,6 +771,15 @@ people:
       name: "Sylvia Harris"
       person_id: "102658"
   crew:
+    - role: "production assistant"
+      name: "Delman Hendricks"
+      person_id: "22878"
+    - role: "assistant to motley"
+      name: "E Oliver Olsen"
+      person_id: "26189"
+    - role: "music contractor"
+      name: "Emory Davis"
+      person_id: "30988"
     - role: "stage manager"
       name: "Harry Young"
       person_id: "44530"
@@ -789,6 +798,18 @@ people:
     - role: "company manager"
       name: "Richard Grayson"
       person_id: "92775"
+    - role: "music preparation"
+      name: "Thomas P Brown"
+      person_id: "104686"
+    - role: "dance captain"
+      name: "Tom Abbott"
+      person_id: "105270"
+    - role: "Music Contractor"
+      name: "Emory Davis"
+      person_id: "30988"
+    - role: "Music Preparation"
+      name: "Thomas Brown"
+      person_id: "104372"
     - role: "Production Manager"
       name: "Jean Barrere"
       person_id: "53430"
@@ -796,6 +817,9 @@ people:
       name: "Harry Young"
       person_id: "44530"
     - role: "Assistant Stage Manager"
+      name: "Tom Abbott"
+      person_id: "105270"
+    - role: "Dance Captain"
       name: "Tom Abbott"
       person_id: "105270"
     - role: "General Manager"
@@ -1190,14 +1214,22 @@ No guest appearances recorded.
 | Advertising | Lawrence Weiner And Associates |
 | Assistant Stage Manager | Beau Tilden, Tom Abbott |
 | Company Manager | Richard Grayson |
+| Dance Captain | Tom Abbott |
 | General Manager | Monty Shaff |
+| Music Contractor | Emory Davis |
+| Music Preparation | Thomas Brown |
 | Press Representative | Martin Shwartz, Richard Maney |
 | Production Manager | Jean Barrere |
 | Stage Manager | Harry Young |
 | advertising | Lawrence Weiner And Associates |
+| assistant to motley | E Oliver Olsen |
 | company manager | Richard Grayson |
+| dance captain | Tom Abbott |
 | general manager | Monty Shaff |
+| music contractor | Emory Davis |
+| music preparation | Thomas P Brown |
 | press representative | Martin Shwartz |
+| production assistant | Delman Hendricks |
 | production manager | Jean Barrere |
 | stage manager | Harry Young |
 
@@ -1212,20 +1244,12 @@ No orchestra credits recorded.
 | "You'll Make an Elegant Butler (I'll Make an Elegant Maid)" by | Joan Javits, Philip Springer |
 | Based on the comedy by | Jacques Deval, Robert E Sherwood |
 | Book | David Shaw |
-| Dance Captain | Tom Abbott |
 | Fencing Master | George Santelli |
 | Lyrics | Anne Croswell |
 | Music | Lee Pockriss |
-| Music Contractor | Emory Davis |
-| Music Preparation | Thomas Brown |
 | Produced in Association with | Joseph Harris |
 | Production Design | Rolf Gerard |
 | Translation from the original French of Jacques Deval | Alba della Fazia, Bettina Liebowitz Knapp |
-| assistant to motley | E Oliver Olsen |
-| dance captain | Tom Abbott |
-| music contractor | Emory Davis |
-| music preparation | Thomas P Brown |
-| production assistant | Delman Hendricks |
 
 ## Box Office
 

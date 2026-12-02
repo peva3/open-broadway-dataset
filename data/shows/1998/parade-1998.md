@@ -585,6 +585,14 @@ people:
       role: "source material (based on concept)"
       name: "Alfred Uhry"
       person_id: "3070"
+    - department: "writing"
+      role: "Co-Conceiver"
+      name: "Harold Prince"
+      person_id: "43400"
+    - department: "writing"
+      role: "LCT Dramaturg"
+      name: "Anne Cattaneo"
+      person_id: "5791"
     - department: "direction"
       role: "assistant to the director"
       name: "Brad Rouse"
@@ -731,12 +739,24 @@ people:
     - role: "production stage manager"
       name: "Clayton Phillips"
       person_id: "18938"
+    - role: "dialect coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
+    - role: "music copyist"
+      name: "Emily Grishman Music Preparation"
+      person_id: "30709"
     - role: "lct production manager"
       name: "Jeff Hamlin"
       person_id: "54180"
+    - role: "musical coordinator"
+      name: "John Miller"
+      person_id: "58164"
     - role: "assistant stage manager"
       name: "Joshua Halperin"
       person_id: "60355"
+    - role: "promotions"
+      name: "Keith Hurd"
+      person_id: "62987"
     - role: "company manager"
       name: "Mala Mosher"
       person_id: "71736"
@@ -746,12 +766,24 @@ people:
     - role: "press representative"
       name: "Philip+Rinaldi+Publicity"
       person_id: "89827"
+    - role: "dance captain"
+      name: "Rob Ashford"
+      person_id: "93578"
     - role: "advertising"
       name: "Russek Advertising"
       person_id: "96911"
     - role: "lct general manager"
       name: "Steven C Callahan"
       person_id: "101633"
+    - role: "Musical Coordinator"
+      name: "John Miller"
+      person_id: "58164"
+    - role: "Synthesizer Programmer"
+      name: "Bruce Samuels"
+      person_id: "13243"
+    - role: "Dance Captain"
+      name: "Rob Ashford"
+      person_id: "93578"
     - role: "LCT Production Manager"
       name: "Jeff Hamlin"
       person_id: "54180"
@@ -770,6 +802,12 @@ people:
     - role: "Senior Vice President, Casting & Creative Development"
       name: "Beth Russell"
       person_id: "10340"
+    - role: "Dialect Coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
+    - role: "Assistant to Harold Prince"
+      name: "Brad Rouse"
+      person_id: "12582"
     - role: "LCT General Manager"
       name: "Steven C Callahan"
       person_id: "101633"
@@ -788,6 +826,9 @@ people:
     - role: "Advertising"
       name: "Russek Advertising"
       person_id: "96911"
+    - role: "Promotions"
+      name: "Keith Hurd"
+      person_id: "62987"
   orchestra:
     - instrument: "cello"
       performer: "Chungsun Kim"
@@ -817,6 +858,10 @@ people:
       performer: "Mia Wu"
       person_id: "78390"
       chair: null
+    - instrument: "concert master"
+      performer: "Rick Dolan"
+      person_id: "93315"
+      chair: null
     - instrument: "string bass/tuba"
       performer: "Ronald Raffio"
       person_id: "95798"
@@ -836,6 +881,10 @@ people:
     - instrument: "Keyboards"
       performer: "Henry Aronson"
       person_id: "45987"
+      chair: null
+    - instrument: "Concert Master"
+      performer: "Rick Dolan"
+      person_id: "93315"
       chair: null
     - instrument: "Cello"
       performer: "Sarah Carter"
@@ -1667,27 +1716,39 @@ No guest appearances recorded.
 | Assistant Company Manager | M. Asher Richelli |
 | Assistant General Manager | Andrew Flatt |
 | Assistant Stage Manager | Joshua Halperin, Lisa Dawn Cave |
+| Assistant to Harold Prince | Brad Rouse |
 | Company Manager | Mala Yee Mosher |
+| Dance Captain | Rob Ashford |
+| Dialect Coach | Deborah Hecht |
 | LCT Assistant Production Manager | Paul Smithyman |
 | LCT General Manager | Steven C Callahan |
 | LCT General Press Agent | Philip Rinaldi |
 | LCT Production Manager | Jeff Hamlin |
+| Musical Coordinator | John Miller |
 | Production Stage Manager | Clayton Phillips |
+| Promotions | Keith Hurd |
 | Senior Vice President, Casting & Creative Development | Beth Russell |
+| Synthesizer Programmer | Bruce Samuels |
 | advertising | Russek Advertising |
 | assistant stage manager | Joshua Halperin |
 | casting | Mark Simon |
 | company manager | Mala Mosher |
+| dance captain | Rob Ashford |
+| dialect coach | Deborah Hecht |
 | lct general manager | Steven C Callahan |
 | lct production manager | Jeff Hamlin |
+| music copyist | Emily Grishman Music Preparation |
+| musical coordinator | John Miller |
 | press representative | Philip+Rinaldi+Publicity |
 | production stage manager | Clayton Phillips |
+| promotions | Keith Hurd |
 
 ## Orchestra
 
 | Role | Person |
 | --- | --- |
 | Cello | Chungsun Kim, Sarah Carter |
+| Concert Master | Rick Dolan |
 | Drums | Tom Partington |
 | French Horn | Jill Williamson, John David Smith |
 | Guitar | Jack Cavari |
@@ -1700,6 +1761,7 @@ No guest appearances recorded.
 | Violin/Viola | Karen Milne, Mia Wu |
 | Woodwinds | Chuck Wilson, Ed Matthew, Mark Thrasher, Rick Heckman |
 | cello | Chungsun Kim |
+| concert master | Rick Dolan |
 | drums | Tom Partington |
 | french horn | Jill Williamson |
 | guitar | Jack Cavari |
@@ -1715,30 +1777,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant to Harold Prince | Brad Rouse |
 | Book | Alfred Uhry |
-| Co-Conceiver | Harold Prince |
-| Concert Master | Rick Dolan |
-| Dance Captain | Rob Ashford |
-| Dialect Coach | Deborah Hecht |
 | Featured Songs | Lowell Mason |
 | Featured Songs with Lyrics | William Cowper |
-| LCT Dramaturg | Anne Cattaneo |
 | Lyrics | Jason Robert Brown |
 | Music | Jason Robert Brown |
 | Music Copying | Emily Grishman Music Preparation |
-| Musical Coordinator | John Miller |
 | Photographer | Joan Marcus |
 | Produced in Association with | Livent, Inc. |
-| Promotions | Keith Hurd |
 | Rehearsal Pianist | David Geist |
-| Synthesizer Programmer | Bruce Samuels |
-| concert master | Rick Dolan |
-| dance captain | Rob Ashford |
-| dialect coach | Deborah Hecht |
-| music copyist | Emily Grishman Music Preparation |
-| musical coordinator | John Miller |
-| promotions | Keith Hurd |
 
 ## Box Office
 

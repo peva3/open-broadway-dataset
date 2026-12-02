@@ -207,6 +207,9 @@ people:
       name: "Inter-Action's British American Repertory Company"
       person_id: "pbp-interactionsbritishamericanrepertorycompany"
   crew:
+    - role: "production coordinator"
+      name: "Daniel Ostroff"
+      person_id: "21031"
     - role: "associate general manager"
       name: "David Relyea"
       person_id: "22195"
@@ -214,6 +217,9 @@ people:
       name: "Leonard A Mulhern"
       person_id: "66332"
     - role: "casting"
+      name: "Marjorie Martin"
+      person_id: "74444"
+    - role: "production associate"
       name: "Marjorie Martin"
       person_id: "74444"
     - role: "assistant stage manager"
@@ -225,6 +231,9 @@ people:
     - role: "production stage manager"
       name: "Wally Peterson"
       person_id: "108881"
+    - role: "Production Associate"
+      name: "Marjorie Martin"
+      person_id: "74444"
     - role: "Casting"
       name: "Marjorie Martin"
       person_id: "74444"
@@ -427,12 +436,15 @@ No music credits recorded.
 | Casting | Marjorie Martin |
 | General Manager | Leonard A Mulhern |
 | General Press Representative | Seymour Krawitz |
+| Production Associate | Marjorie Martin |
 | Production Stage Manager | Wally Peterson |
 | assistant stage manager | Michael McCarty |
 | associate general manager | David Relyea |
 | casting | Marjorie Martin |
 | general manager | Leonard A Mulhern |
 | general press representative | Seymour Krawitz |
+| production associate | Marjorie Martin |
+| production coordinator | Daniel Ostroff |
 | production stage manager | Wally Peterson |
 
 ## Orchestra
@@ -445,12 +457,9 @@ No orchestra credits recorded.
 | --- | --- |
 | Original London Production Designed | Gabriella Falk |
 | Produced by Arrangement with | The John F. Kennedy Center for the Performing Arts |
-| Production Associate | Marjorie Martin |
 | Production Crew | Daniel Ostroff |
 | Scenery and Costumes Supervised | Lawrence S King |
 | Scenery and Costumes Supervisor | Michael Yeargan |
-| production associate | Marjorie Martin |
-| production coordinator | Daniel Ostroff |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

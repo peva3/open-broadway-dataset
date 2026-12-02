@@ -78,6 +78,10 @@ people:
       name: "John McDaniel"
       person_id: "58107"
     - department: "music"
+      role: "music arrangements (additional)"
+      name: "Marc Shaiman"
+      person_id: "72057"
+    - department: "music"
       role: "Musical Director"
       name: "Dick Gallagher"
       person_id: "23469"
@@ -144,6 +148,9 @@ people:
     - role: "production stage manager"
       name: "George Darveris"
       person_id: "38575"
+    - role: "musical coordinator"
+      name: "John Monaco"
+      person_id: "58182"
     - role: "company manager"
       name: "Mark Andrews"
       person_id: "74564"
@@ -156,6 +163,9 @@ people:
     - role: "advertising"
       name: "Inc. Serino Coyne"
       person_id: "99323"
+    - role: "Musical Coordinator"
+      name: "John Monaco"
+      person_id: "58182"
     - role: "Production Stage Manager"
       name: "George Darveris"
       person_id: "38575"
@@ -374,6 +384,7 @@ No guest appearances recorded.
 | Conductor | Dick Gallagher |
 | Musical Director | Dick Gallagher |
 | associate conductor | Andrew Lippa |
+| music arrangements (additional) | Marc Shaiman |
 | music arranger | John McDaniel |
 
 ## Direction and Choreography
@@ -410,12 +421,14 @@ No guest appearances recorded.
 | Company Manager | Mark Andrews |
 | General Manager | Marvin A. Krauss Associates, Marvin A. Krauss Associates, Inc., Nina Skriloff |
 | General Press Representative | Philip+Rinaldi+Publicity |
+| Musical Coordinator | John Monaco |
 | Press Representative | James LL Morrison, Philip Rinaldi |
 | Production Stage Manager | George Darveris |
 | advertising | Inc. Serino Coyne |
 | company manager | Mark Andrews |
 | general manager | Nina Skriloff |
 | general press representative | Philip+Rinaldi+Publicity |
+| musical coordinator | John Monaco |
 | production stage manager | George Darveris |
 
 ## Orchestra
@@ -437,11 +450,8 @@ No guest appearances recorded.
 | Featured Songs | Julie Gold |
 | Featured Songs with Lyrics | Matt Dennis |
 | Musical Arrangements | John McDaniel |
-| Musical Coordinator | John Monaco |
 | Photographer | Joan Marcus |
 | Synthesizer | Andrew Lippa |
-| music arrangements (additional) | Marc Shaiman |
-| musical coordinator | John Monaco |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

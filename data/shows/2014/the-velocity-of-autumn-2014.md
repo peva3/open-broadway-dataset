@@ -334,6 +334,12 @@ people:
     - role: "Advertising & Marketing"
       name: "AKA"
       person_id: "pbp-aka"
+    - role: "Special Promotions"
+      name: "Jeffrey Solis"
+      person_id: "54353"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "General Manager"
       name: "Mark D Shacket"
       person_id: "74606"
@@ -576,7 +582,9 @@ No music credits recorded.
 | Marketing | AKA |
 | Press Representative | Colgan McNeil, Matt Polk, Polk  Co, Sasha Pensanti, Wayne Wolfe |
 | Production Manager | Juniper Street Productions |
+| Production Photographer | Joan Marcus |
 | Production Stage Manager | Bonnie L Becker |
+| Special Promotions | Jeffrey Solis |
 | Stage Manager | Scott Rowen |
 | Website Design & Internet Marketing | AKA |
 | casting | Geoff Josselson |
@@ -591,8 +599,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced in Association with | Franklin Theatrical, James Seiler and David Smith, James Simon &amp; Stephen Ganns, James Valletti, Jonathan Demar, Neal Rubinstein, R Erin Craig, Tony McAnany |
-| Production Photographer | Joan Marcus |
-| Special Promotions | Jeffrey Solis |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

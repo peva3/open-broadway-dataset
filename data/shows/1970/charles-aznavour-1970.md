@@ -71,12 +71,24 @@ people:
     - role: "advertising"
       name: "Fred Golden"
       person_id: "36413"
+    - role: "music contractor"
+      name: "Herbert Harris"
+      person_id: "46623"
+    - role: "production supervisor"
+      name: "Leon Sanossian"
+      person_id: "66270"
     - role: "general press representative"
       name: "Les Schecter"
       person_id: "66609"
     - role: "general manager"
       name: "Sherman Gross"
       person_id: "99789"
+    - role: "Music Contractor"
+      name: "Herbert Harris"
+      person_id: "46623"
+    - role: "Production Supervisor"
+      name: "Leon Sanossian"
+      person_id: "66270"
     - role: "General Manager"
       name: "Sherman Gross"
       person_id: "99789"
@@ -290,9 +302,13 @@ No design credits recorded.
 | Advertising | Fred Golden, The Blaine Thompson Agency, The Blaine Thompson Company |
 | General Manager | Sherman Gross |
 | General Press Representative | Frank Goodman, Les Schecter |
+| Music Contractor | Herbert Harris |
+| Production Supervisor | Leon Sanossian |
 | advertising | Fred Golden |
 | general manager | Sherman Gross |
 | general press representative | Les Schecter |
+| music contractor | Herbert Harris |
+| production supervisor | Leon Sanossian |
 
 ## Orchestra
 
@@ -322,11 +338,7 @@ No design credits recorded.
 | Conducted | Henri Byrs |
 | Featured Songs | Charles Aznavour |
 | Lyrics translated | B. Morrisson, Benjamin M. Kaye, D. Newburg, G. Lees, H. Kretzmer, M. Stellman, R. Deleon |
-| Music Contractor | Herbert Harris |
 | Pianist | Henri Byrs |
-| Production Supervisor | Leon Sanossian |
-| music contractor | Herbert Harris |
-| production supervisor | Leon Sanossian |
 
 ## Box Office
 

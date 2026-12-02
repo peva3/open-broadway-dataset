@@ -42,6 +42,10 @@ people:
   standbys: []
   creative:
     - department: "music"
+      role: "Music Arrangements"
+      name: "Dennis Buck"
+      person_id: "23008"
+    - department: "music"
       role: "Music Arranger / Pianist"
       name: "Dennis Buck"
       person_id: "23008"
@@ -154,6 +158,12 @@ people:
     - role: "assistant stage manager"
       name: "Betsy Nicholson"
       person_id: "10400"
+    - role: "production assistant"
+      name: "Doug Lange"
+      person_id: "25594"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
     - role: "production stage manager"
       name: "Michael A Bartuccio"
       person_id: "78400"
@@ -311,6 +321,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Music Arrangements | Dennis Buck |
 | Music Arranger / Pianist | Dennis Buck |
 
 ## Direction and Choreography
@@ -366,6 +377,8 @@ No guest appearances recorded.
 | company manager | Alan R Markinson |
 | general manager | Ralph Roseman |
 | general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| production assistant | Doug Lange |
+| production photographer | Martha Swope |
 | production stage manager | Michael A Bartuccio |
 
 ## Orchestra
@@ -377,13 +390,10 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Literary Manager | James Farrell |
-| Music Arrangements | Dennis Buck |
 | Originally produced for the stage by | Empire State Institute for the Performing Arts |
 | Photographer | Martha Swope |
 | Pianist | Dennis Buck |
 | Produced in Association with | Warner / Chappell Music, Inc. |
-| production assistant | Doug Lange |
-| production photographer | Martha Swope |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

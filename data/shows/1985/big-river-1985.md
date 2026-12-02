@@ -818,6 +818,9 @@ people:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "assistant to mrs watson"
+      name: "Andrew Asnes"
+      person_id: "4639"
     - role: "press representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
@@ -842,15 +845,33 @@ people:
     - role: "company manager"
       name: "Jean Haring"
       person_id: "53582"
+    - role: "musical coordinator"
+      name: "John Miller"
+      person_id: "58164"
+    - role: "vocal coach"
+      name: "Marge Rivingston"
+      person_id: "72755"
     - role: "assistant stage manager"
       name: "Marianne Cane"
       person_id: "73274"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
     - role: "casting"
       name: "Stanley Soble"
       person_id: "100963"
+    - role: "roundabout technical supervisor"
+      name: "Steve Beers"
+      person_id: "101481"
+    - role: "assistant to mr. riddell"
+      name: "Susan A White"
+      person_id: "102020"
     - role: "roundabout general manager"
       name: "Sydney Davolos"
       person_id: "102532"
+    - role: "dialect coach"
+      name: "Tim Monich"
+      person_id: "104975"
     - role: "Production Stage Manager"
       name: "Frank Hartenstein"
       person_id: "35543"
@@ -860,12 +881,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Marianne Cane"
       person_id: "73274"
+    - role: "Vocal Coach"
+      name: "Marjorie Rivingston"
+      person_id: "pbp-marjorierivingston"
     - role: "Casting"
       name: "Stanley Soble"
       person_id: "100963"
     - role: "Casting"
       name: "Jason La Padura"
       person_id: "53147"
+    - role: "Dialect Coach"
+      name: "Tim Monich"
+      person_id: "104975"
     - role: "General Manager"
       name: "David, Strong, Warner, Inc."
       person_id: "pbp-davidstrongwarnerinc"
@@ -2275,22 +2302,31 @@ No guest appearances recorded.
 | Assistant Stage Manager | Karen Armstrong, Marianne Cane, Neal Jones |
 | Casting | Jason La Padura, Stanley Soble |
 | Company Manager | Sandra Carlson |
+| Dialect Coach | Tim Monich |
 | General Manager | David, Strong, Warner, Inc. |
 | General Press Representative | Adrian Bryan Brown, Cindy Valk, Joshua Ellis, Keith Sherman, Solters / Roskin / Friedman, Inc. |
 | Production Stage Manager | Frank Hartenstein |
 | Stage Manager | Steven Adler |
+| Vocal Coach | Marjorie Rivingston |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Marianne Cane |
+| assistant to mr. riddell | Susan A White |
+| assistant to mrs watson | Andrew Asnes |
 | associate general manager | Greg Backstrom |
 | casting | Stanley Soble |
 | casting (los angeles) | Bruce H Newberg |
 | company manager | Jean Haring |
+| dialect coach | Tim Monich |
 | general manager | Don Scott Cooper |
 | general press representative | Cindy Valk |
+| musical coordinator | John Miller |
 | press representative | Boneau  Bryan Brown |
+| production photographer | Martha Swope |
 | production stage manager | Frank Hartenstein |
 | roundabout general manager | Sydney Davolos |
+| roundabout technical supervisor | Steve Beers |
 | stage manager | C Scott Crawford |
+| vocal coach | Marge Rivingston |
 
 ## Orchestra
 
@@ -2312,7 +2348,6 @@ No guest appearances recorded.
 | --- | --- |
 | Adapted from the novel | Mark Twain |
 | Book | William Hauptman |
-| Dialect Coach | Tim Monich |
 | Fight Direction | BH Barry |
 | Lyrics | Roger Miller |
 | Music | Roger Miller |
@@ -2320,16 +2355,8 @@ No guest appearances recorded.
 | Production Staged | Des McAnuff |
 | Sound Effects | John Kilgore |
 | Stage Movement | BH Barry |
-| Vocal Coach | Marjorie Rivingston |
 | asl head | Freda Norman |
-| assistant to mr. riddell | Susan A White |
-| assistant to mrs watson | Andrew Asnes |
-| dialect coach | Tim Monich |
-| musical coordinator | John Miller |
-| production photographer | Martha Swope |
-| roundabout technical supervisor | Steve Beers |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| vocal coach | Marge Rivingston |
 
 ## Box Office
 

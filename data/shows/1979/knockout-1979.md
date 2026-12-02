@@ -245,9 +245,15 @@ people:
     - role: "executive producer"
       name: "Norman Maibaum"
       person_id: "85446"
+    - role: "presenter"
+      name: "SEE Theatre Network"
+      person_id: "97723"
     - role: "Producer"
       name: "Bill Sargent"
       person_id: "11266"
+    - role: "Presenter"
+      name: "SEE Theatre Network"
+      person_id: "97723"
     - role: "Executive Producer"
       name: "Norman Maibaum"
       person_id: "85446"
@@ -255,6 +261,9 @@ people:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "assistant to mr. torres"
+      name: "Danny Aiello III"
+      person_id: "21142"
     - role: "production stage manager"
       name: "Jack Gianino"
       person_id: "50267"
@@ -477,8 +486,10 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Executive Producer | Norman Maibaum |
+| Presenter | SEE Theatre Network |
 | Producer | Bill Sargent |
 | executive producer | Norman Maibaum |
+| presenter | SEE Theatre Network |
 | producer | Bill Sargent |
 
 ## Stage Crew
@@ -495,6 +506,7 @@ No music credits recorded.
 | Production Stage Manager | Jack Gianino |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Shyler Nepveux |
+| assistant to mr. torres | Danny Aiello III |
 | company manager | Steven Suskin |
 | general manager | Soloway  Francis |
 | general press representative | Seymour Krawitz |
@@ -510,9 +522,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Fight Consultant | Jose Torres |
-| Presenter | SEE Theatre Network |
-| assistant to mr. torres | Danny Aiello III |
-| presenter | SEE Theatre Network |
 | theatre operator | Lester Osterman |
 
 ## Box Office

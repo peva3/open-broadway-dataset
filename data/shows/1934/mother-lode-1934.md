@@ -453,6 +453,10 @@ people:
       role: "Staging"
       name: "Melvyn Douglas"
       person_id: "78186"
+    - department: "direction"
+      role: "Director"
+      name: "Melvyn Douglas"
+      person_id: "78186"
     - department: "design"
       role: "scenic designer"
       name: "Leigh Morrison"
@@ -637,6 +641,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Melvyn Douglas |
 | Staging | Melvyn Douglas |
 | director (staging) | Melvyn Douglas |
 
@@ -699,3 +704,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/mother-lode-11936): opening-night credits, orchestra and understudies.

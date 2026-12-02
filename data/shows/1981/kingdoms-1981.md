@@ -330,6 +330,9 @@ people:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "creative consultant"
+      name: "Tex Violet"
+      person_id: "33486"
     - role: "general press representative"
       name: "Jeffrey Richards Associates"
       person_id: "54339"
@@ -339,6 +342,9 @@ people:
     - role: "casting"
       name: "Marjorie Martin"
       person_id: "74444"
+    - role: "production photographer"
+      name: "Peter Cunningham"
+      person_id: "89088"
     - role: "production stage manager"
       name: "Tom Aberger"
       person_id: "105271"
@@ -351,6 +357,9 @@ people:
     - role: "Casting"
       name: "Marjorie Martin"
       person_id: "74444"
+    - role: "Creative Consultant"
+      name: "Father Tex Violet"
+      person_id: "pbp-fathertexviolet"
     - role: "General Manager"
       name: "Joseph P. Harris Associates"
       person_id: "pbp-josephpharrisassociates"
@@ -537,14 +546,17 @@ No music credits recorded.
 | --- | --- |
 | Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
 | Casting | Marjorie Martin |
+| Creative Consultant | Father Tex Violet |
 | General Manager | Joseph P. Harris Associates |
 | General Press Representative | Jeffrey Richards Associates |
 | Production Stage Manager | Tom Aberger |
 | Stage Manager | Johnna Murray |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Marjorie Martin |
+| creative consultant | Tex Violet |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Jeffrey Richards Associates |
+| production photographer | Peter Cunningham |
 | production stage manager | Tom Aberger |
 | stage manager | Johnna Murray |
 
@@ -556,11 +568,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Creative Consultant | Father Tex Violet |
 | Photographer | Peter Cunningham |
 | Poster Design | Gilbert Lesser |
-| creative consultant | Tex Violet |
-| production photographer | Peter Cunningham |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

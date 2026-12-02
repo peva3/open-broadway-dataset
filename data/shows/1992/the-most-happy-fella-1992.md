@@ -629,6 +629,9 @@ people:
     - role: "lct general manager"
       name: "Steven C Callahan"
       person_id: "101633"
+    - role: "production associate"
+      name: "Sue Frost"
+      person_id: "101922"
     - role: "LCT Production Manager"
       name: "Jeff Hamlin"
       person_id: "54180"
@@ -1237,6 +1240,7 @@ No guest appearances recorded.
 | lct general manager | Steven C Callahan |
 | lct general press representative | Merle Debuskey |
 | lct production manager | Jeff Hamlin |
+| production associate | Sue Frost |
 | production stage manager | Michael Brunner |
 | second assistant stage manager | Christopher C Wigle |
 | stage manager | Kate Riddle |
@@ -1260,7 +1264,6 @@ No guest appearances recorded.
 | Lyrics | Frank Loesser |
 | Music | Frank Loesser |
 | Pianist | Michael Rafter |
-| production associate | Sue Frost |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

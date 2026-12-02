@@ -216,7 +216,13 @@ people:
     - role: "Producer"
       name: "David Lowe"
       person_id: "22009"
-  crew: []
+  crew:
+    - role: "production supervisor"
+      name: "W Horace Schmidlapp"
+      person_id: "108480"
+    - role: "Production Supervisor"
+      name: "W Horace Schmidlapp"
+      person_id: "108480"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -260,7 +266,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -368,7 +373,10 @@ No guest appearances recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Supervisor | W Horace Schmidlapp |
+| production supervisor | W Horace Schmidlapp |
 
 ## Orchestra
 
@@ -376,10 +384,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Production Supervisor | W Horace Schmidlapp |
-| production supervisor | W Horace Schmidlapp |
+No other credits credits recorded.
 
 ## Box Office
 
@@ -404,7 +409,6 @@ A torpedoed black seaman lands on an island in the South Pacific and is content 
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.

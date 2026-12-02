@@ -181,6 +181,9 @@ people:
       name: "Marand Productions"
       person_id: "71970"
   crew:
+    - role: "creative consultant"
+      name: "Doug Taylor"
+      person_id: "25615"
     - role: "stage manager"
       name: "Ingrid Sonnichsen"
       person_id: "48303"
@@ -196,6 +199,9 @@ people:
     - role: "general manager"
       name: "Susan Bell"
       person_id: "102029"
+    - role: "Creative Consultant"
+      name: "Doug Taylor"
+      person_id: "25615"
     - role: "Production Stage Manager"
       name: "Michael Wieben"
       person_id: "79290"
@@ -386,12 +392,14 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Blaine Thompson, Gerald Edelstein, Matthew Serino, The Blaine Thompson Agency |
+| Creative Consultant | Doug Taylor |
 | General Manager | Susan Bell |
 | General Press Representative | Lewis Harmon, Sol Jacobson |
 | Press | Sol Jacobson |
 | Production Stage Manager | Michael Wieben |
 | Stage Manager | Ingrid Sonnichsen, Victor Raider Wexler |
 | advertising | Matthew Serino |
+| creative consultant | Doug Taylor |
 | general manager | Susan Bell |
 | general press representative | Sol Jacobson |
 | production stage manager | Michael Wieben |
@@ -405,9 +413,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Creative Consultant | Doug Taylor |
 | Produced in Association with | Nancy Davis, Rosemary Vuocolo |
-| creative consultant | Doug Taylor |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

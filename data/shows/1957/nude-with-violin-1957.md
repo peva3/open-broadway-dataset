@@ -198,6 +198,12 @@ people:
       name: "Charles Russell"
       person_id: "16923"
   crew:
+    - role: "production assistant"
+      name: "Edward H Davis"
+      person_id: "27936"
+    - role: "production associate"
+      name: "George Hamlin"
+      person_id: "38860"
     - role: "assistant stage manager"
       name: "John Dutra"
       person_id: "57333"
@@ -210,6 +216,9 @@ people:
     - role: "press assistant"
       name: "Mae Lyons"
       person_id: "71551"
+    - role: "assistant to oliver smith"
+      name: "Robert O'Hearn"
+      person_id: "94613"
     - role: "press representative"
       name: "William Fields"
       person_id: "110608"
@@ -430,9 +439,12 @@ No music credits recorded.
 | Press Representative | William Fields |
 | Production Stage Manager | Keene Curtis |
 | assistant stage manager | John Dutra |
+| assistant to oliver smith | Robert O'Hearn |
 | press assistant | Mae Lyons |
 | press associate | John L Toohey |
 | press representative | William Fields |
+| production assistant | Edward H Davis |
+| production associate | George Hamlin |
 | production stage manager | Keene Curtis |
 
 ## Orchestra
@@ -444,9 +456,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Production Design | Oliver Smith |
-| assistant to oliver smith | Robert O'Hearn |
-| production assistant | Edward H Davis |
-| production associate | George Hamlin |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

@@ -163,6 +163,10 @@ people:
       name: "Lehman Engel"
       person_id: "65787"
     - department: "writing"
+      role: "conceiver"
+      name: "Haila Stoddard"
+      person_id: "42849"
+    - department: "writing"
       role: "Book Writer"
       name: "James Costigan"
       person_id: "51364"
@@ -431,7 +435,6 @@ No orchestra credits recorded.
 | From "Fables for our Time" | James Thurber |
 | Lyrics | James Costigan |
 | Music | Don Elliott |
-| conceiver | Haila Stoddard |
 
 ## Box Office
 

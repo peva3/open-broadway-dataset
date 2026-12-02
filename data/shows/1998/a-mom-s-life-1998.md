@@ -58,15 +58,27 @@ people:
       name: "Joseph Papp"
       person_id: "59906"
   crew:
+    - role: "creative consultant"
+      name: "Jack Hofsiss"
+      person_id: "50335"
     - role: "stage manager"
       name: "Lee Kahrs"
       person_id: "65638"
+    - role: "sound consultant"
+      name: "Otts Munderloh"
+      person_id: "86389"
     - role: "advertising"
       name: "Inc. Serino Coyne"
       person_id: "99323"
+    - role: "Sound Consultant"
+      name: "Otts Munderloh"
+      person_id: "86389"
     - role: "Stage Manager"
       name: "Lee Kahrs"
       person_id: "65638"
+    - role: "Creative Consultant"
+      name: "Jack Hofsiss"
+      person_id: "50335"
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
@@ -210,8 +222,12 @@ No design credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Serino Coyne |
+| Creative Consultant | Jack Hofsiss |
+| Sound Consultant | Otts Munderloh |
 | Stage Manager | Lee Kahrs |
 | advertising | Inc. Serino Coyne |
+| creative consultant | Jack Hofsiss |
+| sound consultant | Otts Munderloh |
 | stage manager | Lee Kahrs |
 
 ## Orchestra
@@ -222,11 +238,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Creative Consultant | Jack Hofsiss |
 | Lighting Consultant | Eric Cornwell |
-| Sound Consultant | Otts Munderloh |
-| creative consultant | Jack Hofsiss |
-| sound consultant | Otts Munderloh |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

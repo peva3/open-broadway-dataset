@@ -233,6 +233,24 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Emmett Whitmyer"
+      performer: "Marty Huston"
+      person_id: "75415"
+      covers: null
+      start: null
+      end: null
+    - character: "Emmett Whitmyer"
+      performer: "George Linjeris"
+      person_id: "pbp-georgelinjeris"
+      covers: null
+      start: null
+      end: null
+    - character: "Mollie Michaelson"
+      performer: "Joanna Pettet"
+      person_id: "56100"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -260,6 +278,10 @@ people:
       role: "Director"
       name: "George Abbott"
       person_id: "38274"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Judith Abbott"
+      person_id: "60666"
     - department: "design"
       role: "scenic designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -288,6 +310,22 @@ people:
       role: "Hair Design"
       name: "D Rusty Bonaccorso"
       person_id: "20367"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "William and Jean Eckart"
+      person_id: "pbp-williamandjeaneckart"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Florence Klotz"
+      person_id: "34110"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "William and Jean Eckart"
+      person_id: "pbp-williamandjeaneckart"
+    - department: "design"
+      role: "Hair Designer"
+      name: "D Rusty Bonaccorso"
+      person_id: "20367"
   producers:
     - role: "producer"
       name: "Harold S Prince"
@@ -295,6 +333,9 @@ people:
     - role: "Producer"
       name: "Harold Prince"
       person_id: "43400"
+    - role: "Producer"
+      name: "Harold S Prince"
+      person_id: "43416"
   crew:
     - role: "general manager"
       name: "Carl Fisher"
@@ -335,6 +376,9 @@ people:
     - role: "Advertising"
       name: "Ingram Ash"
       person_id: "48294"
+    - role: "Stage Manager"
+      name: "Paul J Phillips"
+      person_id: "87713"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -505,8 +549,11 @@ Roles are alphabetical; the source does not preserve billing order.
 | Alex Loomis | Walter Moulder | Understudy/Swing |
 | Anne Michaelson | Judith Abbott | Understudy/Swing |
 | Emmett Whitmyer | Martin Huston | Understudy/Swing |
+| Emmett Whitmyer | Marty Huston | Understudy/Swing |
+| Emmett Whitmyer | George Linjeris | Understudy/Swing |
 | Frank Michaelson; Mr. Hibbetts; Mr. Whitmyer | Nicholas Saunders | Understudy/Swing |
 | Mollie Michaelson | Jean McClintock | Understudy/Swing |
+| Mollie Michaelson | Joanna Pettet | Understudy/Swing |
 | Sarah Walker | Susan Stein | Understudy/Swing |
 
 ## Cast Replacements
@@ -529,6 +576,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | Judith Abbott |
 | Director | George Abbott |
 | assistant to the director | Judith Abbott |
 | director | George Abbott |
@@ -538,9 +586,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Florence Klotz |
+| Costume Designer | Florence Klotz |
 | Hair Design | D Rusty Bonaccorso |
+| Hair Designer | D Rusty Bonaccorso |
 | Lighting Design | William and Jean Eckart |
+| Lighting Designer | William and Jean Eckart |
 | Scenic Design | William and Jean Eckart |
+| Scenic Designer | William and Jean Eckart |
 | costume designer | Florence Klotz |
 | hair designer | D Rusty Bonaccorso |
 | scenic designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -549,7 +601,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Harold Prince |
+| Producer | Harold Prince, Harold S Prince |
 | producer | Harold S Prince |
 
 ## Stage Crew
@@ -561,7 +613,7 @@ No music credits recorded.
 | General Manager | Carl Fisher |
 | Press Representative | Lewis Harmon, Sol Jacobson |
 | Production Stage Manager | Ruth Mitchell |
-| Stage Manager | Paul Phillips |
+| Stage Manager | Paul J Phillips, Paul Phillips |
 | advertising | Ingram Ash |
 | assistant press representative | Mary Bryant |
 | general manager | Carl Fisher |
@@ -616,5 +668,6 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Take Her, She's Mine](https://en.wikipedia.org/wiki/Take_Her%2C_She%27s_Mine) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/take-her-shes-mine-biltmore-theatre-vault-0000001559): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/take-her-shes-mine-2906): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

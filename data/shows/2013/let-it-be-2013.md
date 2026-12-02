@@ -225,9 +225,18 @@ people:
     - role: "general manager"
       name: "Bespoke Theatricals"
       person_id: "10137"
+    - role: "Costume Supervisor"
+      name: "Jack Galloway"
+      person_id: "pbp-jackgalloway"
     - role: "Production Stage Manager"
       name: "Bonnie L Becker"
       person_id: "12426"
+    - role: "Technical Supervisor"
+      name: "Arthur P Siccardi"
+      person_id: "7224"
+    - role: "Technical Supervisor"
+      name: "Patrick Sullivan"
+      person_id: "87261"
     - role: "Associate General Manager"
       name: "Steve Dow"
       person_id: "101508"
@@ -255,6 +264,9 @@ people:
     - role: "Advertising and Marketing"
       name: "AKA"
       person_id: "pbp-aka"
+    - role: "Production Photographer"
+      name: "Chad Batka"
+      person_id: "pbp-chadbatka"
     - role: "General Manager"
       name: "Bespoke Theatricals"
       person_id: "10137"
@@ -461,12 +473,15 @@ No guest appearances recorded.
 | Advertising and Marketing | AKA |
 | Associate General Manager | Danielle Saks, David Roth, Steve Dow |
 | Company Manager | Carol M. Oune |
+| Costume Supervisor | Jack Galloway |
 | General Manager | Bespoke Theatricals |
 | General Press Representative | The Hartman Group |
 | Marketing | AKA |
 | Press & PR | The Hartman Group |
 | Press Representative | Matt Ross, Michael Hartman, Nicole Capatasto |
+| Production Photographer | Chad Batka |
 | Production Stage Manager | Bonnie L Becker |
+| Technical Supervisor | Arthur P Siccardi, Patrick Sullivan |
 | general manager | Bespoke Theatricals |
 
 ## Orchestra
@@ -477,11 +492,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Costume Supervisor | Jack Galloway |
 | General Management | Bespoke Theatricals |
 | Original Video Designs | Darren McCaulley, Mathieu St Arnaud |
-| Production Photographer | Chad Batka |
-| Technical Supervisor | Arthur P Siccardi, Patrick Sullivan |
 | UK General Management | Jamie Hendry Productions |
 | Video Design | Duncan McLean |
 | creator | Rain Productions |

@@ -196,18 +196,36 @@ people:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "assistant to ms. harrington"
+      name: "Craig McMeekin"
+      person_id: "19980"
     - role: "stage manager"
       name: "David O'Brien"
       person_id: "22110"
     - role: "company manager"
       name: "Kathleen Lowe"
       person_id: "62509"
+    - role: "production supervisor"
+      name: "Larry Arrick"
+      person_id: "64638"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
     - role: "production stage manager"
       name: "Martin Gold"
       person_id: "75259"
+    - role: "creative consultant"
+      name: "Richard Vos"
+      person_id: "93228"
+    - role: "technical supervisor"
+      name: "Roy Sears"
+      person_id: "96627"
     - role: "general press representative"
       name: "Shirley+Herz+Associates"
       person_id: "99919"
+    - role: "Production Supervisor"
+      name: "Larry Arrick"
+      person_id: "64638"
     - role: "Production Stage Manager"
       name: "Martin Gold"
       person_id: "75259"
@@ -753,13 +771,19 @@ No direction and choreography credits recorded.
 | General Manager | Fremont Associates, Peter T Kulok, Peter T. Kulok Enterprises, Inc. |
 | General Press Representative | Miller Wright, Shirley Herz, Shirley+Herz+Associates |
 | Production Stage Manager | Martin Gold, Robert L Borod |
+| Production Supervisor | Larry Arrick |
 | Stage Manager | David O'Brien |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| assistant to ms. harrington | Craig McMeekin |
 | company manager | Kathleen Lowe |
+| creative consultant | Richard Vos |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Shirley+Herz+Associates |
+| production photographer | Martha Swope |
 | production stage manager | Martin Gold |
+| production supervisor | Larry Arrick |
 | stage manager | David O'Brien |
+| technical supervisor | Roy Sears |
 
 ## Orchestra
 
@@ -780,13 +804,7 @@ No direction and choreography credits recorded.
 | Conception | Freddie Roman |
 | Opening musical sequence arranged by | Donald Pippin |
 | Photographer | Martha Swope |
-| Production Supervisor | Larry Arrick |
 | Technical | Roy Sears |
-| assistant to ms. harrington | Craig McMeekin |
-| creative consultant | Richard Vos |
-| production photographer | Martha Swope |
-| production supervisor | Larry Arrick |
-| technical supervisor | Roy Sears |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

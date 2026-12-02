@@ -365,9 +365,24 @@ people:
       name: "Hannah Rosenthal"
       person_id: "pbp-hannahrosenthal"
   crew:
+    - role: "Music Preparation"
+      name: "Nathan Thatcher"
+      person_id: "pbp-nathanthatcher"
     - role: "Casting Consultant"
       name: "Taylor Williams"
       person_id: "103146"
+    - role: "Dance Captain"
+      name: "Jeanette Delgado"
+      person_id: "pbp-jeanettedelgado"
+    - role: "Dance Captain"
+      name: "Craig Salstein"
+      person_id: "19992"
+    - role: "Assistant Dance Captain"
+      name: "Dario Natarelli"
+      person_id: "pbp-darionatarelli"
+    - role: "Fight Captain"
+      name: "Dario Natarelli"
+      person_id: "pbp-darionatarelli"
     - role: "Production Stage Manager"
       name: "Thomas J Gates"
       person_id: "104552"
@@ -934,11 +949,15 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | AKA |
 | Assistant Company Manager | Emmy Steele |
+| Assistant Dance Captain | Dario Natarelli |
 | Assistant General Manager | Marty McGuire |
 | Assistant Stage Manager | Narissa Agustin |
 | Casting Consultant | Taylor Williams |
 | Company Manager | Tyler Siems |
+| Dance Captain | Craig Salstein, Jeanette Delgado |
+| Fight Captain | Dario Natarelli |
 | General Press Representative | Polk &amp; Co. |
+| Music Preparation | Nathan Thatcher |
 | Press Representative | Colgan McNeil, Jessica Johnson, Lilly Claar, Matt Polk, Nicolette Carcaldi |
 | Production Stage Manager | Christopher Munnell, Thomas J Gates |
 | Props Design | Andrew Diaz |
@@ -968,16 +987,12 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Acrobatics Coordinator | Danie Kohn |
-| Assistant Dance Captain | Dario Natarelli |
 | Book | Jackie Sibblies Drury, Justin Peck |
-| Dance Captain | Craig Salstein, Jeanette Delgado |
 | Direction | Justin Peck |
-| Fight Captain | Dario Natarelli |
 | General Management | Adam J Miller, Rebecca Habel, TT Partners |
 | Mask Design | Julian Crouch |
 | Music Coordinator | Tomoko Akaboshi |
 | Music Direction and Supervision | Nathan Koci |
-| Music Preparation | Nathan Thatcher |
 | Music and Lyrics | Sufjan Stevens |
 | Produced in Association With | Fisher Center at Bard |
 | Production Consultant | Jenna Ready, Joanna Pisano, NVK |

@@ -205,6 +205,10 @@ people:
       name: "Joseph Garvey"
       person_id: "59611"
     - department: "music"
+      role: "Music Arrangements"
+      name: "Joseph Garvey"
+      person_id: "59611"
+    - department: "music"
       role: "Incidental music by"
       name: "Joseph Garvey"
       person_id: "59611"
@@ -421,6 +425,7 @@ No guest appearances recorded.
 | --- | --- |
 | Incidental Music | Joseph Garvey |
 | Incidental music by | Joseph Garvey |
+| Music Arrangements | Joseph Garvey |
 | composer (incidental music) | Joseph Garvey |
 
 ## Direction and Choreography
@@ -465,9 +470,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Music Arrangements | Joseph Garvey |
+No other credits credits recorded.
 
 ## Box Office
 

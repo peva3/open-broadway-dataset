@@ -244,6 +244,9 @@ people:
     - role: "Stage Manager"
       name: "Brian Bogin"
       person_id: "12805"
+    - role: "Fight Captain"
+      name: "Brian Bogin"
+      person_id: "12805"
     - role: "Props Supervisor"
       name: "Jon Knust"
       person_id: "pbp-jonknust"
@@ -271,6 +274,9 @@ people:
     - role: "Advertising"
       name: "AKA"
       person_id: "pbp-aka"
+    - role: "Production Photographer"
+      name: "Deen Van+Meer"
+      person_id: "22785"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -559,9 +565,11 @@ No music credits recorded.
 | Assistant Company Manager | Emily Cates |
 | Casting | Margaret Dunn, Stephanie Yankwitt, TBD Casting |
 | Company Manager | Steven Lukens |
+| Fight Captain | Brian Bogin |
 | General Manager | 101 Productions, Ltd. |
 | General Press | Polk &amp; Co. |
 | Press Representative | Alex Seeley, Jeffrey Fauver, Matt Polk |
+| Production Photographer | Deen Van+Meer |
 | Production Stage Manager | Laurie Goldfeder |
 | Props Supervisor | Jon Knust |
 | Stage Manager | Brian Bogin |
@@ -575,8 +583,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Fight Captain | Brian Bogin |
-| Production Photographer | Deen Van+Meer |
 | Social Media | Marathon Digital |
 | Technical Supervision | Hudson Theatrical Associates |
 

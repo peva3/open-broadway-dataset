@@ -155,9 +155,18 @@ people:
       name: "Gilbert Miller"
       person_id: "40491"
   crew:
+    - role: "production assistant"
+      name: "Edward H Davis"
+      person_id: "27936"
     - role: "stage manager"
       name: "Frank Dudley"
       person_id: "35402"
+    - role: "production associate"
+      name: "George Banyai"
+      person_id: "38339"
+    - role: "assistant to mr. aronson"
+      name: "Lisa Jalowetz"
+      person_id: "68001"
     - role: "production stage manager"
       name: "Lucia Victor"
       person_id: "69772"
@@ -467,11 +476,14 @@ No music credits recorded.
 | Production Stage Manager | Lucia Victor |
 | Stage Manager | Frank Dudley |
 | assistant stage manager | Richard Bender |
+| assistant to mr. aronson | Lisa Jalowetz |
 | company manager | Morton Gottlieb |
 | general manager | Victor Samrock |
 | press assistant | Mae Lyons |
 | press associate | Reginald Denenholz |
 | press representative | William Fields |
+| production assistant | Edward H Davis |
+| production associate | George Banyai |
 | production stage manager | Lucia Victor |
 | stage manager | Frank Dudley |
 
@@ -481,11 +493,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| assistant to mr. aronson | Lisa Jalowetz |
-| production assistant | Edward H Davis |
-| production associate | George Banyai |
+No other credits credits recorded.
 
 ## Box Office
 

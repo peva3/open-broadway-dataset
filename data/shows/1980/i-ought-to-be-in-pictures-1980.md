@@ -181,6 +181,9 @@ people:
     - role: "stage manager"
       name: "Arlene Grayson"
       person_id: "6573"
+    - role: "technical supervisor"
+      name: "Arthur Siccardi"
+      person_id: "7303"
     - role: "casting"
       name: "Barry Moss"
       person_id: "8577"
@@ -193,12 +196,18 @@ people:
     - role: "general manager"
       name: "Jose Véga"
       person_id: "59334"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
     - role: "Production Stage Manager"
       name: "Frank Marino"
       person_id: "35723"
     - role: "Stage Manager"
       name: "Arlene Grayson"
       person_id: "6573"
+    - role: "Technical Supervisor"
+      name: "Arthur P Siccardi"
+      person_id: "7224"
     - role: "Casting"
       name: "TNI Casting"
       person_id: "102898"
@@ -436,12 +445,15 @@ No music credits recorded.
 | General Press Representative | Bill Evans, Howard Atlee, Jim Baldassare, Leslie Anderson |
 | Production Stage Manager | Frank Marino |
 | Stage Manager | Arlene Grayson |
+| Technical Supervisor | Arthur P Siccardi |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Barry Moss |
 | general manager | Jose Véga |
 | general press representative | Bill Evans |
+| production photographer | Martha Swope |
 | production stage manager | Frank Marino |
 | stage manager | Arlene Grayson |
+| technical supervisor | Arthur Siccardi |
 
 ## Orchestra
 
@@ -453,9 +465,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Photographer | Martha Swope |
 | Production Property Person | Laura Koch |
-| Technical Supervisor | Arthur P Siccardi |
-| production photographer | Martha Swope |
-| technical supervisor | Arthur Siccardi |
 | theatre owner / operator | Inc. Nancy Enterprises |
 
 ## Box Office

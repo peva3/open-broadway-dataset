@@ -643,6 +643,15 @@ people:
       name: "Alexander H Cohen"
       person_id: "2633"
   crew:
+    - role: "production assistant"
+      name: "Arthur Whitelaw"
+      person_id: "7390"
+    - role: "assistant to motley"
+      name: "Don Foote"
+      person_id: "23963"
+    - role: "production associate"
+      name: "Hildy Parks"
+      person_id: "47057"
     - role: "advertising"
       name: "Ingram Ash"
       person_id: "48294"
@@ -652,12 +661,21 @@ people:
     - role: "general press representative"
       name: "James D Proctor"
       person_id: "51383"
+    - role: "assistant to jean rosenthal"
+      name: "Marian Kinsella"
+      person_id: "73216"
+    - role: "music preparation"
+      name: "Mathilde Pincus"
+      person_id: "76532"
     - role: "assistant stage manager"
       name: "Nicholas Rinaldi"
       person_id: "84606"
     - role: "assistant to general manager"
       name: "Robin Rudd"
       person_id: "95174"
+    - role: "assistant to oliver smith"
+      name: "Robin Wagner"
+      person_id: "95189"
     - role: "general manager"
       name: "Roy A Somlyo"
       person_id: "96474"
@@ -667,6 +685,21 @@ people:
     - role: "company manager"
       name: "Seymour Herscher"
       person_id: "99375"
+    - role: "music contractor"
+      name: "Vincent Rifici"
+      person_id: "107461"
+    - role: "Music Contractor"
+      name: "Vincent Rifici"
+      person_id: "107461"
+    - role: "Music Preparation"
+      name: "Mathilde Pincus"
+      person_id: "76532"
+    - role: "Production Associate"
+      name: "Hildy Parks"
+      person_id: "47057"
+    - role: "Production Assistant"
+      name: "Arthur Whitelaw"
+      person_id: "7390"
     - role: "Production Stage Manager"
       name: "Ruth Mitchell"
       person_id: "97326"
@@ -1115,14 +1148,25 @@ No guest appearances recorded.
 | Company Manager | Seymour Herscher |
 | General Manager | Roy A Somlyo |
 | General Press Representative | James D Proctor |
+| Music Contractor | Vincent Rifici |
+| Music Preparation | Mathilde Pincus |
+| Production Assistant | Arthur Whitelaw |
+| Production Associate | Hildy Parks |
 | Production Stage Manager | Ruth Mitchell |
 | Stage Manager | Jake Hamilton |
 | advertising | Ingram Ash |
 | assistant stage manager | Nicholas Rinaldi |
 | assistant to general manager | Robin Rudd |
+| assistant to jean rosenthal | Marian Kinsella |
+| assistant to motley | Don Foote |
+| assistant to oliver smith | Robin Wagner |
 | company manager | Seymour Herscher |
 | general manager | Roy A Somlyo |
 | general press representative | James D Proctor |
+| music contractor | Vincent Rifici |
+| music preparation | Mathilde Pincus |
+| production assistant | Arthur Whitelaw |
+| production associate | Hildy Parks |
 | production stage manager | Ruth Mitchell |
 | stage manager | Jake Hamilton |
 
@@ -1140,19 +1184,8 @@ No orchestra credits recorded.
 | Dance Arrangements | John Morris |
 | Lyrics | Marian Grudeff, Raymond Jessel |
 | Music | Marian Grudeff, Raymond Jessel |
-| Music Contractor | Vincent Rifici |
-| Music Preparation | Mathilde Pincus |
 | Produced In Association with | Gabriel Katzka |
-| Production Assistant | Arthur Whitelaw |
-| Production Associate | Hildy Parks |
 | The songs "Buffalo Belle," "Cold Clear World of the Intellect" and "I Shall Miss You Holmes" | Jerry Bock, Sheldon Harnick |
-| assistant to jean rosenthal | Marian Kinsella |
-| assistant to motley | Don Foote |
-| assistant to oliver smith | Robin Wagner |
-| music contractor | Vincent Rifici |
-| music preparation | Mathilde Pincus |
-| production assistant | Arthur Whitelaw |
-| production associate | Hildy Parks |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

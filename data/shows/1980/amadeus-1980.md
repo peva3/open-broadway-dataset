@@ -595,6 +595,10 @@ people:
       role: "Musical Director"
       name: "Harrison Birtwistle"
       person_id: "43668"
+    - department: "music"
+      role: "Music Arrangements"
+      name: "Harrison Birtwistle"
+      person_id: "43668"
     - department: "writing"
       role: "playwright"
       name: "Peter Shaffer"
@@ -721,6 +725,9 @@ people:
     - role: "advertising"
       name: "Ash  LeDonne"
       person_id: "7455"
+    - role: "production coordinator"
+      name: "Brent Peek"
+      person_id: "12761"
     - role: "casting"
       name: "Johnson Liff Associates"
       person_id: "58990"
@@ -739,6 +746,12 @@ people:
     - role: "company manager"
       name: "Susan Gustafson"
       person_id: "102100"
+    - role: "production photographer"
+      name: "Zoë Dominic"
+      person_id: "112643"
+    - role: "Production Coordinator"
+      name: "Brent Peek"
+      person_id: "12761"
     - role: "Production Stage Manager"
       name: "Robert L Borod"
       person_id: "94362"
@@ -751,6 +764,9 @@ people:
     - role: "Casting"
       name: "Johnson Liff Associates"
       person_id: "58990"
+    - role: "Movement Captain"
+      name: "Martin LaPlatney"
+      person_id: "75295"
     - role: "General Manager"
       name: "McCann &amp; Nugent Productions, Inc."
       person_id: "pbp-mccannampnugentproductionsinc"
@@ -766,6 +782,9 @@ people:
     - role: "Advertising"
       name: "Ash  LeDonne"
       person_id: "7455"
+    - role: "Production Photographer"
+      name: "Zoë Dominic"
+      person_id: "112643"
     - role: "General Manager"
       name: "McCann & Nugent Productions, Inc."
       person_id: "ibdbp-mccannnugentproductionsinc"
@@ -1332,6 +1351,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Music Arrangements | Harrison Birtwistle |
 | Musical Director | Harrison Birtwistle |
 | music arranger | Harrison Birtwistle |
 
@@ -1385,7 +1405,10 @@ No guest appearances recorded.
 | Company Manager | Susan Gustafson |
 | General Manager | McCann & Nugent Productions, Inc., McCann &amp; Nugent Productions, Inc. |
 | General Press Representative | Merle Debuskey |
+| Movement Captain | Martin LaPlatney |
 | Press Representative | William Schelble |
+| Production Coordinator | Brent Peek |
+| Production Photographer | Zoë Dominic |
 | Production Stage Manager | Robert L Borod |
 | Stage Manager | Robert Charles |
 | advertising | Ash  LeDonne |
@@ -1394,6 +1417,8 @@ No guest appearances recorded.
 | company manager | Susan Gustafson |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Merle Debuskey |
+| production coordinator | Brent Peek |
+| production photographer | Zoë Dominic |
 | production stage manager | Robert L Borod |
 | stage manager | Robert Charles |
 
@@ -1405,15 +1430,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Movement Captain | Martin LaPlatney |
-| Music Arrangements | Harrison Birtwistle |
-| Production Coordinator | Brent Peek |
-| Production Photographer | Zoë Dominic |
 | Special Effects | Chic Silber |
 | Speech Consultant | Tim Monich |
 | World Premiere | National Theatre |
-| production coordinator | Brent Peek |
-| production photographer | Zoë Dominic |
 | speech consultant | Timothy Monich |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

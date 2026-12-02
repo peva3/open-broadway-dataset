@@ -198,6 +198,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Dancer"
+      performer: "Berinoff"
+      person_id: "ibdbp-berinoff"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -210,8 +217,36 @@ people:
       role: "Musical Director"
       name: "Gustave Salzer"
       person_id: "42279"
+    - department: "music"
+      role: "Composer"
+      name: "William Morrissey"
+      person_id: "111207"
+    - department: "music"
+      role: "Composer"
+      name: "Edmund Joseph"
+      person_id: "27318"
+    - department: "music"
+      role: "Lyricist"
+      name: "William Morrissey"
+      person_id: "111207"
+    - department: "music"
+      role: "Lyricist"
+      name: "Edmund Joseph"
+      person_id: "27318"
+    - department: "music"
+      role: "Musical Director"
+      name: "Gus Salzer"
+      person_id: "42211"
     - department: "writing"
       role: "bookwriter"
+      name: "Edmund Joseph"
+      person_id: "27318"
+    - department: "writing"
+      role: "Book Writer"
+      name: "William Morrissey"
+      person_id: "111207"
+    - department: "writing"
+      role: "Book Writer"
       name: "Edmund Joseph"
       person_id: "27318"
     - department: "direction"
@@ -230,12 +265,20 @@ people:
       role: "Musical Staging"
       name: "Walter Brooks"
       person_id: "108954"
+    - department: "direction"
+      role: "Director"
+      name: "William Morrissey"
+      person_id: "111207"
     - department: "design"
       role: "costume designer"
       name: "Paul Aimes"
       person_id: "87413"
     - department: "design"
       role: "Costume Design"
+      name: "Paul Aimes"
+      person_id: "87413"
+    - department: "design"
+      role: "Costume Designer"
       name: "Paul Aimes"
       person_id: "87413"
   producers:
@@ -336,6 +379,7 @@ No pre-Broadway engagement recorded.
 | Camera Man | Matty Fain |
 | Chick | Franker Woods |
 | Dancer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Dancer | Berinoff |
 | Dancer | Bernioff |
 | Dancer | Deenora |
 | Driver | John Agee |
@@ -374,13 +418,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Musical Director | Gustave Salzer |
+| Composer | Edmund Joseph, William Morrissey |
+| Lyricist | Edmund Joseph, William Morrissey |
+| Musical Director | Gus Salzer, Gustave Salzer |
 | musical director | Gus Salzer |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | William Morrissey |
 | Musical Staging | Walter Brooks |
 | Staging | Will Morrissey |
 | choreographer (musical staging) | Walter Brooks |
@@ -391,6 +438,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Paul Aimes |
+| Costume Designer | Paul Aimes |
 | costume designer | Paul Aimes |
 
 ## Producing and Management
@@ -449,3 +497,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/polly-of-hollywood-10242): opening-night credits, orchestra and understudies.

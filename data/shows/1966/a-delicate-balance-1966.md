@@ -163,6 +163,12 @@ people:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "production photographer"
+      name: "Alix Jeffry"
+      person_id: "3628"
+    - role: "assistant to mr. ritman"
+      name: "Charles Bailey"
+      person_id: "15938"
     - role: "press assistant"
       name: "David Roggensack"
       person_id: "22206"
@@ -474,10 +480,12 @@ No music credits recorded.
 | Production Stage Manager | Mark Wright |
 | Stage Manager | Joseph Cali |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| assistant to mr. ritman | Charles Bailey |
 | business manager | Michael Kasdan |
 | general manager | Michael Goldreyer |
 | general press representative | Howard Atlee |
 | press assistant | David Roggensack |
+| production photographer | Alix Jeffry |
 | production stage manager | Mark Wright |
 | stage manager | Joseph Cali |
 
@@ -490,8 +498,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Photographer | Alix Jeffry |
-| assistant to mr. ritman | Charles Bailey |
-| production photographer | Alix Jeffry |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

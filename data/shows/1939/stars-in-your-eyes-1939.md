@@ -638,18 +638,30 @@ people:
     - role: "associate stage manager"
       name: "Dave Weinstein"
       person_id: "21458"
+    - role: "assistant to carl randall"
+      name: "Edward Brinkman"
+      person_id: "27723"
     - role: "press representative"
       name: "Elise Chisholm"
       person_id: "29418"
     - role: "general manager"
       name: "Forrest C Haring"
       person_id: "34433"
+    - role: "assistant to jo mielziner"
+      name: "George Jenkins"
+      person_id: "38939"
     - role: "assistant press representative"
       name: "Howard Newman"
       person_id: "47494"
     - role: "business manager"
       name: "JH Del Bondio"
       person_id: "49908"
+    - role: "assistant to john hambleton"
+      name: "Rose Bogdanoff"
+      person_id: "96060"
+    - role: "Assistant to John Hambleton"
+      name: "Rose Bogdanoff"
+      person_id: "96060"
     - role: "Stage Manager"
       name: "Andy Anderson"
       person_id: "4854"
@@ -674,6 +686,9 @@ people:
     - role: "Assistant Press Representative"
       name: "Howard Newman"
       person_id: "47494"
+    - role: "Assistant to Jo Mielziner"
+      name: "George Jenkins"
+      person_id: "38939"
     - role: "Business Manager"
       name: "JH Del Bondio"
       person_id: "49908"
@@ -899,12 +914,17 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Press Representative | Howard Newman |
+| Assistant to Jo Mielziner | George Jenkins |
+| Assistant to John Hambleton | Rose Bogdanoff |
 | Associate Stage Manager | Ambrose Costello, Dave Weinstein, Robert Bentzen |
 | Business Manager | JH Del Bondio, John H. Del Bondio |
 | General Manager | Forrest C Haring |
 | Press Representative | Elise Chisholm |
 | Stage Manager | Andy Anderson |
 | assistant press representative | Howard Newman |
+| assistant to carl randall | Edward Brinkman |
+| assistant to jo mielziner | George Jenkins |
+| assistant to john hambleton | Rose Bogdanoff |
 | associate stage manager | Dave Weinstein |
 | business manager | JH Del Bondio |
 | general manager | Forrest C Haring |
@@ -919,14 +939,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant to Jo Mielziner | George Jenkins |
-| Assistant to John Hambleton | Rose Bogdanoff |
 | Book | JP McEvoy |
 | Lyrics | Dorothy Fields |
 | Music | Arthur Schwartz |
-| assistant to carl randall | Edward Brinkman |
-| assistant to jo mielziner | George Jenkins |
-| assistant to john hambleton | Rose Bogdanoff |
 | theatre owner / operator | Select Operating Corporation |
 
 ## Box Office

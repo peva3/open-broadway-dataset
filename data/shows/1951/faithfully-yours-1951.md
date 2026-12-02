@@ -200,6 +200,15 @@ people:
     - role: "general manager"
       name: "Paul Vroom"
       person_id: "88067"
+    - role: "assistant to mr. morrison"
+      name: "Richard Burns"
+      person_id: "92565"
+    - role: "assistant to mr. whorf"
+      name: "Sally Ann Bianchi"
+      person_id: "97879"
+    - role: "Assistant to Mr. Morrison"
+      name: "Richard Burns"
+      person_id: "92565"
     - role: "Production Stage Manager"
       name: "Harry Howell"
       person_id: "44065"
@@ -369,11 +378,14 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Harry Anderson |
+| Assistant to Mr. Morrison | Richard Burns |
 | Company Manager | Clarence Taylor |
 | General Manager | Paul Vroom |
 | Press Representative | Anne Sloper, Harvey Sabinson, Karl Bernstein |
 | Production Stage Manager | Harry Howell |
 | assistant stage manager | Harry Anderson |
+| assistant to mr. morrison | Richard Burns |
+| assistant to mr. whorf | Sally Ann Bianchi |
 | company manager | Clarence Taylor |
 | general manager | Paul Vroom |
 | press representative | Anne Sloper |
@@ -385,11 +397,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Assistant to Mr. Morrison | Richard Burns |
-| assistant to mr. morrison | Richard Burns |
-| assistant to mr. whorf | Sally Ann Bianchi |
+No other credits credits recorded.
 
 ## Box Office
 

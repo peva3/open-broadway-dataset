@@ -498,6 +498,18 @@ people:
       role: "Music Orchestrator"
       name: "George Lessner"
       person_id: "39033"
+    - department: "music"
+      role: "Composer"
+      name: "Robert Stolz"
+      person_id: "94853"
+    - department: "music"
+      role: "Lyricist"
+      name: "Robert Sour"
+      person_id: "pbp-robertsour"
+    - department: "music"
+      role: "Orchestrator"
+      name: "George Lessner"
+      person_id: "39033"
     - department: "writing"
       role: "bookwriter"
       name: "Leonard Levinson"
@@ -510,6 +522,10 @@ people:
       role: "Source Material"
       name: "Alfred Grunwald"
       person_id: "2951"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Leonard Louis Levinson"
+      person_id: "pbp-leonardlouislevinson"
     - department: "direction"
       role: "choreographer"
       name: "George Balanchine"
@@ -522,6 +538,10 @@ people:
       role: "Choreographer"
       name: "George Balanchine"
       person_id: "38332"
+    - department: "direction"
+      role: "Director"
+      name: "Felix Brentano"
+      person_id: "33602"
     - department: "design"
       role: "scenic designer"
       name: "Stewart Chaney"
@@ -538,6 +558,14 @@ people:
       role: "Costume Design"
       name: "Walter Florrell"
       person_id: "109059"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Stewart Chaney"
+      person_id: "101745"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Walter Florell"
+      person_id: "109058"
   producers:
     - role: "producer"
       name: "Felix Brentano"
@@ -714,8 +742,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Robert Stolz |
 | Conductor | Robert Stolz |
+| Lyricist | Robert Sour |
 | Music Orchestrator | George Lessner |
+| Orchestrator | George Lessner |
 | conductor | Robert Stolz |
 | orchestrator | George Lessner |
 
@@ -724,6 +755,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | George Balanchine |
+| Director | Felix Brentano |
 | Staging | Felix Brentano |
 | choreographer | George Balanchine |
 
@@ -732,7 +764,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Walter Florrell |
+| Costume Designer | Walter Florell |
 | Scenic Design | Stewart Chaney |
+| Scenic Designer | Stewart Chaney |
 | costume designer | Walter Florrell |
 | scenic designer | Stewart Chaney |
 
@@ -793,3 +827,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/mr-strauss-goes-to-boston-1719): opening-night credits, orchestra and understudies.

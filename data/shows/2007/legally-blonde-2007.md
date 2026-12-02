@@ -1027,18 +1027,48 @@ people:
     - role: "production stage manager"
       name: "Kristen Harris"
       person_id: "64135"
+    - role: "synthesizer programmer"
+      name: "Leland Music Co"
+      person_id: "65891"
     - role: "general manager"
       name: "Maggie Brohn"
       person_id: "71617"
+    - role: "musical coordinator"
+      name: "Michael Keller"
+      person_id: "78841"
     - role: "associate company manager"
       name: "Nathan Gehan"
       person_id: "83920"
+    - role: "production photographer"
+      name: "Paul Kolnik"
+      person_id: "87759"
+    - role: "dance captain"
+      name: "Rusty Mowery"
+      person_id: "97018"
     - role: "advertising"
       name: "Inc. Serino Coyne"
       person_id: "99323"
     - role: "website design/web marketing"
       name: "Situation Marketing"
       person_id: "100363"
+    - role: "technical supervisor"
+      name: "Smitty"
+      person_id: "100433"
+    - role: "dialect coach"
+      name: "Stephen Gabis"
+      person_id: "101270"
+    - role: "automated lighting programmer"
+      name: "Timothy F Rogers"
+      person_id: "105052"
+    - role: "Musical Coordinator"
+      name: "Michael Keller"
+      person_id: "78841"
+    - role: "Music Contractor"
+      name: "Michael Keller"
+      person_id: "78841"
+    - role: "Synthesizer Programmer"
+      name: "Leland Music Co"
+      person_id: "65891"
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
@@ -1051,9 +1081,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "Scott Rowen"
       person_id: "99050"
+    - role: "Technical Supervisor"
+      name: "Smitty/Theatersmith, Inc."
+      person_id: "pbp-smittytheatersmithinc"
     - role: "Casting"
       name: "Telsey + Company"
       person_id: "103384"
+    - role: "Dance Captain"
+      name: "Rusty Mowery"
+      person_id: "97018"
+    - role: "Dance Captain"
+      name: "Michelle Kittrell"
+      person_id: "79426"
+    - role: "Dialect Coach"
+      name: "Stephen Gabis"
+      person_id: "101270"
     - role: "General Manager"
       name: "Nina Lannan Associates"
       person_id: "pbp-ninalannanassociates"
@@ -1087,6 +1129,9 @@ people:
     - role: "Website Design/Online Marketing Strategy"
       name: "Situation Interactive"
       person_id: "100362"
+    - role: "Production Photographer"
+      name: "Paul Kolnik"
+      person_id: "87759"
     - role: "Production Stage Manager"
       name: "Kristen Harris"
       person_id: "64135"
@@ -1099,6 +1144,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Seth Sklar Heyn"
       person_id: "99351"
+    - role: "Dance Captain"
+      name: "Tiffany Engen"
+      person_id: "pbp-tiffanyengen"
     - role: "General Manager"
       name: "J Anthony Magner"
       person_id: "49251"
@@ -2458,25 +2506,39 @@ No guest appearances recorded.
 | Associate Company Manager | Nathan Gehan |
 | Casting | Bernard Telsey, Telsey + Company |
 | Company Manager | Kimberly Kelley, Nathan Gehan |
+| Dance Captain | Michelle Kittrell, Rusty Mowery, Tiffany Engen |
+| Dialect Coach | Stephen Gabis |
 | General Manager | J Anthony Magner, Maggie Brohn, Nina Lannan Associates |
 | General Press Representative | Barlow Hartman, Carol R Fineman, John Barlow, Kevin Robak, Leslie Papa, Matt Shea, Michael Hartman |
 | Marketing | TMG - The Marketing Group |
+| Music Contractor | Michael Keller |
+| Musical Coordinator | Michael Keller |
 | Press Representative | Barlow Hartman Public Relations |
+| Production Photographer | Paul Kolnik |
 | Production Stage Manager | Bonnie L Becker, Kristen Harris |
 | Stage Manager | Kimberly Russell |
+| Synthesizer Programmer | Leland Music Co |
+| Technical Supervisor | Smitty/Theatersmith, Inc. |
 | Web Design/Online Marketing Strategy | Chris Powers, Damian Bazadona, Ian Bennett, Jimmy Lee, Situation Marketing |
 | Website Design/Online Marketing Strategy | Situation Interactive |
 | advertising | Inc. Serino Coyne |
 | assistant stage manager | Kelly Stillwell |
 | assistant stage manager (vacation substitute) | Charlene Speyerer |
 | associate company manager | Nathan Gehan |
+| automated lighting programmer | Timothy F Rogers |
 | casting | Bernard Telsey |
 | company manager | Kimberly Kelley |
+| dance captain | Rusty Mowery |
+| dialect coach | Stephen Gabis |
 | general manager | Maggie Brohn |
 | marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| musical coordinator | Michael Keller |
 | press representative | Barlow Hartman Public Relations |
+| production photographer | Paul Kolnik |
 | production stage manager | Kristen Harris |
 | stage manager | Kimberly Russell |
+| synthesizer programmer | Leland Music Co |
+| technical supervisor | Smitty |
 | web design/online marketing strategy | Chris Powers |
 | website design/web marketing | Situation Marketing |
 
@@ -2533,31 +2595,17 @@ No guest appearances recorded.
 | Based on the novel "Legally Blonde" by | Amanda Brown |
 | Book | Heather Hach |
 | Copyist | Emily Grishman Music Preparation |
-| Dance Captain | Michelle Kittrell, Rusty Mowery, Tiffany Engen |
-| Dialect Coach | Stephen Gabis |
 | In Association with | Darcie Denkert, Dean Stolber, MGM On Stage |
 | Lyrics | Laurence O'Keefe, Nell Benjamin |
 | Music | Laurence O'Keefe, Nell Benjamin |
-| Music Contractor | Michael Keller |
-| Musical Coordinator | Michael Keller |
-| Production Photographer | Paul Kolnik |
 | Reed 1 | Chuck Wilson, Vincent DellaRocca |
 | Reed 2 | Dan Willis |
 | Reed 3 | Chad Smith |
-| Synthesizer Programmer | Leland Music Co |
-| Technical Supervisor | Smitty/Theatersmith, Inc. |
 | animal trainer | William Berloni |
 | associate conducter | Matt Gallagher |
-| automated lighting programmer | Timothy F Rogers |
 | copyist | Katharine Edmonds Emily Grishman Music Preparation/emily G |
-| dance captain | Rusty Mowery |
-| dialect coach | Stephen Gabis |
 | music and lyrics | Nell Benjamin |
-| musical coordinator | Michael Keller |
-| production photographer | Paul Kolnik |
 | reed 3 | Chad Smith |
-| synthesizer programmer | Leland Music Co |
-| technical supervisor | Smitty |
 
 ## Box Office
 

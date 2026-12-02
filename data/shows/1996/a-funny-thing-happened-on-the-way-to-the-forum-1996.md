@@ -667,6 +667,9 @@ people:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "assistant to mr. walton"
+      name: "Ann Keehbaugh"
+      person_id: "5315"
     - role: "production stage manager"
       name: "Arthur Gaffin"
       person_id: "7008"
@@ -691,6 +694,9 @@ people:
     - role: "marketing consultant"
       name: "Margery Singer"
       person_id: "72795"
+    - role: "dance captain"
+      name: "Michael Arnold"
+      person_id: "78423"
     - role: "stage manager"
       name: "Michael Pule"
       person_id: "79082"
@@ -703,6 +709,15 @@ people:
     - role: "press associate"
       name: "Stephen Pitalo"
       person_id: "101370"
+    - role: "Musical Coordinator"
+      name: "Seymour Red Press"
+      person_id: "99389"
+    - role: "Music Preparation"
+      name: "Chelsea Music Services, Inc."
+      person_id: "pbp-chelseamusicservicesinc"
+    - role: "Assistant to Mr. Walton"
+      name: "Ann Keehbauch"
+      person_id: "pbp-annkeehbauch"
     - role: "Production Manager"
       name: "Peter Fulbright"
       person_id: "89162"
@@ -718,6 +733,9 @@ people:
     - role: "Casting"
       name: "Johnson Liff Associates"
       person_id: "58990"
+    - role: "Dance Captain"
+      name: "Michael Arnold"
+      person_id: "78423"
     - role: "General Manager"
       name: "David, Strong, Warner, Inc."
       person_id: "pbp-davidstrongwarnerinc"
@@ -1834,11 +1852,15 @@ No guest appearances recorded.
 | Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Company Manager | Kimberly Kelley |
 | Assistant Stage Manager | John F Sullivan |
+| Assistant to Mr. Walton | Ann Keehbauch |
 | Associate General Manager | Joshua Rosenblum |
 | Casting | Johnson Liff Associates |
 | Company Manager | Marcia Goldberg |
+| Dance Captain | Michael Arnold |
 | General Manager | David, Strong, Warner, Inc., Dodger Productions |
 | Marketing Consultant | Margery Singer |
+| Music Preparation | Chelsea Music Services, Inc. |
+| Musical Coordinator | Seymour Red Press |
 | Press Associate | Amy Jacobs, Stefanie Kastel, Stephen Pitalo |
 | Press Representative | Amy Jacobs, Aperture Public Relations, Boneau  Bryan Brown, Chris Boneau, Jackie Green, Jim Sapp, Stefanie Kastel, Stephen Pitalo |
 | Production Manager | Peter Fulbright |
@@ -1847,9 +1869,11 @@ No guest appearances recorded.
 | advertising | Inc. Serino Coyne |
 | assistant company manager | Kimberly Kelley |
 | assistant stage manager | John F Sullivan |
+| assistant to mr. walton | Ann Keehbaugh |
 | associate general manager | Joshua Rosenblum |
 | casting | Johnson Liff Associates |
 | company manager | Marcia Goldberg |
+| dance captain | Michael Arnold |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | marketing consultant | Margery Singer |
 | press associate | Stephen Pitalo |
@@ -1887,18 +1911,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant to Mr. Walton | Ann Keehbauch |
 | Book | Burt Shevelove, Larry Gelbart |
 | Dance Arrangements | David Chase |
-| Dance Captain | Michael Arnold |
 | Lyrics | Stephen Sondheim |
 | Music | Stephen Sondheim |
-| Music Preparation | Chelsea Music Services, Inc. |
-| Musical Coordinator | Seymour Red Press |
 | Rehearsal Pianist | David Chase, Lawrence Yurman |
 | Synthesizer Programming | Bruce Samuels |
-| assistant to mr. walton | Ann Keehbaugh |
-| dance captain | Michael Arnold |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

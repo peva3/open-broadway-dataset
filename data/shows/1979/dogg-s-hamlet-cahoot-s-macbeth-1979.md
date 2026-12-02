@@ -250,12 +250,18 @@ people:
     - role: "company manager"
       name: "Johanna Pool"
       person_id: "56697"
+    - role: "costume supervisor"
+      name: "Mhairi McKechnie"
+      person_id: "78370"
     - role: "press representative"
       name: "Patricia McLean Krawitz"
       person_id: "87053"
     - role: "general manager"
       name: "Ralph Roseman"
       person_id: "91170"
+    - role: "Costume Supervisor"
+      name: "Mhairi McKechnie"
+      person_id: "78370"
     - role: "Production Stage Manager"
       name: "George Allison Elmer"
       person_id: "38288"
@@ -454,12 +460,14 @@ No music credits recorded.
 | --- | --- |
 | Advertising | Hy Jacobs, Lawrence Weiner And Associates |
 | Company Manager | Johanna Pool |
+| Costume Supervisor | Mhairi McKechnie |
 | General Manager | Ralph Roseman, Theatre Now, Inc. |
 | Press Representative | Patricia Krawitz, Patricia McLean Krawitz |
 | Production Stage Manager | George Allison Elmer |
 | Stage Manager | David Millard, Jennifer Smith, Richard Delahanty |
 | advertising | Hy Jacobs |
 | company manager | Johanna Pool |
+| costume supervisor | Mhairi McKechnie |
 | general manager | Ralph Roseman |
 | press representative | Patricia McLean Krawitz |
 | production stage manager | George Allison Elmer |
@@ -473,10 +481,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Costume Supervisor | Mhairi McKechnie |
 | Production Design | Norman Coates |
 | Public Relations | Seymour Krawitz &amp; Co. |
-| costume supervisor | Mhairi McKechnie |
 | public relations | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner / operator | Paul B Berkowsky |
 

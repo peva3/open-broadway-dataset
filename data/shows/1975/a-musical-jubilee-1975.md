@@ -414,6 +414,10 @@ people:
       name: "Elman Anderson"
       person_id: "30138"
     - department: "writing"
+      role: "conceiver"
+      name: "Marilyn Clark"
+      person_id: "73820"
+    - department: "writing"
       role: "bookwriter"
       name: "Max Wilk"
       person_id: "77439"
@@ -526,12 +530,18 @@ people:
     - role: "stage manager"
       name: "Marnel Sumner"
       person_id: "74908"
+    - role: "assistant to donald brooks"
+      name: "Patricia Adshead"
+      person_id: "86912"
     - role: "general manager"
       name: "Victor Samrock"
       person_id: "107230"
     - role: "production stage manager"
       name: "William Dodds"
       person_id: "110504"
+    - role: "Dance Captain"
+      name: "Steven Boockvor"
+      person_id: "101628"
     - role: "Production Stage Manager"
       name: "William Dodds"
       person_id: "110504"
@@ -771,6 +781,7 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Lawrence Weiner And Associates |
 | Assistant Stage Manager | James Frasher |
+| Dance Captain | Steven Boockvor |
 | General Manager | Victor Samrock |
 | Press | Joe Wolhandler |
 | Press Representative | Joe Wolhandler Associates |
@@ -778,6 +789,7 @@ No guest appearances recorded.
 | Stage Manager | Marnel Sumner |
 | advertising | Lawrence Weiner And Associates |
 | assistant stage manager | James Frasher |
+| assistant to donald brooks | Patricia Adshead |
 | general manager | Victor Samrock |
 | press representative | Joe Wolhandler Associates |
 | production stage manager | William Dodds |
@@ -792,11 +804,8 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Dance Arrangements and musical continuity | Trude Rittman |
-| Dance Captain | Steven Boockvor |
 | Devised by | Charles Burr, Marilyn Clark |
 | Hats | Frank Olive |
-| assistant to donald brooks | Patricia Adshead |
-| conceiver | Marilyn Clark |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

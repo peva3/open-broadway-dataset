@@ -393,9 +393,18 @@ people:
     - role: "assistant to the general manager"
       name: "Bill Klemm"
       person_id: "11179"
+    - role: "dance captain"
+      name: "Christina Marie Norrup"
+      person_id: "17868"
+    - role: "music copyist"
+      name: "Emily Grishman Music Preparation"
+      person_id: "30709"
     - role: "company manager"
       name: "Gillian Roth"
       person_id: "40563"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "casting"
       name: "Johnson Liff Associates"
       person_id: "58990"
@@ -408,6 +417,12 @@ people:
     - role: "general press representative"
       name: "The Publicity Office"
       person_id: "103886"
+    - role: "Musical Coordinator"
+      name: "Seymour Red Press"
+      person_id: "99389"
+    - role: "Synthesizer Programmer"
+      name: "Bruce Samuels"
+      person_id: "13243"
     - role: "Production Stage Manager"
       name: "Peter von+Mayrhauser"
       person_id: "89497"
@@ -432,6 +447,9 @@ people:
     - role: "Casting"
       name: "Johnson Liff Associates"
       person_id: "58990"
+    - role: "Dance Captain"
+      name: "Christina Marie Norrup"
+      person_id: "17868"
     - role: "General Manager"
       name: "Alan Wasser"
       person_id: "1953"
@@ -459,6 +477,12 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Production Photographer"
+      name: "Michael Le Poer Trench"
+      person_id: "pbp-michaellepoertrench"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "Kathie Lee Gifford's wardrobe by"
       name: "Donald Deal"
       person_id: "ibdbp-donalddeal"
@@ -854,19 +878,26 @@ No guest appearances recorded.
 | Associate Technical Production Manager | Jack Anderson |
 | Casting | Johnson Liff Associates |
 | Company Manager | Gillian Roth |
+| Dance Captain | Christina Marie Norrup |
 | General Manager | Alan Wasser |
 | General Press Representative | The Publicity Office |
 | Kathie Lee Gifford's wardrobe by | Donald Deal |
+| Musical Coordinator | Seymour Red Press |
 | Press Representative | Bob Fennell, Brett Oberman, Marc Thibodeau, Michael S Borowski |
+| Production Photographer | Joan Marcus, Michael Le Poer Trench |
 | Production Stage Manager | Peter von+Mayrhauser |
 | Stage Manager | Robert Witherow, Susie Walsh |
+| Synthesizer Programmer | Bruce Samuels |
 | Technical Production Manager | Jake Bell, John H. Paull, III |
 | assistant to the general manager | Bill Klemm |
 | associate general manager | Allan Williams |
 | casting | Johnson Liff Associates |
 | company manager | Gillian Roth |
+| dance captain | Christina Marie Norrup |
 | general manager | Alan Wasser |
 | general press representative | The Publicity Office |
+| music copyist | Emily Grishman Music Preparation |
+| production photographer | Joan Marcus |
 | production stage manager | Peter Von Mayrhauser |
 | stage manager | Robert Witherow |
 
@@ -893,23 +924,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Dance Captain | Christina Marie Norrup |
 | General Management Associate | Robert Nolan, Thom Mitchell |
 | Los Angeles Premiere October 25,1998 at | Center Theatre Group |
 | Lyrics | Stephen Sondheim |
 | Music | Stephen Sondheim |
 | Music Copying | Emily Grishman Music Preparation |
-| Musical Coordinator | Seymour Red Press |
 | Original 1992 Production Devised by | Julia McKenzie, Stephen Sondheim |
 | Original 1992 production produced at the Old Fire Station, Oxford, England | Cameron Mackintosh |
 | Produced In Association with | Center Theatre Group |
 | Produced Original 1993 New York City Production | Cameron Mackintosh |
-| Production Photographer | Joan Marcus, Michael Le Poer Trench |
 | Synthesizer | Nicholas Archer |
-| Synthesizer Programmer | Bruce Samuels |
-| dance captain | Christina Marie Norrup |
-| music copyist | Emily Grishman Music Preparation |
-| production photographer | Joan Marcus |
 | synthesizer | Nicholas Archer |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

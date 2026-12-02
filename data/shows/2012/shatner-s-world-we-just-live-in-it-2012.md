@@ -140,6 +140,9 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "General Manager"
       name: "Bespoke Theatricals"
       person_id: "10137"
@@ -307,6 +310,7 @@ No music credits recorded.
 | General Manager | Bespoke Theatricals |
 | General Press Representative | Aperture Public Relations |
 | Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Jackie Green, Michael Strassheim |
+| Production Photographer | Joan Marcus |
 | Production Stage Manager | Paul J Smith |
 
 ## Orchestra
@@ -319,7 +323,6 @@ No orchestra credits recorded.
 | --- | --- |
 | General Management | Bespoke Theatricals |
 | Production Management | Aurora Productions |
-| Production Photographer | Joan Marcus |
 | creator | William Shatner |
 
 ## Box Office

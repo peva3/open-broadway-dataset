@@ -227,6 +227,9 @@ people:
     - role: "press representative"
       name: "Jeffrey Richards Associates"
       person_id: "54339"
+    - role: "dialect coach"
+      name: "KC Ligon"
+      person_id: "61670"
     - role: "stage manager"
       name: "\"i\" Robert Bennett"
       person_id: "93760"
@@ -236,6 +239,9 @@ people:
     - role: "advertising"
       name: "Russek Advertising"
       person_id: "96911"
+    - role: "Production Supervisor"
+      name: "Frank Marino"
+      person_id: "35723"
     - role: "Production Stage Manager"
       name: "Frank Marino"
       person_id: "35723"
@@ -245,6 +251,9 @@ people:
     - role: "Casting"
       name: "Rosalie Joseph"
       person_id: "95948"
+    - role: "Dialect Coach"
+      name: "KC Ligon"
+      person_id: "61670"
     - role: "Circle in the Square Company Manager"
       name: "Gordon G Forbes"
       person_id: "41279"
@@ -468,13 +477,16 @@ No music credits recorded.
 | Advertising | Russek Advertising |
 | Casting | Rosalie Joseph |
 | Circle in the Square Company Manager | Don Roe, Gordon G Forbes |
+| Dialect Coach | KC Ligon |
 | General Press Representative | Jeffrey Richards Associates |
 | Press Representative | Irene Gandy, Jeffrey Richards Associates, Scott Karpf |
 | Production Stage Manager | Frank Marino |
+| Production Supervisor | Frank Marino |
 | Stage Manager | Robert Bennett |
 | advertising | Russek Advertising |
 | casting | Rosalie Joseph |
 | circle in the square company manager | Don Roe |
+| dialect coach | KC Ligon |
 | press representative | Jeffrey Richards Associates |
 | production stage manager | Frank Marino |
 | stage manager | "i" Robert Bennett |
@@ -487,11 +499,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Dialect Coach | KC Ligon |
 | Fight Direction | BH Barry |
 | Photographer | Carol Rosegg |
-| Production Supervisor | Frank Marino |
-| dialect coach | KC Ligon |
 
 ## Box Office
 

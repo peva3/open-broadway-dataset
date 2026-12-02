@@ -362,6 +362,12 @@ people:
     - role: "Associate Props Supervisor"
       name: "John Estep"
       person_id: "pbp-johnestep"
+    - role: "Fight Captain"
+      name: "Brian Avers"
+      person_id: "12797"
+    - role: "Voice Coach"
+      name: "Kate Wilson"
+      person_id: "62142"
     - role: "General Manager"
       name: "RCI Theatricals"
       person_id: "90812"
@@ -389,6 +395,9 @@ people:
     - role: "Advertising"
       name: "AKA"
       person_id: "pbp-aka"
+    - role: "Production Photographer"
+      name: "Peter Cunningham"
+      person_id: "89088"
     - role: "Press Representative"
       name: "Alex Seeley"
       person_id: "pbp-alexseeley"
@@ -682,12 +691,15 @@ No music credits recorded.
 | Associate Props Supervisor | John Estep |
 | Casting | Telsey + Company, William Cantler, William Cantler CSA |
 | Company Manager | Bruce Klinger |
+| Fight Captain | Brian Avers |
 | General Manager | RCI Theatricals |
 | General Press Representative | Polk &amp; Co. |
 | Press Representative | Alex Seeley, Alexander Kaufman, Jessica Johnson, Lauren Murphy, Matt Polk, Polk  Co |
+| Production Photographer | Peter Cunningham |
 | Production Stage Manager | Jane Grey, Jane Grey-Jones |
 | Props Supervisor | Kathy FabianPropstar |
 | Stage Manager | Kamra A. Jacobs |
+| Voice Coach | Kate Wilson |
 | general manager | RCI Theatricals |
 
 ## Orchestra
@@ -701,11 +713,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Fight Captain | Brian Avers |
 | JRA/Community Outreach | Irene Gandy |
-| Production Photographer | Peter Cunningham |
 | Technical Supervision | Hudson Theatrical Associates |
-| Voice Coach | Kate Wilson |
 
 ## Box Office
 

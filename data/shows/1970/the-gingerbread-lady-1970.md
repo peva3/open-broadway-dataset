@@ -221,6 +221,9 @@ people:
     - role: "press representative"
       name: "Cheryl Sue Dolby"
       person_id: "17516"
+    - role: "assistant to mr. thompson"
+      name: "Connie Wexler"
+      person_id: "19480"
     - role: "stage manager"
       name: "George Rondo"
       person_id: "39327"
@@ -230,9 +233,15 @@ people:
     - role: "company manager"
       name: "James Turner"
       person_id: "52235"
+    - role: "assistant to mr. aronstein"
+      name: "Lawrence Metzler"
+      person_id: "65355"
     - role: "casting"
       name: "Linda Otto"
       person_id: "67805"
+    - role: "assistant to mr. hays"
+      name: "Marsha L Eck"
+      person_id: "74950"
     - role: "production stage manager"
       name: "Tom Porter"
       person_id: "105566"
@@ -484,6 +493,9 @@ No music credits recorded.
 | Production Stage Manager | Tom Porter |
 | Stage Manager | George Rondo |
 | advertising | Ingram Ash |
+| assistant to mr. aronstein | Lawrence Metzler |
+| assistant to mr. hays | Marsha L Eck |
+| assistant to mr. thompson | Connie Wexler |
 | casting | Linda Otto |
 | company manager | James Turner |
 | general manager | C Edwin Knill |
@@ -500,9 +512,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced by | Footlight Productions, Inc., Nancy Enterprises, Inc. |
-| assistant to mr. aronstein | Lawrence Metzler |
-| assistant to mr. hays | Marsha L Eck |
-| assistant to mr. thompson | Connie Wexler |
 
 ## Box Office
 

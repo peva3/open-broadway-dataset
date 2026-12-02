@@ -362,6 +362,10 @@ people:
   standbys: []
   creative:
     - department: "writing"
+      role: "lct dramaturg"
+      name: "Anne Cattaneo"
+      person_id: "5791"
+    - department: "writing"
       role: "playwright"
       name: "John Guare"
       person_id: "57601"
@@ -369,6 +373,10 @@ people:
       role: "Writer"
       name: "John Guare"
       person_id: "57601"
+    - department: "writing"
+      role: "LCT Dramaturg"
+      name: "Anne Cattaneo"
+      person_id: "5791"
     - department: "direction"
       role: "lct director of development"
       name: "Hattie K Jutagir"
@@ -1316,10 +1324,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| LCT Dramaturg | Anne Cattaneo |
-| lct dramaturg | Anne Cattaneo |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -101,6 +101,10 @@ people:
       role: "music arranger"
       name: "Alexander Haas"
       person_id: "2634"
+    - department: "music"
+      role: "Music Arrangements"
+      name: "Alexander Haas"
+      person_id: "2634"
     - department: "writing"
       role: "playwright"
       name: "Ferenc Molnár"
@@ -376,6 +380,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Music Arrangements | Alexander Haas |
 | music arranger | Alexander Haas |
 
 ## Direction and Choreography
@@ -432,7 +437,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Music Arrangements | Alexander Haas |
 | Produced In Association with | James Russo, Michael Ellis |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

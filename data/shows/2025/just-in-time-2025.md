@@ -260,6 +260,10 @@ people:
       role: "Orchestrations"
       name: "Michael Thurber"
       person_id: "pbp-michaelthurber"
+    - department: "writing"
+      role: "Additional Material"
+      name: "Rachel Shukert"
+      person_id: "pbp-rachelshukert"
     - department: "direction"
       role: "Choreography"
       name: "Shannon Lewis"
@@ -513,12 +517,24 @@ people:
       name: "Riza Takahashi"
       person_id: "93572"
   crew:
+    - role: "Music Copyist"
+      name: "Russell Bartmus"
+      person_id: "pbp-russellbartmus"
+    - role: "Music Copyist"
+      name: "Nathan Serot"
+      person_id: "pbp-nathanserot"
+    - role: "Music Copyist"
+      name: "J&amp;J Music Preparation"
+      person_id: "pbp-jampjmusicpreparation"
     - role: "Casting"
       name: "Jim Carnahan"
       person_id: "55454"
     - role: "Casting"
       name: "Jason Thinger"
       person_id: "pbp-jasonthinger"
+    - role: "Dance Captain"
+      name: "Khori Michelle Petinaud"
+      person_id: "63749"
     - role: "Production Manager"
       name: "Juniper Street Productions"
       person_id: "61541"
@@ -573,6 +589,18 @@ people:
     - role: "Advertising and Digital Marketing"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Production Photographer"
+      name: "Matthew Murphy"
+      person_id: "pbp-matthewmurphy"
+    - role: "Production Photographer"
+      name: "Evan Zimmerman"
+      person_id: "pbp-evanzimmerman"
+    - role: "Dance Captain"
+      name: "Jaime Foord"
+      person_id: "pbp-jaimefoord"
+    - role: "Assistant Dance Captain"
+      name: "Julia Grondin"
+      person_id: "pbp-juliagrondin"
     - role: "Production Stage Manager"
       name: "David Lurie-Perret"
       person_id: "pbp-davidlurieperret"
@@ -1719,15 +1747,19 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising and Digital Marketing | SpotCo |
 | Assistant Company Manager | Aidan Butler McDermott |
+| Assistant Dance Captain | Julia Grondin |
 | Assistant Stage Manager | Alexander Allen, Janet Takami, Jonah Yoder |
 | Associate Company Manager | Aidan Butler McDermott, Katherine Bolyn |
 | Associate General Manager | Andrew Fick |
 | Casting | Jason Thinger, Jim Carnahan |
 | Company Manager | Jenny Peek |
+| Dance Captain | Jaime Foord, Khori Michelle Petinaud |
 | General Manager | Chris Aniello, Live Wire Theatrical |
 | General Press Representative | Polk &amp; Co. |
+| Music Copyist | J&amp;J Music Preparation, Nathan Serot, Russell Bartmus |
 | Press Representative | Hannah Wallace, Matt Polk, Nina Chae-Gordon, Wayne Wolfe |
 | Production Manager | Juniper Street Productions |
+| Production Photographer | Evan Zimmerman, Matthew Murphy |
 | Production Stage Manager | David Lurie-Perret, Scott Rowen |
 | Props Supervisor | JR Goodman, Ray Wetmore |
 | Stage Manager | David Lurie-Perret, Kelly A Martindale |
@@ -1747,23 +1779,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Additional Material | Rachel Shukert |
 | Arrangements | Andrew Resnick |
-| Assistant Dance Captain | Julia Grondin |
 | Book | Isaac Oliver, Warren Leight |
 | Chief Executive Officer & Theatre Operator, Circle in the Square Theatre and Theatre School | Susan Frankel |
-| Dance Captain | Jaime Foord, Khori Michelle Petinaud |
 | Developed and Directed by | Alex Timbers |
 | Drum Arrangements | Jared Schonig |
 | Electronic Music Design | Billy Jay Stein, Hiro Iida, Strange Cranium |
 | Literary Manager | Sam Myers |
 | MainBrain/Ableton Programming | Christopher D. Petti |
 | Music Coordinator | David Lai |
-| Music Copyist | J&amp;J Music Preparation, Nathan Serot, Russell Bartmus |
 | Music Supervision | Andrew Resnick |
 | Original Concept | Jonathan Groff, Ted Chapin |
 | President of Circle in the Square Theatre and Theatre School | Paul Libin |
-| Production Photographer | Evan Zimmerman, Matthew Murphy |
 | Reed 1 | Markus Howell |
 | Reed 2 | Andrew Gould |
 | Reed 3 | Veronica Leahy |

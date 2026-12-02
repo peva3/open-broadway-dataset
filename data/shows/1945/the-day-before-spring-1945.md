@@ -525,6 +525,9 @@ people:
     - role: "casting"
       name: "Richard La Marr"
       person_id: "92897"
+    - role: "assistant to miles white"
+      name: "Sylvia Saal"
+      person_id: "102714"
     - role: "general stage manager"
       name: "Ward Bishop"
       person_id: "109429"
@@ -787,6 +790,7 @@ No guest appearances recorded.
 | Press Representative | David Tebet, Willard Keefe, William Keefe |
 | Stage Manager | John E Sola, John Sola |
 | assistant stage manager | Clarence Geiger |
+| assistant to miles white | Sylvia Saal |
 | casting | Richard La Marr |
 | general manager | C Edwin Knill |
 | general stage manager | Ward Bishop |
@@ -805,7 +809,6 @@ No orchestra credits recorded.
 | Lyrics | Alan Jay Lerner |
 | Music | Frederick Loewe |
 | Orchestra Manager | Morris Stonzek |
-| assistant to miles white | Sylvia Saal |
 | orchestra manager | Morris Stonzek |
 
 ## Box Office

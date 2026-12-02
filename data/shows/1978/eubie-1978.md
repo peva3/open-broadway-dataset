@@ -323,6 +323,10 @@ people:
       name: "Danny Holgate"
       person_id: "21177"
     - department: "music"
+      role: "Music Arrangements"
+      name: "Danny Holgate"
+      person_id: "21177"
+    - department: "music"
       role: "Choral Arrangements"
       name: "Chapman Roberts"
       person_id: "15817"
@@ -358,6 +362,10 @@ people:
       role: "Conductor"
       name: "Vicki Carter"
       person_id: "107093"
+    - department: "writing"
+      role: "conceiver"
+      name: "Julianne Boyd"
+      person_id: "61126"
     - department: "direction"
       role: "choreographer"
       name: "Billy Wilson"
@@ -467,12 +475,18 @@ people:
     - role: "press representative"
       name: "Max Eisen"
       person_id: "77319"
+    - role: "production supervisor"
+      name: "Ron Abbott"
+      person_id: "95595"
     - role: "company manager"
       name: "Sheila R Phillips"
       person_id: "99651"
     - role: "Press Representative"
       name: "Francine L Trevens"
       person_id: "34945"
+    - role: "Production Supervisor"
+      name: "Ron Abbott"
+      person_id: "95595"
     - role: "Production Stage Manager"
       name: "Donald Christy"
       person_id: "24202"
@@ -883,6 +897,7 @@ No guest appearances recorded.
 | Composer | Eubie Blake |
 | Conductor | Vicki Carter |
 | Lyricist | Andy Razaf, FE Miller, Jim Europe, Johnny Brandon, Noble Sissle |
+| Music Arrangements | Danny Holgate |
 | Music Orchestrations | Neal Tate |
 | Music orchestrated by | Neal Tate |
 | Musical Director | Vicki Carter |
@@ -945,10 +960,12 @@ No guest appearances recorded.
 | Press Assistant | Frances Trevens |
 | Press Representative | Francine L Trevens, Max Eisen |
 | Production Stage Manager | Clifton Turner Davis, Donald Christy |
+| Production Supervisor | Ron Abbott |
 | Stage Manager | Harrison Avery, Kimako |
 | company manager | Sheila R Phillips |
 | press representative | Max Eisen |
 | production stage manager | Donald Christy |
+| production supervisor | Ron Abbott |
 | stage manager | Harrison Avery |
 
 ## Orchestra
@@ -980,12 +997,8 @@ No guest appearances recorded.
 | Conducted | Vicki Carter |
 | Lyrics | Andy Razaf, FE Miller, Noble Sissle |
 | Music | Eubie Blake |
-| Music Arrangements | Danny Holgate |
 | Produced In Association With | Frank C Pierson |
 | Produced in Association With | Jay J. Cohen |
-| Production Supervisor | Ron Abbott |
-| conceiver | Julianne Boyd |
-| production supervisor | Ron Abbott |
 
 ## Box Office
 

@@ -567,6 +567,12 @@ people:
     - role: "production stage manager"
       name: "Beverley Randolph"
       person_id: "10917"
+    - role: "dance captain"
+      name: "Dwight Baxter"
+      person_id: "25968"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
     - role: "press representative"
       name: "Mary Bryant"
       person_id: "75633"
@@ -591,6 +597,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "William Kirk"
       person_id: "111003"
+    - role: "Dance Captain"
+      name: "Dwight Baxter"
+      person_id: "25968"
     - role: "General Manager"
       name: "Theatre Now, Inc."
       person_id: "pbp-theatrenowinc"
@@ -1079,6 +1088,7 @@ No guest appearances recorded.
 | Advertising | Ash / LeDonne / Fisher |
 | Assistant Stage Manager | William Kirk |
 | Company Manager | Sally Campbell, Sally Campbell Morse |
+| Dance Captain | Dwight Baxter |
 | General Manager | Ralph Roseman, Theatre Now, Inc. |
 | Press Representative | Mary Bryant |
 | Production Stage Manager | Beverley Randolph |
@@ -1086,8 +1096,10 @@ No guest appearances recorded.
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | William Kirk |
 | company manager | Sally Campbell |
+| dance captain | Dwight Baxter |
 | general manager | Ralph Roseman |
 | press representative | Mary Bryant |
+| production photographer | Martha Swope |
 | production stage manager | Beverley Randolph |
 | stage manager | Richard Evans |
 
@@ -1101,15 +1113,12 @@ No orchestra credits recorded.
 | --- | --- |
 | Book | Fay Kanin |
 | Dance Arrangements | Tom Fay |
-| Dance Captain | Dwight Baxter |
 | From an idea | Alan Handley, Bob Wynn |
 | Lyrics | Ellen Fitzhugh |
 | Music | Larry Grossman |
 | Photographer | Martha Swope |
 | Produced in Association with | Jonathan Farkas, Susan Madden Samson |
 | dance arrangements (additional) | Gordon Lowry Harrell |
-| dance captain | Dwight Baxter |
-| production photographer | Martha Swope |
 | theatre owner / operator | The Messrs Nederlander |
 
 ## Box Office

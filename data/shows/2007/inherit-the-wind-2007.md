@@ -641,10 +641,16 @@ people:
     - role: "production stage manager"
       name: "Michael Brunner"
       person_id: "78496"
+    - role: "technical supervisor"
+      name: "Peter Fulbright"
+      person_id: "89162"
     - role: "advertising"
       name: "Inc. Serino Coyne"
       person_id: "99323"
     - role: "Production Manager"
+      name: "Tech Production Services, Inc."
+      person_id: "pbp-techproductionservicesinc"
+    - role: "Technical Supervisor"
       name: "Tech Production Services, Inc."
       person_id: "pbp-techproductionservicesinc"
     - role: "Production Stage Manager"
@@ -653,6 +659,9 @@ people:
     - role: "Stage Manager"
       name: "Barclay Stiff"
       person_id: "8440"
+    - role: "Technical Supervisor"
+      name: "Peter Fulbright"
+      person_id: "89162"
     - role: "Casting"
       name: "Jay Binder"
       person_id: "53242"
@@ -1158,6 +1167,7 @@ No guest appearances recorded.
 | Production Manager | Colleen Houlehen, Jackie Prats, Tech Production Services, Inc. |
 | Production Stage Manager | Michael Brunner |
 | Stage Manager | Barclay Stiff |
+| Technical Supervisor | Peter Fulbright, Tech Production Services, Inc. |
 | advertising | Inc. Serino Coyne |
 | casting | Jack Bowdan |
 | company manager | Gregg Arst |
@@ -1166,6 +1176,7 @@ No guest appearances recorded.
 | production manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Michael Brunner |
 | stage manager | Barclay Stiff |
+| technical supervisor | Peter Fulbright |
 
 ## Orchestra
 
@@ -1179,10 +1190,8 @@ No orchestra credits recorded.
 | Original Music | David Van+Tieghem |
 | Scenic Assistant | Kanae Heike, Tobin Ost |
 | Set Design | Santo Loquasto |
-| Technical Supervisor | Peter Fulbright, Tech Production Services, Inc. |
 | costume assistant | Sarah Sophia Turner |
 | scenic assistant | Tobin Ost |
-| technical supervisor | Peter Fulbright |
 
 ## Box Office
 

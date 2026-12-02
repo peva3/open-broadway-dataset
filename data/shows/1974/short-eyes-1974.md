@@ -291,12 +291,21 @@ people:
       name: "The New York Shakespeare Festival (Joseph Papp, Producer)"
       person_id: "ibdbp-thenewyorkshakespearefestivaljosephpappproducer"
   crew:
+    - role: "assistant to mr. mosse"
+      name: "Arden Fingerhut"
+      person_id: "6499"
+    - role: "assistant to mr. mitchell"
+      name: "Bil Mikulewizc"
+      person_id: "11021"
     - role: "advertising"
       name: "Don Josephson"
       person_id: "24001"
     - role: "press representative"
       name: "Faith Geer"
       person_id: "33381"
+    - role: "assistant to mr. camillo"
+      name: "Ife Shippe"
+      person_id: "48093"
     - role: "assistant stage manager"
       name: "Jeff Hamlin"
       person_id: "54180"
@@ -610,6 +619,9 @@ No music credits recorded.
 | Production Stage Manager | Robert Kellogg |
 | advertising | Don Josephson |
 | assistant stage manager | Jeff Hamlin |
+| assistant to mr. camillo | Ife Shippe |
+| assistant to mr. mitchell | Bil Mikulewizc |
+| assistant to mr. mosse | Arden Fingerhut |
 | company manager | Patricia Carney |
 | general manager | Robert Kamlot |
 | general press representative | Merle Debuskey |
@@ -626,9 +638,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Music Consultant | Herbert Harris |
-| assistant to mr. camillo | Ife Shippe |
-| assistant to mr. mitchell | Bil Mikulewizc |
-| assistant to mr. mosse | Arden Fingerhut |
 
 ## Box Office
 

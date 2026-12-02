@@ -237,12 +237,27 @@ people:
       name: "Beguelin-Sleeman Productions"
       person_id: "pbp-beguelinsleemanproductions"
   crew:
+    - role: "Music Copyist"
+      name: "J&amp;J Music Preparation"
+      person_id: "pbp-jampjmusicpreparation"
+    - role: "Music Copyist"
+      name: "Josephine Bearden"
+      person_id: "pbp-josephinebearden"
+    - role: "Music Copyist"
+      name: "Jacob Fjeldheim"
+      person_id: "pbp-jacobfjeldheim"
+    - role: "Creative Consultant & Authors’ Representative"
+      name: "Dan Shaheen"
+      person_id: "20746"
     - role: "Casting"
       name: "The Telsey Office"
       person_id: "pbp-thetelseyoffice"
     - role: "Casting"
       name: "Patrick Goodwin"
       person_id: "87184"
+    - role: "Fight & Dance Captain"
+      name: "Ahmad Simmons"
+      person_id: "1408"
     - role: "Senior Production Manager"
       name: "Michael Catalan"
       person_id: "pbp-michaelcatalan"
@@ -511,7 +526,10 @@ No guest appearances recorded.
 | Casting | Patrick Goodwin, The Telsey Office |
 | Chief Marketing Officer, Second Stage Theater | Laura DiLorenzo |
 | Company Manager | Kate Wall |
+| Creative Consultant & Authors’ Representative | Dan Shaheen |
+| Fight & Dance Captain | Ahmad Simmons |
 | General Press Representative | Polk &amp; Co. |
+| Music Copyist | J&amp;J Music Preparation, Jacob Fjeldheim, Josephine Bearden |
 | Press Representative | Colleen Dunn, Matt Polk, Nicolette Carcaldi, Tom D'Ambrosio |
 | Production Manager | Cameron Camden |
 | Production Stage Manager | Charles M. Turner III |
@@ -537,13 +555,10 @@ No guest appearances recorded.
 | --- | --- |
 | Book and Lyrics | Tom Jones |
 | Chief Development Officer, Second Stage Theater | Lindsey Forden |
-| Creative Consultant & Authors’ Representative | Dan Shaheen |
-| Fight & Dance Captain | Ahmad Simmons |
 | Fights & Intimacy Direction | Unkledave's Fight House |
 | General Manger, Second Stage Theater | Chris McGinnis |
 | Music | Harvey Schmidt |
 | Music Coordinator | Kimberlee Wertz |
-| Music Copyist | J&amp;J Music Preparation, Jacob Fjeldheim, Josephine Bearden |
 | Music Direction | Rick Hip Flores |
 | Revised Book and Lyrics | Tom Jones |
 | Suggested by a play called “Les Romanesques” by | Edmund Rostand |

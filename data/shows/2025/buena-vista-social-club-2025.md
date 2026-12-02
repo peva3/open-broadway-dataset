@@ -562,6 +562,12 @@ people:
       name: "Nederlander Presentations Inc"
       person_id: "84078"
   crew:
+    - role: "Creative Consultant"
+      name: "David Yazbek"
+      person_id: "22440"
+    - role: "Creative Consultant"
+      name: "Nick Gold"
+      person_id: "pbp-nickgold"
     - role: "Casting"
       name: "The TRC Company"
       person_id: "pbp-thetrccompany"
@@ -571,6 +577,15 @@ people:
     - role: "Casting"
       name: "Tara Rubin"
       person_id: "103088"
+    - role: "Dance Captain"
+      name: "Carlos E Gonzalez"
+      person_id: "14504"
+    - role: "Assistant Dance Captain"
+      name: "Carlos Falú"
+      person_id: "pbp-carlosfalu"
+    - role: "Fight Captain"
+      name: "Carlos Falú"
+      person_id: "pbp-carlosfalu"
     - role: "Production Stage Manager"
       name: "Arabella Powell"
       person_id: "6431"
@@ -586,6 +601,9 @@ people:
     - role: "Props Supervisor"
       name: "JR Goodman"
       person_id: "pbp-jrgoodman"
+    - role: "Dialect & Accent Coach"
+      name: "Rosie Berrido"
+      person_id: "pbp-rosieberrido"
     - role: "Company Manager"
       name: "Carrie Jablansky"
       person_id: "pbp-carriejablansky"
@@ -613,6 +631,24 @@ people:
     - role: "Advertising & Marketing"
       name: "AKA"
       person_id: "pbp-aka"
+    - role: "Production Photographer"
+      name: "Matthew Murphy"
+      person_id: "pbp-matthewmurphy"
+    - role: "Production Photographer"
+      name: "Evan Zimmerman"
+      person_id: "pbp-evanzimmerman"
+    - role: "Dance Captain"
+      name: "Marielys Molina"
+      person_id: "73781"
+    - role: "Assistant Dance Captain"
+      name: "Marielys Molina"
+      person_id: "73781"
+    - role: "Dance Captain"
+      name: "Carlos Falú"
+      person_id: "pbp-carlosfalu"
+    - role: "Fight Captain"
+      name: "Jacob Guzman"
+      person_id: "50873"
     - role: "Company Manager"
       name: "Jayla Pollock"
       person_id: "pbp-jaylapollock"
@@ -1665,12 +1701,18 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising & Marketing | AKA |
 | Assistant Company Manager | Gabriel Terry, Jayla Pollock, Stella Ji |
+| Assistant Dance Captain | Carlos Falú, Marielys Molina |
 | Assistant Stage Manager | María De Barros |
 | Associate Company Manager | Jayla Pollock |
 | Casting | Tara Rubin, The TRC Company, Xavier Rubiano |
 | Company Manager | Carrie Jablansky, Jayla Pollock |
+| Creative Consultant | David Yazbek, Nick Gold |
+| Dance Captain | Carlos E Gonzalez, Carlos Falú, Marielys Molina |
+| Dialect & Accent Coach | Rosie Berrido |
+| Fight Captain | Carlos Falú, Jacob Guzman |
 | General Press Representative | Polk &amp; Co. |
 | Press Representative | Hannah Wallace, Jessica Johnson, Lilly Claar, Matt Polk, Tom D'Ambrosio |
+| Production Photographer | Evan Zimmerman, Matthew Murphy |
 | Production Stage Manager | Arabella Powell |
 | Props Supervisor | JR Goodman, Ray Wetmore |
 | Stage Manager | Jonathan Castanien |
@@ -1694,13 +1736,8 @@ No guest appearances recorded.
 | --- | --- |
 | Additional Arrangements | David Oquendo, Javier Diaz |
 | Arrangements | Marco Paguia |
-| Assistant Dance Captain | Carlos Falú, Marielys Molina |
 | Book | Marco Ramirez |
-| Creative Consultant | David Yazbek, Nick Gold |
-| Dance Captain | Carlos E Gonzalez, Carlos Falú, Marielys Molina |
 | Developer | Saheem Ali |
-| Dialect & Accent Coach | Rosie Berrido |
-| Fight Captain | Carlos Falú, Jacob Guzman |
 | General Management | Allan Williams, Foresight Theatrical, Jalaina Ross |
 | Music | Buena Vista Social Club |
 | Music Consultant | Juan de Marcos |
@@ -1708,7 +1745,6 @@ No guest appearances recorded.
 | Music Direction | Marco Paguia |
 | Music Supervision | Dean Sharenow |
 | Production Management | Juniper Street Productions |
-| Production Photographer | Evan Zimmerman, Matthew Murphy |
 | Tres | Renesito Avich |
 
 ## Box Office

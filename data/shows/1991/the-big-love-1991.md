@@ -195,6 +195,9 @@ people:
     - role: "production stage manager"
       name: "Dianne Trulock"
       person_id: "23429"
+    - role: "technical supervisor"
+      name: "Gene O'Donovan"
+      person_id: "38003"
     - role: "stage manager"
       name: "Jane Grey"
       person_id: "52593"
@@ -213,6 +216,9 @@ people:
     - role: "Stage Manager"
       name: "Jane Grey-Jones"
       person_id: "pbp-janegreyjones"
+    - role: "Technical Supervisor"
+      name: "Gene O'Donovan"
+      person_id: "38003"
     - role: "General Manager"
       name: "Stuart Thompson"
       person_id: "101874"
@@ -427,12 +433,14 @@ No guest appearances recorded.
 | General Press Representative | Fred Nathan &amp; Associates, The Fred Nathan Company, Inc. |
 | Production Stage Manager | Dianne Trulock |
 | Stage Manager | Jane Grey, Jane Grey-Jones |
+| Technical Supervisor | Gene O'Donovan |
 | advertising | Inc. Serino Coyne |
 | company manager | Tom Santopietro |
 | general manager | Stuart Thompson |
 | general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Dianne Trulock |
 | stage manager | Jane Grey |
+| technical supervisor | Gene O'Donovan |
 
 ## Orchestra
 
@@ -446,8 +454,6 @@ No orchestra credits recorded.
 | Based on the book by | Florence Aadland, Tedd Thomey |
 | Originally Presented | The Coconut Grove Playhouse |
 | Produced in Association with | Home Box Office, Inc. |
-| Technical Supervisor | Gene O'Donovan |
-| technical supervisor | Gene O'Donovan |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

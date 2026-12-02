@@ -407,10 +407,26 @@ people:
       role: "Musical Director"
       name: "Carl C Gray"
       person_id: "14235"
+    - department: "music"
+      role: "Composer"
+      name: "Joseph Meyer"
+      person_id: "99436"
+    - department: "music"
+      role: "Lyricist"
+      name: "William Moll"
+      person_id: "111191"
     - department: "writing"
       role: "bookwriter"
       name: "Dorothy Heyward"
       person_id: "25141"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Dorothy Heyward"
+      person_id: "25141"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Moss Hart"
+      person_id: "81986"
     - department: "direction"
       role: "choreographer"
       name: "Pal'mere Brandeaux"
@@ -427,6 +443,10 @@ people:
       role: "Choreographer"
       name: "Pal'mere Brandeaux"
       person_id: "86575"
+    - department: "direction"
+      role: "Director"
+      name: "William B Friedlander"
+      person_id: "110202"
     - department: "design"
       role: "costume designer"
       name: "Martha Norden"
@@ -451,6 +471,22 @@ people:
       role: "Costume Design"
       name: "Hilarie Mahieu &amp; Co."
       person_id: "pbp-hilariemahieuampco"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "William Hawley"
+      person_id: "110828"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Faye Graham"
+      person_id: "pbp-fayegraham"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Martha Norden"
+      person_id: "75140"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Hilarie Mahieu & Co."
+      person_id: "ibdbp-hilariemahieuco"
   producers:
     - role: "Producer"
       name: "William B Friedlander"
@@ -611,6 +647,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Joseph Meyer |
+| Lyricist | William Moll |
 | Musical Director | Carl C Gray |
 | composer | Joseph Meyer |
 | lyricist | William Moll |
@@ -621,6 +659,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | Pal'mere Brandeaux |
+| Director | William B Friedlander |
 | Staging | William B Friedlander |
 | choreographer | Pal'mere Brandeaux |
 | director (staging) | William B Friedlander |
@@ -630,7 +669,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Faye Graham, Hilarie Mahieu &amp; Co., Martha Norden |
+| Costume Designer | Faye Graham, Hilarie Mahieu & Co., Martha Norden |
 | Scenic Design | William Hawley |
+| Scenic Designer | William Hawley |
 | costume designer | Martha Norden |
 | scenic designer | William Hawley |
 
@@ -689,3 +730,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/jonica-11098): opening-night credits, orchestra and understudies.

@@ -859,6 +859,10 @@ people:
       name: "Eleanore Goldsmith"
       person_id: "29222"
     - department: "design"
+      role: "settings/lighting"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
       role: "Scenic Design"
       name: "Jo Mielziner"
       person_id: "55771"
@@ -896,6 +900,9 @@ people:
     - role: "general manager"
       name: "Charles Harris"
       person_id: "16448"
+    - role: "dance captain"
+      name: "Frank Neal"
+      person_id: "35804"
     - role: "assistant stage manager"
       name: "George Charles"
       person_id: "38511"
@@ -908,18 +915,27 @@ people:
     - role: "stage manager"
       name: "James Russo"
       person_id: "52109"
+    - role: "assistant to mr. mielziner"
+      name: "John Harvey"
+      person_id: "57667"
     - role: "assistant general manager"
       name: "Joseph Harris"
       person_id: "59656"
     - role: "company manager"
       name: "Michael Goldreyer"
       person_id: "78708"
+    - role: "music contractor"
+      name: "Philip Palmer"
+      person_id: "89810"
     - role: "general press representative"
       name: "Samuel J Friedman"
       person_id: "98353"
     - role: "press representative"
       name: "Theodore Goldsmith"
       person_id: "104138"
+    - role: "Assistant to Mr. Mielziner"
+      name: "John Harvey"
+      person_id: "57667"
     - role: "Production Stage Manager"
       name: "James S Gelb"
       person_id: "52116"
@@ -929,6 +945,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "George Charles"
       person_id: "38511"
+    - role: "Dance Captain"
+      name: "Frank Neal"
+      person_id: "35804"
     - role: "General Manager"
       name: "Charles Harris"
       person_id: "16448"
@@ -1570,6 +1589,7 @@ No guest appearances recorded.
 | Scenic Design | Jo Mielziner |
 | Scenic Designer | Jo Mielziner |
 | costume designer | Eleanore Goldsmith |
+| settings/lighting | Jo Mielziner |
 
 ## Producing and Management
 
@@ -1584,7 +1604,9 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant General Manager | Joseph Harris |
 | Assistant Stage Manager | George Charles |
+| Assistant to Mr. Mielziner | John Harvey |
 | Company Manager | Michael Goldreyer |
+| Dance Captain | Frank Neal |
 | General Manager | Charles Harris |
 | General Press Representative | Samuel J Friedman |
 | Press Assistant | Harvey B Sabinson, Harvey Sabinson |
@@ -1593,9 +1615,12 @@ No guest appearances recorded.
 | Stage Manager | James Russo |
 | assistant general manager | Joseph Harris |
 | assistant stage manager | George Charles |
+| assistant to mr. mielziner | John Harvey |
 | company manager | Michael Goldreyer |
+| dance captain | Frank Neal |
 | general manager | Charles Harris |
 | general press representative | Samuel J Friedman |
+| music contractor | Philip Palmer |
 | press assistant | Harvey B Sabinson |
 | press representative | Theodore Goldsmith |
 | production stage manager | James Gelb |
@@ -1609,17 +1634,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant to Mr. Mielziner | John Harvey |
 | Book | EY Harburg, Fred Saidy |
 | Dance Arrangements | Trude Rittman |
-| Dance Captain | Frank Neal |
 | Lyrics | EY Harburg |
 | Music | Burton Lane |
 | Musical Contractor | Philip Palmer |
-| assistant to mr. mielziner | John Harvey |
-| dance captain | Frank Neal |
-| music contractor | Philip Palmer |
-| settings/lighting | Jo Mielziner |
 | theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner | The Shubert Organization |
 

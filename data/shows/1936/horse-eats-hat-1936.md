@@ -583,6 +583,34 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ensemble"
+      performer: "Bil Baird"
+      person_id: "11019"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gustave"
+      performer: "France Bendsten"
+      person_id: "34515"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Frank Kelly"
+      person_id: "35624"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Helena Rapport"
+      person_id: "45751"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -595,6 +623,10 @@ people:
       role: "Musical Director"
       name: "Virgil Thomson"
       person_id: "107771"
+    - department: "music"
+      role: "Composer"
+      name: "Paul Bowles"
+      person_id: "87470"
     - department: "writing"
       role: "playwright"
       name: "Eugene Labiche"
@@ -633,6 +665,9 @@ people:
     - role: "Managing Producer"
       name: "John Houseman"
       person_id: "57753"
+    - role: "Assistant Producer"
+      name: "Ted Thomas"
+      person_id: "103293"
   crew:
     - role: "Stage Manager"
       name: "Thomas Carnahan"
@@ -749,15 +784,18 @@ No pre-Broadway engagement recorded.
 | Ensemble | Wallace Acton |
 | Ensemble | Walter Le Roy |
 | Ensemble | Warren Goddard |
+| Ensemble | Bil Baird |
 | Ensemble | Don Howard |
 | Ensemble | Elizabeth Malone |
 | Ensemble | Ellen Worth |
+| Ensemble | Frank Kelly |
 | Ensemble | Frank M Kelly |
 | Ensemble | George Armstrong |
 | Ensemble | George Leach |
 | Ensemble | George Smithfield |
 | Ensemble | Harry Singer |
 | Ensemble | Helena Rappaport |
+| Ensemble | Helena Rapport |
 | Ensemble | Jack Smith |
 | Ensemble | Jane Hale |
 | Ensemble | Jane Johnson |
@@ -803,6 +841,7 @@ No pre-Broadway engagement recorded.
 | First Footman | Steven Carter |
 | Freddy | Joseph Cotten |
 | Grimshot | Sidney Smith |
+| Gustave | France Bendsten |
 | Gustave | France Bendtsen |
 | Joseph | Harry McKee |
 | Mugglethorp | Orson Welles |
@@ -834,6 +873,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Paul Bowles |
 | Conductor | Jacques Gottlieb |
 | Musical Director | Virgil Thomson |
 
@@ -853,6 +893,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Producer | Ted Thomas |
 | Managing Producer | John Houseman |
 | Producer | Classic Theatre Branch of the Federal Theatre Project of the WPA |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -910,3 +951,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Horse Eats Hat](https://en.wikipedia.org/wiki/Horse_Eats_Hat) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/horse-eats-hat-11579): opening-night credits, orchestra and understudies.

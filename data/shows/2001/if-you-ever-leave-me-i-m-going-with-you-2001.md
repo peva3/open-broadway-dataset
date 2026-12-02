@@ -52,6 +52,10 @@ people:
       role: "music arranger"
       name: "Dick De Benedictis"
       person_id: "23455"
+    - department: "music"
+      role: "Music Arrangements"
+      name: "Dick De Benedictis"
+      person_id: "23455"
     - department: "writing"
       role: "playwright"
       name: "Renée Taylor"
@@ -168,6 +172,9 @@ people:
     - role: "production stage manager"
       name: "Fredric H Orner"
       person_id: "37120"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "stage manager"
       name: "Scott Fields"
       person_id: "98968"
@@ -370,6 +377,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Music Arrangements | Dick De Benedictis |
 | music arranger | Dick De Benedictis |
 
 ## Direction and Choreography
@@ -422,6 +430,7 @@ No guest appearances recorded.
 | marketing | The Walton Group |
 | press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production manager | Arthur Siccardi |
+| production photographer | Joan Marcus |
 | production stage manager | Fredric H Orner |
 | stage manager | Scott Fields |
 
@@ -435,11 +444,9 @@ No orchestra credits recorded.
 | --- | --- |
 | Additional Footage Supervisor | Paul Scott Adamo |
 | Dance Supervisor | Danny Daniels |
-| Music Arrangements | Dick De Benedictis |
 | Photographer | Joan Marcus |
 | Set Design | Kenneth Foy |
 | Video Editor | Ken Welch, Mitzi Welch |
-| production photographer | Joan Marcus |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

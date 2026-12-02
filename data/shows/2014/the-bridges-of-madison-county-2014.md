@@ -607,12 +607,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "B. Bales Karlin"
       person_id: "pbp-bbaleskarlin"
+    - role: "Technical Supervisor"
+      name: "Hudson Theatrical Associates"
+      person_id: "47629"
     - role: "Casting"
       name: "Telsey + Company"
       person_id: "103384"
     - role: "Casting"
       name: "Abbie Brady-Dalton"
       person_id: "pbp-abbiebradydalton"
+    - role: "Dance Captain"
+      name: "Tim Wright"
+      person_id: "105013"
+    - role: "Dialect Coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
     - role: "General Manager"
       name: "101 Productions, Ltd."
       person_id: "pbp-101productionsltd"
@@ -646,6 +655,9 @@ people:
     - role: "Interactive Marketing Services"
       name: "Broadway's+Best+Shows"
       person_id: "13043"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "Props by"
       name: "Kathy Fabian"
       person_id: "62715"
@@ -1261,14 +1273,18 @@ No guest appearances recorded.
 | Assistant Stage Manager | B. Bales Karlin |
 | Casting | Abbie Brady-Dalton, Abbie Brady-Dalton, CSA, Telsey + Company |
 | Company Manager | Katrina Elliott |
+| Dance Captain | Tim Wright |
+| Dialect Coach | Deborah Hecht |
 | General Manager | 101 Productions, Ltd. |
 | General Press Representative | Jeffrey Richards Associates |
 | Interactive Marketing Services | Andy Drachenberg, Broadway's+Best+Shows |
 | Marketing | Serino Coyne |
 | Press Representative | Alana Karpoff, Christopher Pineda, Irene Gandy, Thomas Raynor |
+| Production Photographer | Joan Marcus |
 | Production Stage Manager | Jennifer Rae Moore |
 | Props by | Kathy Fabian |
 | Stage Manager | Lisa Ann Chernoff |
+| Technical Supervisor | Hudson Theatrical Associates |
 | general manager | Ltd. 101 Productions |
 | general press representative | Jeffrey Richards Associates |
 
@@ -1293,8 +1309,6 @@ No guest appearances recorded.
 | --- | --- |
 | Based on the novel by | Robert James Waller |
 | Book | Marsha Norman |
-| Dance Captain | Tim Wright |
-| Dialect Coach | Deborah Hecht |
 | Digital & Interactive | Situation Interactive |
 | Fight Consultant | Thomas Schall |
 | Movement | Danny Mefford |
@@ -1302,9 +1316,7 @@ No guest appearances recorded.
 | Music Coordinator | Michael Keller |
 | Music Copying | John Blane |
 | Produced in Association with | The Williamstown Theatre Festival |
-| Production Photographer | Joan Marcus |
 | Prop Supervisor | Kathy FabianPropstar |
-| Technical Supervisor | Hudson Theatrical Associates |
 | World premiere production presented in August 2013 by | The Williamstown Theatre Festival |
 | music and lyrics | Jason Robert Brown |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

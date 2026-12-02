@@ -186,6 +186,9 @@ people:
       name: "Melvin Van Peebles"
       person_id: "78184"
   crew:
+    - role: "production photographer"
+      name: "Gerry Goodstein"
+      person_id: "40109"
     - role: "stage manager"
       name: "John N Concannon"
       person_id: "58219"
@@ -405,6 +408,7 @@ No guest appearances recorded.
 | company manager | Robb Lady |
 | general manager | Inc. Theatre Now |
 | general press representative | Susan L Schulman |
+| production photographer | Gerry Goodstein |
 | stage manager | John N Concannon |
 
 ## Orchestra
@@ -422,7 +426,6 @@ No orchestra credits recorded.
 | Movement Coordinator | Andy Torres |
 | Music | Melvin Van Peebles |
 | Special Effects | David Rapkin |
-| production photographer | Gerry Goodstein |
 
 ## Box Office
 

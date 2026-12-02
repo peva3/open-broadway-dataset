@@ -96,15 +96,27 @@ people:
     - role: "company manager"
       name: "Max Allentuck"
       person_id: "77291"
+    - role: "production supervisor"
+      name: "Mike Nichols"
+      person_id: "79625"
     - role: "general manager"
       name: "Robert Kamlot"
       person_id: "94327"
+    - role: "technical supervisor"
+      name: "Inc. Theatrical Services"
+      person_id: "104001"
+    - role: "Production Supervisor"
+      name: "Mike Nichols"
+      person_id: "79625"
     - role: "Stage Manager"
       name: "Martin Herzer"
       person_id: "75273"
     - role: "Stage Manager"
       name: "Lisa Hogarty"
       person_id: "67994"
+    - role: "Technical Supervisor"
+      name: "Theatrical Services, Inc."
+      person_id: "pbp-theatricalservicesinc"
     - role: "General Manager"
       name: "Robert Kamlot"
       person_id: "94327"
@@ -316,12 +328,16 @@ No direction and choreography credits recorded.
 | Company Manager | Max Allentuck |
 | General Manager | Robert Kamlot |
 | General Press Representative | Bill Evans &amp; Associates, Bill Evans +Associates |
+| Production Supervisor | Mike Nichols |
 | Stage Manager | Lisa Hogarty, Martin Herzer |
+| Technical Supervisor | Theatrical Services, Inc. |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Max Allentuck |
 | general manager | Robert Kamlot |
 | general press representative | Bill Evans +Associates |
+| production supervisor | Mike Nichols |
 | stage manager | Lisa Hogarty |
+| technical supervisor | Inc. Theatrical Services |
 
 ## Orchestra
 
@@ -332,10 +348,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Literary Manager | Ginger Montel |
-| Production Supervisor | Mike Nichols |
-| Technical Supervisor | Theatrical Services, Inc. |
-| production supervisor | Mike Nichols |
-| technical supervisor | Inc. Theatrical Services |
 
 ## Box Office
 

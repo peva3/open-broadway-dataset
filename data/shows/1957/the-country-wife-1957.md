@@ -216,9 +216,15 @@ people:
       name: "Don LaSusa"
       person_id: "24016"
   crew:
+    - role: "assistant to motley"
+      name: "Betty Coe Armstrong"
+      person_id: "10540"
     - role: "assistant stage manager"
       name: "Bill Penn"
       person_id: "11238"
+    - role: "production assistant"
+      name: "Edward H Davis"
+      person_id: "27936"
     - role: "stage manager"
       name: "Fred Baker"
       person_id: "36298"
@@ -240,6 +246,12 @@ people:
     - role: "press representative"
       name: "William Fields"
       person_id: "110608"
+    - role: "Musical Personnel Manager"
+      name: "Morris Stonzek"
+      person_id: "81885"
+    - role: "Production Supervisor"
+      name: "Motley"
+      person_id: "pbp-motley"
     - role: "Production Stage Manager"
       name: "Howard Whitfield"
       person_id: "47567"
@@ -480,17 +492,21 @@ No guest appearances recorded.
 | Assistant Stage Manager | Bill Penn |
 | Company Manager | Leonard Field |
 | General Manager | Victor Samrock |
+| Musical Personnel Manager | Morris Stonzek |
 | Press Assistant | Mae Lyons |
 | Press Associate | John L Toohey, Reginald Denenholz, Walter Alford |
 | Press Representative | William Fields |
 | Production Stage Manager | Howard Whitfield |
+| Production Supervisor | Motley |
 | Stage Manager | Fred Baker |
 | assistant stage manager | Bill Penn |
+| assistant to motley | Betty Coe Armstrong |
 | company manager | Leonard Field |
 | general manager | Victor Samrock |
 | press assistant | Mae Lyons |
 | press associate | John L Toohey |
 | press representative | William Fields |
+| production assistant | Edward H Davis |
 | production stage manager | Howard Whitfield |
 | stage manager | Fred Baker |
 
@@ -502,12 +518,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Musical Personnel Manager | Morris Stonzek |
 | Pianist | John Cooke |
-| Production Supervisor | Motley |
-| assistant to motley | Betty Coe Armstrong |
 | pianist | John Cooke |
-| production assistant | Edward H Davis |
 
 ## Box Office
 

@@ -108,6 +108,10 @@ people:
       role: "composer"
       name: "Vittorio Rieti"
       person_id: "108105"
+    - department: "music"
+      role: "Composer"
+      name: "Vittorio Rieti"
+      person_id: "108105"
     - department: "writing"
       role: "playwright"
       name: "Molière"
@@ -132,6 +136,10 @@ people:
       role: "Staging"
       name: "Louis Jouvet"
       person_id: "69143"
+    - department: "direction"
+      role: "Director"
+      name: "Louis Jouvet"
+      person_id: "69143"
     - department: "design"
       role: "costume designer"
       name: "Christian Berard"
@@ -142,6 +150,14 @@ people:
       person_id: "17806"
     - department: "design"
       role: "Costume Design"
+      name: "Christian Berard"
+      person_id: "17806"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Christian Berard"
+      person_id: "17806"
+    - department: "design"
+      role: "Costume Designer"
       name: "Christian Berard"
       person_id: "17806"
   producers:
@@ -266,13 +282,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Vittorio Rieti |
 | composer | Vittorio Rieti |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
-| Director | Marthe Herlin |
+| Director | Louis Jouvet, Marthe Herlin |
 | Staging | Louis Jouvet |
 | director | Marthe Herlin |
 | director (staging) | Louis Jouvet |
@@ -282,7 +299,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Christian Berard |
+| Costume Designer | Christian Berard |
 | Scenic Design | Christian Berard |
+| Scenic Designer | Christian Berard |
 | costume designer | Christian Berard |
 
 ## Producing and Management
@@ -339,3 +358,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/lecole-des-femmes-476880): opening-night credits, orchestra and understudies.

@@ -171,15 +171,24 @@ people:
     - role: "stage manager"
       name: "Barbara Schneider"
       person_id: "8380"
+    - role: "production supervisor"
+      name: "Jeremiah J Harris"
+      person_id: "54704"
     - role: "production stage manager"
       name: "Larry Forde"
       person_id: "64695"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
     - role: "company manager"
       name: "Robb Lady"
       person_id: "93637"
     - role: "general manager"
       name: "Inc. Theatre Now"
       person_id: "103987"
+    - role: "Production Supervisor"
+      name: "Jeremiah J Harris"
+      person_id: "54704"
     - role: "Production Stage Manager"
       name: "Larry Forde"
       person_id: "64695"
@@ -350,12 +359,15 @@ No music credits recorded.
 | General Manager | Theatre Now, Inc. |
 | General Press Representative | Solters / Roskin / Friedman, Inc. |
 | Production Stage Manager | Larry Forde |
+| Production Supervisor | Jeremiah J Harris |
 | Stage Manager | Barbara Schneider |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Robb Lady |
 | general manager | Inc. Theatre Now |
 | general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| production photographer | Martha Swope |
 | production stage manager | Larry Forde |
+| production supervisor | Jeremiah J Harris |
 | stage manager | Barbara Schneider |
 
 ## Orchestra
@@ -368,9 +380,6 @@ No orchestra credits recorded.
 | --- | --- |
 | A Theatre Production by | ABKCO Industries |
 | Photographer | Martha Swope |
-| Production Supervisor | Jeremiah J Harris |
-| production photographer | Martha Swope |
-| production supervisor | Jeremiah J Harris |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

@@ -450,6 +450,12 @@ people:
     - role: "Stage Manager"
       name: "Paul J Smith"
       person_id: "87714"
+    - role: "Fight Captain"
+      name: "Will Cobbs"
+      person_id: "109937"
+    - role: "Dialect & Vocal Coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
     - role: "Company Manager"
       name: "Carol M. Oune"
       person_id: "pbp-carolmoune"
@@ -471,6 +477,9 @@ people:
     - role: "Website Design & Online Marketing"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "General Manager"
       name: "Stuart Thompson Productions"
       person_id: "101875"
@@ -795,11 +804,14 @@ No guest appearances recorded.
 | Advertising | SPOTCo, Inc., SpotCo |
 | Casting | Daniel Swee |
 | Company Manager | Carol M. Oune |
+| Dialect & Vocal Coach | Deborah Hecht |
+| Fight Captain | Will Cobbs |
 | General Manager | Patrick Gracey, Stuart Thompson Productions |
 | General Press Representative | Aperture Public Relations |
 | Press Associate | Christine Olver |
 | Press Representative | Boneau  Bryan Brown, Chris Boneau, Christine Olver, Susanne Tighe |
 | Production Manager | Aurora Productions |
+| Production Photographer | Joan Marcus |
 | Production Stage Manager | Lisa Dawn Cave |
 | Stage Manager | Paul J Smith |
 | Website Design & Online Marketing | SPOTCo, Inc., SpotCo |
@@ -819,12 +831,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Ciarán Hinds is appearing with the permission of | Actors' Equity Association |
-| Dialect & Vocal Coach | Deborah Hecht |
-| Fight Captain | Will Cobbs |
 | General Management | Patrick Gracey, Stuart Thompson Productions |
 | Presented by special arrangement with | The University of the South, Sewanee, Tennessee |
 | Production Management | Aurora Productions |
-| Production Photographer | Joan Marcus |
 
 ## Box Office
 

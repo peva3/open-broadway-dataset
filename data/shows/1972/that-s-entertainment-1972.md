@@ -144,6 +144,10 @@ people:
       name: "Luther Henderson"
       person_id: "70250"
     - department: "music"
+      role: "Music Arrangements"
+      name: "Luther Henderson"
+      person_id: "70250"
+    - department: "music"
       role: "Composer"
       name: "Arthur Schwartz"
       person_id: "7290"
@@ -383,6 +387,7 @@ No guest appearances recorded.
 | --- | --- |
 | Composer | Arthur Schwartz |
 | Lyricist | Howard Dietz |
+| Music Arrangements | Luther Henderson |
 | Music Orchestrations | Luther Henderson |
 | Music orchestrated by | Luther Henderson |
 | Musical Director | Luther Henderson |
@@ -446,7 +451,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Lyrics | Howard Dietz |
 | Music | Arthur Schwartz |
-| Music Arrangements | Luther Henderson |
 | Produced in association with | J Robert Breton |
 
 ## Box Office

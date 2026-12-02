@@ -669,6 +669,14 @@ people:
       role: "Conductor"
       name: "Elie Siegmaster"
       person_id: "29319"
+    - department: "music"
+      role: "Music Arrangements"
+      name: "Elie Siegmaster"
+      person_id: "29319"
+    - department: "writing"
+      role: "conceiver"
+      name: "Walter Kerr"
+      person_id: "109151"
     - department: "writing"
       role: "Book Writer"
       name: "Walter Kerr"
@@ -731,9 +739,21 @@ people:
     - role: "company manager"
       name: "Harry Essex"
       person_id: "43945"
+    - role: "assistant to lucinda ballard"
+      name: "Johnnie Johnson"
+      person_id: "58896"
     - role: "assistant stage manager"
       name: "Jules Racine"
       person_id: "60884"
+    - role: "production assistant"
+      name: "Peter Lawrence"
+      person_id: "89290"
+    - role: "music contractor"
+      name: "Sol Gusikoff"
+      person_id: "100468"
+    - role: "Music Contractor"
+      name: "Sol Gusikoff"
+      person_id: "100468"
     - role: "Production Manager"
       name: "Harry Essex"
       person_id: "43945"
@@ -741,6 +761,9 @@ people:
       name: "Harry Essex"
       person_id: "43945"
     - role: "Stage Manager"
+      name: "Peter Lawrence"
+      person_id: "89290"
+    - role: "Production Assistant"
       name: "Peter Lawrence"
       person_id: "89290"
     - role: "Assistant Stage Manager"
@@ -951,6 +974,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Conductor | Elie Siegmaster |
+| Music Arrangements | Elie Siegmaster |
 | composer (original) | Elie Siegmeister |
 | music arranger | Elie Siegmaster |
 
@@ -987,12 +1011,17 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Stage Manager | Jules Racine, Mortimer V Halpern, Morty Halpern |
 | Company Manager | Harry Essex |
+| Music Contractor | Sol Gusikoff |
 | Press Representative | Alfred H Tamarin, Dick Weaver |
+| Production Assistant | Peter Lawrence |
 | Production Manager | Harry Essex |
 | Stage Manager | Peter Lawrence |
 | assistant stage manager | Jules Racine |
+| assistant to lucinda ballard | Johnnie Johnson |
 | company manager | Harry Essex |
+| music contractor | Sol Gusikoff |
 | press representative | Dick Weaver |
+| production assistant | Peter Lawrence |
 
 ## Orchestra
 
@@ -1004,14 +1033,7 @@ No orchestra credits recorded.
 | --- | --- |
 | Book | Walter Kerr |
 | Direction of Book | Walter Kerr |
-| Music Arrangements | Elie Siegmaster |
-| Music Contractor | Sol Gusikoff |
-| Production Assistant | Peter Lawrence |
 | Special Music | Elie Siegmaster |
-| assistant to lucinda ballard | Johnnie Johnson |
-| conceiver | Walter Kerr |
-| music contractor | Sol Gusikoff |
-| production assistant | Peter Lawrence |
 
 ## Box Office
 

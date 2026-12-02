@@ -763,15 +763,30 @@ people:
     - role: "press representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
+    - role: "automated lighting programmer"
+      name: "David Arch"
+      person_id: "21499"
+    - role: "dance captain"
+      name: "Denis Jones"
+      person_id: "22941"
     - role: "general manager"
       name: "Devin Keudell"
       person_id: "23202"
+    - role: "music copyist"
+      name: "Emily Grishman Music Preparation"
+      person_id: "30709"
     - role: "associate company manager"
       name: "Janice Jacobson"
       person_id: "52988"
     - role: "assistant stage manager"
       name: "Jason Trubitt"
       person_id: "53204"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
+    - role: "musical coordinator"
+      name: "John Miller"
+      person_id: "58164"
     - role: "production stage manager"
       name: "Kristen Harris"
       person_id: "64135"
@@ -784,6 +799,12 @@ people:
     - role: "advertising"
       name: "Inc. Spotco"
       person_id: "97728"
+    - role: "technical supervisor"
+      name: "Theatresmith Inc"
+      person_id: "103998"
+    - role: "Musical Coordinator"
+      name: "John Miller"
+      person_id: "58164"
     - role: "Production Stage Manager"
       name: "Kristen Harris"
       person_id: "64135"
@@ -793,9 +814,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "Jason Trubitt"
       person_id: "53204"
+    - role: "Technical Supervisor"
+      name: "Full Stage Productions, LLC"
+      person_id: "pbp-fullstageproductionsllc"
     - role: "Casting"
       name: "Bernard Telsey"
       person_id: "9697"
+    - role: "Dance Captain"
+      name: "Denis Jones"
+      person_id: "22941"
     - role: "General Manager"
       name: "Nina Lannan Associates"
       person_id: "pbp-ninalannanassociates"
@@ -1366,24 +1393,33 @@ No guest appearances recorded.
 | Associate Company Manager | Janice Jacobson |
 | Casting | Bernard Telsey, Bernard Telsey Casting, Inc. |
 | Company Manager | LA Glassburn, Leslie A Glassburn |
+| Dance Captain | Denis Jones |
 | General Manager | Devin Keudell, Nina Lannan Associates |
 | General Press Representative | Aperture Public Relations |
 | Marketing | TMG - The Marketing Group |
+| Musical Coordinator | John Miller |
 | Press Associate | Amy Jacobs, Juliana Hannett |
 | Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown |
 | Production Stage Manager | Kristen Harris |
 | Stage Manager | Michael John Egan |
+| Technical Supervisor | Full Stage Productions, LLC |
 | advertising | Inc. Spotco |
 | assistant stage manager | Jason Trubitt |
 | associate company manager | Janice Jacobson |
+| automated lighting programmer | David Arch |
 | casting | Inc. Bernard Telsey Casting |
 | company manager | Leslie A Glassburn |
+| dance captain | Denis Jones |
 | general manager | Devin Keudell |
 | marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| music copyist | Emily Grishman Music Preparation |
+| musical coordinator | John Miller |
 | press associate | Amy Jacobs |
 | press representative | Boneau  Bryan Brown |
+| production photographer | Joan Marcus |
 | production stage manager | Kristen Harris |
 | stage manager | Michael John Egan |
+| technical supervisor | Theatresmith Inc |
 
 ## Orchestra
 
@@ -1409,21 +1445,12 @@ No guest appearances recorded.
 | Based on the movie directed by | George Stevens |
 | Book | Jeffrey Hatcher |
 | Dance Arrangements | Zane Mark |
-| Dance Captain | Denis Jones |
 | Featured Songs with Lyrics | Bernard Dougall, Dorothy Fields, Edward Laska, Ira Gershwin, Jimmy McHugh, Johnny Mercer, Oscar Hammerstein II, Otto Harbach, P G Wodehouse |
 | Incidental and Song Arrangements | James Sampliner |
 | Music | Jerome Kern |
 | Music Copying | Emily Grishman Music Preparation, Katharine Edmonds |
-| Musical Coordinator | John Miller |
 | Photographer | Joan Marcus |
-| Technical Supervisor | Full Stage Productions, LLC |
 | Web Design | Damian Bazadona, Situation Interactive |
-| automated lighting programmer | David Arch |
-| dance captain | Denis Jones |
-| music copyist | Emily Grishman Music Preparation |
-| musical coordinator | John Miller |
-| production photographer | Joan Marcus |
-| technical supervisor | Theatresmith Inc |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

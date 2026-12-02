@@ -543,7 +543,10 @@ people:
     - role: "Variety Theatre unit of The WPA Federal Theatre Project Producer"
       name: "Frank Merlin"
       person_id: "35770"
-  crew: []
+  crew:
+    - role: "assistant to mr. calduel"
+      name: "Paul Heinberger"
+      person_id: "87684"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -587,7 +590,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -742,7 +744,9 @@ No guest appearances recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| assistant to mr. calduel | Paul Heinberger |
 
 ## Orchestra
 
@@ -756,7 +760,6 @@ No orchestra credits recorded.
 | Dances And Ensembles | Benny Johnson, Miriam Schiller |
 | Lyrics | Cecil Mack, Milton Reddie |
 | Music | Eubie Blake, Milton Reddie |
-| assistant to mr. calduel | Paul Heinberger |
 
 ## Box Office
 
@@ -779,7 +782,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.

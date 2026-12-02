@@ -277,6 +277,10 @@ people:
       role: "Musical Director"
       name: "John Miller"
       person_id: "58164"
+    - department: "music"
+      role: "Music Arrangements"
+      name: "Cy Coleman"
+      person_id: "20159"
     - department: "writing"
       role: "source material (based on play)"
       name: "Luis Rego"
@@ -357,9 +361,18 @@ people:
     - role: "general manager"
       name: "Jack Schlissel"
       person_id: "50635"
+    - role: "assistant to mssrs. schlissel & kingwill"
+      name: "Larry Goossen"
+      person_id: "64707"
     - role: "assistant general manager"
       name: "Mark Bramble"
       person_id: "74590"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
+    - role: "technical supervisor"
+      name: "Mitch Miller"
+      person_id: "81172"
     - role: "stage manager"
       name: "Tony Manzi"
       person_id: "105924"
@@ -369,6 +382,9 @@ people:
     - role: "Stage Manager"
       name: "Tony Manzi"
       person_id: "105924"
+    - role: "Technical Supervisor"
+      name: "Mitch Miller"
+      person_id: "81172"
     - role: "Casting"
       name: "Feuer &amp; Ritzer"
       person_id: "pbp-feuerampritzer"
@@ -381,6 +397,9 @@ people:
     - role: "Assistant General Manager"
       name: "Mark Bramble"
       person_id: "74590"
+    - role: "Assistant to Mssrs. Schlissel & Kingwill"
+      name: "Larry Goossen"
+      person_id: "64707"
     - role: "Press"
       name: "Henry Luhrman Associates"
       person_id: "46249"
@@ -412,6 +431,10 @@ people:
     - instrument: "Bass Player"
       performer: "John Miller"
       person_id: "58164"
+      chair: null
+    - instrument: "Musician"
+      performer: "Christine Anderson"
+      person_id: "pbp-christineanderson"
       chair: null
     - instrument: "Guitar"
       performer: "Michael Mark"
@@ -838,6 +861,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Music Arrangements | Cy Coleman |
 | Musical Director | John Miller |
 | bookwriter/lyricist | Michael Stewart |
 | composer | Cy Coleman |
@@ -879,18 +903,23 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Ash  LeDonne, Regis Albrecht, Richard Kagey |
 | Assistant General Manager | Mark Bramble |
+| Assistant to Mssrs. Schlissel & Kingwill | Larry Goossen |
 | Casting | Feuer &amp; Ritzer |
 | General Manager | Jack Schlissel, Jay Kingwill |
 | Press | Anne Obert Weinberg, Henry Luhrman Associates |
 | Production Stage Manager | Robert Vandergriff |
 | Stage Manager | Tony Manzi |
+| Technical Supervisor | Mitch Miller |
 | advertising | Ash  LeDonne |
 | assistant general manager | Mark Bramble |
+| assistant to mssrs. schlissel & kingwill | Larry Goossen |
 | casting | Feuer  Ritzer |
 | general manager | Jack Schlissel |
 | general press representative | Henry Luhrman Associates |
+| production photographer | Martha Swope |
 | production stage manager | Bob Vandergriff |
 | stage manager | Tony Manzi |
+| technical supervisor | Mitch Miller |
 
 ## Orchestra
 
@@ -898,6 +927,7 @@ No guest appearances recorded.
 | --- | --- |
 | Bass Player | John Miller |
 | Guitar | Michael Mark |
+| Musician | Christine Anderson |
 | Piano | Kenneth Bichel, Mark Franklin |
 | bass player | John Miller |
 | guitar | Michael Mark |
@@ -907,22 +937,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant to Mssrs. Schlissel & Kingwill | Larry Goossen |
 | Based On The Play | Luis Rego |
 | Book | Michael Stewart |
 | Drummer | Joseph Saulter |
 | Lyrics | Michael Stewart |
 | Music | Cy Coleman |
-| Music Arrangements | Cy Coleman |
-| Musician | Christine Anderson |
 | Photographer | Martha Swope, Sy Friedman |
 | Poster Art | Hilary Knight |
 | Produced by Arrangement with | Joseph Kipness |
-| Technical Supervisor | Mitch Miller |
-| assistant to mssrs. schlissel & kingwill | Larry Goossen |
 | drummer | Joseph Saulter |
-| production photographer | Martha Swope |
-| technical supervisor | Mitch Miller |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

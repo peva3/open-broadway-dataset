@@ -723,9 +723,18 @@ people:
     - role: "press representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
+    - role: "dance captain"
+      name: "Carolyn Ockert Haythe"
+      person_id: "15052"
+    - role: "technical supervisor"
+      name: "David Bradford"
+      person_id: "21559"
     - role: "casting"
       name: "Jay Binder"
       person_id: "53242"
+    - role: "automated lighting programmer"
+      name: "Josh Weitzman"
+      person_id: "60331"
     - role: "assistant stage manager"
       name: "Kari Thompson"
       person_id: "61860"
@@ -747,6 +756,18 @@ people:
     - role: "production stage manager"
       name: "Steven Zweigbaum"
       person_id: "101734"
+    - role: "Musical Coordinator"
+      name: "John Miller"
+      person_id: "58164"
+    - role: "Synthesizer Programmer"
+      name: "Bruce Samuels"
+      person_id: "13243"
+    - role: "Music Preparation"
+      name: "Miller Music Services"
+      person_id: "79963"
+    - role: "Production Supervisor"
+      name: "Steven Zweigbaum"
+      person_id: "101734"
     - role: "Production Stage Manager"
       name: "Steven Zweigbaum"
       person_id: "101734"
@@ -756,9 +777,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Kari Thompson"
       person_id: "61860"
+    - role: "Technical Supervisor"
+      name: "David Bradford"
+      person_id: "21559"
     - role: "Casting"
       name: "Jay Binder"
       person_id: "53242"
+    - role: "Dance Captain"
+      name: "Liam Burke"
+      person_id: "67104"
+    - role: "Dance Captain"
+      name: "Jennie Ford"
+      person_id: "54457"
     - role: "Company Manager"
       name: "Kimberly Kelley"
       person_id: "63855"
@@ -786,9 +816,15 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Automated Lighting Programmer"
+      name: "Josh Weitzman"
+      person_id: "60331"
     - role: "Stage Manager"
       name: "Kim Vernace"
       person_id: "63829"
+    - role: "Dance Captain"
+      name: "Carolyn Ockert Haythe"
+      person_id: "15052"
     - role: "Assistant Company Manager"
       name: "Robert Pullen"
       person_id: "94685"
@@ -839,6 +875,54 @@ people:
     - instrument: "cello"
       performer: "Sarah Carter"
       person_id: "98701"
+      chair: null
+    - instrument: "Musician"
+      performer: "Eric McCormack"
+      person_id: "31207"
+      chair: null
+    - instrument: "Musician"
+      performer: "Robert Sean Leonard"
+      person_id: "94791"
+      chair: null
+    - instrument: "Musician"
+      performer: "Joel Blum"
+      person_id: "56565"
+      chair: null
+    - instrument: "Musician"
+      performer: "Kenneth Kimmins"
+      person_id: "63374"
+      chair: null
+    - instrument: "Musician"
+      performer: "Ruth Gottschall"
+      person_id: "97182"
+      chair: null
+    - instrument: "Musician"
+      performer: "Andrew Boyer"
+      person_id: "4652"
+      chair: null
+    - instrument: "Musician"
+      performer: "Manuel Herrera"
+      person_id: "71916"
+      chair: null
+    - instrument: "Musician"
+      performer: "William Ullrich"
+      person_id: "111628"
+      chair: null
+    - instrument: "Musician"
+      performer: "Nancy Johnston"
+      person_id: "83509"
+      chair: null
+    - instrument: "Musician"
+      performer: "Christine Toy Johnson"
+      person_id: "17981"
+      chair: null
+    - instrument: "Musician"
+      performer: "Malika Samuel"
+      person_id: "71802"
+      chair: null
+    - instrument: "Musician"
+      performer: "Bruce Dow"
+      person_id: "13158"
       chair: null
     - instrument: "Piano"
       performer: "Robert Berman"
@@ -2082,23 +2166,33 @@ No guest appearances recorded.
 | Advertising | Serino Coyne |
 | Assistant Company Manager | Allison Rabenau, Matthew Aibel, Robert Pullen |
 | Assistant Stage Manager | Kari Thompson |
+| Automated Lighting Programmer | Josh Weitzman |
 | Casting | Jay Binder |
 | Company Manager | Kimberly Kelley |
+| Dance Captain | Carolyn Ockert Haythe, Jennie Ford, Liam Burke |
 | General Press Representative | Aperture Public Relations |
 | Marketing | Dodger Marketing |
 | Marketing Consultant | Margery Singer |
+| Music Preparation | Miller Music Services |
+| Musical Coordinator | John Miller |
 | Press Representative | Adrian Bryan Brown, Matt Polk, Susanne Tighe |
 | Production Stage Manager | Steven Zweigbaum |
+| Production Supervisor | Steven Zweigbaum |
 | Stage Manager | Kim Vernace, Rolt Smith |
+| Synthesizer Programmer | Bruce Samuels |
+| Technical Supervisor | David Bradford |
 | advertising | Inc. Serino Coyne |
 | assistant company manager | Robert Pullen |
 | assistant stage manager | Kari Thompson |
+| automated lighting programmer | Josh Weitzman |
 | casting | Jay Binder |
 | company manager | Kimberly Kelley |
+| dance captain | Carolyn Ockert Haythe |
 | marketing consultant | Margery Singer |
 | press representative | Boneau  Bryan Brown |
 | production stage manager | Steven Zweigbaum |
 | stage manager | Kim Vernace |
+| technical supervisor | David Bradford |
 
 ## Orchestra
 
@@ -2110,6 +2204,7 @@ No guest appearances recorded.
 | Drums | Dave Ratajczak |
 | French Horn | Chris Komer |
 | Harp | Grace Paradise |
+| Musician | Andrew Boyer, Bruce Dow, Christine Toy Johnson, Eric McCormack, Joel Blum, Kenneth Kimmins, Malika Samuel, Manuel Herrera, Nancy Johnston, Robert Sean Leonard, Ruth Gottschall, William Ullrich |
 | Percussion | James Baker |
 | Piano | Joel Fram, Robert Berman |
 | Trombones | Dick Clark, Kenneth Finn |
@@ -2136,12 +2231,10 @@ No guest appearances recorded.
 | Amaryllis | Jordan Puryear |
 | Assistant Set Design | Curtis Wallin, James C. Feng, Jane Mancini, Matthew Bliss, Thomas Peter Sarr |
 | Associate Set Design | Richard Jaris |
-| Automated Lighting Programmer | Josh Weitzman |
 | Book | Franklin Lacey, Meredith Willson |
 | Charlie Cowell | Ralph Byers |
 | Constable Locke | Kevin Bogue |
 | Dance Arrangements | David Krane |
-| Dance Captain | Carolyn Ockert Haythe, Jennie Ford, Liam Burke |
 | Ethel Toffelmier | Tracy Nicole Chapman |
 | Eulalie Mackecknie Shinn | Ruth Williamson |
 | Ewart Dunlop | Jack Doyle |
@@ -2157,26 +2250,17 @@ No guest appearances recorded.
 | Mrs. Paroo | Katherine McGrath |
 | Mrs. Squires | Ann Brown |
 | Music | Meredith Willson |
-| Music Preparation | Miller Music Services |
-| Musical Coordinator | John Miller |
-| Musician | Andrew Boyer, Bruce Dow, Christine Toy Johnson, Eric McCormack, Joel Blum, Kenneth Kimmins, Malika Samuel, Manuel Herrera, Nancy Johnston, Robert Sean Leonard, Ruth Gottschall, William Ullrich |
 | Olin Britt | Michael Leon Wooley |
 | Oliver Hix | John Sloman |
 | Photographer | Joan Marcus |
-| Production Supervisor | Steven Zweigbaum |
 | Rehearsal Drummer | Dave Ratajczak |
 | Rehearsal Pianist | David Krane, Robert Berman |
 | Resident of River City | André Garner, Cameron Adams, Chase Brock, Dan Sharkey, Ellen Harvey, Ipsita Paul, Joy Lynn Matthews, Kevin Bogue, Lauren Ullrich, Liam Burke, Mary Illes, Michael Duran, Michael McGurk, Pamela Remler, Robbie Nicholson, Sara Brenner, Travis Wall |
-| Synthesizer Programmer | Bruce Samuels |
-| Technical Supervisor | David Bradford |
 | Tommy Djilas | Clyde Alves |
 | Traveling Salesman | Blake Hammond, Dan Sharkey, E Clayton Cornelious, John Sloman, Kevin Bogue, Liam Burke, Michael Duran, Michael McGurk |
 | Winthrop Paroo | Michael Phelan |
 | Zaneeta Shinn | Kate Levering |
-| automated lighting programmer | Josh Weitzman |
-| dance captain | Carolyn Ockert Haythe |
 | management associate | Robert C Strickstein |
-| technical supervisor | David Bradford |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

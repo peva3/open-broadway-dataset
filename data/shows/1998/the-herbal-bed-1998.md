@@ -286,6 +286,9 @@ people:
     - role: "Associate Producer"
       name: "Nancy Myers"
       person_id: "83547"
+    - role: "Original Presenter"
+      name: "The Royal Shakespeare Company"
+      person_id: "pbp-theroyalshakespearecompany"
     - role: "Producer"
       name: "Hildy Parks"
       person_id: "47057"
@@ -305,9 +308,15 @@ people:
     - role: "press representative"
       name: "David Rothenberg Associates"
       person_id: "22221"
+    - role: "production associate"
+      name: "Jennifer Wollerman"
+      person_id: "54632"
     - role: "company manager"
       name: "Kim Sellon"
       person_id: "63820"
+    - role: "promotions"
+      name: "Leanne Schanzer Promotions"
+      person_id: "65526"
     - role: "stage manager"
       name: "Ruth E Rinklin"
       person_id: "97133"
@@ -320,6 +329,9 @@ people:
     - role: "Casting"
       name: "Bernard Telsey"
       person_id: "9697"
+    - role: "Dialect Coach"
+      name: "Ralph Zito"
+      person_id: "91235"
     - role: "General Manager"
       name: "Marvin A. Krauss Associates"
       person_id: "pbp-marvinakraussassociates"
@@ -338,6 +350,9 @@ people:
     - role: "Advertising"
       name: "Grey Entertainment, Inc."
       person_id: "pbp-greyentertainmentinc"
+    - role: "Promotions"
+      name: "Leanne Schanzer Promotions"
+      person_id: "65526"
     - role: "General Manager"
       name: "Marvin A. Krauss Associates, Inc."
       person_id: "ibdbp-marvinakraussassociatesinc"
@@ -539,6 +554,7 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Producer | Edward Schor, Nancy Myers |
 | Co-Producer | Hildy Parks |
+| Original Presenter | The Royal Shakespeare Company |
 | Producer | Alexander H Cohen, Anne Strickland Squadron, Chase Mishkin, Duncan C Weldon, Hildy Parks, Max Cooper |
 | associate producer | Edward Schor |
 | producer | Anne Strickland Squadron |
@@ -552,18 +568,22 @@ No guest appearances recorded.
 | Advertising | Grey Entertainment, Inc. |
 | Casting | Bernard Telsey, Bernard Telsey Casting, Inc. |
 | Company Manager | Kim Sellon |
+| Dialect Coach | Ralph Zito |
 | General Manager | Marvin A. Krauss Associates, Marvin A. Krauss Associates, Inc. |
 | General Press Representative | David P Rothenberg |
 | Marketing | Pro-Marketing |
 | Press Representative | David Gersten, David Rothenberg Associates |
 | Production Stage Manager | Alan Hall |
+| Promotions | Leanne Schanzer Promotions |
 | Stage Manager | Ruth E Rinklin |
 | casting | Inc. Bernard Telsey Casting |
 | company manager | Kim Sellon |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press representative | David Rothenberg Associates |
+| production associate | Jennifer Wollerman |
 | production stage manager | Alan Hall |
+| promotions | Leanne Schanzer Promotions |
 | stage manager | Ruth E Rinklin |
 
 ## Orchestra
@@ -574,14 +594,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Dialect Coach | Ralph Zito |
 | Fight Consultant | Monica Russell |
-| Original Presenter | The Royal Shakespeare Company |
 | Photographer | Henry Grossman |
-| Promotions | Leanne Schanzer Promotions |
 | Set Design | David Jenkins |
-| production associate | Jennifer Wollerman |
-| promotions | Leanne Schanzer Promotions |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

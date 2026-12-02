@@ -249,6 +249,9 @@ people:
     - role: "general manager"
       name: "Alan Mandell"
       person_id: "1873"
+    - role: "assistant to ms. macdonald & lyrics for miss lenoire's songs"
+      name: "Barbara Bonfigli"
+      person_id: "8143"
     - role: "production stage manager"
       name: "Barbara Mae Phillips"
       person_id: "8431"
@@ -258,9 +261,21 @@ people:
     - role: "advertising"
       name: "Hy Jacobs"
       person_id: "47829"
+    - role: "production assistant to mr. gleason"
+      name: "Judy Binus"
+      person_id: "60762"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
+    - role: "assistant to mr. schmidt"
+      name: "Paul Zalon"
+      person_id: "88106"
     - role: "press representative"
       name: "Sol Jacobson"
       person_id: "100469"
+    - role: "assistant to ms. potts"
+      name: "Steve Atha"
+      person_id: "101472"
     - role: "Production Stage Manager"
       name: "Frank Bayer"
       person_id: "35210"
@@ -460,9 +475,14 @@ No guest appearances recorded.
 | Production Stage Manager | Frank Bayer |
 | Stage Manager | Barbara Mae Phillips |
 | advertising | Hy Jacobs |
+| assistant to mr. schmidt | Paul Zalon |
+| assistant to ms. macdonald & lyrics for miss lenoire's songs | Barbara Bonfigli |
+| assistant to ms. potts | Steve Atha |
 | general manager | Alan Mandell |
 | press representative | Sol Jacobson |
+| production assistant to mr. gleason | Judy Binus |
 | production manager | Bruce Hoover |
+| production photographer | Martha Swope |
 | production stage manager | Barbara Mae Phillips |
 
 ## Orchestra
@@ -474,11 +494,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced in association with | Alan Mandel, Lucille Lortel |
-| assistant to mr. schmidt | Paul Zalon |
-| assistant to ms. macdonald & lyrics for miss lenoire's songs | Barbara Bonfigli |
-| assistant to ms. potts | Steve Atha |
-| production assistant to mr. gleason | Judy Binus |
-| production photographer | Martha Swope |
 | speech consultant | Edith Skinner |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

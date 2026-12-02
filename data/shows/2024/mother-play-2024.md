@@ -192,6 +192,9 @@ people:
     - role: "Production Props Supervisor"
       name: "Andrew Diaz"
       person_id: "pbp-andrewdiaz"
+    - role: "Vocal Coach"
+      name: "Gigi Buffington"
+      person_id: "pbp-gigibuffington"
     - role: "General Manager, Second Stage Theater"
       name: "Chris McGinnis"
       person_id: "pbp-chrismcginnis"
@@ -222,6 +225,9 @@ people:
     - role: "Chief Marketing Officer, Second Stage Theater"
       name: "Laura DiLorenzo"
       person_id: "pbp-lauradilorenzo"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -652,9 +658,11 @@ No music credits recorded.
 | General Press Representative | Polk &amp; Co. |
 | Hayes Company Manager | Ashlyn Smith |
 | Press Representative | Kathryn Weakland, Lauren Duffy, Matt Polk, Tom D'Ambrosio |
+| Production Photographer | Joan Marcus |
 | Production Props Supervisor | Andrew Diaz |
 | Production Stage Manager | John C. Moore |
 | Stage Manager | Bryan Bauer |
+| Vocal Coach | Gigi Buffington |
 
 ## Orchestra
 
@@ -667,8 +675,6 @@ No orchestra credits recorded.
 | Chief Development Officer, Second Stage Theater | Lindsey Forden |
 | Illusion Consultant | Vinny DePonto |
 | In Association With | Alix Ritchie, Courtney Lederer and Mark Thierfelder, Jayne Baron Sherman, Jerry and Roz Meyer, Salman and Vienn Al-Rashid |
-| Production Photographer | Joan Marcus |
-| Vocal Coach | Gigi Buffington |
 
 ## Box Office
 

@@ -1113,6 +1113,15 @@ people:
     - role: "stage manager"
       name: "Clifford Schwartz"
       person_id: "19112"
+    - role: "assistant to mr. gallo"
+      name: "David Weiner"
+      person_id: "22412"
+    - role: "music preparation"
+      name: "Donald Oliver"
+      person_id: "24345"
+    - role: "assistant to mr. long"
+      name: "Erin Folsey"
+      person_id: "31377"
     - role: "assistant stage manager"
       name: "Joe Deer"
       person_id: "56291"
@@ -1125,15 +1134,42 @@ people:
     - role: "marketing consultant"
       name: "Margery Singer"
       person_id: "72795"
+    - role: "dance captain"
+      name: "Mark Esposito"
+      person_id: "74624"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
     - role: "production manager"
       name: "Peter Fulbright"
       person_id: "89162"
     - role: "advertising"
       name: "Inc. Serino Coyne"
       person_id: "99323"
+    - role: "musical coordinator"
+      name: "\"Red\" Seymour Press"
+      person_id: "99366"
     - role: "production stage manager"
       name: "Steven Beckler"
       person_id: "101619"
+    - role: "Musical Coordinator"
+      name: "Seymour Red Press"
+      person_id: "99389"
+    - role: "Music Preparation"
+      name: "Chelsea Music Services, Inc."
+      person_id: "pbp-chelseamusicservicesinc"
+    - role: "Music Preparation"
+      name: "Donald Oliver"
+      person_id: "24345"
+    - role: "Music Preparation"
+      name: "Evan Morris"
+      person_id: "pbp-evanmorris"
+    - role: "Assistant to Mr. Long"
+      name: "Erin Folsey"
+      person_id: "31377"
+    - role: "Assistant to Mr. Gallo"
+      name: "David Weiner"
+      person_id: "22412"
     - role: "Production Manager"
       name: "Peter Fulbright"
       person_id: "89162"
@@ -1152,6 +1188,9 @@ people:
     - role: "Casting"
       name: "Johnson Liff Associates"
       person_id: "58990"
+    - role: "Dance Captain"
+      name: "Mark Esposito"
+      person_id: "74624"
     - role: "Company Manager"
       name: "Marcia Goldberg"
       person_id: "72150"
@@ -2759,21 +2798,32 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Stage Manager | David O'Brien, Joe Deer, Terrence J Witter |
+| Assistant to Mr. Gallo | David Weiner |
+| Assistant to Mr. Long | Erin Folsey |
 | Casting | Johnson Liff Associates |
 | Company Manager | Marcia Goldberg |
+| Dance Captain | Mark Esposito |
 | First Assistant Stage Manager | Frank Marino |
 | Marketing Consultant | Margery Singer |
+| Music Preparation | Chelsea Music Services, Inc., Donald Oliver, Evan Morris |
+| Musical Coordinator | Seymour Red Press |
 | Press Representative | Aperture Public Relations, Boneau  Bryan Brown |
 | Production Manager | Peter Fulbright |
 | Production Stage Manager | Clifford Schwartz, Steven Beckler |
 | Stage Manager | Clifford Schwartz, Debora F Porazzi |
 | advertising | Inc. Serino Coyne |
 | assistant stage manager | Joe Deer |
+| assistant to mr. gallo | David Weiner |
+| assistant to mr. long | Erin Folsey |
 | casting | Johnson Liff  Zerman |
 | company manager | Marcia Goldberg |
+| dance captain | Mark Esposito |
 | marketing consultant | Margery Singer |
+| music preparation | Donald Oliver |
+| musical coordinator | "Red" Seymour Press |
 | press representative | Boneau  Bryan Brown |
 | production manager | Peter Fulbright |
+| production photographer | Martha Swope |
 | production stage manager | Steven Beckler |
 | stage manager | Clifford Schwartz |
 
@@ -2788,22 +2838,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant to Mr. Gallo | David Weiner |
-| Assistant to Mr. Long | Erin Folsey |
 | Based on a story and characters by | Damon Runyon |
 | Book | Abe Burrows, Jo Swerling |
-| Dance Captain | Mark Esposito |
 | Lyrics | Frank Loesser |
 | Music | Frank Loesser |
-| Music Preparation | Chelsea Music Services, Inc., Donald Oliver, Evan Morris |
-| Musical Coordinator | Seymour Red Press |
 | Photographer | Martha Swope |
-| assistant to mr. gallo | David Weiner |
-| assistant to mr. long | Erin Folsey |
-| dance captain | Mark Esposito |
-| music preparation | Donald Oliver |
-| musical coordinator | "Red" Seymour Press |
-| production photographer | Martha Swope |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

@@ -246,6 +246,9 @@ people:
       name: "Stewart F Lane"
       person_id: "101750"
   crew:
+    - role: "synthesizer programmer"
+      name: "Andrew Barrett"
+      person_id: "4643"
     - role: "company manager"
       name: "Barbara Seinfeld"
       person_id: "8384"
@@ -270,6 +273,9 @@ people:
     - role: "production stage manager"
       name: "Terrence J Witter"
       person_id: "103490"
+    - role: "Synthesizer Programmer"
+      name: "Andrew Barrett"
+      person_id: "4643"
     - role: "Production Stage Manager"
       name: "Terrence J Witter"
       person_id: "103490"
@@ -277,6 +283,9 @@ people:
       name: "Cheryl Mintz"
       person_id: "17509"
     - role: "Assistant Stage Manager"
+      name: "David Serko"
+      person_id: "22264"
+    - role: "Dance Captain"
       name: "David Serko"
       person_id: "22264"
     - role: "Casting"
@@ -518,11 +527,13 @@ No guest appearances recorded.
 | Assistant Stage Manager | David Serko |
 | Casting | Joseph Abaldo |
 | Company Manager | Barbara Seinfeld |
+| Dance Captain | David Serko |
 | General Manager | Gindi Theatrical Management, Roger Alan Gindi |
 | Press Associate | Miller Wright |
 | Press Representative | Sam Rudy, Shirley+Herz+Associates |
 | Production Stage Manager | Terrence J Witter |
 | Stage Manager | Cheryl Mintz |
+| Synthesizer Programmer | Andrew Barrett |
 | advertising | Grey Entertainment & Media |
 | assistant stage manager | David Serko |
 | casting | Joseph Abaldo |
@@ -531,6 +542,7 @@ No guest appearances recorded.
 | press representative | Shirley+Herz+Associates |
 | production stage manager | Terrence J Witter |
 | stage manager | Cheryl Mintz |
+| synthesizer programmer | Andrew Barrett |
 
 ## Orchestra
 
@@ -546,12 +558,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Dance Arrangements | Rob Bowman |
-| Dance Captain | David Serko |
 | Lyrics | George H Gorham |
 | Music | Dan Sticco |
-| Synthesizer Programmer | Andrew Barrett |
 | World Premiere | New Tuners Theatre, Chicago |
-| synthesizer programmer | Andrew Barrett |
 | theatre owner / operator | Edison Management Corporation |
 
 ## Box Office

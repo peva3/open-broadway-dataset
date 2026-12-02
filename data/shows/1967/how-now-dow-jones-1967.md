@@ -684,6 +684,9 @@ people:
     - role: "advertising"
       name: "Fred Golden"
       person_id: "36413"
+    - role: "assistant to mr. merrick"
+      name: "Helen Nickerson"
+      person_id: "45489"
     - role: "stage manager"
       name: "Henry Velez"
       person_id: "46426"
@@ -699,9 +702,18 @@ people:
     - role: "casting"
       name: "Mitchell Erickson"
       person_id: "81190"
+    - role: "music contractor"
+      name: "Morris Stonzek"
+      person_id: "81885"
+    - role: "dance captain"
+      name: "Patricia Cope"
+      person_id: "86955"
     - role: "company manager"
       name: "Richard Highley"
       person_id: "92819"
+    - role: "Music Contractor"
+      name: "Morris Stonzek"
+      person_id: "81885"
     - role: "Production Stage Manager"
       name: "Charles Blackwell"
       person_id: "15985"
@@ -714,6 +726,9 @@ people:
     - role: "Casting"
       name: "Mitchell Erickson"
       person_id: "81190"
+    - role: "Dance Captain"
+      name: "Patricia Cope"
+      person_id: "86955"
     - role: "General Manager"
       name: "Jack Schlissel"
       person_id: "50635"
@@ -732,7 +747,11 @@ people:
     - role: "Advertising"
       name: "Fred Golden"
       person_id: "36413"
-  orchestra: []
+  orchestra:
+    - instrument: "Musician"
+      performer: "Robert Van Hooton"
+      person_id: "94921"
+      chair: null
   replacements:
     - role: "Replacement Performer"
       name: "Martin Ambrose"
@@ -876,7 +895,6 @@ recordings: []
 flags:
   - "no-box-office"
 gaps:
-  - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -1087,24 +1105,31 @@ No guest appearances recorded.
 | Assistant Stage Manager | Kenneth Porter |
 | Casting | Mitchell Erickson |
 | Company Manager | Richard Highley |
+| Dance Captain | Patricia Cope |
 | General Manager | Jack Schlissel |
 | General Press Representative | Harvey B Sabinson, Lee Solters |
+| Music Contractor | Morris Stonzek |
 | Press Representative | David Powers |
 | Production Stage Manager | Charles Blackwell |
 | Stage Manager | Henry Velez |
 | advertising | Fred Golden |
 | assistant stage manager | Kenneth Porter |
+| assistant to mr. merrick | Helen Nickerson |
 | casting | Mitchell Erickson |
 | company manager | Richard Highley |
+| dance captain | Patricia Cope |
 | general manager | Jack Schlissel |
 | general press representative | Lee Solters |
+| music contractor | Morris Stonzek |
 | press representative | David Powers |
 | production stage manager | Charles Blackwell |
 | stage manager | Henry Velez |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Musician | Robert Van Hooton |
 
 ## Other Credits
 
@@ -1112,16 +1137,10 @@ No orchestra credits recorded.
 | --- | --- |
 | Book | Max Shulman |
 | Copyist | Thomas Brown |
-| Dance Captain | Patricia Cope |
 | Lyrics | Carolyn Leigh |
 | Music | Elmer Bernstein |
-| Music Contractor | Morris Stonzek |
-| Musician | Robert Van Hooton |
 | Produced by arrangement with | Edwin H. Morris &amp; Co. |
-| assistant to mr. merrick | Helen Nickerson |
 | copyist | Thomas Brown |
-| dance captain | Patricia Cope |
-| music contractor | Morris Stonzek |
 
 ## Box Office
 
@@ -1152,7 +1171,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.

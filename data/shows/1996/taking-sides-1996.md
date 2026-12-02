@@ -222,6 +222,9 @@ people:
     - role: "Co-Producer"
       name: "Hildy Parks"
       person_id: "47057"
+    - role: "Original Presenter"
+      name: "Minerva Theatre"
+      person_id: "pbp-minervatheatre"
     - role: "Producer"
       name: "Hildy Parks"
       person_id: "47057"
@@ -238,6 +241,9 @@ people:
     - role: "stage manager"
       name: "David Sugarman"
       person_id: "22327"
+    - role: "dialect coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
     - role: "advertising"
       name: "Grey Entertainment & Media"
       person_id: "42110"
@@ -256,6 +262,9 @@ people:
     - role: "Casting"
       name: "Janet Foster"
       person_id: "52858"
+    - role: "Dialect Coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
     - role: "General Manager"
       name: "Marvin A. Krauss Associates"
       person_id: "pbp-marvinakraussassociates"
@@ -552,6 +561,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Co-Producer | Hildy Parks |
+| Original Presenter | Minerva Theatre |
 | Producer | Alexander H Cohen, Duncan C Weldon, Hildy Parks, Max Cooper |
 | producer | Duncan C Weldon |
 | producer (co-producer) | Hildy Parks |
@@ -562,6 +572,7 @@ No music credits recorded.
 | --- | --- |
 | Advertising | Grey Entertainment & Media, Grey Entertainment, Inc., Jon Bierman |
 | Casting | Janet Foster, Meg Simon |
+| Dialect Coach | Deborah Hecht |
 | General Manager | Marvin A. Krauss Associates, Marvin A. Krauss Associates, Inc. |
 | Marketing | Leanne Schanzer Promotions |
 | Press Representative | David Gersten, David P Rothenberg, David Rothenberg Associates |
@@ -569,6 +580,7 @@ No music credits recorded.
 | Stage Manager | David Sugarman |
 | advertising | Grey Entertainment & Media |
 | casting | Meg Simon |
+| dialect coach | Deborah Hecht |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press representative | David Gersten |
 | production stage manager | Bob Borod |
@@ -582,10 +594,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Dialect Coach | Deborah Hecht |
-| Original Presenter | Minerva Theatre |
 | Photographer | Joan Marcus |
-| dialect coach | Deborah Hecht |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

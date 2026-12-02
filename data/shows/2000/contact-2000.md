@@ -504,6 +504,10 @@ people:
   standbys: []
   creative:
     - department: "writing"
+      role: "Dramaturg and Director, LCT Directors Lab"
+      name: "Anne Cattaneo"
+      person_id: "5791"
+    - department: "writing"
       role: "Book Writer"
       name: "John Weidman"
       person_id: "58806"
@@ -551,10 +555,6 @@ people:
       role: "LCT Casting Director"
       name: "Daniel Swee"
       person_id: "21074"
-    - department: "direction"
-      role: "Dramaturg and Director, LCT Directors Lab"
-      name: "Anne Cattaneo"
-      person_id: "5791"
     - department: "direction"
       role: "LCT Director of Marketing and Special Projects"
       name: "Thomas Cott"
@@ -676,9 +676,15 @@ people:
     - role: "assistant stage manager"
       name: "Lisa Iacucci"
       person_id: "67999"
+    - role: "production photographer"
+      name: "Paul Kolnik"
+      person_id: "87759"
     - role: "lct general press representative"
       name: "Philip Rinaldi"
       person_id: "89826"
+    - role: "dance captain"
+      name: "Scott Taylor"
+      person_id: "99071"
     - role: "lct general manager"
       name: "Steven C Callahan"
       person_id: "101633"
@@ -703,12 +709,24 @@ people:
     - role: "Assistant Stage Manager"
       name: "Lisa Iacucci"
       person_id: "67999"
+    - role: "Vocal Coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
+    - role: "Dialect Coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
     - role: "Casting"
       name: "The TRC Company"
       person_id: "pbp-thetrccompany"
     - role: "Casting"
       name: "Johnson Liff Associates"
       person_id: "58990"
+    - role: "Dance Captain"
+      name: "Angelique Ilo"
+      person_id: "5016"
+    - role: "Dance Captain"
+      name: "Scott Taylor"
+      person_id: "99071"
     - role: "LCT General Manager"
       name: "Steven C Callahan"
       person_id: "101633"
@@ -2012,7 +2030,6 @@ No music credits recorded.
 | Associate Choreographer | Chris Peterson |
 | Choreographer | Susan Stroman, Tara Young |
 | Director | Susan Stroman |
-| Dramaturg and Director, LCT Directors Lab | Anne Cattaneo |
 | LCT Artistic Director | Andre Bishop |
 | LCT Casting Director | Daniel Swee |
 | LCT Director of Development | Hattie K Jutagir |
@@ -2068,17 +2085,22 @@ No music credits recorded.
 | Associate General Manager | Mala Yee Mosher |
 | Casting | Johnson Liff Associates, Tara Rubin, The TRC Company |
 | Company Manager | Adam Siegel, Gillian Roth |
+| Dance Captain | Angelique Ilo, Scott Taylor |
+| Dialect Coach | Deborah Hecht |
 | LCT General Manager | Steven C Callahan |
 | LCT General Press Representative | Philip Rinaldi |
 | LCT Production Manager | Jeff Hamlin |
 | Production Stage Manager | Thom Widmann |
+| Vocal Coach | Deborah Hecht |
 | assistant company manager | Josh Lowenthal |
 | assistant stage manager | Lisa Iacucci |
 | casting | Tara Rubin |
 | company manager | Adam Siegel |
+| dance captain | Scott Taylor |
 | lct general manager | Steven C Callahan |
 | lct general press representative | Philip Rinaldi |
 | lct production manager | Jeff Hamlin |
+| production photographer | Paul Kolnik |
 | production stage manager | Thom Widmann |
 
 ## Orchestra
@@ -2091,12 +2113,7 @@ No orchestra credits recorded.
 | --- | --- |
 | Book | John Weidman |
 | Conception | John Weidman, Susan Stroman |
-| Dance Captain | Angelique Ilo, Scott Taylor |
-| Dialect Coach | Deborah Hecht |
 | Photographer | Paul Kolnik |
-| Vocal Coach | Deborah Hecht |
-| dance captain | Scott Taylor |
-| production photographer | Paul Kolnik |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

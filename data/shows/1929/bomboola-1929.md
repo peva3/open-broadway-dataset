@@ -411,6 +411,22 @@ people:
       name: "D Frank Marcus"
       person_id: "20324"
     - department: "music"
+      role: "Music Arrangements"
+      name: "Ken Macomber"
+      person_id: "63189"
+    - department: "music"
+      role: "Music Arrangements"
+      name: "Arthur Gutman"
+      person_id: "7037"
+    - department: "music"
+      role: "Music Arrangements"
+      name: "Hal Brown"
+      person_id: "42863"
+    - department: "music"
+      role: "Music Arrangements"
+      name: "Carl F Williams"
+      person_id: "14268"
+    - department: "music"
       role: "Vocal Arrangements"
       name: "Arthur Johnston"
       person_id: "7101"
@@ -614,6 +630,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Music Arrangements | Arthur Gutman, Carl F Williams, Hal Brown, Ken Macomber |
 | Vocal Arrangements | Arthur Johnston |
 | lyricist | D Frank Marcus |
 | music arranger | Carl F Williams |
@@ -661,7 +678,6 @@ No orchestra credits recorded.
 | Electrical Effects | Display Stage Lighting |
 | Lyrics | Bernard Maltin, D Frank Marcus |
 | Music | Bernard Maltin, D Frank Marcus |
-| Music Arrangements | Arthur Gutman, Carl F Williams, Hal Brown, Ken Macomber |
 
 ## Box Office
 

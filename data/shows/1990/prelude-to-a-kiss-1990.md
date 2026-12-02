@@ -437,6 +437,9 @@ people:
     - role: "casting consultant"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "production photographer"
+      name: "Bob Marshak"
+      person_id: "12081"
     - role: "general manager"
       name: "Strong David Warner"
       person_id: "22453"
@@ -1090,6 +1093,7 @@ No music credits recorded.
 | general manager | Strong David Warner |
 | general press representative | The Joshua Ellis |
 | press consultant | Gary Murphy |
+| production photographer | Bob Marshak |
 | stage manager | M A Howard |
 
 ## Orchestra
@@ -1103,7 +1107,6 @@ No orchestra credits recorded.
 | Commissioned and Originally Produced by | South Coast Repertory |
 | Photographer | Bob Marshak, Gerry Goodstein |
 | original production | The Circle Repertory |
-| production photographer | Bob Marshak |
 | theatre owner / operator | Donald Tick |
 
 ## Box Office

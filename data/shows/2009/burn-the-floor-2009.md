@@ -574,24 +574,39 @@ people:
       name: "Schaffert/Schnuck"
       person_id: "ibdbp-schaffertschnuck"
   crew:
+    - role: "promotions"
+      name: "Allied Live"
+      person_id: "3854"
     - role: "general press representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
     - role: "production stage manager"
       name: "Bruce Bolton"
       person_id: "13130"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
+    - role: "musical coordinator"
+      name: "John Miller"
+      person_id: "58164"
     - role: "marketing"
       name: "Leanne Schanzer Promotions"
       person_id: "65526"
     - role: "production manager"
       name: "Peter Fulbright"
       person_id: "89162"
+    - role: "creative consultant"
+      name: "Raj Kapoor"
+      person_id: "90980"
     - role: "company manager"
       name: "Sammy Ledbetter"
       person_id: "98281"
     - role: "advertising"
       name: "Inc. Serino Coyne"
       person_id: "99323"
+    - role: "Creative Consultant"
+      name: "Raj Kapoor"
+      person_id: "90980"
     - role: "Production Manager"
       name: "Peter Fulbright"
       person_id: "89162"
@@ -1093,6 +1108,7 @@ No guest appearances recorded.
 | Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Stage Manager | Suzanne Apicella |
 | Company Manager | Adam J Miller, Sammy Ledbetter |
+| Creative Consultant | Raj Kapoor |
 | General Manager | Frankel Green Theatrical Management, Joe Watson |
 | General Press Representative | Aperture Public Relations, Boneau  Bryan Brown |
 | Marketing | Leanne Schanzer Promotions |
@@ -1103,10 +1119,14 @@ No guest appearances recorded.
 | Specialty Press Representative | Act-e Marketing Solutions |
 | advertising | Inc. Serino Coyne |
 | company manager | Sammy Ledbetter |
+| creative consultant | Raj Kapoor |
 | general press representative | Boneau  Bryan Brown |
 | marketing | Leanne Schanzer Promotions |
+| musical coordinator | John Miller |
 | production manager | Peter Fulbright |
+| production photographer | Joan Marcus |
 | production stage manager | Bruce Bolton |
+| promotions | Allied Live |
 
 ## Orchestra
 
@@ -1123,16 +1143,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Creative Consultant | Raj Kapoor |
 | Music Consultant | Charlie Hull |
 | Music Coordinator | John Miller |
 | Photographer | Joan Marcus |
 | Produced by Special Arrangement with | Dance Partner Inc |
-| creative consultant | Raj Kapoor |
 | music consultant | Charlie Hull |
-| musical coordinator | John Miller |
-| production photographer | Joan Marcus |
-| promotions | Allied Live |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

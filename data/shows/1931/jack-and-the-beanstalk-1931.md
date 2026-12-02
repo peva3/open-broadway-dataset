@@ -634,12 +634,20 @@ people:
       role: "Musical Director"
       name: "Albert Stoessel"
       person_id: "2256"
+    - department: "music"
+      role: "Composer"
+      name: "Louis Gruenberg"
+      person_id: "69102"
     - department: "writing"
       role: "librettist"
       name: "John Erskine"
       person_id: "57398"
     - department: "writing"
       role: "Libretto"
+      name: "John Erskine"
+      person_id: "57398"
+    - department: "writing"
+      role: "Libretto by"
       name: "John Erskine"
       person_id: "57398"
     - department: "direction"
@@ -650,12 +658,20 @@ people:
       role: "Staging"
       name: "Alfredo Valenti"
       person_id: "3097"
+    - department: "direction"
+      role: "Director"
+      name: "Alfredo Valenti"
+      person_id: "3097"
     - department: "design"
       role: "scenic designer"
       name: "Margaret Linley"
       person_id: "72529"
     - department: "design"
       role: "Scenic Design"
+      name: "Margaret Linley"
+      person_id: "72529"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Margaret Linley"
       person_id: "72529"
   producers:
@@ -665,6 +681,9 @@ people:
     - role: "Producer"
       name: "George Bye"
       person_id: "38452"
+    - role: "Presenter"
+      name: "Julliard School of Music"
+      person_id: "pbp-julliardschoolofmusic"
   crew: []
   orchestra: []
   replacements: []
@@ -854,6 +873,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Louis Gruenberg |
 | Musical Director | Albert Stoessel |
 | composer | Louis Gruenberg |
 | musical director | Albert Stoessel |
@@ -862,6 +882,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Alfredo Valenti |
 | Staging | Alfredo Valenti |
 | director (staging) | Alfredo Valenti |
 
@@ -870,12 +891,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Margaret Linley |
+| Scenic Designer | Margaret Linley |
 | scenic designer | Margaret Linley |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Presenter | Julliard School of Music |
 | Producer | George Bye |
 | producer | George Bye |
 
@@ -892,7 +915,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Music | Louis Gruenberg |
-| Presenter | Julliard School of Music |
 
 ## Box Office
 
@@ -926,3 +948,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/jack-and-the-beanstalk-11461): opening-night credits, orchestra and understudies.

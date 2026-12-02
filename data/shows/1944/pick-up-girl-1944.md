@@ -230,6 +230,9 @@ people:
     - role: "press representative"
       name: "Ben Kornzweig"
       person_id: "9235"
+    - role: "production supervisor"
+      name: "Harriet Kaplan"
+      person_id: "43560"
     - role: "company manager"
       name: "Sam C Brin"
       person_id: "98049"
@@ -239,6 +242,15 @@ people:
     - role: "stage manager"
       name: "William G Johnson"
       person_id: "110650"
+    - role: "Production Supervisor"
+      name: "Harry Bloomfield"
+      person_id: "43772"
+    - role: "Production Supervisor"
+      name: "James Colligan"
+      person_id: "51346"
+    - role: "Production Supervisor"
+      name: "Harriet Kaplan"
+      person_id: "43560"
     - role: "Stage Manager"
       name: "William G Johnson"
       person_id: "110650"
@@ -408,10 +420,12 @@ No music credits recorded.
 | Assistant Stage Manager | Sid Martoff |
 | Company Manager | Sam C Brin |
 | Press Representative | Ben Kornzweig |
+| Production Supervisor | Harriet Kaplan, Harry Bloomfield, James Colligan |
 | Stage Manager | William G Johnson |
 | assistant stage manager | Sid Martoff |
 | company manager | Sam C Brin |
 | press representative | Ben Kornzweig |
+| production supervisor | Harriet Kaplan |
 | stage manager | William G Johnson |
 
 ## Orchestra
@@ -420,10 +434,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Production Supervisor | Harriet Kaplan, Harry Bloomfield, James Colligan |
-| production supervisor | Harriet Kaplan |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -182,6 +182,12 @@ people:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "production photographer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "production assistant"
+      name: "Ann Harada"
+      person_id: "5286"
     - role: "general manager"
       name: "Brent Peek Productions"
       person_id: "12762"
@@ -191,6 +197,9 @@ people:
     - role: "company manager"
       name: "Marshall B Purdy"
       person_id: "74969"
+    - role: "production associate"
+      name: "Martin Teitel"
+      person_id: "75377"
     - role: "stage manager"
       name: "R Nelson Barbee"
       person_id: "90726"
@@ -218,6 +227,9 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
+    - role: "Production Photographer"
+      name: "Martha Swope and Associates"
+      person_id: "pbp-marthaswopeandassociates"
     - role: "Casting"
       name: "Simon & Kumin Casting, Inc."
       person_id: "ibdbp-simonkumincastinginc"
@@ -405,6 +417,7 @@ No music credits recorded.
 | Company Manager | Marshall B Purdy |
 | General Manager | Brent Peek Productions |
 | General Press Representative | Zarem Inc. |
+| Production Photographer | Martha Swope and Associates |
 | Production Stage Manager | Franklin Keysar |
 | Stage Manager | R Nelson Barbee |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -412,6 +425,9 @@ No music credits recorded.
 | company manager | Marshall B Purdy |
 | general manager | Brent Peek Productions |
 | general press representative | Inc. Zarem |
+| production assistant | Ann Harada |
+| production associate | Martin Teitel |
+| production photographer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Franklin Keysar |
 | stage manager | R Nelson Barbee |
 
@@ -425,11 +441,7 @@ No orchestra credits recorded.
 | --- | --- |
 | Fight Direction | BH Barry |
 | Produced in association with | Jennifer Manocherian |
-| Production Photographer | Martha Swope and Associates |
 | Special Effects | J&amp;M Special Effects |
-| production assistant | Ann Harada |
-| production associate | Martin Teitel |
-| production photographer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

@@ -55,6 +55,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Composer"
+      name: "Dr. T. A. Arne"
+      person_id: "ibdbp-drtaarne"
     - department: "writing"
       role: "Arrangements and adaptations"
       name: "Frederick Woodhouse"
@@ -65,6 +69,18 @@ people:
       person_id: "38191"
     - department: "writing"
       role: "Arrangements and adaptations"
+      name: "Gwenn Knight"
+      person_id: "pbp-gwennknight"
+    - department: "writing"
+      role: "Arrangements and adaptations by"
+      name: "Frederick Woodhouse"
+      person_id: "37100"
+    - department: "writing"
+      role: "Arrangements and adaptations by"
+      name: "Geoffrey Dunn"
+      person_id: "38191"
+    - department: "writing"
+      role: "Arrangements and adaptations by"
       name: "Gwenn Knight"
       person_id: "pbp-gwennknight"
   producers:
@@ -191,7 +207,9 @@ No guest appearances recorded.
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Composer | Dr. T. A. Arne |
 
 ## Direction and Choreography
 
@@ -257,3 +275,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Thomas and Sally](https://en.wikipedia.org/wiki/Thomas_and_Sally) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/thomas-and-sally-10692): opening-night credits, orchestra and understudies.

@@ -228,6 +228,9 @@ people:
     - role: "production stage manager"
       name: "Ruth Mitchell"
       person_id: "97326"
+    - role: "American Production Supervisor"
+      name: "Jean Rosenthal"
+      person_id: "53730"
     - role: "Production Stage Manager"
       name: "Ruth Mitchell"
       person_id: "97326"
@@ -406,6 +409,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| American Production Supervisor | Jean Rosenthal |
 | Press Representative | Louise Weiner, Mary Bryant |
 | Production Stage Manager | Ruth Mitchell |
 | press representative | Louise Weiner |
@@ -419,7 +423,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| American Production Supervisor | Jean Rosenthal |
 | Foreign Production Design | Timothy O'Brien |
 | Produced In Association With | Pledon |
 | Produced In Association with | Michael Codron |

@@ -763,6 +763,9 @@ people:
     - role: "company manager"
       name: "James Troup"
       person_id: "52232"
+    - role: "production supervisor"
+      name: "Martin Manulis"
+      person_id: "75312"
     - role: "assistant stage manager"
       name: "Ralph Sassano"
       person_id: "91173"
@@ -772,6 +775,9 @@ people:
     - role: "casting"
       name: "William Liebling"
       person_id: "111076"
+    - role: "Production Supervisor"
+      name: "Martin Manulis"
+      person_id: "75312"
     - role: "Stage Manager"
       name: "Robert Calley"
       person_id: "93844"
@@ -1071,12 +1077,14 @@ No guest appearances recorded.
 | Company Manager | James Troup |
 | General Manager | C Edwin Knill |
 | Press Representative | David Tebet, Willard Keefe |
+| Production Supervisor | Martin Manulis |
 | Stage Manager | Robert Calley |
 | assistant stage manager | Ralph Sassano |
 | casting | William Liebling |
 | company manager | James Troup |
 | general manager | C Edwin Knill |
 | press representative | David Tebet |
+| production supervisor | Martin Manulis |
 | stage manager | Robert Calley |
 
 ## Orchestra
@@ -1093,8 +1101,6 @@ No orchestra credits recorded.
 | Lyrics | EY Harburg |
 | Music | Harold Arlen |
 | Produced in Association With | Nat Goldstone |
-| Production Supervisor | Martin Manulis |
-| production supervisor | Martin Manulis |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

@@ -374,12 +374,18 @@ people:
     - role: "marketing"
       name: "Anne Rippey"
       person_id: "5904"
+    - role: "technical supervisor"
+      name: "Aurora Productions"
+      person_id: "7773"
     - role: "production stage manager"
       name: "Ira Mont"
       person_id: "48368"
     - role: "casting"
       name: "Jim Carnahan"
       person_id: "55454"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "company manager"
       name: "John E Gendron"
       person_id: "57344"
@@ -788,8 +794,10 @@ No guest appearances recorded.
 | general manager richards / climan, inc. | Tamar Climan |
 | general press representative | The Hartman Group |
 | marketing | Anne Rippey |
+| production photographer | Joan Marcus |
 | production stage manager | Ira Mont |
 | stage manager | Matthew Lacey |
+| technical supervisor | Aurora Productions |
 
 ## Orchestra
 
@@ -810,8 +818,6 @@ No orchestra credits recorded.
 | U.K. General Management | Sonia Friedman Productions |
 | US General Management | RichardsCliman Inc |
 | general management assistant | Cesar Hawas |
-| production photographer | Joan Marcus |
-| technical supervisor | Aurora Productions |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

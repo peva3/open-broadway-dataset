@@ -135,6 +135,10 @@ people:
       name: "George Rhodes"
       person_id: "39309"
     - department: "music"
+      role: "music arrangements"
+      name: "Ian Fraser"
+      person_id: "47915"
+    - department: "music"
       role: "orchestrator"
       name: "Joseph Lipman"
       person_id: "59773"
@@ -277,6 +281,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | lyricist | Anthony Newley |
+| music arrangements | Ian Fraser |
 | musical director | George Rhodes |
 | orchestrator | Joseph Lipman |
 
@@ -312,9 +317,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| music arrangements | Ian Fraser |
+No other credits credits recorded.
 
 ## Box Office
 

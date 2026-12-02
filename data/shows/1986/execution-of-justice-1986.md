@@ -379,9 +379,17 @@ people:
       name: "Emily Mann"
       person_id: "30739"
     - department: "writing"
+      role: "dramaturg"
+      name: "Mark Bly"
+      person_id: "74588"
+    - department: "writing"
       role: "Writer"
       name: "Emily Mann"
       person_id: "30739"
+    - department: "writing"
+      role: "Dramaturg"
+      name: "Mark Bly"
+      person_id: "74588"
     - department: "direction"
       role: "director"
       name: "Emily Mann"
@@ -472,6 +480,9 @@ people:
     - role: "general manager"
       name: "Allan Francis"
       person_id: "3667"
+    - role: "technical supervisor"
+      name: "Arthur Siccardi"
+      person_id: "7303"
     - role: "assistant stage manager"
       name: "Elise Warner"
       person_id: "29447"
@@ -481,6 +492,9 @@ people:
     - role: "stage manager"
       name: "Fredric Hanson"
       person_id: "37121"
+    - role: "production photographer"
+      name: "Gerry Goodstein"
+      person_id: "40109"
     - role: "casting"
       name: "Johnson Liff Associates"
       person_id: "58990"
@@ -496,6 +510,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Elise Warner"
       person_id: "29447"
+    - role: "Technical Supervisor"
+      name: "Arthur P Siccardi"
+      person_id: "7224"
     - role: "Casting"
       name: "Johnson Liff Associates"
       person_id: "58990"
@@ -795,13 +812,16 @@ No music credits recorded.
 | General Press Representative | Hunt / Pucci Associates |
 | Production Stage Manager | Frank Marino |
 | Stage Manager | Fred Hanson, Fredric Hanson |
+| Technical Supervisor | Arthur P Siccardi |
 | advertising | The Golden Group |
 | assistant stage manager | Elise Warner |
 | casting | Johnson Liff Associates |
 | general manager | Allan Francis |
 | general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| production photographer | Gerry Goodstein |
 | production stage manager | Frank Marino |
 | stage manager | Fredric Hanson |
+| technical supervisor | Arthur Siccardi |
 
 ## Orchestra
 
@@ -811,14 +831,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Dramaturg | Mark Bly |
 | Photographer | Gerry Goodstein |
 | Produced in association with | Norton &amp; Stark, Inc. |
 | Professional premiere | Actors Theatre of Louisville |
-| Technical Supervisor | Arthur P Siccardi |
-| dramaturg | Mark Bly |
-| production photographer | Gerry Goodstein |
-| technical supervisor | Arthur Siccardi |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

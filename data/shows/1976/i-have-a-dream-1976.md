@@ -191,6 +191,9 @@ people:
     - role: "stage manager"
       name: "Janyce Ann Wagner"
       person_id: "53047"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
     - role: "company manager"
       name: "Ronald Bruguiere"
       person_id: "95730"
@@ -387,6 +390,7 @@ No guest appearances recorded.
 | company manager | Ronald Bruguiere |
 | general manager | James Walsh |
 | press representative | Carl Samrock |
+| production photographer | Martha Swope |
 | production stage manager | David Clive |
 | stage manager | Janyce Ann Wagner |
 
@@ -404,7 +408,6 @@ No orchestra credits recorded.
 | Photographer | Earl Robbin, Martha Swope |
 | Produced by Arrangement with | Coretta Scott King, Martin Luther King, Jr. Center for Social Change |
 | Produced in Association with | Frankie Hewitt, The Shubert Organization |
-| production photographer | Martha Swope |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

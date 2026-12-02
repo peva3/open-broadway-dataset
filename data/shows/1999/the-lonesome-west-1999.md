@@ -308,6 +308,9 @@ people:
     - role: "Marketing"
       name: "Pro-Marketing"
       person_id: "pbp-promarketing"
+    - role: "Promotions"
+      name: "Pro-Marketing"
+      person_id: "pbp-promarketing"
     - role: "Advertising"
       name: "Grey Entertainment, Inc."
       person_id: "pbp-greyentertainmentinc"
@@ -622,6 +625,7 @@ No guest appearances recorded.
 | Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Chris Boneau, James Sapp, Susanne Tighe |
 | Production Manager | Arthur P Siccardi, Arthur Siccardi |
 | Production Stage Manager | Matthew Silver |
+| Promotions | Pro-Marketing |
 | Stage Manager | Dan da Silva, Daniel Da Silva |
 | U.S. Casting | Bernard Telsey Casting, Inc., Telsey + Company |
 | U.S. Casting by | Bernard Telsey Casting, Inc. |
@@ -644,7 +648,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Original Music | Paddy Cunneen |
 | Photographer | Joan Marcus |
-| Promotions | Pro-Marketing |
 | Special Effects | Gregory Meeh |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

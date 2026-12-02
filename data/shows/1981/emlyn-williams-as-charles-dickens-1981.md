@@ -61,6 +61,12 @@ people:
     - role: "press representative"
       name: "Marguerite Wolfe"
       person_id: "73031"
+    - role: "production supervisor"
+      name: "Robert Crawley"
+      person_id: "93930"
+    - role: "Production Supervisor"
+      name: "Robert Crawley"
+      person_id: "93930"
     - role: "Production Stage Manager"
       name: "Robert Crawley"
       person_id: "93930"
@@ -211,10 +217,12 @@ No design credits recorded.
 | General Press Representative | Arthur Solomon |
 | Press Representative | Marguerite Wolfe |
 | Production Stage Manager | Robert Crawley |
+| Production Supervisor | Robert Crawley |
 | advertising | Jon Wilner |
 | general manager | Harvey Elliott |
 | general press representative | Arthur Solomon |
 | press representative | Marguerite Wolfe |
+| production supervisor | Robert Crawley |
 
 ## Orchestra
 
@@ -226,8 +234,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Based on scenes from the novels and stories by | Charles Dickens |
 | Dramatization | Emlyn Williams |
-| Production Supervisor | Robert Crawley |
-| production supervisor | Robert Crawley |
 
 ## Box Office
 

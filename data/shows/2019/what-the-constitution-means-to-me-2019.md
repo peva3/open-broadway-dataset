@@ -87,6 +87,10 @@ people:
       name: "Heidi Schreck"
       person_id: "44935"
     - department: "writing"
+      role: "Dramaturg"
+      name: "Sarah Lunnie"
+      person_id: "pbp-sarahlunnie"
+    - department: "writing"
       role: "Writer"
       name: "Heidi Schreck"
       person_id: "44935"
@@ -266,6 +270,9 @@ people:
     - role: "Stage Manager"
       name: "Terri K. Kohler"
       person_id: "pbp-terrikkohler"
+    - role: "Vocal Coach"
+      name: "Dawn-Elin Fraser"
+      person_id: "pbp-dawnelinfraser"
     - role: "General Manager - Second Stage"
       name: "Sara Danielsen"
       person_id: "pbp-saradanielsen"
@@ -729,6 +736,7 @@ No music credits recorded.
 | Press Representative | Claire Wojciechowski, Liz Lombardi, Matt Ross, Matt Ross Public Relations, Nicole Capatasto, Sarah Sgro |
 | Production Stage Manager | Arabella Powell, Terri K. Kohler |
 | Stage Manager | Noah Silva, Terri K. Kohler |
+| Vocal Coach | Dawn-Elin Fraser |
 
 ## Orchestra
 
@@ -738,10 +746,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Dramaturg | Sarah Lunnie |
 | General Management | 321 Theatrical Management |
 | Production Management | Bethany Weinstein Stewert |
-| Vocal Coach | Dawn-Elin Fraser |
 
 ## Box Office
 

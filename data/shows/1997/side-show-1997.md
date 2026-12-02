@@ -617,12 +617,24 @@ people:
     - role: "press representative"
       name: "Bill Evans +Associates"
       person_id: "11121"
+    - role: "dance captain"
+      name: "Darlene Wilson"
+      person_id: "21300"
+    - role: "music copyist"
+      name: "Emily Grishman"
+      person_id: "30708"
+    - role: "production assistant"
+      name: "Jason Brouillard"
+      person_id: "53109"
     - role: "casting"
       name: "Johnson Liff Associates"
       person_id: "58990"
     - role: "stage manager"
       name: "Maximo Torres"
       person_id: "77462"
+    - role: "technical supervisor"
+      name: "Neil A Mazzella"
+      person_id: "84093"
     - role: "production stage manager"
       name: "Perry Cline"
       person_id: "88933"
@@ -632,9 +644,21 @@ people:
     - role: "advertising"
       name: "Inc. Serino Coyne"
       person_id: "99323"
+    - role: "musical coordinator"
+      name: "\"Red\" Seymour Press"
+      person_id: "99366"
     - role: "assistant company manager"
       name: "Tim Hudson"
       person_id: "104956"
+    - role: "Musical Coordinator"
+      name: "Seymour Red Press"
+      person_id: "99389"
+    - role: "Synthesizer Programmer"
+      name: "Bruce Samuels"
+      person_id: "13243"
+    - role: "Dance Captain"
+      name: "Darlene Wilson"
+      person_id: "21300"
     - role: "Production Stage Manager"
       name: "Perry Cline"
       person_id: "88933"
@@ -644,6 +668,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "Rebecca C Monroe"
       person_id: "91855"
+    - role: "Technical Supervisor"
+      name: "Neil A Mazzella"
+      person_id: "84093"
+    - role: "Technical Supervisor"
+      name: "Brian Lynch"
+      person_id: "12898"
     - role: "Casting"
       name: "Johnson Liff Associates"
       person_id: "58990"
@@ -1240,20 +1270,29 @@ No guest appearances recorded.
 | Assistant Company Manager | Tim Hudson |
 | Assistant Stage Manager | Rebecca C Monroe |
 | Casting | Johnson Liff Associates |
+| Dance Captain | Darlene Wilson |
 | General Manager | Abbie M Strassler, John S Corker |
 | General Press Representative | Bill Evans &amp; Associates |
+| Musical Coordinator | Seymour Red Press |
 | Press Representative | Bill Evans +Associates |
 | Production Props | Laura Koch |
 | Production Stage Manager | Perry Cline |
 | Stage Manager | Maximo Torres |
+| Synthesizer Programmer | Bruce Samuels |
+| Technical Supervisor | Brian Lynch, Neil A Mazzella |
 | advertising | Inc. Serino Coyne |
 | assistant company manager | Tim Hudson |
 | assistant stage manager | Rebecca C Monroe |
 | casting | Johnson Liff Associates |
+| dance captain | Darlene Wilson |
 | general manager | Abbie M Strassler |
+| music copyist | Emily Grishman |
+| musical coordinator | "Red" Seymour Press |
 | press representative | Bill Evans +Associates |
+| production assistant | Jason Brouillard |
 | production stage manager | Perry Cline |
 | stage manager | Maximo Torres |
+| technical supervisor | Neil A Mazzella |
 
 ## Orchestra
 
@@ -1292,17 +1331,8 @@ No guest appearances recorded.
 | Book | Bill Russell |
 | Copyist | Emily Grishman |
 | Dance Arrangements | David Chase |
-| Dance Captain | Darlene Wilson |
 | Lyrics | Bill Russell |
-| Musical Coordinator | Seymour Red Press |
 | Photographer | Joan Marcus |
-| Synthesizer Programmer | Bruce Samuels |
-| Technical Supervisor | Brian Lynch, Neil A Mazzella |
-| dance captain | Darlene Wilson |
-| music copyist | Emily Grishman |
-| musical coordinator | "Red" Seymour Press |
-| production assistant | Jason Brouillard |
-| technical supervisor | Neil A Mazzella |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

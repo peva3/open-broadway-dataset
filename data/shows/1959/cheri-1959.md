@@ -273,15 +273,33 @@ people:
       name: "The Playwrights' Company"
       person_id: "103876"
   crew:
+    - role: "assistant to mr. white"
+      name: "Ann Roth"
+      person_id: "5403"
     - role: "stage manager"
       name: "Charles Forsythe"
       person_id: "16294"
+    - role: "assistant to mr. lewis"
+      name: "Judd Mathison"
+      person_id: "60646"
     - role: "production stage manager"
       name: "Robert Downing"
       person_id: "93998"
     - role: "press representative"
       name: "William Fields"
       person_id: "110608"
+    - role: "assistant to mr. smith"
+      name: "William Pitkin"
+      person_id: "111320"
+    - role: "Assistant to Mr. Smith"
+      name: "Peggy Clark"
+      person_id: "88510"
+    - role: "Assistant to Mr. Smith"
+      name: "William Pitkin"
+      person_id: "111320"
+    - role: "Assistant to Mr. White"
+      name: "Ann Roth"
+      person_id: "5403"
     - role: "Production Stage Manager"
       name: "Robert Downing"
       person_id: "93998"
@@ -464,10 +482,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Mr. Smith | Peggy Clark, William Pitkin |
+| Assistant to Mr. White | Ann Roth |
 | Company Manager | Morton Gottlieb |
 | Press Representative | Mae Lyons, Reginald Denenholz, Walter Alford, William Fields |
 | Production Stage Manager | Robert Downing |
 | Stage Manager | Angelo Del Rossi, Charles Forsythe |
+| assistant to mr. lewis | Judd Mathison |
+| assistant to mr. smith | William Pitkin |
+| assistant to mr. white | Ann Roth |
 | press representative | William Fields |
 | production stage manager | Robert Downing |
 | stage manager | Charles Forsythe |
@@ -481,12 +504,7 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant | Judd Mathison |
-| Assistant to Mr. Smith | Peggy Clark, William Pitkin |
-| Assistant to Mr. White | Ann Roth |
 | Based on the novels "Chéri" and "The Last of Chéri " by | Colette |
-| assistant to mr. lewis | Judd Mathison |
-| assistant to mr. smith | William Pitkin |
-| assistant to mr. white | Ann Roth |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

@@ -180,6 +180,9 @@ people:
     - role: "casting"
       name: "Mary Colquhoun"
       person_id: "75677"
+    - role: "production photographer"
+      name: "Richard Feldman"
+      person_id: "92712"
     - role: "company manager"
       name: "Sam Pagliaro"
       person_id: "98168"
@@ -502,6 +505,7 @@ No music credits recorded.
 | company manager | Sam Pagliaro |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| production photographer | Richard Feldman |
 | production stage manager | Steven Beckler |
 | stage manager | Jack Gianino |
 
@@ -515,7 +519,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Photographer | Richard Feldman |
 | Special Effects | Chic Silber |
-| production photographer | Richard Feldman |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

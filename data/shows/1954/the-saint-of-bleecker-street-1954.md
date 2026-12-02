@@ -591,9 +591,15 @@ people:
     - role: "advertising"
       name: "Lawrence Weiner"
       person_id: "65400"
+    - role: "production supervisor"
+      name: "Lincoln Kirstein"
+      person_id: "67710"
     - role: "associate press representative"
       name: "Robert Ullman"
       person_id: "94916"
+    - role: "Production Supervisor"
+      name: "Lincoln Kirstein"
+      person_id: "67710"
     - role: "Production Stage Manager"
       name: "James Russo"
       person_id: "52109"
@@ -879,12 +885,14 @@ No guest appearances recorded.
 | Company Manager | HH Light |
 | National Press Representative | Bill Doll |
 | Production Stage Manager | James Russo, Richard Evans |
+| Production Supervisor | Lincoln Kirstein |
 | Stage Manager | Richard Evans |
 | advertising | Lawrence Weiner |
 | associate press representative | Robert Ullman |
 | company manager | HH Light |
 | national press representative | Bill Doll |
 | production stage manager | James Russo |
+| production supervisor | Lincoln Kirstein |
 
 ## Orchestra
 
@@ -898,9 +906,7 @@ No orchestra credits recorded.
 | Music | Gian Carlo Menotti |
 | Musical Contractor | Bernard Eichenbaum |
 | Orchestra | Equinox Symphony Orchestra |
-| Production Supervisor | Lincoln Kirstein |
 | orchestra contractor | Bernard Eichenbaum |
-| production supervisor | Lincoln Kirstein |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

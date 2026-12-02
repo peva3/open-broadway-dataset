@@ -310,6 +310,10 @@ people:
       name: "Steve Sandberg"
       person_id: "101586"
     - department: "music"
+      role: "Music Arrangements"
+      name: "Bob Telson"
+      person_id: "12165"
+    - department: "music"
       role: "Composer"
       name: "Bob Telson"
       person_id: "12165"
@@ -318,6 +322,10 @@ people:
       name: "Gabriel García Márquez"
       person_id: "37434"
     - department: "writing"
+      role: "conceiver"
+      name: "Graciela Daniele"
+      person_id: "41747"
+    - department: "writing"
       role: "adaptation"
       name: "Jim Lewis"
       person_id: "55504"
@@ -325,6 +333,18 @@ people:
       role: "bookwriter"
       name: "Jim Lewis"
       person_id: "55504"
+    - department: "writing"
+      role: "additional material"
+      name: "Michael John LaChiusa"
+      person_id: "78818"
+    - department: "writing"
+      role: "Conceiver"
+      name: "Graciela Daniele"
+      person_id: "41747"
+    - department: "writing"
+      role: "Additional Material"
+      name: "Michael John LaChiusa"
+      person_id: "78818"
     - department: "direction"
       role: "lct casting director"
       name: "Daniel Swee"
@@ -475,6 +495,9 @@ people:
       name: "Bernard Gersten"
       person_id: "9601"
   crew:
+    - role: "music preparation"
+      name: "Emily Grishman"
+      person_id: "30708"
     - role: "company manager"
       name: "Florie Seery"
       person_id: "34349"
@@ -490,12 +513,21 @@ people:
     - role: "advertising"
       name: "Russek Advertising"
       person_id: "96911"
+    - role: "musical coordinator"
+      name: "\"Red\" Seymour Press"
+      person_id: "99366"
     - role: "lct general manager"
       name: "Steven C Callahan"
       person_id: "101633"
     - role: "stage manager"
       name: "Valerie Lau Kee"
       person_id: "106605"
+    - role: "Musical Coordinator"
+      name: "Seymour Red Press"
+      person_id: "99389"
+    - role: "Music Preparation"
+      name: "Emily Grishman"
+      person_id: "30708"
     - role: "LCT Production Manager"
       name: "Jeff Hamlin"
       person_id: "54180"
@@ -508,6 +540,9 @@ people:
     - role: "Stage Manager"
       name: "Robert Castro"
       person_id: "93865"
+    - role: "Dialect Coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
     - role: "LCT General Manager"
       name: "Steven C Callahan"
       person_id: "101633"
@@ -931,6 +966,7 @@ No guest appearances recorded.
 | --- | --- |
 | Composer | Bob Telson |
 | Conductor | Steve Sandberg |
+| Music Arrangements | Bob Telson |
 | Musical Director | Steve Sandberg |
 | composer | Bob Telson |
 | music arranger | Bob Telson |
@@ -991,10 +1027,13 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Russek Advertising |
 | Company Manager | Florie Seery |
+| Dialect Coach | Deborah Hecht |
 | LCT Associate General Manager | Patrick Herold |
 | LCT General Manager | Steven C Callahan |
 | LCT General Press Representative | Merle Debuskey |
 | LCT Production Manager | Jeff Hamlin |
+| Music Preparation | Emily Grishman |
+| Musical Coordinator | Seymour Red Press |
 | Production Stage Manager | Leslie Loeb |
 | Stage Manager | Robert Castro, Valerie Lau Kee |
 | advertising | Russek Advertising |
@@ -1002,6 +1041,8 @@ No guest appearances recorded.
 | lct general manager | Steven C Callahan |
 | lct general press representative | Merle Debuskey |
 | lct production manager | Jeff Hamlin |
+| music preparation | Emily Grishman |
+| musical coordinator | "Red" Seymour Press |
 | production stage manager | Leslie Loeb |
 | stage manager | Valerie Lau Kee |
 
@@ -1025,24 +1066,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Adaptor | Graciela Daniele, Jim Lewis |
-| Additional Material | Michael John LaChiusa |
 | Assistant Set Design | Kis Knekt, Trui Malten |
 | Associate Set Design | Zhanna Gurvich |
 | Based on the Novel by | Gabriel García Márquez |
-| Conceiver | Graciela Daniele |
 | Dance Arrangements | Steve Sandberg |
-| Dialect Coach | Deborah Hecht |
 | Flamenco Instructor | Liliana Morales |
 | Music | Bob Telson |
-| Music Arrangements | Bob Telson |
-| Music Preparation | Emily Grishman |
-| Musical Coordinator | Seymour Red Press |
 | Photographer | Joan Marcus |
 | Produced by Arrangement with | INTAR Hispanic American Arts Center |
-| additional material | Michael John LaChiusa |
-| conceiver | Graciela Daniele |
-| music preparation | Emily Grishman |
-| musical coordinator | "Red" Seymour Press |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

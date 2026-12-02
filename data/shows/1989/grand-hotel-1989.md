@@ -769,18 +769,36 @@ people:
     - role: "general manager"
       name: "Joey Parnes"
       person_id: "56665"
+    - role: "musical coordinator"
+      name: "John Monaco"
+      person_id: "58182"
     - role: "general press representative"
       name: "Judy Jacksina"
       person_id: "60793"
+    - role: "production associate"
+      name: "Kathleen Raitt"
+      person_id: "62546"
+    - role: "dialect coach"
+      name: "Lilene Mansell"
+      person_id: "67214"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
     - role: "company manager"
       name: "Nina Skriloff"
       person_id: "84980"
     - role: "advertising"
       name: "Inc. Serino Coyne"
       person_id: "99323"
+    - role: "Musical Coordinator"
+      name: "John Monaco"
+      person_id: "58182"
     - role: "Stage Manager"
       name: "Bruce Lumpkin"
       person_id: "13209"
+    - role: "Dance Captain"
+      name: "Niki Harris"
+      person_id: "84835"
     - role: "Stage Manager"
       name: "David Wolfe"
       person_id: "22432"
@@ -790,6 +808,9 @@ people:
     - role: "Casting"
       name: "Hughes / Moss Casting"
       person_id: "pbp-hughesmosscasting"
+    - role: "Dialect Coach"
+      name: "Lilene Mansell"
+      person_id: "67214"
     - role: "General Manager"
       name: "Marvin A. Krauss Associates"
       person_id: "pbp-marvinakraussassociates"
@@ -833,6 +854,10 @@ people:
       performer: "Edward Zulhke"
       person_id: "28409"
       chair: null
+    - instrument: "concert master"
+      performer: "Elliot Rosoff"
+      person_id: "30062"
+      chair: null
     - instrument: "trumpet"
       performer: "Greg Ruvolo"
       person_id: "41906"
@@ -856,6 +881,10 @@ people:
     - instrument: "french horn"
       performer: "Sharon Moe"
       person_id: "99538"
+      chair: null
+    - instrument: "Concert Master"
+      performer: "Elliot Rosoff"
+      person_id: "30062"
       chair: null
     - instrument: "Bass"
       performer: "Raymond Kilday"
@@ -1241,7 +1270,7 @@ awards:
     result: "nominated"
     recipient: "Robert Wright"
     recipient_type: "person"
-    person_id: "95018"
+    person_id: "95017"
     productions:
       - "Grand Hotel"
     production_ids:
@@ -1316,7 +1345,7 @@ awards:
     result: "nominated"
     recipient: "Robert Wright"
     recipient_type: "person"
-    person_id: "95018"
+    person_id: "95017"
     productions:
       - "Grand Hotel"
     production_ids:
@@ -1733,15 +1762,22 @@ No guest appearances recorded.
 | Assistant Company Manager | Jeff Capitola |
 | Casting | Hughes / Moss Casting |
 | Company Manager | Nina Skriloff |
+| Dance Captain | Niki Harris |
+| Dialect Coach | Lilene Mansell |
 | General Manager | Joey Parnes, Marvin A. Krauss Associates |
 | General Press Representative | Judy Jacksina |
+| Musical Coordinator | John Monaco |
 | Stage Manager | Bruce Lumpkin, David Wolfe, Robert Kellogg |
 | advertising | Inc. Serino Coyne |
 | assistant company manager | Jeff Capitola |
 | casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Nina Skriloff |
+| dialect coach | Lilene Mansell |
 | general manager | Joey Parnes |
 | general press representative | Judy Jacksina |
+| musical coordinator | John Monaco |
+| production associate | Kathleen Raitt |
+| production photographer | Martha Swope |
 | stage manager | David Wolfe |
 
 ## Orchestra
@@ -1751,6 +1787,7 @@ No guest appearances recorded.
 | Bass | Raymond Kilday |
 | Bass Trombone | Alan Ralph |
 | Cello | Allesandro Benetello, Anne Callahan |
+| Concert Master | Elliot Rosoff |
 | Drums | Ronald Zito |
 | French Horn | Sharon Moe |
 | Keyboards | Alex Rybeck |
@@ -1763,6 +1800,7 @@ No guest appearances recorded.
 | bass | Ray Kilday |
 | bass trombone | Alan Ralph |
 | cello | Anne Callahan |
+| concert master | Elliot Rosoff |
 | drums | Ronald Zito |
 | french horn | Sharon Moe |
 | keyboards | Alex Rybeck |
@@ -1782,22 +1820,13 @@ No guest appearances recorded.
 | Based on "Grand Hotel" | Vicki Baum |
 | Book | Luther Davis |
 | By arrangement with the owner of the motion picture "Grand Hotel" | Turner Entertainment Co |
-| Concert Master | Elliot Rosoff |
-| Dance Captain | Niki Harris |
-| Dialect Coach | Lilene Mansell |
 | In Association with | Marvin A Krauss, Patty Grubman |
 | Incidental French Dialogue | Michel Moinot |
 | Lyrics | George Forrest, Robert Wright |
 | Music | George Forrest, Robert Wright |
-| Musical Coordinator | John Monaco |
 | Musical and Vocal Direction | Jack Lee |
 | Photographer | Martha Swope |
 | Production Pianist | Michael Kosarin |
-| concert master | Elliot Rosoff |
-| dialect coach | Lilene Mansell |
-| musical coordinator | John Monaco |
-| production associate | Kathleen Raitt |
-| production photographer | Martha Swope |
 
 ## Box Office
 

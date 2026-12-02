@@ -483,7 +483,15 @@ people:
       name: "Robert Ginzler"
       person_id: "94155"
     - department: "music"
+      role: "Music Arrangements"
+      name: "Robert Ginzler"
+      person_id: "94155"
+    - department: "music"
       role: "Music Orchestrations"
+      name: "Sid Ramin"
+      person_id: "100038"
+    - department: "music"
+      role: "Music Arrangements"
       name: "Sid Ramin"
       person_id: "100038"
     - department: "music"
@@ -779,6 +787,7 @@ No guest appearances recorded.
 | --- | --- |
 | Composer | Moose Charlap |
 | Lyricist | Norman Gimbel |
+| Music Arrangements | Robert Ginzler, Sid Ramin |
 | Music Orchestrations | Robert Ginzler, Sid Ramin |
 | Musical Director | Sherman Frank |
 | Orchestrator | Robert Ginzler, Sid Ramin |
@@ -843,7 +852,6 @@ No orchestra credits recorded.
 | Dance Arrangements | Fred Werner |
 | Lyrics | Norman Gimbel |
 | Music | Mark Charlap |
-| Music Arrangements | Robert Ginzler, Sid Ramin |
 | Produced by Special Arrangement with | EMKA, Ltd. |
 
 ## Box Office

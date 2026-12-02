@@ -197,6 +197,10 @@ people:
       name: "Joe Bushkin"
       person_id: "56258"
     - department: "music"
+      role: "Music Arrangements"
+      name: "Joe Bushkin"
+      person_id: "56258"
+    - department: "music"
       role: "Incidental music by"
       name: "Joe Bushkin"
       person_id: "56258"
@@ -266,6 +270,9 @@ people:
     - role: "stage manager"
       name: "Paul Shiers"
       person_id: "87982"
+    - role: "production associate"
+      name: "William Hammerstein"
+      person_id: "110796"
     - role: "Production Stage Manager"
       name: "David M Pardoll"
       person_id: "22017"
@@ -489,6 +496,7 @@ No guest appearances recorded.
 | --- | --- |
 | Incidental Music | Joe Bushkin |
 | Incidental music by | Joe Bushkin |
+| Music Arrangements | Joe Bushkin |
 | composer (incidental music) | Joe Bushkin |
 
 ## Direction and Choreography
@@ -525,6 +533,7 @@ No guest appearances recorded.
 | --- | --- |
 | Production Stage Manager | David M Pardoll |
 | Stage Manager | Paul Shiers |
+| production associate | William Hammerstein |
 | production stage manager | David M Pardoll |
 | stage manager | Paul Shiers |
 
@@ -548,9 +557,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Miss Field\'s costumes designed | Lucinda Ballard |
-| Music Arrangements | Joe Bushkin |
 | Tenor Sax | Georgie Auld |
-| production associate | William Hammerstein |
 | tenor sax | Georgie Auld |
 
 ## Box Office

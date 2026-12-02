@@ -486,6 +486,14 @@ people:
       name: "Bruce Milholland"
       person_id: "13221"
     - department: "writing"
+      role: "additional material"
+      name: "Marco Pennette"
+      person_id: "72207"
+    - department: "writing"
+      role: "Additional Material"
+      name: "Marco Pennette"
+      person_id: "72207"
+    - department: "writing"
       role: "Book Writer"
       name: "Betty Comden"
       person_id: "10545"
@@ -731,6 +739,18 @@ people:
     - role: "production stage manager"
       name: "Scott Taylor Rollison"
       person_id: "99072"
+    - role: "Synthesizer Programmer"
+      name: "Jim Abbott"
+      person_id: "55429"
+    - role: "Music Preparation"
+      name: "Emily Grishman"
+      person_id: "30708"
+    - role: "Music Preparation"
+      name: "Katharine Edmonds"
+      person_id: "62160"
+    - role: "Dance Captain"
+      name: "Jenifer Foote"
+      person_id: "54407"
     - role: "Production Properties Supervisor"
       name: "Peter Safarin"
       person_id: "89409"
@@ -1635,15 +1655,18 @@ No guest appearances recorded.
 | Assistant Stage Manager | Matthew Lacey, Samantha Fremer |
 | Casting | Jim Carnahan, Jim Carnahan C.S.A., Stephen Kopel, Stephen Kopel C.S.A. |
 | Company Manager | Carly DiFulvio Allen |
+| Dance Captain | Jenifer Foote |
 | General Manager | Denise Cooper |
 | General Press Representative | Polk  Co, Polk &amp; Co. |
 | Interactive Marketing | Situation Interactive |
+| Music Preparation | Emily Grishman, Katharine Edmonds |
 | Press Representative | Alexandra Cutler, Jeffrey Fauver, Jessica Johnson, Matt Polk |
 | Production Manager | Aurora Productions |
 | Production Properties Supervisor | Peter Safarin |
 | Production Stage Manager | Scott Taylor Rollison |
 | Roundabout General Manager | Sydney Beers |
 | Stage Manager | Matthew Lacey |
+| Synthesizer Programmer | Jim Abbott |
 | general manager | Denise Cooper |
 | production manager | Aurora Productions |
 | production stage manager | Scott Taylor Rollison |
@@ -1672,23 +1695,18 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Additional Lyrics | Amanda Green |
-| Additional Material | Marco Pennette |
 | Based on plays by | Ben Hecht, Charles Bruce Millholland, Charles MacArthur |
 | Book | Adolph Green, Betty Comden |
-| Dance Captain | Jenifer Foote |
 | Illusion Consultant | Steve Cuiffo |
 | Lyrics | Adolph Green, Betty Comden |
 | Music | Cy Coleman |
 | Music Coordinator | John Miller |
 | Music Copying | Emily Grishman |
-| Music Preparation | Emily Grishman, Katharine Edmonds |
 | Original Broadway production directed by | Harold Prince |
 | Production Management | Aurora Productions |
 | Set Design | David Rockwell |
 | Stunt Consultant | Jacob Grigolia Rosenbaum |
-| Synthesizer Programmer | Jim Abbott |
 | additional lyrics | Amanda Green |
-| additional material | Marco Pennette |
 | book and lyrics | Adolph Green |
 | music | Cy Coleman |
 | music coordinator | John Miller |

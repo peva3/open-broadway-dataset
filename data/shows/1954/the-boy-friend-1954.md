@@ -469,6 +469,10 @@ people:
       name: "Cy Feuer"
       person_id: "20160"
     - department: "design"
+      role: "settings/costumes"
+      name: "Reginald Wooley"
+      person_id: "92070"
+    - department: "design"
       role: "hair designer"
       name: "Ron De Mann"
       person_id: "95612"
@@ -540,12 +544,21 @@ people:
     - role: "general press representative"
       name: "Karl Bernstein"
       person_id: "61881"
+    - role: "music contractor"
+      name: "Louis Topper"
+      person_id: "69288"
     - role: "assistant stage manager"
       name: "Marge Ellis"
       person_id: "72751"
+    - role: "dance captain"
+      name: "Merritt Thompson"
+      person_id: "78300"
     - role: "company manager"
       name: "Michael Goldreyer"
       person_id: "78708"
+    - role: "Music Contractor"
+      name: "Louis Topper"
+      person_id: "69288"
     - role: "Production Stage Manager"
       name: "Ira Bernstein"
       person_id: "48351"
@@ -558,6 +571,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Marge Ellis"
       person_id: "72751"
+    - role: "Dance Captain"
+      name: "Merritt Thompson"
+      person_id: "78300"
     - role: "Company Manager"
       name: "Michael Goldreyer"
       person_id: "78708"
@@ -816,6 +832,7 @@ No guest appearances recorded.
 | Supervising Lighting Designer | Feder |
 | Supervising Scenic Designer | Feder |
 | hair designer | Ron De Mann |
+| settings/costumes | Reginald Wooley |
 
 ## Producing and Management
 
@@ -833,13 +850,17 @@ No guest appearances recorded.
 | Assistant Stage Manager | Marge Ellis |
 | Casting | Ira Bernstein |
 | Company Manager | Michael Goldreyer |
+| Dance Captain | Merritt Thompson |
 | General Press Representative | Karl Bernstein, Karl N Bernstein |
+| Music Contractor | Louis Topper |
 | Press Representative | Harvey B Sabinson, Robert Ganshaw |
 | Production Stage Manager | David Kanter, Ira Bernstein |
 | Stage Manager | Charles Pratt Jr., Herman Magidson |
 | assistant stage manager | Marge Ellis |
 | company manager | Michael Goldreyer |
+| dance captain | Merritt Thompson |
 | general press representative | Karl Bernstein |
+| music contractor | Louis Topper |
 | press representative | Harvey B Sabinson |
 | production stage manager | David Kanter |
 | stage manager | Herman Magidson |
@@ -853,14 +874,9 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Book | Sandy Wilson |
-| Dance Captain | Merritt Thompson |
 | Lyrics | Sandy Wilson |
 | Music | Sandy Wilson |
-| Music Contractor | Louis Topper |
 | costumes (supervision) | "ii" Robert Mackintosh |
-| dance captain | Merritt Thompson |
-| music contractor | Louis Topper |
-| settings/costumes | Reginald Wooley |
 | theatre owner / operator | Magoro Operating Corporation |
 
 ## Box Office

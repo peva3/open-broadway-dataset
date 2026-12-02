@@ -110,6 +110,26 @@ people:
       name: "Peter Howard"
       person_id: "89231"
     - department: "music"
+      role: "Music Arrangements"
+      name: "Barry Booth"
+      person_id: "pbp-barrybooth"
+    - department: "music"
+      role: "Music Arrangements"
+      name: "Clive Chaplin"
+      person_id: "pbp-clivechaplin"
+    - department: "music"
+      role: "Music Arrangements"
+      name: "Jonathan Cohen"
+      person_id: "pbp-jonathancohen"
+    - department: "music"
+      role: "Music Arrangements"
+      name: "Peter Howard"
+      person_id: "89231"
+    - department: "music"
+      role: "Music Arrangements"
+      name: "Chris Walker"
+      person_id: "17780"
+    - department: "music"
       role: "Composer"
       name: "Jerome Kern"
       person_id: "54814"
@@ -117,6 +137,10 @@ people:
       role: "Assistant Conductor"
       name: "Arnold Gross"
       person_id: "6711"
+    - department: "writing"
+      role: "conceiver"
+      name: "David Kernan"
+      person_id: "21913"
     - department: "writing"
       role: "bookwriter"
       name: "Dick Vosburgh"
@@ -213,6 +237,9 @@ people:
       name: "Bonnie Nelson Schwartz"
       person_id: "12439"
   crew:
+    - role: "production associate"
+      name: "Eric Friedheim"
+      person_id: "31154"
     - role: "company manager"
       name: "Harvey Elliott"
       person_id: "44561"
@@ -222,6 +249,9 @@ people:
     - role: "stage manager"
       name: "Kenneth L Peck"
       person_id: "63380"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
     - role: "production stage manager"
       name: "Robert Schear"
       person_id: "94783"
@@ -426,6 +456,7 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Conductor | Arnold Gross |
 | Composer | Jerome Kern |
+| Music Arrangements | Barry Booth, Chris Walker, Clive Chaplin, Jonathan Cohen, Peter Howard |
 | Musical Director | Peter Howard |
 | assistant conductor | Arnold Gross |
 | composer | Jerome Kern |
@@ -481,6 +512,8 @@ No guest appearances recorded.
 | advertising | The Golden Group |
 | company manager | Harvey Elliott |
 | press representative | Ken Mandlebaum |
+| production associate | Eric Friedheim |
+| production photographer | Martha Swope |
 | production stage manager | Robert Schear |
 | stage manager | Kenneth L Peck |
 
@@ -501,12 +534,8 @@ No guest appearances recorded.
 | Conception | David Kernan |
 | Featured Songs with Lyrics | Bernard Dougall, Buddy DeSylva, Dorothy Fields, EY Harburg, Gus Kahn, Herbert Reynolds, Ira Gershwin, Jimmy McHugh, Johnny Mercer, Oscar Hammerstein II, Otto Harbach, P G Wodehouse |
 | Music | Jerome Kern |
-| Music Arrangements | Barry Booth, Chris Walker, Clive Chaplin, Jonathan Cohen, Peter Howard |
 | Photographer | Martha Swope |
 | Produced by arrangement with | Peter Wilson, Showpeople |
-| conceiver | David Kernan |
-| production associate | Eric Friedheim |
-| production photographer | Martha Swope |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

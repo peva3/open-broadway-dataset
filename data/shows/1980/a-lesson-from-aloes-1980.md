@@ -176,6 +176,9 @@ people:
       name: "Ashton Springer"
       person_id: "7500"
   crew:
+    - role: "production photographer"
+      name: "Gerry Goodstein"
+      person_id: "40109"
     - role: "press representative"
       name: "Irene Gandy"
       person_id: "48451"
@@ -194,12 +197,18 @@ people:
     - role: "stage manager"
       name: "Neal Ann Stephens"
       person_id: "84000"
+    - role: "production supervisor"
+      name: "Ray Cook"
+      person_id: "91491"
     - role: "company manager"
       name: "Stephanie S Hughley"
       person_id: "101169"
     - role: "general manager"
       name: "Inc. Theatre Management Associates"
       person_id: "103986"
+    - role: "Production Supervisor"
+      name: "Ray Cook"
+      person_id: "91491"
     - role: "Production Stage Manager"
       name: "Laurence Rothenberg"
       person_id: "65141"
@@ -424,6 +433,7 @@ No music credits recorded.
 | General Press Representative | Max Eisen |
 | Press Representative | Irene Gandy |
 | Production Stage Manager | Laurence Rothenberg |
+| Production Supervisor | Ray Cook |
 | Stage Manager | Neal Ann Stephens |
 | advertising | Lawrence Weiner And Associates |
 | casting | Meg Simon |
@@ -431,7 +441,9 @@ No music credits recorded.
 | general manager | Inc. Theatre Management Associates |
 | general press representative | Max Eisen |
 | press representative | Irene Gandy |
+| production photographer | Gerry Goodstein |
 | production stage manager | Laurence Rothenberg |
+| production supervisor | Ray Cook |
 | stage manager | Neal Ann Stephens |
 
 ## Orchestra
@@ -444,9 +456,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Photographer | Gerry Goodstein |
 | Produced in Association with | Yale Repertory Theatre |
-| Production Supervisor | Ray Cook |
-| production photographer | Gerry Goodstein |
-| production supervisor | Ray Cook |
 
 ## Box Office
 

@@ -220,6 +220,9 @@ people:
       name: "Bernard Gersten"
       person_id: "9601"
   crew:
+    - role: "technical supervisor"
+      name: "Arthur Siccardi"
+      person_id: "7303"
     - role: "company manager"
       name: "G Warren McClane"
       person_id: "37392"
@@ -244,6 +247,9 @@ people:
     - role: "Stage Manager"
       name: "Marc Schlackman"
       person_id: "72054"
+    - role: "Technical Supervisor"
+      name: "Arthur P Siccardi"
+      person_id: "7224"
     - role: "Casting"
       name: "Meg Simon"
       person_id: "77948"
@@ -442,12 +448,14 @@ No music credits recorded.
 | General Press Representative | Merle Debuskey |
 | Production Stage Manager | Robert L Borod |
 | Stage Manager | Marc Schlackman |
+| Technical Supervisor | Arthur P Siccardi |
 | casting | Meg Simon |
 | company manager | G Warren McClane |
 | general manager | Martha Mason |
 | general press representative | Merle Debuskey |
 | production stage manager | Robert L Borod |
 | stage manager | Marc Schlackman |
+| technical supervisor | Arthur Siccardi |
 
 ## Orchestra
 
@@ -458,8 +466,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Book Adaptor | Richard Nelson |
-| Technical Supervisor | Arthur P Siccardi |
-| technical supervisor | Arthur Siccardi |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

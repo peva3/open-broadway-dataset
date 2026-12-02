@@ -258,6 +258,15 @@ people:
     - role: "general manager"
       name: "Ltd. Grq Productions"
       person_id: "37419"
+    - role: "dance captain"
+      name: "Lynn Gendron"
+      person_id: "70438"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
+    - role: "musical coordinator"
+      name: "Marty Grupp"
+      person_id: "75413"
     - role: "general press representative"
       name: "Merle Debuskey"
       person_id: "78261"
@@ -435,8 +444,11 @@ No guest appearances recorded.
 | advertising | Ash  LeDonne |
 | assistant stage manager | Allan Sobek |
 | casting | Cheryl Raab |
+| dance captain | Lynn Gendron |
 | general manager | Ltd. Grq Productions |
 | general press representative | Merle Debuskey |
+| musical coordinator | Marty Grupp |
+| production photographer | Martha Swope |
 | production stage manager | Zoya Wyeth |
 | stage manager | B J Allen |
 
@@ -449,9 +461,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | coordinator for little prince productions, ltd. | Jule Foster |
-| dance captain | Lynn Gendron |
-| musical coordinator | Marty Grupp |
-| production photographer | Martha Swope |
 | theatre owner / operator | The Messrs Nederlander |
 
 ## Box Office

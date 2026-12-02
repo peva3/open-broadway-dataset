@@ -287,6 +287,10 @@ people:
       role: "Playwright"
       name: "Lolita Chakrabarti"
       person_id: "pbp-lolitachakrabarti"
+    - department: "writing"
+      role: "Dramaturgy"
+      name: "Jack Bradley"
+      person_id: "pbp-jackbradley"
     - department: "direction"
       role: "Director"
       name: "Max Webster"
@@ -444,6 +448,9 @@ people:
     - role: "Casting"
       name: "StewartWhitley"
       person_id: "101770"
+    - role: "Puppet Captain"
+      name: "Fred Davis"
+      person_id: "36372"
     - role: "Production Stage Manager"
       name: "Sharika Niles"
       person_id: "99509"
@@ -456,6 +463,18 @@ people:
     - role: "Production Props"
       name: "Dan Brown"
       person_id: "pbp-danbrown"
+    - role: "Fight Captain"
+      name: "Avery Glymph"
+      person_id: "7829"
+    - role: "Lift Captain"
+      name: "Andrew Wilson"
+      person_id: "pbp-andrewwilson"
+    - role: "Vocal Coach"
+      name: "Luca Fontaine"
+      person_id: "pbp-lucafontaine"
+    - role: "Vocal Coach"
+      name: "Kate Wilson"
+      person_id: "62142"
     - role: "General Manager"
       name: "Aaron Lustbader"
       person_id: "490"
@@ -495,6 +514,9 @@ people:
     - role: "Casting"
       name: "ARC"
       person_id: "pbp-arc"
+    - role: "Puppet Captain"
+      name: "Betsy Rosen"
+      person_id: "pbp-betsyrosen"
     - role: "Digital Marketing"
       name: "Situation Interactive"
       person_id: "100362"
@@ -1091,13 +1113,17 @@ No music credits recorded.
 | Casting | ARC, StewartWhitley |
 | Company Manager | Joy Sims |
 | Digital Marketing | Situation Interactive |
+| Fight Captain | Avery Glymph |
 | General Manager | Aaron Lustbader |
 | General Press Representative | Polk &amp; Co. |
+| Lift Captain | Andrew Wilson |
 | Marketing | SpotCo |
 | Press Representative | Lilly Claar, Matt Polk, Nina Chae-Gordon, Wayne Wolfe |
 | Production Props | Dan Brown |
 | Production Stage Manager | Sharika Niles |
+| Puppet Captain | Betsy Rosen, Fred Davis |
 | Stage Manager | Luke Anderson |
+| Vocal Coach | Kate Wilson, Luca Fontaine |
 
 ## Orchestra
 
@@ -1109,20 +1135,15 @@ No orchestra credits recorded.
 | --- | --- |
 | Co-Puppet Design | Finn Caldwell, Nick Barnes |
 | DEI Consultant | Curabhi Lal Collaborative Ventures, Hummingbird Humanity |
-| Dramaturgy | Jack Bradley |
-| Fight Captain | Avery Glymph |
 | General Management | Foresight Theatrical |
-| Lift Captain | Andrew Wilson |
 | Novelist | Yann Martel |
 | Original Music | Andrew T. Mackay |
 | Production Management | Aurora Productions |
 | Production Photography | Evan Zimmerman, Matthew Murphy |
-| Puppet Captain | Betsy Rosen, Fred Davis |
 | Puppetry & Movement Direction | Finn Caldwell |
 | Social | SpotCo |
 | UK General Management | Simon Friend Entertainment |
 | Video Design | Andrzej Goulding |
-| Vocal Coach | Kate Wilson, Luca Fontaine |
 
 ## Box Office
 

@@ -74,6 +74,10 @@ people:
       name: "Cy Coleman"
       person_id: "20159"
     - department: "music"
+      role: "Music Arrangements"
+      name: "Cy Coleman"
+      person_id: "20159"
+    - department: "music"
       role: "Composer"
       name: "Cy Coleman"
       person_id: "20159"
@@ -85,6 +89,10 @@ people:
       role: "bookwriter"
       name: "Fred Ebb"
       person_id: "36386"
+    - department: "writing"
+      role: "Additional Material"
+      name: "Bob Wells"
+      person_id: "pbp-bobwells"
     - department: "writing"
       role: "Writer"
       name: "Fred Ebb"
@@ -234,6 +242,7 @@ No guest appearances recorded.
 | --- | --- |
 | Composer | Cy Coleman |
 | Lyricist | Dorothy Fields |
+| Music Arrangements | Cy Coleman |
 | composer | Cy Coleman |
 
 ## Direction and Choreography
@@ -273,10 +282,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Additional Material | Bob Wells |
 | Book | Fred Ebb |
 | Music | Cy Coleman |
-| Music Arrangements | Cy Coleman |
 
 ## Box Office
 

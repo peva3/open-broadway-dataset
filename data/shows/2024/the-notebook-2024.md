@@ -412,6 +412,15 @@ people:
       name: "Marvet Britto"
       person_id: "75453"
   crew:
+    - role: "Music Preparation"
+      name: "Megan Sperger"
+      person_id: "pbp-megansperger"
+    - role: "Music Preparation"
+      name: "Russell Bartmus"
+      person_id: "pbp-russellbartmus"
+    - role: "Music Preparation"
+      name: "7th Avenue Music Service"
+      person_id: "pbp-7thavenuemusicservice"
     - role: "Casting"
       name: "The Telsey Office"
       person_id: "pbp-thetelseyoffice"
@@ -421,6 +430,12 @@ people:
     - role: "Chicago Casting"
       name: "Bob Mason"
       person_id: "pbp-bobmason"
+    - role: "Dance Captain"
+      name: "Alex Benoit"
+      person_id: "pbp-alexbenoit"
+    - role: "Technical Supervisor"
+      name: "Hudson Theatrical Associates"
+      person_id: "47629"
     - role: "Production Stage Manager"
       name: "Victoria Navarro"
       person_id: "pbp-victorianavarro"
@@ -436,6 +451,9 @@ people:
     - role: "Production Props Supervisor"
       name: "JR Goodman"
       person_id: "pbp-jrgoodman"
+    - role: "Vocal Coach"
+      name: "Roberta Duchak"
+      person_id: "pbp-robertaduchak"
     - role: "General Manager"
       name: "Theater Matters"
       person_id: "pbp-theatermatters"
@@ -469,6 +487,9 @@ people:
     - role: "Marketing"
       name: "The Pekoe Group"
       person_id: "103860"
+    - role: "Production Photographer"
+      name: "Julieta Cervantes"
+      person_id: "pbp-julietacervantes"
     - role: "Company Manager"
       name: "Eric Rothstein"
       person_id: "pbp-ericrothstein"
@@ -1101,13 +1122,18 @@ No guest appearances recorded.
 | Casting | Patrick Goodwin, The Telsey Office |
 | Chicago Casting | Bob Mason |
 | Company Manager | Eric Rothstein, Michelle Tamagawa |
+| Dance Captain | Alex Benoit |
 | General Manager | Ashley Berman, John E Gendron, Theater Matters |
 | General Press Representative | Aperture Public Relations |
 | Marketing | The Pekoe Group |
+| Music Preparation | 7th Avenue Music Service, Megan Sperger, Russell Bartmus |
 | Press Representative | Adrian Bryan Brown, Colleen Donahue, Michelle Farabaugh |
+| Production Photographer | Julieta Cervantes |
 | Production Props Supervisor | JR Goodman, Ray Wetmore |
 | Production Stage Manager | Victoria Navarro |
 | Stage Manager | Kelly Stillwell |
+| Technical Supervisor | Hudson Theatrical Associates |
+| Vocal Coach | Roberta Duchak |
 
 ## Orchestra
 
@@ -1130,19 +1156,14 @@ No guest appearances recorded.
 | Arrangements | Carmel Dean, Ingrid Michaelson |
 | Based on the novel by | Nicholas Sparks |
 | Book | Bekah Brunstetter |
-| Dance Captain | Alex Benoit |
 | Digital Media | ARTHOUSE |
 | Electronic Music Design | Billy Jay Stein, Hiro Iida, Strange Cranium |
 | Lyrics | Ingrid Michaelson |
 | Mainbrain/Ableton | Chris Petti |
 | Music | Ingrid Michaelson |
 | Music Coordinator | Kimberlee Wertz |
-| Music Preparation | 7th Avenue Music Service, Megan Sperger, Russell Bartmus |
 | Originating Theater | Chicago Shakespeare Theater |
 | Production Management | Hudson Theatrical Associates |
-| Production Photographer | Julieta Cervantes |
-| Technical Supervisor | Hudson Theatrical Associates |
-| Vocal Coach | Roberta Duchak |
 
 ## Box Office
 

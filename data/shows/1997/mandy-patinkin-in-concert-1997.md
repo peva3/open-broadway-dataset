@@ -65,9 +65,15 @@ people:
     - role: "marketing"
       name: "Margery Singer"
       person_id: "72795"
+    - role: "sound consultant"
+      name: "Otts Munderloh"
+      person_id: "86389"
     - role: "advertising"
       name: "Inc. Serino Coyne"
       person_id: "99323"
+    - role: "Sound Consultant"
+      name: "Otts Munderloh"
+      person_id: "86389"
     - role: "General Manager"
       name: "Dodger Management Group"
       person_id: "23691"
@@ -105,6 +111,10 @@ people:
       name: "Serino Coyne, Inc."
       person_id: "ibdbp-serinocoyneinc"
   orchestra:
+    - instrument: "musician"
+      performer: "Paul Ford"
+      person_id: "87607"
+      chair: null
     - instrument: "Piano"
       performer: "Paul Ford"
       person_id: "87607"
@@ -258,16 +268,19 @@ No design credits recorded.
 | General Press Representative | Aperture Public Relations, Boneau  Bryan Brown |
 | Marketing | Margery Singer |
 | Press Representative | Adrian Bryan Brown, Amy Jacobs, Ellen Levene, Jackie Green, Susanne Tighe |
+| Sound Consultant | Otts Munderloh |
 | advertising | Inc. Serino Coyne |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Boneau  Bryan Brown |
 | marketing | Margery Singer |
+| sound consultant | Otts Munderloh |
 
 ## Orchestra
 
 | Role | Person |
 | --- | --- |
 | Piano | Paul Ford |
+| musician | Paul Ford |
 
 ## Other Credits
 
@@ -276,9 +289,6 @@ No design credits recorded.
 | Exclusive Tour Direction | Dodger Touring Limited |
 | Manager | Dayna McCallum |
 | Sound Associate | Mary McGregor |
-| Sound Consultant | Otts Munderloh |
-| musician | Paul Ford |
-| sound consultant | Otts Munderloh |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

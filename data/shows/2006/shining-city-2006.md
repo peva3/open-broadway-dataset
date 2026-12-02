@@ -314,6 +314,9 @@ people:
     - role: "press representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
+    - role: "dialect coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
     - role: "company manager"
       name: "Denise Cooper"
       person_id: "22954"
@@ -326,6 +329,9 @@ people:
     - role: "press associate"
       name: "Heath Schwartz"
       person_id: "44842"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "casting"
       name: "Nancy Piccione"
       person_id: "83565"
@@ -344,6 +350,9 @@ people:
     - role: "Stage Manager"
       name: "Francesca Russell"
       person_id: "34916"
+    - role: "Dialect Coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
     - role: "MTC General Manager"
       name: "Florie Seery"
       person_id: "34349"
@@ -371,6 +380,9 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "Casting"
       name: "Nancy Piccione"
       person_id: "83565"
@@ -697,21 +709,25 @@ No music credits recorded.
 | Advertising | SPOTCo, Inc., SpotCo |
 | Casting | David Caparelliotis, Nancy Piccione |
 | Company Manager | Denise Cooper |
+| Dialect Coach | Deborah Hecht |
 | General Press Representative | Aperture Public Relations |
 | MTC General Manager | Florie Seery |
 | MTC Production Manager | Ryan McMahon |
 | Marketing Consultant | TMG - The Marketing Group |
 | Press Associate | Aaron Meier, Heath Schwartz, Jim Byk |
 | Press Representative | Aaron Meier, Boneau  Bryan Brown, Chris Boneau, Heath Schwartz, Jim Byk |
+| Production Photographer | Joan Marcus |
 | Production Stage Manager | Barclay Stiff |
 | Stage Manager | Francesca Russell |
 | advertising | Inc. Spotco |
 | casting | Nancy Piccione |
 | company manager | Denise Cooper |
+| dialect coach | Deborah Hecht |
 | mtc general manager | Florie Seery |
 | mtc production manager | Ryan McMahon |
 | press associate | Heath Schwartz |
 | press representative | Boneau  Bryan Brown |
+| production photographer | Joan Marcus |
 | production stage manager | Barclay Stiff |
 | stage manager | Francesca Russell |
 
@@ -723,12 +739,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Dialect Coach | Deborah Hecht |
 | First Presented on June 4, 2004 | The Dublin Gate Theatre, The Royal Court Theatre |
 | Produced by Special Arrangement with | Debra Black, Roger Berlind, Scott Rudin |
-| Production Photographer | Joan Marcus |
-| dialect coach | Deborah Hecht |
-| production photographer | Joan Marcus |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

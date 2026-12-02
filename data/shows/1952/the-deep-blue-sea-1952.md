@@ -149,6 +149,12 @@ people:
     - role: "stage manager"
       name: "William Chambers"
       person_id: "110378"
+    - role: "production assistant"
+      name: "William Clow"
+      person_id: "110399"
+    - role: "Production Assistant"
+      name: "William Clow"
+      person_id: "110399"
     - role: "Stage Manager"
       name: "William Chambers"
       person_id: "110378"
@@ -362,10 +368,12 @@ No music credits recorded.
 | Assistant Stage Manager | Henry Beckman |
 | General Manager | C Edwin Knill |
 | Press Representative | Ben Washer |
+| Production Assistant | William Clow |
 | Stage Manager | William Chambers |
 | assistant stage manager | Henry Beckman |
 | general manager | C Edwin Knill |
 | press representative | Ben Washer |
+| production assistant | William Clow |
 | stage manager | William Chambers |
 
 ## Orchestra
@@ -376,8 +384,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Production Assistant | William Clow |
-| production assistant | William Clow |
 | theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

@@ -374,15 +374,39 @@ people:
       name: "The Shubert Organization"
       person_id: "103908"
   crew:
+    - role: "assistant to mr. edwards"
+      name: "B Patricia Woodbridge"
+      person_id: "7961"
     - role: "company manager"
       name: "Bruce Klinger"
       person_id: "13200"
+    - role: "assistant to mr. woolard"
+      name: "Daniele Hollywood"
+      person_id: "21107"
     - role: "general press representative"
       name: "David Powers"
       person_id: "22154"
     - role: "production stage manager"
       name: "Dianne Trulock"
       person_id: "23429"
+    - role: "assistant to mr. gromada"
+      name: "Donna Riley"
+      person_id: "24475"
+    - role: "assistant to mr. whitehead"
+      name: "Doris Blum"
+      person_id: "24626"
+    - role: "technical supervisor"
+      name: "Gene O'Donovan"
+      person_id: "38003"
+    - role: "assistant to mr. brown"
+      name: "Grace O'Reilly"
+      person_id: "41651"
+    - role: "assistant to mr. allen"
+      name: "Jane Roth"
+      person_id: "52741"
+    - role: "assistant to mr. skelton"
+      name: "Jeffrey Whitsett"
+      person_id: "54368"
     - role: "stage manager"
       name: "John Handy"
       person_id: "57653"
@@ -398,6 +422,12 @@ people:
     - role: "Stage Manager"
       name: "John Handy"
       person_id: "57653"
+    - role: "Technical Supervisor"
+      name: "Neil A Mazzella"
+      person_id: "84093"
+    - role: "Technical Supervisor"
+      name: "Gene O'Donovan"
+      person_id: "38003"
     - role: "Casting"
       name: "Pat McCorkle"
       person_id: "86830"
@@ -1019,12 +1049,21 @@ No guest appearances recorded.
 | General Press Representative | David Powers |
 | Production Stage Manager | Dianne Trulock |
 | Stage Manager | David Hyslop, John Handy |
+| Technical Supervisor | Gene O'Donovan, Neil A Mazzella |
+| assistant to mr. allen | Jane Roth |
+| assistant to mr. brown | Grace O'Reilly |
+| assistant to mr. edwards | B Patricia Woodbridge |
+| assistant to mr. gromada | Donna Riley |
+| assistant to mr. skelton | Jeffrey Whitsett |
+| assistant to mr. whitehead | Doris Blum |
+| assistant to mr. woolard | Daniele Hollywood |
 | casting | Pat McCorkle |
 | company manager | Bruce Klinger |
 | general manager | Stuart Thompson |
 | general press representative | David Powers |
 | production stage manager | Dianne Trulock |
 | stage manager | John Handy |
+| technical supervisor | Gene O'Donovan |
 
 ## Orchestra
 
@@ -1036,15 +1075,6 @@ No orchestra credits recorded.
 | --- | --- |
 | In Association with | The John F. Kennedy Center for the Performing Arts |
 | Originally Presented | Heritage Repertory Theatre of The University of Virginia, Dept. of Drama |
-| Technical Supervisor | Gene O'Donovan, Neil A Mazzella |
-| assistant to mr. allen | Jane Roth |
-| assistant to mr. brown | Grace O'Reilly |
-| assistant to mr. edwards | B Patricia Woodbridge |
-| assistant to mr. gromada | Donna Riley |
-| assistant to mr. skelton | Jeffrey Whitsett |
-| assistant to mr. whitehead | Doris Blum |
-| assistant to mr. woolard | Daniele Hollywood |
-| technical supervisor | Gene O'Donovan |
 | theatre owner / operator | Irving Berlin |
 
 ## Box Office

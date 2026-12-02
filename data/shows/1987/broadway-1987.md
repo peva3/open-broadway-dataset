@@ -307,6 +307,9 @@ people:
     - role: "general manager"
       name: "Ltd. Grq Productions"
       person_id: "37419"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
     - role: "stage manager"
       name: "Michael R Prevulsky"
       person_id: "79087"
@@ -581,6 +584,7 @@ No music credits recorded.
 | advertising | The Golden Group |
 | casting | Pat McCorkle |
 | general manager | Ltd. Grq Productions |
+| production photographer | Martha Swope |
 | stage manager | Michael R Prevulsky |
 
 ## Orchestra
@@ -592,7 +596,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Photographer | Martha Swope |
-| production photographer | Martha Swope |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

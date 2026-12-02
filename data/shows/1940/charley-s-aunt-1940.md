@@ -173,12 +173,18 @@ people:
       name: "Richard Skinner"
       person_id: "93155"
   crew:
+    - role: "assistant to mr. logan"
+      name: "Anna Erskine"
+      person_id: "5542"
     - role: "press representative"
       name: "Charles Washburn"
       person_id: "17126"
     - role: "associate press representative"
       name: "Frank Goodman"
       person_id: "35496"
+    - role: "assistant to mr. koenig"
+      name: "Mary Percy Schenck"
+      person_id: "76173"
     - role: "business manager"
       name: "Milton Baron"
       person_id: "80052"
@@ -188,6 +194,9 @@ people:
     - role: "assistant stage manager"
       name: "Richard Cowdery"
       person_id: "92625"
+    - role: "Assistant to Mr. Logan"
+      name: "Anna Crouse"
+      person_id: "pbp-annacrouse"
     - role: "Stage Manager"
       name: "Pete Barker"
       person_id: "88963"
@@ -358,11 +367,14 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Richard Cowdery |
+| Assistant to Mr. Logan | Anna Crouse |
 | Associate Press Representative | Frank Goodman |
 | Business Manager | Milton Baron |
 | Press Representative | Charles Washburn |
 | Stage Manager | Pete Barker |
 | assistant stage manager | Richard Cowdery |
+| assistant to mr. koenig | Mary Percy Schenck |
+| assistant to mr. logan | Anna Erskine |
 | associate press representative | Frank Goodman |
 | business manager | Milton Baron |
 | press representative | Charles Washburn |
@@ -376,10 +388,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant to Mr. Logan | Anna Crouse |
 | Orchestra Direction | Morris Stonzek |
-| assistant to mr. koenig | Mary Percy Schenck |
-| assistant to mr. logan | Anna Erskine |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

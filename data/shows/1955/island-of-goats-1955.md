@@ -105,6 +105,18 @@ people:
       role: "Costume Design"
       name: "Motley"
       person_id: "pbp-motley"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Motley"
+      person_id: "pbp-motley"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
   producers:
     - role: "producer"
       name: "Roger L Stevens"
@@ -115,10 +127,16 @@ people:
     - role: "Producer"
       name: "Hardy Smith"
       person_id: "43166"
+    - role: "Producer"
+      name: "Hardy Smith, Ltd."
+      person_id: "ibdbp-hardysmithltd"
   crew:
     - role: "stage manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "production assistant"
+      name: "Malcolm Wells"
+      person_id: "71793"
     - role: "production stage manager"
       name: "Seymour Milbert"
       person_id: "99384"
@@ -283,8 +301,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Motley |
+| Costume Designer | Motley |
 | Lighting Design | Jo Mielziner |
+| Lighting Designer | Jo Mielziner |
 | Scenic Design | Jo Mielziner |
+| Scenic Designer | Jo Mielziner |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | lighting designer | Jo Mielziner |
 
@@ -292,7 +313,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Hardy Smith, Roger L Stevens |
+| Producer | Hardy Smith, Hardy Smith, Ltd., Roger L Stevens |
 | producer | Roger L Stevens |
 
 ## Stage Crew
@@ -305,6 +326,7 @@ No music credits recorded.
 | Stage Manager | Robert B. Anderson, Jr. |
 | business manager | Victor Samrock |
 | press representative | William Fields |
+| production assistant | Malcolm Wells |
 | production stage manager | Seymour Milbert |
 | stage manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -318,7 +340,6 @@ No orchestra credits recorded.
 | --- | --- |
 | English Version | Henry Reed |
 | Music | Norman Dello Joio |
-| production assistant | Malcolm Wells |
 
 ## Box Office
 
@@ -357,4 +378,5 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/island-of-goats-2532): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

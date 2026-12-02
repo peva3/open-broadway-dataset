@@ -854,6 +854,15 @@ people:
     - role: "general manager richards / climan, inc."
       name: "Tamar Climan"
       person_id: "102973"
+    - role: "Music Preparation Services"
+      name: "Emily Grishman"
+      person_id: "30708"
+    - role: "Dance Captain"
+      name: "Marla Phelan"
+      person_id: "74867"
+    - role: "Assistant Dance Captain"
+      name: "Jacob Guzman"
+      person_id: "50873"
     - role: "Production Manager"
       name: "Hudson Theatrical Associates"
       person_id: "47629"
@@ -869,6 +878,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "Katherine Shea"
       person_id: "62381"
+    - role: "Fight Captain"
+      name: "Stephen Carrasco"
+      person_id: "101219"
+    - role: "Vocal Coach"
+      name: "Liz Caplan"
+      person_id: "68129"
     - role: "Casting"
       name: "Abbie Brady-Dalton"
       person_id: "pbp-abbiebradydalton"
@@ -908,6 +923,9 @@ people:
     - role: "Advertising/Marketing"
       name: "AKA"
       person_id: "pbp-aka"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "Production Stage Manager"
       name: "Ana M Garcia"
       person_id: "4466"
@@ -2015,19 +2033,25 @@ No guest appearances recorded.
 | Advertising | AKA |
 | Advertising/Marketing | AKA |
 | Assistant Company Manager | Kendall Booher, Kimberly Shaw |
+| Assistant Dance Captain | Jacob Guzman |
 | Assistant Stage Manager | Katherine Shea, Olivia Gunderson, Suzanne Apicella |
 | Casting | Abbie Brady-Dalton, Abbie Brady-Dalton, CSA, Telsey + Company |
 | Company Manager | Alexandra Agosta, Bruce Klinger |
+| Dance Captain | Marla Phelan |
+| Fight Captain | Stephen Carrasco |
 | General Manager | RichardsCliman Inc |
 | General Press Representative | Jeffrey Richards Associates |
 | Marketing | AKA |
+| Music Preparation Services | Emily Grishman |
 | Press Agent | Jeffrey Richards Associates |
 | Press Associate | Bill Coyle |
 | Press Representative | Alana Karpoff, Bill Coyle, Dan Fortune, Hayley Hall, Irene Gandy, Rachael Singer, Thomas Raynor |
 | Production Manager | Hudson Theatrical Associates |
+| Production Photographer | Joan Marcus |
 | Production Stage Manager | Ana M Garcia, Bess Marie Glorioso |
 | Skye Interactive and Video Marketing | Andy Drachenberg, Eliza Ranieri, Lindsay Hoffman |
 | Stage Manager | Ana M Garcia, Katherine Shea |
+| Vocal Coach | Liz Caplan |
 | general manager | RichardsCliman Inc |
 | general manager richards / climan, inc. | Tamar Climan |
 
@@ -2060,20 +2084,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Dance Captain | Jacob Guzman |
 | Based on the stories by | Sholom Aleichem |
 | Book | Joseph Stein |
 | Dance Arrangements | Oran Eldor |
-| Dance Captain | Marla Phelan |
 | Dialect Consultant | Kate Wilson |
-| Fight Captain | Stephen Carrasco |
 | Lyrics | Sheldon Harnick |
 | Music | Jerry Bock |
 | Music Coordinator | David Lai |
-| Music Preparation Services | Emily Grishman |
-| Production Photographer | Joan Marcus |
 | Synthesizer | John Bell |
-| Vocal Coach | Liz Caplan |
 | book | Joseph Stein |
 | lyrics | Sheldon Harnick |
 | music | Jerry Bock |

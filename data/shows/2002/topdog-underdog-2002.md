@@ -196,6 +196,9 @@ people:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "technical supervisor"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "press representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
@@ -214,6 +217,9 @@ people:
     - role: "casting"
       name: "Jordan Thaler"
       person_id: "59268"
+    - role: "production photographer"
+      name: "Michal Daniel"
+      person_id: "79325"
     - role: "production stage manager"
       name: "Rick Steiger"
       person_id: "93363"
@@ -226,6 +232,9 @@ people:
     - role: "Stage Manager"
       name: "Gwendolyn M Gilliam"
       person_id: "42443"
+    - role: "Technical Supervisor"
+      name: "Tech Production Services, Inc."
+      person_id: "pbp-techproductionservicesinc"
     - role: "Casting"
       name: "Jordan Thaler"
       person_id: "59268"
@@ -702,6 +711,7 @@ No music credits recorded.
 | Press Representative | Aperture Public Relations |
 | Production Stage Manager | Rick Steiger |
 | Stage Manager | Gwendolyn M Gilliam |
+| Technical Supervisor | Tech Production Services, Inc. |
 | advertising | Inc. Serino Coyne |
 | associate general manager | David Auster |
 | casting | Jordan Thaler |
@@ -709,8 +719,10 @@ No music credits recorded.
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press associate | Jim Mannino |
 | press representative | Boneau  Bryan Brown |
+| production photographer | Michal Daniel |
 | production stage manager | Rick Steiger |
 | stage manager | Gwendolyn M Gilliam |
+| technical supervisor | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Orchestra
 
@@ -725,9 +737,6 @@ No orchestra credits recorded.
 | Originally Produced in Association with | AT&amp;T OnStage ® |
 | Originally Produced in July 2001 by | The Joseph Papp Public Theater / New York Shakespeare Festival |
 | Photographer | Michal Daniel |
-| Technical Supervisor | Tech Production Services, Inc. |
-| production photographer | Michal Daniel |
-| technical supervisor | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

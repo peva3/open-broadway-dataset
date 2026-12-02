@@ -437,7 +437,15 @@ people:
       name: "Danny Holgate"
       person_id: "21177"
     - department: "music"
+      role: "Music Arrangements"
+      name: "Danny Holgate"
+      person_id: "21177"
+    - department: "music"
       role: "Music Orchestrations"
+      name: "Horace Ott"
+      person_id: "47298"
+    - department: "music"
+      role: "Music Arrangements"
       name: "Horace Ott"
       person_id: "47298"
     - department: "music"
@@ -579,12 +587,21 @@ people:
       name: "Carmen F Zollo"
       person_id: "14615"
   crew:
+    - role: "production supervisor"
+      name: "Abe Burrows"
+      person_id: "554"
+    - role: "dance captain"
+      name: "Andy Torres"
+      person_id: "4911"
     - role: "press representative"
       name: "Barbara Glenn"
       person_id: "8231"
     - role: "assistant stage manager"
       name: "Bonnie Sue Schloss"
       person_id: "12450"
+    - role: "assistant to mr. wilson"
+      name: "Charles Augins"
+      person_id: "15914"
     - role: "stage manager"
       name: "Clinton Jackson"
       person_id: "19164"
@@ -621,6 +638,9 @@ people:
     - role: "Casting"
       name: "Mikki Powell"
       person_id: "79673"
+    - role: "Dance Captain"
+      name: "Andy Torres"
+      person_id: "4911"
     - role: "General Manager"
       name: "Laurel Ann Wilson"
       person_id: "65048"
@@ -915,6 +935,7 @@ No guest appearances recorded.
 | Composer | Frank Loesser |
 | Conductor | Howard Roberts |
 | Lyricist | Frank Loesser |
+| Music Arrangements | Danny Holgate, Horace Ott |
 | Music Orchestrations | Danny Holgate, Horace Ott |
 | Musical Director | Howard A Roberts, Howard Roberts |
 | Orchestrator | Danny Holgate, Horace Ott |
@@ -968,6 +989,7 @@ No guest appearances recorded.
 | Assistant Stage Manager | Bonnie Sue Schloss |
 | Casting | Mikki Powell |
 | Company Manager | Donald Tirabassi |
+| Dance Captain | Andy Torres |
 | General Manager | Laurel Ann Wilson |
 | General Press Representative | Max Eisen |
 | Press Assistant | Judy Jacksina |
@@ -976,13 +998,16 @@ No guest appearances recorded.
 | Stage Manager | Clinton Jackson |
 | advertising | Matthew Serino |
 | assistant stage manager | Bonnie Sue Schloss |
+| assistant to mr. wilson | Charles Augins |
 | casting | Mikki Powell |
 | company manager | Donald Tirabassi |
+| dance captain | Andy Torres |
 | general manager | Laurel Ann Wilson |
 | general press representative | Max Eisen |
 | press assistant | Judy Jacksina |
 | press representative | Barbara Glenn |
 | production stage manager | R Derek Swire |
+| production supervisor | Abe Burrows |
 | stage manager | Clinton Jackson |
 
 ## Orchestra
@@ -996,16 +1021,11 @@ No orchestra credits recorded.
 | Based on a Story and Characters | Damon Runyon |
 | Book | Abe Burrows, Jo Swerling |
 | Conducted | Howard A Roberts |
-| Dance Captain | Andy Torres |
 | Entire Production Under the Supervision | Abe Burrows |
 | Lyrics | Frank Loesser |
 | Music | Frank Loesser |
-| Music Arrangements | Danny Holgate, Horace Ott |
 | Produced In Association with | Beresford Productions, Ltd., Frank Enterprises, Victor Potamkin |
 | Promotion Consultant | Norman Kean |
-| assistant to mr. wilson | Charles Augins |
-| dance captain | Andy Torres |
-| production supervisor | Abe Burrows |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

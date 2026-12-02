@@ -371,6 +371,9 @@ people:
     - role: "assistant stage manager"
       name: "Brian Rardin"
       person_id: "12934"
+    - role: "dialect coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
     - role: "general manager"
       name: "Joey Parnes"
       person_id: "56665"
@@ -383,9 +386,15 @@ people:
     - role: "advertising"
       name: "Inc. Serino Coyne"
       person_id: "99323"
+    - role: "dance captain"
+      name: "Spencer Liff"
+      person_id: "100685"
     - role: "production stage manager"
       name: "Susie Cordon"
       person_id: "102263"
+    - role: "Dance Captain"
+      name: "Spencer Liff"
+      person_id: "100685"
     - role: "Production Stage Manager"
       name: "Susie Cordon"
       person_id: "102263"
@@ -395,6 +404,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Brian Rardin"
       person_id: "12934"
+    - role: "Dialect & Vocal Coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
     - role: "Casting"
       name: "Telsey + Company"
       person_id: "103384"
@@ -425,6 +437,9 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Production Photographer"
+      name: "Carol Rosegg"
+      person_id: "14815"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -835,15 +850,20 @@ No music credits recorded.
 | Assistant Stage Manager | Brian Rardin |
 | Casting | Bernard Telsey, Telsey + Company |
 | Company Manager | Kim Sellon |
+| Dance Captain | Spencer Liff |
+| Dialect & Vocal Coach | Deborah Hecht |
 | General Manager | Joey Parnes |
 | General Press Representative | Sam Rudy |
 | Press Representative | Dale R. Heller, Jim Randolph, Robert Lasko, Sam Rudy |
+| Production Photographer | Carol Rosegg |
 | Production Stage Manager | Susie Cordon |
 | Stage Manager | Allison Sommers |
 | advertising | Inc. Serino Coyne |
 | assistant stage manager | Brian Rardin |
 | casting | Inc. Bernard Telsey Casting |
 | company manager | Kim Sellon |
+| dance captain | Spencer Liff |
+| dialect coach | Deborah Hecht |
 | general manager | Joey Parnes |
 | general press representative | Sam+Rudy+Media+Relations |
 | production stage manager | Susie Cordon |
@@ -857,12 +877,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Dance Captain | Spencer Liff |
-| Dialect & Vocal Coach | Deborah Hecht |
 | Movement | Fin Walker |
-| Production Photographer | Carol Rosegg |
-| dance captain | Spencer Liff |
-| dialect coach | Deborah Hecht |
 | movement | Fin Walker |
 
 ## Box Office

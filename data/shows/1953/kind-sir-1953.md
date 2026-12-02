@@ -152,6 +152,9 @@ people:
     - role: "general manager"
       name: "Herman Bernstein"
       person_id: "46776"
+    - role: "assistant to mr. mielziner"
+      name: "John Harvey"
+      person_id: "57667"
     - role: "production stage manager"
       name: "Robert Linden"
       person_id: "94425"
@@ -328,6 +331,7 @@ No music credits recorded.
 | Press Representative | Abner D Klipstein, Leo Freedman |
 | Production Stage Manager | Robert Linden |
 | Stage Manager | Douglas McLean |
+| assistant to mr. mielziner | John Harvey |
 | company manager | Abe Cohen |
 | general manager | Herman Bernstein |
 | press representative | Abner D Klipstein |
@@ -340,9 +344,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| assistant to mr. mielziner | John Harvey |
+No other credits credits recorded.
 
 ## Box Office
 

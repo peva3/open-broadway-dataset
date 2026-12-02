@@ -810,6 +810,12 @@ people:
       name: "Livent, Inc."
       person_id: "pbp-liventinc"
   crew:
+    - role: "Musical Coordinator"
+      name: "John Monaco"
+      person_id: "58182"
+    - role: "Music Contractor"
+      name: "Susan Follari"
+      person_id: "102086"
     - role: "Production Manager"
       name: "Peter W Lamb"
       person_id: "89463"
@@ -828,12 +834,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Robbie Young"
       person_id: "93648"
+    - role: "Technical Supervisor"
+      name: "Robert Whelan"
+      person_id: "94989"
     - role: "Casting"
       name: "Beth Russell"
       person_id: "10340"
     - role: "Casting"
       name: "Arnold J. Mungioli"
       person_id: "pbp-arnoldjmungioli"
+    - role: "Dance Captain"
+      name: "Keith LaMelle Thomas"
+      person_id: "62994"
     - role: "General Manager"
       name: "Frank Scardino"
       person_id: "35938"
@@ -852,10 +864,29 @@ people:
     - role: "New York Press Representative"
       name: "Wayne Wolfe"
       person_id: "109632"
+    - role: "Promotions"
+      name: "Keith Hurd"
+      person_id: "62987"
+    - role: "Production Supervisor"
+      name: "Randall Whitescarver"
+      person_id: "91308"
     - role: "Assistant Production Manager"
       name: "Corin Gutteridge"
       person_id: "19760"
+    - role: "Assistant Fight Captain"
+      name: "Colton Green"
+      person_id: "19389"
+    - role: "Dance Captain"
+      name: "Susan Burk"
+      person_id: "pbp-susanburk"
+    - role: "Assistant Dance Captain"
+      name: "Bernard Dotson"
+      person_id: "9582"
   orchestra:
+    - instrument: "Concert Master"
+      performer: "Paul Woodiel"
+      person_id: "88100"
+      chair: null
     - instrument: "Bass"
       performer: "Robert Renino"
       person_id: "94725"
@@ -2203,17 +2234,25 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Dance Captain | Bernard Dotson |
+| Assistant Fight Captain | Colton Green |
 | Assistant Production Manager | Corin Gutteridge |
 | Assistant Stage Manager | Bernita Robinson, Robbie Young |
 | Associate Company Manager | Ken Davenport |
 | Casting | Arnold J. Mungioli, Beth Russell |
 | Company Manager | Jim Brandeberry |
+| Dance Captain | Keith LaMelle Thomas, Susan Burk |
 | General Manager | Frank Scardino |
 | General Press Representative | Ian Rand |
+| Music Contractor | Susan Follari |
+| Musical Coordinator | John Monaco |
 | New York Press Representative | Mary Bryant, Wayne Wolfe |
 | Production Manager | Peter W Lamb |
 | Production Stage Manager | Randall Whitescarver, Tom Capps |
+| Production Supervisor | Randall Whitescarver |
+| Promotions | Keith Hurd |
 | Stage Manager | Dean R Greer |
+| Technical Supervisor | Robert Whelan |
 
 ## Orchestra
 
@@ -2222,6 +2261,7 @@ No guest appearances recorded.
 | Bass | Robert Renino |
 | Cello | Jenny Langham, Vivian Israel |
 | Clarinet/E. Flat Clarinet | Owen Kotler |
+| Concert Master | Paul Woodiel |
 | Drums | Marty Morrell |
 | Flute/Alto Sax/Soprano Sax/ Bass Clarinet | Vincent DellaRocca |
 | Flute/Piccolo | Brian Miller |
@@ -2239,25 +2279,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Dance Captain | Bernard Dotson |
-| Assistant Fight Captain | Colton Green |
 | Based on the novel "Ragtime" by | E L Doctorow |
 | Book | Terrence McNally |
-| Concert Master | Paul Woodiel |
-| Dance Captain | Keith LaMelle Thomas, Susan Burk |
 | Lyrics | Lynn Ahrens |
 | Magic Illusions | Franz Harary |
 | Music | Stephen Flaherty |
-| Music Contractor | Susan Follari |
-| Musical Coordinator | John Monaco |
 | Photographer | Catherine Ashmore |
 | Production Costume Coordinator | Janet Grant |
 | Production Design | Eugene Lee |
-| Production Supervisor | Randall Whitescarver |
-| Promotions | Keith Hurd |
 | Synthesizer I | Steve Marzullo |
 | Synthesizer II | James Moore |
-| Technical Supervisor | Robert Whelan |
 
 ## Box Office
 

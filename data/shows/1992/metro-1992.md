@@ -509,18 +509,30 @@ people:
       name: "Donald C Farber"
       person_id: "24192"
   crew:
+    - role: "technical supervisor"
+      name: "Arthur Siccardi"
+      person_id: "7303"
     - role: "production stage manager"
       name: "Beverley Randolph"
       person_id: "10917"
+    - role: "dance captain"
+      name: "Bill Burns"
+      person_id: "11061"
     - role: "stage manager"
       name: "Dale Kaufman"
       person_id: "20525"
+    - role: "musical coordinator"
+      name: "John Monaco"
+      person_id: "58182"
     - role: "general manager"
       name: "Leonard Soloway"
       person_id: "66452"
     - role: "assistant stage manager"
       name: "Michael Pule"
       person_id: "79082"
+    - role: "production supervisor"
+      name: "Peter Lawrence"
+      person_id: "89290"
     - role: "advertising"
       name: "Inc. Serino Coyne"
       person_id: "99323"
@@ -530,6 +542,12 @@ people:
     - role: "press representative"
       name: "Susan L Schulman"
       person_id: "102126"
+    - role: "Musical Coordinator"
+      name: "John Monaco"
+      person_id: "58182"
+    - role: "Production Supervisor"
+      name: "Peter Lawrence"
+      person_id: "89290"
     - role: "Production Stage Manager"
       name: "Beverley Randolph"
       person_id: "10917"
@@ -539,6 +557,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "Michael Pule"
       person_id: "79082"
+    - role: "English Vocal Coach"
+      name: "William Young"
+      person_id: "111740"
+    - role: "Technical Supervisor"
+      name: "Arthur P Siccardi"
+      person_id: "7224"
+    - role: "Dance Captain"
+      name: "Bill Burns"
+      person_id: "11061"
     - role: "General Manager"
       name: "Leonard Soloway"
       person_id: "66452"
@@ -894,17 +921,26 @@ No guest appearances recorded.
 | Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Stage Manager | Michael Pule |
 | Company Manager | Stanley D Silver |
+| Dance Captain | Bill Burns |
+| English Vocal Coach | William Young |
 | General Manager | Leonard Soloway |
+| Musical Coordinator | John Monaco |
 | Press Representative | Bill Evans &amp; Associates, Bill Evans +Associates, Susan L Schulman |
 | Production Stage Manager | Beverley Randolph |
+| Production Supervisor | Peter Lawrence |
 | Stage Manager | Dale Kaufman |
+| Technical Supervisor | Arthur P Siccardi |
 | advertising | Inc. Serino Coyne |
 | assistant stage manager | Michael Pule |
 | company manager | Stanley D Silver |
+| dance captain | Bill Burns |
 | general manager | Leonard Soloway |
+| musical coordinator | John Monaco |
 | press representative | Susan L Schulman |
 | production stage manager | Beverley Randolph |
+| production supervisor | Peter Lawrence |
 | stage manager | Dale Kaufman |
+| technical supervisor | Arthur Siccardi |
 
 ## Orchestra
 
@@ -932,23 +968,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | American Dance Supervisor | Cynthia Onrubia |
-| Dance Captain | Bill Burns |
 | English Book | Janusz Józefowicz, Mary Bracken Phillips |
 | English Lyrics | Mary Bracken Phillips |
-| English Vocal Coach | William Young |
 | Laser Effects | Mike Deissler |
 | Music | Janusz Stoklosa |
-| Musical Coordinator | John Monaco |
 | Original Book | Agata Miklaszewska, Maryna Miklaszewska |
 | Original Lyrics | Agata Miklaszewska, Maryna Miklaszewska |
 | Originally Produced in Poland at | Dramatyczny Theatre |
-| Production Supervisor | Peter Lawrence |
-| Technical Supervisor | Arthur P Siccardi |
 | Vocal and Orchestral Arrangements | Janusz Stoklosa |
-| dance captain | Bill Burns |
-| musical coordinator | John Monaco |
-| production supervisor | Peter Lawrence |
-| technical supervisor | Arthur Siccardi |
 | theatre owner / operator | Minskoff Organization |
 
 ## Box Office

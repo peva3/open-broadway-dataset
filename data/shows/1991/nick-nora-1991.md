@@ -477,9 +477,18 @@ people:
     - role: "assistant stage manager"
       name: "Andrew Feigin"
       person_id: "4695"
+    - role: "production supervisor"
+      name: "Janet Beroza"
+      person_id: "52833"
     - role: "general press representative"
       name: "Jeffrey Richards Associates"
       person_id: "54339"
+    - role: "technical supervisor"
+      name: "Jeremiah J Harris"
+      person_id: "54704"
+    - role: "dance captain"
+      name: "Mark S Hoebee"
+      person_id: "74784"
     - role: "stage manager"
       name: "Maureen F Gibson"
       person_id: "77067"
@@ -495,6 +504,15 @@ people:
     - role: "advertising"
       name: "Inc. Serino Coyne"
       person_id: "99323"
+    - role: "musical coordinator"
+      name: "\"Red\" Seymour Press"
+      person_id: "99366"
+    - role: "Musical Coordinator"
+      name: "Seymour Red Press"
+      person_id: "99389"
+    - role: "Production Supervisor"
+      name: "Janet Beroza"
+      person_id: "52833"
     - role: "Production Stage Manager"
       name: "Robert Bennett"
       person_id: "93759"
@@ -504,12 +522,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Andrew Feigin"
       person_id: "4695"
+    - role: "Technical Supervisor"
+      name: "Jeremiah J Harris"
+      person_id: "54704"
     - role: "Casting"
       name: "Stuart Howard"
       person_id: "101838"
     - role: "Casting"
       name: "Amy Schecter"
       person_id: "4431"
+    - role: "Dance Captain"
+      name: "Mark S Hoebee"
+      person_id: "74784"
     - role: "General Manager"
       name: "Ralph Roseman"
       person_id: "91170"
@@ -801,18 +825,26 @@ No guest appearances recorded.
 | Assistant Stage Manager | Andrew Feigin |
 | Casting | Amy Schecter, Stuart Howard |
 | Company Manager | Robb Lady |
+| Dance Captain | Mark S Hoebee |
 | General Manager | Ralph Roseman |
 | General Press Representative | Jeffrey Richards |
+| Musical Coordinator | Seymour Red Press |
 | Production Stage Manager | Robert Bennett |
+| Production Supervisor | Janet Beroza |
 | Stage Manager | Maureen F Gibson |
+| Technical Supervisor | Jeremiah J Harris |
 | advertising | Inc. Serino Coyne |
 | assistant stage manager | Andrew Feigin |
 | casting | Amy Schecter |
 | company manager | Robb Lady |
+| dance captain | Mark S Hoebee |
 | general manager | Ralph Roseman |
 | general press representative | Jeffrey Richards Associates |
+| musical coordinator | "Red" Seymour Press |
 | production stage manager | "i" Robert Bennett |
+| production supervisor | Janet Beroza |
 | stage manager | Maureen F Gibson |
+| technical supervisor | Jeremiah J Harris |
 
 ## Orchestra
 
@@ -826,18 +858,10 @@ No orchestra credits recorded.
 | Based on "The Thin Man" motion pictures owned by | Turner Entertainment Co |
 | Based on characters created by | Dashiell Hammett |
 | Book | Arthur Laurents |
-| Dance Captain | Mark S Hoebee |
 | Lyrics | Richard Maltby Jr. |
 | Music | Charles Strouse |
-| Musical Coordinator | Seymour Red Press |
 | Produced in Association with | Charles Suisman, James Pentecost |
-| Production Supervisor | Janet Beroza |
-| Technical Supervisor | Jeremiah J Harris |
 | Vocal Direction | Jack Lee |
-| dance captain | Mark S Hoebee |
-| musical coordinator | "Red" Seymour Press |
-| production supervisor | Janet Beroza |
-| technical supervisor | Jeremiah J Harris |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

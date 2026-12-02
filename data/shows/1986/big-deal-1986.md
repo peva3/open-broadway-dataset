@@ -398,6 +398,10 @@ people:
       name: "Ralph Burns"
       person_id: "91023"
     - department: "music"
+      role: "Music Arrangements"
+      name: "Gordon Lowry Harrell"
+      person_id: "41310"
+    - department: "music"
       role: "Orchestrator"
       name: "Ralph Burns"
       person_id: "91023"
@@ -564,15 +568,27 @@ people:
     - role: "casting"
       name: "Howard Feuer"
       person_id: "47405"
+    - role: "technical supervisor"
+      name: "Jeremiah Harris Associates"
+      person_id: "54703"
+    - role: "production photographer"
+      name: "Martha Swope Studio"
+      person_id: "75169"
     - role: "production stage manager"
       name: "Phil Friedman"
       person_id: "89573"
     - role: "assistant stage manager"
       name: "Randall Whitescarver"
       person_id: "91308"
+    - role: "music contractor"
+      name: "\"Red\" Seymour Press"
+      person_id: "99366"
     - role: "company manager"
       name: "Steven H David"
       person_id: "101655"
+    - role: "dance captain"
+      name: "Valarie Pettiford"
+      person_id: "106546"
     - role: "Production Stage Manager"
       name: "Phil Friedman"
       person_id: "89573"
@@ -588,9 +604,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "Randall Whitescarver"
       person_id: "91308"
+    - role: "Technical Supervisor"
+      name: "Jeremiah Harris Associates"
+      person_id: "54703"
     - role: "Casting"
       name: "Howard Feuer"
       person_id: "47405"
+    - role: "Dance Captain"
+      name: "Valarie Pettiford"
+      person_id: "106546"
     - role: "General Manager"
       name: "Joseph P. Harris Associates"
       person_id: "pbp-josephpharrisassociates"
@@ -1034,6 +1056,7 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Conductor | Nick Cerrato |
 | Conductor | Gordon Lowry Harrell |
+| Music Arrangements | Gordon Lowry Harrell |
 | Music Orchestrations | Ralph Burns |
 | Orchestrator | Ralph Burns |
 | conductor | Gordon Lowry Harrell |
@@ -1095,18 +1118,24 @@ No guest appearances recorded.
 | Assistant Stage Manager | Kenneth Hanson, Randall Whitescarver |
 | Casting | Howard Feuer |
 | Company Manager | Steven H David |
+| Dance Captain | Valarie Pettiford |
 | General Manager | Joseph Harris Associates, Inc., Joseph P. Harris Associates |
 | General Press Representative | Fred Nathan &amp; Associates, The Fred Nathan Company, Inc. |
 | Production Stage Manager | Phil Friedman |
 | Stage Manager | Barry Kearsley, Perry Cline |
+| Technical Supervisor | Jeremiah Harris Associates |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Randall Whitescarver |
 | casting | Howard Feuer |
 | company manager | Steven H David |
+| dance captain | Valarie Pettiford |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| music contractor | "Red" Seymour Press |
+| production photographer | Martha Swope Studio |
 | production stage manager | Phil Friedman |
 | stage manager | Barry Kearsley |
+| technical supervisor | Jeremiah Harris Associates |
 
 ## Orchestra
 
@@ -1129,7 +1158,6 @@ No guest appearances recorded.
 | Based on the film "Big Deal on Madonna Street" | Mario Monicelli |
 | Book | Bob Fosse |
 | Conducted | Gordon Lowry Harrell |
-| Dance Captain | Valarie Pettiford |
 | Featured Songs ("Ain't She Sweet", "Happy Days are Here Again") | Milton Ager |
 | Featured Songs ("Life is Just a Bowl of Cherries," "Button Up Your Overcoat," "I'm Sitting on Top of the World") | Ray Henderson |
 | Featured Songs with Lyrics ("Button Up Your Overcoat") | Buddy DeSylva |
@@ -1171,14 +1199,8 @@ No guest appearances recorded.
 | Featuring songs with lyrics "Who's Your Little Whozis" | Walter Hirsch |
 | Featuring songs with lyrics (English) "Just a Gigolo" | Irving Caesar |
 | Featuring songs with lyrics (original) "Just a Gigolo" | Julius Brammer |
-| Music Arrangements | Gordon Lowry Harrell |
 | Photographer | Martha Swope and Associates |
 | Produced in association with | Jonathan Farkas |
-| Technical Supervisor | Jeremiah Harris Associates |
-| dance captain | Valarie Pettiford |
-| music contractor | "Red" Seymour Press |
-| production photographer | Martha Swope Studio |
-| technical supervisor | Jeremiah Harris Associates |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

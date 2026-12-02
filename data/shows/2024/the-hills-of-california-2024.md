@@ -419,6 +419,12 @@ people:
     - role: "Production Props Supervisor"
       name: "Kathy FabianPropstar"
       person_id: "62716"
+    - role: "U.K. Dialect Coach"
+      name: "Danièle Lydon"
+      person_id: "pbp-danielelydon"
+    - role: "U.S. Dialect Coach"
+      name: "Kate Wilson"
+      person_id: "62142"
     - role: "Associate General Manager"
       name: "Jessie Douglas"
       person_id: "pbp-jessiedouglas"
@@ -452,6 +458,9 @@ people:
     - role: "Digital Marketing"
       name: "SINE Digital"
       person_id: "pbp-sinedigital"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -945,10 +954,13 @@ No guest appearances recorded.
 | General Press Representative | Aperture Public Relations |
 | Marketing | SpotCo |
 | Press Representative | Adrian Bryan Brown, Angela Yamarone, Michelle Farabaugh |
+| Production Photographer | Joan Marcus |
 | Production Props Supervisor | Kathy FabianPropstar |
 | Production Stage Manager | Charles M. Turner III |
 | Stage Manager | Ashley-Rose Galligan |
+| U.K. Dialect Coach | Danièle Lydon |
 | U.K. Production Manager | Kate West |
+| U.S. Dialect Coach | Kate Wilson |
 
 ## Orchestra
 
@@ -959,10 +971,7 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Production Management | Aurora Productions |
-| Production Photographer | Joan Marcus |
-| U.K. Dialect Coach | Danièle Lydon |
 | U.K. General Management for Sonia Friedman Productions | Charlie Bath, Nick Morrison |
-| U.S. Dialect Coach | Kate Wilson |
 | U.S. General Management | David Turner, Rebecca Habel, TT Partners |
 
 ## Box Office

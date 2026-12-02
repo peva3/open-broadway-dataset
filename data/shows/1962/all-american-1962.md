@@ -675,6 +675,10 @@ people:
       name: "Danny Daniels"
       person_id: "21155"
     - department: "design"
+      role: "settings/lighting"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
       role: "costume designer"
       name: "Patton Campbell"
       person_id: "87378"
@@ -741,15 +745,24 @@ people:
       name: "Edward Padula"
       person_id: "28192"
   crew:
+    - role: "assistant to mr. daniels"
+      name: "Anne Wallace"
+      person_id: "5939"
     - role: "press"
       name: "Bill Doll"
       person_id: "11105"
+    - role: "assistant to mr. campbell"
+      name: "Constance Ross"
+      person_id: "19602"
     - role: "company manager"
       name: "David Lawlor"
       person_id: "21963"
     - role: "press representative"
       name: "Dick Williams"
       person_id: "23544"
+    - role: "production associate"
+      name: "Dorian Granowski"
+      person_id: "24597"
     - role: "production manager"
       name: "Duane Camp"
       person_id: "25859"
@@ -762,12 +775,24 @@ people:
     - role: "advertising"
       name: "Ingram Ash"
       person_id: "48294"
+    - role: "assistant to mr. logan"
+      name: "Joseph Curtis"
+      person_id: "59518"
+    - role: "production assistant"
+      name: "Joseph Wishy"
+      person_id: "60115"
     - role: "general manager"
       name: "Michael Goldreyer"
       person_id: "78708"
     - role: "press assistant"
       name: "Midori Tsuji"
       person_id: "79523"
+    - role: "music contractor"
+      name: "Sheldon Russell"
+      person_id: "99691"
+    - role: "Music Copyist"
+      name: "Bert Clayton Williams"
+      person_id: "9832"
     - role: "Production Manager"
       name: "Duane Camp"
       person_id: "25859"
@@ -1070,6 +1095,7 @@ No guest appearances recorded.
 | associate scenic designer | Richard Casler |
 | costume designer | Patton Campbell |
 | hair designer | Ronald De Mann |
+| settings/lighting | Jo Mielziner |
 
 ## Producing and Management
 
@@ -1089,6 +1115,7 @@ No guest appearances recorded.
 | Company Manager | David Lawlor |
 | General Manager | Michael Goldreyer |
 | General Press Representative | Bill Doll |
+| Music Copyist | Bert Clayton Williams |
 | Press Assistant | Midori Tsuji |
 | Press Representative | Dick Williams, Robert Ganshaw |
 | Production Manager | Duane Camp |
@@ -1096,11 +1123,17 @@ No guest appearances recorded.
 | advertising | Ingram Ash |
 | assistant company manager | Frank Hopkins |
 | assistant stage manager | Fred Kimbrough |
+| assistant to mr. campbell | Constance Ross |
+| assistant to mr. daniels | Anne Wallace |
+| assistant to mr. logan | Joseph Curtis |
 | company manager | David Lawlor |
 | general manager | Michael Goldreyer |
+| music contractor | Sheldon Russell |
 | press | Bill Doll |
 | press assistant | Midori Tsuji |
 | press representative | Dick Williams |
+| production assistant | Joseph Wishy |
+| production associate | Dorian Granowski |
 | production manager | Duane Camp |
 
 ## Orchestra
@@ -1116,18 +1149,10 @@ No orchestra credits recorded.
 | Dance Arrangements | John Morris |
 | Lyrics | Lee Adams |
 | Music | Charles Strouse |
-| Music Copyist | Bert Clayton Williams |
 | Musical Continuity | Trude Rittman |
 | Musical Contractor | Sheldon Russell |
 | Produced in Association with | L Slade Brown |
-| assistant to mr. campbell | Constance Ross |
-| assistant to mr. daniels | Anne Wallace |
-| assistant to mr. logan | Joseph Curtis |
 | copyist | Bert Clayton Williams |
-| music contractor | Sheldon Russell |
-| production assistant | Joseph Wishy |
-| production associate | Dorian Granowski |
-| settings/lighting | Jo Mielziner |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

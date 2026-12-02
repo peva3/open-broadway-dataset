@@ -999,24 +999,45 @@ people:
     - role: "production manager"
       name: "David Benken"
       person_id: "21536"
+    - role: "dance captain"
+      name: "David Rossetti"
+      person_id: "22216"
     - role: "assistant stage manager"
       name: "Derric Nolte"
       person_id: "23152"
+    - role: "music preparation"
+      name: "Emily Grishman Music Preparation-Katharine Edm Grishman"
+      person_id: "30710"
     - role: "company manager"
       name: "Heidi Neven"
       person_id: "44931"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "casting"
       name: "Patrick Goodwin C.S.A."
       person_id: "87185"
+    - role: "musical coordinator"
+      name: "Patrick Vaccariello"
+      person_id: "87266"
+    - role: "production supervisor"
+      name: "Peter Lawrence"
+      person_id: "89290"
     - role: "stage manager"
       name: "Rachel Wolff"
       person_id: "90886"
+    - role: "moving light programmer"
+      name: "Richard Tyndall"
+      person_id: "93215"
     - role: "associate company manager"
       name: "Roseanna M Sharrow"
       person_id: "96254"
     - role: "marketing"
       name: "bdb+marketing"
       person_id: "112664"
+    - role: "Production Supervisor"
+      name: "Peter Lawrence"
+      person_id: "89290"
     - role: "Stage Manager"
       name: "Rachel Wolff"
       person_id: "90886"
@@ -1029,6 +1050,15 @@ people:
     - role: "Casting"
       name: "Patrick Goodwin"
       person_id: "87184"
+    - role: "Dance Captain"
+      name: "David Rossetti"
+      person_id: "22216"
+    - role: "Fight Captain"
+      name: "David Rossetti"
+      person_id: "22216"
+    - role: "Vocal Coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
     - role: "Company Manager"
       name: "Heidi Neven"
       person_id: "44931"
@@ -1059,6 +1089,9 @@ people:
     - role: "Interactive Marketing"
       name: "Situation Interactive"
       person_id: "100362"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "Production Stage Manager"
       name: "Rachel Wolff"
       person_id: "90886"
@@ -2002,23 +2035,34 @@ No guest appearances recorded.
 | Associate Company Manager | Roseanna Sharrow |
 | Casting | Patrick Goodwin, Patrick Goodwin C.S.A., Telsey + Company |
 | Company Manager | Heidi Neven |
+| Dance Captain | David Rossetti |
+| Fight Captain | David Rossetti |
 | General Press Representative | Aperture Public Relations |
 | Interactive Marketing | Situation Interactive |
 | Marketing | bdb+marketing |
 | Press Associate | Christine Olver, Jim Byk |
 | Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Christine Olver, Emily Meagher, Jim Byk, Michelle Farabaugh |
 | Production Manager | David Benken |
+| Production Photographer | Joan Marcus |
 | Production Stage Manager | Rachel Wolff |
+| Production Supervisor | Peter Lawrence |
 | Stage Manager | Charles Underhill, Mary Kathryn Flynt, Rachel Wolff, Scott Rowen |
+| Vocal Coach | Deborah Hecht |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Derric Nolte |
 | associate company manager | Roseanna M Sharrow |
 | casting | Patrick Goodwin C.S.A. |
 | company manager | Heidi Neven |
+| dance captain | David Rossetti |
 | marketing | bdb+marketing |
+| moving light programmer | Richard Tyndall |
+| music preparation | Emily Grishman Music Preparation-Katharine Edm Grishman |
+| musical coordinator | Patrick Vaccariello |
 | press associate | Christine Olver |
 | press representative | Boneau  Bryan Brown |
 | production manager | David Benken |
+| production photographer | Joan Marcus |
+| production supervisor | Peter Lawrence |
 | stage manager | Rachel Wolff |
 
 ## Orchestra
@@ -2060,8 +2104,6 @@ No guest appearances recorded.
 | Animal Trainer | Bill Berloni |
 | Based on the comic strip "Little Orphan Annie" by | Harold Gray |
 | Book | Thomas Meehan |
-| Dance Captain | David Rossetti |
-| Fight Captain | David Rossetti |
 | General Management | 101 Productions, Ltd. |
 | Lyrics | Martin Charnin |
 | Music | Charles Strouse |
@@ -2069,21 +2111,12 @@ No guest appearances recorded.
 | Music Copying | Emily Grishman Music Preparation |
 | Originally Produced by | The Goodspeed Opera House |
 | Production Management | David Benken, Rose Palombo |
-| Production Photographer | Joan Marcus |
-| Production Supervisor | Peter Lawrence |
 | Reed 1 | Dave Noland, Steven Kenyon |
 | Reed 2 | David Young |
 | Reed 3 | Dave Noland, Kenneth Dybisz |
 | Reed 4 | Ronald Jannelli |
 | Sponsorship | Rose Polidoro |
-| Vocal Coach | Deborah Hecht |
 | animal trainer | William Berloni |
-| dance captain | David Rossetti |
-| moving light programmer | Richard Tyndall |
-| music preparation | Emily Grishman Music Preparation-Katharine Edm Grishman |
-| musical coordinator | Patrick Vaccariello |
-| production photographer | Joan Marcus |
-| production supervisor | Peter Lawrence |
 | reed 2 | David Young |
 | reed 3 | Dave Noland |
 | reed 4 | Ronald Jannelli |

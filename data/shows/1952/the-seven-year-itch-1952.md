@@ -147,6 +147,10 @@ people:
       role: "Composer and Arrangements of Incidental Music"
       name: "Dana Suesse"
       person_id: "20818"
+    - department: "music"
+      role: "Incidental music composed and arranged by"
+      name: "Dana Suesse"
+      person_id: "20818"
     - department: "writing"
       role: "playwright"
       name: "George Axelrod"
@@ -175,6 +179,14 @@ people:
       role: "Lighting Design"
       name: "Frederick Fox"
       person_id: "36919"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Frederick Fox"
+      person_id: "36919"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Frederick Fox"
+      person_id: "36919"
   producers:
     - role: "producer"
       name: "Elliott Nugent"
@@ -186,9 +198,15 @@ people:
       name: "Courtney Burr"
       person_id: "19901"
   crew:
+    - role: "production assistant"
+      name: "Gertrude Appelbaum"
+      person_id: "40158"
     - role: "company manager"
       name: "John H Potter"
       person_id: "57625"
+    - role: "assistant to mr. fox"
+      name: "Margery Quitzau"
+      person_id: "72793"
     - role: "stage manager"
       name: "Pat Fowler"
       person_id: "86794"
@@ -198,6 +216,12 @@ people:
     - role: "general manager"
       name: "Richard E French"
       person_id: "92682"
+    - role: "Production Supervisor"
+      name: "Elliott Nugent"
+      person_id: "30081"
+    - role: "Production Assistant"
+      name: "Gertrude Appelbaum"
+      person_id: "40158"
     - role: "Stage Manager"
       name: "Charles Durand"
       person_id: "16204"
@@ -398,6 +422,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Composer and Arrangements of Incidental Music | Dana Suesse |
+| Incidental music composed and arranged by | Dana Suesse |
 | Roland Hass Orchestra Conductor | Gleb Yellin |
 
 ## Direction and Choreography
@@ -412,7 +437,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Frederick Fox |
+| Lighting Designer | Frederick Fox |
 | Scenic Design | Frederick Fox |
+| Scenic Designer | Frederick Fox |
 | scenic designer | Frederick Fox |
 
 ## Producing and Management
@@ -429,10 +456,14 @@ No guest appearances recorded.
 | Company Manager | John H Potter |
 | General Manager | Richard E French |
 | Press Representative | Marian Byram, Phyllis Perlman |
+| Production Assistant | Gertrude Appelbaum |
+| Production Supervisor | Elliott Nugent |
 | Stage Manager | Charles Durand, Pat Fowler |
+| assistant to mr. fox | Margery Quitzau |
 | company manager | John H Potter |
 | general manager | Richard E French |
 | press representative | Phyllis Perlman |
+| production assistant | Gertrude Appelbaum |
 | stage manager | Pat Fowler |
 
 ## Orchestra
@@ -443,10 +474,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Production Assistant | Gertrude Appelbaum |
-| Production Supervisor | Elliott Nugent |
-| assistant to mr. fox | Margery Quitzau |
-| production assistant | Gertrude Appelbaum |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
@@ -498,5 +525,6 @@ Flags: `no-understudies`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Seven Year Itch (play)](https://en.wikipedia.org/wiki/The_Seven_Year_Itch_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-seven-year-itch-2360): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

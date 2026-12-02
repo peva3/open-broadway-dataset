@@ -658,12 +658,33 @@ people:
     - role: "stage manager"
       name: "Herman Magidson"
       person_id: "46818"
+    - role: "music preparation"
+      name: "Mathilde Pincus"
+      person_id: "76532"
     - role: "general manager"
       name: "Max Allentuck"
       person_id: "77291"
+    - role: "assistant to mr. bay"
+      name: "Ralph Holmes"
+      person_id: "91084"
+    - role: "production associate"
+      name: "Sylvia Drulie"
+      person_id: "102641"
     - role: "casting"
       name: "Vaughan Bellaver"
       person_id: "106752"
+    - role: "assistant to mr. du bois"
+      name: "Willa Kim"
+      person_id: "110069"
+    - role: "Music Preparation"
+      name: "Mathilde Pincus"
+      person_id: "76532"
+    - role: "Assistant to Mr. Du Bois"
+      name: "Willa Kim"
+      person_id: "110069"
+    - role: "Production Associate"
+      name: "Sylvia Drulie"
+      person_id: "102641"
     - role: "Production Stage Manager"
       name: "Henri Caubisens"
       person_id: "45897"
@@ -703,7 +724,31 @@ people:
     - role: "General Press Representative"
       name: "Howard Newman"
       person_id: "47494"
-  orchestra: []
+  orchestra:
+    - instrument: "Musician"
+      performer: "Eddie Albert"
+      person_id: "26683"
+      chair: null
+    - instrument: "Musician"
+      performer: "Bert Parks"
+      person_id: "pbp-bertparks"
+      chair: null
+    - instrument: "Musician"
+      performer: "Paul Ford"
+      person_id: "87607"
+      chair: null
+    - instrument: "Musician"
+      performer: "Arlyne Frank"
+      person_id: "6626"
+      chair: null
+    - instrument: "Musician"
+      performer: "Marlys Watters"
+      person_id: "74902"
+      chair: null
+    - instrument: "Musician"
+      performer: "Barbara Williams"
+      person_id: "8421"
+      chair: null
   replacements:
     - role: "Replacement Performer"
       name: "Leslye Hunter"
@@ -1085,7 +1130,6 @@ flags:
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -1320,22 +1364,31 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Robert Howard, Vernon Lusby |
+| Assistant to Mr. Du Bois | Willa Kim |
 | Casting | Vaughan Bellaver |
 | Company Manager | Albert H Rosen, Milton Pollack |
 | General Manager | Max Allentuck |
 | General Press Representative | Abner D Klipstein, Arthur Cantor, Gertrude Kirschner, Howard Newman, Ted Goldsmith |
+| Music Preparation | Mathilde Pincus |
+| Production Associate | Sylvia Drulie |
 | Production Stage Manager | Henri Caubisens |
 | Stage Manager | Herman Magidson |
 | assistant stage manager | Bob Howard |
+| assistant to mr. bay | Ralph Holmes |
+| assistant to mr. du bois | Willa Kim |
 | casting | Vaughan Bellaver |
 | company manager | Albert H Rosen |
 | general manager | Max Allentuck |
+| music preparation | Mathilde Pincus |
+| production associate | Sylvia Drulie |
 | production stage manager | Henri Caubisens |
 | stage manager | Herman Magidson |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Musician | Arlyne Frank, Barbara Williams, Bert Parks, Eddie Albert, Marlys Watters, Paul Ford |
 
 ## Other Credits
 
@@ -1343,7 +1396,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Alma Hix | Adnia Rice |
 | Amaryllis | Marilyn Siegel |
-| Assistant to Mr. Du Bois | Willa Kim |
 | Book | Meredith Willson |
 | Charlie Cowell | Paul Reed |
 | Constable Locke | Carl Nicholas |
@@ -1362,12 +1414,9 @@ No orchestra credits recorded.
 | Mrs. Paroo | Pert Kelton |
 | Mrs. Squires | Martha Flynn |
 | Music | Meredith Willson |
-| Music Preparation | Mathilde Pincus |
-| Musician | Arlyne Frank, Barbara Williams, Bert Parks, Eddie Albert, Marlys Watters, Paul Ford |
 | Olin Britt | Bill Spangenberg |
 | Oliver Hix | Wayne Ward |
 | Produced in Association With | Frank Productions, Inc. |
-| Production Associate | Sylvia Drulie |
 | Resident of River City | Alice Clift, Babs Delmore, Babs Warden, Barbara Williams, Bob Mariano, Carl Nicholas, Elaine Swann, Elisabeth Buda, Gary Menteer, Gerald Teijelo, Hal Norman, Jacqueline Maria, James Gannon, Janet Hayes, Joan Bowman, John Sharpe, Lynda Lynch, Marie Santell, Marilyn Poudrier, Marlys Watters, Martha Flynn, Nancy Davis, Pamela Abbott, Peggy Mondo, Penny Ann Green, Peter Leeds, Robert Evans, Robert Howard, Robert Lenn, Ronn Cummins, Roy Wilson, Russell Goodwin, Tom Panko, Vernon Lusby, Vernon Wendorf |
 | Story | Franklin Lacey, Meredith Willson |
 | Technical Crew | Sammy Knapp |
@@ -1375,10 +1424,6 @@ No orchestra credits recorded.
 | Traveling Salesman | Hal Norman, James Gannon, Robert Evans, Robert Howard, Robert Lenn, Russell Goodwin, Vernon Lusby |
 | Winthrop Paroo | Eddie Hodges |
 | Zaneeta Shinn | Dusty Worrall |
-| assistant to mr. bay | Ralph Holmes |
-| assistant to mr. du bois | Willa Kim |
-| music preparation | Mathilde Pincus |
-| production associate | Sylvia Drulie |
 | theatre operator | Magoro Operating Corporation |
 | theatre owner | The Shubert Organization |
 
@@ -1422,7 +1467,6 @@ The next day, Harold walks into the library to woo Marian in earnest ("Marian th
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.

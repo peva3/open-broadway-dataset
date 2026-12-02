@@ -156,6 +156,15 @@ people:
     - role: "press representative"
       name: "Nat Dorfman"
       person_id: "83717"
+    - role: "technical supervisor"
+      name: "Paul C McGuire"
+      person_id: "87494"
+    - role: "production assistant"
+      name: "Ruth Gilbert"
+      person_id: "97169"
+    - role: "Production Assistant"
+      name: "Ruth Gilbert"
+      person_id: "97169"
     - role: "Production Stage Manager"
       name: "Milton Stern"
       person_id: "80149"
@@ -165,6 +174,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "John Philip"
       person_id: "58337"
+    - role: "Technical Supervisor"
+      name: "Paul C McGuire"
+      person_id: "87494"
     - role: "Company Manager"
       name: "Louis Epstein"
       person_id: "69060"
@@ -325,11 +337,15 @@ No guest appearances recorded.
 | Company Manager | Louis Epstein |
 | Press | Irvin Dorfman |
 | Press Representative | Irvin Dorfman, Nat Dorfman, Nat N Dorfman |
+| Production Assistant | Ruth Gilbert |
 | Production Stage Manager | Milton Stern |
+| Technical Supervisor | Paul C McGuire |
 | assistant stage manager | John Philip |
 | company manager | Louis Epstein |
 | press representative | Nat Dorfman |
+| production assistant | Ruth Gilbert |
 | production stage manager | Milton Stern |
+| technical supervisor | Paul C McGuire |
 
 ## Orchestra
 
@@ -339,10 +355,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Production Assistant | Ruth Gilbert |
-| Technical Supervisor | Paul C McGuire |
-| production assistant | Ruth Gilbert |
-| technical supervisor | Paul C McGuire |
 | theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner | The Shubert Organization |
 

@@ -303,6 +303,9 @@ people:
     - role: "press representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
+    - role: "technical supervisor"
+      name: "Gene O'Donovan"
+      person_id: "38003"
     - role: "production stage manager"
       name: "Jane E Neufeld"
       person_id: "52548"
@@ -312,25 +315,40 @@ people:
     - role: "casting"
       name: "Meg Simon"
       person_id: "77948"
+    - role: "promotions"
+      name: "Meredith Westgate Moore"
+      person_id: "78242"
     - role: "stage manager"
       name: "Narda Alcorn"
       person_id: "83699"
     - role: "advertising"
       name: "Inc. Serino Coyne"
       person_id: "99323"
+    - role: "dialect coach"
+      name: "Tom Todoroff"
+      person_id: "105641"
     - role: "Production Stage Manager"
       name: "Jane E Neufeld"
       person_id: "52548"
     - role: "Stage Manager"
       name: "Narda Alcorn"
       person_id: "83699"
+    - role: "Technical Supervisor"
+      name: "Gene O'Donovan"
+      person_id: "38003"
     - role: "Casting"
       name: "Meg Simon"
       person_id: "77948"
+    - role: "Dialect Coach"
+      name: "Tom Todoroff"
+      person_id: "105641"
     - role: "General Manager"
       name: "Marshall B Purdy"
       person_id: "74969"
     - role: "General Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Promotions"
       name: "Aperture Public Relations"
       person_id: "pbp-aperturepublicrelations"
     - role: "Press Representative"
@@ -971,18 +989,24 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Casting | Meg Simon |
+| Dialect Coach | Tom Todoroff |
 | General Manager | Marshall B Purdy |
 | General Press Representative | Aperture Public Relations |
 | Marketing | Pamela Sheree Booker |
 | Press Representative | Andy Shearer, Bob Fennell, Boneau  Bryan Brown, Chris Boneau, Stephen Pitalo, Susanne Tighe |
 | Production Stage Manager | Jane E Neufeld |
+| Promotions | Aperture Public Relations |
 | Stage Manager | Narda Alcorn |
+| Technical Supervisor | Gene O'Donovan |
 | advertising | Inc. Serino Coyne |
 | casting | Meg Simon |
+| dialect coach | Tom Todoroff |
 | general manager | Marshall B Purdy |
 | press representative | Boneau  Bryan Brown |
 | production stage manager | Jane E Neufeld |
+| promotions | Meredith Westgate Moore |
 | stage manager | Narda Alcorn |
+| technical supervisor | Gene O'Donovan |
 
 ## Orchestra
 
@@ -994,15 +1018,9 @@ No orchestra credits recorded.
 | --- | --- |
 | Animal Trainer | Dawn Animal Agency, Inc. |
 | Assistant Manager | Janice C Lane |
-| Dialect Coach | Tom Todoroff |
 | Featured Songs ("Buddy Bolden Blues") | Jelly Roll Morton |
 | Featured Songs ("That's All Right") | Arthur Crudup |
 | Produced in Association with | American Conservatory Theatre, Huntington Theatre Company, Manhattan+Theatre+Club, The Goodman Theatre |
-| Promotions | Aperture Public Relations |
-| Technical Supervisor | Gene O'Donovan |
-| dialect coach | Tom Todoroff |
-| promotions | Meredith Westgate Moore |
-| technical supervisor | Gene O'Donovan |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

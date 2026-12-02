@@ -332,6 +332,9 @@ people:
     - role: "stage manager"
       name: "John Drew Devereaux"
       person_id: "57310"
+    - role: "assistant to miss aldredge"
+      name: "Margot Williamson"
+      person_id: "72899"
     - role: "general press representative"
       name: "Samuel Lurie"
       person_id: "98384"
@@ -585,6 +588,7 @@ No music credits recorded.
 | Press Representative | Merle Debuskey, Seymour Krawitz, Shirley Herz |
 | Production Stage Manager | Bill Ross, John Drew Devereaux |
 | Stage Manager | John Drew Devereaux, Pirie MacDonald, Wayne Carson |
+| assistant to miss aldredge | Margot Williamson |
 | casting | Terry Fay |
 | company manager | Ben Rosenberg |
 | general manager | Victor Samrock |
@@ -602,7 +606,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced in Association with | Collin Productions, Inc. |
-| assistant to miss aldredge | Margot Williamson |
 
 ## Box Office
 

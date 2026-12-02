@@ -303,6 +303,10 @@ people:
       name: "Shepard Coleman"
       person_id: "99747"
     - department: "music"
+      role: "Music Arrangements"
+      name: "Arnold Goland"
+      person_id: "6709"
+    - department: "music"
       role: "Music Orchestrations"
       name: "Arnold Goland"
       person_id: "6709"
@@ -546,6 +550,7 @@ No guest appearances recorded.
 | --- | --- |
 | Composer | Rick Besoyan |
 | Lyricist | Rick Besoyan |
+| Music Arrangements | Arnold Goland |
 | Music Orchestrations | Arnold Goland |
 | Music orchestrated by | Arnold Goland |
 | Musical Director | Shepard Coleman |
@@ -600,7 +605,6 @@ No orchestra credits recorded.
 | Book | Rick Besoyan |
 | Lyrics | Rick Besoyan |
 | Music | Rick Besoyan |
-| Music Arrangements | Arnold Goland |
 
 ## Box Office
 

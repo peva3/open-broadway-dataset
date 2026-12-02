@@ -246,6 +246,9 @@ people:
     - role: "company manager"
       name: "Lee Poulin"
       person_id: "65707"
+    - role: "dialect coach"
+      name: "Stephen Gabis"
+      person_id: "101270"
     - role: "Casting"
       name: "Jim Carnahan"
       person_id: "55454"
@@ -258,6 +261,9 @@ people:
     - role: "Props Supervisor"
       name: "Kate Lundell"
       person_id: "62075"
+    - role: "Dialect Coach"
+      name: "Stephen Gabis"
+      person_id: "101270"
     - role: "The Price General Manager"
       name: "Denise Cooper"
       person_id: "22954"
@@ -587,6 +593,7 @@ No music credits recorded.
 | Assistant Stage Manager | Katherine Shea |
 | Casting | Jim Carnahan |
 | Company Manager | Lee Poulin |
+| Dialect Coach | Stephen Gabis |
 | General Manager, Roundabout Theatre Company | Sydney Beers |
 | General Press Representative | Polk &amp; Co. |
 | Press Representative | Alexandra Cutler, Jeffrey Fauver, Jessica Johnson, Matt Polk |
@@ -595,6 +602,7 @@ No music credits recorded.
 | The Price General Manager | Denise Cooper |
 | assistant stage manager | Katherine Shea |
 | company manager | Lee Poulin |
+| dialect coach | Stephen Gabis |
 | general manager | Denise Cooper |
 | production stage manager | Bess Marie Glorioso |
 | props supervisor | Kate Lundell |
@@ -608,12 +616,10 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Chief Administrative Officer, Roundabout Theatre Company | Steve Dow |
-| Dialect Coach | Stephen Gabis |
 | Fight Consultant | Thomas Schall |
 | Original Music | Jesse Tabish |
 | Production Management | Aurora Productions |
 | Set Design | Derek McLane |
-| dialect coach | Stephen Gabis |
 | fight consultant | Thomas Schall |
 | original music | Jessie Tabish |
 

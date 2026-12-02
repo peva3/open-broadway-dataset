@@ -478,6 +478,9 @@ people:
     - role: "Stage Manager"
       name: "Diane DiVita"
       person_id: "23367"
+    - role: "Dialect/Vocal Coach"
+      name: "Kate Wilson"
+      person_id: "62142"
     - role: "Company Manager"
       name: "Bobby Driggers"
       person_id: "12271"
@@ -499,6 +502,9 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "Production Stage Manager"
       name: "Diane DiVita"
       person_id: "23367"
@@ -1027,12 +1033,14 @@ No guest appearances recorded.
 | Assistant Company Manager | Andrew J. White |
 | Casting | Calleri Casting |
 | Company Manager | Bobby Driggers |
+| Dialect/Vocal Coach | Kate Wilson |
 | Digital Marketing | SPOTCo, Inc. |
 | General Manager | 101 Productions, Ltd. |
 | General Press Representative | Aperture Public Relations |
 | Press Associate | Christine Olver, Heath Schwartz |
 | Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Christine Olver, Heath Schwartz |
 | Production Manager | Aurora Productions |
+| Production Photographer | Joan Marcus |
 | Production Stage Manager | Davin De Santis, Diane DiVita |
 | Stage Manager | Diane DiVita, Stephen Ravet |
 
@@ -1048,12 +1056,10 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Assistant | Adam Girardet |
-| Dialect/Vocal Coach | Kate Wilson |
 | Fight Consultant | Thomas Schall |
 | First Produced and Presented in July 2012 | The Williamstown Theatre Festival |
 | General Management | 101 Productions, Ltd. |
 | Production Management | Aurora Productions |
-| Production Photographer | Joan Marcus |
 
 ## Box Office
 

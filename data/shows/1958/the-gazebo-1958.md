@@ -242,6 +242,9 @@ people:
     - role: "production stage manager"
       name: "E W Swackhamer"
       person_id: "26248"
+    - role: "production supervisor"
+      name: "Fred Hebert"
+      person_id: "36442"
     - role: "stage manager"
       name: "John Ford"
       person_id: "57468"
@@ -281,6 +284,9 @@ people:
     - role: "Press Associate"
       name: "Mae Lyons"
       person_id: "71551"
+    - role: "Production Supervisor"
+      name: "Fred Hebert"
+      person_id: "36442"
     - role: "Production Stage Manager"
       name: "E W Swackhamer"
       person_id: "26248"
@@ -471,12 +477,14 @@ No music credits recorded.
 | Press Associate | Mae Lyons, Reginald Denenholz, Walter Alford |
 | Press Representative | William Fields |
 | Production Stage Manager | E W Swackhamer, Fred Hebert |
+| Production Supervisor | Fred Hebert |
 | Stage Manager | E W Swackhamer, John Ford |
 | business manager | Victor Samrock |
 | company manager | Morton Gottlieb |
 | press associate | Mae Lyons |
 | press representative | William Fields |
 | production stage manager | E W Swackhamer |
+| production supervisor | Fred Hebert |
 | stage manager | John Ford |
 
 ## Orchestra
@@ -490,8 +498,6 @@ No orchestra credits recorded.
 | From a story by | Alec Coppel, Myra Coppel |
 | Minuet by | Zoya Leporska |
 | Production Design | Jo Mielziner |
-| Production Supervisor | Fred Hebert |
-| production supervisor | Fred Hebert |
 
 ## Box Office
 

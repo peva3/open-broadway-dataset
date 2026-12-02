@@ -142,10 +142,16 @@ people:
     - role: "Producers' Associate"
       name: "Amos Abrams"
       person_id: "4319"
+    - role: "Original Presenter"
+      name: "The Studio Arena Theatre"
+      person_id: "pbp-thestudioarenatheatre"
   crew:
     - role: "advertising"
       name: "Ash  LeDonne"
       person_id: "7455"
+    - role: "musical coordinator"
+      name: "Earl Shendell"
+      person_id: "26438"
     - role: "associate general manager"
       name: "Eric Angelson"
       person_id: "31101"
@@ -155,6 +161,9 @@ people:
     - role: "production stage manager"
       name: "James Pentecost"
       person_id: "52023"
+    - role: "production photographer"
+      name: "Marc Raboy"
+      person_id: "72045"
     - role: "general manager"
       name: "Marvin A Krauss"
       person_id: "75455"
@@ -164,6 +173,9 @@ people:
     - role: "general press representative"
       name: "Shirley Herz"
       person_id: "99918"
+    - role: "Musical Coordinator"
+      name: "Earl Shendell"
+      person_id: "26438"
     - role: "Production Stage Manager"
       name: "James Pentecost"
       person_id: "52023"
@@ -332,6 +344,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Original Presenter | The Studio Arena Theatre |
 | Producer | Barry M Brown, Fritz Holt, Gladys Nederlander |
 | Producers' Associate | Amos Abrams |
 | producer | Gladys Rackmil |
@@ -345,6 +358,7 @@ No guest appearances recorded.
 | Company Manager | Gary Gunas |
 | General Manager | Marvin A Krauss |
 | General Press Representative | Shirley Herz |
+| Musical Coordinator | Earl Shendell |
 | Production Stage Manager | James Pentecost |
 | Stage Manager | Rick Ralston |
 | advertising | Ash  LeDonne |
@@ -352,6 +366,8 @@ No guest appearances recorded.
 | company manager | Gary Gunas |
 | general manager | Marvin A Krauss |
 | general press representative | Shirley Herz |
+| musical coordinator | Earl Shendell |
+| production photographer | Marc Raboy |
 | production stage manager | James Pentecost |
 | stage manager | Rick Ralston |
 
@@ -370,12 +386,8 @@ No orchestra credits recorded.
 | Featured Songs with Music and/or Lyrics | Barry Manilow, Jack Feldman, Joe Raposo, John Clifton |
 | Featuring songs with music and/or lyrics | Bruce Sussman, Carole Bayer Sager, Mary Rodgers, Peter Allen, Phyllis Newman, Stephen Sondheim |
 | Initial production, named My Mother Was a Fortune-Teller was presented | The Hudson Guild Theatre |
-| Musical Coordinator | Earl Shendell |
-| Original Presenter | The Studio Arena Theatre |
 | Photographer | Marc Raboy, Peter Cunningham |
 | Slides | John Hammil, Lucie D Grosvenor |
-| musical coordinator | Earl Shendell |
-| production photographer | Marc Raboy |
 | theatre owner / operator | Vaudetron Ltd |
 
 ## Box Office

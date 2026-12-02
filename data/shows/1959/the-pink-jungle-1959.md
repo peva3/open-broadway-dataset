@@ -60,6 +60,10 @@ people:
       role: "director"
       name: "\"ii\" Leslie Stevens"
       person_id: "66772"
+    - department: "design"
+      role: "settings"
+      name: "Donald Oenslager"
+      person_id: "24343"
   producers: []
   crew: []
   orchestra: []
@@ -185,7 +189,9 @@ No guest appearances recorded.
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| settings | Donald Oenslager |
 
 ## Producing and Management
 
@@ -201,9 +207,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| settings | Donald Oenslager |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -350,7 +350,13 @@ people:
     - role: "general press representative"
       name: "Shirley Herz"
       person_id: "99918"
+    - role: "production photographer"
+      name: "Suzanne Karp Krebs"
+      person_id: "102351"
     - role: "Production Stage Manager"
+      name: "Jay Fox"
+      person_id: "53273"
+    - role: "Dance Captain"
       name: "Jay Fox"
       person_id: "53273"
     - role: "Assistant Stage Manager"
@@ -573,6 +579,7 @@ No guest appearances recorded.
 | Advertising | Betty Valdez, Interart, Michael DeLuise |
 | Assistant Stage Manager | Peter J Taylor |
 | Casting | Fred Kaplan |
+| Dance Captain | Jay Fox |
 | General Manager | Eric Krebs |
 | General Press Representative | Jan Greenberg, Shirley Herz |
 | Press Assistant | Sam Rudy |
@@ -582,6 +589,7 @@ No guest appearances recorded.
 | casting | Fred Kaplan |
 | general press representative | Shirley Herz |
 | press assistant | Sam Rudy |
+| production photographer | Suzanne Karp Krebs |
 | production stage manager | Jay Fox |
 
 ## Orchestra
@@ -599,7 +607,6 @@ No guest appearances recorded.
 | --- | --- |
 | Additional lyrics | Amy Seidman, Herbert Martin, Susan Birkenhead |
 | Book | Edwin Judd Woldin |
-| Dance Captain | Jay Fox |
 | Freely based on The King of Schnorrers | Israel Zangwill |
 | Further developed The Moving Company in October 1979 at the | Harold Clurman Theater |
 | Lyrics | Edwin Judd Woldin |
@@ -607,7 +614,6 @@ No guest appearances recorded.
 | Originally presented in January 1979 | George Street Playhouse |
 | Photographer | Suzanne Karp Krebs |
 | Script Editor | Amy Seidman |
-| production photographer | Suzanne Karp Krebs |
 | theatre owner / operator | Paramount Pictures Corporation |
 
 ## Box Office

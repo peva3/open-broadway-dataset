@@ -356,9 +356,15 @@ people:
     - role: "press representative"
       name: "David Powers"
       person_id: "22154"
+    - role: "assistant to mr. abbott"
+      name: "Evelyn Petrillo"
+      person_id: "32977"
     - role: "casting"
       name: "Frederick Brahms"
       person_id: "36877"
+    - role: "assistant to mr. freedman"
+      name: "Kelly English"
+      person_id: "63082"
     - role: "stage manager"
       name: "Mary Porter Hall"
       person_id: "76188"
@@ -579,6 +585,8 @@ No music credits recorded.
 | Stage Manager | Mary Porter Hall |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Stephen Schnetzer |
+| assistant to mr. abbott | Evelyn Petrillo |
+| assistant to mr. freedman | Kelly English |
 | casting | Frederick Brahms |
 | general manager | Al Goldin |
 | press representative | David Powers |
@@ -595,8 +603,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Based on stories | Max Beerbohm |
 | Special Sound | James Reichert |
-| assistant to mr. abbott | Evelyn Petrillo |
-| assistant to mr. freedman | Kelly English |
 
 ## Box Office
 

@@ -394,6 +394,9 @@ people:
     - role: "company manager"
       name: "Charles Willard"
       person_id: "17160"
+    - role: "musical coordinator"
+      name: "Earl Shendell"
+      person_id: "26438"
     - role: "general manager"
       name: "Helen Richards"
       person_id: "45551"
@@ -409,9 +412,15 @@ people:
     - role: "assistant stage manager"
       name: "Paul Myrvold"
       person_id: "87864"
+    - role: "dance captain"
+      name: "Rebecca Seay"
+      person_id: "91897"
     - role: "production stage manager"
       name: "Steve Zweigbaum"
       person_id: "101613"
+    - role: "Musical Coordinator"
+      name: "Earl Shendell"
+      person_id: "26438"
     - role: "Production Stage Manager"
       name: "Steven Zweigbaum"
       person_id: "101734"
@@ -424,6 +433,9 @@ people:
     - role: "Casting"
       name: "Lynda Watson"
       person_id: "70383"
+    - role: "Dance Captain"
+      name: "Rebecca Seay"
+      person_id: "91897"
     - role: "General Manager"
       name: "Helen Richards"
       person_id: "45551"
@@ -678,8 +690,10 @@ No guest appearances recorded.
 | Assistant Stage Manager | Paul Myrvold |
 | Casting | Lynda Watson |
 | Company Manager | Charles Willard |
+| Dance Captain | Rebecca Seay |
 | General Manager | Helen Richards |
 | General Press Representative | Merle Debuskey |
+| Musical Coordinator | Earl Shendell |
 | Press | Leo Stern |
 | Press Representative | Leo Stern |
 | Production Stage Manager | Steve Zweigbaum, Steven Zweigbaum |
@@ -688,8 +702,10 @@ No guest appearances recorded.
 | assistant stage manager | Paul Myrvold |
 | casting | Lynda Watson |
 | company manager | Charles Willard |
+| dance captain | Rebecca Seay |
 | general manager | Helen Richards |
 | general press representative | Merle Debuskey |
+| musical coordinator | Earl Shendell |
 | press representative | Leo Stern |
 | production stage manager | Steve Zweigbaum |
 | stage manager | Arturo E Porazzi |
@@ -705,15 +721,11 @@ No orchestra credits recorded.
 | Based On The Novel "Look Homeward, Angel" | Thomas Wolfe |
 | Book | Ketti Frings, Peter Udell |
 | Dance Arrangements | William Cox |
-| Dance Captain | Rebecca Seay |
 | From the Pulitzer Prize winning play | Ketti Frings |
 | Lyrics | Peter Udell |
-| Musical Coordinator | Earl Shendell |
 | Originally Presented | Northstage |
 | Shoe Coordinator | Pat Gefke |
 | Technical Advisor | Mitch Miller |
-| dance captain | Rebecca Seay |
-| musical coordinator | Earl Shendell |
 | technical advisor | Mitch Miller |
 | theatre owner / operator | Minskoff Organization |
 

@@ -114,6 +114,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Dramaturg"
+      name: "Amy Marie Seidel"
+      person_id: "pbp-amymarieseidel"
     - department: "direction"
       role: "Director"
       name: "Moisés Kaufman"
@@ -544,7 +548,6 @@ No orchestra credits recorded.
 | Co-Author | Amanda Gronich, Moisés Kaufman |
 | Concept | Moisés Kaufman |
 | Deviser | Amy Marie Seidel, Frances Uku, Grant James Varjas, Scott Barrow |
-| Dramaturg | Amy Marie Seidel |
 | General Management | Evan Bernardin Productions, Hillel Friedman |
 | Originating Theatre | LaJolla Playhouse, Miami New Drama, New York Theatre Workshop |
 | Production Management | Ryan Murphy, Sightline Productions |

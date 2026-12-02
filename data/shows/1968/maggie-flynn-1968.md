@@ -554,6 +554,10 @@ people:
       name: "Brian Macdonald"
       person_id: "12903"
     - department: "design"
+      role: "settings"
+      name: "Jean Eckart"
+      person_id: "53529"
+    - department: "design"
       role: "hair designer"
       name: "Ronald Demann"
       person_id: "95743"
@@ -887,6 +891,7 @@ No guest appearances recorded.
 | hair designer | Ronald Demann |
 | lighting designer | Tharon Musser |
 | scenic designer | William Eckart |
+| settings | Jean Eckart |
 
 ## Producing and Management
 
@@ -930,7 +935,6 @@ No orchestra credits recorded.
 | Lyrics | George Weiss, Hugo Peretti, Luigi Creatore |
 | Music | George Weiss, Hugo Peretti, Luigi Creatore |
 | Produced in association with | Harris Associates, Levin Townsend Enterprises |
-| settings | Jean Eckart |
 
 ## Box Office
 

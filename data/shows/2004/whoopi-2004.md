@@ -123,15 +123,24 @@ people:
     - role: "press representative"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "production supervisor"
+      name: "Arthur Siccardi"
+      person_id: "7303"
     - role: "production stage manager"
       name: "Barclay Stiff"
       person_id: "8440"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "general manager"
       name: "Leonard Soloway"
       person_id: "66452"
     - role: "advertising"
       name: "Inc. Serino Coyne"
       person_id: "99323"
+    - role: "Production Supervisor"
+      name: "Arthur P Siccardi"
+      person_id: "7224"
     - role: "Production Stage Manager"
       name: "Barclay Stiff"
       person_id: "8440"
@@ -378,10 +387,13 @@ No direction and choreography credits recorded.
 | Press Associate | Glenna Freedman |
 | Press Representative | Bill Coyle, Glenna Freedman, Jeremy Shaffer, Pete Sanders, The Pete Sanders Group |
 | Production Stage Manager | Barclay Stiff |
+| Production Supervisor | Arthur P Siccardi |
 | advertising | Inc. Serino Coyne |
 | general manager | Leonard Soloway |
 | press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| production photographer | Joan Marcus |
 | production stage manager | Barclay Stiff |
+| production supervisor | Arthur Siccardi |
 
 ## Orchestra
 
@@ -392,9 +404,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Photographer | Joan Marcus |
-| Production Supervisor | Arthur P Siccardi |
-| production photographer | Joan Marcus |
-| production supervisor | Arthur Siccardi |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

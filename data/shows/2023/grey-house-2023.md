@@ -350,6 +350,9 @@ people:
     - role: "Production Props Supervisor"
       name: "Ray Wetmore"
       person_id: "pbp-raywetmore"
+    - role: "Voice Coach"
+      name: "Gigi Buffington"
+      person_id: "pbp-gigibuffington"
     - role: "General Manager"
       name: "Lane Marsh"
       person_id: "64572"
@@ -383,6 +386,9 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Production Photographer"
+      name: "Matthew Murphy"
+      person_id: "pbp-matthewmurphy"
     - role: "Production Stage Manager"
       name: "Devin Day"
       person_id: "pbp-devinday"
@@ -726,9 +732,11 @@ No guest appearances recorded.
 | General Manager | Lane Marsh |
 | General Press Representative | Polk &amp; Co. |
 | Press Representative | Alana Karpoff, Chaliece Dillon, Jeffrey Fauver, Matt Polk |
+| Production Photographer | Matthew Murphy |
 | Production Props Supervisor | Ray Wetmore |
 | Production Stage Manager | Devin Day, William Joseph Barnes |
 | Stage Manager | Brian Lynn, Devin Day |
+| Voice Coach | Gigi Buffington |
 
 ## Orchestra
 
@@ -741,9 +749,7 @@ No orchestra credits recorded.
 | General Management | Foresight Theatrical |
 | Movement Consultant | Ellenore Scott |
 | Production Management | Juniper Street Productions |
-| Production Photographer | Matthew Murphy |
 | Social Media | SpotCo |
-| Voice Coach | Gigi Buffington |
 
 ## Box Office
 

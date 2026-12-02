@@ -615,6 +615,21 @@ people:
     - role: "general manager"
       name: "Sydney Beers"
       person_id: "102516"
+    - role: "Synthesizer Programmer"
+      name: "Randy Cohen"
+      person_id: "91355"
+    - role: "Assistant Synthesizer Programmer"
+      name: "Bryan Crook"
+      person_id: "13292"
+    - role: "Music Preparation"
+      name: "Emily Grishman Music Preparation"
+      person_id: "30709"
+    - role: "Assistant Synthesizer Programmer"
+      name: "Jim Mironchik"
+      person_id: "pbp-jimmironchik"
+    - role: "Assistant to Paul Gallo"
+      name: "Jeremy Cunningham"
+      person_id: "54722"
     - role: "Properties Coordinator"
       name: "Kathy FabianPropstar"
       person_id: "62716"
@@ -624,9 +639,15 @@ people:
     - role: "Stage Manager"
       name: "Jason Hindelang"
       person_id: "53129"
+    - role: "Roundabout Technical Supervisor"
+      name: "Steve Beers"
+      person_id: "101481"
     - role: "Casting"
       name: "Telsey + Company"
       person_id: "103384"
+    - role: "Dance Captain"
+      name: "Brian Barry"
+      person_id: "12800"
     - role: "Roundabout General Manager"
       name: "Sydney Beers"
       person_id: "102516"
@@ -654,6 +675,9 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "Assistant Stage Manager"
       name: "John Bantay"
       person_id: "56834"
@@ -1221,14 +1245,21 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | SpotCo |
 | Assistant Stage Manager | John Bantay |
+| Assistant Synthesizer Programmer | Bryan Crook, Jim Mironchik |
+| Assistant to Paul Gallo | Jeremy Cunningham |
 | Casting | Bernard Telsey Casting, Inc., Jim Carnahan C.S.A., Telsey + Company |
 | Company Manager | Denise Cooper |
+| Dance Captain | Brian Barry |
 | Interactive Marketing | Situation Interactive |
+| Music Preparation | Emily Grishman Music Preparation |
 | Press Representative | Adrian Bryan Brown, Amy Kass, Aperture Public Relations, Boneau  Bryan Brown, Jessica Johnson, Matt Polk |
+| Production Photographer | Joan Marcus |
 | Production Stage Manager | Tripp Phillips |
 | Properties Coordinator | Kathy FabianPropstar |
 | Roundabout General Manager | Sydney Beers |
+| Roundabout Technical Supervisor | Steve Beers |
 | Stage Manager | Jason Hindelang |
+| Synthesizer Programmer | Randy Cohen |
 | general manager | Sydney Beers |
 
 ## Orchestra
@@ -1253,23 +1284,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Synthesizer Programmer | Bryan Crook, Jim Mironchik |
-| Assistant to Paul Gallo | Jeremy Cunningham |
 | Concertmistress | Sylvia D'Avanzo |
 | Dance Arrangements | Eric Stern |
-| Dance Captain | Brian Barry |
 | In-House Contractor | Ronald Sell |
 | Lyrics | Lorenz Hart |
 | Music | Richard Rodgers |
-| Music Preparation | Emily Grishman Music Preparation |
 | New Book | Richard Greenberg |
 | Original Book | John O'Hara |
 | Produced in Association with | Marc Platt |
-| Production Photographer | Joan Marcus |
 | Rehearsal Drummer | Larry Lelli |
 | Rehearsal Pianist | Paul Ford |
-| Roundabout Technical Supervisor | Steve Beers |
-| Synthesizer Programmer | Randy Cohen |
 
 ## Box Office
 

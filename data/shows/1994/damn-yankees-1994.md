@@ -492,6 +492,10 @@ people:
       name: "David F Segal"
       person_id: "21718"
     - department: "design"
+      role: "settings"
+      name: "Douglas W Schmidt"
+      person_id: "25760"
+    - department: "design"
       role: "special effects designer"
       name: "Gregory Meeh"
       person_id: "41991"
@@ -637,15 +641,24 @@ people:
       name: "The Frankel-Viertel-Baruch Group"
       person_id: "ibdbp-thefrankelviertelbaruchgroup"
   crew:
+    - role: "production photographer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "national press representative"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "production supervisor"
+      name: "Alan Hall"
+      person_id: "1834"
     - role: "assistant press representative"
       name: "Bill Klemm"
       person_id: "11179"
     - role: "general manager"
       name: "Charlotte W Wilcox"
       person_id: "17391"
+    - role: "dance captain"
+      name: "Cynthia Onrubia"
+      person_id: "20226"
     - role: "production stage manager"
       name: "Douglas Pagliotti"
       person_id: "25724"
@@ -655,6 +668,18 @@ people:
     - role: "casting"
       name: "Jay Binder"
       person_id: "53242"
+    - role: "technical supervisor"
+      name: "John Wolf"
+      person_id: "58855"
+    - role: "promotions"
+      name: "Keith Hurd"
+      person_id: "62987"
+    - role: "production coordinator"
+      name: "Lesley Mazzotta"
+      person_id: "66624"
+    - role: "assistant to mr. schmidt"
+      name: "Randall K Richards"
+      person_id: "91296"
     - role: "company manager"
       name: "Robb Lady"
       person_id: "93637"
@@ -664,15 +689,33 @@ people:
     - role: "associate general manager"
       name: "Susan Sampliner"
       person_id: "102179"
+    - role: "assistant to mr. woolard"
+      name: "Tracy Christensen"
+      person_id: "106065"
+    - role: "Musical Coordinator"
+      name: "William Meade"
+      person_id: "111167"
+    - role: "Production Supervisor"
+      name: "Alan Hall"
+      person_id: "1834"
+    - role: "Production Coordinator"
+      name: "Lesley Mazzotta"
+      person_id: "66624"
     - role: "Production Stage Manager"
       name: "Douglas Pagliotti"
       person_id: "25724"
     - role: "Assistant Stage Manager"
       name: "Peter Hanson"
       person_id: "89208"
+    - role: "Technical Supervisor"
+      name: "John Wolf"
+      person_id: "58855"
     - role: "Casting"
       name: "Jay Binder"
       person_id: "53242"
+    - role: "Dance Captain"
+      name: "Cynthia Onrubia"
+      person_id: "20226"
     - role: "General Manager"
       name: "Charlotte W Wilcox"
       person_id: "17391"
@@ -688,6 +731,9 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Promotions"
+      name: "Keith Hurd"
+      person_id: "62987"
     - role: "Production Stage Manager"
       name: "Maureen F Gibson"
       person_id: "77067"
@@ -742,6 +788,10 @@ people:
       performer: "Keith O'Quinn"
       person_id: "63007"
       chair: null
+    - instrument: "concert master"
+      performer: "Marti Sweet"
+      person_id: "75198"
+      chair: null
     - instrument: "keyboard 2"
       performer: "Nancy Blair Wolfe"
       person_id: "83429"
@@ -773,6 +823,10 @@ people:
     - instrument: "Piano"
       performer: "David Chase"
       person_id: "21615"
+      chair: null
+    - instrument: "Concert Master"
+      performer: "Marti Sweet"
+      person_id: "75198"
       chair: null
     - instrument: "Bass"
       performer: "Ronald Raffio"
@@ -1699,6 +1753,7 @@ No guest appearances recorded.
 | costume designer | David C Woolard |
 | hair designer | J Roy Helland |
 | lighting designer | David F Segal |
+| settings | Douglas W Schmidt |
 | sound designer | Jonathan Deans |
 | special effects designer | Gregory Meeh |
 
@@ -1722,19 +1777,33 @@ No guest appearances recorded.
 | Associate General Manager | Susan Sampliner |
 | Casting | Jay Binder |
 | Company Manager | Bruce Kagel, Robb Lady |
+| Dance Captain | Cynthia Onrubia |
 | General Manager | Charlotte W Wilcox |
+| Musical Coordinator | William Meade |
 | National Press Representative | Peter Cromarty, Peter Cromarty & Company |
+| Production Coordinator | Lesley Mazzotta |
 | Production Stage Manager | Douglas Pagliotti, Maureen F Gibson |
+| Production Supervisor | Alan Hall |
+| Promotions | Keith Hurd |
 | Stage Manager | Peter Hanson |
+| Technical Supervisor | John Wolf |
 | advertising | Inc. Serino Coyne |
 | assistant press representative | Bill Klemm |
 | assistant stage manager | James Mountcastle |
+| assistant to mr. schmidt | Randall K Richards |
+| assistant to mr. woolard | Tracy Christensen |
 | associate general manager | Susan Sampliner |
 | casting | Jay Binder |
 | company manager | Robb Lady |
+| dance captain | Cynthia Onrubia |
 | general manager | Charlotte W Wilcox |
 | national press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| production coordinator | Lesley Mazzotta |
+| production photographer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Douglas Pagliotti |
+| production supervisor | Alan Hall |
+| promotions | Keith Hurd |
+| technical supervisor | John Wolf |
 
 ## Orchestra
 
@@ -1743,6 +1812,7 @@ No guest appearances recorded.
 | Bass | Ronald Raffio |
 | Bass Trombone | Jack Schatz |
 | Cello | Sarah Carter |
+| Concert Master | Marti Sweet |
 | Drums | Martin Fischer, Ray Marchica, Raymond Marchica |
 | French Horn | Ann Yarbrough |
 | Harp | Kathryn Easter |
@@ -1757,6 +1827,7 @@ No guest appearances recorded.
 | bass | Ronald Raffio |
 | bass trombone | Jack Schatz |
 | cello | Sarah Carter |
+| concert master | Marti Sweet |
 | drums | Raymond Marchica |
 | french horn | Ann Yarbrough |
 | harp | Kathryn Easter |
@@ -1778,31 +1849,14 @@ No guest appearances recorded.
 | Book | Douglass Wallop, George Abbott |
 | Book Revisions | Jack O'Brien |
 | By Arrangement with | Music Theatre International |
-| Concert Master | Marti Sweet |
 | Dance Arrangements | Tom Fay |
-| Dance Captain | Cynthia Onrubia |
 | Lyrics | Jerry Ross, Richard Adler |
 | Music | Jerry Ross, Richard Adler |
 | Musical Continuity | James Raitt |
-| Musical Coordinator | William Meade |
 | Photographer | Martha Swope and Associates |
 | Produced in Association with | Alan Schuster, Jon B Platt, Peter Breger |
-| Production Coordinator | Lesley Mazzotta |
-| Production Supervisor | Alan Hall |
-| Promotions | Keith Hurd |
 | Special Effects | Gregory Meeh |
-| Technical Supervisor | John Wolf |
 | additional dance arrangements by | David Krane |
-| assistant to mr. schmidt | Randall K Richards |
-| assistant to mr. woolard | Tracy Christensen |
-| concert master | Marti Sweet |
-| dance captain | Cynthia Onrubia |
-| production coordinator | Lesley Mazzotta |
-| production photographer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| production supervisor | Alan Hall |
-| promotions | Keith Hurd |
-| settings | Douglas W Schmidt |
-| technical supervisor | John Wolf |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

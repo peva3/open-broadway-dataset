@@ -280,6 +280,9 @@ people:
     - role: "press representative"
       name: "Bill Evans"
       person_id: "11120"
+    - role: "assistant to jane greenwood"
+      name: "David Charles"
+      person_id: "21614"
     - role: "casting"
       name: "Geri Windsor"
       person_id: "40064"
@@ -289,12 +292,18 @@ people:
     - role: "stage manager"
       name: "Lani Sundsten"
       person_id: "64597"
+    - role: "assistant to tharon musser"
+      name: "Marilyn Rennagel"
+      person_id: "73870"
     - role: "advertising"
       name: "Matthew Serino"
       person_id: "76770"
     - role: "production stage manager"
       name: "Philip Cusack"
       person_id: "89695"
+    - role: "production photographer"
+      name: "Steven Keull"
+      person_id: "101669"
     - role: "Production Stage Manager"
       name: "Philip Cusack"
       person_id: "89695"
@@ -510,9 +519,12 @@ No music credits recorded.
 | Production Stage Manager | Philip Cusack |
 | Stage Manager | Lani Sundsten |
 | advertising | Matthew Serino |
+| assistant to jane greenwood | David Charles |
+| assistant to tharon musser | Marilyn Rennagel |
 | casting | Geri Windsor |
 | company manager | Jose Véga |
 | press representative | Bill Evans |
+| production photographer | Steven Keull |
 | production stage manager | Philip Cusack |
 | stage manager | Lani Sundsten |
 
@@ -526,9 +538,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Photographer | Steven Keull |
 | World Premiere | Center Theatre Group |
-| assistant to jane greenwood | David Charles |
-| assistant to tharon musser | Marilyn Rennagel |
-| production photographer | Steven Keull |
 | theatre owner / operator | Neil Simon |
 
 ## Box Office

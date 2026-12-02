@@ -147,6 +147,10 @@ people:
       role: "Playwright"
       name: "David Auburn"
       person_id: "21509"
+    - department: "writing"
+      role: "Dramaturg"
+      name: "Christian Parker"
+      person_id: "17835"
     - department: "direction"
       role: "Director"
       name: "Daniel Sullivan"
@@ -234,6 +238,9 @@ people:
     - role: "Stage Manager"
       name: "Heather Cousens"
       person_id: "44851"
+    - role: "Technical Supervisor"
+      name: "Neil A Mazzella"
+      person_id: "84093"
     - role: "Casting"
       name: "Nancy Piccione"
       person_id: "83565"
@@ -618,6 +625,7 @@ No music credits recorded.
 | Press Representative | Chris Boneau, Rachel Applegate, Steven Padla |
 | Production Stage Manager | James Harker |
 | Stage Manager | Heather Cousens, Thea Bradshaw Scott |
+| Technical Supervisor | Neil A Mazzella |
 
 ## Orchestra
 
@@ -627,11 +635,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Dramaturg | Christian Parker |
 | Original Music | John Gromada |
 | Photographer | Joan Marcus |
 | Set Design | John Lee Beatty |
-| Technical Supervisor | Neil A Mazzella |
 
 ## Box Office
 

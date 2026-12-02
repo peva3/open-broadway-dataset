@@ -1183,6 +1183,22 @@ people:
       role: "Orchestration"
       name: "Hans Spialek"
       person_id: "43127"
+    - department: "music"
+      role: "Composer"
+      name: "Ralph Benatsky"
+      person_id: "91003"
+    - department: "music"
+      role: "Lyricist"
+      name: "Irving Caesar"
+      person_id: "48728"
+    - department: "music"
+      role: "Musical Director"
+      name: "Victor Baravalle"
+      person_id: "107128"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Hans Spialek"
+      person_id: "43127"
     - department: "writing"
       role: "bookwriter"
       name: "Hans Mueller"
@@ -1191,6 +1207,10 @@ people:
       role: "Adaptation"
       name: "David Freedman"
       person_id: "21742"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Hans Mueller"
+      person_id: "43117"
     - department: "direction"
       role: "choreographer"
       name: "Max Rivers"
@@ -1203,6 +1223,10 @@ people:
       role: "Choreography"
       name: "Max Rivers"
       person_id: "77392"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Max Rivers"
+      person_id: "77392"
     - department: "design"
       role: "scenic designer"
       name: "Ernst Stern"
@@ -1213,6 +1237,14 @@ people:
       person_id: "31668"
     - department: "design"
       role: "Costume Design"
+      name: "Ernst Stern"
+      person_id: "31668"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ernst Stern"
+      person_id: "31668"
+    - department: "design"
+      role: "Costume Designer"
       name: "Ernst Stern"
       person_id: "31668"
   producers:
@@ -1235,6 +1267,9 @@ people:
     - role: "press representative"
       name: "David Tebet"
       person_id: "22337"
+    - role: "assistant to mr. erik charell"
+      name: "Frank Hall"
+      person_id: "35527"
     - role: "assistant stage manager"
       name: "Richard Whale"
       person_id: "93257"
@@ -1528,8 +1563,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Musical Director | Victor Baravelle |
+| Composer | Ralph Benatsky |
+| Lyricist | Irving Caesar |
+| Musical Director | Victor Baravalle, Victor Baravelle |
 | Orchestration | Hans Spialek |
+| Orchestrator | Hans Spialek |
 | composer | Ralph Benatzky |
 | composer (additional music) | Norman Zeno |
 | composer (additional) | Robert Stolz |
@@ -1540,6 +1578,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Max Rivers |
 | Choreography | Max Rivers |
 | Director | Erik Charell |
 | choreographer | Max Rivers |
@@ -1549,7 +1588,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Ernst Stern |
+| Costume Designer | Ernst Stern |
 | Scenic Design | Ernst Stern |
+| Scenic Designer | Ernst Stern |
 | scenic designer | Ernst Stern |
 
 ## Producing and Management
@@ -1568,6 +1609,7 @@ No guest appearances recorded.
 | Press Representative | Beverly Kelly, David Tebet, William Fields |
 | Stage Manager | Charles Mather |
 | assistant stage manager | Richard Whale |
+| assistant to mr. erik charell | Frank Hall |
 | general manager | CG Stewart |
 | press representative | David Tebet |
 | stage manager | Charles Mather |
@@ -1590,7 +1632,6 @@ No orchestra credits recorded.
 | Musical Advisor | Adam Gelbtrunk |
 | Suggestion | G. Kandelburg, Oskar Blumenthal |
 | Theatre Owned / Operated | The Rockefellers |
-| assistant to mr. erik charell | Frank Hall |
 | theatre owner / operator | The Rockefellers |
 
 ## Box Office
@@ -1625,3 +1666,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/white-horse-inn-11202): opening-night credits, orchestra and understudies.

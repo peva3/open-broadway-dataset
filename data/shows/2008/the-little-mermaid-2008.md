@@ -1084,15 +1084,42 @@ people:
       name: "Kerry McGrath"
       person_id: "pbp-kerrymcgrath"
   crew:
+    - role: "automated lighting programmer"
+      name: "Aland Henderson"
+      person_id: "1974"
+    - role: "music preparation"
+      name: "Anixter Rice Music"
+      person_id: "5171"
     - role: "press representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
+    - role: "production supervisor"
+      name: "Clifford Schwartz"
+      person_id: "19112"
+    - role: "dialogue & vocal coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
     - role: "general manager"
       name: "Disney Theatrical Productions"
       person_id: "23644"
+    - role: "fight captain"
+      name: "James Brown III"
+      person_id: "51260"
+    - role: "production associate"
+      name: "Jane Abramson"
+      person_id: "52447"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
+    - role: "dance captain"
+      name: "Joanne Manning"
+      person_id: "56135"
     - role: "assistant company manager"
       name: "Margie Freeswick"
       person_id: "72817"
+    - role: "musical coordinator"
+      name: "Michael Keller"
+      person_id: "78841"
     - role: "company manager"
       name: "Randy Meyer"
       person_id: "91383"
@@ -1108,6 +1135,15 @@ people:
     - role: "stage manager"
       name: "Theresa Bailey"
       person_id: "104230"
+    - role: "Musical Coordinator"
+      name: "Michael Keller"
+      person_id: "78841"
+    - role: "Music Preparation"
+      name: "Anixter Rice Music Services"
+      person_id: "pbp-anixterricemusicservices"
+    - role: "Production Supervisor"
+      name: "Clifford Schwartz"
+      person_id: "19112"
     - role: "Production Stage Manager"
       name: "Clifford Schwartz"
       person_id: "19112"
@@ -1123,9 +1159,24 @@ people:
     - role: "Assistant Stage Manager"
       name: "Sarah Tschirpke"
       person_id: "98818"
+    - role: "Fight Captain"
+      name: "James Brown III"
+      person_id: "51260"
+    - role: "Assistant Dance Captain"
+      name: "James Brown III"
+      person_id: "51260"
+    - role: "Dialogue & Vocal Coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
+    - role: "Children's Vocal Coach"
+      name: "Marianne Challis"
+      person_id: "pbp-mariannechallis"
     - role: "Casting"
       name: "The TRC Company"
       person_id: "pbp-thetrccompany"
+    - role: "Dance Captain"
+      name: "Joanne Manning"
+      person_id: "56135"
     - role: "General Manager"
       name: "Disney Theatrical Productions"
       person_id: "23644"
@@ -1165,6 +1216,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Alexis Shorter"
       person_id: "2820"
+    - role: "Dance Captain"
+      name: "Jason Snow"
+      person_id: "53190"
     - role: "Company Manager"
       name: "Eduardo Castro"
       person_id: "27618"
@@ -1231,6 +1285,10 @@ people:
     - instrument: "cello 1"
       performer: "Roger Shell"
       person_id: "95462"
+      chair: null
+    - instrument: "concert master"
+      performer: "Suzanne Ornstein"
+      person_id: "102367"
       chair: null
     - instrument: "french horn"
       performer: "Zohar Schondorf"
@@ -2296,22 +2354,39 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Company Manager | Margie Freeswick |
+| Assistant Dance Captain | James Brown III |
 | Assistant Stage Manager | Alexis Shorter, Kenneth J McGee, Kenneth McGee, Matthew Aaron Stern, Robert M Armitage, Sarah Tschirpke |
 | Casting | Tara Rubin Casting, The TRC Company |
+| Children's Vocal Coach | Marianne Challis |
 | Company Manager | Eduardo Castro, Randy Meyer |
+| Dance Captain | Jason Snow, Joanne Manning |
+| Dialogue & Vocal Coach | Deborah Hecht |
+| Fight Captain | James Brown III |
 | General Manager | Disney Theatrical Productions |
 | Interactive Marketing | Situation Marketing |
+| Music Preparation | Anixter Rice Music Services |
+| Musical Coordinator | Michael Keller |
 | Press Representative | Adriana Douzos, Aperture Public Relations, Boneau  Bryan Brown, Chris Boneau, Danielle Crinnion, Juliana Hannett, Matt Polk |
 | Production Manager | Jane Abramson |
 | Production Stage Manager | Clifford Schwartz |
+| Production Supervisor | Clifford Schwartz |
 | Stage Manager | Theresa Bailey |
 | advertising | Inc. Serino Coyne |
 | assistant company manager | Margie Freeswick |
 | assistant stage manager | Sarah Tschirpke |
+| automated lighting programmer | Aland Henderson |
 | casting | Tara Rubin Casting |
 | company manager | Randy Meyer |
+| dance captain | Joanne Manning |
+| dialogue & vocal coach | Deborah Hecht |
+| fight captain | James Brown III |
 | general manager | Disney Theatrical Productions |
+| music preparation | Anixter Rice Music |
+| musical coordinator | Michael Keller |
 | press representative | Boneau  Bryan Brown |
+| production associate | Jane Abramson |
+| production photographer | Joan Marcus |
+| production supervisor | Clifford Schwartz |
 | stage manager | Theresa Bailey |
 
 ## Orchestra
@@ -2341,6 +2416,7 @@ No guest appearances recorded.
 | bass trombone/tuba | Jeff Caswell |
 | cello 1 | Roger Shell |
 | cello 2 | Deborah Assael |
+| concert master | Suzanne Ornstein |
 | drums | John Redsecker |
 | french horn | Zohar Schondorf |
 | keyboard 1 | Aron Accurso |
@@ -2356,23 +2432,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Aerial Design | Pichón Baldinu |
-| Assistant Dance Captain | James Brown III |
 | Based on the Disney Film Produced by | Howard Ashman, John Musker |
 | Based on the Disney Film Written & Directed by | John Musker, Ron Clements |
 | Based on the Story by | Hans Christian Andersen |
 | Book | Doug Wright |
-| Children's Vocal Coach | Marianne Challis |
-| Dance Captain | Jason Snow, Joanne Manning |
-| Dialogue & Vocal Coach | Deborah Hecht |
 | Disney Theatrical Productions President | Thomas Schumacher |
 | Electronic Music Design | Andrew Barrett |
-| Fight Captain | James Brown III |
 | Lyrics | Glenn Slater, Howard Ashman |
 | Music | Alan Menken |
-| Music Preparation | Anixter Rice Music Services |
-| Musical Coordinator | Michael Keller |
 | Photographer | Joan Marcus |
-| Production Supervisor | Clifford Schwartz |
 | Reed 1 | Steven Kenyon |
 | Reed 2 | David Young |
 | Reed 3 | Marc Phaneuf |
@@ -2380,18 +2448,8 @@ No guest appearances recorded.
 | Rehearsal Pianist | Andy Grobengieser, Aron Accurso, Mat Eisenstein |
 | Sculptor | Arturs Virtmanis |
 | Senior Publicist | Dennis Crowley |
-| automated lighting programmer | Aland Henderson |
 | book | Doug Wright |
-| concert master | Suzanne Ornstein |
-| dance captain | Joanne Manning |
-| dialogue & vocal coach | Deborah Hecht |
-| fight captain | James Brown III |
 | lyrics | Howard Ashman |
-| music preparation | Anixter Rice Music |
-| musical coordinator | Michael Keller |
-| production associate | Jane Abramson |
-| production photographer | Joan Marcus |
-| production supervisor | Clifford Schwartz |
 | reed 1 | Steven Kenyon |
 | reed 2 | David Young |
 | reed 3 | Marc Phanuef |

@@ -528,6 +528,9 @@ people:
     - role: "assistant press representative"
       name: "Diane Judge"
       person_id: "23385"
+    - role: "assistant to mr. reiss"
+      name: "Doris Blum"
+      person_id: "24626"
     - role: "production manager"
       name: "Jacqueline Adams"
       person_id: "50921"
@@ -537,9 +540,15 @@ people:
     - role: "stage manager"
       name: "Lo Hardin"
       person_id: "68270"
+    - role: "music contractor"
+      name: "Meyer Davis"
+      person_id: "78364"
     - role: "general manager"
       name: "Richard Horner"
       person_id: "92828"
+    - role: "Music Contractor"
+      name: "Meyer Davis"
+      person_id: "78364"
     - role: "Production Manager"
       name: "Jacqueline Adams"
       person_id: "50921"
@@ -756,12 +765,15 @@ No guest appearances recorded.
 | Company Manager | Leonard Soloway |
 | General Manager | Richard Horner |
 | General Press Representative | Betty Lee Hunt |
+| Music Contractor | Meyer Davis |
 | Production Manager | Jacqueline Adams |
 | Production Stage Manager | Lo Hardin |
 | Stage Manager | Michael Foley, Robert Calhoun |
 | assistant press representative | Diane Judge |
+| assistant to mr. reiss | Doris Blum |
 | company manager | Leonard Soloway |
 | general manager | Richard Horner |
+| music contractor | Meyer Davis |
 | press | Betty Lee Hunt |
 | production manager | Jacqueline Adams |
 | stage manager | Lo Hardin |
@@ -782,10 +794,7 @@ No orchestra credits recorded.
 | Featured Songs with Lyrics | Jim Fuerst, Michael McWhinney |
 | Lyrics | Arthur Siegel, David Rogers, Jack Holmes, June Carroll, Mark Bucci, Ronny Graham |
 | Music | Arthur Siegel, David Rogers, Jack Holmes, June Carroll, Mark Bucci, Ronny Graham |
-| Music Contractor | Meyer Davis |
 | Technical Consultant | Mortimer V Halpern |
-| assistant to mr. reiss | Doris Blum |
-| music contractor | Meyer Davis |
 | technical consultant | Mortimer Halpern |
 | theatre owner / operator | Herman Bernstein |
 

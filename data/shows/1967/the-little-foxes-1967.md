@@ -352,9 +352,21 @@ people:
     - role: "general press representative"
       name: "Lee Solters"
       person_id: "65735"
+    - role: "dialect coach"
+      name: "Marguerite Lamkin"
+      person_id: "72967"
     - role: "company manager"
       name: "Morry Efron"
       person_id: "81900"
+    - role: "assistant to miss zipprodt"
+      name: "Patricia Quinn Stuart"
+      person_id: "87092"
+    - role: "assistant to mr. bay"
+      name: "Robert Guerra"
+      person_id: "94180"
+    - role: "assistant to mr. adler"
+      name: "Steve Atha"
+      person_id: "101472"
     - role: "production stage manager"
       name: "Tom Porter"
       person_id: "105566"
@@ -367,6 +379,9 @@ people:
     - role: "Stage Manager"
       name: "Brent Sutton"
       person_id: "12767"
+    - role: "Dialect Coach"
+      name: "Marguerite Lamkin"
+      person_id: "72967"
     - role: "General Manager"
       name: "C Edwin Knill"
       person_id: "13730"
@@ -566,12 +581,17 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Company Manager | Morry Efron |
+| Dialect Coach | Marguerite Lamkin |
 | General Manager | C Edwin Knill |
 | General Press Representative | Harvey B Sabinson, Lee Solters |
 | Press Representative | Harry Nigro |
 | Production Stage Manager | Tom Porter |
 | Stage Manager | Brent Sutton, Frank Bayer |
+| assistant to miss zipprodt | Patricia Quinn Stuart |
+| assistant to mr. adler | Steve Atha |
+| assistant to mr. bay | Robert Guerra |
 | company manager | Morry Efron |
+| dialect coach | Marguerite Lamkin |
 | general manager | C Edwin Knill |
 | general press representative | Lee Solters |
 | press representative | Harry Nigro |
@@ -584,13 +604,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Dialect Coach | Marguerite Lamkin |
-| assistant to miss zipprodt | Patricia Quinn Stuart |
-| assistant to mr. adler | Steve Atha |
-| assistant to mr. bay | Robert Guerra |
-| dialect coach | Marguerite Lamkin |
+No other credits credits recorded.
 
 ## Box Office
 

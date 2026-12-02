@@ -332,12 +332,30 @@ people:
     - role: "assistant stage manager"
       name: "Brian Bogin"
       person_id: "12805"
+    - role: "dance captain"
+      name: "Callie Carter"
+      person_id: "14009"
+    - role: "technical supervisor"
+      name: "Chris Smith"
+      person_id: "17774"
     - role: "company manager"
       name: "Heidi Neven"
       person_id: "44931"
+    - role: "moving light programmer"
+      name: "Hillary Knox"
+      person_id: "47065"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
+    - role: "musical coordinator"
+      name: "John Miller"
+      person_id: "58164"
     - role: "production stage manager"
       name: "Karen Moore"
       person_id: "61815"
+    - role: "assistant dance captain"
+      name: "Marc Kessler"
+      person_id: "72015"
     - role: "associate company manager"
       name: "Michael Bolgar"
       person_id: "78479"
@@ -381,6 +399,10 @@ people:
     - instrument: "drums"
       performer: "Perry Cavari"
       person_id: "88932"
+      chair: null
+    - instrument: "concert master"
+      performer: "Rick Dolan"
+      person_id: "93315"
       chair: null
     - instrument: "cello"
       performer: "Sarah Hewitt Roth"
@@ -559,14 +581,20 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | advertising | Inc. Serino Coyne |
+| assistant dance captain | Marc Kessler |
 | assistant stage manager | Brian Bogin |
 | associate company manager | Michael Bolgar |
 | casting | Telsey + Company |
 | company manager | Heidi Neven |
+| dance captain | Callie Carter |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| moving light programmer | Hillary Knox |
+| musical coordinator | John Miller |
 | press representative | The Hartman Group |
+| production photographer | Joan Marcus |
 | production stage manager | Karen Moore |
 | stage manager | Rachel S McCutchen |
+| technical supervisor | Chris Smith |
 | website and online marketing | Art Meets Commerce |
 
 ## Orchestra
@@ -575,6 +603,7 @@ No guest appearances recorded.
 | --- | --- |
 | bass | Michael Kuennen |
 | cello | Sarah Hewitt Roth |
+| concert master | Rick Dolan |
 | drums | Perry Cavari |
 | percussion | Charles Descarfino |
 | trombones | Jeff Nelson |
@@ -586,13 +615,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| assistant dance captain | Marc Kessler |
-| concert master | Rick Dolan |
-| dance captain | Callie Carter |
-| moving light programmer | Hillary Knox |
-| musical coordinator | John Miller |
-| production photographer | Joan Marcus |
-| technical supervisor | Chris Smith |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

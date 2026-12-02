@@ -862,6 +862,9 @@ people:
     - role: "assistant stage manager"
       name: "Fred Tyson"
       person_id: "36676"
+    - role: "dance captain"
+      name: "Joanna Beck"
+      person_id: "56077"
     - role: "company manager"
       name: "Martin Cohen"
       person_id: "75233"
@@ -880,6 +883,12 @@ people:
     - role: "Casting"
       name: "Hughes / Moss Casting"
       person_id: "pbp-hughesmosscasting"
+    - role: "Dance Captain"
+      name: "Joanna Beck"
+      person_id: "56077"
+    - role: "Dialogue Coach"
+      name: "Tim Monich"
+      person_id: "104975"
     - role: "General Manager"
       name: "Buckley &amp; Urbanski"
       person_id: "pbp-buckleyampurbanski"
@@ -1246,6 +1255,8 @@ No guest appearances recorded.
 | Assistant Stage Manager | Fred Tyson |
 | Casting | Hughes / Moss Casting |
 | Company Manager | Martin Cohen |
+| Dance Captain | Joanna Beck |
+| Dialogue Coach | Tim Monich |
 | General Manager | Buckley  Urbanski, Buckley &amp; Urbanski |
 | General Press Representative | Marilynn LeVine Public Relations |
 | Production Stage Manager | Warren Crane |
@@ -1254,6 +1265,7 @@ No guest appearances recorded.
 | assistant stage manager | Fred Tyson |
 | casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Martin Cohen |
+| dance captain | Joanna Beck |
 | general manager | Buckley  Urbanski |
 | general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Warren Crane |
@@ -1271,13 +1283,10 @@ No guest appearances recorded.
 | --- | --- |
 | Based on the novel <i>Show Boat</i> | Edna Ferber |
 | Book | Oscar Hammerstein II |
-| Dance Captain | Joanna Beck |
-| Dialogue Coach | Tim Monich |
 | Historical Advisor | Miles Kreuger |
 | Lyrics | Oscar Hammerstein II |
 | Lyrics for "Bill" | P G Wodehouse |
 | Music | Jerome Kern |
-| dance captain | Joanna Beck |
 | theatre owner / operator | Gerald Oestreicher |
 
 ## Box Office

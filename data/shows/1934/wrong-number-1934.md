@@ -142,6 +142,10 @@ people:
       role: "Scenic Design"
       name: "Alexander Maissel"
       person_id: "2661"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Alexander Maissel"
+      person_id: "2661"
   producers:
     - role: "producer"
       name: "Intimate Theatre Group"
@@ -278,6 +282,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Alexander Maissel |
+| Scenic Designer | Alexander Maissel |
 | scenic designer | Alexander Maissel |
 
 ## Producing and Management
@@ -332,3 +337,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/wrong-number-11848): opening-night credits, orchestra and understudies.

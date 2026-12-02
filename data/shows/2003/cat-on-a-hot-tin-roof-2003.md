@@ -367,9 +367,18 @@ people:
     - role: "stage manager"
       name: "Allison Sommers"
       person_id: "3884"
+    - role: "technical supervisor"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "vocal coach"
+      name: "Charlotte Fleck"
+      person_id: "17304"
     - role: "company manager"
       name: "G Eric Muratalla"
       person_id: "37297"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "advertising"
       name: "Jon Bierman"
       person_id: "59010"
@@ -394,6 +403,15 @@ people:
     - role: "Stage Manager"
       name: "Allison Sommers"
       person_id: "3884"
+    - role: "Vocal Coach"
+      name: "Charlotte Fleck"
+      person_id: "17304"
+    - role: "Technical Supervisor"
+      name: "Gene O'Donovan"
+      person_id: "38003"
+    - role: "Technical Supervisor"
+      name: "Aurora Productions"
+      person_id: "7773"
     - role: "Casting"
       name: "Pat McCorkle"
       person_id: "86830"
@@ -847,13 +865,18 @@ No guest appearances recorded.
 | Production Manager | David Stothard |
 | Production Stage Manager | Susie Cordon |
 | Stage Manager | Allison Sommers |
+| Technical Supervisor | Aurora Productions, Gene O'Donovan |
+| Vocal Coach | Charlotte Fleck |
 | advertising | Jon Bierman |
 | casting | Pat McCorkle |
 | company manager | G Eric Muratalla |
 | general manager | Robert Cole Productions |
 | press representative | Philip+Rinaldi+Publicity |
+| production photographer | Joan Marcus |
 | production stage manager | Susie Cordon |
 | stage manager | Allison Sommers |
+| technical supervisor | Aurora Productions |
+| vocal coach | Charlotte Fleck |
 
 ## Orchestra
 
@@ -867,13 +890,8 @@ No orchestra credits recorded.
 | Photographer | Joan Marcus |
 | Presented through special arrangement with | The University of the South, Sewanee, Tennessee |
 | Set Design | Maria Björnson |
-| Technical Supervisor | Aurora Productions, Gene O'Donovan |
-| Vocal Coach | Charlotte Fleck |
 | poster photo | Jean Marie Guyaux |
-| production photographer | Joan Marcus |
-| technical supervisor | Aurora Productions |
 | theatre owner / operator | Irving Berlin |
-| vocal coach | Charlotte Fleck |
 
 ## Box Office
 

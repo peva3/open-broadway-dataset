@@ -1794,6 +1794,9 @@ people:
     - role: "general press representative"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "production photographer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "assistant general manager"
       name: "Abby Evans"
       person_id: "534"
@@ -1803,6 +1806,18 @@ people:
     - role: "company manager"
       name: "Brian Dunbar"
       person_id: "12843"
+    - role: "assistant to oliver smith"
+      name: "Campbell Baird"
+      person_id: "14102"
+    - role: "production supervisor"
+      name: "Charles Blackwell"
+      person_id: "15985"
+    - role: "assistant to mr. aulisi"
+      name: "Douglas C Petitjean"
+      person_id: "25642"
+    - role: "dance captain"
+      name: "George Russell"
+      person_id: "39341"
     - role: "casting"
       name: "Jay Binder"
       person_id: "53242"
@@ -1812,18 +1827,45 @@ people:
     - role: "general manager"
       name: "Leonard Soloway"
       person_id: "66452"
+    - role: "assistant to mr. munderloh"
+      name: "Serge Ossorguine"
+      person_id: "99288"
     - role: "advertising"
       name: "Inc. Serino Coyne"
       person_id: "99323"
+    - role: "technical supervisor"
+      name: "Inc. Theatrical Services"
+      person_id: "104001"
+    - role: "Music Contractor"
+      name: "Ronald Sell"
+      person_id: "95810"
+    - role: "Production Supervisor"
+      name: "Charles Blackwell"
+      person_id: "15985"
     - role: "Production Stage Manager"
       name: "Beverley Randolph"
       person_id: "10917"
     - role: "Stage Manager"
       name: "Jim Woolley"
       person_id: "55595"
+    - role: "Technical Supervisor"
+      name: "Theatrical Services, Inc."
+      person_id: "pbp-theatricalservicesinc"
     - role: "Casting"
       name: "Jay Binder"
       person_id: "53242"
+    - role: "Dance Captain"
+      name: "Susan Kikuchi"
+      person_id: "102120"
+    - role: "Dance Captain"
+      name: "George Russell"
+      person_id: "39341"
+    - role: "Assistant to Mr. Munderloh"
+      name: "Serge Ossorguine"
+      person_id: "99288"
+    - role: "Assistant to Oliver Smith"
+      name: "Campbell Baird"
+      person_id: "14102"
     - role: "General Manager"
       name: "Leonard Soloway"
       person_id: "66452"
@@ -1854,6 +1896,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "Joe Konicki"
       person_id: "pbp-joekonicki"
+    - role: "Dance Captain"
+      name: "Joe Konicki"
+      person_id: "pbp-joekonicki"
+    - role: "Dance Captain"
+      name: "Luis Perez"
+      person_id: "70137"
     - role: "General Press Representative"
       name: "The Fred Nathan Company, Inc."
       person_id: "ibdbp-thefrednathancompanyinc"
@@ -1920,6 +1968,10 @@ people:
     - instrument: "Keyboard"
       performer: "Pamela Drews"
       person_id: "86627"
+      chair: null
+    - instrument: "Concert Master"
+      performer: "Robert Chausow"
+      person_id: "pbp-robertchausow"
       chair: null
     - instrument: "Violin"
       performer: "Robert Chausow"
@@ -3192,21 +3244,34 @@ No guest appearances recorded.
 | Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant General Manager | Abby Evans |
 | Assistant Stage Manager | Joe Konicki |
+| Assistant to Mr. Munderloh | Serge Ossorguine |
+| Assistant to Oliver Smith | Campbell Baird |
 | Casting | Jay Binder |
 | Company Manager | Brian Dunbar |
+| Dance Captain | George Russell, Joe Konicki, Luis Perez, Susan Kikuchi |
 | General Manager | Leonard Soloway |
 | General Press Representative | Fred Nathan &amp; Associates, The Fred Nathan Company, Inc. |
+| Music Contractor | Ronald Sell |
 | Press Representative | Bert Fink |
 | Production Stage Manager | Beverley Randolph, Clayton Phillips |
+| Production Supervisor | Charles Blackwell |
 | Stage Manager | Dale Kaufman, Jim Woolley, Pamela Singer |
+| Technical Supervisor | Theatrical Services, Inc. |
 | advertising | Inc. Serino Coyne |
 | assistant general manager | Abby Evans |
+| assistant to mr. aulisi | Douglas C Petitjean |
+| assistant to mr. munderloh | Serge Ossorguine |
+| assistant to oliver smith | Campbell Baird |
 | casting | Jay Binder |
 | company manager | Brian Dunbar |
+| dance captain | George Russell |
 | general manager | Leonard Soloway |
 | general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| production photographer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Beverley Randolph |
+| production supervisor | Charles Blackwell |
 | stage manager | Jim Woolley |
+| technical supervisor | Inc. Theatrical Services |
 
 ## Orchestra
 
@@ -3215,6 +3280,7 @@ No guest appearances recorded.
 | Bass | Joe Bongiorno, Joseph Bongiorno |
 | Cello | Lanny Paykin, Roger Shell |
 | Cello (Principal) | Lanny Paykin |
+| Concert Master | Robert Chausow |
 | French Horn | Richard Hagen, Ronald Sell |
 | French Horn (Principal) | Ronald Sell |
 | Keyboard | Pamela Drews |
@@ -3259,13 +3325,9 @@ No guest appearances recorded.
 | Additional text ("On The Town," "Billion Dollar Baby") | Adolph Green, Betty Comden |
 | Additional text ("Peter Pan") | James M Barrie |
 | Additional text ("The King and I") | Oscar Hammerstein II |
-| Assistant to Mr. Munderloh | Serge Ossorguine |
-| Assistant to Oliver Smith | Campbell Baird |
-| Concert Master | Robert Chausow |
 | Dance Arrangements ("A Funny Thing Happened On The Way To The Forum," "Fiddler on the Roof") | Betty Walberg |
 | Dance Arrangements ("Miss Liberty" and "Call Me Madam" ("Mr. Monotony")) | Genevieve Pitot |
 | Dance Arrangements ("The King and I") | Trude Rittman |
-| Dance Captain | George Russell, Joe Konicki, Luis Perez, Susan Kikuchi |
 | Drum Set | Michael Berkowitz |
 | Featured Songs ("A Funny Thing Happened On The Way To The Forum") | Stephen Sondheim |
 | Featured Songs ("Billion Dollar Baby") | Morton Gould |
@@ -3285,19 +3347,9 @@ No guest appearances recorded.
 | Featured Songs with Lyrics ("Peter Pan") | Carolyn Leigh |
 | Featured Songs with Lyrics ("The King and I") | Oscar Hammerstein II |
 | Flying | Flying by Foy |
-| Music Contractor | Ronald Sell |
 | Music continuity | Scott Frankel |
 | Photographer | Martha Swope and Associates |
 | Produced in Association with | PACE Theatrical Group, Inc. |
-| Production Supervisor | Charles Blackwell |
-| Technical Supervisor | Theatrical Services, Inc. |
-| assistant to mr. aulisi | Douglas C Petitjean |
-| assistant to mr. munderloh | Serge Ossorguine |
-| assistant to oliver smith | Campbell Baird |
-| dance captain | George Russell |
-| production photographer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| production supervisor | Charles Blackwell |
-| technical supervisor | Inc. Theatrical Services |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

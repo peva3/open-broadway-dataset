@@ -389,6 +389,12 @@ people:
     - role: "stage manager"
       name: "Chris De+Camillis"
       person_id: "17695"
+    - role: "technical supervisor"
+      name: "Hudson Theatrical Associates"
+      person_id: "47629"
+    - role: "production photographer"
+      name: "Michael Lutch"
+      person_id: "78917"
     - role: "general manager"
       name: "Inc. Richards / Climan"
       person_id: "93288"
@@ -410,6 +416,9 @@ people:
     - role: "Substitute Stage Manager"
       name: "Marisha Ploski"
       person_id: "74269"
+    - role: "Technical Supervisor"
+      name: "Hudson Theatrical Associates"
+      person_id: "47629"
     - role: "Casting"
       name: "Jim Carnahan"
       person_id: "55454"
@@ -440,6 +449,9 @@ people:
     - role: "Interactive Marketing Service"
       name: "Broadway's+Best+Shows"
       person_id: "13043"
+    - role: "Production Photographer"
+      name: "Michael Lutch"
+      person_id: "78917"
     - role: "Production Stage Manager"
       name: "Chris De+Camillis"
       person_id: "17695"
@@ -1016,17 +1028,21 @@ No guest appearances recorded.
 | Interactive Marketing Service | Andy Drachenberg, Broadway's+Best+Shows |
 | Press Associate | Christopher Pineda |
 | Press Representative | Alana Karpoff, Christopher Pineda, Irene Gandy, Thomas Raynor |
+| Production Photographer | Michael Lutch |
 | Production Stage Manager | Chris De+Camillis, Steven Zweigbaum |
 | Stage Manager | Chris De+Camillis, Denise Yaney |
 | Substitute Stage Manager | Marisha Ploski |
+| Technical Supervisor | Hudson Theatrical Associates |
 | casting | Stephen Kopel C.S.A. |
 | company manager | Alexandra Gushin Agosta |
 | general manager | Inc. Richards / Climan |
 | general manager richards / climan, inc. | Tamar Climan |
 | general press representative | Alana Karpoff |
 | interactive marketing service | Broadway's+Best+Shows |
+| production photographer | Michael Lutch |
 | production stage manager | Steven Zweigbaum |
 | stage manager | Chris De+Camillis |
+| technical supervisor | Hudson Theatrical Associates |
 
 ## Orchestra
 
@@ -1042,10 +1058,6 @@ No orchestra credits recorded.
 | Music | Nico Muhly |
 | Original Production | American Repertory Theater |
 | Presented by special arrangement with | The University of the South, Sewanee, Tennessee |
-| Production Photographer | Michael Lutch |
-| Technical Supervisor | Hudson Theatrical Associates |
-| production photographer | Michael Lutch |
-| technical supervisor | Hudson Theatrical Associates |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

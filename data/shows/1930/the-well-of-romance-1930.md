@@ -578,8 +578,20 @@ people:
       role: "Musical Director"
       name: "H Maurice Jacquet"
       person_id: "42666"
+    - department: "music"
+      role: "Composer"
+      name: "H Maurice Jacquet"
+      person_id: "42666"
+    - department: "music"
+      role: "Lyricist"
+      name: "Preston Sturges"
+      person_id: "90392"
     - department: "writing"
       role: "bookwriter"
+      name: "Preston Sturges"
+      person_id: "90392"
+    - department: "writing"
+      role: "Book Writer"
       name: "Preston Sturges"
       person_id: "90392"
     - department: "direction"
@@ -606,6 +618,18 @@ people:
       role: "Choreography"
       name: "Florence Rogge"
       person_id: "34235"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Leon Leonidoff"
+      person_id: "66236"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Florence Rogge"
+      person_id: "34235"
+    - department: "direction"
+      role: "Director"
+      name: "Benrimo"
+      person_id: "9508"
     - department: "design"
       role: "costume designer"
       name: "Eaves Costume Company"
@@ -626,6 +650,18 @@ people:
       role: "Costume Design"
       name: "Schneider &amp; Blythe"
       person_id: "pbp-schneiderampblythe"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Gates  Morange"
+      person_id: "37806"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Eaves Costume Company"
+      person_id: "26502"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Schneider & Blythe"
+      person_id: "ibdbp-schneiderblythe"
   producers:
     - role: "producer"
       name: "G W McGregor"
@@ -825,6 +861,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | H Maurice Jacquet |
+| Lyricist | Preston Sturges |
 | Musical Director | H Maurice Jacquet |
 | composer | H Maurice Jacquet |
 | musical director | H Maurice Jacquet |
@@ -833,8 +871,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Florence Rogge, Leon Leonidoff |
 | Choreography | Florence Rogge, Leon Leonidoff |
 | Chorus Director | Jacques Pintel |
+| Director | Benrimo |
 | Staging | J. Harry Benrimo |
 | choreographer | Florence Rogge |
 | director (staging) | Benrimo |
@@ -844,7 +884,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Eaves Costume Company, Schneider &amp; Blythe |
+| Costume Designer | Eaves Costume Company, Schneider & Blythe |
 | Scenic Design | Gates &amp; Morange |
+| Scenic Designer | Gates  Morange |
 | costume designer | Eaves Costume Company |
 | scenic designer | Gates  Morange |
 
@@ -905,3 +947,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Well of Romance](https://en.wikipedia.org/wiki/The_Well_of_Romance) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-well-of-romance-11256): opening-night credits, orchestra and understudies.

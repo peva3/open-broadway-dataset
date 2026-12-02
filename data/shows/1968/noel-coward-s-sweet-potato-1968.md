@@ -152,6 +152,10 @@ people:
       role: "Musical Supervisor"
       name: "Fred Werner"
       person_id: "36710"
+    - department: "music"
+      role: "Music Arrangements"
+      name: "Fred Werner"
+      person_id: "36710"
     - department: "direction"
       role: "director"
       name: "Lee Theodore"
@@ -234,6 +238,9 @@ people:
     - role: "press representative"
       name: "John Springer Associates"
       person_id: "58589"
+    - role: "Production Supervisor"
+      name: "Robert Linden"
+      person_id: "94425"
     - role: "Production Stage Manager"
       name: "Charles Gray"
       person_id: "16370"
@@ -356,6 +363,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Music Arrangements | Fred Werner |
 | Musical Director | Charles Schneider |
 | Musical Supervisor | Fred Werner |
 | lyricist | Noel Coward |
@@ -400,6 +408,7 @@ No guest appearances recorded.
 | --- | --- |
 | Press Representative | John Springer Associates |
 | Production Stage Manager | Charles Gray |
+| Production Supervisor | Robert Linden |
 | press representative | John Springer Associates |
 | production stage manager | Charlie Gray |
 
@@ -415,8 +424,6 @@ No orchestra credits recorded.
 | Haute Couture | Baba |
 | Lyrics | Noel Coward |
 | Music | Noel Coward |
-| Music Arrangements | Fred Werner |
-| Production Supervisor | Robert Linden |
 
 ## Box Office
 

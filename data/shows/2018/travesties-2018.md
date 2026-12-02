@@ -361,6 +361,9 @@ people:
     - role: "US Production Properties Supervisor"
       name: "Kate Lundell"
       person_id: "62075"
+    - role: "Russian Dialect Coach"
+      name: "Iolanta O'Neill"
+      person_id: "pbp-iolantaoneill"
     - role: "General Manager"
       name: "Denise Cooper"
       person_id: "22954"
@@ -388,6 +391,9 @@ people:
     - role: "Interactive Marketing"
       name: "Situation Interactive"
       person_id: "100362"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "General Manager, Roundabout Theatre Company"
       name: "Sydney Beers"
       person_id: "102516"
@@ -854,7 +860,9 @@ No music credits recorded.
 | Interactive Marketing | Situation Interactive |
 | Press Representative | Jeffrey Fauver, Jessica Johnson, Maral Chouljian, Matt Polk, Polk  Co |
 | Production Manager | Aurora Productions |
+| Production Photographer | Joan Marcus |
 | Production Stage Manager | Bess Marie Glorioso |
+| Russian Dialect Coach | Iolanta O'Neill |
 | U.K. Production Manager | Simon Sturgess |
 | UK Production Manager | Simon Sturgess |
 | US Production Properties Supervisor | Kate Lundell |
@@ -871,8 +879,6 @@ No orchestra credits recorded.
 | Chief Administrative Officer, Roundabout Theatre Company | Steve Dow |
 | Movement | Polly Bennett |
 | Produced in association with | Sonia Friedman Productions, The Menier Chocolate Factory |
-| Production Photographer | Joan Marcus |
-| Russian Dialect Coach | Iolanta O'Neill |
 | movement | Polly Bennett |
 
 ## Box Office

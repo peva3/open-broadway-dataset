@@ -295,6 +295,10 @@ people:
       name: "Buddy Schwab"
       person_id: "13440"
     - department: "design"
+      role: "settings/costumes"
+      name: "Margaret Brownfoot"
+      person_id: "72320"
+    - department: "design"
       role: "costume designer"
       name: "Margaret Brownfoot"
       person_id: "72320"
@@ -345,6 +349,9 @@ people:
     - role: "production stage manager"
       name: "Phil Friedman"
       person_id: "89573"
+    - role: "production assistant"
+      name: "Ronald Snyder"
+      person_id: "95812"
     - role: "press representative"
       name: "Sy Sandler"
       person_id: "102451"
@@ -580,6 +587,7 @@ No guest appearances recorded.
 | Scenic Design | Andrew Brownfoot, Margaret Brownfoot |
 | costume designer | Margaret Brownfoot |
 | lighting designer | Tharon Musser |
+| settings/costumes | Margaret Brownfoot |
 
 ## Producing and Management
 
@@ -597,6 +605,7 @@ No guest appearances recorded.
 | Production Stage Manager | Paul Phillips, Phil Friedman |
 | Stage Manager | Larry Ziegler |
 | press representative | Sy Sandler |
+| production assistant | Ronald Snyder |
 | production stage manager | Phil Friedman |
 | stage manager | Larry Ziegler |
 
@@ -611,8 +620,6 @@ No orchestra credits recorded.
 | Book | Sandy Wilson |
 | Lyrics | Sandy Wilson |
 | Music | Sandy Wilson |
-| production assistant | Ronald Snyder |
-| settings/costumes | Margaret Brownfoot |
 
 ## Box Office
 

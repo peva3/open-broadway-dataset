@@ -682,6 +682,10 @@ people:
       name: "Frank Spencer"
       person_id: "35974"
     - department: "design"
+      role: "settings/lighting"
+      name: "Jean Eckart"
+      person_id: "53529"
+    - department: "design"
       role: "costume designer"
       name: "Robert Fletcher"
       person_id: "94108"
@@ -739,6 +743,9 @@ people:
     - role: "press representative"
       name: "Bill Doll"
       person_id: "11105"
+    - role: "assistant to mr. ritchard"
+      name: "Bill Penn"
+      person_id: "11238"
     - role: "production stage manager"
       name: "Henri Caubisens"
       person_id: "45897"
@@ -754,6 +761,12 @@ people:
     - role: "assistant stage manager"
       name: "Renato Cibelli"
       person_id: "92137"
+    - role: "music contractor"
+      name: "Sol Gusikoff"
+      person_id: "100468"
+    - role: "Music Contractor"
+      name: "Sol Gusikoff"
+      person_id: "100468"
     - role: "Production Stage Manager"
       name: "Henri Caubisens"
       person_id: "45897"
@@ -1050,6 +1063,7 @@ No guest appearances recorded.
 | costume designer | Robert Fletcher |
 | hair designer | Ronald De Mann |
 | lighting designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| settings/lighting | Jean Eckart |
 
 ## Producing and Management
 
@@ -1067,13 +1081,16 @@ No guest appearances recorded.
 | Business Manager | Albert H Rosen |
 | General Manager | Marvin A Krauss |
 | Martin Beck Theatre General Manager | Louis A Lotito |
+| Music Contractor | Sol Gusikoff |
 | Press Representative | Bill Doll, Richard Falk |
 | Production Stage Manager | Henri Caubisens |
 | Stage Manager | Herman Magidson |
 | advertising | Lawrence Weiner And Associates |
 | assistant stage manager | Renato Cibelli |
+| assistant to mr. ritchard | Bill Penn |
 | business manager | Albert H Rosen |
 | general manager | Marvin A Krauss |
+| music contractor | Sol Gusikoff |
 | press representative | Bill Doll |
 | production stage manager | Henri Caubisens |
 | stage manager | Herman Magidson |
@@ -1093,12 +1110,8 @@ No orchestra credits recorded.
 | Electronic Tonalities | Bebe Barron, Louis Barron |
 | Lyrics | EY Harburg |
 | Music | Jacques Offenbach |
-| Music Contractor | Sol Gusikoff |
 | Musical Research | Jay Gorney |
 | Story by | EY Harburg |
-| assistant to mr. ritchard | Bill Penn |
-| music contractor | Sol Gusikoff |
-| settings/lighting | Jean Eckart |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

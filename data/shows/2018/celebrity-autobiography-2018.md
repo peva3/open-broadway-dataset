@@ -131,7 +131,11 @@ people:
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "writing"
+      role: "conceiver"
+      name: "Eugene Pack"
+      person_id: "32412"
   producers:
     - role: "producer"
       name: "Dayle Reyfel"
@@ -384,7 +388,6 @@ No orchestra credits recorded.
 | Created by | Eugene Pack |
 | Developed by | Dayle Reyfel, Eugene Pack |
 | New York Technical Coordination | Juniper Street Productions |
-| conceiver | Eugene Pack |
 | creator/developer | Eugene Pack |
 
 ## Box Office

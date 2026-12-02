@@ -710,30 +710,54 @@ people:
     - role: "1st assistant stage manager"
       name: "Andrea O Saraffian"
       person_id: "4598"
+    - role: "musical coordinator"
+      name: "Dean Sharenow"
+      person_id: "22593"
+    - role: "dialect coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
+    - role: "music copyist"
+      name: "Katharine Edmonds Emily Grishman Music Preparation/emily G"
+      person_id: "30711"
     - role: "production manager"
       name: "Jeff Hamlin"
       person_id: "54180"
     - role: "2nd assistant stage manager"
       name: "Jennifer Rae Moore"
       person_id: "54587"
+    - role: "dance captain"
+      name: "John Carroll"
+      person_id: "57089"
     - role: "associate company manager"
       name: "Josh Lowenthal"
       person_id: "60313"
     - role: "company manager"
       name: "Matthew Markoff"
       person_id: "76734"
+    - role: "production photographer"
+      name: "Paul Kolnik"
+      person_id: "87759"
     - role: "general press representative"
       name: "Philip+Rinaldi+Publicity"
       person_id: "89827"
+    - role: "synthesizer programmer"
+      name: "Randy Cohen"
+      person_id: "91355"
     - role: "production stage manager"
       name: "Rolt Smith"
       person_id: "95559"
+    - role: "assistant dance captain"
+      name: "Samantha Shafer"
+      person_id: "98255"
     - role: "advertising"
       name: "Inc. Serino Coyne"
       person_id: "99323"
     - role: "casting"
       name: "Telsey + Company"
       person_id: "103384"
+    - role: "Synthesizer Programmer"
+      name: "Randy Cohen"
+      person_id: "91355"
     - role: "Properties Coordinator"
       name: "Kathy FabianPropstar"
       person_id: "62716"
@@ -752,6 +776,15 @@ people:
     - role: "Casting"
       name: "Telsey + Company"
       person_id: "103384"
+    - role: "Dance Captain"
+      name: "John Carroll"
+      person_id: "57089"
+    - role: "Assistant Dance Captain"
+      name: "Samantha Shafer"
+      person_id: "98255"
+    - role: "Dialect Coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
     - role: "LCT General Manager"
       name: "Adam Siegel"
       person_id: "824"
@@ -1434,9 +1467,12 @@ No guest appearances recorded.
 | 2nd Assistant Stage Manager | Jennifer Rae Moore |
 | 2nd assistant stage manager | Jennifer Rae Moore |
 | Advertising | Serino Coyne, Serino Coyne, Inc. |
+| Assistant Dance Captain | Samantha Shafer |
 | Associate Company Manager | Josh Lowenthal |
 | Casting | Telsey + Company |
 | Company Manager | Matthew Markoff |
+| Dance Captain | John Carroll |
+| Dialect Coach | Deborah Hecht |
 | General Press Representative | Philip+Rinaldi+Publicity |
 | LCT General Manager | Adam Siegel |
 | LCT General Press Agent | Philip Rinaldi |
@@ -1445,14 +1481,22 @@ No guest appearances recorded.
 | Production Manager | Jeff Hamlin |
 | Production Stage Manager | Rolt Smith |
 | Properties Coordinator | Kathy FabianPropstar |
+| Synthesizer Programmer | Randy Cohen |
 | advertising | Inc. Serino Coyne |
+| assistant dance captain | Samantha Shafer |
 | associate company manager | Josh Lowenthal |
 | casting | Telsey + Company |
 | company manager | Matthew Markoff |
+| dance captain | John Carroll |
+| dialect coach | Deborah Hecht |
 | general press representative | Philip+Rinaldi+Publicity |
 | lct general manager | Adam Siegel |
+| music copyist | Katharine Edmonds Emily Grishman Music Preparation/emily G |
+| musical coordinator | Dean Sharenow |
 | production manager | Jeff Hamlin |
+| production photographer | Paul Kolnik |
 | production stage manager | Rolt Smith |
+| synthesizer programmer | Randy Cohen |
 
 ## Orchestra
 
@@ -1490,13 +1534,10 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Aerial Design | Sky Box |
-| Assistant Dance Captain | Samantha Shafer |
 | Associate Special Effects | Jeremy Chernick |
 | Based on the Film by | Pedro Almodóvar |
 | Book | Jeffrey Lane |
 | Costumes | Catherine Zuber |
-| Dance Captain | John Carroll |
-| Dialect Coach | Deborah Hecht |
 | House Property Person | Laura Koch |
 | Lighting | Brian MacDevitt |
 | Lyrics | David Yazbek |
@@ -1511,17 +1552,9 @@ No guest appearances recorded.
 | Sets | Michael Yeargan |
 | Sound | Scott Lehrer |
 | Special Effects | Gregory Meeh |
-| Synthesizer Programmer | Randy Cohen |
-| assistant dance captain | Samantha Shafer |
-| dance captain | John Carroll |
-| dialect coach | Deborah Hecht |
-| music copyist | Katharine Edmonds Emily Grishman Music Preparation/emily G |
-| musical coordinator | Dean Sharenow |
-| production photographer | Paul Kolnik |
 | reed 1 | Todd Groves |
 | reed 2 | Dan Willis |
 | reed 3 | Alden Banta |
-| synthesizer programmer | Randy Cohen |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

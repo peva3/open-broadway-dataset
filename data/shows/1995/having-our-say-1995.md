@@ -223,6 +223,9 @@ people:
     - role: "stage manager"
       name: "Ed DeShae"
       person_id: "26547"
+    - role: "technical supervisor"
+      name: "Gene O'Donovan"
+      person_id: "38003"
     - role: "company manager"
       name: "Lisa M Poyer"
       person_id: "68022"
@@ -238,6 +241,9 @@ people:
     - role: "Stage Manager"
       name: "Ed DeShae"
       person_id: "26547"
+    - role: "Technical Supervisor"
+      name: "Gene O'Donovan"
+      person_id: "38003"
     - role: "General Manager"
       name: "Robert Cole Productions, Inc."
       person_id: "pbp-robertcoleproductionsinc"
@@ -702,12 +708,14 @@ No guest appearances recorded.
 | Press Representative | Aperture Public Relations, Boneau  Bryan Brown |
 | Production Stage Manager | Karen Armstrong, Martin Gold |
 | Stage Manager | Ed DeShae |
+| Technical Supervisor | Gene O'Donovan |
 | advertising | Inc. Serino Coyne |
 | company manager | Lisa M Poyer |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press representative | Boneau  Bryan Brown |
 | production stage manager | Martin Gold |
 | stage manager | Ed DeShae |
+| technical supervisor | Gene O'Donovan |
 
 ## Orchestra
 
@@ -720,8 +728,6 @@ No orchestra credits recorded.
 | Adapted from the book by | A. Elizabeth Delany, Amy Hill Hearth, Sarah L. Delany |
 | In Association with | Dreyfuss/James Productions, Inc. |
 | Slides Produced by | Eriksson Design, Inc |
-| Technical Supervisor | Gene O'Donovan |
-| technical supervisor | Gene O'Donovan |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

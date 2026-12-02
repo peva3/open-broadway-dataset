@@ -282,6 +282,9 @@ people:
     - role: "production stage manager"
       name: "Roger Johnson Jr."
       person_id: "95402"
+    - role: "Production Supervisor"
+      name: "Richard Scanga"
+      person_id: "93122"
     - role: "Production Stage Manager"
       name: "Roger Johnson Jr."
       person_id: "95402"
@@ -455,6 +458,7 @@ No music credits recorded.
 | --- | --- |
 | Press Representative | Michael Alpert |
 | Production Stage Manager | Roger Johnson Jr. |
+| Production Supervisor | Richard Scanga |
 | Stage Manager | Joel Walker |
 | press representative | Michael Alpert |
 | production stage manager | Roger Johnson Jr. |
@@ -469,7 +473,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Documentary film | Lee Lockwood |
 | Film Sequences | P.G.L. Productions |
-| Production Supervisor | Richard Scanga |
 
 ## Box Office
 

@@ -424,6 +424,9 @@ people:
     - role: "Advertising/Website"
       name: "AKA"
       person_id: "pbp-aka"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "Production Manager"
       name: "Aurora Productions"
       person_id: "7773"
@@ -703,6 +706,7 @@ No music credits recorded.
 | Press Representative | Alana Karpoff, Eliza Ranieri, Irene Gandy, Rachael Singer |
 | Press/Marketing | Alana Karpoff, Rachael Singer |
 | Production Manager | Aurora Productions |
+| Production Photographer | Joan Marcus |
 | Production Stage Manager | Samantha Watson |
 | Stage Manager | Kenneth J McGee |
 | casting | Carrie Gardner C.S.A. |
@@ -723,7 +727,6 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Production Management | Aurora Productions |
-| Production Photographer | Joan Marcus |
 | general management | RichardsCliman Inc |
 | production management | Aurora Productions |
 

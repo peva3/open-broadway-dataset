@@ -214,6 +214,10 @@ people:
       name: "Cynthia Weil"
       person_id: "20241"
     - department: "music"
+      role: "music arrangements"
+      name: "Gordon Lowry Harrell"
+      person_id: "41310"
+    - department: "music"
       role: "composer"
       name: "Harry Warren"
       person_id: "44499"
@@ -237,6 +241,10 @@ people:
       role: "Music Orchestrations"
       name: "Ralph Burns"
       person_id: "91023"
+    - department: "music"
+      role: "Music Arrangements"
+      name: "Gordon Lowry Harrell"
+      person_id: "41310"
     - department: "music"
       role: "Music orchestrated by"
       name: "Ralph Burns"
@@ -357,6 +365,15 @@ people:
     - role: "company manager"
       name: "G Warren McClane"
       person_id: "37392"
+    - role: "music contractor"
+      name: "John Monaco"
+      person_id: "58182"
+    - role: "assistant to mr. fosse"
+      name: "Kathryn Doby"
+      person_id: "62608"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
     - role: "general manager"
       name: "Marvin A Krauss"
       person_id: "75455"
@@ -372,9 +389,18 @@ people:
     - role: "assistant stage manager"
       name: "Richard Korthaze"
       person_id: "92889"
+    - role: "production assistant to mr. fisher"
+      name: "Robin Ullman"
+      person_id: "95185"
     - role: "press representative"
       name: "Susan L Schulman"
       person_id: "102126"
+    - role: "Music Contractor"
+      name: "John Monaco"
+      person_id: "58182"
+    - role: "Production Assistant to Mr. Fisher"
+      name: "Robin Ullman"
+      person_id: "95185"
     - role: "Production Stage Manager"
       name: "Phil Friedman"
       person_id: "89573"
@@ -996,12 +1022,14 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Conductor | Nicholas Archer |
 | Conductor | Gordon Lowry Harrell |
+| Music Arrangements | Gordon Lowry Harrell |
 | Music Orchestrations | Ralph Burns |
 | Music orchestrated by | Ralph Burns |
 | associate conductor | Nicholas Archer |
 | composer | Harry Warren |
 | composer/lyricist | Cynthia Weil |
 | lyricist | Mike Stoller |
+| music arrangements | Gordon Lowry Harrell |
 | orchestrator | Ralph Burns |
 
 ## Direction and Choreography
@@ -1054,15 +1082,21 @@ No guest appearances recorded.
 | Company Manager | G Warren McClane |
 | General Manager | Marvin A Krauss |
 | General Press Representative | Merle Debuskey |
+| Music Contractor | John Monaco |
 | Press Representative | Susan L Schulman, William Schelble |
+| Production Assistant to Mr. Fisher | Robin Ullman |
 | Production Stage Manager | Phil Friedman |
 | Stage Manager | Perry Cline, Peter B Mumford |
 | advertising | Ash  LeDonne |
 | assistant stage manager | Richard Korthaze |
+| assistant to mr. fosse | Kathryn Doby |
 | company manager | G Warren McClane |
 | general manager | Marvin A Krauss |
+| music contractor | John Monaco |
 | press | Merle Debuskey |
 | press representative | Susan L Schulman |
+| production assistant to mr. fisher | Robin Ullman |
+| production photographer | Martha Swope |
 | production stage manager | Peter B Mumford |
 | stage manager | Perry Cline |
 
@@ -1094,17 +1128,9 @@ No guest appearances recorded.
 | Featured Songs with Lyrics | Barry Mann, Bob Crosby, Bob Haggart, Carole Bayer Sager, Cat Stevens, Cynthia Weil, George Asaf, George M Cohan, Gil Rodin, Jerry Jeff Walker, Johnny Mercer, Mike Stoller, Neil Diamond, Oscar Hammerstein II, Ray Bauduc |
 | Management Assistant | Eric M. Angelson |
 | Management Associate | Gary Gunas |
-| Music Arrangements | Gordon Lowry Harrell |
-| Music Contractor | John Monaco |
 | Photographer | Martha Swope |
-| Production Assistant to Mr. Fisher | Robin Ullman |
-| assistant to mr. fosse | Kathryn Doby |
 | management assistant | Eric Angelson |
 | management associate | Gary Gunas |
-| music arrangements | Gordon Lowry Harrell |
-| music contractor | John Monaco |
-| production assistant to mr. fisher | Robin Ullman |
-| production photographer | Martha Swope |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

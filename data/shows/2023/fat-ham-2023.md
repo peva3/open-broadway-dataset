@@ -318,6 +318,9 @@ people:
     - role: "Production Props Supervisors"
       name: "Alexander Wylie"
       person_id: "pbp-alexanderwylie"
+    - role: "Singing Coach"
+      name: "Deborah Lapidus"
+      person_id: "pbp-deborahlapidus"
     - role: "General Manager"
       name: "Andy Jones"
       person_id: "pbp-andyjones"
@@ -354,6 +357,9 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Vocal Coach"
+      name: "Julie Congress"
+      person_id: "pbp-juliecongress"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -756,6 +762,8 @@ No music credits recorded.
 | Production Manager | Aurora Productions |
 | Production Props Supervisors | Alexander Wylie, Claire M. Kavanah |
 | Production Stage Manager | Kamra A. Jacobs |
+| Singing Coach | Deborah Lapidus |
+| Vocal Coach | Julie Congress |
 
 ## Orchestra
 
@@ -774,8 +782,6 @@ No orchestra credits recorded.
 | General Management | Baseline Theatrical |
 | Illusions Design | Skylar Fox |
 | Produced in Association with | Roundabout Theatre Company |
-| Singing Coach | Deborah Lapidus |
-| Vocal Coach | Julie Congress |
 
 ## Box Office
 

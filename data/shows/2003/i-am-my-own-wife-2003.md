@@ -181,6 +181,9 @@ people:
     - role: "production stage manager"
       name: "\"Spook\" Andrea Testani"
       person_id: "4561"
+    - role: "production supervisor"
+      name: "Arthur Siccardi"
+      person_id: "7303"
     - role: "company manager"
       name: "James Lawson"
       person_id: "51792"
@@ -199,6 +202,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Thea Bradshaw Scott"
       person_id: "103965"
+    - role: "Technical Supervisor"
+      name: "Arthur P Siccardi"
+      person_id: "7224"
     - role: "General Manager"
       name: "Niko Companies, Ltd."
       person_id: "pbp-nikocompaniesltd"
@@ -917,11 +923,13 @@ No music credits recorded.
 | General Press Representative | Richard Kornberg &amp; Associates |
 | Press Representative | Carrie Friedman, Don Summa, Richard Kornberg, Richard Kornberg +Associates, Rick Miramontez, Tom D'Ambrosio |
 | Production Stage Manager | Andrea J Testani, Nancy Harrington |
+| Technical Supervisor | Arthur P Siccardi |
 | advertising | Inc. Spotco |
 | assistant stage manager | Thea Bradshaw Gillies |
 | company manager | James Lawson |
 | general manager | Niko Associates |
 | production stage manager | "Spook" Andrea Testani |
+| production supervisor | Arthur Siccardi |
 
 ## Orchestra
 
@@ -933,9 +941,7 @@ No orchestra credits recorded.
 | --- | --- |
 | Consultant/Translator | Jeffrey Schneider |
 | In Association with | Playwrights Horizons |
-| Technical Supervisor | Arthur P Siccardi |
 | artistic consultant | Susan Lyons |
-| production supervisor | Arthur Siccardi |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

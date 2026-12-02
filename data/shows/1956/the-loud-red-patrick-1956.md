@@ -183,6 +183,12 @@ people:
     - role: "stage manager"
       name: "Kermit Kegley"
       person_id: "63554"
+    - role: "assistant to paul morrison"
+      name: "Richard Burns"
+      person_id: "92565"
+    - role: "Assistant to Paul Morrison"
+      name: "Richard Burns"
+      person_id: "92565"
     - role: "Production Stage Manager"
       name: "Jean Barrere"
       person_id: "53430"
@@ -360,12 +366,14 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | James Karr |
+| Assistant to Paul Morrison | Richard Burns |
 | Company Manager | Emmett Callahan, Emmett R Callahan |
 | General Manager | Herman Bernstein |
 | Press Representative | Glen Allvine, Glendon Allvine, Karl Bernstein, Karl N Bernstein, Robert Feinberg |
 | Production Stage Manager | Jean Barrere |
 | Stage Manager | Kermit Kegley |
 | assistant stage manager | James Karr |
+| assistant to paul morrison | Richard Burns |
 | company manager | Emmett Callahan |
 | general manager | Herman Bernstein |
 | press representative | Karl Bernstein |
@@ -380,9 +388,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant to Paul Morrison | Richard Burns |
 | Suggested by the book by | Ruth McKenney |
-| assistant to paul morrison | Richard Burns |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

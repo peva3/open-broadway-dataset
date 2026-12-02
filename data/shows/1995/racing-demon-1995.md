@@ -222,6 +222,10 @@ people:
       name: "George Fenton"
       person_id: "38714"
     - department: "writing"
+      role: "lct dramaturg"
+      name: "Anne Cattaneo"
+      person_id: "5791"
+    - department: "writing"
       role: "playwright"
       name: "David Hare"
       person_id: "21818"
@@ -229,6 +233,10 @@ people:
       role: "Writer"
       name: "David Hare"
       person_id: "21818"
+    - department: "writing"
+      role: "LCT Dramaturg"
+      name: "Anne Cattaneo"
+      person_id: "5791"
     - department: "direction"
       role: "assistant director"
       name: "Christopher Wigle"
@@ -404,6 +412,9 @@ people:
     - role: "company manager"
       name: "Edward J Nelson"
       person_id: "28009"
+    - role: "dialect coach"
+      name: "Elizabeth A Smith"
+      person_id: "29475"
     - role: "lct production manager"
       name: "Jeff Hamlin"
       person_id: "54180"
@@ -437,6 +448,9 @@ people:
     - role: "Casting Assistant"
       name: "Cindy Tolan"
       person_id: "18270"
+    - role: "Vocal / Dialect Coach"
+      name: "Elizabeth Smith"
+      person_id: "29754"
     - role: "LCT General Manager"
       name: "Steven C Callahan"
       person_id: "101633"
@@ -764,9 +778,11 @@ No guest appearances recorded.
 | LCT General Press Agent | Merle Debuskey |
 | LCT Production Manager | Jeff Hamlin |
 | Stage Manager | Susie Cordon |
+| Vocal / Dialect Coach | Elizabeth Smith |
 | advertising | Russek Advertising |
 | assistant stage manager | Thom Widmann |
 | company manager | Edward J Nelson |
+| dialect coach | Elizabeth A Smith |
 | lct casting | Daniel Swee |
 | lct general manager | Steven C Callahan |
 | lct general press agent | Merle Debuskey |
@@ -781,11 +797,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| LCT Dramaturg | Anne Cattaneo |
 | Produced by Arrangement with | National Theatre |
-| Vocal / Dialect Coach | Elizabeth Smith |
-| dialect coach | Elizabeth A Smith |
-| lct dramaturg | Anne Cattaneo |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

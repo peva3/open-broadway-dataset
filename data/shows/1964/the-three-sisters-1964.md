@@ -478,9 +478,18 @@ people:
     - role: "stage manager"
       name: "John Strasberg"
       person_id: "58617"
+    - role: "production assistant"
+      name: "Keith Cuerden"
+      person_id: "62972"
     - role: "production stage manager"
       name: "Martin Fried"
       person_id: "75252"
+    - role: "production coordinator"
+      name: "Richard Blofson"
+      person_id: "92533"
+    - role: "Production Coordinator"
+      name: "Richard Blofson"
+      person_id: "92533"
     - role: "Production Stage Manager"
       name: "Martin Fried"
       person_id: "75252"
@@ -697,11 +706,14 @@ No music credits recorded.
 | Assistant Stage Manager | Delos V. Smith, Jr. |
 | For her aid in production details, Lee Strasberg wishes to express his gratitude to | Tamara Daykarhanova |
 | General Manager | Arthur Waxman |
+| Production Coordinator | Richard Blofson |
 | Production Stage Manager | Martin Fried |
 | Stage Manager | John Strasberg |
 | advertising | Fred Golden |
 | assistant stage manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general manager | Arthur Waxman |
+| production assistant | Keith Cuerden |
+| production coordinator | Richard Blofson |
 | production stage manager | Martin Fried |
 | stage manager | John Strasberg |
 
@@ -716,9 +728,6 @@ No orchestra credits recorded.
 | Assistant Manager | Ronald Bruguiere |
 | English adapatation of Russian Folk songs | Ben Ross Berenberg |
 | New English version | Randall Jarrell |
-| Production Coordinator | Richard Blofson |
-| production assistant | Keith Cuerden |
-| production coordinator | Richard Blofson |
 
 ## Box Office
 

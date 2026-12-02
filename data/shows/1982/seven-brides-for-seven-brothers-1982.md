@@ -651,6 +651,12 @@ people:
     - role: "general press representative"
       name: "David A Powers"
       person_id: "21469"
+    - role: "music contractor"
+      name: "Earl Shendell"
+      person_id: "26438"
+    - role: "dance captain"
+      name: "Fred Curt"
+      person_id: "36366"
     - role: "assistant stage manager"
       name: "Jack Ritschel"
       person_id: "50606"
@@ -660,6 +666,9 @@ people:
     - role: "stage manager"
       name: "Polly Wood"
       person_id: "90325"
+    - role: "Music Contractor"
+      name: "Earl Shendell"
+      person_id: "26438"
     - role: "Production Stage Manager"
       name: "Larry Dean"
       person_id: "pbp-larrydean"
@@ -669,6 +678,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Jack Ritschel"
       person_id: "50606"
+    - role: "Dance Captain"
+      name: "Fred Curt"
+      person_id: "36366"
     - role: "General Manager"
       name: "Marvin A. Krauss Associates"
       person_id: "pbp-marvinakraussassociates"
@@ -933,14 +945,18 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Ash  LeDonne |
 | Assistant Stage Manager | Jack Ritschel |
+| Dance Captain | Fred Curt |
 | General Manager | Marvin A. Krauss Associates, Marvin A. Krauss Associates, Inc. |
 | General Press Representative | David A Powers, David Powers |
+| Music Contractor | Earl Shendell |
 | Production Stage Manager | Larry Dean |
 | Stage Manager | Polly Wood |
 | advertising | Ash  LeDonne |
 | assistant stage manager | Jack Ritschel |
+| dance captain | Fred Curt |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | David A Powers |
+| music contractor | Earl Shendell |
 | production stage manager | Larry Dean Harris |
 | stage manager | Polly Wood |
 
@@ -957,13 +973,9 @@ No orchestra credits recorded.
 | Based on the film | MGM |
 | Book | David Landay, Lawrence Kasha |
 | Dance Arrangements | Robert Webb |
-| Dance Captain | Fred Curt |
 | Lyrics | Johnny Mercer |
 | Music | Gene de Paul |
-| Music Contractor | Earl Shendell |
 | New Songs | Al Kasha, Joel Hirschhorn |
-| dance captain | Fred Curt |
-| music contractor | Earl Shendell |
 | theatre owner / operator | The Nederlander Organization |
 
 ## Box Office

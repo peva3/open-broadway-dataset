@@ -187,6 +187,9 @@ people:
     - role: "Stage Manager"
       name: "Michael Rico Cohen"
       person_id: "pbp-michaelricocohen"
+    - role: "Dialect Coach"
+      name: "Kate Wilson"
+      person_id: "62142"
     - role: "Production Properties Supervisor"
       name: "Mike Pilipski"
       person_id: "pbp-mikepilipski"
@@ -211,6 +214,9 @@ people:
     - role: "Advertising & Marketing"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "General Manager"
       name: "321 Theatrical Management"
       person_id: "88"
@@ -505,11 +511,13 @@ No music credits recorded.
 | Assistant Production Manager | Michael Gurdo |
 | Associate General Manager | Danielle Karliner Naish |
 | Company Manager | Ashley Berman |
+| Dialect Coach | Kate Wilson |
 | General Manager | 321 Theatrical Management |
 | General Press Representative | Polk &amp; Co. |
 | Marketing | SPOTCo, Inc. |
 | Press Representative | Jeffrey Fauver, Lauren Murphy, Matt Polk, Polk  Co, Tom D'Ambrosio |
 | Production Manager | Juniper Street Productions |
+| Production Photographer | Joan Marcus |
 | Production Properties Supervisor | Mike Pilipski |
 | Production Stage Manager | Beverly Jenkins |
 | Stage Manager | Michael Rico Cohen |
@@ -525,11 +533,9 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Based on characters created by | Becky Mode, Mark Setlock |
-| Dialect Coach | Kate Wilson |
 | General Management | 321 Theatrical Management |
 | Original Music | Jeff Richmond |
 | Production Management | Juniper Street Productions |
-| Production Photographer | Joan Marcus |
 | original music | Jeff Richmond |
 
 ## Box Office

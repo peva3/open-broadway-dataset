@@ -311,6 +311,9 @@ people:
     - role: "Casting"
       name: "William Cantler"
       person_id: "110356"
+    - role: "Vocal Coach"
+      name: "Cecilie O'Reilly"
+      person_id: "15678"
     - role: "Company Manager"
       name: "Kit Ingui"
       person_id: "63958"
@@ -335,6 +338,9 @@ people:
     - role: "Advertising"
       name: "BLT Communications"
       person_id: "pbp-bltcommunications"
+    - role: "Portrait and Production Photographer"
+      name: "Brigitte Lacombe"
+      person_id: "13003"
     - role: "Production Manager"
       name: "Aurora Productions"
       person_id: "7773"
@@ -659,10 +665,12 @@ No music credits recorded.
 | Assistant Company Manager | Mike McLinden |
 | Casting | Telsey + Company, Will Cantler, CSA, William Cantler |
 | Company Manager | Kit Ingui |
+| Portrait and Production Photographer | Brigitte Lacombe |
 | Press Representative | Amanda Kaus, Emily McGill, Philip Rinaldi, Philip+Rinaldi+Publicity |
 | Production Manager | Aurora Productions |
 | Production Stage Manager | Cambra Overend |
 | Stage Manager | Kathryn L McKee |
+| Vocal Coach | Cecilie O'Reilly |
 
 ## Orchestra
 
@@ -678,9 +686,7 @@ No music credits recorded.
 | General Management | Joey Parnes |
 | Original Music | Rostam Batmanglij |
 | Original Production | Steppenwolf Theatre Company |
-| Portrait and Production Photographer | Brigitte Lacombe |
 | Production Management | Aurora Productions |
-| Vocal Coach | Cecilie O'Reilly |
 
 ## Box Office
 

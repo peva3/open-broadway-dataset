@@ -149,6 +149,9 @@ people:
     - role: "Stage Manager"
       name: "Gwendolyn M Gilliam"
       person_id: "42443"
+    - role: "Technical Supervisor"
+      name: "Tech Production Services, Inc."
+      person_id: "pbp-techproductionservicesinc"
     - role: "Casting"
       name: "Jordan Thaler"
       person_id: "59268"
@@ -592,6 +595,7 @@ No music credits recorded.
 | Press Representative | Aperture Public Relations |
 | Production Stage Manager | Rick Steiger |
 | Stage Manager | Gwendolyn M Gilliam |
+| Technical Supervisor | Tech Production Services, Inc. |
 
 ## Orchestra
 
@@ -606,7 +610,6 @@ No orchestra credits recorded.
 | Originally Produced in Association with | AT&amp;T OnStage ® |
 | Originally Produced in July 2001 by | The Joseph Papp Public Theater / New York Shakespeare Festival |
 | Photographer | Michal Daniel |
-| Technical Supervisor | Tech Production Services, Inc. |
 
 ## Box Office
 

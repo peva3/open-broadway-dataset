@@ -178,6 +178,9 @@ people:
     - role: "press representative"
       name: "Helen Hoerle"
       person_id: "45288"
+    - role: "assistant to aline bernstein"
+      name: "Herbert Andrews"
+      person_id: "46516"
     - role: "casting"
       name: "John Fearnley"
       person_id: "57436"
@@ -199,6 +202,9 @@ people:
     - role: "stage manager"
       name: "Tom Turner"
       person_id: "105654"
+    - role: "Assistant To Aline Bernstein"
+      name: "Herbert Andrews"
+      person_id: "46516"
     - role: "Stage Manager"
       name: "Tom Turner"
       person_id: "105654"
@@ -611,6 +617,7 @@ No music credits recorded.
 | --- | --- |
 | Advertising | Lawrence Weiner |
 | Assistant Stage Manager | Philip Mathias |
+| Assistant To Aline Bernstein | Herbert Andrews |
 | Casting | John Fearnley |
 | Company Manager | Rube Bernstein |
 | General Manager | Morris Jacobs |
@@ -619,6 +626,7 @@ No music credits recorded.
 | Stage Manager | Jules Racine, Tom Turner |
 | advertising | Lawrence Weiner |
 | assistant stage manager | Philip Mathias |
+| assistant to aline bernstein | Herbert Andrews |
 | casting | John Fearnley |
 | company manager | Rube Bernstein |
 | general manager | Morris Jacobs |
@@ -634,9 +642,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant To Aline Bernstein | Herbert Andrews |
 | Based On The Novel By | Robert Fontaine |
-| assistant to aline bernstein | Herbert Andrews |
 | theatre operator | Select Operating Corporation |
 
 ## Box Office

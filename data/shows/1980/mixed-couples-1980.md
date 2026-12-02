@@ -180,9 +180,15 @@ people:
     - role: "production stage manager"
       name: "Robert Townsend"
       person_id: "94905"
+    - role: "production supervisor"
+      name: "Stone Widney"
+      person_id: "101784"
     - role: "general manager"
       name: "Victor Samrock"
       person_id: "107230"
+    - role: "Production Supervisor"
+      name: "Stone Widney"
+      person_id: "101784"
     - role: "Production Stage Manager"
       name: "Robert Townsend"
       person_id: "94905"
@@ -360,11 +366,13 @@ No music credits recorded.
 | General Press Representative | Helen Stern, Jeffrey Richards Associates, Robert Ganshaw |
 | Press Representative | Ben Morse, C George Willard |
 | Production Stage Manager | Robert Townsend |
+| Production Supervisor | Stone Widney |
 | Stage Manager | Charles Kindl |
 | advertising | Ash  LeDonne |
 | general manager | Victor Samrock |
 | general press representative | Helen Stern |
 | production stage manager | Robert Townsend |
+| production supervisor | Stone Widney |
 | stage manager | Charles Kindl |
 
 ## Orchestra
@@ -377,8 +385,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Dance Consultant | Judith Haskell |
 | Produced in Association with | The John F. Kennedy Center for the Performing Arts |
-| Production Supervisor | Stone Widney |
-| production supervisor | Stone Widney |
 | theatre owner / operator | The Messrs Nederlander |
 
 ## Box Office

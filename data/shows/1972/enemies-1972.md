@@ -388,12 +388,27 @@ people:
     - role: "production stage manager"
       name: "Craig Anderson"
       person_id: "19949"
+    - role: "production supervisor"
+      name: "Frank Bayer"
+      person_id: "35210"
     - role: "advertising"
       name: "Hy Jacobs"
       person_id: "47829"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
+    - role: "assistant to mr. schmidt"
+      name: "Paul Zalon"
+      person_id: "88106"
     - role: "stage manager"
       name: "Robert Lowe"
       person_id: "94453"
+    - role: "assistant to miss roth"
+      name: "Robert Pusilo"
+      person_id: "94686"
+    - role: "Production Supervisor"
+      name: "Frank Bayer"
+      person_id: "35210"
     - role: "Production Stage Manager"
       name: "Craig Anderson"
       person_id: "19949"
@@ -601,11 +616,16 @@ No guest appearances recorded.
 | Casting | Frederick Brahms |
 | General Manager | Alan Mandell |
 | Production Stage Manager | Craig Anderson |
+| Production Supervisor | Frank Bayer |
 | Stage Manager | Robert Lowe |
 | advertising | Hy Jacobs |
+| assistant to miss roth | Robert Pusilo |
+| assistant to mr. schmidt | Paul Zalon |
 | general manager | Alan Mandell |
 | production manager | Bruce Hoover |
+| production photographer | Martha Swope |
 | production stage manager | Craig Anderson |
+| production supervisor | Frank Bayer |
 | stage manager | Robert Lowe |
 
 ## Orchestra
@@ -619,12 +639,7 @@ No orchestra credits recorded.
 | Lincoln Center Public Relations Assistant | Norman J F Lombino |
 | Lincoln Center Public Relations Associate | William Schelble |
 | Photographer | Martha Swope |
-| Production Supervisor | Frank Bayer |
 | Translated by | Jeremy Brooks, Kitty Hunter-Blair |
-| assistant to miss roth | Robert Pusilo |
-| assistant to mr. schmidt | Paul Zalon |
-| production photographer | Martha Swope |
-| production supervisor | Frank Bayer |
 
 ## Box Office
 

@@ -204,6 +204,10 @@ people:
       role: "Staging"
       name: "Chester Erskin"
       person_id: "17538"
+    - department: "direction"
+      role: "Director"
+      name: "Chester Erskin"
+      person_id: "17538"
     - department: "design"
       role: "scenic designer"
       name: "C M Williams"
@@ -212,6 +216,10 @@ people:
       role: "Scenic Design"
       name: "Clement M Williams"
       person_id: "18968"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "C M Williams"
+      person_id: "13795"
   producers:
     - role: "Producer"
       name: "Chester Erskin"
@@ -347,6 +355,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Chester Erskin |
 | Staging | Chester Erskin |
 | director (staging) | Chester Erskin |
 
@@ -355,6 +364,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Clement M Williams |
+| Scenic Designer | C M Williams |
 | scenic designer | C M Williams |
 
 ## Producing and Management
@@ -408,3 +418,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-puritan-12064): opening-night credits, orchestra and understudies.

@@ -1119,6 +1119,10 @@ people:
       role: "Associate Music Supervisor"
       name: "David Holcenberg"
       person_id: "21853"
+    - department: "writing"
+      role: "Additional Material"
+      name: "Martin Koch"
+      person_id: "75291"
     - department: "direction"
       role: "Director"
       name: "Phyllida Lloyd"
@@ -1240,6 +1244,12 @@ people:
       name: "Andrew Treagus"
       person_id: "4811"
   crew:
+    - role: "Synthesizer Programmer"
+      name: "Nick Gilpin"
+      person_id: "pbp-nickgilpin"
+    - role: "Production Supervisor"
+      name: "Tom Capps"
+      person_id: "105321"
     - role: "Production Manager"
       name: "Arthur P Siccardi"
       person_id: "7224"
@@ -1255,6 +1265,15 @@ people:
     - role: "Casting Consultant"
       name: "David Grindrod"
       person_id: "21798"
+    - role: "Dance Captain"
+      name: "Janet Rothermel"
+      person_id: "52939"
+    - role: "Dialect Coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
+    - role: "Creative Consultant"
+      name: "McCabes"
+      person_id: "77902"
     - role: "Marketing Direction (Worldwide)"
       name: "McCabes"
       person_id: "77902"
@@ -1300,6 +1319,27 @@ people:
     - role: "Assistant Stage Manager"
       name: "Charlene Speyerer"
       person_id: "15846"
+    - role: "Dance Captain"
+      name: "Tony Gonzalez"
+      person_id: "pbp-tonygonzalez"
+    - role: "Assistant Dance Captain"
+      name: "Tony Gonzalez"
+      person_id: "pbp-tonygonzalez"
+    - role: "Dance Captain"
+      name: "Lauren Sambataro"
+      person_id: "pbp-laurensambataro"
+    - role: "Dance Captain"
+      name: "Christopher Hudson Myers"
+      person_id: "pbp-christopherhudsonmyers"
+    - role: "Dance Captain"
+      name: "Ryan Sander"
+      person_id: "pbp-ryansander"
+    - role: "Assistant Dance Captain"
+      name: "Ryan Sander"
+      person_id: "pbp-ryansander"
+    - role: "Dance Captain"
+      name: "Tera Lee Pollin"
+      person_id: "103411"
     - role: "General Manager"
       name: "Bespoke Theatricals"
       person_id: "10137"
@@ -2383,11 +2423,15 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Serino Coyne |
 | Assistant Company Manager | Lisa Jaeger, Liza Garcia, Margaret Skoglund |
+| Assistant Dance Captain | Ryan Sander, Tony Gonzalez |
 | Assistant Stage Manager | Charlene Speyerer |
 | Associate Company Manager | Danielle Saks, Ryan Conway |
 | Casting | The TRC Company |
 | Casting Consultant | David Grindrod |
 | Company Manager | Devin Keudell, J Anthony Magner, Rina L Saltzman |
+| Creative Consultant | McCabes |
+| Dance Captain | Christopher Hudson Myers, Janet Rothermel, Lauren Sambataro, Ryan Sander, Tera Lee Pollin, Tony Gonzalez |
+| Dialect Coach | Deborah Hecht |
 | General Manager | Amy Jacobs, Bespoke Theatricals, Devin Keudell, Nina Lannan Associates |
 | Interactive Marketing | Situation Interactive |
 | Marketing | Serino Coyne |
@@ -2396,7 +2440,9 @@ No guest appearances recorded.
 | Press Representative | Adrian Bryan Brown, Aperture Public Relations, Jackie Green, Jennie Mamary, Joe Perrotta, Karalee Dawn, Kelly Guiod, Steven Padla |
 | Production Manager | Arthur P Siccardi |
 | Production Stage Manager | Andrew Fenton, Sherry Cohen |
+| Production Supervisor | Tom Capps |
 | Stage Manager | Dean R Greer, Lisa Buxbaum, Michael Pule, Sherry Cohen |
+| Synthesizer Programmer | Nick Gilpin |
 
 ## Orchestra
 
@@ -2416,13 +2462,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Additional Material | Martin Koch |
 | Arrangements | Martin Koch |
-| Assistant Dance Captain | Ryan Sander, Tony Gonzalez |
 | Book | Catherine Johnson |
-| Creative Consultant | McCabes |
-| Dance Captain | Christopher Hudson Myers, Janet Rothermel, Lauren Sambataro, Ryan Sander, Tera Lee Pollin, Tony Gonzalez |
-| Dialect Coach | Deborah Hecht |
 | Music & Lyrics | Benny Andersson, Björn Ulvaeus |
 | Music Coordinator | Michael Keller |
 | Musical Transcription | Anders Neglin |
@@ -2430,10 +2471,8 @@ No guest appearances recorded.
 | Photographer | Joan Marcus |
 | Produced in Association with | Universal Music Group |
 | Production Design | Mark Thompson |
-| Production Supervisor | Tom Capps |
 | Rehearsal Pianist | Brad Garside, Paul Loesel, Sue Anschutz |
 | Some songs written with | Stig Anderson |
-| Synthesizer Programmer | Nick Gilpin |
 
 ## Box Office
 

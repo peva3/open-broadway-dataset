@@ -220,6 +220,10 @@ people:
       role: "Lyricist"
       name: "Stephen Sondheim"
       person_id: "101404"
+    - department: "writing"
+      role: "conceiver"
+      name: "Ned Sherrin"
+      person_id: "84066"
     - department: "direction"
       role: "choreographer (musical staging)"
       name: "Bob Howe"
@@ -322,6 +326,9 @@ people:
     - role: "general manager"
       name: "Howard Haines"
       person_id: "47424"
+    - role: "assistant to mr. billington"
+      name: "Jeremy Johnson"
+      person_id: "54736"
     - role: "casting"
       name: "Joanna Merlin"
       person_id: "56093"
@@ -331,6 +338,9 @@ people:
     - role: "press representative"
       name: "Mary Bryant"
       person_id: "75633"
+    - role: "Assistant to Mr. Billington"
+      name: "Jeremy Johnson"
+      person_id: "54736"
     - role: "Stage Manager"
       name: "John Grigas"
       person_id: "57594"
@@ -646,12 +656,14 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Ash  LeDonne |
 | Assistant Stage Manager | Arthur Masella, Artie Masella |
+| Assistant to Mr. Billington | Jeremy Johnson |
 | Casting | Joanna Merlin |
 | General Manager | Howard Haines |
 | Press Representative | Mary Bryant |
 | Stage Manager | John Grigas |
 | advertising | Ash  LeDonne |
 | assistant stage manager | Artie Masella |
+| assistant to mr. billington | Jeremy Johnson |
 | casting | Joanna Merlin |
 | general manager | Howard Haines |
 | press representative | Mary Bryant |
@@ -669,7 +681,6 @@ No orchestra credits recorded.
 | Additional music | Leonard Bernstein, Mary Rodgers, Richard Rodgers |
 | Arrangement of "Conversation Piece" | Caryl Brahms |
 | Arrangements of "Conversation Piece" | Stuart Pedlar |
-| Assistant to Mr. Billington | Jeremy Johnson |
 | Continuity | Ned Sherrin |
 | Lyrics | Stephen Sondheim |
 | Music | Stephen Sondheim |
@@ -680,8 +691,6 @@ No orchestra credits recorded.
 | Produced by Arrangement with | InComes Company, Ltd. |
 | Produced in Association with | Ruth Mitchell |
 | Scenery Supervision | Jay Moore |
-| assistant to mr. billington | Jeremy Johnson |
-| conceiver | Ned Sherrin |
 | pianist | Daniel Troob |
 | theatre owner / operator | Select Theatres Corporation |
 

@@ -266,6 +266,12 @@ people:
     - role: "general manager"
       name: "C Edwin Knill"
       person_id: "13730"
+    - role: "assistant to mr. brooks"
+      name: "Connie Wexler"
+      person_id: "19480"
+    - role: "assistant to mr. smith"
+      name: "David Guthrie"
+      person_id: "21804"
     - role: "stage manager"
       name: "George Rondo"
       person_id: "39327"
@@ -562,6 +568,8 @@ No music credits recorded.
 | Production Stage Manager | James Bernardi, Tom Porter |
 | Stage Manager | George Rondo, Philip Cusack |
 | advertising | Ingram Ash |
+| assistant to mr. brooks | Connie Wexler |
+| assistant to mr. smith | David Guthrie |
 | casting | Jessica Levy |
 | company manager | James Turner |
 | general manager | C Edwin Knill |
@@ -577,8 +585,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| assistant to mr. brooks | Connie Wexler |
-| assistant to mr. smith | David Guthrie |
 | theatre owner / operator | Inc. Nancy Enterprises |
 
 ## Box Office

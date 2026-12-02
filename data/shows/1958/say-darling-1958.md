@@ -444,6 +444,9 @@ people:
     - role: "stage manager"
       name: "Daniel S Broun"
       person_id: "21054"
+    - role: "assistant to abe burrows"
+      name: "Evelyn Greene"
+      person_id: "32893"
     - role: "press representative"
       name: "John L Toohey"
       person_id: "57932"
@@ -769,6 +772,7 @@ No guest appearances recorded.
 | Stage Manager | Daniel Broun, Daniel S Broun |
 | advertising | Lawrence Weiner |
 | assistant stage manager | Michael Wettach |
+| assistant to abe burrows | Evelyn Greene |
 | business manager | Michael Goldreyer |
 | general manager | Sylvia Herscher |
 | press representative | John L Toohey |
@@ -792,7 +796,6 @@ No guest appearances recorded.
 | Designed | Oliver Smith |
 | Lyrics | Adolph Green, Betty Comden |
 | Music | Jule Styne |
-| assistant to abe burrows | Evelyn Greene |
 | production | Oliver Smith |
 | theatre owner / operator | Inc. Anta |
 

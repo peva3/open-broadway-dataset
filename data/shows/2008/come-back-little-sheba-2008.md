@@ -381,6 +381,9 @@ people:
     - role: "production stage manager"
       name: "James FitzSimmons"
       person_id: "51515"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "production manager"
       name: "Kurt Gardner"
       person_id: "64216"
@@ -426,6 +429,9 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "Press Representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
@@ -763,6 +769,7 @@ No guest appearances recorded.
 | Press Associate | Aaron Meier, Christine Olver, Heath Schwartz |
 | Press Representative | Aaron Meier, Boneau  Bryan Brown, Chris Boneau, Christine Olver, Heath Schwartz |
 | Production Manager | Kurt Gardner |
+| Production Photographer | Joan Marcus |
 | Production Stage Manager | James FitzSimmons |
 | Stage Manager | Bryce McDonald |
 | advertising | Inc. Spotco |
@@ -772,6 +779,7 @@ No guest appearances recorded.
 | press associate | Heath Schwartz |
 | press representative | Boneau  Bryan Brown |
 | production manager | Kurt Gardner |
+| production photographer | Joan Marcus |
 | production stage manager | James FitzSimmons |
 | stage manager | Bryce McDonald |
 
@@ -787,8 +795,6 @@ No orchestra credits recorded.
 | MTC Literary Manager | Raphael Martin |
 | Original Music | Peter Golub |
 | Produced at the Kirk Douglas Theatre | Center Theatre Group |
-| Production Photographer | Joan Marcus |
-| production photographer | Joan Marcus |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

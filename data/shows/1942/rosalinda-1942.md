@@ -628,9 +628,15 @@ people:
     - role: "stage manager"
       name: "Larry Bolton"
       person_id: "64652"
+    - role: "production supervisor"
+      name: "Max Reinhardt"
+      person_id: "77388"
     - role: "associate stage manager"
       name: "Paul Feigay"
       person_id: "87600"
+    - role: "Production Supervisor"
+      name: "Max Reinhardt"
+      person_id: "77388"
     - role: "Stage Manager"
       name: "Lawrence Bolton"
       person_id: "65253"
@@ -881,10 +887,12 @@ No guest appearances recorded.
 | Associate Stage Manager | Paul Feigay |
 | Company Manager | Alan Attwater |
 | Press Representative | Karl Bernstein, Karl N Bernstein, Thomas Barrows |
+| Production Supervisor | Max Reinhardt |
 | Stage Manager | Larry Bolton, Lawrence Bolton |
 | associate stage manager | Paul Feigay |
 | company manager | Alan Attwater |
 | press representative | Karl Bernstein |
+| production supervisor | Max Reinhardt |
 | stage manager | Larry Bolton |
 
 ## Orchestra
@@ -897,8 +905,6 @@ No orchestra credits recorded.
 | --- | --- |
 | American Book | Gottfried Reinhardt, John Meehan, Jr. |
 | Music | Johann Strauss Jr. |
-| Production Supervisor | Max Reinhardt |
-| production supervisor | Max Reinhardt |
 | theatre owner / operator | Select Theatres Corporation |
 
 ## Box Office

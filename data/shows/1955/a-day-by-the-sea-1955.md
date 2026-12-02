@@ -120,6 +120,10 @@ people:
       role: "Staging"
       name: "Cedric Hardwicke"
       person_id: "100346"
+    - department: "direction"
+      role: "Director"
+      name: "Cedric Hardwicke"
+      person_id: "100346"
     - department: "design"
       role: "production designer"
       name: "Jay Krause"
@@ -153,6 +157,12 @@ people:
     - role: "Press Representative"
       name: "Bob Ullman"
       person_id: "12171"
+    - role: "Stage Manager"
+      name: "Paul A Foley"
+      person_id: "87405"
+    - role: "Press Representative"
+      name: "Robert Ullman"
+      person_id: "94916"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -277,6 +287,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Cedric Hardwicke |
 | Staging | Cedric Hardwicke |
 | director (staging) | Cedric Hardwicke |
 
@@ -298,8 +309,8 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Company Manager | Thomas Kilpatrick |
-| Press Representative | Bill Doll, Bob Ullman |
-| Stage Manager | Paul Foley, William Whitehead |
+| Press Representative | Bill Doll, Bob Ullman, Robert Ullman |
+| Stage Manager | Paul A Foley, Paul Foley, William Whitehead |
 | stage manager | Paul A Foley |
 
 ## Orchestra
@@ -344,3 +355,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Day by the Sea](https://en.wikipedia.org/wiki/A_Day_by_the_Sea) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/a-day-by-the-sea-2524): opening-night credits, orchestra and understudies.

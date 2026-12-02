@@ -392,6 +392,9 @@ people:
     - role: "general manager"
       name: "Elias Goldin"
       person_id: "29311"
+    - role: "music contractor"
+      name: "Emory Davis"
+      person_id: "30988"
     - role: "advertising"
       name: "Fred Golden"
       person_id: "36413"
@@ -410,6 +413,12 @@ people:
     - role: "general press representative"
       name: "Robert Ullman"
       person_id: "94916"
+    - role: "assistant to mr. willman"
+      name: "William Strom"
+      person_id: "111550"
+    - role: "Music Contractor"
+      name: "Emory Davis"
+      person_id: "30988"
     - role: "Production Stage Manager"
       name: "Perry Bruskin"
       person_id: "88929"
@@ -673,15 +682,18 @@ No guest appearances recorded.
 | Company Manager | Leonard A Mulhern |
 | General Manager | Elias Goldin |
 | General Press Representative | Bob Ullman, Robert Ullman |
+| Music Contractor | Emory Davis |
 | Press Representative | Anne Woll |
 | Production Stage Manager | Perry Bruskin |
 | Stage Manager | Bruce Laffey |
 | advertising | Fred Golden |
 | assistant stage manager | Maurice Brenner |
+| assistant to mr. willman | William Strom |
 | casting | Jerri Kenneally |
 | company manager | Leonard A Mulhern |
 | general manager | Elias Goldin |
 | general press representative | Robert Ullman |
+| music contractor | Emory Davis |
 | press representative | Anne Woll |
 | production stage manager | Perry Bruskin |
 | stage manager | Bruce Laffey |
@@ -696,10 +708,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Music Contractor | Emory Davis |
 | Produced in Association with | Edmund Anderson |
-| assistant to mr. willman | William Strom |
-| music contractor | Emory Davis |
 | theatre owner / operator | Irving Berlin |
 
 ## Box Office

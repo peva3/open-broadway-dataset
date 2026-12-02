@@ -418,6 +418,12 @@ people:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "production photographer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "music contractor"
+      name: "Bill Meade"
+      person_id: "11209"
     - role: "stage manager"
       name: "Brian A Kaufman"
       person_id: "12792"
@@ -436,6 +442,9 @@ people:
     - role: "production stage manager"
       name: "Mortimer Halpern"
       person_id: "81912"
+    - role: "Music Contractor"
+      name: "Bill Meade"
+      person_id: "11209"
     - role: "Production Stage Manager"
       name: "Mortimer V Halpern"
       person_id: "81921"
@@ -448,6 +457,9 @@ people:
     - role: "Casting"
       name: "Lynda Watson"
       person_id: "70383"
+    - role: "Dance Captain"
+      name: "Danielle P Connell"
+      person_id: "21127"
     - role: "General Manager"
       name: "Frank Scardino"
       person_id: "35938"
@@ -690,8 +702,10 @@ No guest appearances recorded.
 | Advertising | Grey Entertainment & Media, Grey Entertainment, Inc. |
 | Assistant Stage Manager | Lorna Littleway |
 | Casting | Linda Watson, Lynda Watson |
+| Dance Captain | Danielle P Connell |
 | General Manager | Frank Scardino, Frank Scardino Associates, Inc. |
 | General Press Representative | Henry Luhrman, Henry Luhrman Associates |
+| Music Contractor | Bill Meade |
 | Production Stage Manager | Mortimer Halpern, Mortimer V Halpern |
 | Stage Manager | Brian A Kaufman |
 | advertising | Grey Entertainment & Media |
@@ -699,6 +713,8 @@ No guest appearances recorded.
 | casting | Linda Watson |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Henry Luhrman Associates |
+| music contractor | Bill Meade |
+| production photographer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Mortimer Halpern |
 | stage manager | Brian A Kaufman |
 
@@ -712,14 +728,10 @@ No orchestra credits recorded.
 | --- | --- |
 | Book | Allan Knee |
 | Dance Arrangements | James Raitt |
-| Dance Captain | Danielle P Connell |
 | Lyrics | Brian Gari |
 | Music | Brian Gari |
-| Music Contractor | Bill Meade |
 | Originally Presented at | American Musical Theatre, Inc. |
 | Photographer | Martha Swope and Associates |
-| music contractor | Bill Meade |
-| production photographer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

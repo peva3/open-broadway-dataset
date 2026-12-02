@@ -225,6 +225,12 @@ people:
     - role: "stage manager"
       name: "Marnel Sumner"
       person_id: "74908"
+    - role: "production supervisor"
+      name: "Samuel Liff"
+      person_id: "98381"
+    - role: "Production Supervisor"
+      name: "Samuel Liff"
+      person_id: "98381"
     - role: "Stage Manager"
       name: "Marnel Sumner"
       person_id: "74908"
@@ -382,8 +388,10 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Press Representative | Jay Russell |
+| Production Supervisor | Samuel Liff |
 | Stage Manager | Marnel Sumner |
 | press representative | Jay Russell |
+| production supervisor | Samuel Liff |
 | stage manager | Marnel Sumner |
 
 ## Orchestra
@@ -392,10 +400,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Production Supervisor | Samuel Liff |
-| production supervisor | Samuel Liff |
+No other credits credits recorded.
 
 ## Box Office
 

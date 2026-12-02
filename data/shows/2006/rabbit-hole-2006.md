@@ -301,6 +301,9 @@ people:
     - role: "stage manager"
       name: "Bruce A Hoover"
       person_id: "13111"
+    - role: "dialect coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
     - role: "company manager"
       name: "Denise Cooper"
       person_id: "22954"
@@ -310,6 +313,9 @@ people:
     - role: "press associate"
       name: "Heath Schwartz"
       person_id: "44842"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "casting"
       name: "Nancy Piccione"
       person_id: "83565"
@@ -334,6 +340,9 @@ people:
     - role: "Stage Manager"
       name: "Bruce A Hoover"
       person_id: "13111"
+    - role: "Dialect Coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
     - role: "MTC General Manager"
       name: "Florie Seery"
       person_id: "34349"
@@ -763,6 +772,7 @@ No guest appearances recorded.
 | Advertising | SPOTCo, Inc., SpotCo |
 | Casting | David Caparelliotis, Nancy Piccione |
 | Company Manager | Denise Cooper |
+| Dialect Coach | Deborah Hecht |
 | General Press Representative | Aperture Public Relations |
 | MTC Associate General Manager | Seth Shepsle |
 | MTC General Manager | Florie Seery |
@@ -775,11 +785,13 @@ No guest appearances recorded.
 | advertising | Inc. Spotco |
 | casting | Nancy Piccione |
 | company manager | Denise Cooper |
+| dialect coach | Deborah Hecht |
 | mtc associate general manager | Seth Shepsle |
 | mtc general manager | Florie Seery |
 | mtc production manager | Ryan McMahon |
 | press associate | Heath Schwartz |
 | press representative | Boneau  Bryan Brown |
+| production photographer | Joan Marcus |
 | production stage manager | Roy Harris |
 | stage manager | Bruce A Hoover |
 
@@ -791,11 +803,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Dialect Coach | Deborah Hecht |
 | Originally Commissioned by | South Coast Repertory |
 | Photographer | Joan Marcus |
-| dialect coach | Deborah Hecht |
-| production photographer | Joan Marcus |
 
 ## Box Office
 

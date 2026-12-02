@@ -314,6 +314,14 @@ people:
       name: "Chuck Strand"
       person_id: "18231"
     - department: "music"
+      role: "Music Arrangements"
+      name: "Chuck Strand"
+      person_id: "18231"
+    - department: "music"
+      role: "Music Arrangements"
+      name: "Gus Montero"
+      person_id: "pbp-gusmontero"
+    - department: "music"
       role: "Composer"
       name: "Gene Curty"
       person_id: "37921"
@@ -419,6 +427,9 @@ people:
     - role: "production stage manager"
       name: "Bruce Hoover"
       person_id: "13186"
+    - role: "dance captain"
+      name: "Jim Patrick McMahon"
+      person_id: "55599"
     - role: "press representative"
       name: "Marilyn Percy"
       person_id: "73867"
@@ -431,6 +442,9 @@ people:
     - role: "Stage Manager"
       name: "Phillip Moser"
       person_id: "89923"
+    - role: "Dance Captain"
+      name: "Jim Patrick McMahon"
+      person_id: "55599"
     - role: "Press Representative"
       name: "Alan Eichler"
       person_id: "1808"
@@ -797,6 +811,7 @@ No guest appearances recorded.
 | --- | --- |
 | Composer | Chuck Strand, Gene Curty, Nitra Scharfman |
 | Lyricist | Chuck Strand, Gene Curty, Nitra Scharfman |
+| Music Arrangements | Chuck Strand, Gus Montero |
 | Musical Director | Chuck Strand |
 | composer | Chuck Strand |
 | musical director | Chuck Strand |
@@ -841,11 +856,13 @@ No guest appearances recorded.
 | Assistant Stage Manager | Marius Hanford |
 | Casting Consultant | Ruby Theodore |
 | Company Manager | James O'Neill |
+| Dance Captain | Jim Patrick McMahon |
 | General Manager | Spofford J. Beadle |
 | General Press Representative | Alan Eichler |
 | Press Representative | Alan Eichler, Marilyn Percy |
 | Production Stage Manager | Bruce A Hoover, Bruce Hoover |
 | Stage Manager | Phillip Moser |
+| dance captain | Jim Patrick McMahon |
 | press representative | Marilyn Percy |
 | production stage manager | Bruce Hoover |
 | stage manager | Phillip Moser |
@@ -866,11 +883,8 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Book | Chuck Strand, Gene Curty, Nitra Scharfman |
-| Dance Captain | Jim Patrick McMahon |
 | Lyrics | Chuck Strand, Gene Curty, Nitra Scharfman |
 | Music | Chuck Strand, Gene Curty, Nitra Scharfman |
-| Music Arrangements | Chuck Strand, Gus Montero |
-| dance captain | Jim Patrick McMahon |
 
 ## Box Office
 

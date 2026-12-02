@@ -279,6 +279,9 @@ people:
     - role: "general manager"
       name: "Rex Connor"
       person_id: "92310"
+    - role: "production assistant"
+      name: "Sylvia Friedlander"
+      person_id: "102652"
     - role: "Stage Manager"
       name: "Norman Morgan"
       person_id: "85459"
@@ -490,6 +493,7 @@ No music credits recorded.
 | company manager | Arthur Singer |
 | general manager | Rex Connor |
 | press representative | Marian Graham |
+| production assistant | Sylvia Friedlander |
 | stage manager | Norman Morgan |
 
 ## Orchestra
@@ -501,7 +505,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Dances | Billy Holbrook |
-| production assistant | Sylvia Friedlander |
 
 ## Box Office
 

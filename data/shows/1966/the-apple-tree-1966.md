@@ -370,6 +370,10 @@ people:
       name: "Eddie Sauter"
       person_id: "26814"
     - department: "writing"
+      role: "additional material (additional book material)"
+      name: "Jerome Coopersmith"
+      person_id: "54789"
+    - department: "writing"
       role: "source material (based on story)"
       name: "Mark Twain"
       person_id: "74829"
@@ -499,6 +503,9 @@ people:
     - role: "general press representative"
       name: "Lee Solters"
       person_id: "65735"
+    - role: "production assistant to miss rosenthal"
+      name: "Maxine Glorsky"
+      person_id: "77482"
     - role: "casting"
       name: "Michael Shurtleff"
       person_id: "79177"
@@ -889,6 +896,7 @@ No guest appearances recorded.
 | general manager | Joseph Harris |
 | general press representative | Lee Solters |
 | press representative | Jay Russell |
+| production assistant to miss rosenthal | Maxine Glorsky |
 | production stage manager | Jerry Adler |
 | stage manager | George Thorn |
 
@@ -910,8 +918,6 @@ No orchestra credits recorded.
 | Films of Miss Harris photographed | Jerry Schatzberg |
 | Lyrics | Sheldon Harnick |
 | Music | Jerry Bock |
-| additional material (additional book material) | Jerome Coopersmith |
-| production assistant to miss rosenthal | Maxine Glorsky |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

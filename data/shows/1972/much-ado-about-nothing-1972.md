@@ -480,6 +480,21 @@ people:
     - role: "general manager"
       name: "Eugene V Wolsk"
       person_id: "32461"
+    - role: "production photographer"
+      name: "George E Joseph"
+      person_id: "38647"
+    - role: "assistant to mr. saddler"
+      name: "Helen Gallagher"
+      person_id: "45199"
+    - role: "assistant to mr. aronstein"
+      name: "Lawrence Metzler"
+      person_id: "65355"
+    - role: "assistant to miss aldredge"
+      name: "Mary Colquhoun"
+      person_id: "75677"
+    - role: "production associate"
+      name: "Meir Zvi Ribalow"
+      person_id: "77992"
     - role: "general press representative"
       name: "Merle Debuskey"
       person_id: "78261"
@@ -501,6 +516,12 @@ people:
     - role: "Production Manager"
       name: "Andrew Mihok"
       person_id: "4766"
+    - role: "Production Assistant"
+      name: "Mary Colquhoun"
+      person_id: "75677"
+    - role: "Production Associate"
+      name: "Meir Zvi Ribalow"
+      person_id: "77992"
     - role: "Production Stage Manager"
       name: "David Eidenberg"
       person_id: "21696"
@@ -956,18 +977,25 @@ No guest appearances recorded.
 | General Press Representative | Merle Debuskey |
 | Press Assistant | Norman L Berman |
 | Press Representative | Bob Ullman, Robert Larkin |
+| Production Assistant | Mary Colquhoun |
+| Production Associate | Meir Zvi Ribalow |
 | Production Manager | Andrew Mihok |
 | Production Stage Manager | David Eidenberg |
 | Stage Manager | Tom Gardner |
 | advertising | Don Josephson |
 | assistant stage manager | Dan Sedgwick |
+| assistant to miss aldredge | Mary Colquhoun |
+| assistant to mr. aronstein | Lawrence Metzler |
+| assistant to mr. saddler | Helen Gallagher |
 | casting | Vincent Gugleotti Jr. |
 | company manager | Robert Kamlot |
 | general manager | Eugene V Wolsk |
 | general press representative | Merle Debuskey |
 | press assistant | Norman L Berman |
 | press representative | Robert Ullman |
+| production associate | Meir Zvi Ribalow |
 | production manager | Andrew Mihok |
+| production photographer | George E Joseph |
 | production stage manager | David Eidenberg |
 | stage manager | Tom Gardner |
 
@@ -992,14 +1020,7 @@ No guest appearances recorded.
 | --- | --- |
 | Conducted | Peter Phillips |
 | Photographer | George E Joseph |
-| Production Assistant | Mary Colquhoun |
-| Production Associate | Meir Zvi Ribalow |
 | Production Staff | The Blaine Thompson Agency |
-| assistant to miss aldredge | Mary Colquhoun |
-| assistant to mr. aronstein | Lawrence Metzler |
-| assistant to mr. saddler | Helen Gallagher |
-| production associate | Meir Zvi Ribalow |
-| production photographer | George E Joseph |
 
 ## Box Office
 

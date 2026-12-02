@@ -279,18 +279,27 @@ people:
     - role: "general manager"
       name: "David Wyler"
       person_id: "22438"
+    - role: "production coordinator"
+      name: "Lowell Sherman"
+      person_id: "69697"
     - role: "assistant stage manager"
       name: "Nate Barnett"
       person_id: "83883"
     - role: "stage manager"
       name: "SL Smith"
       person_id: "97726"
+    - role: "technical supervisor"
+      name: "Sensei Yoshiteru Otani"
+      person_id: "99268"
     - role: "press representative"
       name: "Shirley Herz"
       person_id: "99918"
     - role: "production stage manager"
       name: "Victor Straus"
       person_id: "107248"
+    - role: "Production Coordinator"
+      name: "Lowell Sherman"
+      person_id: "69697"
     - role: "Production Stage Manager"
       name: "Victor Straus"
       person_id: "107248"
@@ -300,6 +309,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Nate Barnett"
       person_id: "83883"
+    - role: "Technical Supervisor"
+      name: "Sensei Yoshiteru Otani"
+      person_id: "99268"
     - role: "General Manager"
       name: "David Wyler"
       person_id: "22438"
@@ -503,13 +515,17 @@ No guest appearances recorded.
 | General Manager | David Wyler |
 | General Press Representative | Shirley Herz |
 | Press Representative | Shirley Herz |
+| Production Coordinator | Lowell Sherman |
 | Production Stage Manager | Victor Straus |
 | Stage Manager | SL Smith |
+| Technical Supervisor | Sensei Yoshiteru Otani |
 | assistant stage manager | Nate Barnett |
 | general manager | David Wyler |
 | press representative | Shirley Herz |
+| production coordinator | Lowell Sherman |
 | production stage manager | Victor Straus |
 | stage manager | SL Smith |
+| technical supervisor | Sensei Yoshiteru Otani |
 
 ## Orchestra
 
@@ -527,10 +543,6 @@ No guest appearances recorded.
 | Book | John Driver |
 | Lyrics | John Driver |
 | Music | John Driver |
-| Production Coordinator | Lowell Sherman |
-| Technical Supervisor | Sensei Yoshiteru Otani |
-| production coordinator | Lowell Sherman |
-| technical supervisor | Sensei Yoshiteru Otani |
 
 ## Box Office
 

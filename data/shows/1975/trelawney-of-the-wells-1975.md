@@ -233,6 +233,9 @@ people:
     - role: "nysf at lincoln center press representative"
       name: "Faith Geer"
       person_id: "33381"
+    - role: "costume supervisor"
+      name: "Hal George"
+      person_id: "42888"
     - role: "production stage manager"
       name: "Louis Rackoff"
       person_id: "69234"
@@ -402,6 +405,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| costume supervisor | Hal George |
 | nysf at lincoln center press representative | Faith Geer |
 | nysf casting | Rosemarie Tichler |
 | nysf general manager | Robert Kamlot |
@@ -416,9 +420,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| costume supervisor | Hal George |
+No other credits credits recorded.
 
 ## Box Office
 

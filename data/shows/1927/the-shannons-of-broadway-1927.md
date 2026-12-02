@@ -225,6 +225,10 @@ people:
       role: "Staging"
       name: "Paul Dickey"
       person_id: "87557"
+    - department: "direction"
+      role: "Director"
+      name: "Paul Dickey"
+      person_id: "87557"
   producers:
     - role: "producer"
       name: "Crosby Gaige"
@@ -378,6 +382,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Paul Dickey |
 | Staging | Paul Dickey |
 | director (staging) | Paul Dickey |
 
@@ -442,3 +447,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Shannons of Broadway (play)](https://en.wikipedia.org/wiki/The_Shannons_of_Broadway_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-shannons-of-broadway-10378): opening-night credits, orchestra and understudies.

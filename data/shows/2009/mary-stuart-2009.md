@@ -440,6 +440,9 @@ people:
     - role: "casting (uk)"
       name: "Anne McNulty"
       person_id: "5872"
+    - role: "technical supervisor"
+      name: "Aurora Productions"
+      person_id: "7773"
     - role: "production stage manager"
       name: "Barclay Stiff"
       person_id: "8440"
@@ -455,6 +458,12 @@ people:
     - role: "casting"
       name: "Daniel Swee"
       person_id: "21074"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
+    - role: "dialect coach"
+      name: "Kate Wilson"
+      person_id: "62142"
     - role: "advertising"
       name: "Inc. Spotco"
       person_id: "97728"
@@ -464,12 +473,18 @@ people:
     - role: "Stage Manager"
       name: "Brandon Kahn"
       person_id: "12658"
+    - role: "Technical Supervisor"
+      name: "Aurora Productions"
+      person_id: "7773"
     - role: "Casting"
       name: "Daniel Swee"
       person_id: "21074"
     - role: "Donmar Warehouse Casting"
       name: "Anne McNulty"
       person_id: "5872"
+    - role: "Dialect Coach"
+      name: "Kate Wilson"
+      person_id: "62142"
     - role: "General Manager"
       name: "101 Productions, Ltd."
       person_id: "pbp-101productionsltd"
@@ -491,6 +506,9 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "Advertising"
       name: "SPOTCo, Inc."
       person_id: "ibdbp-spotcoinc"
@@ -1006,21 +1024,27 @@ No music credits recorded.
 | Casting | Daniel Swee |
 | Casting Associate | Camille Hickman |
 | Company Manager | Sean Free |
+| Dialect Coach | Kate Wilson |
 | Donmar Warehouse Casting | Anne McNulty |
 | General Manager | 101 Productions, Ltd. |
 | General Press Representative | Adrian Bryan Brown, Aperture Public Relations, Boneau  Bryan Brown, Jim Byk, Rachel Stange |
 | Press Associate | Jim Byk |
+| Production Photographer | Joan Marcus |
 | Production Stage Manager | Barclay Stiff |
 | Stage Manager | Brandon Kahn |
+| Technical Supervisor | Aurora Productions |
 | UK Casting | Anne McNulty |
 | advertising | Inc. Spotco |
 | casting | Daniel Swee |
 | casting (uk) | Anne McNulty |
 | casting associate | Camille Hickman |
+| dialect coach | Kate Wilson |
 | general manager | Ltd. 101 Productions |
 | general press representative | Boneau  Bryan Brown |
+| production photographer | Joan Marcus |
 | production stage manager | Barclay Stiff |
 | stage manager | Brandon Kahn |
+| technical supervisor | Aurora Productions |
 
 ## Orchestra
 
@@ -1031,13 +1055,7 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Adaptor | Peter Oswald |
-| Dialect Coach | Kate Wilson |
 | Originating Theatre | The Donmar Warehouse |
-| Production Photographer | Joan Marcus |
-| Technical Supervisor | Aurora Productions |
-| dialect coach | Kate Wilson |
-| production photographer | Joan Marcus |
-| technical supervisor | Aurora Productions |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

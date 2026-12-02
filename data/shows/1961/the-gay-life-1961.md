@@ -647,18 +647,42 @@ people:
     - role: "general press representative"
       name: "Dick Weaver"
       person_id: "23542"
+    - role: "assistant to lucinda ballard"
+      name: "Florence Klotz"
+      person_id: "34110"
+    - role: "assistant to oliver smith"
+      name: "Jack Brown"
+      person_id: "50103"
     - role: "production stage manager"
       name: "Kermit Kegley"
       person_id: "63554"
     - role: "casting"
       name: "Lillian Stein"
       person_id: "67556"
+    - role: "assistant to jean rosenthal"
+      name: "Marian Kinsella"
+      person_id: "73216"
     - role: "general manager"
       name: "Max Allentuck"
       person_id: "77291"
     - role: "company manager"
       name: "Milton Pollack"
       person_id: "80119"
+    - role: "orchestra personnel manager"
+      name: "Sol Gusikoff"
+      person_id: "100468"
+    - role: "Orchestra Personnel Manager"
+      name: "Sol Gusikoff"
+      person_id: "100468"
+    - role: "Assistant to Oliver Smith"
+      name: "Jack Brown"
+      person_id: "50103"
+    - role: "Assistant to Lucinda Ballard"
+      name: "Florence Klotz"
+      person_id: "34110"
+    - role: "Assistant to Jean Rosenthal"
+      name: "Marian Kinsella"
+      person_id: "73216"
     - role: "Production Stage Manager"
       name: "Kermit Kegley"
       person_id: "63554"
@@ -1008,17 +1032,25 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Charles McDaniel, Rico Froehlich |
+| Assistant to Jean Rosenthal | Marian Kinsella |
+| Assistant to Lucinda Ballard | Florence Klotz |
+| Assistant to Oliver Smith | Jack Brown |
 | Casting | Lillian Stein |
 | Company Manager | Milton Pollack |
 | General Manager | Max Allentuck |
 | General Press Representative | Dick Weaver |
+| Orchestra Personnel Manager | Sol Gusikoff |
 | Production Stage Manager | Kermit Kegley |
 | Stage Manager | Cliff Cothren, Clifford Cothren |
 | assistant stage manager | Charles McDaniel |
+| assistant to jean rosenthal | Marian Kinsella |
+| assistant to lucinda ballard | Florence Klotz |
+| assistant to oliver smith | Jack Brown |
 | casting | Lillian Stein |
 | company manager | Milton Pollack |
 | general manager | Max Allentuck |
 | general press representative | Dick Weaver |
+| orchestra personnel manager | Sol Gusikoff |
 | production stage manager | Kermit Kegley |
 | stage manager | Cliff Cothren |
 
@@ -1030,21 +1062,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant to Jean Rosenthal | Marian Kinsella |
-| Assistant to Lucinda Ballard | Florence Klotz |
-| Assistant to Oliver Smith | Jack Brown |
 | Book | Fay Kanin, Michael Kanin |
 | Dance Arrangements | Robert Starer |
 | Lyrics | Arthur Schwartz, Howard Dietz |
 | Magical Illusions Creation and Design | Jack Adams |
 | Music | Arthur Schwartz, Howard Dietz |
-| Orchestra Personnel Manager | Sol Gusikoff |
 | Suggested by <i>Anatol</i> by | Arthur Schnitzler |
 | Supervisor Copyist | Mathilde Pincus |
-| assistant to jean rosenthal | Marian Kinsella |
-| assistant to lucinda ballard | Florence Klotz |
-| assistant to oliver smith | Jack Brown |
-| orchestra personnel manager | Sol Gusikoff |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

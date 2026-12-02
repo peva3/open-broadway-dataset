@@ -337,24 +337,39 @@ people:
     - role: "marketing"
       name: "Lauren Doll"
       person_id: "65066"
+    - role: "technical supervisor"
+      name: "Peter Fulbright"
+      person_id: "89162"
     - role: "advertising"
       name: "Inc. Serino Coyne"
       person_id: "99323"
     - role: "website design/online marketing"
       name: "Situation Marketing"
       person_id: "100363"
+    - role: "dialect coach"
+      name: "Stephen Gabis"
+      person_id: "101270"
     - role: "Production Stage Manager"
       name: "David Hyslop"
       person_id: "21874"
     - role: "Stage Manager"
       name: "Deirdre McCrane"
       person_id: "22803"
+    - role: "Technical Supervisor"
+      name: "Peter Fulbright"
+      person_id: "89162"
+    - role: "Technical Supervisor"
+      name: "Tech Production Services, Inc."
+      person_id: "pbp-techproductionservicesinc"
     - role: "Casting"
       name: "Jay Binder"
       person_id: "53242"
     - role: "Casting"
       name: "Jack Bowdan"
       person_id: "50097"
+    - role: "Dialect Coach"
+      name: "Stephen Gabis"
+      person_id: "101270"
     - role: "General Manager"
       name: "101 Productions, Ltd."
       person_id: "pbp-101productionsltd"
@@ -382,6 +397,9 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Promotions"
+      name: "HHC Marketing"
+      person_id: "pbp-hhcmarketing"
     - role: "Press Representative"
       name: "Barlow Hartman Public Relations"
       person_id: "8447"
@@ -682,22 +700,27 @@ No guest appearances recorded.
 | Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Casting | Jack Bowdan, Jay Binder |
 | Company Manager | Elie Landau |
+| Dialect Coach | Stephen Gabis |
 | General Manager | 101 Productions, Ltd. |
 | General Press Representative | Barlow Hartman |
 | Marketing | Lauren Doll |
 | Press Associate | Bill Coyle |
 | Press Representative | Andy Snyder, Barlow Hartman Public Relations, Bill Coyle, John Barlow, Michael Hartman |
 | Production Stage Manager | David Hyslop |
+| Promotions | HHC Marketing |
 | Stage Manager | Deirdre McCrane |
+| Technical Supervisor | Peter Fulbright, Tech Production Services, Inc. |
 | Website Design/Online Marketing | Damian Bazadona, Situation Marketing |
 | advertising | Inc. Serino Coyne |
 | casting | Jack Bowdan |
 | company manager | Elie Landau |
+| dialect coach | Stephen Gabis |
 | general manager | Ltd. 101 Productions |
 | marketing | Lauren Doll |
 | press representative | Barlow Hartman Public Relations |
 | production stage manager | David Hyslop |
 | stage manager | Deirdre McCrane |
+| technical supervisor | Peter Fulbright |
 | website design/online marketing | Situation Marketing |
 
 ## Orchestra
@@ -708,22 +731,17 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Dialect Coach | Stephen Gabis |
 | Fight Direction | Thomas Schall |
 | Original Music | John Gromada |
 | Original Production | The Long Wharf Theatre |
 | Originally Developed at | Cherry Lane Theatre |
 | Photographer | Joan Marcus |
-| Promotions | HHC Marketing |
 | Set Design | Francis O'Connor |
 | Special Effects | Gregory Meeh |
 | Special Effects Associate | Patrick Boyd |
-| Technical Supervisor | Peter Fulbright, Tech Production Services, Inc. |
-| dialect coach | Stephen Gabis |
 | fight direction | Thomas Schall |
 | photographer | Joan Marcus |
 | special effects associate | Patrick M Boyd |
-| technical supervisor | Peter Fulbright |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

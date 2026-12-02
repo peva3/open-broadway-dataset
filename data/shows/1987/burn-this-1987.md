@@ -270,12 +270,18 @@ people:
     - role: "general press representative"
       name: "Shirley+Herz+Associates"
       person_id: "99919"
+    - role: "technical supervisor"
+      name: "Inc. Theatrical Services"
+      person_id: "104001"
     - role: "Production Stage Manager"
       name: "Mary Michele Miner"
       person_id: "76115"
     - role: "Assistant Stage Manager"
       name: "Jody Boese"
       person_id: "56201"
+    - role: "Technical Supervisor"
+      name: "Theatrical Services, Inc."
+      person_id: "pbp-theatricalservicesinc"
     - role: "General Manager"
       name: "Fremont Associates"
       person_id: "pbp-fremontassociates"
@@ -842,12 +848,14 @@ No guest appearances recorded.
 | General Press Representative | Shirley+Herz+Associates |
 | Press Associate | David Roggensack, Glenna Freedman, Pete Sanders, Peter Cromarty |
 | Production Stage Manager | Mary Michele Miner |
+| Technical Supervisor | Theatrical Services, Inc. |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Jody Boese |
 | general manager | Inc. Fremont Associates |
 | general press representative | Shirley+Herz+Associates |
 | press associate | Pete Sanders |
 | production stage manager | Mary Michele Miner |
+| technical supervisor | Inc. Theatrical Services |
 
 ## Orchestra
 
@@ -857,9 +865,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Technical Supervisor | Theatrical Services, Inc. |
 | music | Peter Kater |
-| technical supervisor | Inc. Theatrical Services |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

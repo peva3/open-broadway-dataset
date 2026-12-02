@@ -230,6 +230,15 @@ people:
     - role: "casting"
       name: "Louis Criss"
       person_id: "69028"
+    - role: "assistant to boris aronson"
+      name: "Ming Cho Lee"
+      person_id: "80250"
+    - role: "Assistant to Boris Aronson"
+      name: "Ming Cho Lee"
+      person_id: "80250"
+    - role: "Assistant to Mr. Aronson"
+      name: "Lisa Jalowetz"
+      person_id: "68001"
     - role: "Production Manager for Saint Suber"
       name: "Selma Tamber"
       person_id: "99254"
@@ -453,6 +462,8 @@ No music credits recorded.
 | --- | --- |
 | Advertising | Ingram Ash |
 | Assistant Stage Manager | Dennis Cooney |
+| Assistant to Boris Aronson | Ming Cho Lee |
+| Assistant to Mr. Aronson | Lisa Jalowetz |
 | Casting | Louis Criss |
 | General Manager | C Edwin Knill |
 | Press Representative | Bud Westman, David Powers, Harvey B Sabinson, Ted Goldsmith |
@@ -462,6 +473,7 @@ No music credits recorded.
 | Stage Manager | Frank Callender |
 | advertising | Ingram Ash |
 | assistant stage manager | Dennis Cooney |
+| assistant to boris aronson | Ming Cho Lee |
 | casting | Louis Criss |
 | general manager | C Edwin Knill |
 | press representative | Bud Westman |
@@ -476,10 +488,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant to Boris Aronson | Ming Cho Lee |
-| Assistant to Mr. Aronson | Lisa Jalowetz |
 | Music Edited | Robert Emmett Dolan |
-| assistant to boris aronson | Ming Cho Lee |
 
 ## Box Office
 

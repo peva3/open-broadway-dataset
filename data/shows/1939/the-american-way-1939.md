@@ -2048,6 +2048,9 @@ people:
     - role: "general stage manager"
       name: "E John Kennedy"
       person_id: "26140"
+    - role: "assistant to miss sharaff"
+      name: "Florence Keady"
+      person_id: "34104"
     - role: "press representative"
       name: "John Peter Toohey"
       person_id: "58333"
@@ -2548,6 +2551,7 @@ No guest appearances recorded.
 | Stage Manager | William McFadden |
 | advertising | Lawrence Weiner |
 | assistant stage manager | William Torpey |
+| assistant to miss sharaff | Florence Keady |
 | associate press representative | Ben Kornzweig |
 | casting | Myra Hampton Streger |
 | company manager | William G Norton |
@@ -2565,7 +2569,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Music | Oscar Levant |
-| assistant to miss sharaff | Florence Keady |
 
 ## Box Office
 

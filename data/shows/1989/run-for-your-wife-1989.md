@@ -211,9 +211,15 @@ people:
     - role: "advertising"
       name: "Inc. Serino Coyne"
       person_id: "99323"
+    - role: "production supervisor"
+      name: "Inc. Theatrical Services"
+      person_id: "104001"
     - role: "stage manager"
       name: "Travis Decastro"
       person_id: "106100"
+    - role: "Production Supervisor"
+      name: "Theatrical Services, Inc."
+      person_id: "pbp-theatricalservicesinc"
     - role: "Production Stage Manager"
       name: "Amy Pell"
       person_id: "4416"
@@ -450,6 +456,7 @@ No music credits recorded.
 | General Press Representative | Jeffrey Richards Associates |
 | Press Representative | Maria Somma |
 | Production Stage Manager | Amy Pell |
+| Production Supervisor | Theatrical Services, Inc. |
 | Properties Supervisor | Jan Marasek |
 | Stage Manager | Travis Decastro |
 | advertising | Inc. Serino Coyne |
@@ -458,6 +465,7 @@ No music credits recorded.
 | general manager | Leonard Soloway |
 | general press representative | Jeffrey Richards Associates |
 | production stage manager | Amy Pell |
+| production supervisor | Inc. Theatrical Services |
 | stage manager | Travis Decastro |
 
 ## Orchestra
@@ -469,9 +477,7 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Pre-Broadway Production Presented at | The Coconut Grove Playhouse |
-| Production Supervisor | Theatrical Services, Inc. |
 | Set Supervision | Michael Anania |
-| production supervisor | Inc. Theatrical Services |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

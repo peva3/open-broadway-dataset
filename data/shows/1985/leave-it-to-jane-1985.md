@@ -199,6 +199,10 @@ people:
       name: "Craig Miller"
       person_id: "19981"
     - department: "design"
+      role: "settings"
+      name: "Gary Leonard Bell"
+      person_id: "37732"
+    - department: "design"
       role: "costume designer"
       name: "John Carver Sullivan"
       person_id: "57097"
@@ -363,6 +367,7 @@ No guest appearances recorded.
 | --- | --- |
 | costume designer | John Carver Sullivan |
 | lighting designer | Craig Miller |
+| settings | Gary Leonard Bell |
 
 ## Producing and Management
 
@@ -383,7 +388,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | dance arrangements (additional) | D'Vaughn Pershing |
-| settings | Gary Leonard Bell |
 
 ## Box Office
 

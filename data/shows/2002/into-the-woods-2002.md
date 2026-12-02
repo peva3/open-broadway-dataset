@@ -715,15 +715,33 @@ people:
       name: "Dodger Management Group (Sally Campbell Morse, Robert C. Strickstein)"
       person_id: "ibdbp-dodgermanagementgroupsallycampbellmorserobertcstrickstein"
   crew:
+    - role: "technical supervisor"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "production supervisor"
+      name: "Beverley Randolph"
+      person_id: "10917"
     - role: "press representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
+    - role: "automated lighting programmer"
+      name: "David Arch"
+      person_id: "21499"
     - role: "marketing"
       name: "Dodger Marketing"
       person_id: "23692"
+    - role: "music copyist"
+      name: "Emily Grishman Music Preparation"
+      person_id: "30709"
+    - role: "dance captain"
+      name: "Jennifer Malenke"
+      person_id: "54566"
     - role: "casting"
       name: "Jim Carnahan"
       person_id: "55454"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "company manager"
       name: "Kimberly Kelley"
       person_id: "63855"
@@ -739,6 +757,9 @@ people:
     - role: "general manager"
       name: "Robert C Strickstein"
       person_id: "93838"
+    - role: "music contractor"
+      name: "Ron Sell"
+      person_id: "95686"
     - role: "assistant stage manager"
       name: "Scott Taylor Rollison"
       person_id: "99072"
@@ -748,15 +769,27 @@ people:
     - role: "press associate"
       name: "Susanne Tighe"
       person_id: "102256"
+    - role: "Music Contractor"
+      name: "Ronald Sell"
+      person_id: "95810"
+    - role: "Production Supervisor"
+      name: "Beverley Randolph"
+      person_id: "10917"
     - role: "Stage Manager"
       name: "Lisa Dawn Cave"
       person_id: "67973"
     - role: "Assistant Stage Manager"
       name: "Scott Taylor Rollison"
       person_id: "99072"
+    - role: "Technical Supervisor"
+      name: "Tech Production Services, Inc."
+      person_id: "pbp-techproductionservicesinc"
     - role: "Casting"
       name: "Jim Carnahan"
       person_id: "55454"
+    - role: "Dance Captain"
+      name: "Jennifer Malenke"
+      person_id: "54566"
     - role: "General Manager"
       name: "Robert C Strickstein"
       person_id: "93838"
@@ -1349,7 +1382,7 @@ awards:
     result: "nominated"
     recipient: "Vanessa Williams"
     recipient_type: "person"
-    person_id: "106718"
+    person_id: "106717"
     productions:
       - "Into the Woods"
     production_ids:
@@ -1744,23 +1777,34 @@ No guest appearances recorded.
 | Assistant Stage Manager | Scott Taylor Rollison |
 | Casting | Jim Carnahan |
 | Company Manager | Kimberly Kelley |
+| Dance Captain | Jennifer Malenke |
 | General Manager | Robert C Strickstein, Sally Campbell Morse |
 | Marketing | Dodger Marketing |
 | Marketing Consultant | Margery Singer |
+| Music Contractor | Ronald Sell |
 | Press Associate | Amy Jacobs, Juliana Hannett, Susanne Tighe |
 | Press Representative | Aperture Public Relations, Boneau  Bryan Brown |
+| Production Supervisor | Beverley Randolph |
 | Stage Manager | David Hyslop, Lisa Dawn Cave |
+| Technical Supervisor | Tech Production Services, Inc. |
 | advertising | Inc. Serino Coyne |
 | assistant company manager | Matthew Aibel |
 | assistant stage manager | Scott Taylor Rollison |
+| automated lighting programmer | David Arch |
 | casting | Jim Carnahan |
 | company manager | Kimberly Kelley |
+| dance captain | Jennifer Malenke |
 | general manager | Robert C Strickstein |
 | marketing | Dodger Marketing |
 | marketing consultant | Margery Singer |
+| music contractor | Ron Sell |
+| music copyist | Emily Grishman Music Preparation |
 | press associate | Susanne Tighe |
 | press representative | Boneau  Bryan Brown |
+| production photographer | Joan Marcus |
+| production supervisor | Beverley Randolph |
 | stage manager | Lisa Dawn Cave |
+| technical supervisor | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Orchestra
 
@@ -1800,26 +1844,15 @@ No guest appearances recorded.
 | --- | --- |
 | Book | James Lapine |
 | Concertmistress | Marilyn Reynolds |
-| Dance Captain | Jennifer Malenke |
 | Illusion Design | Jim Steinmeyer |
 | Initially Presented at | Center Theatre Group |
 | Lyrics | Stephen Sondheim |
 | Music | Stephen Sondheim |
-| Music Contractor | Ronald Sell |
 | Music Copying | Emily Grishman Music Preparation |
 | Photographer | Joan Marcus |
-| Production Supervisor | Beverley Randolph |
 | Special Effects | Gregory Meeh |
 | Special Effects Assistant | Patrick Boyd, Vivien Leone |
-| Technical Supervisor | Tech Production Services, Inc. |
-| automated lighting programmer | David Arch |
 | concert mistress | Marilyn Reynolds |
-| dance captain | Jennifer Malenke |
-| music contractor | Ron Sell |
-| music copyist | Emily Grishman Music Preparation |
-| production photographer | Joan Marcus |
-| production supervisor | Beverley Randolph |
-| technical supervisor | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

@@ -298,6 +298,9 @@ people:
     - role: "general stage manager"
       name: "David Gray Jr."
       person_id: "21791"
+    - role: "assistant to miss ballard"
+      name: "Frank Thompson"
+      person_id: "36014"
     - role: "company manager"
       name: "Harry Essex"
       person_id: "43945"
@@ -319,6 +322,12 @@ people:
     - role: "stage manager"
       name: "Ruth Mitchell"
       person_id: "97326"
+    - role: "orchestra personnel manager"
+      name: "Sol Gusikoff"
+      person_id: "100468"
+    - role: "Orchestra Personnel Manager"
+      name: "Sol Gusikoff"
+      person_id: "100468"
     - role: "General Stage Manager"
       name: "David Gray Jr."
       person_id: "21791"
@@ -586,15 +595,18 @@ No guest appearances recorded.
 | General Manager | Morris Jacobs |
 | General Press Representative | Michel Mok |
 | General Stage Manager | David Gray Jr. |
+| Orchestra Personnel Manager | Sol Gusikoff |
 | Stage Manager | Ruth Mitchell |
 | advertising | Lawrence Weiner |
 | assistant press representative | Abner D Klipstein |
 | assistant stage manager | Philip Dakin |
+| assistant to miss ballard | Frank Thompson |
 | casting | John Fearnley |
 | company manager | Harry Essex |
 | general manager | Morris Jacobs |
 | general press representative | Michel Mok |
 | general stage manager | David Gray Jr. |
+| orchestra personnel manager | Sol Gusikoff |
 | stage manager | Ruth Mitchell |
 
 ## Orchestra
@@ -607,9 +619,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Featured Songs | Richard Rodgers |
 | Featured Songs with Lyrics | James Livingston, Oscar Hammerstein II |
-| Orchestra Personnel Manager | Sol Gusikoff |
-| assistant to miss ballard | Frank Thompson |
-| orchestra personnel manager | Sol Gusikoff |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

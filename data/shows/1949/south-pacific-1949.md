@@ -780,6 +780,10 @@ people:
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
     - department: "design"
+      role: "settings/lighting"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
       role: "Scenic Design"
       name: "Jo Mielziner"
       person_id: "55771"
@@ -817,6 +821,12 @@ people:
     - role: "assistant stage manager"
       name: "Beau Tilden"
       person_id: "8943"
+    - role: "assistant to mr. mielziner"
+      name: "Furth Ullman"
+      person_id: "37242"
+    - role: "assistant to mr. logan"
+      name: "James Awe"
+      person_id: "51166"
     - role: "casting"
       name: "John Fearnley"
       person_id: "57436"
@@ -838,6 +848,24 @@ people:
     - role: "stage manager"
       name: "\"ii\" Nick Mayo"
       person_id: "84691"
+    - role: "orchestra personnel manager"
+      name: "Sol Gusikoff"
+      person_id: "100468"
+    - role: "assistant to mr. rodgers"
+      name: "Trude Rittman"
+      person_id: "106238"
+    - role: "Orchestra Personnel Manager"
+      name: "Sol Gusikoff"
+      person_id: "100468"
+    - role: "Assistant to Mr. Logan"
+      name: "James Awe"
+      person_id: "51166"
+    - role: "Assistant to Mr. Mielziner"
+      name: "John Harvey"
+      person_id: "57667"
+    - role: "Assistant to Mr. Mielziner"
+      name: "Furth Ullman"
+      person_id: "37242"
     - role: "General Stage Manager"
       name: "Charles Atkin"
       person_id: "99413"
@@ -847,6 +875,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "Beau Tilden"
       person_id: "8943"
+    - role: "Assistant to Mr. Rodgers"
+      name: "Margot Hopkins"
+      person_id: "72880"
+    - role: "Assistant to Mr. Rodgers"
+      name: "Trude Rittman"
+      person_id: "106238"
     - role: "General Manager"
       name: "Morris Jacobs"
       person_id: "81864"
@@ -2269,6 +2303,7 @@ No guest appearances recorded.
 | Scenic Design | Jo Mielziner |
 | Scenic Designer | Jo Mielziner |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| settings/lighting | Jo Mielziner |
 
 ## Producing and Management
 
@@ -2284,19 +2319,27 @@ No guest appearances recorded.
 | Advertising | Lawrence Weiner |
 | Advertising Representative | Lawrence Weiner |
 | Assistant Stage Manager | Beau Tilden, Eddie Rissien, James Hammerstein |
+| Assistant to Mr. Logan | James Awe |
+| Assistant to Mr. Mielziner | Furth Ullman, John Harvey |
+| Assistant to Mr. Rodgers | Margot Hopkins, Trude Rittman |
 | Casting | John Fearnley |
 | Company Manager | Maurice Winters, Rube Bernstein |
 | General Manager | Morris Jacobs |
 | General Press Representative | Michel Mok |
 | General Stage Manager | Charles Atkin, Charles Atkins, Jean Barrere |
+| Orchestra Personnel Manager | Sol Gusikoff |
 | Press Representative | Helen Hoerle, John L Toohey, Peggy Phillips |
 | Stage Manager | Jean Barrere, Nick Mayo, Philip Mathias |
 | advertising | Lawrence Weiner |
 | assistant stage manager | Beau Tilden |
+| assistant to mr. logan | James Awe |
+| assistant to mr. mielziner | Furth Ullman |
+| assistant to mr. rodgers | Trude Rittman |
 | casting | John Fearnley |
 | company manager | Maurice Winters |
 | general manager | Morris Jacobs |
 | general press representative | Michel Mok |
+| orchestra personnel manager | Sol Gusikoff |
 | press representative | John L Toohey |
 | stage manager | "ii" Nick Mayo |
 
@@ -2308,20 +2351,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant to Mr. Logan | James Awe |
-| Assistant to Mr. Mielziner | Furth Ullman, John Harvey |
-| Assistant to Mr. Rodgers | Margot Hopkins, Trude Rittman |
 | Based on "Tales of the South Pacific" | James A Michener |
 | Book | Joshua Logan, Oscar Hammerstein II |
 | Lyrics | Oscar Hammerstein II |
 | Music | Richard Rodgers |
-| Orchestra Personnel Manager | Sol Gusikoff |
 | Produced in Association with | Joshua Logan, Leland Hayward |
-| assistant to mr. logan | James Awe |
-| assistant to mr. mielziner | Furth Ullman |
-| assistant to mr. rodgers | Trude Rittman |
-| orchestra personnel manager | Sol Gusikoff |
-| settings/lighting | Jo Mielziner |
 | theatre owner / operator | Magoro Operating Corporation |
 
 ## Box Office

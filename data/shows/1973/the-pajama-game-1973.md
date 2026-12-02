@@ -587,6 +587,10 @@ people:
       name: "John Allen"
       person_id: "56762"
     - department: "design"
+      role: "settings/costumes"
+      name: "David Guthrie"
+      person_id: "21804"
+    - department: "design"
       role: "lighting designer"
       name: "John Gleason"
       person_id: "57561"
@@ -883,6 +887,7 @@ No guest appearances recorded.
 | Scenic Design | David Guthrie |
 | Scenic Designer | David Guthrie |
 | lighting designer | John Gleason |
+| settings/costumes | David Guthrie |
 
 ## Producing and Management
 
@@ -917,7 +922,6 @@ No orchestra credits recorded.
 | Book | George Abbott, Richard Bissell |
 | Lyrics | Jerry Ross, Richard Adler |
 | Music | Jerry Ross, Richard Adler |
-| settings/costumes | David Guthrie |
 
 ## Box Office
 

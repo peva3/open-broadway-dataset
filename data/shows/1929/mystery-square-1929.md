@@ -184,6 +184,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "The President"
+      performer: "Herbert Druce"
+      person_id: "ibdbp-herbertdruce"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -214,6 +221,10 @@ people:
       person_id: "83055"
     - department: "direction"
       role: "Staging"
+      name: "Murray Phillips"
+      person_id: "83055"
+    - department: "direction"
+      role: "Director"
       name: "Murray Phillips"
       person_id: "83055"
   producers:
@@ -328,6 +339,7 @@ No pre-Broadway engagement recorded.
 | Sporting Gent | Knox Herold |
 | Teresa Valdevia | Patricia Otis |
 | The President | Hubert Druce |
+| The President | Herbert Druce |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -351,6 +363,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Murray Phillips |
 | Staging | Murray Phillips |
 | director (staging) | Murray Phillips |
 
@@ -409,3 +422,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/mystery-square-10882): opening-night credits, orchestra and understudies.

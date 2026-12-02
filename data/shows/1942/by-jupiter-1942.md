@@ -468,6 +468,10 @@ people:
       name: "John W Green"
       person_id: "58757"
     - department: "music"
+      role: "Music Arrangement"
+      name: "Don Walker"
+      person_id: "24133"
+    - department: "music"
       role: "Vocal Arrangements"
       name: "John W Green"
       person_id: "58757"
@@ -495,6 +499,10 @@ people:
       role: "Vocal arrangements by"
       name: "Clay Warnick"
       person_id: "18917"
+    - department: "writing"
+      role: "additional material"
+      name: "Fred Ebb"
+      person_id: "36386"
     - department: "writing"
       role: "source material (based on play)"
       name: "Julian F Thompson"
@@ -746,6 +754,7 @@ No guest appearances recorded.
 | --- | --- |
 | Composer | Richard Rodgers |
 | Lyricist | Lorenz Hart |
+| Music Arrangement | Don Walker |
 | Musical Director | John W Green, Johnny Green |
 | Vocal Arrangements | H Clay Warnick, John W Green |
 | Vocal arrangements by | Clay Warnick, Johnny Green |
@@ -799,9 +808,7 @@ No orchestra credits recorded.
 | Book | Lorenz Hart, Richard Rodgers |
 | Lyrics | Lorenz Hart |
 | Music | Richard Rodgers |
-| Music Arrangement | Don Walker |
 | Produced in Association with | Richard Kollmar |
-| additional material | Fred Ebb |
 
 ## Box Office
 

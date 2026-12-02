@@ -607,6 +607,10 @@ people:
       name: "Milton Rosenstock"
       person_id: "80129"
     - department: "music"
+      role: "Music Arrangements for Dances"
+      name: "Pvt. Melvin Pahl"
+      person_id: "pbp-pvtmelvinpahl"
+    - department: "music"
       role: "Composer"
       name: "Irving Berlin"
       person_id: "48723"
@@ -869,6 +873,7 @@ No guest appearances recorded.
 | --- | --- |
 | Composer | Irving Berlin |
 | Lyricist | Irving Berlin |
+| Music Arrangements for Dances | Pvt. Melvin Pahl |
 | Musical Director | Milton Rosenstock |
 | composer | Irving Berlin |
 | musical director | Milton Rosenstock |
@@ -914,7 +919,6 @@ No orchestra credits recorded.
 | Lyrics | Irving Berlin |
 | Military Formations | Chester O'Brien |
 | Music | Irving Berlin |
-| Music Arrangements for Dances | Pvt. Melvin Pahl |
 
 ## Box Office
 

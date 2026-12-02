@@ -653,6 +653,9 @@ people:
     - role: "assistant stage manager"
       name: "John Handy"
       person_id: "57653"
+    - role: "assistant to mr. wittop"
+      name: "Joseph E Miller"
+      person_id: "59563"
     - role: "general press representative"
       name: "Lee Solters"
       person_id: "65735"
@@ -1003,6 +1006,7 @@ No guest appearances recorded.
 | Stage Manager | Geoffrey Johnson |
 | advertising | Fred Golden |
 | assistant stage manager | John Handy |
+| assistant to mr. wittop | Joseph E Miller |
 | company manager | Richard Highley |
 | general manager | Jack Schlissel |
 | general press representative | Lee Solters |
@@ -1025,7 +1029,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| assistant to mr. wittop | Joseph E Miller |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

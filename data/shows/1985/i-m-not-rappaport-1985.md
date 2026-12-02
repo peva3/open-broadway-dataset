@@ -352,6 +352,9 @@ people:
     - role: "press representative"
       name: "Jeffrey Richards Associates"
       person_id: "54339"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
     - role: "casting"
       name: "Pat McCorkle"
       person_id: "86830"
@@ -1252,6 +1255,7 @@ No music credits recorded.
 | casting | Pat McCorkle |
 | company manager | Stanley Silver |
 | press representative | Jeffrey Richards Associates |
+| production photographer | Martha Swope |
 | production stage manager | Thomas A Kelly |
 | stage manager | Charles Kindl |
 
@@ -1269,7 +1273,6 @@ No orchestra credits recorded.
 | Technical Coordinator | Robert Scales |
 | fight direction | BH Barry |
 | poster & logo design | Tony Walton |
-| production photographer | Martha Swope |
 | technical coordinator | Robert Scales |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

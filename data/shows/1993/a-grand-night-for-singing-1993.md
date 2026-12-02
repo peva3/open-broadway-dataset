@@ -131,6 +131,10 @@ people:
       name: "Jonathan Tunick"
       person_id: "59210"
     - department: "music"
+      role: "Music Arrangements"
+      name: "Fred Wells"
+      person_id: "36707"
+    - department: "music"
       role: "Lyricist"
       name: "Oscar Hammerstein II"
       person_id: "86224"
@@ -150,6 +154,10 @@ people:
       role: "Conductor"
       name: "Fred Wells"
       person_id: "36707"
+    - department: "writing"
+      role: "conceiver"
+      name: "Walter Bobbie"
+      person_id: "108942"
     - department: "direction"
       role: "roundabout director of marketing"
       name: "David B Steffen"
@@ -320,15 +328,27 @@ people:
     - role: "roundabout general manager"
       name: "Ellen Richard"
       person_id: "29995"
+    - role: "technical supervisor"
+      name: "Larry Morley"
+      person_id: "64758"
     - role: "production stage manager"
       name: "Lori M Doyle"
       person_id: "68648"
     - role: "casting"
       name: "McCorkleCole Casting"
       person_id: "77910"
+    - role: "musical coordinator"
+      name: "\"Red\" Seymour Press"
+      person_id: "99366"
+    - role: "Musical Coordinator"
+      name: "Seymour Red Press"
+      person_id: "99389"
     - role: "Production Stage Manager"
       name: "Lori M Doyle"
       person_id: "68648"
+    - role: "Technical Supervisor"
+      name: "Larry Morley"
+      person_id: "64758"
     - role: "Casting"
       name: "McCorkleCole Casting"
       person_id: "77910"
@@ -633,6 +653,7 @@ No guest appearances recorded.
 | Composer | Richard Rodgers |
 | Conductor | Fred Wells |
 | Lyricist | Oscar Hammerstein II |
+| Music Arrangements | Fred Wells |
 | Music Orchestrations | Jonathan Tunick, Michael Gibson |
 | Music orchestrated by | Jonathan Tunick, Michael Gibson |
 | Musical Director | Fred Wells |
@@ -701,15 +722,19 @@ No guest appearances recorded.
 | Advertising | Nappi / Eliran Advertising, Ltd. |
 | Casting | McCorkleCole Casting |
 | Company Manager | Denys Baker |
+| Musical Coordinator | Seymour Red Press |
 | Press Representative | Aperture Public Relations, Boneau  Bryan Brown |
 | Production Stage Manager | Lori M Doyle |
 | Roundabout General Manager | Ellen Richard |
+| Technical Supervisor | Larry Morley |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | McCorkleCole Casting |
 | company manager | Denys Baker |
+| musical coordinator | "Red" Seymour Press |
 | press representative | Boneau  Bryan Brown |
 | production stage manager | Lori M Doyle |
 | roundabout general manager | Ellen Richard |
+| technical supervisor | Larry Morley |
 
 ## Orchestra
 
@@ -738,15 +763,9 @@ No guest appearances recorded.
 | Dance Arrangements | Wally Harper |
 | Lyrics | Oscar Hammerstein II |
 | Music | Richard Rodgers |
-| Music Arrangements | Fred Wells |
-| Musical Coordinator | Seymour Red Press |
 | Produced by Special Arrangement with | Gregory Dawson, Steve Paul |
 | Roundabout Artistic Associate | Gloria Muzio |
-| Technical Supervisor | Larry Morley |
-| conceiver | Walter Bobbie |
-| musical coordinator | "Red" Seymour Press |
 | roundabout artistic associate | Gloria Muzio |
-| technical supervisor | Larry Morley |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

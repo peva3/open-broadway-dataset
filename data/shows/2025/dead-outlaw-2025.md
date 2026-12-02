@@ -324,12 +324,27 @@ people:
       name: "Lawryn Lacroix"
       person_id: "pbp-lawrynlacroix"
   crew:
+    - role: "MainBrain/Ableton Programmer"
+      name: "Chris Petti"
+      person_id: "pbp-chrispetti"
+    - role: "MainBrain/Ableton Programmer"
+      name: "Steven Tran"
+      person_id: "pbp-steventran"
+    - role: "Music Copyist"
+      name: "Nick Potocki"
+      person_id: "pbp-nickpotocki"
     - role: "Casting"
       name: "The TRC Company"
       person_id: "pbp-thetrccompany"
     - role: "Casting"
       name: "Peter Van Dam"
       person_id: "pbp-petervandam"
+    - role: "Dance Captain"
+      name: "Emily Fink"
+      person_id: "pbp-emilyfink"
+    - role: "Technical Supervisor"
+      name: "Hudson Theatrical Associates"
+      person_id: "47629"
     - role: "Production Stage Manager"
       name: "Cynthia Cahill"
       person_id: "20184"
@@ -378,6 +393,9 @@ people:
     - role: "Digital Marketing"
       name: "SINE Digital"
       person_id: "pbp-sinedigital"
+    - role: "Production Photographer"
+      name: "Matt Murphy"
+      person_id: "76615"
   orchestra:
     - instrument: "Drums"
       performer: "Spencer Cohen"
@@ -812,14 +830,19 @@ No guest appearances recorded.
 | Associate General Manager | Lisa Jaeger |
 | Casting | Peter Van Dam, The TRC Company |
 | Company Manager | Michelle Tamagawa |
+| Dance Captain | Emily Fink |
 | Digital Marketing | SINE Digital |
 | General Manager | Kate Egan |
 | General Press Representative | DKC/O&amp;M |
+| MainBrain/Ableton Programmer | Chris Petti, Steven Tran |
 | Marketing | SpotCo |
+| Music Copyist | Nick Potocki |
 | Press Representative | Bailey Everett, Ellie Detweiler, Kendall Edwards, Rick Miramontez |
+| Production Photographer | Matt Murphy |
 | Production Props Supervisor | Denise J. Grillo |
 | Production Stage Manager | Cynthia Cahill |
 | Stage Manager | Amanda Michaels |
+| Technical Supervisor | Hudson Theatrical Associates |
 
 ## Orchestra
 
@@ -841,16 +864,11 @@ No guest appearances recorded.
 | Additional Arrangements | Rebekah Bruce |
 | Book | Itamar Moses |
 | Conception | David Yazbek |
-| Dance Captain | Emily Fink |
 | Electronic Music Design | Billy Jay Stein, Hiro Iida, Strange Cranium |
 | General Management | Bespoke Theatricals |
 | Lap Steel | Hank Heaven |
-| MainBrain/Ableton Programmer | Chris Petti, Steven Tran |
 | Music & Lyrics | David Yazbek, Erik Della Penna |
-| Music Copyist | Nick Potocki |
-| Production Photographer | Matt Murphy |
 | Social Media | SpotCo |
-| Technical Supervisor | Hudson Theatrical Associates |
 | Vocals | Hank Heaven, JR Atkins, Rebekah Bruce |
 
 ## Box Office

@@ -238,6 +238,12 @@ people:
     - role: "casting consultant"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "technical supervisor"
+      name: "Harris Production Services"
+      person_id: "43656"
+    - role: "production supervisor"
+      name: "Jeremiah J Harris"
+      person_id: "54704"
     - role: "stage manager"
       name: "Judith Binus"
       person_id: "60673"
@@ -250,12 +256,18 @@ people:
     - role: "company manager"
       name: "Thomas P Santopietro"
       person_id: "104692"
+    - role: "Production Supervisor"
+      name: "Jeremiah J Harris"
+      person_id: "54704"
     - role: "Production Stage Manager"
       name: "Sally Jacobs"
       person_id: "97939"
     - role: "Stage Manager"
       name: "Judith Binus"
       person_id: "60673"
+    - role: "Technical Supervisor"
+      name: "Harris Production Services"
+      person_id: "43656"
     - role: "Casting Consultant"
       name: "Hughes / Moss Casting"
       person_id: "pbp-hughesmosscasting"
@@ -462,13 +474,17 @@ No music credits recorded.
 | General Manager | Joseph Harris |
 | General Press Representative | Sam Rudy, Shirley Herz |
 | Production Stage Manager | Sally Jacobs |
+| Production Supervisor | Jeremiah J Harris |
 | Stage Manager | Judith Binus |
+| Technical Supervisor | Harris Production Services |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting consultant | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Thomas P Santopietro |
 | general press representative | Sam Rudy |
 | production stage manager | Sally Jacobs |
+| production supervisor | Jeremiah J Harris |
 | stage manager | Judith Binus |
+| technical supervisor | Harris Production Services |
 
 ## Orchestra
 
@@ -479,10 +495,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | In Association with | Joseph Harris |
-| Production Supervisor | Jeremiah J Harris |
-| Technical Supervisor | Harris Production Services |
-| production supervisor | Jeremiah J Harris |
-| technical supervisor | Harris Production Services |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

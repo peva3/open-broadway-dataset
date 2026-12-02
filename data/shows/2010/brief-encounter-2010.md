@@ -311,6 +311,9 @@ people:
     - role: "casting (u.s.)"
       name: "Stephen Kopel"
       person_id: "101315"
+    - role: "technical supervisor"
+      name: "Steve Beers"
+      person_id: "101481"
     - role: "roundabout general manager"
       name: "Sydney Beers"
       person_id: "102516"
@@ -320,6 +323,9 @@ people:
     - role: "Stage Manager"
       name: "Jon Krause"
       person_id: "59039"
+    - role: "Roundabout Technical Supervisor"
+      name: "Steve Beers"
+      person_id: "101481"
     - role: "U.K. Casting"
       name: "Sam Jones"
       person_id: "98118"
@@ -329,6 +335,9 @@ people:
     - role: "U.S. Casting"
       name: "Stephen Kopel"
       person_id: "101315"
+    - role: "Dialect Coach"
+      name: "Stephen Gabis"
+      person_id: "101270"
     - role: "Roundabout General Manager"
       name: "Sydney Beers"
       person_id: "102516"
@@ -738,11 +747,13 @@ No guest appearances recorded.
 | Advertising | SpotCo |
 | Company Manager | Denise Cooper |
 | Company Manager Assistant | David Solomon |
+| Dialect Coach | Stephen Gabis |
 | General Press Representative | Aperture Public Relations, Boneau  Bryan Brown |
 | Interactive Marketing | Situation Interactive |
 | Press Representative | Adrian Bryan Brown, Amy Kass, Jessica Johnson, Matt Polk |
 | Production Stage Manager | Peter Hanson |
 | Roundabout General Manager | Sydney Beers |
+| Roundabout Technical Supervisor | Steve Beers |
 | Stage Manager | Jon Krause |
 | U.K. Casting | Sam Jones |
 | U.S. Casting | Jim Carnahan, Jim Carnahan C.S.A., Stephen Kopel |
@@ -753,6 +764,7 @@ No guest appearances recorded.
 | production stage manager | Peter Hanson |
 | roundabout general manager | Sydney Beers |
 | stage manager | Jon Krause |
+| technical supervisor | Steve Beers |
 
 ## Orchestra
 
@@ -765,15 +777,12 @@ No orchestra credits recorded.
 | Actors appeared with the permission of | Actors' Equity Association |
 | Adapted from the play <i>Still Life</i> and the screenplay of <i>Brief Encounter</i>, both by | Noel Coward |
 | Adaptor | Emma Rice |
-| Dialect Coach | Stephen Gabis |
 | Original Music | Stu Barker |
 | Photographer | Carol Rosegg |
 | Produced in Association with | Cineworld, Dafydd Rogers, David Pugh |
 | Roundabout Literary Manager | Jill Rafson |
-| Roundabout Technical Supervisor | Steve Beers |
 | Set Design | Neil Murray |
 | adaptor | Emma Rice |
-| technical supervisor | Steve Beers |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

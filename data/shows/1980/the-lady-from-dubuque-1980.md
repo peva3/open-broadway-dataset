@@ -246,6 +246,9 @@ people:
     - role: "stage manager"
       name: "Julia Gillett"
       person_id: "60955"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
     - role: "company manager"
       name: "Michael Kasdan"
       person_id: "78834"
@@ -487,6 +490,7 @@ No music credits recorded.
 | general manager | Soloway  Francis |
 | general press representative | Shirley Herz |
 | press representative | "i" Bruce Cohen |
+| production photographer | Martha Swope |
 | stage manager | Julia Gillett |
 
 ## Orchestra
@@ -500,7 +504,6 @@ No orchestra credits recorded.
 | Fight Direction | Erik Frederickson |
 | Miss Worth's Costume | Pauline Trigère |
 | Photographer | Martha Swope |
-| production photographer | Martha Swope |
 | theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

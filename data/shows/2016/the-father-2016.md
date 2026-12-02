@@ -292,6 +292,9 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "Press Representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
@@ -633,6 +636,7 @@ No music credits recorded.
 | General Press Representative | Aaron Meier, Aperture Public Relations, Chris Boneau, Melissa Cohen, Michelle Farabaugh |
 | Marketing Manager, Sales and Promotions | Tony Lance |
 | Press Representative | Boneau  Bryan Brown |
+| Production Photographer | Joan Marcus |
 | Production Stage Manager | James FitzSimmons |
 | Stage Manager | Katherine Wallace |
 | general manager | Florie Seery |
@@ -650,7 +654,6 @@ No orchestra credits recorded.
 | MTC Production | Bethany Weinstein Stewert, Joshua Helman |
 | Original Production | Theatre Royal Bath |
 | Producing Fund Partner | Andrew Martin Weber |
-| Production Photographer | Joan Marcus |
 | Translated by | Christopher Hampton |
 | illusion consultant | Jim Steinmeyer |
 | producing fund partner | Andrew Martin Weber |

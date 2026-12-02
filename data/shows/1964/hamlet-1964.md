@@ -434,6 +434,9 @@ people:
       name: "Alexander H Cohen"
       person_id: "2633"
   crew:
+    - role: "production associate"
+      name: "Annette Segal"
+      person_id: "6004"
     - role: "general press representative"
       name: "David P Rothenberg"
       person_id: "22119"
@@ -443,12 +446,18 @@ people:
     - role: "advertising"
       name: "Ingram Ash"
       person_id: "48294"
+    - role: "assistant to jane greenwood"
+      name: "Jack Edwards"
+      person_id: "50220"
     - role: "production manager"
       name: "Jean Barrere"
       person_id: "53430"
     - role: "press associate"
       name: "Louise Weiner"
       person_id: "69655"
+    - role: "production assistant to jean rosenthal"
+      name: "Marian Kinsella"
+      person_id: "73216"
     - role: "assistant stage manager"
       name: "Nathaniel White"
       person_id: "83979"
@@ -458,6 +467,9 @@ people:
     - role: "company manager"
       name: "Seymour Herscher"
       person_id: "99375"
+    - role: "music contractor"
+      name: "Vincent Rifici"
+      person_id: "107461"
     - role: "Stage Manager"
       name: "Harry Young"
       person_id: "44530"
@@ -467,6 +479,24 @@ people:
     - role: "Assistant Stage Manager"
       name: "Jake Hamilton"
       person_id: "51093"
+    - role: "Assistant to Jane Greenwood"
+      name: "Jack Edwards"
+      person_id: "50220"
+    - role: "Production Assistant to Jean Rosenthal"
+      name: "Marian Kinsella"
+      person_id: "73216"
+    - role: "Production Associate"
+      name: "Annette Segal"
+      person_id: "6004"
+    - role: "Production Associate"
+      name: "Robin Rudd"
+      person_id: "95174"
+    - role: "Production Associate"
+      name: "Gabriel Katzka"
+      person_id: "37440"
+    - role: "Production Associate"
+      name: "Andre Goulston"
+      person_id: "4534"
     - role: "General Manager"
       name: "Roy A Somlyo"
       person_id: "96474"
@@ -730,18 +760,25 @@ No music credits recorded.
 | --- | --- |
 | Advertising | Ingram Ash |
 | Assistant Stage Manager | Jake Hamilton, Nathaniel White |
+| Assistant to Jane Greenwood | Jack Edwards |
 | Company Manager | Seymour Herscher |
 | General Manager | Roy A Somlyo |
 | General Press Representative | David P Rothenberg, James D Proctor |
 | Press Associate | Louise Weiner, Michael Alpert |
+| Production Assistant to Jean Rosenthal | Marian Kinsella |
+| Production Associate | Andre Goulston, Annette Segal, Gabriel Katzka, Robin Rudd |
 | Production Manager | Jean Barrere |
 | Stage Manager | Harry Young |
 | advertising | Ingram Ash |
 | assistant stage manager | Nathaniel White |
+| assistant to jane greenwood | Jack Edwards |
 | company manager | Seymour Herscher |
 | general manager | Roy A Somlyo |
 | general press representative | David P Rothenberg |
+| music contractor | Vincent Rifici |
 | press associate | Louise Weiner |
+| production assistant to jean rosenthal | Marian Kinsella |
+| production associate | Annette Segal |
 | production manager | Jean Barrere |
 | stage manager | Harry Young |
 
@@ -753,15 +790,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant to Jane Greenwood | Jack Edwards |
 | Fencing Master | Charles Bellin |
 | Produced in Association with | Frenman Productions, John Heyman |
-| Production Assistant to Jean Rosenthal | Marian Kinsella |
-| Production Associate | Andre Goulston, Annette Segal, Gabriel Katzka, Robin Rudd |
-| assistant to jane greenwood | Jack Edwards |
-| music contractor | Vincent Rifici |
-| production assistant to jean rosenthal | Marian Kinsella |
-| production associate | Annette Segal |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

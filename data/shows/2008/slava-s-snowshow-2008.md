@@ -196,6 +196,9 @@ people:
     - role: "Production Manager"
       name: "Juniper Street Productions"
       person_id: "61541"
+    - role: "Technical Supervisor"
+      name: "Dmitry Ushakov"
+      person_id: "pbp-dmitryushakov"
     - role: "General Manager"
       name: "Foster Entertainment"
       person_id: "34464"
@@ -406,6 +409,7 @@ No music credits recorded.
 | Marketing | Allied Live |
 | Press Representative | Barlow Hartman, Barlow Hartman Public Relations, John Barlow, Michael Hartman, Michelle Bergmann, Tom D'Ambrosio |
 | Production Manager | Juniper Street Productions |
+| Technical Supervisor | Dmitry Ushakov |
 
 ## Orchestra
 
@@ -420,7 +424,6 @@ No orchestra credits recorded.
 | Creator | Slava Polunin |
 | Russian Company Administrator | Nathash Tabachnikova |
 | Slava's Manager | Gwenael Allan |
-| Technical Supervisor | Dmitry Ushakov |
 
 ## Box Office
 

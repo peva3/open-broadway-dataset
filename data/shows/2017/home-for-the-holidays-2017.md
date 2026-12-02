@@ -215,6 +215,12 @@ people:
     - role: "Marketing"
       name: "Blue Vista 725"
       person_id: "pbp-bluevista725"
+    - role: "Production Photographer"
+      name: "Carol Rosegg"
+      person_id: "14815"
+    - role: "Pre-Production Photographer"
+      name: "Jeremy Daniel"
+      person_id: "pbp-jeremydaniel"
     - role: "General Manager"
       name: "Niko Companies"
       person_id: "84857"
@@ -437,8 +443,10 @@ No guest appearances recorded.
 | General Manager | Jeffrey Chrzczon, Niko Companies |
 | General Press Representative | David Gersten &amp; Associates |
 | Marketing | Blue Vista 725 |
+| Pre-Production Photographer | Jeremy Daniel |
 | Press Representative | Daniel DeMello, David Gersten, David Gersten & Associates |
 | Production Manager | Juniper Street Productions |
+| Production Photographer | Carol Rosegg |
 | Production Stage Manager | C Randall White |
 | Stage Manager | Joel Andrew Cote |
 | Wardrobe Stylist | James Brown III |
@@ -465,8 +473,6 @@ No guest appearances recorded.
 | Fashions Provided by | Nina Shoes, Noah Waxman, Sherri Hill, Stephen F |
 | General Management | Niko Companies, Ltd. |
 | Music Coordinator | John Miller |
-| Pre-Production Photographer | Jeremy Daniel |
-| Production Photographer | Carol Rosegg |
 | Tenor Sax | Luke Stafford |
 
 ## Box Office

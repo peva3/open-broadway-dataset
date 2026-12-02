@@ -358,6 +358,14 @@ people:
       role: "Musical Director"
       name: "William Daly"
       person_id: "110464"
+    - department: "music"
+      role: "Composer"
+      name: "Vincent Youmans"
+      person_id: "107487"
+    - department: "music"
+      role: "Lyricist"
+      name: "Edward Heyman"
+      person_id: "27969"
     - department: "writing"
       role: "Source Material (\"Smilin' Through\")"
       name: "Jane Cowl"
@@ -366,6 +374,10 @@ people:
       role: "Source Material (\"Smilin' Though\")"
       name: "Allan Langdon Martin"
       person_id: "3687"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Brian Hooker"
+      person_id: "12874"
     - department: "direction"
       role: "director"
       name: "Edgar MacGregor"
@@ -386,6 +398,14 @@ people:
       role: "Choreography"
       name: "Max Scheck"
       person_id: "77403"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Jack Haskell"
+      person_id: "50316"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Max Scheck"
+      person_id: "77403"
     - department: "design"
       role: "scenic designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -400,6 +420,14 @@ people:
       person_id: "pbp-wardandharveystudios"
     - department: "design"
       role: "Costume Design"
+      name: "John Booth Jr."
+      person_id: "56931"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ward and Harvey Studios"
+      person_id: "pbp-wardandharveystudios"
+    - department: "design"
+      role: "Costume Designer"
       name: "John Booth Jr."
       person_id: "56931"
   producers:
@@ -559,6 +587,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Vincent Youmans |
+| Lyricist | Edward Heyman |
 | Musical Director | William Daly |
 | musical director | William Daly |
 
@@ -566,6 +596,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Jack Haskell, Max Scheck |
 | Choreography | Jack Haskell, Max Scheck |
 | Director | Edgar MacGregor |
 | choreographer | Max Scheck |
@@ -576,7 +607,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | John Booth Jr. |
+| Costume Designer | John Booth Jr. |
 | Scenic Design | Ward and Harvey Studios |
+| Scenic Designer | Ward and Harvey Studios |
 | costume designer | John Booth Jr. |
 | scenic designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -636,3 +669,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/through-the-years-7901): opening-night credits, orchestra and understudies.

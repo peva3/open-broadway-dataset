@@ -268,6 +268,9 @@ people:
     - role: "stage manager"
       name: "Jerry Adler"
       person_id: "54877"
+    - role: "assistant to mr. fox"
+      name: "Margery Quitzau"
+      person_id: "72793"
     - role: "press representative"
       name: "Peggy Phillips"
       person_id: "88661"
@@ -482,6 +485,7 @@ No music credits recorded.
 | Press Representative | Frank Goodman, Peggy Phillips, Richard Maney |
 | Production Stage Manager | Samuel Liff |
 | Stage Manager | Jerry Adler, Rex Partington |
+| assistant to mr. fox | Margery Quitzau |
 | general manager | Philip Adler |
 | press assistant | Seymour Krawitz |
 | press representative | Peggy Phillips |
@@ -496,7 +500,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| assistant to mr. fox | Margery Quitzau |
 | theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner | The Shubert Organization |
 

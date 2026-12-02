@@ -715,9 +715,15 @@ people:
     - role: "stage manager"
       name: "Jim Woolley"
       person_id: "55595"
+    - role: "musical coordinator"
+      name: "John Miller"
+      person_id: "58164"
     - role: "company manager"
       name: "Ken Silverman"
       person_id: "63232"
+    - role: "Musical Coordinator"
+      name: "John Miller"
+      person_id: "58164"
     - role: "Production Stage Manager"
       name: "Alan Hall"
       person_id: "1834"
@@ -996,11 +1002,13 @@ No guest appearances recorded.
 | Casting | Jay Binder |
 | Company Manager | Ken Silverman |
 | General Press Representative | Aperture Public Relations, Boneau  Bryan Brown |
+| Musical Coordinator | John Miller |
 | Production Stage Manager | Alan Hall |
 | Stage Manager | Jim Woolley, Karen Potosnak |
 | casting | Jay Binder |
 | company manager | Ken Silverman |
 | general press representative | Boneau  Bryan Brown |
+| musical coordinator | John Miller |
 | production stage manager | Alan Hall |
 | stage manager | Jim Woolley |
 
@@ -1015,9 +1023,7 @@ No orchestra credits recorded.
 | Book | Tim Rice |
 | Lyrics | Tim Rice |
 | Music | Alan Menken |
-| Musical Coordinator | John Miller |
 | Produced for Disney Theatrical Productions | Peter Schneider, Thomas Schumacher |
-| musical coordinator | John Miller |
 
 ## Box Office
 

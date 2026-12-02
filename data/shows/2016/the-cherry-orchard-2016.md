@@ -441,6 +441,9 @@ people:
     - role: "production stage manager"
       name: "Jill Cordle"
       person_id: "55376"
+    - role: "vocal coach"
+      name: "Kate Wilson"
+      person_id: "62142"
     - role: "company manager"
       name: "Lee Poulin"
       person_id: "65707"
@@ -459,6 +462,9 @@ people:
     - role: "Production Props"
       name: "Christine Goldman Bagwell"
       person_id: "17924"
+    - role: "Vocal Coach"
+      name: "Kate Wilson"
+      person_id: "62142"
     - role: "General Manager"
       name: "Denise Cooper"
       person_id: "22954"
@@ -792,11 +798,13 @@ No guest appearances recorded.
 | Production Props | Christine Goldman Bagwell |
 | Production Stage Manager | Jill Cordle |
 | Stage Manager | Morgan R Holbrook |
+| Vocal Coach | Kate Wilson |
 | company manager | Lee Poulin |
 | general manager | Denise Cooper |
 | production props | Christine Goldman Bagwell |
 | production stage manager | Jill Cordle |
 | stage manager | Morgan R Holbrook |
+| vocal coach | Kate Wilson |
 
 ## Orchestra
 
@@ -819,13 +827,11 @@ No guest appearances recorded.
 | Original Music | Nico Muhly |
 | Production Management | Aurora Productions |
 | Set Design | Scott Pask |
-| Vocal Coach | Kate Wilson |
 | adaptor | Stephen Karam |
 | magic consultant | Paul Kieve |
 | movement | Jonathan Goddard |
 | music coordinator | John Miller |
 | original music | Nico Muhly |
-| vocal coach | Kate Wilson |
 
 ## Box Office
 

@@ -281,12 +281,18 @@ people:
     - role: "general manager"
       name: "Leonard Soloway"
       person_id: "66452"
+    - role: "production supervisor"
+      name: "Peter Lawrence"
+      person_id: "89290"
     - role: "company manager"
       name: "Sammy Ledbetter"
       person_id: "98281"
     - role: "advertising"
       name: "Inc. Serino Coyne"
       person_id: "99323"
+    - role: "Production Supervisor"
+      name: "Peter Lawrence"
+      person_id: "89290"
     - role: "Production Stage Manager"
       name: "John Brigleb"
       person_id: "56967"
@@ -726,6 +732,7 @@ No music credits recorded.
 | General Manager | Leonard Soloway |
 | Press Representative | Bill Evans &amp; Associates, Bill Evans +Associates |
 | Production Stage Manager | John Brigleb |
+| Production Supervisor | Peter Lawrence |
 | Stage Manager | Greta Minsky |
 | advertising | Inc. Serino Coyne |
 | casting | Jay Binder |
@@ -733,6 +740,7 @@ No music credits recorded.
 | general manager | Leonard Soloway |
 | press representative | Bill Evans +Associates |
 | production stage manager | John Brigleb |
+| production supervisor | Peter Lawrence |
 | stage manager | Greta Minsky |
 
 ## Orchestra
@@ -743,8 +751,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Production Supervisor | Peter Lawrence |
-| production supervisor | Peter Lawrence |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

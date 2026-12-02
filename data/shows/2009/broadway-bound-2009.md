@@ -281,6 +281,9 @@ people:
     - role: "advertising"
       name: "Inc. Serino Coyne"
       person_id: "99323"
+    - role: "Production Supervisor"
+      name: "Barclay Stiff"
+      person_id: "8440"
     - role: "Stage Manager"
       name: "Brandon Kahn"
       person_id: "12658"
@@ -290,6 +293,9 @@ people:
     - role: "Casting"
       name: "Jack Bowdan"
       person_id: "50097"
+    - role: "Dialect Coach"
+      name: "Stephen Gabis"
+      person_id: "101270"
     - role: "General Manager"
       name: "John E Gendron"
       person_id: "57344"
@@ -482,10 +488,12 @@ No music credits recorded.
 | Advertising | Serino Coyne |
 | Assistant Company Manager | Chelsea Salyer |
 | Casting | Jack Bowdan, Jay Binder |
+| Dialect Coach | Stephen Gabis |
 | General Manager | John E Gendron |
 | General Press Representative | Aperture Public Relations |
 | Interactive Marketing | Situation Interactive |
 | Press Representative | Chris Boneau, Jim Byk, Kelly Guiod |
+| Production Supervisor | Barclay Stiff |
 | Stage Manager | Brandon Kahn |
 | advertising | Inc. Serino Coyne |
 | casting | Jay Binder |
@@ -501,8 +509,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Dialect Coach | Stephen Gabis |
-| Production Supervisor | Barclay Stiff |
 | Technical Supervision | Hudson Theatrical Associates, Neil A Mazzella |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

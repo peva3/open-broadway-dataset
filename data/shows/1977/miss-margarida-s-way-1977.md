@@ -135,6 +135,9 @@ people:
     - role: "assistant stage manager"
       name: "Colin Garrey"
       person_id: "19313"
+    - role: "nysf production supervisor"
+      name: "Jason Steven Cohen"
+      person_id: "53192"
     - role: "nysf general press representative"
       name: "Merle Debuskey"
       person_id: "78261"
@@ -147,6 +150,9 @@ people:
     - role: "press representative"
       name: "Sol Jacobson"
       person_id: "100469"
+    - role: "NYSF Production Supervisor"
+      name: "Jason Steven Cohen"
+      person_id: "53192"
     - role: "NYSF Production Manager"
       name: "Andrew Mihok"
       person_id: "4766"
@@ -360,6 +366,7 @@ No music credits recorded.
 | NYSF General Manager | Robert Kamlot |
 | NYSF General Press Representative | Merle Debuskey |
 | NYSF Production Manager | Andrew Mihok |
+| NYSF Production Supervisor | Jason Steven Cohen |
 | Press Representative | Sol Jacobson |
 | Stage Manager | Penny Gebhard |
 | assistant stage manager | Colin Garrey |
@@ -367,6 +374,7 @@ No music credits recorded.
 | nysf general manager | Robert Kamlot |
 | nysf general press representative | Merle Debuskey |
 | nysf production manager | Andrew Mihok |
+| nysf production supervisor | Jason Steven Cohen |
 | press representative | Sol Jacobson |
 | stage manager | Penny Gebhard |
 
@@ -378,9 +386,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| NYSF Production Supervisor | Jason Steven Cohen |
 | Produced By Arrangement with | James Goldie |
-| nysf production supervisor | Jason Steven Cohen |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

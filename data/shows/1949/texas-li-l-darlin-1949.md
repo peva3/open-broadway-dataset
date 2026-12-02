@@ -506,6 +506,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Drum Majorette"
+      performer: "Jacqueline James"
+      person_id: "50964"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Frothingham Fry; Joe Raker"
       performer: "Alden Aldrich"
@@ -561,6 +568,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Dallas Smith"
+      performer: "Jacqueline James"
+      person_id: "50964"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -576,6 +589,26 @@ people:
       role: "Orchestrations"
       name: "Robert Russell Bennett"
       person_id: "94763"
+    - department: "music"
+      role: "Composer"
+      name: "Robert Emmett Dolan"
+      person_id: "94059"
+    - department: "music"
+      role: "Lyricist"
+      name: "Johnny Mercer"
+      person_id: "58958"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Robert Russell Bennett"
+      person_id: "94763"
+    - department: "writing"
+      role: "Book Writer"
+      name: "John Whedon"
+      person_id: "58824"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Sam Moore"
+      person_id: "pbp-sammoore"
     - department: "direction"
       role: "choreographer"
       name: "Al White Jr."
@@ -600,6 +633,10 @@ people:
       role: "Choreographer"
       name: "Al White Jr."
       person_id: "1709"
+    - department: "direction"
+      role: "Director"
+      name: "Paul Crabtree"
+      person_id: "87529"
     - department: "design"
       role: "costume designer"
       name: "Eleanore Goldsmith"
@@ -620,6 +657,18 @@ people:
       role: "Costume Design"
       name: "Eleanore Goldsmith"
       person_id: "29222"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Theodore Cooper"
+      person_id: "104127"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Eleanor Goldsmith"
+      person_id: "29056"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Theodore Cooper"
+      person_id: "104127"
   producers:
     - role: "producer"
       name: "Studio Productions"
@@ -679,6 +728,9 @@ people:
     - role: "Assistant Press Representative"
       name: "Irvin Dorfman"
       person_id: "48704"
+    - role: "Press Representative"
+      name: "Nat Dorfman"
+      person_id: "83717"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -893,6 +945,7 @@ No pre-Broadway engagement recorded.
 | Dallas Smith | Mary Hatcher |
 | Dogie Smith | Susan Harris |
 | Dogie Smith | Betty Lou Keim |
+| Drum Majorette | Jacqueline James |
 | Duane Fawcett | William Ambler |
 | Duane Fawcett; Texas Ranger | William Ambler |
 | Easy Jones | Danny Scholl |
@@ -950,6 +1003,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Brewster Ames II | Ned Wertimer | Understudy/Swing |
 | Dallas Smith | Elyse Weber | Understudy/Swing |
+| Dallas Smith | Jacqueline James | Understudy/Swing |
 | Dallas Smith | Jaqueline James | Understudy/Swing |
 | Dogie Smith | Susan Harris | Understudy/Swing |
 | Easy Jones | Edmund Hall | Understudy/Swing |
@@ -975,8 +1029,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Robert Emmett Dolan |
+| Lyricist | Johnny Mercer |
 | Musical Director | Will Irwin |
 | Orchestrations | Robert Russell Bennett |
+| Orchestrator | Robert Russell Bennett |
 | orchestrator | Robert Russell Bennett |
 
 ## Direction and Choreography
@@ -984,6 +1041,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | Al White Jr. |
+| Director | Paul Crabtree |
 | Orchestra Director | Will Irwin |
 | Staging | Paul Crabtree |
 | choreographer | Al White Jr. |
@@ -995,8 +1053,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Eleanore Goldsmith |
+| Costume Designer | Eleanor Goldsmith |
 | Lighting Design | Theodore Cooper |
+| Lighting Designer | Theodore Cooper |
 | Scenic Design | Theodore Cooper |
+| Scenic Designer | Theodore Cooper |
 | costume designer | Eleanore Goldsmith |
 | lighting designer | Theodore Cooper |
 
@@ -1015,7 +1076,7 @@ No guest appearances recorded.
 | Assistant Stage Manager | Alden Aldrich, Ned Wertimer |
 | Company Manager | Hugo Schaaf |
 | General Manager | BH Segal |
-| Press Representative | Nat N Dorfman, Reginald Denenholz |
+| Press Representative | Nat Dorfman, Nat N Dorfman, Reginald Denenholz |
 | Production Manager | Herbert Brodkin |
 | Production Stage Manager | John Larson |
 | assistant press representative | Irvin Dorfman |
@@ -1084,4 +1145,5 @@ Flags: `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/texas-lil-darlin-1818): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.

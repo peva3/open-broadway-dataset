@@ -535,6 +535,9 @@ people:
       name: "Peggy Clark"
       person_id: "88510"
   producers:
+    - role: "Presenter"
+      name: "George Abbott"
+      person_id: "38274"
     - role: "Producer"
       name: "George Hall"
       person_id: "38858"
@@ -823,6 +826,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Presenter | George Abbott |
 | Producer | George Hall |
 
 ## Stage Crew
@@ -840,7 +844,6 @@ No orchestra credits recorded.
 | Ballet Music | Genevieve Pitot |
 | Lyrics | Jean Kerr, Walter Kerr |
 | Music | Jay Gorney |
-| Presenter | George Abbott |
 | Production Design | John Robert Lloyd |
 
 ## Box Office

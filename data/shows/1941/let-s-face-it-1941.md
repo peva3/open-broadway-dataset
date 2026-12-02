@@ -716,6 +716,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Jerry Walker"
+      performer: "Garry Davis"
+      person_id: "37651"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -755,10 +761,50 @@ people:
       role: "Vocal Arrangements"
       name: "Carley Mills"
       person_id: "pbp-carleymills"
+    - department: "music"
+      role: "Composer"
+      name: "Cole Porter"
+      person_id: "19271"
+    - department: "music"
+      role: "Lyricist"
+      name: "Cole Porter"
+      person_id: "19271"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Hans Spialek"
+      person_id: "43127"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Donald J Walker"
+      person_id: "24283"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Ted Royal"
+      person_id: "103270"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Lyn Murray"
+      person_id: "70363"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Carley Mills"
+      person_id: "pbp-carleymills"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Edna Fox"
+      person_id: "pbp-ednafox"
     - department: "writing"
       role: "bookwriter"
       name: "Herbert Fields"
       person_id: "46593"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Herbert Fields"
+      person_id: "46593"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Dorothy Fields"
+      person_id: "25071"
     - department: "direction"
       role: "director (staging)"
       name: "Edgar MacGregor"
@@ -779,12 +825,24 @@ people:
       role: "Choreographer"
       name: "Charles Walters"
       person_id: "17119"
+    - department: "direction"
+      role: "Director"
+      name: "Edgar MacGregor"
+      person_id: "26928"
     - department: "design"
       role: "Scenic Design"
       name: "Harry Horner"
       person_id: "99427"
     - department: "design"
       role: "Costume Design"
+      name: "John Harkrider"
+      person_id: "57660"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Harry Horner"
+      person_id: "99427"
+    - department: "design"
+      role: "Costume Designer"
       name: "John Harkrider"
       person_id: "57660"
   producers:
@@ -798,6 +856,12 @@ people:
       name: "Richard W Krakauer"
       person_id: "93230"
     - role: "Producer"
+      name: "W Horace Schmidlapp"
+      person_id: "108480"
+    - role: "Associate Producer"
+      name: "Richard Krakeur"
+      person_id: "ibdbp-richardkrakeur"
+    - role: "Associate Producer"
       name: "W Horace Schmidlapp"
       person_id: "108480"
   crew:
@@ -825,8 +889,15 @@ people:
     - role: "Associate Press Representative"
       name: "Thomas Barrows"
       person_id: "104351"
+    - role: "General Press Representative"
+      name: "Karl N Bernstein"
+      person_id: "61920"
   orchestra:
     - instrument: "assistant to mr. horner"
+      performer: "Carl Kent"
+      person_id: "14318"
+      chair: null
+    - instrument: "Assistant to Mr. Horner"
       performer: "Carl Kent"
       person_id: "14318"
       chair: null
@@ -1094,6 +1165,7 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Jerry Walker | Garry Davis | Understudy/Swing |
 | Maggie Watson | Carol Channing | Understudy/Swing |
 
 ## Cast Replacements
@@ -1127,9 +1199,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Cole Porter |
+| Lyricist | Cole Porter |
 | Musical Director | Max Meth |
 | Orchestration | Don Walker, Hans Spialek, Ted Royal |
+| Orchestrator | Donald J Walker, Hans Spialek, Ted Royal |
 | Vocal Arrangements | Carley Mills, Edna Fox, Lyn Murray |
+| Vocal arrangements by | Carley Mills, Edna Fox, Lyn Murray |
 | composer | Cole Porter |
 | composer/lyricist (additional) | Max Liebman |
 
@@ -1138,6 +1214,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | Charles Walters |
+| Director | Edgar MacGregor |
 | Stage Director | Harry Howell |
 | Staging | Edgar MacGregor |
 | director (stage director) | Harry Howell |
@@ -1148,12 +1225,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | John Harkrider |
+| Costume Designer | John Harkrider |
 | Scenic Design | Harry Horner |
+| Scenic Designer | Harry Horner |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Richard Krakeur, W Horace Schmidlapp |
 | Producer | Richard W Krakauer, Vinton Freedley, W Horace Schmidlapp |
 | associate producer | W Horace Schmidlapp |
 
@@ -1163,6 +1243,7 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Press Representative | Thomas Barrows |
 | Business Manager | Ralph Kravette |
+| General Press Representative | Karl N Bernstein |
 | Press Representative | Karl N Bernstein |
 | Stage Manager | William Lilling |
 | associate press representative | Thomas Barrows |
@@ -1174,6 +1255,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Mr. Horner | Carl Kent |
 | assistant to mr. horner | Carl Kent |
 
 ## Other Credits
@@ -1219,3 +1301,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Let's Face It!](https://en.wikipedia.org/wiki/Let%27s_Face_It%21) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/lets-face-it-1123): opening-night credits, orchestra and understudies.

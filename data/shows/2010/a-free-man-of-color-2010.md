@@ -787,6 +787,9 @@ people:
     - role: "associate company manager"
       name: "Daniel Hoyos"
       person_id: "20949"
+    - role: "dialect coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
     - role: "stage manager"
       name: "Gwendolyn M Gilliam"
       person_id: "42443"
@@ -808,6 +811,9 @@ people:
     - role: "advertising"
       name: "Inc. Serino Coyne"
       person_id: "99323"
+    - role: "production photographer"
+      name: "T Charles Erickson"
+      person_id: "102765"
     - role: "LCT Production Manager"
       name: "Jeff Hamlin"
       person_id: "54180"
@@ -817,6 +823,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "Kevin Bertolacci"
       person_id: "63593"
+    - role: "Fight Captain"
+      name: "Howard W Overshown"
+      person_id: "47558"
+    - role: "Dialect Coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
     - role: "LCT General Manager"
       name: "Adam Siegel"
       person_id: "824"
@@ -1182,6 +1194,8 @@ No guest appearances recorded.
 | Assistant Stage Manager | Kevin Bertolacci |
 | Associate Company Manager | Daniel Hoyos |
 | Company Manager | Jessica Perlmeter Cochrane |
+| Dialect Coach | Deborah Hecht |
+| Fight Captain | Howard W Overshown |
 | General Press Representative | Philip+Rinaldi+Publicity |
 | LCT General Manager | Adam Siegel |
 | LCT General Press Agent | Philip Rinaldi |
@@ -1194,9 +1208,11 @@ No guest appearances recorded.
 | associate company manager | Daniel Hoyos |
 | associate general manager | Jessica Niebanck |
 | company manager | Jessica Perlmeter Cochrane |
+| dialect coach | Deborah Hecht |
 | general press representative | Philip+Rinaldi+Publicity |
 | mtc general manager | Adam Siegel |
 | production manager | Jeff Hamlin |
+| production photographer | T Charles Erickson |
 | stage manager | Gwendolyn M Gilliam |
 
 ## Orchestra
@@ -1207,15 +1223,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Dialect Coach | Deborah Hecht |
-| Fight Captain | Howard W Overshown |
 | Original Music | Jeanine Tesori |
 | Originally Commissioned by | The Public Theater |
 | Photographer | T Charles Erickson |
 | Set Design | David Rockwell |
-| dialect coach | Deborah Hecht |
 | original commissioner | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| production photographer | T Charles Erickson |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

@@ -370,6 +370,9 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Production Photographer"
+      name: "Brigitte Lacombe"
+      person_id: "13003"
     - role: "General Manager, Roundabout Theatre Company"
       name: "Sydney Beers"
       person_id: "102516"
@@ -1185,6 +1188,7 @@ No music credits recorded.
 | General Press Representative | DKC/O&amp;M |
 | Press Representative | Andy Snyder, DKC/O&M, Matthew Troillett, Rick Miramontez |
 | Production Manager | Aurora Productions |
+| Production Photographer | Brigitte Lacombe |
 | Production Stage Manager | Lisa Dawn Cave, William Joseph Barnes |
 | Stage Manager | Devin Day |
 | general manager | Joey+Parnes+Productions |
@@ -1202,7 +1206,6 @@ No music credits recorded.
 | --- | --- |
 | Costume Associate | Michelle Ridley |
 | General Management | Joey+Parnes+Productions |
-| Production Photographer | Brigitte Lacombe |
 
 ## Box Office
 

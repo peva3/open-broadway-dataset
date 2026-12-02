@@ -593,6 +593,18 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Arab"
+      performer: "John Anderson"
+      person_id: "56774"
+      covers: null
+      start: null
+      end: null
+    - character: "Peabody"
+      performer: "Edgar Thompson"
+      person_id: "26956"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -612,6 +624,18 @@ people:
       role: "Music Orchestrator"
       name: "Ted Royal"
       person_id: "103270"
+    - department: "music"
+      role: "Composer"
+      name: "Sammy Fain"
+      person_id: "98276"
+    - department: "music"
+      role: "Lyricist"
+      name: "EY Harburg"
+      person_id: "26327"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Ted Royal"
+      person_id: "103270"
     - department: "writing"
       role: "bookwriter"
       name: "Fred Saidy"
@@ -620,6 +644,14 @@ people:
       role: "bookwriter (addional material)"
       name: "Moises Vivanco"
       person_id: "81478"
+    - department: "writing"
+      role: "Book Writer"
+      name: "EY Harburg"
+      person_id: "26327"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Fred Saidy"
+      person_id: "36625"
     - department: "direction"
       role: "director"
       name: "Fred Saidy"
@@ -662,6 +694,22 @@ people:
       person_id: "21728"
     - department: "design"
       role: "Costume Design"
+      name: "Lucinda Ballard"
+      person_id: "69975"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Costume Designer"
+      name: "David Ffolkes"
+      person_id: "21728"
+    - department: "design"
+      role: "Costume Designer"
       name: "Lucinda Ballard"
       person_id: "69975"
   producers:
@@ -888,6 +936,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Abou Ben Atom | Nehemiah Persoff | Understudy/Swing |
+| Arab | John Anderson | Understudy/Swing |
 | Arab | Jonathan Anderson | Understudy/Swing |
 | Arab; Quimsy | Andy Aprea | Understudy/Swing |
 | B.G. Bigelow | Ted Thurston | Understudy/Swing |
@@ -899,6 +948,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | K.T. Pettigrew; Miss Buckley; The Voice on the P.A. | Laurel Shelby | Understudy/Swing |
 | Najla | Urylee Leonardos | Understudy/Swing |
 | Peabody | Edgar F Thompson | Understudy/Swing |
+| Peabody | Edgar Thompson | Understudy/Swing |
 | Sylvester | Norval Tormsen | Understudy/Swing |
 
 ## Cast Replacements
@@ -913,8 +963,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Sammy Fain |
+| Lyricist | EY Harburg |
 | Music Orchestrator | Ted Royal |
 | Musical Director | Maurice Levine |
+| Orchestrator | Ted Royal |
 | lyricist | E Y Harburg |
 | orchestrator | Ted Royal |
 
@@ -932,8 +985,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | David Ffolkes, Lucinda Ballard |
+| Costume Designer | David Ffolkes, Lucinda Ballard |
 | Lighting Design | Howard Bay |
+| Lighting Designer | Howard Bay |
 | Scenic Design | Howard Bay |
+| Scenic Designer | Howard Bay |
 | costume designer | David Ffolkes |
 | lighting designer | Howard Bay |
 
@@ -1016,4 +1072,5 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Flahooley](https://en.wikipedia.org/wiki/Flahooley) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/flahooley-1947): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.

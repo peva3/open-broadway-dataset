@@ -413,6 +413,9 @@ people:
     - role: "general manager"
       name: "Peter Davis"
       person_id: "89097"
+    - role: "assistant to mr. donehue"
+      name: "Robert Livingston"
+      person_id: "94432"
     - role: "Production Stage Manager"
       name: "Jean Barrere"
       person_id: "53430"
@@ -825,6 +828,7 @@ No music credits recorded.
 | Production Stage Manager | Jean Barrere |
 | Stage Manager | Harry Young, Kenneth Mays |
 | assistant stage manager | Jerry Crews |
+| assistant to mr. donehue | Robert Livingston |
 | company manager | Jesse Long |
 | general manager | Peter Davis |
 | general press representative | Nat Dorfman |
@@ -838,9 +842,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| assistant to mr. donehue | Robert Livingston |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -697,12 +697,24 @@ people:
       name: "LaJolla Playhouse"
       person_id: "64469"
   crew:
+    - role: "Ableton Programmer"
+      name: "Enrico de Trizio"
+      person_id: "pbp-enricodetrizio"
+    - role: "Creative Consultant"
+      name: "Jack Viertel"
+      person_id: "50719"
     - role: "Casting"
       name: "The TRC Company"
       person_id: "pbp-thetrccompany"
     - role: "Casting"
       name: "Xavier Rubiano"
       person_id: "pbp-xavierrubiano"
+    - role: "Dance Captain"
+      name: "Tilly Evans Krueger"
+      person_id: "104918"
+    - role: "Dance Captain"
+      name: "Milena J. Comeau"
+      person_id: "pbp-milenajcomeau"
     - role: "Production Stage Manager"
       name: "Beverly Jenkins"
       person_id: "10941"
@@ -715,6 +727,12 @@ people:
     - role: "Production Props Supervisor"
       name: "Buist Bickley"
       person_id: "13458"
+    - role: "Fight Captain"
+      name: "Henry Julián Gendron"
+      person_id: "pbp-henryjuliangendron"
+    - role: "Speech Text & Dialect Coach"
+      name: "Gigi Buffington"
+      person_id: "pbp-gigibuffington"
     - role: "Associate General Manager"
       name: "Rachel Kaufman"
       person_id: "pbp-rachelkaufman"
@@ -745,6 +763,30 @@ people:
     - role: "Marketing Strategy & Direction"
       name: "On the Rialto"
       person_id: "86069"
+    - role: "Production Photographer"
+      name: "Matthew Murphy"
+      person_id: "pbp-matthewmurphy"
+    - role: "Dance Captain"
+      name: "Cameron Burke"
+      person_id: "pbp-cameronburke"
+    - role: "Assistant Dance Captain"
+      name: "Cameron Burke"
+      person_id: "pbp-cameronburke"
+    - role: "Fight Captain"
+      name: "Cameron Burke"
+      person_id: "pbp-cameronburke"
+    - role: "Assistant Fight Captain"
+      name: "Cameron Burke"
+      person_id: "pbp-cameronburke"
+    - role: "Dance Captain"
+      name: "Jena VanElslander"
+      person_id: "54400"
+    - role: "Assistant Dance Captain"
+      name: "Devin Tyler Hatch"
+      person_id: "pbp-devintylerhatch"
+    - role: "Production Supervisor"
+      name: "Beverly Jenkins"
+      person_id: "10941"
     - role: "Production Stage Manager"
       name: "Cherie B. Tay"
       person_id: "pbp-cheriebtay"
@@ -757,6 +799,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "Matt J. Bur"
       person_id: "pbp-mattjbur"
+    - role: "Fight Captain"
+      name: "Tilly Evans Krueger"
+      person_id: "104918"
+    - role: "Assistant Fight Captain"
+      name: "Brendon Chan"
+      person_id: "pbp-brendonchan"
+    - role: "Fight Captain"
+      name: "Brendon Chan"
+      person_id: "pbp-brendonchan"
     - role: "Associate Company Manager"
       name: "Eric Rothstein"
       person_id: "pbp-ericrothstein"
@@ -2499,20 +2550,29 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Ableton Programmer | Enrico de Trizio |
 | Advertising & Marketing | Serino Coyne |
 | Assistant Company Manager | Jenelle Russell |
+| Assistant Dance Captain | Cameron Burke, Devin Tyler Hatch |
+| Assistant Fight Captain | Brendon Chan, Cameron Burke |
 | Assistant Stage Manager | Emily Searles, Heather Hogan, Matt J. Bur |
 | Associate Company Manager | Eric Rothstein, Katie Andrew |
 | Associate General Manager | Rachel Kaufman |
 | Casting | The TRC Company, Xavier Rubiano |
 | Company Manager | Michael Altbaum |
+| Creative Consultant | Jack Viertel |
+| Dance Captain | Cameron Burke, Jena VanElslander, Milena J. Comeau, Tilly Evans Krueger |
 | Digital Advertising & Marketing | Situation Interactive |
+| Fight Captain | Brendon Chan, Cameron Burke, Henry Julián Gendron, Tilly Evans Krueger |
 | General Press Representative | Aperture Public Relations |
 | Influencer Marketing | Relay Influence |
 | Marketing Strategy & Direction | On the Rialto |
 | Press Representative | Adrian Bryan Brown, Heath Schwartz, Jordan Goins, Michelle Farabaugh |
+| Production Photographer | Matthew Murphy |
 | Production Props Supervisor | Buist Bickley |
 | Production Stage Manager | Beverly Jenkins, Cherie B. Tay |
+| Production Supervisor | Beverly Jenkins |
+| Speech Text & Dialect Coach | Gigi Buffington |
 | Stage Manager | Heather Hogan, Mark Dobrow |
 
 ## Orchestra
@@ -2532,18 +2592,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Ableton Programmer | Enrico de Trizio |
 | Additional Arrangements | Ed Benrock, Jamie Eblen, Justin Smith, Mark G. Meadows |
 | Anthropologist | Michael Ralph |
 | Arrangements | Justin Levine |
-| Assistant Dance Captain | Cameron Burke, Devin Tyler Hatch |
-| Assistant Fight Captain | Brendon Chan, Cameron Burke |
 | Based on the motion picture by | Francis Ford Coppola |
 | Based on the novel by | S.E. Hinton |
 | Book | Adam Rapp, Justin Levine |
-| Creative Consultant | Jack Viertel |
-| Dance Captain | Cameron Burke, Jena VanElslander, Milena J. Comeau, Tilly Evans Krueger |
-| Fight Captain | Brendon Chan, Cameron Burke, Henry Julián Gendron, Tilly Evans Krueger |
 | General Management | 321 Theatrical Management |
 | Lyrics | Jamestown Revival, Justin Levine |
 | Music | Jamestown Revival, Justin Levine |
@@ -2551,14 +2605,11 @@ No guest appearances recorded.
 | Music Copying | Alden Terry, Emily Grishman Music Preparation |
 | Music Supervision | Justin Levine |
 | Production Management | Juniper Street Productions |
-| Production Photographer | Matthew Murphy |
-| Production Supervisor | Beverly Jenkins |
 | Scenography | AMP Scenography, Tatiana Kahvegian |
 | Sensitivity Specialist | Ann James |
 | Social Media | Marathon Digital |
 | Sound Effects Specialist | Taylor Bense |
 | Special Effects Design | Jeremy Chernick, Lillis Meeh |
-| Speech Text & Dialect Coach | Gigi Buffington |
 
 ## Box Office
 

@@ -373,7 +373,13 @@ people:
     - role: "Producer"
       name: "Arthur M Wirtz"
       person_id: "7161"
-  crew: []
+  crew:
+    - role: "production supervisor"
+      name: "William H Burke"
+      person_id: "110730"
+    - role: "Production Supervisor"
+      name: "William H Burke"
+      person_id: "110730"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -436,7 +442,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -569,7 +574,10 @@ No guest appearances recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Supervisor | William H Burke |
+| production supervisor | William H Burke |
 
 ## Orchestra
 
@@ -581,9 +589,7 @@ No orchestra credits recorded.
 | --- | --- |
 | Lyrics | James Littlefield, John Fortis |
 | Music | James Littlefield, John Fortis |
-| Production Supervisor | William H Burke |
 | Skating Direction | May Judels |
-| production supervisor | William H Burke |
 
 ## Box Office
 
@@ -619,7 +625,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.

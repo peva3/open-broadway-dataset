@@ -166,6 +166,9 @@ people:
     - role: "casting"
       name: "John Lyons"
       person_id: "58013"
+    - role: "assistant to mr. billington"
+      name: "John McKernon"
+      person_id: "58124"
     - role: "company manager"
       name: "Marion Finkler"
       person_id: "74047"
@@ -357,6 +360,7 @@ No music credits recorded.
 | Production Stage Manager | Edwin Aldridge |
 | Stage Manager | Noel Stern |
 | advertising | The Golden Group |
+| assistant to mr. billington | John McKernon |
 | casting | John Lyons |
 | company manager | Marion Finkler |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -374,7 +378,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Creative Photography | FPG International, New York |
 | Produced by arrangement with | The Williamstown Theatre Festival |
-| assistant to mr. billington | John McKernon |
 | theatre owner / operator | Irving Berlin |
 
 ## Box Office

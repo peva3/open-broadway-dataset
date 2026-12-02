@@ -579,6 +579,14 @@ people:
       role: "Musical Director"
       name: "George Hirst"
       person_id: "38894"
+    - department: "music"
+      role: "Composer"
+      name: "Jean Gilbert"
+      person_id: "53566"
+    - department: "music"
+      role: "Lyricist"
+      name: "Harry B Smith"
+      person_id: "43738"
     - department: "writing"
       role: "Source Material (from the Novel)"
       name: "Lajos Biro"
@@ -587,6 +595,14 @@ people:
       role: "Source Material (German Operetta)"
       name: "Ernst Neubach"
       person_id: "pbp-ernstneubach"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Harry B Smith"
+      person_id: "43738"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Harry Clarke"
+      person_id: "pbp-harryclarke"
     - department: "direction"
       role: "choreographer"
       name: "Allan K Foster"
@@ -603,6 +619,10 @@ people:
       role: "Choreographer"
       name: "Allan K Foster"
       person_id: "3682"
+    - department: "direction"
+      role: "Director"
+      name: "JC Huffman"
+      person_id: "49872"
     - department: "design"
       role: "costume designer"
       name: "Ernest Schrapps"
@@ -619,6 +639,14 @@ people:
       role: "Costume Design"
       name: "Ernest Schrapps"
       person_id: "31577"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Watson Barratt"
+      person_id: "109569"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ernest Schrapps"
+      person_id: "31577"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -629,6 +657,9 @@ people:
     - role: "Producer"
       name: "JJ Shubert"
       person_id: "49938"
+    - role: "Producer"
+      name: "Messrs. Shubert (Lee and J. J.)"
+      person_id: "ibdbp-messrsshubertleeandjj"
   crew: []
   orchestra: []
   replacements: []
@@ -809,6 +840,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Jean Gilbert |
+| Lyricist | Harry B Smith |
 | Musical Director | George Hirst |
 | composer | Jean Gilbert |
 | composer (additional music) | Maurie Rubens |
@@ -820,6 +853,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | Allan K Foster |
+| Director | JC Huffman |
 | Staging | JC Huffman |
 | choreographer | Allan K Foster |
 | director (staging) | J C Huffman |
@@ -829,7 +863,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Ernest Schrapps |
+| Costume Designer | Ernest Schrapps |
 | Scenic Design | Watson Barratt |
+| Scenic Designer | Watson Barratt |
 | costume designer | Ernest Schrapps |
 | scenic designer | Watson Barratt |
 
@@ -837,7 +873,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | JJ Shubert, Lee Shubert |
+| Producer | JJ Shubert, Lee Shubert, Messrs. Shubert (Lee and J. J.) |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -891,3 +927,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/marching-by-11503): opening-night credits, orchestra and understudies.

@@ -51,6 +51,10 @@ people:
       role: "Playwright"
       name: "Lucas Hnath"
       person_id: "69739"
+    - department: "writing"
+      role: "Dramaturg"
+      name: "Tanya Palmer"
+      person_id: "pbp-tanyapalmer"
     - department: "direction"
       role: "Director"
       name: "Les Waters"
@@ -226,6 +230,9 @@ people:
     - role: "Marketing"
       name: "The Pekoe Group"
       person_id: "103860"
+    - role: "Production Photographer"
+      name: "Chad Batka"
+      person_id: "pbp-chadbatka"
     - role: "Company Manager"
       name: "Spencer Smith"
       person_id: "pbp-spencersmith"
@@ -515,6 +522,7 @@ No music credits recorded.
 | General Press Representative | Print Shop PR |
 | Marketing | The Pekoe Group |
 | Press Representative | Claire Wojciechowski, Liz Lombardi, Nicole Capatasto |
+| Production Photographer | Chad Batka |
 | Production Stage Manager | Lisa Iacucci |
 
 ## Orchestra
@@ -527,12 +535,10 @@ No orchestra credits recorded.
 | --- | --- |
 | Adapted From Interviews Conducted By | Steve Cosson |
 | Adapted From Interviews From | Dana Higgenbotham |
-| Dramaturg | Tanya Palmer |
 | General Management | 321 Theatrical Management |
 | Illusion & Lip Sync Consultant | Steve Cuiffo |
 | Lighting & Supertitle Design | Paul Toben |
 | Production Management | Aurora Productions |
-| Production Photographer | Chad Batka |
 
 ## Box Office
 

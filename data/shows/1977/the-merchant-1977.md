@@ -356,6 +356,9 @@ people:
     - role: "company manager"
       name: "G Warren McClane"
       person_id: "37392"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
     - role: "general manager"
       name: "Marvin A Krauss"
       person_id: "75455"
@@ -365,12 +368,18 @@ people:
     - role: "general press representative"
       name: "Merle Debuskey"
       person_id: "78261"
+    - role: "sound consultant"
+      name: "Otts Munderloh"
+      person_id: "86389"
     - role: "stage manager"
       name: "Pat DeRousie"
       person_id: "86784"
     - role: "press representative"
       name: "Susan L Schulman"
       person_id: "102126"
+    - role: "Sound Consultant"
+      name: "Otts Munderloh"
+      person_id: "86389"
     - role: "Production Stage Manager"
       name: "Brent Peek"
       person_id: "12761"
@@ -612,6 +621,7 @@ No music credits recorded.
 | Press | Susan L Schulman |
 | Press Representative | Susan L Schulman |
 | Production Stage Manager | Brent Peek |
+| Sound Consultant | Otts Munderloh |
 | Stage Manager | Pat DeRousie |
 | advertising | Matthew Serino |
 | assistant stage manager | Brian Meister |
@@ -619,7 +629,9 @@ No music credits recorded.
 | general manager | Marvin A Krauss |
 | general press representative | Merle Debuskey |
 | press representative | Susan L Schulman |
+| production photographer | Martha Swope |
 | production stage manager | Brent Peek |
+| sound consultant | Otts Munderloh |
 | stage manager | Pat DeRousie |
 
 ## Orchestra
@@ -633,10 +645,7 @@ No orchestra credits recorded.
 | Lighting Supervised | Andrea Wilson |
 | Photographer | Martha Swope |
 | Produced in Association with | SRO Productions, Ltd. |
-| Sound Consultant | Otts Munderloh |
 | lighting supervisor | Andrea Wilson |
-| production photographer | Martha Swope |
-| sound consultant | Otts Munderloh |
 
 ## Box Office
 

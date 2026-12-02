@@ -241,14 +241,25 @@ people:
       role: "director"
       name: "Powell Lindsay"
       person_id: "90366"
+    - department: "direction"
+      role: "Director"
+      name: "Powell Lindsay"
+      person_id: "90366"
     - department: "design"
       role: "scenic designer"
+      name: "Perry Watkins"
+      person_id: "88952"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Perry Watkins"
       person_id: "88952"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "The Negro Playwrights Company, Inc."
+      person_id: "ibdbp-thenegroplaywrightscompanyinc"
   crew: []
   orchestra: []
   replacements: []
@@ -395,18 +406,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Powell Lindsay |
 | director | Powell Lindsay |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Designer | Perry Watkins |
 | scenic designer | Perry Watkins |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | The Negro Playwrights Company, Inc. |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -454,3 +468,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Big White Fog](https://en.wikipedia.org/wiki/Big_White_Fog) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/big-white-fog-466289): opening-night credits, orchestra and understudies.

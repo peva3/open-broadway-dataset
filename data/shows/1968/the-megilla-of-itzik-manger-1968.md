@@ -265,12 +265,18 @@ people:
       name: "Joel Sagall"
       person_id: "56609"
   crew:
+    - role: "music copyist"
+      name: "Bob Haring Jr."
+      person_id: "12018"
     - role: "press representative"
       name: "David Lipsky"
       person_id: "21997"
     - role: "general manager"
       name: "Lawrence Rothman"
       person_id: "65377"
+    - role: "Music Copyist"
+      name: "Bob Haring Jr."
+      person_id: "12018"
     - role: "General Manager"
       name: "Lawrence Rothman"
       person_id: "65377"
@@ -442,8 +448,10 @@ No guest appearances recorded.
 | --- | --- |
 | Company Manager | Lawrence Rothman |
 | General Manager | Lawrence Rothman |
+| Music Copyist | Bob Haring Jr. |
 | Press Representative | David Lipsky, Lisa Lipsky |
 | general manager | Lawrence Rothman |
+| music copyist | Bob Haring Jr. |
 | press representative | David Lipsky |
 
 ## Orchestra
@@ -460,8 +468,6 @@ No orchestra credits recorded.
 | English commentaries | Joe Darion |
 | Lyrics | Dov Seltzer, Hayim Hefer, Itzik Manger, Samuel Bunim |
 | Music | Dov Seltzer |
-| Music Copyist | Bob Haring Jr. |
-| music copyist | Bob Haring Jr. |
 
 ## Box Office
 

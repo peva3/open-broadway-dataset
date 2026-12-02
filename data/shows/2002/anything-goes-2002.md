@@ -506,9 +506,15 @@ people:
     - role: "lct general press representative"
       name: "Philip Rinaldi"
       person_id: "89826"
+    - role: "music contractor"
+      name: "\"Red\" Seymour Press"
+      person_id: "99366"
     - role: "casting"
       name: "Tara Rubin Casting"
       person_id: "103089"
+    - role: "Music Contractor"
+      name: "Seymour Red Press"
+      person_id: "99389"
     - role: "LCT Production Manager"
       name: "Jeff Hamlin"
       person_id: "54180"
@@ -761,6 +767,7 @@ No guest appearances recorded.
 | LCT General Manager | Adam Siegel |
 | LCT General Press Representative | Philip Rinaldi |
 | LCT Production Manager | Jeff Hamlin |
+| Music Contractor | Seymour Red Press |
 | Production Stage Manager | Perry Cline |
 | advertising | Frank Verlizzo |
 | assistant company manager | Josh Lowenthal |
@@ -770,6 +777,7 @@ No guest appearances recorded.
 | lct general manager | Adam Siegel |
 | lct general press representative | Philip Rinaldi |
 | lct production manager | Jeff Hamlin |
+| music contractor | "Red" Seymour Press |
 | production stage manager | Perry Cline |
 
 ## Orchestra
@@ -783,12 +791,10 @@ No orchestra credits recorded.
 | Dance Arrangements | Tom Fay |
 | Lyrics | Cole Porter |
 | Music | Cole Porter |
-| Music Contractor | Seymour Red Press |
 | New Book | John Weidman, Timothy Crouse |
 | Original Book | Guy Bolton, Howard Lindsay, P G Wodehouse, Russel Crouse |
 | Poster Design | James McMullan |
 | book revisions | John Weidman |
-| music contractor | "Red" Seymour Press |
 
 ## Box Office
 

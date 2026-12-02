@@ -456,6 +456,12 @@ people:
     - role: "press representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
+    - role: "dialect coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
+    - role: "production supervisor"
+      name: "Gene O'Donovan"
+      person_id: "38003"
     - role: "company manager"
       name: "Lisa M Poyer"
       person_id: "68022"
@@ -474,6 +480,12 @@ people:
     - role: "casting"
       name: "Stanley Soble"
       person_id: "100963"
+    - role: "Production Supervisor"
+      name: "Gene O'Donovan"
+      person_id: "38003"
+    - role: "Production Supervisor"
+      name: "Neil A Mazzella"
+      person_id: "84093"
     - role: "Production Stage Manager"
       name: "Perry Cline"
       person_id: "88933"
@@ -489,6 +501,9 @@ people:
     - role: "Casting"
       name: "Stanley Soble"
       person_id: "100963"
+    - role: "Dialect Coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
     - role: "General Manager"
       name: "Mordecai / Cole Productions"
       person_id: "pbp-mordecaicoleproductions"
@@ -504,6 +519,9 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Production Supervisor"
+      name: "Perry Cline"
+      person_id: "88933"
     - role: "Production Stage Manager"
       name: "Mary K Klinger"
       person_id: "75936"
@@ -1088,18 +1106,22 @@ No guest appearances recorded.
 | Assistant Stage Manager | Pat Sosnow |
 | Casting | Meg Simon, Stanley Soble |
 | Company Manager | Lisa M Poyer |
+| Dialect Coach | Deborah Hecht |
 | General Manager | Mordecai / Cole Productions |
 | Marketing | Phillip K. Matthews |
 | Press Representative | Aperture Public Relations |
 | Production Stage Manager | Mary K Klinger, Perry Cline |
+| Production Supervisor | Gene O'Donovan, Neil A Mazzella, Perry Cline |
 | Stage Manager | Eric S Osbun, Mary K Klinger, Maximo Torres, Michael J Passaro |
 | advertising | Inc. Serino Coyne |
 | assistant stage manager | Pat Sosnow |
 | casting | Stanley Soble |
 | company manager | Lisa M Poyer |
+| dialect coach | Deborah Hecht |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press representative | Boneau  Bryan Brown |
 | production stage manager | Mary K Klinger |
+| production supervisor | Gene O'Donovan |
 | stage manager | Maximo Torres |
 
 ## Orchestra
@@ -1111,13 +1133,9 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Additional Music | Michael Ward |
-| Dialect Coach | Deborah Hecht |
 | Original Music | Anthony Davis |
 | Produced in Association with | Herb Alpert, The Joseph Papp Public Theater / New York Shakespeare Festival |
-| Production Supervisor | Gene O'Donovan, Neil A Mazzella, Perry Cline |
 | Special Effects | Gregory Meeh |
-| dialect coach | Deborah Hecht |
-| production supervisor | Gene O'Donovan |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

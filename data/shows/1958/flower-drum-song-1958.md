@@ -596,15 +596,36 @@ people:
     - role: "casting"
       name: "Edward Blum"
       person_id: "27709"
+    - role: "assistant to miss sharaff"
+      name: "Florence Klotz"
+      person_id: "34110"
     - role: "stage manager"
       name: "Fred Hearn"
       person_id: "36440"
+    - role: "assistant to mr. fields"
+      name: "Gerry Hall"
+      person_id: "40110"
+    - role: "assistant to miss haney"
+      name: "Hugh Lambert"
+      person_id: "47694"
     - role: "general stage manager"
       name: "James Hammerstein"
       person_id: "51616"
+    - role: "assistant to mr. kelly"
+      name: "Jean Covne"
+      person_id: "53490"
+    - role: "production supervisor"
+      name: "Jerome Whyte"
+      person_id: "54862"
     - role: "advertising"
       name: "Lawrence Weiner"
       person_id: "65400"
+    - role: "assistant to mr. rodgers"
+      name: "Margot Hopkins"
+      person_id: "72880"
+    - role: "assistant to mr. hammerstein"
+      name: "Mary Steele"
+      person_id: "76267"
     - role: "company manager"
       name: "Maurice Winters"
       person_id: "77252"
@@ -614,6 +635,18 @@ people:
     - role: "general manager"
       name: "Morris Jacobs"
       person_id: "81864"
+    - role: "orchestra personnel manager"
+      name: "Sol Gusikoff"
+      person_id: "100468"
+    - role: "assistant to mr. smith"
+      name: "William Pitkin"
+      person_id: "111320"
+    - role: "Orchestra Personnel Manager"
+      name: "Sol Gusikoff"
+      person_id: "100468"
+    - role: "Production Supervisor"
+      name: "Jerome Whyte"
+      person_id: "90515"
     - role: "General Stage Manager"
       name: "James Hammerstein"
       person_id: "51616"
@@ -1007,14 +1040,25 @@ No guest appearances recorded.
 | Company Manager | Maurice Winters |
 | General Manager | Morris Jacobs |
 | General Stage Manager | James Hammerstein |
+| Orchestra Personnel Manager | Sol Gusikoff |
 | Press Representative | Lewis Harmon, Michel Mok, Sol Jacobson |
+| Production Supervisor | Jerome Whyte |
 | Stage Manager | Fred Hearn, Ted Hammerstein |
 | advertising | Lawrence Weiner |
+| assistant to miss haney | Hugh Lambert |
+| assistant to miss sharaff | Florence Klotz |
+| assistant to mr. fields | Gerry Hall |
+| assistant to mr. hammerstein | Mary Steele |
+| assistant to mr. kelly | Jean Covne |
+| assistant to mr. rodgers | Margot Hopkins |
+| assistant to mr. smith | William Pitkin |
 | casting | Edward Blum |
 | company manager | Maurice Winters |
 | general manager | Morris Jacobs |
 | general stage manager | James Hammerstein |
+| orchestra personnel manager | Sol Gusikoff |
 | press representative | Michel Mok |
+| production supervisor | Jerome Whyte |
 | stage manager | Fred Hearn |
 
 ## Orchestra
@@ -1030,19 +1074,8 @@ No orchestra credits recorded.
 | Dance Arrangements | Luther Henderson |
 | Lyrics | Oscar Hammerstein II |
 | Music | Richard Rodgers |
-| Orchestra Personnel Manager | Sol Gusikoff |
 | Produced in Association with | Joseph A Fields |
-| Production Supervisor | Jerome Whyte |
 | Scenic Production | Oliver Smith |
-| assistant to miss haney | Hugh Lambert |
-| assistant to miss sharaff | Florence Klotz |
-| assistant to mr. fields | Gerry Hall |
-| assistant to mr. hammerstein | Mary Steele |
-| assistant to mr. kelly | Jean Covne |
-| assistant to mr. rodgers | Margot Hopkins |
-| assistant to mr. smith | William Pitkin |
-| orchestra personnel manager | Sol Gusikoff |
-| production supervisor | Jerome Whyte |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

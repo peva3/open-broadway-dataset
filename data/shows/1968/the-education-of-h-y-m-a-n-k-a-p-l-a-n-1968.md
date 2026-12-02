@@ -417,6 +417,10 @@ people:
       name: "Jaime Rogers"
       person_id: "51076"
     - department: "design"
+      role: "settings"
+      name: "Jean Eckart"
+      person_id: "53529"
+    - department: "design"
       role: "lighting designer"
       name: "Martin Aronstein"
       person_id: "75210"
@@ -667,6 +671,7 @@ No guest appearances recorded.
 | costume designer | Winn Morton |
 | lighting designer | Martin Aronstein |
 | scenic designer | William Eckart |
+| settings | Jean Eckart |
 
 ## Producing and Management
 
@@ -701,7 +706,6 @@ No orchestra credits recorded.
 | Dance Arrangements | Lee Holdridge |
 | Lyrics | Oscar Brand, Paul Nassau |
 | Music | Oscar Brand, Paul Nassau |
-| settings | Jean Eckart |
 
 ## Box Office
 

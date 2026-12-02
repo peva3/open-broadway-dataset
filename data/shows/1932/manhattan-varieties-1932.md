@@ -383,6 +383,10 @@ people:
       name: "Serge Walter"
       person_id: "99295"
     - department: "music"
+      role: "Music Arrangements"
+      name: "Bernabe Roxas Solis"
+      person_id: "9557"
+    - department: "music"
       role: "Lyricist"
       name: "Sam Bernard II"
       person_id: "98036"
@@ -600,6 +604,7 @@ No guest appearances recorded.
 | --- | --- |
 | Composer | Alvin Kaufman, Henry Lloyd, Serge Walter |
 | Lyricist | Charles Kenny, Mildred Kaufman, Robert Burke, Sam Bernard II |
+| Music Arrangements | Bernabe Roxas Solis |
 | composer | Serge Walter |
 | lyricist | Charles Kenny |
 | music arranger | Bernabe Roxas Solis |
@@ -639,7 +644,6 @@ No orchestra credits recorded.
 | Featured Songs | Charles Posnak, Hernandez, Joaquin Valverde, Non Egen |
 | Lyrics | Charles Kenny, Mildred Kaufman, Robert Burke, Sam Bernard II |
 | Music | Alvin Kaufman, Henry Lloyd, Serge Walter |
-| Music Arrangements | Bernabe Roxas Solis |
 
 ## Box Office
 

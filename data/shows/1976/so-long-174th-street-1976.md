@@ -388,6 +388,10 @@ people:
       name: "Alan Johnson"
       person_id: "1852"
     - department: "design"
+      role: "settings"
+      name: "James Riley"
+      person_id: "52090"
+    - department: "design"
       role: "costume designer"
       name: "Stanley Simmons"
       person_id: "100957"
@@ -435,6 +439,12 @@ people:
     - role: "production stage manager"
       name: "Mortimer Halpern"
       person_id: "81912"
+    - role: "production supervisor"
+      name: "Stone Widney"
+      person_id: "101784"
+    - role: "Production Supervisor"
+      name: "Stone Widney"
+      person_id: "101784"
     - role: "Production Stage Manager"
       name: "Mortimer V Halpern"
       person_id: "81921"
@@ -628,6 +638,7 @@ No guest appearances recorded.
 | Scenic Design | James Riley |
 | Scenic Designer | James Riley |
 | costume designer | Stanley Simmons |
+| settings | James Riley |
 
 ## Producing and Management
 
@@ -643,9 +654,11 @@ No guest appearances recorded.
 | --- | --- |
 | Press Representative | Solters & Roskin, Inc. |
 | Production Stage Manager | Mortimer Halpern, Mortimer V Halpern |
+| Production Supervisor | Stone Widney |
 | Stage Manager | Bryan Young |
 | press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Mortimer Halpern |
+| production supervisor | Stone Widney |
 | stage manager | Bryan Young |
 
 ## Orchestra
@@ -662,10 +675,7 @@ No orchestra credits recorded.
 | Lyrics | Stan Daniels |
 | Music | Stan Daniels |
 | Produced in Association with | Harkness Organization |
-| Production Supervisor | Stone Widney |
 | from the book | Carl Reiner |
-| production supervisor | Stone Widney |
-| settings | James Riley |
 
 ## Box Office
 

@@ -345,12 +345,24 @@ people:
     - role: "general manager"
       name: "Llc Corker Group"
       person_id: "19790"
+    - role: "Production Supervisor"
+      name: "Brian Lynch"
+      person_id: "12898"
+    - role: "Production Supervisor"
+      name: "Theatretech, Inc."
+      person_id: "pbp-theatretechinc"
     - role: "Production Stage Manager"
+      name: "James FitzSimmons"
+      person_id: "51515"
+    - role: "Fight Captain"
       name: "James FitzSimmons"
       person_id: "51515"
     - role: "Assistant Stage Manager"
       name: "Jenn McNeil"
       person_id: "54413"
+    - role: "Vocal Coach"
+      name: "Ellen Lettrich"
+      person_id: "pbp-ellenlettrich"
     - role: "Casting"
       name: "Telsey + Company"
       person_id: "103384"
@@ -387,9 +399,15 @@ people:
     - role: "Advertising/Marketing/Insights"
       name: "AKA"
       person_id: "pbp-aka"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "Production Stage Manager"
       name: "Charles M. Turner III"
       person_id: "16671"
+    - role: "Fight Captain"
+      name: "Alex Mandell"
+      person_id: "2516"
     - role: "Company Manager"
       name: "Jim Brady"
       person_id: "pbp-jimbrady"
@@ -936,11 +954,15 @@ No music credits recorded.
 | Casting | Telsey + Company, William Cantler, William Cantler CSA |
 | Company Manager | Brig Berney, Jeff Klein, Jim Brady |
 | Digital Marketing & Website | AKA, Crystal Chase |
+| Fight Captain | Alex Mandell, James FitzSimmons |
 | General Manager | Corker Group LLC, John S Corker |
 | General Press Representative | DKC/O&amp;M |
 | Marketing/Insights | AKA |
 | Press Representative | Andrew Esposito, Lily Robinson, Michael Jorgensen, O+M Co, Rick Miramontez, Scott Braun |
+| Production Photographer | Joan Marcus |
 | Production Stage Manager | Charles M. Turner III, James FitzSimmons |
+| Production Supervisor | Brian Lynch, Theatretech, Inc. |
+| Vocal Coach | Ellen Lettrich |
 | general manager | Llc Corker Group |
 
 ## Orchestra
@@ -951,14 +973,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Fight Captain | Alex Mandell, James FitzSimmons |
-| Production Photographer | Joan Marcus |
 | Production Prop Supervisor | Susan Barras |
-| Production Supervisor | Brian Lynch, Theatretech, Inc. |
 | Puppet Design | Marte Johanne Ekhougen |
 | Puppet Design Assistant | Dorthy Thielsen, Kathleen Doyle |
 | Special FX | The Specialist Ltd. |
-| Vocal Coach | Ellen Lettrich |
 | fight direction | Robert Westley |
 | puppet design | Marte Johanne Ekhougen |
 

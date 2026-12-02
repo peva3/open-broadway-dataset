@@ -395,12 +395,27 @@ people:
     - role: "company manager"
       name: "Cheryl Dennis"
       person_id: "17497"
+    - role: "production assistant"
+      name: "Dan Burmester"
+      person_id: "20606"
     - role: "production stage manager"
       name: "Debra A Acquavella"
       person_id: "22721"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
+    - role: "production supervisor"
+      name: "Mahon  Davis"
+      person_id: "71670"
     - role: "advertising"
       name: "Inc. Serino Coyne"
       person_id: "99323"
+    - role: "Production Supervisor"
+      name: "Robert G. Mahon III"
+      person_id: "pbp-robertgmahoniii"
+    - role: "Production Supervisor"
+      name: "Peter Davis"
+      person_id: "89097"
     - role: "Production Stage Manager"
       name: "Debra A Acquavella"
       person_id: "22721"
@@ -1072,11 +1087,15 @@ No guest appearances recorded.
 | General Press Representative | Richard Kornberg &amp; Associates |
 | Press Representative | Don Summa, Richard Kornberg +Associates, Tom D'Ambrosio |
 | Production Stage Manager | Charles M. Turner III, Debra A Acquavella |
+| Production Supervisor | Peter Davis, Robert G. Mahon III |
 | Stage Manager | Anjali Bidani, Heather Fields |
 | Sub-Assistant Stage Manager | Brendan Smith |
 | advertising | Inc. Serino Coyne |
 | company manager | Cheryl Dennis |
+| production assistant | Dan Burmester |
+| production photographer | Joan Marcus |
 | production stage manager | Debra A Acquavella |
+| production supervisor | Mahon  Davis |
 | stage manager | Anjali Bidani |
 | sub-assistant stage manager | Brendan Smith |
 
@@ -1094,10 +1113,6 @@ No orchestra credits recorded.
 | Based on a translation of Ovid's "Metamorphoses" | David Slavitt |
 | Photographer | Joan Marcus |
 | Produced in Association with | Second Stage Theater |
-| Production Supervisor | Peter Davis, Robert G. Mahon III |
-| production assistant | Dan Burmester |
-| production photographer | Joan Marcus |
-| production supervisor | Mahon  Davis |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

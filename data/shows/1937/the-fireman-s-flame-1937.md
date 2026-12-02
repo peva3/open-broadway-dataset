@@ -267,8 +267,24 @@ people:
       role: "Orchestrations"
       name: "Ben Ludlow"
       person_id: "9247"
+    - department: "music"
+      role: "Composer"
+      name: "Richard Lewine"
+      person_id: "92920"
+    - department: "music"
+      role: "Lyricist"
+      name: "Ted Fetter"
+      person_id: "103202"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Ben Ludlow"
+      person_id: "9247"
     - department: "writing"
       role: "bookwriter"
+      name: "John Van+Antwerp"
+      person_id: "58720"
+    - department: "writing"
+      role: "Book Writer"
       name: "John Van+Antwerp"
       person_id: "58720"
     - department: "direction"
@@ -287,6 +303,14 @@ people:
       role: "Musical Staging"
       name: "Morgan Lewis"
       person_id: "81801"
+    - department: "direction"
+      role: "Director"
+      name: "John Krimsky"
+      person_id: "57909"
+    - department: "direction"
+      role: "Director"
+      name: "Jerrold Krimsky"
+      person_id: "54874"
     - department: "design"
       role: "scenic designer"
       name: "Eugene B Dunkel"
@@ -301,6 +325,14 @@ people:
       person_id: "32307"
     - department: "design"
       role: "Costume Design"
+      name: "Kermit Love"
+      person_id: "63555"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Eugene B Dunkel"
+      person_id: "32307"
+    - department: "design"
+      role: "Costume Designer"
       name: "Kermit Love"
       person_id: "63555"
   producers:
@@ -446,8 +478,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Richard Lewine |
+| Lyricist | Ted Fetter |
 | Musical Director | Al Evans |
 | Orchestrations | Ben Ludlow |
+| Orchestrator | Ben Ludlow |
 | musical director | Al Evans |
 | orchestrator | Ben Ludlow |
 
@@ -455,6 +490,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Jerrold Krimsky, John Krimsky |
 | Musical Staging | Morgan Lewis |
 | Staging | Jerrold Krimsky, John Krimsky |
 | director (staging) | Jerrold Krimsky |
@@ -464,7 +500,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Kermit Love |
+| Costume Designer | Kermit Love |
 | Scenic Design | Eugene B Dunkel |
+| Scenic Designer | Eugene B Dunkel |
 | scenic designer | Eugene B Dunkel |
 | special effects designer | Kermit Love |
 
@@ -525,3 +563,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-firemans-flame-12354): opening-night credits, orchestra and understudies.

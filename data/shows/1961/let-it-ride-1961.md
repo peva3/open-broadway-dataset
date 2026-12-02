@@ -513,6 +513,14 @@ people:
       name: "John Cecil Holm"
       person_id: "57104"
     - department: "writing"
+      role: "additional material"
+      name: "Ronny Graham"
+      person_id: "95883"
+    - department: "writing"
+      role: "Additional Material"
+      name: "Ronny Graham"
+      person_id: "95883"
+    - department: "writing"
       role: "Book Writer"
       name: "Abram S Ginnes"
       person_id: "631"
@@ -845,13 +853,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Additional Material | Ronny Graham |
 | Based on <i>Three Men on a Horse</i> | George Abbott, John Cecil Holm |
 | Book | Abram S Ginnes |
 | Dance Arrangements | Billy Goldenberg |
 | Lyrics | Jay Livingston, Ray Evans |
 | Music | Jay Livingston, Ray Evans |
-| additional material | Ronny Graham |
 | scenery/lighting | Jean Eckart |
 
 ## Box Office

@@ -185,6 +185,22 @@ people:
       role: "Additional Orchestrations"
       name: "Peter Myers"
       person_id: "89350"
+    - department: "music"
+      role: "Composer"
+      name: "Marc Shaiman"
+      person_id: "72057"
+    - department: "music"
+      role: "Lyricist"
+      name: "Scott Wittman"
+      person_id: "99090"
+    - department: "music"
+      role: "Lyricist"
+      name: "Marc Shaiman"
+      person_id: "72057"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Larry Blank"
+      person_id: "64649"
     - department: "writing"
       role: "bookwriter (additional material)"
       name: "Alan Zweibel"
@@ -193,6 +209,26 @@ people:
       role: "bookwriter"
       name: "Martin Short"
       person_id: "75363"
+    - department: "writing"
+      role: "Conceiver"
+      name: "Martin Short"
+      person_id: "75363"
+    - department: "writing"
+      role: "Conceiver"
+      name: "Scott Wittman"
+      person_id: "99090"
+    - department: "writing"
+      role: "Additional Material"
+      name: "Alan Zweibel"
+      person_id: "1972"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Martin Short"
+      person_id: "75363"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Daniel Goldfarb"
+      person_id: "pbp-danielgoldfarb"
     - department: "direction"
       role: "assistant choreographer"
       name: "Bethany Pettigrew"
@@ -225,6 +261,10 @@ people:
       role: "Assistant Choreographer"
       name: "Bethany Samuelson Pettigrew"
       person_id: "pbp-bethanysamuelsonpettigrew"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Bethany Pettigrew"
+      person_id: "10362"
     - department: "design"
       role: "make-up designer"
       name: "Angelina Avallone"
@@ -325,6 +365,34 @@ people:
       role: "Assistant Lighting Design"
       name: "Joel Shier"
       person_id: "56614"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Scott Pask"
+      person_id: "99036"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jess Goldstein"
+      person_id: "55077"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Chris Lee"
+      person_id: "17731"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Peter Hylenski"
+      person_id: "89234"
+    - department: "design"
+      role: "Wig Designer"
+      name: "Charles G LaPointe"
+      person_id: "16325"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Orit Carroll"
+      person_id: "ibdbp-oritcarroll"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Angelina Avallone"
+      person_id: "5008"
   producers:
     - role: "associate producer"
       name: "Brown Pinto Productions"
@@ -365,7 +433,13 @@ people:
     - role: "Executive Producer"
       name: "Bernie Brillstein"
       person_id: "pbp-berniebrillstein"
+    - role: "Producer"
+      name: "Jeffrey Sine"
+      person_id: "54351"
   crew:
+    - role: "music preparation"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "marketing"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
@@ -387,12 +461,21 @@ people:
     - role: "production manager"
       name: "Juniper Street Productions"
       person_id: "61541"
+    - role: "production photographer"
+      name: "Paul Kolnik"
+      person_id: "87759"
     - role: "company manager"
       name: "Penelope Daulton"
       person_id: "88750"
+    - role: "automated lighting programmer"
+      name: "Richard Tyndall"
+      person_id: "93215"
     - role: "advertising"
       name: "Inc. Spotco"
       person_id: "97728"
+    - role: "Music Preparation"
+      name: "Chelsea Music Services, Inc."
+      person_id: "pbp-chelseamusicservicesinc"
     - role: "Production Manager"
       name: "Juniper Street Productions"
       person_id: "61541"
@@ -438,6 +521,24 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Production Photographer"
+      name: "Paul Kolnik"
+      person_id: "87759"
+    - role: "General Manager"
+      name: "Alan Wasser"
+      person_id: "1953"
+    - role: "Press Representative"
+      name: "Barlow Hartman Public Relations"
+      person_id: "8447"
+    - role: "Press Representative"
+      name: "Ryan Ratelle"
+      person_id: "pbp-ryanratelle"
+    - role: "Press Representative"
+      name: "Dennis Crowley"
+      person_id: "23021"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
   orchestra:
     - instrument: "trumpet/piccolo trumpet/flugelhorn"
       performer: "Brian Pareschi"
@@ -506,6 +607,22 @@ people:
     - instrument: "Trumpet/Piccolo/Flugelhorn"
       performer: "Dave Trigg"
       person_id: "21456"
+      chair: null
+    - instrument: "Trumpet/Piccolo Trumpet/Flugelhorn"
+      performer: "Brian Pareschi"
+      person_id: "12928"
+      chair: null
+    - instrument: "Tenor Sax/Alto Sax/Clarinet/Flute"
+      performer: "Eddie Salkin"
+      person_id: "26813"
+      chair: null
+    - instrument: "Trombone/BassTrombone"
+      performer: "Mike Christianson"
+      person_id: "79578"
+      chair: null
+    - instrument: "Bass/Electric Bass"
+      performer: "Dick Sarpola"
+      person_id: "23519"
       chair: null
   replacements: []
   guest_appearances: []
@@ -856,9 +973,12 @@ No guest appearances recorded.
 | --- | --- |
 | Additional Orchestrations | Peter Myers |
 | Associate Conductor | Craig Baldwin |
+| Composer | Marc Shaiman |
 | Conductor | Charlie Alterman |
+| Lyricist | Marc Shaiman, Scott Wittman |
 | Musical Director | Charlie Alterman |
 | Orchestrations | Larry Blank |
+| Orchestrator | Larry Blank |
 | conductor | Charlie Alterman |
 | lyricist | Scott Wittman |
 | orchestrator | Larry Blank |
@@ -868,7 +988,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Choreographer | Bethany Samuelson Pettigrew |
+| Assistant Choreographer | Bethany Pettigrew, Bethany Samuelson Pettigrew |
 | Associate Director | Paul Dobie |
 | Choreographer | Christopher Gattelli |
 | Director | Scott Wittman |
@@ -885,14 +1005,20 @@ No guest appearances recorded.
 | Assistant Scenic Design | Lauren Alvarez |
 | Associate Costume Design | China Lee |
 | Associate Lighting Design | Jason Jeunnette |
-| Associate Scenic Design | Orit Jacoby Carroll |
+| Associate Scenic Design | Orit Carroll, Orit Jacoby Carroll |
 | Associate Sound Design | T J McEvoy |
 | Costume Design | Jess Goldstein |
+| Costume Designer | Jess Goldstein |
 | Lighting Design | Chris Lee |
+| Lighting Designer | Chris Lee |
 | Make-Up Design | Angelina Avallone |
+| Make-up Designer | Angelina Avallone |
 | Scenic Design | Scott Pask |
+| Scenic Designer | Scott Pask |
 | Sound Design | Peter Hylenski |
+| Sound Designer | Peter Hylenski |
 | Wig Design | Charles G LaPointe |
+| Wig Designer | Charles G LaPointe |
 | assistant scenic designer | Lauren Alvarez |
 | associate costume designer | China Lee |
 | associate lighting designer | Jason Jeunnette |
@@ -913,7 +1039,7 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Producer | Brown Pinto Productions, Lisa Lapan, Terry Schnuck |
 | Executive Producer | Bernie Brillstein, Joanna Hagan |
-| Producer | Base Entertainment, Harbor Entertainment, Jeffrey A. Sine, Roy Furman |
+| Producer | Base Entertainment, Harbor Entertainment, Jeffrey A. Sine, Jeffrey Sine, Roy Furman |
 | associate producer | Brown Pinto Productions |
 | executive producer | Joanna Hagan |
 | producer | Jeffrey Sine |
@@ -923,23 +1049,29 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Assistant Stage Manager | Brent Peterson |
 | Casting | Telsey + Company |
 | Company Manager | Penelope Daulton |
-| General Manager | Alan Wasser Associates, Allan Williams |
+| General Manager | Alan Wasser, Alan Wasser Associates, Allan Williams |
 | General Press Representative | Barlow Hartman, Dennis Crowley, John Barlow, Michael Hartman, Ryan Ratelle |
 | Marketing | TMG - The Marketing Group |
+| Music Preparation | Chelsea Music Services, Inc. |
+| Press Representative | Barlow Hartman Public Relations, Dennis Crowley, Ryan Ratelle |
 | Production Manager | Juniper Street Productions |
+| Production Photographer | Paul Kolnik |
 | Production Stage Manager | Bess Marie Glorioso |
 | Stage Manager | Ana M Garcia |
 | advertising | Inc. Spotco |
 | assistant stage manager | Brent Peterson |
+| automated lighting programmer | Richard Tyndall |
 | company manager | Penelope Daulton |
 | general manager | Allan Williams |
 | marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| music preparation | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press representative | Barlow Hartman Public Relations |
 | production manager | Juniper Street Productions |
+| production photographer | Paul Kolnik |
 | production stage manager | Bess Marie Glorioso |
 | stage manager | Ana M Garcia |
 
@@ -947,13 +1079,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Bass/Electric Bass | Richard Sarpola |
+| Bass/Electric Bass | Dick Sarpola, Richard Sarpola |
 | Drums | Rich Mercurio |
 | Keyboard | Charlie Alterman, Craig Baldwin |
 | Percussion | Ed Shea |
 | Piano | Marc Shaiman |
-| Tenor Sax/Alto Sax/Clarinet/Flute | Edward Salkin |
+| Tenor Sax/Alto Sax/Clarinet/Flute | Eddie Salkin, Edward Salkin |
 | Trombone/Bass Trombone | Mike Christianson |
+| Trombone/BassTrombone | Mike Christianson |
+| Trumpet/Piccolo Trumpet/Flugelhorn | Brian Pareschi |
 | Trumpet/Piccolo/Flugelhorn | Dave Trigg |
 | bass/electric bass | Dick Sarpola |
 | drums | Rich Mercurio |
@@ -968,21 +1102,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Additional Material | Alan Zweibel |
 | Arrangements | Marc Shaiman |
 | Book | Daniel Goldfarb, Martin Short |
-| Conceiver | Martin Short, Scott Wittman |
 | Flying Effects | ZFX, Inc. |
 | Lyrics | Marc Shaiman, Scott Wittman |
 | Music | Marc Shaiman |
 | Music Coordinator | John Miller |
-| Music Preparation | Chelsea Music Services, Inc. |
-| Production Photographer | Paul Kolnik |
-| automated lighting programmer | Richard Tyndall |
 | flying effects | Inc. Zfx |
 | management associate | Connie Yung |
-| music preparation | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| production photographer | Paul Kolnik |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
@@ -1040,6 +1167,7 @@ Flags: `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/martin-short-fame-becomes-me-bernard-b-jacobs-theatre-vault-0000010174): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/martin-short-fame-becomes-me-404465): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

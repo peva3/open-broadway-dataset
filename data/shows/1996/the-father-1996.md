@@ -260,6 +260,12 @@ people:
     - role: "casting"
       name: "Pat McCorkle"
       person_id: "86830"
+    - role: "Assistant to Mr. Pakledinaz"
+      name: "Johann A. Stegmeir"
+      person_id: "pbp-johannastegmeir"
+    - role: "Assistant to Mr. Pakledinaz"
+      name: "Michael Zecker"
+      person_id: "79311"
     - role: "Production Stage Manager"
       name: "Jay Adler"
       person_id: "53230"
@@ -299,6 +305,9 @@ people:
     - role: "Advertising"
       name: "Nappi / Eliran / Murphy, Ltd."
       person_id: "pbp-nappieliranmurphyltd"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -534,10 +543,12 @@ No music credits recorded.
 | Advertising | Nappi / Eliran / Murphy, Ltd. |
 | Assistant Business Manager | Bill Sheldon |
 | Assistant General Manager | Kelly Welch |
+| Assistant to Mr. Pakledinaz | Johann A. Stegmeir, Michael Zecker |
 | Casting | Pat McCorkle |
 | Company Manager | Denys Baker |
 | General Press Representative | Aperture Public Relations |
 | Press Representative | Adrian Bryan Brown, Andy Shearer, Susanne Tighe |
+| Production Photographer | Joan Marcus |
 | Production Stage Manager | Jay Adler |
 | Roundabout Business Manager | Amy McPherson |
 | Roundabout General Manager | Ellen Richard |
@@ -558,8 +569,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Adaptor | Richard Nelson |
-| Assistant to Mr. Pakledinaz | Johann A. Stegmeir, Michael Zecker |
-| Production Photographer | Joan Marcus |
 | Roundabout Artistic Associate | Jim Carnahan |
 | roundabout artistic associate | Jim Carnahan |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

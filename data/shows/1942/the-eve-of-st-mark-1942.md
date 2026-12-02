@@ -263,6 +263,18 @@ people:
       role: "Lighting Design"
       name: "Moe Hack"
       person_id: "81456"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Moe Hack"
+      person_id: "81456"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Toni Ward"
+      person_id: "105819"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -464,8 +476,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Toni Ward |
+| Costume Designer | Toni Ward |
 | Lighting Design | Moe Hack |
+| Lighting Designer | Moe Hack |
 | Scenic Design | Howard Bay |
+| Scenic Designer | Howard Bay |
 | costume designer | Toni Ward |
 | lighting designer | Moe Hack |
 | scenic designer | Howard Bay |
@@ -531,3 +546,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Eve of St. Mark](https://en.wikipedia.org/wiki/The_Eve_of_St._Mark) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-eve-of-st-mark-1225): opening-night credits, orchestra and understudies.

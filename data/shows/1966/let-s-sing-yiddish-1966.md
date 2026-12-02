@@ -186,6 +186,10 @@ people:
       role: "Musical Director"
       name: "Renee Solomon"
       person_id: "92231"
+    - department: "music"
+      role: "Music Arrangements"
+      name: "Renee Solomon"
+      person_id: "92231"
     - department: "direction"
       role: "assistant director"
       name: "Felix Fibich"
@@ -222,9 +226,15 @@ people:
       name: "Ben Bonus"
       person_id: "9146"
   crew:
+    - role: "production supervisor"
+      name: "Bernard Sauer"
+      person_id: "9683"
     - role: "general press representative"
       name: "Carl Samrock"
       person_id: "14373"
+    - role: "Production Supervisor"
+      name: "Bernard Sauer"
+      person_id: "9683"
     - role: "General Press Representative"
       name: "Max Eisen"
       person_id: "77319"
@@ -356,6 +366,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Music Arrangements | Renee Solomon |
 | Musical Director | Renee Solomon |
 | composer/lyricist | Wolf Younin |
 | musical director | Renee Solomon |
@@ -388,7 +399,9 @@ No design credits recorded.
 | Role | Person |
 | --- | --- |
 | General Press Representative | Carl Samrock, Jeanne Gibson Merrick, Max Eisen |
+| Production Supervisor | Bernard Sauer |
 | general press representative | Carl Samrock |
+| production supervisor | Bernard Sauer |
 
 ## Orchestra
 
@@ -401,9 +414,6 @@ No orchestra credits recorded.
 | Based on humor and Yiddish folklore | Itzik Manger, M. Gebirtig, M. Nudelman, Moishe Rosenfeld, Wolf Younin |
 | Featuring art songs | Itzik Manger, M. Gebirtig, M. Nudelman, Moishe Rosenfeld, Wolf Younin |
 | Literary Supervisor | Wolf Younin |
-| Music Arrangements | Renee Solomon |
-| Production Supervisor | Bernard Sauer |
-| production supervisor | Bernard Sauer |
 
 ## Box Office
 

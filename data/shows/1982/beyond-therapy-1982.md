@@ -183,6 +183,9 @@ people:
     - role: "production stage manager"
       name: "Craig Jacobs"
       person_id: "19971"
+    - role: "musical coordinator"
+      name: "Jack Feldman"
+      person_id: "50237"
     - role: "general press representative"
       name: "Jeffrey Richards Associates"
       person_id: "54339"
@@ -192,15 +195,24 @@ people:
     - role: "company manager"
       name: "Roger Gindi"
       person_id: "95384"
+    - role: "technical supervisor"
+      name: "Inc. Theatrical Services"
+      person_id: "104001"
     - role: "stage manager"
       name: "Trey Hunt"
       person_id: "106155"
+    - role: "Musical Coordinator"
+      name: "Jack Feldman"
+      person_id: "50237"
     - role: "Production Stage Manager"
       name: "Craig Jacobs"
       person_id: "19971"
     - role: "Stage Manager"
       name: "Trey Hunt"
       person_id: "106155"
+    - role: "Technical Supervisor"
+      name: "Theatrical Services, Inc."
+      person_id: "pbp-theatricalservicesinc"
     - role: "Casting"
       name: "Mary Colquhoun"
       person_id: "75677"
@@ -399,15 +411,19 @@ No music credits recorded.
 | Company Manager | Roger Alan Gindi, Roger Gindi |
 | General Manager | Gatchell & Neufeld, Ltd., Gatchell &amp; Neufeld, Ltd. |
 | General Press Representative | Jeffrey Richards Associates |
+| Musical Coordinator | Jack Feldman |
 | Production Stage Manager | Craig Jacobs |
 | Stage Manager | Trey Hunt |
+| Technical Supervisor | Theatrical Services, Inc. |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Mary Colquhoun |
 | company manager | Roger Gindi |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Jeffrey Richards Associates |
+| musical coordinator | Jack Feldman |
 | production stage manager | Craig Jacobs |
 | stage manager | Trey Hunt |
+| technical supervisor | Inc. Theatrical Services |
 
 ## Orchestra
 
@@ -418,10 +434,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Commissioned and Originally Produced | The Phoenix Theatre |
-| Musical Coordinator | Jack Feldman |
-| Technical Supervisor | Theatrical Services, Inc. |
-| musical coordinator | Jack Feldman |
-| technical supervisor | Inc. Theatrical Services |
 | theatre owner / operator | The Messrs Nederlander |
 
 ## Box Office

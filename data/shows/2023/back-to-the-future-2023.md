@@ -302,6 +302,10 @@ people:
       name: "Paul Staroba"
       person_id: "88017"
     - department: "music"
+      role: "Vocal & Music Arrangements"
+      name: "Nick Finlow"
+      person_id: "pbp-nickfinlow"
+    - department: "music"
       role: "Music Director"
       name: "Ted Arthur"
       person_id: "pbp-tedarthur"
@@ -507,6 +511,18 @@ people:
       name: "Phoebe Fairbrother"
       person_id: "pbp-phoebefairbrother"
   crew:
+    - role: "Music Preparation"
+      name: "Chris Guard"
+      person_id: "pbp-chrisguard"
+    - role: "Dance Captain"
+      name: "Gabi Stapula"
+      person_id: "pbp-gabistapula"
+    - role: "Assistant Dance Captain"
+      name: "Marc A Heitzman"
+      person_id: "71975"
+    - role: "UK Production Coordinator"
+      name: "Gaz Wall"
+      person_id: "pbp-gazwall"
     - role: "Production Stage Manager"
       name: "Julia P Jones"
       person_id: "61008"
@@ -525,6 +541,9 @@ people:
     - role: "Production Properties"
       name: "Dan Brown"
       person_id: "pbp-danbrown"
+    - role: "Fight Captain"
+      name: "Joshua Kenneth Allen Johnson"
+      person_id: "pbp-joshuakennethallenjohnson"
     - role: "General Manager"
       name: "Devin Keudell"
       person_id: "23202"
@@ -564,6 +583,12 @@ people:
     - role: "Digital Marketing"
       name: "SINE Digital"
       person_id: "pbp-sinedigital"
+    - role: "Production Photographer"
+      name: "Matthew Murphy"
+      person_id: "pbp-matthewmurphy"
+    - role: "Production Photographer"
+      name: "Evan Zimmerman"
+      person_id: "pbp-evanzimmerman"
     - role: "Assistant Stage Manager"
       name: "Joe Bowerman"
       person_id: "56246"
@@ -1460,6 +1485,7 @@ No guest appearances recorded.
 | Conductor | Ted Arthur |
 | Music Director | Ted Arthur |
 | Orchestrations | Bryan Crook, Ethan Popp |
+| Vocal & Music Arrangements | Nick Finlow |
 
 ## Direction and Choreography
 
@@ -1513,17 +1539,23 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising & Marketing | AKA |
+| Assistant Dance Captain | Marc A Heitzman |
 | Assistant Stage Manager | Brandon Allmon-Jackson, Elizabeth Rublein, Jamie Salinger, Jason DePinto, Jereme Kyle Lewis, Joe Bowerman, Rayne O'Bryant |
 | Associate Company Manager | Anabel Franklin |
 | Associate General Manager | Mattea Cogliano-Benedict, Michael Demniak |
 | Company Manager | Eduardo Castro |
+| Dance Captain | Gabi Stapula |
 | Digital Marketing | SINE Digital, Situation Interactive |
+| Fight Captain | Joshua Kenneth Allen Johnson |
 | General Manager | Devin Keudell |
 | General Press Representative | Polk &amp; Co. |
+| Music Preparation | Chris Guard |
 | Press Representative | Alex Seeley, Colgan McNeil, Matt Polk, Nicolette Carcaldi, Wayne Wolfe |
+| Production Photographer | Evan Zimmerman, Matthew Murphy |
 | Production Properties | Dan Brown |
 | Production Stage Manager | Jason DePinto, Julia P Jones, Mary Macleod |
 | Stage Manager | Christopher Munnell, Mary Macleod, Rick Steiger |
+| UK Production Coordinator | Gaz Wall |
 | UK Props Supervisor | Marcus Hall Props |
 
 ## Orchestra
@@ -1549,13 +1581,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Dance Captain | Marc A Heitzman |
 | Book | Bob Gale |
 | Co-Creator | Bob Gale, Robert Zemeckis |
 | Creative & Content Production | Dewynters, Limited |
 | Dance Arrangements | David Chase |
-| Dance Captain | Gabi Stapula |
-| Fight Captain | Joshua Kenneth Allen Johnson |
 | Flying DeLorean | Twins FX |
 | General Management | Bespoke Theatricals |
 | Illusions | Chris Fisher |
@@ -1563,18 +1592,14 @@ No guest appearances recorded.
 | Music & Lyrics | Alan Silvestri, Glen Ballard |
 | Music Coordinator | Kristy Norter |
 | Music Copying | Jacob Fjeldheim, JoAnn Kane Music Service, Russell Bartmus |
-| Music Preparation | Chris Guard |
 | Music Technology | Phij Adams |
 | Musical Supervision | Nick Finlow |
 | People & Culture Partner | K+K Reset |
 | Production Management | Aurora Productions |
-| Production Photographer | Evan Zimmerman, Matthew Murphy |
 | Set Design | Tim Hatley |
 | Social Media | Marathon Digital |
-| UK Production Coordinator | Gaz Wall |
 | UK Production Management | Simon Marlow |
 | Video Design | Finn Ross |
-| Vocal & Music Arrangements | Nick Finlow |
 
 ## Box Office
 

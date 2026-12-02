@@ -655,6 +655,9 @@ people:
       name: "Harold Prince"
       person_id: "43400"
   crew:
+    - role: "assistant to mr. prince"
+      name: "Annette Brafman Meyers"
+      person_id: "5966"
     - role: "production stage manager"
       name: "Ben Strobach"
       person_id: "9311"
@@ -673,9 +676,24 @@ people:
     - role: "company manager"
       name: "John Caruso"
       person_id: "57095"
+    - role: "music preparation"
+      name: "Mathilde Pincus"
+      person_id: "76532"
     - role: "press representative"
       name: "Sadie Stein"
       person_id: "97797"
+    - role: "assistant to mr. ornbo"
+      name: "William H Batchelder"
+      person_id: "110724"
+    - role: "Music Preparation"
+      name: "Mathilde Pincus"
+      person_id: "76532"
+    - role: "Music Preparation"
+      name: "Al Miller"
+      person_id: "pbp-almiller"
+    - role: "Production Supervisor"
+      name: "Ruth Mitchell"
+      person_id: "97326"
     - role: "Production Stage Manager"
       name: "James Bronson"
       person_id: "51256"
@@ -1331,13 +1349,18 @@ No guest appearances recorded.
 | Casting | Joanna Merlin |
 | Company Manager | John Caruso |
 | General Manager | Carl Fisher |
+| Music Preparation | Al Miller, Mathilde Pincus |
 | Press Representative | Mary Bryant, Meg Gordean, Sadie Stein, Stanley F Kamkinsky, Susan L Schulman |
 | Production Stage Manager | Ben Strobach, James Bronson |
+| Production Supervisor | Ruth Mitchell |
 | Stage Manager | Bob Burland, Fritz Holt |
 | advertising | Ingram Ash |
+| assistant to mr. ornbo | William H Batchelder |
+| assistant to mr. prince | Annette Brafman Meyers |
 | casting | Joanna Merlin |
 | company manager | John Caruso |
 | general manager | Carl Fisher |
+| music preparation | Mathilde Pincus |
 | press representative | Sadie Stein |
 | production stage manager | Ben Strobach |
 | stage manager | Fritz Holt |
@@ -1354,13 +1377,8 @@ No orchestra credits recorded.
 | Dance Arrangements | Wally Harper |
 | Lyrics | Stephen Sondheim |
 | Music | Stephen Sondheim |
-| Music Preparation | Al Miller, Mathilde Pincus |
 | Music published | Tommy Valando |
 | Produced in association with | Ruth Mitchell |
-| Production Supervisor | Ruth Mitchell |
-| assistant to mr. ornbo | William H Batchelder |
-| assistant to mr. prince | Annette Brafman Meyers |
-| music preparation | Mathilde Pincus |
 
 ## Box Office
 

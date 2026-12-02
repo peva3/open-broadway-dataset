@@ -380,6 +380,10 @@ people:
       name: "Jason Robert Brown"
       person_id: "53182"
     - department: "music"
+      role: "Music Arrangements"
+      name: "Jason Robert Brown"
+      person_id: "53182"
+    - department: "music"
       role: "Music orchestrated by"
       name: "Jason Robert Brown"
       person_id: "53182"
@@ -459,6 +463,10 @@ people:
       role: "costume designer"
       name: "Ellis Tillman"
       person_id: "30114"
+    - department: "design"
+      role: "settings"
+      name: "James Noone"
+      person_id: "51977"
     - department: "design"
       role: "associate sound designer"
       name: "Janet Smith"
@@ -614,9 +622,18 @@ people:
     - role: "press representative"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "music copyist"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "marketing"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "technical supervisor"
+      name: "Arthur Siccardi"
+      person_id: "7303"
+    - role: "dance captain"
+      name: "Chad L Schiro"
+      person_id: "15771"
     - role: "advertising photographer"
       name: "George Holz"
       person_id: "38903"
@@ -626,21 +643,48 @@ people:
     - role: "casting"
       name: "Jack Bowdan"
       person_id: "50097"
+    - role: "production supervisor"
+      name: "Jeffrey M Markowitz"
+      person_id: "54326"
+    - role: "musical coordinator"
+      name: "John Miller"
+      person_id: "58164"
+    - role: "fight captain"
+      name: "Justin Greer"
+      person_id: "61569"
     - role: "general manager"
       name: "Leonard Soloway Prods"
       person_id: "66453"
     - role: "assistant stage manager"
       name: "Neil Krasnow"
       person_id: "84137"
+    - role: "production photographer"
+      name: "Paul Kolnik"
+      person_id: "87759"
     - role: "advertising"
       name: "Inc. Spotco"
       person_id: "97728"
     - role: "company manager"
       name: "Sammy Ledbetter"
       person_id: "98281"
+    - role: "Musical Coordinator"
+      name: "John Miller"
+      person_id: "58164"
+    - role: "Assistant Musical Coordinator"
+      name: "Chuck Butler"
+      person_id: "pbp-chuckbutler"
+    - role: "Music Copyist"
+      name: "Chelsea Music Services, Inc."
+      person_id: "pbp-chelseamusicservicesinc"
+    - role: "Dance Captain"
+      name: "Chad L Schiro"
+      person_id: "15771"
     - role: "Properties"
       name: "Mike Pilipski"
       person_id: "pbp-mikepilipski"
+    - role: "Production Supervisor"
+      name: "Jeffrey M Markowitz"
+      person_id: "54326"
     - role: "Stage Manager"
       name: "Heather Fields"
       person_id: "44855"
@@ -650,6 +694,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "Ron Kidd"
       person_id: "pbp-ronkidd"
+    - role: "Fight Captain"
+      name: "Justin Greer"
+      person_id: "61569"
+    - role: "Technical Supervisor"
+      name: "Arthur P Siccardi"
+      person_id: "7224"
     - role: "Casting"
       name: "Jay Binder"
       person_id: "53242"
@@ -1037,6 +1087,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Conductor | Jason Robert Brown, Tom Kitt |
+| Music Arrangements | Jason Robert Brown |
 | Music Orchestrations | Jason Robert Brown |
 | Music orchestrated by | Jason Robert Brown |
 | Musical Director | Jason Robert Brown |
@@ -1097,6 +1148,7 @@ No guest appearances recorded.
 | costume designer | Ellis Tillman |
 | lighting designer | Natasha Katz |
 | projection consultant | Elaine J McCarthy |
+| settings | James Noone |
 | sound designer | Peter J Fitzgerald |
 | wig designer | Mitch Ely |
 
@@ -1116,26 +1168,40 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | SPOTCo, Inc., SpotCo |
 | Advertising Photography | George Holz |
+| Assistant Musical Coordinator | Chuck Butler |
 | Assistant Stage Manager | Neil Krasnow, Ron Kidd |
 | Associate Company Manager | Grant A Rice |
 | Casting | Jack Bowdan, Jay Binder |
 | Company Manager | Sammy Ledbetter |
+| Dance Captain | Chad L Schiro |
+| Fight Captain | Justin Greer |
 | General Manager | Leonard Soloway, Leonard Soloway Prods |
 | General Press Representative | The Pete Sanders Group |
 | Marketing | The Nancy Richards Group |
+| Music Copyist | Chelsea Music Services, Inc. |
+| Musical Coordinator | John Miller |
 | Press Associate | Glenna Freedman |
 | Press Representative | Glenna Freedman, Pete Sanders, Terence Womble, The Pete Sanders Group |
+| Production Supervisor | Jeffrey M Markowitz |
 | Properties | Mike Pilipski |
 | Stage Manager | Heather Fields |
+| Technical Supervisor | Arthur P Siccardi |
 | advertising | Inc. Spotco |
 | advertising photographer | George Holz |
 | assistant stage manager | Neil Krasnow |
 | casting | Jack Bowdan |
 | company manager | Sammy Ledbetter |
+| dance captain | Chad L Schiro |
+| fight captain | Justin Greer |
 | general manager | Leonard Soloway Prods |
 | marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| music copyist | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| musical coordinator | John Miller |
 | press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| production photographer | Paul Kolnik |
+| production supervisor | Jeffrey M Markowitz |
 | stage manager | Heather Fields |
+| technical supervisor | Arthur Siccardi |
 
 ## Orchestra
 
@@ -1155,31 +1221,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Musical Coordinator | Chuck Butler |
 | Based on the film by | Paramount Pictures Corporation |
 | Book | Aaron Latham, Phillip Oesterman |
-| Dance Captain | Chad L Schiro |
 | Electrics Supervisor | Brian Lynch |
 | Featured Songs | Annie L. Roboff, Bob Lee House, Bob Morrison, Bob Stillman, Carl L. Byrd, Charles Daniels, Charlie Hayward, Clint Black, Danny Arena, Dorsey Burnette III, Fred Edwards, James Hayden Nicholas, Jason Robert Brown, Jeff Blumenkrantz, Jerry Chesnut, Jerry Silverstein, Jim Marshall, Lauren Lucas, Luke Reed, Marcus Hummon, Martie Maguire, Patti Ryan, Pevin Byrd-Munoz, R.J. Lange, Rebekka Bremlette, Roger Brown, Ronnie Dunn, Sara Light, Shania Twain, Skip Ewing, Taz DiGregorio, Tom Crain, Tommy Conners, Wanda Mallette, Wayland D. Holyfield |
 | Fiddle | Antoine Silverman |
-| Fight Captain | Justin Greer |
 | In Association with | Barbara Fodor, Peter Fodor |
-| Music Arrangements | Jason Robert Brown |
-| Music Copyist | Chelsea Music Services, Inc. |
-| Musical Coordinator | John Miller |
 | Originally Presented at | The Coconut Grove Playhouse |
 | Production Photography | Paul Kolnik |
-| Production Supervisor | Jeffrey M Markowitz |
-| Technical Supervisor | Arthur P Siccardi |
-| dance captain | Chad L Schiro |
 | fiddle | Antoine Silverman |
-| fight captain | Justin Greer |
-| music copyist | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| musical coordinator | John Miller |
-| production photographer | Paul Kolnik |
-| production supervisor | Jeffrey M Markowitz |
-| settings | James Noone |
-| technical supervisor | Arthur Siccardi |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

@@ -513,6 +513,10 @@ people:
       name: "Ruth Morley"
       person_id: "97332"
     - department: "design"
+      role: "settings/lighting"
+      name: "Sam Leve"
+      person_id: "98138"
+    - department: "design"
       role: "Scenic Design"
       name: "Samuel Leve"
       person_id: "98375"
@@ -809,6 +813,7 @@ No guest appearances recorded.
 | Scenic Designer | Sam Leve |
 | costume designer | Ruth Morley |
 | hair designer | Dorman Allison |
+| settings/lighting | Sam Leve |
 
 ## Producing and Management
 
@@ -848,7 +853,6 @@ No orchestra credits recorded.
 | Dance Arrangements | Albert Hague |
 | Lyrics | Marty Brill |
 | Music | Albert Hague |
-| settings/lighting | Sam Leve |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

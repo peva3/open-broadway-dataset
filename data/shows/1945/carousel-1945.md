@@ -740,18 +740,33 @@ people:
     - role: "general stage manager"
       name: "Andy Anderson"
       person_id: "4854"
+    - role: "production assistant"
+      name: "Bea Lawrence"
+      person_id: "8715"
     - role: "press representative"
       name: "Dick Weaver"
       person_id: "23542"
+    - role: "assistant to mr. white"
+      name: "John Birchenall"
+      person_id: "56910"
     - role: "stage manager"
       name: "John Fearnley"
       person_id: "57436"
     - role: "company manager"
       name: "John H Potter"
       person_id: "57625"
+    - role: "assistant to mr. mielziner"
+      name: "Lisa Jalowetz"
+      person_id: "68001"
+    - role: "orchestra personnel manager"
+      name: "Sol Gusikoff"
+      person_id: "100468"
     - role: "assistant stage manager"
       name: "Verlyn Webb"
       person_id: "106959"
+    - role: "Orchestra Personnel Manager"
+      name: "Sol Gusikoff"
+      person_id: "100468"
     - role: "General Stage Manager"
       name: "Andy Anderson"
       person_id: "4854"
@@ -764,6 +779,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Herman Magidson"
       person_id: "46818"
+    - role: "Production Assistant"
+      name: "Bea Lawrence"
+      person_id: "8715"
     - role: "Company Manager"
       name: "John H Potter"
       person_id: "57625"
@@ -1125,13 +1143,19 @@ No guest appearances recorded.
 | Company Manager | John H Potter |
 | General Press Representative | Alfred H Tamarin |
 | General Stage Manager | Andy Anderson |
+| Orchestra Personnel Manager | Sol Gusikoff |
 | Press Representative | Dick Weaver |
+| Production Assistant | Bea Lawrence |
 | Stage Manager | John Fearnley |
 | assistant stage manager | Verlyn Webb |
+| assistant to mr. mielziner | Lisa Jalowetz |
+| assistant to mr. white | John Birchenall |
 | company manager | John H Potter |
 | general press representative | Alfred H Tamarin |
 | general stage manager | Andy Anderson |
+| orchestra personnel manager | Sol Gusikoff |
 | press representative | Dick Weaver |
+| production assistant | Bea Lawrence |
 | stage manager | John Fearnley |
 
 ## Orchestra
@@ -1147,12 +1171,6 @@ No orchestra credits recorded.
 | Dance Arrangements | Trude Rittman |
 | Lyrics | Oscar Hammerstein II |
 | Music | Richard Rodgers |
-| Orchestra Personnel Manager | Sol Gusikoff |
-| Production Assistant | Bea Lawrence |
-| assistant to mr. mielziner | Lisa Jalowetz |
-| assistant to mr. white | John Birchenall |
-| orchestra personnel manager | Sol Gusikoff |
-| production assistant | Bea Lawrence |
 | theatre operator | Magoro Operating Corporation |
 
 ## Box Office

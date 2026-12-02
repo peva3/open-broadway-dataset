@@ -252,9 +252,25 @@ people:
       name: "Justin Hornback"
       person_id: "pbp-justinhornback"
     - department: "music"
+      role: "Additional Music Arrangements"
+      name: "Justin Hornback"
+      person_id: "pbp-justinhornback"
+    - department: "music"
+      role: "Additional Music Arrangements"
+      name: "Darryl Archibald"
+      person_id: "pbp-darrylarchibald"
+    - department: "music"
+      role: "Additional Music Arrangements"
+      name: "Gary Seligson"
+      person_id: "37764"
+    - department: "music"
       role: "Associate Music Director"
       name: "John Yun"
       person_id: "pbp-johnyun"
+    - department: "writing"
+      role: "Additional Material"
+      name: "Kirsten Childs"
+      person_id: "63942"
     - department: "direction"
       role: "Original Broadway Production Created, Directed and Choreographed by"
       name: "Bob Fosse"
@@ -428,6 +444,12 @@ people:
     - role: "Casting"
       name: "Xavier Rubiano"
       person_id: "pbp-xavierrubiano"
+    - role: "Dance Captain"
+      name: "Gabriel Hyman"
+      person_id: "37439"
+    - role: "Dance Captain"
+      name: "Mattie Love"
+      person_id: "pbp-mattielove"
     - role: "Production Manager"
       name: "Larry Morley"
       person_id: "64758"
@@ -476,6 +498,9 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Production Photographer"
+      name: "Julieta Cervantes"
+      person_id: "pbp-julietacervantes"
   orchestra:
     - instrument: "Keyboards"
       performer: "Justin Hornback"
@@ -867,6 +892,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Music Arrangements | Darryl Archibald, Gary Seligson, Justin Hornback |
 | Associate Conductor | John Yun |
 | Associate Music Director | John Yun |
 | Conductor | Justin Hornback |
@@ -922,10 +948,12 @@ No guest appearances recorded.
 | Assistant Stage Manager | Colyn W. Fiendel |
 | Casting | The TRC Company, Xavier Rubiano |
 | Company Manager | Mike McLinden |
+| Dance Captain | Gabriel Hyman, Mattie Love |
 | General Manager | Kyle Christopher |
 | General Press Representative | DKC/O&amp;M |
 | Press Representative | Amanda Meyer, Ellie Detweiler, Evie Freeman, Gerilyn Shur, Rick Miramontez |
 | Production Manager | Larry Morley, Ryan Murphy |
+| Production Photographer | Julieta Cervantes |
 | Production Props | Rich Klinger |
 | Production Stage Manager | Beverly Jenkins |
 | Stage Manager | Heather Hogan |
@@ -952,12 +980,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Additional Dance Arrangements | Jim Abbott |
-| Additional Material | Kirsten Childs |
-| Additional Music Arrangements | Darryl Archibald, Gary Seligson, Justin Hornback |
 | Content and Community | Super Awesome Friends |
 | DEI Facilitator | Hummingbird Humanity |
 | Dance Arrangements | David Dabbon |
-| Dance Captain | Gabriel Hyman, Mattie Love |
 | Direction | Wayne Cilento |
 | General Management | Joey+Parnes+Productions |
 | Music Coordinator | Kimberlee Wertz |
@@ -966,7 +991,6 @@ No guest appearances recorded.
 | New Music | David Dabbon |
 | Originating Theatre | The Old Globe Theatre |
 | Production Management | SB Production Services, Sightline Productions |
-| Production Photographer | Julieta Cervantes |
 | Production Videographer | Harry McFann |
 | Synthesizer Technician | Randy Cohen, Randy Cohen Keyboards |
 | Text Consultation | Kirsten Childs |

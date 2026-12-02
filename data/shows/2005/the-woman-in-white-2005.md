@@ -707,6 +707,18 @@ people:
     - role: "press representative"
       name: "Barlow Hartman Public Relations"
       person_id: "8447"
+    - role: "technical supervisor"
+      name: "David Benken"
+      person_id: "21536"
+    - role: "musical coordinator"
+      name: "David Lai"
+      person_id: "21949"
+    - role: "dialect and vocal coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
+    - role: "dance captain"
+      name: "Greg Mills"
+      person_id: "41895"
     - role: "assistant stage manager"
       name: "Kevin Bertolacci"
       person_id: "63593"
@@ -725,6 +737,12 @@ people:
     - role: "advertising"
       name: "Inc. Serino Coyne"
       person_id: "99323"
+    - role: "Musical Coordinator"
+      name: "David Lai"
+      person_id: "21949"
+    - role: "Synthesizer Programmer"
+      name: "Stuart Andrews"
+      person_id: "101804"
     - role: "Production Stage Manager"
       name: "Rick Steiger"
       person_id: "93363"
@@ -734,9 +752,24 @@ people:
     - role: "Assistant Stage Manager"
       name: "Kevin Bertolacci"
       person_id: "63593"
+    - role: "Technical Supervisor"
+      name: "David Benken"
+      person_id: "21536"
+    - role: "Assistant Technical Supervisor"
+      name: "Rose Palombo"
+      person_id: "96204"
     - role: "Casting"
       name: "Jim Carnahan"
       person_id: "55454"
+    - role: "Dance Captain"
+      name: "Greg Mills"
+      person_id: "41895"
+    - role: "Fight Captain"
+      name: "Greg Mills"
+      person_id: "41895"
+    - role: "Dialect and Vocal Coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
     - role: "General Manager"
       name: "101 Productions, Ltd."
       person_id: "pbp-101productionsltd"
@@ -1336,22 +1369,33 @@ No guest appearances recorded.
 | Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Company Manager | Megan Trice |
 | Assistant Stage Manager | Kevin Bertolacci |
+| Assistant Technical Supervisor | Rose Palombo |
 | Casting | Jim Carnahan |
 | Company Manager | Penelope Daulton |
+| Dance Captain | Greg Mills |
+| Dialect and Vocal Coach | Deborah Hecht |
+| Fight Captain | Greg Mills |
 | General Manager | 101 Productions, Ltd. |
 | General Press Representative | Barlow Hartman |
 | Marketing | HHC Marketing |
+| Musical Coordinator | David Lai |
 | Press Representative | Barlow Hartman Public Relations, Dennis Crowley, John Barlow, Michael Hartman, Ryan Ratelle |
 | Production Stage Manager | Rick Steiger |
 | Stage Manager | Lisa Dawn Cave |
+| Synthesizer Programmer | Stuart Andrews |
+| Technical Supervisor | David Benken |
 | advertising | Inc. Serino Coyne |
 | assistant company manager | Megan Trice |
 | assistant stage manager | Kevin Bertolacci |
 | company manager | Penelope Daulton |
+| dance captain | Greg Mills |
+| dialect and vocal coach | Deborah Hecht |
 | general manager | Ltd. 101 Productions |
+| musical coordinator | David Lai |
 | press representative | Barlow Hartman Public Relations |
 | production stage manager | Rick Steiger |
 | stage manager | Lisa Dawn Cave |
+| technical supervisor | David Benken |
 
 ## Orchestra
 
@@ -1385,32 +1429,21 @@ No guest appearances recorded.
 | --- | --- |
 | 3D Animations | Richard Kenyon |
 | Animal Trainer | William Berloni Theatrical Animals, Inc. |
-| Assistant Technical Supervisor | Rose Palombo |
 | Associate Musical Supervision | Kristen Allen Blodgette |
 | Book | Charlotte Jones |
-| Dance Captain | Greg Mills |
-| Dialect and Vocal Coach | Deborah Hecht |
-| Fight Captain | Greg Mills |
 | Freely Adapted from the Classic Novel by | Wilkie Collins |
 | Illusionist | Paul Kieve |
 | Lyrics | David Zippel |
 | Maria Friedman and Michael Ball appeared with the permission of | Actors' Equity Association |
 | Music | Andrew Lloyd+Webber |
 | Music Copying | Emily Grishman Music Preparation |
-| Musical Coordinator | David Lai |
 | Musical Supervision | Simon Lee |
 | Photographer | Paul Kolnik |
 | Set Design | William Dudley |
-| Synthesizer Programmer | Stuart Andrews |
-| Technical Supervisor | David Benken |
 | UK Movement Associate | Paul Kemble |
 | Video Design | William Dudley |
 | animal trainer | Inc William Berloni Theatrical Animals |
-| dance captain | Greg Mills |
-| dialect and vocal coach | Deborah Hecht |
 | music copying | Emily Grishman Music Preparation |
-| musical coordinator | David Lai |
-| technical supervisor | David Benken |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | u.k. movement associate | Paul Kemble |
 

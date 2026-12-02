@@ -352,6 +352,14 @@ people:
   standbys: []
   creative:
     - department: "music"
+      role: "music arrangements"
+      name: "Inc. Music Makers"
+      person_id: "83089"
+    - department: "music"
+      role: "Music Arrangements"
+      name: "Music Makers, Inc."
+      person_id: "pbp-musicmakersinc"
+    - department: "music"
       role: "Composer"
       name: "Mitch Leigh"
       person_id: "81171"
@@ -636,7 +644,9 @@ No guest appearances recorded.
 | --- | --- |
 | Composer | Mitch Leigh |
 | Lyricist | Joe Darion |
+| Music Arrangements | Music Makers, Inc. |
 | Musical Director | Joseph Klein |
+| music arrangements | Inc. Music Makers |
 
 ## Direction and Choreography
 
@@ -693,10 +703,8 @@ No guest appearances recorded.
 | Dance Arrangements | Neil Warner |
 | Lyrics | Joe Darion |
 | Music | Mitch Leigh |
-| Music Arrangements | Music Makers, Inc. |
 | Produced by arrangement with | Lincoln Center Theater |
 | Suggested by the life and works of | Miguel de Cervantes |
-| music arrangements | Inc. Music Makers |
 
 ## Box Office
 

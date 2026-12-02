@@ -203,9 +203,15 @@ people:
     - role: "general press representative"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "production photographer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "advertising"
       name: "Inc. Attisano Levine"
       person_id: "7556"
+    - role: "technical supervisor"
+      name: "Jeremiah J Harris"
+      person_id: "54704"
     - role: "production stage manager"
       name: "Larry Forde"
       person_id: "64695"
@@ -224,6 +230,9 @@ people:
     - role: "Stage Manager"
       name: "Mark Rubinsky"
       person_id: "74779"
+    - role: "Technical Supervisor"
+      name: "Jeremiah J Harris"
+      person_id: "54704"
     - role: "Casting"
       name: "Stuart Howard Associates Ltd."
       person_id: "pbp-stuarthowardassociatesltd"
@@ -394,12 +403,15 @@ No music credits recorded.
 | General Press Representative | Mark Goldstaub Public Relations |
 | Production Stage Manager | Larry Forde |
 | Stage Manager | Mark Rubinsky |
+| Technical Supervisor | Jeremiah J Harris |
 | advertising | Inc. Attisano Levine |
 | casting | Stuart Howard Associates |
 | general manager | Inc. Theatre Now |
 | general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| production photographer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Larry Forde |
 | stage manager | Mark Rubinsky |
+| technical supervisor | Jeremiah J Harris |
 
 ## Orchestra
 
@@ -410,9 +422,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Photographer | Martha Swope and Associates |
-| Technical Supervisor | Jeremiah J Harris |
-| production photographer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| technical supervisor | Jeremiah J Harris |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

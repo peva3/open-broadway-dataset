@@ -128,6 +128,10 @@ people:
       name: "Joe Raposo"
       person_id: "56476"
     - department: "music"
+      role: "Music Arrangements"
+      name: "Joe Raposo"
+      person_id: "56476"
+    - department: "music"
       role: "Composer"
       name: "Clark Gesner"
       person_id: "18710"
@@ -163,6 +167,10 @@ people:
       role: "Choreographer"
       name: "Patricia Birch"
       person_id: "86926"
+    - department: "design"
+      role: "settings/costumes"
+      name: "Alan Kimmel"
+      person_id: "1858"
     - department: "design"
       role: "lighting designer"
       name: "Jules Fisher"
@@ -343,6 +351,7 @@ No guest appearances recorded.
 | --- | --- |
 | Composer | Clark Gesner |
 | Lyricist | Clark Gesner |
+| Music Arrangements | Joe Raposo |
 | Musical Director | Jack Holmes |
 | Musical Supervisor | Joe Raposo |
 | composer (additional music - 1999 broadway revival) | Andrew Lippa |
@@ -370,6 +379,7 @@ No guest appearances recorded.
 | Scenic Design | Alan Kimmel |
 | Scenic Designer | Alan Kimmel |
 | lighting designer | Jules Fisher |
+| settings/costumes | Alan Kimmel |
 
 ## Producing and Management
 
@@ -402,8 +412,6 @@ No orchestra credits recorded.
 | Book | John Gordon |
 | Lyrics | Clark Gesner |
 | Music | Clark Gesner |
-| Music Arrangements | Joe Raposo |
-| settings/costumes | Alan Kimmel |
 
 ## Box Office
 

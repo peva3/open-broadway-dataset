@@ -349,6 +349,15 @@ people:
     - role: "production manager"
       name: "Arthur Siccardi"
       person_id: "7303"
+    - role: "production photographer"
+      name: "Carol Rosegg"
+      person_id: "14815"
+    - role: "fight captain"
+      name: "Jeb Brown"
+      person_id: "54116"
+    - role: "assistant to mr. walton"
+      name: "Joanie Schlafer"
+      person_id: "56071"
     - role: "stage manager"
       name: "Marlene Mancini"
       person_id: "74878"
@@ -361,6 +370,9 @@ people:
     - role: "production stage manager"
       name: "Warren Crane"
       person_id: "109491"
+    - role: "Assistant to Mr. Walton"
+      name: "Joanie Schlafer"
+      person_id: "56071"
     - role: "Production Manager"
       name: "Arthur P Siccardi"
       person_id: "7224"
@@ -370,6 +382,9 @@ people:
     - role: "Stage Manager"
       name: "Marlene Mancini"
       person_id: "74878"
+    - role: "Fight Captain"
+      name: "Jeb Brown"
+      person_id: "54116"
     - role: "Casting"
       name: "Alison Franck"
       person_id: "3591"
@@ -640,8 +655,10 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Eliran Murphy Group, Richard Robertson, The Eliran Murphy Group, Ltd. |
+| Assistant to Mr. Walton | Joanie Schlafer |
 | Casting | Alison Franck |
 | Company Manager | Victoria Stevenson |
+| Fight Captain | Jeb Brown |
 | General Manager | Leonard Soloway, Leonard Soloway Prods |
 | General Press Representative | Bill Evans &amp; Associates |
 | Marketing | HHC Marketing, The Walton Group |
@@ -649,10 +666,13 @@ No music credits recorded.
 | Production Manager | Arthur P Siccardi, Arthur Siccardi |
 | Production Stage Manager | Warren Crane |
 | Stage Manager | Marlene Mancini |
+| assistant to mr. walton | Joanie Schlafer |
 | casting | Alison Franck |
 | company manager | Victoria Stevenson |
+| fight captain | Jeb Brown |
 | marketing | The Walton Group |
 | production manager | Arthur Siccardi |
+| production photographer | Carol Rosegg |
 | production stage manager | Warren Crane |
 | stage manager | Marlene Mancini |
 
@@ -664,13 +684,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant to Mr. Walton | Joanie Schlafer |
-| Fight Captain | Jeb Brown |
 | Photographer | Carol Rosegg |
 | This Production First Presented by | Ford's Theatre, Paper Mill Playhouse, The Coconut Grove Playhouse |
-| assistant to mr. walton | Joanie Schlafer |
-| fight captain | Jeb Brown |
-| production photographer | Carol Rosegg |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

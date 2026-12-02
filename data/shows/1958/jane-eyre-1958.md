@@ -214,6 +214,10 @@ people:
       role: "music arranger"
       name: "Lehman Engel"
       person_id: "65787"
+    - department: "music"
+      role: "Music Arrangements"
+      name: "Lehman Engel"
+      person_id: "65787"
     - department: "writing"
       role: "playwright"
       name: "Huntington Hartford"
@@ -281,6 +285,9 @@ people:
     - role: "business manager"
       name: "Richard E French"
       person_id: "92682"
+    - role: "assistant to mr. edwards"
+      name: "Richard Mason"
+      person_id: "92963"
     - role: "Stage Manager"
       name: "Charles Durand"
       person_id: "16204"
@@ -450,6 +457,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Music Arrangements | Lehman Engel |
 | music arranger | Lehman Engel |
 
 ## Direction and Choreography
@@ -486,6 +494,7 @@ No guest appearances recorded.
 | Company Manager | Edward Choate |
 | Press Representative | George Ross, Madelin Blitzstein, Madi Blitzstein |
 | Stage Manager | Bob Paschall, Charles Durand, Tom McDermott |
+| assistant to mr. edwards | Richard Mason |
 | business manager | Richard E French |
 | company manager | Edward Choate |
 | press representative | George Ross |
@@ -500,9 +509,7 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Based on the novel by | Charlotte Brontë |
-| Music Arrangements | Lehman Engel |
 | Produced in Association With | Sterling Productions |
-| assistant to mr. edwards | Richard Mason |
 
 ## Box Office
 

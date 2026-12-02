@@ -151,9 +151,15 @@ people:
     - role: "general manager"
       name: "Joe Watson"
       person_id: "56537"
+    - role: "Production Coordinator"
+      name: "Robert P. Libbon"
+      person_id: "pbp-robertplibbon"
     - role: "Production Stage Manager"
       name: "Kathleen Burton Boyette"
       person_id: "pbp-kathleenburtonboyette"
+    - role: "Technical Supervisor"
+      name: "Hudson Theatrical Associates"
+      person_id: "47629"
     - role: "Company Manager"
       name: "Sammy Ledbetter"
       person_id: "98281"
@@ -351,7 +357,9 @@ No music credits recorded.
 | Company Manager | Sammy Ledbetter |
 | General Press Representative | Aperture Public Relations |
 | Press Representative | Adrian Bryan Brown, Jackie Green, Michelle Farabaugh |
+| Production Coordinator | Robert P. Libbon |
 | Production Stage Manager | Kathleen Burton Boyette |
+| Technical Supervisor | Hudson Theatrical Associates |
 | general manager | Joe Watson |
 
 ## Orchestra
@@ -369,8 +377,6 @@ No orchestra credits recorded.
 | Music Direction | Mike Jones |
 | Pianist | Mike Jones |
 | Produced in association with | Glenn S Alai |
-| Production Coordinator | Robert P. Libbon |
-| Technical Supervisor | Hudson Theatrical Associates |
 
 ## Box Office
 

@@ -441,21 +441,39 @@ people:
     - role: "advertising"
       name: "Ash  LeDonne"
       person_id: "7455"
+    - role: "production supervisor"
+      name: "David Taylor"
+      person_id: "22335"
+    - role: "costume supervisor"
+      name: "John Falabella"
+      person_id: "57430"
     - role: "company manager"
       name: "Michael Kasdan"
       person_id: "78834"
     - role: "production stage manager"
       name: "Nina Seely"
       person_id: "84976"
+    - role: "production photographer"
+      name: "Roger Greenawalt"
+      person_id: "95388"
     - role: "general press representative"
       name: "Shirley Herz"
       person_id: "99918"
     - role: "general manager"
       name: "Soloway  Francis"
       person_id: "100504"
+    - role: "dance captain"
+      name: "Terry Rieser"
+      person_id: "103578"
     - role: "stage manager"
       name: "Zane Weiner"
       person_id: "112519"
+    - role: "Costume Supervisor"
+      name: "John Falabella"
+      person_id: "57430"
+    - role: "Production Supervisor"
+      name: "David Taylor"
+      person_id: "22335"
     - role: "Production Stage Manager"
       name: "Nina Seely"
       person_id: "84976"
@@ -465,6 +483,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Alan Mann"
       person_id: "1874"
+    - role: "Dance Captain"
+      name: "Terry Rieser"
+      person_id: "103578"
     - role: "General Manager"
       name: "Soloway  Francis"
       person_id: "100504"
@@ -743,17 +764,24 @@ No guest appearances recorded.
 | Advertising | Ash  LeDonne |
 | Assistant Stage Manager | Alan Mann |
 | Company Manager | Michael Kasdan |
+| Costume Supervisor | John Falabella |
+| Dance Captain | Terry Rieser |
 | General Manager | Soloway  Francis |
 | General Press Representative | Jan Greenberg, Shirley Herz |
 | Press Representative | Sam Rudy |
 | Production Stage Manager | Nina Seely |
+| Production Supervisor | David Taylor |
 | Stage Manager | Zane Weiner |
 | advertising | Ash  LeDonne |
 | assistant stage manager | Alan Mann |
 | company manager | Michael Kasdan |
+| costume supervisor | John Falabella |
+| dance captain | Terry Rieser |
 | general manager | Soloway  Francis |
 | general press representative | Shirley Herz |
+| production photographer | Roger Greenawalt |
 | production stage manager | Nina Seely |
+| production supervisor | David Taylor |
 | stage manager | Zane Weiner |
 
 ## Orchestra
@@ -767,21 +795,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Based on the play "Holiday" | Philip Barry |
-| Costume Supervisor | John Falabella |
 | Dance Arrangements | Charles H Coleman |
-| Dance Captain | Terry Rieser |
 | Lyrics | Cole Porter |
 | Music | Cole Porter |
 | Photographer | Roger Greenawalt |
 | Produced in Association With | Marble Arch Productions |
 | Production Design | Michael Eagan |
-| Production Supervisor | David Taylor |
 | Songs edited | Buster Davis |
 | Speech Consultant | Robert Williams |
-| costume supervisor | John Falabella |
-| dance captain | Terry Rieser |
-| production photographer | Roger Greenawalt |
-| production supervisor | David Taylor |
 | speech consultant | Robert Williams |
 | theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner | Lester Osterman |

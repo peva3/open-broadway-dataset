@@ -96,6 +96,14 @@ people:
       role: "Writer"
       name: "Kip Williams"
       person_id: "pbp-kipwilliams"
+    - department: "writing"
+      role: "Dramaturg & Creative Associate"
+      name: "Eryn Jean Norvill"
+      person_id: "pbp-erynjeannorvill"
+    - department: "writing"
+      role: "Production Dramaturg"
+      name: "Paige Rattray"
+      person_id: "pbp-paigerattray"
     - department: "direction"
       role: "Director"
       name: "Kip Williams"
@@ -197,6 +205,9 @@ people:
       name: "Liam Mangan"
       person_id: "pbp-liammangan"
   crew:
+    - role: "Camera Captain"
+      name: "Benjamin Sheen"
+      person_id: "pbp-benjaminsheen"
     - role: "Production Manager"
       name: "Juniper Street Productions"
       person_id: "61541"
@@ -212,6 +223,12 @@ people:
     - role: "Production Props Supervisor"
       name: "JR Goodman"
       person_id: "pbp-jrgoodman"
+    - role: "U.S. Dialect Coach"
+      name: "Kate Wilson"
+      person_id: "62142"
+    - role: "Australia Voice & Dialect Coach"
+      name: "Geraldine Cook-Dafner"
+      person_id: "pbp-geraldinecookdafner"
     - role: "U.K. General Manager"
       name: "Amanda Murray"
       person_id: "pbp-amandamurray"
@@ -730,6 +747,8 @@ No guest appearances recorded.
 | Advertising & Marketing | AKA |
 | Assistant Company Manager | Abri Berg |
 | Assistant General Manager | Jose Rodriguez Marmol |
+| Australia Voice & Dialect Coach | Geraldine Cook-Dafner |
+| Camera Captain | Benjamin Sheen |
 | Company Manager | Justin Gleiberman |
 | Press Representative | Christian Heino, Jim Byk, Shane Marshall Brown |
 | Production Manager | Juniper Street Productions |
@@ -738,6 +757,7 @@ No guest appearances recorded.
 | Publicity | The Press Room |
 | Stage Manager | Raynelle Wright |
 | U.K. General Manager | Amanda Murray |
+| U.S. Dialect Coach | Kate Wilson |
 
 ## Orchestra
 
@@ -747,15 +767,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Australia Voice & Dialect Coach | Geraldine Cook-Dafner |
-| Camera Captain | Benjamin Sheen |
-| Dramaturg & Creative Associate | Eryn Jean Norvill |
 | General Management | Aaron Lustbader, Devon Miller, Foresight Theatrical |
 | Novel | Oscar Wilde |
 | Production Consultant | Jaymii Knierum |
-| Production Dramaturg | Paige Rattray |
 | U.K. Production Photography | Marc Brenner |
-| U.S. Dialect Coach | Kate Wilson |
 
 ## Box Office
 

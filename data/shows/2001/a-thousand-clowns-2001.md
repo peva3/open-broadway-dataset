@@ -320,6 +320,9 @@ people:
     - role: "Marketing"
       name: "The Nancy Richards Group"
       person_id: "pbp-thenancyrichardsgroup"
+    - role: "Promotions"
+      name: "The Nancy Richards Group"
+      person_id: "pbp-thenancyrichardsgroup"
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
@@ -575,6 +578,7 @@ No music credits recorded.
 | Press Representative | Irene Gandy |
 | Production Manager | Arthur P Siccardi, Arthur Siccardi |
 | Production Stage Manager | Jane Grey, Jane Grey-Jones |
+| Promotions | The Nancy Richards Group |
 | Stage Manager | Robert Kellogg |
 | advertising | Inc. Serino Coyne |
 | casting | Elizabeth R Woodman |
@@ -594,7 +598,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | In Association with | Theatre Previews at Duke |
-| Promotions | The Nancy Richards Group |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

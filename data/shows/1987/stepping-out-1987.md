@@ -190,6 +190,10 @@ people:
       role: "Musical Supervisor"
       name: "Peter Howard"
       person_id: "89231"
+    - department: "music"
+      role: "Music Arrangements"
+      name: "Peter Howard"
+      person_id: "89231"
     - department: "writing"
       role: "playwright"
       name: "Richard Harris"
@@ -588,6 +592,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Music Arrangements | Peter Howard |
 | Musical Supervisor | Peter Howard |
 | music arranger | Peter Howard |
 
@@ -659,7 +664,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Music Arrangements | Peter Howard |
 | Special Effects | Chic Silber |
 | dialect consultant | Elizabeth Smith |
 

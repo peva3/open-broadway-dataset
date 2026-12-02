@@ -99,6 +99,10 @@ people:
       role: "Staging"
       name: "James Light"
       person_id: "51810"
+    - department: "direction"
+      role: "Director"
+      name: "James Light"
+      person_id: "51810"
   producers:
     - role: "producer"
       name: "Provincetown Playhouse"
@@ -106,6 +110,9 @@ people:
     - role: "Producer"
       name: "Provincetown Playhouse Guild Association"
       person_id: "pbp-provincetownplayhouseguildassociation"
+    - role: "Producer"
+      name: "Provincetown Playhouse"
+      person_id: "90458"
   crew: []
   orchestra: []
   replacements: []
@@ -223,6 +230,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | James Light |
 | Staging | James Light |
 | director (staging) | James Light |
 
@@ -234,7 +242,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Provincetown Playhouse Guild Association |
+| Producer | Provincetown Playhouse, Provincetown Playhouse Guild Association |
 | producer | Provincetown Playhouse |
 
 ## Stage Crew
@@ -283,3 +291,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/winter-bound-10977): opening-night credits, orchestra and understudies.

@@ -164,6 +164,9 @@ people:
       name: "Richard Myers"
       person_id: "92998"
   crew:
+    - role: "assistant to mr. preminger"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "press representative"
       name: "Charles Washburn"
       person_id: "17126"
@@ -173,6 +176,9 @@ people:
     - role: "associate press representative"
       name: "Frank Goodman"
       person_id: "35496"
+    - role: "assistant to mr. oenslager"
+      name: "Isaac Benesch"
+      person_id: "48851"
     - role: "company manager"
       name: "Raymond Broeder"
       person_id: "91678"
@@ -349,6 +355,8 @@ No music credits recorded.
 | Press Representative | Charles Washburn |
 | Stage Manager | Edwin Gordon |
 | assistant stage manager | William Mendrek |
+| assistant to mr. oenslager | Isaac Benesch |
+| assistant to mr. preminger | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate press representative | Frank Goodman |
 | company manager | Raymond Broeder |
 | press representative | Charles Washburn |
@@ -362,8 +370,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| assistant to mr. oenslager | Isaac Benesch |
-| assistant to mr. preminger | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner / operator | Select Operating Corporation |
 
 ## Box Office

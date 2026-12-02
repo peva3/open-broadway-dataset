@@ -677,24 +677,60 @@ people:
     - role: "production stage manager"
       name: "Alan Hall"
       person_id: "1834"
+    - role: "assistant to ms. lee"
+      name: "Carr Garnett"
+      person_id: "15078"
+    - role: "assistant to mr. lee"
+      name: "Darrell Keister"
+      person_id: "21316"
     - role: "company manager"
       name: "Drew Murphy"
       person_id: "25829"
+    - role: "dance captain"
+      name: "Duane Bodin"
+      person_id: "25856"
     - role: "casting"
       name: "Joanna Merlin"
       person_id: "56093"
     - role: "assistant stage manager"
       name: "Larry Mengden"
       person_id: "64752"
+    - role: "assistant to mr. billington"
+      name: "Marcia Madeira"
+      person_id: "72173"
     - role: "press representative"
       name: "Mary Bryant"
       person_id: "75633"
+    - role: "music preparation"
+      name: "Mathilde Pincus"
+      person_id: "76532"
     - role: "press assistant"
       name: "Philip Rinaldi"
       person_id: "89826"
     - role: "stage manager"
       name: "Ruth E Rinklin"
       person_id: "97133"
+    - role: "assistant to mr. prince"
+      name: "Ruth Mitchell"
+      person_id: "97326"
+    - role: "Music Preparation"
+      name: "Mathilde Pincus"
+      person_id: "76532"
+    - role: "Music Preparation"
+      name: "Al Miller"
+      person_id: "pbp-almiller"
+    - role: "Assistant to Mr. Prince"
+      name: "Ruth Mitchell"
+      person_id: "97326"
+    - role: "Assistant to Ms. Lee"
+      name: "Karen Roston"
+      person_id: "61830"
+    - role: "Assistant to Ms. Lee"
+      name: "Carr Garnett"
+      person_id: "15078"
+    - role: "Assistant to Mr. Billington"
+      name: "Marcia Madeira"
+      person_id: "72173"
     - role: "Production Stage Manager"
       name: "Alan Hall"
       person_id: "1834"
@@ -707,6 +743,15 @@ people:
     - role: "Casting"
       name: "Joanna Merlin"
       person_id: "56093"
+    - role: "Dance Captain"
+      name: "Duane Bodin"
+      person_id: "25856"
+    - role: "Production Assistant"
+      name: "Fran Soeder"
+      person_id: "34499"
+    - role: "Production Assistant"
+      name: "Tobias Beckwith"
+      person_id: "105181"
     - role: "General Manager"
       name: "Gatchell &amp; Neufeld, Ltd."
       person_id: "pbp-gatchellampneufeldltd"
@@ -1438,19 +1483,31 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Serino, Coyne &amp; Nappi, The Entertainment Group of J. W. Thompson, The Entertainment Group of J.W.T. |
 | Assistant Stage Manager | Arthur Masella, Larry Mengden |
+| Assistant to Mr. Billington | Marcia Madeira |
+| Assistant to Mr. Prince | Ruth Mitchell |
+| Assistant to Ms. Lee | Carr Garnett, Karen Roston |
 | Casting | Joanna Merlin |
 | Company Manager | Drew Murphy, James Mennen |
+| Dance Captain | Duane Bodin |
 | General Manager | Gatchell & Neufeld, Ltd., Gatchell &amp; Neufeld, Ltd., Peter Neufeld, R. Tyler Gatchell, Jr. |
+| Music Preparation | Al Miller, Mathilde Pincus |
 | Press Assistant | Philip Rinaldi |
 | Press Associate | Patt Dale, Ruth V. Pivirotto |
 | Press Representative | Mary Bryant |
+| Production Assistant | Fran Soeder, Tobias Beckwith |
 | Production Stage Manager | Alan Hall |
 | Stage Manager | Ruth E Rinklin |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Larry Mengden |
+| assistant to mr. billington | Marcia Madeira |
+| assistant to mr. lee | Darrell Keister |
+| assistant to mr. prince | Ruth Mitchell |
+| assistant to ms. lee | Carr Garnett |
 | casting | Joanna Merlin |
 | company manager | Drew Murphy |
+| dance captain | Duane Bodin |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| music preparation | Mathilde Pincus |
 | press assistant | Philip Rinaldi |
 | press representative | Mary Bryant |
 | production stage manager | Alan Hall |
@@ -1464,31 +1521,19 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant to Mr. Billington | Marcia Madeira |
-| Assistant to Mr. Prince | Ruth Mitchell |
-| Assistant to Ms. Lee | Carr Garnett, Karen Roston |
 | Based on the 1973 play <i>Sweeney Todd</i> by | Christopher Bond |
 | Book | Hugh Wheeler |
-| Dance Captain | Duane Bodin |
 | Dance and Movement | Larry Fuller |
 | Logo Design | Frank Verlizzo |
 | Lyrics | Stephen Sondheim |
 | Management Associate | Douglas C Baker |
 | Music | Stephen Sondheim |
-| Music Preparation | Al Miller, Mathilde Pincus |
 | Music Publisher | Tommy Valando |
 | Produced in Association with | Dean Manos, Judy Manos |
-| Production Assistant | Fran Soeder, Tobias Beckwith |
 | Production Design | Eugene Lee |
 | Rehearsal Pianist | Clay Fullum, James Stenborg |
-| assistant to mr. billington | Marcia Madeira |
-| assistant to mr. lee | Darrell Keister |
-| assistant to mr. prince | Ruth Mitchell |
-| assistant to ms. lee | Carr Garnett |
 | associate to ms. lee | Karen Roston |
-| dance captain | Duane Bodin |
 | management associate | Douglas C Baker |
-| music preparation | Mathilde Pincus |
 | rehearsal pianist | Jim Stenborg |
 | theatre owner / operator | The Nederlander Organization |
 

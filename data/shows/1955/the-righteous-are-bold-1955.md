@@ -159,6 +159,9 @@ people:
     - role: "stage manager"
       name: "Charles Durand"
       person_id: "16204"
+    - role: "assistant to mr. dowling"
+      name: "Elizabeth Kerr"
+      person_id: "29642"
     - role: "Stage Manager"
       name: "Charles Durand"
       person_id: "16204"
@@ -322,6 +325,7 @@ No music credits recorded.
 | Company Manager | Clarence Gray |
 | General Press Representative | Peggy Phillips, Richard Maney |
 | Stage Manager | Charles Durand, Kevin O'Morrison, Robert Paschall |
+| assistant to mr. dowling | Elizabeth Kerr |
 | stage manager | Charles Durand |
 
 ## Orchestra
@@ -330,9 +334,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| assistant to mr. dowling | Elizabeth Kerr |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -376,10 +376,22 @@ people:
       role: "Orchestrations"
       name: "Harry Connick Jr."
       person_id: "43851"
+    - department: "music"
+      role: "Music Arrangements"
+      name: "Harry Connick Jr."
+      person_id: "43851"
+    - department: "writing"
+      role: "lct dramaturg"
+      name: "Anne Cattaneo"
+      person_id: "5791"
     - department: "writing"
       role: "source material (based on novel)"
       name: "Emile Zola"
       person_id: "30621"
+    - department: "writing"
+      role: "LCT Dramaturg"
+      name: "Anne Cattaneo"
+      person_id: "5791"
     - department: "direction"
       role: "lct casting director"
       name: "Daniel Swee"
@@ -553,6 +565,9 @@ people:
       name: "Ira Weitzman"
       person_id: "48377"
   crew:
+    - role: "dance captain"
+      name: "James Hadley"
+      person_id: "51606"
     - role: "lct production manager"
       name: "Jeff Hamlin"
       person_id: "54180"
@@ -562,6 +577,9 @@ people:
     - role: "stage manager"
       name: "Mark Dobrow"
       person_id: "74617"
+    - role: "technical supervisor"
+      name: "O'Donovan  Bradford"
+      person_id: "85592"
     - role: "lct general press agent"
       name: "Philip Rinaldi"
       person_id: "89826"
@@ -571,6 +589,15 @@ people:
     - role: "casting"
       name: "Tara Rubin Casting"
       person_id: "103089"
+    - role: "dialect coach"
+      name: "Tim Monich"
+      person_id: "104975"
+    - role: "Musical Coordinator"
+      name: "John Miller"
+      person_id: "58164"
+    - role: "Synthesizer Programmer"
+      name: "Bruce Samuels"
+      person_id: "13243"
     - role: "LCT Production Manager"
       name: "Jeff Hamlin"
       person_id: "54180"
@@ -586,9 +613,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "Mark Dobrow"
       person_id: "74617"
+    - role: "Technical Supervisor"
+      name: "O'Donovan &amp; Bradford"
+      person_id: "pbp-odonovanampbradford"
     - role: "Casting"
       name: "The TRC Company"
       person_id: "pbp-thetrccompany"
+    - role: "Dance Captain"
+      name: "Pam Bradley"
+      person_id: "86591"
+    - role: "Dance Captain"
+      name: "James Hadley"
+      person_id: "51606"
+    - role: "Dialect Coach"
+      name: "Tim Monich"
+      person_id: "104975"
     - role: "LCT General Manager"
       name: "Steven C Callahan"
       person_id: "101633"
@@ -628,6 +667,10 @@ people:
       performer: "Joe Magnarelli"
       person_id: "56396"
       chair: null
+    - instrument: "concert master"
+      performer: "Martin Agee"
+      person_id: "75206"
+      chair: null
     - instrument: "viola"
       performer: "Maxine Roach"
       person_id: "77505"
@@ -647,6 +690,10 @@ people:
     - instrument: "Keyboards"
       performer: "Gregory J Dlugos"
       person_id: "41981"
+      chair: null
+    - instrument: "Concert Master"
+      performer: "Martin Agee"
+      person_id: "75206"
       chair: null
     - instrument: "Bass"
       performer: "Benjamin Franklin Brown"
@@ -998,6 +1045,7 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Conductor | Gregory J Dlugos |
 | Conductor | Phil Reno |
+| Music Arrangements | Harry Connick Jr. |
 | Musical Director | Phil Reno |
 | Orchestrations | Harry Connick Jr. |
 | associate conductor | Gregory J Dlugos |
@@ -1068,18 +1116,26 @@ No guest appearances recorded.
 | Assistant Stage Manager | Lisa Buxbaum, Mark Dobrow |
 | Casting | The TRC Company |
 | Company Manager | LA Glassburn |
+| Dance Captain | James Hadley, Pam Bradley |
+| Dialect Coach | Tim Monich |
 | LCT Assistant Production Manager | Paul Smithyman |
 | LCT Associate General Manager | Adam Siegel |
 | LCT General Manager | Steven C Callahan |
 | LCT General Press Agent | Philip Rinaldi |
 | LCT Production Manager | Jeff Hamlin |
+| Musical Coordinator | John Miller |
 | Production Stage Manager | Peter Wolf |
+| Synthesizer Programmer | Bruce Samuels |
+| Technical Supervisor | O'Donovan &amp; Bradford |
 | casting | Tara Rubin Casting |
 | company manager | LA Glassburn |
+| dance captain | James Hadley |
+| dialect coach | Tim Monich |
 | lct general manager | Steven C Callahan |
 | lct general press agent | Philip Rinaldi |
 | lct production manager | Jeff Hamlin |
 | stage manager | Mark Dobrow |
+| technical supervisor | O'Donovan  Bradford |
 
 ## Orchestra
 
@@ -1087,6 +1143,7 @@ No guest appearances recorded.
 | --- | --- |
 | Bass | Benjamin Franklin Brown |
 | Cello | Roger Shell |
+| Concert Master | Martin Agee |
 | Drums | Brian Grice |
 | Keyboards | Gregory J Dlugos, Philip Fortenberry |
 | Percussion | Walter "Wally" Usiatynski |
@@ -1096,6 +1153,7 @@ No guest appearances recorded.
 | Violin II | Cenovia Cummins |
 | bass | Benjamin Franklin Brown |
 | cello | Roger Shell |
+| concert master | Martin Agee |
 | drums | Brian Grice |
 | keyboards | Philip Fortenberry |
 | percussion | "Wally" Walter Usiatynski |
@@ -1111,26 +1169,13 @@ No guest appearances recorded.
 | Based on "Thérèse Raquin" by | Emile Zola |
 | Book | David Thompson |
 | Conception | David Thompson, Harry Connick Jr., Susan Stroman |
-| Concert Master | Martin Agee |
-| Dance Captain | James Hadley, Pam Bradley |
-| Dialect Coach | Tim Monich |
-| LCT Dramaturg | Anne Cattaneo |
 | Lyrics | Harry Connick Jr. |
 | Music | Harry Connick Jr. |
-| Music Arrangements | Harry Connick Jr. |
 | Music Copying | Randa Kirshbaum |
-| Musical Coordinator | John Miller |
 | Photographer | Paul Kolnik |
 | Reed | Charles Goold, Dave Schumacher, Jerry Weldon, Jonathan Levine |
 | Set Design | Thomas Lynch |
-| Synthesizer Programmer | Bruce Samuels |
-| Technical Supervisor | O'Donovan &amp; Bradford |
-| concert master | Martin Agee |
-| dance captain | James Hadley |
-| dialect coach | Tim Monich |
-| lct dramaturg | Anne Cattaneo |
 | reed | Jerry Weldon |
-| technical supervisor | O'Donovan  Bradford |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

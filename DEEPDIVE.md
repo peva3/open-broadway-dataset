@@ -261,6 +261,31 @@ productions are not blocked by OCR, they are blocked by what Variety chose to
 print that week and by the collection ending in 1961. A column-aware parser
 would find nothing, so none was written.
 
+### 2026-12-02 — The third filter was the role vocabulary
+
+Fixing the producer and creative filters exposed the same bug one level down.
+`roles.department()` only recognised noun forms, so a large staff vocabulary fell
+through to `other`, which the renderer never writes:
+
+    production photographer   753      production supervisor   433
+    technical supervisor      455      dance captain           366
+    musical coordinator       261      production assistant    231
+    music contractor          229      assistant to the director 215
+    dialect coach             193      production associate    156
+    conceiver                  90      music copyist            86
+    settings (1930s-50s design) 123    concert master           58
+
+Nothing was wrong with the sources; the vocabulary simply did not name these
+jobs. Classifying them recovered **6,229 credit rows on 7,178 published shows**
+without a single fetch, and the same widening applies to every archived IBDB
+page at parse time, because `staff_rows()` drops any label whose department is
+`other` before it is even saved.
+
+The general lesson, now twice confirmed: when coverage stalls, audit the
+classification vocabulary before hunting sources. A bucket that is empty looks
+like a missing source, but a role that maps to `other` is invisible in every
+count, since it never reaches a file to be counted.
+
 ### 2026-12-02 — Two buckets were stored but never rendered
 
 The corpus stores every credit row the seed and Playbill report, but the renderer

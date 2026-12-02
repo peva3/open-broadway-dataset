@@ -117,12 +117,18 @@ people:
     - role: "casting"
       name: "Howard Feuer"
       person_id: "47405"
+    - role: "technical supervisor"
+      name: "Jeremiah Harris Associates"
+      person_id: "54703"
     - role: "stage manager"
       name: "Laura deBuys"
       person_id: "65041"
     - role: "advertising"
       name: "Lawrence Weiner And Associates"
       person_id: "65401"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
     - role: "production stage manager"
       name: "Susie Cordon"
       person_id: "102263"
@@ -270,8 +276,10 @@ No guest appearances recorded.
 | company manager | Thomas P Santopietro |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| production photographer | Martha Swope |
 | production stage manager | Susie Cordon |
 | stage manager | Laura deBuys |
+| technical supervisor | Jeremiah Harris Associates |
 
 ## Orchestra
 
@@ -281,8 +289,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| production photographer | Martha Swope |
-| technical supervisor | Jeremiah Harris Associates |
 | theatre owner / operator | The Messrs Nederlander |
 
 ## Box Office

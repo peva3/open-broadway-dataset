@@ -65,12 +65,408 @@ people:
       start: null
       end: null
       note: null
+    - character: "Choral Singer 'The Play'"
+      performer: "Grace Albert"
+      person_id: "41391"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Choral Singer 'The Play'"
+      performer: "James Allison"
+      person_id: "51156"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "One of 3 Who Wail 'The Prologue'"
+      performer: "Shifrah Baraks"
+      person_id: "ibdbp-shifrahbaraks"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Young Girl 'The Play'"
+      performer: "Virginia Barton"
+      person_id: "ibdbp-virginiabarton"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "One of the Others 'The Prologue'"
+      performer: "Emily H. Beck"
+      person_id: "ibdbp-emilyhbeck"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Soldier of Talthybius 'The Play'"
+      performer: "Herman Belmonte"
+      person_id: "46775"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "One of the Others 'The Prologue'"
+      performer: "Lillian Bennett"
+      person_id: "67283"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Choral Singer 'The Play'"
+      performer: "Sally Billings"
+      person_id: "97894"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nun 'The Prologue'"
+      performer: "Henrietta Blattner"
+      person_id: "ibdbp-henriettablattner"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Child 'The Prologue'"
+      performer: "Lachland Campbell"
+      person_id: "64485"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Choral Singer 'The Play'"
+      performer: "Jerry Carr"
+      person_id: "ibdbp-jerrycarr"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Choral Singer 'The Play'"
+      performer: "Jack Collins"
+      person_id: "50153"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Leader of The Women 'The Play'"
+      performer: "Grace Coppin"
+      person_id: "41450"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marta 'The Prologue'"
+      performer: "Zamah Cunningham"
+      person_id: "112508"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Choral Singer 'The Play'"
+      performer: "Ruth Darson"
+      person_id: "ibdbp-ruthdarson"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gentile Woman 'The Prologue'"
+      performer: "Dorothy Eaton"
+      person_id: "25054"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "One of the Others 'The Prologue'"
+      performer: "Carter Farriss"
+      person_id: "15195"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Choral Singer 'The Play'"
+      performer: "Harry Fleer"
+      person_id: "43964"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Van Ryn 'The Prologue'"
+      performer: "Charles Francis"
+      person_id: "16301"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Soldier of Talthybius 'The Play'"
+      performer: "Gordon Gaines"
+      person_id: "ibdbp-gordongaines"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Helen 'The Play'"
+      performer: "Tamara Geva"
+      person_id: "102987"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Leader of The Women 'The Play'"
+      performer: "Fraye Gilbert"
+      person_id: "36272"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "One of the Others 'The Prologue'"
+      performer: "Paul Kirk Giles"
+      person_id: "87755"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Girl's Mother 'The Prologue'"
+      performer: "Katheryn Grill"
+      person_id: "ibdbp-katheryngrill"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Choral Singer 'The Play'"
+      performer: "Allan Handley"
+      person_id: "ibdbp-allanhandley"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Choral Singer 'The Play'"
+      performer: "Alice Hooke"
+      person_id: "3308"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Girl of Hecuba's Household 'The Play'"
+      performer: "Mary Howes"
+      person_id: "75882"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Woman 'The Prologue'"
+      performer: "Edna James"
+      person_id: "27462"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Choral Singer 'The Play'"
+      performer: "Dorothy Johnson"
+      person_id: "25174"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "One of the Others 'The Prologue'"
+      performer: "Roy Johnston"
+      person_id: "96557"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Willem 'The Prologue'"
+      performer: "Edgar Kent"
+      person_id: "26918"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "One of the Others 'The Prologue'"
+      performer: "Michael Kosak"
+      person_id: "ibdbp-michaelkosak"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Astyanax 'The Play'"
+      performer: "Lorna Lynn"
+      person_id: "68692"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Man 'The Prologue'"
+      performer: "John MacQuade"
+      person_id: "ibdbp-johnmacquade"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "One of the Others 'The Prologue'"
+      performer: "Ruth Mammil"
+      person_id: "ibdbp-ruthmammil"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Choral Singer 'The Play'"
+      performer: "Emily Marsh"
+      person_id: "30741"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "One of 3 Who Wail 'The Prologue'"
+      performer: "Ellen Merrill"
+      person_id: "29978"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "One of the Others 'The Prologue'"
+      performer: "Mary M. Merrill"
+      person_id: "ibdbp-marymmerrill"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "One of 3 Who Wail 'The Prologue'"
+      performer: "Angel Morgensen"
+      person_id: "ibdbp-angelmorgensen"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Choral Singer 'The Play'"
+      performer: "Marion Newberry"
+      person_id: "74162"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Choral Singer 'The Play'"
+      performer: "Lincoln Newfield"
+      person_id: "ibdbp-lincolnnewfield"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jon 'The Prologue'"
+      performer: "William Nicols"
+      person_id: "ibdbp-williamnicols"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Servant 'The Play'"
+      performer: "Marion Nobel"
+      person_id: "ibdbp-marionnobel"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "One of the Others 'The Prologue'"
+      performer: "Sandra Nova"
+      person_id: "98503"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rachel 'The Prologue'"
+      performer: "Barna Ostertag"
+      person_id: "8449"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Girl 'The Prologue'"
+      performer: "Elaine Perry"
+      person_id: "28916"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "One of the Others 'The Prologue'"
+      performer: "Paul Reed"
+      person_id: "87933"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Young Mother 'The Play'"
+      performer: "Joanna Roos"
+      person_id: "56102"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nun 'The Prologue'"
+      performer: "Elinor Rutherford"
+      person_id: "ibdbp-elinorrutherford"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "One of the Others 'The Prologue'"
+      performer: "Allen Stewart"
+      person_id: "3820"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Talthybius 'The Play'"
+      performer: "Frederic Tozere"
+      person_id: "36840"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "One of the Others 'The Prologue'"
+      performer: "Marguerite Ware"
+      person_id: "ibdbp-margueriteware"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cassandra 'The Play'"
+      performer: "Florence Williams"
+      person_id: "34311"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Choral Singer 'The Play'"
+      performer: "Roy Williams"
+      person_id: "pbp-roywilliams"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Woman 'The Prologue'"
+      performer: "Perry Wilson"
+      person_id: "88953"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Man 'The Prologue'"
+      performer: "Jackson Wright"
+      person_id: "ibdbp-jacksonwright"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "music"
       role: "composer"
+      name: "Lehman Engel"
+      person_id: "65787"
+    - department: "music"
+      role: "Composer"
       name: "Lehman Engel"
       person_id: "65787"
     - department: "writing"
@@ -81,6 +477,18 @@ people:
       role: "Playwright"
       name: "Euripides"
       person_id: "pbp-euripides"
+    - department: "writing"
+      role: "Writer"
+      name: "Euripides"
+      person_id: "pbp-euripides"
+    - department: "direction"
+      role: "Director"
+      name: "Margaret Webster"
+      person_id: "72713"
+    - department: "direction"
+      role: "Dance Director"
+      name: "Felicia Sorel"
+      person_id: "33588"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -88,7 +496,10 @@ people:
     - role: "Producer"
       name: "The Experimental Theatre, Inc."
       person_id: "pbp-theexperimentaltheatreinc"
-  crew: []
+  crew:
+    - role: "Stage Manager"
+      name: "Thelma Chandler"
+      person_id: "104016"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -146,7 +557,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -200,11 +610,67 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| A Child 'The Prologue' | Lachland Campbell |
+| A Girl 'The Prologue' | Elaine Perry |
+| A Girl of Hecuba's Household 'The Play' | Mary Howes |
+| A Girl's Mother 'The Prologue' | Katheryn Grill |
+| A Servant 'The Play' | Marion Nobel |
+| A Young Girl 'The Play' | Virginia Barton |
+| A Young Mother 'The Play' | Joanna Roos |
+| Astyanax 'The Play' | Lorna Lynn |
+| Cassandra 'The Play' | Florence Williams |
+| Choral Singer 'The Play' | Dorothy Johnson |
+| Choral Singer 'The Play' | Emily Marsh |
+| Choral Singer 'The Play' | Alice Hooke |
+| Choral Singer 'The Play' | Grace Albert |
+| Choral Singer 'The Play' | Harry Fleer |
+| Choral Singer 'The Play' | Jack Collins |
+| Choral Singer 'The Play' | James Allison |
+| Choral Singer 'The Play' | Marion Newberry |
+| Choral Singer 'The Play' | Sally Billings |
+| Choral Singer 'The Play' | Allan Handley |
+| Choral Singer 'The Play' | Jerry Carr |
+| Choral Singer 'The Play' | Lincoln Newfield |
+| Choral Singer 'The Play' | Ruth Darson |
+| Choral Singer 'The Play' | Roy Williams |
+| First Man 'The Prologue' | Jackson Wright |
+| First Woman 'The Prologue' | Perry Wilson |
+| Gentile Woman 'The Prologue' | Dorothy Eaton |
+| Helen 'The Play' | Tamara Geva |
+| Jon 'The Prologue' | William Nicols |
+| Leader of The Women 'The Play' | Fraye Gilbert |
+| Leader of The Women 'The Play' | Grace Coppin |
+| Marta 'The Prologue' | Zamah Cunningham |
+| Nun 'The Prologue' | Elinor Rutherford |
+| Nun 'The Prologue' | Henrietta Blattner |
+| One of 3 Who Wail 'The Prologue' | Ellen Merrill |
+| One of 3 Who Wail 'The Prologue' | Angel Morgensen |
+| One of 3 Who Wail 'The Prologue' | Shifrah Baraks |
+| One of the Others 'The Prologue' | Carter Farriss |
+| One of the Others 'The Prologue' | Allen Stewart |
+| One of the Others 'The Prologue' | Lillian Bennett |
+| One of the Others 'The Prologue' | Paul Kirk Giles |
+| One of the Others 'The Prologue' | Paul Reed |
+| One of the Others 'The Prologue' | Roy Johnston |
+| One of the Others 'The Prologue' | Sandra Nova |
+| One of the Others 'The Prologue' | Emily H. Beck |
+| One of the Others 'The Prologue' | Marguerite Ware |
+| One of the Others 'The Prologue' | Mary M. Merrill |
+| One of the Others 'The Prologue' | Michael Kosak |
+| One of the Others 'The Prologue' | Ruth Mammil |
 | Performer | Walter Slezak |
 | Performer | Cameron Mitchell |
 | Performer | May Whitty |
 | Performer | Margaret Webster |
 | Performer | Dame May Whitty |
+| Rachel 'The Prologue' | Barna Ostertag |
+| Second Man 'The Prologue' | John MacQuade |
+| Second Woman 'The Prologue' | Edna James |
+| Soldier of Talthybius 'The Play' | Herman Belmonte |
+| Soldier of Talthybius 'The Play' | Gordon Gaines |
+| Talthybius 'The Play' | Frederic Tozere |
+| Van Ryn 'The Prologue' | Charles Francis |
+| Willem 'The Prologue' | Edgar Kent |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -224,11 +690,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Lehman Engel |
 | composer | Lehman Engel |
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Dance Director | Felicia Sorel |
+| Director | Margaret Webster |
 
 ## Design
 
@@ -243,7 +713,9 @@ No design credits recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Stage Manager | Thelma Chandler |
 
 ## Orchestra
 
@@ -290,7 +762,6 @@ Throughout the play, many of the Trojan women lament the loss of the land that r
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
@@ -301,4 +772,5 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Trojan Women](https://en.wikipedia.org/wiki/The_Trojan_Women) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-trojan-women-1087): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

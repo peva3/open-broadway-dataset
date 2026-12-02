@@ -304,6 +304,9 @@ people:
     - role: "company manager"
       name: "John Caruso"
       person_id: "57095"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
     - role: "general press representative"
       name: "Mary Bryant"
       person_id: "75633"
@@ -565,6 +568,7 @@ No guest appearances recorded.
 | general manager | Howard Haines |
 | general press representative | Mary Bryant |
 | press representative | Becky Flora |
+| production photographer | Martha Swope |
 | production stage manager | Beverley Randolph |
 | stage manager | Steven Kelley |
 
@@ -579,7 +583,6 @@ No orchestra credits recorded.
 | Based on an idea initiated by | Leonard Davis |
 | Photographer | Martha Swope |
 | Projected Media Design Consultant | Lisa Podgur |
-| production photographer | Martha Swope |
 | theatre owner / operator | Irving Berlin |
 
 ## Box Office

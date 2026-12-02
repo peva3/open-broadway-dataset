@@ -859,8 +859,52 @@ people:
       role: "Arranger"
       name: "John L McManus"
       person_id: "57928"
+    - department: "music"
+      role: "Composer"
+      name: "Martin Broones"
+      person_id: "75225"
+    - department: "music"
+      role: "Lyricist"
+      name: "Ballard MacDonald"
+      person_id: "8091"
+    - department: "music"
+      role: "Orchestrator"
+      name: "John L McManus"
+      person_id: "57928"
     - department: "writing"
       role: "bookwriter"
+      name: "Ballard MacDonald"
+      person_id: "8091"
+    - department: "writing"
+      role: "Additional Material"
+      name: "Lester Allen"
+      person_id: "66804"
+    - department: "writing"
+      role: "Additional Material"
+      name: "A Seymour Brown"
+      person_id: "339"
+    - department: "writing"
+      role: "Additional Material"
+      name: "Earle Crooker"
+      person_id: "26470"
+    - department: "writing"
+      role: "Additional Material"
+      name: "Jack Lait"
+      person_id: "50400"
+    - department: "writing"
+      role: "Additional Material"
+      name: "Robert Middlemass"
+      person_id: "94541"
+    - department: "writing"
+      role: "Additional Material"
+      name: "A. Dorian Otvos"
+      person_id: "pbp-adorianotvos"
+    - department: "writing"
+      role: "Additional Material"
+      name: "Andy Rice"
+      person_id: "pbp-andyrice"
+    - department: "writing"
+      role: "Book Writer"
       name: "Ballard MacDonald"
       person_id: "8091"
     - department: "direction"
@@ -891,6 +935,10 @@ people:
       role: "Stage Director"
       name: "Bud Murray"
       person_id: "13381"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Jack Hascall"
+      person_id: "50315"
     - department: "design"
       role: "wig designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -913,6 +961,18 @@ people:
       person_id: "16631"
     - department: "design"
       role: "Wigs"
+      name: "Schindhelm"
+      person_id: "pbp-schindhelm"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Clark Robinson"
+      person_id: "18727"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Charles LeMaire"
+      person_id: "16631"
+    - department: "design"
+      role: "Wig Designer"
       name: "Schindhelm"
       person_id: "pbp-schindhelm"
   producers:
@@ -947,6 +1007,9 @@ people:
     - role: "Company Manager"
       name: "Thomas V Bodkin"
       person_id: "104784"
+    - role: "Company Manager"
+      name: "Thomas Bodkin"
+      person_id: "104362"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -1166,8 +1229,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Arranger | John L McManus |
+| Composer | Martin Broones |
+| Lyricist | Ballard MacDonald |
 | Musical Director | John L McManus |
 | Orchestration | John L McManus |
+| Orchestrator | John L McManus |
 | composer | Martin Broones |
 | musical director | John L McManus |
 
@@ -1176,6 +1242,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Ballet Staging | Albertina Rasch |
+| Choreographer | Jack Hascall |
 | Choreography | Jack Haskell |
 | Director | William Halligan |
 | Stage Director | Bud Murray |
@@ -1188,7 +1255,10 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Charles LeMaire |
+| Costume Designer | Charles LeMaire |
 | Scenic Design | Clark Robinson |
+| Scenic Designer | Clark Robinson |
+| Wig Designer | Schindhelm |
 | Wigs | Schindhelm |
 | costume designer | Charles Le Maire |
 | scenic designer | Clark Robinson |
@@ -1206,7 +1276,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | C DeBeaver |
-| Company Manager | Thomas V Bodkin |
+| Company Manager | Thomas Bodkin, Thomas V Bodkin |
 | General Manager | George LeMaire |
 | Stage Manager | N. M. Appel |
 | assistant stage manager | C DeBeaver |
@@ -1222,7 +1292,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Additional Material | A Seymour Brown, A. Dorian Otvos, Andy Rice, Earle Crooker, Jack Lait, Lester Allen, Robert Middlemass |
 | Book | Ballard MacDonald |
 | Lyrics | Ballard MacDonald |
 | Music | Martin Broones |
@@ -1263,3 +1332,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/rufus-lemaires-affairs-10264): opening-night credits, orchestra and understudies.

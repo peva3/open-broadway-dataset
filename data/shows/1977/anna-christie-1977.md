@@ -271,12 +271,18 @@ people:
     - role: "stage manager"
       name: "Alan Coleridge"
       person_id: "1787"
+    - role: "technical supervisor"
+      name: "Arthur Siccardi"
+      person_id: "7303"
     - role: "advertising"
       name: "Ash  LeDonne"
       person_id: "7455"
     - role: "company manager"
       name: "Charles Willard"
       person_id: "17160"
+    - role: "assistant to ms. greenwood"
+      name: "David Charles"
+      person_id: "21614"
     - role: "production stage manager"
       name: "George Martin"
       person_id: "39096"
@@ -289,12 +295,30 @@ people:
     - role: "press representative"
       name: "Richard Hummler"
       person_id: "92836"
+    - role: "production associate"
+      name: "Seymour Herscher"
+      person_id: "99375"
+    - role: "assistant to mr. edwards"
+      name: "Shirley Prendergast"
+      person_id: "99946"
+    - role: "Assistant to Mr. Edwards"
+      name: "Shirley Prendergast"
+      person_id: "99946"
+    - role: "Assistant to Ms. Greenwood"
+      name: "David Charles"
+      person_id: "21614"
+    - role: "Production Associate"
+      name: "Seymour Herscher"
+      person_id: "99375"
     - role: "Production Stage Manager"
       name: "George Martin"
       person_id: "39096"
     - role: "Stage Manager"
       name: "Alan Coleridge"
       person_id: "1787"
+    - role: "Technical Supervisor"
+      name: "Arthur P Siccardi"
+      person_id: "7224"
     - role: "Casting"
       name: "Meg Simon"
       person_id: "77948"
@@ -533,19 +557,27 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Ash  LeDonne, Jeffrey Ash |
+| Assistant to Mr. Edwards | Shirley Prendergast |
+| Assistant to Ms. Greenwood | David Charles |
 | Casting | Meg Simon |
 | Company Manager | Charles Willard |
 | Press Assistant | Kathleen Mazzocco |
 | Press Representative | Richard Hummler |
+| Production Associate | Seymour Herscher |
 | Production Stage Manager | George Martin |
 | Stage Manager | Alan Coleridge |
+| Technical Supervisor | Arthur P Siccardi |
 | advertising | Ash  LeDonne |
+| assistant to mr. edwards | Shirley Prendergast |
+| assistant to ms. greenwood | David Charles |
 | casting | Meg Simon |
 | company manager | Charles Willard |
 | press assistant | Kathleen Mazzocco |
 | press representative | Richard Hummler |
+| production associate | Seymour Herscher |
 | production stage manager | George Martin |
 | stage manager | Alan Coleridge |
+| technical supervisor | Arthur Siccardi |
 
 ## Orchestra
 
@@ -555,17 +587,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant to Mr. Edwards | Shirley Prendergast |
-| Assistant to Ms. Greenwood | David Charles |
 | Poster Design | James McMullan |
 | Produced by Arrangement with | Edward L Schuman, Gabriel Katzka |
-| Production Associate | Seymour Herscher |
 | Technical Staff | Joseph Monaco |
-| Technical Supervisor | Arthur P Siccardi |
-| assistant to mr. edwards | Shirley Prendergast |
-| assistant to ms. greenwood | David Charles |
-| production associate | Seymour Herscher |
-| technical supervisor | Arthur Siccardi |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

@@ -279,9 +279,15 @@ people:
       name: "Aaron Russo"
       person_id: "499"
   crew:
+    - role: "production coordinator"
+      name: "Fritz Holt"
+      person_id: "37199"
     - role: "press representative"
       name: "Howard Atlee"
       person_id: "47351"
+    - role: "Production Coordinator"
+      name: "Fritz Holt"
+      person_id: "37199"
     - role: "Press Representative"
       name: "Howard Atlee"
       person_id: "47351"
@@ -473,8 +479,10 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Press Representative | Howard Atlee |
+| Production Coordinator | Fritz Holt |
 | Stage Manager | George Boyd |
 | press representative | Howard Atlee |
+| production coordinator | Fritz Holt |
 
 ## Orchestra
 
@@ -490,8 +498,6 @@ No orchestra credits recorded.
 | Featured Songs | Al Dubin, Al Hoffman, Alex Harvey, Alfred Newman, Andy Razaf, Barry Manilow, Ben Homer, Benny Goodman, Bernie Taupin, Bert Kaempfert, Bobby Freeman, Bud Green, Buzzy Linhart, Carl Fischer, Carl Smith, Charles Singleton, Don Raye, Doris Tauber, Eddie Snyder, Ellie Greenwich, Elton John, Frank Loesser, Frankie Laine, Gary Jackson, Harry Warren, Hughie Prince, Jeff Barry, Jerome Kern, Jerry Livingston, Joe Garland, John Gary Williams, John Prine, Johnny Mercer, Larry Collins, Larry Morey, Les Brown, Lionel Hampton, Mack David, Mark Klingman, Noel Coward, Oscar Hammerstein II, Phil Spector, Phoebe Snow, Raynard Miner, Richard Rodgers, Sid Ramin, Susan Taylor, Tom Waits |
 | Featurings songs | Larry Churchill |
 | Produced in association with | Ron Delsener |
-| Production Coordinator | Fritz Holt |
-| production coordinator | Fritz Holt |
 
 ## Box Office
 

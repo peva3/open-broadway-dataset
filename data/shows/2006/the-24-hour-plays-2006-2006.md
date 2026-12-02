@@ -484,12 +484,24 @@ people:
       name: "24 Hour Company"
       person_id: "83"
   crew:
+    - role: "production supervisor"
+      name: "Elisa Kuhar"
+      person_id: "29384"
     - role: "stage manager"
       name: "Jennifer Marik"
       person_id: "54568"
+    - role: "production assistant"
+      name: "Megan Wildebour"
+      person_id: "77977"
     - role: "assistant stage manager"
       name: "Mike Alifanz"
       person_id: "79564"
+    - role: "production photographer"
+      name: "Rivka Katvan"
+      person_id: "93567"
+    - role: "Production Supervisor"
+      name: "Elisa Kuhar"
+      person_id: "29384"
     - role: "Stage Manager"
       name: "Jennifer Marik"
       person_id: "54568"
@@ -671,8 +683,12 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Mike Alifanz |
+| Production Supervisor | Elisa Kuhar |
 | Stage Manager | Jennifer Marik |
 | assistant stage manager | Mike Alifanz |
+| production assistant | Megan Wildebour |
+| production photographer | Rivka Katvan |
+| production supervisor | Elisa Kuhar |
 | stage manager | Jennifer Marik |
 
 ## Orchestra
@@ -686,11 +702,7 @@ No orchestra credits recorded.
 | Assistant | Laura Rohrman |
 | Photographer | Rivka Katvan |
 | Production Crew | Megan Wildebour |
-| Production Supervisor | Elisa Kuhar |
 | Technical Crew | Martin Perrin, Mike Mizell |
-| production assistant | Megan Wildebour |
-| production photographer | Rivka Katvan |
-| production supervisor | Elisa Kuhar |
 
 ## Box Office
 

@@ -807,9 +807,15 @@ people:
     - role: "press associate"
       name: "Aaron Meier"
       person_id: "491"
+    - role: "production supervisor"
+      name: "Arthur Siccardi"
+      person_id: "7303"
     - role: "press representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
+    - role: "music copyist"
+      name: "Emily Grishman Music Preparation"
+      person_id: "30709"
     - role: "marketing"
       name: "Hugh Hysell Communications"
       person_id: "47681"
@@ -819,15 +825,36 @@ people:
     - role: "second assistant stage manager"
       name: "Jim Woolley"
       person_id: "55595"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "company manager"
       name: "Ken Davenport"
       person_id: "63151"
+    - role: "musical coordinator"
+      name: "Michael Keller"
+      person_id: "78841"
+    - role: "dance captain"
+      name: "Pamela Remler"
+      person_id: "86677"
     - role: "associate company manager"
       name: "Rachel M Tischler"
       person_id: "90854"
     - role: "advertising"
       name: "Inc. Spotco"
       person_id: "97728"
+    - role: "dialect coach"
+      name: "Timothy Monich"
+      person_id: "105085"
+    - role: "Musical Coordinator"
+      name: "Michael Keller"
+      person_id: "78841"
+    - role: "Production Supervisor"
+      name: "Arthur P Siccardi"
+      person_id: "7224"
+    - role: "Assistant Production Supervisor"
+      name: "Patrick Sullivan"
+      person_id: "87261"
     - role: "Stage Manager"
       name: "Richard Hester"
       person_id: "92816"
@@ -840,6 +867,12 @@ people:
     - role: "Casting"
       name: "Jim Carnahan"
       person_id: "55454"
+    - role: "Dance Captain"
+      name: "Pamela Remler"
+      person_id: "86677"
+    - role: "Dialect Coach"
+      name: "Tim Monich"
+      person_id: "104975"
     - role: "General Manager"
       name: "Nina Lannan Associates"
       person_id: "pbp-ninalannanassociates"
@@ -867,7 +900,14 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Special Promotions"
+      name: "Margery Singer Company"
+      person_id: "72796"
   orchestra:
+    - instrument: "concert master"
+      performer: "Ann Labin"
+      person_id: "5321"
+      chair: null
     - instrument: "bass"
       performer: "Bill Ellison"
       person_id: "11117"
@@ -1773,23 +1813,35 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | SpotCo |
+| Assistant Production Supervisor | Patrick Sullivan |
 | Assistant Stage Manager | Carrie Meconis |
 | Associate Company Manager | Rachel M Tischler |
 | Casting | Jim Carnahan |
 | Company Manager | Ken Davenport |
+| Dance Captain | Pamela Remler |
+| Dialect Coach | Tim Monich |
 | General Manager | Nina Lannan Associates |
 | General Press Representative | Aperture Public Relations |
+| Musical Coordinator | Michael Keller |
 | Press Associate | Aaron Meier, Jackie Green, Jim Byk |
 | Press Representative | Adrian Bryan Brown |
+| Production Supervisor | Arthur P Siccardi |
+| Special Promotions | Margery Singer Company |
 | Stage Manager | Jim Woolley, Richard Hester |
 | advertising | Inc. Spotco |
 | associate company manager | Rachel M Tischler |
 | casting | Jim Carnahan |
 | company manager | Ken Davenport |
+| dance captain | Pamela Remler |
+| dialect coach | Timothy Monich |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | marketing | Hugh Hysell Communications |
+| music copyist | Emily Grishman Music Preparation |
+| musical coordinator | Michael Keller |
 | press associate | Aaron Meier |
 | press representative | Boneau  Bryan Brown |
+| production photographer | Joan Marcus |
+| production supervisor | Arthur Siccardi |
 | second assistant stage manager | Jim Woolley |
 
 ## Orchestra
@@ -1814,6 +1866,7 @@ No guest appearances recorded.
 | bass | Bill Ellison |
 | bass trombone | Morris Kainuma |
 | cello | Peter Prosser |
+| concert master | Ann Labin |
 | drums | Cubby O'Brien |
 | french horn | Roger Wendt |
 | harp | Grace Paradise |
@@ -1831,27 +1884,14 @@ No guest appearances recorded.
 | --- | --- |
 | Additional Dance Arrangements | Marvin Laird |
 | Animal Consultant | Bill Berloni |
-| Assistant Production Supervisor | Patrick Sullivan |
 | Book | Arthur Laurents |
-| Dance Captain | Pamela Remler |
-| Dialect Coach | Tim Monich |
 | Lyrics | Stephen Sondheim |
 | Music | Jule Styne |
 | Music Copying | Emily Grishman Music Preparation |
-| Musical Coordinator | Michael Keller |
 | Original Dance Arrangements | John Kander |
 | Photographer | Joan Marcus |
-| Production Supervisor | Arthur P Siccardi |
 | Rehearsal Pianist | Jim Laev |
-| Special Promotions | Margery Singer Company |
 | Suggested by the Memoirs of | Gypsy Rose Lee |
-| concert master | Ann Labin |
-| dance captain | Pamela Remler |
-| dialect coach | Timothy Monich |
-| music copyist | Emily Grishman Music Preparation |
-| musical coordinator | Michael Keller |
-| production photographer | Joan Marcus |
-| production supervisor | Arthur Siccardi |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

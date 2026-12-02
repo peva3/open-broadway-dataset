@@ -211,6 +211,10 @@ people:
       name: "Ruby Zwerling"
       person_id: "pbp-rubyzwerling"
     - department: "music"
+      role: "Special Music Arrangements"
+      name: "Elliott Jacoby"
+      person_id: "30075"
+    - department: "music"
       role: "Composer"
       name: "Buddy Kaye"
       person_id: "pbp-buddykaye"
@@ -285,6 +289,9 @@ people:
       name: "Stan Zucker"
       person_id: "100817"
   crew:
+    - role: "Production Supervisor"
+      name: "Mervyn Nelson"
+      person_id: "78319"
     - role: "Stage Manager"
       name: "David Kanter"
       person_id: "21898"
@@ -430,6 +437,7 @@ No guest appearances recorded.
 | Composer | Buddy Kaye, Carl Lampl, Stanley Arnold |
 | Lyricist | Buddy Kaye, Carl Lampl, Stanley Arnold |
 | Musical Director | Ruby Zwerling |
+| Special Music Arrangements | Elliott Jacoby |
 | lyricist | Carl Lampl |
 
 ## Direction and Choreography
@@ -458,6 +466,7 @@ No guest appearances recorded.
 | --- | --- |
 | General Manager | Paul Groll |
 | Press Representative | George Ross |
+| Production Supervisor | Mervyn Nelson |
 | Stage Manager | David Kanter |
 
 ## Orchestra
@@ -472,8 +481,6 @@ No orchestra credits recorded.
 | Dance Arrangements | George Tapps |
 | Lyrics | Buddy Kaye, Carl Lampl, Stanley Arnold |
 | Music | Buddy Kaye, Carl Lampl, Stanley Arnold |
-| Production Supervisor | Mervyn Nelson |
-| Special Music Arrangements | Elliott Jacoby |
 
 ## Box Office
 

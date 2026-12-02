@@ -116,6 +116,10 @@ people:
       role: "Musical Supervisor"
       name: "David Krane"
       person_id: "21932"
+    - department: "music"
+      role: "Music Arrangements"
+      name: "David Krane"
+      person_id: "21932"
     - department: "writing"
       role: "playwright"
       name: "Ernest Thompson"
@@ -185,9 +189,21 @@ people:
     - role: "production stage manager"
       name: "Ben Strobach"
       person_id: "9311"
+    - role: "assistant to mr. skelton"
+      name: "Craig Miller"
+      person_id: "19981"
     - role: "company manager"
       name: "David Hedges"
       person_id: "21831"
+    - role: "assistant to mr. whitehead"
+      name: "Doris Blum"
+      person_id: "24626"
+    - role: "assistant to miss greenwood"
+      name: "Eduardo Sicangco"
+      person_id: "27628"
+    - role: "assistant to mr. stevens"
+      name: "Jean Bankier"
+      person_id: "53425"
     - role: "advertising"
       name: "Lawrence Weiner And Associates"
       person_id: "65401"
@@ -394,6 +410,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Music Arrangements | David Krane |
 | Musical Supervisor | David Krane |
 | musical supervisor | David Krane |
 
@@ -441,6 +458,10 @@ No guest appearances recorded.
 | Stage Manager | Val Mayer, Valentine Mayer |
 | advertising | Lawrence Weiner And Associates |
 | assistant stage manager | Sally Lapiduss |
+| assistant to miss greenwood | Eduardo Sicangco |
+| assistant to mr. skelton | Craig Miller |
+| assistant to mr. stevens | Jean Bankier |
+| assistant to mr. whitehead | Doris Blum |
 | casting | Terry Fay |
 | company manager | David Hedges |
 | general manager | Oscar E Olesen |
@@ -463,12 +484,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Cover Photo | John Bryson |
-| Music Arrangements | David Krane |
 | Produced in Association with | Center Theatre Group |
-| assistant to miss greenwood | Eduardo Sicangco |
-| assistant to mr. skelton | Craig Miller |
-| assistant to mr. stevens | Jean Bankier |
-| assistant to mr. whitehead | Doris Blum |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

@@ -685,12 +685,21 @@ people:
       name: "Sydney Beers"
       person_id: "102516"
   crew:
+    - role: "Synthesizer Programmer"
+      name: "Randy Cohen"
+      person_id: "91355"
     - role: "Production Stage Manager"
       name: "Lori M Doyle"
       person_id: "68648"
     - role: "Stage Manager"
       name: "Scott Taylor Rollison"
       person_id: "99072"
+    - role: "Fight Captain"
+      name: "Kyle Coffman"
+      person_id: "64256"
+    - role: "Roundabout Technical Supervisor"
+      name: "Steve Beers"
+      person_id: "101481"
     - role: "Casting"
       name: "Jim Carnahan"
       person_id: "55454"
@@ -700,6 +709,12 @@ people:
     - role: "Casting"
       name: "Stephen Kopel"
       person_id: "101315"
+    - role: "Dance Captain"
+      name: "Justin Greer"
+      person_id: "61569"
+    - role: "Dialect Coach"
+      name: "Kate Wilson"
+      person_id: "62142"
     - role: "Company Manager"
       name: "James Lawson"
       person_id: "51792"
@@ -724,6 +739,9 @@ people:
     - role: "Interactive Marketing"
       name: "Situation Interactive"
       person_id: "100362"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "Assistant Stage Manager"
       name: "Zac Chandler"
       person_id: "pbp-zacchandler"
@@ -1425,11 +1443,17 @@ No guest appearances recorded.
 | Assistant Stage Manager | Zac Chandler |
 | Casting | Carrie Gardner, Carrie Gardner C.S.A., Jim Carnahan, Jim Carnahan C.S.A., Stephen Kopel, Stephen Kopel C.S.A. |
 | Company Manager | James Lawson |
+| Dance Captain | Justin Greer |
+| Dialect Coach | Kate Wilson |
+| Fight Captain | Kyle Coffman |
 | General Press Representative | Aperture Public Relations, Polk &amp; Co. |
 | Interactive Marketing | Situation Interactive |
 | Press Representative | Adrian Bryan Brown, Amy Kass, Boneau  Bryan Brown, Jessica Johnson, Layne McNish, Matt Polk, Steven Pipps |
+| Production Photographer | Joan Marcus |
 | Production Stage Manager | Lori M Doyle |
+| Roundabout Technical Supervisor | Steve Beers |
 | Stage Manager | Scott Taylor Rollison |
+| Synthesizer Programmer | Randy Cohen |
 
 ## Orchestra
 
@@ -1446,21 +1470,15 @@ No guest appearances recorded.
 | Associate to Rupert Holmes | Teressa Jennings |
 | Book | Rupert Holmes |
 | Dance Arrangements | Sam Davis |
-| Dance Captain | Justin Greer |
-| Dialect Coach | Kate Wilson |
-| Fight Captain | Kyle Coffman |
 | Lyrics | Rupert Holmes |
 | Music | Rupert Holmes |
 | Music Copying | Emily Grishman Music Preparation |
 | Music Direction | Paul Gemignani |
-| Production Photographer | Joan Marcus |
 | Rehearsal Drummer | Paul Pizzuti |
 | Rehearsal Pianist | Antony Geralis, Mark Mitchell |
 | Rhythm Section | Antony Geralis, John Beal, Mark Mitchell, Paul Pizzuti |
-| Roundabout Technical Supervisor | Steve Beers |
 | Set Design | Anna Louizos |
 | Suggested by the unfinished novel by | Charles Dickens |
-| Synthesizer Programmer | Randy Cohen |
 
 ## Box Office
 

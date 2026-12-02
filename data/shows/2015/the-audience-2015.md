@@ -433,6 +433,15 @@ people:
     - role: "Stage Manager"
       name: "Morgan R Holbrook"
       person_id: "81807"
+    - role: "Supervising Dialect Coach"
+      name: "William Conacher"
+      person_id: "110408"
+    - role: "U.S. Dialect & Vocal Coach"
+      name: "Kate Wilson"
+      person_id: "62142"
+    - role: "Technical Supervisor"
+      name: "Hudson Theatrical Associates"
+      person_id: "47629"
     - role: "General Manager"
       name: "Bespoke Theatricals"
       person_id: "10137"
@@ -983,6 +992,9 @@ No guest appearances recorded.
 | Production Props Supervisor | Buist Bickley |
 | Production Stage Manager | Jill Cordle |
 | Stage Manager | Morgan R Holbrook |
+| Supervising Dialect Coach | William Conacher |
+| Technical Supervisor | Hudson Theatrical Associates |
+| U.S. Dialect & Vocal Coach | Kate Wilson |
 | general manager | Bespoke Theatricals |
 
 ## Orchestra
@@ -997,9 +1009,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Animal Trainer | Bill Berloni |
-| Supervising Dialect Coach | William Conacher |
-| Technical Supervisor | Hudson Theatrical Associates |
-| U.S. Dialect & Vocal Coach | Kate Wilson |
 | music | Paul Englishby |
 
 ## Box Office

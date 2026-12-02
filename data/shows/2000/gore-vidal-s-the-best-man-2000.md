@@ -468,9 +468,18 @@ people:
     - role: "press representative"
       name: "Jeffrey Richards Associates"
       person_id: "54339"
+    - role: "dialect coach"
+      name: "Kate Wilson"
+      person_id: "62142"
     - role: "stage manager"
       name: "Matthew Farrell"
       person_id: "76688"
+    - role: "technical supervisor"
+      name: "Neil A Mazzella"
+      person_id: "84093"
+    - role: "production photographer"
+      name: "Peter Cunningham"
+      person_id: "89088"
     - role: "company manager"
       name: "Rick Shulman"
       person_id: "93357"
@@ -486,6 +495,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Carol Halstead"
       person_id: "14732"
+    - role: "Technical Supervisor"
+      name: "Neil A Mazzella"
+      person_id: "84093"
     - role: "Casting"
       name: "Stuart Howard"
       person_id: "101838"
@@ -495,6 +507,9 @@ people:
     - role: "Casting"
       name: "Howard Meltzer"
       person_id: "pbp-howardmeltzer"
+    - role: "Dialect Coach"
+      name: "Kate Wilson"
+      person_id: "62142"
     - role: "General Manager"
       name: "Albert Poland"
       person_id: "2197"
@@ -904,20 +919,25 @@ No guest appearances recorded.
 | Assistant Stage Manager | Carol Halstead |
 | Casting | Amy Schecter, Howard Meltzer, Stuart Howard |
 | Company Manager | Rick Shulman |
+| Dialect Coach | Kate Wilson |
 | General Manager | Albert Poland |
 | General Press Representative | Jeffrey Richards Associates |
 | Marketing | The Nancy Richards Group |
 | Press Representative | Irene Gandy, Jeffrey Richards Associates, John Michael Moreno |
 | Production Stage Manager | Jane Grey, Jane Grey-Jones |
 | Stage Manager | Matthew Farrell |
+| Technical Supervisor | Neil A Mazzella |
 | advertising | Inc. Serino Coyne |
 | casting | Amy Schecter |
 | company manager | Rick Shulman |
+| dialect coach | Kate Wilson |
 | general manager | Albert Poland |
 | marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press representative | Jeffrey Richards Associates |
+| production photographer | Peter Cunningham |
 | production stage manager | Jane Grey |
 | stage manager | Matthew Farrell |
+| technical supervisor | Neil A Mazzella |
 
 ## Orchestra
 
@@ -927,13 +947,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Dialect Coach | Kate Wilson |
 | Original Music | David Van+Tieghem |
 | Photographer | Peter Cunningham |
-| Technical Supervisor | Neil A Mazzella |
-| dialect coach | Kate Wilson |
-| production photographer | Peter Cunningham |
-| technical supervisor | Neil A Mazzella |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

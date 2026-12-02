@@ -511,12 +511,18 @@ people:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "production supervisor"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "production stage manager"
       name: "Donna Cooper Hilton"
       person_id: "24434"
     - role: "company manager"
       name: "Erich Hamner"
       person_id: "31318"
+    - role: "production coordinator"
+      name: "Jennifer Gelick"
+      person_id: "54527"
     - role: "stage manager"
       name: "Kathy J Faul"
       person_id: "62721"
@@ -529,12 +535,21 @@ people:
     - role: "casting"
       name: "Warren Pincus"
       person_id: "109544"
+    - role: "Production Supervisor"
+      name: "Technical Theater Services, Ltd."
+      person_id: "pbp-technicaltheaterservicesltd"
     - role: "Production Manager"
       name: "John H. Paull, III"
       person_id: "pbp-johnhpaulliii"
     - role: "Production Manager"
       name: "Rhys Williams"
       person_id: "92400"
+    - role: "Production Coordinator"
+      name: "Todd Little"
+      person_id: "pbp-toddlittle"
+    - role: "Production Coordinator"
+      name: "Jennifer Gelick"
+      person_id: "54527"
     - role: "Production Stage Manager"
       name: "Donna Cooper Hilton"
       person_id: "24434"
@@ -795,15 +810,19 @@ No guest appearances recorded.
 | General Manager | Niko Associates, Inc. (Manny Kladitis, Founder and President), Niko Companies, Ltd. |
 | National Press Representative | Springer Associates, Inc. |
 | Press Representative | Springer Associates PR |
+| Production Coordinator | Jennifer Gelick, Todd Little |
 | Production Manager | John H. Paull, III, Rhys Williams |
 | Production Stage Manager | Donna Cooper Hilton |
+| Production Supervisor | Technical Theater Services, Ltd. |
 | Stage Manager | Kathy J Faul |
 | casting | Warren Pincus |
 | company manager | Erich Hamner |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | national press representative | Inc. Springer Associates |
+| production coordinator | Jennifer Gelick |
 | production manager | Rhys Williams |
 | production stage manager | Donna Cooper Hilton |
+| production supervisor | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | stage manager | Kathy J Faul |
 
 ## Orchestra
@@ -820,10 +839,6 @@ No orchestra credits recorded.
 | In Association with | The Goodspeed Opera House |
 | Lyrics | Leo Robin |
 | Music | Jule Styne |
-| Production Coordinator | Jennifer Gelick, Todd Little |
-| Production Supervisor | Technical Theater Services, Ltd. |
-| production coordinator | Jennifer Gelick |
-| production supervisor | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

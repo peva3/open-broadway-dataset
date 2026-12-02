@@ -732,6 +732,9 @@ people:
     - role: "casting"
       name: "Judith Abbott"
       person_id: "60666"
+    - role: "assistant to oliver smith"
+      name: "Robert O'Hearn"
+      person_id: "94613"
     - role: "stage manager"
       name: "Ross Hertz"
       person_id: "96397"
@@ -753,6 +756,12 @@ people:
     - role: "Casting"
       name: "Judith Abbott"
       person_id: "60666"
+    - role: "Assistant to Oliver Smith"
+      name: "Robert O'Hearn"
+      person_id: "94613"
+    - role: "Production Associate"
+      name: "Sylvia Drulie"
+      person_id: "102641"
     - role: "General Manager"
       name: "Carl Fisher"
       person_id: "14270"
@@ -1060,14 +1069,17 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Ingram Ash |
 | Assistant Stage Manager | Arthur Rubin |
+| Assistant to Oliver Smith | Robert O'Hearn |
 | Casting | Judith Abbott |
 | Company Manager | Emmett R Callahan |
 | General Manager | Carl Fisher |
 | Press Representative | Lewis Harmon, Mary Bryant, Sol Jacobson |
+| Production Associate | Sylvia Drulie |
 | Production Stage Manager | Joe Calvan |
 | Stage Manager | Larry Pool, Ross Hertz |
 | advertising | Ingram Ash |
 | assistant stage manager | Arthur Rubin |
+| assistant to oliver smith | Robert O'Hearn |
 | casting | Judith Abbott |
 | company manager | Emmett R Callahan |
 | general manager | Carl Fisher |
@@ -1083,14 +1095,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant to Oliver Smith | Robert O'Hearn |
 | Book | Arthur Laurents |
 | From a concept | Jerome Robbins |
 | Lyrics | Stephen Sondheim |
 | Music | Leonard Bernstein |
 | Produced by Arrangement with | Roger L Stevens |
-| Production Associate | Sylvia Drulie |
-| assistant to oliver smith | Robert O'Hearn |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

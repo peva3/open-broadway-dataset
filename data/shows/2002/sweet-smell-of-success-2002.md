@@ -689,6 +689,9 @@ people:
     - role: "associate company manager"
       name: "Connie Yung"
       person_id: "19481"
+    - role: "dance captain"
+      name: "Jamie Chandler Torns"
+      person_id: "52339"
     - role: "production manager"
       name: "Juniper Street Productions"
       person_id: "61541"
@@ -698,12 +701,24 @@ people:
     - role: "company manager"
       name: "Lane Marsh"
       person_id: "64572"
+    - role: "fight captain"
+      name: "Mark Arvin"
+      person_id: "74568"
     - role: "casting"
       name: "Mark Simon Casting C.S.A."
       person_id: "74805"
     - role: "assistant stage manager"
       name: "Michael J Passaro"
       person_id: "78797"
+    - role: "musical coordinator"
+      name: "Michael Keller"
+      person_id: "78841"
+    - role: "production photographer"
+      name: "Paul Kolnik"
+      person_id: "87759"
+    - role: "production supervisor"
+      name: "Peter Von Mayrhauser"
+      person_id: "89459"
     - role: "stage manager"
       name: "Richard Hester"
       person_id: "92816"
@@ -713,9 +728,15 @@ people:
     - role: "general manager associate"
       name: "Thom Mitchell"
       person_id: "104311"
+    - role: "Musical Coordinator"
+      name: "Michael Keller"
+      person_id: "78841"
     - role: "Production Manager"
       name: "Juniper Street Productions"
       person_id: "61541"
+    - role: "Production Supervisor"
+      name: "Peter von+Mayrhauser"
+      person_id: "89497"
     - role: "Stage Manager"
       name: "Richard Hester"
       person_id: "92816"
@@ -725,9 +746,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Michelle Bosch"
       person_id: "79412"
+    - role: "Fight Captain"
+      name: "Mark Arvin"
+      person_id: "74568"
+    - role: "Assistant Dance Captain"
+      name: "Mark Arvin"
+      person_id: "74568"
     - role: "Casting"
       name: "Mark Simon"
       person_id: "74804"
+    - role: "Dance Captain"
+      name: "Jamie Chandler Torns"
+      person_id: "52339"
     - role: "General Manager"
       name: "Alan Wasser Associates"
       person_id: "1954"
@@ -1584,25 +1614,35 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | SPOTCo, Inc., SpotCo |
+| Assistant Dance Captain | Mark Arvin |
 | Assistant Stage Manager | Michael J Passaro, Michelle Bosch |
 | Associate Company Manager | Connie Yung |
 | Casting | Mark Simon, Mark Simon Casting C.S.A. |
 | Company Manager | Lane Marsh |
+| Dance Captain | Jamie Chandler Torns |
+| Fight Captain | Mark Arvin |
 | General Manager | Alan Wasser Associates, Allan Williams |
 | Marketing | Keith Hurd, TMG - The Marketing Group |
+| Musical Coordinator | Michael Keller |
 | Press Representative | Barlow Hartman, Barlow Hartman Public Relations, John Barlow, Michael Hartman, Wayne Wolfe |
 | Production Manager | Juniper Street Productions |
+| Production Supervisor | Peter von+Mayrhauser |
 | Stage Manager | Richard Hester |
 | advertising | Inc. Spotco |
 | assistant stage manager | Michael J Passaro |
 | associate company manager | Connie Yung |
 | casting | Mark Simon Casting C.S.A. |
 | company manager | Lane Marsh |
+| dance captain | Jamie Chandler Torns |
+| fight captain | Mark Arvin |
 | general manager | Allan Williams |
 | general manager associate | Thom Mitchell |
 | marketing | Keith Hurd |
+| musical coordinator | Michael Keller |
 | press representative | Barlow Hartman Public Relations |
 | production manager | Juniper Street Productions |
+| production photographer | Paul Kolnik |
+| production supervisor | Peter Von Mayrhauser |
 | stage manager | Richard Hester |
 
 ## Orchestra
@@ -1638,31 +1678,21 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Dance Captain | Mark Arvin |
 | Based on the Motion Picture by | MGM/United Artists Home Entertainment Group, Inc. |
 | Based on the Novella and Screenplay by | Ernest Lehman |
 | Based on the Screenplay by | Clifford Odets |
 | Book | John Guare |
 | Dance Arrangements | Ron Melrose |
-| Dance Captain | Jamie Chandler Torns |
 | East Egg Entertainment President | Marty Bell |
-| Fight Captain | Mark Arvin |
 | In Association with | Allen Spivak, Larry Magid, The Producer Circle Company |
 | Lyrics | Craig Carnelia |
 | Music | Marvin Hamlisch |
 | Music Assistant | Jen Bender |
 | Music Copying | Larry H. Abel |
-| Musical Coordinator | Michael Keller |
 | Photographer | Paul Kolnik |
-| Production Supervisor | Peter von+Mayrhauser |
 | Special Effects | Chic Silber, Sunshine Scenic Studios |
-| dance captain | Jamie Chandler Torns |
-| fight captain | Mark Arvin |
 | furs | Dennis Basso |
 | music assistant | Jen Bender |
-| musical coordinator | Michael Keller |
-| production photographer | Paul Kolnik |
-| production supervisor | Peter Von Mayrhauser |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

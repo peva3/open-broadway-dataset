@@ -218,6 +218,9 @@ people:
     - role: "marketing"
       name: "Jim Weiner"
       person_id: "55588"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "stage manager"
       name: "Pat Sosnow"
       person_id: "86869"
@@ -538,6 +541,7 @@ No music credits recorded.
 | company manager | Jill Bowman |
 | marketing | Jim Weiner |
 | press representative | Jim Randolph |
+| production photographer | Joan Marcus |
 | production stage manager | Arabella Powell |
 | stage manager | Pat Sosnow |
 
@@ -556,7 +560,6 @@ No orchestra credits recorded.
 | Photographer | Joan Marcus |
 | Produced in Association with | AEG Live, Alan Spivak, Icon Entertainment, Juan Carlos Zapata, Rene Lavan, Richard Martini Entertainment, Rick Najera, TATI Incorporated |
 | Video Design | Dennis Diamond |
-| production photographer | Joan Marcus |
 | theatre owner / operator | Donald Tick |
 
 ## Box Office

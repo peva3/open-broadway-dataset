@@ -146,9 +146,15 @@ people:
       name: "Brock Pemberton"
       person_id: "13045"
   crew:
+    - role: "costume supervisor"
+      name: "Margaret Pemberton"
+      person_id: "72608"
     - role: "stage manager"
       name: "Paul A Foley"
       person_id: "87405"
+    - role: "Costume Supervisor"
+      name: "Margaret Pemberton"
+      person_id: "72608"
     - role: "Stage Manager"
       name: "Paul A Foley"
       person_id: "87405"
@@ -296,7 +302,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Supervisor | Margaret Pemberton |
 | Stage Manager | Paul A Foley |
+| costume supervisor | Margaret Pemberton |
 | stage manager | Paul A Foley |
 
 ## Orchestra
@@ -305,10 +313,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Costume Supervisor | Margaret Pemberton |
-| costume supervisor | Margaret Pemberton |
+No other credits credits recorded.
 
 ## Box Office
 

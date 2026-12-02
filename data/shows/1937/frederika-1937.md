@@ -607,7 +607,10 @@ people:
     - role: "Producer"
       name: "Messrs. Shubert (Lee and J. J.)"
       person_id: "ibdbp-messrsshubertleeandjj"
-  crew: []
+  crew:
+    - role: "Production Supervisor"
+      name: "Hassard Short"
+      person_id: "44615"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -655,7 +658,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -821,7 +823,9 @@ No guest appearances recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Supervisor | Hassard Short |
 
 ## Orchestra
 
@@ -834,7 +838,6 @@ No orchestra credits recorded.
 | Arrangement, Trio Dance, Acts 1 and 2 | George Dobbs |
 | Lyrics | Edward Eliscu |
 | Music | Franz Lehár |
-| Production Supervisor | Hassard Short |
 
 ## Box Office
 
@@ -857,7 +860,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.

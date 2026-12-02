@@ -434,6 +434,9 @@ people:
     - role: "Casting"
       name: "Craig Burns"
       person_id: "pbp-craigburns"
+    - role: "Technical Supervisor"
+      name: "Hudson Theatrical Associates"
+      person_id: "47629"
     - role: "Production Stage Manager"
       name: "Justin Scribner"
       person_id: "61599"
@@ -473,6 +476,9 @@ people:
     - role: "Digital Advertising"
       name: "Situation Interactive"
       person_id: "100362"
+    - role: "Production Photographer"
+      name: "Evan Zimmerman"
+      person_id: "pbp-evanzimmerman"
     - role: "Stage Manager"
       name: "Joanne Pan"
       person_id: "pbp-joannepan"
@@ -1928,9 +1934,11 @@ No guest appearances recorded.
 | Digital Advertising | Situation Interactive |
 | General Press Representative | Polk &amp; Co. |
 | Press Representative | Alana Karpoff, Alex Hudome, Ashlyn Fitch, Chaliece Dillon, Matt Polk, Nina Chae-Gordon |
+| Production Photographer | Evan Zimmerman |
 | Production Stage Manager | Justin Scribner |
 | Stage Manager | Joanne Pan, Plato Seto, Sarah G. Harris |
 | Tech Assistant Stage Manager | Karlie Teruya |
+| Technical Supervisor | Hudson Theatrical Associates |
 
 ## Orchestra
 
@@ -1960,12 +1968,10 @@ No guest appearances recorded.
 | Music | Will Aronson |
 | Music Coordinator | Kimberlee Wertz |
 | Music Copying | Alden Terry, Emily Grishman Music Preparation |
-| Production Photographer | Evan Zimmerman |
 | Production Photography | Matthew Murphy |
 | Prop Supervisor | JR Goodman, More Good Productions, Ray Wetmore |
 | Scenic and Additional Video Design | Dane Laffrey |
 | Social Media | And That's Strategy, Katharine Quinn |
-| Technical Supervisor | Hudson Theatrical Associates |
 
 ## Box Office
 

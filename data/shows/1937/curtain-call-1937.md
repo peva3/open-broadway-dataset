@@ -169,6 +169,10 @@ people:
       role: "Staging"
       name: "Dickson Morgan"
       person_id: "23558"
+    - department: "direction"
+      role: "Director"
+      name: "Dickson Morgan"
+      person_id: "23558"
     - department: "design"
       role: "scenic designer"
       name: "Cleon Throckmorton"
@@ -183,6 +187,14 @@ people:
       person_id: "19001"
     - department: "design"
       role: "Costume Design"
+      name: "Ellis Porter"
+      person_id: "30109"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Cleon Throckmorton"
+      person_id: "19001"
+    - department: "design"
+      role: "Costume Designer"
       name: "Ellis Porter"
       person_id: "30109"
   producers:
@@ -329,6 +341,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Dickson Morgan |
 | Staging | Dickson Morgan |
 | director (staging) | Dickson Morgan |
 
@@ -337,7 +350,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Ellis Porter |
+| Costume Designer | Ellis Porter |
 | Scenic Design | Cleon Throckmorton |
+| Scenic Designer | Cleon Throckmorton |
 | costume designer | Ellis Porter |
 | scenic designer | Cleon Throckmorton |
 
@@ -394,3 +409,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Curtain call](https://en.wikipedia.org/wiki/Curtain_call) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/curtain-call-12220): opening-night credits, orchestra and understudies.

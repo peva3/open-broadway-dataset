@@ -376,6 +376,12 @@ people:
       name: "Malcolm Wells"
       person_id: "71793"
   crew:
+    - role: "production photographer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "production assistant"
+      name: "Doris Blum"
+      person_id: "24626"
     - role: "production stage manager"
       name: "Harry Young"
       person_id: "44530"
@@ -391,6 +397,9 @@ people:
     - role: "general manager"
       name: "Oscar E Olesen"
       person_id: "86216"
+    - role: "assistant to miss greenwood"
+      name: "Richard Fuhrman"
+      person_id: "92737"
     - role: "associate press representative"
       name: "Ruth Cage"
       person_id: "97082"
@@ -689,11 +698,14 @@ No guest appearances recorded.
 | Stage Manager | Phil King |
 | advertising | Hy Jacobs |
 | assistant stage manager | William Webster |
+| assistant to miss greenwood | Richard Fuhrman |
 | associate press representative | Ruth Cage |
 | casting | Terry Fay |
 | company manager | James Walsh |
 | general manager | Oscar E Olesen |
 | press representative | Seymour Krawitz |
+| production assistant | Doris Blum |
+| production photographer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Harry Young |
 | second assistant stage manager | Jim Oyster |
 
@@ -708,9 +720,6 @@ No orchestra credits recorded.
 | Adapted from the novel by | Muriel Spark |
 | Photographer | Friedman-Abeles |
 | Produced in association with | Robert W Dowling |
-| assistant to miss greenwood | Richard Fuhrman |
-| production assistant | Doris Blum |
-| production photographer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

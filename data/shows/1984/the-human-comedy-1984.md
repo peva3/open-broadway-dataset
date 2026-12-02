@@ -508,6 +508,9 @@ people:
       name: "New York Shakespeare Festival"
       person_id: "pbp-newyorkshakespearefestival"
   crew:
+    - role: "music contractor"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
@@ -526,12 +529,21 @@ people:
     - role: "general manager"
       name: "Laurel Ann Wilson"
       person_id: "65048"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
     - role: "nysf general press representative"
       name: "Merle Debuskey"
       person_id: "78261"
     - role: "press representative"
       name: "Richard Kornberg"
       person_id: "92887"
+    - role: "assistant to ms. ryack"
+      name: "Richard Schurkamp"
+      person_id: "93127"
+    - role: "Music Contractor"
+      name: "Charles C. Brown III"
+      person_id: "pbp-charlescbrowniii"
     - role: "NYSF Production Manager"
       name: "Andrew Mihok"
       person_id: "4766"
@@ -856,17 +868,21 @@ No guest appearances recorded.
 | Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
 | Company Manager | David Conte |
 | General Manager | Laurel Ann Wilson |
+| Music Contractor | Charles C. Brown III |
 | NYSF General Press Representative | Merle Debuskey |
 | NYSF Production Manager | Andrew Mihok |
 | Press Representative | Richard Kornberg |
 | Production Stage Manager | Alan Fox |
 | Stage Manager | K Siobhan Phelan |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| assistant to ms. ryack | Richard Schurkamp |
 | company manager | David Conte |
 | general manager | Laurel Ann Wilson |
+| music contractor | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | nysf general press representative | Merle Debuskey |
 | nysf production manager | Andrew Mihok |
 | press representative | Richard Kornberg |
+| production photographer | Martha Swope |
 | production stage manager | "ii" Alan Fox |
 | stage manager | K Siobhan Phelan |
 
@@ -880,13 +896,9 @@ No orchestra credits recorded.
 | --- | --- |
 | From the novel by | William Saroyan |
 | Music | Galt MacDermot |
-| Music Contractor | Charles C. Brown III |
 | Photographer | Martha Swope |
 | Poster Design | Paul Davis |
 | Vocal Consultant | Marjorie Rivingston |
-| assistant to ms. ryack | Richard Schurkamp |
-| music contractor | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| production photographer | Martha Swope |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

@@ -103,7 +103,11 @@ people:
     - role: "Advertising"
       name: "Kelrom Agency"
       person_id: "63118"
-  orchestra: []
+  orchestra:
+    - instrument: "Musician"
+      performer: "Don Miller Orchestra"
+      person_id: "pbp-donmillerorchestra"
+      chair: null
   replacements: []
   guest_appearances: []
 box_office:
@@ -149,7 +153,6 @@ flags:
 gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -243,13 +246,14 @@ No design credits recorded.
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Musician | Don Miller Orchestra |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
-| Musician | Don Miller Orchestra |
 | Publicist for Jerry Seinfeld | Elizabeth Clark |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -288,7 +292,6 @@ Jerry Seinfeld offers comic observations on contemporary life, from sex to New Y
 
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.

@@ -765,6 +765,12 @@ people:
     - role: "casting"
       name: "Telsey + Company"
       person_id: "103384"
+    - role: "Synthesizer Sound Programmer"
+      name: "Jay Jayawardena"
+      person_id: "pbp-jayjayawardena"
+    - role: "Dance Captain"
+      name: "Jaime Verazin"
+      person_id: "51081"
     - role: "Head Props"
       name: "Lonnie Goertz"
       person_id: "pbp-lonniegoertz"
@@ -780,6 +786,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Sharika Niles"
       person_id: "99509"
+    - role: "Dialect Coach"
+      name: "Dawn-Elin Fraser"
+      person_id: "pbp-dawnelinfraser"
     - role: "Casting"
       name: "Telsey + Company"
       person_id: "103384"
@@ -807,6 +816,21 @@ people:
     - role: "Interactive Marketing"
       name: "Situation Interactive"
       person_id: "100362"
+    - role: "Production Photographer"
+      name: "Carol Rosegg"
+      person_id: "14815"
+    - role: "Dance Captain"
+      name: "Ryan Worsing"
+      person_id: "97573"
+    - role: "Assistant Dance Captain"
+      name: "Ryan Worsing"
+      person_id: "97573"
+    - role: "Dance Captain"
+      name: "Julius Anthony Rubio"
+      person_id: "61325"
+    - role: "Assistant Dance Captain"
+      name: "Alison Solomon"
+      person_id: "3610"
     - role: "Production Stage Manager"
       name: "Linda Marvel"
       person_id: "67791"
@@ -1740,17 +1764,22 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | SpotCo |
 | Assistant Company Manager | Tyler Forrest |
+| Assistant Dance Captain | Alison Solomon, Ryan Worsing |
 | Assistant Props | Christopher DeLuise |
 | Assistant Stage Manager | Genevieve Kersh, Jason Hindelang, Michael Wilhoite, Sharika Niles |
 | Associate General Manager | Amanda Murray |
 | Casting | Patrick Goodwin, Telsey + Company |
 | Company Manager | Bill Schaeffer, Daniel Hoyos, Dave Harris, Marion Taylor |
+| Dance Captain | Jaime Verazin, Julius Anthony Rubio, Ryan Worsing |
+| Dialect Coach | Dawn-Elin Fraser |
 | General Manager | BJ Holt |
 | Head Props | Lonnie Goertz |
 | Interactive Marketing | Situation Interactive |
 | Press Representative | Billy Zavelson |
+| Production Photographer | Carol Rosegg |
 | Production Stage Manager | C Randall White, Kathleen E Purvis, Linda Marvel, Tripp Phillips |
 | Stage Manager | Kathleen E Purvis, Matthew Aaron Stern, Matthew Leiner, Michael Wilhoite |
+| Synthesizer Sound Programmer | Jay Jayawardena |
 | assistant stage manager | Sharika Niles |
 | casting | Telsey + Company |
 | general manager | BJ Holt |
@@ -1781,12 +1810,9 @@ No guest appearances recorded.
 | --- | --- |
 | Air Sculptor | Daniel Wurtzel |
 | Animal Training | Bambi Brook |
-| Assistant Dance Captain | Alison Solomon, Ryan Worsing |
 | Based on the Miramax motion picture written by | David Magee |
 | Based on the play <i>The Man Who Was Peter Pan</i> by | Allan Knee |
 | Book | James Graham |
-| Dance Captain | Jaime Verazin, Julius Anthony Rubio, Ryan Worsing |
-| Dialect Coach | Dawn-Elin Fraser |
 | Electronic Music Design | Jeff Marder |
 | Flying Effects | Production Resource Group, ZFX, Inc. |
 | Illusions | Paul Kieve |
@@ -1797,9 +1823,7 @@ No guest appearances recorded.
 | Music Supervision | David Chase |
 | Produced in association with | American Repertory Theater, Broadway+Across+America, Chad Dubea, Dalip Pathak, Howard Milstein, Jason Blum, Jean Doumanian, Jeremiah J Harris, Jimmy Sommers, Marvin Peart, Michael Cohl, Nederlander Presentations Inc, Peter Stavola, Rick Gerson, Rodgin Cohen, Sh. Mohammed Y. El Khereiji, Stephen Bronfman, Steve Rattner, Terry Allen Kramer |
 | Production Management | Juniper Street Productions |
-| Production Photographer | Carol Rosegg |
 | Public Relations Assistant | Rachel Baldock |
-| Synthesizer Sound Programmer | Jay Jayawardena |
 | air sculptor | Daniel Wurtzel |
 | book | James Graham |
 | illusions | Paul Kieve |

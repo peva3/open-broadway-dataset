@@ -214,12 +214,21 @@ people:
       name: "Roger L Stevens"
       person_id: "95407"
   crew:
+    - role: "production assistant"
+      name: "Bill Becker"
+      person_id: "11037"
+    - role: "assistant to mr. whitehead"
+      name: "Doris Blum"
+      person_id: "24626"
     - role: "production stage manager"
       name: "Frederic de Wilde"
       person_id: "36846"
     - role: "company manager"
       name: "James Walsh"
       person_id: "52272"
+    - role: "assistant to mr. stevens"
+      name: "Jean Bankier"
+      person_id: "53425"
     - role: "general manager"
       name: "Oscar E Olesen"
       person_id: "86216"
@@ -232,6 +241,9 @@ people:
     - role: "stage manager"
       name: "Wayne Carson"
       person_id: "109591"
+    - role: "Production Assistant"
+      name: "Bill Becker"
+      person_id: "11037"
     - role: "Production Stage Manager"
       name: "Frederic de Wilde"
       person_id: "36846"
@@ -404,12 +416,16 @@ No music credits recorded.
 | Company Manager | James Walsh |
 | General Manager | Oscar E Olesen |
 | General Press Representative | Seymour Krawitz |
+| Production Assistant | Bill Becker |
 | Production Stage Manager | Frederic de Wilde |
 | Stage Manager | Wayne Carson |
+| assistant to mr. stevens | Jean Bankier |
+| assistant to mr. whitehead | Doris Blum |
 | casting | Terry Fay |
 | company manager | James Walsh |
 | general manager | Oscar E Olesen |
 | general press representative | Seymour Krawitz |
+| production assistant | Bill Becker |
 | production stage manager | Frederic de Wilde |
 | stage manager | Wayne Carson |
 
@@ -419,12 +435,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Production Assistant | Bill Becker |
-| assistant to mr. stevens | Jean Bankier |
-| assistant to mr. whitehead | Doris Blum |
-| production assistant | Bill Becker |
+No other credits credits recorded.
 
 ## Box Office
 

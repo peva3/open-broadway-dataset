@@ -202,6 +202,9 @@ people:
     - role: "assistant stage manager"
       name: "George Reynolds"
       person_id: "39308"
+    - role: "assistant to mr. oenslager"
+      name: "Isaac Benesch"
+      person_id: "48851"
     - role: "company manager"
       name: "Pierce Power Waters"
       person_id: "90146"
@@ -372,6 +375,7 @@ No guest appearances recorded.
 | Press Representative | Charles Washburn |
 | Stage Manager | Fred Sears |
 | assistant stage manager | George Reynolds |
+| assistant to mr. oenslager | Isaac Benesch |
 | associate press representative | Frank Goodman |
 | company manager | Pierce Power Waters |
 | press representative | Charles Washburn |
@@ -386,7 +390,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Music | Maurice Nitke |
-| assistant to mr. oenslager | Isaac Benesch |
 | theatre owner / operator | Select Operating Corporation |
 
 ## Box Office

@@ -368,12 +368,27 @@ people:
       name: "FGSW Productions/Iris Smith"
       person_id: "pbp-fgswproductionsirissmith"
   crew:
+    - role: "Drum Programmer"
+      name: "Matt Watson"
+      person_id: "pbp-mattwatson"
+    - role: "Music Preparation"
+      name: "Exponential Music"
+      person_id: "pbp-exponentialmusic"
+    - role: "Music Preparation"
+      name: "Nick Wilders"
+      person_id: "pbp-nickwilders"
+    - role: "Music Preparation"
+      name: "Ari Goldbloom-Helzner"
+      person_id: "pbp-arigoldbloomhelzner"
     - role: "Casting"
       name: "The Telsey Office"
       person_id: "pbp-thetelseyoffice"
     - role: "Casting"
       name: "Rachel Hoffman"
       person_id: "90846"
+    - role: "Dance Captain"
+      name: "Tess Marshall"
+      person_id: "pbp-tessmarshall"
     - role: "Production Stage Manager"
       name: "Rick Steiger"
       person_id: "93363"
@@ -428,6 +443,12 @@ people:
     - role: "Influencer Marketing"
       name: "Our Time Influence"
       person_id: "pbp-ourtimeinfluence"
+    - role: "Production Photographer"
+      name: "Evan Zimmerman"
+      person_id: "pbp-evanzimmerman"
+    - role: "Production photographer"
+      name: "MurphyMade"
+      person_id: "pbp-murphymade"
     - role: "Production Stage Manager"
       name: "Alice M. Pollitt"
       person_id: "pbp-alicempollitt"
@@ -1036,15 +1057,20 @@ No guest appearances recorded.
 | Associate General Manager | Siani Woods |
 | Casting | Rachel Hoffman, The Telsey Office |
 | Company Manager | Lizbeth Cone |
+| Dance Captain | Tess Marshall |
+| Drum Programmer | Matt Watson |
 | General Manager | Megan Curren |
 | General Press Representative | Vivacity Media Group |
 | Influencer Marketing | Our Time Influence |
 | Marketing | Situation Interactive |
 | Marketing Supervision | Brand Nexus, Michele Groner |
+| Music Preparation | Ari Goldbloom-Helzner, Exponential Music, Nick Wilders |
 | Press Representatie | Leslie Papa |
 | Press Representative | Caitlin Brightman, Danaley Silan, Whitney Holden Gore |
+| Production Photographer | Evan Zimmerman |
 | Production Props | Lilian Sun |
 | Production Stage Manager | Alice M. Pollitt, Rick Steiger |
+| Production photographer | MurphyMade |
 | Stage Manager | Alice M. Pollitt, Howard Tilkin |
 
 ## Orchestra
@@ -1071,15 +1097,10 @@ No guest appearances recorded.
 | Additional Arrangements | Geoffrey Ko |
 | Arrangements | Nicholas James Connell |
 | Co-Author | Constantine Rousouli, Marla Mindelle, Tye Blue |
-| Dance Captain | Tess Marshall |
-| Drum Programmer | Matt Watson |
 | General Management | ShowTown Theatricals |
 | Music Coordinator | Kimberlee Wertz |
-| Music Preparation | Ari Goldbloom-Helzner, Exponential Music, Nick Wilders |
 | Original Music Direction | Nicholas James Connell |
 | Production Management | Bethany Weinstein Stewert, Stewert Productions |
-| Production Photographer | Evan Zimmerman |
-| Production photographer | MurphyMade |
 | Synthesizer Programming | Randy Cohen, Randy Cohen Keyboards |
 
 ## Box Office

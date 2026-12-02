@@ -606,9 +606,17 @@ people:
       name: "Robert Waldman"
       person_id: "94954"
     - department: "writing"
+      role: "lct dramaturg"
+      name: "Anne Cattaneo"
+      person_id: "5791"
+    - department: "writing"
       role: "Writer"
       name: "Robert E Sherwood"
       person_id: "94033"
+    - department: "writing"
+      role: "LCT Dramaturg"
+      name: "Anne Cattaneo"
+      person_id: "5791"
     - department: "direction"
       role: "director"
       name: "Gerald Gutierrez"
@@ -1209,9 +1217,7 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Dances | Gemze de Lappe |
-| LCT Dramaturg | Anne Cattaneo |
 | Special Effects | Gregory Meeh |
-| lct dramaturg | Anne Cattaneo |
 | music | George Fischoff |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

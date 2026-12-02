@@ -303,6 +303,9 @@ people:
     - role: "mtc general manager"
       name: "Florie Seery"
       person_id: "34349"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "stage manager"
       name: "Kasey Ostopchuck"
       person_id: "61965"
@@ -652,6 +655,7 @@ No guest appearances recorded.
 | press associate | Aaron Meier |
 | press representative | Boneau  Bryan Brown |
 | production manager | Kurt Gardner |
+| production photographer | Joan Marcus |
 | production stage manager | Martha Donaldson |
 | stage manager | Kasey Ostopchuck |
 
@@ -671,7 +675,6 @@ No orchestra credits recorded.
 | Photographer | Joan Marcus |
 | Transferred to the Joseph Papp Public Theatre, New York on December 29, 1982 | New York Shakespeare Festival |
 | dialect consultant | Elizabeth Smith |
-| production photographer | Joan Marcus |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

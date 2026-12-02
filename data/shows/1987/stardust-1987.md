@@ -172,6 +172,10 @@ people:
       role: "Music orchestrated by"
       name: "James Raitt"
       person_id: "52064"
+    - department: "writing"
+      role: "conceiver"
+      name: "Albert Harris"
+      person_id: "2100"
     - department: "direction"
       role: "choreographer (tap choreography)"
       name: "Henry LeTang"
@@ -196,6 +200,10 @@ people:
       role: "hair designer"
       name: "Dale Brownell"
       person_id: "20509"
+    - department: "design"
+      role: "settings"
+      name: "David Jenkins"
+      person_id: "21887"
     - department: "design"
       role: "sound designer"
       name: "Gary Harris"
@@ -293,12 +301,21 @@ people:
     - role: "advertising"
       name: "Inc. Attisano Levine"
       person_id: "7556"
+    - role: "dance captain"
+      name: "Deborah Graham"
+      person_id: "22682"
     - role: "general press representative"
       name: "Henry Luhrman Associates"
       person_id: "46249"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
     - role: "stage manager"
       name: "Rachel S Levine"
       person_id: "90872"
+    - role: "technical supervisor"
+      name: "Inc. Theatrical Services"
+      person_id: "104001"
     - role: "casting"
       name: "Warren Pincus"
       person_id: "109544"
@@ -311,9 +328,15 @@ people:
     - role: "Stage Manager"
       name: "Rachel S Levine"
       person_id: "90872"
+    - role: "Technical Supervisor"
+      name: "Theatrical Services, Inc."
+      person_id: "pbp-theatricalservicesinc"
     - role: "Casting"
       name: "Warren Pincus"
       person_id: "109544"
+    - role: "Dance Captain"
+      name: "Deborah Graham"
+      person_id: "22682"
     - role: "General Manager"
       name: "Weiler / Miller Associates"
       person_id: "pbp-weilermillerassociates"
@@ -601,6 +624,7 @@ No guest appearances recorded.
 | costume designer | Mardi Philips |
 | hair designer | Dale Brownell |
 | lighting designer | Ken Billington |
+| settings | David Jenkins |
 | sound designer | Gary Harris |
 
 ## Producing and Management
@@ -621,16 +645,21 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Attisano Levine, Inc. |
 | Casting | Warren Pincus |
+| Dance Captain | Deborah Graham |
 | General Manager | Weiler / Miller Associates |
 | General Press Representative | Henry Luhrman, Henry Luhrman Associates |
 | Production Stage Manager | Wm. Hare |
 | Stage Manager | Rachel S Levine |
+| Technical Supervisor | Theatrical Services, Inc. |
 | advertising | Inc. Attisano Levine |
 | casting | Warren Pincus |
+| dance captain | Deborah Graham |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Henry Luhrman Associates |
+| production photographer | Martha Swope |
 | production stage manager | Hare |
 | stage manager | Rachel S Levine |
+| technical supervisor | Inc. Theatrical Services |
 
 ## Orchestra
 
@@ -651,21 +680,14 @@ No guest appearances recorded.
 | Based on an idea | Albert Harris, Burton L. Litwin |
 | Conception | Albert Harris |
 | Dance Arrangements | James Raitt |
-| Dance Captain | Deborah Graham |
 | Featured Songs | Benny Goodman, Duke Ellington, Hoagy Carmichael, Leroy Anderson |
 | Lyrics | Mitchell Parish |
 | Orchestra Contractor | Bill Meade |
 | Photographer | Gerry Goodstein, Martha Swope |
 | Produced in association with | Paula Hutter Gilliam |
-| Technical Supervisor | Theatrical Services, Inc. |
-| conceiver | Albert Harris |
-| dance captain | Deborah Graham |
 | orchestra contractor | Bill Meade |
-| production photographer | Martha Swope |
 | rehearsal pianist | Dennis Buck |
-| settings | David Jenkins |
 | technical coordinator | Richard Siegel |
-| technical supervisor | Inc. Theatrical Services |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

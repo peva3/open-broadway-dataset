@@ -347,12 +347,18 @@ people:
     - role: "press representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
+    - role: "technical supervisor"
+      name: "David Benken"
+      person_id: "21536"
     - role: "production stage manager"
       name: "David Hyslop"
       person_id: "21874"
     - role: "stage manager"
       name: "Deirdre McCrane"
       person_id: "22803"
+    - role: "production photographer"
+      name: "Don Purdue"
+      person_id: "24076"
     - role: "press associate"
       name: "Juliana Hannett"
       person_id: "61120"
@@ -368,6 +374,12 @@ people:
     - role: "Stage Manager"
       name: "Deirdre McCrane"
       person_id: "22803"
+    - role: "Technical Supervisor"
+      name: "David Benken"
+      person_id: "21536"
+    - role: "Assistant Technical Supervisor"
+      name: "Rose Palombo"
+      person_id: "96204"
     - role: "Casting"
       name: "Jim Carnahan"
       person_id: "55454"
@@ -762,6 +774,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | SPOTCo, Inc., SpotCo |
+| Assistant Technical Supervisor | Rose Palombo |
 | Casting | Jim Carnahan |
 | Company Manager | Shawn M Fertitta |
 | General Manager | 101 Productions, Ltd. |
@@ -771,13 +784,16 @@ No music credits recorded.
 | Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Jim Byk, Juliana Hannett |
 | Production Stage Manager | David Hyslop |
 | Stage Manager | Deirdre McCrane |
+| Technical Supervisor | David Benken |
 | advertising | Inc. Spotco |
 | company manager | Shawn M Fertitta |
 | general manager | Ltd. 101 Productions |
 | press associate | Juliana Hannett |
 | press representative | Boneau  Bryan Brown |
+| production photographer | Don Purdue |
 | production stage manager | David Hyslop |
 | stage manager | Deirdre McCrane |
+| technical supervisor | David Benken |
 
 ## Orchestra
 
@@ -787,11 +803,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Technical Supervisor | Rose Palombo |
 | Photographer | Don Purdue |
-| Technical Supervisor | David Benken |
-| production photographer | Don Purdue |
-| technical supervisor | David Benken |
 
 ## Box Office
 

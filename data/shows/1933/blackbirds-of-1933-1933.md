@@ -147,8 +147,60 @@ people:
       role: "lyricist"
       name: "Victor Young"
       person_id: "107268"
+    - department: "music"
+      role: "Composer"
+      name: "Mann Holiner"
+      person_id: "71870"
+    - department: "music"
+      role: "Composer"
+      name: "Alberta Nichols"
+      person_id: "2317"
+    - department: "music"
+      role: "Composer"
+      name: "Joseph Young"
+      person_id: "60120"
+    - department: "music"
+      role: "Composer"
+      name: "Ned Washington"
+      person_id: "pbp-nedwashington"
+    - department: "music"
+      role: "Composer"
+      name: "Victor Young"
+      person_id: "107268"
+    - department: "music"
+      role: "Lyricist"
+      name: "Mann Holiner"
+      person_id: "71870"
+    - department: "music"
+      role: "Lyricist"
+      name: "Alberta Nichols"
+      person_id: "2317"
+    - department: "music"
+      role: "Lyricist"
+      name: "Joseph Young"
+      person_id: "60120"
+    - department: "music"
+      role: "Lyricist"
+      name: "Ned Washington"
+      person_id: "pbp-nedwashington"
+    - department: "music"
+      role: "Lyricist"
+      name: "Victor Young"
+      person_id: "107268"
     - department: "writing"
       role: "bookwriter"
+      name: "Lew Leslie"
+      person_id: "66955"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Nat N Dorfman"
+      person_id: "83740"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Mann Holiner"
+      person_id: "71870"
+    - department: "writing"
+      role: "Book Writer"
       name: "Lew Leslie"
       person_id: "66955"
     - department: "direction"
@@ -159,12 +211,20 @@ people:
       role: "Staging"
       name: "Lew Leslie"
       person_id: "66955"
+    - department: "direction"
+      role: "Director"
+      name: "Lew Leslie"
+      person_id: "66955"
     - department: "design"
       role: "scenic designer"
       name: "Mabel A Buell"
       person_id: "70908"
     - department: "design"
       role: "Scenic Design"
+      name: "Mabel A Buell"
+      person_id: "70908"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Mabel A Buell"
       person_id: "70908"
   producers:
@@ -174,6 +234,9 @@ people:
     - role: "Producer"
       name: "Sepia Guild Players"
       person_id: "pbp-sepiaguildplayers"
+    - role: "Producer"
+      name: "Sepia Guild Players, Inc."
+      person_id: "ibdbp-sepiaguildplayersinc"
   crew: []
   orchestra: []
   replacements: []
@@ -303,6 +366,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Alberta Nichols, Joseph Young, Mann Holiner, Ned Washington, Victor Young |
+| Lyricist | Alberta Nichols, Joseph Young, Mann Holiner, Ned Washington, Victor Young |
 | composer | Joseph Young |
 | lyricist | Victor Young |
 
@@ -310,6 +375,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Lew Leslie |
 | Staging | Lew Leslie |
 | director (staging) | Lew Leslie |
 
@@ -318,13 +384,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Mabel A Buell |
+| Scenic Designer | Mabel A Buell |
 | scenic designer | Mabel A Buell |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
-| Producer | Sepia Guild Players |
+| Producer | Sepia Guild Players, Sepia Guild Players, Inc. |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -377,3 +444,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Blackbirds of 1933](https://en.wikipedia.org/wiki/Blackbirds_of_1933) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/blackbirds-of-1933-11803): opening-night credits, orchestra and understudies.

@@ -383,6 +383,10 @@ people:
       name: "Anders Eljas"
       person_id: "4502"
     - department: "music"
+      role: "Music Arrangements"
+      name: "Anders Eljas"
+      person_id: "4502"
+    - department: "music"
       role: "Musical Supervisor"
       name: "Paul Bogaev"
       person_id: "87468"
@@ -584,15 +588,27 @@ people:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "production photographer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "production stage manager"
       name: "Alan Hall"
       person_id: "1834"
     - role: "general press representative"
       name: "Bill Evans +Associates"
       person_id: "11121"
+    - role: "dialect coach"
+      name: "Cindia Huppeler"
+      person_id: "18261"
     - role: "casting"
       name: "Johnson Liff  Zerman"
       person_id: "58989"
+    - role: "dance captain"
+      name: "Karen Babcock"
+      person_id: "61757"
+    - role: "technical supervisor"
+      name: "Inc. Theatrical Services"
+      person_id: "104001"
     - role: "assistant company manager"
       name: "Tom Domenici"
       person_id: "105359"
@@ -611,9 +627,18 @@ people:
     - role: "Stage Manager"
       name: "Ruth E Rinklin"
       person_id: "97133"
+    - role: "Technical Supervisor"
+      name: "Theatrical Services, Inc."
+      person_id: "pbp-theatricalservicesinc"
     - role: "Casting"
       name: "Johnson Liff Associates"
       person_id: "58990"
+    - role: "Dance Captain"
+      name: "Karen Babcock"
+      person_id: "61757"
+    - role: "Dialect Coach"
+      name: "Cindia Huppeler"
+      person_id: "18261"
     - role: "General Manager"
       name: "Gatchell &amp; Neufeld, Ltd."
       person_id: "pbp-gatchellampneufeldltd"
@@ -688,6 +713,10 @@ people:
       performer: "Russell Rizner"
       person_id: "96994"
       chair: null
+    - instrument: "concert master"
+      performer: "Sanford Allen"
+      person_id: "98568"
+      chair: null
     - instrument: "keyboards"
       performer: "Steven Margoshes"
       person_id: "101686"
@@ -695,6 +724,10 @@ people:
     - instrument: "drums"
       performer: "Tom Oldakowski"
       person_id: "105544"
+      chair: null
+    - instrument: "Concert Master"
+      performer: "Sanford Allen"
+      person_id: "98568"
       chair: null
     - instrument: "Bass Trombone"
       performer: "Richard Blanc"
@@ -1161,6 +1194,7 @@ No guest appearances recorded.
 | Associate Conductor | Nicholas Cerrato |
 | Composer | Benny Andersson |
 | Lyricist | Tim Rice |
+| Music Arrangements | Anders Eljas |
 | Music Orchestrations | Anders Eljas |
 | Music orchestrated by | Anders Eljas |
 | Musical Director | Paul Bogaev |
@@ -1229,16 +1263,23 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
 | Casting | Johnson Liff  Zerman, Johnson Liff Associates |
+| Dance Captain | Karen Babcock |
+| Dialect Coach | Cindia Huppeler |
 | General Manager | Gatchell & Neufeld, Ltd., Gatchell &amp; Neufeld, Ltd. |
 | General Press Representative | Bill Evans, Bill Evans +Associates |
 | Production Stage Manager | Alan Hall |
 | Stage Manager | Jake Bell, Ruth E Rinklin, Zane Weiner |
+| Technical Supervisor | Theatrical Services, Inc. |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant company manager | Tom Domenici |
 | casting | Johnson Liff  Zerman |
+| dance captain | Karen Babcock |
+| dialect coach | Cindia Huppeler |
 | general press representative | Bill Evans +Associates |
+| production photographer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Alan Hall |
 | stage manager | Zane Weiner |
+| technical supervisor | Inc. Theatrical Services |
 
 ## Orchestra
 
@@ -1249,6 +1290,7 @@ No guest appearances recorded.
 | Bassoon, Clarinet, Baritone Sax | Peter Simmons |
 | Cello | Mark Shuman, Roberta Cooper |
 | Clarinet, Bass Clarinet, Flute | Charles Millard |
+| Concert Master | Sanford Allen |
 | Drums | Tom Oldakowski |
 | Flute, Piccolo, Clarinet | David Weiss |
 | French Horn | Russell Rizner |
@@ -1264,6 +1306,7 @@ No guest appearances recorded.
 | bassoon, clarinet, baritone sax | Peter Simmons |
 | cello | Mark Shuman |
 | clarinet, bass clarinet, flute | Charles Millard |
+| concert master | Sanford Allen |
 | drums | Tom Oldakowski |
 | flute, piccolo, clarinet | David Weiss |
 | french horn | Russell Rizner |
@@ -1282,20 +1325,10 @@ No guest appearances recorded.
 | --- | --- |
 | Based on an idea by | Tim Rice |
 | Book | Richard Nelson |
-| Concert Master | Sanford Allen |
-| Dance Captain | Karen Babcock |
-| Dialect Coach | Cindia Huppeler |
 | Lyrics | Tim Rice |
 | Music | Benny Andersson, Björn Ulvaeus |
-| Music Arrangements | Anders Eljas |
 | Photographer | Martha Swope and Associates |
-| Technical Supervisor | Theatrical Services, Inc. |
 | book revisions | Richard Nelson |
-| concert master | Sanford Allen |
-| dance captain | Karen Babcock |
-| dialect coach | Cindia Huppeler |
-| production photographer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| technical supervisor | Inc. Theatrical Services |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

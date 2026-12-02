@@ -215,6 +215,9 @@ people:
     - role: "general manager"
       name: "Harry Fleischman"
       person_id: "43965"
+    - role: "production assistant"
+      name: "Richard Bender"
+      person_id: "92513"
     - role: "press representative"
       name: "Richard Maney"
       person_id: "92951"
@@ -224,6 +227,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Boris Marshalov"
       person_id: "12492"
+    - role: "Production Assistant"
+      name: "Richard Bender"
+      person_id: "92513"
     - role: "General Manager"
       name: "Harry Fleischman"
       person_id: "43965"
@@ -402,11 +408,13 @@ No guest appearances recorded.
 | Company Manager | Harry Essex |
 | General Manager | Harry Fleischman |
 | Press Representative | Frank Goodman, Richard Maney |
+| Production Assistant | Richard Bender |
 | Production Stage Manager | BD Kranz, Ben Kranz |
 | assistant stage manager | Boris Marshalov |
 | company manager | Harry Essex |
 | general manager | Harry Fleischman |
 | press representative | Richard Maney |
+| production assistant | Richard Bender |
 | production stage manager | BD Kranz |
 
 ## Orchestra
@@ -418,13 +426,11 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Supervisor | Raymond Sovey |
-| Production Assistant | Richard Bender |
 | Setting Supervisor | Raymond Sovey |
 | Show curtains | Raoul Dufy |
 | The Winter Garden setting designed | Georges Wakhevitch |
 | Translator | Christopher Fry |
 | lighting supervisor | Raymond Sovey |
-| production assistant | Richard Bender |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

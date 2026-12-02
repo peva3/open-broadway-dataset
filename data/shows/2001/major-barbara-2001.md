@@ -377,18 +377,36 @@ people:
     - role: "company manager"
       name: "Jean Haring"
       person_id: "53582"
+    - role: "dialect coach"
+      name: "Kate Wilson"
+      person_id: "62142"
+    - role: "production coordinator"
+      name: "Kelly A Saxon"
+      person_id: "63069"
     - role: "production stage manager"
       name: "Roy Harris"
       person_id: "96547"
+    - role: "technical supervisor"
+      name: "Steve Beers"
+      person_id: "101481"
     - role: "roundabout general manager"
       name: "Sydney Davolos"
       person_id: "102532"
+    - role: "Production Coordinator"
+      name: "Kelly A Saxon"
+      person_id: "63069"
     - role: "Production Stage Manager"
       name: "Roy Harris"
       person_id: "96547"
     - role: "Stage Manager"
       name: "Denise Yaney"
       person_id: "22988"
+    - role: "Technical Supervisor"
+      name: "Steve Beers"
+      person_id: "101481"
+    - role: "Dialect Coach"
+      name: "Kate Wilson"
+      person_id: "62142"
     - role: "Roundabout General Manager"
       name: "Sydney Beers"
       person_id: "102516"
@@ -752,16 +770,22 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Company Manager | Jean Haring |
+| Dialect Coach | Kate Wilson |
 | General Press Representative | Aperture Public Relations |
 | Press Representative | Adrian Bryan Brown, Cindy Valk, Jackie Green, Karalee Dawn, Matt Polk |
+| Production Coordinator | Kelly A Saxon |
 | Production Stage Manager | Roy Harris |
 | Roundabout General Manager | Sydney Beers |
 | Stage Manager | Denise Yaney |
+| Technical Supervisor | Steve Beers |
 | company manager | Jean Haring |
+| dialect coach | Kate Wilson |
 | press representative | Boneau  Bryan Brown |
+| production coordinator | Kelly A Saxon |
 | production stage manager | Roy Harris |
 | roundabout general manager | Sydney Davolos |
 | stage manager | Denise Yaney |
+| technical supervisor | Steve Beers |
 
 ## Orchestra
 
@@ -772,13 +796,7 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Set Design | Eric Renschler |
-| Dialect Coach | Kate Wilson |
 | Original Music | Dan Moses Schreier |
-| Production Coordinator | Kelly A Saxon |
-| Technical Supervisor | Steve Beers |
-| dialect coach | Kate Wilson |
-| production coordinator | Kelly A Saxon |
-| technical supervisor | Steve Beers |
 
 ## Box Office
 

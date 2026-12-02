@@ -221,6 +221,9 @@ people:
     - role: "production stage manager"
       name: "Franklin Keysar"
       person_id: "36179"
+    - role: "production photographer"
+      name: "Gerry Goodstein"
+      person_id: "40109"
     - role: "casting"
       name: "Johnson Liff Associates"
       person_id: "58990"
@@ -412,6 +415,7 @@ No music credits recorded.
 | casting | Johnson Liff Associates |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| production photographer | Gerry Goodstein |
 | production stage manager | Franklin Keysar |
 
 ## Orchestra
@@ -425,7 +429,6 @@ No orchestra credits recorded.
 | Graphic Artist | Gilbert Lesser |
 | Photographer | Gerry Goodstein |
 | World Premiere Presented October 21, 1980 at | The Long Wharf Theatre |
-| production photographer | Gerry Goodstein |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

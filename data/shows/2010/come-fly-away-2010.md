@@ -401,6 +401,10 @@ people:
       role: "Musical Supervisor"
       name: "Patrick Vaccariello"
       person_id: "87266"
+    - department: "writing"
+      role: "conceiver"
+      name: "Twyla Tharp"
+      person_id: "106328"
     - department: "direction"
       role: "resident director"
       name: "Kim Craven"
@@ -645,18 +649,39 @@ people:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "dance captain"
+      name: "Alexander Brady"
+      person_id: "2585"
     - role: "casting"
       name: "Amy Schecter"
       person_id: "4431"
+    - role: "creative consultant"
+      name: "Charles Pignone"
+      person_id: "16838"
+    - role: "assistant dance captain"
+      name: "Colin Bradbury"
+      person_id: "19299"
+    - role: "technical supervisor"
+      name: "David Benken"
+      person_id: "21536"
+    - role: "music copyist"
+      name: "Emily Grishman Music Preparation"
+      person_id: "30709"
     - role: "company manager"
       name: "Heidi Neven"
       person_id: "44931"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "stage manager"
       name: "Lisa Dawn Cave"
       person_id: "67973"
     - role: "assistant company manager"
       name: "Michael Bolgar"
       person_id: "78479"
+    - role: "musical coordinator"
+      name: "Patrick Vaccariello"
+      person_id: "87266"
     - role: "production stage manager"
       name: "Rick Steiger"
       person_id: "93363"
@@ -666,6 +691,9 @@ people:
     - role: "general press representative"
       name: "The Hartman Group"
       person_id: "103794"
+    - role: "Creative Consultant"
+      name: "Charles Pignone"
+      person_id: "16838"
     - role: "Production Stage Manager"
       name: "Rick Steiger"
       person_id: "93363"
@@ -675,6 +703,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Kevin Bertolacci"
       person_id: "63593"
+    - role: "Technical Supervisor"
+      name: "David Benken"
+      person_id: "21536"
     - role: "Assistant Production Manager"
       name: "Rose Palombo"
       person_id: "96204"
@@ -687,6 +718,12 @@ people:
     - role: "Casting"
       name: "Paul Hardt"
       person_id: "pbp-paulhardt"
+    - role: "Dance Captain"
+      name: "Alexander Brady"
+      person_id: "2585"
+    - role: "Assistant Dance Captain"
+      name: "Colin Bradbury"
+      person_id: "19299"
     - role: "General Manager"
       name: "The Charlotte Wilcox Company"
       person_id: "pbp-thecharlottewilcoxcompany"
@@ -1424,24 +1461,35 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | SPOTCo, Inc., SpotCo |
 | Assistant Company Manager | Michael Bolgar |
+| Assistant Dance Captain | Colin Bradbury |
 | Assistant Production Manager | Rose Palombo |
 | Assistant Stage Manager | Kevin Bertolacci |
 | Casting | Amy Schecter, Paul Hardt, Stuart Howard |
 | Company Manager | Heidi Neven |
+| Creative Consultant | Charles Pignone |
+| Dance Captain | Alexander Brady |
 | General Manager | The Charlotte Wilcox Company |
 | General Press Representative | Ellen Jacobs, Ellen Jacobs Associates, The Hartman Group |
 | Marketing | Scott A Moore |
 | Press Representative | Michael Hartman, Michelle Bergmann, Tom D'Ambrosio |
 | Production Stage Manager | Rick Steiger |
 | Stage Manager | Kevin Bertolacci, Lisa Dawn Cave |
+| Technical Supervisor | David Benken |
 | advertising | Inc. Spotco |
 | assistant company manager | Michael Bolgar |
+| assistant dance captain | Colin Bradbury |
 | casting | Amy Schecter |
 | company manager | Heidi Neven |
+| creative consultant | Charles Pignone |
+| dance captain | Alexander Brady |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | The Hartman Group |
+| music copyist | Emily Grishman Music Preparation |
+| musical coordinator | Patrick Vaccariello |
+| production photographer | Joan Marcus |
 | production stage manager | Rick Steiger |
 | stage manager | Lisa Dawn Cave |
+| technical supervisor | David Benken |
 
 ## Orchestra
 
@@ -1486,12 +1534,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Dance Captain | Colin Bradbury |
 | Book | Twyla Tharp |
 | By Special Arrangement with | Frank Sinatra Enterprises, The Frank Sinatra Family |
 | Conception | Twyla Tharp |
-| Creative Consultant | Charles Pignone |
-| Dance Captain | Alexander Brady |
 | Music Coordinator | Patrick Vaccariello |
 | Music Copying | Emily Grishman Music Preparation, Holly Carroll |
 | Photographer | Joan Marcus |
@@ -1501,23 +1546,14 @@ No guest appearances recorded.
 | Reed III | PJ Perry |
 | Reed IV | Dave Noland, Frank Basile |
 | Rehearsal Pianist | Jim Laev |
-| Technical Supervisor | David Benken |
 | Vocals | Frank Sinatra |
 | World Premiere | Alliance Theatre |
-| assistant dance captain | Colin Bradbury |
-| conceiver | Twyla Tharp |
-| creative consultant | Charles Pignone |
-| dance captain | Alexander Brady |
-| music copyist | Emily Grishman Music Preparation |
-| musical coordinator | Patrick Vaccariello |
 | production executive | Randall Buck |
-| production photographer | Joan Marcus |
 | reed 1 | Jerry Dodgion |
 | reed 2 | Jimmy Cozier |
 | reed 3 | PJ Perry |
 | reed 4 | Dave Noland |
 | reed 5 | Frank Basile |
-| technical supervisor | David Benken |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | vocalist (original vocal recordings) | Frank Sinatra |
 

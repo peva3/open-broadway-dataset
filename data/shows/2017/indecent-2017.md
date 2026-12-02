@@ -496,9 +496,18 @@ people:
     - role: "casting"
       name: "Tara Rubin Casting"
       person_id: "103089"
+    - role: "technical supervisor"
+      name: "Theatersmith Associates LLC"
+      person_id: "103978"
     - role: "Casting"
       name: "The TRC Company"
       person_id: "pbp-thetrccompany"
+    - role: "Production Supervisor"
+      name: "Full Stage Productions, LLC"
+      person_id: "pbp-fullstageproductionsllc"
+    - role: "Assistant Production Supervisor"
+      name: "Chris Luner"
+      person_id: "pbp-chrisluner"
     - role: "Production Stage Manager"
       name: "James Latus"
       person_id: "51788"
@@ -508,6 +517,9 @@ people:
     - role: "Props Supervisor"
       name: "Kathy FabianPropstar"
       person_id: "62716"
+    - role: "Dialect Coach"
+      name: "Stephen Gabis"
+      person_id: "101270"
     - role: "Company Manager"
       name: "Lisa M Poyer"
       person_id: "68022"
@@ -538,6 +550,15 @@ people:
     - role: "Marketing"
       name: "Leanne Schanzer Promotions"
       person_id: "65526"
+    - role: "Production Photographer"
+      name: "Carol Rosegg"
+      person_id: "14815"
+    - role: "Dance Captain"
+      name: "Katrina Lenk"
+      person_id: "62785"
+    - role: "Fight Captain"
+      name: "Max Gordon Moore"
+      person_id: "77338"
     - role: "General Manager"
       name: "DR Theatrical Management"
       person_id: "pbp-drtheatricalmanagement"
@@ -1055,17 +1076,24 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | SPOTCo, Inc., SpotCo |
 | Assistant Company Manager | Brian Tucker |
+| Assistant Production Supervisor | Chris Luner |
 | Casting | Tara Rubin Casting, The TRC Company |
 | Company Manager | Lisa M Poyer |
+| Dance Captain | Katrina Lenk |
+| Dialect Coach | Stephen Gabis |
+| Fight Captain | Max Gordon Moore |
 | General Manager | DR Theatrical Management, Grant A Rice |
 | General Press Representative | Sam+Rudy+Media+Relations |
 | Marketing | Leanne Schanzer Promotions |
 | Press Representative | Jim Byk, Joe Trentacosta, Miguel Mendiola, Sam Rudy, Sam+Rudy+Media+Relations, Shane Marshall Brown |
+| Production Photographer | Carol Rosegg |
 | Production Stage Manager | James Latus |
+| Production Supervisor | Full Stage Productions, LLC |
 | Props Supervisor | Kathy FabianPropstar |
 | Stage Manager | Amanda Spooner |
 | casting | Tara Rubin Casting |
 | production stage manager | James Latus |
+| technical supervisor | Theatersmith Associates LLC |
 
 ## Orchestra
 
@@ -1079,22 +1107,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Production Supervisor | Chris Luner |
 | Created by | Paula Vogel, Rebecca Taichman |
-| Dance Captain | Katrina Lenk |
-| Dialect Coach | Stephen Gabis |
-| Fight Captain | Max Gordon Moore |
 | General Management | DR Theatrical Management, Grant A Rice |
 | Music Coordinator | John Miller |
 | Music Copying | Aaron Halva |
 | Produced in association with | LaJolla Playhouse, Vineyard Theatre, Yale Repertory Theatre |
-| Production Photographer | Carol Rosegg |
-| Production Supervisor | Full Stage Productions, LLC |
 | Yiddish Consultant (Dialect) | Moishe Rosenfeld |
 | Yiddish Consultant (Translations) | Joel Berkowitz |
 | author | Paula Vogel |
 | co-creator | Rebecca Taichman |
-| technical supervisor | Theatersmith Associates LLC |
 
 ## Box Office
 

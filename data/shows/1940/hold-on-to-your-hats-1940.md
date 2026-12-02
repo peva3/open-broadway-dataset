@@ -583,7 +583,10 @@ people:
     - role: "Producer"
       name: "Messrs. Shubert (Lee and J. J.)"
       person_id: "ibdbp-messrsshubertleeandjj"
-  crew: []
+  crew:
+    - role: "Production Supervisor"
+      name: "George Hale"
+      person_id: "38857"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -626,7 +629,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -798,7 +800,9 @@ No guest appearances recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Supervisor | George Hale |
 
 ## Orchestra
 
@@ -812,7 +816,6 @@ No orchestra credits recorded.
 | Lyrics | EY Harburg |
 | Music | Burton Lane |
 | Musical Arrangements | Hans Spialek |
-| Production Supervisor | George Hale |
 
 ## Box Office
 
@@ -835,7 +838,6 @@ With scenes in Route 66, Sunshine Valley Rancho, New York City, and Mexico, a po
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.

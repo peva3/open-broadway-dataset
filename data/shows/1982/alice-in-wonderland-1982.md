@@ -659,6 +659,9 @@ people:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "production photographer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "production stage manager"
       name: "Alan Hall"
       person_id: "1834"
@@ -668,15 +671,27 @@ people:
     - role: "casting"
       name: "Johnson Liff Associates"
       person_id: "58990"
+    - role: "production coordinator"
+      name: "Mary T Nealon"
+      person_id: "76285"
     - role: "stage manager"
       name: "Ruth E Rinklin"
       person_id: "97133"
+    - role: "music contractor"
+      name: "\"Red\" Seymour Press"
+      person_id: "99366"
     - role: "assistant stage manager"
       name: "Skip Harris"
       person_id: "100382"
     - role: "company manager"
       name: "Steven Suskin"
       person_id: "101717"
+    - role: "Music Contractor"
+      name: "Seymour Red Press"
+      person_id: "99389"
+    - role: "Production Coordinator"
+      name: "Mary T Nealon"
+      person_id: "76285"
     - role: "Production Stage Manager"
       name: "Alan Hall"
       person_id: "1834"
@@ -1001,6 +1016,8 @@ No guest appearances recorded.
 | General Manager | McCann & Nugent Productions, Inc., McCann &amp; Nugent Productions, Inc. |
 | General Press Representative | David LeShay, Joshua Ellis, Solters / Roskin / Friedman, Inc. |
 | Marketing Assistant | James C. Ezzes |
+| Music Contractor | Seymour Red Press |
+| Production Coordinator | Mary T Nealon |
 | Production Stage Manager | Alan Hall |
 | Special Casting Consultant | Shirley Rich |
 | Stage Manager | Ruth E Rinklin |
@@ -1010,6 +1027,9 @@ No guest appearances recorded.
 | company manager | Steven Suskin |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | David LeShay |
+| music contractor | "Red" Seymour Press |
+| production coordinator | Mary T Nealon |
+| production photographer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Alan Hall |
 | stage manager | Ruth E Rinklin |
 
@@ -1025,16 +1045,11 @@ No orchestra credits recorded.
 | Animals | William Berloni Theatrical Animals, Inc. |
 | Conception | Eva LeGallienne |
 | From the novel <i>Alice in Wonderland</i> | Lewis Carroll |
-| Music Contractor | Seymour Red Press |
 | Original <i>Alice in Wonderland</i> Illustrations | John Tenniel |
 | Photographer | Martha Swope and Associates |
 | Produced in Association with | WNET 13 |
-| Production Coordinator | Mary T Nealon |
 | Puppet Design | The Puppet People |
 | Special Effects | Chic Silber |
-| music contractor | "Red" Seymour Press |
-| production coordinator | Mary T Nealon |
-| production photographer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

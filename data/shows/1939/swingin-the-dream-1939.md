@@ -948,7 +948,19 @@ people:
       name: "Erik Charell"
       person_id: "31334"
   crew: []
-  orchestra: []
+  orchestra:
+    - instrument: "musician"
+      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+      chair: null
+    - instrument: "Musician"
+      performer: "The Benny Goodman Sextet"
+      person_id: "pbp-thebennygoodmansextet"
+      chair: null
+    - instrument: "Musician"
+      performer: "Bud Freeman"
+      person_id: "13376"
+      chair: null
   replacements: []
   guest_appearances: []
 box_office:
@@ -988,7 +1000,6 @@ flags:
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -1209,7 +1220,10 @@ No stage crew credits recorded.
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Musician | Bud Freeman, The Benny Goodman Sextet |
+| musician | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Other Credits
 
@@ -1258,10 +1272,8 @@ No orchestra credits recorded.
 | Music for "The Flat Foot Floogie" | Bud Green, Slam Stewart, Slim Gaillard |
 | Music for "Way Down Younder in New Orleans" | Larry Clinton |
 | Music for "Wedding March" | Felix Mendelssohn |
-| Musician | Bud Freeman, The Benny Goodman Sextet |
 | Produced in Association With | Jean Rodney |
 | Scenery Based on Cartoons | Walt Disney |
-| musician | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 
@@ -1282,7 +1294,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No orchestra players or instruments recorded.
 - No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.

@@ -521,6 +521,9 @@ people:
       name: "John J Wildberg"
       person_id: "57825"
   crew:
+    - role: "Production Supervisor"
+      name: "Vinton Freedley"
+      person_id: "107518"
     - role: "General Manager"
       name: "Nick Holde"
       person_id: "84668"
@@ -746,6 +749,7 @@ No guest appearances recorded.
 | Company Manager | Clarence Jacobson |
 | General Manager | Nick Holde |
 | Press Representative | Karl N Bernstein |
+| Production Supervisor | Vinton Freedley |
 | Stage Manager | Paul Porter |
 
 ## Orchestra
@@ -760,7 +764,6 @@ No orchestra credits recorded.
 | Dance Arrangements | Ted Royal |
 | Lyrics | Don Walker, H Clay Warnick |
 | Music | Don Walker, H Clay Warnick |
-| Production Supervisor | Vinton Freedley |
 
 ## Box Office
 

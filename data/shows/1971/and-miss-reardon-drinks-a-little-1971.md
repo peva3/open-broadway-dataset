@@ -187,6 +187,9 @@ people:
     - role: "advertising"
       name: "Jeff Ash"
       person_id: "54137"
+    - role: "assistant to mr. aronstein"
+      name: "Larry Metzler"
+      person_id: "64754"
     - role: "general press representative"
       name: "Lee Solters"
       person_id: "65735"
@@ -425,6 +428,7 @@ No music credits recorded.
 | Press Secretary | Edie Kean |
 | Stage Manager | James Haire |
 | advertising | Jeff Ash |
+| assistant to mr. aronstein | Larry Metzler |
 | general manager | Ralph Roseman |
 | general press representative | Lee Solters |
 | press representative | Sandra Manley |
@@ -438,7 +442,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced in association with | Gordon Crowe |
-| assistant to mr. aronstein | Larry Metzler |
 
 ## Box Office
 

@@ -409,6 +409,10 @@ people:
       name: "David Holcenberg"
       person_id: "21853"
     - department: "music"
+      role: "Music Arrangements"
+      name: "David Holcenberg"
+      person_id: "21853"
+    - department: "music"
       role: "Composer"
       name: "Brian Wilson"
       person_id: "12970"
@@ -766,6 +770,12 @@ people:
     - role: "assistant stage manager"
       name: "Brian Bogin"
       person_id: "12805"
+    - role: "dance captain"
+      name: "Carlos L Encinias"
+      person_id: "14513"
+    - role: "production photographer"
+      name: "Carol Rosegg"
+      person_id: "14815"
     - role: "marketing"
       name: "Dodger Marketing"
       person_id: "23692"
@@ -775,12 +785,24 @@ people:
     - role: "advertising"
       name: "Inc. Serino Coyne"
       person_id: "99323"
+    - role: "fight captain"
+      name: "Steve Morgan"
+      person_id: "101559"
     - role: "general manager"
       name: "Steven H David"
       person_id: "101655"
     - role: "casting"
       name: "Tara Rubin Casting"
       person_id: "103089"
+    - role: "technical supervisor"
+      name: "Inc. Teckeneally"
+      person_id: "103157"
+    - role: "Musical Coordinator"
+      name: "John Miller"
+      person_id: "58164"
+    - role: "Synthesizer Programmer"
+      name: "Henry Aronson"
+      person_id: "45987"
     - role: "Production Stage Manager"
       name: "Peter Wolf"
       person_id: "89484"
@@ -790,9 +812,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "Brian Bogin"
       person_id: "12805"
+    - role: "Fight Captain"
+      name: "Steve Morgan"
+      person_id: "101559"
     - role: "Casting"
       name: "The TRC Company"
       person_id: "pbp-thetrccompany"
+    - role: "Dance Captain"
+      name: "Carlos L Encinias"
+      person_id: "14513"
     - role: "General Manager"
       name: "Steven H David"
       person_id: "101655"
@@ -823,6 +851,9 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Promotions"
+      name: "HHC Marketing"
+      person_id: "pbp-hhcmarketing"
     - role: "Company Manager"
       name: "Sandra Carlson"
       person_id: "98469"
@@ -1158,6 +1189,7 @@ No guest appearances recorded.
 | Composer | Brian Wilson, The Beach Boys |
 | Conductor | Susan Draus |
 | Lyricist | Brian Wilson, The Beach Boys |
+| Music Arrangements | David Holcenberg |
 | Music Orchestrations | Steve Margoshes |
 | Music orchestrated by | Steve Margoshes |
 | Musical Director | Susan Draus |
@@ -1245,21 +1277,30 @@ No guest appearances recorded.
 | Assistant Stage Manager | Brian Bogin |
 | Casting | Tara Rubin Casting, The TRC Company |
 | Company Manager | Alissa Zulvergold, Doug Rodgers, Sandra Carlson |
+| Dance Captain | Carlos L Encinias |
+| Fight Captain | Steve Morgan |
 | General Manager | Steven H David |
 | General Press Representative | Aperture Public Relations |
 | Marketing | Dodger Marketing |
+| Musical Coordinator | John Miller |
 | Press Associate | Heath Schwartz |
 | Press Representative | Adrian Bryan Brown, Amy Jacobs, Boneau  Bryan Brown, Heath Schwartz, Susanne Tighe |
 | Production Stage Manager | Peter Wolf |
+| Promotions | HHC Marketing |
 | Stage Manager | Karen Moore |
+| Synthesizer Programmer | Henry Aronson |
 | advertising | Inc. Serino Coyne |
 | assistant company manager | Alissa Zulvergold |
 | assistant stage manager | Brian Bogin |
 | casting | Tara Rubin Casting |
 | company manager | Doug Rodgers |
+| dance captain | Carlos L Encinias |
+| fight captain | Steve Morgan |
 | general manager | Steven H David |
 | marketing | Dodger Marketing |
 | press representative | Boneau  Bryan Brown |
+| production photographer | Carol Rosegg |
+| technical supervisor | Inc. Teckeneally |
 
 ## Orchestra
 
@@ -1287,25 +1328,15 @@ No guest appearances recorded.
 | Book | Richard Dresser |
 | Conducted | Susan Draus |
 | Dance Arrangements | Henry Aronson, Jeff Kazee |
-| Dance Captain | Carlos L Encinias |
-| Fight Captain | Steve Morgan |
 | Lyrics | Brian Wilson, The Beach Boys |
 | Music | Brian Wilson, The Beach Boys |
-| Music Arrangements | David Holcenberg |
 | Music Consultant | Van Dyke Parks |
 | Music Copying | Chelsea Music Services, Inc., Paul Holderbaum |
-| Musical Coordinator | John Miller |
 | Originally Presented | New York Stage and Film Company, Powerhouse Theater |
 | Photographer | Carol Rosegg, Joan Marcus |
-| Promotions | HHC Marketing |
-| Synthesizer Programmer | Henry Aronson |
 | Technical Supervision | Teckeneally, Inc. |
-| dance captain | Carlos L Encinias |
-| fight captain | Steve Morgan |
 | music consultant | Van Dyke Parks |
 | music copying | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| production photographer | Carol Rosegg |
-| technical supervisor | Inc. Teckeneally |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

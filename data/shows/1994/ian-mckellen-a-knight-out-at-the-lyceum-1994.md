@@ -88,6 +88,9 @@ people:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "technical supervisor"
+      name: "Christopher C Smith"
+      person_id: "18031"
     - role: "general press representative"
       name: "Cromarty and Company"
       person_id: "20059"
@@ -103,6 +106,9 @@ people:
     - role: "Production Stage Manager"
       name: "Patrick Horrigan"
       person_id: "87201"
+    - role: "Technical Supervisor"
+      name: "Christopher C Smith"
+      person_id: "18031"
     - role: "General Manager"
       name: "Richard Martini"
       person_id: "92962"
@@ -267,11 +273,13 @@ No direction and choreography credits recorded.
 | General Manager | Joann Swanson, Richard Martini |
 | General Press Representative | Cromarty and Company, Peter Cromarty |
 | Production Stage Manager | Patrick Horrigan |
+| Technical Supervisor | Christopher C Smith |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Richard Grayson |
 | general manager | Joann Swanson |
 | general press representative | Cromarty and Company |
 | production stage manager | Patrick Horrigan |
+| technical supervisor | Christopher C Smith |
 
 ## Orchestra
 
@@ -283,8 +291,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Devised especially for The Cultural Festival of Gay Games IV | Ian McKellen |
 | Ian McKellen's Assistant | Mig Kimpton |
-| Technical Supervisor | Christopher C Smith |
-| technical supervisor | Christopher C Smith |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

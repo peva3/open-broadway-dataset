@@ -1321,15 +1321,24 @@ people:
     - role: "production stage manager"
       name: "BD Kranz"
       person_id: "7987"
+    - role: "assistant to howard bay"
+      name: "Carl Kent"
+      person_id: "14318"
     - role: "casting"
       name: "John Hammond Jr."
       person_id: "57649"
+    - role: "costume supervisor"
+      name: "Mary Grant"
+      person_id: "75818"
     - role: "general manager"
       name: "Robert Milford"
       person_id: "94544"
     - role: "assistant stage manager"
       name: "Wilson Williams"
       person_id: "111901"
+    - role: "Costume Supervisor"
+      name: "Mary Grant"
+      person_id: "75818"
     - role: "Production Stage Manager"
       name: "Ben Kranz"
       person_id: "9237"
@@ -1339,6 +1348,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Wilson Williams"
       person_id: "111901"
+    - role: "Principals' Vocal Coach"
+      name: "Elizabeth Westmoreland"
+      person_id: "29800"
     - role: "Casting"
       name: "John Hammond Jr."
       person_id: "57649"
@@ -1673,10 +1685,14 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Stage Manager | David Morton, Wilson Williams |
 | Casting | John Hammond Jr. |
+| Costume Supervisor | Mary Grant |
 | General Manager | Robert Milford |
+| Principals' Vocal Coach | Elizabeth Westmoreland |
 | Production Stage Manager | BD Kranz, Ben Kranz |
 | assistant stage manager | Wilson Williams |
+| assistant to howard bay | Carl Kent |
 | casting | John Hammond Jr. |
+| costume supervisor | Mary Grant |
 | general manager | Robert Milford |
 | production stage manager | BD Kranz |
 
@@ -1689,14 +1705,10 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Book | Oscar Hammerstein II |
-| Costume Supervisor | Mary Grant |
 | Drummer | Cosy Cole |
 | Lyrics | Oscar Hammerstein II |
 | Music | Georges Bizet |
 | New Orchestral Arrangements | Robert Russell Bennett |
-| Principals' Vocal Coach | Elizabeth Westmoreland |
-| assistant to howard bay | Carl Kent |
-| costume supervisor | Mary Grant |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

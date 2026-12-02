@@ -313,6 +313,9 @@ people:
     - role: "lct production manager"
       name: "Jeff Hamlin"
       person_id: "54180"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "stage manager"
       name: "Michael McGoff"
       person_id: "78968"
@@ -326,6 +329,9 @@ people:
       name: "Jeff Hamlin"
       person_id: "54180"
     - role: "Stage Manager"
+      name: "Michael McGoff"
+      person_id: "78968"
+    - role: "Fight Captain"
       name: "Michael McGoff"
       person_id: "78968"
     - role: "Assistant Stage Manager"
@@ -625,6 +631,7 @@ No music credits recorded.
 | Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Stage Manager | Elizabeth Miller |
 | Company Manager | Brig Berney |
+| Fight Captain | Michael McGoff |
 | General Press Representative | Philip Rinaldi |
 | LCT General Manager | Adam Siegel |
 | LCT General Press Agent | Philip Rinaldi |
@@ -637,6 +644,7 @@ No music credits recorded.
 | general press representative | Philip Rinaldi |
 | lct general manager | Adam Siegel |
 | lct production manager | Jeff Hamlin |
+| production photographer | Joan Marcus |
 | stage manager | Michael McGoff |
 
 ## Orchestra
@@ -647,7 +655,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Fight Captain | Michael McGoff |
 | Movement Coordinator | Rick Sordelet |
 | Photographer | Joan Marcus |
 | Poster Art | James McMullan |
@@ -656,7 +663,6 @@ No orchestra credits recorded.
 | assistant (to mr. albee) | Jakob Holder |
 | movement coordinator | Rick Sordelet |
 | poster art | James McMullan |
-| production photographer | Joan Marcus |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

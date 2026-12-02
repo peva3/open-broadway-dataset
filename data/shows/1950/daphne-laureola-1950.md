@@ -198,6 +198,22 @@ people:
       role: "Hair Design"
       name: "Charles of the Ritz"
       person_id: "pbp-charlesoftheritz"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Roger Furse"
+      person_id: "95381"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Roger Ramsdell"
+      person_id: "95453"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Charles of the Ritz"
+      person_id: "pbp-charlesoftheritz"
   producers:
     - role: "producer"
       name: "Herman Shumlin"
@@ -254,6 +270,12 @@ people:
     - role: "Press Representative"
       name: "Bob Ullman"
       person_id: "12171"
+    - role: "Company Manager"
+      name: "Edward Blatt"
+      person_id: "27707"
+    - role: "Press Representative"
+      name: "Robert Ullman"
+      person_id: "94916"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -402,8 +424,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Hair Design | Charles of the Ritz |
+| Hair Designer | Charles of the Ritz |
 | Lighting Design | Ralph Alswang |
+| Lighting Designer | Ralph Alswang |
 | Scenic Design | Roger K Furse, Roger Ramsdell |
+| Scenic Designer | Roger Furse, Roger Ramsdell |
 | hair designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | lighting designer | Ralph Alswang |
 | scenic designer | Roger Ramsdell |
@@ -421,9 +446,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Anne Stevenson |
-| Company Manager | Edward A Blatt |
+| Company Manager | Edward A Blatt, Edward Blatt |
 | General Manager | Herman Bernstein |
-| Press Representative | Abner D Klipstein, Bob Ullman, Leo Freedman |
+| Press Representative | Abner D Klipstein, Bob Ullman, Leo Freedman, Robert Ullman |
 | Production Stage Manager | George Desmond |
 | Stage Manager | Terence Owen |
 | assistant stage manager | Anne Stevenson |
@@ -491,4 +516,5 @@ Flags: `no-understudies`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Daphne Laureola](https://en.wikipedia.org/wiki/Daphne_Laureola) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/daphne-laureola-2157): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.

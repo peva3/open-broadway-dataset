@@ -1083,6 +1083,9 @@ people:
     - role: "company manager"
       name: "Morris Jacobs"
       person_id: "81864"
+    - role: "Production Supervisor"
+      name: "Hassard Short"
+      person_id: "44615"
     - role: "Stage Manager"
       name: "E John Kennedy"
       person_id: "26140"
@@ -1104,7 +1107,11 @@ people:
     - role: "Assistant Press Representative"
       name: "Ben Kornzweig"
       person_id: "9235"
-  orchestra: []
+  orchestra:
+    - instrument: "musician"
+      performer: "The Martinique Orchestra"
+      person_id: "103834"
+      chair: null
   replacements: []
   guest_appearances: []
 box_office:
@@ -1145,7 +1152,6 @@ flags:
 gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -1392,6 +1398,7 @@ No guest appearances recorded.
 | Assistant Stage Manager | Bernard Hart, Jack Voeth, Jerome Whyte |
 | Company Manager | Morris Jacobs |
 | Press Representative | John Peter Toohey |
+| Production Supervisor | Hassard Short |
 | Stage Manager | E John Kennedy |
 | assistant press representative | Ben Kornzweig |
 | assistant stage manager | Jerome Whyte |
@@ -1401,7 +1408,9 @@ No guest appearances recorded.
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| musician | The Martinique Orchestra |
 
 ## Other Credits
 
@@ -1414,10 +1423,8 @@ No orchestra credits recorded.
 | Lyrics | Cole Porter |
 | Music | Cole Porter |
 | Orchestra | The Martinique Orchestra |
-| Production Supervisor | Hassard Short |
 | Theatre Operator | Imperial Theatre Corporation |
 | costumes | Irene Sharaff |
-| musician | The Martinique Orchestra |
 | theatre operator | Imperial Theatre Corporation |
 | theatre owner | The Shubert Organization |
 
@@ -1442,7 +1449,6 @@ Place: In and Around London, England and Rockwell-On-Sea
 
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.

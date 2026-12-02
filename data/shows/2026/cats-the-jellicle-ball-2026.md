@@ -289,6 +289,10 @@ people:
       role: "Assistant Music Director"
       name: "Sujin Kim Ramsey"
       person_id: "101966"
+    - department: "writing"
+      role: "Dramaturg & Gender Consultant"
+      name: "Josie Kearns"
+      person_id: "pbp-josiekearns"
     - department: "direction"
       role: "Co-Director"
       name: "Zhailon Levingston"
@@ -638,6 +642,30 @@ people:
       name: "Andy Jones"
       person_id: "pbp-andyjones"
   crew:
+    - role: "Synthesizer Programmer"
+      name: "Stuart Andrews"
+      person_id: "101804"
+    - role: "Ableton Programmer"
+      name: "Dana Haynes"
+      person_id: "pbp-danahaynes"
+    - role: "Music Copyist"
+      name: "Emily Grishman Music Preparation"
+      person_id: "30709"
+    - role: "Music Copyist"
+      name: "Adriana Grace"
+      person_id: "pbp-adrianagrace"
+    - role: "Music Copyist"
+      name: "Timothy Hanson"
+      person_id: "pbp-timothyhanson"
+    - role: "Music Copyist"
+      name: "Alden Terry"
+      person_id: "pbp-aldenterry"
+    - role: "Dance Captain"
+      name: "Bryce Farris"
+      person_id: "pbp-brycefarris"
+    - role: "Assistant Dance Captain"
+      name: "Dava Huesca"
+      person_id: "pbp-davahuesca"
     - role: "Production Stage Manager"
       name: "Cody Renard Richard"
       person_id: "19253"
@@ -653,6 +681,15 @@ people:
     - role: "Production Props"
       name: "Andrew Diaz"
       person_id: "pbp-andrewdiaz"
+    - role: "Fight Captain"
+      name: "Jonathan Burke"
+      person_id: "59104"
+    - role: "Dialect Coach"
+      name: "Dawn-Elin Fraser"
+      person_id: "pbp-dawnelinfraser"
+    - role: "Vocal Coach"
+      name: "Fiona McDougal"
+      person_id: "pbp-fionamcdougal"
     - role: "Company Manager"
       name: "Tyler Siems"
       person_id: "pbp-tylersiems"
@@ -686,6 +723,12 @@ people:
     - role: "Influencer Marketing"
       name: "Relay Influence"
       person_id: "pbp-relayinfluence"
+    - role: "Production Photographer"
+      name: "Matthew Murphy"
+      person_id: "pbp-matthewmurphy"
+    - role: "Production Photographer"
+      name: "Evan Zimmerman"
+      person_id: "pbp-evanzimmerman"
     - role: "Stage Manager"
       name: "Angela M. Griggs"
       person_id: "pbp-angelamgriggs"
@@ -1543,18 +1586,27 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Ableton Programmer | Dana Haynes |
 | Advertising | Serino Coyne |
 | Assistant Company Manager | Cate Celio |
+| Assistant Dance Captain | Dava Huesca |
 | Assistant Stage Manager | Alex Luong, Kayla Uribe |
 | Associate Company Manager | Joshua Grace |
 | Company Manager | Tyler Siems |
+| Dance Captain | Bryce Farris |
+| Dialect Coach | Dawn-Elin Fraser |
+| Fight Captain | Jonathan Burke |
 | Influencer Marketing | Relay Influence |
 | Marketing | The Season |
+| Music Copyist | Adriana Grace, Alden Terry, Emily Grishman Music Preparation, Timothy Hanson |
 | Press Representative | Aaron Meier, Elda Kahssay, Imani Punch, Rick Miramontez |
+| Production Photographer | Evan Zimmerman, Matthew Murphy |
 | Production Props | Andrew Diaz |
 | Production Stage Manager | Cody Renard Richard |
 | Publicity/Strategic Marketing | The Chamber Group |
 | Stage Manager | Angela M. Griggs, Tiffany N. Robinson |
+| Synthesizer Programmer | Stuart Andrews |
+| Vocal Coach | Fiona McDougal |
 | Website & Email Marketing | Flyer Web |
 
 ## Orchestra
@@ -1582,34 +1634,24 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Ableton Programmer | Dana Haynes |
 | Additional MC Dialogue | Dudney Joseph Jr. |
-| Assistant Dance Captain | Dava Huesca |
 | Assistant Music Coordinator | Bronwen Chan |
 | Ballroom Music Consultant | Capital Kaos |
 | Baritone Sax | Amy Griffiths |
 | Based on "Old Possum's Book of Practical Cats" by | TS Eliot |
-| Dance Captain | Bryce Farris |
-| Dialect Coach | Dawn-Elin Fraser |
 | Digital Media | ARTHOUSE |
-| Dramaturg & Gender Consultant | Josie Kearns |
-| Fight Captain | Jonathan Burke |
 | General Management | Baseline Theatrical, James Hickey, Jessica Fried, Nick Lugo |
 | Lyrics | TS Eliot |
 | Magic | Paul Kieve |
 | Music | Andrew Lloyd+Webber |
 | Music Coordinator | David Lai |
-| Music Copyist | Adriana Grace, Alden Terry, Emily Grishman Music Preparation, Timothy Hanson |
 | Produced by arrangement with | LW Entertainment |
 | Production Management | Juniper Street Productions |
-| Production Photographer | Evan Zimmerman, Matthew Murphy |
 | Public Relations | DKC/O&amp;M |
 | Sensitivity Specialist | Ann James |
 | Social Media | Marathon Digital |
 | Soprano Sax | Amy Griffiths |
-| Synthesizer Programmer | Stuart Andrews |
 | Tenor Sax | Justin Vance |
-| Vocal Coach | Fiona McDougal |
 
 ## Box Office
 

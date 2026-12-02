@@ -104,6 +104,10 @@ people:
       role: "Playwright"
       name: "Noel Coward"
       person_id: "85087"
+    - department: "writing"
+      role: "Additional Material"
+      name: "Claudia Shear"
+      person_id: "18861"
     - department: "direction"
       role: "Director"
       name: "Scott Ellis"
@@ -222,6 +226,12 @@ people:
     - role: "Production Properties Supervisor"
       name: "Kathy FabianPropstar"
       person_id: "62716"
+    - role: "French Coach"
+      name: "Luca Fontaine"
+      person_id: "pbp-lucafontaine"
+    - role: "Voice Coach"
+      name: "Kate Wilson"
+      person_id: "62142"
     - role: "General Manager"
       name: "Denise Cooper"
       person_id: "22954"
@@ -249,6 +259,9 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -661,11 +674,14 @@ No music credits recorded.
 | Assistant Stage Manager | Dora Jane Trenbeath |
 | Casting | Carrie Gardner, Jim Carnahan, Stephen Kopel |
 | Company Manager | Michael Sheehan |
+| French Coach | Luca Fontaine |
 | General Manager | Denise Cooper |
 | General Press Representative | Polk &amp; Co. |
 | Press Representative | Alana Karpoff, Chaliece Dillon, Jessica Johnson, Matt Polk, Molly Higgins |
+| Production Photographer | Joan Marcus |
 | Production Properties Supervisor | Kathy FabianPropstar |
 | Production Stage Manager | Larry Smiglewski |
+| Voice Coach | Kate Wilson |
 
 ## Orchestra
 
@@ -675,16 +691,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Additional Material | Claudia Shear |
 | Chief Advancement Officer, Roundabout Theatre Company | Christopher Nave |
-| French Coach | Luca Fontaine |
 | Music Consultant | Mary Mitchell Campbell |
 | President/CEO, Roundabout Theatre Company, in memoriam | Todd Haimes |
 | Production Management | Aurora Productions |
-| Production Photographer | Joan Marcus |
 | Production Videographers | Super Awesome Friends |
 | Social Media & Web Manager | Jenna Craig |
-| Voice Coach | Kate Wilson |
 
 ## Box Office
 

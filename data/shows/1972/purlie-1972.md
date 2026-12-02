@@ -384,6 +384,10 @@ people:
       name: "Peter Udell"
       person_id: "89451"
     - department: "music"
+      role: "music arrangements (additional)"
+      name: "Ray Wright"
+      person_id: "91653"
+    - department: "music"
       role: "Conductor"
       name: "Charles Austin"
       person_id: "15915"
@@ -687,6 +691,7 @@ No guest appearances recorded.
 | composer | Gary Geld |
 | conductor | Charles Austin |
 | lyricist | Peter Udell |
+| music arrangements (additional) | Ray Wright |
 | musical supervisor | Garry Sherman |
 
 ## Direction and Choreography
@@ -739,7 +744,6 @@ No orchestra credits recorded.
 | Book | Ossie Davis, Peter Udell, Philip Rose |
 | Dance Arrangements | Luther Henderson |
 | Lyrics | Peter Udell |
-| music arrangements (additional) | Ray Wright |
 
 ## Box Office
 

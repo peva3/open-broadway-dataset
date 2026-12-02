@@ -149,12 +149,18 @@ people:
     - role: "nysf production manager"
       name: "Andrew Mihok"
       person_id: "4766"
+    - role: "sound consultant"
+      name: "Gene Ricciardi"
+      person_id: "38025"
     - role: "stage manager"
       name: "J P Elins"
       person_id: "49666"
     - role: "general manager"
       name: "Laurel Ann Wilson"
       person_id: "65048"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
     - role: "press representative"
       name: "Richard Kornberg"
       person_id: "92887"
@@ -313,7 +319,9 @@ No music credits recorded.
 | nysf casting | Rosemarie Tichler |
 | nysf production manager | Andrew Mihok |
 | press representative | Richard Kornberg |
+| production photographer | Martha Swope |
 | production stage manager | Ruth Kreshka |
+| sound consultant | Gene Ricciardi |
 | stage manager | J P Elins |
 
 ## Orchestra
@@ -324,8 +332,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| production photographer | Martha Swope |
-| sound consultant | Gene Ricciardi |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

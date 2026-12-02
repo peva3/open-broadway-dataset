@@ -138,12 +138,18 @@ people:
       name: "Miranda Gohh"
       person_id: "pbp-mirandagohh"
   crew:
+    - role: "Creative Consultant"
+      name: "Alex Timbers"
+      person_id: "2555"
     - role: "Production Stage Manager"
       name: "Rachel Bauder"
       person_id: "pbp-rachelbauder"
     - role: "Assistant Stage Manager"
       name: "Bryan Bauer"
       person_id: "pbp-bryanbauer"
+    - role: "Vocal Coach"
+      name: "Kate Wilson"
+      person_id: "62142"
     - role: "Company Manager"
       name: "Rebecca F. Sherman"
       person_id: "pbp-rebeccafsherman"
@@ -165,6 +171,9 @@ people:
     - role: "Marketing"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Production Photographer"
+      name: "Matthew Murphy"
+      person_id: "pbp-matthewmurphy"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -362,11 +371,14 @@ No music credits recorded.
 | --- | --- |
 | Assistant Stage Manager | Bryan Bauer |
 | Company Manager | Rebecca F. Sherman |
+| Creative Consultant | Alex Timbers |
 | Digital Advertising | SINE Digital |
 | General Press Representative | Vivacity Media Group |
 | Marketing | SpotCo |
 | Press Representative | Leslie Papa, Macy Sullivan, Whitney Holden Gore |
+| Production Photographer | Matthew Murphy |
 | Production Stage Manager | Rachel Bauder |
+| Vocal Coach | Kate Wilson |
 
 ## Orchestra
 
@@ -376,12 +388,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Creative Consultant | Alex Timbers |
 | General Management | ShowTown Theatricals |
 | Production Management | Sightline Productions |
-| Production Photographer | Matthew Murphy |
 | Social Media | Marathon Digital |
-| Vocal Coach | Kate Wilson |
 
 ## Box Office
 

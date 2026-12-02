@@ -889,6 +889,10 @@ people:
       name: "Michael Shurtleff"
       person_id: "79177"
     - department: "design"
+      role: "settings"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
       role: "lighting designer"
       name: "Jean Rosenthal"
       person_id: "53730"
@@ -1181,6 +1185,7 @@ No guest appearances recorded.
 | Scenic Design | Howard Bay |
 | costume designer | John Boyt |
 | lighting designer | Jean Rosenthal |
+| settings | Howard Bay |
 
 ## Producing and Management
 
@@ -1210,7 +1215,6 @@ No orchestra credits recorded.
 | Book | Oscar Hammerstein II |
 | Lyrics | Oscar Hammerstein II |
 | Music | Jerome Kern |
-| settings | Howard Bay |
 
 ## Box Office
 

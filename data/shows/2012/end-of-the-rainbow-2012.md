@@ -260,6 +260,9 @@ people:
       name: "SD Wagner"
       person_id: "97695"
   crew:
+    - role: "Music Copyist"
+      name: "Emily Grishman"
+      person_id: "30708"
     - role: "Production Stage Manager"
       name: "Mark Dobrow"
       person_id: "74617"
@@ -269,6 +272,9 @@ people:
     - role: "Casting"
       name: "Pat McCorkle"
       person_id: "86830"
+    - role: "Dialect Coach"
+      name: "Kate Wilson"
+      person_id: "62142"
     - role: "Company Manager"
       name: "Kim Sellon"
       person_id: "63820"
@@ -287,6 +293,9 @@ people:
     - role: "Advertising & Marketing"
       name: "AKA"
       person_id: "pbp-aka"
+    - role: "Production Photographer"
+      name: "Carol Rosegg"
+      person_id: "14815"
     - role: "General Manager"
       name: "Joey+Parnes+Productions"
       person_id: "56666"
@@ -698,10 +707,13 @@ No guest appearances recorded.
 | Assistant Company Manager | Kit Ingui |
 | Casting | Pat McCorkle, Pat McCorkle, C.S.A. |
 | Company Manager | Kim Sellon |
+| Dialect Coach | Kate Wilson |
 | General Manager | Joey+Parnes+Productions |
 | Interactive Marketing | AKA |
 | Marketing | AKA |
+| Music Copyist | Emily Grishman |
 | Press Representative | Andy Snyder, DKC/O&amp;M, O+M Co, Rick Miramontez |
+| Production Photographer | Carol Rosegg |
 | Production Stage Manager | Mark Dobrow |
 | Stage Manager | Rachel Zack |
 
@@ -719,14 +731,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Dialect Coach | Kate Wilson |
 | General Management | Joey Parnes |
 | Music Coordinator | Seymour Red Press |
-| Music Copyist | Emily Grishman |
 | Music Direction | Jeffrey Saver |
 | Musical Arrangements | Gareth Valentine |
 | Produced in Association with | Guthrie Theater |
-| Production Photographer | Carol Rosegg |
 
 ## Box Office
 

@@ -717,15 +717,30 @@ people:
     - role: "casting"
       name: "Amy Lieberman"
       person_id: "4397"
+    - role: "technical supervisor"
+      name: "Arthur P Siccardi"
+      person_id: "7224"
     - role: "press representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
+    - role: "assistant to mr hwang"
+      name: "Cheryl Matson"
+      person_id: "17508"
     - role: "company manager"
       name: "David Calhoun"
       person_id: "21593"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "general manager"
       name: "Maggie Edelman"
       person_id: "71623"
+    - role: "dance captain"
+      name: "Marc Oka"
+      person_id: "72035"
+    - role: "music preparation"
+      name: "Miller Music Services"
+      person_id: "79963"
     - role: "production stage manager"
       name: "Perry Cline"
       person_id: "88933"
@@ -738,12 +753,33 @@ people:
     - role: "advertising"
       name: "Inc. Serino Coyne"
       person_id: "99323"
+    - role: "musical coordinator"
+      name: "\"Red\" Seymour Press"
+      person_id: "99366"
+    - role: "assistant to mr. barnes"
+      name: "Sky Switser"
+      person_id: "100399"
+    - role: "assistant dance captain"
+      name: "Susan Ancheta"
+      person_id: "102022"
     - role: "press associate"
       name: "Susanne Tighe"
       person_id: "102256"
+    - role: "Musical Coordinator"
+      name: "Seymour Red Press"
+      person_id: "99389"
+    - role: "Synthesizer Programmer"
+      name: "Bruce Samuels"
+      person_id: "13243"
+    - role: "Music Preparation"
+      name: "Miller Music Services"
+      person_id: "79963"
     - role: "Stage Manager"
       name: "Tom Kosis"
       person_id: "105474"
+    - role: "Dance Captain"
+      name: "Marc Oka"
+      person_id: "72035"
     - role: "Production Stage Manager"
       name: "Perry Cline"
       person_id: "88933"
@@ -753,6 +789,12 @@ people:
     - role: "Sub. Stage Manager"
       name: "Ilyse Bosch"
       person_id: "48170"
+    - role: "Technical Supervisor"
+      name: "Arthur P Siccardi"
+      person_id: "7224"
+    - role: "Technical Supervisor"
+      name: "Theatrical Services, Inc."
+      person_id: "pbp-theatricalservicesinc"
     - role: "Casting"
       name: "The TRC Company"
       person_id: "pbp-thetrccompany"
@@ -1431,27 +1473,40 @@ No guest appearances recorded.
 | Associate Company Manager | Rachel M Tischler |
 | Casting | Amy Lieberman, Tara Rubin Casting, The TRC Company |
 | Company Manager | David Calhoun |
+| Dance Captain | Marc Oka |
 | Development Casting | Johnson Liff Associates |
 | First Assistant Stage Manager | Rebecca C Monroe |
 | General Manager | Maggie Edelman, Nina Lannan Associates |
 | General Press Representative | Aperture Public Relations |
 | Marketing Consultant | TMG - The Marketing Group |
+| Music Preparation | Miller Music Services |
+| Musical Coordinator | Seymour Red Press |
 | Press Associate | Jim Byk, Martine Sainvil, Susanne Tighe |
 | Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Jim Byk, Martine Sainvil, Susanne Tighe |
 | Production Stage Manager | Perry Cline |
 | Stage Manager | Rebecca C Monroe, Tom Kosis |
 | Sub. Stage Manager | Ilyse Bosch |
 | Substitute Stage Manager | Ilyse Bosch |
+| Synthesizer Programmer | Bruce Samuels |
+| Technical Supervisor | Arthur P Siccardi, Theatrical Services, Inc. |
 | advertising | Inc. Serino Coyne |
+| assistant dance captain | Susan Ancheta |
+| assistant to mr hwang | Cheryl Matson |
+| assistant to mr. barnes | Sky Switser |
 | associate company manager | Rachel M Tischler |
 | casting | Amy Lieberman |
 | company manager | David Calhoun |
+| dance captain | Marc Oka |
 | general manager | Maggie Edelman |
 | marketing consultant | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| music preparation | Miller Music Services |
+| musical coordinator | "Red" Seymour Press |
 | press associate | Susanne Tighe |
 | press representative | Boneau  Bryan Brown |
+| production photographer | Joan Marcus |
 | production stage manager | Perry Cline |
 | stage manager | Rebecca C Monroe |
+| technical supervisor | Arthur P Siccardi |
 
 ## Orchestra
 
@@ -1495,23 +1550,10 @@ No guest appearances recorded.
 | By Arrangement with | The Rodgers &amp; Hammerstein Organization |
 | Chinese Opera Consultant | Jamie H. J. Guan |
 | Dance Arrangements | David Chase |
-| Dance Captain | Marc Oka |
 | Lyrics | Oscar Hammerstein II |
-| Music Preparation | Miller Music Services |
-| Musical Coordinator | Seymour Red Press |
 | Photographer | Joan Marcus |
 | Produced in Association with | Lexington Entertainment Group, Singapore Repertory Theatre |
 | Rehearsal Pianist | James Valcq |
-| Synthesizer Programmer | Bruce Samuels |
-| Technical Supervisor | Arthur P Siccardi, Theatrical Services, Inc. |
-| assistant dance captain | Susan Ancheta |
-| assistant to mr hwang | Cheryl Matson |
-| assistant to mr. barnes | Sky Switser |
-| dance captain | Marc Oka |
-| music preparation | Miller Music Services |
-| musical coordinator | "Red" Seymour Press |
-| production photographer | Joan Marcus |
-| technical supervisor | Arthur P Siccardi |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

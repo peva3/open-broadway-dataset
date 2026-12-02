@@ -368,6 +368,12 @@ people:
     - role: "stage manager"
       name: "Elisabeth Seley"
       person_id: "29400"
+    - role: "assistant to mr. billington"
+      name: "Judith Binus"
+      person_id: "60673"
+    - role: "assistant to miss lee"
+      name: "Karen Roston"
+      person_id: "61830"
     - role: "production stage manager"
       name: "Robert Beard"
       person_id: "93751"
@@ -612,6 +618,8 @@ No guest appearances recorded.
 | Stage Manager | Elisabeth Seley, Jonathan Penzner |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant press representative | Bill Evans |
+| assistant to miss lee | Karen Roston |
+| assistant to mr. billington | Judith Binus |
 | production stage manager | Robert Beard |
 | stage manager | Elisabeth Seley |
 
@@ -625,8 +633,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Featured Songs | Harold Wheeler |
 | Songs | Hugh Wheeler, Paul Gemignani |
-| assistant to miss lee | Karen Roston |
-| assistant to mr. billington | Judith Binus |
 
 ## Box Office
 

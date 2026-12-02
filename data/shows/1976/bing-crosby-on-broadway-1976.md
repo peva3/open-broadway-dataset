@@ -151,6 +151,12 @@ people:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "production photographer"
+      name: "Caroline Shott"
+      person_id: "14963"
+    - role: "music contractor"
+      name: "Gene Orloff"
+      person_id: "38005"
     - role: "general press representative"
       name: "Marilynn LeVine"
       person_id: "73889"
@@ -325,6 +331,8 @@ No music credits recorded.
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Marilynn LeVine |
+| music contractor | Gene Orloff |
+| production photographer | Caroline Shott |
 | production stage manager | Robert V Straus |
 
 ## Orchestra
@@ -338,8 +346,6 @@ No orchestra credits recorded.
 | Directed and Staged | Robert Sidney |
 | Musical Contractor | Gene Orloff |
 | Photographer | Caroline Shott |
-| music contractor | Gene Orloff |
-| production photographer | Caroline Shott |
 | theatre owner / operator | Gerald Oestreicher |
 
 ## Box Office

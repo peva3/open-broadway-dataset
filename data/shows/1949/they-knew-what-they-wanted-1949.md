@@ -220,9 +220,15 @@ people:
     - role: "stage manager"
       name: "Earl McDonald"
       person_id: "26415"
+    - role: "assistant to mr. fox"
+      name: "Kenn Barr"
+      person_id: "63272"
     - role: "press assistant"
       name: "Robert Ganshaw"
       person_id: "94139"
+    - role: "Assistant to Mr. Fox"
+      name: "Kenn Barr"
+      person_id: "63272"
     - role: "Stage Manager"
       name: "Earl McDonald"
       person_id: "26415"
@@ -412,10 +418,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Mr. Fox | Kenn Barr |
 | General Manager | Charles Stewart |
 | Press Assistant | Robert Ganshaw |
 | Press Representative | Bernard Simon, Marjorie Barkentin |
 | Stage Manager | Earl McDonald |
+| assistant to mr. fox | Kenn Barr |
 | general manager | Charles Stewart |
 | press assistant | Robert Ganshaw |
 | press representative | Bernard Simon |
@@ -427,10 +435,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Assistant to Mr. Fox | Kenn Barr |
-| assistant to mr. fox | Kenn Barr |
+No other credits credits recorded.
 
 ## Box Office
 

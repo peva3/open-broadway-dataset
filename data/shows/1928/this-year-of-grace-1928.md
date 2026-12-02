@@ -572,7 +572,13 @@ people:
     - role: "Producer"
       name: "Arch Selwyn"
       person_id: "6442"
-  crew: []
+  crew:
+    - role: "production supervisor"
+      name: "Charles B Cochran"
+      person_id: "15924"
+    - role: "Production Supervisor"
+      name: "Charles B Cochran"
+      person_id: "15924"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -615,7 +621,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -777,7 +782,10 @@ No guest appearances recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Supervisor | Charles B Cochran |
+| production supervisor | Charles B Cochran |
 
 ## Orchestra
 
@@ -790,8 +798,6 @@ No orchestra credits recorded.
 | Book | Noel Coward |
 | Lyrics | Noel Coward |
 | Music | Noel Coward |
-| Production Supervisor | Charles B Cochran |
-| production supervisor | Charles B Cochran |
 
 ## Box Office
 
@@ -814,7 +820,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.

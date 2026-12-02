@@ -136,6 +136,9 @@ people:
     - role: "advertising"
       name: "Inc. Serino Coyne"
       person_id: "99323"
+    - role: "Creative Consultant"
+      name: "Charles Randolph Wright"
+      person_id: "16877"
     - role: "LCT Production Manager"
       name: "Jeff Hamlin"
       person_id: "54180"
@@ -378,6 +381,7 @@ No guest appearances recorded.
 | Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Associate Company Manager | Josh Lowenthal |
 | Company Manager | Matthew Markoff |
+| Creative Consultant | Charles Randolph Wright |
 | LCT Associate General Manager | Melanie Weinraub |
 | LCT Associate Production Manager | Chris Akins |
 | LCT General Manager | Adam Siegel |
@@ -415,7 +419,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Creative Consultant | Charles Randolph Wright |
 | Lighting Consultant | Michael Spadaro |
 | lct management assistant | Beth Dembrow |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

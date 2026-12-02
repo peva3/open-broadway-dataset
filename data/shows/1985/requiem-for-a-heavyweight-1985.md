@@ -393,6 +393,12 @@ people:
     - role: "production stage manager"
       name: "James Harker"
       person_id: "51619"
+    - role: "production supervisor"
+      name: "Jeremiah J Harris"
+      person_id: "54704"
+    - role: "production photographer"
+      name: "Ray Fisher"
+      person_id: "91510"
     - role: "company manager"
       name: "Rob Wallner"
       person_id: "93631"
@@ -408,6 +414,9 @@ people:
     - role: "stage manager"
       name: "Tracy B Cohen"
       person_id: "106061"
+    - role: "Production Supervisor"
+      name: "Jeremiah J Harris"
+      person_id: "54704"
     - role: "Production Stage Manager"
       name: "James Harker"
       person_id: "51619"
@@ -712,6 +721,7 @@ No guest appearances recorded.
 | General Press Representative | Susan L Schulman |
 | Press Representative | Ted Killmer |
 | Production Stage Manager | James Harker |
+| Production Supervisor | Jeremiah J Harris |
 | Stage Manager | Tracy B Cohen |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Deborah Brown |
@@ -719,7 +729,9 @@ No guest appearances recorded.
 | general manager | Inc. Theatre Now |
 | general press representative | Susan L Schulman |
 | press representative | Ted Killmer |
+| production photographer | Ray Fisher |
 | production stage manager | James Harker |
+| production supervisor | Jeremiah J Harris |
 | stage manager | Tracy B Cohen |
 
 ## Orchestra
@@ -732,10 +744,7 @@ No orchestra credits recorded.
 | --- | --- |
 | Photographer | Ray Fisher |
 | Produced in Association with | Jujamcyn Theaters |
-| Production Supervisor | Jeremiah J Harris |
 | Special Effects | Brent Evans |
-| production photographer | Ray Fisher |
-| production supervisor | Jeremiah J Harris |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

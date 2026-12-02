@@ -868,6 +868,9 @@ people:
     - role: "casting consultant"
       name: "Alan Shayne Associates"
       person_id: "1931"
+    - role: "assistant to mr. brooks"
+      name: "Connie Ross"
+      person_id: "19469"
     - role: "press representative"
       name: "David Powers"
       person_id: "22154"
@@ -877,21 +880,36 @@ people:
     - role: "casting"
       name: "Geri Windsor"
       person_id: "40064"
+    - role: "assistant to mr. merrick"
+      name: "Helen Nickerson"
+      person_id: "45489"
     - role: "stage manager"
       name: "Henry Velez"
       person_id: "46426"
     - role: "general manager"
       name: "Jack Schlissel"
       person_id: "50635"
+    - role: "music contractor"
+      name: "Julie Held"
+      person_id: "61186"
+    - role: "assistant to mr. aronstein"
+      name: "Larry Metzler"
+      person_id: "64754"
     - role: "general press representative"
       name: "Lee Solters"
       person_id: "65735"
+    - role: "dance captain"
+      name: "Margo Sappington"
+      person_id: "72861"
     - role: "assistant stage manager"
       name: "Peter Lombard"
       person_id: "89302"
     - role: "company manager"
       name: "Vince McKnight"
       person_id: "107382"
+    - role: "Music Contractor"
+      name: "Julius Held"
+      person_id: "61343"
     - role: "Production Stage Manager"
       name: "Charles Blackwell"
       person_id: "15985"
@@ -907,6 +925,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "Peter Lombard"
       person_id: "89302"
+    - role: "Dance Captain"
+      name: "Margo Sappington"
+      person_id: "72861"
+    - role: "Dance Captain"
+      name: "Betsy Haug"
+      person_id: "10389"
     - role: "General Manager"
       name: "Jack Schlissel"
       person_id: "50635"
@@ -931,6 +955,9 @@ people:
     - role: "Casting"
       name: "Geri Windsor"
       person_id: "40064"
+    - role: "Dance Captain"
+      name: "Baayork Lee"
+      person_id: "8018"
     - role: "Company Manager"
       name: "Richard Highley"
       person_id: "92819"
@@ -1625,18 +1652,25 @@ No guest appearances recorded.
 | Casting | Geri Windsor |
 | Casting Consultant | Alan Shayne Associates |
 | Company Manager | Richard Highley, Vince McKnight |
+| Dance Captain | Baayork Lee, Betsy Haug, Margo Sappington |
 | General Manager | Jack Schlissel |
 | General Press Representative | Harvey B Sabinson, Lee Solters |
+| Music Contractor | Julius Held |
 | Press Representative | David Powers, Marilynn LeVine, Ted Goldsmith |
 | Production Stage Manager | Alan Hall, Charles Blackwell |
 | Stage Manager | Andrea Wilson, Henry Velez |
 | advertising | Fred Golden |
 | assistant stage manager | Peter Lombard |
+| assistant to mr. aronstein | Larry Metzler |
+| assistant to mr. brooks | Connie Ross |
+| assistant to mr. merrick | Helen Nickerson |
 | casting | Geri Windsor |
 | casting consultant | Alan Shayne Associates |
 | company manager | Vince McKnight |
+| dance captain | Margo Sappington |
 | general manager | Jack Schlissel |
 | general press representative | Lee Solters |
+| music contractor | Julie Held |
 | press representative | David Powers |
 | production stage manager | Alan Hall |
 | stage manager | Henry Velez |
@@ -1652,15 +1686,8 @@ No orchestra credits recorded.
 | Based on the film "The Apartment" by | Billy Wilder, I.A.L. Diamond |
 | Book | Neil Simon |
 | Dance Arrangements | Harold Wheeler |
-| Dance Captain | Baayork Lee, Betsy Haug, Margo Sappington |
 | Lyrics | Hal David |
 | Music | Burt Bacharach |
-| Music Contractor | Julius Held |
-| assistant to mr. aronstein | Larry Metzler |
-| assistant to mr. brooks | Connie Ross |
-| assistant to mr. merrick | Helen Nickerson |
-| dance captain | Margo Sappington |
-| music contractor | Julie Held |
 | staff associate | Sylvia Schwartz |
 | theatre owner / operator | The Shubert Organization |
 

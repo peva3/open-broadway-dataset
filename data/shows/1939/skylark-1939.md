@@ -145,6 +145,9 @@ people:
     - role: "press representative"
       name: "Emmanuel Eisenberg"
       person_id: "30933"
+    - role: "assistant to mr. oenslager"
+      name: "Isaac Benesch"
+      person_id: "48851"
     - role: "general manager"
       name: "Richard E French"
       person_id: "92682"
@@ -302,6 +305,7 @@ No music credits recorded.
 | General Manager | Richard E French |
 | Press Representative | Emmanuel Eisenberg |
 | Stage Manager | Buford Armitage |
+| assistant to mr. oenslager | Isaac Benesch |
 | company manager | Edward G Cooke |
 | general manager | Richard E French |
 | press representative | Emmanuel Eisenberg |
@@ -315,7 +319,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| assistant to mr. oenslager | Isaac Benesch |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

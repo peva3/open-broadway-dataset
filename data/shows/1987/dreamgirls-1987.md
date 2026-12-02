@@ -647,6 +647,12 @@ people:
     - role: "company manager"
       name: "Allan Williams"
       person_id: "3730"
+    - role: "production supervisor"
+      name: "Bob Avian"
+      person_id: "11920"
+    - role: "dance captain"
+      name: "Brenda Braxton"
+      person_id: "12704"
     - role: "general manager"
       name: "Joey Parnes"
       person_id: "56665"
@@ -659,6 +665,15 @@ people:
     - role: "stage manager"
       name: "Robert B Gould"
       person_id: "93713"
+    - role: "musical coordinator"
+      name: "Yolanda Segovia"
+      person_id: "112295"
+    - role: "Musical Coordinator"
+      name: "Yolanda Segovia"
+      person_id: "112295"
+    - role: "Production Supervisor"
+      name: "Bob Avian"
+      person_id: "11920"
     - role: "Production Stage Manager"
       name: "Peter B Mumford"
       person_id: "89005"
@@ -671,6 +686,9 @@ people:
     - role: "Casting"
       name: "Johnson Liff Associates"
       person_id: "58990"
+    - role: "Dance Captain"
+      name: "Brenda Braxton"
+      person_id: "12704"
     - role: "General Manager"
       name: "Marvin A. Krauss Associates"
       person_id: "pbp-marvinakraussassociates"
@@ -1018,16 +1036,22 @@ No guest appearances recorded.
 | Advertising | Serino, Coyne &amp; Nappi |
 | Casting | Johnson Liff Associates |
 | Company Manager | Allan Williams, Beth Williams |
+| Dance Captain | Brenda Braxton |
 | General Manager | Joey Parnes, Marvin A. Krauss Associates |
+| Musical Coordinator | Yolanda Segovia |
 | New York Press Representative | Fred Nathan &amp; Associates |
 | Press Representative International Tour | Norman Zagier |
 | Production Stage Manager | Peter B Mumford |
+| Production Supervisor | Bob Avian |
 | Stage Manager | Robert B Gould, Thomas A Bartlett |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Johnson Liff Associates |
 | company manager | Allan Williams |
+| dance captain | Brenda Braxton |
 | general manager | Joey Parnes |
+| musical coordinator | Yolanda Segovia |
 | production stage manager | Peter B Mumford |
+| production supervisor | Bob Avian |
 | stage manager | Robert B Gould |
 
 ## Orchestra
@@ -1039,16 +1063,10 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Book | Tom Eyen |
-| Dance Captain | Brenda Braxton |
 | Lyrics | Tom Eyen |
 | Music | Henry Krieger |
-| Musical Coordinator | Yolanda Segovia |
 | Originally Produced on Broadway | David Geffen |
-| Production Supervisor | Bob Avian |
 | Technical Coordinator | Arthur P Siccardi |
-| dance captain | Brenda Braxton |
-| musical coordinator | Yolanda Segovia |
-| production supervisor | Bob Avian |
 | technical coordinator | Arthur Siccardi |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

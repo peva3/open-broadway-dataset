@@ -212,6 +212,9 @@ people:
     - role: "stage manager"
       name: "John Handy"
       person_id: "57653"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
     - role: "production manager"
       name: "Mitchell Erickson"
       person_id: "81190"
@@ -473,6 +476,7 @@ No music credits recorded.
 | advertising | The Golden Group |
 | press representative | Arthur Cantor Associates |
 | production manager | Mitchell Erickson |
+| production photographer | Martha Swope |
 | stage manager | John Handy |
 
 ## Orchestra
@@ -486,7 +490,6 @@ No orchestra credits recorded.
 | Photographer | Martha Swope |
 | Produced by arrangement with | Michael Redington |
 | Produced in association with | Bernard Sandler, Eddie Kulukundis |
-| production photographer | Martha Swope |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

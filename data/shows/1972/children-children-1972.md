@@ -247,6 +247,9 @@ people:
     - role: "stage manager"
       name: "Philip Cusack"
       person_id: "89695"
+    - role: "assistant to miss roth"
+      name: "Robert Pusilo"
+      person_id: "94686"
     - role: "production stage manager"
       name: "Victor Straus"
       person_id: "107248"
@@ -444,6 +447,7 @@ No music credits recorded.
 | Production Stage Manager | Victor Straus |
 | Stage Manager | Philip Cusack |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| assistant to miss roth | Robert Pusilo |
 | business manager | Michael Kasdan |
 | general manager | Marvin A Krauss |
 | general press representative | Max Eisen |
@@ -460,7 +464,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced in association with | Ben Gerard |
-| assistant to miss roth | Robert Pusilo |
 | theatre owner | Richard Scott Smith |
 
 ## Box Office

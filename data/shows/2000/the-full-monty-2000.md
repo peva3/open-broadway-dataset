@@ -564,6 +564,15 @@ people:
     - role: "press representative"
       name: "Barlow Hartman Public Relations"
       person_id: "8447"
+    - role: "dance captain"
+      name: "Denis Jones"
+      person_id: "22941"
+    - role: "music copyist"
+      name: "Emily Grishman Music Preparation"
+      person_id: "30709"
+    - role: "production supervisor"
+      name: "Gene O'Donovan"
+      person_id: "38003"
     - role: "casting"
       name: "Liz Woodman Casting"
       person_id: "68148"
@@ -576,9 +585,18 @@ people:
     - role: "production stage manager"
       name: "Nancy Harrington"
       person_id: "83494"
+    - role: "production assistant"
+      name: "Stephen R Gruse"
+      person_id: "101378"
     - role: "marketing"
       name: "The Walton Group"
       person_id: "103955"
+    - role: "Musical Coordinator"
+      name: "Ronald Sell"
+      person_id: "95810"
+    - role: "Production Supervisor"
+      name: "Gene O'Donovan"
+      person_id: "38003"
     - role: "Production Stage Manager"
       name: "Nancy Harrington"
       person_id: "83494"
@@ -591,6 +609,9 @@ people:
     - role: "Casting"
       name: "Liz Woodman Casting"
       person_id: "68148"
+    - role: "Dance Captain"
+      name: "Denis Jones"
+      person_id: "22941"
     - role: "General Manager"
       name: "The Charlotte Wilcox Company"
       person_id: "pbp-thecharlottewilcoxcompany"
@@ -1911,18 +1932,25 @@ No guest appearances recorded.
 | Assistant Stage Manager | Matthew Aaron Stern |
 | Casting | Liz Woodman Casting |
 | Company Manager | Dave Harris, Matthew Markoff |
+| Dance Captain | Denis Jones |
 | General Manager | The Charlotte Wilcox Company |
 | Marketing | The Walton Group |
+| Musical Coordinator | Ronald Sell |
 | Press Representative | Barlow Hartman, Michael Hartman, Wayne Wolfe |
 | Production Stage Manager | Nancy Harrington |
+| Production Supervisor | Gene O'Donovan |
 | Stage Manager | Julie Baldauff, Stephen R Gruse |
 | assistant stage manager | Matthew Aaron Stern |
 | casting | Liz Woodman Casting |
 | company manager | Matthew Markoff |
+| dance captain | Denis Jones |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | marketing | The Walton Group |
+| music copyist | Emily Grishman Music Preparation |
 | press representative | Barlow Hartman Public Relations |
+| production assistant | Stephen R Gruse |
 | production stage manager | Nancy Harrington |
+| production supervisor | Gene O'Donovan |
 
 ## Orchestra
 
@@ -1944,17 +1972,10 @@ No guest appearances recorded.
 | --- | --- |
 | Book | Terrence McNally |
 | Dance Arrangements | Zane Mark |
-| Dance Captain | Denis Jones |
 | Lyrics | David Yazbek |
 | Music | David Yazbek |
 | Music Copying | Emily Grishman Music Preparation |
-| Musical Coordinator | Ronald Sell |
-| Production Supervisor | Gene O'Donovan |
 | World Premiere | The Old Globe Theatre |
-| dance captain | Denis Jones |
-| music copyist | Emily Grishman Music Preparation |
-| production assistant | Stephen R Gruse |
-| production supervisor | Gene O'Donovan |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

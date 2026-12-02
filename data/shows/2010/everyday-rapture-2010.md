@@ -420,12 +420,27 @@ people:
     - role: "company manager"
       name: "Carly DiFulvio"
       person_id: "14574"
+    - role: "music copyist"
+      name: "Colleen Darnall"
+      person_id: "19351"
     - role: "casting (additional)"
       name: "Jim Carnahan C.S.A."
       person_id: "55455"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
+    - role: "dance captain"
+      name: "Lindsay Mendez"
+      person_id: "67859"
     - role: "casting (original)"
       name: "Melcap Casting"
       person_id: "78067"
+    - role: "musical coordinator"
+      name: "Michael Keller"
+      person_id: "78841"
+    - role: "synthesizer programmer"
+      name: "Randy Cohen"
+      person_id: "91355"
     - role: "general manager"
       name: "Rebecca Habel"
       person_id: "91870"
@@ -441,6 +456,9 @@ people:
     - role: "roundabout general manager"
       name: "Sydney Beers"
       person_id: "102516"
+    - role: "Synthesizer Programmer"
+      name: "Randy Cohen"
+      person_id: "91355"
     - role: "Production Stage Manager"
       name: "Richard Rauscher"
       person_id: "93074"
@@ -453,6 +471,9 @@ people:
     - role: "Additional Casting"
       name: "Jim Carnahan"
       person_id: "55454"
+    - role: "Dance Captain"
+      name: "Lindsay Mendez"
+      person_id: "67859"
     - role: "General Manager"
       name: "Rebecca Habel"
       person_id: "91870"
@@ -969,6 +990,7 @@ No guest appearances recorded.
 | Additional Casting | Jim Carnahan, Jim Carnahan C.S.A. |
 | Advertising | SPOTCo, Inc., SpotCo |
 | Company Manager | Carly DiFulvio, Carly DiFulvio Allen |
+| Dance Captain | Lindsay Mendez |
 | General Manager | Rebecca Habel |
 | General Press Representative | Aperture Public Relations, Boneau  Bryan Brown |
 | Interactive Marketing | Situation Interactive |
@@ -978,17 +1000,23 @@ No guest appearances recorded.
 | Production Stage Manager | Richard C Rauscher, Richard Rauscher |
 | Roundabout General Manager | Sydney Beers |
 | Stage Manager | Bryce McDonald, Francesca Russell |
+| Synthesizer Programmer | Randy Cohen |
 | advertising | Inc. Spotco |
 | casting (additional) | Jim Carnahan C.S.A. |
 | casting (original) | Melcap Casting |
 | company manager | Carly DiFulvio |
+| dance captain | Lindsay Mendez |
 | general manager | Rebecca Habel |
 | general press representative | Boneau  Bryan Brown |
 | interactive marketing | Situation Interactive |
+| music copyist | Colleen Darnall |
+| musical coordinator | Michael Keller |
 | production manager | Aurora Productions |
+| production photographer | Joan Marcus |
 | production stage manager | Richard C Rauscher |
 | roundabout general manager | Sydney Beers |
 | stage manager | Bryce McDonald |
+| synthesizer programmer | Randy Cohen |
 
 ## Orchestra
 
@@ -1009,20 +1037,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Co-Author | Dick Scanlan, Sherie Rene Scott |
-| Dance Captain | Lindsay Mendez |
 | Magic Consultant | Steve Cuiffo |
 | Music Coordinator | Michael Keller |
 | Music Copying | Colleen Darnall |
 | Photographer | Joan Marcus |
 | Production Management | Aurora Productions |
 | Set Design | Christine Jones |
-| Synthesizer Programmer | Randy Cohen |
-| dance captain | Lindsay Mendez |
 | magic consultant | Steve Cuiffo |
-| music copyist | Colleen Darnall |
-| musical coordinator | Michael Keller |
-| production photographer | Joan Marcus |
-| synthesizer programmer | Randy Cohen |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

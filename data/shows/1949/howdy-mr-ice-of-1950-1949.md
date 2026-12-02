@@ -611,6 +611,97 @@ people:
       start: null
       end: null
       note: null
+    - character: "\"The Prestons\" Performer"
+      performer: "Mickee Preston"
+      person_id: "79475"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"The Prestons\" Performer"
+      performer: "Paul Preston"
+      person_id: "87921"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Hearts Aglow\" Cupid"
+      performer: "Grace Bleckman"
+      person_id: "41410"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Big City\" Girl"
+      performer: "Ann Boykin"
+      person_id: "5200"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Big City\" Boy"
+      performer: "Ray Henricksen"
+      person_id: "ibdbp-rayhenricksen"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Big City\" Boy"
+      performer: "Garry Keran"
+      person_id: "ibdbp-garrykeran"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Big City\" Boy"
+      performer: "Billy Lee"
+      person_id: "ibdbp-billylee"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Big City\" Boy"
+      performer: "Frank Meyer"
+      person_id: "ibdbp-frankmeyer"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Big City\" Boy"
+      performer: "Hugh Pope"
+      person_id: "ibdbp-hughpope"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pilot"
+      performer: "James Sisk"
+      person_id: "52157"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Big City\" Boy"
+      performer: "Leonard Stofka"
+      person_id: "66459"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Big City\" Boy"
+      performer: "Don Tuohy"
+      person_id: "ibdbp-dontuohy"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Big City\" Boy"
+      performer: "William Wallenborn"
+      person_id: "ibdbp-williamwallenborn"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -621,6 +712,26 @@ people:
       person_id: "2255"
     - department: "music"
       role: "Musical Conductor"
+      name: "David Mendoza"
+      person_id: "22056"
+    - department: "music"
+      role: "Composer"
+      name: "Albert Stillman"
+      person_id: "2255"
+    - department: "music"
+      role: "Composer"
+      name: "Alan Moran"
+      person_id: "1885"
+    - department: "music"
+      role: "Lyricist"
+      name: "Albert Stillman"
+      person_id: "2255"
+    - department: "music"
+      role: "Lyricist"
+      name: "Alan Moran"
+      person_id: "1885"
+    - department: "music"
+      role: "Conductor"
       name: "David Mendoza"
       person_id: "22056"
     - department: "direction"
@@ -647,6 +758,14 @@ people:
       role: "Executive Director"
       name: "Arthur M Wirtz"
       person_id: "7161"
+    - department: "direction"
+      role: "Director"
+      name: "Catherine Littlefield"
+      person_id: "15412"
+    - department: "direction"
+      role: "Publicity Director"
+      name: "S. J. Brody"
+      person_id: "pbp-sjbrody"
     - department: "design"
       role: "costume designer"
       name: "Billy Livingston"
@@ -679,6 +798,22 @@ people:
       role: "Lighting Design"
       name: "Eugene Braun"
       person_id: "32321"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Bruno Maine"
+      person_id: "13280"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Grace Huston"
+      person_id: "pbp-gracehuston"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Billy Livingston"
+      person_id: "11564"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Kathryn Kuhn"
+      person_id: "62645"
   producers:
     - role: "producer"
       name: "Arthur M Wirtz"
@@ -902,6 +1037,18 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| "Big City" Boy | Leonard Stofka |
+| "Big City" Boy | Billy Lee |
+| "Big City" Boy | Don Tuohy |
+| "Big City" Boy | Frank Meyer |
+| "Big City" Boy | Garry Keran |
+| "Big City" Boy | Hugh Pope |
+| "Big City" Boy | Ray Henricksen |
+| "Big City" Boy | William Wallenborn |
+| "Big City" Girl | Ann Boykin |
+| "Hearts Aglow" Cupid | Grace Bleckman |
+| "The Prestons" Performer | Mickee Preston |
+| "The Prestons" Performer | Paul Preston |
 | Performer | Sid Krofft |
 | Performer | Skippy Baxter |
 | Performer | The Bruises |
@@ -925,6 +1072,7 @@ No pre-Broadway engagement recorded.
 | Performer | Nola Fairbanks |
 | Performer | Paul Castle |
 | Performer | Trixie |
+| Pilot | James Sisk |
 | Skater | Stephen Stofka |
 | Skater | Theresa Rothacker |
 | Skater | Betty Smith |
@@ -1004,6 +1152,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Alan Moran, Albert Stillman |
+| Conductor | David Mendoza |
+| Lyricist | Alan Moran, Albert Stillman |
 | Musical Conductor | David Mendoza |
 | lyricist | Albert Stillman |
 
@@ -1013,8 +1164,10 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Choreographer | Dorothie Littlefield |
 | Choreographer | Catherine Littlefield |
+| Director | Catherine Littlefield |
 | Executive Director | Arthur M Wirtz |
 | Production Director | William H Burke |
+| Publicity Director | S. J. Brody |
 | Staging | Catherine Littlefield |
 | director (staging) | Catherine Littlefield |
 
@@ -1023,8 +1176,10 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Billy Livingston, Grace Huston, Kathryn Kuhn |
+| Costume Designer | Billy Livingston, Grace Huston, Kathryn Kuhn |
 | Lighting Design | Eugene Braun |
 | Scenic Design and Creation | Bruno Maine |
+| Scenic Designer | Bruno Maine |
 | costume designer | Billy Livingston |
 | lighting designer | Eugene Braun |
 | scenic designer | Bruno Maine |
@@ -1101,4 +1256,5 @@ Flags: `no-understudies`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/howdy-mr-ice-of-1950-1838): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.

@@ -413,15 +413,30 @@ people:
     - role: "general manager"
       name: "Jose Véga"
       person_id: "59334"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
+    - role: "production supervisor"
+      name: "Martin Herzer"
+      person_id: "75273"
     - role: "press representative"
       name: "Sandra Manley"
       person_id: "98497"
+    - role: "technical supervisor"
+      name: "Inc. Theatrical Services"
+      person_id: "104001"
+    - role: "Production Supervisor"
+      name: "Martin Herzer"
+      person_id: "75273"
     - role: "Production Stage Manager"
       name: "Alan Hall"
       person_id: "1834"
     - role: "Assistant Stage Manager"
       name: "Jane E Cooper"
       person_id: "52546"
+    - role: "Technical Supervisor"
+      name: "Theatrical Services, Inc."
+      person_id: "pbp-theatricalservicesinc"
     - role: "Casting"
       name: "Mary Goldberg"
       person_id: "75810"
@@ -894,6 +909,8 @@ No music credits recorded.
 | Press Representative | Sandra Manley |
 | Production Electrician | Brian Lynch |
 | Production Stage Manager | Alan Hall |
+| Production Supervisor | Martin Herzer |
+| Technical Supervisor | Theatrical Services, Inc. |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Jane E Cooper |
 | casting | DAVID RUBIN |
@@ -901,7 +918,10 @@ No music credits recorded.
 | general manager | Jose Véga |
 | general press representative | Bill Evans |
 | press representative | Sandra Manley |
+| production photographer | Martha Swope |
 | production stage manager | Alan Hall |
+| production supervisor | Martin Herzer |
+| technical supervisor | Inc. Theatrical Services |
 
 ## Orchestra
 
@@ -912,12 +932,7 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Photographer | Martha Swope |
-| Production Supervisor | Martin Herzer |
 | Speech Consultant | Kristin Linklater, Nora Dunfee |
-| Technical Supervisor | Theatrical Services, Inc. |
-| production photographer | Martha Swope |
-| production supervisor | Martin Herzer |
-| technical supervisor | Inc. Theatrical Services |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

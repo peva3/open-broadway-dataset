@@ -136,8 +136,8 @@ people:
       end: null
       note: null
     - character: "Gittel Klinger"
-      performer: "Bat-Ami"
-      person_id: "pbp-batami"
+      performer: "Batami"
+      person_id: "ibdbp-batami"
       billing: null
       start: null
       end: null
@@ -291,7 +291,7 @@ No pre-Broadway engagement recorded.
 | Aya | Ada Tal |
 | Dr. Stern | Nachum Buchman |
 | Gittel Klinger | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| Gittel Klinger | Bat-Ami |
+| Gittel Klinger | Batami |
 | Glick | Haim Amitai |
 | Hersheler | Itzchak Bareket |
 | Mania | Judith Kronenfeld |

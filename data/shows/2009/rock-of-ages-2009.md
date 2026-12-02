@@ -1110,24 +1110,45 @@ people:
     - role: "internet marketing/web design"
       name: "Art Meets Commerce"
       person_id: "6792"
+    - role: "dance captain"
+      name: "Bahiyah Sayyed Gaines"
+      person_id: "8077"
     - role: "general press representative"
       name: "Barlow Hartman Public Relations"
       person_id: "8447"
     - role: "production stage manager"
       name: "Claudia Lynch"
       person_id: "18849"
+    - role: "music copyist"
+      name: "Firefly Music Service"
+      person_id: "33782"
     - role: "general manager"
       name: "Frankel Green Theatrical Management"
       person_id: "36121"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
+    - role: "musical coordinator"
+      name: "John Miller"
+      person_id: "58164"
     - role: "marketing"
       name: "Leanne Schanzer Promotions"
       person_id: "65526"
+    - role: "vocal coach"
+      name: "Liz Caplan"
+      person_id: "68129"
     - role: "assistant stage manager"
       name: "Marisha Ploski"
       person_id: "74269"
     - role: "associate press representative"
       name: "Matt Shea"
       person_id: "76628"
+    - role: "technical supervisor"
+      name: "Peter Fulbright"
+      person_id: "89162"
+    - role: "synthesizer programmer"
+      name: "Randy Cohen"
+      person_id: "91355"
     - role: "advertising"
       name: "Inc. Serino Coyne"
       person_id: "99323"
@@ -1143,10 +1164,25 @@ people:
     - role: "company manager"
       name: "Tracy Geltman"
       person_id: "106071"
+    - role: "Musical Coordinator"
+      name: "John Miller"
+      person_id: "58164"
+    - role: "Synthesizer Programmer"
+      name: "Randy Cohen"
+      person_id: "91355"
+    - role: "Music Copyist"
+      name: "Firefly Music Service"
+      person_id: "33782"
+    - role: "Music Copying/Music Preparation"
+      name: "Anixter Rice Music Services"
+      person_id: "pbp-anixterricemusicservices"
     - role: "Stage Manager"
       name: "Adam John Hunter"
       person_id: "794"
     - role: "Production Manager"
+      name: "Peter Fulbright"
+      person_id: "89162"
+    - role: "Technical Supervisor"
       name: "Peter Fulbright"
       person_id: "89162"
     - role: "Production Stage Manager"
@@ -1158,9 +1194,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Matt DiCarlo"
       person_id: "pbp-mattdicarlo"
+    - role: "Vocal Coach"
+      name: "Liz Caplan"
+      person_id: "68129"
+    - role: "Technical Supervisor"
+      name: "Tech Production Services, Inc."
+      person_id: "pbp-techproductionservicesinc"
     - role: "Casting"
       name: "Telsey + Company"
       person_id: "103384"
+    - role: "Dance Captain"
+      name: "Bahiyah Hibah"
+      person_id: "8076"
     - role: "Associate General Manager"
       name: "Aliza Wassner"
       person_id: "3635"
@@ -1197,6 +1242,9 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "Production Stage Manager"
       name: "Matt DiCarlo"
       person_id: "pbp-mattdicarlo"
@@ -1239,6 +1287,21 @@ people:
     - role: "Casting"
       name: "Tiffany Little Canfield"
       person_id: "pbp-tiffanylittlecanfield"
+    - role: "Dance Captain"
+      name: "Jenifer Foote"
+      person_id: "54407"
+    - role: "Dance Captain"
+      name: "Jennifer Rias"
+      person_id: "54590"
+    - role: "Dance Captain"
+      name: "Valerie Stanois"
+      person_id: "pbp-valeriestanois"
+    - role: "Dance Captain"
+      name: "Tessa Alves"
+      person_id: "103602"
+    - role: "Dance Captain"
+      name: "Cristy Candler"
+      person_id: "20056"
     - role: "Substitute Stage Manager"
       name: "Andrew Morton"
       person_id: "pbp-andrewmorton"
@@ -3437,17 +3500,25 @@ No guest appearances recorded.
 | Associate Press Representative | Matt Shea |
 | Casting | Telsey + Company, Tiffany Little Canfield |
 | Company Manager | Tracy Geltman |
+| Dance Captain | Bahiyah Hibah, Cristy Candler, Jenifer Foote, Jennifer Rias, Tessa Alves, Valerie Stanois |
 | General Manager | Frankel Green Theatrical Management, Leslie Ledbetter |
 | General Press Representative | Barlow Hartman, Barlow Hartman Public Relations, The Hartman Group, Vivacity Media Group |
 | Internet Marketing/Web Design | Art Meets Commerce |
 | Internet Marketing/Website Design | Art Meets Commerce |
 | Marketing | AKA, Leanne Schanzer Promotions |
 | Marketing & Promotions | The Pekoe Group |
+| Music Copying/Music Preparation | Anixter Rice Music Services |
+| Music Copyist | Firefly Music Service |
+| Musical Coordinator | John Miller |
 | Press Representative | Alyssa Hart, Emily McGill, John Barlow, Leslie Papa, Matt Shea, Michael Hartman, Whitney Holden Gore |
 | Production Manager | Peter Fulbright |
+| Production Photographer | Joan Marcus |
 | Production Stage Manager | Claudia Lynch, Justin Scribner, Matt DiCarlo |
 | Stage Manager | Adam John Hunter, Andrea Saraffian, Joanne E. McInerney, Justin Scribner |
 | Substitute Stage Manager | Andrew Morton, Bryan Bradford, Heather Weiss, Joanne E. McInerney, Leanne Long |
+| Synthesizer Programmer | Randy Cohen |
+| Technical Supervisor | Peter Fulbright, Tech Production Services, Inc. |
+| Vocal Coach | Liz Caplan |
 | advertising | Inc. Serino Coyne |
 | assistant company manager | Susan Keappock |
 | assistant stage manager | Marisha Ploski |
@@ -3455,13 +3526,20 @@ No guest appearances recorded.
 | associate press representative | Matt Shea |
 | casting | Telsey + Company |
 | company manager | Tracy Geltman |
+| dance captain | Bahiyah Sayyed Gaines |
 | general manager | Frankel Green Theatrical Management |
 | general press representative | Barlow Hartman Public Relations |
 | internet marketing/web design | Art Meets Commerce |
 | marketing | Leanne Schanzer Promotions |
 | marketing & promotions | The Pekoe Group |
+| music copyist | Firefly Music Service |
+| musical coordinator | John Miller |
+| production photographer | Joan Marcus |
 | production stage manager | Claudia Lynch |
 | stage manager | Adam John Hunter |
+| synthesizer programmer | Randy Cohen |
+| technical supervisor | Peter Fulbright |
+| vocal coach | Liz Caplan |
 
 ## Orchestra
 
@@ -3485,28 +3563,13 @@ No guest appearances recorded.
 | Book | Chris D'Arienzo |
 | Company Management | Chris Aniello, Daniel Kuney, Katrina Elliott |
 | Creative Advisor | Wendy C Goldberg |
-| Dance Captain | Bahiyah Hibah, Cristy Candler, Jenifer Foote, Jennifer Rias, Tessa Alves, Valerie Stanois |
 | General Management | Frankel Green Theatrical Management, Leslie Ledbetter, Roy Gabay |
-| Music Copying/Music Preparation | Anixter Rice Music Services |
-| Music Copyist | Firefly Music Service |
-| Musical Coordinator | John Miller |
 | Original Arrangements | David Gibbs |
 | Produced in Association with | Bill Bodnar, Charles Rolecek, Corner Store Fund I, Craig and Sherri Cozza, David Kaufman, Happy Walters, Hillary Weaver, Israel Wolfson, Janet Billig Rich, Jay B. Canell, Jay Franks, Jayson Raitt, Jennifer Maloney-Prezioso, John Butler, Laura Smith, Marc Bell, Mariano Tolentino Jr., Max Gottlieb, Michael Wittlin, Michele Caro, Neil I. Canell, Paula Kaminsky Davis, Peter M. Lenkov, Prospect Pictures, Ryan Kavanaugh, Sara Mercer, Simon Bergson, Stefany Bergson, Susanne Brook, The Araca Group, Toni Habib, Win Sheridan |
-| Production Photographer | Joan Marcus |
 | Production Photography | Paul Kolnik |
 | Set Design | Beowulf Boritt |
-| Synthesizer Programmer | Randy Cohen |
-| Technical Supervisor | Peter Fulbright, Tech Production Services, Inc. |
-| Vocal Coach | Liz Caplan |
 | creative advisor | Wendy C Goldberg |
-| dance captain | Bahiyah Sayyed Gaines |
-| music copyist | Firefly Music Service |
-| musical coordinator | John Miller |
-| production photographer | Joan Marcus |
-| synthesizer programmer | Randy Cohen |
-| technical supervisor | Peter Fulbright |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| vocal coach | Liz Caplan |
 
 ## Box Office
 

@@ -169,6 +169,12 @@ people:
       name: "Atanas Ilitch"
       person_id: "pbp-atanasilitch"
   crew:
+    - role: "Production Coordinator"
+      name: "David Novich"
+      person_id: "pbp-davidnovich"
+    - role: "Dance Captain"
+      name: "Jaymz Tuaileva"
+      person_id: "pbp-jaymztuaileva"
     - role: "Company Manager"
       name: "Erik Birkeland"
       person_id: "pbp-erikbirkeland"
@@ -378,8 +384,10 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Serino Coyne |
 | Company Manager | Erik Birkeland |
+| Dance Captain | Jaymz Tuaileva |
 | General Press Representative | The Hartman Group |
 | Press Representative | Matt Ross, Michael Hartman, Wayne Wolfe |
+| Production Coordinator | David Novich |
 
 ## Orchestra
 
@@ -398,11 +406,9 @@ No guest appearances recorded.
 | --- | --- |
 | Co-Set Design | Perry "Butch" Allen, Peter Morse |
 | Co-Video Design | Perry "Butch" Allen, Peter Morse |
-| Dance Captain | Jaymz Tuaileva |
 | General Management | Alchemy Production Group LLC, Carl Pasbjerg, Frank Scardino |
 | Photographer | Erik Kabik, Kim Goodwin |
 | Produced in Association with | Eric Gardner, Greg Sperry |
-| Production Coordinator | David Novich |
 | Production Design | Perry "Butch" Allen |
 | Production Management | Eberg Stage Solutions |
 | Sax | Robert Mader, Rocco Barbato |

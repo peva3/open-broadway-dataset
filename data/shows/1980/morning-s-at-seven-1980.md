@@ -316,6 +316,9 @@ people:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "sound consultant"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "general manager"
       name: "Barbara Darwall"
       person_id: "8195"
@@ -331,6 +334,9 @@ people:
     - role: "production stage manager"
       name: "Marnel Sumner"
       person_id: "74908"
+    - role: "Sound Consultant"
+      name: "Erskine-Shapiro Theatre Technology, Inc."
+      person_id: "pbp-erskineshapirotheatretechnologyinc"
     - role: "Production Stage Manager"
       name: "Marnel Sumner"
       person_id: "74908"
@@ -796,12 +802,14 @@ No music credits recorded.
 | General Press Representative | Joshua Ellis, Solters / Roskin / Friedman, Inc. |
 | Press Representative | Becky Flora, Cindy Valk, David LeShay |
 | Production Stage Manager | Marnel Sumner |
+| Sound Consultant | Erskine-Shapiro Theatre Technology, Inc. |
 | Stage Manager | Ellen Raphael |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Johnson Liff Associates |
 | general manager | Barbara Darwall |
 | general press representative | Joshua Ellis |
 | production stage manager | Marnel Sumner |
+| sound consultant | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | stage manager | Ellen Raphael |
 
 ## Orchestra
@@ -813,8 +821,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Poster Design | Gilbert Lesser |
-| Sound Consultant | Erskine-Shapiro Theatre Technology, Inc. |
-| sound consultant | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

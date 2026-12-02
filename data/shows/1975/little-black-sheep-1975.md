@@ -246,9 +246,15 @@ people:
     - role: "nysf casting"
       name: "Rosemarie Tichler"
       person_id: "96268"
+    - role: "nysf production supervisor"
+      name: "Tom Gardner"
+      person_id: "105398"
     - role: "NYSF Production Manager"
       name: "Andrew Mihok"
       person_id: "4766"
+    - role: "NYSF Production Supervisor"
+      name: "Tom Gardner"
+      person_id: "105398"
     - role: "Production Stage Manager"
       name: "Jason Steven Cohen"
       person_id: "53192"
@@ -437,6 +443,7 @@ No music credits recorded.
 | NYSF General Manager | David Black |
 | NYSF General Press Representative | Merle Debuskey |
 | NYSF Production Manager | Andrew Mihok |
+| NYSF Production Supervisor | Tom Gardner |
 | NYSF at Lincoln Center Company Manager | Patricia Carney |
 | NYSF at Lincoln Center General Manager | Robert Kamlot |
 | Production Stage Manager | Jason Steven Cohen |
@@ -448,6 +455,7 @@ No music credits recorded.
 | nysf general manager | David Black |
 | nysf general press representative | Merle Debuskey |
 | nysf production manager | Andrew Mihok |
+| nysf production supervisor | Tom Gardner |
 | production stage manager | Jason Steven Cohen |
 | stage manager | John Beven |
 
@@ -457,10 +465,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| NYSF Production Supervisor | Tom Gardner |
-| nysf production supervisor | Tom Gardner |
+No other credits credits recorded.
 
 ## Box Office
 

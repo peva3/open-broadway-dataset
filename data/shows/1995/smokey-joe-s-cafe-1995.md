@@ -368,6 +368,10 @@ people:
       name: "Steve Margoshes"
       person_id: "101546"
     - department: "music"
+      role: "Music Arrangements"
+      name: "Louis St Louis"
+      person_id: "69275"
+    - department: "music"
       role: "Composer"
       name: "Jerry Leiber"
       person_id: "pbp-jerryleiber"
@@ -387,6 +391,10 @@ people:
       role: "Music orchestrated by"
       name: "Steve Margoshes"
       person_id: "101546"
+    - department: "writing"
+      role: "conceiver"
+      name: "Jack Viertel"
+      person_id: "50719"
     - department: "direction"
       role: "director"
       name: "Jerry Zaks"
@@ -609,6 +617,12 @@ people:
     - role: "press representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
+    - role: "music copyist"
+      name: "Emily Grishman Music Preparation"
+      person_id: "30709"
+    - role: "musical coordinator"
+      name: "John Miller"
+      person_id: "58164"
     - role: "production stage manager"
       name: "Kenneth Hanson"
       person_id: "63352"
@@ -633,12 +647,24 @@ people:
     - role: "general manager"
       name: "Richard Frankel Productions"
       person_id: "92732"
+    - role: "promotions"
+      name: "Scott Walton"
+      person_id: "99078"
     - role: "advertising"
       name: "Inc. Serino Coyne"
       person_id: "99323"
+    - role: "production supervisor"
+      name: "Steven Beckler"
+      person_id: "101619"
+    - role: "Musical Coordinator"
+      name: "John Miller"
+      person_id: "58164"
     - role: "Production Manager"
       name: "Peter Fulbright"
       person_id: "89162"
+    - role: "Production Supervisor"
+      name: "Steven Beckler"
+      person_id: "101619"
     - role: "Production Stage Manager"
       name: "Kenneth Hanson"
       person_id: "63352"
@@ -646,6 +672,9 @@ people:
       name: "Maximo Torres"
       person_id: "77462"
     - role: "Assistant Stage Manager"
+      name: "Mary Macleod"
+      person_id: "76042"
+    - role: "Dance Captain"
       name: "Mary Macleod"
       person_id: "76042"
     - role: "Casting"
@@ -669,10 +698,22 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Promotions"
+      name: "Tanya Grubich"
+      person_id: "pbp-tanyagrubich"
+    - role: "Promotions"
+      name: "Scott Walton"
+      person_id: "99078"
     - role: "Stage Manager"
       name: "Lisa Dawn Cave"
       person_id: "67973"
+    - role: "Dance Captain"
+      name: "Lisa Dawn Cave"
+      person_id: "67973"
     - role: "Assistant Stage Manager"
+      name: "Marisha Ploski"
+      person_id: "74269"
+    - role: "Dance Captain"
       name: "Marisha Ploski"
       person_id: "74269"
     - role: "Press Representative"
@@ -2371,6 +2412,7 @@ No guest appearances recorded.
 | Composer | Jerry Leiber, Mike Stoller |
 | Conductor | Louis St Louis |
 | Lyricist | Jerry Leiber, Mike Stoller |
+| Music Arrangements | Louis St Louis |
 | Music Orchestrator | Steve Margoshes |
 | Music orchestrated by | Steve Margoshes |
 | conductor | Louis St Louis |
@@ -2446,11 +2488,15 @@ No guest appearances recorded.
 | Associate Company Manager | Nina Essman |
 | Casting | Peter Wise, Peter Wise & Associates |
 | Company Manager | Laura Green |
+| Dance Captain | Lisa Dawn Cave, Marisha Ploski, Mary Macleod |
 | General Manager | Richard Frankel Productions |
 | Marketing | Leanne Schanzer Promotions |
+| Musical Coordinator | John Miller |
 | Press Representative | Aperture Public Relations, Boneau  Bryan Brown |
 | Production Manager | Peter Fulbright |
 | Production Stage Manager | Kenneth Hanson |
+| Production Supervisor | Steven Beckler |
+| Promotions | Scott Walton, Tanya Grubich |
 | Stage Manager | Lisa Dawn Cave, Maximo Torres |
 | advertising | Inc. Serino Coyne |
 | assistant stage manager | "i" Mary Macleod |
@@ -2459,9 +2505,13 @@ No guest appearances recorded.
 | company manager | Laura Green |
 | general manager | Richard Frankel Productions |
 | marketing | Leanne Schanzer Promotions |
+| music copyist | Emily Grishman Music Preparation |
+| musical coordinator | John Miller |
 | press representative | Boneau  Bryan Brown |
 | production manager | Peter Fulbright |
 | production stage manager | Kenneth Hanson |
+| production supervisor | Steven Beckler |
+| promotions | Scott Walton |
 | stage manager | Maximo Torres |
 
 ## Orchestra
@@ -2498,20 +2548,10 @@ No guest appearances recorded.
 | Additional Numbers ("Young Blood" with Leiber & Stoller) | Doc Pomus |
 | Co-Conception | Otis Sallid |
 | Conception | Jack Viertel, Stephen Helper |
-| Dance Captain | Lisa Dawn Cave, Marisha Ploski, Mary Macleod |
 | Lyrics | Jerry Leiber, Mike Stoller |
 | Music | Jerry Leiber, Mike Stoller |
-| Music Arrangements | Louis St Louis |
 | Music Copying | Emily Grishman Music Preparation |
-| Musical Coordinator | John Miller |
-| Production Supervisor | Steven Beckler |
-| Promotions | Scott Walton, Tanya Grubich |
 | Synthesizer | David Keyes |
-| conceiver | Jack Viertel |
-| music copyist | Emily Grishman Music Preparation |
-| musical coordinator | John Miller |
-| production supervisor | Steven Beckler |
-| promotions | Scott Walton |
 | synthesizer | David Keyes |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

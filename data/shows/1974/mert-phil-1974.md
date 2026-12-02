@@ -207,9 +207,18 @@ people:
     - role: "production stage manager"
       name: "D W Koehler"
       person_id: "20376"
+    - role: "assistant to mr. loquasto"
+      name: "Edward Pisoni"
+      person_id: "28210"
     - role: "press representative"
       name: "Faith Geer"
       person_id: "33381"
+    - role: "assistant to mrs. aldredge"
+      name: "Hilary Rosenfeld"
+      person_id: "46965"
+    - role: "assistant to mr. allison"
+      name: "Kathy Jones"
+      person_id: "62723"
     - role: "general press representative"
       name: "Merle Debuskey"
       person_id: "78261"
@@ -225,6 +234,12 @@ people:
     - role: "production manager"
       name: "Ron Abbott"
       person_id: "95595"
+    - role: "Assistant to Mrs. Aldredge"
+      name: "Hilary Rosenfeld"
+      person_id: "46965"
+    - role: "Assistant to Mr. Loquasto"
+      name: "Edward Pisoni"
+      person_id: "28210"
     - role: "Production Manager"
       name: "Ron Abbott"
       person_id: "95595"
@@ -393,11 +408,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Mr. Loquasto | Edward Pisoni |
+| Assistant to Mrs. Aldredge | Hilary Rosenfeld |
 | General Manager | Robert Kamlot |
 | General Press Representative | Merle Debuskey |
 | Press Representative | Faith Geer |
 | Production Manager | Ron Abbott |
 | Stage Manager | D W Koehler, Michael Chambers |
+| assistant to mr. allison | Kathy Jones |
+| assistant to mr. loquasto | Edward Pisoni |
+| assistant to mrs. aldredge | Hilary Rosenfeld |
 | company manager | Patricia Carney |
 | general manager | Robert Kamlot |
 | general press representative | Merle Debuskey |
@@ -414,13 +434,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant to Mr. Loquasto | Edward Pisoni |
-| Assistant to Mrs. Aldredge | Hilary Rosenfeld |
 | Manager | Patricia Carney |
 | Music Consultant | Herbert Harris |
-| assistant to mr. allison | Kathy Jones |
-| assistant to mr. loquasto | Edward Pisoni |
-| assistant to mrs. aldredge | Hilary Rosenfeld |
 | associate to mr. aronstein | Lawrence Metzler |
 
 ## Box Office

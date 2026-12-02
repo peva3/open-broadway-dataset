@@ -123,6 +123,10 @@ people:
       role: "Conductor"
       name: "Samuel L. M. Barlow"
       person_id: "pbp-samuellmbarlow"
+    - department: "music"
+      role: "Composer"
+      name: "Samuel L. M. Barlow"
+      person_id: "pbp-samuellmbarlow"
     - department: "writing"
       role: "playwright"
       name: "Jean Giraudoux"
@@ -157,6 +161,14 @@ people:
       person_id: "65733"
     - department: "design"
       role: "Costume Design"
+      name: "Valentina"
+      person_id: "pbp-valentina"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Lee Simonson"
+      person_id: "65733"
+    - department: "design"
+      role: "Costume Designer"
       name: "Valentina"
       person_id: "pbp-valentina"
   producers:
@@ -310,6 +322,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Samuel L. M. Barlow |
 | Conductor | Samuel L. M. Barlow |
 | composer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | conductor | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -326,7 +339,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Valentina |
+| Costume Designer | Valentina |
 | Scenic Design | Lee Simonson |
+| Scenic Designer | Lee Simonson |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Lee Simonson |
 
@@ -392,3 +407,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Amphitryon 38](https://en.wikipedia.org/wiki/Amphitryon_38) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/amphitryon-38-12306): opening-night credits, orchestra and understudies.

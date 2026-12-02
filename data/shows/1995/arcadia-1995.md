@@ -239,6 +239,10 @@ people:
       name: "Jeremy Sams"
       person_id: "54751"
     - department: "writing"
+      role: "lct dramaturg"
+      name: "Anne Cattaneo"
+      person_id: "5791"
+    - department: "writing"
       role: "playwright"
       name: "Tom Stoppard"
       person_id: "105628"
@@ -246,6 +250,10 @@ people:
       role: "Writer"
       name: "Tom Stoppard"
       person_id: "105628"
+    - department: "writing"
+      role: "LCT Dramaturg"
+      name: "Anne Cattaneo"
+      person_id: "5791"
     - department: "direction"
       role: "lct casting director"
       name: "Daniel Swee"
@@ -358,6 +366,9 @@ people:
     - role: "company manager"
       name: "Edward J Nelson"
       person_id: "28009"
+    - role: "dialect coach"
+      name: "Elizabeth Smith"
+      person_id: "29754"
     - role: "lct production manager"
       name: "Jeff Hamlin"
       person_id: "54180"
@@ -370,9 +381,15 @@ people:
     - role: "stage manager"
       name: "Ruth E Rinklin"
       person_id: "97133"
+    - role: "musical coordinator"
+      name: "\"Red\" Seymour Press"
+      person_id: "99366"
     - role: "lct general manager"
       name: "Steven C Callahan"
       person_id: "101633"
+    - role: "Musical Coordinator"
+      name: "Seymour Red Press"
+      person_id: "99389"
     - role: "LCT Production Manager"
       name: "Jeff Hamlin"
       person_id: "54180"
@@ -382,6 +399,9 @@ people:
     - role: "Stage Manager"
       name: "Ruth E Rinklin"
       person_id: "97133"
+    - role: "Dialect Coach"
+      name: "Elizabeth Smith"
+      person_id: "29754"
     - role: "LCT General Manager"
       name: "Steven C Callahan"
       person_id: "101633"
@@ -855,16 +875,20 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Russek Advertising |
 | Company Manager | Edward J Nelson |
+| Dialect Coach | Elizabeth Smith |
 | LCT General Manager | Steven C Callahan |
 | LCT General Press Representative | Merle Debuskey |
 | LCT Production Manager | Jeff Hamlin |
+| Musical Coordinator | Seymour Red Press |
 | Production Stage Manager | Alan Hall |
 | Stage Manager | Ruth E Rinklin |
 | advertising | Russek Advertising |
 | company manager | Edward J Nelson |
+| dialect coach | Elizabeth Smith |
 | lct general manager | Steven C Callahan |
 | lct general press representative | Merle Debuskey |
 | lct production manager | Jeff Hamlin |
+| musical coordinator | "Red" Seymour Press |
 | production stage manager | Alan Hall |
 | stage manager | Ruth E Rinklin |
 
@@ -876,12 +900,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Dialect Coach | Elizabeth Smith |
-| LCT Dramaturg | Anne Cattaneo |
-| Musical Coordinator | Seymour Red Press |
-| dialect coach | Elizabeth Smith |
-| lct dramaturg | Anne Cattaneo |
-| musical coordinator | "Red" Seymour Press |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

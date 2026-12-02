@@ -432,6 +432,9 @@ people:
     - role: "production stage manager"
       name: "Jeffrey M Markowitz"
       person_id: "54326"
+    - role: "musical coordinator"
+      name: "John Miller"
+      person_id: "58164"
     - role: "company manager"
       name: "Richard Biederman"
       person_id: "92525"
@@ -444,6 +447,12 @@ people:
     - role: "marketing"
       name: "Group"
       person_id: "103832"
+    - role: "Musical Coordinator"
+      name: "John Miller"
+      person_id: "58164"
+    - role: "Music Copyist Supervisor"
+      name: "Paul Holderbaum"
+      person_id: "pbp-paulholderbaum"
     - role: "Production Stage Manager"
       name: "Jeffrey M Markowitz"
       person_id: "54326"
@@ -451,6 +460,9 @@ people:
       name: "Heather Fields"
       person_id: "44855"
     - role: "Assistant Stage Manager"
+      name: "Jamie Chandler Torns"
+      person_id: "52339"
+    - role: "Dance Captain"
       name: "Jamie Chandler Torns"
       person_id: "52339"
     - role: "Casting"
@@ -1012,9 +1024,12 @@ No guest appearances recorded.
 | Assistant Stage Manager | Jamie Chandler Torns |
 | Casting | Jay Binder |
 | Company Manager | Richard Biederman |
+| Dance Captain | Jamie Chandler Torns |
 | General Manager | Donald B. Frantz, Donald Frantz |
 | General Press Representative | Richard Kornberg &amp; Associates |
 | Marketing | TMG - The Marketing Group, The Marketing Group |
+| Music Copyist Supervisor | Paul Holderbaum |
+| Musical Coordinator | John Miller |
 | Press Representative | Don Summa, Richard Kornberg, Richard Kornberg +Associates, Tom D'Ambrosio |
 | Production Stage Manager | Jeffrey M Markowitz |
 | Stage Manager | Heather Fields |
@@ -1024,6 +1039,7 @@ No guest appearances recorded.
 | company manager | Richard Biederman |
 | general manager | Donald Frantz |
 | marketing | Group |
+| musical coordinator | John Miller |
 | press representative | Richard Kornberg +Associates |
 | production stage manager | Jeffrey M Markowitz |
 | stage manager | Heather Fields |
@@ -1052,14 +1068,10 @@ No guest appearances recorded.
 | Additional Lyrics for "Light on My Feet" | Brian Stein |
 | Additional Lyrics for "Paris Through The Window" | Glenn Slater |
 | Book | Linda Kline, Lonny Price |
-| Dance Captain | Jamie Chandler Torns |
 | Lyrics | Edward Kleban |
 | Music | Edward Kleban |
-| Music Copyist Supervisor | Paul Holderbaum |
-| Musical Coordinator | John Miller |
 | Photographer | Joan Marcus |
 | Previously Developed | Musical Theatre Works, Inc. |
-| musical coordinator | John Miller |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

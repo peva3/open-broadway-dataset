@@ -202,6 +202,9 @@ people:
     - role: "Producer"
       name: "David Richenthal"
       person_id: "22200"
+    - role: "First Presenter"
+      name: "The Williamstown Theatre Festival"
+      person_id: "pbp-thewilliamstowntheatrefestival"
     - role: "Williamstown Theatre Festival Producer"
       name: "Michael Ritchie"
       person_id: "79112"
@@ -218,6 +221,9 @@ people:
     - role: "press representative"
       name: "Don Summa"
       person_id: "24116"
+    - role: "technical supervisor"
+      name: "Gene O'Donovan"
+      person_id: "38003"
     - role: "production stage manager"
       name: "Grayson Meritt"
       person_id: "41857"
@@ -239,6 +245,9 @@ people:
     - role: "Stage Manager"
       name: "Kelley Kirkpatrick"
       person_id: "63048"
+    - role: "Technical Supervisor"
+      name: "Gene O'Donovan"
+      person_id: "38003"
     - role: "Casting"
       name: "Amy Christopher"
       person_id: "4348"
@@ -269,6 +278,9 @@ people:
     - role: "Marketing"
       name: "Scott Walton Communications"
       person_id: "99079"
+    - role: "Production Photographer"
+      name: "Richard Feldman"
+      person_id: "92712"
     - role: "Stage Manager"
       name: "Laura Brown MacKinnon"
       person_id: "64867"
@@ -598,6 +610,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Executive Producer | Robert Cole |
+| First Presenter | The Williamstown Theatre Festival |
 | Producer | David Richenthal, Robert Cole |
 | Williamstown Theatre Festival Associate Producer | Jenny Gersten |
 | Williamstown Theatre Festival Producer | Michael Ritchie |
@@ -613,8 +626,10 @@ No music credits recorded.
 | General Manager | Robert Cole Productions, Inc., Steven Chaikelson |
 | Marketing | Scott Walton Communications |
 | Press Representative | Don Summa, Jim Byk, John Wimbs, Richard Kornberg &amp; Associates, Richard Kornberg +Associates, Tom D'Ambrosio |
+| Production Photographer | Richard Feldman |
 | Production Stage Manager | Grayson Meritt |
 | Stage Manager | Kelley Kirkpatrick, Laura Brown MacKinnon |
+| Technical Supervisor | Gene O'Donovan |
 | casting | Amy Christopher |
 | company manager | Lisa M Poyer |
 | general manager | Steven Chaikelson |
@@ -622,6 +637,7 @@ No music credits recorded.
 | press representative | Don Summa |
 | production stage manager | Grayson Meritt |
 | stage manager | Kelley Kirkpatrick |
+| technical supervisor | Gene O'Donovan |
 
 ## Orchestra
 
@@ -631,10 +647,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| First Presenter | The Williamstown Theatre Festival |
-| Production Photographer | Richard Feldman |
-| Technical Supervisor | Gene O'Donovan |
-| technical supervisor | Gene O'Donovan |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

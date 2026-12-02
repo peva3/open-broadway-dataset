@@ -333,6 +333,9 @@ people:
     - role: "general manager"
       name: "Ltd. 101 Productions"
       person_id: "79"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "production stage manager"
       name: "Karen Armstrong"
       person_id: "61756"
@@ -342,6 +345,9 @@ people:
     - role: "press representative"
       name: "OM Co"
       person_id: "85590"
+    - role: "technical supervisor"
+      name: "Peter Fulbright"
+      person_id: "89162"
     - role: "company manager"
       name: "Ron Gubin"
       person_id: "95629"
@@ -357,6 +363,12 @@ people:
     - role: "Stage Manager"
       name: "Matthew Farrell"
       person_id: "76688"
+    - role: "Technical Supervisor"
+      name: "Peter Fulbright"
+      person_id: "89162"
+    - role: "Technical Supervisor"
+      name: "Tech Production Services, Inc."
+      person_id: "pbp-techproductionservicesinc"
     - role: "Casting"
       name: "Telsey + Company"
       person_id: "103384"
@@ -898,13 +910,16 @@ No music credits recorded.
 | Press Representative | Andy Snyder, Molly Barnett, O+M Co, Rick Miramontez, Sam Corbett |
 | Production Stage Manager | Karen Armstrong |
 | Stage Manager | Matthew Farrell |
+| Technical Supervisor | Peter Fulbright, Tech Production Services, Inc. |
 | casting | Telsey + Company |
 | company manager | Ron Gubin |
 | general manager | Ltd. 101 Productions |
 | marketing | Inc. Serino Coyne |
 | press representative | OM Co |
+| production photographer | Joan Marcus |
 | production stage manager | Karen Armstrong |
 | stage manager | Matthew Farrell |
+| technical supervisor | Peter Fulbright |
 
 ## Orchestra
 
@@ -917,9 +932,6 @@ No orchestra credits recorded.
 | Charity Partner | Friends in Deed, Human Rights Campaign, The American Foundation for AIDS Research, The Entertainment Community Fund |
 | Original Music | David Van+Tieghem |
 | Photographer | Joan Marcus |
-| Technical Supervisor | Peter Fulbright, Tech Production Services, Inc. |
-| production photographer | Joan Marcus |
-| technical supervisor | Peter Fulbright |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

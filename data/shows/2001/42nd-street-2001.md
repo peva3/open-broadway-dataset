@@ -1336,21 +1336,51 @@ people:
     - role: "casting"
       name: "Jay Binder"
       person_id: "53242"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
+    - role: "musical coordinator"
+      name: "John Miller"
+      person_id: "58164"
     - role: "marketing consultant"
       name: "Margery Singer"
       person_id: "72795"
+    - role: "music preparation"
+      name: "Miller Music Services"
+      person_id: "79963"
     - role: "assistant company manager"
       name: "Nathan Gehan"
       person_id: "83920"
+    - role: "technical supervisor"
+      name: "Peter Fulbright"
+      person_id: "89162"
     - role: "company manager"
       name: "Sandra Carlson"
       person_id: "98469"
+    - role: "assistant dance captain"
+      name: "Sara Brians"
+      person_id: "98609"
     - role: "advertising"
       name: "Inc. Serino Coyne"
       person_id: "99323"
     - role: "stage manager"
       name: "Tripp Phillips"
       person_id: "106182"
+    - role: "Musical Coordinator"
+      name: "John Miller"
+      person_id: "58164"
+    - role: "Music Preparation"
+      name: "Miller Music Services"
+      person_id: "79963"
+    - role: "Automated Lighting Programmer"
+      name: "David Arch"
+      person_id: "21499"
+    - role: "Dance Captain"
+      name: "Kelli Barclay"
+      person_id: "63053"
+    - role: "Assistant to Mr. Gallo"
+      name: "John Viesta"
+      person_id: "58736"
     - role: "Production Stage Manager"
       name: "Frank Hartenstein"
       person_id: "35543"
@@ -1363,9 +1393,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Laura Brown MacKinnon"
       person_id: "64867"
+    - role: "Technical Supervisor"
+      name: "Peter Fulbright"
+      person_id: "89162"
+    - role: "Technical Supervisor"
+      name: "Tech Production Services, Inc."
+      person_id: "pbp-techproductionservicesinc"
     - role: "Casting"
       name: "Jay Binder"
       person_id: "53242"
+    - role: "Assistant Dance Captain"
+      name: "Melissa Giattino"
+      person_id: "78100"
     - role: "Company Manager"
       name: "Sandra Carlson"
       person_id: "98469"
@@ -1429,6 +1468,9 @@ people:
     - role: "3rd Assistant Stage Manager"
       name: "Charlene Speyerer"
       person_id: "15846"
+    - role: "Assistant Dance Captain"
+      name: "Sara Brians"
+      person_id: "98609"
     - role: "Company Manager"
       name: "Michael Lonergan"
       person_id: "78910"
@@ -3599,24 +3641,36 @@ No guest appearances recorded.
 | 3rd assistiant stage manager | Charlene Speyerer |
 | Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Company Manager | Kelly Rach, Scott Wilcox |
+| Assistant Dance Captain | Melissa Giattino, Sara Brians |
 | Assistant Stage Manager | Adam John Hunter, Janet Friedman, Laura Brown MacKinnon, Patty Lyons, Tripp Phillips, Zoya Kachadurian |
+| Assistant to Mr. Gallo | John Viesta |
+| Automated Lighting Programmer | David Arch |
 | Casting | Jay Binder |
 | Company Manager | Michael Lonergan, Sandra Carlson |
+| Dance Captain | Kelli Barclay |
 | General Press Representative | Aperture Public Relations |
 | Marketing | Dodger Marketing |
 | Marketing Consultant | Margery Singer |
+| Music Preparation | Miller Music Services |
+| Musical Coordinator | John Miller |
 | Press Representative | Adrian Bryan Brown, Adriana Douzos, Amy Jacobs, Boneau  Bryan Brown, Jim Byk, Susanne Tighe |
 | Production Stage Manager | Arturo E Porazzi, Frank Hartenstein, Karen Armstrong, Tripp Phillips |
 | Stage Manager | Karen Armstrong, Patty Lyons, Tripp Phillips |
+| Technical Supervisor | Peter Fulbright, Tech Production Services, Inc. |
 | advertising | Inc. Serino Coyne |
 | assistant company manager | Nathan Gehan |
+| assistant dance captain | Sara Brians |
 | casting | Jay Binder |
 | company manager | Sandra Carlson |
 | marketing | Dodger Marketing |
 | marketing consultant | Margery Singer |
+| music preparation | Miller Music Services |
+| musical coordinator | John Miller |
 | press representative | Boneau  Bryan Brown |
+| production photographer | Joan Marcus |
 | production stage manager | Arturo E Porazzi |
 | stage manager | Tripp Phillips |
+| technical supervisor | Peter Fulbright |
 
 ## Orchestra
 
@@ -3648,29 +3702,17 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Additional Lyrics | Johnny Mercer, Mort Dixon |
-| Assistant Dance Captain | Melissa Giattino, Sara Brians |
-| Assistant to Mr. Gallo | John Viesta |
-| Automated Lighting Programmer | David Arch |
 | Based on the motion picture owned by | Turner Entertainment Co |
 | Based on the novel by | Bradford Ropes |
 | Book | Mark Bramble, Michael Stewart |
 | Company Management Assistant | Alissa Zulvergold |
-| Dance Captain | Kelli Barclay |
 | Lyrics | Al Dubin |
 | Management Associate | Myra Bowie, Robert C Strickstein, Robert Pullen, Sally Campbell Morse, Staci Levine |
 | Music | Harry Warren |
-| Music Preparation | Miller Music Services |
-| Musical Coordinator | John Miller |
 | Original Direction and Dances | Gower Champion |
 | Photographer | Joan Marcus |
 | Rehearsal Pianist | Craig Baldwin |
-| Technical Supervisor | Peter Fulbright, Tech Production Services, Inc. |
-| assistant dance captain | Sara Brians |
 | management associate | Robert C Strickstein |
-| music preparation | Miller Music Services |
-| musical coordinator | John Miller |
-| production photographer | Joan Marcus |
-| technical supervisor | Peter Fulbright |
 
 ## Box Office
 

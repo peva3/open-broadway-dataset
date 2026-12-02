@@ -172,6 +172,9 @@ people:
     - role: "stage manager"
       name: "Elmer Brown"
       person_id: "30147"
+    - role: "assistant to mr. oenslager"
+      name: "Frederick Stover"
+      person_id: "37059"
     - role: "press representative"
       name: "Harvey B Sabinson"
       person_id: "44551"
@@ -406,6 +409,7 @@ No music credits recorded.
 | Press Representative | Harvey B Sabinson |
 | Stage Manager | Elmer Brown |
 | assistant stage manager | Charles Snyder |
+| assistant to mr. oenslager | Frederick Stover |
 | general manager | Paul Vroom |
 | general press representative | Karl Bernstein |
 | press representative | Harvey B Sabinson |
@@ -420,7 +424,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced In Association With | Harry Brandt |
-| assistant to mr. oenslager | Frederick Stover |
 
 ## Box Office
 

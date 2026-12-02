@@ -63,6 +63,9 @@ people:
       name: "Arthur Shafman International, Ltd."
       person_id: "pbp-arthurshafmaninternationalltd"
   crew:
+    - role: "production supervisor"
+      name: "Christopher Dunlop"
+      person_id: "18059"
     - role: "general press representative"
       name: "Jeffrey Richards Associates"
       person_id: "54339"
@@ -75,6 +78,9 @@ people:
     - role: "production stage manager"
       name: "Nancy T Finn"
       person_id: "83599"
+    - role: "Production Supervisor"
+      name: "Christopher Dunlop"
+      person_id: "18059"
     - role: "General Manager"
       name: "Joseph Harris"
       person_id: "59656"
@@ -291,11 +297,13 @@ No design credits recorded.
 | General Manager | Christopher Dunlop, Joseph Harris |
 | General Press Representative | Jeffrey Richards Associates |
 | Production Stage Manager | Patrick Lecoq |
+| Production Supervisor | Christopher Dunlop |
 | Stage Manager | Nancy T Finn |
 | advertising | Michael DeLuise |
 | general manager | Joseph Harris |
 | general press representative | Jeffrey Richards Associates |
 | production stage manager | Nancy T Finn |
+| production supervisor | Christopher Dunlop |
 
 ## Orchestra
 
@@ -308,8 +316,6 @@ No orchestra credits recorded.
 | Creator | André Bossard, Bernie Schürch, Floriana Frassatoetto |
 | Manager | Don Joslyn, John Scott |
 | Production Advisor | Richard G. Miller |
-| Production Supervisor | Christopher Dunlop |
-| production supervisor | Christopher Dunlop |
 
 ## Box Office
 

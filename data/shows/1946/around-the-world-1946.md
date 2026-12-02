@@ -762,9 +762,15 @@ people:
       name: "The Mercury Theatre"
       person_id: "103840"
   crew:
+    - role: "assistant to mr. barclift"
+      name: "Dorothy Bird"
+      person_id: "24881"
     - role: "press representative"
       name: "Frank Goodman"
       person_id: "35496"
+    - role: "assistant to mr. colt"
+      name: "Frank Leath"
+      person_id: "35672"
     - role: "advertising"
       name: "Fred Golden"
       person_id: "36413"
@@ -777,6 +783,12 @@ people:
     - role: "assistant stage manager"
       name: "James Wicker"
       person_id: "52299"
+    - role: "vocal coach"
+      name: "Lew Kesler"
+      person_id: "66952"
+    - role: "assistant to mr. davison"
+      name: "Peter Wolf"
+      person_id: "89484"
     - role: "Stage Manager"
       name: "Henri Caubisens"
       person_id: "45897"
@@ -789,6 +801,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Philip King"
       person_id: "89760"
+    - role: "Vocal Coach"
+      name: "Lew Kesler"
+      person_id: "66952"
     - role: "General Manager"
       name: "Hugo Schaaf"
       person_id: "47779"
@@ -1043,11 +1058,16 @@ No guest appearances recorded.
 | General Manager | Hugo Schaaf |
 | Press Representative | Frank Goodman |
 | Stage Manager | Henri Caubisens |
+| Vocal Coach | Lew Kesler |
 | advertising | Fred Golden |
 | assistant stage manager | James Wicker |
+| assistant to mr. barclift | Dorothy Bird |
+| assistant to mr. colt | Frank Leath |
+| assistant to mr. davison | Peter Wolf |
 | general manager | Hugo Schaaf |
 | general stage manager | Henri Caubisens |
 | press representative | Frank Goodman |
+| vocal coach | Lew Kesler |
 
 ## Orchestra
 
@@ -1063,11 +1083,6 @@ No orchestra credits recorded.
 | Incidental Score | Cole Porter |
 | Lyrics | Cole Porter |
 | Music | Cole Porter |
-| Vocal Coach | Lew Kesler |
-| assistant to mr. barclift | Dorothy Bird |
-| assistant to mr. colt | Frank Leath |
-| assistant to mr. davison | Peter Wolf |
-| vocal coach | Lew Kesler |
 
 ## Box Office
 

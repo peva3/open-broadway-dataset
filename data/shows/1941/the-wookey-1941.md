@@ -278,6 +278,9 @@ people:
       name: "Edgar Selwyn"
       person_id: "26951"
   crew:
+    - role: "assistant to jo mielziner"
+      name: "George Jenkins"
+      person_id: "38939"
     - role: "stage manager"
       name: "Karl Nielsen"
       person_id: "61921"
@@ -476,6 +479,7 @@ No music credits recorded.
 | Press Representative | Richard Maney, Ted Goldsmith |
 | Stage Manager | Karl Nielsen |
 | assistant stage manager | William Postance |
+| assistant to jo mielziner | George Jenkins |
 | general manager | Lewis J Deak |
 | press representative | Richard Maney |
 | stage manager | Karl Nielsen |
@@ -488,7 +492,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| assistant to jo mielziner | George Jenkins |
 | theatre owner / operator | Plymouth Theatre Corporation |
 
 ## Box Office

@@ -208,6 +208,9 @@ people:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "production supervisor"
+      name: "Aurora Productions"
+      person_id: "7773"
     - role: "press representative"
       name: "Bill Evans +Associates"
       person_id: "11121"
@@ -223,6 +226,9 @@ people:
     - role: "company manager"
       name: "Susan Sampliner"
       person_id: "102179"
+    - role: "Production Supervisor"
+      name: "Aurora Productions"
+      person_id: "7773"
     - role: "Production Stage Manager"
       name: "Fred Reinglas"
       person_id: "36607"
@@ -538,12 +544,14 @@ No guest appearances recorded.
 | General Manager | Mordecai / Cole Productions |
 | Press Representative | Bill Evans, Bill Evans +Associates |
 | Production Stage Manager | Fred Reinglas |
+| Production Supervisor | Aurora Productions |
 | Stage Manager | Denise Yaney |
 | casting | Meg Simon |
 | company manager | Susan Sampliner |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press representative | Bill Evans +Associates |
 | production stage manager | Fred Reinglas |
+| production supervisor | Aurora Productions |
 | stage manager | Denise Yaney |
 
 ## Orchestra
@@ -554,8 +562,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Production Supervisor | Aurora Productions |
-| production supervisor | Aurora Productions |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

@@ -449,9 +449,17 @@ people:
       name: "Jan Rosenberg"
       person_id: "52429"
     - department: "writing"
+      role: "lct dramaturg"
+      name: "Anne Cattaneo"
+      person_id: "5791"
+    - department: "writing"
       role: "bookwriter"
       name: "Joseph Dougherty"
       person_id: "59551"
+    - department: "writing"
+      role: "LCT Dramaturg"
+      name: "Anne Cattaneo"
+      person_id: "5791"
     - department: "writing"
       role: "Book Writer"
       name: "Joseph Dougherty"
@@ -641,6 +649,9 @@ people:
     - role: "company manager"
       name: "Edward J Nelson"
       person_id: "28009"
+    - role: "music copyist"
+      name: "Emily Grishman Music Preparation"
+      person_id: "30709"
     - role: "assistant stage manager"
       name: "Jane Seiler"
       person_id: "52750"
@@ -650,6 +661,12 @@ people:
     - role: "lct general press representative"
       name: "Merle Debuskey"
       person_id: "78261"
+    - role: "fight captain"
+      name: "Michael McGrath"
+      person_id: "78970"
+    - role: "dance captain"
+      name: "Robert Ashford"
+      person_id: "93704"
     - role: "production stage manager"
       name: "Robin Rumpf"
       person_id: "95175"
@@ -671,6 +688,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "Jane Seiler"
       person_id: "52750"
+    - role: "Fight Captain"
+      name: "Michael McGrath"
+      person_id: "78970"
+    - role: "Dance Captain"
+      name: "Rob Ashford"
+      person_id: "93578"
     - role: "LCT General Manager"
       name: "Steven C Callahan"
       person_id: "101633"
@@ -1238,6 +1261,8 @@ No guest appearances recorded.
 | Advertising | Russek Advertising |
 | Assistant Stage Manager | Jane Seiler |
 | Company Manager | Edward J Nelson |
+| Dance Captain | Rob Ashford |
+| Fight Captain | Michael McGrath |
 | LCT General Manager | Steven C Callahan |
 | LCT General Press Representative | Merle Debuskey |
 | LCT Production Manager | Jeff Hamlin |
@@ -1246,9 +1271,12 @@ No guest appearances recorded.
 | advertising | Russek Advertising |
 | assistant stage manager | Jane Seiler |
 | company manager | Edward J Nelson |
+| dance captain | Robert Ashford |
+| fight captain | Michael McGrath |
 | lct general manager | Steven C Callahan |
 | lct general press representative | Merle Debuskey |
 | lct production manager | Jeff Hamlin |
+| music copyist | Emily Grishman Music Preparation |
 | production stage manager | Robin Rumpf |
 | stage manager | Dale Kaufman |
 
@@ -1287,18 +1315,11 @@ No guest appearances recorded.
 | Book | Joseph Dougherty |
 | Conducted | Ted Sperling |
 | Dance Arrangements | Wally Harper |
-| Dance Captain | Rob Ashford |
-| Fight Captain | Michael McGrath |
 | Fight Direction | BH Barry |
-| LCT Dramaturg | Anne Cattaneo |
 | Lyrics | Lynn Ahrens |
 | Music | Stephen Flaherty |
 | Music Copying | Emily Grishman Music Preparation |
 | Produced in Association with | AT&amp;T OnStage ® |
-| dance captain | Robert Ashford |
-| fight captain | Michael McGrath |
-| lct dramaturg | Anne Cattaneo |
-| music copyist | Emily Grishman Music Preparation |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

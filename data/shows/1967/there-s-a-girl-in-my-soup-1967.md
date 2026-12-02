@@ -237,6 +237,9 @@ people:
     - role: "general manager"
       name: "C Edwin Knill"
       person_id: "13730"
+    - role: "assistant to mr. burlingame"
+      name: "Fred Allison"
+      person_id: "36286"
     - role: "press representative"
       name: "Harry Nigro"
       person_id: "44273"
@@ -451,6 +454,7 @@ No music credits recorded.
 | Production Stage Manager | Harvey Medlinsky |
 | Stage Manager | Wisner Washam |
 | advertising | Ingram Ash |
+| assistant to mr. burlingame | Fred Allison |
 | company manager | William Craver |
 | general manager | C Edwin Knill |
 | general press representative | Lee Solters |
@@ -467,7 +471,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced in association with | Columbia Pictures |
-| assistant to mr. burlingame | Fred Allison |
 | theatre owner / operator | J J Shubert |
 
 ## Box Office

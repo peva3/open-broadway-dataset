@@ -124,6 +124,12 @@ people:
       name: "The Playwrights' Company"
       person_id: "103876"
   crew:
+    - role: "assistant to mr. syrjala"
+      name: "Gage Spencer"
+      person_id: "37498"
+    - role: "production assistant"
+      name: "Malcolm Wells"
+      person_id: "71793"
     - role: "stage manager"
       name: "Marjorie Winfield"
       person_id: "74522"
@@ -567,9 +573,11 @@ No music credits recorded.
 | Press Assistant | Pat Butler |
 | Press Representative | Walter Alford, William Fields |
 | Stage Manager | Marjorie Winfield, William Weaver |
+| assistant to mr. syrjala | Gage Spencer |
 | business manager | Victor Samrock |
 | press assistant | Pat Butler |
 | press representative | William Fields |
+| production assistant | Malcolm Wells |
 | stage manager | Marjorie Winfield |
 
 ## Orchestra
@@ -580,8 +588,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| assistant to mr. syrjala | Gage Spencer |
-| production assistant | Malcolm Wells |
 | theatre operator | Barrymore Theatre Corporation |
 | theatre owner | The Shubert Organization |
 

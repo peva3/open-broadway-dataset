@@ -462,24 +462,48 @@ people:
     - role: "assistant company manager"
       name: "Jessica Perlmeter Cochrane"
       person_id: "55195"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "associate company manager"
       name: "Josh Lowenthal"
       person_id: "60313"
+    - role: "dance captain"
+      name: "Laura Griffith"
+      person_id: "64916"
     - role: "company manager"
       name: "Matthew Markoff"
       person_id: "76734"
     - role: "assistant stage manager"
       name: "Matthew Melchiorre"
       person_id: "76736"
+    - role: "production assistant"
+      name: "Melanie T Morgan"
+      person_id: "78050"
     - role: "general press representative"
       name: "Philip Rinaldi"
       person_id: "89826"
+    - role: "dialect coach"
+      name: "Ralph Zito"
+      person_id: "91235"
     - role: "advertising"
       name: "Inc. Serino Coyne"
       person_id: "99323"
+    - role: "musical coordinator"
+      name: "\"Red\" Seymour Press"
+      person_id: "99366"
     - role: "stage manager"
       name: "Thom Widmann"
       person_id: "104316"
+    - role: "assistant to mr. lucas"
+      name: "Troy Miller"
+      person_id: "106232"
+    - role: "Musical Coordinator"
+      name: "Seymour Red Press"
+      person_id: "99389"
+    - role: "Music Copyist"
+      name: "Emily Grishman Music Preparation"
+      person_id: "30709"
     - role: "LCT Production Manager"
       name: "Jeff Hamlin"
       person_id: "54180"
@@ -495,6 +519,12 @@ people:
     - role: "Casting"
       name: "Janet Foster"
       person_id: "52858"
+    - role: "Dance Captain"
+      name: "Laura Griffith"
+      person_id: "64916"
+    - role: "Dialect Coach"
+      name: "Ralph Zito"
+      person_id: "91235"
     - role: "LCT General Manager"
       name: "Adam Siegel"
       person_id: "824"
@@ -537,6 +567,10 @@ people:
     - instrument: "bass"
       performer: "Brian Cassier"
       person_id: "12813"
+      chair: null
+    - instrument: "concert master"
+      performer: "Christian Hebel"
+      person_id: "17822"
       chair: null
     - instrument: "piano"
       performer: "Dan Riddle"
@@ -1736,21 +1770,31 @@ No guest appearances recorded.
 | Associate Production Manager | Chris Akins |
 | Casting | Janet Foster |
 | Company Manager | Matthew Markoff |
+| Dance Captain | Laura Griffith |
+| Dialect Coach | Ralph Zito |
 | LCT General Manager | Adam Siegel |
 | LCT General Press Agent | Philip Rinaldi |
 | LCT Press Associate | Barbara Carroll |
 | LCT Production Manager | Jeff Hamlin |
+| Music Copyist | Emily Grishman Music Preparation |
+| Musical Coordinator | Seymour Red Press |
 | Production Stage Manager | Peter Wolf |
 | Stage Manager | Thom Widmann |
 | advertising | Inc. Serino Coyne |
 | assistant company manager | Jessica Perlmeter Cochrane |
 | assistant stage manager | Matthew Melchiorre |
+| assistant to mr. lucas | Troy Miller |
 | associate company manager | Josh Lowenthal |
 | casting | Janet Foster |
 | company manager | Matthew Markoff |
+| dance captain | Laura Griffith |
+| dialect coach | Ralph Zito |
 | general press representative | Philip Rinaldi |
 | lct general manager | Adam Siegel |
 | lct production manager | Jeff Hamlin |
+| musical coordinator | "Red" Seymour Press |
+| production assistant | Melanie T Morgan |
+| production photographer | Joan Marcus |
 | properties | Christopher Schneider |
 | stage manager | Thom Widmann |
 
@@ -1770,6 +1814,7 @@ No guest appearances recorded.
 | Violin | Christian Hebel, Jim Tsao, Katherine Livolsi-Landau, Lisa Matricardi, Matthew Lehmann, Sylvia D'Avanzo |
 | bass | Brian Cassier |
 | cello | Peter Sachon |
+| concert master | Christian Hebel |
 | contrabassoon | Gili Sharett |
 | english horn | Richard A Heckman |
 | harp | Victoria Drake |
@@ -1784,26 +1829,15 @@ No guest appearances recorded.
 | --- | --- |
 | Based on the novel by | Elizabeth Spencer |
 | Book | Craig Lucas |
-| Dance Captain | Laura Griffith |
 | Developed with the Assistance of | The Sundance Institute Theatre Laboratory |
-| Dialect Coach | Ralph Zito |
 | Lyrics | Adam Guettel |
 | Music | Adam Guettel |
-| Music Copyist | Emily Grishman Music Preparation |
-| Musical Coordinator | Seymour Red Press |
 | Photographer | Joan Marcus |
 | Produced by Arrangement with | Turner Entertainment Co |
 | Rehearsal Pianist | Adam Ben David |
 | Set Design | Michael Yeargan |
 | World Premiere Produced by | Intiman Theatre, The Goodman Theatre |
-| assistant to mr. lucas | Troy Miller |
-| concert master | Christian Hebel |
-| dance captain | Laura Griffith |
-| dialect coach | Ralph Zito |
-| musical coordinator | "Red" Seymour Press |
 | poster art | James McMullan |
-| production assistant | Melanie T Morgan |
-| production photographer | Joan Marcus |
 | rehearsal pianist | Adam Ben David |
 
 ## Box Office

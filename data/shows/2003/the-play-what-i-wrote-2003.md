@@ -362,6 +362,12 @@ people:
     - role: "general press representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
+    - role: "assistant to stuart thompson"
+      name: "Caroline Prugh"
+      person_id: "14952"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "casting"
       name: "Juliet Taylor"
       person_id: "61290"
@@ -395,6 +401,9 @@ people:
     - role: "Casting"
       name: "Patricia Kerrigan"
       person_id: "pbp-patriciakerrigan"
+    - role: "Creative Consultant"
+      name: "Gary Morecambe"
+      person_id: "37746"
     - role: "General Manager"
       name: "Stuart Thompson Productions"
       person_id: "101875"
@@ -727,6 +736,7 @@ No guest appearances recorded.
 | Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Casting | Ellen Lewis, Juliet Taylor, Patricia Kerrigan |
 | Company Manager | Kimberly Kelley |
+| Creative Consultant | Gary Morecambe |
 | General Manager | Stuart Thompson Productions |
 | General Press Representative | Aperture Public Relations, Boneau  Bryan Brown |
 | Press Representative | Adrian Bryan Brown, Adriana Douzos, Jackie Green |
@@ -734,11 +744,13 @@ No guest appearances recorded.
 | Production Stage Manager | Nancy Harrington |
 | Stage Manager | Julie Baldauff, Stephen Gruse, Stephen R Gruse |
 | advertising | Inc. Serino Coyne |
+| assistant to stuart thompson | Caroline Prugh |
 | casting | Juliet Taylor |
 | company manager | Kimberly Kelley |
 | general manager | Stuart Thompson Productions |
 | general press representative | Boneau  Bryan Brown |
 | production manager | Aurora Productions |
+| production photographer | Joan Marcus |
 | production stage manager | Nancy Harrington |
 | stage manager | Stephen Gruse |
 
@@ -750,7 +762,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Creative Consultant | Gary Morecambe |
 | Musical Arrangements | Steve Parry |
 | Original Songs | Gary Yershon |
 | Originally Produced at | The Liverpool Playhouse |
@@ -758,9 +769,7 @@ No orchestra credits recorded.
 | Production Management | Aurora Productions, Gene O'Donovan |
 | Production Staff | Actors' Equity Association |
 | Set Design | Alice Power |
-| assistant to stuart thompson | Caroline Prugh |
 | consultant | Gary Morecambe |
-| production photographer | Joan Marcus |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

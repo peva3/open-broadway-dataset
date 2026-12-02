@@ -570,6 +570,552 @@ people:
       start: null
       end: null
       note: null
+    - character: "Razorback"
+      performer: "Edward Angelry"
+      person_id: "ibdbp-edwardangelry"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Allan K. Foster Girl"
+      performer: "Nancy Antoine"
+      person_id: "ibdbp-nancyantoine"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Show Girl"
+      performer: "Anita Arden"
+      person_id: "5078"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Circus Specialty"
+      performer: "Allen Bennett"
+      person_id: "3740"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Allan K. Foster Girl"
+      performer: "Florence Blair"
+      person_id: "ibdbp-florenceblair"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Evelyn Bonefine"
+      person_id: "32813"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Dorothy Bradshaw"
+      person_id: "24895"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Circus Specialty"
+      performer: "William Brooks"
+      person_id: "110304"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Circus Specialty"
+      performer: "Helen Brown"
+      person_id: "45036"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Circus Specialty"
+      performer: "Camilla's Birds"
+      person_id: "ibdbp-camillasbirds"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Circus Specialty"
+      performer: "Joseph Caplan"
+      person_id: "ibdbp-josephcaplan"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Violet Carson"
+      person_id: "107633"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Gloria Claire"
+      person_id: "41038"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Show Girl"
+      performer: "Aina Constant"
+      person_id: "1503"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Vyna Dale"
+      person_id: "ibdbp-vynadale"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Razorback"
+      performer: "Theodore Daniels"
+      person_id: "ibdbp-theodoredaniels"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Razorback"
+      performer: "Daniel Dansby"
+      person_id: "ibdbp-danieldansby"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Betty De+Elmo"
+      person_id: "10556"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Circus Specialty"
+      performer: "Albert Dewbeery"
+      person_id: "ibdbp-albertdewbeery"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Virginia Donahue"
+      person_id: "ibdbp-virginiadonahue"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Circus Specialty"
+      performer: "Margaret Donohue"
+      person_id: "ibdbp-margaretdonohue"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Show Girl"
+      performer: "Madeline Ecklund"
+      person_id: "ibdbp-madelineecklund"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Allan K. Foster Girl"
+      performer: "Mickey Elbert"
+      person_id: "ibdbp-mickeyelbert"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Razorback"
+      performer: "Phil Eppens"
+      person_id: "89567"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Circus Specialty"
+      performer: "France and LaPell"
+      person_id: "ibdbp-franceandlapell"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Allan K. Foster Girl"
+      performer: "Vivian Francis"
+      person_id: "ibdbp-vivianfrancis"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Circus Specialty"
+      performer: "William Freeman"
+      person_id: "ibdbp-williamfreeman"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Tilda Getze"
+      person_id: "104901"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Joan Gray"
+      person_id: "55914"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Allan K. Foster Girl"
+      performer: "Mona Gray"
+      person_id: "ibdbp-monagray"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Allan K. Foster Girl"
+      performer: "Betty Harris"
+      person_id: "10631"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Show Girl"
+      performer: "Maurine Holmes"
+      person_id: "77265"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Show Girl"
+      performer: "Mildred Hughes"
+      person_id: "79783"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Circus Specialty"
+      performer: "Harry Jackson, Jr."
+      person_id: "ibdbp-harryjacksonjr"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Circus Specialty"
+      performer: "Harry Jackson, Sr."
+      person_id: "ibdbp-harryjacksonsr"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Billie Joyce"
+      person_id: "ibdbp-billiejoyce"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Allan K. Foster Girl"
+      performer: "Dorothy Keller"
+      person_id: "25192"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Patricia Knight"
+      person_id: "87029"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Circus Specialty"
+      performer: "Sonny Lang"
+      person_id: "ibdbp-sonnylang"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Circus Specialty"
+      performer: "Ed LaNole"
+      person_id: "ibdbp-edlanole"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Circus Specialty"
+      performer: "Helen LaNole"
+      person_id: "ibdbp-helenlanole"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Circus Specialty"
+      performer: "Edna Lee"
+      person_id: "27479"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Charlotte Lorraine"
+      person_id: "17343"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Allan K. Foster Girl"
+      performer: "Gladys Lorraine"
+      person_id: "ibdbp-gladyslorraine"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Circus Specialty"
+      performer: "Jim Mandy"
+      person_id: "ibdbp-jimmandy"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Show Girl"
+      performer: "Carlotta Mann"
+      person_id: "14552"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Lela Manor"
+      person_id: "ibdbp-lelamanor"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Lila Manor"
+      person_id: "67204"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Allan K. Foster Girl"
+      performer: "Josephine Martin"
+      person_id: "ibdbp-josephinemartin"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Razorback"
+      performer: "Rudolph Mattson"
+      person_id: "ibdbp-rudolphmattson"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Allan K. Foster Girl"
+      performer: "Kathryn McDonald"
+      person_id: "ibdbp-kathrynmcdonald"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Circus Specialty"
+      performer: "Frances McMasters"
+      person_id: "ibdbp-francesmcmasters"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Show Girl"
+      performer: "Gayle Mellott"
+      person_id: "37847"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Circus Specialty"
+      performer: "Menagerie from John T. Benson's Wild Animal Farm"
+      person_id: "ibdbp-menageriefromjohntbensonswildanimalfarm"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Allan K. Foster Girl"
+      performer: "Virginia Moore"
+      person_id: "107973"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Circus Specialty"
+      performer: "Olivette"
+      person_id: "ibdbp-olivette"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Razorback"
+      performer: "J. H. Pendergast"
+      person_id: "ibdbp-jhpendergast"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Circus Specialty"
+      performer: "Claude Ratliff"
+      person_id: "ibdbp-clauderatliff"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Circus Specialty"
+      performer: "Bob Reano"
+      person_id: "12123"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Allan K. Foster Girl"
+      performer: "Lillian Sherry"
+      person_id: "ibdbp-lilliansherry"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Allan K. Foster Girl"
+      performer: "Gwen Stader"
+      person_id: "ibdbp-gwenstader"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Circus Specialty"
+      performer: "Stanley's Bears"
+      person_id: "ibdbp-stanleysbears"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Edwina Steele"
+      person_id: "28622"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Show Girl"
+      performer: "Julie Sterling"
+      person_id: "61242"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Allan K. Foster Girl"
+      performer: "Barbara Stuart"
+      person_id: "ibdbp-barbarastuart"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Show Girl"
+      performer: "Ethel Summerville"
+      person_id: "ibdbp-ethelsummerville"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Circus Specialty"
+      performer: "The Nagyfys"
+      person_id: "ibdbp-thenagyfys"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Razorback"
+      performer: "Carol Tolle"
+      person_id: "ibdbp-caroltolle"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Circus Specialty"
+      performer: "Tyana"
+      person_id: "ibdbp-tyana"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Razorback"
+      performer: "Howard Urbach"
+      person_id: "ibdbp-howardurbach"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Circus Specialty"
+      performer: "Litri Wagner"
+      person_id: "ibdbp-litriwagner"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Razorback"
+      performer: "Herbert Waldman"
+      person_id: "ibdbp-herbertwaldman"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Allan K. Foster Girl"
+      performer: "Dorothy Warren"
+      person_id: "ibdbp-dorothywarren"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Razorback"
+      performer: "Merrit Wells"
+      person_id: "ibdbp-merritwells"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Razorback"
+      performer: "Arnold Wilson"
+      person_id: "ibdbp-arnoldwilson"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Allan K. Foster Girl"
+      performer: "Effie Winter"
+      person_id: "ibdbp-effiewinter"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Allan K. Foster Girl"
+      performer: "Mae Winter"
+      person_id: "ibdbp-maewinter"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Razorback"
+      performer: "Victor Young"
+      person_id: "107268"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -578,8 +1124,48 @@ people:
       role: "lyricist"
       name: "Richard Rodgers"
       person_id: "93093"
+    - department: "music"
+      role: "Composer"
+      name: "Richard Rodgers"
+      person_id: "93093"
+    - department: "music"
+      role: "Lyricist"
+      name: "Lorenz Hart"
+      person_id: "68556"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Adolph Deutsch"
+      person_id: "1118"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Murray Cutter"
+      person_id: "ibdbp-murraycutter"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Joseph Nussbaum"
+      person_id: "59889"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Hans Spialek"
+      person_id: "43127"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Conrad Salinger"
+      person_id: "19510"
+    - department: "music"
+      role: "Choral arrangement by"
+      name: "Charles Henderson"
+      person_id: "16465"
     - department: "writing"
       role: "bookwriter"
+      name: "Charles MacArthur"
+      person_id: "16673"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Ben Hecht"
+      person_id: "9209"
+    - department: "writing"
+      role: "Book Writer"
       name: "Charles MacArthur"
       person_id: "16673"
     - department: "direction"
@@ -614,11 +1200,18 @@ people:
       role: "Costume Design"
       name: "James Reynolds"
       person_id: "52087"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Albert R Johnson"
+      person_id: "2202"
   producers:
     - role: "Producer"
       name: "Billy Rose"
       person_id: "pbp-billyrose"
-  crew: []
+  crew:
+    - role: "Rhythmic movement and dance impressions by"
+      name: "Marjery Fielding"
+      person_id: "74303"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -661,7 +1254,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -713,6 +1305,23 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | "Poodles" | Poodles Hanneford |
+| Allan K. Foster Girl | Betty Harris |
+| Allan K. Foster Girl | Virginia Moore |
+| Allan K. Foster Girl | Dorothy Keller |
+| Allan K. Foster Girl | Barbara Stuart |
+| Allan K. Foster Girl | Dorothy Warren |
+| Allan K. Foster Girl | Effie Winter |
+| Allan K. Foster Girl | Florence Blair |
+| Allan K. Foster Girl | Gladys Lorraine |
+| Allan K. Foster Girl | Gwen Stader |
+| Allan K. Foster Girl | Josephine Martin |
+| Allan K. Foster Girl | Kathryn McDonald |
+| Allan K. Foster Girl | Lillian Sherry |
+| Allan K. Foster Girl | Mae Winter |
+| Allan K. Foster Girl | Mickey Elbert |
+| Allan K. Foster Girl | Mona Gray |
+| Allan K. Foster Girl | Nancy Antoine |
+| Allan K. Foster Girl | Vivian Francis |
 | Auctioneer | Willard Dashiell |
 | Chief of Police | Donald Black |
 | Circus Specialty | The Kimris |
@@ -721,16 +1330,21 @@ No pre-Broadway engagement recorded.
 | Circus Specialty | Tiny Kline |
 | Circus Specialty | Tom Breen |
 | Circus Specialty | Victoria Miller |
+| Circus Specialty | William Brooks |
 | Circus Specialty | William J Ferry |
 | Circus Specialty | William Selig |
+| Circus Specialty | Bob Reano |
 | Circus Specialty | Charles De Camo |
 | Circus Specialty | Dave Ballard |
 | Circus Specialty | "Doheos" Ostermeier'S |
+| Circus Specialty | Edna Lee |
 | Circus Specialty | A Robins |
 | Circus Specialty | Frances Van Ritter |
+| Circus Specialty | Allen Bennett |
 | Circus Specialty | Grace Elizabeth Hanneford |
 | Circus Specialty | Harry Jackson |
 | Circus Specialty | Helen Brooks |
+| Circus Specialty | Helen Brown |
 | Circus Specialty | Helen Harvey |
 | Circus Specialty | Jack Barnes |
 | Circus Specialty | Jim Mardy |
@@ -744,11 +1358,46 @@ No pre-Broadway engagement recorded.
 | Circus Specialty | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Circus Specialty | Minnie LaPell |
 | Circus Specialty | Olivette Tyana |
+| Circus Specialty | Albert Dewbeery |
+| Circus Specialty | Camilla's Birds |
+| Circus Specialty | Claude Ratliff |
+| Circus Specialty | Ed LaNole |
+| Circus Specialty | France and LaPell |
+| Circus Specialty | Frances McMasters |
+| Circus Specialty | Harry Jackson, Jr. |
+| Circus Specialty | Harry Jackson, Sr. |
+| Circus Specialty | Helen LaNole |
+| Circus Specialty | Jim Mandy |
+| Circus Specialty | Joseph Caplan |
+| Circus Specialty | Litri Wagner |
+| Circus Specialty | Margaret Donohue |
+| Circus Specialty | Menagerie from John T. Benson's Wild Animal Farm |
+| Circus Specialty | Olivette |
+| Circus Specialty | Sonny Lang |
+| Circus Specialty | Stanley's Bears |
+| Circus Specialty | The Nagyfys |
+| Circus Specialty | Tyana |
+| Circus Specialty | William Freeman |
 | Circus Specialty | Barbette |
 | Circus Specialty | Dr. Ostermeier's "Doheos" |
 | Circus Specialty | Takayama |
 | Circus Specialty | The Stonelys |
 | Claudius B. Bowers | Jimmy Durante |
+| Dancer | Tilda Getze |
+| Dancer | Betty De+Elmo |
+| Dancer | Violet Carson |
+| Dancer | Charlotte Lorraine |
+| Dancer | Dorothy Bradshaw |
+| Dancer | Edwina Steele |
+| Dancer | Evelyn Bonefine |
+| Dancer | Gloria Claire |
+| Dancer | Joan Gray |
+| Dancer | Lila Manor |
+| Dancer | Patricia Knight |
+| Dancer | Billie Joyce |
+| Dancer | Lela Manor |
+| Dancer | Virginia Donahue |
+| Dancer | Vyna Dale |
 | First Artist | Tom Lomas |
 | First Razorback | Ray Miller |
 | Flanagan; Razorback | Henry La Marr |
@@ -771,6 +1420,7 @@ No pre-Broadway engagement recorded.
 | Performer | A P Kaye |
 | Performer | Gloria Grafton |
 | Razorback | Solon West |
+| Razorback | Victor Young |
 | Razorback | Walter Lewis |
 | Razorback | William Parker |
 | Razorback | Cliff Whitcombe |
@@ -781,11 +1431,31 @@ No pre-Broadway engagement recorded.
 | Razorback | Larry Douglas |
 | Razorback | Lipman Duckat |
 | Razorback | Lynn Eldredge |
+| Razorback | Phil Eppens |
 | Razorback | Robert Johnson |
 | Razorback | Roger Gerry |
+| Razorback | Arnold Wilson |
+| Razorback | Carol Tolle |
+| Razorback | Daniel Dansby |
+| Razorback | Edward Angelry |
+| Razorback | Herbert Waldman |
+| Razorback | Howard Urbach |
+| Razorback | J. H. Pendergast |
+| Razorback | Merrit Wells |
+| Razorback | Rudolph Mattson |
+| Razorback | Theodore Daniels |
 | Reilly | John Kuebler |
 | Second Artist | Fred Spear |
 | Second Razorback | Dave Adams |
+| Show Girl | Carlotta Mann |
+| Show Girl | Aina Constant |
+| Show Girl | Gayle Mellott |
+| Show Girl | Anita Arden |
+| Show Girl | Julie Sterling |
+| Show Girl | Maurine Holmes |
+| Show Girl | Mildred Hughes |
+| Show Girl | Ethel Summerville |
+| Show Girl | Madeline Ecklund |
 | Sweeney | Gene Greenlaw |
 | Sweeney; Razorback | Gene Greenlaw |
 | United States Marshal | George Watts |
@@ -808,6 +1478,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Choral arrangement by | Charles Henderson |
+| Composer | Richard Rodgers |
+| Lyricist | Lorenz Hart |
+| Orchestrator | Adolph Deutsch, Conrad Salinger, Hans Spialek, Joseph Nussbaum, Murray Cutter |
 | lyricist | Richard Rodgers |
 
 ## Direction and Choreography
@@ -824,6 +1498,7 @@ No guest appearances recorded.
 | --- | --- |
 | Costume Design | James Reynolds, Raoul Pène+Du+Bois |
 | Scenic Design | Albert R Johnson |
+| Scenic Designer | Albert R Johnson |
 | costume designer | James Reynolds |
 
 ## Producing and Management
@@ -834,7 +1509,9 @@ No guest appearances recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Rhythmic movement and dance impressions by | Marjery Fielding |
 
 ## Orchestra
 
@@ -871,7 +1548,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
@@ -884,3 +1560,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Jumbo (musical)](https://en.wikipedia.org/wiki/Jumbo_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/jumbo-12024): opening-night credits, orchestra and understudies.

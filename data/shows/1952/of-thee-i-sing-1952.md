@@ -684,6 +684,12 @@ people:
       name: "Ben Segal"
       person_id: "9293"
   crew:
+    - role: "production coordinator"
+      name: "Ann Noyes"
+      person_id: "5377"
+    - role: "assistant to irene sharaff"
+      name: "Florence Klotz"
+      person_id: "34110"
     - role: "press representative"
       name: "Irvin Dorfman"
       person_id: "48704"
@@ -696,12 +702,30 @@ people:
     - role: "advertising"
       name: "Lawrence Weiner"
       person_id: "65400"
+    - role: "music contractor"
+      name: "Meyer Davis"
+      person_id: "78364"
     - role: "general manager"
       name: "Paul Groll"
       person_id: "87651"
     - role: "assistant stage manager"
       name: "Tom Wells"
       person_id: "105671"
+    - role: "production associate"
+      name: "William Tiernan"
+      person_id: "111602"
+    - role: "Music Contractor"
+      name: "Meyer Davis"
+      person_id: "78364"
+    - role: "Production Associate"
+      name: "William Tiernan"
+      person_id: "111602"
+    - role: "Production Associate"
+      name: "Charles F. Spalding"
+      person_id: "pbp-charlesfspalding"
+    - role: "Production Coordinator"
+      name: "Ann Noyes"
+      person_id: "5377"
     - role: "General Stage Manager"
       name: "Joseph Olney"
       person_id: "59894"
@@ -1000,13 +1024,20 @@ No guest appearances recorded.
 | Assistant Stage Manager | Jon Geyans, Tom Wells |
 | General Manager | Paul Groll |
 | General Stage Manager | Joseph Olney |
+| Music Contractor | Meyer Davis |
 | Press Representative | Irvin Dorfman, Nat Dorfman, Nat N Dorfman |
+| Production Associate | Charles F. Spalding, William Tiernan |
+| Production Coordinator | Ann Noyes |
 | Stage Manager | Jerry Adler |
 | advertising | Lawrence Weiner |
 | assistant stage manager | Tom Wells |
+| assistant to irene sharaff | Florence Klotz |
 | general manager | Paul Groll |
 | general stage manager | Joseph Olney |
+| music contractor | Meyer Davis |
 | press representative | Irvin Dorfman |
+| production associate | William Tiernan |
+| production coordinator | Ann Noyes |
 | stage manager | Jerry Adler |
 
 ## Orchestra
@@ -1021,13 +1052,6 @@ No orchestra credits recorded.
 | Dance Arrangements | David Baker |
 | Lyrics | Ira Gershwin |
 | Music | George Gershwin |
-| Music Contractor | Meyer Davis |
-| Production Associate | Charles F. Spalding, William Tiernan |
-| Production Coordinator | Ann Noyes |
-| assistant to irene sharaff | Florence Klotz |
-| music contractor | Meyer Davis |
-| production associate | William Tiernan |
-| production coordinator | Ann Noyes |
 
 ## Box Office
 

@@ -255,7 +255,13 @@ people:
     - role: "Producer"
       name: "The Refugee Artists Group"
       person_id: "pbp-therefugeeartistsgroup"
-  crew: []
+  crew:
+    - role: "production supervisor"
+      name: "Charles Friedman"
+      person_id: "16313"
+    - role: "Production Supervisor"
+      name: "Charles Friedman"
+      person_id: "16313"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -299,7 +305,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -409,7 +414,10 @@ No music credits recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Supervisor | Charles Friedman |
+| production supervisor | Charles Friedman |
 
 ## Orchestra
 
@@ -421,8 +429,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Book | David Gregory, Hans Weigel, Jura Soyfer, Lothar Metzl, Peter Hammerschlag, Werner Michel |
 | Featured Songs | Jimmy Berg, Otto Andreas, Walter Drix, Werner Michel |
-| Production Supervisor | Charles Friedman |
-| production supervisor | Charles Friedman |
 
 ## Box Office
 
@@ -445,7 +451,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.

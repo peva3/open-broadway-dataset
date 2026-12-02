@@ -146,6 +146,10 @@ people:
       role: "music arranger"
       name: "Marvin Hamlisch"
       person_id: "75467"
+    - department: "music"
+      role: "Music Arrangements"
+      name: "Marvin Hamlisch"
+      person_id: "75467"
     - department: "writing"
       role: "playwright"
       name: "Noel Coward"
@@ -255,6 +259,9 @@ people:
     - role: "press representative"
       name: "Joshua Ellis"
       person_id: "60351"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
     - role: "production stage manager"
       name: "Murray Gitlin"
       person_id: "83035"
@@ -430,6 +437,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Music Arrangements | Marvin Hamlisch |
 | music arranger | Marvin Hamlisch |
 
 ## Direction and Choreography
@@ -481,6 +489,7 @@ No guest appearances recorded.
 | casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press representative | Joshua Ellis |
+| production photographer | Martha Swope |
 | production stage manager | Murray Gitlin |
 
 ## Orchestra
@@ -491,10 +500,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Music Arrangements | Marvin Hamlisch |
 | Photographer | Martha Swope |
 | Produced in association with | Duncan C Weldon, Jerome Minskoff |
-| production photographer | Martha Swope |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

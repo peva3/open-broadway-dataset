@@ -965,6 +965,15 @@ people:
     - role: "Casting"
       name: "Telsey + Company"
       person_id: "103384"
+    - role: "Dance Captain"
+      name: "Michael Williams"
+      person_id: "79294"
+    - role: "Fight Captain"
+      name: "Michael Williams"
+      person_id: "79294"
+    - role: "Assistant Dance Captain"
+      name: "Minami Yusui"
+      person_id: "80221"
     - role: "Production Manager"
       name: "Paul Smithyman"
       person_id: "87999"
@@ -1001,6 +1010,24 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
+    - role: "Dance Captain"
+      name: "Brian Shepard"
+      person_id: "12951"
+    - role: "Assistant Dance Captain"
+      name: "Brian Shepard"
+      person_id: "12951"
+    - role: "Fight Captain"
+      name: "Brian Shepard"
+      person_id: "12951"
+    - role: "Dance Captain"
+      name: "Minami Yusui"
+      person_id: "80221"
+    - role: "Assistant Dance Captain"
+      name: "Lauralyn Mcclelland"
+      person_id: "65044"
     - role: "2nd Assistant Stage Manager"
       name: "Anne McPherson"
       person_id: "pbp-annemcpherson"
@@ -2320,15 +2347,19 @@ No guest appearances recorded.
 | Advertising | SpotCo |
 | Advertising, Marketing, Digital | SPOTCo, Inc. |
 | Assistant Company Manager | Wes Haskell |
+| Assistant Dance Captain | Brian Shepard, Lauralyn Mcclelland, Minami Yusui |
 | Associate General Manager | Meghan Lantzy |
 | Casting | Telsey + Company |
 | Company Manager | Matthew Markoff |
+| Dance Captain | Brian Shepard, Michael Williams, Minami Yusui |
+| Fight Captain | Brian Shepard, Michael Williams |
 | General Manager | Jessica Niebanck |
 | General Press Agent | Philip Rinaldi |
 | General Press Representative | Philip+Rinaldi+Publicity |
 | Press Assistant | Nicholas Buchholz |
 | Press Associate | Amanda Kaus, Rachael Singer |
 | Production Manager | Paul Smithyman |
+| Production Photographer | Joan Marcus |
 | Production Stage Manager | Jennifer Rae Moore |
 | general manager | Jessica Niebanck |
 | production stage manager | Jennifer Rae Moore |
@@ -2362,13 +2393,10 @@ No guest appearances recorded.
 | Adapted from "Pygmalion" | George Bernard Shaw |
 | Adapted from the motion picture "Pygmalion" by | Gabriel Pascal |
 | Additional Arrangements | Ted Sperling |
-| Assistant Dance Captain | Brian Shepard, Lauralyn Mcclelland, Minami Yusui |
 | Book and Lyrics | Alan Jay Lerner |
 | Costumes | Catherine Zuber |
 | Dance Arrangements | Trude Rittman |
-| Dance Captain | Brian Shepard, Michael Williams, Minami Yusui |
 | Dialect Consultant | Elizabeth Smith |
-| Fight Captain | Brian Shepard, Michael Williams |
 | Lighting | Donald Holder |
 | Music | Frederick Loewe |
 | Music Coordinator | David Lai |
@@ -2376,7 +2404,6 @@ No guest appearances recorded.
 | Music Direction | Ted Sperling |
 | Musical Arrangements | Philip J Lang, Robert Russell Bennett |
 | Produced in association with | Nederlander Presentations Inc |
-| Production Photographer | Joan Marcus |
 | Sets | Michael Yeargan |
 | Sound | Marc Salzberg |
 | dance arrangements | Trude Rittmann |

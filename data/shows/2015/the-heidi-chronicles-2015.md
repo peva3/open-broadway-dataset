@@ -404,6 +404,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Sara Cox Bradley"
       person_id: "pbp-saracoxbradley"
+    - role: "Technical Supervisor"
+      name: "Hudson Theatrical Associates"
+      person_id: "47629"
     - role: "Casting"
       name: "Daniel Swee"
       person_id: "21074"
@@ -428,6 +431,9 @@ people:
     - role: "Advertising"
       name: "AKA"
       person_id: "pbp-aka"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "General Manager"
       name: "Bespoke Theatricals"
       person_id: "10137"
@@ -827,9 +833,11 @@ No music credits recorded.
 | Marketing/Insights | AKA |
 | Marketing/Press Representative | Alana Karpoff, Christopher Pineda, Irene Gandy, Thomas Raynor |
 | Press Representative | Alana Karpoff, Christopher Pineda, Irene Gandy, Thomas Raynor |
+| Production Photographer | Joan Marcus |
 | Production Props Supervisor | Buist Bickley |
 | Production Stage Manager | Charles M. Turner III |
 | Stage Manager | Sara Cox Bradley |
+| Technical Supervisor | Hudson Theatrical Associates |
 | casting | Daniel Swee |
 | general manager | Bespoke Theatricals |
 | props supervisor | Buist Bickley |
@@ -844,8 +852,6 @@ No orchestra credits recorded.
 | --- | --- |
 | General Management | Bespoke Theatricals |
 | Movement Consultant | Sam Pinkleton |
-| Production Photographer | Joan Marcus |
-| Technical Supervisor | Hudson Theatrical Associates |
 | author | Wendy Wasserstein |
 
 ## Box Office

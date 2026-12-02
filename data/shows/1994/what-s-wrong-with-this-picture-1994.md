@@ -307,12 +307,18 @@ people:
     - role: "press representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
+    - role: "promotions"
+      name: "Leanne Schanzer Promotions"
+      person_id: "65526"
     - role: "general manager"
       name: "Marc Routh"
       person_id: "72048"
     - role: "production stage manager"
       name: "Michael Ritchie"
       person_id: "79112"
+    - role: "technical supervisor"
+      name: "Peter Fulbright"
+      person_id: "89162"
     - role: "company manager"
       name: "Sammy Ledbetter"
       person_id: "98281"
@@ -325,6 +331,9 @@ people:
     - role: "Stage Manager"
       name: "Barnaby Harris"
       person_id: "8450"
+    - role: "Technical Supervisor"
+      name: "Peter Fulbright"
+      person_id: "89162"
     - role: "Casting"
       name: "Stuart Howard"
       person_id: "101838"
@@ -347,6 +356,9 @@ people:
       name: "Aperture Public Relations"
       person_id: "pbp-aperturepublicrelations"
     - role: "Marketing"
+      name: "Leanne Schanzer Promotions"
+      person_id: "65526"
+    - role: "Promotions"
       name: "Leanne Schanzer Promotions"
       person_id: "65526"
     - role: "Advertising"
@@ -565,14 +577,18 @@ No guest appearances recorded.
 | Marketing | Leanne Schanzer Promotions |
 | Press Representative | Aperture Public Relations, Boneau  Bryan Brown |
 | Production Stage Manager | Michael Ritchie |
+| Promotions | Leanne Schanzer Promotions |
 | Stage Manager | Barnaby Harris |
+| Technical Supervisor | Peter Fulbright |
 | advertising | Inc. Serino Coyne |
 | casting | Amy Schecter |
 | company manager | Sammy Ledbetter |
 | general manager | Marc Routh |
 | press representative | Boneau  Bryan Brown |
 | production stage manager | Michael Ritchie |
+| promotions | Leanne Schanzer Promotions |
 | stage manager | Barnaby Harris |
+| technical supervisor | Peter Fulbright |
 
 ## Orchestra
 
@@ -584,10 +600,6 @@ No orchestra credits recorded.
 | --- | --- |
 | In Association with | Ted Snowdon |
 | Originally Developed | The Jewish Repertory Theatre |
-| Promotions | Leanne Schanzer Promotions |
-| Technical Supervisor | Peter Fulbright |
-| promotions | Leanne Schanzer Promotions |
-| technical supervisor | Peter Fulbright |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

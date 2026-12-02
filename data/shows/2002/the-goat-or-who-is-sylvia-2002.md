@@ -324,6 +324,9 @@ people:
     - role: "casting"
       name: "Inc. Bernard Telsey Casting"
       person_id: "9698"
+    - role: "production photographer"
+      name: "Carol Rosegg"
+      person_id: "14815"
     - role: "stage manager"
       name: "Charles Means"
       person_id: "16737"
@@ -918,6 +921,7 @@ No music credits recorded.
 | general manager | Joey Parnes |
 | marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press representative | Sam Rudy |
+| production photographer | Carol Rosegg |
 | production stage manager | Erica Schwartz |
 | stage manager | Charles Means |
 
@@ -932,7 +936,6 @@ No orchestra credits recorded.
 | Painting over the Mantle | Maude Morgan |
 | Photographer | Carol Rosegg |
 | Set Design | John Arnone |
-| production photographer | Carol Rosegg |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

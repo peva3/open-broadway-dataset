@@ -198,6 +198,9 @@ people:
       name: "FineWomen Productions"
       person_id: "pbp-finewomenproductions"
   crew:
+    - role: "Creative Consultant"
+      name: "Jonny Donahoe"
+      person_id: "pbp-jonnydonahoe"
     - role: "Casting"
       name: "Jessica Ronane"
       person_id: "pbp-jessicaronane"
@@ -598,6 +601,7 @@ No music credits recorded.
 | Associate Company Manager | Westin Hicks |
 | Casting | Destiny Lilly, Jessica Ronane, Taylor Williams |
 | Company Manager | Joy Sims |
+| Creative Consultant | Jonny Donahoe |
 | Digital Marketing | SINE Digital |
 | General Press Representative | Vivacity Media Group |
 | Press Representative | Caitlin Brightman, Danaley Silan, Leslie Papa, Whitney Holden Gore |
@@ -614,7 +618,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Co-Creator | Jonny Donahoe |
-| Creative Consultant | Jonny Donahoe |
 | General Management | Adam J Miller, Brittany Weber, TT Partners |
 | Produced in association with | Lucie Lovatt, Paines Plough |
 | Production Management | Juniper Street Productions |

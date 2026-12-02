@@ -392,6 +392,9 @@ people:
     - role: "company manager"
       name: "Jim Brandeberry"
       person_id: "55446"
+    - role: "technical supervisor"
+      name: "Tony Melchior"
+      person_id: "105934"
     - role: "Production Stage Manager"
       name: "David O'Brien"
       person_id: "22110"
@@ -587,6 +590,7 @@ No guest appearances recorded.
 | company manager | Jim Brandeberry |
 | general press representative | Barlow Hartman Public Relations |
 | production stage manager | David O'Brien |
+| technical supervisor | Tony Melchior |
 
 ## Orchestra
 
@@ -600,7 +604,6 @@ No orchestra credits recorded.
 | Songs from "Sunday in the Park With George" | Stephen Sondheim |
 | Technical Staff | Tony Melchior |
 | scenic consultant | Tony Walton |
-| technical supervisor | Tony Melchior |
 
 ## Box Office
 

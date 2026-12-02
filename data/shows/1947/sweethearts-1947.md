@@ -596,6 +596,10 @@ people:
       name: "Pembroke Davenport"
       person_id: "88741"
     - department: "music"
+      role: "music arrangements"
+      name: "Robert Russell Bennett"
+      person_id: "94763"
+    - department: "music"
       role: "composer"
       name: "Victor Herbert"
       person_id: "107173"
@@ -692,15 +696,24 @@ people:
     - role: "production stage manager"
       name: "Milton Stern"
       person_id: "80149"
+    - role: "orchestra personnel manager"
+      name: "Sol Gusikoff"
+      person_id: "100468"
     - role: "press representative"
       name: "Zac Freedman"
       person_id: "112456"
+    - role: "Orchestra Personnel Manager"
+      name: "Sol Gusikoff"
+      person_id: "100468"
     - role: "Production Stage Manager"
       name: "Milton Stern"
       person_id: "80149"
     - role: "Stage Manager"
       name: "Fred Hebert"
       person_id: "36442"
+    - role: "Assistant Vocal Coach"
+      name: "Miriam Brunner"
+      person_id: "pbp-miriambrunner"
     - role: "General Manager"
       name: "Ben F Stein"
       person_id: "9173"
@@ -927,6 +940,7 @@ No guest appearances recorded.
 | Lyricist | Robert B Smith |
 | Musical Director | Edwin McArthur, Harry S Levant |
 | composer | Victor Herbert |
+| music arrangements | Robert Russell Bennett |
 | musical director | Edwin McArthur |
 | musical director (vocal) | Pembroke Davenport |
 
@@ -964,14 +978,17 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Lawrence Weiner |
+| Assistant Vocal Coach | Miriam Brunner |
 | Company Manager | James S Miller |
 | General Manager | Ben F Stein |
+| Orchestra Personnel Manager | Sol Gusikoff |
 | Press Representative | Zac Freedman |
 | Production Stage Manager | Milton Stern |
 | Stage Manager | Fred Hebert |
 | advertising | Lawrence Weiner |
 | company manager | James S Miller |
 | general manager | Ben F Stein |
+| orchestra personnel manager | Sol Gusikoff |
 | press representative | Zac Freedman |
 | production stage manager | Milton Stern |
 | stage manager | Fred Hebert |
@@ -985,17 +1002,13 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Arrangements | Robert Russell Bennett |
-| Assistant Vocal Coach | Miriam Brunner |
 | Ballet Music Compiled | Boris Kogan |
 | Costumes | Veronica |
 | Lyrics | Robert B Smith |
 | Music | Victor Herbert |
-| Orchestra Personnel Manager | Sol Gusikoff |
 | Original Book | Fred De+Gresac, Harry B Smith |
 | Presented by Special Arrangement with | Tams-Witmark Music Library, Inc. |
 | Revision | John Cecil Holm |
-| music arrangements | Robert Russell Bennett |
-| orchestra personnel manager | Sol Gusikoff |
 
 ## Box Office
 

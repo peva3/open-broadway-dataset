@@ -231,6 +231,9 @@ people:
     - role: "stage manager"
       name: "Joseph DePauw"
       person_id: "59535"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
     - role: "company manager"
       name: "Maurice Schaded"
       person_id: "77222"
@@ -504,6 +507,7 @@ No guest appearances recorded.
 | company manager | Maurice Schaded |
 | general manager | Jose Véga |
 | press representative | Howard Atlee |
+| production photographer | Martha Swope |
 | production stage manager | David Taylor |
 | stage manager | Joseph DePauw |
 
@@ -519,7 +523,6 @@ No orchestra credits recorded.
 | Produced In Association with | The Shubert Organization |
 | Produced in Association with | Ron Dante |
 | Special Movement Consultant | John Parks |
-| production photographer | Martha Swope |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

@@ -176,6 +176,12 @@ people:
     - role: "production stage manager"
       name: "Tom Porter"
       person_id: "105566"
+    - role: "assistant to messrs. king and yeargan"
+      name: "William Ivey Long"
+      person_id: "110901"
+    - role: "Assistant to Mr King and Mr. Yeargan"
+      name: "William Ivey Long"
+      person_id: "110901"
     - role: "Production Stage Manager"
       name: "Tom Porter"
       person_id: "105566"
@@ -346,6 +352,7 @@ No music credits recorded.
 | --- | --- |
 | Advertising | The Blaine Thompson Agency |
 | Assistant Stage Manager | Jeffrey Danneman |
+| Assistant to Mr King and Mr. Yeargan | William Ivey Long |
 | Casting | Leonard Finger |
 | Company Manager | David Relyea |
 | General Manager | Leonard A Mulhern |
@@ -354,6 +361,7 @@ No music credits recorded.
 | Production Stage Manager | Tom Porter |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Jeffrey Danneman |
+| assistant to messrs. king and yeargan | William Ivey Long |
 | casting | Leonard Finger |
 | company manager | David Relyea |
 | general manager | Leonard A Mulhern |
@@ -369,9 +377,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant to Mr King and Mr. Yeargan | William Ivey Long |
 | Special Effects | Neil Schatz, Ronald Vitelli |
-| assistant to messrs. king and yeargan | William Ivey Long |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

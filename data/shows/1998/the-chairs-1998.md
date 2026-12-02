@@ -175,6 +175,9 @@ people:
     - role: "company manager"
       name: "Edward J Nelson"
       person_id: "28009"
+    - role: "production supervisor"
+      name: "Gene O'Donovan"
+      person_id: "38003"
     - role: "advertising"
       name: "Grey Entertainment & Media"
       person_id: "42110"
@@ -184,6 +187,12 @@ people:
     - role: "general manager"
       name: "Stuart Thompson Productions"
       person_id: "101875"
+    - role: "Costume Supervisor"
+      name: "Heather MacCrimmon"
+      person_id: "pbp-heathermaccrimmon"
+    - role: "Production Supervisor"
+      name: "Gene O'Donovan"
+      person_id: "38003"
     - role: "Production Manager, Royal Court Theatre"
       name: "Ed Wilson"
       person_id: "26646"
@@ -196,6 +205,9 @@ people:
     - role: "Production Stage Manager"
       name: "Patrick Ballard"
       person_id: "pbp-patrickballard"
+    - role: "Technical Supervisor"
+      name: "Aurora Productions"
+      person_id: "7773"
     - role: "General Manager"
       name: "Stuart Thompson"
       person_id: "101874"
@@ -630,15 +642,19 @@ No music credits recorded.
 | --- | --- |
 | Advertising | Grey Entertainment, Inc., Jon Bierman |
 | Company Manager | Edward J Nelson |
+| Costume Supervisor | Heather MacCrimmon |
 | General Manager | Stuart Thompson, Stuart Thompson Productions |
 | General Press Representative | Philip Rinaldi, Philip+Rinaldi+Publicity |
 | Production Manager, Royal Court Theatre | Ed Wilson, Front Row Productions |
 | Production Stage Manager | Cath Binks, Patrick Ballard |
+| Production Supervisor | Gene O'Donovan |
+| Technical Supervisor | Aurora Productions |
 | advertising | Grey Entertainment & Media |
 | company manager | Edward J Nelson |
 | general manager | Stuart Thompson Productions |
 | general press representative | Philip+Rinaldi+Publicity |
 | production stage manager | Cath Binks |
+| production supervisor | Gene O'Donovan |
 
 ## Orchestra
 
@@ -648,13 +664,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Costume Supervisor | Heather MacCrimmon |
 | Design | Quay Brothers |
 | Photographer | Joan Marcus |
-| Production Supervisor | Gene O'Donovan |
-| Technical Supervisor | Aurora Productions |
 | Translator | Martin Crimp |
-| production supervisor | Gene O'Donovan |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

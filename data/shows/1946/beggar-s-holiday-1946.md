@@ -518,6 +518,9 @@ people:
       name: "John R. Sheppard, Jr."
       person_id: "pbp-johnrsheppardjr"
   crew:
+    - role: "orchestra personnel manager"
+      name: "Al Pearl"
+      person_id: "1653"
     - role: "general stage manager"
       name: "Frank Coletti"
       person_id: "35308"
@@ -530,6 +533,18 @@ people:
     - role: "press representative"
       name: "Lorella Val Mery"
       person_id: "68534"
+    - role: "assistant to mr. florrell"
+      name: "Patricia Brohan"
+      person_id: "86936"
+    - role: "assistant to miss bettis"
+      name: "Paul Godkin"
+      person_id: "87643"
+    - role: "Orchestra Personnel Manager"
+      name: "Albert Pearl"
+      person_id: "2191"
+    - role: "Technical Supervisor"
+      name: "Peggy Clark"
+      person_id: "88510"
     - role: "General Stage Manager"
       name: "Frank Coletti"
       person_id: "35308"
@@ -753,10 +768,15 @@ No guest appearances recorded.
 | --- | --- |
 | General Manager | Leo Rose |
 | General Stage Manager | Frank Coletti |
+| Orchestra Personnel Manager | Albert Pearl |
 | Press Representative | Lorella Val Mery |
 | Stage Manager | Charles O. Carey, Kevin Smith |
+| Technical Supervisor | Peggy Clark |
+| assistant to miss bettis | Paul Godkin |
+| assistant to mr. florrell | Patricia Brohan |
 | general manager | Leo Rose |
 | general stage manager | Frank Coletti |
+| orchestra personnel manager | Al Pearl |
 | press representative | Lorella Val Mery |
 | stage manager | Kevin Smith |
 
@@ -774,12 +794,7 @@ No orchestra credits recorded.
 | Lyrics | John Latouche |
 | Lyrics of "Brown Penny" based on poem | William Butler Yeats |
 | Music | Duke Ellington |
-| Orchestra Personnel Manager | Albert Pearl |
 | Production Design | Oliver Smith |
-| Technical Supervisor | Peggy Clark |
-| assistant to miss bettis | Paul Godkin |
-| assistant to mr. florrell | Patricia Brohan |
-| orchestra personnel manager | Al Pearl |
 
 ## Box Office
 

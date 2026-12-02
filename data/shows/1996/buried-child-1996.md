@@ -291,6 +291,9 @@ people:
     - role: "production stage manager"
       name: "Laura Koch"
       person_id: "64949"
+    - role: "promotions"
+      name: "Meredith Westgate Moore"
+      person_id: "78242"
     - role: "casting consultant"
       name: "Pat McCorkle"
       person_id: "86830"
@@ -303,12 +306,18 @@ people:
     - role: "advertising"
       name: "Inc. Serino Coyne"
       person_id: "99323"
+    - role: "technical supervisor"
+      name: "Inc. Unitech Productions"
+      person_id: "106429"
     - role: "Production Stage Manager"
       name: "Laura Koch"
       person_id: "64949"
     - role: "Stage Manager"
       name: "Franklin Keysar"
       person_id: "36179"
+    - role: "Technical Supervisor"
+      name: "Unitech II, Corp"
+      person_id: "pbp-unitechiicorp"
     - role: "Casting Consultant"
       name: "Pat McCorkle"
       person_id: "86830"
@@ -319,6 +328,9 @@ people:
       name: "Rob Wallner"
       person_id: "93631"
     - role: "Press Representative"
+      name: "Aperture Public Relations"
+      person_id: "pbp-aperturepublicrelations"
+    - role: "Promotions"
       name: "Aperture Public Relations"
       person_id: "pbp-aperturepublicrelations"
     - role: "Press Representative"
@@ -688,14 +700,18 @@ No music credits recorded.
 | General Manager | Robert Cole |
 | Press Representative | Andy Shearer, Aperture Public Relations, Boneau  Bryan Brown, Chris Boneau, Clint Bond Jr., Erin Dunn, Jackie Green |
 | Production Stage Manager | Laura Koch |
+| Promotions | Aperture Public Relations |
 | Stage Manager | Franklin Keysar |
+| Technical Supervisor | Unitech II, Corp |
 | advertising | Inc. Serino Coyne |
 | casting consultant | Pat McCorkle |
 | company manager | Rob Wallner |
 | general manager | "i" Robert Cole |
 | press representative | Boneau  Bryan Brown |
 | production stage manager | Laura Koch |
+| promotions | Meredith Westgate Moore |
 | stage manager | Franklin Keysar |
+| technical supervisor | Inc. Unitech Productions |
 
 ## Orchestra
 
@@ -706,10 +722,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Photographer | T Charles Erickson |
-| Promotions | Aperture Public Relations |
-| Technical Supervisor | Unitech II, Corp |
-| promotions | Meredith Westgate Moore |
-| technical supervisor | Inc. Unitech Productions |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

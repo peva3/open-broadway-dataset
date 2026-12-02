@@ -194,6 +194,9 @@ people:
     - role: "Properties Supervisor"
       name: "Jessica Zivny"
       person_id: "pbp-jessicazivny"
+    - role: "Vocal Coach"
+      name: "Gigi Buffington"
+      person_id: "pbp-gigibuffington"
     - role: "Interim General Manager"
       name: "Matthew W Krawiec"
       person_id: "76787"
@@ -221,6 +224,9 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Production Photographer"
+      name: "Jeremy Daniel"
+      person_id: "pbp-jeremydaniel"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -590,9 +596,11 @@ No music credits recorded.
 | Original Casting | The Telsey Office |
 | Press Representative | Amy Kass, Chris Boneau, Kenya Williams, Michelle Farabaugh |
 | Production Manager | Celeste Lagrotteria |
+| Production Photographer | Jeremy Daniel |
 | Production Stage Manager | David Lurie-Perret |
 | Properties Supervisor | Jessica Zivny |
 | Stage Manager | Amanda Kosack |
+| Vocal Coach | Gigi Buffington |
 
 ## Orchestra
 
@@ -606,9 +614,7 @@ No orchestra credits recorded.
 | Movement Consultant | Thomas Schall |
 | Original Music | Mikaal Sulaiman |
 | Produced In Association With | The Williamstown Theatre Festival |
-| Production Photographer | Jeremy Daniel |
 | Production Photography | Julia Cervantes |
-| Vocal Coach | Gigi Buffington |
 
 ## Box Office
 

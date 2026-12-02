@@ -403,6 +403,15 @@ people:
     - role: "nysf at lincoln center press representative"
       name: "Faith Geer"
       person_id: "33381"
+    - role: "production photographer"
+      name: "George E Joseph"
+      person_id: "38647"
+    - role: "assistant to mr. loquasto"
+      name: "Hilary Rosenfeld"
+      person_id: "46965"
+    - role: "nysf production supervisor"
+      name: "Jason Steven Cohen"
+      person_id: "53192"
     - role: "production stage manager"
       name: "Julia Gillett"
       person_id: "60955"
@@ -418,9 +427,24 @@ people:
     - role: "nysf casting"
       name: "Rosemarie Tichler"
       person_id: "96268"
+    - role: "assistant to miss tipton"
+      name: "Tom Rowe"
+      person_id: "105593"
+    - role: "assistant to mr. schmidt"
+      name: "Woods Mackintosh"
+      person_id: "112108"
+    - role: "Assistant to Mr. Schmidt"
+      name: "Woods Mackintosh"
+      person_id: "112108"
+    - role: "Assistant to Mr. Loquasto"
+      name: "Hilary Rosenfeld"
+      person_id: "46965"
     - role: "NYSF Production Manager"
       name: "Andrew Mihok"
       person_id: "4766"
+    - role: "NYSF Production Supervisor"
+      name: "Jason Steven Cohen"
+      person_id: "53192"
     - role: "Production Stage Manager"
       name: "Julia Gillett"
       person_id: "60955"
@@ -665,19 +689,27 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Case  McGrath, Case &amp; McGrath |
+| Assistant to Mr. Loquasto | Hilary Rosenfeld |
+| Assistant to Mr. Schmidt | Woods Mackintosh |
 | NYSF Casting | Rosemarie Tichler |
 | NYSF General Manager | Robert Kamlot |
 | NYSF General Press Representative | Merle Debuskey |
 | NYSF Production Manager | Andrew Mihok |
+| NYSF Production Supervisor | Jason Steven Cohen |
 | NYSF at Lincoln Center Press Representative | Faith Geer |
 | Production Stage Manager | Julia Gillett |
 | Stage Manager | Richard Jakiel |
 | advertising | Case  McGrath |
+| assistant to miss tipton | Tom Rowe |
+| assistant to mr. loquasto | Hilary Rosenfeld |
+| assistant to mr. schmidt | Woods Mackintosh |
 | nysf at lincoln center press representative | Faith Geer |
 | nysf casting | Rosemarie Tichler |
 | nysf general manager | Robert Kamlot |
 | nysf general press representative | Merle Debuskey |
 | nysf production manager | Andrew Mihok |
+| nysf production supervisor | Jason Steven Cohen |
+| production photographer | George E Joseph |
 | production stage manager | Julia Gillett |
 | stage manager | Richard Jakiel |
 
@@ -693,19 +725,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant to Mr. Loquasto | Hilary Rosenfeld |
-| Assistant to Mr. Schmidt | Woods Mackintosh |
 | Conception | Andrei Serban, Elizabeth Swados |
 | Managerial Assistant | Roger Alan Gindi |
 | Music | Elizabeth Swados |
-| NYSF Production Supervisor | Jason Steven Cohen |
 | Photographer | George E Joseph |
 | Using fragments of the original Greek and the translation | Edith Hamilton |
-| assistant to miss tipton | Tom Rowe |
-| assistant to mr. loquasto | Hilary Rosenfeld |
-| assistant to mr. schmidt | Woods Mackintosh |
-| nysf production supervisor | Jason Steven Cohen |
-| production photographer | George E Joseph |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

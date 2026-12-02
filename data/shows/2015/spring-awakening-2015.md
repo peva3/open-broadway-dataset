@@ -637,6 +637,15 @@ people:
       name: "RD Theatricals"
       person_id: "90612"
   crew:
+    - role: "Music Contractor"
+      name: "Christian Hebel"
+      person_id: "17822"
+    - role: "ASL Captain"
+      name: "Elizabeth Greene"
+      person_id: "29586"
+    - role: "Dance Captain"
+      name: "Kathryn Gallagher"
+      person_id: "62619"
     - role: "Production Stage Manager"
       name: "T.J. Kearney"
       person_id: "pbp-tjkearney"
@@ -679,6 +688,12 @@ people:
     - role: "Advertising & Marketing"
       name: "AKA"
       person_id: "pbp-aka"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
+    - role: "Fight Captain"
+      name: "Daniel Marmion"
+      person_id: "20999"
     - role: "New York Casting"
       name: "Craig Burns CSA"
       person_id: "19956"
@@ -1587,15 +1602,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| ASL Captain | Elizabeth Greene |
 | Advertising & Marketing | AKA |
 | Assistant Company Manager | Laura Quintela |
 | Assistant Stage Manager | Jennifer Wheeler Kahn |
 | Company Manager | Kristin Stewart |
+| Dance Captain | Kathryn Gallagher |
 | Digital Marketing & Website | AKA |
+| Fight Captain | Daniel Marmion |
 | General Press Representative | Aperture Public Relations |
+| Music Contractor | Christian Hebel |
 | New York Casting | Craig Burns, Craig Burns CSA, Telsey + Company |
 | Original Casting | Beth Lipari, Beth Lipari, CSA, Bruce H Newberg, Bruce Newberg, CSA |
 | Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Jackie Green, Michelle Farabaugh |
+| Production Photographer | Joan Marcus |
 | Production Stage Manager | T.J. Kearney |
 | Stage Manager | David Sugarman |
 
@@ -1614,22 +1634,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| ASL Captain | Elizabeth Greene |
 | ASL Consultant | Linda Bove |
 | ASL Master | Anthony Natale, Elizabeth Greene, Shoshannah Stern |
 | Based on the play by | Frank Wedekind |
 | Book | Steven Sater |
 | Co-Originating Theatre | Wallis Annenberg Center |
-| Dance Captain | Kathryn Gallagher |
-| Fight Captain | Daniel Marmion |
 | General Management | DTE Management, Ryan Conway |
 | Lyrics | Steven Sater |
 | Music | Duncan Sheik |
-| Music Contractor | Christian Hebel |
 | Music Coordinator | Christian Hebel |
 | Producing Theatre | Deaf West Theatre |
 | Production Management | Juniper Street Productions |
-| Production Photographer | Joan Marcus |
 | US Sound Associate | Josh Liebert |
 | general management | DTE Management |
 

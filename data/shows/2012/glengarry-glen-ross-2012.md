@@ -301,6 +301,9 @@ people:
     - role: "Interactive Marketing Service"
       name: "Broadway's+Best+Shows"
       person_id: "13043"
+    - role: "Production Photographer"
+      name: "Scott Landis"
+      person_id: "99011"
     - role: "Assistant Stage Manager"
       name: "Deanna Weiner"
       person_id: "pbp-deannaweiner"
@@ -541,6 +544,7 @@ No music credits recorded.
 | General Press Representative | Jeffrey Richards Associates |
 | Interactive Marketing Service | Broadway's+Best+Shows |
 | Press Representative | Alana Karpoff, Christopher Pineda, Irene Gandy, Laura Kaplow-Goldman, Thomas Raynor |
+| Production Photographer | Scott Landis |
 | Production Stage Manager | Stephen M Kaus |
 | Stage Manager | Alex Lyu Volckhausen |
 | general manager | RichardsCliman Inc |
@@ -555,7 +559,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | General Management | RichardsCliman Inc |
-| Production Photographer | Scott Landis |
 | Technical Supervision | Hudson Theatrical Associates |
 
 ## Box Office

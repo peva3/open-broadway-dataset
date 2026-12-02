@@ -234,6 +234,10 @@ people:
       name: "John McDaniel"
       person_id: "58107"
     - department: "music"
+      role: "Music Arrangements"
+      name: "John McDaniel"
+      person_id: "58107"
+    - department: "music"
       role: "Composer"
       name: "Mark Schoenfeld"
       person_id: "74793"
@@ -498,6 +502,15 @@ people:
     - role: "stage manager"
       name: "Jason Trubitt"
       person_id: "53204"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
+    - role: "dance captain"
+      name: "Julie Reiber"
+      person_id: "61233"
+    - role: "synthesizer programmer"
+      name: "Justin A Malakhow"
+      person_id: "61555"
     - role: "production stage manager"
       name: "Kimberly Russell"
       person_id: "63860"
@@ -510,9 +523,24 @@ people:
     - role: "web design/internet marketing"
       name: "Situation Marketing"
       person_id: "100363"
+    - role: "technical supervisor"
+      name: "Inc. Theatersmith"
+      person_id: "103979"
     - role: "assistant stage manager"
       name: "Thomas Gates"
       person_id: "104480"
+    - role: "assistant to mark & barri"
+      name: "Timothy Boynton"
+      person_id: "105035"
+    - role: "Musical Coordinator"
+      name: "John Miller"
+      person_id: "58164"
+    - role: "Synthesizer Programmer"
+      name: "Justin A Malakhow"
+      person_id: "61555"
+    - role: "Music Preparation"
+      name: "Emily Grishman Music Preparation"
+      person_id: "30709"
     - role: "Production Stage Manager"
       name: "Kimberly Russell"
       person_id: "63860"
@@ -522,9 +550,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Thomas J Gates"
       person_id: "104552"
+    - role: "Technical Supervisor"
+      name: "Full Stage Productions, LLC"
+      person_id: "pbp-fullstageproductionsllc"
     - role: "Casting"
       name: "Dave Clemmons"
       person_id: "21395"
+    - role: "Dance Captain"
+      name: "Julie Reiber"
+      person_id: "61233"
+    - role: "Assistant to Mark & Barri"
+      name: "Timothy Boynton"
+      person_id: "105035"
     - role: "General Manager"
       name: "Ken Denison"
       person_id: "pbp-kendenison"
@@ -1017,6 +1054,7 @@ No guest appearances recorded.
 | Composer | Barri McPherson, Mark Schoenfeld |
 | Conductor | James Sampliner |
 | Lyricist | Barri McPherson, Mark Schoenfeld |
+| Music Arrangements | John McDaniel |
 | Music Orchestrations | John McDaniel |
 | Musical Director | James Sampliner |
 | Musical Supervisor | John McDaniel |
@@ -1086,24 +1124,35 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | SPOTCo, Inc., SpotCo |
 | Assistant Stage Manager | Thomas Gates, Thomas J Gates |
+| Assistant to Mark & Barri | Timothy Boynton |
 | Associate Company Manager | Charlissa Jackson |
 | Casting | Dave Clemmons, Dave Clemmons Casting |
 | Company Manager | Seth Marquette |
+| Dance Captain | Julie Reiber |
 | General Manager | Ken Denison, WWE |
 | Marketing | TMG - The Marketing Group |
+| Music Preparation | Emily Grishman Music Preparation |
+| Musical Coordinator | John Miller |
 | Press Representative | Adrian Bryan Brown, Aperture Public Relations, Boneau  Bryan Brown, Jessica Johnson, Matt Polk |
 | Production Stage Manager | Kimberly Russell |
 | Stage Manager | Jason Trubitt, Jennifer Marik |
+| Synthesizer Programmer | Justin A Malakhow |
+| Technical Supervisor | Full Stage Productions, LLC |
 | Web Design/Internet Marketing | Damian Bazadona, Ian Bennett, Situation Marketing |
 | advertising | Inc. Spotco |
 | assistant stage manager | Thomas Gates |
+| assistant to mark & barri | Timothy Boynton |
 | associate company manager | Charlissa Jackson |
 | casting | Dave Clemmons |
 | company manager | Seth Marquette |
+| dance captain | Julie Reiber |
 | marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press representative | Boneau  Bryan Brown |
+| production photographer | Joan Marcus |
 | production stage manager | Kimberly Russell |
 | stage manager | Jason Trubitt |
+| synthesizer programmer | Justin A Malakhow |
+| technical supervisor | Inc. Theatersmith |
 | web design/internet marketing | Situation Marketing |
 
 ## Orchestra
@@ -1132,26 +1181,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant to Mark & Barri | Timothy Boynton |
 | Associate Set Design | Tobin Ost |
 | Book | Barri McPherson, Mark Schoenfeld |
-| Dance Captain | Julie Reiber |
 | Lyrics | Barri McPherson, Mark Schoenfeld |
 | Music | Barri McPherson, Mark Schoenfeld |
-| Music Arrangements | John McDaniel |
-| Music Preparation | Emily Grishman Music Preparation |
-| Musical Coordinator | John Miller |
 | Photographer | Joan Marcus |
 | Rehearsal Pianist | Charlie Alterman |
 | Special Effects | Chic Silber |
-| Synthesizer Programmer | Justin A Malakhow |
-| Technical Supervisor | Full Stage Productions, LLC |
-| assistant to mark & barri | Timothy Boynton |
-| dance captain | Julie Reiber |
-| production photographer | Joan Marcus |
 | special effects | Chic Silber |
-| synthesizer programmer | Justin A Malakhow |
-| technical supervisor | Inc. Theatersmith |
 
 ## Box Office
 

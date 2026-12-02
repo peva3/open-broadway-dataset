@@ -97,6 +97,10 @@ people:
       role: "Scenic Design"
       name: "Oliver Messel"
       person_id: "85981"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Oliver Messel"
+      person_id: "85981"
   producers:
     - role: "producer"
       name: "John C Wilson"
@@ -117,6 +121,9 @@ people:
     - role: "assistant stage manager"
       name: "Erik Kristen"
       person_id: "31344"
+    - role: "costume supervisor"
+      name: "Frank Thompson"
+      person_id: "36014"
     - role: "advertising"
       name: "Ingram Ash"
       person_id: "48294"
@@ -126,6 +133,9 @@ people:
     - role: "general press representative"
       name: "Willard Keefe"
       person_id: "110103"
+    - role: "Costume Supervisor"
+      name: "Frank Thompson"
+      person_id: "36014"
     - role: "Stage Manager"
       name: "Samuel Liff"
       person_id: "98381"
@@ -144,6 +154,9 @@ people:
     - role: "Advertising"
       name: "Ingram Ash"
       person_id: "48294"
+    - role: "Assistant Stage Manager"
+      name: "Erik Kristen"
+      person_id: "31344"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -271,6 +284,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Oliver Messel |
+| Scenic Designer | Oliver Messel |
 | scenic designer | Oliver Messel |
 
 ## Producing and Management
@@ -285,13 +299,15 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Ingram Ash |
-| Assistant Stage Manager | Eric Kristen |
+| Assistant Stage Manager | Eric Kristen, Erik Kristen |
+| Costume Supervisor | Frank Thompson |
 | General Manager | C Edwin Knill |
 | General Press Representative | Willard Keefe |
 | Press Representative | David Tebet |
 | Stage Manager | Samuel Liff |
 | advertising | Ingram Ash |
 | assistant stage manager | Erik Kristen |
+| costume supervisor | Frank Thompson |
 | general manager | C Edwin Knill |
 | general press representative | Willard Keefe |
 | press representative | David Tebet |
@@ -303,10 +319,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Costume Supervisor | Frank Thompson |
-| costume supervisor | Frank Thompson |
+No other credits credits recorded.
 
 ## Box Office
 
@@ -344,3 +357,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Little Hut](https://en.wikipedia.org/wiki/The_Little_Hut) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-little-hut-2374): opening-night credits, orchestra and understudies.

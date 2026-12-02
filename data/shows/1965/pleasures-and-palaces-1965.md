@@ -312,6 +312,10 @@ people:
       role: "costume designer"
       name: "Freddy Wittop"
       person_id: "36774"
+    - department: "design"
+      role: "settings/lighting"
+      name: "Robert Randolph"
+      person_id: "94704"
   producers:
     - role: "producer"
       name: "Allen B Whitehead"
@@ -485,6 +489,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | costume designer | Freddy Wittop |
+| settings/lighting | Robert Randolph |
 
 ## Producing and Management
 
@@ -503,9 +508,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| settings/lighting | Robert Randolph |
+No other credits credits recorded.
 
 ## Box Office
 

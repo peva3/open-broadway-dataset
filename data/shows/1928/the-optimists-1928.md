@@ -123,6 +123,38 @@ people:
       role: "composer"
       name: "Melville Gideon"
       person_id: "78152"
+    - department: "music"
+      role: "Lyricist"
+      name: "Clifford Grey"
+      person_id: "19079"
+    - department: "music"
+      role: "Lyricist"
+      name: "Greatrex Newman"
+      person_id: "41865"
+    - department: "music"
+      role: "Lyricist"
+      name: "Austin Melford"
+      person_id: "pbp-austinmelford"
+    - department: "music"
+      role: "Composer"
+      name: "Melville Gideon"
+      person_id: "78152"
+    - department: "music"
+      role: "Conductor"
+      name: "Harold Stern"
+      person_id: "43441"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Clifford Grey"
+      person_id: "19079"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Greatrex Newman"
+      person_id: "41865"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Austin Melford"
+      person_id: "pbp-austinmelford"
     - department: "direction"
       role: "choreographer"
       name: "Jack Haskell"
@@ -155,6 +187,22 @@ people:
       role: "Costume Design"
       name: "Vanity Fair Costumes, Inc."
       person_id: "pbp-vanityfaircostumesinc"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Melville Gideon"
+      person_id: "78152"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Watson Barratt"
+      person_id: "109569"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Vanity Fair Costumes, Inc."
+      person_id: "pbp-vanityfaircostumesinc"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Josephs"
+      person_id: "pbp-josephs"
   producers:
     - role: "producer"
       name: "Melville Gideon"
@@ -278,6 +326,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Melville Gideon |
+| Conductor | Harold Stern |
+| Lyricist | Austin Melford, Clifford Grey, Greatrex Newman |
 | composer | Melville Gideon |
 | conductor | Harold Stern |
 | lyricist | Greatrex Newman |
@@ -295,7 +346,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Josephs, Vanity Fair Costumes, Inc. |
+| Costume Designer | Josephs, Vanity Fair Costumes, Inc. |
 | Scenic Design | Melville Gideon, Watson Barratt |
+| Scenic Designer | Melville Gideon, Watson Barratt |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Producing and Management
@@ -357,3 +410,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-optimists-10566): opening-night credits, orchestra and understudies.

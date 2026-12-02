@@ -220,6 +220,12 @@ people:
     - role: "stage manager"
       name: "Philip S Barry"
       person_id: "89836"
+    - role: "Production Supervisor"
+      name: "Lawrence Langner"
+      person_id: "65337"
+    - role: "Production Supervisor"
+      name: "Theresa Helburn"
+      person_id: "104241"
     - role: "Stage Manager"
       name: "Philip S Barry"
       person_id: "89836"
@@ -521,6 +527,7 @@ No music credits recorded.
 | Assistant Stage Manager | Paul Krauss |
 | Company Manager | Max A Meyer |
 | Press Representative | Frank Goodman, Peggy Phillips, Richard Maney |
+| Production Supervisor | Lawrence Langner, Theresa Helburn |
 | Stage Manager | Philip S Barry |
 | assistant stage manager | Paul Krauss |
 | company manager | Max A Meyer |
@@ -535,7 +542,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Production Supervisor | Lawrence Langner, Theresa Helburn |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

@@ -350,6 +350,10 @@ people:
       name: "Tom Kitt"
       person_id: "105470"
     - department: "writing"
+      role: "co-conceiver"
+      name: "Tina Landau"
+      person_id: "105133"
+    - department: "writing"
       role: "Book Writer"
       name: "Kyle Jarrow"
       person_id: "64270"
@@ -597,6 +601,9 @@ people:
     - role: "casting"
       name: "Patrick Goodwin"
       person_id: "87184"
+    - role: "Music Preparation"
+      name: "Emily Grishman Music Preparation"
+      person_id: "30709"
     - role: "Casting"
       name: "Telsey + Company"
       person_id: "103384"
@@ -606,6 +613,12 @@ people:
     - role: "Initial Development Casting"
       name: "Calleri Casting"
       person_id: "14007"
+    - role: "Dance Captain"
+      name: "Juliane Godfrey"
+      person_id: "61123"
+    - role: "Assistant Dance Captain"
+      name: "Jesse JP Johnson"
+      person_id: "55107"
     - role: "Production Stage Manager"
       name: "Julia P Jones"
       person_id: "61008"
@@ -618,6 +631,9 @@ people:
     - role: "Production Properties Supervisor"
       name: "Buist Bickley"
       person_id: "13458"
+    - role: "Stunt Captain"
+      name: "Kyle Matthew Hamilton"
+      person_id: "64273"
     - role: "Company Manager"
       name: "Penelope Daulton"
       person_id: "88750"
@@ -642,6 +658,9 @@ people:
     - role: "Marketing"
       name: "On the Rialto"
       person_id: "86069"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "Stage Manager"
       name: "Lizzy Lee"
       person_id: "pbp-lizzylee"
@@ -682,6 +701,10 @@ people:
       name: "Boneau  Bryan Brown"
       person_id: "12374"
   orchestra:
+    - instrument: "Musician"
+      performer: "Christina Sajous"
+      person_id: "17877"
+      chair: null
     - instrument: "Keyboard"
       performer: "Julie McBride"
       person_id: "61218"
@@ -2248,19 +2271,24 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising, Marketing & Insights | Serino Coyne |
 | Assistant Company Manager | Justin Gleiberman |
+| Assistant Dance Captain | Jesse JP Johnson |
 | Assistant Stage Manager | David Sugarman, Joe Bowerman, Lizzy Lee, Lou Castro, Mary Macleod |
 | Associate Company Manager | Justin Gleiberman |
 | Casting | Patrick Goodwin, Patrick Goodwin C.S.A., Telsey + Company |
 | Company Manager | Penelope Daulton |
+| Dance Captain | Juliane Godfrey |
 | General Manager | 321 Theatrical Management |
 | General Press Representative | Aperture Public Relations |
 | Initial Development Casting | Calleri Casting |
 | Marketing | On the Rialto |
+| Music Preparation | Emily Grishman Music Preparation |
 | Press Representative | Adriana Douzos, Amy Kass, Boneau  Bryan Brown, Chris Boneau, Melissa Cohen |
 | Production Manager | Juniper Street Productions |
+| Production Photographer | Joan Marcus |
 | Production Properties Supervisor | Buist Bickley |
 | Production Stage Manager | Julia Jones, Julia P Jones |
 | Stage Manager | Lizzy Lee, Mary Macleod, Matthew Lacey |
+| Stunt Captain | Kyle Matthew Hamilton |
 | casting | Patrick Goodwin |
 | general manager | 321 Theatrical Management |
 
@@ -2280,6 +2308,7 @@ No guest appearances recorded.
 | Guitars | Nate Brown, Sean Driscoll |
 | Keyboard | Julie McBride, Marco Paguia |
 | Keyboard Programmer | Randy Cohen |
+| Musician | Christina Sajous |
 | Reeds | Aaron Heick, Dave Noland |
 | Trombone | Mike Davis |
 | Trumpet | John Chudoba |
@@ -2293,11 +2322,9 @@ No guest appearances recorded.
 | Additional Lyrics | Jonathan Coulton |
 | Additional Music | Tom Kitt |
 | Arrangements | Tom Kitt |
-| Assistant Dance Captain | Jesse JP Johnson |
 | BFF | Kyle Matthew Hamilton, Robert Taylor Jr., Vasthy Mompoint |
 | Based on the Series by | Stephen Hillenburg |
 | Book | Kyle Jarrow |
-| Dance Captain | Juliane Godfrey |
 | Electric Skate | Curtis Holbrook, Kyle Matthew Hamilton, L'ogan J'ones |
 | Ensemble | Abby C Smith, Allan K. Washington, Curtis Holbrook, Gaelen Gilliland, JC Schuster, Jai'len Christine Li Josey, Jon Rua, Kelvin Moon Loh, Kyle Matthew Hamilton, L'ogan J'ones, Lauralyn Mcclelland, Oneika Phillips, Robert Taylor Jr., Stephanie Hsu, Vasthy Mompoint |
 | Eugene Krabs | Brian Ray Norris |
@@ -2309,10 +2336,8 @@ No guest appearances recorded.
 | Larry the Lobster | Allan K. Washington |
 | Mrs. Puff | Abby C Smith |
 | Music Coordinator | Michael Aarons, Michael Keller |
-| Music Preparation | Emily Grishman Music Preparation |
 | Music Supervision | Tom Kitt |
 | Musical Production Conceived and Directed by | Tina Landau |
-| Musician | Christina Sajous |
 | Old Man Jenkins | JC Schuster |
 | Original Songs by | Alex Ebert, Cyndi Lauper, Domani, Joe Perry, John Legend, Jonathan Coulton, Lady Antebellum, Lil'C, Panic! At the Disco, Plain White T's, Rob Hyman, Sara Bareilles, Steven Tyler, T. I., The Flaming Lips, They Might be Giants, Yolanda Adams |
 | Patchy the Pirate | Jon Rua |
@@ -2321,7 +2346,6 @@ No guest appearances recorded.
 | Perch Perkins | Kelvin Moon Loh |
 | Plankton Dancer | Jon Rua, Oneika Phillips, Robert Taylor Jr., Vasthy Mompoint |
 | Production Management | Juniper Street Productions |
-| Production Photographer | Joan Marcus |
 | Sandy Cheeks | Lilli Cooper |
 | Sardine Corps | Jon Rua, Lauralyn Mcclelland, Oneika Phillips, Robert Taylor Jr., Vasthy Mompoint |
 | Security Guard | JC Schuster, Vasthy Mompoint |
@@ -2329,11 +2353,9 @@ No guest appearances recorded.
 | Songs by | Andy Paley, Brian Eno, David Bowie, Tom Kenny |
 | SpongeBob SquarePants | Ethan Slater |
 | Squidward Q. Tentacles | Gavin Lee |
-| Stunt Captain | Kyle Matthew Hamilton |
 | The Mayor | Gaelen Gilliland |
 | additional lyrics | Jonathan Coulton |
 | book | Kyle Jarrow |
-| co-conceiver | Tina Landau |
 | music supervision | Tom Kitt |
 | original music | Steven Tyler |
 

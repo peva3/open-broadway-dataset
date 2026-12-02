@@ -480,6 +480,12 @@ people:
     - role: "Casting"
       name: "Peter Van Dam"
       person_id: "pbp-petervandam"
+    - role: "Dance Captain"
+      name: "Leah Read"
+      person_id: "pbp-leahread"
+    - role: "Assistant Dance Captain"
+      name: "Michael Olaribigbe"
+      person_id: "pbp-michaelolaribigbe"
     - role: "Production Stage Manager"
       name: "Justin Scribner"
       person_id: "61599"
@@ -519,6 +525,9 @@ people:
     - role: "Advertising, Marketing & Website"
       name: "AKA"
       person_id: "pbp-aka"
+    - role: "Production Photographer"
+      name: "Matthew Murphy"
+      person_id: "pbp-matthewmurphy"
   orchestra:
     - instrument: "Keyboard 1"
       performer: "Will Van+Dyke"
@@ -877,12 +886,15 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising, Marketing & Website | AKA |
 | Assistant Company Manager | Luca Fontes |
+| Assistant Dance Captain | Michael Olaribigbe |
 | Assistant Stage Manager | Plato Seto |
 | Associate General Manager | Cathy Kwon, Kyle Christopher |
 | Casting | Peter Van Dam, The TRC Company |
 | Company Manager | Claire Trempe |
+| Dance Captain | Leah Read |
 | General Press Representative | DKC/O&amp;M |
 | Press Representative | Gerilyn Shur, Rick Miramontez |
+| Production Photographer | Matthew Murphy |
 | Production Props Supervisor | Kathy FabianPropstar |
 | Production Stage Manager | Justin Scribner |
 | Rehearsal Stage Manager | Clarissa Marie Ligon |
@@ -909,10 +921,8 @@ No guest appearances recorded.
 | --- | --- |
 | Ableton and Electronic Drum Programming | Jeffrey Roberts |
 | Arrangements | Brian Usifer |
-| Assistant Dance Captain | Michael Olaribigbe |
 | Associate Music Coordinator | Anja Wood |
 | Book | Jonathan A. Abrams |
-| Dance Captain | Leah Read |
 | General Management | Danielle Karliner Naish, Joe Christopher, RCI Theatricals |
 | Intimacy Coordinator | Ann James |
 | Music & Lyrics | Huey Lewis and the News |
@@ -921,7 +931,6 @@ No guest appearances recorded.
 | Music Supervision | Brian Usifer |
 | Originating Theatre | The Old Globe Theatre |
 | Production Management | Juniper Street Productions |
-| Production Photographer | Matthew Murphy |
 | Story | Jonathan A. Abrams, Tyler Mitchell |
 
 ## Box Office

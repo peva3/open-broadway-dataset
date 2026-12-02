@@ -317,6 +317,10 @@ people:
       name: "Joseph Joubert"
       person_id: "59705"
     - department: "music"
+      role: "Music Arrangements"
+      name: "Joseph Joubert"
+      person_id: "59705"
+    - department: "music"
       role: "Music Director"
       name: "Paul Byssainthe Jr."
       person_id: "pbp-paulbyssainthejr"
@@ -328,6 +332,14 @@ people:
       role: "Vocal Arrangements"
       name: "Allen René Louis"
       person_id: "pbp-allenrenelouis"
+    - department: "music"
+      role: "Music Arrangements"
+      name: "Allen René Louis"
+      person_id: "pbp-allenrenelouis"
+    - department: "writing"
+      role: "Additional Material"
+      name: "Amber Ruffin"
+      person_id: "pbp-amberruffin"
     - department: "direction"
       role: "Director"
       name: "Schele Williams"
@@ -612,12 +624,24 @@ people:
       name: "Alan Seales/Gonzalez-Leiba Jr."
       person_id: "pbp-alansealesgonzalezleibajr"
   crew:
+    - role: "Electronic Music Programmer"
+      name: "Sam Starobin"
+      person_id: "pbp-samstarobin"
     - role: "Casting"
       name: "The TRC Company"
       person_id: "pbp-thetrccompany"
     - role: "Casting"
       name: "Olivia Paige West"
       person_id: "pbp-oliviapaigewest"
+    - role: "Dance Captain"
+      name: "Amber Jackson"
+      person_id: "pbp-amberjackson"
+    - role: "Assistant Dance Captain"
+      name: "Kareem Marsh"
+      person_id: "pbp-kareemmarsh"
+    - role: "Production Supervisor"
+      name: "Beverly Jenkins"
+      person_id: "10941"
     - role: "Production Stage Manager"
       name: "Ralph Stan Lee"
       person_id: "pbp-ralphstanlee"
@@ -657,6 +681,15 @@ people:
     - role: "Marketing"
       name: "AKA"
       person_id: "pbp-aka"
+    - role: "Production Photographer"
+      name: "Jeremy Daniel"
+      person_id: "pbp-jeremydaniel"
+    - role: "Dance Captain"
+      name: "Michael Samarie George"
+      person_id: "pbp-michaelsamariegeorge"
+    - role: "Dance Captain"
+      name: "Kareem Marsh"
+      person_id: "pbp-kareemmarsh"
     - role: "Assistant Stage Manager"
       name: "Kayla McConnell"
       person_id: "pbp-kaylamcconnell"
@@ -1119,6 +1152,7 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Conductor | Marco Paguia |
 | Conductor | Paul Byssainthe Jr. |
+| Music Arrangements | Allen René Louis, Joseph Joubert |
 | Music Director | Paul Byssainthe Jr. |
 | Orchestrations | Joseph Joubert |
 | Original Orchestrations | Harold Wheeler |
@@ -1170,14 +1204,19 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | AKA |
 | Assistant Company Manager | Aidan Butler McDermott |
+| Assistant Dance Captain | Kareem Marsh |
 | Assistant Stage Manager | David S. Cohen, Kayla McConnell |
 | Associate General Manager | Alexandra Wolfe |
 | Casting | Olivia Paige West, The TRC Company |
 | Company Manager | Eric Armstrong, Joy Sims |
+| Dance Captain | Amber Jackson, Kareem Marsh, Michael Samarie George |
+| Electronic Music Programmer | Sam Starobin |
 | General Press Representative | DKC/O&amp;M |
 | Marketing | AKA |
 | Press Representative | Amanda Meyer, Ellie Detweiler, Rick Miramontez, Shea McGovern |
+| Production Photographer | Jeremy Daniel |
 | Production Stage Manager | Becky Fleming, Ralph Stan Lee |
+| Production Supervisor | Beverly Jenkins |
 | Props Supervisor | Kathy FabianPropstar |
 | Stage Manager | Becky Fleming, David S. Cohen, Heather Hogan |
 
@@ -1207,25 +1246,18 @@ No guest appearances recorded.
 | --- | --- |
 | "Everybody Rejoice" Music and Lyrics by | Luther Vandross |
 | "The Emerald City" Music by | Timothy Graphenreed |
-| Additional Material | Amber Ruffin |
-| Assistant Dance Captain | Kareem Marsh |
 | Associate Music Coordinator | Anja Wood |
 | Based on "The Wonderful Wizard of Oz" by | L Frank Baum |
 | Book | William F Brown |
 | Dance Arrangements | Adam Blackstone, BASSic Black Entertainment LLC, T Vaughn Entertainment, LLC, Terence Vaughn |
-| Dance Captain | Amber Jackson, Kareem Marsh, Michael Samarie George |
-| Electronic Music Programmer | Sam Starobin |
 | General Management | Aaron Lustbader, Foresight Theatrical |
 | Lyrics | Charlie Smalls |
 | Music | Charlie Smalls |
-| Music Arrangements | Allen René Louis, Joseph Joubert |
 | Music Coordinator | Michael Aarons, M² Music |
 | Music Copying | 7th Avenue Music Service, Nathan Serot, Russell Bartmus |
 | Music Supervision | Joseph Joubert |
 | Production B-Roll | Umbrella Room |
 | Production Management | Ryan Murphy, Sightline Productions |
-| Production Photographer | Jeremy Daniel |
-| Production Supervisor | Beverly Jenkins |
 | Reed 1 | Aaron Heick |
 | Reed 2 | Ansy Francois |
 | Reed 3 | Mark Thrasher |

@@ -117,6 +117,10 @@ people:
   standbys: []
   creative:
     - department: "writing"
+      role: "mccarter theatre center dramaturg"
+      name: "Janice Paran"
+      person_id: "52999"
+    - department: "writing"
       role: "playwright"
       name: "Nilo Cruz"
       person_id: "84888"
@@ -124,6 +128,10 @@ people:
       role: "Playwright"
       name: "Nilo Cruz"
       person_id: "84888"
+    - department: "writing"
+      role: "Dramaturg"
+      name: "Janice Paran"
+      person_id: "52999"
     - department: "writing"
       role: "Writer"
       name: "Nilo Cruz"
@@ -298,13 +306,25 @@ people:
     - role: "company manager"
       name: "Elie Landau"
       person_id: "29318"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "stage manager"
       name: "Joshua Halperin"
       person_id: "60355"
+    - role: "vocal coach"
+      name: "Kate Wilson"
+      person_id: "62142"
+    - role: "technical supervisor"
+      name: "Peter Fulbright"
+      person_id: "89162"
     - role: "advertising"
       name: "Inc. Spotco"
       person_id: "97728"
     - role: "Production Manager"
+      name: "Tech Production Services, Inc."
+      person_id: "pbp-techproductionservicesinc"
+    - role: "Technical Supervisor"
       name: "Tech Production Services, Inc."
       person_id: "pbp-techproductionservicesinc"
     - role: "Production Stage Manager"
@@ -313,6 +333,12 @@ people:
     - role: "Stage Manager"
       name: "Joshua Halperin"
       person_id: "60355"
+    - role: "Vocal Coach"
+      name: "Kate Wilson"
+      person_id: "62142"
+    - role: "Technical Supervisor"
+      name: "Peter Fulbright"
+      person_id: "89162"
     - role: "Casting"
       name: "Bernard Telsey"
       person_id: "9697"
@@ -699,12 +725,17 @@ No music credits recorded.
 | Production Manager | Tech Production Services, Inc. |
 | Production Stage Manager | Cheryl Mintz |
 | Stage Manager | Joshua Halperin, Richard Costabile |
+| Technical Supervisor | Peter Fulbright, Tech Production Services, Inc. |
+| Vocal Coach | Kate Wilson |
 | advertising | Inc. Spotco |
 | company manager | Elie Landau |
 | general manager | Ltd. 101 Productions |
 | press representative | Barlow Hartman Public Relations |
+| production photographer | Joan Marcus |
 | production stage manager | Cheryl Mintz |
 | stage manager | Joshua Halperin |
+| technical supervisor | Peter Fulbright |
+| vocal coach | Kate Wilson |
 
 ## Orchestra
 
@@ -714,19 +745,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Dramaturg | Janice Paran |
 | Original Production | McCarter Theatre |
 | Outreach Coordinator | Charles Rice Gonzales |
 | Photographer | Joan Marcus |
 | Set Design | Robert Brill |
-| Technical Supervisor | Peter Fulbright, Tech Production Services, Inc. |
-| Vocal Coach | Kate Wilson |
-| mccarter theatre center dramaturg | Janice Paran |
 | outreach coordinator | Charles Rice Gonzales |
-| production photographer | Joan Marcus |
-| technical supervisor | Peter Fulbright |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| vocal coach | Kate Wilson |
 
 ## Box Office
 

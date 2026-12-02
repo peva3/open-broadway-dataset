@@ -79,12 +79,18 @@ people:
     - role: "press representative"
       name: "Roskin Friedman Associates"
       person_id: "96359"
+    - role: "production coordinator"
+      name: "Trish Bleier"
+      person_id: "106184"
     - role: "production manager"
       name: "Vance Anderson"
       person_id: "106693"
     - role: "Production Manager"
       name: "Vance Anderson"
       person_id: "106693"
+    - role: "Production Coordinator"
+      name: "Trish Bleier"
+      person_id: "106184"
     - role: "General Manager"
       name: "RPM Music Productions, Inc."
       person_id: "pbp-rpmmusicproductionsinc"
@@ -224,9 +230,11 @@ No direction and choreography credits recorded.
 | --- | --- |
 | General Manager | RPM Music Productions, Inc. |
 | Press Representative | Roskin Friedman Associates |
+| Production Coordinator | Trish Bleier |
 | Production Manager | Vance Anderson |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press representative | Roskin Friedman Associates |
+| production coordinator | Trish Bleier |
 | production manager | Vance Anderson |
 
 ## Orchestra
@@ -235,10 +243,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Production Coordinator | Trish Bleier |
-| production coordinator | Trish Bleier |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -106,6 +106,10 @@ people:
       role: "Staging"
       name: "Eugene O'Sullivan"
       person_id: "32407"
+    - department: "direction"
+      role: "Director"
+      name: "Eugene O'Sullivan"
+      person_id: "32407"
     - department: "design"
       role: "scenic designer"
       name: "Leo Kerz"
@@ -118,6 +122,14 @@ people:
       role: "Lighting Design"
       name: "Leo Kerz"
       person_id: "66098"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Leo Kerz"
+      person_id: "66098"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Leo Kerz"
+      person_id: "66098"
   producers:
     - role: "producer"
       name: "Anthony Parella"
@@ -125,7 +137,22 @@ people:
     - role: "Producer"
       name: "Anthony Parella"
       person_id: "6230"
-  crew: []
+  crew:
+    - role: "General Manager"
+      name: "Robert Willey"
+      person_id: "99440"
+    - role: "Stage Manager"
+      name: "Peg Santvoord"
+      person_id: "ibdbp-pegsantvoord"
+    - role: "Stage Manager"
+      name: "Bill Britten"
+      person_id: "11055"
+    - role: "Press Representative"
+      name: "David Lipsky"
+      person_id: "21997"
+    - role: "Press Representative"
+      name: "Ted Isaac"
+      person_id: "ibdbp-tedisaac"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -173,7 +200,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -248,6 +274,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Eugene O'Sullivan |
 | Staging | Eugene O'Sullivan |
 | director (staging) | Eugene O'Sullivan |
 
@@ -256,7 +283,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Leo Kerz |
+| Lighting Designer | Leo Kerz |
 | Scenic Design | Leo Kerz |
+| Scenic Designer | Leo Kerz |
 | scenic designer | Leo Kerz |
 
 ## Producing and Management
@@ -268,7 +297,11 @@ No music credits recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| General Manager | Robert Willey |
+| Press Representative | David Lipsky, Ted Isaac |
+| Stage Manager | Bill Britten, Peg Santvoord |
 
 ## Orchestra
 
@@ -312,7 +345,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
@@ -323,4 +355,5 @@ Flags: `no-understudies`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/whistlers-grandmother-2202): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.

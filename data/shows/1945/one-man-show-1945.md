@@ -86,6 +86,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Blanche"
+      performer: "Kasia Orzazewski"
+      person_id: "61969"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -102,12 +109,20 @@ people:
       role: "Writer"
       name: "Augustus Goetz"
       person_id: "7731"
+    - department: "writing"
+      role: "Writer"
+      name: "Ruth Goodman"
+      person_id: "ibdbp-ruthgoodman"
     - department: "direction"
       role: "director (staging)"
       name: "Jed Harris"
       person_id: "54127"
     - department: "direction"
       role: "Staging"
+      name: "Jed Harris"
+      person_id: "54127"
+    - department: "direction"
+      role: "Director"
       name: "Jed Harris"
       person_id: "54127"
     - department: "design"
@@ -118,11 +133,27 @@ people:
       role: "Scenic Design"
       name: "Stewart Chaney"
       person_id: "101745"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Stewart Chaney"
+      person_id: "101745"
   producers:
     - role: "Producer"
       name: "Jed Harris"
       person_id: "54127"
-  crew: []
+  crew:
+    - role: "General Manager"
+      name: "Ben F Stein"
+      person_id: "9173"
+    - role: "General Stage Manager"
+      name: "Herman Shapiro"
+      person_id: "46844"
+    - role: "Stage Manager"
+      name: "John Effrat"
+      person_id: "57372"
+    - role: "Press Representative"
+      name: "Willard Keefe"
+      person_id: "110103"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -166,7 +197,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -210,6 +240,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | A Woman | Elizabeth Brew |
 | Blanche | Kasia Orzaweski |
+| Blanche | Kasia Orzazewski |
 | Emory Jelliffe | James Rennie |
 | Francis Kearny | John Archer |
 | James Dockerel | Hugh Franklin |
@@ -239,6 +270,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Jed Harris |
 | Staging | Jed Harris |
 | director (staging) | Jed Harris |
 
@@ -247,6 +279,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Stewart Chaney |
+| Scenic Designer | Stewart Chaney |
 | scenic designer | Stewart Chaney |
 
 ## Producing and Management
@@ -257,7 +290,12 @@ No music credits recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| General Manager | Ben F Stein |
+| General Stage Manager | Herman Shapiro |
+| Press Representative | Willard Keefe |
+| Stage Manager | John Effrat |
 
 ## Orchestra
 
@@ -288,7 +326,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
@@ -300,3 +337,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/one-man-show-1673): opening-night credits, orchestra and understudies.

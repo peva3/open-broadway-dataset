@@ -572,6 +572,10 @@ people:
       name: "Fred Danielli"
       person_id: "36370"
     - department: "design"
+      role: "settings/costumes"
+      name: "David Ffolkes"
+      person_id: "21728"
+    - department: "design"
       role: "Scenic Design"
       name: "David Ffolkes"
       person_id: "21728"
@@ -604,6 +608,12 @@ people:
     - role: "stage manager"
       name: "Dan Sattler"
       person_id: "20740"
+    - role: "assistant to david ffolkes"
+      name: "Frank Thompson"
+      person_id: "36014"
+    - role: "music contractor"
+      name: "Henry Topper"
+      person_id: "46418"
     - role: "assistant stage manager"
       name: "John Friend"
       person_id: "57495"
@@ -619,6 +629,12 @@ people:
     - role: "production stage manager"
       name: "Robert Griffith"
       person_id: "94178"
+    - role: "Music Contractor"
+      name: "Henry Topper"
+      person_id: "46418"
+    - role: "Assistant to David Ffolkes"
+      name: "Frank Thompson"
+      person_id: "36014"
     - role: "Production Stage Manager"
       name: "Robert E Griffith"
       person_id: "94023"
@@ -927,6 +943,7 @@ No guest appearances recorded.
 | Costume Designer | David Ffolkes |
 | Scenic Design | David Ffolkes |
 | Scenic Designer | David Ffolkes |
+| settings/costumes | David Ffolkes |
 
 ## Producing and Management
 
@@ -941,14 +958,18 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | John Friend |
+| Assistant to David Ffolkes | Frank Thompson |
 | General Manager | Leo Rose |
 | General Press Representative | Karl Bernstein, Karl N Bernstein |
+| Music Contractor | Henry Topper |
 | Press Representative | Mary March |
 | Production Stage Manager | Robert E Griffith, Robert Griffith |
 | Stage Manager | Dan Sattler, Dan W Sattler |
 | assistant stage manager | John Friend |
+| assistant to david ffolkes | Frank Thompson |
 | general manager | Leo Rose |
 | general press representative | Karl Bernstein |
+| music contractor | Henry Topper |
 | press representative | Mary March |
 | production stage manager | Robert Griffith |
 | stage manager | Dan Sattler |
@@ -961,16 +982,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant to David Ffolkes | Frank Thompson |
 | Based on the play "Charley's Aunt" | Brandon Thomas |
 | Book | George Abbott |
 | Lyrics | Frank Loesser |
 | Music | Frank Loesser |
-| Music Contractor | Henry Topper |
 | Produced in Association with | Gwen Rickard |
-| assistant to david ffolkes | Frank Thompson |
-| music contractor | Henry Topper |
-| settings/costumes | David Ffolkes |
 | theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner | The Shubert Organization |
 

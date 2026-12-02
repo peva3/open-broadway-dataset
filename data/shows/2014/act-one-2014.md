@@ -532,6 +532,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Christopher Munnell"
       person_id: "pbp-christophermunnell"
+    - role: "Vocal & Dialect Coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
     - role: "LCT General Manager"
       name: "Jessica Niebanck"
       person_id: "55188"
@@ -556,6 +559,9 @@ people:
     - role: "Advertising, Marketing, Digital"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "General Manager"
       name: "Jessica Niebanck"
       person_id: "55188"
@@ -1021,7 +1027,9 @@ No guest appearances recorded.
 | Marketing | SPOTCo, Inc. |
 | Press Representative | Amanda Kaus, Philip Rinaldi |
 | Production Manager | Jeff Hamlin |
+| Production Photographer | Joan Marcus |
 | Production Stage Manager | Rick Steiger |
+| Vocal & Dialect Coach | Deborah Hecht |
 | general manager | Jessica Niebanck |
 | general press representative | Philip Rinaldi |
 
@@ -1035,9 +1043,7 @@ No orchestra credits recorded.
 | --- | --- |
 | From the autobiography by | Moss Hart |
 | Original Music | Louis Rosen |
-| Production Photographer | Joan Marcus |
 | Set Design | Beowulf Boritt |
-| Vocal & Dialect Coach | Deborah Hecht |
 | adapter | James Lapine |
 | theatre owner / operator | Lincoln+Center+Theater+(AndrÃ©+Bishop:+Producing+A |
 

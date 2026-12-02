@@ -213,12 +213,18 @@ people:
     - role: "advertising"
       name: "Ash  LeDonne"
       person_id: "7455"
+    - role: "production photographer"
+      name: "Brigitte Lacombe"
+      person_id: "13003"
     - role: "stage manager"
       name: "Daniel Miller Morris"
       person_id: "21010"
     - role: "press representative"
       name: "Jeffrey Richards Associates"
       person_id: "54339"
+    - role: "technical supervisor"
+      name: "Jeremiah J Harris"
+      person_id: "54704"
     - role: "production stage manager"
       name: "Joseph Drummond"
       person_id: "59553"
@@ -237,9 +243,15 @@ people:
     - role: "Stage Manager"
       name: "Daniel Miller Morris"
       person_id: "21010"
+    - role: "Technical Supervisor"
+      name: "Jeremiah J Harris"
+      person_id: "54704"
     - role: "Casting Consultant"
       name: "Marjorie Martin"
       person_id: "74444"
+    - role: "Assistant to Mr. Martin"
+      name: "M. Kilburg Reedy"
+      person_id: "pbp-mkilburgreedy"
     - role: "General Manager"
       name: "Joseph P. Harris Associates"
       person_id: "pbp-josephpharrisassociates"
@@ -575,19 +587,23 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Ash  LeDonne, The Golden Group |
+| Assistant to Mr. Martin | M. Kilburg Reedy |
 | Casting Consultant | Marjorie Martin |
 | Company Manager | Mitzi C Harder |
 | General Manager | Joseph P. Harris Associates, Peter T Kulok, Steven E Goldstein |
 | Press Representative | Ben Morse, C George Willard, Eileen McMahon, Jeffrey Richards Associates, Richard Dahl, Robert Ganshaw |
 | Production Stage Manager | Joseph Drummond |
 | Stage Manager | Daniel Miller Morris |
+| Technical Supervisor | Jeremiah J Harris |
 | advertising | Ash  LeDonne |
 | casting consultant | Marjorie Martin |
 | company manager | Mitzi C Harder |
 | general manager | Joseph Harris |
 | press representative | Jeffrey Richards Associates |
+| production photographer | Brigitte Lacombe |
 | production stage manager | Joseph Drummond |
 | stage manager | Daniel Miller Morris |
+| technical supervisor | Jeremiah J Harris |
 
 ## Orchestra
 
@@ -597,14 +613,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant to Mr. Martin | M. Kilburg Reedy |
 | Associate to Mr. Harris | Nancy Simmons |
 | Photographer | Brigitte Lacombe |
-| Technical Supervisor | Jeremiah J Harris |
 | associate to mr. harris | Nancy Simmons |
 | poster design | Raymond Saunders |
-| production photographer | Brigitte Lacombe |
-| technical supervisor | Jeremiah J Harris |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

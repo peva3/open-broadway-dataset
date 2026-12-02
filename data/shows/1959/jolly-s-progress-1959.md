@@ -257,6 +257,9 @@ people:
     - role: "press representative"
       name: "Dick Weaver"
       person_id: "23542"
+    - role: "assistant to mr. coffin"
+      name: "Joe Codari"
+      person_id: "56273"
     - role: "stage manager"
       name: "Karl Nielsen"
       person_id: "61921"
@@ -275,6 +278,9 @@ people:
     - role: "casting"
       name: "Ruth Frankenstein"
       person_id: "97158"
+    - role: "assistant to mr. jenkins"
+      name: "William Wallace Bellin"
+      person_id: "111671"
     - role: "Stage Manager"
       name: "Karl Nielsen"
       person_id: "61921"
@@ -477,6 +483,8 @@ No music credits recorded.
 | Press Representative | Dick Weaver |
 | Stage Manager | Karl Nielsen |
 | assistant stage manager | Peter Gumeny |
+| assistant to mr. coffin | Joe Codari |
+| assistant to mr. jenkins | William Wallace Bellin |
 | casting | Ruth Frankenstein |
 | company manager | Arthur Waxman |
 | general manager | Peter Davis |
@@ -494,8 +502,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Based on "Adam\'s Way" | Lonnie Coleman |
-| assistant to mr. coffin | Joe Codari |
-| assistant to mr. jenkins | William Wallace Bellin |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

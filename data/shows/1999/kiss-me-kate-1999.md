@@ -716,6 +716,10 @@ people:
       name: "Annbritt Gemmer"
       person_id: "ibdbp-annbrittgemmer"
     - department: "writing"
+      role: "additional material"
+      name: "John Guare"
+      person_id: "57601"
+    - department: "writing"
       role: "bookwriter"
       name: "Sam Spewack"
       person_id: "98206"
@@ -929,21 +933,48 @@ people:
     - role: "press representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
+    - role: "dance captain"
+      name: "Carol Lee Meadows"
+      person_id: "14763"
     - role: "associate company manager"
       name: "Elie Landau"
       person_id: "29318"
     - role: "casting"
       name: "Johnson Liff Associates"
       person_id: "58990"
+    - role: "moving light programmer"
+      name: "Josh Weitzman"
+      person_id: "60331"
+    - role: "assistant to mr. pakledinaz"
+      name: "Juliet Ouyoung"
+      person_id: "61283"
     - role: "assistant stage manager"
       name: "Pat Sosnow"
       person_id: "86869"
     - role: "company manager"
       name: "Ron Gubin"
       person_id: "95629"
+    - role: "production supervisor"
+      name: "Steven Zweigbaum"
+      person_id: "101734"
     - role: "stage manager"
       name: "Àra Marx"
       person_id: "112673"
+    - role: "Music Contractor"
+      name: "Ronald Sell"
+      person_id: "95810"
+    - role: "Synthesizer Programmer"
+      name: "Bruce Samuels"
+      person_id: "13243"
+    - role: "Moving Light Programmer"
+      name: "Josh Weitzman"
+      person_id: "60331"
+    - role: "Assistant to Mr. Pakledinaz"
+      name: "Juliet Ouyoung"
+      person_id: "61283"
+    - role: "Production Supervisor"
+      name: "Steven Zweigbaum"
+      person_id: "101734"
     - role: "Production Manager"
       name: "Arthur P Siccardi"
       person_id: "7224"
@@ -956,6 +987,9 @@ people:
     - role: "Casting"
       name: "Johnson Liff Associates"
       person_id: "58990"
+    - role: "Dance Captain"
+      name: "Carol Lee Meadows"
+      person_id: "14763"
     - role: "General Manager"
       name: "101 Productions, Ltd."
       person_id: "pbp-101productionsltd"
@@ -2574,25 +2608,35 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Stage Manager | Elaine Bayless, Pat Sosnow |
+| Assistant to Mr. Pakledinaz | Juliet Ouyoung |
 | Associate Company Manager | Elie Landau |
 | Casting | Johnson Liff Associates |
 | Company Manager | Bruce Klinger, Ron Gubin |
+| Dance Captain | Carol Lee Meadows |
 | General Manager | 101 Productions, Ltd., Jeffrey M Wilson, Wendy Orshan |
 | General Press Representative | Aperture Public Relations |
 | Marketing | TMG - The Marketing Group, TMG Marketing & Publicity |
+| Moving Light Programmer | Josh Weitzman |
+| Music Contractor | Ronald Sell |
 | Press Associate | Amy Jacobs, Juliana Hannett |
 | Press Representative | Amy Jacobs, Boneau  Bryan Brown, Chris Boneau, Matt Polk |
 | Production Manager | Arthur P Siccardi, Arthur Siccardi |
+| Production Supervisor | Steven Zweigbaum |
 | Stage Manager | Àra Marx |
+| Synthesizer Programmer | Bruce Samuels |
 | assistant stage manager | Pat Sosnow |
+| assistant to mr. pakledinaz | Juliet Ouyoung |
 | associate company manager | Elie Landau |
 | casting | Johnson Liff Associates |
 | company manager | Ron Gubin |
+| dance captain | Carol Lee Meadows |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| moving light programmer | Josh Weitzman |
 | press associate | Amy Jacobs |
 | press representative | Boneau  Bryan Brown |
 | production manager | Arthur Siccardi |
+| production supervisor | Steven Zweigbaum |
 | stage manager | Àra Marx |
 
 ## Orchestra
@@ -2632,31 +2676,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant to Mr. Pakledinaz | Juliet Ouyoung |
 | Book | Bella Spewack, Sam Spewack |
 | Concertmistress | Suzanne Ornstein |
 | Dance Arrangements | David Chase |
-| Dance Captain | Carol Lee Meadows |
 | Fight Direction | BH Barry |
 | Flying Effects | ZFX, Inc. |
 | From "The Taming of the Shrew" | William Shakespeare |
 | Lyrics | Cole Porter |
-| Moving Light Programmer | Josh Weitzman |
 | Music | Cole Porter |
-| Music Contractor | Ronald Sell |
 | Music Copying | Miller Music Services, Peter Miller |
 | Production Sound | Jordan Pankin |
-| Production Supervisor | Steven Zweigbaum |
 | Special Effects | Chic Silber |
 | Special Effects Associate | Bill McComb |
-| Synthesizer Programmer | Bruce Samuels |
 | Uncredited contributions | John Guare |
-| additional material | John Guare |
-| assistant to mr. pakledinaz | Juliet Ouyoung |
 | concertmistress | Suzanne Ornstein |
-| dance captain | Carol Lee Meadows |
-| moving light programmer | Josh Weitzman |
-| production supervisor | Steven Zweigbaum |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

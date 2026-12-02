@@ -667,9 +667,24 @@ people:
     - role: "production stage manager"
       name: "Lisa Iacucci"
       person_id: "67999"
+    - role: "Synthesizer Programmer"
+      name: "Randy Cohen"
+      person_id: "91355"
+    - role: "Associate Synthesizer Programmer"
+      name: "Jeremy King"
+      person_id: "pbp-jeremyking"
     - role: "Casting"
       name: "Jim Carnahan"
       person_id: "55454"
+    - role: "Dance Captain"
+      name: "Tanner Ray Wilson"
+      person_id: "103052"
+    - role: "Fight Captain"
+      name: "Tanner Ray Wilson"
+      person_id: "103052"
+    - role: "Dance Captain"
+      name: "Lisa Finegold"
+      person_id: "67982"
     - role: "Production Stage Manager"
       name: "Lisa Iacucci"
       person_id: "67999"
@@ -703,12 +718,18 @@ people:
     - role: "Advertising & Marketing"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "Stage Manager"
       name: "Christopher Munnell"
       person_id: "pbp-christophermunnell"
     - role: "Assistant Stage Manager"
       name: "Andrea Cibelli"
       person_id: "pbp-andreacibelli"
+    - role: "Fight Captain"
+      name: "Lisa Finegold"
+      person_id: "67982"
     - role: "Company Manager"
       name: "Jenny Peek"
       person_id: "pbp-jennypeek"
@@ -1290,13 +1311,18 @@ No guest appearances recorded.
 | Assistant Company Manager | Zak Jacobs |
 | Assistant Stage Manager | Andrea Cibelli, Christopher Munnell, Christopher R Munnell |
 | Associate General Manager | Jeff Klein |
+| Associate Synthesizer Programmer | Jeremy King |
 | Casting | Jim Carnahan, Jim Carnahan C.S.A. |
 | Company Manager | Jenny Peek, Michelle H Tamagawa, Michelle Tamagawa |
+| Dance Captain | Lisa Finegold, Tanner Ray Wilson |
+| Fight Captain | Lisa Finegold, Tanner Ray Wilson |
 | General Press Representative | Aperture Public Relations |
 | Press Representative | Adriana Douzos, Angela Yamarone, Boneau  Bryan Brown, Chris Boneau |
 | Production Manager | Aurora Productions |
+| Production Photographer | Joan Marcus |
 | Production Stage Manager | Lisa Iacucci |
 | Stage Manager | Christopher Munnell, Rick Steiger |
+| Synthesizer Programmer | Randy Cohen |
 | casting | Jim Carnahan C.S.A. |
 | production stage manager | Lisa Iacucci |
 
@@ -1316,22 +1342,17 @@ No guest appearances recorded.
 | --- | --- |
 | Adapted by | James Magruder |
 | Arrangements | Tom Kitt |
-| Associate Synthesizer Programmer | Jeremy King |
 | Based on The Arcadia, by | Philip Sidney |
 | Conceived & Original Book by | Jeff Whitty |
-| Dance Captain | Lisa Finegold, Tanner Ray Wilson |
 | Developed with the support of | New York Stage and Film Company |
-| Fight Captain | Lisa Finegold, Tanner Ray Wilson |
 | General Management | 101 Productions, Ltd. |
 | Music Coordinator | Michael Aarons, Michael Keller |
 | Music Copying | Emily Grishman, Emily Grishman Music Preparation, Timothy Hanson |
 | Musical Supervision | Tom Kitt |
 | Production Management | Aurora Productions |
-| Production Photographer | Joan Marcus |
 | Production Prop Supervisor | Faye Armon-Troncoso |
 | Social Media | Marathon Digital |
 | Songs by | The Go-Go's |
-| Synthesizer Programmer | Randy Cohen |
 | adapted book | James Magruder |
 
 ## Box Office

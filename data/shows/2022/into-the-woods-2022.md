@@ -480,6 +480,21 @@ people:
       name: "The Old Globe Theatre"
       person_id: "pbp-theoldglobetheatre"
   crew:
+    - role: "Music Contractor"
+      name: "Ronald Sell"
+      person_id: "95810"
+    - role: "Music Preparation Supervisor"
+      name: "Mathilde Pincus"
+      person_id: "76532"
+    - role: "Music Preparation Supervisor"
+      name: "Evan Morris"
+      person_id: "pbp-evanmorris"
+    - role: "Music Preparation Supervisor"
+      name: "Chelsea Music Services, Inc."
+      person_id: "pbp-chelseamusicservicesinc"
+    - role: "Production Supervisor"
+      name: "Pete Feller"
+      person_id: "88970"
     - role: "Production Stage Manager"
       name: "Frank Hartenstein"
       person_id: "35543"
@@ -492,6 +507,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "James Dawson"
       person_id: "51399"
+    - role: "Vocal Coach"
+      name: "Kristin Linklater"
+      person_id: "64157"
     - role: "Casting"
       name: "Joanna Merlin"
       person_id: "56093"
@@ -1279,8 +1297,12 @@ No guest appearances recorded.
 | Company Manager | Sandra Carlson |
 | General Manager | David, Strong, Warner, Inc. |
 | General Press Representative | The Joshua Ellis Office |
+| Music Contractor | Ronald Sell |
+| Music Preparation Supervisor | Chelsea Music Services, Inc., Evan Morris, Mathilde Pincus |
 | Production Stage Manager | Frank Hartenstein |
+| Production Supervisor | Pete Feller |
 | Stage Manager | Johnna Murray, Marianne Cane |
+| Vocal Coach | Kristin Linklater |
 
 ## Orchestra
 
@@ -1311,12 +1333,8 @@ No guest appearances recorded.
 | Lyrics | Stephen Sondheim |
 | Magic Consultant | Charles Reynolds |
 | Music | Stephen Sondheim |
-| Music Contractor | Ronald Sell |
-| Music Preparation Supervisor | Chelsea Music Services, Inc., Evan Morris, Mathilde Pincus |
 | Photographer | Martha Swope |
-| Production Supervisor | Pete Feller |
 | Synthesizers | Jeffrey Saver |
-| Vocal Coach | Kristin Linklater |
 
 ## Box Office
 

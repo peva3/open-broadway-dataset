@@ -174,6 +174,9 @@ people:
     - role: "assistant press representative"
       name: "Paul Solomon"
       person_id: "88003"
+    - role: "assistant to mr. armstrong"
+      name: "Robert Darling"
+      person_id: "93959"
     - role: "press representative"
       name: "Robert Ganshaw"
       person_id: "94139"
@@ -363,6 +366,7 @@ No music credits recorded.
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant press representative | Paul Solomon |
 | assistant stage manager | Bob Monroe |
+| assistant to mr. armstrong | Robert Darling |
 | casting consultant | Michael Shurtleff |
 | general manager | Eugene V Wolsk |
 | press representative | Robert Ganshaw |
@@ -377,7 +381,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| assistant to mr. armstrong | Robert Darling |
 | theatre owner / operator | Michael Myerberg |
 
 ## Box Office

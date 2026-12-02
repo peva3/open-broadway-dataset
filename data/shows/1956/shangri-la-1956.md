@@ -358,9 +358,17 @@ people:
       name: "Lehman Engel"
       person_id: "65787"
     - department: "music"
+      role: "music arrangements"
+      name: "Philip J Lang"
+      person_id: "89751"
+    - department: "music"
       role: "Musical Director"
       name: "Lehman Engel"
       person_id: "65787"
+    - department: "music"
+      role: "Music Arrangements"
+      name: "Philip J Lang"
+      person_id: "89751"
     - department: "music"
       role: "Choral Arrangements and Musical Continuity"
       name: "Lehman Engel"
@@ -669,8 +677,10 @@ No guest appearances recorded.
 | Choral arrangements and musical continuity by | Lehman Engel |
 | Composer | Harry Warren |
 | Lyricist | James Hilton, Jerome Lawrence, Robert E Lee |
+| Music Arrangements | Philip J Lang |
 | Musical Director | Lehman Engel |
 | dance music (ballet) | Genevieve Pitot |
+| music arrangements | Philip J Lang |
 | vocal/incidental music | Lehman Engel |
 
 ## Direction and Choreography
@@ -726,10 +736,8 @@ No orchestra credits recorded.
 | Book | James Hilton, Jerome Lawrence, Robert E Lee |
 | Lyrics | James Hilton, Jerome Lawrence, Robert E Lee |
 | Music | Harry Warren |
-| Music Arrangements | Philip J Lang |
 | costumes | Irene Sharaff |
 | dance arrangements (additional) | John Morris |
-| music arrangements | Philip J Lang |
 
 ## Box Office
 

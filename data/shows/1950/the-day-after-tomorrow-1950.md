@@ -169,12 +169,20 @@ people:
       role: "Staging"
       name: "Frederick Lonsdale"
       person_id: "36976"
+    - department: "direction"
+      role: "Director"
+      name: "Frederick Lonsdale"
+      person_id: "36976"
     - department: "design"
       role: "scenic designer"
       name: "Edward Gilbert"
       person_id: "27913"
     - department: "design"
       role: "Scenic Design"
+      name: "Edward Gilbert"
+      person_id: "27913"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Edward Gilbert"
       person_id: "27913"
   producers:
@@ -184,6 +192,9 @@ people:
     - role: "Producer"
       name: "Messrs Shubert"
       person_id: "78339"
+    - role: "Producer"
+      name: "Messrs. Shubert (Lee and J. J.)"
+      person_id: "ibdbp-messrsshubertleeandjj"
   crew:
     - role: "stage manager"
       name: "Edward McHugh"
@@ -321,6 +332,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Frederick Lonsdale |
 | Staging | Frederick Lonsdale |
 | director (staging) | Frederick Lonsdale |
 
@@ -329,13 +341,14 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Edward Gilbert |
+| Scenic Designer | Edward Gilbert |
 | scenic designer | Edward Gilbert |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
-| Producer | Messrs Shubert |
+| Producer | Messrs Shubert, Messrs. Shubert (Lee and J. J.) |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -397,4 +410,5 @@ Flags: `no-understudies`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-day-after-tomorrow-1876): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.

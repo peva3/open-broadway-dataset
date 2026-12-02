@@ -187,7 +187,15 @@ people:
       name: "Paul Schierhorn"
       person_id: "87971"
     - department: "music"
+      role: "Music Arrangements"
+      name: "Paul Schierhorn"
+      person_id: "87971"
+    - department: "music"
       role: "Music Orchestrations"
+      name: "John Rinehimer"
+      person_id: "58437"
+    - department: "music"
+      role: "Music Arrangements"
       name: "John Rinehimer"
       person_id: "58437"
     - department: "music"
@@ -279,6 +287,10 @@ people:
       name: "Gary Scott Peck"
       person_id: "37763"
     - department: "design"
+      role: "settings"
+      name: "Jane Musky"
+      person_id: "52703"
+    - department: "design"
       role: "costume designer"
       name: "Richard Hornung"
       person_id: "92829"
@@ -369,9 +381,15 @@ people:
       name: "Zev Bufman"
       person_id: "112585"
   crew:
+    - role: "music contractor"
+      name: "Billy Ward"
+      person_id: "11632"
     - role: "general press representative"
       name: "C George Willard"
       person_id: "13742"
+    - role: "dance captain"
+      name: "Cheryl Alexander"
+      person_id: "17487"
     - role: "casting"
       name: "David Tochterman"
       person_id: "22348"
@@ -384,6 +402,9 @@ people:
     - role: "stage manager"
       name: "K R Williams"
       person_id: "61659"
+    - role: "production photographer"
+      name: "Ray Fisher"
+      person_id: "91510"
     - role: "production stage manager"
       name: "Robert I Cohen"
       person_id: "94278"
@@ -402,6 +423,9 @@ people:
     - role: "Casting"
       name: "David Tochterman"
       person_id: "22348"
+    - role: "Dance Captain"
+      name: "Cheryl Alexander"
+      person_id: "17487"
     - role: "General Manager"
       name: "Dorothy Olim Associates, Inc."
       person_id: "pbp-dorothyolimassociatesinc"
@@ -580,6 +604,7 @@ No guest appearances recorded.
 | Composer | Paul Schierhorn |
 | Conductor | John Rinehimer |
 | Lyricist | Paul Schierhorn |
+| Music Arrangements | John Rinehimer, Paul Schierhorn |
 | Music Orchestrations | John Rinehimer |
 | Orchestrator | John Rinehimer |
 | composer/lyricist | Paul Schierhorn |
@@ -612,6 +637,7 @@ No guest appearances recorded.
 | Wig Design | Franko |
 | costume designer | Richard Hornung |
 | hair and wig designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| settings | Jane Musky |
 | sound designer | Gary Scott Peck |
 
 ## Producing and Management
@@ -631,6 +657,7 @@ No guest appearances recorded.
 | Advertising | The Golden Group |
 | Assistant Stage Manager | Jay Adler |
 | Casting | David Tochterman |
+| Dance Captain | Cheryl Alexander |
 | General Manager | Dorothy Olim Associates, Inc., George Elmer |
 | General Press Representative | Ben Morse, Bill Shuttleworth, C George Willard, Jeffrey Richards Associates, Susan E. Lee, Susan Lee |
 | Production Stage Manager | Robert I Cohen |
@@ -638,8 +665,11 @@ No guest appearances recorded.
 | advertising | The Golden Group |
 | assistant stage manager | Jay Adler |
 | casting | David Tochterman |
+| dance captain | Cheryl Alexander |
 | general manager | George Elmer |
 | general press representative | C George Willard |
+| music contractor | Billy Ward |
+| production photographer | Ray Fisher |
 | production stage manager | Robert I Cohen |
 | stage manager | K R Williams |
 
@@ -653,18 +683,12 @@ No orchestra credits recorded.
 | --- | --- |
 | Book | David Rotenberg, Paul Schierhorn, R Vincent Park |
 | Conducted | John Rinehimer |
-| Dance Captain | Cheryl Alexander |
 | Lyrics | Paul Schierhorn |
 | Music | Paul Schierhorn |
-| Music Arrangements | John Rinehimer, Paul Schierhorn |
 | Originally performed in concert version in April 1984 at | West Bank Cafe / Downstairs Theatre Bar |
 | Originally presented | The Burt Reynolds Jupiter Theatre |
 | Photographer | Ray Fisher |
 | Produced in association with | Janice Barandes, Martin Barandes |
-| dance captain | Cheryl Alexander |
-| music contractor | Billy Ward |
-| production photographer | Ray Fisher |
-| settings | Jane Musky |
 | theatre owner / operator | Donald Tick |
 
 ## Box Office

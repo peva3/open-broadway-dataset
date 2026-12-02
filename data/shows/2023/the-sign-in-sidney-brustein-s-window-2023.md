@@ -118,6 +118,10 @@ people:
       role: "Playwright"
       name: "Lorraine Hansberry"
       person_id: "68732"
+    - department: "writing"
+      role: "Dramaturg"
+      name: "Arminda Thomas"
+      person_id: "pbp-armindathomas"
     - department: "direction"
       role: "Director"
       name: "Anne Kauffman"
@@ -323,6 +327,9 @@ people:
     - role: "Properties Design"
       name: "Andrew Diaz"
       person_id: "pbp-andrewdiaz"
+    - role: "Vocal Coach"
+      name: "Kate Wilson"
+      person_id: "62142"
     - role: "General Manager"
       name: "Megan Curren"
       person_id: "77954"
@@ -673,6 +680,7 @@ No music credits recorded.
 | Production Stage Manager | Ralph Stan Lee |
 | Properties Design | Andrew Diaz |
 | Stage Manager | Sarah Azizo |
+| Vocal Coach | Kate Wilson |
 
 ## Orchestra
 
@@ -682,13 +690,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Dramaturg | Arminda Thomas |
 | EDI Consultant | Melle Powers, Powerful Communications |
 | General Management | Wagner Johnson Productions |
 | Movement Direction | Sonya Tayeh |
 | President, Brooklyn Academy of Music | Gina Duncan |
 | Production Management | Juniper Street Productions |
-| Vocal Coach | Kate Wilson |
 
 ## Box Office
 

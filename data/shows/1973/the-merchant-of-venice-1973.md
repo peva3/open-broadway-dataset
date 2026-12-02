@@ -482,9 +482,18 @@ people:
     - role: "production manager"
       name: "Bruce Hoover"
       person_id: "13186"
+    - role: "assistant to miss roth"
+      name: "David Charles"
+      person_id: "21614"
+    - role: "production supervisor"
+      name: "Frank Bayer"
+      person_id: "35210"
     - role: "advertising"
       name: "Hy Jacobs"
       person_id: "47829"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
     - role: "stage manager"
       name: "Patrick Horrigan"
       person_id: "87201"
@@ -494,6 +503,9 @@ people:
     - role: "Production Manager"
       name: "Bruce A Hoover"
       person_id: "13111"
+    - role: "Production Supervisor"
+      name: "Frank Bayer"
+      person_id: "35210"
     - role: "Production Stage Manager"
       name: "Barbara Mae Phillips"
       person_id: "8431"
@@ -740,11 +752,15 @@ No guest appearances recorded.
 | General Manager | Alan Mandell |
 | Production Manager | Bruce A Hoover, Bruce Hoover |
 | Production Stage Manager | Barbara Mae Phillips |
+| Production Supervisor | Frank Bayer |
 | Stage Manager | Patrick Horrigan |
 | advertising | Hy Jacobs |
+| assistant to miss roth | David Charles |
 | general manager | Alan Mandell |
 | production manager | Bruce Hoover |
+| production photographer | Martha Swope |
 | production stage manager | Barbara Mae Phillips |
+| production supervisor | Frank Bayer |
 | stage manager | Patrick Horrigan |
 
 ## Orchestra
@@ -758,10 +774,6 @@ No orchestra credits recorded.
 | Lincoln Center Public Relations Assistant | Norman J F Lombino |
 | Lincoln Center Public Relations Associate | William Schelble |
 | Photographer | Martha Swope |
-| Production Supervisor | Frank Bayer |
-| assistant to miss roth | David Charles |
-| production photographer | Martha Swope |
-| production supervisor | Frank Bayer |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

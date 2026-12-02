@@ -586,6 +586,12 @@ people:
     - role: "Stage Manager"
       name: "Jason Hindelang"
       person_id: "53129"
+    - role: "Fight Captain"
+      name: "Drew McVety"
+      person_id: "25827"
+    - role: "Dialect Coach"
+      name: "Kate Wilson"
+      person_id: "62142"
     - role: "General Manager"
       name: "Joey+Parnes+Productions"
       person_id: "56666"
@@ -613,6 +619,9 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Production Photographer"
+      name: "Julieta Cervantes"
+      person_id: "pbp-julietacervantes"
     - role: "Company Manager"
       name: "Kendall Booher"
       person_id: "63254"
@@ -1095,10 +1104,13 @@ No music credits recorded.
 | Associate Company Manager | Kendall Booher |
 | Casting | Caparelliotis Casting |
 | Company Manager | Christopher Taggart, Kendall Booher |
+| Dialect Coach | Kate Wilson |
+| Fight Captain | Drew McVety |
 | General Manager | Joey+Parnes+Productions |
 | General Press Representative | DKC/O&amp;M |
 | Press Representative | Andy Snyder, DKC/O&M, Matthew Troillett, Rick Miramontez, Scott Braun |
 | Production Manager | Aurora Productions |
+| Production Photographer | Julieta Cervantes |
 | Production Stage Manager | Tripp Phillips |
 | Stage Manager | Jason Hindelang |
 | associate company manager | Kendall Booher |
@@ -1113,9 +1125,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Dialect Coach | Kate Wilson |
-| Fight Captain | Drew McVety |
-| Production Photographer | Julieta Cervantes |
 | Set Design | Douglas W Schmidt |
 
 ## Box Office

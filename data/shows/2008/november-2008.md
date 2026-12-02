@@ -313,6 +313,9 @@ people:
     - role: "press associate"
       name: "Elon Rutberg"
       person_id: "30211"
+    - role: "technical supervisor"
+      name: "Irene Wang"
+      person_id: "48577"
     - role: "press representative"
       name: "Jeffrey Richards Associates"
       person_id: "54339"
@@ -325,6 +328,9 @@ people:
     - role: "general manager"
       name: "Inc. Richards / Climan"
       person_id: "93288"
+    - role: "production photographer"
+      name: "Scott Landis"
+      person_id: "99011"
     - role: "advertising"
       name: "Inc. Serino Coyne"
       person_id: "99323"
@@ -337,6 +343,9 @@ people:
     - role: "Stage Manager"
       name: "Neil Krasnow"
       person_id: "84137"
+    - role: "Technical Supervisor"
+      name: "Hudson Theatrical Associates"
+      person_id: "47629"
     - role: "Casting"
       name: "Telsey + Company"
       person_id: "103384"
@@ -761,6 +770,7 @@ No music credits recorded.
 | Press Representative | Jeffrey Richards Associates |
 | Production Stage Manager | Jill Cordle |
 | Stage Manager | Neil Krasnow |
+| Technical Supervisor | Hudson Theatrical Associates |
 | Website Design/Internet Marketing | Chris Powers, Damian Bazadona, Lisa Donnelly, Situation Interactive, Situation Marketing |
 | advertising | Inc. Serino Coyne |
 | casting | Inc. Bernard Telsey Casting |
@@ -769,8 +779,10 @@ No music credits recorded.
 | general manager richards / climan, inc. | Tamar Climan |
 | press associate | Elon Rutberg |
 | press representative | Jeffrey Richards Associates |
+| production photographer | Scott Landis |
 | production stage manager | Jill Cordle |
 | stage manager | Neil Krasnow |
+| technical supervisor | Irene Wang |
 | website design/web marketing | Chris Powers |
 
 ## Orchestra
@@ -783,10 +795,7 @@ No orchestra credits recorded.
 | --- | --- |
 | Assistant Set Design | Jeffrey Hinchee, Orit Jacoby Carroll |
 | Photographer | Scott Landis |
-| Technical Supervisor | Hudson Theatrical Associates |
-| production photographer | Scott Landis |
 | technical supervision | Hudson Theatrical Associates |
-| technical supervisor | Irene Wang |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

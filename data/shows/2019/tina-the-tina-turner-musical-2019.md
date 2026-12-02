@@ -582,12 +582,21 @@ people:
     - role: "Carpenter"
       name: "Robert Lenzi"
       person_id: "94408"
+    - role: "Electronic Programmer"
+      name: "Phij Adams"
+      person_id: "89544"
+    - role: "Music Preparation"
+      name: "JoAnn Kane Music Service"
+      person_id: "pbp-joannkanemusicservice"
     - role: "Casting"
       name: "Telsey + Company"
       person_id: "103384"
     - role: "Casting"
       name: "Patrick Goodwin"
       person_id: "87184"
+    - role: "Dance Captain"
+      name: "Leandra Ellis Gaston"
+      person_id: "65521"
     - role: "Production Stage Manager"
       name: "Kristen Harris"
       person_id: "64135"
@@ -597,6 +606,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "Sharika Niles"
       person_id: "99509"
+    - role: "Fight Captain"
+      name: "Justin Schuman"
+      person_id: "61598"
+    - role: "Dialect Coach"
+      name: "Dawn-Elin Fraser"
+      person_id: "pbp-dawnelinfraser"
     - role: "Assistant General Manager"
       name: "Lisa Jaeger"
       person_id: "pbp-lisajaeger"
@@ -630,6 +645,9 @@ people:
     - role: "Casting"
       name: "The Telsey Office"
       person_id: "pbp-thetelseyoffice"
+    - role: "Assistant Dance Captain"
+      name: "Allysa Shorte"
+      person_id: "3906"
     - role: "Assistant Stage Manager"
       name: "Luke Anderson"
       person_id: "pbp-lukeanderson"
@@ -667,6 +685,26 @@ people:
       name: "Saidu Sinlah"
       person_id: "pbp-saidusinlah"
   orchestra:
+    - instrument: "Musician"
+      performer: "Nkeki Obi Melekwe"
+      person_id: "85046"
+      chair: null
+    - instrument: "Musician"
+      performer: "Nick Rashad Burroughs"
+      person_id: "84702"
+      chair: null
+    - instrument: "Musician"
+      performer: "NaTasha Yvette Williams"
+      person_id: "83277"
+      chair: null
+    - instrument: "Musician"
+      performer: "Kayla Davion"
+      person_id: "62915"
+      chair: null
+    - instrument: "Musician"
+      performer: "Katie Webber"
+      person_id: "62777"
+      chair: null
     - instrument: "Keyboards"
       performer: "Nicholas Skilbeck"
       person_id: "pbp-nicholasskilbeck"
@@ -1698,15 +1736,21 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising & Marketing | AKA |
 | Assistant Company Manager | Erin Mahoney, Joshua Grace |
+| Assistant Dance Captain | Allysa Shorte |
 | Assistant General Manager | Lisa Jaeger |
 | Assistant Stage Manager | Adriana Guerrero, Imani Champion, Luke Anderson, Sharika Niles |
 | Associate General Manager | Lisa Jaeger |
 | Carpenter | Robert Lenzi |
 | Casting | Patrick Goodwin, Telsey + Company, The Telsey Office |
 | Company Manager | Eduardo Castro |
+| Dance Captain | Leandra Ellis Gaston |
+| Dialect Coach | Dawn-Elin Fraser |
 | Digital Marketing | Situation Interactive |
+| Electronic Programmer | Phij Adams |
+| Fight Captain | Justin Schuman |
 | General Manager | Kate Egan |
 | General Press Representative | Colgan McNeil, Kelly Stotmeister, Lauren Duffy, Matt Polk, Polk &amp; Co., Saidu Sinlah |
+| Music Preparation | JoAnn Kane Music Service |
 | Press Representative | Nina Chae-Gordon |
 | Production Stage Manager | Glynn David Turner, Kristen Harris, Sharika Niles |
 | Stage Manager | Glynn David Turner, Luke Anderson, Sharika Niles |
@@ -1719,6 +1763,7 @@ No guest appearances recorded.
 | Drums | Rocky Bryant |
 | Guitar | Aurélien Budynek, Sherrod Barnes |
 | Keyboards | Alvin Hough Jr., John Yun, Nicholas Skilbeck |
+| Musician | Katie Webber, Kayla Davion, NaTasha Yvette Williams, Nick Rashad Burroughs, Nkeki Obi Melekwe |
 | Percussion | Yuri Yamashita |
 | Trombone | Sara Jacovino |
 | Trumpet/Flugel | John Walsh |
@@ -1732,16 +1777,11 @@ No guest appearances recorded.
 | Additional Music and Arrangements | Nicholas Skilbeck |
 | Alline | Mars Rucker |
 | Alto/Tenor Sax | Kristy Norter |
-| Assistant Dance Captain | Allysa Shorte |
 | Book | Frank Ketelaar, Katori Hall, Kees Prins |
 | Club Announcer | Nick Rashad Burroughs |
 | Craig | Matthew Griffin |
-| Dance Captain | Leandra Ellis Gaston |
-| Dialect Coach | Dawn-Elin Fraser |
-| Electronic Programmer | Phij Adams |
 | Ensemble | Carla R Stewart, Charlie Franklin, David Jennings, Destinee Rea, Gerald Caesar, Holli' Conway, Jessica Rush, Jhardon DiShon Milton, Judith Franklin, Katie Webber, Kayla Davion, Mars Rucker, Matthew Griffin, Nick Rashad Burroughs, Robert Lenzi, Ross Lekites, Steven Booth |
 | Erwin Bach | Ross Lekites |
-| Fight Captain | Justin Schuman |
 | Fight Direction | Sordelet, Inc. |
 | General Management | Bespoke Theatricals |
 | Gran Georgeanna | Myra Lucretia Taylor |
@@ -1752,8 +1792,6 @@ No guest appearances recorded.
 | Ikette #4 | Mars Rucker |
 | Martyn | Robert Lenzi |
 | Music Coordinator | John Miller |
-| Music Preparation | JoAnn Kane Music Service |
-| Musician | Katie Webber, Kayla Davion, NaTasha Yvette Williams, Nick Rashad Burroughs, Nkeki Obi Melekwe |
 | Phil Spector | Steven Booth |
 | Production Management | Juniper Street Productions |
 | Raymond | Gerald Caesar |

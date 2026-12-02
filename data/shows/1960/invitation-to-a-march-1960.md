@@ -251,6 +251,9 @@ people:
     - role: "general manager"
       name: "Herman Bernstein"
       person_id: "46776"
+    - role: "assistant to william pitkin"
+      name: "Jack Brown"
+      person_id: "50103"
     - role: "production stage manager"
       name: "James Gelb"
       person_id: "51555"
@@ -483,6 +486,7 @@ No guest appearances recorded.
 | Press Representative | Reginald Denenholz, Walter Alford |
 | Production Stage Manager | James Gelb, James S Gelb |
 | Stage Manager | Michael Gleason |
+| assistant to william pitkin | Jack Brown |
 | company manager | Milton Baron |
 | general manager | Herman Bernstein |
 | press representative | Reginald Denenholz |
@@ -495,9 +499,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| assistant to william pitkin | Jack Brown |
+No other credits credits recorded.
 
 ## Box Office
 

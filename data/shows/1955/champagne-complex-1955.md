@@ -67,6 +67,10 @@ people:
       role: "Composer"
       name: "Jerry Stevens"
       person_id: "55030"
+    - department: "music"
+      role: "Music Arrangements"
+      name: "Frank Beery"
+      person_id: "35214"
     - department: "writing"
       role: "playwright"
       name: "\"iii\" Leslie Stevens"
@@ -110,6 +114,9 @@ people:
     - role: "general manager"
       name: "C Edwin Knill"
       person_id: "13730"
+    - role: "production assistant"
+      name: "Jane Romano"
+      person_id: "52737"
     - role: "assistant stage manager"
       name: "Peter Eilers"
       person_id: "89126"
@@ -232,6 +239,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Composer | Jerry Stevens |
+| Music Arrangements | Frank Beery |
 | composer | Jerry Stevens |
 | music arranger | Frank Beery |
 
@@ -267,6 +275,7 @@ No guest appearances recorded.
 | Stage Manager | Peter Zeisler |
 | assistant stage manager | Peter Eilers |
 | general manager | C Edwin Knill |
+| production assistant | Jane Romano |
 | stage manager | Peter Zeisler |
 
 ## Orchestra
@@ -277,10 +286,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Music Arrangements | Frank Beery |
 | Orchestra Supervisor | Jack Eaton |
 | Production Design | Charles Elson |
-| production assistant | Jane Romano |
 
 ## Box Office
 

@@ -287,6 +287,12 @@ people:
     - role: "company manager"
       name: "Peilin Choy"
       person_id: "88736"
+    - role: "dialect coach"
+      name: "Tim Monich"
+      person_id: "104975"
+    - role: "Assistant to Ms. Greenwood"
+      name: "Ilona Somogyi"
+      person_id: "48154"
     - role: "Production Manager"
       name: "Glenn Merwede"
       person_id: "40983"
@@ -296,6 +302,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Lori Lundquist"
       person_id: "68646"
+    - role: "Dialect Coach"
+      name: "Tim Monich"
+      person_id: "104975"
     - role: "Business Manager"
       name: "Laurie F Stone"
       person_id: "65182"
@@ -563,8 +572,10 @@ No music credits recorded.
 | Advertising | Nappi / Eliran / Murphy, Ltd. |
 | Assistant General Manager | Jason P McLaughlin |
 | Assistant Stage Manager | Lori Lundquist |
+| Assistant to Ms. Greenwood | Ilona Somogyi |
 | Business Manager | Laurie F Stone |
 | Company Manager | Peilin Choy |
+| Dialect Coach | Tim Monich |
 | General Manager | Ellen Richard |
 | General Press Representative | Aperture Public Relations |
 | Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Erin Dunn |
@@ -574,6 +585,7 @@ No music credits recorded.
 | Roundabout General Manager | Ellen Richard |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Peilin Choy |
+| dialect coach | Tim Monich |
 | general manager | Ellen Richard |
 | press representative | Boneau  Bryan Brown |
 | production manager | Glenn Merwede |
@@ -588,11 +600,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant to Ms. Greenwood | Ilona Somogyi |
-| Dialect Coach | Tim Monich |
 | Roundabout Artistic Associate | Jim Carnahan |
 | Sound Effects | Dan Wojnar |
-| dialect coach | Tim Monich |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

@@ -544,6 +544,9 @@ people:
     - role: "advertising"
       name: "Fred Golden"
       person_id: "36413"
+    - role: "assistant to mr. taylor"
+      name: "George Sullivan"
+      person_id: "39451"
     - role: "master carpenter"
       name: "Joseph Harbach"
       person_id: "59652"
@@ -881,6 +884,7 @@ No guest appearances recorded.
 | Stage Manager | Duane Camp |
 | advertising | Fred Golden |
 | assistant stage manager | Frank Roberts |
+| assistant to mr. taylor | George Sullivan |
 | general manager | Ben F Stein |
 | master carpenter | Joseph Harbach |
 | press representative | Arthur Cantor |
@@ -898,7 +902,6 @@ No orchestra credits recorded.
 | Based On The Novel by | Patrick Dennis |
 | Miss Russell\'s clothes | Travis Banton |
 | Production Design | Oliver Smith |
-| assistant to mr. taylor | George Sullivan |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

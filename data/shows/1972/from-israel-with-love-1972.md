@@ -219,7 +219,35 @@ people:
     - role: "Press Representative"
       name: "Gifford / Wallace, Inc."
       person_id: "pbp-giffordwallaceinc"
-  orchestra: []
+  orchestra:
+    - instrument: "musician"
+      performer: "Juda Asher Shkolnik"
+      person_id: "60639"
+      chair: null
+    - instrument: "Musician"
+      performer: "Oded Pintus"
+      person_id: "pbp-odedpintus"
+      chair: null
+    - instrument: "Musician"
+      performer: "Ilan Gilboa"
+      person_id: "pbp-ilangilboa"
+      chair: null
+    - instrument: "Musician"
+      performer: "Izhack Lichtenfels"
+      person_id: "pbp-izhacklichtenfels"
+      chair: null
+    - instrument: "Musician"
+      performer: "Juda Asher Shkolnik"
+      person_id: "60639"
+      chair: null
+    - instrument: "Musician"
+      performer: "Shmyel Aroukh"
+      person_id: "pbp-shmyelaroukh"
+      chair: null
+    - instrument: "Musician"
+      performer: "David Rosenthal"
+      person_id: "22214"
+      chair: null
   replacements: []
   guest_appearances: []
 box_office:
@@ -261,7 +289,6 @@ flags:
 gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -376,14 +403,14 @@ No design credits recorded.
 
 ## Orchestra
 
-No orchestra credits recorded.
-
-## Other Credits
-
 | Role | Person |
 | --- | --- |
 | Musician | David Rosenthal, Ilan Gilboa, Izhack Lichtenfels, Juda Asher Shkolnik, Oded Pintus, Shmyel Aroukh |
 | musician | Juda Asher Shkolnik |
+
+## Other Credits
+
+No other credits credits recorded.
 
 ## Box Office
 
@@ -405,7 +432,6 @@ No plot summary recorded.
 
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.

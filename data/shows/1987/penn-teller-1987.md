@@ -137,9 +137,15 @@ people:
     - role: "company manager"
       name: "Daniel Kearns"
       person_id: "20964"
+    - role: "production photographer"
+      name: "Gerry Goodstein"
+      person_id: "40109"
     - role: "general manager"
       name: "Richard Frankel Productions"
       person_id: "92732"
+    - role: "Sound Consultant"
+      name: "Kramer"
+      person_id: "82349"
     - role: "Production Manager"
       name: "Cathy B Blaser"
       person_id: "15512"
@@ -373,11 +379,13 @@ No music credits recorded.
 | General Manager | Richard Frankel Productions |
 | General Press Representative | Cindy Valk |
 | Production Manager | Cathy B Blaser |
+| Sound Consultant | Kramer |
 | advertising | Inc. Attisano Levine |
 | company manager | Daniel Kearns |
 | general manager | Richard Frankel Productions |
 | general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production manager | Cathy B Blaser |
+| production photographer | Gerry Goodstein |
 
 ## Orchestra
 
@@ -390,8 +398,6 @@ No orchestra credits recorded.
 | Featured Songs | Yma Sumac |
 | MOFO's Psychic Slides | Emmett Martin |
 | Photographer | Gerry Goodstein |
-| Sound Consultant | Kramer |
-| production photographer | Gerry Goodstein |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

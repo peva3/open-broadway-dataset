@@ -251,9 +251,17 @@ people:
       name: "Robert Waldman"
       person_id: "94954"
     - department: "music"
+      role: "Original Music Arrangements"
+      name: "Robert Waldman"
+      person_id: "94954"
+    - department: "music"
       role: "Incidental Music Arrangements"
       name: "Robert Waldman"
       person_id: "94954"
+    - department: "writing"
+      role: "lct dramaturg"
+      name: "Anne Cattaneo"
+      person_id: "5791"
     - department: "writing"
       role: "Playwright"
       name: "Anton Chekhov"
@@ -262,6 +270,10 @@ people:
       role: "New Adaptation"
       name: "David Hare"
       person_id: "21818"
+    - department: "writing"
+      role: "LCT Dramaturg"
+      name: "Anne Cattaneo"
+      person_id: "5791"
     - department: "direction"
       role: "lct casting director"
       name: "Daniel Swee"
@@ -736,6 +748,7 @@ No guest appearances recorded.
 | --- | --- |
 | Incidental Music | Robert Waldman |
 | Incidental Music Arrangements | Robert Waldman |
+| Original Music Arrangements | Robert Waldman |
 | composer (incidental music) | Robert Waldman |
 
 ## Direction and Choreography
@@ -811,15 +824,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| LCT Dramaturg | Anne Cattaneo |
 | Literal Translation | Alex Wilbraham |
 | Original Music | Robert Waldman |
-| Original Music Arrangements | Robert Waldman |
 | Photographer | T Charles Erickson |
 | Special Effects | Gregory Meeh |
 | This Version Commissioned and Originally Presented by | The Almeida Theatre |
 | Vocal Consultant | Elizabeth Smith |
-| lct dramaturg | Anne Cattaneo |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

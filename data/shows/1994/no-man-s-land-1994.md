@@ -206,12 +206,18 @@ people:
     - role: "company manager"
       name: "Denys Baker"
       person_id: "23102"
+    - role: "dialect coach"
+      name: "Elizabeth Smith"
+      person_id: "29754"
     - role: "roundabout general manager"
       name: "Ellen Richard"
       person_id: "29995"
     - role: "production stage manager"
       name: "Jay Adler"
       person_id: "53230"
+    - role: "technical supervisor"
+      name: "Larry Morley"
+      person_id: "64758"
     - role: "casting"
       name: "McCorkleCole Casting"
       person_id: "77910"
@@ -221,9 +227,15 @@ people:
     - role: "Stage Manager"
       name: "Charles Kindl"
       person_id: "16567"
+    - role: "Technical Supervisor"
+      name: "Larry Morley"
+      person_id: "64758"
     - role: "Casting"
       name: "McCorkleCole Casting"
       person_id: "77910"
+    - role: "Dialect Coach"
+      name: "Elizabeth Smith"
+      person_id: "29754"
     - role: "Roundabout General Manager"
       name: "Ellen Richard"
       person_id: "29995"
@@ -491,17 +503,21 @@ No music credits recorded.
 | Advertising | Nappi / Eliran Advertising, Ltd. |
 | Casting | McCorkleCole Casting |
 | Company Manager | Denys Baker |
+| Dialect Coach | Elizabeth Smith |
 | Press Representative | Aperture Public Relations, Boneau  Bryan Brown |
 | Production Stage Manager | Jay Adler |
 | Roundabout General Manager | Ellen Richard |
 | Stage Manager | Charles Kindl |
+| Technical Supervisor | Larry Morley |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | McCorkleCole Casting |
 | company manager | Denys Baker |
+| dialect coach | Elizabeth Smith |
 | press representative | Boneau  Bryan Brown |
 | production stage manager | Jay Adler |
 | roundabout general manager | Ellen Richard |
 | stage manager | Charles Kindl |
+| technical supervisor | Larry Morley |
 
 ## Orchestra
 
@@ -511,13 +527,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Dialect Coach | Elizabeth Smith |
 | Roundabout Artistic Associate | Gloria Muzio |
 | Stunt Consultant | Linwood Harcum |
-| Technical Supervisor | Larry Morley |
-| dialect coach | Elizabeth Smith |
 | roundabout artistic associate | Gloria Muzio |
-| technical supervisor | Larry Morley |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

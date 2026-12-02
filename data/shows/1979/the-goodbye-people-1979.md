@@ -157,6 +157,9 @@ people:
     - role: "general press representative"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "production photographer"
+      name: "Arne Lewis"
+      person_id: "6681"
     - role: "advertising"
       name: "Ash  LeDonne"
       person_id: "7455"
@@ -172,6 +175,9 @@ people:
     - role: "general manager"
       name: "Marvin A Krauss"
       person_id: "75455"
+    - role: "Production Supervisor"
+      name: "Fritz Holt"
+      person_id: "37199"
     - role: "Stage Manager"
       name: "Fritz Holt"
       person_id: "37199"
@@ -349,12 +355,14 @@ No music credits recorded.
 | General Manager | Marvin A Krauss |
 | General Press Representative | The Merlin Group, Ltd. |
 | Press Representative | Becky Flora |
+| Production Supervisor | Fritz Holt |
 | Stage Manager | Fritz Holt |
 | advertising | Ash  LeDonne |
 | company manager | Gary Gunas |
 | general manager | Marvin A Krauss |
 | general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press representative | Becky Flora |
+| production photographer | Arne Lewis |
 | stage manager | Fritz Holt |
 
 ## Orchestra
@@ -366,8 +374,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Photographer | Arne Lewis |
-| Production Supervisor | Fritz Holt |
-| production photographer | Arne Lewis |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

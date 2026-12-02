@@ -346,6 +346,10 @@ people:
       role: "lyricist"
       name: "Dorothy Fields"
       person_id: "25071"
+    - department: "writing"
+      role: "conceiver"
+      name: "Lew Leslie"
+      person_id: "66955"
     - department: "direction"
       role: "director"
       name: "Lew Leslie"
@@ -548,7 +552,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Lyrics | Dorothy Fields |
 | Music | Jimmy McHugh |
-| conceiver | Lew Leslie |
 
 ## Box Office
 

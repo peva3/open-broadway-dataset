@@ -708,9 +708,15 @@ people:
     - role: "general press representative"
       name: "Harvey B Sabinson"
       person_id: "44551"
+    - role: "assistant to mr. kidd"
+      name: "John Sharpe"
+      person_id: "58541"
     - role: "general manager"
       name: "Joseph Harris"
       person_id: "59656"
+    - role: "assistant to the eckarts"
+      name: "Richard Casler"
+      person_id: "92584"
     - role: "production stage manager"
       name: "Terence Little"
       person_id: "103420"
@@ -993,6 +999,8 @@ No guest appearances recorded.
 | Press Representative | Harry Nigro |
 | Production Stage Manager | Terence J. Little, Terence Little |
 | Stage Manager | Arthur Rubin, Ralph Linn |
+| assistant to mr. kidd | John Sharpe |
+| assistant to the eckarts | Richard Casler |
 | general manager | Joseph Harris |
 | general press representative | Harvey B Sabinson |
 | press representative | Harry Nigro |
@@ -1013,8 +1021,6 @@ No orchestra credits recorded.
 | Dance Arrangements | Peter Howard |
 | Lyrics | Meredith Willson |
 | Music | Meredith Willson |
-| assistant to mr. kidd | John Sharpe |
-| assistant to the eckarts | Richard Casler |
 
 ## Box Office
 

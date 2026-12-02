@@ -401,9 +401,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "Sara J. Grady"
       person_id: "pbp-sarajgrady"
+    - role: "Fight Captain"
+      name: "James McMenamin"
+      person_id: "51904"
+    - role: "Technical Supervisor"
+      name: "Neil A Mazzella"
+      person_id: "84093"
+    - role: "Technical Supervisor"
+      name: "Hudson Theatrical Associates"
+      person_id: "47629"
     - role: "Casting"
       name: "James Calleri"
       person_id: "51304"
+    - role: "Dialect/Vocal Coach"
+      name: "Cecilie O'Reilly"
+      person_id: "15678"
     - role: "Company Manager"
       name: "Bobby Driggers"
       person_id: "12271"
@@ -431,6 +443,9 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Production Photographer"
+      name: "Richard Phibbs"
+      person_id: "pbp-richardphibbs"
     - role: "Stage Manager"
       name: "Sara J. Grady"
       person_id: "pbp-sarajgrady"
@@ -834,11 +849,15 @@ No music credits recorded.
 | Assistant Stage Manager | Howard Tilkin, Sara J. Grady |
 | Casting | Calleri Casting, Erica Jensen, James Calleri |
 | Company Manager | Bobby Driggers |
+| Dialect/Vocal Coach | Cecilie O'Reilly |
+| Fight Captain | James McMenamin |
 | General Press Representative | Polk &amp; Co. |
 | Interactive Marketing | Situation Interactive |
 | Press Representative | Colgan McNeil, Matt Polk, Polk  Co, Sasha Pensanti, Wayne Wolfe |
+| Production Photographer | Richard Phibbs |
 | Production Stage Manager | Jane Grey, Jane Grey-Jones |
 | Stage Manager | Cambra Overend, Sara J. Grady |
+| Technical Supervisor | Hudson Theatrical Associates, Neil A Mazzella |
 
 ## Orchestra
 
@@ -852,12 +871,8 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Chris O'Dowd is appearing with the permission of | Actors' Equity Association |
-| Dialect/Vocal Coach | Cecilie O'Reilly |
-| Fight Captain | James McMenamin |
 | General Management | 101 Productions, Ltd. |
 | Original Music | David Singer |
-| Production Photographer | Richard Phibbs |
-| Technical Supervisor | Hudson Theatrical Associates, Neil A Mazzella |
 | set design | Todd Rosenthal |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

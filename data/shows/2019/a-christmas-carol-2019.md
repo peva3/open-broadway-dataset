@@ -419,12 +419,24 @@ people:
       name: "CHK Productions/Louise H. Beard &amp; Seriff Productions"
       person_id: "pbp-chkproductionslouisehbeardampseriffproductions"
   crew:
+    - role: "Music Copyist"
+      name: "Emily Grishman Music Preparation"
+      person_id: "30709"
+    - role: "Music Copyist"
+      name: "Adriana Grace"
+      person_id: "pbp-adrianagrace"
+    - role: "Music Copyist"
+      name: "Alden Terry"
+      person_id: "pbp-aldenterry"
     - role: "Casting"
       name: "Jim Carnahan"
       person_id: "55454"
     - role: "Casting"
       name: "Jillian Cimini"
       person_id: "55422"
+    - role: "Dance Captain"
+      name: "Celia Mei Rubin"
+      person_id: "15728"
     - role: "Production Stage Manager"
       name: "David Lober"
       person_id: "22000"
@@ -458,6 +470,9 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
   orchestra:
     - instrument: "Keyboard"
       performer: "Michael Gacetta"
@@ -847,8 +862,11 @@ No guest appearances recorded.
 | Assistant Stage Manager | Joan Wyatt |
 | Casting | Jillian Cimini, Jim Carnahan |
 | Company Manager | Deirdre Murphy |
+| Dance Captain | Celia Mei Rubin |
 | General Press Representative | Rubenstein |
+| Music Copyist | Adriana Grace, Alden Terry, Emily Grishman Music Preparation |
 | Press Representative | Alexis Reynolds, Amy Jacobs, Juliana Hannett, Nicole Suder |
+| Production Photographer | Joan Marcus |
 | Production Stage Manager | David Lober |
 | Stage Manager | Melissa M Spengler |
 
@@ -869,14 +887,11 @@ No guest appearances recorded.
 | --- | --- |
 | Adaptor | Jack Thorne |
 | Based On | Charles Dickens |
-| Dance Captain | Celia Mei Rubin |
 | Drum | Evan Harrington |
 | General Management | 5EE, Nathan Gehan |
 | Movement | Lizzi Gee |
 | Music Coordinator | Howard Joines |
-| Music Copyist | Adriana Grace, Alden Terry, Emily Grishman Music Preparation |
 | Production Management | Aurora Productions |
-| Production Photographer | Joan Marcus |
 | Social Media | Marathon Digital |
 | Synthesizer Technician | Randy Cohen, Randy Cohen Keyboards |
 | Whistles/Accordian | Matthew Labanca |

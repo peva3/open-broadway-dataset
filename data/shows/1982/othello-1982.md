@@ -380,6 +380,12 @@ people:
       name: "Barry & Fran Weissler"
       person_id: "ibdbp-barryfranweissler"
   crew:
+    - role: "production coordinator"
+      name: "Alecia A Parker"
+      person_id: "2405"
+    - role: "assistant to mr. weiss"
+      name: "Carol Rubinstein"
+      person_id: "14817"
     - role: "stage manager"
       name: "Dianne Trulock"
       person_id: "23429"
@@ -389,12 +395,24 @@ people:
     - role: "company manager"
       name: "James A Gerald"
       person_id: "51126"
+    - role: "assistant to mr. fletcher"
+      name: "John Boyt"
+      person_id: "56949"
+    - role: "assistant to mr. chapman"
+      name: "John Rabolvsky"
+      person_id: "58387"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
     - role: "casting"
       name: "Meg Simon"
       person_id: "77948"
     - role: "assistant stage manager"
       name: "Neil Einleger"
       person_id: "84118"
+    - role: "fight captain"
+      name: "Randy Kovitz"
+      person_id: "91377"
     - role: "press representative"
       name: "Robert W Larkin"
       person_id: "94944"
@@ -404,6 +422,9 @@ people:
     - role: "production stage manager"
       name: "Thomas Kelly"
       person_id: "104583"
+    - role: "Production Coordinator"
+      name: "Alecia Parker"
+      person_id: "2406"
     - role: "Production Stage Manager"
       name: "Thomas A Kelly"
       person_id: "104325"
@@ -413,6 +434,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "Neil Einleger"
       person_id: "84118"
+    - role: "Fight Captain"
+      name: "Randy Kovitz"
+      person_id: "91377"
+    - role: "Vocal and Interpretive Coach"
+      name: "Brendan Barry"
+      person_id: "12731"
     - role: "Casting"
       name: "Meg Simon"
       person_id: "77948"
@@ -755,17 +782,26 @@ No guest appearances recorded.
 | Assistant Stage Manager | Neil Einleger, Randy Kovitz |
 | Casting | Fran Kumin, Meg Simon |
 | Company Manager | James A Gerald |
+| Fight Captain | Randy Kovitz |
 | General Manager | NAMCO, National Artists Management Company |
 | General Press Representative | Seymour Krawitz |
 | Press Representative | Patricia Krawitz, Robert Larkin, Robert W Larkin |
+| Production Coordinator | Alecia Parker |
 | Production Stage Manager | Thomas A Kelly, Thomas Kelly |
 | Stage Manager | Dianne Trulock, Frank Hartenstein |
+| Vocal and Interpretive Coach | Brendan Barry |
 | advertising | Hy Jacobs |
 | assistant stage manager | Neil Einleger |
+| assistant to mr. chapman | John Rabolvsky |
+| assistant to mr. fletcher | John Boyt |
+| assistant to mr. weiss | Carol Rubinstein |
 | casting | Meg Simon |
 | company manager | James A Gerald |
+| fight captain | Randy Kovitz |
 | general press representative | Seymour Krawitz |
 | press representative | Robert W Larkin |
+| production coordinator | Alecia A Parker |
+| production photographer | Martha Swope |
 | production stage manager | Thomas Kelly |
 | stage manager | Dianne Trulock |
 
@@ -777,18 +813,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Fight Captain | Randy Kovitz |
 | Photographer | Martha Swope |
 | Produced by Arrangement with | Don Gregory |
 | Produced in Association with | CBS |
-| Production Coordinator | Alecia Parker |
-| Vocal and Interpretive Coach | Brendan Barry |
-| assistant to mr. chapman | John Rabolvsky |
-| assistant to mr. fletcher | John Boyt |
-| assistant to mr. weiss | Carol Rubinstein |
-| fight captain | Randy Kovitz |
-| production coordinator | Alecia A Parker |
-| production photographer | Martha Swope |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

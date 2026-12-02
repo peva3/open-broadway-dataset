@@ -582,6 +582,10 @@ people:
       name: "Edgar MacGregor"
       person_id: "26928"
     - department: "design"
+      role: "settings/costumes"
+      name: "Raoul Pène+Du+Bois"
+      person_id: "91409"
+    - department: "design"
       role: "Scenic Design"
       name: "Raoul Pène+Du+Bois"
       person_id: "91409"
@@ -608,6 +612,9 @@ people:
       name: "BG DeSylva"
       person_id: "7993"
   crew:
+    - role: "assistant to robert alton"
+      name: "Charles Millang"
+      person_id: "16751"
     - role: "press representative"
       name: "Jack Charash"
       person_id: "50134"
@@ -877,6 +884,7 @@ No guest appearances recorded.
 | Lighting Design | Albert Alloy |
 | Lighting Designer | Al Alloy |
 | Scenic Design | Raoul Pène+Du+Bois |
+| settings/costumes | Raoul Pène+Du+Bois |
 
 ## Producing and Management
 
@@ -895,6 +903,7 @@ No guest appearances recorded.
 | Press Representative | Jack Charash |
 | Stage Manager | Murray Queen |
 | assistant stage manager | Willie Torpey |
+| assistant to robert alton | Charles Millang |
 | company manager | Warren O'Hara |
 | general press representative | Nat Dorfman |
 | press representative | Jack Charash |
@@ -914,8 +923,6 @@ No orchestra credits recorded.
 | Orchestral Arrangements | Don Walker, Hans Spialek |
 | Orchestral Arrangments | Robert Russell Bennett |
 | Technical Advisor for Production | Albert A Ostrander |
-| assistant to robert alton | Charles Millang |
-| settings/costumes | Raoul Pène+Du+Bois |
 | theatre owner / operator | Select Operating Corporation |
 
 ## Box Office

@@ -394,12 +394,18 @@ people:
     - role: "company manager"
       name: "Carly DiFulvio"
       person_id: "14574"
+    - role: "dialect coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
     - role: "stage manager"
       name: "Jamie Greathouse"
       person_id: "52342"
     - role: "casting (additional)"
       name: "Jim Carnahan C.S.A."
       person_id: "55455"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "general manager"
       name: "Rebecca Habel"
       person_id: "91870"
@@ -424,6 +430,9 @@ people:
     - role: "Additional Casting"
       name: "Carrie Gardner"
       person_id: "15107"
+    - role: "Dialect Coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
     - role: "General Manager"
       name: "Rebecca Habel"
       person_id: "91870"
@@ -775,6 +784,7 @@ No music credits recorded.
 | Additional Casting by | Carrie Gardner C.S.A., Jim Carnahan C.S.A. |
 | Advertising | SPOTCo, Inc., SpotCo |
 | Company Manager | Carly DiFulvio, Carly DiFulvio Allen |
+| Dialect Coach | Deborah Hecht |
 | General Manager | Rebecca Habel |
 | General Press Representative | Aperture Public Relations, Boneau  Bryan Brown |
 | Interactive Marketing | Situation Interactive |
@@ -789,9 +799,11 @@ No music credits recorded.
 | casting (additional) | Jim Carnahan C.S.A. |
 | casting (original) | Alaine Alldaffer |
 | company manager | Carly DiFulvio |
+| dialect coach | Deborah Hecht |
 | general manager | Rebecca Habel |
 | general press representative | Boneau  Bryan Brown |
 | production manager | Aurora Productions |
+| production photographer | Joan Marcus |
 | production stage manager | Stephen M Kaus |
 | stage manager | Jamie Greathouse |
 
@@ -803,13 +815,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Dialect Coach | Deborah Hecht |
 | Photographer | Joan Marcus |
 | Production Management | Aurora Productions |
 | Production Prop Coordinator | Peter Sarafin |
 | Set Design | Alexander Dodge |
-| dialect coach | Deborah Hecht |
-| production photographer | Joan Marcus |
 
 ## Box Office
 

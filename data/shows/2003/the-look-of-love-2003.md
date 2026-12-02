@@ -178,6 +178,10 @@ people:
       name: "Philip Fortenberry"
       person_id: "89715"
     - department: "music"
+      role: "Music Arrangements"
+      name: "David Loud"
+      person_id: "22008"
+    - department: "music"
       role: "Music Orchestrations"
       name: "Don Sebesky"
       person_id: "24103"
@@ -193,6 +197,10 @@ people:
       role: "Music orchestrated by"
       name: "Don Sebesky"
       person_id: "24103"
+    - department: "writing"
+      role: "conceiver"
+      name: "David Thompson"
+      person_id: "22341"
     - department: "direction"
       role: "choreographer"
       name: "Ann Reinking"
@@ -440,6 +448,18 @@ people:
     - role: "press representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
+    - role: "assistant to mr. pakledinaz"
+      name: "Janine McCabe"
+      person_id: "53023"
+    - role: "musical coordinator"
+      name: "John Miller"
+      person_id: "58164"
+    - role: "music copyist"
+      name: "Kaye Houston Music"
+      person_id: "62914"
+    - role: "technical supervisor"
+      name: "Larry Morley"
+      person_id: "64758"
     - role: "company manager"
       name: "Laura Janik Cronin"
       person_id: "64938"
@@ -461,6 +481,15 @@ people:
     - role: "stage manager"
       name: "Tamlyn Freund Yerkes"
       person_id: "103014"
+    - role: "Musical Coordinator"
+      name: "John Miller"
+      person_id: "58164"
+    - role: "Assistant to Ann Reinking"
+      name: "Chase Brock"
+      person_id: "17428"
+    - role: "Assistant to Ann Reinking"
+      name: "Darren Gibson"
+      person_id: "21323"
     - role: "Production Stage Manager"
       name: "Lori M Doyle"
       person_id: "68648"
@@ -470,6 +499,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Michael Sisolak"
       person_id: "79184"
+    - role: "Technical Supervisor"
+      name: "Larry Morley"
+      person_id: "64758"
     - role: "General Manager"
       name: "RichardsCliman Inc"
       person_id: "93289"
@@ -497,6 +529,9 @@ people:
     - role: "Advertising"
       name: "Eliran Murphy Group"
       person_id: "pbp-eliranmurphygroup"
+    - role: "Special Promotions"
+      name: "Scott Walton"
+      person_id: "99078"
     - role: "Roundabout General Manager"
       name: "Sydney Davolos"
       person_id: "102532"
@@ -770,6 +805,7 @@ No guest appearances recorded.
 | Composer | Burt Bacharach |
 | Conductor | David Loud |
 | Lyricist | Hal David |
+| Music Arrangements | David Loud |
 | Music Orchestrations | Don Sebesky |
 | Music orchestrated by | Don Sebesky |
 | Musical Director | David Loud |
@@ -856,22 +892,30 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Eliran Murphy Group, The Eliran Murphy Group, Ltd. |
 | Assistant Stage Manager | Michael Sisolak |
+| Assistant to Ann Reinking | Chase Brock, Darren Gibson |
 | Company Manager | Laura Janik Cronin |
 | General Manager | RichardsCliman Inc |
 | General Press Representative | Aperture Public Relations |
+| Musical Coordinator | John Miller |
 | Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Dennis Crowley, Kara Greenberg, Matt Polk |
 | Production Stage Manager | Lori M Doyle |
 | Roundabout General Manager | Sydney Beers, Sydney Davolos |
+| Special Promotions | Scott Walton |
 | Stage Manager | Tamlyn Freund, Tamlyn Freund Yerkes |
+| Technical Supervisor | Larry Morley |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Michael Sisolak |
+| assistant to mr. pakledinaz | Janine McCabe |
 | company manager | Laura Janik Cronin |
 | general manager | Inc. Richards / Climan |
 | general manager richards / climan, inc. | Tamar Climan |
+| music copyist | Kaye Houston Music |
+| musical coordinator | John Miller |
 | press representative | Boneau  Bryan Brown |
 | production stage manager | Lori M Doyle |
 | roundabout general manager | Sydney Davolos |
 | stage manager | Tamlyn Freund Yerkes |
+| technical supervisor | Larry Morley |
 
 ## Orchestra
 
@@ -893,20 +937,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant to Ann Reinking | Chase Brock, Darren Gibson |
 | Conception | Ann Reinking, David Loud, David Thompson, Scott Ellis |
 | Lyrics | Hal David |
 | Music | Burt Bacharach |
-| Music Arrangements | David Loud |
 | Music Copying | Kaye Houston Music |
-| Musical Coordinator | John Miller |
-| Special Promotions | Scott Walton |
-| Technical Supervisor | Larry Morley |
-| assistant to mr. pakledinaz | Janine McCabe |
-| conceiver | David Thompson |
-| music copyist | Kaye Houston Music |
-| musical coordinator | John Miller |
-| technical supervisor | Larry Morley |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

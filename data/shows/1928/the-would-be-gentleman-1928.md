@@ -362,6 +362,9 @@ people:
     - role: "assistant stage manager"
       name: "Francoise Du Moulin"
       person_id: "35150"
+    - role: "assistant to aline bernstein"
+      name: "Irene Sharaff"
+      person_id: "48549"
     - role: "stage manager"
       name: "Walter Tupper Jones"
       person_id: "109341"
@@ -377,7 +380,27 @@ people:
     - role: "Business Manager"
       name: "Caroline King Drum"
       person_id: "14925"
-  orchestra: []
+  orchestra:
+    - instrument: "Musician"
+      performer: "Abraham Batken"
+      person_id: "610"
+      chair: null
+    - instrument: "Musician"
+      performer: "Constantine Shevtchen"
+      person_id: "19636"
+      chair: null
+    - instrument: "Musician"
+      performer: "Peter Tcharkovsky"
+      person_id: "89445"
+      chair: null
+    - instrument: "Musician"
+      performer: "Paul Zamulenko"
+      person_id: "88107"
+      chair: null
+    - instrument: "Musician"
+      performer: "Theodore Zarkevich"
+      person_id: "104217"
+      chair: null
   replacements:
     - role: "Replacement Performer"
       name: "Robert Gordon"
@@ -424,7 +447,6 @@ gaps:
   - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -560,12 +582,15 @@ No guest appearances recorded.
 | Business Manager | Caroline King Drum |
 | Stage Manager | Walter Tupper Jones |
 | assistant stage manager | Francoise Du Moulin |
+| assistant to aline bernstein | Irene Sharaff |
 | business manager | Caroline King Drum |
 | stage manager | Walter Tupper Jones |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Musician | Abraham Batken, Constantine Shevtchen, Paul Zamulenko, Peter Tcharkovsky, Theodore Zarkevich |
 
 ## Other Credits
 
@@ -576,8 +601,6 @@ No orchestra credits recorded.
 | Music | Alfred C. Reynolds |
 | Music Master | John Eldredge |
 | Music Master's Pupil | Adele Schuyler |
-| Musician | Abraham Batken, Constantine Shevtchen, Paul Zamulenko, Peter Tcharkovsky, Theodore Zarkevich |
-| assistant to aline bernstein | Irene Sharaff |
 
 ## Box Office
 
@@ -600,7 +623,6 @@ No plot summary recorded.
 - No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.

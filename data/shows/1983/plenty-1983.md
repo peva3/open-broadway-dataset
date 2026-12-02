@@ -313,6 +313,12 @@ people:
     - role: "nysf production manager"
       name: "Andrew Mihok"
       person_id: "4766"
+    - role: "nysf production supervisor"
+      name: "Jason Steven Cohen"
+      person_id: "53192"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
     - role: "nysf general press representative"
       name: "Merle Debuskey"
       person_id: "78261"
@@ -331,6 +337,15 @@ people:
     - role: "nysf casting"
       name: "Rosemarie Tichler"
       person_id: "96268"
+    - role: "sound consultant"
+      name: "William Dreisbach"
+      person_id: "110519"
+    - role: "Sound Consultant"
+      name: "Bill Dreisbach"
+      person_id: "11107"
+    - role: "NYSF Production Supervisor"
+      name: "Jason Steven Cohen"
+      person_id: "53192"
     - role: "NYSF Production Manager"
       name: "Andrew Mihok"
       person_id: "4766"
@@ -619,16 +634,21 @@ No guest appearances recorded.
 | NYSF Casting | Rosemarie Tichler |
 | NYSF General Press Representative | Merle Debuskey |
 | NYSF Production Manager | Andrew Mihok |
+| NYSF Production Supervisor | Jason Steven Cohen |
 | Press Representative | Richard Kornberg |
 | Production Stage Manager | Michael Chambers |
+| Sound Consultant | Bill Dreisbach |
 | Stage Manager | Anne King |
 | company manager | Rheba Flegelman |
 | general manager | Robert Kamlot |
 | nysf casting | Rosemarie Tichler |
 | nysf general press representative | Merle Debuskey |
 | nysf production manager | Andrew Mihok |
+| nysf production supervisor | Jason Steven Cohen |
 | press representative | Richard Kornberg |
+| production photographer | Martha Swope |
 | production stage manager | Michael Chambers |
+| sound consultant | William Dreisbach |
 
 ## Orchestra
 
@@ -638,13 +658,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| NYSF Production Supervisor | Jason Steven Cohen |
 | Photographer | Martha Swope, Susan Cook |
-| Sound Consultant | Bill Dreisbach |
 | music | Nick Bicat |
-| nysf production supervisor | Jason Steven Cohen |
-| production photographer | Martha Swope |
-| sound consultant | William Dreisbach |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

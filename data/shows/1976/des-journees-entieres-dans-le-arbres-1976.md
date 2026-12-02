@@ -103,6 +103,10 @@ people:
       name: "Geneviève Soubirou"
       person_id: "38145"
     - department: "design"
+      role: "Settings Supervisor"
+      name: "Mason Arvold"
+      person_id: "76426"
+    - department: "design"
       role: "Lighting Designer"
       name: "Geneviève Soubirou"
       person_id: "38145"
@@ -276,6 +280,7 @@ No music credits recorded.
 | Lighting Design | Geneviève Soubirou |
 | Lighting Designer | Geneviève Soubirou |
 | Scenic Designer | Atelier du Theatre d'Orsay |
+| Settings Supervisor | Mason Arvold |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | lighting designer | Geneviève Soubirou |
 
@@ -315,7 +320,6 @@ No orchestra credits recorded.
 | Madame Renaud's costume concieved | Yves Saint Laurent |
 | Presented Under The Sponsorship | L'Association Francaise D'Action Artistique |
 | Produced in Association with | French Institute / Alliance Francaise |
-| Settings Supervisor | Mason Arvold |
 | Sound Effects | Carlos D'Alessio |
 | Subsequently Revised and Performed on October 15, 1975 | Théâtre d'Orsay |
 | costumes supervisor | Mason Arvold |

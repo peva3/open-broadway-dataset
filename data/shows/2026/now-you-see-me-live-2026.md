@@ -133,6 +133,9 @@ people:
       name: "Devin Trabant"
       person_id: "pbp-devintrabant"
   crew:
+    - role: "Creative Consultant"
+      name: "Jenefer Brown"
+      person_id: "pbp-jeneferbrown"
     - role: "Production Manager"
       name: "Isaac Ogilvie"
       person_id: "pbp-isaacogilvie"
@@ -160,6 +163,9 @@ people:
     - role: "Advertising and Marketing"
       name: "AKA"
       person_id: "pbp-aka"
+    - role: "Production Photographer"
+      name: "Jeremy Daniel"
+      person_id: "pbp-jeremydaniel"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -312,9 +318,11 @@ No music credits recorded.
 | --- | --- |
 | Advertising and Marketing | AKA |
 | Company Manager | Michelle Tamagawa |
+| Creative Consultant | Jenefer Brown |
 | New York Engagement Press Representative | Aperture Public Relations |
 | Press Representative | Faith Maciolek, Heath Schwartz, Michelle Farabaugh, Reya Mosby |
 | Production Manager | Isaac Ogilvie |
+| Production Photographer | Jeremy Daniel |
 | Production Stage Manager | Rachel A. Zucker |
 
 ## Orchestra
@@ -328,7 +336,6 @@ No orchestra credits recorded.
 | Additional Music | Evan Duffy |
 | Based on the Lionsgate Motion Picture and Characters Created By | Boaz Yakin, Edward Ricourt |
 | Co-Creator | Adam Trent, Simon Painter |
-| Creative Consultant | Jenefer Brown |
 | General Management | Dave Stinson, Icon Live, Kristy Maple |
 | National Publicty | DKC |
 | New York Engagement Manager | Alchemy Production Group LLC |
@@ -336,7 +343,6 @@ No orchestra credits recorded.
 | President of Global Products & Experiences, Lionsgate | Jenefer Brown |
 | Produced in collaboration with | Lionsgate |
 | Production Consultant | Travis Pigman |
-| Production Photographer | Jeremy Daniel |
 
 ## Box Office
 

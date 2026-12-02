@@ -717,6 +717,18 @@ people:
     - role: "general manager"
       name: "Joey+Parnes+Productions"
       person_id: "56666"
+    - role: "Music Preparation"
+      name: "Emily Grishman"
+      person_id: "30708"
+    - role: "Music Preparation"
+      name: "Katharine Edmonds"
+      person_id: "62160"
+    - role: "Dance Captain"
+      name: "Karissa Royster"
+      person_id: "61875"
+    - role: "Assistant Dance Captain"
+      name: "Alexandria Bradley"
+      person_id: "2783"
     - role: "Production Manager"
       name: "Aurora Productions"
       person_id: "7773"
@@ -756,6 +768,12 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Rehearsal & Production Photographer"
+      name: "Devin Alberda"
+      person_id: "pbp-devinalberda"
+    - role: "Rehearsal & Production Photographer"
+      name: "Julieta Cervantes"
+      person_id: "pbp-julietacervantes"
     - role: "General Press Representative"
       name: "DKC/O&amp;M"
       person_id: "pbp-dkcoampm"
@@ -1847,15 +1865,19 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | SPOTCo, Inc., SpotCo |
+| Assistant Dance Captain | Alexandria Bradley |
 | Assistant Stage Manager | Johnny Milani |
 | Associate Company Manager | Aaron Quintana |
 | Casting | Heidi Griffiths, Heidi Griffiths, C.S.A., Jordan Thaler, Jordan Thaler, C.S.A. |
 | Company Manager | Penelope Daulton |
+| Dance Captain | Karissa Royster |
 | General Manager | Joey+Parnes+Productions |
 | General Press Representative | DKC/O&amp;M, Philip+Rinaldi+Publicity |
+| Music Preparation | Emily Grishman, Katharine Edmonds |
 | Press Representative | Andy Snyder, Jim Byk, Juliana Hannett, Maddy Ransom, Molly Barnett, Philip Rinaldi, Rick Miramontez, Scott Braun |
 | Production Manager | Aurora Productions |
 | Production Stage Manager | Lisa Dawn Cave |
+| Rehearsal & Production Photographer | Devin Alberda, Julieta Cervantes |
 | Stage Manager | J. Jason Daunter |
 | general manager | Joey+Parnes+Productions |
 
@@ -1882,12 +1904,10 @@ No guest appearances recorded.
 | A Jimtown Flapper | Brittany Parks, Karissa Royster, Lisa Latouche, Pamela Yasutake |
 | An Izzy's Girl | Brittany Parks, Pamela Yasutake |
 | Arrangements | Daryl Waters |
-| Assistant Dance Captain | Alexandria Bradley |
 | Aubrey Lyles | Billy Porter |
 | Book | George C Wolfe |
 | Carlo | Brooks Ashmanskas |
 | Contractor | Seymour Red Press |
-| Dance Captain | Karissa Royster |
 | Dancing Waiter | Curtis Holland, Kendrick Jones |
 | Eubie Blake | Brandon Victor Dixon |
 | Eva | Amber Iman |
@@ -1907,12 +1927,10 @@ No guest appearances recorded.
 | Music | Eubie Blake, Noble Sissle |
 | Music Coordinator | Seymour Red Press |
 | Music Copying | Emily Grishman |
-| Music Preparation | Emily Grishman, Katharine Edmonds |
 | Music Supervision | Daryl Waters |
 | Noble Sissle | Joshua Henry |
 | Original Book | Aubrey Lyles, FE Miller |
 | Railroad President | Brooks Ashmanskas |
-| Rehearsal & Production Photographer | Devin Alberda, Julieta Cervantes |
 | Sam | Brooks Ashmanskas |
 | Tommy | Arbender J Robinson |
 | Videographer | Harry McFann |

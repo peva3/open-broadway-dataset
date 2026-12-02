@@ -674,6 +674,10 @@ people:
       name: "Johnny Mercer"
       person_id: "58958"
     - department: "music"
+      role: "music arrangements"
+      name: "Lehman Engel"
+      person_id: "65787"
+    - department: "music"
       role: "orchestrator"
       name: "Philip J Lang"
       person_id: "89751"
@@ -681,6 +685,10 @@ people:
       role: "Orchestrations"
       name: "Philip J Lang"
       person_id: "89751"
+    - department: "music"
+      role: "Ballet Music Arrangements"
+      name: "Genevieve Pitot"
+      person_id: "38123"
     - department: "music"
       role: "Composer"
       name: "Gene de Paul"
@@ -730,6 +738,10 @@ people:
       name: "Alvin Colt"
       person_id: "4089"
     - department: "design"
+      role: "settings/lighting"
+      name: "Jean Eckart"
+      person_id: "53529"
+    - department: "design"
       role: "assistant costume designer"
       name: "Stanley Simmons"
       person_id: "100956"
@@ -778,12 +790,18 @@ people:
     - role: "press assistant"
       name: "BJ Westman"
       person_id: "8005"
+    - role: "assistant to mr. kidd"
+      name: "Deedee Wood"
+      person_id: "22781"
     - role: "general press representative"
       name: "Harvey B Sabinson"
       person_id: "44551"
     - role: "advertising"
       name: "Ingram Ash"
       person_id: "48294"
+    - role: "assistant to mr. engel"
+      name: "John Passaretti"
+      person_id: "58307"
     - role: "general manager"
       name: "Joseph Harris"
       person_id: "59656"
@@ -796,9 +814,24 @@ people:
     - role: "press representative"
       name: "Max Eisen"
       person_id: "77319"
+    - role: "music contractor"
+      name: "Morris Stonzek"
+      person_id: "81885"
     - role: "production stage manager"
       name: "Terence Little"
       person_id: "103420"
+    - role: "assistant to the eckarts"
+      name: "Tharon Musser"
+      person_id: "103653"
+    - role: "music copyist"
+      name: "Thomas Brown"
+      person_id: "104372"
+    - role: "Music Contractor"
+      name: "Morris Stonzek"
+      person_id: "81885"
+    - role: "Music Copyist"
+      name: "Thomas Brown"
+      person_id: "104372"
     - role: "Production Stage Manager"
       name: "Terence J. Little"
       person_id: "pbp-terencejlittle"
@@ -1162,12 +1195,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Ballet Music Arrangements | Genevieve Pitot |
 | Composer | Gene de Paul |
 | Lyricist | Johnny Mercer |
 | Orchestrations | Philip J Lang |
 | Orchestrator | Philip J Lang |
 | composer | Gene de Paul |
 | lyricist | Johnny Mercer |
+| music arrangements | Lehman Engel |
 | orchestrator | Philip J Lang |
 
 ## Direction and Choreography
@@ -1192,6 +1227,7 @@ No guest appearances recorded.
 | assistant costume designer | Stanley Simmons |
 | costume designer | Alvin Colt |
 | lighting designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| settings/lighting | Jean Eckart |
 
 ## Producing and Management
 
@@ -1208,14 +1244,21 @@ No guest appearances recorded.
 | Assistant Stage Manager | Lanier Davis |
 | General Manager | Joseph Harris |
 | General Press Representative | Harvey B Sabinson |
+| Music Contractor | Morris Stonzek |
+| Music Copyist | Thomas Brown |
 | Press Assistant | BJ Westman |
 | Press Representative | Max Eisen, Thomas Barrows |
 | Production Stage Manager | Terence J. Little, Terence Little |
 | Stage Manager | Lawrence Kasha, Lawrence N Kasha |
 | advertising | Ingram Ash |
 | assistant stage manager | Lanier Davis |
+| assistant to mr. engel | John Passaretti |
+| assistant to mr. kidd | Deedee Wood |
+| assistant to the eckarts | Tharon Musser |
 | general manager | Joseph Harris |
 | general press representative | Harvey B Sabinson |
+| music contractor | Morris Stonzek |
+| music copyist | Thomas Brown |
 | press assistant | BJ Westman |
 | press representative | Max Eisen |
 | production stage manager | Terence Little |
@@ -1229,23 +1272,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Ballet Music Arrangements | Genevieve Pitot |
 | Based on cartoon characters by | Al Capp |
 | Book | Melvin Frank, Norman Panama |
 | Lyrics | Johnny Mercer |
 | Music | Gene de Paul |
-| Music Contractor | Morris Stonzek |
-| Music Copyist | Thomas Brown |
 | Musical Direction and Continuity | Lehman Engel |
 | Vocals | Lehman Engel |
-| assistant to mr. engel | John Passaretti |
-| assistant to mr. kidd | Deedee Wood |
-| assistant to the eckarts | Tharon Musser |
 | dance arrangements (ballet) | Genevieve Pitot |
-| music arrangements | Lehman Engel |
-| music contractor | Morris Stonzek |
-| music copyist | Thomas Brown |
-| settings/lighting | Jean Eckart |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

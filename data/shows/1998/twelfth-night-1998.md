@@ -349,6 +349,10 @@ people:
       name: "Rick Bassett"
       person_id: "93309"
     - department: "writing"
+      role: "lct dramaturg"
+      name: "Anne Cattaneo"
+      person_id: "5791"
+    - department: "writing"
       role: "playwright"
       name: "William Shakespeare"
       person_id: "111483"
@@ -356,6 +360,10 @@ people:
       role: "Playwright"
       name: "William Shakespeare"
       person_id: "111483"
+    - department: "writing"
+      role: "LCT Dramaturg and Director, LCT Directors Lab"
+      name: "Anne Cattaneo"
+      person_id: "5791"
     - department: "writing"
       role: "Writer"
       name: "William Shakespeare"
@@ -400,10 +408,6 @@ people:
       role: "LCT Casting Director"
       name: "Daniel Swee"
       person_id: "21074"
-    - department: "direction"
-      role: "LCT Dramaturg and Director, LCT Directors Lab"
-      name: "Anne Cattaneo"
-      person_id: "5791"
     - department: "direction"
       role: "LCT Director of Marketing & Special Projects"
       name: "Thomas Cott"
@@ -526,6 +530,12 @@ people:
       name: "Bernard Gersten"
       person_id: "9601"
   crew:
+    - role: "vocal coach"
+      name: "Elizabeth Smith"
+      person_id: "29754"
+    - role: "music copyist"
+      name: "Emily Grishman Music Preparation"
+      person_id: "30709"
     - role: "stage manager"
       name: "Erica Schwartz"
       person_id: "31308"
@@ -544,9 +554,15 @@ people:
     - role: "advertising"
       name: "Russek Advertising"
       person_id: "96911"
+    - role: "musical coordinator"
+      name: "\"Red\" Seymour Press"
+      person_id: "99366"
     - role: "lct general manager"
       name: "Steven C Callahan"
       person_id: "101633"
+    - role: "Musical Coordinator"
+      name: "Seymour Red Press"
+      person_id: "99389"
     - role: "LCT Production Manager"
       name: "Jeff Hamlin"
       person_id: "54180"
@@ -559,6 +575,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Lisa Iacucci"
       person_id: "67999"
+    - role: "Vocal Coach"
+      name: "Elizabeth Smith"
+      person_id: "29754"
     - role: "LCT General Manager"
       name: "Steven C Callahan"
       person_id: "101633"
@@ -1009,7 +1028,6 @@ No guest appearances recorded.
 | LCT Director of Development | Hattie K Jutagir |
 | LCT Director of Marketing | Thomas Cott |
 | LCT Director of Marketing & Special Projects | Thomas Cott |
-| LCT Dramaturg and Director, LCT Directors Lab | Anne Cattaneo |
 | director | Nicholas Hytner |
 | fight director | Steve Rankin |
 | lct casting director | Daniel Swee |
@@ -1066,14 +1084,19 @@ No guest appearances recorded.
 | LCT General Manager | Steven C Callahan |
 | LCT General Press Agent | Philip Rinaldi |
 | LCT Production Manager | Jeff Hamlin |
+| Musical Coordinator | Seymour Red Press |
 | Stage Manager | Erica Schwartz |
+| Vocal Coach | Elizabeth Smith |
 | advertising | Russek Advertising |
 | assistant stage manager | Lisa Iacucci |
 | company manager | Mala Mosher |
 | general press representative | Philip+Rinaldi+Publicity |
 | lct general manager | Steven C Callahan |
 | lct production manager | Jeff Hamlin |
+| music copyist | Emily Grishman Music Preparation |
+| musical coordinator | "Red" Seymour Press |
 | stage manager | Erica Schwartz |
+| vocal coach | Elizabeth Smith |
 
 ## Orchestra
 
@@ -1099,16 +1122,10 @@ No guest appearances recorded.
 | LCT Musical Theater Consultant | Ira Weitzman |
 | Management Assistant | Michael Buchanan |
 | Music Copying | Emily Grishman Music Preparation |
-| Musical Coordinator | Seymour Red Press |
 | Original Music | Jeanine Tesori |
 | Photographer | Joan Marcus |
 | Produced in Association with | Lincoln Center Festival |
 | Special Effects | Gregory Meeh |
-| Vocal Coach | Elizabeth Smith |
-| lct dramaturg | Anne Cattaneo |
-| music copyist | Emily Grishman Music Preparation |
-| musical coordinator | "Red" Seymour Press |
-| vocal coach | Elizabeth Smith |
 
 ## Box Office
 

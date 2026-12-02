@@ -328,6 +328,9 @@ people:
     - role: "production stage manager"
       name: "Harry Young"
       person_id: "44530"
+    - role: "production associate"
+      name: "Hildy Parks"
+      person_id: "47057"
     - role: "advertising"
       name: "Ingram Ash"
       person_id: "48294"
@@ -573,6 +576,7 @@ No music credits recorded.
 | general manager | Roy A Somlyo |
 | general press representative | James D Proctor |
 | press representative | Robert W Larkin |
+| production associate | Hildy Parks |
 | production manager | Jean Barrere |
 | production stage manager | Harry Young |
 
@@ -585,7 +589,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Based on the original translation by | Ariadne Nicolaeff |
-| production associate | Hildy Parks |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

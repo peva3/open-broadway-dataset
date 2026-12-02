@@ -231,6 +231,10 @@ people:
   standbys: []
   creative:
     - department: "music"
+      role: "music arrangements"
+      name: "Alfred Ralston"
+      person_id: "3034"
+    - department: "music"
       role: "musical director"
       name: "Shepard Coleman"
       person_id: "99747"
@@ -238,6 +242,10 @@ people:
       role: "Musical Director"
       name: "Shepard Coleman"
       person_id: "99747"
+    - department: "music"
+      role: "Music Arrangements"
+      name: "Alfred Ralston"
+      person_id: "3034"
     - department: "writing"
       role: "source material (based on treatment)"
       name: "Ted Allan"
@@ -571,7 +579,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Music Arrangements | Alfred Ralston |
 | Musical Director | Shepard Coleman |
+| music arrangements | Alfred Ralston |
 | musical director | Shepard Coleman |
 
 ## Direction and Choreography
@@ -626,8 +636,6 @@ No orchestra credits recorded.
 | Book | Charles Chilton, Theatre Workshop, Inc. |
 | Featured Songs | Bingham and Greene, Murphy and David, Valliant and Couturier |
 | Featured Songs with Lyrics | Lena Gulibert Ford, Stoddard King |
-| Music Arrangements | Alfred Ralston |
-| music arrangements | Alfred Ralston |
 | production design (supervision) | Klaus Holm |
 
 ## Box Office

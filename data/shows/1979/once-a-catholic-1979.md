@@ -294,6 +294,9 @@ people:
     - role: "assistant stage manager"
       name: "Linda Beckett"
       person_id: "67717"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
     - role: "production stage manager"
       name: "Robert Vandergriff"
       person_id: "94924"
@@ -536,6 +539,7 @@ No music credits recorded.
 | company manager | Douglas C Baker |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Alpert  LeVine |
+| production photographer | Martha Swope |
 | production stage manager | Robert Vandergriff |
 | stage manager | Audrey Koran |
 
@@ -552,7 +556,6 @@ No orchestra credits recorded.
 | Poster art and graphics | Dean Yeagle |
 | Produced by Arrangement with | Albion Productions, Knightsbridge Theatrical Productions, Oscar Lewenstein, SRO Productions, Ltd. |
 | Produced in Association with | Leon Becker |
-| production photographer | Martha Swope |
 
 ## Box Office
 

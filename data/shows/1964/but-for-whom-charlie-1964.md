@@ -129,6 +129,10 @@ people:
       role: "music arranger"
       name: "David Amram"
       person_id: "21492"
+    - department: "music"
+      role: "Music Arrangements"
+      name: "David Amram"
+      person_id: "21492"
     - department: "writing"
       role: "playwright"
       name: "SN Behrman"
@@ -334,6 +338,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Music Arrangements | David Amram |
 | music arranger | David Amram |
 
 ## Direction and Choreography
@@ -382,9 +387,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Music Arrangements | David Amram |
+No other credits credits recorded.
 
 ## Box Office
 

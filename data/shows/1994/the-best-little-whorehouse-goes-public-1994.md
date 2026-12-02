@@ -722,18 +722,54 @@ people:
     - role: "stage manager"
       name: "Bonnie L Becker"
       person_id: "12426"
+    - role: "assistant to mr. arnone"
+      name: "Dan Kuchar"
+      person_id: "20678"
+    - role: "production supervisor"
+      name: "Gene O'Donovan"
+      person_id: "38003"
     - role: "advertising"
       name: "Grey Entertainment & Media"
       person_id: "42110"
     - role: "press representative"
       name: "Jeffrey Richards Associates"
       person_id: "54339"
+    - role: "assistant to mr. fisher"
+      name: "Jeffrey Whitsett"
+      person_id: "54368"
+    - role: "synthesizer programmer"
+      name: "Keith Levenson"
+      person_id: "62997"
     - role: "assistant stage manager"
       name: "Kimberly Russell"
       person_id: "63860"
     - role: "company manager"
       name: "Lauren Singer"
       person_id: "65096"
+    - role: "music preparation"
+      name: "Peter R Miller"
+      person_id: "89390"
+    - role: "assistant to mr. mackie"
+      name: "Scott Traugott"
+      person_id: "99074"
+    - role: "musical coordinator"
+      name: "\"Red\" Seymour Press"
+      person_id: "99366"
+    - role: "Musical Coordinator"
+      name: "Seymour Red Press"
+      person_id: "99389"
+    - role: "Synthesizer Programmer"
+      name: "Keith Levenson"
+      person_id: "62997"
+    - role: "Music Preparation"
+      name: "Peter Miller"
+      person_id: "pbp-petermiller"
+    - role: "Dance Captain"
+      name: "Niki Harris"
+      person_id: "84835"
+    - role: "Production Supervisor"
+      name: "Gene O'Donovan"
+      person_id: "38003"
     - role: "Production Stage Manager"
       name: "Arturo E Porazzi"
       person_id: "7435"
@@ -743,6 +779,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Kimberly Russell"
       person_id: "63860"
+    - role: "Vocal Coach"
+      name: "Karl Jurman"
+      person_id: "61898"
     - role: "Casting"
       name: "Stuart Howard"
       person_id: "101838"
@@ -1220,18 +1259,31 @@ No guest appearances recorded.
 | Assistant Stage Manager | Kimberly Russell |
 | Casting | Amy Schecter, Stuart Howard |
 | Company Manager | Lauren Singer |
+| Dance Captain | Niki Harris |
 | General Manager | David, Strong, Warner, Inc. |
+| Music Preparation | Peter Miller |
+| Musical Coordinator | Seymour Red Press |
 | Press Representative | Jeffrey Richards, Jeffrey Richards Associates |
 | Production Stage Manager | Arturo E Porazzi |
+| Production Supervisor | Gene O'Donovan |
 | Stage Manager | Bonnie L Becker |
+| Synthesizer Programmer | Keith Levenson |
+| Vocal Coach | Karl Jurman |
 | advertising | Grey Entertainment & Media |
 | assistant stage manager | Kimberly Russell |
+| assistant to mr. arnone | Dan Kuchar |
+| assistant to mr. fisher | Jeffrey Whitsett |
+| assistant to mr. mackie | Scott Traugott |
 | casting | Amy Schecter |
 | company manager | Lauren Singer |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| music preparation | Peter R Miller |
+| musical coordinator | "Red" Seymour Press |
 | press representative | Jeffrey Richards Associates |
 | production stage manager | Arturo E Porazzi |
+| production supervisor | Gene O'Donovan |
 | stage manager | Bonnie L Becker |
+| synthesizer programmer | Keith Levenson |
 
 ## Orchestra
 
@@ -1263,23 +1315,10 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Book | Larry L King, Peter Masterson |
-| Dance Captain | Niki Harris |
 | Dance arrangements | Wally Harper |
 | Lyrics | Carol Hall |
 | Music | Carol Hall |
-| Music Preparation | Peter Miller |
-| Musical Coordinator | Seymour Red Press |
-| Production Supervisor | Gene O'Donovan |
-| Synthesizer Programmer | Keith Levenson |
 | Video Design | batwin + robin productions |
-| Vocal Coach | Karl Jurman |
-| assistant to mr. arnone | Dan Kuchar |
-| assistant to mr. fisher | Jeffrey Whitsett |
-| assistant to mr. mackie | Scott Traugott |
-| music preparation | Peter R Miller |
-| musical coordinator | "Red" Seymour Press |
-| production supervisor | Gene O'Donovan |
-| synthesizer programmer | Keith Levenson |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

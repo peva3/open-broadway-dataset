@@ -464,6 +464,9 @@ people:
     - role: "assistant stage manager"
       name: "John Triggs"
       person_id: "58698"
+    - role: "assistant to mr. rice"
+      name: "Paul C Krebs"
+      person_id: "87493"
     - role: "press representative"
       name: "Phil Stevenson"
       person_id: "89632"
@@ -837,6 +840,7 @@ No music credits recorded.
 | Press Representative | Phil Stevenson, William Fields |
 | Stage Manager | Elmer Brown, Glenn Coulter |
 | assistant stage manager | John Triggs |
+| assistant to mr. rice | Paul C Krebs |
 | business manager | Victor Samrock |
 | casting | Jane Broder |
 | press representative | Phil Stevenson |
@@ -850,7 +854,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| assistant to mr. rice | Paul C Krebs |
 | music | George Fischoff |
 | theatre owner / operator | Plymouth Theatre Corporation |
 

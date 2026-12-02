@@ -807,6 +807,18 @@ people:
       name: "Maurice Abravanel"
       person_id: "77094"
     - department: "music"
+      role: "Music Arrangement"
+      name: "Robert Russell Bennett"
+      person_id: "94763"
+    - department: "music"
+      role: "Music Arrangement"
+      name: "Ted Royal"
+      person_id: "103270"
+    - department: "music"
+      role: "Music Arrangement"
+      name: "Hans Spialek"
+      person_id: "43127"
+    - department: "music"
       role: "Composer"
       name: "Cole Porter"
       person_id: "19271"
@@ -919,18 +931,33 @@ people:
       name: "Billy Rose"
       person_id: "pbp-billyrose"
   crew:
+    - role: "assistant to jack donohue"
+      name: "Bettye Jenkins"
+      person_id: "10880"
     - role: "general stage manager"
       name: "Frank Hall"
       person_id: "35527"
     - role: "assistant stage manager"
       name: "George Hunter"
       person_id: "38918"
+    - role: "assistant to mr. rose"
+      name: "Helen Schrank"
+      person_id: "45583"
+    - role: "music contractor"
+      name: "Morris Stonzek"
+      person_id: "81885"
     - role: "stage manager"
       name: "RO Brooks"
       person_id: "90799"
     - role: "general manager"
       name: "Robert Milford"
       person_id: "94544"
+    - role: "assistant to hassard short"
+      name: "William Strahlman"
+      person_id: "111546"
+    - role: "Music Contractor"
+      name: "Morris Stonzek"
+      person_id: "81885"
     - role: "General Stage Manager"
       name: "Frank Hall"
       person_id: "35527"
@@ -1214,6 +1241,7 @@ No guest appearances recorded.
 | Composer | Cole Porter |
 | Conductor | Maurice Abravanel |
 | Lyricist | Cole Porter |
+| Music Arrangement | Hans Spialek, Robert Russell Bennett, Ted Royal |
 | choral director | "iii" Robert Shaw |
 | composer/lyricist | Cole Porter |
 | conductor | Maurice Abravanel |
@@ -1260,11 +1288,16 @@ No guest appearances recorded.
 | Company Manager | John Tuerk |
 | General Manager | Robert Milford |
 | General Stage Manager | Frank Hall |
+| Music Contractor | Morris Stonzek |
 | Press Representative | Tom Van Dycke, Wolfe Kaufman |
 | Stage Manager | RO Brooks |
 | assistant stage manager | George Hunter |
+| assistant to hassard short | William Strahlman |
+| assistant to jack donohue | Bettye Jenkins |
+| assistant to mr. rose | Helen Schrank |
 | general manager | Robert Milford |
 | general stage manager | Frank Hall |
+| music contractor | Morris Stonzek |
 | stage manager | RO Brooks |
 
 ## Orchestra
@@ -1280,13 +1313,7 @@ No orchestra credits recorded.
 | Lyrics | Cole Porter |
 | Modern Gown Design | Valentina |
 | Music | Cole Porter |
-| Music Arrangement | Hans Spialek, Robert Russell Bennett, Ted Royal |
-| Music Contractor | Morris Stonzek |
 | Technical Consultant | Carlton Winckler |
-| assistant to hassard short | William Strahlman |
-| assistant to jack donohue | Bettye Jenkins |
-| assistant to mr. rose | Helen Schrank |
-| music contractor | Morris Stonzek |
 | technical consultant | Carlton Winckler |
 
 ## Box Office

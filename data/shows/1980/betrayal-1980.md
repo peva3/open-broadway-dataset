@@ -204,6 +204,9 @@ people:
     - role: "Casting"
       name: "Terry Fay"
       person_id: "103537"
+    - role: "Speech Coach"
+      name: "Tim Monich"
+      person_id: "104975"
     - role: "General Manager"
       name: "Oscar E Olesen"
       person_id: "86216"
@@ -452,6 +455,7 @@ No music credits recorded.
 | Press Assistant | Scott H. Mauro, Scott Mauro |
 | Press Representative | Patricia Krawitz |
 | Production Stage Manager | Marnel Sumner |
+| Speech Coach | Tim Monich |
 | Stage Manager | Ian Thomson |
 | advertising | Lawrence Weiner And Associates |
 | casting | Terry Fay |
@@ -470,7 +474,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Speech Coach | Tim Monich |
 | theatre owner / operator | The Nederlander Organization |
 
 ## Box Office

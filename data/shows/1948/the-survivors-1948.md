@@ -266,6 +266,9 @@ people:
     - role: "assistant stage manager"
       name: "Edgar Small"
       person_id: "26952"
+    - role: "assistant to mr. aronson"
+      name: "Lisa Jalowetz"
+      person_id: "68001"
     - role: "general press representative"
       name: "Michel Mok"
       person_id: "79358"
@@ -455,6 +458,7 @@ No music credits recorded.
 | General Press Representative | Michel Mok |
 | Stage Manager | Robert Payson |
 | assistant stage manager | Edgar Small |
+| assistant to mr. aronson | Lisa Jalowetz |
 | associate press representative | Robert Hector |
 | company manager | Albert A Cohen |
 | general manager | Al Goldin |
@@ -467,9 +471,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| assistant to mr. aronson | Lisa Jalowetz |
+No other credits credits recorded.
 
 ## Box Office
 

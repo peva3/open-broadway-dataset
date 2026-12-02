@@ -141,6 +141,10 @@ people:
       role: "Staging"
       name: "Rouben Mamoulian"
       person_id: "96432"
+    - department: "direction"
+      role: "Director"
+      name: "Rouben Mamoulian"
+      person_id: "96432"
     - department: "design"
       role: "scenic designer"
       name: "Carl Kent"
@@ -153,6 +157,14 @@ people:
       role: "Scenic Design"
       name: "Carl Kent"
       person_id: "14318"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Carl Kent"
+      person_id: "14318"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Rouben Mamoulian"
+      person_id: "96432"
   producers:
     - role: "producer"
       name: "Charles P Heidt"
@@ -288,6 +300,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Rouben Mamoulian |
 | Staging | Rouben Mamoulian |
 | director (staging) | Rouben Mamoulian |
 
@@ -296,7 +309,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Rouben Mamoulian |
+| Lighting Designer | Rouben Mamoulian |
 | Scenic Design | Carl Kent |
+| Scenic Designer | Carl Kent |
 | scenic designer | Carl Kent |
 
 ## Producing and Management
@@ -363,4 +378,5 @@ Flags: `no-understudies`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/leaf-and-bough-2103): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.

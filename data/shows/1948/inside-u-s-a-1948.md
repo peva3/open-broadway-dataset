@@ -777,6 +777,10 @@ people:
       name: "Genevieve Pitot"
       person_id: "38123"
     - department: "writing"
+      role: "additional material"
+      name: "Arnold Auerbach"
+      person_id: "6695"
+    - department: "writing"
       role: "bookwriter"
       name: "Arnold B Horwitt"
       person_id: "6696"
@@ -825,6 +829,10 @@ people:
       name: "Eleanor Goldsmith"
       person_id: "29056"
     - department: "design"
+      role: "settings"
+      name: "Lemuel Ayers"
+      person_id: "65915"
+    - department: "design"
       role: "Costume Design"
       name: "Eleanore Goldsmith"
       person_id: "29222"
@@ -839,6 +847,9 @@ people:
     - role: "production stage manager"
       name: "Alan Anderson"
       person_id: "1747"
+    - role: "production assistant"
+      name: "David Yellin"
+      person_id: "22443"
     - role: "associate press representative"
       name: "Mary Ward"
       person_id: "76325"
@@ -848,9 +859,18 @@ people:
     - role: "stage manager"
       name: "Randell Henderson"
       person_id: "91313"
+    - role: "music contractor"
+      name: "Sol Gusikoff"
+      person_id: "100468"
+    - role: "production associate"
+      name: "Victor Samrock"
+      person_id: "107230"
     - role: "assistant stage manager"
       name: "Walter N Kapp"
       person_id: "109221"
+    - role: "Music Contractor"
+      name: "Sol Gusikoff"
+      person_id: "100468"
     - role: "Production Stage Manager"
       name: "Alan Anderson"
       person_id: "1747"
@@ -860,6 +880,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Walter N Kapp"
       person_id: "109221"
+    - role: "Vocal Coach"
+      name: "Jay Blackton"
+      person_id: "53245"
     - role: "Company Manager"
       name: "Abe Cohen"
       person_id: "555"
@@ -1193,6 +1216,7 @@ No guest appearances recorded.
 | --- | --- |
 | Costume Design | Eleanore Goldsmith |
 | costume designer | Eleanor Goldsmith |
+| settings | Lemuel Ayers |
 
 ## Producing and Management
 
@@ -1208,12 +1232,17 @@ No guest appearances recorded.
 | Associate Press Representative | Mary Ward |
 | Company Manager | Abe Cohen |
 | General Press Representative | Nat N Dorfman |
+| Music Contractor | Sol Gusikoff |
 | Production Stage Manager | Alan Anderson |
 | Stage Manager | Randell Henderson |
+| Vocal Coach | Jay Blackton |
 | assistant stage manager | Walter N Kapp |
 | associate press representative | Mary Ward |
 | company manager | Abe Cohen |
 | general press representative | Nat Dorfman |
+| music contractor | Sol Gusikoff |
+| production assistant | David Yellin |
+| production associate | Victor Samrock |
 | production stage manager | Alan Anderson |
 | stage manager | Randell Henderson |
 
@@ -1229,16 +1258,9 @@ No orchestra credits recorded.
 | Mask Design | John Robert Lloyd |
 | Miss Lillie's Costumes and Gowns | Castillo |
 | Music | Arthur Schwartz |
-| Music Contractor | Sol Gusikoff |
 | Production Design | Lemuel Ayers |
 | Suggested By The Book By | John Gunther |
-| Vocal Coach | Jay Blackton |
-| additional material | Arnold Auerbach |
 | masks | John Robert Lloyd |
-| music contractor | Sol Gusikoff |
-| production assistant | David Yellin |
-| production associate | Victor Samrock |
-| settings | Lemuel Ayers |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

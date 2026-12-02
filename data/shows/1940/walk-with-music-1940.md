@@ -460,7 +460,10 @@ people:
     - role: "Producer"
       name: "Ruth Selwyn"
       person_id: "97409"
-  crew: []
+  crew:
+    - role: "Production Supervisor"
+      name: "Rowland Leigh"
+      person_id: "96455"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -504,7 +507,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -649,7 +651,9 @@ No guest appearances recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Supervisor | Rowland Leigh |
 
 ## Orchestra
 
@@ -676,7 +680,6 @@ No orchestra credits recorded.
 | Pamela Gibson | Kitty Carlisle |
 | Polly Van Ziie | Frances Williams |
 | Produced in Association with | Messrs Shubert |
-| Production Supervisor | Rowland Leigh |
 | Rhoda Gibson | Mitzi Green |
 | Steve Harrington | Arthur L. Jarrett |
 | Stuart Hobson | William Castle |
@@ -703,7 +706,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.

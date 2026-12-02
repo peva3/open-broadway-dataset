@@ -330,6 +330,9 @@ people:
     - role: "US Casting"
       name: "C12 Casting"
       person_id: "pbp-c12casting"
+    - role: "Technical Supervisor"
+      name: "Hudson Theatrical Associates"
+      person_id: "47629"
     - role: "UK Production Manager"
       name: "Digby Robinson"
       person_id: "pbp-digbyrobinson"
@@ -345,6 +348,9 @@ people:
     - role: "Production Properties"
       name: "Emiliano Pares"
       person_id: "pbp-emilianopares"
+    - role: "Fight Captain"
+      name: "Greg Tannahill"
+      person_id: "41916"
     - role: "General Manager"
       name: "John E Gendron"
       person_id: "57344"
@@ -378,6 +384,9 @@ people:
     - role: "Marketing"
       name: "The Pekoe Group"
       person_id: "103860"
+    - role: "Production Photographer"
+      name: "Jeremy Daniel"
+      person_id: "pbp-jeremydaniel"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -776,13 +785,16 @@ No music credits recorded.
 | Assistant Stage Manager | Monét Thibou |
 | Associate General Manager | Ashley Berman |
 | Company Manager | Daniel Hoyos |
+| Fight Captain | Greg Tannahill |
 | General Manager | John E Gendron |
 | General Press Representative | Aperture Public Relations |
 | Marketing | The Pekoe Group |
 | Press Representative | Adrian Bryan Brown, Angela Yamarone, Christopher Reyes, Jackie Green |
+| Production Photographer | Jeremy Daniel |
 | Production Properties | Emiliano Pares |
 | Production Stage Manager | Adam John Hunter |
 | Stage Manager | Christine D'Amore |
+| Technical Supervisor | Hudson Theatrical Associates |
 | UK Production Manager | Digby Robinson |
 | US Casting | C12 Casting, Stephen Kopel |
 
@@ -795,12 +807,9 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Based on "Peter Pan" by | James M Barrie |
-| Fight Captain | Greg Tannahill |
 | General Management | Theater Matters |
 | Original Music | Richard Baker, Rob Falconer |
-| Production Photographer | Jeremy Daniel |
 | Social Media | The Pekoe Group |
-| Technical Supervisor | Hudson Theatrical Associates |
 
 ## Box Office
 

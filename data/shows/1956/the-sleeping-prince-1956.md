@@ -180,15 +180,24 @@ people:
       name: "Gilbert Miller"
       person_id: "40491"
   crew:
+    - role: "assistant to mr. redgrave"
+      name: "Fred Sadoff"
+      person_id: "36624"
     - role: "production stage manager"
       name: "James Gelb"
       person_id: "51555"
+    - role: "assistant to mr. houghton"
+      name: "Klaus Holm"
+      person_id: "64071"
     - role: "press representative"
       name: "Martin Shwartz"
       person_id: "75364"
     - role: "stage manager"
       name: "Michael Chase"
       person_id: "78534"
+    - role: "assistant to mr. colt"
+      name: "Stanley Simmons"
+      person_id: "100956"
     - role: "Production Stage Manager"
       name: "James S Gelb"
       person_id: "52116"
@@ -390,6 +399,9 @@ No guest appearances recorded.
 | Press Representative | Lila Glaser, Lila Glaser King, Martin Shwartz, Richard Maney |
 | Production Stage Manager | James Gelb, James S Gelb |
 | Stage Manager | Michael Chase |
+| assistant to mr. colt | Stanley Simmons |
+| assistant to mr. houghton | Klaus Holm |
+| assistant to mr. redgrave | Fred Sadoff |
 | press representative | Martin Shwartz |
 | production stage manager | James Gelb |
 | stage manager | Michael Chase |
@@ -404,9 +416,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Lyrics for "The Coconut Girl" | Vivian Ellis |
 | Music for "The Coconut Girl" | Vivian Ellis |
-| assistant to mr. colt | Stanley Simmons |
-| assistant to mr. houghton | Klaus Holm |
-| assistant to mr. redgrave | Fred Sadoff |
 
 ## Box Office
 

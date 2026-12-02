@@ -448,6 +448,12 @@ people:
     - role: "Casting"
       name: "Adam Caldwell"
       person_id: "760"
+    - role: "Dance Captain"
+      name: "Rachel Fairbanks"
+      person_id: "pbp-rachelfairbanks"
+    - role: "Assistant Dance Captain"
+      name: "Hawley Gould"
+      person_id: "pbp-hawleygould"
     - role: "Production Manager"
       name: "Paul Smithyman"
       person_id: "87999"
@@ -455,6 +461,9 @@ people:
       name: "Charles Means"
       person_id: "16737"
     - role: "1st Assistant Stage Manager"
+      name: "Theresa Flanagan"
+      person_id: "pbp-theresaflanagan"
+    - role: "Fight Captain"
       name: "Theresa Flanagan"
       person_id: "pbp-theresaflanagan"
     - role: "2nd Assistant Stage Manager"
@@ -466,6 +475,9 @@ people:
     - role: "Props Supervisor"
       name: "Kathy FabianPropstar"
       person_id: "62716"
+    - role: "Vocal & Dialect Coach"
+      name: "Kate Wilson"
+      person_id: "62142"
     - role: "General Manager"
       name: "Jessica Niebanck"
       person_id: "55188"
@@ -487,6 +499,9 @@ people:
     - role: "Marketing"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "Rehearsal Assistant Stage Manager"
       name: "Thomas Dieter"
       person_id: "pbp-thomasdieter"
@@ -1052,15 +1067,20 @@ No guest appearances recorded.
 | 2nd Assistant Stage Manager | Christopher Kee Anaya-Gorman, Thomas Dieter |
 | Advertising | SpotCo |
 | Assistant Company Manager | Mia Rosenfeld |
+| Assistant Dance Captain | Hawley Gould |
 | Casting | Adam Caldwell, The Telsey Office |
+| Dance Captain | Rachel Fairbanks |
+| Fight Captain | Theresa Flanagan |
 | General Manager | Jessica Niebanck |
 | General Press Agent | Juliana Hannett |
 | Marketing | SpotCo |
 | Press Associate | Kelly Guiod, Nicholas Buchholz |
 | Production Manager | Paul Smithyman |
+| Production Photographer | Joan Marcus |
 | Production Stage Manager | Charles Means |
 | Props Supervisor | Kathy FabianPropstar |
 | Rehearsal Assistant Stage Manager | Thomas Dieter |
+| Vocal & Dialect Coach | Kate Wilson |
 
 ## Orchestra
 
@@ -1091,12 +1111,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Additional Arrangements | Kimberly Grigsby |
-| Assistant Dance Captain | Hawley Gould |
 | Author of the novel, "The Once and Future King" | T H White |
 | Book | Aaron Sorkin |
 | Costumes | Jennifer Moeller |
-| Dance Captain | Rachel Fairbanks |
-| Fight Captain | Theresa Flanagan |
 | Lighting | Lap Chi Chu |
 | Lute | Nate Huvard |
 | Lyrics | Alan Jay Lerner |
@@ -1106,13 +1123,11 @@ No guest appearances recorded.
 | Music Direction | Kimberly Grigsby |
 | Original Book | Alan Jay Lerner |
 | Produced in Association with | The+Dodgers, Trafalgar Entertainment |
-| Production Photographer | Joan Marcus |
 | Sets | Michael Yeargan |
 | Social | SpotCo |
 | Sound | Beth Lake, Marc Salzberg |
 | Video Services | Fresh Produce Productions |
 | Videographer | Frank Basile |
-| Vocal & Dialect Coach | Kate Wilson |
 
 ## Box Office
 

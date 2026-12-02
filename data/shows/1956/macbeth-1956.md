@@ -435,6 +435,9 @@ people:
       name: "The Old Vic Theatre"
       person_id: "pbp-theoldvictheatre"
   crew:
+    - role: "costume supervisor"
+      name: "Elizabeth Montgomery"
+      person_id: "29684"
     - role: "assistant stage manager"
       name: "Joe Scott Parkinson"
       person_id: "56504"
@@ -456,6 +459,9 @@ people:
     - role: "company manager"
       name: "Roy Jones"
       person_id: "96558"
+    - role: "Costume Supervisor"
+      name: "Elizabeth Montgomery"
+      person_id: "29684"
     - role: "Production Stage Manager"
       name: "John Murphy"
       person_id: "58214"
@@ -688,6 +694,7 @@ No guest appearances recorded.
 | Advertising | Lawrence Weiner |
 | Assistant Stage Manager | Joe Scott Parkinson |
 | Company Manager | Roy Jones |
+| Costume Supervisor | Elizabeth Montgomery |
 | General Press Representative | Martin Feinstein, Patrick Ide |
 | Press Representative | Michael Sweeley |
 | Production Stage Manager | John Murphy |
@@ -695,6 +702,7 @@ No guest appearances recorded.
 | advertising | Lawrence Weiner |
 | assistant stage manager | Joe Scott Parkinson |
 | company manager | Roy Jones |
+| costume supervisor | Elizabeth Montgomery |
 | general press representative | Martin Feinstein |
 | press representative | Michael Sweeley |
 | production stage manager | John Murphy |
@@ -709,11 +717,9 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Comopany Manager | Roy Jones |
-| Costume Supervisor | Elizabeth Montgomery |
 | Produced under the management of | S Hurok |
 | Scenic Supervisor | Mordecai Gorelik |
 | Tour Manager | Douglas Morris |
-| costume supervisor | Elizabeth Montgomery |
 | scenic supervisor | Mordecai Gorelik |
 | theatre owner / operator | The Shubert Organization |
 

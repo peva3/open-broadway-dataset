@@ -179,9 +179,21 @@ people:
     - role: "press representative"
       name: "Faith Geer"
       person_id: "33381"
+    - role: "production photographer"
+      name: "George E Joseph"
+      person_id: "38647"
+    - role: "assistant to miss aldredge"
+      name: "Hilary Rosenfeld"
+      person_id: "46965"
+    - role: "assistant to mr. conklin"
+      name: "James Singelis"
+      person_id: "52156"
     - role: "stage manager"
       name: "John Beven"
       person_id: "56904"
+    - role: "assistant to martin aronstein"
+      name: "Lawrence Metzler"
+      person_id: "65355"
     - role: "general press representative"
       name: "Merle Debuskey"
       person_id: "78261"
@@ -191,6 +203,9 @@ people:
     - role: "Production Manager for NY Shakespeare Festival"
       name: "Andrew Mihok"
       person_id: "4766"
+    - role: "Production Supervisor for NY Shakespeare Festival"
+      name: "David Eidenberg"
+      person_id: "21696"
     - role: "Production Stage Manager"
       name: "Dean Compton"
       person_id: "22561"
@@ -440,10 +455,15 @@ No music credits recorded.
 | Production Manager for NY Shakespeare Festival | Andrew Mihok |
 | Production Manager for NY Shakespeare Festival at Lincoln Center | Ron Abbott |
 | Production Stage Manager | Dean Compton |
+| Production Supervisor for NY Shakespeare Festival | David Eidenberg |
 | Stage Manager | John Beven |
 | advertising | Don Josephson |
+| assistant to martin aronstein | Lawrence Metzler |
+| assistant to miss aldredge | Hilary Rosenfeld |
+| assistant to mr. conklin | James Singelis |
 | general press representative | Merle Debuskey |
 | press representative | Faith Geer |
+| production photographer | George E Joseph |
 | production stage manager | Dean Compton |
 | stage manager | John Beven |
 
@@ -456,12 +476,7 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Photographer | George E Joseph |
-| Production Supervisor for NY Shakespeare Festival | David Eidenberg |
 | Special sound | James Reichert |
-| assistant to martin aronstein | Lawrence Metzler |
-| assistant to miss aldredge | Hilary Rosenfeld |
-| assistant to mr. conklin | James Singelis |
-| production photographer | George E Joseph |
 
 ## Box Office
 

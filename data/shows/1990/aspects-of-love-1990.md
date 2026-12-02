@@ -643,6 +643,12 @@ people:
     - role: "general press representative"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "music contractor"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "dance captain"
+      name: "Gregory Mitchell"
+      person_id: "41993"
     - role: "casting"
       name: "Johnson Liff  Zerman"
       person_id: "58989"
@@ -661,6 +667,9 @@ people:
     - role: "advertising"
       name: "Inc. Serino Coyne"
       person_id: "99323"
+    - role: "Music Contractor"
+      name: "Mel Rodnon Music Management, Inc."
+      person_id: "pbp-melrodnonmusicmanagementinc"
     - role: "Production Manager"
       name: "Peter Fulbright"
       person_id: "89162"
@@ -676,6 +685,9 @@ people:
     - role: "Casting"
       name: "Johnson Liff Associates"
       person_id: "58990"
+    - role: "Dance Captain"
+      name: "Gregory Mitchell"
+      person_id: "41993"
     - role: "General Manager"
       name: "Gatchell &amp; Neufeld, Ltd."
       person_id: "pbp-gatchellampneufeldltd"
@@ -1521,8 +1533,10 @@ No guest appearances recorded.
 | Assistant Stage Manager | Maximo Torres, Peter Wolf |
 | Casting | Johnson Liff  Zerman, Johnson Liff Associates |
 | Company Manager | Mary Miller |
+| Dance Captain | Gregory Mitchell |
 | General Manager | Gatchell & Neufeld, Ltd., Gatchell &amp; Neufeld, Ltd. |
 | General Press Representative | Fred Nathan &amp; Associates, The Fred Nathan Company, Inc. |
+| Music Contractor | Mel Rodnon Music Management, Inc. |
 | Press Representative | Merle Frimark |
 | Production Manager | Peter Fulbright |
 | Production Stage Manager | Perry Cline |
@@ -1530,8 +1544,10 @@ No guest appearances recorded.
 | advertising | Inc. Serino Coyne |
 | casting | Johnson Liff  Zerman |
 | company manager | Mary Miller |
+| dance captain | Gregory Mitchell |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| music contractor | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production manager | Peter Fulbright |
 | production stage manager | Perry Cline |
 | stage manager | Michael J Passaro |
@@ -1573,14 +1589,10 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Design | Michael Smith |
 | Based on the novel | David Garnett |
-| Dance Captain | Gregory Mitchell |
 | Lyrics | Charles Hart, Don Black |
 | Music | Andrew Lloyd+Webber |
-| Music Contractor | Mel Rodnon Music Management, Inc. |
 | Synthesizers | Nicholas Archer |
 | Technical Coordinator | Alexander Fraser |
-| dance captain | Gregory Mitchell |
-| music contractor | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | synthesizers | Nick Archer |
 | technical coordinator | Alexander Fraser |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

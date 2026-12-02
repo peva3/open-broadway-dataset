@@ -165,6 +165,9 @@ people:
     - role: "Production Stage Manager"
       name: "Paul Foley"
       person_id: "87606"
+    - role: "Production Associate"
+      name: "Victor Samrock"
+      person_id: "107230"
     - role: "Business Manager"
       name: "Victor Samrock"
       person_id: "107230"
@@ -328,6 +331,7 @@ No music credits recorded.
 | Assistant Stage Manager | Marjorie Winfield |
 | Business Manager | Victor Samrock |
 | Press Representative | Nat Dorfman, Nat N Dorfman |
+| Production Associate | Victor Samrock |
 | Production Stage Manager | Paul A Foley, Paul Foley |
 | assistant stage manager | Marjorie Winfield |
 | business manager | Victor Samrock |
@@ -343,7 +347,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Gowns executed by Bergdorf Goodman, supervised | Harriett Ames |
-| Production Associate | Victor Samrock |
 | Production Design | Howard Bay |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

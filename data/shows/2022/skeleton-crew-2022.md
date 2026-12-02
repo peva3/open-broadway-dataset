@@ -208,6 +208,9 @@ people:
       name: "Barry Grove"
       person_id: "8536"
   crew:
+    - role: "Dance Captain"
+      name: "Adesola Osakalumi"
+      person_id: "1088"
     - role: "Casting"
       name: "Caparelliotis Casting"
       person_id: "14156"
@@ -226,6 +229,9 @@ people:
     - role: "Properties Supervisor"
       name: "Jessica Zivny"
       person_id: "pbp-jessicazivny"
+    - role: "Vocal Coach"
+      name: "Kate Wilson"
+      person_id: "62142"
     - role: "General Manager"
       name: "Lindsay Sag"
       person_id: "pbp-lindsaysag"
@@ -253,6 +259,12 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Production Photographer"
+      name: "Matthew Murphy"
+      person_id: "pbp-matthewmurphy"
+    - role: "Production Photographer"
+      name: "Julieta Cervantes"
+      person_id: "pbp-julietacervantes"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -663,12 +675,15 @@ No music credits recorded.
 | Associate General Manager | Robert Carroll |
 | Casting | Caparelliotis Casting, Kelly Gillespie |
 | Company Manager | James Ogden II |
+| Dance Captain | Adesola Osakalumi |
 | General Manager | Lindsay Sag |
 | Press Representative | Amy Kass, Aperture Public Relations, Chris Boneau, Kenya Williams, Michelle Farabaugh |
 | Production Manager | Celeste Lagrotteria |
+| Production Photographer | Julieta Cervantes, Matthew Murphy |
 | Production Stage Manager | Kamra A. Jacobs |
 | Properties Supervisor | Jessica Zivny |
 | Stage Manager | Mandisa Reed |
+| Vocal Coach | Kate Wilson |
 
 ## Orchestra
 
@@ -679,10 +694,7 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Artistic Advisor | Ruben Santiago Hudson |
-| Dance Captain | Adesola Osakalumi |
 | Original Music and Lyrics | Jimmy Keys |
-| Production Photographer | Julieta Cervantes, Matthew Murphy |
-| Vocal Coach | Kate Wilson |
 | Vocal Foley Artist | Chesney Snow |
 
 ## Box Office

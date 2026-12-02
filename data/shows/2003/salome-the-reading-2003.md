@@ -202,6 +202,9 @@ people:
     - role: "casting consultant"
       name: "Inc. Bernard Telsey Casting"
       person_id: "9698"
+    - role: "technical supervisor"
+      name: "James Maloney Jr."
+      person_id: "51859"
     - role: "company manager"
       name: "Maggie Edelman"
       person_id: "71623"
@@ -366,6 +369,7 @@ No guest appearances recorded.
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press representative | Barlow Hartman Public Relations |
 | production stage manager | "ii" Alan Fox |
+| technical supervisor | James Maloney Jr. |
 
 ## Orchestra
 
@@ -377,7 +381,6 @@ No orchestra credits recorded.
 | --- | --- |
 | costume consultant | Jane Greenwood |
 | scenic consultant | Peter Larkin |
-| technical supervisor | James Maloney Jr. |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

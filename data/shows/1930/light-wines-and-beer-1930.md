@@ -162,6 +162,10 @@ people:
       role: "Staging"
       name: "Charles Sinclair"
       person_id: "16984"
+    - department: "direction"
+      role: "Director"
+      name: "Charles Sinclair"
+      person_id: "16984"
   producers:
     - role: "producer"
       name: "Stanhope Productions Co"
@@ -294,6 +298,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Charles Sinclair |
 | Staging | Charles Sinclair |
 | director (staging) | Charles Sinclair |
 
@@ -353,3 +358,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/light-wines-and-beer-11259): opening-night credits, orchestra and understudies.

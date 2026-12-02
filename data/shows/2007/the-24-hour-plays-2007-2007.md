@@ -470,6 +470,9 @@ people:
     - role: "publicity"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "production supervisor"
+      name: "Bradford Olson"
+      person_id: "12602"
     - role: "stage manager"
       name: "Jennifer Marik"
       person_id: "54568"
@@ -479,6 +482,9 @@ people:
     - role: "assistant stage manager"
       name: "Michael Alifanz"
       person_id: "78409"
+    - role: "Production Supervisor"
+      name: "Bradford Olson"
+      person_id: "12602"
     - role: "Stage Manager"
       name: "Jennifer Marik"
       person_id: "54568"
@@ -682,10 +688,12 @@ No music credits recorded.
 | Assistant Stage Manager | Michael Alifanz |
 | Casting | Karen Kayser Benson |
 | Casting Consultant | Karen Kayser Benson |
+| Production Supervisor | Bradford Olson |
 | Publicity | Keith Sherman &amp; Associates, Keith Sherman Associates, Rogers & Cowan, Inc., Rogers &amp; Cowan, Inc. |
 | Stage Manager | Jennifer Marik |
 | assistant stage manager | Michael Alifanz |
 | casting consultant | Karen Kayser Benson |
+| production supervisor | Bradford Olson |
 | publicity | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | stage manager | Jennifer Marik |
 
@@ -698,9 +706,7 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Production Consultant | Stacey Bosworth |
-| Production Supervisor | Bradford Olson |
 | production consultant | Stacey Bosworth |
-| production supervisor | Bradford Olson |
 
 ## Box Office
 

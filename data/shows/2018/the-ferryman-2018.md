@@ -836,10 +836,16 @@ people:
     - role: "Infant Casting"
       name: "Andrew Femenella"
       person_id: "pbp-andrewfemenella"
+    - role: "Dance Captain"
+      name: "Fra Fee"
+      person_id: "34479"
     - role: "U.K. Production Manager"
       name: "Matt Towell"
       person_id: "pbp-matttowell"
     - role: "Production Stage Manager"
+      name: "Jill Cordle"
+      person_id: "55376"
+    - role: "Fight Captain"
       name: "Jill Cordle"
       person_id: "55376"
     - role: "Stage Manager"
@@ -851,6 +857,15 @@ people:
     - role: "UK Props Supervisor"
       name: "Lisa Buckley"
       person_id: "pbp-lisabuckley"
+    - role: "UK Dialect Coach"
+      name: "Majella Hurley"
+      person_id: "71721"
+    - role: "US Dialect Coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
+    - role: "U.K. Vocal Coach"
+      name: "Barbara Houseman"
+      person_id: "pbp-barbarahouseman"
     - role: "Company Manager"
       name: "Deirdre Murphy"
       person_id: "pbp-deirdremurphy"
@@ -872,6 +887,12 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
+    - role: "Dance Captain"
+      name: "Julia Nightingale"
+      person_id: "pbp-julianightingale"
     - role: "Assistant Company Manager"
       name: "Shira Wolf"
       person_id: "pbp-shirawolf"
@@ -1713,14 +1734,20 @@ No guest appearances recorded.
 | Assistant Company Manager | Katie Titley, Shira Wolf |
 | Assistant Stage Manager | Shelley Miles |
 | Company Manager | Deirdre Murphy |
+| Dance Captain | Fra Fee, Julia Nightingale |
+| Fight Captain | Jill Cordle |
 | General Press Representative | Aperture Public Relations |
 | Infant Casting | Andrew Femenella, Andrew Femenella, CSA |
 | Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Jackie Green, Michelle Farabaugh |
 | Production Manager | Aurora Productions |
+| Production Photographer | Joan Marcus |
 | Production Stage Manager | Jill Cordle |
 | Stage Manager | Morgan R Holbrook |
 | U.K. Production Manager | Matt Towell |
+| U.K. Vocal Coach | Barbara Houseman |
+| UK Dialect Coach | Majella Hurley |
 | UK Props Supervisor | Lisa Buckley |
+| US Dialect Coach | Deborah Hecht |
 | general manager | Bespoke Theatricals |
 | uk casting | Amy Ball |
 | us casting | Jillian Cimini |
@@ -1734,15 +1761,9 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Animal Trainer | Bill Berloni |
-| Dance Captain | Fra Fee, Julia Nightingale |
-| Fight Captain | Jill Cordle |
 | Production Management | Aurora Productions |
-| Production Photographer | Joan Marcus |
-| U.K. Vocal Coach | Barbara Houseman |
 | UK Costume Associate | Lucy Gaiger |
-| UK Dialect Coach | Majella Hurley |
 | UK General Management | Ben Canning, Sonia Friedman Productions |
-| US Dialect Coach | Deborah Hecht |
 | US General Management | Bespoke Theatricals |
 
 ## Box Office

@@ -71,6 +71,10 @@ people:
       name: "Alexander H Cohen"
       person_id: "2633"
     - department: "design"
+      role: "settings"
+      name: "John Wyckham"
+      person_id: "58866"
+    - department: "design"
       role: "lighting designer"
       name: "Ralph Alswang"
       person_id: "90994"
@@ -239,6 +243,7 @@ No music credits recorded.
 | Scenic Design | John Wyckham |
 | Scenic Designer | John Wyckham |
 | lighting designer | Ralph Alswang |
+| settings | John Wyckham |
 
 ## Producing and Management
 
@@ -267,7 +272,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced By Arrangement With | Donald Albery, William Donaldson |
-| settings | John Wyckham |
 
 ## Box Office
 

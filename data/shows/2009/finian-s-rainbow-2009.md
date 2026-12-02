@@ -845,12 +845,27 @@ people:
       name: "Debbie Bisno/Myla Lerner"
       person_id: "ibdbp-debbiebisnomylalerner"
   crew:
+    - role: "music preparation"
+      name: "Brian Allan Hobbs"
+      person_id: "12795"
+    - role: "dialect coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
     - role: "general press representative"
       name: "Don Summa"
       person_id: "24116"
+    - role: "dance captain"
+      name: "Elisa Van Duyne"
+      person_id: "29389"
     - role: "general manager"
       name: "Frankel Green Theatrical Management"
       person_id: "36121"
+    - role: "assistant dance captain"
+      name: "Grasan Kingsberry"
+      person_id: "41843"
+    - role: "technical supervisor"
+      name: "Hudson Theatrical Associates"
+      person_id: "47629"
     - role: "stage manager"
       name: "Jason Hindelang"
       person_id: "53129"
@@ -866,6 +881,9 @@ people:
     - role: "advertising"
       name: "Inc. Spotco"
       person_id: "97728"
+    - role: "musical coordinator"
+      name: "\"Red\" Seymour Press"
+      person_id: "99366"
     - role: "assistant stage manager"
       name: "Thomas J Gates"
       person_id: "104552"
@@ -875,6 +893,9 @@ people:
     - role: "marketing"
       name: "Type A Marketing"
       person_id: "106356"
+    - role: "Music Preparation"
+      name: "Brian Allan Hobbs"
+      person_id: "12795"
     - role: "Production Stage Manager"
       name: "Tripp Phillips"
       person_id: "106182"
@@ -890,6 +911,15 @@ people:
     - role: "Casting"
       name: "Nikole Vallins"
       person_id: "84877"
+    - role: "Dance Captain"
+      name: "Elisa Van Duyne"
+      person_id: "29389"
+    - role: "Assistant Dance Captain"
+      name: "Grasan Kingsberry"
+      person_id: "41843"
+    - role: "Dialect Coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
     - role: "Company Manager"
       name: "Kathy Lowe"
       person_id: "62725"
@@ -979,6 +1009,10 @@ people:
     - instrument: "viola"
       performer: "Shelley Holland Moritz"
       person_id: "99715"
+      chair: null
+    - instrument: "concert master"
+      performer: "Suzanne Ornstein"
+      person_id: "102367"
       chair: null
     - instrument: "Keyboards"
       performer: "David Gursky"
@@ -1724,28 +1758,38 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | SPOTCo, Inc., SpotCo |
+| Assistant Dance Captain | Grasan Kingsberry |
 | Assistant Stage Manager | Thomas J Gates |
 | Associate Company Manager | Maia Sutton |
 | Casting | Jay Binder, Nikole Vallins |
 | Company Manager | Kathy Lowe |
+| Dance Captain | Elisa Van Duyne |
+| Dialect Coach | Deborah Hecht |
 | General Manager | Frankel Green Theatrical Management |
 | General Press Representative | Don Summa, Richard Kornberg, Richard Kornberg &amp; Associates |
 | Internet Marketing & Web Design | Art Meets Commerce |
 | Internet Marketing & Website Design | Art Meets Commerce |
 | Marketing | Type A Marketing |
+| Music Preparation | Brian Allan Hobbs |
 | Press Representative | Billy Zavelson, Don Summa, Richard Kornberg, Tommy Wesely |
 | Production Stage Manager | Tripp Phillips |
 | Stage Manager | Jason Hindelang |
 | advertising | Inc. Spotco |
+| assistant dance captain | Grasan Kingsberry |
 | assistant stage manager | Thomas J Gates |
 | associate company manager | Maia Sutton |
 | casting | Nikole Vallins |
 | company manager | Kathy Lowe |
+| dance captain | Elisa Van Duyne |
+| dialect coach | Deborah Hecht |
 | general manager | Frankel Green Theatrical Management |
 | general press representative | Don Summa |
 | marketing | Type A Marketing |
+| music preparation | Brian Allan Hobbs |
+| musical coordinator | "Red" Seymour Press |
 | production stage manager | Tripp Phillips |
 | stage manager | Jason Hindelang |
+| technical supervisor | Hudson Theatrical Associates |
 
 ## Orchestra
 
@@ -1773,6 +1817,7 @@ No guest appearances recorded.
 | Woodwinds | Dennis Anderson, James Ercole, John Winder, Ken Adams, Kenneth Adams, Steven Kenyon |
 | bass | John Beal |
 | cello | Roger Shell |
+| concert master | Suzanne Ornstein |
 | drums and percussion | Billy Miller |
 | french horn | Nancy Billmann |
 | harp | Anna Reinersman |
@@ -1787,30 +1832,19 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Dance Captain | Grasan Kingsberry |
 | Based on the Presentation by | New York City Center Encores! |
 | Book | EY Harburg, Fred Saidy |
 | Concertmistress | Suzanne Ornstein |
-| Dance Captain | Elisa Van Duyne |
-| Dialect Coach | Deborah Hecht |
 | General Management | Frankel Green Theatrical Management |
 | Lyrics | EY Harburg |
 | Magic & Illusions Consultant | Matthew Holtzclaw |
 | Music | Burton Lane |
 | Music Coordinator | Seymour Red Press |
-| Music Preparation | Brian Allan Hobbs |
 | Produced in Association with | Jamie deRoy, Jay Binder, Jon Bierman, Kevin Spirtas, Melly Garcia, Richard Driehaus, Stage Ventures |
 | Rehearsal Drummer | Rich Rosenzweig |
 | Rehearsal Pianist | Mark Mitchell |
 | Technical Supervision | Hudson Theatrical Associates, Neil A Mazzella |
-| assistant dance captain | Grasan Kingsberry |
-| concert master | Suzanne Ornstein |
-| dance captain | Elisa Van Duyne |
-| dialect coach | Deborah Hecht |
 | magic & illusions consultant | Matthew Holtzclaw |
-| music preparation | Brian Allan Hobbs |
-| musical coordinator | "Red" Seymour Press |
-| technical supervisor | Hudson Theatrical Associates |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

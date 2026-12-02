@@ -574,6 +574,9 @@ people:
     - role: "company manager"
       name: "Diana L Fairbanks"
       person_id: "23290"
+    - role: "music contractor"
+      name: "Eugene Bianco"
+      person_id: "32314"
     - role: "assistant company manager"
       name: "Jacob Hauser"
       person_id: "50875"
@@ -595,6 +598,21 @@ people:
     - role: "press representative"
       name: "The Publicity Office"
       person_id: "103886"
+    - role: "Musical Coordinator"
+      name: "Eugene Bianco"
+      person_id: "32314"
+    - role: "Music Contractor"
+      name: "Eugene Bianco"
+      person_id: "32314"
+    - role: "Synthesizer Programmer"
+      name: "Music Arts Technologies"
+      person_id: "pbp-musicartstechnologies"
+    - role: "Music Preparation Supervisor"
+      name: "Holly Carroll"
+      person_id: "pbp-hollycarroll"
+    - role: "Dance Captain"
+      name: "Jayne Paterson"
+      person_id: "53393"
     - role: "Production Stage Manager"
       name: "Lori M Doyle"
       person_id: "68648"
@@ -677,6 +695,10 @@ people:
     - instrument: "violin"
       performer: "Mineko Yajima"
       person_id: "80233"
+      chair: null
+    - instrument: "concert master"
+      performer: "Regis Iandiorio"
+      person_id: "92076"
       chair: null
     - instrument: "synthesizer, keyboard"
       performer: "Steven Withers"
@@ -1269,12 +1291,17 @@ No guest appearances recorded.
 | Assistant Stage Manager | David Sugarman |
 | Casting | Johnson Liff Associates, Tara Rubin, The TRC Company |
 | Company Manager | Diana L Fairbanks |
+| Dance Captain | Jayne Paterson |
 | General Manager | RichardsCliman Inc |
 | General Press Representative | The Publicity Office |
 | Marketing Consultant | Margery Singer |
+| Music Contractor | Eugene Bianco |
+| Music Preparation Supervisor | Holly Carroll |
+| Musical Coordinator | Eugene Bianco |
 | Press Representative | Bob Fennell, Candi Adams, Marc Thibodeau, Michael S Borowski, The Publicity Office |
 | Production Stage Manager | Lori M Doyle |
 | Stage Manager | Debra A Acquavella |
+| Synthesizer Programmer | Music Arts Technologies |
 | assistant company manager | Jacob Hauser |
 | assistant stage manager | David Sugarman |
 | casting | Tara Rubin |
@@ -1282,6 +1309,7 @@ No guest appearances recorded.
 | general manager | Inc. Richards / Climan |
 | general manager richards / climan, inc. | Tamar Climan |
 | marketing consultant | Margery Singer |
+| music contractor | Eugene Bianco |
 | press representative | The Publicity Office |
 | production stage manager | Lori M Doyle |
 | stage manager | Debra A Acquavella |
@@ -1304,6 +1332,7 @@ No guest appearances recorded.
 | bass | Mark Vanderpoel |
 | cello | Leo Grinhauz |
 | clarinet, bass clarinet | John J Moses |
+| concert master | Regis Iandiorio |
 | flute, alto flute, piccolo, soprano recorder | Helen Campo |
 | french horn | Jerry W Peel |
 | oboe, english horn | Brian Greene |
@@ -1321,17 +1350,10 @@ No guest appearances recorded.
 | Based on the Novel | Charlotte Brontë |
 | Book | John Caird |
 | Computerized Scenic Effects | Showmotion, Inc. |
-| Dance Captain | Jayne Paterson |
 | Incidental Arrangements | Steven Tyler |
 | Lyrics | Paul Gordon |
 | Music | Paul Gordon |
-| Music Contractor | Eugene Bianco |
-| Music Preparation Supervisor | Holly Carroll |
-| Musical Coordinator | Eugene Bianco |
 | Photographer | Joan Marcus |
-| Synthesizer Programmer | Music Arts Technologies |
-| concert master | Regis Iandiorio |
-| music contractor | Eugene Bianco |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

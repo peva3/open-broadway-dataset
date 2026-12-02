@@ -670,6 +670,15 @@ people:
       name: "Richard & Emily Smucker"
       person_id: "ibdbp-richardemilysmucker"
   crew:
+    - role: "dialect coach"
+      name: "Beth McGuire"
+      person_id: "10317"
+    - role: "tightrope trainer & coach"
+      name: "Bobby Hedglin Taylor"
+      person_id: "12288"
+    - role: "technical supervisor"
+      name: "Inc. Chris Smith/theatersmith"
+      person_id: "17775"
     - role: "production stage manager"
       name: "Kim Vernace"
       person_id: "63829"
@@ -685,6 +694,9 @@ people:
     - role: "casting"
       name: "Telsey + Company"
       person_id: "103384"
+    - role: "Music Copying/Music Preparation"
+      name: "Emily Grishman"
+      person_id: "30708"
     - role: "Production Stage Manager"
       name: "Kim Vernace"
       person_id: "63829"
@@ -694,12 +706,24 @@ people:
     - role: "Assistant Stage Manager"
       name: "Michael Rico Cohen"
       person_id: "pbp-michaelricocohen"
+    - role: "Technical Supervisor"
+      name: "Christopher C Smith"
+      person_id: "18031"
+    - role: "Technical Supervisor"
+      name: "Full Stage Productions, LLC"
+      person_id: "pbp-fullstageproductionsllc"
     - role: "Casting"
       name: "Telsey + Company"
       person_id: "103384"
     - role: "Casting"
       name: "Patrick Goodwin"
       person_id: "87184"
+    - role: "Dance Captain"
+      name: "Sara Edwards"
+      person_id: "98621"
+    - role: "Vocal & Dialect Coach"
+      name: "Beth McGuire"
+      person_id: "10317"
     - role: "Properties Coordinator"
       name: "Kathy FabianPropstar"
       person_id: "62716"
@@ -1461,19 +1485,26 @@ No guest appearances recorded.
 | Assistant Stage Manager | Michael Rico Cohen |
 | Casting | Patrick Goodwin, Patrick Goodwin C.S.A., Telsey + Company |
 | Company Manager | Bruce Kagel |
+| Dance Captain | Sara Edwards |
 | General Manager | Roy Gabay, Roy Gabay Productions |
 | General Press Representative | Aperture Public Relations |
 | Marketing | Serino Coyne |
 | Marketing Consultant | Jeffrey Solis |
+| Music Copying/Music Preparation | Emily Grishman |
 | Press Representative | Boneau  Bryan Brown, Chris Boneau, Michael Strassheim, Susanne Tighe |
 | Production Stage Manager | Kim Vernace |
 | Properties Coordinator | Kathy FabianPropstar |
 | Stage Manager | Megan J. Schneid, Megan Schneid |
+| Technical Supervisor | Christopher C Smith, Full Stage Productions, LLC |
+| Vocal & Dialect Coach | Beth McGuire |
 | assistant stage manager | Michael Cohen |
 | casting | Telsey + Company |
+| dialect coach | Beth McGuire |
 | general manager | Roy Gabay Productions |
 | production stage manager | Kim Vernace |
 | stage manager | Megan Scheid |
+| technical supervisor | Inc. Chris Smith/theatersmith |
+| tightrope trainer & coach | Bobby Hedglin Taylor |
 
 ## Orchestra
 
@@ -1497,26 +1528,19 @@ No guest appearances recorded.
 | Book | Christopher Curtis, Thomas Meehan |
 | Chaplin Consultant | Dan Kamin |
 | Dance Arrangements | Bryan Perri, Christopher Curtis |
-| Dance Captain | Sara Edwards |
 | Digital Outreach & Website | Serino Coyne |
 | Flying Effects | Flying by Foy |
 | Lyrics | Christopher Curtis |
 | Music | Christopher Curtis |
 | Music Coordinator | Howard Joines |
-| Music Copying/Music Preparation | Emily Grishman |
 | Originally Presented in 2006 | New York Musical Theatre Festival |
 | Produced by Special Arrangement with | Bubbles Incorporated, S.A., Roy Export, S.A.S. |
 | Production Photography | Joan Marcus |
 | Reed 1 | Charles Pillow |
 | Reed 2 | Alden Banta |
-| Technical Supervisor | Christopher C Smith, Full Stage Productions, LLC |
 | Tightrope Trainer | Bobby Hedglin Taylor |
-| Vocal & Dialect Coach | Beth McGuire |
 | World Premiere produced by | LaJolla Playhouse |
-| dialect coach | Beth McGuire |
 | music coordinator | Howard Joines |
-| technical supervisor | Inc. Chris Smith/theatersmith |
-| tightrope trainer & coach | Bobby Hedglin Taylor |
 
 ## Box Office
 

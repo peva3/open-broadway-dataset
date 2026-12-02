@@ -148,6 +148,9 @@ people:
     - role: "general press representative"
       name: "Seymour Krawitz"
       person_id: "99379"
+    - role: "production photographer"
+      name: "Sy Friedman"
+      person_id: "102445"
     - role: "Production Stage Manager"
       name: "George Eckert"
       person_id: "38664"
@@ -368,6 +371,7 @@ No music credits recorded.
 | general manager | James Awe |
 | general press representative | Seymour Krawitz |
 | press associate | Patricia McLean Krawitz |
+| production photographer | Sy Friedman |
 | production stage manager | George Eckert |
 | stage manager | Benny Baker |
 
@@ -383,7 +387,6 @@ No orchestra credits recorded.
 | Compiled | Timothy Helgeson |
 | Photographer | Sy Friedman |
 | Poster Graphics | Bruce Lemerise |
-| production photographer | Sy Friedman |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

@@ -423,6 +423,9 @@ people:
       name: "George Nichols III"
       person_id: "39182"
   crew:
+    - role: "production assistant"
+      name: "Marjorie Winfield"
+      person_id: "74522"
     - role: "general stage manager"
       name: "Stephan Eugene Cole"
       person_id: "101107"
@@ -649,6 +652,7 @@ No music credits recorded.
 | General Stage Manager | Stephan Eugene Cole |
 | Stage Manager | Henry Guettel, Marguerite Lewis, Thomas Noyes |
 | general stage manager | Stephan Eugene Cole |
+| production assistant | Marjorie Winfield |
 | stage manager | Thomas Noyes |
 
 ## Orchestra
@@ -660,7 +664,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Based On The Novel By | Ludwig Bemelmans |
-| production assistant | Marjorie Winfield |
 
 ## Box Office
 

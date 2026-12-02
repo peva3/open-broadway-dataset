@@ -632,6 +632,15 @@ people:
       name: "Gordon Bogdan"
       person_id: "41246"
   crew:
+    - role: "assistant to mr. lebowsky"
+      name: "Arthur Wagner"
+      person_id: "7374"
+    - role: "music contractor"
+      name: "Emory Davis"
+      person_id: "30988"
+    - role: "assistant to robert fletcher"
+      name: "Frank Spencer"
+      person_id: "35974"
     - role: "assistant stage manager"
       name: "Geoffry Brown"
       person_id: "38232"
@@ -650,12 +659,39 @@ people:
     - role: "general manager"
       name: "Joseph Harris"
       person_id: "59656"
+    - role: "production associate"
+      name: "Leonard Aldrich"
+      person_id: "66334"
     - role: "press representative"
       name: "Lila Glaser"
       person_id: "67196"
+    - role: "assistant to david hays"
+      name: "Peter Wexler"
+      person_id: "89474"
     - role: "production stage manager"
       name: "Richard Evans"
       person_id: "92697"
+    - role: "assistant to john butler"
+      name: "Tom Abbott"
+      person_id: "105270"
+    - role: "Assistant to Mr. Lebowsky"
+      name: "Arthur Wagner"
+      person_id: "7374"
+    - role: "Music Contractor"
+      name: "Emory Davis"
+      person_id: "30988"
+    - role: "Assistant to John Butler"
+      name: "Tom Abbott"
+      person_id: "105270"
+    - role: "Assistant to Robert Fletcher"
+      name: "Frank Spencer"
+      person_id: "35974"
+    - role: "Assistant to Robert Fletcher"
+      name: "Hazel Arnett"
+      person_id: "44706"
+    - role: "Assistant to David Hays"
+      name: "Peter Wexler"
+      person_id: "89474"
     - role: "Production Stage Manager"
       name: "Richard Evans"
       person_id: "92697"
@@ -908,18 +944,29 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Ingram Ash |
 | Assistant Stage Manager | Geoffry Brown |
+| Assistant to David Hays | Peter Wexler |
+| Assistant to John Butler | Tom Abbott |
+| Assistant to Mr. Lebowsky | Arthur Wagner |
+| Assistant to Robert Fletcher | Frank Spencer, Hazel Arnett |
 | Company Manager | Ira Bernstein |
 | General Manager | Joseph Harris |
 | General Press Representative | Harvey B Sabinson |
+| Music Contractor | Emory Davis |
 | Press Representative | Lila Glaser, Lila Glaser King |
 | Production Stage Manager | Richard Evans |
 | Stage Manager | James Bronson |
 | advertising | Ingram Ash |
 | assistant stage manager | Geoffry Brown |
+| assistant to david hays | Peter Wexler |
+| assistant to john butler | Tom Abbott |
+| assistant to mr. lebowsky | Arthur Wagner |
+| assistant to robert fletcher | Frank Spencer |
 | company manager | Ira Bernstein |
 | general manager | Joseph Harris |
+| music contractor | Emory Davis |
 | press | Harvey B Sabinson |
 | press representative | Lila Glaser |
+| production associate | Leonard Aldrich |
 | production stage manager | Richard Evans |
 | stage manager | James Bronson |
 
@@ -931,25 +978,14 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant to David Hays | Peter Wexler |
-| Assistant to John Butler | Tom Abbott |
-| Assistant to Mr. Lebowsky | Arthur Wagner |
-| Assistant to Robert Fletcher | Frank Spencer, Hazel Arnett |
 | Book | James Goldman, John Kander, William Goldman |
 | Dance Arrangements | Gerald Alters |
 | Lyrics | James Goldman, John Kander, William Goldman |
 | Managerial Assistant | Arthur Rubin, Sam Pagliaro |
 | Music | James Goldman, John Kander, William Goldman |
-| Music Contractor | Emory Davis |
 | Musical Numbers Staged | Robert Herget |
 | Musical and Vocal Direction | Stanley Lebowsky |
 | Supervisor Copyist | Mathilde Pincus |
-| assistant to david hays | Peter Wexler |
-| assistant to john butler | Tom Abbott |
-| assistant to mr. lebowsky | Arthur Wagner |
-| assistant to robert fletcher | Frank Spencer |
-| music contractor | Emory Davis |
-| production associate | Leonard Aldrich |
 
 ## Box Office
 

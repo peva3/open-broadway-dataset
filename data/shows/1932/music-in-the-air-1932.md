@@ -952,6 +952,10 @@ people:
       name: "Jerome Kern"
       person_id: "54814"
     - department: "design"
+      role: "settings"
+      name: "Joseph Urban"
+      person_id: "60074"
+    - department: "design"
       role: "Scenic Design"
       name: "Joseph Urban"
       person_id: "60074"
@@ -1003,9 +1007,69 @@ people:
       name: "Charles Washburn"
       person_id: "17126"
   orchestra:
+    - instrument: "Musician"
+      performer: "Anton Lieb"
+      person_id: "6325"
+      chair: null
+    - instrument: "Musician"
+      performer: "Ann Barrie"
+      person_id: "5194"
+      chair: null
+    - instrument: "Musician"
+      performer: "Belle Spelvin"
+      person_id: "9105"
+      chair: null
+    - instrument: "Musician"
+      performer: "George B Herman"
+      person_id: "38318"
+      chair: null
     - instrument: "Basso/Choral Society"
       performer: "Frank Dobert"
       person_id: "35391"
+      chair: null
+    - instrument: "Musician"
+      performer: "Paul Donah"
+      person_id: "87561"
+      chair: null
+    - instrument: "Musician"
+      performer: "Carl Spiegel"
+      person_id: "14389"
+      chair: null
+    - instrument: "Musician"
+      performer: "Carrie Bridewell"
+      person_id: "15087"
+      chair: null
+    - instrument: "Musician"
+      performer: "Desiree Tabor"
+      person_id: "23176"
+      chair: null
+    - instrument: "Musician"
+      performer: "Leone Neumann"
+      person_id: "66486"
+      chair: null
+    - instrument: "Musician"
+      performer: "Eric Berlenbach"
+      person_id: "31109"
+      chair: null
+    - instrument: "Musician"
+      performer: "Edna Hagan"
+      person_id: "27444"
+      chair: null
+    - instrument: "Musician"
+      performer: "Ivan Arbuckle"
+      person_id: "49093"
+      chair: null
+    - instrument: "Musician"
+      performer: "Frank Dobert"
+      person_id: "35391"
+      chair: null
+    - instrument: "Musician"
+      performer: "Belle Sylvia"
+      person_id: "9111"
+      chair: null
+    - instrument: "Musician"
+      performer: "Len Mence"
+      person_id: "65928"
       chair: null
     - instrument: "Basso/Choral Society"
       performer: "John Brooke"
@@ -1327,6 +1391,7 @@ No guest appearances recorded.
 | Costume Designer | John Harkrider |
 | Scenic Design | Joseph Urban |
 | Scenic Designer | Joseph Urban |
+| settings | Joseph Urban |
 
 ## Producing and Management
 
@@ -1352,6 +1417,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Basso/Choral Society | Anton Lieb, Frank Dobert, John Brooke |
+| Musician | Ann Barrie, Anton Lieb, Belle Spelvin, Belle Sylvia, Carl Spiegel, Carrie Bridewell, Desiree Tabor, Edna Hagan, Eric Berlenbach, Frank Dobert, George B Herman, Ivan Arbuckle, Len Mence, Leone Neumann, Paul Donah |
 
 ## Other Credits
 
@@ -1388,7 +1454,6 @@ No guest appearances recorded.
 | Modern Clothes | Sgt. Howard Shoup |
 | Mrs. Pflugfelder | Gabrielle Guelpli |
 | Music | Jerome Kern |
-| Musician | Ann Barrie, Anton Lieb, Belle Spelvin, Belle Sylvia, Carl Spiegel, Carrie Bridewell, Desiree Tabor, Edna Hagan, Eric Berlenbach, Frank Dobert, George B Herman, Ivan Arbuckle, Len Mence, Leone Neumann, Paul Donah |
 | Pfugfelder | Robert Williamson |
 | Priest | George Spelvin |
 | Sieglinde Lessing | Katherine Carrington |
@@ -1408,7 +1473,6 @@ No guest appearances recorded.
 | Waiter | George Ludwig |
 | Zoo Attendant | Alfred Russ |
 | costumes (additional) | Howard Shoup |
-| settings | Joseph Urban |
 
 ## Box Office
 

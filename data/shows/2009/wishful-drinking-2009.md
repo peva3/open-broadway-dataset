@@ -159,18 +159,27 @@ people:
     - role: "production stage manager"
       name: "Daniel Kells"
       person_id: "20965"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "advertising"
       name: "Inc. Spotco"
       person_id: "97728"
     - role: "interactive marketing"
       name: "Situation Interactive"
       person_id: "100362"
+    - role: "roundabout technical supervisor"
+      name: "Steve Beers"
+      person_id: "101481"
     - role: "general manager"
       name: "Sydney Beers"
       person_id: "102516"
     - role: "Production Stage Manager"
       name: "Daniel Kells"
       person_id: "20965"
+    - role: "Roundabout Technical Supervisor"
+      name: "Steve Beers"
+      person_id: "101481"
     - role: "Roundabout General Manager"
       name: "Sydney Beers"
       person_id: "102516"
@@ -492,12 +501,15 @@ No music credits recorded.
 | Press Representative | Adrian Bryan Brown, Amy Kass, Emily Meagher, Jessica Johnson, Matt Polk |
 | Production Stage Manager | Daniel Kells |
 | Roundabout General Manager | Sydney Beers |
+| Roundabout Technical Supervisor | Steve Beers |
 | advertising | Inc. Spotco |
 | assistant company manager | Chris Minnick |
 | general manager | Sydney Beers |
 | general press representative | Boneau  Bryan Brown |
 | interactive marketing | Situation Interactive |
+| production photographer | Joan Marcus |
 | production stage manager | Daniel Kells |
+| roundabout technical supervisor | Steve Beers |
 
 ## Orchestra
 
@@ -510,10 +522,7 @@ No orchestra credits recorded.
 | Creator | Carrie Fisher |
 | Photographer | Joan Marcus |
 | Produced in Association with | Berkeley Repertory Theatre, Eva Price, Jamie Cesa, Jonathan Reinis, MEP |
-| Roundabout Technical Supervisor | Steve Beers |
 | World Premiere Presented in 2006 at | Geffen Playhouse |
-| production photographer | Joan Marcus |
-| roundabout technical supervisor | Steve Beers |
 
 ## Box Office
 

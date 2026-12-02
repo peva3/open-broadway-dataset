@@ -246,6 +246,10 @@ people:
       role: "Musical Director"
       name: "Charles J Gebest"
       person_id: "16518"
+    - department: "music"
+      role: "Music Arrangements"
+      name: "Mike Lake"
+      person_id: "79608"
     - department: "writing"
       role: "Source Material (from the farce \"Broadway Jones\")"
       name: "George M Cohan"
@@ -429,6 +433,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Music Arrangements | Mike Lake |
 | Musical Director | Charles J Gebest |
 | lyricist | George M Cohan |
 | music arranger | Mike Lake |
@@ -472,7 +477,6 @@ No orchestra credits recorded.
 | Book | George M Cohan |
 | Lyrics | George M Cohan |
 | Music | George M Cohan |
-| Music Arrangements | Mike Lake |
 
 ## Box Office
 

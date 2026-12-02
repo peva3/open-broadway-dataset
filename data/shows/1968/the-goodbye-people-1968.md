@@ -170,9 +170,15 @@ people:
     - role: "stage manager"
       name: "Ellen Wittman"
       person_id: "30026"
+    - role: "production supervisor"
+      name: "Porter Van Zandt"
+      person_id: "90351"
     - role: "advertising"
       name: "Violet Welles"
       person_id: "107733"
+    - role: "Production Supervisor"
+      name: "Porter Van Zandt"
+      person_id: "90351"
     - role: "Stage Manager"
       name: "Ellen Wittman"
       person_id: "30026"
@@ -354,8 +360,10 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Faith Geer, Merle Debuskey, Violet Welles |
+| Production Supervisor | Porter Van Zandt |
 | Stage Manager | Ellen Wittman |
 | advertising | Violet Welles |
+| production supervisor | Porter Van Zandt |
 | stage manager | Ellen Wittman |
 
 ## Orchestra
@@ -364,10 +372,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Production Supervisor | Porter Van Zandt |
-| production supervisor | Porter Van Zandt |
+No other credits credits recorded.
 
 ## Box Office
 

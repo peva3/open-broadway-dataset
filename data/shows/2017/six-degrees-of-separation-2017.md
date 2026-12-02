@@ -495,6 +495,9 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "General Manager"
       name: "Thompson Turner Productions"
       person_id: "104838"
@@ -881,6 +884,7 @@ No music credits recorded.
 | General Press Representative | Aperture Public Relations, Chris Boneau, Kelly Guiod, Susanne Tighe |
 | Press Representative | Boneau  Bryan Brown |
 | Production Manager | Aurora Productions |
+| Production Photographer | Joan Marcus |
 | Production Stage Manager | Jill Cordle |
 | Stage Manager | Morgan R Holbrook |
 | company manager | Edward Nelson |
@@ -896,7 +900,6 @@ No orchestra credits recorded.
 | --- | --- |
 | General Management | Thompson Turner Productions, Toni Marie Davis |
 | Production Management | Aurora Productions |
-| Production Photographer | Joan Marcus |
 | costumes | Clint Ramos |
 | set desginer | Mark Wendland |
 

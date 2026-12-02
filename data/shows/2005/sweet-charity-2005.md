@@ -424,6 +424,10 @@ people:
       name: "Michael Rafter"
       person_id: "79089"
     - department: "writing"
+      role: "conceiver"
+      name: "Bob Fosse"
+      person_id: "11992"
+    - department: "writing"
       role: "bookwriter"
       name: "Neil Simon"
       person_id: "84165"
@@ -615,6 +619,9 @@ people:
       name: "Daniel M Posener"
       person_id: "20989"
   crew:
+    - role: "production supervisor"
+      name: "Arthur Siccardi"
+      person_id: "7303"
     - role: "general manager"
       name: "BJ Holt"
       person_id: "8000"
@@ -624,12 +631,18 @@ people:
     - role: "stage manager"
       name: "Bryan Landrine"
       person_id: "13303"
+    - role: "moving lights programmer"
+      name: "David Arch"
+      person_id: "21499"
     - role: "company manager"
       name: "Hilary Hamilton"
       person_id: "46955"
     - role: "assistant company manager"
       name: "Jeff Klein"
       person_id: "54190"
+    - role: "music copyist"
+      name: "Kaye Houston Music"
+      person_id: "62914"
     - role: "marketing manager"
       name: "Ken Sperr"
       person_id: "63234"
@@ -639,6 +652,12 @@ people:
     - role: "associate general manager"
       name: "\"ii\" Michael Buchanan"
       person_id: "78502"
+    - role: "production photographer"
+      name: "Paul Kolnik"
+      person_id: "87759"
+    - role: "dance captain"
+      name: "Reginald Holden Jennings"
+      person_id: "92045"
     - role: "advertising"
       name: "Inc. Spotco"
       person_id: "97728"
@@ -648,6 +667,12 @@ people:
     - role: "website design/internet marketing"
       name: "Situation Marketing"
       person_id: "100363"
+    - role: "Music Copyist"
+      name: "Kaye Houston Music"
+      person_id: "62914"
+    - role: "Production Supervisor"
+      name: "Arthur P Siccardi"
+      person_id: "7224"
     - role: "Production Stage Manager"
       name: "David O'Brien"
       person_id: "22110"
@@ -663,6 +688,9 @@ people:
     - role: "Casting"
       name: "Laura Stanczyk"
       person_id: "65013"
+    - role: "Dance Captain"
+      name: "Reginald Holden Jennings"
+      person_id: "92045"
     - role: "General Manager"
       name: "BJ Holt"
       person_id: "8000"
@@ -1474,11 +1502,14 @@ No guest appearances recorded.
 | Associate General Manager | Michael Buchanan |
 | Casting | Jay Binder, Laura Stanczyk |
 | Company Manager | Hilary Hamilton |
+| Dance Captain | Reginald Holden Jennings |
 | General Manager | BJ Holt |
 | Marketing Manager | Ken Sperr |
+| Music Copyist | Kaye Houston Music |
 | Press Associate | Dennis Crowley, Ryan Ratelle |
 | Press Representative | Barlow Hartman |
 | Production Stage Manager | David O'Brien |
+| Production Supervisor | Arthur P Siccardi |
 | Stage Manager | Beverly Jenkins, Bryan Landrine |
 | V.P. World Wide Marketing | Scott A Moore |
 | Website/Internet Marketing | Situation Interactive |
@@ -1487,9 +1518,14 @@ No guest appearances recorded.
 | associate general manager | "ii" Michael Buchanan |
 | casting | Laura Stanczyk |
 | company manager | Hilary Hamilton |
+| dance captain | Reginald Holden Jennings |
 | general manager | BJ Holt |
 | marketing manager | Ken Sperr |
+| moving lights programmer | David Arch |
+| music copyist | Kaye Houston Music |
 | press representative | Barlow Hartman Public Relations |
+| production photographer | Paul Kolnik |
+| production supervisor | Arthur Siccardi |
 | stage manager | Bryan Landrine |
 | v.p. world wide marketing | Scott Moore |
 | website design/internet marketing | Situation Marketing |
@@ -1528,23 +1564,14 @@ No guest appearances recorded.
 | Additional Dance Arrangements | Jim Abbott |
 | Based on an Original Screenplay by | Ennio Flaiano, Federico Fellini, Tullio Pinelli |
 | Book | Neil Simon |
-| Dance Captain | Reginald Holden Jennings |
 | For Clear Channel Entertainment | Jennifer Costello |
 | In Association with | Allen Spivak, Harvey Weinstein, Hazel Feldman, Sam Feldman |
 | Lyrics | Dorothy Fields |
 | Music | Cy Coleman |
 | Music Coordinator | John Miller |
-| Music Copyist | Kaye Houston Music |
 | Produced in Association with | Edwin W Schloss |
 | Production Photography | Paul Kolnik |
-| Production Supervisor | Arthur P Siccardi |
-| conceiver | Bob Fosse |
-| dance captain | Reginald Holden Jennings |
 | for clear channel entertainment | Jennifer Costello |
-| moving lights programmer | David Arch |
-| music copyist | Kaye Houston Music |
-| production photographer | Paul Kolnik |
-| production supervisor | Arthur Siccardi |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

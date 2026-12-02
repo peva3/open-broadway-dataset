@@ -771,15 +771,27 @@ people:
     - role: "press associate"
       name: "Mark Goldstaub"
       person_id: "74639"
+    - role: "musical coordinator"
+      name: "Marty Grupp"
+      person_id: "75413"
     - role: "casting"
       name: "Mary Jo Slater"
       person_id: "75926"
+    - role: "production photographer"
+      name: "Roger Greenawalt"
+      person_id: "95388"
     - role: "stage manager"
       name: "Sally Hassenfelt"
       person_id: "97930"
+    - role: "assistant to mr. robbins & ms. mitchell"
+      name: "Stephen Helper"
+      person_id: "101292"
     - role: "assistant stage manager"
       name: "Vito Durante"
       person_id: "108100"
+    - role: "Musical Coordinator"
+      name: "Martin Grupp"
+      person_id: "75266"
     - role: "Production Stage Manager"
       name: "Edward Preston"
       person_id: "28222"
@@ -787,6 +799,9 @@ people:
       name: "Sally Hassenfelt"
       person_id: "97930"
     - role: "Assistant Stage Manager"
+      name: "Vito Durante"
+      person_id: "108100"
+    - role: "Dance Captain"
       name: "Vito Durante"
       person_id: "108100"
     - role: "Casting"
@@ -1099,16 +1114,21 @@ No guest appearances recorded.
 | Advertising | SHOBIZADS |
 | Assistant Stage Manager | Vito Durante |
 | Casting | Mary Jo Slater |
+| Dance Captain | Vito Durante |
 | General Manager | Charles A Eisler, Charles Eisler |
+| Musical Coordinator | Martin Grupp |
 | Press Associate | Mark Goldstaub |
 | Production Stage Manager | Ed Preston, Edward Preston |
 | Stage Manager | Sally Hassenfelt |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Vito Durante |
+| assistant to mr. robbins & ms. mitchell | Stephen Helper |
 | casting | Mary Jo Slater |
 | casting (additional casting) | Cheryl Raab |
 | general manager | Charles A Eisler |
+| musical coordinator | Marty Grupp |
 | press associate | Mark Goldstaub |
+| production photographer | Roger Greenawalt |
 | production stage manager | Ed Preston |
 | stage manager | Sally Hassenfelt |
 
@@ -1123,15 +1143,10 @@ No orchestra credits recorded.
 | Based on stories by | Sholom Aleichem |
 | Book | Joseph Stein |
 | Dance Arrangements | Betty Walberg |
-| Dance Captain | Vito Durante |
 | Lyrics | Sheldon Harnick |
 | Music | Jerry Bock |
-| Musical Coordinator | Martin Grupp |
 | Photographer | Roger Greenawalt |
 | Sholom Aleichem's stories used by special permission of | Arnold Perl |
-| assistant to mr. robbins & ms. mitchell | Stephen Helper |
-| musical coordinator | Marty Grupp |
-| production photographer | Roger Greenawalt |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

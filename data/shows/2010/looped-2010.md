@@ -260,6 +260,9 @@ people:
     - role: "general press representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
+    - role: "production photographer"
+      name: "Carol Rosegg"
+      person_id: "14815"
     - role: "casting"
       name: "Jay Binder"
       person_id: "53242"
@@ -269,6 +272,15 @@ people:
     - role: "general manager"
       name: "Leonard Soloway"
       person_id: "66452"
+    - role: "production supervisor"
+      name: "Patrick Sullivan"
+      person_id: "87261"
+    - role: "Production Supervisor"
+      name: "Arthur P Siccardi"
+      person_id: "7224"
+    - role: "Production Supervisor"
+      name: "Patrick Sullivan"
+      person_id: "87261"
     - role: "Production Stage Manager"
       name: "Bess Marie Glorioso"
       person_id: "10148"
@@ -541,13 +553,16 @@ No music credits recorded.
 | Marketing | HHC Marketing |
 | Press Representative | Chris Boneau, Jackie Green, Michael Strassheim |
 | Production Stage Manager | Bess Marie Glorioso |
+| Production Supervisor | Arthur P Siccardi, Patrick Sullivan |
 | Stage Manager | Ana M Garcia |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Jay Binder |
 | company manager | Judith Drasner |
 | general manager | Leonard Soloway |
 | general press representative | Boneau  Bryan Brown |
+| production photographer | Carol Rosegg |
 | production stage manager | Bess Marie Glorioso |
+| production supervisor | Patrick Sullivan |
 | stage manager | Ana M Garcia |
 
 ## Orchestra
@@ -560,10 +575,7 @@ No orchestra credits recorded.
 | --- | --- |
 | General Management | Leonard Soloway |
 | Photographer | Carol Rosegg |
-| Production Supervisor | Arthur P Siccardi, Patrick Sullivan |
 | World Premiere Produced at | Pasadena Playhouse |
-| production photographer | Carol Rosegg |
-| production supervisor | Patrick Sullivan |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

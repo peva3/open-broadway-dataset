@@ -155,6 +155,9 @@ people:
     - role: "Head Props"
       name: "Emily Scanlan"
       person_id: "pbp-emilyscanlan"
+    - role: "Voice & Dialect Coach"
+      name: "Kate Godfrey"
+      person_id: "pbp-kategodfrey"
     - role: "Associate General Manager"
       name: "Christopher Taggart"
       person_id: "18160"
@@ -581,6 +584,7 @@ No music credits recorded.
 | U.K. Press Representative | David Bloom |
 | U.S. Marketing | AKA, Elizabeth Furze |
 | U.S. Press Representative | The Press Room |
+| Voice & Dialect Coach | Kate Godfrey |
 
 ## Orchestra
 
@@ -602,7 +606,6 @@ No orchestra credits recorded.
 | U.S. Production Management | Aurora Productions |
 | U.S. Production Photography | Bronwen Sharp |
 | Video | Willie Williams |
-| Voice & Dialect Coach | Kate Godfrey |
 
 ## Box Office
 

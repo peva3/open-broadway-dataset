@@ -141,6 +141,10 @@ people:
       role: "Staging"
       name: "Frank Merlin"
       person_id: "35770"
+    - department: "direction"
+      role: "Director"
+      name: "Frank Merlin"
+      person_id: "35770"
   producers:
     - role: "producer"
       name: "Mack Hilliard"
@@ -279,6 +283,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Frank Merlin |
 | Staging | Frank Merlin |
 | director (staging) | Frank Merlin |
 
@@ -339,3 +344,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Take My Tip](https://en.wikipedia.org/wiki/Take_My_Tip) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/take-my-tip-11529): opening-night credits, orchestra and understudies.

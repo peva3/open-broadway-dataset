@@ -461,6 +461,10 @@ people:
       role: "Composer"
       name: "Milton Ager"
       person_id: "80048"
+    - department: "music"
+      role: "Music Arrangements"
+      name: "Joseph Nussbaum"
+      person_id: "59889"
     - department: "writing"
       role: "bookwriter"
       name: "Paul Gerard Smith"
@@ -668,6 +672,7 @@ No guest appearances recorded.
 | --- | --- |
 | Composer | Milton Ager |
 | Conductor | Anthony Giannitto |
+| Music Arrangements | Joseph Nussbaum |
 | Musical Director | Carlton Kelsey |
 | composer | Henry H Tobias |
 | conductor | Anthony Giannitto |
@@ -714,7 +719,6 @@ No orchestra credits recorded.
 | Featured Songs with Lyrics | Ballard MacDonald, Jack Yellen |
 | Lyrics | Billy Rose |
 | Music | Henry H Tobias, Jesse Greer, Lee David |
-| Music Arrangements | Joseph Nussbaum |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

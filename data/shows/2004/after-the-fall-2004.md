@@ -426,15 +426,24 @@ people:
     - role: "press representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
+    - role: "dialect coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
     - role: "company manager"
       name: "Denys Baker"
       person_id: "23102"
     - role: "associate general manager"
       name: "Jean Haring"
       person_id: "53582"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "casting"
       name: "Mele Nagler"
       person_id: "78071"
+    - role: "roundabout technical supervisor"
+      name: "Steve Beers"
+      person_id: "101481"
     - role: "roundabout general manager"
       name: "Sydney Beers"
       person_id: "102516"
@@ -444,9 +453,15 @@ people:
     - role: "Stage Manager"
       name: "Andrea Saraffian"
       person_id: "4600"
+    - role: "Roundabout Technical Supervisor"
+      name: "Steve Beers"
+      person_id: "101481"
     - role: "Casting"
       name: "Mele Nagler"
       person_id: "78071"
+    - role: "Dialect Coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
     - role: "Roundabout General Manager"
       name: "Sydney Beers"
       person_id: "102516"
@@ -792,17 +807,22 @@ No music credits recorded.
 | Associate General Manager | Jean Haring |
 | Casting | Mele Nagler |
 | Company Manager | Denys Baker |
+| Dialect Coach | Deborah Hecht |
 | General Press Representative | Aperture Public Relations |
 | Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Jessica Johnson |
 | Production Stage Manager | James Harker |
 | Roundabout General Manager | Sydney Beers |
+| Roundabout Technical Supervisor | Steve Beers |
 | Stage Manager | Andrea O Saraffian, Andrea Saraffian |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate general manager | Jean Haring |
 | casting | Mele Nagler |
 | company manager | Denys Baker |
+| dialect coach | Deborah Hecht |
 | press representative | Boneau  Bryan Brown |
+| production photographer | Joan Marcus |
 | roundabout general manager | Sydney Beers |
+| roundabout technical supervisor | Steve Beers |
 | stage manager | Andrea O Saraffian |
 
 ## Orchestra
@@ -813,13 +833,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Dialect Coach | Deborah Hecht |
 | Fight Direction | J Steven White |
 | Photographer | Joan Marcus |
-| Roundabout Technical Supervisor | Steve Beers |
-| dialect coach | Deborah Hecht |
-| production photographer | Joan Marcus |
-| roundabout technical supervisor | Steve Beers |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

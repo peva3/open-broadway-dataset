@@ -500,15 +500,27 @@ people:
       name: "Harold Prince"
       person_id: "43400"
   crew:
+    - role: "assistant to mr. hastings"
+      name: "Arthur Wagner"
+      person_id: "7374"
     - role: "stage manager"
       name: "Ben Strobach"
       person_id: "9311"
     - role: "general manager"
       name: "Carl Fisher"
       person_id: "14270"
+    - role: "assistant to miss klotz"
+      name: "Domingo A Rodriguez"
+      person_id: "23864"
     - role: "advertising"
       name: "Ingram Ash"
       person_id: "48294"
+    - role: "assistant to mr. randolph"
+      name: "Jay Moore"
+      person_id: "53326"
+    - role: "dance captain"
+      name: "John Smolko"
+      person_id: "58572"
     - role: "assistant stage manager"
       name: "Nicholas Rinaldi"
       person_id: "84606"
@@ -518,6 +530,15 @@ people:
     - role: "casting"
       name: "Shirley Rich"
       person_id: "99948"
+    - role: "Assistant to Mr. Hastings"
+      name: "Arthur Wagner"
+      person_id: "7374"
+    - role: "Assistant to Mr. Flatt"
+      name: "Carl Jablonski"
+      person_id: "14304"
+    - role: "Assistant to Mr. Randolph"
+      name: "Jay Moore"
+      person_id: "53326"
     - role: "Production Stage Manager"
       name: "Ruth Mitchell"
       person_id: "97326"
@@ -530,6 +551,9 @@ people:
     - role: "Casting"
       name: "Shirley Rich"
       person_id: "99948"
+    - role: "Dance Captain"
+      name: "John Smolko"
+      person_id: "58572"
     - role: "General Manager"
       name: "Carl Fisher"
       person_id: "14270"
@@ -545,6 +569,9 @@ people:
     - role: "Advertising Representative"
       name: "Ingram Ash"
       person_id: "48294"
+    - role: "Assistant to Miss Klotz"
+      name: "Domingo A Rodriguez"
+      person_id: "23864"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -833,14 +860,23 @@ No guest appearances recorded.
 | Advertising Representative | Ingram Ash |
 | Alvin Theatre General Manager | Richard Horner |
 | Assistant Stage Manager | Nicholas Rinaldi |
+| Assistant to Miss Klotz | Domingo A Rodriguez |
+| Assistant to Mr. Flatt | Carl Jablonski |
+| Assistant to Mr. Hastings | Arthur Wagner |
+| Assistant to Mr. Randolph | Jay Moore |
 | Casting | Shirley Rich |
+| Dance Captain | John Smolko |
 | General Manager | Carl Fisher |
 | Press Representative | Bob Pasoli, Mary Bryant |
 | Production Stage Manager | Ruth Mitchell |
 | Stage Manager | Ben Strobach |
 | advertising | Ingram Ash |
 | assistant stage manager | Nicholas Rinaldi |
+| assistant to miss klotz | Domingo A Rodriguez |
+| assistant to mr. hastings | Arthur Wagner |
+| assistant to mr. randolph | Jay Moore |
 | casting | Shirley Rich |
+| dance captain | John Smolko |
 | general manager | Carl Fisher |
 | press representative | Robert Pasoli |
 | stage manager | Ben Strobach |
@@ -853,25 +889,16 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant to Miss Klotz | Domingo A Rodriguez |
-| Assistant to Mr. Flatt | Carl Jablonski |
-| Assistant to Mr. Hastings | Arthur Wagner |
-| Assistant to Mr. Randolph | Jay Moore |
 | Based on the comic strip "Superman" by arrangement of | National Periodic Publications, Inc. |
 | Book | David Newman, Robert Benton |
 | Copyist Supervisor | Mathilde Pincus |
 | Dance Arrangements | Betty Walberg |
-| Dance Captain | John Smolko |
 | Filmed sequences | MPO Pictures, Inc. |
 | Lyrics | Lee Adams |
 | Music | Charles Strouse |
 | Produced in association with | Ruth Mitchell |
 | Soundman | Jack Mann |
-| assistant to miss klotz | Domingo A Rodriguez |
-| assistant to mr. hastings | Arthur Wagner |
-| assistant to mr. randolph | Jay Moore |
 | copyist supervisor | Mathilde Pincus |
-| dance captain | John Smolko |
 | theatre owner / operator | Herman Bernstein |
 
 ## Box Office

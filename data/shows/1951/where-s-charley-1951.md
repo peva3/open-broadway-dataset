@@ -527,6 +527,9 @@ people:
     - role: "production stage manager"
       name: "Dan Sattler"
       person_id: "20740"
+    - role: "assistant to david ffolkes"
+      name: "Frank Thompson"
+      person_id: "36014"
     - role: "press representative"
       name: "Harvey B Sabinson"
       person_id: "44551"
@@ -798,6 +801,7 @@ No guest appearances recorded.
 | Production Stage Manager | Dan Sattler, Dan W Sattler |
 | Stage Manager | Howard Lenters |
 | assistant stage manager | John Martin |
+| assistant to david ffolkes | Frank Thompson |
 | general manager | Otto Hartman |
 | press representative | Harvey B Sabinson |
 | production stage manager | Dan Sattler |
@@ -815,7 +819,6 @@ No orchestra credits recorded.
 | Book | George Abbott |
 | Lyrics | Frank Loesser |
 | Music | Frank Loesser |
-| assistant to david ffolkes | Frank Thompson |
 
 ## Box Office
 

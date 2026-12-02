@@ -637,9 +637,15 @@ people:
     - role: "production stage manager"
       name: "Phil Friedman"
       person_id: "89573"
+    - role: "music contractor"
+      name: "Phil Palmer"
+      person_id: "89609"
     - role: "general manager"
       name: "Sylvia Herscher"
       person_id: "102660"
+    - role: "Creative Consultant"
+      name: "Ruth Dubonnet"
+      person_id: "97132"
     - role: "Production Stage Manager"
       name: "Phil Friedman"
       person_id: "89573"
@@ -882,6 +888,7 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Stage Manager | Jim Cavanaugh |
 | Business Manager | Michael Goldreyer |
+| Creative Consultant | Ruth Dubonnet |
 | General Manager | Sylvia Herscher |
 | Press Representative | John L Toohey |
 | Production Stage Manager | Phil Friedman |
@@ -889,6 +896,7 @@ No guest appearances recorded.
 | assistant stage manager | Jim Cavanaugh |
 | business manager | Michael Goldreyer |
 | general manager | Sylvia Herscher |
+| music contractor | Phil Palmer |
 | press representative | John L Toohey |
 | production stage manager | Phil Friedman |
 | stage manager | Fred Smith |
@@ -903,7 +911,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Based on the play | Helen Jerome |
 | Book | Abe Burrows |
-| Creative Consultant | Ruth Dubonnet |
 | Dance Arrangements | John Morris |
 | Lyrics | George Weiss, Glenn Paxton, Robert Goldman |
 | Music | George Weiss, Glenn Paxton, Robert Goldman |
@@ -911,7 +918,6 @@ No orchestra credits recorded.
 | Production Design | Peter Larkin |
 | Vocal Direction | Buster Davis |
 | costume consultant | Ruth Dubonnet |
-| music contractor | Phil Palmer |
 
 ## Box Office
 

@@ -159,15 +159,24 @@ people:
     - role: "press representative"
       name: "Lee Solters"
       person_id: "65735"
+    - role: "assistant to mr. mielziner"
+      name: "Leor C Warner"
+      person_id: "66574"
     - role: "company manager"
       name: "Oliver W Nicoll"
       person_id: "86000"
     - role: "production stage manager"
       name: "Philip Mandelker"
       person_id: "89785"
+    - role: "production supervisor"
+      name: "Ralph O Willis"
+      person_id: "91146"
     - role: "assistant stage manager"
       name: "Richard Foltz"
       person_id: "92725"
+    - role: "Production Supervisor"
+      name: "Ralph O Willis"
+      person_id: "91146"
     - role: "Production Stage Manager"
       name: "Philip Mandelker"
       person_id: "89785"
@@ -350,13 +359,16 @@ No music credits recorded.
 | General Manager | Edward H Davis |
 | Press Representative | Harvey B Sabinson, Lee Solters, Robert Larkin |
 | Production Stage Manager | Philip Mandelker |
+| Production Supervisor | Ralph O Willis |
 | Stage Manager | John Actman |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Richard Foltz |
+| assistant to mr. mielziner | Leor C Warner |
 | company manager | Oliver W Nicoll |
 | general manager | Edward H Davis |
 | press representative | Lee Solters |
 | production stage manager | Philip Mandelker |
+| production supervisor | Ralph O Willis |
 | stage manager | John Actman |
 
 ## Orchestra
@@ -365,11 +377,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Production Supervisor | Ralph O Willis |
-| assistant to mr. mielziner | Leor C Warner |
-| production supervisor | Ralph O Willis |
+No other credits credits recorded.
 
 ## Box Office
 

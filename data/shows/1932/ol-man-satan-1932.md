@@ -315,6 +315,10 @@ people:
       role: "Incidental Music"
       name: "Donald Heywood"
       person_id: "24272"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Donald Heywood"
+      person_id: "24272"
     - department: "direction"
       role: "director (staging)"
       name: "William A Shilling"
@@ -331,6 +335,10 @@ people:
       role: "Scenic Design"
       name: "Continer &amp; Golding"
       person_id: "pbp-continerampgolding"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Continer  Golding"
+      person_id: "19649"
   producers:
     - role: "producer"
       name: "Shillwood Productions"
@@ -483,6 +491,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Donald Heywood |
+| Incidental music by | Donald Heywood |
 | composer (incidental music) | Donald Heywood |
 
 ## Direction and Choreography
@@ -497,6 +506,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Continer &amp; Golding |
+| Scenic Designer | Continer  Golding |
 | scenic designer | Continer  Golding |
 
 ## Producing and Management
@@ -551,3 +561,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/ol-man-satan-11635): opening-night credits, orchestra and understudies.

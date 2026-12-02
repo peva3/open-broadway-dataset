@@ -340,6 +340,9 @@ people:
     - role: "general manager"
       name: "Joey+Parnes+Productions"
       person_id: "56666"
+    - role: "Production Photographer"
+      name: "Jan Versweyveld"
+      person_id: "52437"
     - role: "Production Manager"
       name: "Aurora Productions"
       person_id: "7773"
@@ -349,6 +352,9 @@ people:
     - role: "Stage Manager"
       name: "Sherry Cohen"
       person_id: "99814"
+    - role: "Dialect Coach"
+      name: "Kate Wilson"
+      person_id: "62142"
     - role: "UK Casting"
       name: "Julia Horan"
       person_id: "pbp-juliahoran"
@@ -907,10 +913,12 @@ No music credits recorded.
 | Assistant Company Manager | Katie Titley |
 | Casting | Heidi Griffiths, Heidi Griffiths, C.S.A. |
 | Company Manager | Katrina Elliott |
+| Dialect Coach | Kate Wilson |
 | General Manager | Joey+Parnes+Productions |
 | General Press Representative | Philip+Rinaldi+Publicity |
 | Press Representative | Amanda Kaus, Christopher Pineda, Juliana Hannett, Philip Rinaldi, Steven Rowe, Thomas Raynor |
 | Production Manager | Aurora Productions |
+| Production Photographer | Jan Versweyveld |
 | Production Stage Manager | Martha Donaldson, Sherry Cohen |
 | Stage Manager | Dean R Greer, Sherry Cohen |
 | UK Casting | Julia Horan, Julia Horan CDG |
@@ -924,9 +932,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Dialect Coach | Kate Wilson |
 | General Management | Joey+Parnes+Productions |
-| Production Photographer | Jan Versweyveld |
 
 ## Box Office
 

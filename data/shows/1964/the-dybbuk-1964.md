@@ -220,8 +220,8 @@ people:
       end: null
       note: null
     - character: "Frieda"
-      performer: "Bat-Ami"
-      person_id: "pbp-batami"
+      performer: "Batami"
+      person_id: "ibdbp-batami"
       billing: null
       start: null
       end: null
@@ -340,6 +340,12 @@ people:
       name: "The National Theatre of Israel"
       person_id: "pbp-thenationaltheatreofisrael"
   crew:
+    - role: "production supervisor"
+      name: "Zvi Friedland"
+      person_id: "112653"
+    - role: "Production Supervisor"
+      name: "Zvi Friedland"
+      person_id: "112653"
     - role: "Company Manager"
       name: "Benjamin Rothman"
       person_id: "pbp-benjaminrothman"
@@ -452,7 +458,7 @@ No pre-Broadway engagement recorded.
 | Dwossia | Niura Shein |
 | Elke | Yael Druyanof |
 | Frieda | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| Frieda | Bat-Ami |
+| Frieda | Batami |
 | Gittel; Gnessia [Alternate] | Ada Tal |
 | Gnessia | Ada Tal |
 | Hanan | Nissim Azikri |
@@ -529,6 +535,8 @@ No guest appearances recorded.
 | --- | --- |
 | Company Manager | Benjamin Rothman |
 | Press Representative | David Lipsky, Lawrence Witchel |
+| Production Supervisor | Zvi Friedland |
+| production supervisor | Zvi Friedland |
 
 ## Orchestra
 
@@ -539,9 +547,7 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Music | I. Engel |
-| Production Supervisor | Zvi Friedland |
 | Translation | H. N. Bialik |
-| production supervisor | Zvi Friedland |
 
 ## Box Office
 

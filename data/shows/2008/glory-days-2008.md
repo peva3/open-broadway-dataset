@@ -136,6 +136,10 @@ people:
       name: "Jesse C Vargas"
       person_id: "55097"
     - department: "music"
+      role: "Music Arrangements"
+      name: "Jesse C Vargas"
+      person_id: "55097"
+    - department: "music"
       role: "Vocal Arrangements"
       name: "Jesse C Vargas"
       person_id: "55097"
@@ -308,18 +312,30 @@ people:
     - role: "production manager"
       name: "Juniper Street Productions"
       person_id: "61541"
+    - role: "music copyist"
+      name: "Kaye Houston Music"
+      person_id: "62914"
     - role: "company manager"
       name: "Lauren P Yates"
       person_id: "65087"
     - role: "marketing"
       name: "Marcia Pendelton"
       person_id: "72182"
+    - role: "music contractor"
+      name: "Michael Keller"
+      person_id: "78841"
+    - role: "production photographer"
+      name: "Scott Suchman"
+      person_id: "99068"
     - role: "advertising"
       name: "Inc. Serino Coyne"
       person_id: "99323"
     - role: "casting"
       name: "Tara Rubin Casting"
       person_id: "103089"
+    - role: "Music Contractor"
+      name: "Michael Keller"
+      person_id: "78841"
     - role: "Production Manager"
       name: "Juniper Street Productions"
       person_id: "61541"
@@ -550,6 +566,7 @@ No guest appearances recorded.
 | Composer | Nick Blaemire |
 | Conductor | Ethan Popp |
 | Lyricist | Nick Blaemire |
+| Music Arrangements | Jesse C Vargas |
 | Musical Director | Ethan Popp |
 | Musical Supervisor | Jesse C Vargas |
 | Orchestrations | Jesse C Vargas |
@@ -611,6 +628,7 @@ No guest appearances recorded.
 | General Manager | Carl D White, Ricky Stevens |
 | General Press Representative | Aperture Public Relations |
 | Marketing | Marcia Pendelton, Walk Tall Girl Productions |
+| Music Contractor | Michael Keller |
 | Press Representative | Adrian Bryan Brown, Adriana Douzos, Boneau  Bryan Brown, Jim Byk, Matt Ross |
 | Production Manager | Juniper Street Productions |
 | Production Stage Manager | Gregg N Kirsopp |
@@ -620,8 +638,11 @@ No guest appearances recorded.
 | company manager | Lauren P Yates |
 | general manager | Carl D White |
 | marketing | Marcia Pendelton |
+| music contractor | Michael Keller |
+| music copyist | Kaye Houston Music |
 | press representative | Boneau  Bryan Brown |
 | production manager | Juniper Street Productions |
+| production photographer | Scott Suchman |
 | production stage manager | Gregg N Kirsopp |
 | stage manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -648,17 +669,12 @@ No guest appearances recorded.
 | Book | James Gardiner |
 | Lyrics | Nick Blaemire |
 | Music | Nick Blaemire |
-| Music Arrangements | Jesse C Vargas |
-| Music Contractor | Michael Keller |
 | Music Coordinator | Michael Keller |
 | Music Copying | Kaye Houston Music |
 | Originally Produced in January 2008 | Signature Theatre |
 | Photographer | Scott Suchman |
 | Portrait Photography | Carmelita Watkinson |
 | Produced in Association with | Signature Theatre |
-| music contractor | Michael Keller |
-| music copyist | Kaye Houston Music |
-| production photographer | Scott Suchman |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

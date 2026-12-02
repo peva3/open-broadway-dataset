@@ -204,12 +204,21 @@ people:
     - role: "advertising"
       name: "Grey Entertainment & Media"
       person_id: "42110"
+    - role: "technical supervisor"
+      name: "Jeremiah Harris Associates"
+      person_id: "54703"
     - role: "casting"
       name: "Pat McCorkle"
       person_id: "86830"
     - role: "general manager"
       name: "Peter T Kulok"
       person_id: "89444"
+    - role: "dialect coach"
+      name: "Robert Easton"
+      person_id: "94039"
+    - role: "production associate to mr. cohen"
+      name: "Seymour Herscher"
+      person_id: "99375"
     - role: "general press representative"
       name: "Inc. Springer Associates"
       person_id: "100713"
@@ -222,9 +231,15 @@ people:
     - role: "Stage Manager"
       name: "Glen Gardali"
       person_id: "40919"
+    - role: "Technical Supervisor"
+      name: "Jeremiah Harris Associates"
+      person_id: "54703"
     - role: "Casting"
       name: "Pat McCorkle"
       person_id: "86830"
+    - role: "Dialect Coach"
+      name: "Robert Easton"
+      person_id: "94039"
     - role: "General Manager"
       name: "Joseph Harris"
       person_id: "59656"
@@ -246,7 +261,15 @@ people:
     - role: "Advertising"
       name: "Grey Entertainment & Media"
       person_id: "42110"
-  orchestra: []
+  orchestra:
+    - instrument: "musician"
+      performer: "Deborah Grunfeld"
+      person_id: "22683"
+      chair: null
+    - instrument: "Musician"
+      performer: "Deborah Grunfeld"
+      person_id: "22683"
+      chair: null
   replacements: []
   guest_appearances: []
 box_office:
@@ -349,7 +372,6 @@ recordings: []
 flags:
   - "no-wikipedia-match"
 gaps:
-  - "No orchestra players or instruments recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -469,35 +491,36 @@ No guest appearances recorded.
 | Advertising | Grey Entertainment & Media, Grey Entertainment, Inc. |
 | Casting | Pat McCorkle |
 | Company Manager | Gerri Higgins |
+| Dialect Coach | Robert Easton |
 | General Manager | Joseph Harris, Peter T Kulok |
 | General Press Representative | Springer Associates PR, Springer Associates, Inc. |
 | Production Stage Manager | Thomas A Kelly |
 | Stage Manager | Glen Gardali |
+| Technical Supervisor | Jeremiah Harris Associates |
 | advertising | Grey Entertainment & Media |
 | casting | Pat McCorkle |
 | company manager | Gerri Higgins |
+| dialect coach | Robert Easton |
 | general manager | Peter T Kulok |
 | general press representative | Inc. Springer Associates |
+| production associate to mr. cohen | Seymour Herscher |
 | production stage manager | Thomas A Kelly |
 | stage manager | Glen Gardali |
+| technical supervisor | Jeremiah Harris Associates |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Musician | Deborah Grunfeld |
+| musician | Deborah Grunfeld |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
-| Dialect Coach | Robert Easton |
-| Musician | Deborah Grunfeld |
 | Pyrotechnist | Tony De Paulo |
 | Special Effects | Gregory Meeh |
-| Technical Supervisor | Jeremiah Harris Associates |
-| dialect coach | Robert Easton |
-| musician | Deborah Grunfeld |
-| production associate to mr. cohen | Seymour Herscher |
-| technical supervisor | Jeremiah Harris Associates |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
@@ -537,7 +560,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No orchestra players or instruments recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.

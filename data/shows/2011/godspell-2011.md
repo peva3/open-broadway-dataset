@@ -301,9 +301,17 @@ people:
       name: "Michael Holland"
       person_id: "78771"
     - department: "writing"
+      role: "conceiver"
+      name: "John Michael Tebelak"
+      person_id: "58887"
+    - department: "writing"
       role: "source material (original author)"
       name: "St Matthew"
       person_id: "100734"
+    - department: "writing"
+      role: "Conceiver"
+      name: "John Michael Tebelak"
+      person_id: "58887"
     - department: "direction"
       role: "choreographer"
       name: "Christopher Gattelli"
@@ -554,6 +562,15 @@ people:
     - role: "production stage manager"
       name: "David O'Brien"
       person_id: "22110"
+    - role: "musical coordinator"
+      name: "John Miller"
+      person_id: "58164"
+    - role: "dance captain"
+      name: "Julia Mattison"
+      person_id: "60989"
+    - role: "technical supervisor"
+      name: "Peter Fulbright"
+      person_id: "89162"
     - role: "company manager"
       name: "Ryan Lympus"
       person_id: "97543"
@@ -566,6 +583,9 @@ people:
     - role: "press representative"
       name: "The Publicity Office"
       person_id: "103886"
+    - role: "Music Preparation"
+      name: "JoAnn Kane Music Service"
+      person_id: "pbp-joannkanemusicservice"
     - role: "Production Stage Manager"
       name: "David O'Brien"
       person_id: "22110"
@@ -581,6 +601,9 @@ people:
     - role: "Casting"
       name: "Craig Burns"
       person_id: "pbp-craigburns"
+    - role: "Dance Captain"
+      name: "Julia Mattison"
+      person_id: "60989"
     - role: "General Manager"
       name: "The Charlotte Wilcox Company"
       person_id: "pbp-thecharlottewilcoxcompany"
@@ -1086,9 +1109,11 @@ No guest appearances recorded.
 | Assistant Stage Manager | Colleen Danaher, Matt Schreiber |
 | Casting | Craig Burns, Telsey + Company |
 | Company Manager | Ryan Lympus |
+| Dance Captain | Julia Mattison |
 | General Manager | The Charlotte Wilcox Company |
 | General Press Representative | The Publicity Office |
 | Marketing | Davenport Theatrical Enterprises, The Influence Group |
+| Music Preparation | JoAnn Kane Music Service |
 | Press Representative | Jeremy Shaffer, Marc Thibodeau, Michael S Borowski, The Publicity Office |
 | Production Stage Manager | Beverly Jenkins, David O'Brien |
 | Stage Manager | Stephen R Gruse |
@@ -1096,9 +1121,12 @@ No guest appearances recorded.
 | assistant stage manager | Colleen Danaher |
 | casting | Telsey + Company |
 | company manager | Ryan Lympus |
+| dance captain | Julia Mattison |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| musical coordinator | John Miller |
 | press representative | The Publicity Office |
 | production stage manager | David O'Brien |
+| technical supervisor | Peter Fulbright |
 
 ## Orchestra
 
@@ -1119,12 +1147,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Conceiver | John Michael Tebelak |
-| Dance Captain | Julia Mattison |
 | Lyrics for "By My Side" | Jay Hamburger |
 | Music | Stephen Schwartz |
 | Music Coordinator | John Miller |
-| Music Preparation | JoAnn Kane Music Service |
 | Music for "By My Side" | Peggy Gordon |
 | New Lyrics | Stephen Schwartz |
 | Photographer | Jeremy Daniel |
@@ -1133,10 +1158,6 @@ No guest appearances recorded.
 | Production Staff | Circle in the Square Theatre School |
 | Special Effects Design | Chic Silber |
 | Synthesizer Programming | Randy Cohen |
-| conceiver | John Michael Tebelak |
-| dance captain | Julia Mattison |
-| musical coordinator | John Miller |
-| technical supervisor | Peter Fulbright |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | website | Davenport Theatrical Enterprises |
 

@@ -145,6 +145,10 @@ people:
       performer: "Bill Feinbloom"
       person_id: "11122"
       chair: null
+    - instrument: "musician"
+      performer: "Irving Schlein"
+      person_id: "48800"
+      chair: null
     - instrument: "clarinet"
       performer: "J Morton"
       person_id: "49649"
@@ -338,6 +342,7 @@ No guest appearances recorded.
 | clarinet | J Morton |
 | harp | Asunta Dell'Aquila |
 | harpsichord | Phil Ingalls |
+| musician | Irving Schlein |
 
 ## Other Credits
 
@@ -346,7 +351,6 @@ No guest appearances recorded.
 | Book | John Cranko |
 | Lyrics | John Cranko |
 | Music | John Addison |
-| musician | Irving Schlein |
 
 ## Box Office
 

@@ -169,12 +169,18 @@ people:
     - role: "advertising"
       name: "Inc. Serino Coyne"
       person_id: "99323"
+    - role: "Production Supervisor"
+      name: "Theatrical Services, Inc."
+      person_id: "pbp-theatricalservicesinc"
     - role: "Production Stage Manager"
       name: "Franklin Keysar"
       person_id: "36179"
     - role: "Assistant Stage Manager"
       name: "Doug MacArthur"
       person_id: "25597"
+    - role: "Vocal Coach"
+      name: "Ralph Zito"
+      person_id: "91235"
     - role: "General Manager"
       name: "Fremont Associates"
       person_id: "pbp-fremontassociates"
@@ -391,6 +397,8 @@ No music credits recorded.
 | Marketing | Michelle Leslie |
 | Press Representative | Boneau  Bryan Brown |
 | Production Stage Manager | Franklin Keysar |
+| Production Supervisor | Theatrical Services, Inc. |
+| Vocal Coach | Ralph Zito |
 | advertising | Inc. Serino Coyne |
 | general manager | Inc. Fremont Associates |
 | marketing | Michelle Leslie |
@@ -407,8 +415,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Photographer | Claudia Kunin, Joan Marcus, Peter Tangen |
 | Producing Associate | Michelle Leslie, Ralph Sevush, Esq. |
-| Production Supervisor | Theatrical Services, Inc. |
-| Vocal Coach | Ralph Zito |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

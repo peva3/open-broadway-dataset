@@ -390,6 +390,10 @@ people:
       name: "Al Cohn"
       person_id: "1552"
     - department: "music"
+      role: "Music Arrangements"
+      name: "Lloyd Mayers"
+      person_id: "68248"
+    - department: "music"
       role: "Vocal Arrangements"
       name: "Lloyd Mayers"
       person_id: "68248"
@@ -413,6 +417,10 @@ people:
       role: "Vocal arrangements by"
       name: "Malcolm Dodds"
       person_id: "pbp-malcolmdodds"
+    - department: "writing"
+      role: "conceiver"
+      name: "Donald McKayle"
+      person_id: "24327"
     - department: "direction"
       role: "associate choreographer"
       name: "Bruce Heath"
@@ -554,9 +562,15 @@ people:
       name: "Manheim Fox"
       person_id: "ibdbp-manheimfox"
   crew:
+    - role: "assistant to ms. tipton"
+      name: "Allen Lee Hughes"
+      person_id: "3786"
     - role: "casting"
       name: "Barry Moss"
       person_id: "8577"
+    - role: "assistant to ms. kim"
+      name: "Bud Santora"
+      person_id: "13386"
     - role: "stage manager"
       name: "Carlos Gorbea"
       person_id: "14511"
@@ -575,12 +589,45 @@ people:
     - role: "assistant stage manager"
       name: "Kenneth Hanson"
       person_id: "63352"
+    - role: "musical coordinator"
+      name: "Lloyd Mayers"
+      person_id: "68248"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
     - role: "production stage manager"
       name: "Martin Gold"
       person_id: "75259"
+    - role: "music preparation"
+      name: "Mathilde Pincus"
+      person_id: "76532"
+    - role: "assistant to mr. walton"
+      name: "Peter Gould"
+      person_id: "89182"
+    - role: "vocal coach"
+      name: "Roy Glover"
+      person_id: "96539"
+    - role: "music contractor"
+      name: "Rudy Stevenson"
+      person_id: "96827"
     - role: "associate general manager"
       name: "Steven E Goldstein"
       person_id: "101640"
+    - role: "dance captain"
+      name: "Valarie Pettiford"
+      person_id: "106546"
+    - role: "Musical Coordinator"
+      name: "Lloyd Mayers"
+      person_id: "68248"
+    - role: "Music Contractor"
+      name: "Rudy Stevenson"
+      person_id: "96827"
+    - role: "Music Preparation"
+      name: "Mathilde Pincus"
+      person_id: "76532"
+    - role: "Music Preparation"
+      name: "Al Miller"
+      person_id: "pbp-almiller"
     - role: "Production Stage Manager"
       name: "Martin Gold"
       person_id: "75259"
@@ -590,6 +637,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Kenneth Hanson"
       person_id: "63352"
+    - role: "Vocal Coach"
+      name: "Roy Glover"
+      person_id: "96539"
     - role: "Casting"
       name: "TNI Casting"
       person_id: "102898"
@@ -599,6 +649,9 @@ people:
     - role: "Casting"
       name: "Barry Moss"
       person_id: "8577"
+    - role: "Dance Captain"
+      name: "Claudia Asbury"
+      person_id: "18824"
     - role: "General Manager"
       name: "Joseph Harris"
       person_id: "59656"
@@ -623,6 +676,9 @@ people:
     - role: "Advertising"
       name: "Jon Wilner"
       person_id: "59077"
+    - role: "Dance Captain"
+      name: "Valarie Pettiford"
+      person_id: "106546"
     - role: "General Manager"
       name: "Joseph P Harris"
       person_id: "59899"
@@ -1090,6 +1146,7 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Conductor | Lloyd Mayers |
 | Composer | Duke Ellington |
+| Music Arrangements | Lloyd Mayers |
 | Music orchestrated by | Al Cohn |
 | Musical Director | Mercer Ellington |
 | Orchestrator | Al Cohn |
@@ -1153,20 +1210,34 @@ No guest appearances recorded.
 | Assistant Stage Manager | Kenneth Hanson |
 | Associate General Manager | Steven E Goldstein |
 | Casting | Barry Moss, Julie Hughes, TNI Casting |
+| Dance Captain | Claudia Asbury, Valarie Pettiford |
 | General Manager | Ira Bernstein, Joseph Harris, Joseph P Harris |
 | General Press Representative | Fred Nathan |
+| Music Contractor | Rudy Stevenson |
+| Music Preparation | Al Miller, Mathilde Pincus |
+| Musical Coordinator | Lloyd Mayers |
 | Press Representative | Eileen McMahon |
 | Production Stage Manager | Martin Gold |
 | Stage Manager | Carlos Gorbea |
+| Vocal Coach | Roy Glover |
 | advertising | Jon Wilner |
 | assistant stage manager | Kenneth Hanson |
+| assistant to mr. walton | Peter Gould |
+| assistant to ms. kim | Bud Santora |
+| assistant to ms. tipton | Allen Lee Hughes |
 | associate general manager | Steven E Goldstein |
 | casting | Barry Moss |
+| dance captain | Valarie Pettiford |
 | general manager | Joseph P Harris |
 | general press representative | Fred Nathan |
+| music contractor | Rudy Stevenson |
+| music preparation | Mathilde Pincus |
+| musical coordinator | Lloyd Mayers |
 | press representative | Eileen McMahon |
+| production photographer | Martha Swope |
 | production stage manager | Martin Gold |
 | stage manager | Carlos Gorbea |
+| vocal coach | Roy Glover |
 
 ## Orchestra
 
@@ -1187,30 +1258,14 @@ No guest appearances recorded.
 | Based on the music of | Duke Ellington |
 | Conception | Donald McKayle |
 | Dance Arrangements | Lloyd Mayers |
-| Dance Captain | Claudia Asbury, Valarie Pettiford |
 | Featured Songs | Al Hibbler, Albany "Barney" Bigard, Billy Strayhorn, Don George, Duke Ellington, Ervin Drake, Gerald Wilson, Hans Lengsfelder, Harry Carney, Harry James, Irving Mills, Johnny Hodges, Juan Tizol |
 | Featured Songs with Lyrics | Bill Katz, Bob Russell, John Guare, John Redmond, Johnny Mercer, Lee Gaines, Mack David, Manny Kurtz, Mitchell Parish, Nick Kenny, Paul Francis Webster, R. Thiele, Sid Kuller |
 | Music | Duke Ellington |
-| Music Arrangements | Lloyd Mayers |
 | Music Consultant | Paul Chihara |
-| Music Contractor | Rudy Stevenson |
-| Music Preparation | Al Miller, Mathilde Pincus |
-| Musical Coordinator | Lloyd Mayers |
 | Photographer | Kenn Duncan, Martha Swope |
 | Produced in Association with | Belwin Mills Publishing Corporation, Norzar Productions, Inc. |
-| Vocal Coach | Roy Glover |
-| assistant to mr. walton | Peter Gould |
-| assistant to ms. kim | Bud Santora |
-| assistant to ms. tipton | Allen Lee Hughes |
 | associate to joseph harris | Nancy Simmons |
-| conceiver | Donald McKayle |
-| dance captain | Valarie Pettiford |
-| music contractor | Rudy Stevenson |
-| music preparation | Mathilde Pincus |
-| musical coordinator | Lloyd Mayers |
-| production photographer | Martha Swope |
 | theatre owner / operator | The Messrs Nederlander |
-| vocal coach | Roy Glover |
 
 ## Box Office
 

@@ -548,12 +548,18 @@ people:
     - role: "associate general manager"
       name: "Gary Gunas"
       person_id: "37708"
+    - role: "assistant to wilbur"
+      name: "Howard Mammano"
+      person_id: "47478"
     - role: "production stage manager"
       name: "Janet Beroza"
       person_id: "52833"
     - role: "general manager"
       name: "Marvin A Krauss"
       person_id: "75455"
+    - role: "production associate"
+      name: "Nan Pearlman"
+      person_id: "83374"
     - role: "press representative"
       name: "Patt Dale"
       person_id: "87326"
@@ -563,6 +569,12 @@ people:
     - role: "stage manager"
       name: "Robert Schear"
       person_id: "94783"
+    - role: "dance captain"
+      name: "Spence Ford"
+      person_id: "100667"
+    - role: "Production Associate"
+      name: "Nan Pearlman"
+      person_id: "83374"
     - role: "Production Stage Manager"
       name: "Janet Beroza"
       person_id: "52833"
@@ -575,6 +587,9 @@ people:
     - role: "Casting"
       name: "Peter Cereghetti"
       person_id: "89063"
+    - role: "Dance Captain"
+      name: "Spence Ford"
+      person_id: "100667"
     - role: "General Manager"
       name: "Marvin A Krauss"
       person_id: "75455"
@@ -887,18 +902,23 @@ No guest appearances recorded.
 | Associate General Manager | Gary Gunas |
 | Casting | Peter Cereghetti |
 | Company Manager | Bob Skerry |
+| Dance Captain | Spence Ford |
 | General Manager | Marvin A Krauss |
 | General Press Representative | The Merlin Group, Ltd. |
 | Press Representative | Beatrice Da Silva, Glen Gary, Patt Dale |
+| Production Associate | Nan Pearlman |
 | Production Stage Manager | Janet Beroza |
 | Stage Manager | Clint Jakeman, Robert Schear |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| assistant to wilbur | Howard Mammano |
 | associate general manager | Gary Gunas |
 | casting | Peter Cereghetti |
 | company manager | Bob Skerry |
+| dance captain | Spence Ford |
 | general manager | Marvin A Krauss |
 | general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press representative | Patt Dale |
+| production associate | Nan Pearlman |
 | production stage manager | Janet Beroza |
 | stage manager | Robert Schear |
 
@@ -916,13 +936,8 @@ No orchestra credits recorded.
 | Based Upon An Original Screenplay | Daniel Boulanger, Maurice Bessy, Philippe De Broca |
 | Book | Joseph Stein |
 | Dance Arrangements | Dorothea Freitag |
-| Dance Captain | Spence Ford |
 | Music | Peter Link |
 | Produced in Association With | Jerome Minskoff |
-| Production Associate | Nan Pearlman |
-| assistant to wilbur | Howard Mammano |
-| dance captain | Spence Ford |
-| production associate | Nan Pearlman |
 | theatre owner / operator | Minskoff Organization |
 
 ## Box Office

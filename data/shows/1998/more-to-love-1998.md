@@ -213,6 +213,9 @@ people:
       name: "Fred H. Krones"
       person_id: "pbp-fredhkrones"
   crew:
+    - role: "production supervisor"
+      name: "Chris Smith"
+      person_id: "17774"
     - role: "press representative"
       name: "Cromarty and Company"
       person_id: "20059"
@@ -234,6 +237,9 @@ people:
     - role: "general manager richards / climan, inc."
       name: "Tamar Climan"
       person_id: "102973"
+    - role: "Production Supervisor"
+      name: "Christopher C Smith"
+      person_id: "18031"
     - role: "Production Stage Manager"
       name: "Robert Mark Kalfin"
       person_id: "94496"
@@ -443,6 +449,7 @@ No music credits recorded.
 | General Press Representative | Peter Cromarty |
 | Press Representative | Alice Cromarty, Cromarty and Company, Peter Cromarty, Philip Thurston |
 | Production Stage Manager | Robert Mark Kalfin |
+| Production Supervisor | Christopher C Smith |
 | Stage Manager | Dana Williams |
 | casting | Jay Binder |
 | company manager | Nick Kaledin |
@@ -450,6 +457,7 @@ No music credits recorded.
 | general manager richards / climan, inc. | Tamar Climan |
 | press representative | Cromarty and Company |
 | production stage manager | Robert Mark Kalfin |
+| production supervisor | Chris Smith |
 | stage manager | Dana Williams |
 
 ## Orchestra
@@ -463,10 +471,8 @@ No orchestra credits recorded.
 | "More to Love" arranged | Deane Krause, Michael Dansicker |
 | Developed By Special Arrangement with | Stamford Center for the Arts |
 | Photographer | Carol Rosegg |
-| Production Supervisor | Christopher C Smith |
 | Set Design | David Gallo |
 | Songs | Michael Pagano, Rob Bartlett |
-| production supervisor | Chris Smith |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

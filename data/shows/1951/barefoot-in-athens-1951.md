@@ -241,6 +241,12 @@ people:
     - role: "stage manager"
       name: "John Armstrong"
       person_id: "56787"
+    - role: "assistant to mr. aronson"
+      name: "Lisa Jalowetz"
+      person_id: "68001"
+    - role: "production assistant"
+      name: "Malcolm Wells"
+      person_id: "71793"
     - role: "press representative"
       name: "Peggy Phillips"
       person_id: "88661"
@@ -250,6 +256,9 @@ people:
     - role: "general manager"
       name: "Victor Samrock"
       person_id: "107230"
+    - role: "Assistant to Mr. Aronson"
+      name: "Lisa Jalowetz"
+      person_id: "68001"
     - role: "Production Stage Manager"
       name: "Scott Jackson"
       person_id: "98998"
@@ -424,14 +433,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Mr. Aronson | Lisa Jalowetz |
 | Company Manager | Ben Rosenberg |
 | General Manager | Victor Samrock |
 | Press Representative | Peggy Phillips, William Fields |
 | Production Stage Manager | Scott Jackson |
 | Stage Manager | John Armstrong |
+| assistant to mr. aronson | Lisa Jalowetz |
 | company manager | Ben Rosenberg |
 | general manager | Victor Samrock |
 | press representative | Peggy Phillips |
+| production assistant | Malcolm Wells |
 | production stage manager | Scott Jackson |
 | stage manager | John Armstrong |
 
@@ -441,11 +453,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Assistant to Mr. Aronson | Lisa Jalowetz |
-| assistant to mr. aronson | Lisa Jalowetz |
-| production assistant | Malcolm Wells |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -806,9 +806,18 @@ people:
     - role: "stage manager"
       name: "Andrea O Saraffian"
       person_id: "4598"
+    - role: "production assistant"
+      name: "Carly J Price"
+      person_id: "14578"
+    - role: "technical supervisor"
+      name: "\"Smitty\" Chris Smith"
+      person_id: "17665"
     - role: "company manager"
       name: "James Lawson"
       person_id: "51792"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "production stage manager"
       name: "Rolt Smith"
       person_id: "95559"
@@ -821,6 +830,12 @@ people:
     - role: "press representative"
       name: "The Hartman Group"
       person_id: "103794"
+    - role: "Music Preparation Services"
+      name: "JoAnn Kane Music Service"
+      person_id: "pbp-joannkanemusicservice"
+    - role: "Dance Captain"
+      name: "Nick Kenkel"
+      person_id: "84677"
     - role: "Production Stage Manager"
       name: "Rolt Smith"
       person_id: "95559"
@@ -830,6 +845,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Lisa Ann Chernoff"
       person_id: "pbp-lisaannchernoff"
+    - role: "Technical Supervisor"
+      name: "Christopher C Smith"
+      person_id: "18031"
     - role: "Casting"
       name: "Telsey + Company"
       person_id: "103384"
@@ -912,6 +930,10 @@ people:
       performer: "Larry Saltzman"
       person_id: "64790"
       chair: null
+    - instrument: "concert master"
+      performer: "Rick Dolan"
+      person_id: "93315"
+      chair: null
     - instrument: "woodwinds"
       performer: "Rick Heckman"
       person_id: "93327"
@@ -923,6 +945,10 @@ people:
     - instrument: "Keyboards"
       performer: "Lon Hoyt"
       person_id: "68464"
+      chair: null
+    - instrument: "Concert Master"
+      performer: "Rick Dolan"
+      person_id: "93315"
       chair: null
     - instrument: "Bass"
       performer: "Vince Fay"
@@ -1726,20 +1752,26 @@ No guest appearances recorded.
 | Assistant Stage Manager | Lisa Ann Chernoff |
 | Casting | Telsey + Company |
 | Company Manager | James Lawson |
+| Dance Captain | Nick Kenkel |
 | General Manager | The Charlotte Wilcox Company |
 | General Press Representative | The Hartman Group |
 | Marketing | SPOTCo, Inc., SpotCo |
+| Music Preparation Services | JoAnn Kane Music Service |
 | Online Marketing | Situation Interactive |
 | Press Representative | Alyssa Hart, Leslie Papa, Michael Hartman, The Hartman Group |
 | Production Stage Manager | Rolt Smith |
 | Stage Manager | Andrea O Saraffian, Andrea Saraffian |
+| Technical Supervisor | Christopher C Smith |
 | advertising | Inc. Spotco |
 | casting | Telsey + Company |
 | company manager | James Lawson |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press representative | The Hartman Group |
+| production assistant | Carly J Price |
+| production photographer | Joan Marcus |
 | production stage manager | Rolt Smith |
 | stage manager | Andrea O Saraffian |
+| technical supervisor | "Smitty" Chris Smith |
 
 ## Orchestra
 
@@ -1747,6 +1779,7 @@ No guest appearances recorded.
 | --- | --- |
 | Bass | Vince Fay, Vincent Fay |
 | Cello | Clay C Ruede, Clay Reude |
+| Concert Master | Rick Dolan |
 | Drums | Clint de Ganon |
 | Guitar | Larry Saltzman |
 | Keyboard Programmer | Synthlink LLC |
@@ -1760,6 +1793,7 @@ No guest appearances recorded.
 | Woodwinds | Alden Banta, Alden C. Banta, Rick Heckman, Todd Groves |
 | bass | Vincent Fay |
 | cello | Clay Reude |
+| concert master | Rick Dolan |
 | drums | Clint de Ganon |
 | guitar | Larry Saltzman |
 | keyboard/guitar | Brian Koonin |
@@ -1777,21 +1811,13 @@ No guest appearances recorded.
 | Arrangements | Marc Shaiman |
 | Based on the Motion Picture by | DreamWorks |
 | Book | Terrence McNally |
-| Concert Master | Rick Dolan |
-| Dance Captain | Nick Kenkel |
 | Lyrics | Marc Shaiman, Scott Wittman |
 | Music | Marc Shaiman |
 | Music Coordinator | John Miller |
-| Music Preparation Services | JoAnn Kane Music Service |
 | Originating Theatre | The 5th Avenue Theatre |
 | Photographer | Joan Marcus |
 | Produced in Association with | Amuse Inc, Barry Feirstein, Cathy Chernoff, Jamie deRoy, Joan Stein, Jon Murray, Kate Lear, Loraine Alterman Boyle, Matthew &amp; Joseph Deitch, Paula Herold, Rainerio J. Reyes, Remmel T. Dickinson, Rodney Rigby, Stephanie P McClelland, The 5th Avenue Theatre |
 | Rehearsal Pianist | Jason Sherbundy, Seth Farber |
-| Technical Supervisor | Christopher C Smith |
-| concert master | Rick Dolan |
-| production assistant | Carly J Price |
-| production photographer | Joan Marcus |
-| technical supervisor | "Smitty" Chris Smith |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

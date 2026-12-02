@@ -325,6 +325,9 @@ people:
     - role: "Production Manager"
       name: "Elisha L. Griego"
       person_id: "pbp-elishalgriego"
+    - role: "NY Technical Supervisor"
+      name: "Neil A Mazzella"
+      person_id: "84093"
     - role: "Casting"
       name: "Meredith Tucker"
       person_id: "pbp-meredithtucker"
@@ -547,6 +550,7 @@ No guest appearances recorded.
 | Company Manager | Carol M. Oune |
 | General Manager | Bespoke Theatricals |
 | General Press Representative | The Hartman Group |
+| NY Technical Supervisor | Neil A Mazzella |
 | Press Representative | Emily McGill, Michael Hartman, The Hartman Group, Wayne Wolfe, Whitney Holden Gore |
 | Production Manager | Elisha L. Griego |
 | general manager | Bespoke Theatricals |
@@ -564,7 +568,6 @@ No guest appearances recorded.
 | --- | --- |
 | General Management | Bespoke Theatricals |
 | Music and Lyrics | Eddie Brigati, Felix Cavaliere |
-| NY Technical Supervisor | Neil A Mazzella |
 | Singer | Angela Clemmons, Dennis Collins, Sharon Bryant |
 | author | Steven Van+Zandt |
 

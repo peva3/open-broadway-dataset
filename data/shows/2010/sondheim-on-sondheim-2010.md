@@ -202,6 +202,10 @@ people:
       role: "Conductor"
       name: "Andrew Einhorn"
       person_id: "ibdbp-andreweinhorn"
+    - department: "writing"
+      role: "conceiver"
+      name: "James Lapine"
+      person_id: "51785"
     - department: "direction"
       role: "assistant choreographer (musical staging)"
       name: "DJ Gray"
@@ -466,9 +470,21 @@ people:
     - role: "company manager"
       name: "Denise Cooper"
       person_id: "22954"
+    - role: "music copyist"
+      name: "Katharine Edmonds Emily Grishman Music Preparation/emily G"
+      person_id: "30711"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
+    - role: "musical coordinator"
+      name: "John Miller"
+      person_id: "58164"
     - role: "production stage manager"
       name: "Peter Hanson"
       person_id: "89208"
+    - role: "synthesizer programmer"
+      name: "Randy Cohen"
+      person_id: "91355"
     - role: "advertising"
       name: "Inc. Spotco"
       person_id: "97728"
@@ -481,12 +497,21 @@ people:
     - role: "casting"
       name: "Stephen Kopel"
       person_id: "101315"
+    - role: "roundabout technical supervisor"
+      name: "Steve Beers"
+      person_id: "101481"
+    - role: "Synthesizer Programmer"
+      name: "Randy Cohen"
+      person_id: "91355"
     - role: "Production Stage Manager"
       name: "Peter Hanson"
       person_id: "89208"
     - role: "Stage Manager"
       name: "Shawn Pennington"
       person_id: "99593"
+    - role: "Roundabout Technical Supervisor"
+      name: "Steve Beers"
+      person_id: "101481"
     - role: "Casting"
       name: "Stephen Kopel"
       person_id: "101315"
@@ -531,6 +556,10 @@ people:
       performer: "Bill Ellison"
       person_id: "11117"
       chair: null
+    - instrument: "concert master"
+      performer: "Christian Hebel"
+      person_id: "17822"
+      chair: null
     - instrument: "keyboard"
       performer: "Mark Hartman"
       person_id: "74657"
@@ -554,6 +583,10 @@ people:
     - instrument: "Keyboard"
       performer: "Mark Hartman"
       person_id: "74657"
+      chair: null
+    - instrument: "Concert Master"
+      performer: "Christian Hebel"
+      person_id: "17822"
       chair: null
     - instrument: "Violin"
       performer: "Christian Hebel"
@@ -1031,14 +1064,21 @@ No guest appearances recorded.
 | Press Representative | Adrian Bryan Brown, Amy Kass, Jessica Johnson, Matt Polk |
 | Production Stage Manager | Peter Hanson |
 | Roundabout General Manager | Sydney Beers |
+| Roundabout Technical Supervisor | Steve Beers |
 | Stage Manager | Shawn Pennington |
+| Synthesizer Programmer | Randy Cohen |
 | advertising | Inc. Spotco |
 | casting | Stephen Kopel |
 | company manager | Denise Cooper |
 | general press representative | Boneau  Bryan Brown |
 | interactive marketing | Situation Interactive |
+| music copyist | Katharine Edmonds Emily Grishman Music Preparation/emily G |
+| musical coordinator | John Miller |
+| production photographer | Joan Marcus |
 | production stage manager | Peter Hanson |
+| roundabout technical supervisor | Steve Beers |
 | stage manager | Shawn Pennington |
+| synthesizer programmer | Randy Cohen |
 
 ## Orchestra
 
@@ -1046,6 +1086,7 @@ No guest appearances recorded.
 | --- | --- |
 | Bass | Bill Ellison |
 | Cello | Sarah Seiver |
+| Concert Master | Christian Hebel |
 | French Horn | RJ Kelley |
 | Keyboard | Mark Hartman |
 | Piano | Andrew Einhorn, Andy Einhorn |
@@ -1053,6 +1094,7 @@ No guest appearances recorded.
 | Woodwinds | Alden Banta, Alden C. Banta, Rick Heckman |
 | bass | Bill Ellison |
 | cello | Sarah J Seiver |
+| concert master | Christian Hebel |
 | french horn | RJ Kelley |
 | keyboard | Mark Hartman |
 | woodwinds | Rick Heckman |
@@ -1063,23 +1105,13 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Musical Stager | DJ Gray |
 | Conception | James Lapine |
-| Concert Master | Christian Hebel |
 | Lyrics | Stephen Sondheim |
 | Music | Stephen Sondheim |
 | Music Coordinator | John Miller |
 | Music Copying | Emily Grishman Music Preparation |
 | Photographer | Joan Marcus |
 | Rehearsal Pianist | Andy Einhorn |
-| Roundabout Technical Supervisor | Steve Beers |
 | Set Design | Beowulf Boritt |
-| Synthesizer Programmer | Randy Cohen |
-| conceiver | James Lapine |
-| concert master | Christian Hebel |
-| music copyist | Katharine Edmonds Emily Grishman Music Preparation/emily G |
-| musical coordinator | John Miller |
-| production photographer | Joan Marcus |
-| roundabout technical supervisor | Steve Beers |
-| synthesizer programmer | Randy Cohen |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

@@ -608,6 +608,9 @@ people:
     - role: "assistant stage manager"
       name: "Bonnie Walker"
       person_id: "12453"
+    - role: "musical coordinator"
+      name: "John Monaco"
+      person_id: "58182"
     - role: "general manager"
       name: "Inc. Kevmar Productions"
       person_id: "63733"
@@ -623,15 +626,27 @@ people:
     - role: "production stage manager"
       name: "Scott Farris"
       person_id: "98965"
+    - role: "technical supervisor"
+      name: "Inc. Theatrical Services"
+      person_id: "104001"
     - role: "assistant to the general manager"
       name: "Wendy Orshan"
       person_id: "109704"
+    - role: "Musical Coordinator"
+      name: "John Monaco"
+      person_id: "58182"
     - role: "Production Stage Manager"
       name: "Scott Faris"
       person_id: "98964"
     - role: "Stage Manager"
       name: "Robert Kellogg"
       person_id: "94342"
+    - role: "Technical Supervisor"
+      name: "Theatrical Services, Inc."
+      person_id: "pbp-theatricalservicesinc"
+    - role: "Dance Captain"
+      name: "Bonnie Walker"
+      person_id: "12453"
     - role: "General Manager"
       name: "Kevmar Productions, Inc."
       person_id: "pbp-kevmarproductionsinc"
@@ -654,6 +669,10 @@ people:
     - instrument: "Keyboards"
       performer: "Fred Barton"
       person_id: "pbp-fredbarton"
+      chair: null
+    - instrument: "Concert Master"
+      performer: "Elliot Rosoff"
+      person_id: "30062"
       chair: null
     - instrument: "Banjo and Guitar"
       performer: "Vinnie Bell"
@@ -1289,10 +1308,13 @@ No guest appearances recorded.
 | Advertising | Serino, Coyne &amp; Nappi |
 | Associate Company Manager | Robert Nolan |
 | Company Manager | Rob Wallner |
+| Dance Captain | Bonnie Walker |
 | General Manager | Kevmar Productions, Inc. |
 | General Press Representative | Fred Nathan &amp; Associates |
+| Musical Coordinator | John Monaco |
 | Production Stage Manager | Beverley Randolph, Scott Faris |
 | Stage Manager | Robert Kellogg |
+| Technical Supervisor | Theatrical Services, Inc. |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Bonnie Walker |
 | assistant to the general manager | Wendy Orshan |
@@ -1300,8 +1322,10 @@ No guest appearances recorded.
 | company manager | Robert H Wallner |
 | general manager | Inc. Kevmar Productions |
 | general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| musical coordinator | John Monaco |
 | production stage manager | Scott Farris |
 | stage manager | Robert Kellogg |
+| technical supervisor | Inc. Theatrical Services |
 
 ## Orchestra
 
@@ -1310,6 +1334,7 @@ No guest appearances recorded.
 | Banjo and Guitar | Vinnie Bell |
 | Bass | Raymond Kilday |
 | Cello | Ellen Hassmen, Marisol Estada |
+| Concert Master | Elliot Rosoff |
 | Drums | John Gates |
 | French Horn | Richard Price |
 | Keyboards | Fred Barton |
@@ -1331,19 +1356,13 @@ No guest appearances recorded.
 | Based on stories by | Christopher Isherwood |
 | Based on the play by | Christopher Isherwood, John Van+Druten |
 | Book | Joe Masteroff |
-| Concert Master | Elliot Rosoff |
 | Dance Arrangements | Ron Melrose |
-| Dance Captain | Bonnie Walker |
 | Dance and Cabaret Numbers Staged | Ron Field |
 | Lyrics | Fred Ebb |
 | Music | John Kander |
-| Musical Coordinator | John Monaco |
 | Original Dance Arrangements | David Baker |
 | Produced in Association with | Phil Witt |
-| Technical Supervisor | Theatrical Services, Inc. |
 | book revisions | Joe Masteroff |
-| musical coordinator | John Monaco |
-| technical supervisor | Inc. Theatrical Services |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

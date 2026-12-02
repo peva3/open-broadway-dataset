@@ -221,6 +221,10 @@ people:
       name: "Irv Carroll"
       person_id: "48701"
     - department: "music"
+      role: "music arrangements"
+      name: "Jerome Goldstein"
+      person_id: "54799"
+    - department: "music"
       role: "lyricist (additional)"
       name: "Millie Alpert"
       person_id: "79992"
@@ -232,6 +236,10 @@ people:
       role: "Conductor"
       name: "Irv Carroll"
       person_id: "48701"
+    - department: "music"
+      role: "Music Arrangements"
+      name: "Jerome Goldstein"
+      person_id: "54799"
     - department: "design"
       role: "lighting designer"
       name: "Bruno Maine"
@@ -427,9 +435,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Conductor | Irv Carroll |
+| Music Arrangements | Jerome Goldstein |
 | composer/lyricist | Sholom Secunda |
 | conductor | Irv Carroll |
 | lyricist (additional) | Millie Alpert |
+| music arrangements | Jerome Goldstein |
 
 ## Direction and Choreography
 
@@ -478,11 +488,9 @@ No direction and choreography credits recorded.
 | Conga Drummer | Dean Sheldon |
 | Featured Songs | Hy Jacobson, Sholom Secunda |
 | Lyrics | Millie Alpert |
-| Music Arrangements | Jerome Goldstein |
 | Produced in Association with | The Brandt Theatres |
 | Production Staff | Frank Tishman |
 | Promotional Manager | Alex Henig |
-| music arrangements | Jerome Goldstein |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

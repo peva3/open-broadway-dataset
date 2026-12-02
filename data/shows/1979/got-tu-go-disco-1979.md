@@ -544,6 +544,10 @@ people:
       name: "Chris Langhart"
       person_id: "17730"
     - department: "design"
+      role: "settings"
+      name: "James Hamilton"
+      person_id: "51615"
+    - department: "design"
       role: "costume designer"
       name: "Joe Eula"
       person_id: "56312"
@@ -604,6 +608,9 @@ people:
     - role: "casting"
       name: "Barry Moss"
       person_id: "8577"
+    - role: "dance captain"
+      name: "Jack Magradey"
+      person_id: "50451"
     - role: "assistant stage manager"
       name: "Les Magerman"
       person_id: "66604"
@@ -643,6 +650,9 @@ people:
     - role: "Casting"
       name: "Julie Hughes"
       person_id: "61193"
+    - role: "Dance Captain"
+      name: "Jack Magradey"
+      person_id: "50451"
     - role: "General Manager"
       name: "Theatre Now, Inc."
       person_id: "pbp-theatrenowinc"
@@ -847,6 +857,7 @@ No guest appearances recorded.
 | Sound Designer | Lenny Will |
 | costume designer | Joe Eula |
 | lighting designer | SA Cohen |
+| settings | James Hamilton |
 | sound designer | Lenny Will |
 | special effects designer | Chris Langhart |
 
@@ -865,6 +876,7 @@ No guest appearances recorded.
 | Assistant Stage Manager | John Fennessy, Les Magerman |
 | Casting | Barry Moss, Julie Hughes, TNI Casting |
 | Company Manager | Robb Lady |
+| Dance Captain | Jack Magradey |
 | General Manager | Theatre Now, Inc. |
 | Press Representative | LevyWarnerDe Nave |
 | Production Stage Manager | David Piel, Michael Turque |
@@ -872,6 +884,7 @@ No guest appearances recorded.
 | assistant stage manager | Les Magerman |
 | casting | Barry Moss |
 | company manager | Robb Lady |
+| dance captain | Jack Magradey |
 | general manager | Inc. Theatre Now |
 | press representative | LevyWarnerDe Nave |
 | production stage manager | Michael Turque |
@@ -886,16 +899,13 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Book | John Zodrow |
-| Dance Captain | Jack Magradey |
 | Film Sequences | Robert Rabinowitz |
 | Lyrics | Betty Rowland, Eugene Narmore, Jerry Powell, John Davis, Kenny Lehman, Nat Adderley, Jr., Ray Chew, Steve Boston, Thomas Jones, Wayne Morrison |
 | Music | Betty Rowland, Eugene Narmore, Jerry Powell, John Davis, Kenny Lehman, Nat Adderley, Jr., Ray Chew, Steve Boston, Thomas Jones, Wayne Morrison |
 | Physical Supervision | James Hamilton |
 | Special Effects | Chris Langhart, Dolphin Productions |
 | Vocal Direction | Kenny Lehman, Mitch Kerper |
-| dance captain | Jack Magradey |
 | film sequences | Robert Rabinowitz |
-| settings | James Hamilton |
 | theatre owner / operator | Minskoff Organization |
 
 ## Box Office

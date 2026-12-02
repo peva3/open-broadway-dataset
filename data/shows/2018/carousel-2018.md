@@ -923,9 +923,21 @@ people:
     - role: "general manager"
       name: "Joey+Parnes+Productions"
       person_id: "56666"
+    - role: "Music Copyist"
+      name: "Katharine Edmonds"
+      person_id: "62160"
+    - role: "Music Copyist"
+      name: "Emily Grishman Music Preparation"
+      person_id: "30709"
     - role: "Casting"
       name: "Telsey + Company"
       person_id: "103384"
+    - role: "Dance Captain"
+      name: "Corey John Snide"
+      person_id: "19749"
+    - role: "Dance Captain"
+      name: "Craig Salstein"
+      person_id: "19992"
     - role: "Production Manager"
       name: "Aurora Productions"
       person_id: "7773"
@@ -941,6 +953,12 @@ people:
     - role: "Production Properties"
       name: "Ray Wetmore"
       person_id: "pbp-raywetmore"
+    - role: "Fight Captain"
+      name: "Sam Strasfeld"
+      person_id: "98211"
+    - role: "Dialect Coach"
+      name: "Kate Wilson"
+      person_id: "62142"
     - role: "Company Manager"
       name: "Christopher Taggart"
       person_id: "18160"
@@ -968,6 +986,9 @@ people:
     - role: "Advertising"
       name: "BLT Communications"
       person_id: "pbp-bltcommunications"
+    - role: "Production Photographer"
+      name: "Julieta Cervantes"
+      person_id: "pbp-julietacervantes"
     - role: "Assistant Stage Manager"
       name: "Benjamin E.C. Pfister"
       person_id: "pbp-benjaminecpfister"
@@ -1314,7 +1335,7 @@ awards:
     result: "nominated"
     recipient: "Justin Peck"
     recipient_type: "person"
-    person_id: "61591"
+    person_id: "61592"
     productions:
       - "Carousel"
     production_ids:
@@ -1539,7 +1560,7 @@ awards:
     result: "won"
     recipient: "Justin Peck"
     recipient_type: "person"
-    person_id: "61591"
+    person_id: "61592"
     productions:
       - "Carousel"
     production_ids:
@@ -1674,7 +1695,7 @@ awards:
     result: "won"
     recipient: "Justin Peck"
     recipient_type: "person"
-    person_id: "61591"
+    person_id: "61592"
     productions:
       - "Carousel"
     production_ids:
@@ -1988,10 +2009,15 @@ No guest appearances recorded.
 | Associate Company Manager | Kendall Booher |
 | Casting | Craig Burns CSA, Telsey + Company |
 | Company Manager | Christopher Taggart, Kendall Booher |
+| Dance Captain | Corey John Snide, Craig Salstein |
+| Dialect Coach | Kate Wilson |
+| Fight Captain | Sam Strasfeld |
 | General Manager | Joey+Parnes+Productions |
 | General Press Representative | DKC/O&amp;M |
+| Music Copyist | Emily Grishman Music Preparation, Katharine Edmonds |
 | Press Representative | Bill Coyle, DKC/O&M, Marie Bshara, Matthew Troillett, Rick Miramontez |
 | Production Manager | Aurora Productions |
+| Production Photographer | Julieta Cervantes |
 | Production Properties | Ray Wetmore |
 | Production Stage Manager | Tripp Phillips |
 | Stage Manager | Jason Hindelang |
@@ -2027,18 +2053,13 @@ No guest appearances recorded.
 | Book | Oscar Hammerstein II |
 | Concertmistress | Cenovia Cummins |
 | Dance Arrangements | David Chase |
-| Dance Captain | Corey John Snide, Craig Salstein |
-| Dialect Coach | Kate Wilson |
-| Fight Captain | Sam Strasfeld |
 | General Management | Joey+Parnes+Productions |
 | Lyrics | Oscar Hammerstein II |
 | Music | Richard Rodgers |
 | Music Coordinator | Seymour Red Press |
-| Music Copyist | Emily Grishman Music Preparation, Katharine Edmonds |
 | Music Direction | Andy Einhorn |
 | Music Supervision | Andy Einhorn |
 | Original Dance Arrangements | Trude Rittman |
-| Production Photographer | Julieta Cervantes |
 | musical supervision and direction | Andy Einhorn |
 
 ## Box Office

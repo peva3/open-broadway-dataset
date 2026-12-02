@@ -217,6 +217,9 @@ people:
       name: "Rose Teed"
       person_id: "96232"
   crew:
+    - role: "music contractor"
+      name: "Abba Bogin"
+      person_id: "513"
     - role: "press representative"
       name: "C George Willard"
       person_id: "13742"
@@ -229,6 +232,9 @@ people:
     - role: "stage manager"
       name: "John Handy"
       person_id: "57653"
+    - role: "costume supervisor"
+      name: "Mary McKinley"
+      person_id: "76093"
     - role: "company manager"
       name: "Maurice Schaded"
       person_id: "77222"
@@ -238,6 +244,15 @@ people:
     - role: "production manager"
       name: "Mitchell Erickson"
       person_id: "81190"
+    - role: "production photographer"
+      name: "Sy Friedman"
+      person_id: "102445"
+    - role: "Music Contractor"
+      name: "Abba Bogin"
+      person_id: "513"
+    - role: "Costume Supervisor"
+      name: "Mary McKinley"
+      person_id: "76093"
     - role: "Production Manager"
       name: "Mitchell Erickson"
       person_id: "81190"
@@ -464,6 +479,8 @@ No guest appearances recorded.
 | Assistant Stage Manager | Dino Laudicina, Paul Forste |
 | Casting | Dick Miller, John Handy |
 | Company Manager | Maurice Schaded |
+| Costume Supervisor | Mary McKinley |
+| Music Contractor | Abba Bogin |
 | Press Representative | C George Willard |
 | Production Manager | Mitchell Erickson |
 | Stage Manager | John Handy |
@@ -471,8 +488,11 @@ No guest appearances recorded.
 | assistant stage manager | Dino Laudicina |
 | casting | Dick Miller |
 | company manager | Maurice Schaded |
+| costume supervisor | Mary McKinley |
+| music contractor | Abba Bogin |
 | press representative | C George Willard |
 | production manager | Mitchell Erickson |
+| production photographer | Sy Friedman |
 | stage manager | John Handy |
 
 ## Orchestra
@@ -484,13 +504,8 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Based on "The Turn of the Screw" | Henry James |
-| Costume Supervisor | Mary McKinley |
-| Music Contractor | Abba Bogin |
 | Photographer | Sy Friedman |
 | Production Soundman | Jack Mann |
-| costume supervisor | Mary McKinley |
-| music contractor | Abba Bogin |
-| production photographer | Sy Friedman |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

@@ -212,6 +212,9 @@ people:
     - role: "Properties Supervisor"
       name: "Jessica Zivny"
       person_id: "pbp-jessicazivny"
+    - role: "Vocal Coach"
+      name: "Kate Wilson"
+      person_id: "62142"
     - role: "General Manager, Manhattan Theatre Club"
       name: "Robert Carroll"
       person_id: "93858"
@@ -625,6 +628,7 @@ No music credits recorded.
 | Production Stage Manager | Narda Alcorn |
 | Properties Supervisor | Jessica Zivny |
 | Stage Manager | Abbie Betts |
+| Vocal Coach | Kate Wilson |
 
 ## Orchestra
 
@@ -637,7 +641,6 @@ No orchestra credits recorded.
 | Artistic Advisor, Manhattan Theatre Club | Kwame Kwei Armah |
 | Production Photography | Matthew Murphy |
 | Set Design | Lee Jellinek |
-| Vocal Coach | Kate Wilson |
 | Website Design | AKA |
 
 ## Box Office

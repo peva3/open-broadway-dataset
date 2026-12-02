@@ -360,6 +360,9 @@ people:
       name: "The Playwrights' Company"
       person_id: "103876"
   crew:
+    - role: "assistant to mr. spencer"
+      name: "Florence Klotz"
+      person_id: "34110"
     - role: "assistant stage manager"
       name: "James Karr"
       person_id: "51734"
@@ -369,12 +372,18 @@ people:
     - role: "company manager"
       name: "Leonard Field"
       person_id: "66369"
+    - role: "production assistant"
+      name: "Malcolm Wells"
+      person_id: "71793"
     - role: "production stage manager"
       name: "Philip Mathias"
       person_id: "89789"
     - role: "associate press representative"
       name: "Reginald Denenholz"
       person_id: "92034"
+    - role: "assistant to mr. edwards"
+      name: "Richard Burns"
+      person_id: "92565"
     - role: "stage manager"
       name: "Tony Kraber"
       person_id: "105912"
@@ -687,11 +696,14 @@ No music credits recorded.
 | Production Stage Manager | Philip Mathias |
 | Stage Manager | Tony Kraber |
 | assistant stage manager | James Karr |
+| assistant to mr. edwards | Richard Burns |
+| assistant to mr. spencer | Florence Klotz |
 | associate press representative | Reginald Denenholz |
 | business manager | Victor Samrock |
 | company manager | Leonard Field |
 | master carpenter | Larry Bland |
 | press representative | William Fields |
+| production assistant | Malcolm Wells |
 | production stage manager | Philip Mathias |
 | stage manager | Tony Kraber |
 
@@ -706,10 +718,7 @@ No orchestra credits recorded.
 | Based On A Story By | Eudora Welty |
 | Lighting Supervisor | Klaus Holm |
 | Music Advisor | Lehman Engel |
-| assistant to mr. edwards | Richard Burns |
-| assistant to mr. spencer | Florence Klotz |
 | lighting supervisor | Klaus Holm |
-| production assistant | Malcolm Wells |
 
 ## Box Office
 

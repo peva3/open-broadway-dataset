@@ -544,6 +544,9 @@ people:
     - role: "general press representative"
       name: "Robert Reud"
       person_id: "94727"
+    - role: "Production Supervisor"
+      name: "John Murray Anderson"
+      person_id: "58216"
     - role: "Stage Manager"
       name: "Murray Jay Queen"
       person_id: "83041"
@@ -753,6 +756,7 @@ No guest appearances recorded.
 | --- | --- |
 | General Manager | Leon Spachner |
 | General Press Representative | Robert Reud |
+| Production Supervisor | John Murray Anderson |
 | Stage Manager | Murray Jay Queen |
 | general manager | Leon Spachner |
 | general press representative | Robert Reud |
@@ -772,7 +776,6 @@ No orchestra credits recorded.
 | Lyrics | Dorothy Fields |
 | Music | Jimmy McHugh |
 | Principal Dance Routine Arrangements | Buddy Bradley |
-| Production Supervisor | John Murray Anderson |
 
 ## Box Office
 

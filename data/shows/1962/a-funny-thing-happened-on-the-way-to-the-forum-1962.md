@@ -531,6 +531,9 @@ people:
       name: "Harold Prince"
       person_id: "43400"
   crew:
+    - role: "assistant to mr. prince"
+      name: "Annette Brafman Meyers"
+      person_id: "5966"
     - role: "general manager"
       name: "Carl Fisher"
       person_id: "14270"
@@ -543,12 +546,21 @@ people:
     - role: "casting"
       name: "Judith Abbott"
       person_id: "60666"
+    - role: "production assistant to jean rosenthal"
+      name: "Marian Kinsella"
+      person_id: "73216"
+    - role: "music preparation supervisor"
+      name: "Mathilde Pincus"
+      person_id: "76532"
     - role: "production stage manager"
       name: "Ruth Mitchell"
       person_id: "97326"
     - role: "press representative"
       name: "Sol Jacobson"
       person_id: "100469"
+    - role: "Music Preparation Supervisor"
+      name: "Mathilde Pincus"
+      person_id: "76532"
     - role: "Production Stage Manager"
       name: "Ruth Mitchell"
       person_id: "97326"
@@ -993,13 +1005,17 @@ No guest appearances recorded.
 | Casting | Judith Abbott |
 | Company Manager | Clarence Jacobson |
 | General Manager | Carl Fisher |
+| Music Preparation Supervisor | Mathilde Pincus |
 | Press Representative | Lewis Harmon, Mary Bryant, Sol Jacobson |
 | Production Stage Manager | Ruth Mitchell |
 | Stage Manager | James Bronson |
 | advertising | Ingram Ash |
+| assistant to mr. prince | Annette Brafman Meyers |
 | casting | Judith Abbott |
 | general manager | Carl Fisher |
+| music preparation supervisor | Mathilde Pincus |
 | press representative | Sol Jacobson |
+| production assistant to jean rosenthal | Marian Kinsella |
 | production stage manager | Ruth Mitchell |
 | stage manager | James Bronson |
 
@@ -1016,10 +1032,6 @@ No orchestra credits recorded.
 | Dance Arrangements | Hal Schaefer |
 | Lyrics | Stephen Sondheim |
 | Music | Stephen Sondheim |
-| Music Preparation Supervisor | Mathilde Pincus |
-| assistant to mr. prince | Annette Brafman Meyers |
-| music preparation supervisor | Mathilde Pincus |
-| production assistant to jean rosenthal | Marian Kinsella |
 
 ## Box Office
 

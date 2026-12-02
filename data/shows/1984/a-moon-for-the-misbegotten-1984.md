@@ -192,12 +192,18 @@ people:
     - role: "advertising"
       name: "Inc. Serino Coyne"
       person_id: "99323"
+    - role: "technical supervisor"
+      name: "Inc. Theatrical Services"
+      person_id: "104001"
     - role: "Production Stage Manager"
       name: "Sally Jacobs"
       person_id: "97939"
     - role: "Stage Manager"
       name: "Philip Cusack"
       person_id: "89695"
+    - role: "Technical Supervisor"
+      name: "Theatrical Services, Inc."
+      person_id: "pbp-theatricalservicesinc"
     - role: "Casting"
       name: "Stanley Soble"
       person_id: "100963"
@@ -457,11 +463,13 @@ No guest appearances recorded.
 | General Press Representative | Bill Evans &amp; Associates |
 | Production Stage Manager | Sally Jacobs |
 | Stage Manager | Philip Cusack |
+| Technical Supervisor | Theatrical Services, Inc. |
 | advertising | Inc. Serino Coyne |
 | company manager | Max Allentuck |
 | general manager | Robert Kamlot |
 | production stage manager | Sally J Jacobs |
 | stage manager | Philip Cusack |
+| technical supervisor | Inc. Theatrical Services |
 
 ## Orchestra
 
@@ -472,10 +480,8 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | An early version was performed at | Riverside Studios |
-| Technical Supervisor | Theatrical Services, Inc. |
 | This production originated at | American Repertory Theater |
 | logo design | Frank Verlizzo |
-| technical supervisor | Inc. Theatrical Services |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

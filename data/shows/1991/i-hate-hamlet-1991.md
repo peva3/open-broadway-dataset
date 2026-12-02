@@ -253,6 +253,9 @@ people:
     - role: "production stage manager"
       name: "Pat Sosnow"
       person_id: "86869"
+    - role: "technical supervisor"
+      name: "Peter Fulbright"
+      person_id: "89162"
     - role: "company manager"
       name: "Sally Campbell Morse"
       person_id: "97900"
@@ -262,6 +265,9 @@ people:
     - role: "Stage Manager"
       name: "Eric S Osbun"
       person_id: "31240"
+    - role: "Technical Supervisor"
+      name: "Peter Fulbright"
+      person_id: "89162"
     - role: "Casting"
       name: "John Lyons"
       person_id: "58013"
@@ -626,6 +632,7 @@ No guest appearances recorded.
 | General Press Representative | Adrian Bryan Brown |
 | Production Stage Manager | Pat Sosnow |
 | Stage Manager | Eric S Osbun |
+| Technical Supervisor | Peter Fulbright |
 | advertising | Grey Entertainment & Media |
 | casting | John Lyons |
 | company manager | Sally Campbell Morse |
@@ -633,6 +640,7 @@ No guest appearances recorded.
 | general press representative | Adrian Bryan Brown |
 | production stage manager | Pat Sosnow |
 | stage manager | Eric S Osbun |
+| technical supervisor | Peter Fulbright |
 
 ## Orchestra
 
@@ -644,8 +652,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Dance Consultant | Peter Anastos |
 | Originally Developed | Capital Repertory Company |
-| Technical Supervisor | Peter Fulbright |
-| technical supervisor | Peter Fulbright |
 
 ## Box Office
 

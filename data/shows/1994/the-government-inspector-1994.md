@@ -562,6 +562,9 @@ people:
     - role: "general press representative"
       name: "Inc. Springer Associates"
       person_id: "100713"
+    - role: "production supervisor"
+      name: "Suzanne Prueter"
+      person_id: "102372"
     - role: "Production Manager"
       name: "Technical Theater Services, Ltd."
       person_id: "pbp-technicaltheaterservicesltd"
@@ -571,6 +574,9 @@ people:
     - role: "Production Manager"
       name: "Rhys Williams"
       person_id: "92400"
+    - role: "Production Supervisor"
+      name: "Suzanne Prueter"
+      person_id: "102372"
     - role: "Production Stage Manager"
       name: "Michael Ritchie"
       person_id: "79112"
@@ -811,12 +817,14 @@ No guest appearances recorded.
 | General Press Representative | Springer Associates PR, Springer Associates, Inc. |
 | Production Manager | John H. Paull, III, Rhys Williams, Technical Theater Services, Ltd. |
 | Production Stage Manager | Michael Ritchie |
+| Production Supervisor | Suzanne Prueter |
 | casting | Elizabeth R Woodman |
 | company manager | Brig Berney |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Inc. Springer Associates |
 | production manager | Rhys Williams |
 | production stage manager | Michael Ritchie |
+| production supervisor | Suzanne Prueter |
 
 ## Orchestra
 
@@ -830,8 +838,6 @@ No orchestra credits recorded.
 | American Version | Marc Vietor |
 | Artistic Advisor | Michael Langham |
 | Founder and Artistic Advisor | Tony Randall |
-| Production Supervisor | Suzanne Prueter |
-| production supervisor | Suzanne Prueter |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

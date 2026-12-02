@@ -573,12 +573,24 @@ people:
     - role: "casting"
       name: "Amy Schecter"
       person_id: "4431"
+    - role: "technical supervisor"
+      name: "Arthur Siccardi"
+      person_id: "7303"
+    - role: "dance captain"
+      name: "Bonnie Walker"
+      person_id: "12453"
     - role: "production stage manager"
       name: "Craig Jacobs"
       person_id: "19971"
     - role: "assistant stage manager"
       name: "James Bernardi"
       person_id: "51218"
+    - role: "production supervisor"
+      name: "James Pentecost"
+      person_id: "52023"
+    - role: "musical coordinator"
+      name: "John Monaco"
+      person_id: "58182"
     - role: "company manager"
       name: "Nancy Nagel Gibbs"
       person_id: "83548"
@@ -588,9 +600,21 @@ people:
     - role: "general press representative"
       name: "Shirley+Herz+Associates"
       person_id: "99919"
+    - role: "assistant to ms. katz"
+      name: "Ted Mather"
+      person_id: "103246"
     - role: "stage manager"
       name: "Tom Capps"
       person_id: "105321"
+    - role: "Musical Coordinator"
+      name: "John Monaco"
+      person_id: "58182"
+    - role: "Dance Captain"
+      name: "Bonnie Walker"
+      person_id: "12453"
+    - role: "Production Supervisor"
+      name: "James Pentecost"
+      person_id: "52023"
     - role: "Production Stage Manager"
       name: "Craig Jacobs"
       person_id: "19971"
@@ -603,6 +627,9 @@ people:
     - role: "Automation & Showdeck"
       name: "Feller Precision"
       person_id: "pbp-fellerprecision"
+    - role: "Technical Supervisor"
+      name: "Arthur P Siccardi"
+      person_id: "7224"
     - role: "Casting"
       name: "Stuart Howard"
       person_id: "101838"
@@ -1707,18 +1734,27 @@ No guest appearances recorded.
 | Automation & Showdeck | Feller Precision |
 | Casting | Amy Schecter, Stuart Howard |
 | Company Manager | Barbara Darwall, Jim Brandeberry, Nancy Nagel Gibbs |
+| Dance Captain | Bonnie Walker |
 | General Manager | Alecia Parker |
 | General Press Representative | Shirley+Herz+Associates |
+| Musical Coordinator | John Monaco |
 | Production Stage Manager | Craig Jacobs |
+| Production Supervisor | James Pentecost |
 | Stage Manager | Tom Capps |
+| Technical Supervisor | Arthur P Siccardi |
 | advertising | Inc. Serino Coyne |
 | assistant stage manager | James Bernardi |
+| assistant to ms. katz | Ted Mather |
 | casting | Amy Schecter |
 | company manager | Nancy Nagel Gibbs |
+| dance captain | Bonnie Walker |
 | general manager | Alecia Parker |
 | general press representative | Shirley+Herz+Associates |
+| musical coordinator | John Monaco |
 | production stage manager | Craig Jacobs |
+| production supervisor | James Pentecost |
 | stage manager | Tom Capps |
+| technical supervisor | Arthur Siccardi |
 
 ## Orchestra
 
@@ -1760,20 +1796,11 @@ No guest appearances recorded.
 | --- | --- |
 | Book | Arthur Laurents |
 | Dance Arrangements | John Kander |
-| Dance Captain | Bonnie Walker |
 | Lyrics | Stephen Sondheim |
 | Music | Jule Styne |
-| Musical Coordinator | John Monaco |
 | Produced in Association with | PACE Theatrical Group, Inc., Tokyo Broadcasting System Intl., Inc. |
-| Production Supervisor | James Pentecost |
 | Suggested by the memoirs of | Gypsy Rose Lee |
-| Technical Supervisor | Arthur P Siccardi |
-| assistant to ms. katz | Ted Mather |
 | associate to ms. aldredge | Suzy Benzinger |
-| dance captain | Bonnie Walker |
-| musical coordinator | John Monaco |
-| production supervisor | James Pentecost |
-| technical supervisor | Arthur Siccardi |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

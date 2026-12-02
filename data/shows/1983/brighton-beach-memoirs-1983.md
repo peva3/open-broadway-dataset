@@ -527,6 +527,9 @@ people:
     - role: "general press representative"
       name: "Bill Evans"
       person_id: "11120"
+    - role: "sound consultant"
+      name: "Bill Hennigh"
+      person_id: "11151"
     - role: "company manager"
       name: "Bruce Birkenhead"
       person_id: "13127"
@@ -536,24 +539,45 @@ people:
     - role: "assistant company manager"
       name: "Jane Robinson"
       person_id: "52733"
+    - role: "production photographer"
+      name: "Jay Thompson Visuals"
+      person_id: "53361"
     - role: "general manager"
       name: "Jose Véga"
       person_id: "59334"
+    - role: "assistant to ms. musser"
+      name: "Kirk Bookman"
+      person_id: "63921"
     - role: "advertising"
       name: "Mark Schoenfeld"
       person_id: "74793"
     - role: "casting"
       name: "Meg Simon"
       person_id: "77948"
+    - role: "assistant to ms. zipprodt"
+      name: "Richard Hornung"
+      person_id: "92829"
     - role: "press associate"
       name: "Sandra Manley"
       person_id: "98497"
+    - role: "assistant to mr. mitchell"
+      name: "Steve Saklad"
+      person_id: "101585"
+    - role: "technical supervisor"
+      name: "Inc. Theatrical Services"
+      person_id: "104001"
+    - role: "Sound Consultant"
+      name: "Bill Hennigh"
+      person_id: "11151"
     - role: "Stage Manager"
       name: "Martin Herzer"
       person_id: "75273"
     - role: "Stage Manager"
       name: "Barbara Mae Phillips"
       person_id: "8431"
+    - role: "Technical Supervisor"
+      name: "Theatrical Services, Inc."
+      person_id: "pbp-theatricalservicesinc"
     - role: "New York Casting"
       name: "Marilyn Szatmary"
       person_id: "73884"
@@ -584,6 +608,9 @@ people:
     - role: "Advertising"
       name: "Mark Schoenfeld"
       person_id: "74793"
+    - role: "Production Supervisor"
+      name: "Martin Herzer"
+      person_id: "75273"
     - role: "Stage Manager"
       name: "David Rubenstein"
       person_id: "22224"
@@ -1083,15 +1110,24 @@ No music credits recorded.
 | General Press Representative | Bill Evans |
 | New York Casting | Jane E Cooper, Marilyn Szatmary |
 | Press Associate | Jim Baldassare, Sandra Manley |
+| Production Supervisor | Martin Herzer |
+| Sound Consultant | Bill Hennigh |
 | Stage Manager | Barbara Mae Phillips, David Rubenstein, Martin Herzer |
+| Technical Supervisor | Theatrical Services, Inc. |
 | advertising | Mark Schoenfeld |
 | assistant company manager | Jane Robinson |
+| assistant to mr. mitchell | Steve Saklad |
+| assistant to ms. musser | Kirk Bookman |
+| assistant to ms. zipprodt | Richard Hornung |
 | casting | Meg Simon |
 | company manager | Bruce Birkenhead |
 | general manager | Jose Véga |
 | general press representative | Bill Evans |
 | press associate | Sandra Manley |
+| production photographer | Jay Thompson Visuals |
+| sound consultant | Bill Hennigh |
 | stage manager | David Rubenstein |
+| technical supervisor | Inc. Theatrical Services |
 
 ## Orchestra
 
@@ -1104,16 +1140,7 @@ No orchestra credits recorded.
 | Literary Manager | Ginger Montel |
 | Photographer | Jay Thompson Visuals, Martha Swope |
 | Produced in Association with | Center Theatre Group |
-| Production Supervisor | Martin Herzer |
-| Sound Consultant | Bill Hennigh |
-| Technical Supervisor | Theatrical Services, Inc. |
-| assistant to mr. mitchell | Steve Saklad |
-| assistant to ms. musser | Kirk Bookman |
-| assistant to ms. zipprodt | Richard Hornung |
 | management assistant | Cathy Wilson |
-| production photographer | Jay Thompson Visuals |
-| sound consultant | Bill Hennigh |
-| technical supervisor | Inc. Theatrical Services |
 | theatre owner / operator | The Messrs Nederlander |
 
 ## Box Office

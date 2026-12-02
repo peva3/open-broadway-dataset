@@ -169,6 +169,10 @@ people:
       role: "Staging"
       name: "Frank Vernon"
       person_id: "36045"
+    - department: "direction"
+      role: "Director"
+      name: "Frank Vernon"
+      person_id: "36045"
   producers:
     - role: "producer"
       name: "Lee Shubert"
@@ -302,6 +306,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Frank Vernon |
 | Staging | Frank Vernon |
 | director (staging) | Frank Vernon |
 
@@ -361,3 +366,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-matriarch-11080): opening-night credits, orchestra and understudies.

@@ -354,6 +354,9 @@ people:
       name: "The Peter Hall Company"
       person_id: "pbp-thepeterhallcompany"
   crew:
+    - role: "technical supervisor"
+      name: "Aurora Productions"
+      person_id: "7773"
     - role: "production stage manager"
       name: "David Hyslop"
       person_id: "21874"
@@ -381,6 +384,12 @@ people:
     - role: "Stage Manager"
       name: "Gregory Schanuel"
       person_id: "42008"
+    - role: "Technical Supervisor"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "Technical Supervisor"
+      name: "Gene O'Donovan"
+      person_id: "38003"
     - role: "U.S. Casting"
       name: "Pat McCorkle"
       person_id: "86830"
@@ -918,6 +927,7 @@ No music credits recorded.
 | Press Representative | Eugenie Hero, Philip Rinaldi |
 | Production Stage Manager | David Hyslop |
 | Stage Manager | Greg Schanuel, Gregory Schanuel |
+| Technical Supervisor | Aurora Productions, Gene O'Donovan |
 | U.K. Casting | Gillian Diamond |
 | U.S. Casting | Pat McCorkle |
 | advertising | Grey Entertainment & Media |
@@ -926,6 +936,7 @@ No music credits recorded.
 | general press representative | Philip+Rinaldi+Publicity |
 | production stage manager | David Hyslop |
 | stage manager | Greg Schanuel |
+| technical supervisor | Aurora Productions |
 
 ## Orchestra
 
@@ -937,8 +948,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Photographer/ London | Mark Douet |
 | Photographer/ New york | Joan Marcus |
-| Technical Supervisor | Aurora Productions, Gene O'Donovan |
-| technical supervisor | Aurora Productions |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

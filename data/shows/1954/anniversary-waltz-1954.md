@@ -192,12 +192,18 @@ people:
       name: "Bernard Hart"
       person_id: "9612"
   crew:
+    - role: "assistant to robert mackintosh"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "general manager"
       name: "Al Goldin"
       person_id: "1585"
     - role: "production stage manager"
       name: "Donald Hershey"
       person_id: "24269"
+    - role: "assistant to frederick fox"
+      name: "Margery Quitzau"
+      person_id: "72793"
     - role: "press representative"
       name: "Nat Dorfman"
       person_id: "83717"
@@ -386,6 +392,8 @@ No music credits recorded.
 | Press Representative | Irvin Dorfman, Nat Dorfman, Nat N Dorfman |
 | Production Stage Manager | Don Hershey, Donald Hershey |
 | Stage Manager | Terence J. Little, Terry Little |
+| assistant to frederick fox | Margery Quitzau |
+| assistant to robert mackintosh | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general manager | Al Goldin |
 | press representative | Nat Dorfman |
 | production stage manager | Donald Hershey |
@@ -399,8 +407,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| assistant to frederick fox | Margery Quitzau |
-| assistant to robert mackintosh | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner | The Shubert Organization |
 

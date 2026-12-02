@@ -411,12 +411,21 @@ people:
     - role: "company manager"
       name: "Brig Berney"
       person_id: "12997"
+    - role: "fight captain"
+      name: "Fred Arsenault"
+      person_id: "36292"
     - role: "stage manager"
       name: "Jason Hindelang"
       person_id: "53129"
     - role: "casting"
       name: "Jay Binder"
       person_id: "53242"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
+    - role: "technical supervisor"
+      name: "Larry Morley"
+      person_id: "64758"
     - role: "press representative"
       name: "Richard Kornberg +Associates"
       person_id: "92888"
@@ -441,6 +450,12 @@ people:
     - role: "Stage Manager"
       name: "Jason Hindelang"
       person_id: "53129"
+    - role: "Fight Captain"
+      name: "Freddy Arsenault"
+      person_id: "36766"
+    - role: "Technical Supervisor"
+      name: "Larry Morley"
+      person_id: "64758"
     - role: "Casting"
       name: "Jay Binder"
       person_id: "53242"
@@ -858,6 +873,7 @@ No music credits recorded.
 | Advertising | Serino Coyne |
 | Casting | Jack Bowdan, Jay Binder |
 | Company Manager | Brig Berney |
+| Fight Captain | Freddy Arsenault |
 | General Manager | RichardsCliman Inc |
 | General Press Representative | Richard Kornberg &amp; Associates |
 | Marketing | Type A Marketing |
@@ -865,15 +881,19 @@ No music credits recorded.
 | Press Representative | Billy Zavelson, Danielle McGarry, Don Summa, Richard Kornberg, Richard Kornberg +Associates |
 | Production Stage Manager | Tripp Phillips |
 | Stage Manager | Jason Hindelang |
+| Technical Supervisor | Larry Morley |
 | advertising | Inc. Serino Coyne |
 | casting | Jay Binder |
 | company manager | Brig Berney |
+| fight captain | Fred Arsenault |
 | general manager | Inc. Richards / Climan |
 | general manager richards / climan, inc. | Tamar Climan |
 | marketing | Type A Marketing |
 | press representative | Richard Kornberg +Associates |
+| production photographer | Joan Marcus |
 | production stage manager | Tripp Phillips |
 | stage manager | Jason Hindelang |
+| technical supervisor | Larry Morley |
 
 ## Orchestra
 
@@ -884,15 +904,10 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Additional Photography | Joan Marcus |
-| Fight Captain | Freddy Arsenault |
 | General Management | RichardsCliman Inc |
 | Original Music | David Van+Tieghem |
 | Photographer | Carol Rosegg |
 | Production Staff | Actors' Equity Association |
-| Technical Supervisor | Larry Morley |
-| fight captain | Fred Arsenault |
-| production photographer | Joan Marcus |
-| technical supervisor | Larry Morley |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

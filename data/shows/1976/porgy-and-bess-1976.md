@@ -809,12 +809,18 @@ people:
     - role: "company manager"
       name: "Bill Liberman"
       person_id: "11191"
+    - role: "music preparation"
+      name: "George Darden"
+      person_id: "38574"
     - role: "production stage manager"
       name: "Helaine Head"
       person_id: "44958"
     - role: "advertising"
       name: "Lawrence Weiner And Associates"
       person_id: "65401"
+    - role: "music contractor"
+      name: "Mel Rodnon"
+      person_id: "78022"
     - role: "general manager"
       name: "Robert A Buckley"
       person_id: "93662"
@@ -824,6 +830,12 @@ people:
     - role: "assistant stage manager"
       name: "William Gammon"
       person_id: "110660"
+    - role: "Music Contractor"
+      name: "Mel Rodnon"
+      person_id: "78022"
+    - role: "Music Preparation"
+      name: "George Darden"
+      person_id: "38574"
     - role: "Production Stage Manager"
       name: "Helaine Head"
       person_id: "44958"
@@ -1372,6 +1384,8 @@ No guest appearances recorded.
 | Assistant Stage Manager | William Gammon |
 | Company Manager | Bill Liberman |
 | General Manager | Robert A Buckley |
+| Music Contractor | Mel Rodnon |
+| Music Preparation | George Darden |
 | Press Representative | Marilynn LeVine, Michael Alpert, Warren Knowlton |
 | Production Stage Manager | Helaine Head |
 | Stage Manager | Sally McCravey |
@@ -1379,6 +1393,8 @@ No guest appearances recorded.
 | assistant stage manager | William Gammon |
 | company manager | Bill Liberman |
 | general manager | Robert A Buckley |
+| music contractor | Mel Rodnon |
+| music preparation | George Darden |
 | production stage manager | Helaine Head |
 | stage manager | Sally McCravey |
 
@@ -1395,11 +1411,7 @@ No orchestra credits recorded.
 | Founded on the play "Porgy" | Dorothy Heyward, DuBose Heyward |
 | Lyrics | DuBose Heyward, Ira Gershwin |
 | Music | George Gershwin |
-| Music Contractor | Mel Rodnon |
-| Music Preparation | George Darden |
 | Produced by Arrangement with | Tams-Witmark Music Library, Inc. |
-| music contractor | Mel Rodnon |
-| music preparation | George Darden |
 | theatre owner / operator | Gerard Oestreicher |
 
 ## Box Office

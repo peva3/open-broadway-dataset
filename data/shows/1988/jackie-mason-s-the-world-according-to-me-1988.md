@@ -101,6 +101,9 @@ people:
     - role: "production stage manager"
       name: "Don Myers"
       person_id: "24053"
+    - role: "technical supervisor"
+      name: "Jeremiah Harris Associates"
+      person_id: "54703"
     - role: "general manager"
       name: "Joseph Harris"
       person_id: "59656"
@@ -113,6 +116,9 @@ people:
     - role: "Production Stage Manager"
       name: "Don Myers"
       person_id: "24053"
+    - role: "Technical Supervisor"
+      name: "Jeremiah Harris Associates"
+      person_id: "54703"
     - role: "General Manager"
       name: "Joseph Harris"
       person_id: "59656"
@@ -276,11 +282,13 @@ No direction and choreography credits recorded.
 | General Manager | Ira Bernstein, Joseph Harris |
 | General Press Representative | Zarem Inc. |
 | Production Stage Manager | Don Myers |
+| Technical Supervisor | Jeremiah Harris Associates |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Thomas P Santopietro |
 | general manager | Joseph Harris |
 | general press representative | Inc. Zarem |
 | production stage manager | Don Myers |
+| technical supervisor | Jeremiah Harris Associates |
 
 ## Orchestra
 
@@ -294,8 +302,6 @@ No direction and choreography credits recorded.
 | --- | --- |
 | Artwork | Al Hirschfeld |
 | Conception | Jackie Mason |
-| Technical Supervisor | Jeremiah Harris Associates |
-| technical supervisor | Jeremiah Harris Associates |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

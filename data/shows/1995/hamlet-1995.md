@@ -431,6 +431,9 @@ people:
     - role: "production stage manager"
       name: "Anne Keefe"
       person_id: "5847"
+    - role: "production supervisor"
+      name: "Aurora Productions"
+      person_id: "7773"
     - role: "press representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
@@ -446,6 +449,9 @@ people:
     - role: "company manager"
       name: "Steven H David"
       person_id: "101655"
+    - role: "Production Supervisor"
+      name: "Aurora Productions"
+      person_id: "7773"
     - role: "Production Stage Manager"
       name: "Anne Keefe"
       person_id: "5847"
@@ -840,6 +846,7 @@ No guest appearances recorded.
 | General Manager | David, Strong, Warner, Inc. |
 | General Press Representative | Aperture Public Relations |
 | Production Stage Manager | Anne Keefe |
+| Production Supervisor | Aurora Productions |
 | Stage Manager | Frank Lombardi |
 | UK Casting | Joyce Nettles |
 | US Casting | Jay Binder |
@@ -849,6 +856,7 @@ No guest appearances recorded.
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press representative | Boneau  Bryan Brown |
 | production stage manager | Anne Keefe |
+| production supervisor | Aurora Productions |
 | stage manager | Frank Lombardi |
 
 ## Orchestra
@@ -859,8 +867,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Production Supervisor | Aurora Productions |
-| production supervisor | Aurora Productions |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

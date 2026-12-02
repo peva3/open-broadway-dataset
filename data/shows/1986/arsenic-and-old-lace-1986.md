@@ -306,6 +306,9 @@ people:
     - role: "Producer"
       name: "Burton C. Kaiser"
       person_id: "pbp-burtonckaiser"
+    - role: "Original Presenter"
+      name: "Great Lakes Theater Festival"
+      person_id: "pbp-greatlakestheaterfestival"
     - role: "Producer"
       name: "Act III Productions (Norman Lear, Founder)"
       person_id: "ibdbp-actiiiproductionsnormanlearfounder"
@@ -317,6 +320,9 @@ people:
       person_id: "74444"
   crew:
     - role: "advertising"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "production photographer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
     - role: "production stage manager"
@@ -674,6 +680,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Marjorie Martin |
+| Original Presenter | Great Lakes Theater Festival |
 | Producer | Act III Productions, Act III Productions (Norman Lear, Founder), Burton C. Kaiser, Burton Kaiser, Elliot Martin, James M Nederlander |
 | associate producer | Marjorie Martin |
 | producer | James M Nederlander |
@@ -693,6 +700,7 @@ No music credits recorded.
 | company manager | Mitchell Brower |
 | general manager | Ralph Roseman |
 | general press representative | Jeffrey Richards Associates |
+| production photographer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Elliott Woodruff |
 | stage manager | Wally Peterson |
 
@@ -705,9 +713,7 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Original N.Y. Production | Howard Lindsay, Russel Crouse |
-| Original Presenter | Great Lakes Theater Festival |
 | Photographer | Martha Swope and Associates |
-| production photographer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner / operator | The Messrs Nederlander |
 
 ## Box Office

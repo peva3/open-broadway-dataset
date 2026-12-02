@@ -771,6 +771,18 @@ people:
       name: "Sydney Beers"
       person_id: "102516"
   crew:
+    - role: "Musical Coordinator"
+      name: "John Monaco"
+      person_id: "58182"
+    - role: "Music Preparation"
+      name: "Donald Oliver"
+      person_id: "24345"
+    - role: "Music Preparation"
+      name: "Evan Morris"
+      person_id: "pbp-evanmorris"
+    - role: "Music Preparation"
+      name: "Chelsea Music Services, Inc."
+      person_id: "pbp-chelseamusicservicesinc"
     - role: "Production Manager"
       name: "Michael Curry"
       person_id: "78569"
@@ -789,6 +801,12 @@ people:
     - role: "Associate Casting"
       name: "Matt Schreiber"
       person_id: "76626"
+    - role: "Dance Captain"
+      name: "Joyce Chittick"
+      person_id: "60497"
+    - role: "Dialect Coach"
+      name: "Tim Monich"
+      person_id: "104975"
     - role: "Company / House Manager"
       name: "Beth Venable"
       person_id: "pbp-bethvenable"
@@ -819,6 +837,9 @@ people:
     - role: "Roundabout General Manager"
       name: "Ellen Richard"
       person_id: "29995"
+    - role: "Production Supervisor"
+      name: "Steve Beers"
+      person_id: "101481"
     - role: "Production Stage Manager"
       name: "Richard Hester"
       person_id: "92816"
@@ -831,6 +852,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Jenny Dewar"
       person_id: "54645"
+    - role: "Dance Captain"
+      name: "Jeff Siebert"
+      person_id: "54224"
     - role: "Company Manager"
       name: "Barbara Crompton"
       person_id: "8189"
@@ -2036,10 +2060,15 @@ No guest appearances recorded.
 | Casting | Pat McCorkle |
 | Company / House Manager | Beth Venable |
 | Company Manager | Barbara Crompton |
+| Dance Captain | Jeff Siebert, Joyce Chittick |
+| Dialect Coach | Tim Monich |
 | General Press Representative | Aperture Public Relations |
+| Music Preparation | Chelsea Music Services, Inc., Donald Oliver, Evan Morris |
+| Musical Coordinator | John Monaco |
 | Press Representative | Adrian Bryan Brown, Amy Nieporent, Andrew Palladino, Erin Dunn, Jackie Green |
 | Production Manager | Michael Curry |
 | Production Stage Manager | Peter Hanson, Peter Wolf, Richard Hester, Sydney Beers |
+| Production Supervisor | Steve Beers |
 | Roundabout Company Manager | Denys Baker, Peilin Chou |
 | Roundabout General Manager | Ellen Richard |
 | Stage Manager | Jon Krause |
@@ -2069,18 +2098,13 @@ No guest appearances recorded.
 | Based on stories by | Christopher Isherwood |
 | Based on the play <i>I Am a Camera</i> by | John Van+Druten |
 | Book | Joe Masteroff |
-| Dance Captain | Jeff Siebert, Joyce Chittick |
-| Dialect Coach | Tim Monich |
 | Electronic Music System Design | Andrew Barrett |
 | Inspired by the 1993 production of "Cabaret" at | The Donmar Warehouse |
 | Kit Kat Band - Alto Sax | Joyce Chittick |
 | Lyrics | Fred Ebb |
 | Music | John Kander |
-| Music Preparation | Chelsea Music Services, Inc., Donald Oliver, Evan Morris |
-| Musical Coordinator | John Monaco |
 | Photographer | Joan Marcus |
 | Produced in Association with | Anita Waxman, Elizabeth Williams |
-| Production Supervisor | Steve Beers |
 | Roundabout Artistic Associate | Jim Carnahan |
 | Set and Club Design | Robert Brill |
 

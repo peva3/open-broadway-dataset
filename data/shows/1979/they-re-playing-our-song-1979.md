@@ -544,12 +544,21 @@ people:
     - role: "production stage manager"
       name: "Craig Jacobs"
       person_id: "19971"
+    - role: "musical coordinator"
+      name: "Earl Shendell"
+      person_id: "26438"
     - role: "advertising"
       name: "Eugene Secunda"
       person_id: "32445"
+    - role: "production photographer"
+      name: "Jay Thompson"
+      person_id: "53360"
     - role: "general manager"
       name: "Jose Véga"
       person_id: "59334"
+    - role: "dance captain"
+      name: "Lani Sundsten"
+      person_id: "64597"
     - role: "assistant company manager"
       name: "Linda Cohen"
       person_id: "67729"
@@ -559,6 +568,12 @@ people:
     - role: "stage manager"
       name: "Pat Trott"
       person_id: "86876"
+    - role: "production supervisor"
+      name: "Philip Cusack"
+      person_id: "89695"
+    - role: "Musical Coordinator"
+      name: "Earl Shendell"
+      person_id: "26438"
     - role: "Press Assistant"
       name: "Claudia McAllister"
       person_id: "18850"
@@ -580,6 +595,9 @@ people:
     - role: "Casting"
       name: "Barry Moss"
       person_id: "8577"
+    - role: "Dance Captain"
+      name: "Lani Sundsten"
+      person_id: "64597"
     - role: "General Manager"
       name: "Jose Véga"
       person_id: "59334"
@@ -616,6 +634,9 @@ people:
     - role: "Stage Manager"
       name: "Pat Trott"
       person_id: "86876"
+    - role: "Production Supervisor"
+      name: "Philip Cusack"
+      person_id: "89695"
     - role: "Company Manager"
       name: "Maurice Schaded"
       person_id: "77222"
@@ -1065,19 +1086,26 @@ No guest appearances recorded.
 | Assistant Company Manager | Linda Cohen |
 | Casting | Barry Moss, Julie Hughes, TNI Casting |
 | Company Manager | Maurice Schaded, Susan Bell |
+| Dance Captain | Lani Sundsten |
 | General Manager | Jose Véga |
+| Musical Coordinator | Earl Shendell |
 | Press Assistant | Claudia McAllister |
 | Press Representative | Bill Evans, Howard Atlee |
 | Production Stage Manager | Craig Jacobs, Martin Herzer, Robert D Currie |
+| Production Supervisor | Philip Cusack |
 | Stage Manager | Bernard Pollack, Michael William Schaefer, Pat Trott, Philip Cusack |
 | advertising | Eugene Secunda |
 | assistant company manager | Linda Cohen |
 | casting | Barry Moss |
 | company manager | Maurice Schaded |
+| dance captain | Lani Sundsten |
 | general manager | Jose Véga |
+| musical coordinator | Earl Shendell |
 | press assistant | Claudia McAllister |
 | press representative | Bill Evans |
+| production photographer | Jay Thompson |
 | production stage manager | Craig Jacobs |
+| production supervisor | Philip Cusack |
 | stage manager | Pat Trott |
 
 ## Orchestra
@@ -1090,16 +1118,9 @@ No orchestra credits recorded.
 | --- | --- |
 | "I Still Believe In Love" (Reprise) sung | Johnny Mathis |
 | Book | Neil Simon |
-| Dance Captain | Lani Sundsten |
 | Music | Marvin Hamlisch |
-| Musical Coordinator | Earl Shendell |
 | Photographer | Jay Thompson |
-| Production Supervisor | Philip Cusack |
 | World Premiere | Center Theatre Group |
-| dance captain | Lani Sundsten |
-| musical coordinator | Earl Shendell |
-| production photographer | Jay Thompson |
-| production supervisor | Philip Cusack |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

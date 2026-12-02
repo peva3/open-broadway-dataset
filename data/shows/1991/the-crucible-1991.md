@@ -436,6 +436,12 @@ people:
     - role: "general press representative"
       name: "Inc. Springer Associates"
       person_id: "100713"
+    - role: "production supervisor"
+      name: "Thomas A Kelly"
+      person_id: "104325"
+    - role: "Production Supervisor"
+      name: "Thomas A Kelly"
+      person_id: "104325"
     - role: "Production Stage Manager"
       name: "Glen Gardali"
       person_id: "40919"
@@ -703,12 +709,14 @@ No guest appearances recorded.
 | General Manager | Niko Associates, Inc. (Manny Kladitis, Founder and President), Niko Companies, Ltd. |
 | General Press Representative | Springer Associates PR, Springer Associates, Inc. |
 | Production Stage Manager | Glen Gardali |
+| Production Supervisor | Thomas A Kelly |
 | Stage Manager | Donna A Drake |
 | casting | Georgianne Walken |
 | company manager | Erich Hamner |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Inc. Springer Associates |
 | production stage manager | Glen Gardali |
+| production supervisor | Thomas A Kelly |
 | stage manager | Donna A Drake |
 
 ## Orchestra
@@ -721,8 +729,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Fight Direction | BH Barry |
 | Founder | Tony Randall |
-| Production Supervisor | Thomas A Kelly |
-| production supervisor | Thomas A Kelly |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

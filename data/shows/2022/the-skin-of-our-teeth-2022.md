@@ -314,6 +314,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Additional Material"
+      name: "Branden Jacobs-Jenkins"
+      person_id: "pbp-brandenjacobsjenkins"
     - department: "direction"
       role: "Director"
       name: "Lileana Blain Cruz"
@@ -406,10 +410,19 @@ people:
     - role: "Casting"
       name: "Daniel Swee"
       person_id: "21074"
+    - role: "Dance Captain"
+      name: "Eunice Bae"
+      person_id: "pbp-eunicebae"
+    - role: "Dance Captain"
+      name: "Tyrone Mitchell Henderson"
+      person_id: "pbp-tyronemitchellhenderson"
     - role: "Production Manager"
       name: "Paul Smithyman"
       person_id: "87999"
     - role: "Stage Manager"
+      name: "Charles M. Turner III"
+      person_id: "16671"
+    - role: "Fight Captain"
       name: "Charles M. Turner III"
       person_id: "16671"
     - role: "1st Assistant Stage Manager"
@@ -424,6 +437,9 @@ people:
     - role: "Props Supervisor"
       name: "BB Props Services"
       person_id: "pbp-bbpropsservices"
+    - role: "Vocal Coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
     - role: "General Manager"
       name: "Jessica Niebanck"
       person_id: "55188"
@@ -448,6 +464,9 @@ people:
     - role: "Advertising/Marketing/Social"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Production Photographer"
+      name: "Julieta Cervantes"
+      person_id: "pbp-julietacervantes"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -877,12 +896,16 @@ No music credits recorded.
 | Associate Press Agent | Juliana Hannett |
 | Casting | Daniel Swee |
 | Company Manager | Matthew Markoff |
+| Dance Captain | Eunice Bae, Tyrone Mitchell Henderson |
+| Fight Captain | Charles M. Turner III |
 | General Manager | Jessica Niebanck |
 | General Press Agent | Philip Rinaldi |
 | Press Associate | Nicholas Buchholz |
 | Production Manager | Paul Smithyman |
+| Production Photographer | Julieta Cervantes |
 | Props Supervisor | BB Props Services, Emiliano Pares |
 | Stage Manager | Charles M. Turner III |
+| Vocal Coach | Deborah Hecht |
 
 ## Orchestra
 
@@ -892,17 +915,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Additional Material | Branden Jacobs-Jenkins |
 | Author | Thornton Wilder |
 | Costumes | Montana Levi Blanco |
-| Dance Captain | Eunice Bae, Tyrone Mitchell Henderson |
-| Fight Captain | Charles M. Turner III |
 | Lighting | Yi Zhao |
-| Production Photographer | Julieta Cervantes |
 | Puppet Design/Direction | James Ortiz |
 | Sets | Adam Rigg |
 | Sound | Palmer Hefferan |
-| Vocal Coach | Deborah Hecht |
 
 ## Box Office
 

@@ -600,6 +600,12 @@ people:
     - role: "Casting"
       name: "Kristian Charbonier"
       person_id: "pbp-kristiancharbonier"
+    - role: "Dance Captain"
+      name: "Ian Liberto"
+      person_id: "47932"
+    - role: "Assistant Dance Captain"
+      name: "Ndaya Dream Hoskins"
+      person_id: "pbp-ndayadreamhoskins"
     - role: "Production Stage Manager"
       name: "Johnny Milani"
       person_id: "58959"
@@ -660,6 +666,12 @@ people:
     - role: "Marketing Supervision"
       name: "Michele Groner"
       person_id: "pbp-michelegroner"
+    - role: "Production Photographer"
+      name: "Paul Kolnik"
+      person_id: "87759"
+    - role: "Production Supervisor"
+      name: "Johnny Milani"
+      person_id: "58959"
     - role: "Production Stage Manager"
       name: "Jillian M Oliver"
       person_id: "55426"
@@ -1192,19 +1204,23 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising, Marketing, Social Media | SpotCo |
+| Assistant Dance Captain | Ndaya Dream Hoskins |
 | Assistant General Manager | Adam First |
 | Assistant Stage Manager | Adriana Guerrero, Brian Lynn, Matt J. Bur |
 | Associate Company Manager | Rachel Roberson |
 | Associate General Manager | Kathy Kim |
 | Casting | Bernard Telsey, Kristian Charbonier |
 | Company Manager | Tyler Siems |
+| Dance Captain | Ian Liberto |
 | Digital Marketing | Situation Interactive |
 | General Manager | 101 Productions, Ltd., Marshall B Purdy |
 | General Press Representative | Polk &amp; Co. |
 | Marketing Supervision | Brand Nexus, Michele Groner |
 | Press Representative | Colgan McNeil, Colleen Dunn, Matt Polk, Nina Chae-Gordon |
+| Production Photographer | Paul Kolnik |
 | Production Properties Maestro | Christopher M. Pantuso |
 | Production Stage Manager | Jillian M Oliver, Johnny Milani |
+| Production Supervisor | Johnny Milani |
 | Stage Manager | Jillian M Oliver, Matt J. Bur |
 
 ## Orchestra
@@ -1232,17 +1248,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Dance Captain | Ndaya Dream Hoskins |
 | Associate Music Coordinator | Anja Wood |
 | Book | Bob Martin, Rick Elice |
-| Dance Captain | Ian Liberto |
 | Lyrics | Scott Wittman |
 | Music & Lyrics | Marc Shaiman |
 | Music Coordinator | Michael Aarons, M² Music |
 | Music Copying | J&amp;J Music Preparation, Jacob Fjeldheim, Josephine Bearden, Russell Bartmus |
 | Music Supervision | Stephen Oremus |
-| Production Photographer | Paul Kolnik |
-| Production Supervisor | Johnny Milani |
 | Technical Supervision | Hudson Theatrical Associates |
 
 ## Box Office

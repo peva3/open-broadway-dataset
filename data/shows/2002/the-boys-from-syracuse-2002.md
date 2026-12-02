@@ -566,18 +566,36 @@ people:
     - role: "company manager"
       name: "Jean Haring"
       person_id: "53582"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
+    - role: "musical coordinator"
+      name: "John Miller"
+      person_id: "58164"
     - role: "production stage manager"
       name: "Peter Hanson"
       person_id: "89208"
+    - role: "technical supervisor"
+      name: "Steve Beers"
+      person_id: "101481"
     - role: "roundabout general manager"
       name: "Sydney Davolos"
       person_id: "102532"
+    - role: "Musical Coordinator"
+      name: "John Miller"
+      person_id: "58164"
+    - role: "Music Preparation"
+      name: "Miller Music Services"
+      person_id: "79963"
     - role: "Production Stage Manager"
       name: "Peter Hanson"
       person_id: "89208"
     - role: "Stage Manager"
       name: "James Mountcastle"
       person_id: "51947"
+    - role: "Technical Supervisor"
+      name: "Steve Beers"
+      person_id: "101481"
     - role: "Roundabout General Manager"
       name: "Sydney Beers"
       person_id: "102516"
@@ -978,15 +996,21 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Company Manager | Jean Haring |
+| Music Preparation | Miller Music Services |
+| Musical Coordinator | John Miller |
 | Press Representative | Aperture Public Relations, Boneau  Bryan Brown |
 | Production Stage Manager | Peter Hanson |
 | Roundabout General Manager | Sydney Beers, Sydney Davolos |
 | Stage Manager | James Mountcastle |
+| Technical Supervisor | Steve Beers |
 | company manager | Jean Haring |
+| musical coordinator | John Miller |
 | press representative | Boneau  Bryan Brown |
+| production photographer | Joan Marcus |
 | production stage manager | Peter Hanson |
 | roundabout general manager | Sydney Davolos |
 | stage manager | James Mountcastle |
+| technical supervisor | Steve Beers |
 
 ## Orchestra
 
@@ -1017,16 +1041,10 @@ No guest appearances recorded.
 | Dance Arrangements | David Krane |
 | Lyrics | Lorenz Hart |
 | Music | Richard Rodgers |
-| Music Preparation | Miller Music Services |
-| Musical Coordinator | John Miller |
 | New Book | Nicky Silver |
 | Photographer | Joan Marcus |
-| Technical Supervisor | Steve Beers |
 | book revisions | Nicky Silver |
 | music | Richard Rodgers |
-| musical coordinator | John Miller |
-| production photographer | Joan Marcus |
-| technical supervisor | Steve Beers |
 
 ## Box Office
 

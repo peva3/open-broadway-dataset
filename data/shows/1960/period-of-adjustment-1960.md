@@ -229,6 +229,9 @@ people:
     - role: "general press representative"
       name: "Harvey B Sabinson"
       person_id: "44551"
+    - role: "assistant to miss zipprodt"
+      name: "Joe Codori"
+      person_id: "56274"
     - role: "general manager"
       name: "Joseph Harris"
       person_id: "59656"
@@ -464,6 +467,7 @@ No music credits recorded.
 | Press Representative | David Powers, Lila Glaser, Lila Glaser King, Ted Goldsmith |
 | Production Stage Manager | William Chambers |
 | Stage Manager | Arthur Marlowe |
+| assistant to miss zipprodt | Joe Codori |
 | company manager | Arthur Waxman |
 | general manager | Joseph Harris |
 | general press representative | Harvey B Sabinson |
@@ -480,7 +484,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Bessie is trained and supplied by Howard Finkelstein of | Animal Artists |
-| assistant to miss zipprodt | Joe Codori |
 
 ## Box Office
 

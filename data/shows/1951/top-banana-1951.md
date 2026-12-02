@@ -765,6 +765,12 @@ people:
     - role: "assistant stage manager"
       name: "Louis De+Mangus"
       person_id: "69039"
+    - role: "orchestra personnel manager"
+      name: "Meyer Davis"
+      person_id: "78364"
+    - role: "Orchestra Personnel Manager"
+      name: "Meyer Davis"
+      person_id: "78364"
     - role: "Production Stage Manager"
       name: "Fred Hebert"
       person_id: "36442"
@@ -1147,12 +1153,14 @@ No guest appearances recorded.
 | Company Manager | Joe Roth |
 | General Manager | Harry Zevin |
 | General Press Representative | Bill Doll |
+| Orchestra Personnel Manager | Meyer Davis |
 | Production Stage Manager | Fred Hebert |
 | Stage Manager | Danny Brennan |
 | assistant stage manager | Louis De+Mangus |
 | company manager | Joe Roth |
 | general manager | Harry Zevin |
 | general press representative | Bill Doll |
+| orchestra personnel manager | Meyer Davis |
 | production stage manager | Fred Hebert |
 | stage manager | Danny Brennan |
 
@@ -1168,8 +1176,6 @@ No orchestra credits recorded.
 | Featured Songs | Bill Finnigan |
 | Lyrics | Johnny Mercer |
 | Music | Johnny Mercer |
-| Orchestra Personnel Manager | Meyer Davis |
-| orchestra personnel manager | Meyer Davis |
 
 ## Box Office
 

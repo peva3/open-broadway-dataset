@@ -252,6 +252,9 @@ people:
     - role: "Tour Marketing"
       name: "Kristy Maple"
       person_id: "pbp-kristymaple"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "House Manager"
       name: "Judy Brown"
       person_id: "ibdbp-judybrown"
@@ -469,6 +472,7 @@ No guest appearances recorded.
 | National Publicity Representation | DKC |
 | Press Representative | Adrian Bryan Brown, Angela Yamarone, Boneau  Bryan Brown, Michelle Farabaugh |
 | Production Manager | Joshua Scherr |
+| Production Photographer | Joan Marcus |
 | Production Stage Manager | Julia Jones, Julia P Jones |
 | Tour Marketing | Kristy Maple |
 
@@ -483,7 +487,6 @@ No orchestra credits recorded.
 | Magic Consultant | Kevin James |
 | New York Engagement Manager | Alchemy Production Group LLC |
 | New York Technical Coordination | Juniper Street Productions |
-| Production Photographer | Joan Marcus |
 | Video Design | Philippe Dumas |
 
 ## Box Office

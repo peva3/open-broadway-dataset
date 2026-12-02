@@ -175,6 +175,9 @@ people:
     - role: "casting consultant"
       name: "David Tochterman"
       person_id: "22348"
+    - role: "production associate"
+      name: "Dennis Aspland"
+      person_id: "22996"
     - role: "production stage manager"
       name: "Duane Mazey"
       person_id: "25865"
@@ -184,6 +187,9 @@ people:
     - role: "press assistant"
       name: "Marc Routh"
       person_id: "72048"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
     - role: "general press representative"
       name: "Milly Schoenbaum"
       person_id: "80027"
@@ -383,6 +389,8 @@ No music credits recorded.
 | general press representative | Milly Schoenbaum |
 | press assistant | Marc Routh |
 | press representative | Leo Stern |
+| production associate | Dennis Aspland |
+| production photographer | Martha Swope |
 | production stage manager | Duane Mazey |
 | stage manager | Warren Crane |
 
@@ -396,8 +404,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Photographer | Martha Swope |
 | Produced in association with | Sally Sears |
-| production associate | Dennis Aspland |
-| production photographer | Martha Swope |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

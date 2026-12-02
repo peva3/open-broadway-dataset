@@ -236,6 +236,12 @@ people:
     - role: "casting"
       name: "Michael Shurtleff"
       person_id: "79177"
+    - role: "production supervisor"
+      name: "Neil C Hartley"
+      person_id: "84107"
+    - role: "Production Supervisor"
+      name: "Neil C Hartley"
+      person_id: "84107"
     - role: "Production Stage Manager"
       name: "Del Hughes"
       person_id: "22821"
@@ -485,6 +491,7 @@ No guest appearances recorded.
 | General Manager | Jack Schlissel |
 | Press Representative | Bill Doll |
 | Production Stage Manager | Del Hughes |
+| Production Supervisor | Neil C Hartley |
 | Stage Manager | James Stark, Kathleen A Sullivan |
 | advertising | Fred Golden |
 | assistant stage manager | James Stark |
@@ -493,6 +500,7 @@ No guest appearances recorded.
 | general manager | Jack Schlissel |
 | press representative | Bill Doll |
 | production stage manager | Del Hughes |
+| production supervisor | Neil C Hartley |
 | stage manager | Kathleen A Sullivan |
 
 ## Orchestra
@@ -505,8 +513,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Produced by Arrangement with | Donald Albery, Oscar Lewenstein |
 | Production Design | Oliver Smith |
-| Production Supervisor | Neil C Hartley |
-| production supervisor | Neil C Hartley |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

@@ -141,6 +141,10 @@ people:
       name: "Stephen Schwartz"
       person_id: "101397"
     - department: "writing"
+      role: "conceiver"
+      name: "John Michael Tebelak"
+      person_id: "58887"
+    - department: "writing"
       role: "source material (original author)"
       name: "St Matthew"
       person_id: "100734"
@@ -335,9 +339,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| conceiver | John Michael Tebelak |
+No other credits credits recorded.
 
 ## Box Office
 

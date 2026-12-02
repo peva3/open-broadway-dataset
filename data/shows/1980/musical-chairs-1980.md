@@ -163,9 +163,17 @@ people:
       name: "Barry H Gordon"
       person_id: "8538"
     - department: "music"
+      role: "Music Arrangements"
+      name: "Ada Janik"
+      person_id: "690"
+    - department: "music"
       role: "Music Orchestrations"
       name: "Ada Janik"
       person_id: "690"
+    - department: "music"
+      role: "Music Arrangements"
+      name: "Dick Lieb"
+      person_id: "23497"
     - department: "music"
       role: "Music Orchestrations"
       name: "Dick Lieb"
@@ -299,12 +307,18 @@ people:
     - role: "casting"
       name: "Mary Jo Slater"
       person_id: "75926"
+    - role: "production photographer"
+      name: "Peter Cunningham"
+      person_id: "89088"
     - role: "advertising"
       name: "Inc. William Hofstetter"
       person_id: "110861"
     - role: "Stage Manager"
       name: "Douglas Walker"
       person_id: "25761"
+    - role: "Dance Captain"
+      name: "Susan Stroman"
+      person_id: "102201"
     - role: "Production Stage Manager"
       name: "Douglas F Goodman"
       person_id: "25659"
@@ -474,6 +488,7 @@ No guest appearances recorded.
 | --- | --- |
 | Composer | Tom Savage |
 | Lyricist | Tom Savage |
+| Music Arrangements | Ada Janik, Dick Lieb |
 | Music Orchestrations | Ada Janik, Dick Lieb |
 | Music orchestrated by | Ada Janik, Dick Lieb |
 | Musical Director | Barry H Gordon |
@@ -520,6 +535,7 @@ No guest appearances recorded.
 | Advertising | Bill Hofstetter, William Hofstetter, Inc. |
 | Casting | Mary Jo Slater |
 | Company Manager | Malcolm Allen |
+| Dance Captain | Susan Stroman |
 | General Manager | Leonard A Mulhern |
 | General Press Representative | Jeffrey Richards Associates |
 | Press Representative | Ben Morse, C George Willard, Warren Knowlton |
@@ -530,6 +546,7 @@ No guest appearances recorded.
 | company manager | Malcolm Allen |
 | general manager | Leonard A Mulhern |
 | general press representative | Jeffrey Richards Associates |
+| production photographer | Peter Cunningham |
 | production stage manager | Douglas F Goodman |
 | stage manager | Douglas Walker |
 
@@ -545,7 +562,6 @@ No orchestra credits recorded.
 | Book | Barry Berg, Ken Donnelly, Tom Savage |
 | Brad | Randall Easterbrook |
 | Brown Suit | Edward Earle |
-| Dance Captain | Susan Stroman |
 | Gary | Jess Richards |
 | Harold | Brandon Maggart |
 | Janet | Joy Franz |
@@ -556,13 +572,11 @@ No orchestra credits recorded.
 | Millie | Enid Blaymore |
 | Miranda | Leslie Anne Wolfe |
 | Music | Tom Savage |
-| Music Arrangements | Ada Janik, Dick Lieb |
 | Photographer | Peter Cunningham |
 | Roberta | Grace Keagy |
 | Sally's Boyfriend | Scott Ellis |
 | Tuxedo | Rick Emery |
 | Valerie Brooks | Lee Meredith |
-| production photographer | Peter Cunningham |
 | theatre operator | Inc. Loubern Broadway |
 
 ## Box Office

@@ -142,6 +142,10 @@ people:
       name: "Clarke Thornton"
       person_id: "18742"
     - department: "design"
+      role: "settings"
+      name: "Linda F Hacker"
+      person_id: "67743"
+    - department: "design"
       role: "costume designer"
       name: "Sam Fleming"
       person_id: "98081"
@@ -298,6 +302,7 @@ No guest appearances recorded.
 | --- | --- |
 | costume designer | Sam Fleming |
 | lighting designer | Clarke Thornton |
+| settings | Linda F Hacker |
 
 ## Producing and Management
 
@@ -318,7 +323,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | book (new) | George Oppenheimer |
-| settings | Linda F Hacker |
 
 ## Box Office
 

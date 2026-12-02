@@ -404,6 +404,9 @@ people:
     - role: "Advertising"
       name: "Berenter Greenhouse &amp; Webster"
       person_id: "pbp-berentergreenhouseampwebster"
+    - role: "Promotions"
+      name: "Gary Shaffer Promotions"
+      person_id: "pbp-garyshafferpromotions"
     - role: "Press Representative"
       name: "The Pete Sanders Group"
       person_id: "pbp-thepetesandersgroup"
@@ -680,6 +683,7 @@ No music credits recorded.
 | Press Associate | Glenna Freedman |
 | Press Representative | Bill Coyle, Glenna Freedman, Miguel Tuason, Pete Sanders, The Pete Sanders Group |
 | Production Stage Manager | Rick Steiger |
+| Promotions | Gary Shaffer Promotions |
 | Promotions and Marketing | Pro-Marketing |
 | Stage Manager | Lisa Iacucci |
 | casting | Amy Schecter |
@@ -699,7 +703,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Photographer | Carol Rosegg |
-| Promotions | Gary Shaffer Promotions |
 | theatre owner / operator | Donald Tick |
 
 ## Box Office

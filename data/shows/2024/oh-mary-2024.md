@@ -390,6 +390,9 @@ people:
     - role: "Advertising & Marketing"
       name: "RPM"
       person_id: "pbp-rpm"
+    - role: "Production Photographer"
+      name: "Emilio Madrid"
+      person_id: "pbp-emiliomadrid"
     - role: "Production Stage Manager"
       name: "John C. Moore"
       person_id: "pbp-johncmoore"
@@ -1391,6 +1394,7 @@ No guest appearances recorded.
 | General Press Representative | grapevine pr |
 | Interim Associate Company Manager | Eric Armstrong |
 | Press Representative | Amanda Marie Miller, Chelsea Nachman, Molly Barnett |
+| Production Photographer | Emilio Madrid |
 | Production Props Supervision | Addison Heeren |
 | Production Stage Manager | Bryan Bauer, John C. Moore |
 
@@ -1405,7 +1409,6 @@ No orchestra credits recorded.
 | Arrangements | David Dabbon |
 | Music | Daniel Kluger |
 | Original Gowns for Cole Escola | Astor Yang |
-| Production Photographer | Emilio Madrid |
 | Social Media | Austin Spero |
 | Technical Supervision | Hudson Theatrical Associates |
 | Vocal Consultant | Liz Caplan |

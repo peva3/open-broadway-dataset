@@ -832,6 +832,9 @@ people:
     - role: "press representative"
       name: "Barlow Hartman Public Relations"
       person_id: "8447"
+    - role: "resident dialect coach"
+      name: "Ben Furey"
+      person_id: "9184"
     - role: "production stage manager"
       name: "Bonnie L Becker"
       person_id: "12426"
@@ -844,15 +847,36 @@ people:
     - role: "stage manager"
       name: "Charles Underhill"
       person_id: "17069"
+    - role: "production photographer"
+      name: "David Scheinmann"
+      person_id: "22252"
     - role: "general manager"
       name: "Devin Keudell"
       person_id: "23202"
+    - role: "music preparation"
+      name: "Katharine Edmonds Emily Grishman Music Preparation/emily G"
+      person_id: "30711"
+    - role: "fight captain"
+      name: "Grady McLeod Bowman"
+      person_id: "41753"
     - role: "company manager"
       name: "Gregg Arst"
       person_id: "41927"
+    - role: "musical coordinator"
+      name: "Michael Keller"
+      person_id: "78841"
+    - role: "dance captain"
+      name: "Michaeljon Slinger"
+      person_id: "79322"
+    - role: "production supervisor"
+      name: "Patrick Sullivan"
+      person_id: "87261"
     - role: "advertising"
       name: "Inc. Spotco"
       person_id: "97728"
+    - role: "dialect coach (uk)"
+      name: "William Conacher"
+      person_id: "110408"
     - role: "\"Expressing Yourself\" Dancer"
       name: "Kevin Bernard"
       person_id: "63592"
@@ -877,6 +901,15 @@ people:
     - role: "\"Expressing Yourself\" Dancer"
       name: "Grant Turner"
       person_id: "41833"
+    - role: "Production Supervisor"
+      name: "Theatrical Services, Inc."
+      person_id: "pbp-theatricalservicesinc"
+    - role: "Production Supervisor"
+      name: "Arthur P Siccardi"
+      person_id: "7224"
+    - role: "Production Supervisor"
+      name: "Patrick Sullivan"
+      person_id: "87261"
     - role: "Production Stage Manager"
       name: "Bonnie L Becker"
       person_id: "12426"
@@ -889,12 +922,27 @@ people:
     - role: "Assistant Stage Manager"
       name: "Mary Kathryn Flynt"
       person_id: "75948"
+    - role: "Fight Captain"
+      name: "Grady McLeod Bowman"
+      person_id: "41753"
     - role: "UK Children's Casting/International Consultant"
       name: "Jessica Ronane"
       person_id: "pbp-jessicaronane"
     - role: "UK Casting/Haydn Gwynne"
       name: "Pippa Ailion"
       person_id: "pbp-pippaailion"
+    - role: "Supervising Dialect Coach"
+      name: "William Conacher"
+      person_id: "110408"
+    - role: "Resident Dialect Coach"
+      name: "Ben Furey"
+      person_id: "9184"
+    - role: "Dance Captain"
+      name: "Greg Graham"
+      person_id: "41883"
+    - role: "Assistant Dance Captain"
+      name: "Cara Kjellman"
+      person_id: "14174"
     - role: "General Manager"
       name: "Nina Lannan Associates"
       person_id: "pbp-ninalannanassociates"
@@ -943,6 +991,27 @@ people:
     - role: "Assistant Stage Manager"
       name: "Andrew C. Gottlieb"
       person_id: "pbp-andrewcgottlieb"
+    - role: "Fight Captain"
+      name: "Jason Babinsky"
+      person_id: "53105"
+    - role: "Dance Captain"
+      name: "Tim Federle"
+      person_id: "104943"
+    - role: "Dance Captain"
+      name: "Cara Kjellman"
+      person_id: "14174"
+    - role: "Dance Captain"
+      name: "Robbie Roby"
+      person_id: "pbp-robbieroby"
+    - role: "Dance Captain"
+      name: "Michaeljon Slinger"
+      person_id: "79322"
+    - role: "Dance Captain"
+      name: "Alison Levenberg"
+      person_id: "pbp-alisonlevenberg"
+    - role: "Dance Captain"
+      name: "David Eggers"
+      person_id: "21695"
     - role: "General Manager"
       name: "Bespoke Theatricals"
       person_id: "10137"
@@ -1011,6 +1080,178 @@ people:
     - instrument: "french horn/tenor horn"
       performer: "Roger Wendt"
       person_id: "95471"
+      chair: null
+    - instrument: "Musician"
+      performer: "Kate Hennig"
+      person_id: "pbp-katehennig"
+      chair: null
+    - instrument: "Musician"
+      performer: "Emily Skinner"
+      person_id: "30782"
+      chair: null
+    - instrument: "Musician"
+      performer: "Gregory Jbara"
+      person_id: "41982"
+      chair: null
+    - instrument: "Musician"
+      performer: "Philip Whitchurch"
+      person_id: "pbp-philipwhitchurch"
+      chair: null
+    - instrument: "Musician"
+      performer: "Daniel Jenkins"
+      person_id: "20959"
+      chair: null
+    - instrument: "Musician"
+      performer: "Katherine McGrath"
+      person_id: "62337"
+      chair: null
+    - instrument: "Musician"
+      performer: "Will Chase"
+      person_id: "109934"
+      chair: null
+    - instrument: "Musician"
+      performer: "Jeff Kready"
+      person_id: "54191"
+      chair: null
+    - instrument: "Musician"
+      performer: "Patrick Mulvey"
+      person_id: "pbp-patrickmulvey"
+      chair: null
+    - instrument: "Musician"
+      performer: "Myles Erlick"
+      person_id: "pbp-myleserlick"
+      chair: null
+    - instrument: "Musician"
+      performer: "Giuseppe Bausilio"
+      person_id: "40692"
+      chair: null
+    - instrument: "Musician"
+      performer: "Dayton Tavares"
+      person_id: "pbp-daytontavares"
+      chair: null
+    - instrument: "Musician"
+      performer: "Michael Dameski"
+      person_id: "pbp-michaeldameski"
+      chair: null
+    - instrument: "Musician"
+      performer: "Liam Redhead"
+      person_id: "pbp-liamredhead"
+      chair: null
+    - instrument: "Musician"
+      performer: "Tommy Batchelor"
+      person_id: "105712"
+      chair: null
+    - instrument: "Musician"
+      performer: "Tade Biesinger"
+      person_id: "pbp-tadebiesinger"
+      chair: null
+    - instrument: "Musician"
+      performer: "Peter Mazurowski"
+      person_id: "pbp-petermazurowski"
+      chair: null
+    - instrument: "Musician"
+      performer: "Joseph Harrington"
+      person_id: "59655"
+      chair: null
+    - instrument: "Musician"
+      performer: "Jacob Clemente"
+      person_id: "pbp-jacobclemente"
+      chair: null
+    - instrument: "Musician"
+      performer: "Julian Elia"
+      person_id: "pbp-julianelia"
+      chair: null
+    - instrument: "Musician"
+      performer: "Alex Ko"
+      person_id: "pbp-alexko"
+      chair: null
+    - instrument: "Musician"
+      performer: "Neil McCaffrey"
+      person_id: "84146"
+      chair: null
+    - instrument: "Musician"
+      performer: "Gabriel Rush"
+      person_id: "pbp-gabrielrush"
+      chair: null
+    - instrument: "Musician"
+      performer: "David Bologna"
+      person_id: "21556"
+      chair: null
+    - instrument: "Musician"
+      performer: "Jake Evan Schwencke"
+      person_id: "pbp-jakeevanschwencke"
+      chair: null
+    - instrument: "Musician"
+      performer: "Trevor Braun"
+      person_id: "106135"
+      chair: null
+    - instrument: "Musician"
+      performer: "Keean Johnson"
+      person_id: "62934"
+      chair: null
+    - instrument: "Musician"
+      performer: "Cameron Clifford"
+      person_id: "14039"
+      chair: null
+    - instrument: "Musician"
+      performer: "Jack Broderick"
+      person_id: "50102"
+      chair: null
+    - instrument: "Musician"
+      performer: "Leah Hocking"
+      person_id: "65494"
+      chair: null
+    - instrument: "Musician"
+      performer: "Easton Smith"
+      person_id: "pbp-eastonsmith"
+      chair: null
+    - instrument: "Musician"
+      performer: "Stephen Hanna"
+      person_id: "101290"
+      chair: null
+    - instrument: "Musician"
+      performer: "William Youmans"
+      person_id: "111739"
+      chair: null
+    - instrument: "Musician"
+      performer: "Stephanie Kurtzuba"
+      person_id: "101149"
+      chair: null
+    - instrument: "Musician"
+      performer: "Kerry O'Malley"
+      person_id: "63566"
+      chair: null
+    - instrument: "Musician"
+      performer: "Laura Marie Duncan"
+      person_id: "64966"
+      chair: null
+    - instrument: "Musician"
+      performer: "Blake Hammond"
+      person_id: "11714"
+      chair: null
+    - instrument: "Musician"
+      performer: "Brianna Fragomeni"
+      person_id: "12978"
+      chair: null
+    - instrument: "Musician"
+      performer: "Aly Brier"
+      person_id: "pbp-alybrier"
+      chair: null
+    - instrument: "Musician"
+      performer: "Georgi James"
+      person_id: "39686"
+      chair: null
+    - instrument: "Musician"
+      performer: "Izzy Hanson Johnston"
+      person_id: "49209"
+      chair: null
+    - instrument: "Musician"
+      performer: "Maria Connelly"
+      person_id: "73068"
+      chair: null
+    - instrument: "Musician"
+      performer: "Lilla Crawford"
+      person_id: "67256"
       chair: null
     - instrument: "Keyboards"
       performer: "Shawn Gough"
@@ -1087,6 +1328,10 @@ people:
     - instrument: "French Horn"
       performer: "Lawrence DiBello"
       person_id: "65282"
+      chair: null
+    - instrument: "Musician"
+      performer: "Actors' Equity Association"
+      person_id: "pbp-actorsequityassociation"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -2463,16 +2708,22 @@ No guest appearances recorded.
 | Advertising | SpotCo |
 | Advertising/Marketing | AKA |
 | Assistant Company Manager | Ashley Berman |
+| Assistant Dance Captain | Cara Kjellman |
 | Assistant Stage Manager | Andrew C. Gottlieb, Charlene Speyerer, Mary Kathryn Flynt, Scott Rowen |
 | Associate Company Manager | Carol M. Oune |
 | Company Manager | Gregg Arst |
+| Dance Captain | Alison Levenberg, Cara Kjellman, David Eggers, Greg Graham, Michaeljon Slinger, Robbie Roby, Tim Federle |
+| Fight Captain | Grady McLeod Bowman, Jason Babinsky |
 | General Manager | Bespoke Theatricals, Devin Keudell, Nina Lannan Associates |
 | General Press Representative | Barlow Hartman, The Hartman Group |
 | Interactive Marketing | Situation Interactive |
 | Marketing | Allied Live |
 | Press Representative | Emily McGill, John Barlow, Juliana Hannett, Michael Hartman, Michelle Bergmann |
 | Production Stage Manager | Bonnie L Becker |
+| Production Supervisor | Arthur P Siccardi, Patrick Sullivan, Theatrical Services, Inc. |
+| Resident Dialect Coach | Ben Furey |
 | Stage Manager | Charles Underhill, Scott Rowen |
+| Supervising Dialect Coach | William Conacher |
 | UK Casting/Haydn Gwynne | Pippa Ailion |
 | UK Children's Casting/International Consultant | Jessica Ronane |
 | advertising | Inc. Spotco |
@@ -2480,10 +2731,18 @@ No guest appearances recorded.
 | assistant stage manager | Charlene Speyerer |
 | associate company manager | Carol Oune |
 | company manager | Gregg Arst |
+| dance captain | Michaeljon Slinger |
+| dialect coach (uk) | William Conacher |
+| fight captain | Grady McLeod Bowman |
 | general manager | Devin Keudell |
 | marketing | Allied Live |
+| music preparation | Katharine Edmonds Emily Grishman Music Preparation/emily G |
+| musical coordinator | Michael Keller |
 | press representative | Barlow Hartman Public Relations |
+| production photographer | David Scheinmann |
 | production stage manager | Bonnie L Becker |
+| production supervisor | Patrick Sullivan |
+| resident dialect coach | Ben Furey |
 | stage manager | Charles Underhill |
 
 ## Orchestra
@@ -2495,6 +2754,7 @@ No guest appearances recorded.
 | French Horn | Eva Conti, Lawrence DiBello, Roger Wendt |
 | Guitar | JJ McGeehan |
 | Keyboards | Annbritt duChateau, Joseph Joubert, Shawn Gough |
+| Musician | Actors' Equity Association, Alex Ko, Aly Brier, Blake Hammond, Brianna Fragomeni, Cameron Clifford, Daniel Jenkins, David Bologna, Dayton Tavares, Easton Smith, Emily Skinner, Gabriel Rush, Georgi James, Giuseppe Bausilio, Gregory Jbara, Izzy Hanson Johnston, Jack Broderick, Jacob Clemente, Jake Evan Schwencke, Jeff Kready, Joseph Harrington, Julian Elia, Kate Hennig, Katherine McGrath, Keean Johnson, Kerry O'Malley, Laura Marie Duncan, Leah Hocking, Liam Redhead, Lilla Crawford, Maria Connelly, Michael Dameski, Myles Erlick, Neil McCaffrey, Patrick Mulvey, Peter Mazurowski, Philip Whitchurch, Stephanie Kurtzuba, Stephen Hanna, Tade Biesinger, Tommy Batchelor, Trevor Braun, Will Chase, William Youmans |
 | Percussion | Howard Joines |
 | Reeds | Edward Salkin, Jay Brandford, Michael Migliore, Rick Heckman |
 | Trombone | Dick Clark, Jack Schatz |
@@ -2518,7 +2778,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Dance Captain | Cara Kjellman |
 | Ballet Girl | Caroline London, Casey Whyland, Corrieanne Stein, Eboni Edwards, Heather Ann Burns, Izzy Hanson Johnston, Juliette Allen Angelo, Marina Micalizzi, Meg Guzulescu, Tessa Netting |
 | Based on the film by | STUDIOCANAL, Universal Theatrical Group |
 | Big Davey | Daniel Oreskes |
@@ -2526,10 +2785,8 @@ No guest appearances recorded.
 | Book | Lee Hall |
 | Clipboard Woman | Jayne Paterson |
 | Dad | Gregory Jbara |
-| Dance Captain | Alison Levenberg, Cara Kjellman, David Eggers, Greg Graham, Michaeljon Slinger, Robbie Roby, Tim Federle |
 | Debbie | Erin Whyland |
 | Ensemble | Aaron Kaburick, Daniel Oreskes, Darrell Grand Moultrie, David Larsen, Donnie Kehr, Eric Gunhus, Grady McLeod Bowman, Grant Turner, Jamie Torcellini, Jayne Paterson, Jeff Kready, Kevin Bernard, Leah Hocking, Merle Louise, Stephanie Kurtzuba, Stephen Hanna, Thommie Retter |
-| Fight Captain | Grady McLeod Bowman, Jason Babinsky |
 | George | Joel Hatch |
 | Grandma | Carole Shelley |
 | Lesley | Stephanie Kurtzuba |
@@ -2543,28 +2800,16 @@ No guest appearances recorded.
 | Music Coordinator | Michael Keller |
 | Music Copying | Emily Grishman Music Preparation |
 | Musical Supervision | Martin Koch |
-| Musician | Actors' Equity Association, Alex Ko, Aly Brier, Blake Hammond, Brianna Fragomeni, Cameron Clifford, Daniel Jenkins, David Bologna, Dayton Tavares, Easton Smith, Emily Skinner, Gabriel Rush, Georgi James, Giuseppe Bausilio, Gregory Jbara, Izzy Hanson Johnston, Jack Broderick, Jacob Clemente, Jake Evan Schwencke, Jeff Kready, Joseph Harrington, Julian Elia, Kate Hennig, Katherine McGrath, Keean Johnson, Kerry O'Malley, Laura Marie Duncan, Leah Hocking, Liam Redhead, Lilla Crawford, Maria Connelly, Michael Dameski, Myles Erlick, Neil McCaffrey, Patrick Mulvey, Peter Mazurowski, Philip Whitchurch, Stephanie Kurtzuba, Stephen Hanna, Tade Biesinger, Tommy Batchelor, Trevor Braun, Will Chase, William Youmans |
 | Older Billy | Stephen Hanna |
 | Photographer | Carol Rosegg, David Scheinmann |
 | Produced in Association with | Weinstein Live Entertainment |
-| Production Supervisor | Arthur P Siccardi, Patrick Sullivan, Theatrical Services, Inc. |
 | Rehearsal Pianist | Aron Accurso, Joseph Joubert |
-| Resident Dialect Coach | Ben Furey |
 | Scab/Posh Dad | Donnie Kehr |
 | Scottish Dancer | Stephen Hanna |
 | Set Design | Ian MacNeil |
 | Small Boy | Matthew Mindler, Mitchell Michaliszyn |
-| Supervising Dialect Coach | William Conacher |
 | Tall Boy/Posh Boy | Keean Johnson, Tommy Batchelor |
 | Tony | Santino Fontana |
-| dance captain | Michaeljon Slinger |
-| dialect coach (uk) | William Conacher |
-| fight captain | Grady McLeod Bowman |
-| music preparation | Katharine Edmonds Emily Grishman Music Preparation/emily G |
-| musical coordinator | Michael Keller |
-| production photographer | David Scheinmann |
-| production supervisor | Patrick Sullivan |
-| resident dialect coach | Ben Furey |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | videographer | Suspension Productions |
 

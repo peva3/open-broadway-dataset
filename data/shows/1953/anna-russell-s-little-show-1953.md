@@ -107,6 +107,10 @@ people:
       name: "Arthur Harris"
       person_id: "7053"
     - department: "music"
+      role: "Music Arrangements"
+      name: "Arthur Harris"
+      person_id: "7053"
+    - department: "music"
       role: "Composer"
       name: "Anna Russell"
       person_id: "5686"
@@ -274,6 +278,7 @@ No guest appearances recorded.
 | --- | --- |
 | Composer | Anna Russell |
 | Lyricist | Anna Russell |
+| Music Arrangements | Arthur Harris |
 | music arranger | Arthur Harris |
 | sketches/composer/lyricist | Anna Russell |
 
@@ -319,7 +324,6 @@ No orchestra credits recorded.
 | Drummer | Alphonse Cimber, Ti-Marcel |
 | Lyrics | Anna Russell |
 | Music | Anna Russell |
-| Music Arrangements | Arthur Harris |
 | Pianist | Arthur Harris, Jane Ashlock |
 | drummer | Alphonse Cimber |
 

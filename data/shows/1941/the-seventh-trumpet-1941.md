@@ -133,7 +133,13 @@ people:
     - role: "Producer"
       name: "Theater Associates, Inc."
       person_id: "pbp-theaterassociatesinc"
-  crew: []
+  crew:
+    - role: "production supervisor"
+      name: "Jean Rosenthal"
+      person_id: "53730"
+    - role: "Production Supervisor"
+      name: "Jean Rosenthal"
+      person_id: "53730"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -177,7 +183,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -272,7 +277,10 @@ No music credits recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Supervisor | Jean Rosenthal |
+| production supervisor | Jean Rosenthal |
 
 ## Orchestra
 
@@ -280,10 +288,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Production Supervisor | Jean Rosenthal |
-| production supervisor | Jean Rosenthal |
+No other credits credits recorded.
 
 ## Box Office
 
@@ -306,7 +311,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.

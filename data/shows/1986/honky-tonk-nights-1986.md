@@ -458,18 +458,33 @@ people:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "production photographer"
+      name: "Bert Andrews"
+      person_id: "9814"
     - role: "assistant stage manager"
       name: "Clifford Schwartz"
       person_id: "19112"
+    - role: "production supervisor"
+      name: "Jeremiah Harris"
+      person_id: "54702"
     - role: "production stage manager"
       name: "Larry Forde"
       person_id: "64695"
     - role: "stage manager"
       name: "Mark Rubinsky"
       person_id: "74779"
+    - role: "dance captain"
+      name: "Robin Kersey"
+      person_id: "95145"
+    - role: "music contractor"
+      name: "\"Red\" Seymour Press"
+      person_id: "99366"
     - role: "casting"
       name: "Stuart Howard Associates"
       person_id: "101839"
+    - role: "Production Supervisor"
+      name: "Jeremiah J Harris"
+      person_id: "54704"
     - role: "Production Stage Manager"
       name: "Larry Forde"
       person_id: "64695"
@@ -482,6 +497,9 @@ people:
     - role: "Casting"
       name: "Stuart Howard"
       person_id: "101838"
+    - role: "Dance Captain"
+      name: "Robin Kersey"
+      person_id: "95145"
     - role: "General Press Representative"
       name: "Mark Goldstaub"
       person_id: "74639"
@@ -709,14 +727,20 @@ No guest appearances recorded.
 | Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
 | Assistant Stage Manager | Clifford Schwartz |
 | Casting | Stuart Howard, Stuart Howard Associates |
+| Dance Captain | Robin Kersey |
 | General Press Representative | Mark Goldstaub, Mark Goldstaub Public Relations |
 | Production Stage Manager | Larry Forde |
+| Production Supervisor | Jeremiah J Harris |
 | Stage Manager | Mark Rubinsky |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Clifford Schwartz |
 | casting | Stuart Howard Associates |
+| dance captain | Robin Kersey |
 | general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| music contractor | "Red" Seymour Press |
+| production photographer | Bert Andrews |
 | production stage manager | Larry Forde |
+| production supervisor | Jeremiah Harris |
 | stage manager | Mark Rubinsky |
 
 ## Orchestra
@@ -729,16 +753,10 @@ No orchestra credits recorded.
 | --- | --- |
 | Book | David Campbell, Ralph G. Allen |
 | Dance Arrangements | David Krane |
-| Dance Captain | Robin Kersey |
 | Lyrics | David Campbell, Ralph G. Allen |
 | Music | Michael Valenti |
 | Photographer | Bert Andrews |
 | Produced in association with | Marty Feinberg, Schellie Archbold |
-| Production Supervisor | Jeremiah J Harris |
-| dance captain | Robin Kersey |
-| music contractor | "Red" Seymour Press |
-| production photographer | Bert Andrews |
-| production supervisor | Jeremiah Harris |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

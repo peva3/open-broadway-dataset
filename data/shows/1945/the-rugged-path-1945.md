@@ -369,6 +369,9 @@ people:
     - role: "production stage manager"
       name: "BD Kranz"
       person_id: "7987"
+    - role: "assistant to captain kanin"
+      name: "Don Richardson"
+      person_id: "24085"
     - role: "assistant stage manager"
       name: "Henry Lascoe"
       person_id: "46228"
@@ -581,6 +584,7 @@ No music credits recorded.
 | Press Representative | Walter Alford, William Fields |
 | Production Stage Manager | Ben Kranz |
 | assistant stage manager | Henry Lascoe |
+| assistant to captain kanin | Don Richardson |
 | business manager | Victor Samrock |
 | press representative | William Fields |
 | production stage manager | BD Kranz |
@@ -591,9 +595,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| assistant to captain kanin | Don Richardson |
+No other credits credits recorded.
 
 ## Box Office
 

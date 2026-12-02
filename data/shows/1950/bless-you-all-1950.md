@@ -881,6 +881,18 @@ people:
       name: "Don Walker"
       person_id: "24133"
     - department: "music"
+      role: "Ballet Music Arrangements"
+      name: "Don Walker"
+      person_id: "24133"
+    - department: "music"
+      role: "Ballet Music Arrangements"
+      name: "Wesley Portnoff"
+      person_id: "109756"
+    - department: "music"
+      role: "Ballet Music Arrangements"
+      name: "Mischa Portnoff"
+      person_id: "pbp-mischaportnoff"
+    - department: "music"
       role: "Vocal Arrangements"
       name: "Lehman Engel"
       person_id: "65787"
@@ -960,21 +972,45 @@ people:
       name: "Herman Levin"
       person_id: "46811"
   crew:
+    - role: "assistant to miss tamaris"
+      name: "Daniel Nagrin"
+      person_id: "21019"
     - role: "stage manager"
       name: "David Jones"
       person_id: "21893"
     - role: "general stage manager"
       name: "Frank Coletti"
       person_id: "35308"
+    - role: "assistant to mr. white"
+      name: "Frank Spencer"
+      person_id: "35974"
+    - role: "music contractor"
+      name: "Morris Stonzek"
+      person_id: "81885"
     - role: "general manager"
       name: "Philip Adler"
       person_id: "89649"
+    - role: "assistant to mr. wilson"
+      name: "RT Ingham"
+      person_id: "90809"
     - role: "assistant stage manager"
       name: "Richard Haas"
       person_id: "92786"
     - role: "press representative"
       name: "Richard Maney"
       person_id: "92951"
+    - role: "Music Contractor"
+      name: "Morris Stonzek"
+      person_id: "81885"
+    - role: "Assistant to Mr. White"
+      name: "Peggy Clark"
+      person_id: "88510"
+    - role: "Assistant to Miss Tamaris"
+      name: "Daniel Nagrin"
+      person_id: "21019"
+    - role: "Assistant to Mr. White"
+      name: "Frank Spencer"
+      person_id: "35974"
     - role: "General Stage Manager"
       name: "Frank Coletti"
       person_id: "35308"
@@ -1270,6 +1306,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Ballet Music Arrangements | Don Walker, Mischa Portnoff, Wesley Portnoff |
 | Composer | Harold J Rome |
 | Lyricist | Harold J Rome |
 | Music Orchestrator | Don Walker |
@@ -1312,13 +1349,20 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Richard Haas |
+| Assistant to Miss Tamaris | Daniel Nagrin |
+| Assistant to Mr. White | Frank Spencer, Peggy Clark |
 | General Manager | Philip Adler |
 | General Stage Manager | Frank Coletti |
+| Music Contractor | Morris Stonzek |
 | Press Representative | Frank Goodman, Lewis Harmon, Richard Maney |
 | Stage Manager | David Jones |
 | assistant stage manager | Richard Haas |
+| assistant to miss tamaris | Daniel Nagrin |
+| assistant to mr. white | Frank Spencer |
+| assistant to mr. wilson | RT Ingham |
 | general manager | Philip Adler |
 | general stage manager | Frank Coletti |
+| music contractor | Morris Stonzek |
 | press representative | Richard Maney |
 | stage manager | David Jones |
 
@@ -1331,20 +1375,12 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | "The Desert Flame" | Don Walker |
-| Assistant to Miss Tamaris | Daniel Nagrin |
-| Assistant to Mr. White | Frank Spencer, Peggy Clark |
-| Ballet Music Arrangements | Don Walker, Mischa Portnoff, Wesley Portnoff |
 | Ballet music composed | Don Walker, Mischa Portnoff, Wesley Portnoff |
 | Dances and Musical Ensembles Staged | Helen Tamiris |
 | Lyrics | Harold J Rome |
 | Music | Harold J Rome |
-| Music Contractor | Morris Stonzek |
 | Production Design | Oliver Smith |
-| assistant to miss tamaris | Daniel Nagrin |
-| assistant to mr. white | Frank Spencer |
-| assistant to mr. wilson | RT Ingham |
 | dance arrangements (ballet) | Don Walker |
-| music contractor | Morris Stonzek |
 | theatre owner / operator | Anthony Brady Farrell |
 
 ## Box Office

@@ -115,6 +115,10 @@ people:
       role: "music arranger"
       name: "Frank Ventre"
       person_id: "36041"
+    - department: "music"
+      role: "Music Arrangements"
+      name: "Frank Ventre"
+      person_id: "36041"
     - department: "writing"
       role: "playwright"
       name: "JB Priestley"
@@ -296,6 +300,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Music Arrangements | Frank Ventre |
 | music arranger | Frank Ventre |
 
 ## Direction and Choreography
@@ -341,7 +346,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Music Arrangements | Frank Ventre |
 | Produced in Association with | George Greening, Jean V Grombach |
 
 ## Box Office

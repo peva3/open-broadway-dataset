@@ -475,15 +475,24 @@ people:
       name: "Repertory Theatre of Lincoln Center (under the direction of Jules Irving)"
       person_id: "ibdbp-repertorytheatreoflincolncenterunderthedirectionofjulesirvin"
   crew:
+    - role: "assistant to mr. hays"
+      name: "Doug Schmidt"
+      person_id: "25609"
     - role: "stage manager"
       name: "Frank Bayer"
       person_id: "35210"
+    - role: "vocal coach"
+      name: "Herbert Kaplan"
+      person_id: "46643"
     - role: "assistant stage manager"
       name: "Martin Herzer"
       person_id: "75273"
     - role: "production stage manager"
       name: "Ronald Schaeffer"
       person_id: "95809"
+    - role: "assistant to mr. gleason"
+      name: "Spencer Mosse"
+      person_id: "100687"
     - role: "Production Stage Manager"
       name: "Ronald Schaeffer"
       person_id: "95809"
@@ -496,6 +505,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "Martin Herzer"
       person_id: "75273"
+    - role: "Vocal Coach"
+      name: "Roland Gagnon"
+      person_id: "95495"
+    - role: "Vocal Coach"
+      name: "Herbert Kaplan"
+      person_id: "46643"
     - role: "Properties"
       name: "Fred Nihda"
       person_id: "ibdbp-frednihda"
@@ -720,9 +735,13 @@ No guest appearances recorded.
 | Production Stage Manager | Ronald Schaeffer |
 | Properties | Fred Nihda |
 | Stage Manager | Frank Bayer |
+| Vocal Coach | Herbert Kaplan, Roland Gagnon |
 | assistant stage manager | Martin Herzer |
+| assistant to mr. gleason | Spencer Mosse |
+| assistant to mr. hays | Doug Schmidt |
 | production stage manager | Ronald Schaeffer |
 | stage manager | Frank Bayer |
+| vocal coach | Herbert Kaplan |
 
 ## Orchestra
 
@@ -733,10 +752,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Sound Effects | Gary Harris |
-| Vocal Coach | Herbert Kaplan, Roland Gagnon |
-| assistant to mr. gleason | Spencer Mosse |
-| assistant to mr. hays | Doug Schmidt |
-| vocal coach | Herbert Kaplan |
 
 ## Box Office
 

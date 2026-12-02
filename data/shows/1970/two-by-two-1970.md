@@ -269,6 +269,9 @@ people:
     - role: "production stage manager"
       name: "Harry Young"
       person_id: "44530"
+    - role: "production supervisor"
+      name: "Jerome Whyte"
+      person_id: "54862"
     - role: "assistant stage manager"
       name: "Jess Richards"
       person_id: "55086"
@@ -278,6 +281,12 @@ people:
     - role: "press representative"
       name: "Les Schecter"
       person_id: "66609"
+    - role: "assistant to mr. hays"
+      name: "Marsha L Eck"
+      person_id: "74950"
+    - role: "music preparation"
+      name: "Mathilde Pincus"
+      person_id: "76532"
     - role: "company manager"
       name: "Maurice Winters"
       person_id: "77252"
@@ -287,6 +296,33 @@ people:
     - role: "stage manager"
       name: "Phil King"
       person_id: "89588"
+    - role: "assistant to mr. voelpel"
+      name: "Ray Simpson"
+      person_id: "91623"
+    - role: "assistant to mr. rodgers"
+      name: "Rita Chambers"
+      person_id: "93455"
+    - role: "assistant to mr. layton"
+      name: "Scott Salmon"
+      person_id: "99052"
+    - role: "orchestra personnel manager"
+      name: "Sol Gusikoff"
+      person_id: "100468"
+    - role: "assistant to mr. gleason"
+      name: "Spencer Mosse"
+      person_id: "100687"
+    - role: "Orchestra Personnel Manager"
+      name: "Sol Gusikoff"
+      person_id: "100468"
+    - role: "Music Preparation"
+      name: "Mathilde Pincus"
+      person_id: "76532"
+    - role: "Music Preparation"
+      name: "Al Miller"
+      person_id: "pbp-almiller"
+    - role: "Production Supervisor"
+      name: "Jerome Whyte"
+      person_id: "90515"
     - role: "Production Stage Manager"
       name: "Harry Young"
       person_id: "44530"
@@ -540,15 +576,26 @@ No guest appearances recorded.
 | Assistant Stage Manager | Jess Richards |
 | Company Manager | Maurice Winters |
 | General Manager | Morris Jacobs |
+| Music Preparation | Al Miller, Mathilde Pincus |
+| Orchestra Personnel Manager | Sol Gusikoff |
 | Press Representative | Frank Goodman, Les Schecter |
 | Production Stage Manager | Harry Young |
+| Production Supervisor | Jerome Whyte |
 | Stage Manager | Phil King |
 | advertising | Lawrence Weiner And Associates |
 | assistant stage manager | Jess Richards |
+| assistant to mr. gleason | Spencer Mosse |
+| assistant to mr. hays | Marsha L Eck |
+| assistant to mr. layton | Scott Salmon |
+| assistant to mr. rodgers | Rita Chambers |
+| assistant to mr. voelpel | Ray Simpson |
 | company manager | Maurice Winters |
 | general manager | Morris Jacobs |
+| music preparation | Mathilde Pincus |
+| orchestra personnel manager | Sol Gusikoff |
 | press representative | Les Schecter |
 | production stage manager | Harry Young |
+| production supervisor | Jerome Whyte |
 | stage manager | Phil King |
 
 ## Orchestra
@@ -564,19 +611,8 @@ No orchestra credits recorded.
 | Dance Arrangements | Trude Rittman |
 | Lyrics | Martin Charnin |
 | Music | Richard Rodgers |
-| Music Preparation | Al Miller, Mathilde Pincus |
-| Orchestra Personnel Manager | Sol Gusikoff |
 | Production Crew | Rita Chambers |
-| Production Supervisor | Jerome Whyte |
 | Technical Advisor | Mitch Miller |
-| assistant to mr. gleason | Spencer Mosse |
-| assistant to mr. hays | Marsha L Eck |
-| assistant to mr. layton | Scott Salmon |
-| assistant to mr. rodgers | Rita Chambers |
-| assistant to mr. voelpel | Ray Simpson |
-| music preparation | Mathilde Pincus |
-| orchestra personnel manager | Sol Gusikoff |
-| production supervisor | Jerome Whyte |
 | technical advisor | Mitch Miller |
 
 ## Box Office

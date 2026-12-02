@@ -203,12 +203,18 @@ people:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "production coordinator"
+      name: "Brent Peek"
+      person_id: "12761"
     - role: "general press representative"
       name: "David LeShay"
       person_id: "21971"
     - role: "casting"
       name: "Johnson Liff Associates"
       person_id: "58990"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
     - role: "company manager"
       name: "Veronica Claypool"
       person_id: "107032"
@@ -218,6 +224,9 @@ people:
     - role: "production stage manager"
       name: "William Dodds"
       person_id: "110504"
+    - role: "Production Coordinator"
+      name: "Brent Peek"
+      person_id: "12761"
     - role: "Production Stage Manager"
       name: "William Dodds"
       person_id: "110504"
@@ -558,6 +567,7 @@ No music credits recorded.
 | Company Manager | Veronica Claypool |
 | General Manager | McCann & Nugent Productions, Inc., McCann &amp; Nugent Productions, Inc. |
 | General Press Representative | David LeShay, Joshua Ellis, Solters / Roskin / Friedman, Inc. |
+| Production Coordinator | Brent Peek |
 | Production Stage Manager | William Dodds |
 | Stage Manager | William Chance |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -565,6 +575,8 @@ No music credits recorded.
 | company manager | Veronica Claypool |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | David LeShay |
+| production coordinator | Brent Peek |
+| production photographer | Martha Swope |
 | production stage manager | William Dodds |
 | stage manager | William Chance |
 
@@ -581,9 +593,6 @@ No music credits recorded.
 | Photographer | Kenn Duncan, Martha Swope |
 | Produced by Arrangement with | Ken Berman, Pearl Tisman Minsky |
 | Produced in Association with | Barry Grove, Lynne Meadow, Warner Theatre Productions, Inc. |
-| Production Coordinator | Brent Peek |
-| production coordinator | Brent Peek |
-| production photographer | Martha Swope |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

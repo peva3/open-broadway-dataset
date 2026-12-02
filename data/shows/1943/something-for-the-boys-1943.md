@@ -716,9 +716,21 @@ people:
       name: "Michael Todd"
       person_id: "79229"
   crew:
+    - role: "assistant to mr. bay"
+      name: "Albert A Ostrander"
+      person_id: "1992"
     - role: "general press representative"
       name: "Bill Doll"
       person_id: "11105"
+    - role: "assistant to mr. livingston"
+      name: "Grace Houston"
+      person_id: "41564"
+    - role: "assistant to mr. todd"
+      name: "Harry Bloomfield"
+      person_id: "43772"
+    - role: "assistant to mr. cole"
+      name: "Lauretta Jefferson"
+      person_id: "65158"
     - role: "advertising"
       name: "Lawrence Weiner"
       person_id: "65400"
@@ -1144,6 +1156,10 @@ No guest appearances recorded.
 | Stage Manager | Murray Queen |
 | advertising | Lawrence Weiner |
 | assistant stage manager | William Torpey |
+| assistant to mr. bay | Albert A Ostrander |
+| assistant to mr. cole | Lauretta Jefferson |
+| assistant to mr. livingston | Grace Houston |
+| assistant to mr. todd | Harry Bloomfield |
 | company manager | Louis Epstein |
 | general press representative | Bill Doll |
 | general stage manager | Sammy Lambert |
@@ -1162,10 +1178,6 @@ No orchestra credits recorded.
 | Direction of Book | Herbert Fields |
 | Lyrics | Cole Porter |
 | Music | Cole Porter |
-| assistant to mr. bay | Albert A Ostrander |
-| assistant to mr. cole | Lauretta Jefferson |
-| assistant to mr. livingston | Grace Houston |
-| assistant to mr. todd | Harry Bloomfield |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

@@ -193,6 +193,10 @@ people:
       name: "Horton Foote"
       person_id: "47331"
     - department: "writing"
+      role: "LCT Dramaturg"
+      name: "Anne Cattaneo"
+      person_id: "5791"
+    - department: "writing"
       role: "Writer"
       name: "Horton Foote"
       person_id: "47331"
@@ -353,6 +357,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "Cole P. Bonenberger"
       person_id: "pbp-colepbonenberger"
+    - role: "Technical Supervisor"
+      name: "William Nagle"
+      person_id: "pbp-williamnagle"
+    - role: "Technical Supervisor"
+      name: "Patrick Merryman"
+      person_id: "pbp-patrickmerryman"
     - role: "Casting"
       name: "Stephanie Klapper"
       person_id: "101145"
@@ -675,6 +685,7 @@ No guest appearances recorded.
 | LCT Production Manager | Jeff Hamlin |
 | Production Manager | Jeff Hamlin |
 | Production Stage Manager | Roy Harris |
+| Technical Supervisor | Patrick Merryman, William Nagle |
 
 ## Orchestra
 
@@ -685,10 +696,8 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | By Arrangement with | Primary Stages |
-| LCT Dramaturg | Anne Cattaneo |
 | Original Music and Sound | John Gromada |
 | Photographer | Joan Marcus |
-| Technical Supervisor | Patrick Merryman, William Nagle |
 
 ## Box Office
 

@@ -193,6 +193,10 @@ people:
       name: "Bruce Coughlin"
       person_id: "13145"
     - department: "music"
+      role: "Additional Music Arrangements"
+      name: "Matt Gallagher"
+      person_id: "76580"
+    - department: "music"
       role: "Associate Music Director"
       name: "Patrick Fanning"
       person_id: "pbp-patrickfanning"
@@ -484,6 +488,21 @@ people:
       name: "Jeremy Wein"
       person_id: "pbp-jeremywein"
   crew:
+    - role: "Synthesizer Programmer"
+      name: "Randy Cohen"
+      person_id: "91355"
+    - role: "Synthesizer Programmer"
+      name: "Randy Cohen Keyboards"
+      person_id: "pbp-randycohenkeyboards"
+    - role: "Music Preparation"
+      name: "Emily Grishman Music Preparation"
+      person_id: "30709"
+    - role: "Music Preparation"
+      name: "Timothy Hanson"
+      person_id: "pbp-timothyhanson"
+    - role: "Autistic Creative Consultant"
+      name: "Ava Xiao-Lin Rigelhaupt"
+      person_id: "pbp-avaxiaolinrigelhaupt"
     - role: "Casting"
       name: "Whitley Theatrical"
       person_id: "pbp-whitleytheatrical"
@@ -493,6 +512,9 @@ people:
     - role: "Casting"
       name: "Micah Johnson-Levy"
       person_id: "pbp-micahjohnsonlevy"
+    - role: "Dance Captain"
+      name: "Marina Pires"
+      person_id: "pbp-marinapires"
     - role: "Production Manager"
       name: "Bethany Weinstein Stewert"
       person_id: "pbp-bethanyweinsteinstewert"
@@ -508,6 +530,9 @@ people:
     - role: "Production Props Supervisor"
       name: "Matthew Frew"
       person_id: "pbp-matthewfrew"
+    - role: "Vocal Coach"
+      name: "Chris York"
+      person_id: "pbp-chrisyork"
     - role: "General Manager"
       name: "Samuel Dallas"
       person_id: "pbp-samueldallas"
@@ -547,6 +572,9 @@ people:
     - role: "Influencer Marketing"
       name: "The Social Team"
       person_id: "pbp-thesocialteam"
+    - role: "Production Photographer"
+      name: "Curtis Brown"
+      person_id: "pbp-curtisbrown"
     - role: "Stage Manager"
       name: "Gary Mickelson"
       person_id: "37743"
@@ -881,6 +909,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Music Arrangements | Matt Gallagher |
 | Assistant Music Director | Nicole D'Angelo |
 | Associate Conductor | Patrick Fanning |
 | Associate Music Director | Patrick Fanning |
@@ -934,17 +963,23 @@ No guest appearances recorded.
 | Assistant Stage Manager | Janet Takami |
 | Associate Company Manager | Andy Lieberman |
 | Associate General Manager | Jessica Morrow |
+| Autistic Creative Consultant | Ava Xiao-Lin Rigelhaupt |
 | Casting | Benton Whitley, Micah Johnson-Levy, Whitley Theatrical |
 | Company Manager | Lizbeth Cone |
+| Dance Captain | Marina Pires |
 | Direct Marketing & Flyering | Broadway Crew |
 | General Manager | Samuel Dallas |
 | General Press Representative | Vivacity Media Group |
 | Influencer Marketing | The Social Team |
+| Music Preparation | Emily Grishman Music Preparation, Timothy Hanson |
 | Press Representative | Caitlin Brightman, Caroline Meredith, KC Morse, Leslie Papa, Whitney Holden Gore |
 | Production Manager | Bethany Weinstein Stewert |
+| Production Photographer | Curtis Brown |
 | Production Props Supervisor | Matthew Frew |
 | Production Stage Manager | Scott Rowen |
 | Stage Manager | Gary Mickelson, Katherine Wallace |
+| Synthesizer Programmer | Randy Cohen, Randy Cohen Keyboards |
+| Vocal Coach | Chris York |
 
 ## Orchestra
 
@@ -963,11 +998,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Additional Music Arrangements | Matt Gallagher |
 | Arrangements | Jacob Yandura |
-| Autistic Creative Consultant | Ava Xiao-Lin Rigelhaupt |
 | Book | Rebekah Greer Melocik |
-| Dance Captain | Marina Pires |
 | General Management | ShowTown Theatricals |
 | Inspired by the Peabody Award-Winning HBO Documentary by | Alexandra Shiva |
 | Lyrics | Rebekah Greer Melocik |
@@ -975,16 +1007,12 @@ No guest appearances recorded.
 | Music Consultant | Mary Mitchell Campbell |
 | Music Coordinator | Michael Aarons, M² Music |
 | Music Direction | Lily Ling |
-| Music Preparation | Emily Grishman Music Preparation, Timothy Hanson |
 | Partners | Table 7 Strategy |
 | Production Management | Stewert Productions |
-| Production Photographer | Curtis Brown |
 | Regional Premiere | Syracuse Stage |
 | Script Consultant | Nicole D'Angelo |
 | Social Media | Marathon Digital |
-| Synthesizer Programmer | Randy Cohen, Randy Cohen Keyboards |
 | Ticketing & Revenue Strategy | Tanna |
-| Vocal Coach | Chris York |
 
 ## Box Office
 

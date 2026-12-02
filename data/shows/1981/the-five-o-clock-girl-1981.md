@@ -412,21 +412,33 @@ people:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "production assistant"
+      name: "Allen Haines"
+      person_id: "3771"
     - role: "assistant stage manager"
       name: "Danute Debney"
       person_id: "21225"
     - role: "production stage manager"
       name: "John J Bonanni"
       person_id: "57788"
+    - role: "production photographer"
+      name: "Peter Cunningham"
+      person_id: "89088"
     - role: "stage manager"
       name: "Peter Weicker"
       person_id: "89468"
     - role: "press associate"
       name: "Sam Rudy"
       person_id: "98184"
+    - role: "production associate"
+      name: "Sheila Tronn Cooper"
+      person_id: "99657"
     - role: "general press representative"
       name: "Shirley+Herz+Associates"
       person_id: "99919"
+    - role: "dance captain"
+      name: "Teri Corcoran"
+      person_id: "103467"
     - role: "general manager"
       name: "Inc. Theatre Now"
       person_id: "103987"
@@ -442,6 +454,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Danute Debney"
       person_id: "21225"
+    - role: "Dance Captain"
+      name: "Teri Corcoran"
+      person_id: "103467"
     - role: "General Manager"
       name: "Theatre Now, Inc."
       person_id: "pbp-theatrenowinc"
@@ -662,6 +677,7 @@ No guest appearances recorded.
 | Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
 | Assistant Stage Manager | Danute Debney |
 | Casting | Warren Pincus |
+| Dance Captain | Teri Corcoran |
 | General Manager | Theatre Now, Inc. |
 | General Press Representative | Shirley+Herz+Associates |
 | Press Associate | Sam Rudy |
@@ -670,9 +686,13 @@ No guest appearances recorded.
 | Stage Manager | Peter Weicker |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Danute Debney |
+| dance captain | Teri Corcoran |
 | general manager | Inc. Theatre Now |
 | general press representative | Shirley+Herz+Associates |
 | press associate | Sam Rudy |
+| production assistant | Allen Haines |
+| production associate | Sheila Tronn Cooper |
+| production photographer | Peter Cunningham |
 | production stage manager | John J Bonanni |
 | stage manager | Peter Weicker |
 
@@ -686,7 +706,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Book | Frederick A. Thompson, Guy Bolton |
 | Dance Arrangements | Russell Warner |
-| Dance Captain | Teri Corcoran |
 | Entire Production Directed | Sue Lawless |
 | Lyrics | Bert Kalmar |
 | Music | Harry Ruby |
@@ -694,11 +713,7 @@ No orchestra credits recorded.
 | Photographer | Peter Cunningham |
 | Produced by Arrangement with | Tams-Witmark Music Library, Inc. |
 | Production Consultant | Warren Pincus |
-| dance captain | Teri Corcoran |
-| production assistant | Allen Haines |
-| production associate | Sheila Tronn Cooper |
 | production consultant | Warren Pincus |
-| production photographer | Peter Cunningham |
 
 ## Box Office
 

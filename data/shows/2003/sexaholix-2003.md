@@ -53,9 +53,21 @@ people:
       name: "John Leguizamo"
       person_id: "57967"
     - department: "writing"
+      role: "additional material"
+      name: "Rob Tattenbaum"
+      person_id: "93627"
+    - department: "writing"
       role: "Writer"
       name: "John Leguizamo"
       person_id: "57967"
+    - department: "writing"
+      role: "Additional Material"
+      name: "Stephen Chbosky"
+      person_id: "pbp-stephenchbosky"
+    - department: "writing"
+      role: "Additional Material"
+      name: "Rob Tannenbaum"
+      person_id: "pbp-robtannenbaum"
     - department: "direction"
       role: "director"
       name: "Peter Askin"
@@ -315,10 +327,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Additional Material | Rob Tannenbaum, Stephen Chbosky |
 | Costume Consultant | Santiago |
 | Music Consultant | Tony Touch |
-| additional material | Rob Tattenbaum |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

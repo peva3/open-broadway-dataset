@@ -323,12 +323,21 @@ people:
     - role: "press representative"
       name: "James D Proctor"
       person_id: "51383"
+    - role: "production supervisor"
+      name: "Jerry Adler"
+      person_id: "54877"
     - role: "stage manager"
       name: "Robert L Borod"
       person_id: "94362"
     - role: "general manager"
       name: "Roy A Somlyo"
       person_id: "96474"
+    - role: "production assistant"
+      name: "Theodore S Chapin"
+      person_id: "104188"
+    - role: "Production Supervisor"
+      name: "Jerry Adler"
+      person_id: "54877"
     - role: "Production Stage Manager"
       name: "Ben Janney"
       person_id: "9220"
@@ -558,10 +567,13 @@ No guest appearances recorded.
 | General Manager | Roy A Somlyo |
 | Press Representative | David Roggensack, James D Proctor, Lila King |
 | Production Stage Manager | Ben Janney |
+| Production Supervisor | Jerry Adler |
 | Stage Manager | BJ DeSimone, Robert L Borod |
 | general manager | Roy A Somlyo |
 | press representative | James D Proctor |
+| production assistant | Theodore S Chapin |
 | production stage manager | Ben Janney |
+| production supervisor | Jerry Adler |
 | stage manager | Robert L Borod |
 
 ## Orchestra
@@ -576,11 +588,7 @@ No guest appearances recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Production Supervisor | Jerry Adler |
-| production assistant | Theodore S Chapin |
-| production supervisor | Jerry Adler |
+No other credits credits recorded.
 
 ## Box Office
 

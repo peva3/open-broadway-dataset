@@ -402,9 +402,15 @@ people:
     - role: "press representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
+    - role: "dialect coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
     - role: "company manager"
       name: "Denys Baker"
       person_id: "23102"
+    - role: "production supervisor"
+      name: "Jay Adler"
+      person_id: "53230"
     - role: "stage manager"
       name: "Julie Baldauff"
       person_id: "61136"
@@ -414,6 +420,9 @@ people:
     - role: "production stage manager"
       name: "Roy Harris"
       person_id: "96547"
+    - role: "Production Supervisor"
+      name: "Jay Adler"
+      person_id: "53230"
     - role: "Production Stage Manager"
       name: "Roy Harris"
       person_id: "96547"
@@ -423,6 +432,9 @@ people:
     - role: "Casting"
       name: "Pat McCorkle"
       person_id: "86830"
+    - role: "Dialect Coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
     - role: "Business Manager"
       name: "Amy McPherson"
       person_id: "pbp-amymcpherson"
@@ -697,16 +709,20 @@ No guest appearances recorded.
 | Business Manager | Amy McPherson |
 | Casting | Pat McCorkle |
 | Company Manager | Denys Baker |
+| Dialect Coach | Deborah Hecht |
 | General Press Representative | Aperture Public Relations |
 | Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Erin Dunn, Stephen Pitalo |
 | Production Stage Manager | Roy Harris |
+| Production Supervisor | Jay Adler |
 | Roundabout General Manager | Ellen Richard |
 | Stage Manager | Julie Baldauff |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Pat McCorkle |
 | company manager | Denys Baker |
+| dialect coach | Deborah Hecht |
 | press representative | Boneau  Bryan Brown |
 | production stage manager | Roy Harris |
+| production supervisor | Jay Adler |
 | stage manager | Julie Baldauff |
 
 ## Orchestra
@@ -717,12 +733,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Dialect Coach | Deborah Hecht |
 | Photographer | Joan Marcus |
-| Production Supervisor | Jay Adler |
 | Roundabout Artistic Associate | Jim Carnahan |
-| dialect coach | Deborah Hecht |
-| production supervisor | Jay Adler |
 | roundabout artistic associate | Jim Carnahan |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

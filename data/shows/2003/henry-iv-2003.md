@@ -425,6 +425,10 @@ people:
       name: "Mark Bennett"
       person_id: "74580"
     - department: "writing"
+      role: "dramaturg"
+      name: "Dakin Matthews"
+      person_id: "20504"
+    - department: "writing"
       role: "playwright"
       name: "William Shakespeare"
       person_id: "111483"
@@ -436,6 +440,14 @@ people:
       role: "Adaptation"
       name: "Dakin Matthews"
       person_id: "20504"
+    - department: "writing"
+      role: "Dramaturg"
+      name: "Dakin Matthews"
+      person_id: "20504"
+    - department: "writing"
+      role: "LCT Dramaturg"
+      name: "Anne Cattaneo"
+      person_id: "5791"
     - department: "direction"
       role: "lct director of marketing"
       name: "Andrew Flatt"
@@ -665,9 +677,15 @@ people:
     - role: "production stage manager"
       name: "Michael Brunner"
       person_id: "78496"
+    - role: "production photographer"
+      name: "Paul Kolnik"
+      person_id: "87759"
     - role: "general press representative"
       name: "Philip+Rinaldi+Publicity"
       person_id: "89827"
+    - role: "moving light programmer"
+      name: "Victor Seastone"
+      person_id: "107234"
     - role: "LCT Production Manager"
       name: "Jeff Hamlin"
       person_id: "54180"
@@ -1292,6 +1310,8 @@ No guest appearances recorded.
 | general press representative | Philip+Rinaldi+Publicity |
 | lct general manager | Adam Siegel |
 | lct production manager | Jeff Hamlin |
+| moving light programmer | Victor Seastone |
+| production photographer | Paul Kolnik |
 | production stage manager | Michael Brunner |
 
 ## Orchestra
@@ -1302,17 +1322,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Dramaturg | Dakin Matthews |
 | Fight Direction | Steve Rankin |
-| LCT Dramaturg | Anne Cattaneo |
 | Photographer | Paul Kolnik |
 | Set Design | Ralph Funicello |
 | Special Effects | Gregory Meeh |
 | Special Effects Design Associate | Patrick Boyd |
 | Vocal Consultant | Elizabeth Smith |
-| dramaturg | Dakin Matthews |
-| moving light programmer | Victor Seastone |
-| production photographer | Paul Kolnik |
 
 ## Box Office
 

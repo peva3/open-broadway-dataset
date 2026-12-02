@@ -211,12 +211,27 @@ people:
     - role: "general manager"
       name: "Jack Schlissel"
       person_id: "50635"
+    - role: "assistant to mr. armstrong"
+      name: "John Conklin"
+      person_id: "57153"
     - role: "production stage manager"
       name: "Lucia Victor"
       person_id: "69772"
     - role: "stage manager"
       name: "Martin Gold"
       person_id: "75259"
+    - role: "production supervisor"
+      name: "Neil Hartley"
+      person_id: "84128"
+    - role: "assistant to miss aldredge"
+      name: "Sonia Lowenstein"
+      person_id: "100531"
+    - role: "Assistant to Mr. Armstrong"
+      name: "John Conklin"
+      person_id: "57153"
+    - role: "Production Supervisor"
+      name: "Neil C Hartley"
+      person_id: "84107"
     - role: "Production Stage Manager"
       name: "Joseph Brownstone"
       person_id: "59445"
@@ -482,18 +497,23 @@ No music credits recorded.
 | --- | --- |
 | Advertising | The Blaine Thompson Agency, The Blaine Thompson Company |
 | Assistant Stage Manager | Warren Lyons |
+| Assistant to Mr. Armstrong | John Conklin |
 | Company Manager | Eugene V Wolsk, Gene Wolsk, Manny Davis, Richard Highley |
 | General Manager | Jack Schlissel |
 | General Press Representative | Frank Goodman |
 | Press Representative | Ben Washer |
 | Production Stage Manager | Joseph Brownstone, Lucia Victor |
+| Production Supervisor | Neil C Hartley |
 | Stage Manager | Martin Gold |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| assistant to miss aldredge | Sonia Lowenstein |
+| assistant to mr. armstrong | John Conklin |
 | company manager | Gene Wolsk |
 | general manager | Jack Schlissel |
 | general press representative | Frank Goodman |
 | press representative | Ben Washer |
 | production stage manager | Lucia Victor |
+| production supervisor | Neil Hartley |
 | stage manager | Martin Gold |
 
 ## Orchestra
@@ -504,13 +524,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant to Mr. Armstrong | John Conklin |
 | Based on the play by | François Billetdoux |
 | Produced in Association with | Warner LeRoy |
-| Production Supervisor | Neil C Hartley |
-| assistant to miss aldredge | Sonia Lowenstein |
-| assistant to mr. armstrong | John Conklin |
-| production supervisor | Neil Hartley |
 
 ## Box Office
 

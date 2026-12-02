@@ -395,18 +395,39 @@ people:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "technical supervisor"
+      name: "Arthur Siccardi"
+      person_id: "7303"
     - role: "casting"
       name: "Deborah Brown Casting"
       person_id: "22666"
     - role: "stage manager"
       name: "Jenny Dewar"
       person_id: "54645"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "production stage manager"
       name: "Katherine Lee Boyer"
       person_id: "62313"
     - role: "general manager"
       name: "Leonard Soloway"
       person_id: "66452"
+    - role: "associate production supervisor"
+      name: "Pat Sullivan"
+      person_id: "86871"
+    - role: "dialect coach"
+      name: "Ralph Zito"
+      person_id: "91235"
+    - role: "Production Supervisor"
+      name: "Arthur P Siccardi"
+      person_id: "7224"
+    - role: "Technical Supervisor"
+      name: "Arthur P Siccardi"
+      person_id: "7224"
+    - role: "Associate Production Supervisor"
+      name: "Patrick Sullivan"
+      person_id: "87261"
     - role: "Production Stage Manager"
       name: "Katherine Lee Boyer"
       person_id: "62313"
@@ -416,6 +437,12 @@ people:
     - role: "Casting"
       name: "Deborah Brown"
       person_id: "22665"
+    - role: "Dialect Coach"
+      name: "Tim Monich"
+      person_id: "104975"
+    - role: "Dialect Coach"
+      name: "Ralph Zito"
+      person_id: "91235"
     - role: "General Manager"
       name: "Leonard Soloway"
       person_id: "66452"
@@ -715,17 +742,25 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Eliran Murphy Group |
+| Associate Production Supervisor | Patrick Sullivan |
 | Casting | Deborah Brown |
+| Dialect Coach | Ralph Zito, Tim Monich |
 | General Manager | Leonard Soloway, Steven M Levy |
 | General Press Representative | Bill Evans &amp; Associates |
 | Press Representative | Jim Randolph |
 | Production Stage Manager | Katherine Lee Boyer |
+| Production Supervisor | Arthur P Siccardi |
 | Stage Manager | Jenny Dewar |
+| Technical Supervisor | Arthur P Siccardi |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| associate production supervisor | Pat Sullivan |
 | casting | Deborah Brown Casting |
+| dialect coach | Ralph Zito |
 | general manager | Leonard Soloway |
+| production photographer | Joan Marcus |
 | production stage manager | Katherine Lee Boyer |
 | stage manager | Jenny Dewar |
+| technical supervisor | Arthur Siccardi |
 
 ## Orchestra
 
@@ -738,15 +773,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Production Supervisor | Patrick Sullivan |
-| Dialect Coach | Ralph Zito, Tim Monich |
 | Photographer | Joan Marcus |
-| Production Supervisor | Arthur P Siccardi |
-| Technical Supervisor | Arthur P Siccardi |
-| associate production supervisor | Pat Sullivan |
-| dialect coach | Ralph Zito |
-| production photographer | Joan Marcus |
-| technical supervisor | Arthur Siccardi |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

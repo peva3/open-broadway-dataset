@@ -699,6 +699,9 @@ people:
     - role: "assistant stage manager"
       name: "Bob McClure"
       person_id: "12090"
+    - role: "assistant to miss sharaff"
+      name: "Florence Klotz"
+      person_id: "34110"
     - role: "advertising"
       name: "Fred Golden"
       person_id: "36413"
@@ -711,9 +714,27 @@ people:
     - role: "stage manager"
       name: "May Muth"
       person_id: "77741"
+    - role: "assistant to mr. aronson"
+      name: "Ming Cho Lee"
+      person_id: "80250"
+    - role: "music contractor"
+      name: "Morris Stonzek"
+      person_id: "81885"
+    - role: "production supervisor"
+      name: "Neil Hartley"
+      person_id: "84128"
+    - role: "assistant to mr. hartley"
+      name: "Robert Schear"
+      person_id: "94783"
     - role: "company manager"
       name: "Vince McKnight"
       person_id: "107382"
+    - role: "Music Contractor"
+      name: "Morris Stonzek"
+      person_id: "81885"
+    - role: "Production Supervisor"
+      name: "Neil C Hartley"
+      person_id: "84107"
     - role: "General Stage Manager"
       name: "Bernard Gersten"
       person_id: "9601"
@@ -1139,15 +1160,22 @@ No guest appearances recorded.
 | Company Manager | Vince McKnight |
 | General Manager | Jack Schlissel |
 | General Stage Manager | Bernard Gersten |
+| Music Contractor | Morris Stonzek |
 | Press Representative | Bill Doll |
+| Production Supervisor | Neil C Hartley |
 | Stage Manager | May Muth |
 | advertising | Fred Golden |
 | assistant stage manager | Bob McClure |
+| assistant to miss sharaff | Florence Klotz |
+| assistant to mr. aronson | Ming Cho Lee |
+| assistant to mr. hartley | Robert Schear |
 | company manager | Vince McKnight |
 | general manager | Jack Schlissel |
 | general stage manager | Bernard Gersten |
+| music contractor | Morris Stonzek |
 | press assistant | Jeanne Gilbert |
 | press representative | Bill Doll |
+| production supervisor | Neil Hartley |
 | stage manager | May Muth |
 
 ## Orchestra
@@ -1164,15 +1192,8 @@ No orchestra credits recorded.
 | Head Copyist | Brick Fleagle |
 | Lyrics | Adolph Green, Betty Comden |
 | Music | Jule Styne |
-| Music Contractor | Morris Stonzek |
-| Production Supervisor | Neil C Hartley |
 | Theatre sound and acoustical facilities engineered | Richard H. Ranger |
-| assistant to miss sharaff | Florence Klotz |
-| assistant to mr. aronson | Ming Cho Lee |
-| assistant to mr. hartley | Robert Schear |
 | costumes | Irene Sharaff |
-| music contractor | Morris Stonzek |
-| production supervisor | Neil Hartley |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

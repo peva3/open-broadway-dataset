@@ -663,15 +663,39 @@ people:
       name: "The Shubert Organization"
       person_id: "103908"
   crew:
+    - role: "production photographer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "general press representative"
       name: "Bill Evans +Associates"
       person_id: "11121"
     - role: "stage manager"
       name: "Brian Meister"
       person_id: "12913"
+    - role: "assistant to mr. wagner"
+      name: "David Peterson"
+      person_id: "22136"
+    - role: "assistant to ms. klotz"
+      name: "Domingo Rodriguez"
+      person_id: "23865"
+    - role: "assistant to mr. fitzgerald & mr. fox"
+      name: "Gene Perla"
+      person_id: "38014"
+    - role: "fight captain"
+      name: "Herschel Sparber"
+      person_id: "46894"
+    - role: "dance captain"
+      name: "Jacquey Maltby"
+      person_id: "51049"
+    - role: "music contractor"
+      name: "John Miller"
+      person_id: "58164"
     - role: "casting"
       name: "Johnson Liff  Zerman"
       person_id: "58989"
+    - role: "assistant to mr. gallo"
+      name: "Kim Davis"
+      person_id: "63790"
     - role: "assistant stage manager"
       name: "Matthew Mundinger"
       person_id: "76742"
@@ -687,6 +711,9 @@ people:
     - role: "company manager"
       name: "Susan Gustafson"
       person_id: "102100"
+    - role: "Music Contractor"
+      name: "John Miller"
+      person_id: "58164"
     - role: "Production Stage Manager"
       name: "Steven Zweigbaum"
       person_id: "101734"
@@ -696,9 +723,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "Matthew T Mundinger"
       person_id: "76783"
+    - role: "Fight Captain"
+      name: "Herschel Sparber"
+      person_id: "46894"
     - role: "Casting"
       name: "Johnson Liff Associates"
       person_id: "58990"
+    - role: "Dance Captain"
+      name: "Jacquey Maltby"
+      person_id: "51049"
     - role: "General Manager"
       name: "Ralph Roseman"
       person_id: "91170"
@@ -2208,16 +2241,27 @@ No guest appearances recorded.
 | Assistant Stage Manager | Bruce A Hoover, John J Bonanni, Matthew T Mundinger |
 | Casting | Johnson Liff Associates |
 | Company Manager | Susan Gustafson |
+| Dance Captain | Jacquey Maltby |
+| Fight Captain | Herschel Sparber |
 | General Manager | Ralph Roseman |
 | General Press Representative | Bill Evans &amp; Associates |
+| Music Contractor | John Miller |
 | Production Stage Manager | Steven Zweigbaum |
 | Stage Manager | Brian Meister |
 | advertising | Inc. Serino Coyne |
 | assistant stage manager | Matthew Mundinger |
+| assistant to mr. fitzgerald & mr. fox | Gene Perla |
+| assistant to mr. gallo | Kim Davis |
+| assistant to mr. wagner | David Peterson |
+| assistant to ms. klotz | Domingo Rodriguez |
 | casting | Johnson Liff  Zerman |
 | company manager | Susan Gustafson |
+| dance captain | Jacquey Maltby |
+| fight captain | Herschel Sparber |
 | general manager | Ralph Roseman |
 | general press representative | Bill Evans +Associates |
+| music contractor | John Miller |
+| production photographer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Steven Zweigbaum |
 | stage manager | Brian Meister |
 
@@ -2248,24 +2292,13 @@ No guest appearances recorded.
 | --- | --- |
 | Book | Larry Gelbart |
 | Concertmistress | Belinda Whitney |
-| Dance Captain | Jacquey Maltby |
-| Fight Captain | Herschel Sparber |
 | Lyrics | David Zippel |
 | Music | Cy Coleman |
-| Music Contractor | John Miller |
 | Musical Numbers Staged | Walter Painter |
 | Photographer | Martha Swope and Associates |
 | Reed | Bob Steen, Edward Salkin, John Campo, Ken Hitchcock, Michael Migliore |
 | Sound Effects Programming | Dan Tramon |
-| assistant to mr. fitzgerald & mr. fox | Gene Perla |
-| assistant to mr. gallo | Kim Davis |
-| assistant to mr. wagner | David Peterson |
-| assistant to ms. klotz | Domingo Rodriguez |
 | concertmistress | Belinda Whitney |
-| dance captain | Jacquey Maltby |
-| fight captain | Herschel Sparber |
-| music contractor | John Miller |
-| production photographer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | reed | Bob Steen |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

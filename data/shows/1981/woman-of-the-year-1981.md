@@ -537,15 +537,24 @@ people:
     - role: "company manager"
       name: "G Warren McClane"
       person_id: "37392"
+    - role: "music contractor"
+      name: "John Monaco"
+      person_id: "58182"
     - role: "press representative"
       name: "Leo Stern"
       person_id: "66144"
+    - role: "production photographer"
+      name: "Martha Swope"
+      person_id: "75168"
     - role: "general press representative"
       name: "Merle Debuskey Associates"
       person_id: "78262"
     - role: "stage manager"
       name: "Robert LoBianco"
       person_id: "94434"
+    - role: "Music Contractor"
+      name: "John Monaco"
+      person_id: "58182"
     - role: "Production Stage Manager"
       name: "David Taylor"
       person_id: "22335"
@@ -558,6 +567,9 @@ people:
     - role: "Casting"
       name: "Hughes / Moss Casting"
       person_id: "pbp-hughesmosscasting"
+    - role: "Dialect Coach"
+      name: "Bertha Winogradoff"
+      person_id: "pbp-berthawinogradoff"
     - role: "General Manager"
       name: "Marvin A. Krauss Associates"
       person_id: "pbp-marvinakraussassociates"
@@ -1012,8 +1024,10 @@ No guest appearances recorded.
 | Advertising | Ash  LeDonne |
 | Casting | Hughes / Moss Casting |
 | Company Manager | G Warren McClane |
+| Dialect Coach | Bertha Winogradoff |
 | General Manager | Marvin A. Krauss Associates |
 | General Press Representative | Merle Debuskey Associates |
+| Music Contractor | John Monaco |
 | Press Representative | Diane Judge, Leo Stern |
 | Production Stage Manager | David Taylor, Robert V Straus |
 | Stage Manager | Robert LoBianco, TL Boston |
@@ -1022,7 +1036,9 @@ No guest appearances recorded.
 | company manager | G Warren McClane |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Merle Debuskey Associates |
+| music contractor | John Monaco |
 | press representative | Leo Stern |
+| production photographer | Martha Swope |
 | production stage manager | David Taylor |
 | stage manager | Robert LoBianco |
 
@@ -1039,16 +1055,12 @@ No orchestra credits recorded.
 | Based on the MGM film | Michael Kanin, Ring Lardner Jr. |
 | Book | Peter Stone |
 | Dance Arrangements | Ron Melrose |
-| Dialect Coach | Bertha Winogradoff |
 | Lyrics | Fred Ebb |
 | Music | John Kander |
-| Music Contractor | John Monaco |
 | Music Published | Tommy Valando |
 | Photographer | Martha Swope |
 | Promotional Consultant | Sheila Tronn Cooper |
 | animation | Michael Sporn |
-| music contractor | John Monaco |
-| production photographer | Martha Swope |
 | theatre owner / operator | The Messrs Nederlander |
 
 ## Box Office

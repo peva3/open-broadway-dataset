@@ -413,6 +413,9 @@ people:
       name: "George Brandt"
       person_id: "38414"
   crew:
+    - role: "music contractor"
+      name: "Jack Baker"
+      person_id: "50059"
     - role: "stage manager"
       name: "Michael Ellis"
       person_id: "78632"
@@ -425,6 +428,9 @@ people:
     - role: "general manager"
       name: "William S Levine"
       person_id: "111437"
+    - role: "Music Contractor"
+      name: "Jack Baker"
+      person_id: "50059"
     - role: "Stage Manager"
       name: "Michael Ellis"
       person_id: "78632"
@@ -676,10 +682,12 @@ No design credits recorded.
 | --- | --- |
 | Assistant Stage Manager | Lester Laurence, Patsy Perroni |
 | General Manager | William S Levine |
+| Music Contractor | Jack Baker |
 | Press Representative | Samuel J Friedman |
 | Stage Manager | Michael Ellis |
 | assistant stage manager | Patsy Perroni |
 | general manager | William S Levine |
+| music contractor | Jack Baker |
 | press representative | Samuel J Friedman |
 | stage manager | Michael Ellis |
 
@@ -689,10 +697,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| Music Contractor | Jack Baker |
-| music contractor | Jack Baker |
+No other credits credits recorded.
 
 ## Box Office
 

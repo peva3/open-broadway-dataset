@@ -648,6 +648,10 @@ people:
       name: "Eddie Senz"
       person_id: "26816"
     - department: "design"
+      role: "settings/costumes"
+      name: "Marcel Vertés"
+      person_id: "72098"
+    - department: "design"
       role: "Scenic Design"
       name: "Marcel Vertés"
       person_id: "72098"
@@ -930,6 +934,7 @@ No guest appearances recorded.
 | Make-up Designer | Eddie Senz |
 | Scenic Design | Marcel Vertés |
 | make-up designer | Eddie Senz |
+| settings/costumes | Marcel Vertés |
 
 ## Producing and Management
 
@@ -971,7 +976,6 @@ No orchestra credits recorded.
 | Production Crew | John Foreman |
 | Uncredited show doctoring | Jerome Robbins |
 | orchestra contractor | Morris Stonzek |
-| settings/costumes | Marcel Vertés |
 
 ## Box Office
 

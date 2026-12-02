@@ -315,15 +315,27 @@ people:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "production supervisor"
+      name: "Helaine Head"
+      person_id: "44958"
     - role: "casting"
       name: "Johnson Liff Associates"
       person_id: "58990"
+    - role: "production coordinator"
+      name: "Linda Strohmier"
+      person_id: "67826"
     - role: "company manager"
       name: "Mario De Maria"
       person_id: "73921"
     - role: "stage manager"
       name: "Peter Glazer"
       person_id: "89171"
+    - role: "Production Supervisor"
+      name: "Helaine Head"
+      person_id: "44958"
+    - role: "Production Coordinator"
+      name: "Linda Strohmier"
+      person_id: "67826"
     - role: "Stage Manager"
       name: "Peter Glazer"
       person_id: "89171"
@@ -540,11 +552,15 @@ No guest appearances recorded.
 | Casting | Johnson Liff Associates |
 | Company Manager | Mario De Maria |
 | Press Representative | Hunt / Pucci Associates |
+| Production Coordinator | Linda Strohmier |
+| Production Supervisor | Helaine Head |
 | Stage Manager | Peter Glazer |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Johnson Liff Associates |
 | company manager | Mario De Maria |
 | press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| production coordinator | Linda Strohmier |
+| production supervisor | Helaine Head |
 | stage manager | Peter Glazer |
 
 ## Orchestra
@@ -556,10 +572,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Poster Design | Gilbert Lesser |
-| Production Coordinator | Linda Strohmier |
-| Production Supervisor | Helaine Head |
-| production coordinator | Linda Strohmier |
-| production supervisor | Helaine Head |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

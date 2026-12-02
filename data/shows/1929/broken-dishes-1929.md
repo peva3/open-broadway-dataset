@@ -120,12 +120,20 @@ people:
       role: "Staging"
       name: "Marion Gering"
       person_id: "74063"
+    - department: "direction"
+      role: "Director"
+      name: "Marion Gering"
+      person_id: "74063"
     - department: "design"
       role: "scenic designer"
       name: "Eddie Eddy"
       person_id: "26722"
     - department: "design"
       role: "Scenic Design"
+      name: "Eddie Eddy"
+      person_id: "26722"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Eddie Eddy"
       person_id: "26722"
   producers:
@@ -271,6 +279,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Marion Gering |
 | Staging | Marion Gering |
 | director (staging) | Marion Gering |
 
@@ -279,6 +288,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Eddie Eddy |
+| Scenic Designer | Eddie Eddy |
 | scenic designer | Eddie Eddy |
 
 ## Producing and Management
@@ -341,3 +351,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/broken-dishes-9827): opening-night credits, orchestra and understudies.

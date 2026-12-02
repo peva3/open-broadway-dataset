@@ -353,12 +353,18 @@ people:
     - role: "roundabout casting associate"
       name: "Kate Boka"
       person_id: "61994"
+    - role: "production photographer"
+      name: "Nigel Parry"
+      person_id: "84822"
     - role: "production stage manager"
       name: "Peter Hanson"
       person_id: "89208"
     - role: "advertising"
       name: "Inc. Spotco"
       person_id: "97728"
+    - role: "roundabout technical supervisor"
+      name: "Steve Beers"
+      person_id: "101481"
     - role: "roundabout general manager"
       name: "Sydney Beers"
       person_id: "102516"
@@ -371,6 +377,9 @@ people:
     - role: "Stage Manager"
       name: "Jon Krause"
       person_id: "59039"
+    - role: "Roundabout Technical Supervisor"
+      name: "Steve Beers"
+      person_id: "101481"
     - role: "Roundabout Casting Associate"
       name: "Kate Boka"
       person_id: "61994"
@@ -401,6 +410,9 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "Roundabout Casting Associate"
       name: "Kate Boka, CSA"
       person_id: "ibdbp-katebokacsa"
@@ -838,17 +850,21 @@ No music credits recorded.
 | Company Manager | Denise Cooper |
 | General Press Representative | Adrian Bryan Brown, Amy Kass, Aperture Public Relations, Boneau  Bryan Brown, Jessica Johnson, Matt Polk |
 | Interactive Marketing | Situation Interactive |
+| Production Photographer | Joan Marcus |
 | Production Stage Manager | Peter Hanson |
 | Properties Coordinator | Kathy FabianPropstar |
 | Roundabout Casting Associate | Kate Boka, Kate Boka, CSA |
 | Roundabout General Manager | Sydney Beers |
+| Roundabout Technical Supervisor | Steve Beers |
 | Stage Manager | Jon Krause |
 | advertising | Inc. Spotco |
 | company manager | Denise Cooper |
 | general press representative | Boneau  Bryan Brown |
+| production photographer | Nigel Parry |
 | production stage manager | Peter Hanson |
 | roundabout casting associate | Kate Boka |
 | roundabout general manager | Sydney Beers |
+| roundabout technical supervisor | Steve Beers |
 | stage manager | Jon Krause |
 
 ## Orchestra
@@ -861,10 +877,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Literary Manager | Jill Rafson |
 | Produced by Special Arrangement with | Elizabeth I McCann |
-| Production Photographer | Joan Marcus |
-| Roundabout Technical Supervisor | Steve Beers |
-| production photographer | Nigel Parry |
-| roundabout technical supervisor | Steve Beers |
 
 ## Box Office
 

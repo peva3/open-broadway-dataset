@@ -274,12 +274,18 @@ people:
     - role: "assistant stage manager"
       name: "James Jolley"
       person_id: "51718"
+    - role: "assistant to mr. mielziner"
+      name: "John Harvey"
+      person_id: "57667"
     - role: "casting"
       name: "Marshall Jamison"
       person_id: "74989"
     - role: "stage manager"
       name: "Robert Linden"
       person_id: "94425"
+    - role: "Assistant to Mr. Mielziner"
+      name: "John Harvey"
+      person_id: "57667"
     - role: "Production Stage Manager"
       name: "David Gray Jr."
       person_id: "21791"
@@ -637,6 +643,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | James Jolley |
+| Assistant to Mr. Mielziner | John Harvey |
 | Casting | Marshall Jamison |
 | Company Manager | Abe Cohen |
 | General Manager | Herman Bernstein |
@@ -645,6 +652,7 @@ No music credits recorded.
 | Publicity Assistant | Betty Lee Hunt |
 | Stage Manager | Robert Linden |
 | assistant stage manager | James Jolley |
+| assistant to mr. mielziner | John Harvey |
 | casting | Marshall Jamison |
 | company manager | Abe Cohen |
 | general manager | Herman Bernstein |
@@ -660,10 +668,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant to Mr. Mielziner | John Harvey |
 | Based on the Novel | John P Marquand |
 | Manager | Abe Cohen |
-| assistant to mr. mielziner | John Harvey |
 
 ## Box Office
 

@@ -89,6 +89,10 @@ people:
       role: "Writer"
       name: "William Luce"
       person_id: "111097"
+    - department: "writing"
+      role: "Additional material from \"Profile: Lillian Hellman\" through courtesy of"
+      name: "KERA-TV"
+      person_id: "pbp-keratv"
     - department: "direction"
       role: "director"
       name: "Robert Whitehead"
@@ -201,6 +205,9 @@ people:
     - role: "production stage manager"
       name: "Dianne Trulock"
       person_id: "23429"
+    - role: "production photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "advertising"
       name: "Norman Weiner"
       person_id: "85517"
@@ -425,6 +432,7 @@ No guest appearances recorded.
 | assistant to the general managers | Beth Riedmann |
 | general manager | Alan C Wasser |
 | general press representative | David Powers |
+| production photographer | Joan Marcus |
 | production stage manager | Dianne Trulock |
 | stage manager | David Malvin |
 
@@ -436,11 +444,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Additional material from "Profile: Lillian Hellman" through courtesy of | KERA-TV |
 | Based on the autobiographical works of | Lillian Hellman |
 | First performed on October 11, 1985 | Cleveland Play House |
 | Photographer | Joan Marcus |
-| production photographer | Joan Marcus |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

@@ -300,6 +300,10 @@ people:
       name: "John Root"
       person_id: "58457"
     - department: "design"
+      role: "Settings"
+      name: "John Root"
+      person_id: "58457"
+    - department: "design"
       role: "Scenic Designer"
       name: "John Root"
       person_id: "58457"
@@ -323,9 +327,15 @@ people:
     - role: "assistant stage manager"
       name: "Helen Randall"
       person_id: "45535"
+    - role: "costume supervisor"
+      name: "Margaret Pemberton"
+      person_id: "72608"
     - role: "press representative"
       name: "Thomas Kilpatrick"
       person_id: "104588"
+    - role: "Costume Supervisor"
+      name: "Margaret Pemberton"
+      person_id: "72608"
     - role: "Stage Manager"
       name: "Bradford Hatton"
       person_id: "12599"
@@ -732,6 +742,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Designer | John Root |
+| Settings | John Root |
 | scenic designer | John Root |
 
 ## Producing and Management
@@ -748,12 +759,14 @@ No music credits recorded.
 | Assistant Stage Manager | Helen Randall, Robert Gist |
 | Associate Press Representative | Earl S Peed |
 | Company Manager | Clarence Taylor |
+| Costume Supervisor | Margaret Pemberton |
 | General Manager | Thomas Kilpatrick |
 | Press Representative | Thomas Kilpatrick |
 | Stage Manager | Bradford Hatton, Paul Foley, Ruth Storm |
 | assistant stage manager | Helen Randall |
 | associate press representative | Earl S Peed |
 | company manager | Clarence Taylor |
+| costume supervisor | Margaret Pemberton |
 | press representative | Thomas Kilpatrick |
 | stage manager | Bradford Hatton |
 
@@ -765,10 +778,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Costume Supervisor | Margaret Pemberton |
 | Music | Maurice Nitke Ensemble |
-| Settings | John Root |
-| costume supervisor | Margaret Pemberton |
 | theatre owner / operator | William A Brady |
 
 ## Box Office

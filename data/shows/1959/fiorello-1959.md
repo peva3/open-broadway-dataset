@@ -744,6 +744,10 @@ people:
       name: "Fay Gage"
       person_id: "33513"
     - department: "design"
+      role: "settings/costume/lighting"
+      name: "Jean Eckart"
+      person_id: "53529"
+    - department: "design"
       role: "assistant to the designers (costumes)"
       name: "Patton Campbell"
       person_id: "87378"
@@ -755,6 +759,10 @@ people:
       role: "hair designer"
       name: "Ronald De Mann"
       person_id: "95742"
+    - department: "design"
+      role: "settings/costumes/lighting"
+      name: "William Eckart"
+      person_id: "110556"
     - department: "design"
       role: "Scenic Design"
       name: "William and Jean Eckart"
@@ -1484,6 +1492,8 @@ No guest appearances recorded.
 | hair designer | Ronald De Mann |
 | lighting designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | poster designer | Fay Gage |
+| settings/costume/lighting | Jean Eckart |
+| settings/costumes/lighting | William Eckart |
 | wig designer | Alfred Barris |
 
 ## Producing and Management
@@ -1530,8 +1540,6 @@ No orchestra credits recorded.
 | Music | Jerry Bock |
 | Poster Design | Fay Gage |
 | copyist supervisor | Mathilde Pincus |
-| settings/costume/lighting | Jean Eckart |
-| settings/costumes/lighting | William Eckart |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

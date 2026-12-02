@@ -306,6 +306,9 @@ people:
       name: "Leonard Ruskin"
       person_id: "pbp-leonardruskin"
   crew:
+    - role: "production photographer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
     - role: "general manager"
       name: "Elias Goldin"
       person_id: "29311"
@@ -318,6 +321,9 @@ people:
     - role: "Stage Manager"
       name: "Julian Barry"
       person_id: "61052"
+    - role: "Music and Dance Coach"
+      name: "Leo Morrell"
+      person_id: "66116"
     - role: "General Manager"
       name: "Elias Goldin"
       person_id: "29311"
@@ -494,10 +500,12 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | General Manager | Elias Goldin |
+| Music and Dance Coach | Leo Morrell |
 | Press Representative | Abner D Klipstein, Randy Brett, Ronald Pace |
 | Stage Manager | Julian Barry |
 | general manager | Elias Goldin |
 | press representative | Ronald Pace |
+| production photographer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | stage manager | Julian Barry |
 
 ## Orchestra
@@ -508,9 +516,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Music and Dance Coach | Leo Morrell |
 | Photographer | Friedman-Abeles |
-| production photographer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 
