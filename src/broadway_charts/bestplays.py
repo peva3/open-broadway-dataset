@@ -1,15 +1,10 @@
-"""Directors from Burns Mantle's *Best Plays* yearbooks.
+"""Credits from Burns Mantle's *Best Plays* yearbooks.
 
 The yearbook's "Plays Produced in New York" section lists every Broadway
 production of the season: title, performance count, house, opening date, cast
-and, for most entries, the director on a `Staged by ...` line. The scans are OCR
-text; the cast columns are unreadable garbles, but the `Staged by` line is
-clean and the name can be validated token by token against the corpus's own
-first names.
-
-This source is used for directors only. It is downloadable for 1926–1930,
-where Playbill already supplies the cast, so measured cast gain was zero; the
-five productions that gain a director are real but small.
+and production credits. The scans are OCR text. Cast columns are noisy, so a
+name is accepted only when its first token appears in the corpus's own given-name
+set; the same rule keeps producer names from swallowing OCR fragments.
 """
 
 from __future__ import annotations
@@ -29,6 +24,18 @@ MONTHS = {
 }
 
 SECTION = "PLAYS PRODUCED IN NEW YORK"
+CAST_MARK = re.compile(
+    r"^(cast of characters|the cast\s*:|cast\s*:|principals engaged|the players|players\s*:)",
+    re.I,
+)
+CAST_STOP = re.compile(
+    r"^(staged|directed|settings|scenery|costumes|lighting|dances|music|act\s|"
+    r"synopsis|principal musical|production|the action|time|place)",
+    re.I,
+)
+PRODUCED = re.compile(
+    r"(?:produced|presented|returned)\s+by\s+(.+?)\s+(?:at|to)\s+the\b", re.I
+)
 SEASON = re.compile(
     r"(\d{4})\s*[—–-]\s*(?:[A-Za-z]+ \d{1,2}, )?(\d{4})"
 )
@@ -57,6 +64,8 @@ class Entry:
     opening: date | None
     credits: tuple[tuple[str, str], ...] = ()
     venue: str | None = None
+    cast: tuple[tuple[str, str], ...] = ()
+    producers: tuple[str, ...] = ()
 
     @property
     def director(self) -> str | None:
@@ -80,6 +89,16 @@ def norm(text: str) -> str:
     return re.sub(r"\s+", " ", re.sub(r"[^a-z0-9 ]", " ", text.lower())).strip()
 
 
+def title_key(text: str) -> str:
+    """Normalize a title and drop a leading article.
+
+    Yearbooks are inconsistent about ``The Streets of Paris`` versus ``Streets
+    of Paris``; the production is the same entry either way.
+    """
+    key = norm(text)
+    return re.sub(r"^(?:the|a|an) ", "", key)
+
+
 def _squeeze(text: str) -> str:
     """Collapse the double spaces OCR inserts between words in older scans."""
     return "\n".join(re.sub(r"[ \t]+", " ", line).strip() for line in text.splitlines())
@@ -92,6 +111,19 @@ def _section_start(lines: list[str]) -> int | None:
         if SEASON.search(" ".join(lines[index + 1 : index + 8])):
             return index
     return None
+
+
+def _header(block: list[str]) -> str:
+    """Join the production paragraph, which ends at the cast list."""
+    out: list[str] = []
+    for line in block[1:]:
+        text = line.strip()
+        if CAST_MARK.match(text):
+            break
+        out.append(text)
+        if len(out) >= 40:
+            break
+    return " ".join(out)
 
 
 def _is_title(text: str) -> bool:
@@ -140,7 +172,7 @@ def _name_ok(tokens: list[str], given: set[str]) -> bool:
     """A credited name is 2–3 capitalised tokens with a known given name."""
     while tokens and tokens[0].lower() in PARTICLES:
         tokens = tokens[1:]
-    if not 2 <= len(tokens) <= 4 or not tokens[0].lower() in given:
+    if not 2 <= len(tokens) <= 4 or tokens[0].lower() not in given:
         return False
     return all(token[0].isupper() for token in tokens[1:])
 
@@ -153,7 +185,7 @@ def _clean_name(value: str, given: set[str]) -> str | None:
     words = text.split()
     if not 1 < len(words) <= 5:
         return None
-    if not words[0].lower() in given:
+    if words[0].lower() not in given:
         return None
     # OCR sometimes welds two credits together ("Lew Fields Seymour Felix").
     # Real names carry at most three substantial words; the rest are particles
@@ -176,6 +208,112 @@ def _clean_name(value: str, given: set[str]) -> str | None:
     return " ".join(word.strip(".,") for word in words)
 
 
+def _cast(block: list[str], given: set[str]) -> tuple[tuple[str, str], ...]:
+    """Parse a cast list, accepting only names validated against the corpus.
+
+    The OCR interleaves the role and actor columns. Dotted rows (``Role ... Name``)
+    and names-only ``Principals engaged`` lists are the two reliable shapes. When
+    an older volume prints the roles first and the actors below them, the actor
+    lines carry a leading dot and the two ordered lists can be paired.
+    """
+    start = None
+    marker = ""
+    for index, line in enumerate(block):
+        match = CAST_MARK.match(line.strip())
+        if match:
+            start = index + 1
+            marker = match.group(1).lower()
+            break
+    if start is None:
+        return ()
+    stop = len(block)
+    for index in range(start, len(block)):
+        if CAST_STOP.match(block[index].strip()):
+            stop = index
+            break
+    found: list[tuple[str, str]] = []
+    seen: set[tuple[str, str]] = set()
+    principals = "principal" in marker
+    for line in block[start:stop]:
+        text = re.sub(r"\s+", " ", line).strip(" .")
+        if not text or text.isdigit() or text.startswith("THE BEST PLAYS"):
+            continue
+        if "." in text:
+            left, right = re.split(r"\s*(?:\.\s*){1,}\s*", text, maxsplit=1)
+            left = left.strip(" .")
+            right = right.strip(" .")
+            if not left or len(left) > 60 or not _is_person_name(right, given):
+                continue
+            if "," in left or "," in right:
+                continue
+            key = (left.lower(), right.lower())
+            if key not in seen:
+                seen.add(key)
+                found.append((left, right))
+        elif principals:
+            for part in re.split(r",| and ", text):
+                part = part.strip(" .")
+                if _is_person_name(part, given):
+                    key = ("", part.lower())
+                    if key not in seen:
+                        seen.add(key)
+                        found.append(("", part))
+    # Older volumes often print the role column first and the actor column
+    # below it, with the actor lines marked by a leading dot. Pair those two
+    # ordered lists only when they line up closely; otherwise the columns have
+    # been interleaved by OCR and are not safe.
+    roles: list[str] = []
+    names: list[str] = []
+    for line in block[start:stop]:
+        stripped_line = line.strip()
+        leading_dot = stripped_line.startswith(".")
+        text = re.sub(r"\s+", " ", line).strip(" .")
+        if not text or text.isdigit() or "THE BEST PLAYS" in text:
+            continue
+        if leading_dot:
+            if _is_person_name(text, given):
+                names.append(text)
+        elif not re.search(r"\.\s+[A-Z]", stripped_line):
+            if len(text) <= 60 and not any(character.isdigit() for character in text):
+                roles.append(text)
+    if len(roles) >= 3 and len(names) >= 3 and abs(len(roles) - len(names)) <= 2:
+        for role, name in zip(roles, names):
+            key = (role.lower(), name.lower())
+            if key not in seen:
+                seen.add(key)
+                found.append((role, name))
+    return tuple(found)
+
+
+def _is_person_name(value: str, given: set[str]) -> bool:
+    words = value.split()
+    if not 2 <= len(words) <= 5:
+        return False
+    if words[0].lower() not in given:
+        return False
+    if not all(word[0].isupper() for word in words[1:]):
+        return False
+    substantial = [
+        word for word in words if word.lower() not in PARTICLES and len(word.strip(".,()")) > 1
+    ]
+    return len(substantial) <= 3
+
+
+def _producers(header: str, given: set[str]) -> tuple[str, ...]:
+    match = PRODUCED.search(header)
+    if not match:
+        return ()
+    text = re.split(
+        r"\s+(?:in association|by arrangement|for|with)\s+", match.group(1), flags=re.I
+    )[0]
+    found: list[str] = []
+    for part in re.split(r"\s*(?:,| and | & )\s*", text):
+        name = _clean_name(part, given)
+        if name and name not in found:
+            found.append(name)
+    return tuple(found)
+
+
 def _credits(block: list[str], given: set[str]) -> tuple[tuple[str, str], ...]:
     found: list[tuple[str, str]] = []
     for line in block:
@@ -194,8 +332,11 @@ def parse_volume(text: str, identifier: str, given: set[str]) -> Volume:
     """Parse one yearbook's plays-produced section."""
     lines = _squeeze(text).splitlines()
     start = _section_start(lines)
+    # Some later scans lost the section heading but kept the entries. The
+    # ``(N performances)`` marker is distinctive enough to find them from the
+    # start of the file.
     if start is None:
-        return Volume(identifier, "", ())
+        start = 0
     season_match = SEASON.search(" ".join(lines[start + 1 : start + 8]))
     season = f"{season_match.group(1)}-{season_match.group(2)[2:]}" if season_match else ""
     marks = _entry_starts(lines, start)
@@ -203,13 +344,15 @@ def parse_volume(text: str, identifier: str, given: set[str]) -> Volume:
     for position, (title_at, perf_at) in enumerate(marks):
         end = marks[position + 1][0] if position + 1 < len(marks) else len(lines)
         block = lines[title_at:end]
-        head = " ".join(line.strip() for line in lines[perf_at : perf_at + 8])
+        head = _header(block)
         entries.append(
             Entry(
                 title=lines[title_at].strip().title(),
                 opening=_opening(head),
                 credits=_credits(block, given),
                 venue=_venue(head),
+                cast=_cast(block, given),
+                producers=_producers(head, given),
             )
         )
     return Volume(identifier, season, tuple(entries))
@@ -224,11 +367,11 @@ def load_volumes(directory: Path, given: set[str]) -> list[Volume]:
 
 
 def index(volumes: list[Volume]) -> dict[str, list[tuple[Entry, str]]]:
-    """Index entries by normalized title, keeping the volume identifier."""
+    """Index entries by normalized, article-less title."""
     by_title: dict[str, list[tuple[Entry, str]]] = {}
     for volume in volumes:
         for entry in volume.entries:
-            by_title.setdefault(norm(entry.title), []).append((entry, volume.identifier))
+            by_title.setdefault(title_key(entry.title), []).append((entry, volume.identifier))
     return by_title
 
 
@@ -255,33 +398,60 @@ def choose(entries: list[Entry], opening: date | None, venue: str | None = None)
     # dates tie, prefer the entry whose credits survived OCR.
     best = min(
         dated,
-        key=lambda entry: (abs((entry.opening - opening).days), 0 if entry.credits else 1),
+        key=lambda entry: (
+            abs((entry.opening - opening).days),
+            0 if entry.credits or entry.cast or entry.producers else 1,
+        ),
     )
     return best if abs((best.opening - opening).days) <= 120 else None
 
 
 def fill(show, entry: Entry, people, by_name=None):
-    """Add the yearbook's creative credits to a show that has none at all.
+    """Add missing yearbook credits without overwriting stronger sources.
 
-    Yearbook credits agree with the corpus's existing credits only about
-    three times in four (director) and less for design roles, so the source is
-    only trusted where the production has no creative credit to contradict it.
+    Cast and producer rows are only added when the show has none in that
+    department. Creative credits are only added when the show has no creative
+    credit to contradict them: yearbook director names agree with the corpus
+    about three times in four, and design names less often.
     """
-    if not entry.credits:
-        return [], []
+    has_cast = any(
+        (credit.role or "").lower().startswith("performer") for credit in show.credits
+    )
+    has_producer = any(
+        "producer" in (credit.role or "").lower() or "presenter" in (credit.role or "").lower()
+        for credit in show.credits
+    )
     creative = ("direct", "staging", "setting", "scenic", "costume", "light",
                 "choreograph", "music", "compose", "design")
-    if any(
+    has_creative = any(
         any(key in (credit.role or "").lower() for key in creative)
         for credit in show.credits
-    ):
+    )
+    cast_rows = []
+    if not has_cast:
+        cast_rows = [
+            CreditLine(name=name, playbill_id="", roles=(role,) if role else ())
+            for role, name in entry.cast
+        ]
+    production_rows = []
+    if not has_producer:
+        production_rows = [
+            CreditLine(name=name, playbill_id="", roles=("Producer",))
+            for name in entry.producers
+        ]
+    if not has_creative:
+        seen_director = False
+        for role, name in entry.credits:
+            if role == "Director":
+                if seen_director:
+                    continue
+                seen_director = True
+            production_rows.append(CreditLine(name=name, playbill_id="", roles=(role,)))
+    if not cast_rows and not production_rows:
         return [], []
-    rows = []
-    seen_director = False
-    for role, name in entry.credits:
-        if role == "Director":
-            if seen_director:
-                continue
-            seen_director = True
-        rows.append(CreditLine(name=name, playbill_id="", roles=(role,)))
-    return fill_credits(show, Credits(production=tuple(rows)), people, by_name)
+    return fill_credits(
+        show,
+        Credits(cast=tuple(cast_rows), production=tuple(production_rows)),
+        people,
+        by_name,
+    )

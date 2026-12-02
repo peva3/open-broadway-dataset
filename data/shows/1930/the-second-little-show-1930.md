@@ -42,7 +42,10 @@ people:
       role: "bookwriter"
       name: "Howard Dietz"
       person_id: "47391"
-  producers: []
+  producers:
+    - role: "Producer"
+      name: "William A Brady"
+      person_id: "110147"
   crew: []
   orchestra: []
   replacements: []
@@ -172,7 +175,9 @@ No design credits recorded.
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | William A Brady |
 
 ## Stage Crew
 
@@ -222,3 +227,4 @@ Flags: `no-cast`, `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Second Little Show](https://en.wikipedia.org/wiki/The_Second_Little_Show) (CC BY-SA).
+- `bestplays` — [The Best Plays yearbook](https://archive.org/details/bestplaysof1930100mant): cast, production credit or director from the season's play list.

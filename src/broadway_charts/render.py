@@ -757,8 +757,8 @@ def _sources_section(
     if bestplays:
         lines.append(
             f"- `bestplays` — [The Best Plays yearbook]"
-            f"(https://archive.org/details/{bestplays}): director from the "
-            "season's play list."
+            f"(https://archive.org/details/{bestplays}): cast, production credit "
+            "or director from the season's play list."
         )
     if scan:
         lines.append(

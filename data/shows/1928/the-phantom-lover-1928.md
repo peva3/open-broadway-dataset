@@ -99,7 +99,10 @@ people:
       role: "Director"
       name: "Gustav Blum"
       person_id: "42246"
-  producers: []
+  producers:
+    - role: "Producer"
+      name: "Gustav Blum"
+      person_id: "42246"
   crew: []
   orchestra: []
   replacements: []
@@ -234,7 +237,9 @@ No design credits recorded.
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Gustav Blum |
 
 ## Stage Crew
 
@@ -291,4 +296,5 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Phantom Lover](https://en.wikipedia.org/wiki/The_Phantom_Lover) (CC BY-SA).
+- `bestplays` — [The Best Plays yearbook](https://archive.org/details/bwb_T4-AQP-683): cast, production credit or director from the season's play list.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-phantom-lover-10667): opening-night credits, orchestra and understudies.

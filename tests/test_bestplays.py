@@ -1,7 +1,5 @@
 from datetime import date
 
-import pytest
-
 from broadway_charts import bestplays
 from broadway_charts.obd import Credit, Person, Show
 
@@ -105,3 +103,90 @@ def test_fill_adds_a_director_only_when_none_is_credited():
 def test_clean_name_rejects_two_credits_welded_together():
     assert bestplays._clean_name("Lew Fields Seymour Felix", {"lew", "sam"}) is None
     assert bestplays._clean_name("George C. Tyler", {"george", "sam"}) == "George C Tyler"
+
+
+CAST_VOLUME = """PLAYS PRODUCED IN NEW YORK
+
+
+June 15, 1941—June 15, 1942
+
+
+CAFE CROWN
+
+
+(141 performances)
+A comedy in three acts by H. S. Kraft. Produced by Carly Wharton and
+Martin Gabel at the Cort Theatre, New York, January 23, 1942.
+
+
+Cast of characters—
+
+Customer . Mervin Williams
+Rubin . Jed Cogut
+
+Staged by Elia Kazan; setting by Boris Aronson.
+"""
+
+
+def test_parse_volume_reads_cast_and_producers():
+    volume = bestplays.parse_volume(
+        CAST_VOLUME, "scan", {"mervin", "jed", "carly", "martin", "elia"}
+    )
+    entry = volume.entries[0]
+
+    assert entry.cast == (("Customer", "Mervin Williams"), ("Rubin", "Jed Cogut"))
+    assert entry.producers == ("Carly Wharton", "Martin Gabel")
+    assert entry.venue == "Cort Theatre"
+
+
+def test_fill_adds_missing_cast_and_producers():
+    volume = bestplays.parse_volume(
+        CAST_VOLUME, "scan", {"mervin", "jed", "carly", "martin", "elia"}
+    )
+    entry = volume.entries[0]
+    people = {
+        "1": Person(id="1", name="Mervin Williams", url=""),
+        "2": Person(id="2", name="Jed Cogut", url=""),
+        "3": Person(id="3", name="Carly Wharton", url=""),
+        "4": Person(id="4", name="Martin Gabel", url=""),
+        "5": Person(id="5", name="Elia Kazan", url=""),
+    }
+
+    credits, new_people = bestplays.fill(make_show(), entry, people)
+    rows = {(credit.person_id, credit.role) for credit in credits}
+
+    assert ("1", "Performer") in rows
+    assert ("2", "Performer") in rows
+    assert ("3", "Producer") in rows
+    assert ("4", "Producer") in rows
+    assert new_people == []
+
+
+def test_fill_does_not_replace_existing_cast_or_producer():
+    volume = bestplays.parse_volume(
+        CAST_VOLUME, "scan", {"mervin", "jed", "carly", "martin", "elia"}
+    )
+    entry = volume.entries[0]
+    people = {
+        "1": Person(id="1", name="Mervin Williams", url=""),
+        "5": Person(id="5", name="Elia Kazan", url=""),
+    }
+    show = make_show(
+        credits=(
+            Credit(person_id="9", role="Performer", character="Old role"),
+            Credit(person_id="9", role="Producer", character=None),
+        )
+    )
+
+    credits, new_people = bestplays.fill(show, entry, people)
+
+    assert [(credit.role, credit.person_id) for credit in credits] == [
+        ("Director", "5")
+    ]
+    assert new_people == []
+
+
+def test_title_key_ignores_a_leading_article():
+    assert bestplays.title_key("The Streets of Paris") == bestplays.title_key(
+        "Streets of Paris"
+    )

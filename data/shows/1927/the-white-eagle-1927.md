@@ -49,7 +49,10 @@ people:
       role: "bookwriter/lyricist"
       name: "WH Post"
       person_id: "108699"
-  producers: []
+  producers:
+    - role: "Producer"
+      name: "Russell Janney"
+      person_id: "96966"
   crew: []
   orchestra: []
   replacements: []
@@ -170,7 +173,9 @@ No design credits recorded.
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Russell Janney |
 
 ## Stage Crew
 
@@ -218,4 +223,5 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `bestplays` — [The Best Plays yearbook](https://archive.org/details/bestplaysof192710000burn): cast, production credit or director from the season's play list.
 - `variety` — [Variety, 1927-12-28](https://archive.org/details/sim_variety_1927-12-28_89_11): cast from the opening review (Internet Archive scan).

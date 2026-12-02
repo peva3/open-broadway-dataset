@@ -21,7 +21,7 @@ from .bestplays import choose as choose_bestplays
 from .bestplays import fill as fill_bestplays
 from .bestplays import index as index_bestplays
 from .bestplays import load_volumes
-from .bestplays import norm as bp_norm
+from .bestplays import title_key as bp_key
 from .dramanerds import choose as choose_dramanerds
 from .dramanerds import load as load_dramanerds
 from .grosses import BoxOffice, load_corgis, load_playbill, match, merge
@@ -393,7 +393,7 @@ def _generate(dataset: Dataset, args: argparse.Namespace) -> int:
                 show.credits = show.credits + tuple(new_credits)
                 dataset.people.update({person.id: person for person in new_people})
                 scan_sources[show.id] = identifier
-        matches = yearbook.get(bp_norm(show.title), [])
+        matches = yearbook.get(bp_key(show.title), [])
         entry = choose_bestplays([row[0] for row in matches], show.opening_date) if matches else None
         if entry is not None:
             new_credits, new_people = fill_bestplays(

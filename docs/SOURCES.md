@@ -275,7 +275,7 @@ carries one open licence.
   printed in the listing, so those fields stay null for Variety weeks. The
   collection ends in 1961, leaving 1962–1984 without a free weekly source.
 
-### Best Plays yearbooks (Internet Archive) — directors
+### Best Plays yearbooks (Internet Archive) — cast, producers and directors
 
 - **What:** Burns Mantle's annual *The Best Plays of …*, whose "Plays Produced
   in New York" section lists every Broadway production of the season with
@@ -301,15 +301,22 @@ carries one open licence.
 
   The 1944-45 scan carries only the ten best plays, and 1932-34, 1935-37 and
   1942-43 have no accessible season list at all.
-- **Use here:** directors only. An entry is matched by normalized title, house
-  and a printed opening date within 120 days; when several scans describe the
-  same opening, the one whose credits survived OCR wins. The name must be two
-  or three substantial words, the first a known given name; scans that weld two
-  credits together (`Lew Fields Seymour Felix`) are rejected. Productions that
-  already print any creative credit at all are left alone.
-- **Result:** 12 productions gained a director, each verified verbatim against
-  the `Staged by` line in its cited volume (11 exact; *Speak Easy* prints
-  `Staged by Myron C, Fagan`), taking creative coverage from 7,001 to 7,012.
+- **Use here:** cast, producers and directors. An entry is matched by
+  normalized, article-less title and a printed opening date within 120 days;
+  when several scans describe the same opening, the one whose credits survived
+  OCR wins. Cast rows are accepted only when the actor's first token is a known
+  given name and the row is a dotted `Role ... Name` line or a leading-dot name
+  under a paired role column; producer names use the same validation. Scans that
+  weld two credits together (`Lew Fields Seymour Felix`) are rejected. Cast is
+  added only when the production has no cast, producers only when it has no
+  production credit, and creative credits only when it has no creative credit.
+- **Result:** the wider parser sees all 74 cached volumes, not only the four with
+  an uppercase section heading. After Playbill, four producer candidates were
+  found; *The Waltz of the Dogs* already had its producer from another source,
+  so **three new producer rows** were written (*The White Eagle*, *The Second
+  Little Show*, *The Phantom Lover*). The one cast candidate (*Hamlet*, 1931)
+  and all ten director candidates were already present in the corpus. The 12
+  directors from the earlier director-only pass remain unchanged.
 - **Precision:** agreement with credits already in the corpus is **0.775** for
   director (1,163/1,501), 0.89 settings, 0.78 choreographer, 0.50 costumes and
   0.21 for `Music by` (the corpus records composers under other roles), all
@@ -317,9 +324,10 @@ carries one open licence.
   creative list are filled; the 12 are on those shows.
 - **Limits:** the yearbook prints no crew, understudies or orchestra (0
   `Settings by` on the early volumes, 0 `Costumes by`, 1–5 `Stage manager` per
-  volume), and the cast columns OCR into garbage. Cast extraction measured
-  0.864 precision on Playbill-covered shows and would have added **zero** cast
-  credits to the gap productions, so cast is not ingested.
+  volume). Cast columns are noisy: dotted rows and paired role/actor columns are
+  usable, but interleaved columns are rejected. Most productions still missing a
+  cast are dance, opera, foreign-language, revue or Off-Broadway titles that the
+  yearbook does not list, so the post-Playbill cast gain is one row.
 
 ### Playbill Vault via the Wayback Machine — 328 pages, one understudy gain
 
