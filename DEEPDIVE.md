@@ -191,6 +191,24 @@ all, and production-team lines only when the person/role pair is missing. Its
 old-show coverage is thin — 88 of 624 gap pages had data — so it is a supplement,
 never a primary source, and it never overwrites a Playbill credit.
 
+### 2026-12-02 — Variety cast is strict-only, keyed by rendered id
+
+Variety on the Internet Archive is the only source that prints cast for some
+1927–1961 productions Playbill never listed, but OCR quality decides whether it
+is usable. Loose extraction (title plus a nearby genre word) measured 0.61–0.70
+precision and once cached 196 rows across 24 shows; that cache was discarded.
+The shipped path is strict: verbatim or one-edit title, the printed house or a
+printed date within 60 days, literal dot-leader rows, and capitalised multi-token
+names. It produced 5/5 correct names on the 14-show validation and only 4 shows
+/ 5 rows across the whole 187-show gap pool, which is why it runs last, only for
+productions with no cast credit at all, and never for creative credits.
+
+The fetch command walks the rendered corpus and therefore keys its cache by the
+public `bway-…` id, while the seed keys shows by the bare OBD number. The
+generate step looks up both forms; before that fix the counter read `variety 0`
+even though the cache was populated. Each filled production gets a `variety`
+Sources line pointing at the scanned issue.
+
 ### 2026-12-01 — Drama Nerds is a CC0 gap-filler, not a rival index
 
 The Drama Nerds export (CC0) covers 6,961 Broadway productions from 1927 with

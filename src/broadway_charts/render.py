@@ -64,6 +64,7 @@ def render_show(
     box_office: BoxOffice | None = None,
     awards: list[Award] | None = None,
     synopsis: Synopsis | None = None,
+    variety: tuple[str, str] | None = None,
 ) -> str:
     awards = awards or []
     theatre = theatres.get(show.theatre_id)
@@ -115,7 +116,7 @@ def render_show(
     lines.extend(_adaptations_section())
     lines.extend(_plot_section(wiki, synopsis))
     lines.extend(_gaps_section(gaps, flags))
-    lines.extend(_sources_section(show, wiki, box_office, awards, synopsis))
+    lines.extend(_sources_section(show, wiki, box_office, awards, synopsis, variety))
     return "\n".join(lines).rstrip() + "\n"
 
 
@@ -713,6 +714,7 @@ def _sources_section(
     box_office: BoxOffice | None,
     awards: list[Award],
     synopsis: Synopsis | None = None,
+    variety: tuple[str, str] | None = None,
 ) -> list[str]:
     lines = ["## Sources", ""]
     if show.discovered:
@@ -731,6 +733,12 @@ def _sources_section(
         lines.append(
             f"- `playbill` — [Playbill production page]({synopsis.url or 'https://playbill.com/'}): "
             "production synopsis."
+        )
+    if variety:
+        stamp = variety[0].removeprefix("sim_variety_").split("_")[0]
+        lines.append(
+            f"- `variety` — [Variety, {stamp}]({variety[1]}): "
+            "cast from the opening review (Internet Archive scan)."
         )
     if box_office:
         if box_office.source not in ("playbill-weekly",):

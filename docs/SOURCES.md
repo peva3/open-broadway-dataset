@@ -199,6 +199,27 @@ carries one open licence.
 - **Limits:** `Gross Potential` is mostly 0 and is not used. `Show.Theatre` is
   often the generic "Broadway", so theatre is not used as a match key.
 
+### Variety (Internet Archive) — opening-review cast
+
+- **What:** the weekly opening review, which prints a credit block and then
+  role/actor pairs for the production (and, once, the house and opening date).
+- **Where:** `pub_variety` on the Internet Archive (3,114 issues, 1905–1961),
+  located with the Archive's full-text search scoped to that collection and
+  one year, then downloaded as `<issue>/<issue>_djvu.txt`. Parsed rows are
+  cached one gzip JSON file per production under `data/cache/variety/`.
+- **Use here:** last resort for cast only. It runs after Playbill, Drama Nerds
+  and BroadwayWorld, and only when a production still has no cast credit at
+  all in 1927–1961. **Strict mode only:** verbatim or one-edit title line, the
+  printed house or a printed date within 60 days, rows split by literal dot
+  leaders, every name token capitalised. Loose mode measured 0.61–0.70
+  precision and is not shipped. Strict mode measured 5/5 correct names on 14
+  sampled productions; on the 187 cast-gap productions it found candidate
+  issues for 70% of shows but usable rows for 4 shows / 5 rows, which took
+  cast coverage from 7,064 to 7,068 productions.
+- **Limits:** post-1940 reviews set role and actor in two OCR columns, so most
+  rows are unrecoverable; ~20% of search hits are dark items that 404. Creative
+  credits and weekly grosses are not extracted (see the rejected table).
+
 ## Evaluated and rejected
 
 | Source | Why not |
@@ -216,13 +237,12 @@ carries one open licence.
 | Google Books API | Returns HTTP 429 `Quota exceeded for quota metric 'Queries' ... per day` without an API key. No key is configured and none will be created; search snippets would not reconstruct cast lists anyway. |
 | HathiTrust full-text search | `babel.hathitrust.org/cgi/ls` returns 403 to full-text queries. Only pre-1929 volumes are full-view, again the decade with almost no gaps. |
 | BroadwayWorld show pages as a plot source | Show pages resolve to ticket/info shells (e.g. `/shows/The-Coast-of-Utopia-329656.html`) with no synopsis block; only the cast page carries data, and that is already ingested. |
-| Variety reviews on the Internet Archive | Tested and measured, not ingested. The `pub_variety` collection holds 3,114 issues (1905–1961) and 15/15 randomly sampled issues were downloadable, so reachability is not the blocker. Year-scoped full-text search works (`filter_map` accepts exactly one `year` value; two values return HTTP 400). On a 30-show sample with Playbill ground truth: a loose matcher found a title+date block for 13/30 shows but only 61% of the 23 extracted cast names were real (14/23); a conservative matcher that requires a date within 60 days, an "At <city>" or "presented" line, and no film-page words found 7/30 blocks and 3/3 correct names — i.e. roughly one usable name per ten shows. Creative credits were worse: 4/9 correct, with OCR truncations and misspellings (`Robert E` for Robert E. Sherwood, `Eldon` for Eldon Elder, `Mary McArthue` for Mary McCarthy). The correct credits are recoverable only from clean page images, so this source needs a licensed full-text product (ProQuest Entertainment Industry Magazine Archive) before it can beat the 90% bar. |
+| Variety reviews on the Internet Archive | Partly ingested. The `pub_variety` collection holds 3,114 issues (1905–1961) and 15/15 sampled issues were downloadable. Year-scoped full-text search works (`filter_map` accepts exactly one `year`; two values return HTTP 400). Loose extraction measured 0.61–0.70 precision, so only the **strict** mode is ingested: it needs a verbatim/one-edit title line, the printed house or a printed date within 60 days, and role/actor rows split by literal dot leaders, with every name token capitalised and at least two tokens. Strict mode measured **5/5 correct names on 14 sampled productions**, and on the 187 cast-gap productions opening 1927–1961 it found candidate issues for 70% of shows but usable rows for only **4 shows / 5 names**, which are now credited with a `variety` source line pointing at the scanned issue. The first attempt cached **loose** results (196 rows on 24 shows) and was discarded; only the strict rebuild is shipped. Creative credits are not attempted (4/9 correct, OCR truncations). |
 | Variety weekly Broadway grosses (pre-1985 box office) | Sampled 1954-11-17 and 1961-01-18 issues: zero occurrences of `Broadway Grosses` / `Legit Grosses`; the only gross figures are prose sentences ("drew a $12,000 gross on its second and final week"). There is no per-show weekly table to parse before Playbill's 1985 series, so the 5,935 pre-1985 box-office gaps cannot be closed from this source. |
 | Wikipedia search API for unmatched titles | `list=search` with `intitle:` on 12 randomly sampled unmatched productions produced no plausible article at all; top hits were albums, novels and a Manhattan neighbourhood. The 3,798 misses are shows Wikipedia does not cover, not titles the matcher failed to try. |
 | OBD seed role re-audit | All 3,004 seed role names were re-classified against the 7,178 seed ids. The seed contributes 3,306 crew shows, 447 orchestra shows and 3 understudy shows — all below the corpus totals (3,888 / 813 / 2,421), so no hidden credits remain unimported. |
 | NYPL Digital Collections and Repo API | `digitalcollections.nypl.org/api/v2/...` returns an Incapsula bot-challenge page and `api.repo.nypl.org/api/v2/items/search` returns **401** without an application token. Credential-blocked; no content was read. |
 | Chronicling America (Library of Congress) | The old `chroniclingamerica.loc.gov/search/pages/results/?format=json` endpoint is **404**; the working route is `loc.gov/collections/chronicling-america/?q=...&fo=json` plus the page's `text/plain` `fulltext_service`. The corpus holds no Broadway cast lists: `"cast of characters" "Broadway"` for 1930–1945 returns 203 hits, all small-town reprints, and the New York titles are ethnic and left-wing papers, not the theatre dailies. |
-| Variety on the Internet Archive | `pub_variety` holds 3,114 issues (1905–1961) and reviews do print credit blocks and role/actor pairs, but OCR is multi-column and garbled. Only 6 of 25 sampled gap shows had a plausible same-year review, and a 12-show validation against Playbill found 1 review, 0 true-positive rows and 3 false positives. Not ingested. |
 | `yuxinlg/musical_database_ibdb` | Scraper code only; explicitly ships no data and requires the same IBDB access that is blocked. |
 | `natyncaldas/broadway-grosses-dataset` | BroadwayWorld lifetime totals, one row per title. Only 48 of 1,005 title matches agreed with the seed's performance counts (e.g. *A Chorus Line* 2,456 vs 6,137), so a lifetime gross would attach to the wrong production. |
 
@@ -232,7 +252,7 @@ Measured on all 7,360 rendered productions after the Playbill award build.
 
 | Field | Have | Missing | Why the remainder is not obtainable |
 | --- | ---: | ---: | --- |
-| cast | 7,064 | 296 | 193 gaps have a matched Playbill page that contains no person list at all (verified by refetching *The Coast of Utopia*, *Decordoba and His Ballet* and *Marriage / I Forgot*); 103 have no Playbill index entry. The rest are undated, concert or variety bills. |
+| cast | 7,068 | 292 | 4 of the 292 were filled from Variety opening reviews; 193 gaps have a matched Playbill page that contains no person list at all (verified by refetching *The Coast of Utopia*, *Decordoba and His Ballet* and *Marriage / I Forgot*); 103 have no Playbill index entry. The rest are undated, concert or variety bills. |
 | creative | 7,001 | 359 | 233 of the gaps are 1920s–40s productions whose programs printed no writing or design credits; modern gaps are concert and dance bills with no book or designers. |
 | producers | 7,096 | 264 | 126 of the gaps are pre-1950; the seed and Playbill both lack a producer line for them. |
 | crew | 3,888 | 3,472 | 2,985 of the 3,452 shows with an explicit empty list opened 1920–1949. Stage management, press and company management were not printed before the 1950s, so no public source holds them. |

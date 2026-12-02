@@ -22,6 +22,10 @@ from .obd import Dataset, Show
 from .playbill import fetch_range
 from .playbill_synopsis import fetch_many as fetch_synopses
 from .playbill_synopsis import cached as cached_synopsis
+from .roles import department
+from .variety import cached as cached_variety
+from .variety import fill as fill_variety
+from .variety import fetch_many as fetch_variety
 from .playbill_shows import apply as apply_playbill
 from .playbill_shows import cached_credits, choose as choose_playbill
 from .playbill_shows import fetch_credits, fill as fill_playbill, person_index, person_key
@@ -92,6 +96,10 @@ def main(argv: list[str] | None = None) -> int:
         "--bww", type=Path, default=Path("data/cache/broadwayworld"),
         help="BroadwayWorld page cache written by the bww command",
     )
+    gen.add_argument(
+        "--variety", type=Path, default=Path("data/cache/variety"),
+        help="Variety review cache written by the variety command",
+    )
 
     bww = sub.add_parser("bww", help="fetch BroadwayWorld cast and production-team pages for gaps")
     bww.add_argument("--out", type=Path, default=Path("data/shows"),
@@ -100,6 +108,11 @@ def main(argv: list[str] | None = None) -> int:
     bww.add_argument("--limit", type=int, default=0)
     bww.add_argument("--workers", type=int, default=8)
     bww.add_argument("--refresh", action="store_true")
+    variety = sub.add_parser("variety", help="fetch Variety review credits for cast gaps")
+    variety.add_argument("--out", type=Path, default=Path("data/shows"))
+    variety.add_argument("--cache", type=Path, default=Path("data/cache/variety"))
+    variety.add_argument("--limit", type=int, default=0)
+    variety.add_argument("--workers", type=int, default=6)
 
     vault = sub.add_parser("vault", help="match productions to Playbill and cache full credits")
     vault.add_argument("--data", type=Path, default=Path("data/raw/obd"))
@@ -167,6 +180,8 @@ def main(argv: list[str] | None = None) -> int:
         return _awards(args)
     if args.command == "bww":
         return _bww(args)
+    if args.command == "variety":
+        return _variety(args)
     if args.command == "playbill-awards":
         return _playbill_awards(args)
     if args.command == "playbill-synopsis":
@@ -253,6 +268,7 @@ def _generate(dataset: Dataset, args: argparse.Namespace) -> int:
 
     person_by_name = person_index(dataset.people)
     synopsis_ids: dict[str, str] = {}
+    variety_sources: dict[str, tuple[str, str]] = {}
     for show in shows:
         playbill = entries.get(show.id)
         credit_id = show.id
@@ -273,6 +289,19 @@ def _generate(dataset: Dataset, args: argparse.Namespace) -> int:
                 new_credits, new_people = fill_playbill(show, credits, dataset.people, person_by_name)
                 show.credits = show.credits + tuple(new_credits)
                 dataset.people.update({person.id: person for person in new_people})
+        if not any(department(credit.role) == "cast" for credit in show.credits):
+            # The fetch command keys its cache by the rendered public id, while
+            # the seed keys shows by the bare OBD numeric id.
+            review = cached_variety(args.variety, show.id) or cached_variety(
+                args.variety, f"bway-{show.id}"
+            )
+            if review:
+                new_credits, new_people = fill_variety(
+                    show, review, dataset.people, person_by_name
+                )
+                show.credits = show.credits + tuple(new_credits)
+                dataset.people.update({person.id: person for person in new_people})
+                variety_sources[show.id] = (review.issue, review.url)
         drama = choose_dramanerds(show, drama_index.get(title_key(show.title), []))
         if drama:
             changed, new_people, new_theatres = apply_dramanerds(
@@ -300,6 +329,7 @@ def _generate(dataset: Dataset, args: argparse.Namespace) -> int:
     used: set[tuple[str, str]] = set()
     written = 0
     matched_wiki = matched_box = matched_awards = matched_synopsis = 0
+    matched_variety = 0
     for show in shows:
         wiki = wiki_index.get(show.id)
         if wiki and not wiki.pageid:
@@ -311,6 +341,8 @@ def _generate(dataset: Dataset, args: argparse.Namespace) -> int:
         matched_box += bool(box_office)
         matched_awards += bool(awards)
         matched_synopsis += bool(synopsis)
+        variety = variety_sources.get(show.id)
+        matched_variety += bool(variety)
         directory = args.out / _folder(show, box_office)
         slug = file_slug(show)
         if (str(directory), slug) in used:
@@ -326,6 +358,7 @@ def _generate(dataset: Dataset, args: argparse.Namespace) -> int:
                 box_office=box_office,
                 awards=awards,
                 synopsis=synopsis,
+                variety=variety,
             ),
             encoding="utf-8",
         )
@@ -333,7 +366,7 @@ def _generate(dataset: Dataset, args: argparse.Namespace) -> int:
     print(
         f"wrote {written} files under {args.out} "
         f"(wikipedia {matched_wiki}, box office {matched_box}, awards {matched_awards}, "
-        f"synopsis {matched_synopsis})"
+        f"synopsis {matched_synopsis}, variety {matched_variety})"
     )
     return 0
 
@@ -420,6 +453,52 @@ def _bww(args: argparse.Namespace) -> int:
         targets, args.cache, workers=args.workers, refresh=args.refresh
     )
     print(f"BroadwayWorld returned data for {found} ({failed} empty or failed)")
+    return 0
+
+
+_EMPTY_CAST = re.compile(r"^  cast: \[\]$", re.MULTILINE)
+_OPENING = re.compile(r'^  opening: "(\d{4}-\d{2}-\d{2})"', re.MULTILINE)
+_VENUE_NAME = re.compile(r'^    - name: "([^"]+)"', re.MULTILINE)
+_ID = re.compile(r'^id: "([^"]+)"', re.MULTILINE)
+_TITLE = re.compile(r'^title: "([^"]+)"', re.MULTILINE)
+
+
+def _variety(args: argparse.Namespace) -> int:
+    """Fetch Variety opening reviews for rendered records with no cast.
+
+    The front matter is read with regexes rather than YAML: loading 7,360
+    documents with ``yaml.safe_load`` peaked over a gigabyte and was killed by
+    the OOM reaper twice, while the three fields needed here are flat strings.
+    """
+    if not args.out.is_dir():
+        print(f"no rendered corpus at {args.out}")
+        return 1
+    targets: list[tuple[str, str, str, date]] = []
+    for path in sorted(args.out.rglob("*.md")):
+        text = path.read_text()
+        if not text.startswith("---\n"):
+            continue
+        front = text.split("---\n")[1]
+        if not _EMPTY_CAST.search(front):
+            continue
+        opening = _OPENING.search(front)
+        if opening is None:
+            continue
+        try:
+            opened = date.fromisoformat(opening.group(1))
+        except ValueError:
+            continue
+        if not 1927 <= opened.year <= 1961:
+            continue
+        venue = _VENUE_NAME.search(front)
+        targets.append(
+            (_ID.search(front).group(1), _TITLE.search(front).group(1), venue.group(1) if venue else "", opened)
+        )
+    if args.limit:
+        targets = targets[: args.limit]
+    print(f"fetching Variety reviews for {len(targets)} cast-gap productions", flush=True)
+    found, checked = fetch_variety(targets, args.cache, workers=args.workers)
+    print(f"Variety cast found for {found} of {checked}")
     return 0
 
 

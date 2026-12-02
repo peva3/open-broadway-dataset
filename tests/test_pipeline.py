@@ -333,3 +333,17 @@ def test_playbill_synopsis_fills_the_plot_when_wikipedia_has_none():
     assert "*Synopsis from [Playbill]" in text
     assert "No Wikipedia article matched, so no summary or plot is recorded." not in text
     assert "- `playbill` — [Playbill production page](https://playbill.com/production/x)" in text
+
+def test_variety_fill_is_attributed_to_the_scanned_issue():
+    show = make_show(credits=(Credit(person_id="7", role="Performer", character="Noah"),))
+    text = render_show(
+        show,
+        PEOPLE,
+        THEATRES,
+        variety=("sim_variety_1954-11-17_196_11", "https://archive.org/details/sim_variety_1954-11-17_196_11"),
+    )
+    assert (
+        "- `variety` — [Variety, 1954-11-17]"
+        "(https://archive.org/details/sim_variety_1954-11-17_196_11): "
+        "cast from the opening review (Internet Archive scan)." in text
+    )

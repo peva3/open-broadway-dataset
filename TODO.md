@@ -69,6 +69,7 @@ compiled dataset does not have.
 - [x] Full run over 7,178 productions: 3,561 articles matched, 2,314 with a plot section
 - [x] Retry unmatched productions with accent folding, case fixes, colon stems and alias titles
 - [x] Playbill production synopsis as a plot fallback (schema v4 `synopsis` field, 1,693 pages)
+- [x] Variety opening-review cast as a last-resort cast source for 1927–1961 gaps (strict mode, 4 shows / 5 rows, per-file issue provenance)
 - [ ] Optional: import production-history prose and dated facts (pauses, transfers)
 
 ## Phase 5 — Box office and attendance 🔄
@@ -124,8 +125,8 @@ before the next starts. Status legend: ⬜ not started, 🔄 in progress, ✅ do
 
 | Milestone | Phase | Deliverable | Gate |
 | --- | --- | --- | --- |
-| M1 Schema and importer | 8 | ✅ Two full imports into the same DB returned identical counts: 7,360 productions, 91,603 people, 341,625 credits, 15,843 award lines, 52,874 weeks, 223 venues, 1,690 synopses | Re-import twice yields identical counts; venue, credit and award rows match the corpus |
-| M2 Entity resolution | 8 | ✅ 537 duplicate person ids merged into their canonical row; `person_aliases` keeps every retired id and `/api/people/<alias>` resolves it. Re-import is idempotent: people 91,066, credits 341,625 | Duplicate-name detector reports 0 remaining groups; alias lookups return the canonical person |
+| M1 Schema and importer | 8 | ✅ Two full imports into the same DB returned identical counts: 7,360 productions, 91,070 people, 341,630 credits, 15,843 award lines, 52,874 weeks, 223 venues, 1,690 synopses | Re-import twice yields identical counts; venue, credit and award rows match the corpus |
+| M2 Entity resolution | 8 | ✅ 537 duplicate person ids merged into their canonical row; `person_aliases` keeps every retired id and `/api/people/<alias>` resolves it. Re-import is idempotent: people 91,070, credits 341,630 | Duplicate-name detector reports 0 remaining groups; alias lookups return the canonical person |
 | M3 Read API and search | 8 | ✅ Folded `search_key` + `LIKE` search ranked by prefix match, Pydantic response models, generated `web/lib/api-types.ts`, and `export-web` JSON dump (7,360 productions, 91,066 people, 223 venues) | Contract tests pass; pagination, filters and 404 behaviour covered; `test_client_types` fails if the client is stale |
 | M4 Frontend shell | 9 | ✅ Next.js App Router, design tokens, layout, typed API client, error state | Type-check and production build pass |
 | M5 Show page | 9 | 🔄 Identity, credits, awards, stats and gaps render; charts and run timeline pending | Renders against the real API; keyboard and screen-reader smoke test |
