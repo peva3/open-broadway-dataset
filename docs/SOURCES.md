@@ -286,9 +286,9 @@ carries one open licence.
   Seagull* to its 2008 revival; the date and cast-overlap checks removed every
   such mismatch.
 - **Result:** 331 candidate pages reached by CDX (all shows with an uncredited
-  cast, understudy or crew bucket); **294 fetched and parsed**, all matching
-  exactly one corpus production. Fillable rows: **cast 0, understudies 0,
-  crew 0**. The productions with archived Vault pages are the same ones Playbill
+  cast, understudy or crew bucket); **319 fetched and parsed** after a retry
+  pass, all matching exactly one corpus production. Fillable rows: **cast 0,
+  understudies 0, crew 0** across all 319 pages. The productions with archived Vault pages are the same ones Playbill
   already covers, and the older pages that do exist (1933 *Double Door*, 1934
   *Small Miracle*) print a couple of production credits, not a crew block. The
   surviving pages add nothing the corpus does not already have.
@@ -297,6 +297,10 @@ carries one open licence.
 
 | Source | Why not |
 | --- | --- |
+| Google Books snippets (`dc:description`) | The GData feed honours a quoted title only loosely: five gap titles returned ten unrelated volumes each, and every `dc:description` was a promotional blurb or a single excerpt (238–273 chars) with zero cast, crew or credit text. Play editions report `view_partial`/`view_no_pages` with open access disabled, so snippets cannot rebuild a credit block. |
+| Broadway.com show pages | `broadway.com/shows/<slug>/` answers 200 with a 3 KB Cloudflare `Just a moment...` interstitial; no content without solving the challenge. |
+| StageAgent | `stageagent.com/shows/...` and `/search` both return 403 (Cloudflare). |
+| TheaterMania show pages | The sitemap index lists `shows-sitemap.xml` plus `shows-sitemap2..18.xml`; parsing them gives **33,240 show URLs (14,866 unique slugs)**. Against the 5,046 plot gaps, 420 slugs match by title and 189 survive the New York market filter. All 189 fetched: 172 carry a description of 200+ characters, but only **57** have a printed run year within one year of the local opening, and the copy is marketing text with venue prefixes (`Nederlander Theatre||`, `John W. Engeman Theater at Northport||`) rather than a synopsis. Title-only matching pulled an Ember choral concert for *Cabaret* and the 2024 *Death Becomes Her* for a different production, so attribution cannot be trusted without the year check, and the surviving text is not a plot summary. |
 | IBDB direct scrape | Cloudflare returns 403 for `ibdb.com` and `m.ibdb.com`, with or without a browser UA. Respect the block; do not work around it. |
 | Kaggle "Broadway Datasets" | Requires an account/API token; mostly Tony winners and weekly grosses already covered elsewhere. |
 | Kaggle "Broadway Shows data" | Playbill-scraped grosses 1985–2022, licence "Unknown"; Playbill asks that content not be used to train models. |
