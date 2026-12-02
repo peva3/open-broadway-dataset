@@ -492,6 +492,7 @@ carries one open licence.
 | fultonhistory.com | The home page is a 429-byte frameset that returns **406** to repeated probes (also with a query string); `Fulton_New_form.html` → 406, `search.html` → 404, and the dtSearch endpoint `dtSearch/dtisapi6.dll?cmd=form` returns **200 with a zero-byte body**. There is no scriptable search route and no API, so the archive cannot be queried without driving its browser client. Blocked, not circumvented. |
 | UT Austin collections and DSpace API | `collections.lib.utexas.edu` serves an **Anubis "Making sure you're not a bot!"** challenge. The DSpace 7 API (`repositories.lib.utexas.edu/server/api/discover/search/objects?query=...`) returned 200 JSON once, then **403** on subsequent calls. Its index is metadata-only, so it could not full-text-match OCR credit blocks in any case. |
 | HathiTrust alternate full-text routes | `catalog.hathitrust.org/Search/Home?lookfor=…`, `babel.hathitrust.org/cgi/pt/search?q1=…` and `babel.hathitrust.org/cgi/ls?…` all return **403** with the Cloudflare "Just a moment..." interstitial, and `api.hathitrust.org` does not resolve (DNS `Name or service not known`). No full-text route is reachable. |
+| Variety 1962–1964 (`mediahistory` monthly volumes) | `collection:mediahistory` holds 28 bound monthly volumes, `variety-1962-01` … `variety-1964-04`, and no later ones; `collection:pub_variety` stops at 1961. They are not a usable grosses source: after 1961 the magazine dropped the quoted-title/week table for an aggregate total plus a prose run-down, and these scans are much worse OCR than the `sim_variety` issues. Six volumes spanning the range (1962-01, 1962-07, 1963-01, 1963-06, 1964-01, 1964-04) parsed to **32 rows and 0 matched productions** — titles arrive as `Fenny Girl`, `Pajama Lops`, so nothing survives the title + week + house test. |
 | IBDB direct scrape | Cloudflare returns 403 for `ibdb.com` and `m.ibdb.com`, with or without a browser UA. Respect the block; do not work around it. |
 | Kaggle "Broadway Datasets" | Requires an account/API token; mostly Tony winners and weekly grosses already covered elsewhere. |
 | Kaggle "Broadway Shows data" | Playbill-scraped grosses 1985–2022, licence "Unknown"; Playbill asks that content not be used to train models. |
@@ -535,7 +536,29 @@ Measured on all 7,360 rendered productions after the Playbill award build.
 | people | 7,296 | 64 | Productions with no credited person at all: announced-but-unopened, dance and one-off events. |
 | Wikipedia article | 3,561 | 3,799 | The search API finds no article for sampled misses; most are 1920s–40s flops with no encyclopedia coverage. |
 | plot | 2,966 | 4,394 | Wikipedia plot (2,314) plus the Playbill synopsis fallback (652 net). Both sources are exhausted: the remaining shows are 1920s–40s flops with no article and Playbill pages that print no synopsis. |
-| weekly box office | 1,674 | 5,686 | 247 productions gained a series from Variety's printed 1948–1961 reports (2,525 weeks). Playbill's table begins in 1985 and covers 1,636 later productions; 1962–1984 and most pre-1948 runs exist only in paywalled trade press and print. |
+| weekly box office | 1,674 | 5,686 | 247 productions gained a series from Variety's printed 1948–1961 reports (2,525 weeks). Playbill's table begins in 1985 and covers 1,636 later productions; 1962–1984 and most pre-1948 runs exist only in paywalled trade press and print. Variety's own 1962–1964 volumes were measured and yield nothing (see the rejected table), so the free record ends in 1961. |
+
+### Proven ceilings — where a page exists it prints nothing
+
+Every show with an empty bucket was crossed against the 2,469 archived IBDB pages
+already saved. For each bucket, the second number is how many of the missing
+shows have a page on disk, and the third how many of those pages carry a row in
+that bucket:
+
+| Bucket | Missing | Page on disk | Page lists a row there |
+| --- | ---: | ---: | ---: |
+| cast | 282 | 30 | **0** |
+| understudies | 4,862 | 674 | **0** |
+| orchestra | 6,397 | 1,886 | **0** |
+| crew | 3,321 | 105 | **0** |
+| producers | 253 | 19 | **0** |
+| creative | 139 | 30 | **0** |
+
+The zero column is the point: wherever the production page was fetched, it prints
+nothing in the empty bucket, so the gap is a fact about the source rather than a
+miss in the pipeline. Orchestra is the clearest case — 1,886 of the 6,397 shows
+without a pit roster have a fetched IBDB page, and it names no players because
+the production had no orchestra (plays, solo bills, dance) or never printed one.
 
 `scripts`-free reproduction: the audit that produced this table walks every
 markdown file, treats an empty list or null as missing, and buckets by opening
