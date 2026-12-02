@@ -285,6 +285,9 @@ people:
     - role: "production stage manager"
       name: "Peter Hanson"
       person_id: "89208"
+    - role: "Properties Coordinator"
+      name: "Kathy FabianPropstar"
+      person_id: "62716"
     - role: "Production Stage Manager"
       name: "Peter Hanson"
       person_id: "89208"
@@ -715,6 +718,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Production Stage Manager | Peter Hanson |
+| Properties Coordinator | Kathy FabianPropstar |
 | Stage Manager | Jon Krause |
 | production stage manager | Peter Hanson |
 | stage manager | Jon Krause |
@@ -731,7 +735,6 @@ No orchestra credits recorded.
 | Playwright | Samuel Beckett |
 | Produced by Special Arrangement with | Elizabeth I McCann |
 | Production Photographer | Joan Marcus |
-| Properties Coordinator | Kathy FabianPropstar |
 | Roundabout Technical Supervisor | Steve Beers |
 | playwright | Samuel Beckett |
 | production photographer | Nigel Parry |

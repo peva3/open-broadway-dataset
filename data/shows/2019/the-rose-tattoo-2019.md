@@ -389,6 +389,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Benjamin E.C. Pfister"
       person_id: "pbp-benjaminecpfister"
+    - role: "Production Properties Supervisor"
+      name: "Kathy FabianPropstar"
+      person_id: "62716"
   orchestra:
     - instrument: "Guitar"
       performer: "Jonathan Linden"
@@ -723,6 +726,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Benjamin E.C. Pfister |
+| Production Properties Supervisor | Kathy FabianPropstar |
 | Production Stage Manager | Arabella Powell |
 
 ## Orchestra
@@ -743,7 +747,6 @@ No guest appearances recorded.
 | Playwright | Tennessee Williams |
 | Production Management | Aurora Productions |
 | Production Photographer | Joan Marcus |
-| Production Properties Supervisor | Kathy FabianPropstar |
 | Southern Italian Folklore Consultant | Alessandra Belloni |
 | costumes | Clint Ramos |
 | lights | Ben Stanton |

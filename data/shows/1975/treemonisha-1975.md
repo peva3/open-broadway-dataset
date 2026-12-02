@@ -559,6 +559,9 @@ people:
     - role: "assistant stage manager"
       name: "David Drisin"
       person_id: "21682"
+    - role: "Master of Properties"
+      name: "Barry-Robert Molitch"
+      person_id: "pbp-barryrobertmolitch"
     - role: "Production Stage Manager"
       name: "Ben Janney"
       person_id: "9220"
@@ -810,6 +813,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | David Drisin |
+| Master of Properties | Barry-Robert Molitch |
 | Production Stage Manager | Ben Janney |
 | Stage Manager | Clinton Turner Davis, Elizabeth Caldwell |
 | assistant stage manager | David Drisin |
@@ -831,7 +835,6 @@ No orchestra credits recorded.
 | Creative Consultant | Vera Brodsky Lawrence |
 | Dance Captain | James Thurston |
 | Libretto | Scott Joplin |
-| Master of Properties | Barry-Robert Molitch |
 | Music | Scott Joplin |
 | Music Publisher | Chappell &amp; Co. Inc. |
 | Orchestra Contractor | Charles Russo |

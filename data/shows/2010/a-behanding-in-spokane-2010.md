@@ -249,6 +249,9 @@ people:
     - role: "stage manager"
       name: "Lisa Buxbaum"
       person_id: "67966"
+    - role: "Properties Coordinator"
+      name: "Kathy FabianPropstar"
+      person_id: "62716"
     - role: "Production Stage Manager"
       name: "Frank Lombardi"
       person_id: "35687"
@@ -584,6 +587,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Production Stage Manager | Frank Lombardi |
+| Properties Coordinator | Kathy FabianPropstar |
 | Stage Manager | Lisa Buxbaum |
 | production stage manager | Frank Lombardi |
 | stage manager | Lisa Buxbaum |
@@ -604,7 +608,6 @@ No music credits recorded.
 | Presented in Association with | Atlantic Theater Company |
 | Produced in Association with | Jamie deRoy, Lorraine Kirke, Rachel Neuburger, Robert G Bartner |
 | Production Management | Christopher C Smith, Full Stage Productions, LLC |
-| Properties Coordinator | Kathy FabianPropstar |
 | Prosthetic Effects Design | Prosthetic Renaissance, Inc. |
 | playwright | Martin McDonagh |
 | production photographer | Joan Marcus |

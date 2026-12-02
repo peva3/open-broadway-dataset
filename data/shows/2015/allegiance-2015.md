@@ -576,6 +576,9 @@ people:
     - role: "Stage Manager"
       name: "Brian Bogin"
       person_id: "12805"
+    - role: "Production Properties Supervisor"
+      name: "Peter Sarafin"
+      person_id: "pbp-petersarafin"
     - role: "Stage Manager"
       name: "Rachel Miller Davis"
       person_id: "90859"
@@ -970,6 +973,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Lauren Juengel |
+| Production Properties Supervisor | Peter Sarafin |
 | Production Stage Manager | Peter Wolf |
 | Stage Manager | Brian Bogin, Rachel Miller Davis |
 
@@ -1005,7 +1009,6 @@ No guest appearances recorded.
 | Produced in association with | Jas Grewal, Peter Landin, Ron Polson |
 | Production Management | Aurora Productions |
 | Production Photographer | Matthew Murphy |
-| Production Properties Supervisor | Peter Sarafin |
 | Reed 1 | Harry Hassell |
 | Reed 2 | Rick Heckman |
 | Reed 3 | Dan Sullivan |

@@ -36,8 +36,9 @@ _ORDERED_RULES: tuple[tuple[str, tuple[str, ...]], ...] = (
     )),
     ("crew", (
         "stage manager", "technical director", "stagehand", "carpenter", "electrician",
-        "wardrobe", "dresser", "props", "flyman", "automation", "house manager",
-        "production manager", "assistant stage manager",
+        "wardrobe", "dresser", "props", "properties", "flyman", "automation",
+        "house manager", "production manager", "assistant stage manager",
+        "superintendent",
     )),
 )
 

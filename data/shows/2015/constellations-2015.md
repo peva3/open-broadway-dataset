@@ -199,6 +199,12 @@ people:
       name: "Barclay Stiff"
       person_id: "8440"
   crew:
+    - role: "Properties Supervisor"
+      name: "Scott Laule"
+      person_id: "pbp-scottlaule"
+    - role: "Assistant Properties Supervisor"
+      name: "Lily Fairbanks"
+      person_id: "pbp-lilyfairbanks"
     - role: "Production Manager"
       name: "Joshua Helman"
       person_id: "60357"
@@ -531,9 +537,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Production Manager | Steven Dalton |
+| Assistant Properties Supervisor | Lily Fairbanks |
 | Associate Production Manager | Bethany Weinstein Stewert |
 | Production Manager | Joshua Helman |
 | Production Stage Manager | Peter Wolf |
+| Properties Supervisor | Scott Laule |
 | Stage Manager | Brian Bogin |
 
 ## Orchestra
@@ -544,14 +552,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Properties Supervisor | Lily Fairbanks |
 | British Sign Language Consultant | Christopher Tester |
 | Dialect Consultant | Kate Wilson |
 | Original Music | Simon Slater |
 | Playwright | Nick Payne |
 | Produced by special arrangement with | ATG Entertainment, The+Dodgers |
 | Producing Fund Partner | Andrew Martin Weber |
-| Properties Supervisor | Scott Laule |
 | Scenic & Costumer Design | Tom Scutt |
 | original music | Simon Slater |
 | playwright | Nick Payne |

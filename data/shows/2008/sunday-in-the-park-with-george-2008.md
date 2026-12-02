@@ -578,6 +578,9 @@ people:
     - role: "assistant stage manager"
       name: "Rachel Zack"
       person_id: "90888"
+    - role: "Properties Coordinator"
+      name: "Kathy FabianPropstar"
+      person_id: "62716"
     - role: "Production Stage Manager"
       name: "Peter Hanson"
       person_id: "89208"
@@ -1372,6 +1375,7 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Stage Manager | Rachel Zack |
 | Production Stage Manager | Peter Hanson |
+| Properties Coordinator | Kathy FabianPropstar |
 | Stage Manager | Jon Krause |
 | assistant stage manager | Rachel Zack |
 | production stage manager | Peter Hanson |
@@ -1410,7 +1414,6 @@ No guest appearances recorded.
 | Photographer | Joan Marcus |
 | Produced Original Production in 1983 | Playwrights Horizons |
 | Production Staff | Actors' Equity Association |
-| Properties Coordinator | Kathy FabianPropstar |
 | Roundabout Technical Supervisor | Steve Beers |
 | Set Design | David Farley |
 | Synthesizer Programmer | Bruce Samuels |

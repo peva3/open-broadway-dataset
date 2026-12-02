@@ -205,6 +205,9 @@ people:
       name: "Yale Repertory Theatre"
       person_id: "112215"
   crew:
+    - role: "Production Properties Supervisor"
+      name: "Peter Sarafin"
+      person_id: "pbp-petersarafin"
     - role: "Production Stage Manager"
       name: "Roy Harris"
       person_id: "96547"
@@ -478,6 +481,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Properties Supervisor | Peter Sarafin |
 | Production Stage Manager | Roy Harris |
 | Stage Manager | Denise Yaney |
 
@@ -494,7 +498,6 @@ No orchestra credits recorded.
 | Produced by Special Arrangement with | Signature Theatre Company |
 | Production Management | Aurora Productions |
 | Production Photographer | Joan Marcus |
-| Production Properties Supervisor | Peter Sarafin |
 | Set Design | Michael Yeargan |
 | playwright | Athol Fugard |
 

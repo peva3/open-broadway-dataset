@@ -611,6 +611,9 @@ people:
     - role: "production stage manager"
       name: "Rolt Smith"
       person_id: "95559"
+    - role: "Properties Coordinator"
+      name: "Kathy FabianPropstar"
+      person_id: "62716"
     - role: "LCT Production Manager"
       name: "Jeff Hamlin"
       person_id: "54180"
@@ -1258,6 +1261,7 @@ No guest appearances recorded.
 | 2nd assistant stage manager | Jennifer Rae Moore |
 | LCT Production Manager | Jeff Hamlin |
 | Production Stage Manager | Rolt Smith |
+| Properties Coordinator | Kathy FabianPropstar |
 | production manager | Jeff Hamlin |
 | production stage manager | Rolt Smith |
 
@@ -1311,7 +1315,6 @@ No guest appearances recorded.
 | Music Copying | Emily Grishman Music Preparation |
 | Photographer | Paul Kolnik |
 | Produced in Association with | Bob Boyett |
-| Properties Coordinator | Kathy FabianPropstar |
 | Reed 1 | Todd Groves |
 | Reed 2 | Dan Willis |
 | Reed 3 | Alden Banta |

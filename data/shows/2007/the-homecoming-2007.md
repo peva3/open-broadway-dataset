@@ -265,6 +265,9 @@ people:
     - role: "production stage manager"
       name: "Roy Harris"
       person_id: "96547"
+    - role: "Properties Coordinator"
+      name: "Kathy FabianPropstar"
+      person_id: "62716"
     - role: "Production Stage Manager"
       name: "Roy Harris"
       person_id: "96547"
@@ -732,6 +735,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Production Stage Manager | Roy Harris |
+| Properties Coordinator | Kathy FabianPropstar |
 | Stage Manager | Denise Yaney |
 | production stage manager | Roy Harris |
 | stage manager | Denise Yaney |
@@ -750,7 +754,6 @@ No orchestra credits recorded.
 | Photographer | Scott Landis |
 | Playwright | Harold Pinter |
 | Produced in Association with | Joseph Piacentile |
-| Properties Coordinator | Kathy FabianPropstar |
 | Set Design | Eugene Lee |
 | Special Promotions | TMG - The Marketing Group |
 | Technical Supervisor | Hudson Theatrical Associates, Neil A Mazzella |

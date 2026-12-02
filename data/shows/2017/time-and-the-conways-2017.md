@@ -369,6 +369,9 @@ people:
     - role: "production stage manager"
       name: "James Latus"
       person_id: "51788"
+    - role: "production properties supervisor"
+      name: "Kathy Fabian"
+      person_id: "62715"
     - role: "assistant stage manager"
       name: "Stephen Milosevich"
       person_id: "101349"
@@ -378,6 +381,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Stephen Milosevich"
       person_id: "101349"
+    - role: "Production Properties Supervisor"
+      name: "Kathy FabianPropstar"
+      person_id: "62716"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -649,8 +655,10 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Stephen Milosevich |
+| Production Properties Supervisor | Kathy FabianPropstar |
 | Production Stage Manager | James Latus |
 | assistant stage manager | Stephen Milosevich |
+| production properties supervisor | Kathy Fabian |
 | production stage manager | James Latus |
 
 ## Orchestra
@@ -667,12 +675,10 @@ No orchestra credits recorded.
 | Playwright | JB Priestley |
 | Production Management | Aurora Productions |
 | Production Photographer | Joan Marcus |
-| Production Properties Supervisor | Kathy FabianPropstar |
 | Set Design | Neil Patel |
 | dialect consultant | Deborah Hecht |
 | etiquette and period movement | Frank Ventura |
 | playwright | JB Priestley |
-| production properties supervisor | Kathy Fabian |
 
 ## Box Office
 

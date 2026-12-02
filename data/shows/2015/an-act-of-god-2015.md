@@ -193,6 +193,9 @@ people:
       name: "Daryl Roth"
       person_id: "21367"
   crew:
+    - role: "Production Properties Supervisor"
+      name: "Buist Bickley"
+      person_id: "13458"
     - role: "Production Stage Manager"
       name: "Arthur Gaffin"
       person_id: "7008"
@@ -447,6 +450,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Properties Supervisor | Buist Bickley |
 | Production Stage Manager | Arthur Gaffin |
 | Stage Manager | Lee Micklin |
 
@@ -467,7 +471,6 @@ No music credits recorded.
 | Music | Adam Schlesinger |
 | Playwright | David Javerbaum |
 | Production Photographer | Jeremy Daniel Photography |
-| Production Properties Supervisor | Buist Bickley |
 | Technical Supervisor | Steve Beers |
 | writer | David Javerbaum |
 

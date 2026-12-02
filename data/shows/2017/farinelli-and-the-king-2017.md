@@ -318,6 +318,9 @@ people:
     - role: "Stage Manager"
       name: "James Latus"
       person_id: "51788"
+    - role: "Production Properties"
+      name: "Ray Wetmore"
+      person_id: "pbp-raywetmore"
   orchestra:
     - instrument: "Harpsichord"
       performer: "Robert Howarth"
@@ -802,6 +805,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Properties | Ray Wetmore |
 | Production Stage Manager | Evangeline Rose Whitlock |
 | Stage Manager | James Latus |
 | UK Production Manager | Paul Russell |
@@ -828,7 +832,6 @@ No guest appearances recorded.
 | Playwright | Claire van+Kampen |
 | Production Management | Aurora Productions |
 | Production Photographer | Joan Marcus |
-| Production Properties | Ray Wetmore |
 | UK Costume Coordinator | Lorraine Ebdon-Price |
 | UK General Management | Sonia Friedman Productions |
 | US General Management | Bespoke Theatricals |

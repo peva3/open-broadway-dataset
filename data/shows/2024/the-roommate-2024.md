@@ -243,6 +243,9 @@ people:
     - role: "Stage Manager"
       name: "Kelly A Martindale"
       person_id: "63068"
+    - role: "Production Properties"
+      name: "Christopher Kavanah"
+      person_id: "pbp-christopherkavanah"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -523,6 +526,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Properties | Christopher Kavanah |
 | Production Stage Manager | Tripp Phillips |
 | Stage Manager | Kelly A Martindale |
 
@@ -537,7 +541,6 @@ No orchestra credits recorded.
 | Original Music | David Yazbek |
 | Playwright | Jen Silverman |
 | Production Management | Juniper Street Productions |
-| Production Properties | Christopher Kavanah |
 | Public Relations | DKC/O&amp;M |
 | Social Media Manager | And That's Strategy, Andy Drachenberg, Katharine Quinn |
 | World Premiere Theatre | Actors Theatre of Louisville |

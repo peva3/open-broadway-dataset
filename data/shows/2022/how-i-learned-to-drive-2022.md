@@ -218,6 +218,9 @@ people:
     - role: "Stage Manager"
       name: "Katherine Wallace"
       person_id: "pbp-katherinewallace"
+    - role: "Properties Supervisor"
+      name: "Jessica Zivny"
+      person_id: "pbp-jessicazivny"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -594,6 +597,7 @@ No guest appearances recorded.
 | --- | --- |
 | Production Manager | Celeste Lagrotteria |
 | Production Stage Manager | James FitzSimmons |
+| Properties Supervisor | Jessica Zivny |
 | Stage Manager | Katherine Wallace |
 
 ## Orchestra
@@ -609,7 +613,6 @@ No orchestra credits recorded.
 | Playwright | Paula Vogel |
 | Produced in Association with | Vineyard Theatre |
 | Production Photographer | Jeremy Daniel |
-| Properties Supervisor | Jessica Zivny |
 | Video Design | Lucy Mackinnon |
 
 ## Box Office

@@ -541,6 +541,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Bailey Saxe"
       person_id: "pbp-baileysaxe"
+    - role: "Production Properties"
+      name: "Buist Bickley"
+      person_id: "13458"
     - role: "Production Stage Manager"
       name: "Gregory T. Livoti"
       person_id: "pbp-gregorytlivoti"
@@ -2887,6 +2890,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Adriana Guerrero, Ayisha Hunt, Bailey Saxe, Cheyney Coles, Jereme Kyle Lewis, Liz Beatty, Sheryl Polancos, Stormy Weather Lambert, Tiffany N. Robinson |
+| Production Properties | Buist Bickley |
 | Production Stage Manager | Gregory T. Livoti, Julia P Jones, Thomas Recktenwald |
 | Stage Manager | Libby Unsworth, Mary Macleod, Matthew Lacey |
 
@@ -2952,7 +2956,6 @@ No guest appearances recorded.
 | Nick | Antoine L Smith |
 | Production Management | Juniper Street Productions |
 | Production Photographer | Matthew Murphy |
-| Production Properties | Buist Bickley |
 | Production Supervisor | Gregory T. Livoti |
 | Quincy Jones | Apollo Levine |
 | Rachel | Whitney Bashor |

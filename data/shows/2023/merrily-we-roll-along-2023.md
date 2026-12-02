@@ -526,6 +526,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Imani Champion"
       person_id: "pbp-imanichampion"
+    - role: "Production Properties"
+      name: "Rachel M. F. Kenner"
+      person_id: "pbp-rachelmfkenner"
     - role: "Assistant Stage Manager"
       name: "Michael Medina"
       person_id: "pbp-michaelmedina"
@@ -1251,6 +1254,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Imani Champion, Michael Medina |
+| Production Properties | Rachel M. F. Kenner |
 | Production Stage Manager | Jhanaë K-C Bonnick |
 | Stage Manager | Fatimah Amill |
 
@@ -1284,7 +1288,6 @@ No guest appearances recorded.
 | Originally Directed on Broadway by | Harold Prince |
 | Production Management | Aurora Productions |
 | Production Photography | Matthew Murphy |
-| Production Properties | Rachel M. F. Kenner |
 | Synthesizer Programming | Nick Schenkel, Randy Cohen, Randy Cohen Keyboards, Sam Starobin, Tim Crook |
 | “Musical Husbands” Poster Design | Paula Scher |
 

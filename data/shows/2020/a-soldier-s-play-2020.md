@@ -309,6 +309,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Benjamin E.C. Pfister"
       person_id: "pbp-benjaminecpfister"
+    - role: "Production Properties Supervisor"
+      name: "Matthew Frew"
+      person_id: "pbp-matthewfrew"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -751,6 +754,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Benjamin E.C. Pfister |
+| Production Properties Supervisor | Matthew Frew |
 | Production Stage Manager | lark hackshaw |
 
 ## Orchestra
@@ -767,7 +771,6 @@ No orchestra credits recorded.
 | Playwright | Charles Fuller |
 | Production Management | Aurora Productions |
 | Production Photographer | Joan Marcus |
-| Production Properties Supervisor | Matthew Frew |
 | set design | Derek McLane |
 
 ## Box Office

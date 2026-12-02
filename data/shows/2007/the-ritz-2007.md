@@ -521,9 +521,15 @@ people:
     - role: "assistant stage manager"
       name: "Jason Hindelang"
       person_id: "53129"
+    - role: "production properties supervisor"
+      name: "Peter Safarin"
+      person_id: "89409"
     - role: "production stage manager"
       name: "Tripp Phillips"
       person_id: "106182"
+    - role: "Production Properties Supervisor"
+      name: "Peter Sarafin"
+      person_id: "pbp-petersarafin"
     - role: "Production Stage Manager"
       name: "Tripp Phillips"
       person_id: "106182"
@@ -857,9 +863,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Jason Hindelang |
+| Production Properties Supervisor | Peter Sarafin |
 | Production Stage Manager | Tripp Phillips |
 | Stage Manager | Jason Hindelang |
 | assistant stage manager | Jason Hindelang |
+| production properties supervisor | Peter Safarin |
 | production stage manager | Tripp Phillips |
 
 ## Orchestra
@@ -875,14 +883,12 @@ No orchestra credits recorded.
 | Googie's Musical Number Arrangements | Seth Rudetsky |
 | Playwright | Terrence McNally |
 | Production Photographer | Joan Marcus |
-| Production Properties Supervisor | Peter Sarafin |
 | Rehearsal Pianist | Steve Marzullo |
 | Roundabout Technical Supervisor | Steve Beers |
 | Set Design | Scott Pask |
 | moving light programmer | Richard Tyndall |
 | playwright | Terrence McNally |
 | production photographer | Joan Marcus |
-| production properties supervisor | Peter Safarin |
 | roundabout technical supervisor | Steve Beers |
 
 ## Box Office

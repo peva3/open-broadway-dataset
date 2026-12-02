@@ -231,6 +231,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Monét Thibou"
       person_id: "pbp-monetthibou"
+    - role: "Production Properties Supervisor"
+      name: "Lauren Page Russell"
+      person_id: "pbp-laurenpagerussell"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -453,6 +456,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Monét Thibou |
+| Production Properties Supervisor | Lauren Page Russell |
 | Production Stage Manager | James Latus |
 
 ## Orchestra
@@ -471,7 +475,6 @@ No orchestra credits recorded.
 | Playwright | Molière |
 | Production Management | Aurora Productions |
 | Production Photographer | Joan Marcus |
-| Production Properties Supervisor | Lauren Page Russell |
 | Production Videographers | Super Awesome Friends |
 | Sensitivity Specialist | Ann James |
 | Set Design | Beowulf Boritt |

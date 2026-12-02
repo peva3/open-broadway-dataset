@@ -612,7 +612,7 @@ awards:
     result: "won"
     recipient: "John La Touche"
     recipient_type: "person"
-    person_id: "57937"
+    person_id: "57953"
     productions:
       - "The Golden Apple"
     production_ids:

@@ -324,6 +324,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Monét Thibou"
       person_id: "pbp-monetthibou"
+    - role: "Production Properties"
+      name: "Emiliano Pares"
+      person_id: "pbp-emilianopares"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -727,6 +730,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Monét Thibou |
+| Production Properties | Emiliano Pares |
 | Production Stage Manager | Adam John Hunter |
 | Stage Manager | Christine D'Amore |
 | UK Production Manager | Digby Robinson |
@@ -745,7 +749,6 @@ No orchestra credits recorded.
 | Original Music | Richard Baker, Rob Falconer |
 | Playwright | Henry Lewis, Henry Shields, Jonathan Sayer |
 | Production Photographer | Jeremy Daniel |
-| Production Properties | Emiliano Pares |
 | Social Media | The Pekoe Group |
 | Technical Supervisor | Hudson Theatrical Associates |
 

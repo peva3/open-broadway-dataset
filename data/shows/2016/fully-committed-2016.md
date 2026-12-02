@@ -140,6 +140,9 @@ people:
     - role: "Stage Manager"
       name: "Michael Rico Cohen"
       person_id: "pbp-michaelricocohen"
+    - role: "Production Properties Supervisor"
+      name: "Mike Pilipski"
+      person_id: "pbp-mikepilipski"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -407,6 +410,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Production Manager | Michael Gurdo |
+| Production Properties Supervisor | Mike Pilipski |
 | Production Stage Manager | Beverly Jenkins |
 | Stage Manager | Michael Rico Cohen |
 
@@ -425,7 +429,6 @@ No orchestra credits recorded.
 | Playwright | Becky Mode |
 | Production Management | Juniper Street Productions |
 | Production Photographer | Joan Marcus |
-| Production Properties Supervisor | Mike Pilipski |
 | original music | Jeff Richmond |
 | playwright | Becky Mode |
 

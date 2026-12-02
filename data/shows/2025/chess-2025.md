@@ -582,6 +582,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "Sara Gammage"
       person_id: "pbp-saragammage"
+    - role: "Production Properties"
+      name: "Ray Wetmore"
+      person_id: "pbp-raywetmore"
+    - role: "Production Properties"
+      name: "JR Goodman"
+      person_id: "pbp-jrgoodman"
     - role: "Assistant Stage Manager"
       name: "Zachry J. Bailey"
       person_id: "pbp-zachryjbailey"
@@ -1303,6 +1309,7 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Stage Manager | Rodrigo Herrera, Sara Gammage, Zachry J. Bailey |
 | Production Manager | Juniper Street Productions |
+| Production Properties | JR Goodman, Ray Wetmore |
 | Production Stage Manager | Lisa Iacucci |
 | Stage Manager | Howard Tilkin |
 
@@ -1341,7 +1348,6 @@ No guest appearances recorded.
 | Music Supervision | Brian Usifer |
 | New Book | Danny Strong |
 | Produced by arrangement with | Robert Fox Ltd, The Shubert Organization, Three Knights |
-| Production Properties | JR Goodman, Ray Wetmore |
 | Synthesizer Programming | Nick Schenkel, Randy Cohen, Randy Cohen Keyboards, Sam Starobin, Tim Crook |
 | Video Design | Peter Nigrini |
 

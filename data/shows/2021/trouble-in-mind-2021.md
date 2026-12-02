@@ -242,6 +242,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Fatimah Amill"
       person_id: "pbp-fatimahamill"
+    - role: "Production Properties Supervisor"
+      name: "Samantha Shoffner"
+      person_id: "pbp-samanthashoffner"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -650,6 +653,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Fatimah Amill |
+| Production Properties Supervisor | Samantha Shoffner |
 | Production Stage Manager | Alfredo Macias |
 
 ## Orchestra
@@ -666,7 +670,6 @@ No orchestra credits recorded.
 | Playwright | Alice Childress |
 | Production Management | Aurora Productions |
 | Production Photographer | Joan Marcus |
-| Production Properties Supervisor | Samantha Shoffner |
 | Set Design | Arnulfo Maldonado |
 
 ## Box Office

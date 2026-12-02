@@ -270,6 +270,9 @@ people:
     - role: "production stage manager"
       name: "Valerie A Peterson"
       person_id: "106574"
+    - role: "Properties Coordinator"
+      name: "Kathy FabianPropstar"
+      person_id: "62716"
     - role: "Production Manager"
       name: "Showman Fabricators"
       person_id: "100000"
@@ -546,6 +549,7 @@ No music credits recorded.
 | --- | --- |
 | Production Manager | Showman Fabricators |
 | Production Stage Manager | Valerie A Peterson |
+| Properties Coordinator | Kathy FabianPropstar |
 | Stage Manager | Neil Krasnow |
 | production manager | Showman Fabricators |
 | production stage manager | Valerie A Peterson |
@@ -563,7 +567,6 @@ No orchestra credits recorded.
 | Photographer | Carol Rosegg |
 | Playwright | Neil Simon |
 | Produced in Association with | Paramount Pictures Corporation |
-| Properties Coordinator | Kathy FabianPropstar |
 | Set Design | Derek McLane |
 | playwright | Neil Simon |
 | production assistant | Sara S Sahin |

@@ -273,6 +273,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Anita Shastri"
       person_id: "pbp-anitashastri"
+    - role: "House Properties"
+      name: "Robert W. Dowling II"
+      person_id: "pbp-robertwdowlingii"
   orchestra:
     - instrument: "Marketing Dirctor, Organic Social Media & Partnerships"
       performer: "Table 7 Strategy"
@@ -450,6 +453,7 @@ No direction and choreography credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Anita Shastri |
+| House Properties | Robert W. Dowling II |
 | Production Manager | Luke Ricca, what iF we Productions |
 | Production Stage Manager | Thomas Recktenwald |
 | Stage Manager | Derek Michael DiGregorio |
@@ -469,7 +473,6 @@ No direction and choreography credits recorded.
 | Costume Consultant Assistant | Drew Myers-Regulinski |
 | Creative Consultant | Bethany Samuelson Pettigrew |
 | Creator | Rob Lake |
-| House Properties | Robert W. Dowling II |
 | Illusion Performance Supervisor | Joshua Thompson |
 | Lighting Consultant | Nick Solyom |
 | Lighting Consultant Associate | Sarah Woods |

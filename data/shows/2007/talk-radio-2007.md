@@ -379,6 +379,9 @@ people:
     - role: "stage manager"
       name: "Matthew Farrell"
       person_id: "76688"
+    - role: "Properties Coordinator"
+      name: "Kathy FabianPropstar"
+      person_id: "62716"
     - role: "Production Stage Manager"
       name: "Jane Grey-Jones"
       person_id: "pbp-janegreyjones"
@@ -799,6 +802,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Production Stage Manager | Jane Grey-Jones |
+| Properties Coordinator | Kathy FabianPropstar |
 | Stage Manager | Matthew Farrell |
 | production stage manager | Jane Grey |
 | stage manager | Matthew Farrell |
@@ -818,7 +822,6 @@ No orchestra credits recorded.
 | Playwright | Eric Bogosian |
 | Presented in Association with | Atlantic Theater Company |
 | Production Photographer | Joan Marcus |
-| Properties Coordinator | Kathy FabianPropstar |
 | Technical Supervisor | Neil A Mazzella |
 | creator | Tad Savinar |
 | dialect coach | Kate Maré |

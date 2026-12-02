@@ -790,6 +790,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Rachel Zack"
       person_id: "90888"
+    - role: "Production Properties"
+      name: "Ray Wetmore"
+      person_id: "pbp-raywetmore"
     - role: "Assistant Stage Manager"
       name: "Benjamin E.C. Pfister"
       person_id: "pbp-benjaminecpfister"
@@ -1743,6 +1746,7 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Stage Manager | Benjamin E.C. Pfister, Rachel Zack |
 | Production Manager | Aurora Productions |
+| Production Properties | Ray Wetmore |
 | Production Stage Manager | Tripp Phillips |
 | Stage Manager | Jason Hindelang |
 
@@ -1788,7 +1792,6 @@ No guest appearances recorded.
 | Music Supervision | Andy Einhorn |
 | Original Dance Arrangements | Trude Rittman |
 | Production Photographer | Julieta Cervantes |
-| Production Properties | Ray Wetmore |
 | musical supervision and direction | Andy Einhorn |
 | source material (based on play) | Ferenc Molnár |
 | source material (translation) | Benjamin F Glazer |

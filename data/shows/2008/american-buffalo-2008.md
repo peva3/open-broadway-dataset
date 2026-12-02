@@ -258,6 +258,9 @@ people:
     - role: "production stage manager"
       name: "\"i\" Robert Bennett"
       person_id: "93760"
+    - role: "Properties Coordinator"
+      name: "Kathy FabianPropstar"
+      person_id: "62716"
     - role: "Production Stage Manager"
       name: "Robert Bennett"
       person_id: "93759"
@@ -458,6 +461,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Production Stage Manager | Robert Bennett |
+| Properties Coordinator | Kathy FabianPropstar |
 | Stage Manager | Denise Yaney |
 | production stage manager | "i" Robert Bennett |
 | stage manager | Denise Yaney |
@@ -475,7 +479,6 @@ No orchestra credits recorded.
 | House Property Person | Laura Koch |
 | Playwright | David Mamet |
 | Production Photographer | Carol Rosegg |
-| Properties Coordinator | Kathy FabianPropstar |
 | Set Design | Santo Loquasto |
 | Sound Consultant | Carl Casella |
 | Special Effects | Gregory Meeh |

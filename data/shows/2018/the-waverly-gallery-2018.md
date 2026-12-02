@@ -282,6 +282,9 @@ people:
     - role: "Stage Manager"
       name: "Lisa Buxbaum"
       person_id: "67966"
+    - role: "Production Properties Supervisor"
+      name: "Ray Wetmore"
+      person_id: "pbp-raywetmore"
     - role: "Stage Manager"
       name: "Brian Bogin"
       person_id: "12805"
@@ -702,6 +705,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Production Manager | Aurora Productions |
+| Production Properties Supervisor | Ray Wetmore |
 | Production Stage Manager | Charles Means |
 | Stage Manager | Brian Bogin, Lisa Buxbaum |
 
@@ -717,7 +721,6 @@ No orchestra credits recorded.
 | Original Score Composed by | Gabriel Kahane |
 | Playwright | Kenneth Lonergan |
 | Production Photographer | Brigitte Lacombe |
-| Production Properties Supervisor | Ray Wetmore |
 | playwright | Kenneth Lonergan |
 
 ## Box Office

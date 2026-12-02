@@ -285,6 +285,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Jason Hindelang"
       person_id: "53129"
+    - role: "Production Properties Supervisor"
+      name: "Kathy FabianPropstar"
+      person_id: "62716"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -720,6 +723,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Jason Hindelang |
+| Production Properties Supervisor | Kathy FabianPropstar |
 | Production Stage Manager | Tripp Phillips |
 
 ## Orchestra
@@ -735,7 +739,6 @@ No orchestra credits recorded.
 | Playwright | Arthur Miller |
 | Production Management | Aurora Productions |
 | Production Photographer | Joan Marcus |
-| Production Properties Supervisor | Kathy FabianPropstar |
 | Voice Coach | Kate Wilson |
 | original music | Bob James |
 | playwright | Arthur Miller |

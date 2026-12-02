@@ -313,6 +313,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Sarah Azizo"
       person_id: "pbp-sarahazizo"
+    - role: "Properties Design"
+      name: "Andrew Diaz"
+      person_id: "pbp-andrewdiaz"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -631,6 +634,7 @@ No music credits recorded.
 | --- | --- |
 | Assistant Stage Manager | Sarah Azizo |
 | Production Stage Manager | Ralph Stan Lee |
+| Properties Design | Andrew Diaz |
 | Stage Manager | Sarah Azizo |
 
 ## Orchestra
@@ -648,7 +652,6 @@ No orchestra credits recorded.
 | Playwright | Lorraine Hansberry |
 | President, Brooklyn Academy of Music | Gina Duncan |
 | Production Management | Juniper Street Productions |
-| Properties Design | Andrew Diaz |
 | Vocal Coach | Kate Wilson |
 
 ## Box Office

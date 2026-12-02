@@ -311,6 +311,9 @@ people:
     - role: "production stage manager"
       name: "Roy Harris"
       person_id: "96547"
+    - role: "Properties Coordinator"
+      name: "Kathy FabianPropstar"
+      person_id: "62716"
     - role: "Production Stage Manager"
       name: "Roy Harris"
       person_id: "96547"
@@ -574,6 +577,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Production Stage Manager | Roy Harris |
+| Properties Coordinator | Kathy FabianPropstar |
 | Stage Manager | Denise Yaney |
 | production stage manager | Roy Harris |
 | stage manager | Denise Yaney |
@@ -593,7 +597,6 @@ No orchestra credits recorded.
 | Original Music | John Gromada |
 | Playwright | John Van+Druten |
 | Production Photographer | Joan Marcus |
-| Properties Coordinator | Kathy FabianPropstar |
 | Roundabout Technical Supervisor | Steve Beers |
 | Set Design | Alexander Dodge |
 | assistant technical supervisor | Elisa Kuhar |

@@ -252,6 +252,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Kaitlin Leigh Marsh"
       person_id: "pbp-kaitlinleighmarsh"
+    - role: "Production Properties Supervisor"
+      name: "Andrew Diaz"
+      person_id: "pbp-andrewdiaz"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -554,6 +557,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Kaitlin Leigh Marsh |
+| Production Properties Supervisor | Andrew Diaz |
 | Production Stage Manager | Jennifer Rae Moore |
 
 ## Orchestra
@@ -569,7 +573,6 @@ No orchestra credits recorded.
 | Playwright | Noah Haidle |
 | Production Management | Aurora Productions |
 | Production Photographer | Joan Marcus |
-| Production Properties Supervisor | Andrew Diaz |
 | Vocal Coach | Kate Wilson |
 | original music | Kate Hopgood |
 | playwright | Noah Haidle |

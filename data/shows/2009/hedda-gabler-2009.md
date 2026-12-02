@@ -265,6 +265,9 @@ people:
     - role: "production stage manager"
       name: "James FitzSimmons"
       person_id: "51515"
+    - role: "Production Properties"
+      name: "Denise J. Grillo"
+      person_id: "pbp-denisejgrillo"
     - role: "Production Stage Manager"
       name: "James FitzSimmons"
       person_id: "51515"
@@ -522,6 +525,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Properties | Denise J. Grillo |
 | Production Stage Manager | James FitzSimmons |
 | Stage Manager | Bryce McDonald |
 | production stage manager | James FitzSimmons |
@@ -540,7 +544,6 @@ No orchestra credits recorded.
 | Original Music | PJ Harvey |
 | Photographer | Joan Marcus |
 | Playwright | Henrik Ibsen |
-| Production Properties | Denise J. Grillo |
 | Roundabout Technical Supervisor | Steve Beers |
 | Vocal Coach | Deborah Hecht |
 | adaptation | Christopher Shinn |

@@ -277,6 +277,9 @@ people:
     - role: "Stage Manager"
       name: "Brant Sennett"
       person_id: "pbp-brantsennett"
+    - role: "Production Properties Supervisor"
+      name: "Matthew Frew"
+      person_id: "pbp-matthewfrew"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -571,6 +574,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Production Manager | Brian Lynch |
+| Production Properties Supervisor | Matthew Frew |
 | Production Stage Manager | lark hackshaw |
 | Stage Manager | Brant Sennett |
 
@@ -585,7 +589,6 @@ No orchestra credits recorded.
 | Dialect Coach | Jerome Butler |
 | Playwright | Sandy Rustin |
 | Production Photography | Joan Marcus |
-| Production Properties Supervisor | Matthew Frew |
 | Stunt Captain | Brant Sennett |
 
 ## Box Office

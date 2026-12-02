@@ -606,6 +606,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Adriana Guerrero"
       person_id: "pbp-adrianaguerrero"
+    - role: "Production Properties Maestro"
+      name: "Christopher M. Pantuso"
+      person_id: "pbp-christophermpantuso"
     - role: "Production Stage Manager"
       name: "Jillian M Oliver"
       person_id: "55426"
@@ -1149,6 +1152,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Adriana Guerrero, Brian Lynn, Matt J. Bur |
+| Production Properties Maestro | Christopher M. Pantuso |
 | Production Stage Manager | Jillian M Oliver, Johnny Milani |
 | Stage Manager | Jillian M Oliver, Matt J. Bur |
 
@@ -1187,7 +1191,6 @@ No guest appearances recorded.
 | Music Copying | J&amp;J Music Preparation, Jacob Fjeldheim, Josephine Bearden, Russell Bartmus |
 | Music Supervision | Stephen Oremus |
 | Production Photographer | Paul Kolnik |
-| Production Properties Maestro | Christopher M. Pantuso |
 | Production Supervisor | Johnny Milani |
 | Technical Supervision | Hudson Theatrical Associates |
 

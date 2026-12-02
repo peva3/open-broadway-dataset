@@ -344,6 +344,9 @@ people:
     - role: "stage manager (substitute)"
       name: "Kelly Glasgow"
       person_id: "63085"
+    - role: "Properties Coordinator"
+      name: "Kathy FabianPropstar"
+      person_id: "62716"
     - role: "Production Stage Manager"
       name: "Arthur Gaffin"
       person_id: "7008"
@@ -879,6 +882,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Production Stage Manager | Arthur Gaffin |
+| Properties Coordinator | Kathy FabianPropstar |
 | Stage Manager | Jamie Greathouse |
 | production stage manager | Arthur Gaffin |
 | stage manager | Jamie Greathouse |
@@ -897,7 +901,6 @@ No orchestra credits recorded.
 | Playwright | Christopher Hampton |
 | Production Photographer | Joan Marcus |
 | Production Staff | Actors' Equity Association |
-| Properties Coordinator | Kathy FabianPropstar |
 | Rehearsal Pianist | Chris Fenwick |
 | Roundabout Technical Supervisor | Steve Beers |
 | Set Design | Scott Pask |

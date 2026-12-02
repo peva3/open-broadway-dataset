@@ -180,6 +180,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Sara Sahin"
       person_id: "pbp-sarasahin"
+    - role: "Production Properties Supervisor"
+      name: "Andrew Diaz"
+      person_id: "pbp-andrewdiaz"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -536,6 +539,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Sara Sahin |
+| Production Properties Supervisor | Andrew Diaz |
 | Production Stage Manager | Alex H. Hajjar |
 
 ## Orchestra
@@ -554,7 +558,6 @@ No orchestra credits recorded.
 | President/CEO, Roundabout Theatre Company, in memoriam | Todd Haimes |
 | Production Management | Aurora Productions |
 | Production Photographer | Joan Marcus |
-| Production Properties Supervisor | Andrew Diaz |
 | Production Videographer | DominiRican Productions, Super Awesome Friends |
 | Set Design | Marsha Ginsberg |
 

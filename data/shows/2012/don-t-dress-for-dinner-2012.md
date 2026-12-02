@@ -223,6 +223,9 @@ people:
     - role: "Stage Manager"
       name: "Kelly Beaulieu"
       person_id: "63071"
+    - role: "Properties Supervisor"
+      name: "Peter Sarafin"
+      person_id: "pbp-petersarafin"
     - role: "Stage Manager"
       name: "Davin De Santis"
       person_id: "pbp-davindesantis"
@@ -533,6 +536,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Production Stage Manager | Barclay Stiff |
+| Properties Supervisor | Peter Sarafin |
 | Stage Manager | Davin De Santis, Kelly Beaulieu |
 
 ## Orchestra
@@ -548,7 +552,6 @@ No orchestra credits recorded.
 | Produced in Association with | Damian Arnold |
 | Production Management | Aurora Productions |
 | Production Photographer | Joan Marcus |
-| Properties Supervisor | Peter Sarafin |
 | adaptor | Robin Hawdon |
 | writer | Marc Camoletti |
 

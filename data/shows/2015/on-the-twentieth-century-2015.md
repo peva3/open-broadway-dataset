@@ -620,6 +620,9 @@ people:
     - role: "production stage manager"
       name: "Scott Taylor Rollison"
       person_id: "99072"
+    - role: "Production Properties Supervisor"
+      name: "Peter Safarin"
+      person_id: "89409"
     - role: "Production Stage Manager"
       name: "Scott Taylor Rollison"
       person_id: "99072"
@@ -1436,6 +1439,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Matthew Lacey, Samantha Fremer |
+| Production Properties Supervisor | Peter Safarin |
 | Production Stage Manager | Scott Taylor Rollison |
 | Stage Manager | Matthew Lacey |
 | production manager | Aurora Productions |
@@ -1475,7 +1479,6 @@ No guest appearances recorded.
 | Music Preparation | Emily Grishman, Katharine Edmonds |
 | Original Broadway production directed by | Harold Prince |
 | Production Management | Aurora Productions |
-| Production Properties Supervisor | Peter Safarin |
 | Set Design | David Rockwell |
 | Stunt Consultant | Jacob Grigolia Rosenbaum |
 | Synthesizer Programmer | Jim Abbott |

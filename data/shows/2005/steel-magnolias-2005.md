@@ -263,6 +263,9 @@ people:
     - role: "production stage manager"
       name: "James FitzSimmons"
       person_id: "51515"
+    - role: "properties coordinator"
+      name: "Kathy Fabian"
+      person_id: "62715"
     - role: "stage manager"
       name: "Neil Krasnow"
       person_id: "84137"
@@ -578,6 +581,7 @@ No music credits recorded.
 | Stage Manager | Neil Krasnow |
 | production manager | Showman Fabricators |
 | production stage manager | James FitzSimmons |
+| properties coordinator | Kathy Fabian |
 | stage manager | Neil Krasnow |
 
 ## Orchestra
@@ -599,7 +603,6 @@ No orchestra credits recorded.
 | dialect coach | Stephen Gabis |
 | playwright | Robert Harling |
 | production photographer | Joan Marcus |
-| properties coordinator | Kathy Fabian |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

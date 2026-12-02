@@ -237,12 +237,18 @@ people:
     - role: "production manager"
       name: "Gene O'Donovan"
       person_id: "38003"
+    - role: "properties artisan"
+      name: "Kathy Fabian"
+      person_id: "62715"
     - role: "wardrobe supervisor"
       name: "Trevor McGinness"
       person_id: "106144"
     - role: "Wardrobe Supervisor"
       name: "Trevor McGinness"
       person_id: "106144"
+    - role: "Properties Artisan"
+      name: "Kathy FabianPropstar"
+      person_id: "62716"
     - role: "Production Stage Manager"
       name: "Charles M. Turner III"
       person_id: "16671"
@@ -831,9 +837,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Production Stage Manager | Charles M. Turner III |
+| Properties Artisan | Kathy FabianPropstar |
 | Wardrobe Supervisor | Trevor McGinness |
 | production manager | Gene O'Donovan |
 | production stage manager | Charles M. Turner III |
+| properties artisan | Kathy Fabian |
 | wardrobe supervisor | Trevor McGinness |
 
 ## Orchestra
@@ -850,14 +858,12 @@ No orchestra credits recorded.
 | Playwright | William Gibson |
 | Production Associate | Francesca Channing Secco |
 | Production Management | Aurora Productions, Gene O'Donovan |
-| Properties Artisan | Kathy FabianPropstar |
 | Set Design | Anna Louizos |
 | dramaturg | Aaron Leichter |
 | playwright | William Gibson |
 | production associate | Francesca Channing Secco |
 | production photographer | Aaron Epstein |
 | production supervisor | Aurora Productions |
-| properties artisan | Kathy Fabian |
 | theatre owner / operator | Donald Tick |
 
 ## Box Office

@@ -203,6 +203,9 @@ people:
     - role: "Stage Manager"
       name: "Morgan R Holbrook"
       person_id: "81807"
+    - role: "Production Properties"
+      name: "Ray Wetmore"
+      person_id: "pbp-raywetmore"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -480,6 +483,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Properties | Ray Wetmore |
 | Production Stage Manager | James FitzSimmons |
 | Stage Manager | Morgan R Holbrook |
 
@@ -494,7 +498,6 @@ No orchestra credits recorded.
 | General Management | Bespoke Theatricals |
 | Playwright | Mart Crowley |
 | Production Management | Aurora Productions |
-| Production Properties | Ray Wetmore |
 | playwright | Mart Crowley |
 
 ## Box Office

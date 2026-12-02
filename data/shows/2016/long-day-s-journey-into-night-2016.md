@@ -253,6 +253,9 @@ people:
       name: "Roundabout Theatre Company"
       person_id: "96436"
   crew:
+    - role: "Production Properties Supervisor"
+      name: "Faye Armon-Troncoso"
+      person_id: "pbp-fayearmontroncoso"
     - role: "Production Stage Manager"
       name: "Peter Lawrence"
       person_id: "89290"
@@ -768,6 +771,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Properties Supervisor | Faye Armon-Troncoso |
 | Production Stage Manager | Peter Lawrence |
 | Stage Manager | Stephen Milosevich |
 
@@ -784,7 +788,6 @@ No orchestra credits recorded.
 | Produced in association with | Ryan Murphy |
 | Production Management | Aurora Productions |
 | Production Photographer | Joan Marcus |
-| Production Properties Supervisor | Faye Armon-Troncoso |
 | dialect coach | Stephen Gabis |
 | playwright | Eugene O'Neill |
 

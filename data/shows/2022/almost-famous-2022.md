@@ -496,6 +496,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Willie Porter"
       person_id: "111772"
+    - role: "Production Properties Supervisor"
+      name: "Matthew Frew"
+      person_id: "pbp-matthewfrew"
   orchestra:
     - instrument: "Drums"
       performer: "Damien Bassman"
@@ -903,6 +906,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Imani Champion, Willie Porter |
+| Production Properties Supervisor | Matthew Frew |
 | Production Stage Manager | Rachel Sterner |
 | Stage Manager | Danny Maly |
 
@@ -940,7 +944,6 @@ No guest appearances recorded.
 | Original Motion Picture Written By | Cameron Crowe |
 | Physical Movement Coordinator | Lorenzo Pisoni |
 | Production Management | Aurora Productions |
-| Production Properties Supervisor | Matthew Frew |
 | Scenic & Video Design | Derek McLane |
 | Vocal Design | AnnMarie Milazzo |
 

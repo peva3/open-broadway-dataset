@@ -177,6 +177,9 @@ people:
     - role: "Stage Manager"
       name: "Lee Micklin"
       person_id: "65673"
+    - role: "Production Properties Supervisor"
+      name: "Mike Pilipski"
+      person_id: "pbp-mikepilipski"
     - role: "Stage Manager"
       name: "Ashley Rodbro"
       person_id: "pbp-ashleyrodbro"
@@ -422,6 +425,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Properties Supervisor | Mike Pilipski |
 | Production Stage Manager | Arthur Gaffin |
 | Stage Manager | Ashley Rodbro, Lee Micklin |
 
@@ -441,7 +445,6 @@ No orchestra credits recorded.
 | Playwright | John Mulaney, Nick Kroll |
 | Production Management | Juniper Street Productions |
 | Production Photographer | Joan Marcus |
-| Production Properties Supervisor | Mike Pilipski |
 | Project Associate | JoEllen Redlingshafer, Richard Carl |
 | Vocal Supervisor | Liz Caplan Vocal Studios, LLC |
 | writer | John Mulaney |

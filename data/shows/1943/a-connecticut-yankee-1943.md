@@ -492,7 +492,25 @@ people:
     - role: "Producer"
       name: "Richard Rodgers"
       person_id: "93093"
-  crew: []
+  crew:
+    - role: "Superintendent"
+      name: "Frank Quinn"
+      person_id: "35872"
+    - role: "Master Electrician"
+      name: "Joseph Devlin"
+      person_id: "pbp-josephdevlin"
+    - role: "Master of Properties"
+      name: "William Schelberg"
+      person_id: "pbp-williamschelberg"
+    - role: "Master Carpenter"
+      name: "Connie Evans"
+      person_id: "pbp-connieevans"
+    - role: "General Stage Manager"
+      name: "Franklin Heller"
+      person_id: "36174"
+    - role: "Master Carpenter"
+      name: "Oscar Liebetrau"
+      person_id: "pbp-oscarliebetrau"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -535,7 +553,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -692,11 +709,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising Representative | Ken Gray |
+| Associate Press Representative | Jack Charash |
+| General Manager | Louis A Lotito |
 | Producer | Richard Rodgers |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| General Stage Manager | Franklin Heller |
+| Master Carpenter | Connie Evans, Oscar Liebetrau |
+| Master Electrician | Joseph Devlin |
+| Master of Properties | William Schelberg |
+| Superintendent | Frank Quinn |
 
 ## Orchestra
 
@@ -734,7 +760,6 @@ In Connecticut in the 1920s, Martin is about to be married to Fay. When an old f
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
@@ -746,3 +771,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Connecticut Yankee (musical)](https://en.wikipedia.org/wiki/A_Connecticut_Yankee_%28musical%29) (CC BY-SA).
+- `playbill-scan` — [Playbill programme scan](https://archive.org/details/Playbill194300000): house and stage staff from the printed programme.

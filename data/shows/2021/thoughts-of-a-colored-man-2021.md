@@ -256,6 +256,9 @@ people:
     - role: "Stage Manager"
       name: "Cathy Hwang"
       person_id: "pbp-cathyhwang"
+    - role: "Production Properties"
+      name: "Ray Wetmore"
+      person_id: "pbp-raywetmore"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -538,6 +541,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Properties | Ray Wetmore |
 | Production Stage Manager | B.J. Forman |
 | Stage Manager | Cathy Hwang |
 
@@ -555,7 +559,6 @@ No orchestra credits recorded.
 | Playwright | Keenan Scott II |
 | Production Management | Juniper Street Productions |
 | Production Photography | Julieta Cervantes |
-| Production Properties | Ray Wetmore |
 
 ## Box Office
 

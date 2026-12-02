@@ -466,6 +466,9 @@ people:
     - role: "production stage manager"
       name: "Peter Hanson"
       person_id: "89208"
+    - role: "Properties Coordinator"
+      name: "Kathy FabianPropstar"
+      person_id: "62716"
     - role: "Production Stage Manager"
       name: "Peter Hanson"
       person_id: "89208"
@@ -1056,6 +1059,7 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Stage Manager | Daniel Da Silva |
 | Production Stage Manager | Peter Hanson |
+| Properties Coordinator | Kathy FabianPropstar |
 | assistant stage manager | Dan da Silva |
 | production stage manager | Peter Hanson |
 
@@ -1100,7 +1104,6 @@ No guest appearances recorded.
 | Music Associate | Paul Ford |
 | Music Copying | Emily Grishman Music Preparation |
 | Production Photographer | Joan Marcus |
-| Properties Coordinator | Kathy FabianPropstar |
 | Roundabout Technical Supervisor | Steve Beers |
 | Set Design | Santo Loquasto |
 | Synthesizer Programmer | Bruce Samuels |

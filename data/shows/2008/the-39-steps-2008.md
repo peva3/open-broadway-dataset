@@ -381,6 +381,9 @@ people:
     - role: "dresser"
       name: "Renee Mariotti"
       person_id: "92211"
+    - role: "Production Properties Supervisor"
+      name: "Peter Sarafin"
+      person_id: "pbp-petersarafin"
     - role: "Production Manager"
       name: "Aurora Productions"
       person_id: "7773"
@@ -1322,6 +1325,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Production Manager | Aurora Productions |
+| Production Properties Supervisor | Peter Sarafin |
 | Production Stage Manager | Nevin Hedley |
 | Stage Manager | Janet Takami |
 | dresser | Renee Mariotti |
@@ -1346,7 +1350,6 @@ No orchestra credits recorded.
 | In Association with | Barbara Manocherian, Bob Boyett, Douglas Denoff, Fiery Angel Ltd., Harriet Newman Leve, Huntington Theatre Company, Jennifer Manocherian, Manocherian Golden Prods., Marek J. Cantor, Olympus Theatricals, Patricia Flicker Addiss, Peg McFeeley Golden, Ron Nicynski, Roundabout Theatre Company, Stewart F. Lane/Bonnie Comley |
 | Original Movement | Toby Sedgwick |
 | Production Photographer | Joan Marcus |
-| Production Properties Supervisor | Peter Sarafin |
 | Production Staff | Actors' Equity Association |
 | This production premiered at the Tricycle Theatre, London in August 2006 | The Tricycle Theatre |
 | dialect coach | Stephen Gabis |

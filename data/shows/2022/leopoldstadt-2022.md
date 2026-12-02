@@ -599,6 +599,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Daryl A. Laurenza"
       person_id: "pbp-darylalaurenza"
+    - role: "Production Properties"
+      name: "Andrew Diaz"
+      person_id: "pbp-andrewdiaz"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1322,6 +1325,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Daryl A. Laurenza, Norman Anthony Small |
+| Production Properties | Andrew Diaz |
 | Production Stage Manager | Martha Donaldson |
 | Stage Manager | Lisa Buxbaum |
 | UK Production Manager | Paul Hennessy |
@@ -1340,7 +1344,6 @@ No orchestra credits recorded.
 | Playwright | Tom Stoppard |
 | Production Management | Aurora Productions |
 | Production Photographer | Joan Marcus |
-| Production Properties | Andrew Diaz |
 | UK General Management | Diane Benjamin, Ros Brooke-Taylor |
 | US General Management | Rebecca Habel, TT Partners, Thompson Turner Productions |
 

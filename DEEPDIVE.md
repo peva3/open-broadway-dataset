@@ -329,6 +329,34 @@ cannot promise. The tradeoff is deliberate and reversible: `search_key` is
 derived, so a real FTS index can be added later from the same column without
 touching the API contract.
 
+### 2026-12-02 — Printed programmes supply staff, but the archive barely holds Broadway ones
+
+The last untried source class was the printed programme itself. Scanned
+Playbills on the Internet Archive do carry the back-page staff block — general
+manager, treasurer, master electrician, master carpenter, master of properties,
+stage managers, press — which is precisely the crew bucket that no other free
+source prints. Enumerating every item in `subject:("playbill")` and
+`subject:("theater programs")` gave 832 unique items; 498 have a downloadable
+`_djvu` text, 201 of those print a staff term, and 60 parse into 102 role/name
+rows.
+
+The catch is composition, not parsing. The archive's programmes are mostly
+regional and university houses, and the roughly twelve real Broadway Playbills
+it holds belong to productions Playbill already credits in full. The one
+production that gained anything is *A Connecticut Yankee* (1943), which had no
+crew credit at all and now carries nine staff rows from its Martin Beck
+Playbill. Matching is therefore a committed manifest rather than an automatic
+title join: the sweep's automatic joiner produced fourteen false pairs from
+generic CIHM titles such as "Comedy" and "Company", and one Canadian programme
+that names *The Amazing Dr. Clitterhouse* without a date.
+
+Parser rule that survived OCR: keep a row only when one cell of a dot-leader
+line is a known staff role and the other is a two- or three-word capitalised
+name. Lines with three or more cells are dropped because they fuse a role into a
+name (`Company Manager Philip Mathias`) and cannot be split without guessing.
+The alternative — accepting the fused reading — would have credited Philip
+Mathias as the company manager.
+
 ## Failure modes to watch
 
 - Treating the compiled dataset as if it carried one blanket open licence.

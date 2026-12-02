@@ -455,6 +455,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Jenn McNeil"
       person_id: "54413"
+    - role: "Production Properties"
+      name: "Avara Hebert"
+      person_id: "pbp-avarahebert"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -668,6 +671,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Jenn McNeil |
+| Production Properties | Avara Hebert |
 | Production Stage Manager | James FitzSimmons |
 
 ## Orchestra
@@ -683,7 +687,6 @@ No orchestra credits recorded.
 | General Management | Erich Jungwirth, Foundation Theatrical |
 | Production Management | Juniper Street Productions |
 | Production Photography | Evan Zimmerman, Matthew Murphy |
-| Production Properties | Avara Hebert |
 | Public Relations | DKC/O&amp;M, Ellie Detweiler, Maddy Regrut, Michael Jorgensen, Rick Miramontez |
 | Social Media | And That's Strategy, Katharine Quinn |
 

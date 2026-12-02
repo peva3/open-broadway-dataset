@@ -251,6 +251,9 @@ people:
     - role: "Stage Manager"
       name: "Diane DiVita"
       person_id: "23367"
+    - role: "Properties Supervisor"
+      name: "Christopher Kavanah"
+      person_id: "pbp-christopherkavanah"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -556,6 +559,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Production Stage Manager | Jason Hindelang |
+| Properties Supervisor | Christopher Kavanah |
 | Stage Manager | Diane DiVita |
 
 ## Orchestra
@@ -571,7 +575,6 @@ No orchestra credits recorded.
 | Production Management | Aurora Productions |
 | Production Photographer | Joan Marcus |
 | Production Supervisor | Tripp Phillips |
-| Properties Supervisor | Christopher Kavanah |
 | Social Media | Super Awesome Friends |
 | music | Marc Shaiman |
 | playwright | Neil Simon |

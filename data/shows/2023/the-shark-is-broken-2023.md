@@ -225,6 +225,9 @@ people:
     - role: "Stage Manager"
       name: "Jessica R. Aguilar"
       person_id: "pbp-jessicaraguilar"
+    - role: "Production Properties"
+      name: "Emily Scanlan"
+      person_id: "pbp-emilyscanlan"
     - role: "Assistant Stage Manager"
       name: "Norman Anthony Small"
       person_id: "pbp-normananthonysmall"
@@ -506,6 +509,7 @@ No music credits recorded.
 | --- | --- |
 | Assistant Stage Manager | Norman Anthony Small |
 | Production Manager | Aurora Productions |
+| Production Properties | Emily Scanlan |
 | Production Stage Manager | Timothy R Semon |
 | Stage Manager | Jessica R. Aguilar |
 
@@ -523,7 +527,6 @@ No orchestra credits recorded.
 | General Management | TT Partners |
 | Original Music | Adam Cork |
 | Production Photographer | Matthew Murphy |
-| Production Properties | Emily Scanlan |
 | Set Design | Duncan Henderson |
 | Video Design | Nina Dunn |
 

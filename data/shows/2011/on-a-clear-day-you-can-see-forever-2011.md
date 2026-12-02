@@ -568,6 +568,9 @@ people:
       name: "Stage Ventures"
       person_id: "pbp-stageventures"
   crew:
+    - role: "Properties Coordinator"
+      name: "Kathy FabianPropstar"
+      person_id: "62716"
     - role: "Production Stage Manager"
       name: "Lisa Iacucci"
       person_id: "67999"
@@ -987,6 +990,7 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Stage Manager | Steve Henry |
 | Production Stage Manager | Lisa Iacucci |
+| Properties Coordinator | Kathy FabianPropstar |
 | Stage Manager | Rachel Wolff |
 
 ## Orchestra
@@ -1021,7 +1025,6 @@ No guest appearances recorded.
 | Original Book | Alan Jay Lerner |
 | Original Presenter | New York Stage and Film Company, Powerhouse Theater |
 | Photographer | Paul Kolnik |
-| Properties Coordinator | Kathy FabianPropstar |
 | Re-Conception | Michael Mayer |
 | Technical Supervision | Hudson Theatrical Associates |
 | Technical Supervisor | Sam Ellis |

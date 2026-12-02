@@ -213,6 +213,9 @@ people:
     - role: "Stage Manager"
       name: "Mandisa Reed"
       person_id: "pbp-mandisareed"
+    - role: "Properties Supervisor"
+      name: "Jessica Zivny"
+      person_id: "pbp-jessicazivny"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -627,6 +630,7 @@ No music credits recorded.
 | --- | --- |
 | Production Manager | Celeste Lagrotteria |
 | Production Stage Manager | Kamra A. Jacobs |
+| Properties Supervisor | Jessica Zivny |
 | Stage Manager | Mandisa Reed |
 
 ## Orchestra
@@ -642,7 +646,6 @@ No orchestra credits recorded.
 | Original Music and Lyrics | Jimmy Keys |
 | Playwright | Dominique Morisseau |
 | Production Photographer | Julieta Cervantes, Matthew Murphy |
-| Properties Supervisor | Jessica Zivny |
 | Vocal Coach | Kate Wilson |
 | Vocal Foley Artist | Chesney Snow |
 

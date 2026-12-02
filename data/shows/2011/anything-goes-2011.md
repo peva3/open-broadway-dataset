@@ -756,9 +756,15 @@ people:
     - role: "stage manager"
       name: "Jon Krause"
       person_id: "59039"
+    - role: "properties coordinator"
+      name: "Kathy FabianPropstar"
+      person_id: "62716"
     - role: "production stage manager"
       name: "Peter Hanson"
       person_id: "89208"
+    - role: "Properties Coordinator"
+      name: "Kathy FabianPropstar"
+      person_id: "62716"
     - role: "Production Stage Manager"
       name: "Peter Hanson"
       person_id: "89208"
@@ -2108,8 +2114,10 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Stage Manager | Rachel Bauder |
 | Production Stage Manager | Peter Hanson |
+| Properties Coordinator | Kathy FabianPropstar |
 | Stage Manager | Jon Krause |
 | production stage manager | Peter Hanson |
+| properties coordinator | Kathy FabianPropstar |
 | stage manager | Jon Krause |
 
 ## Orchestra
@@ -2149,7 +2157,6 @@ No guest appearances recorded.
 | New Book | John Weidman, Timothy Crouse |
 | Original Book | Guy Bolton, P G Wodehouse |
 | Photographer | Joan Marcus |
-| Properties Coordinator | Kathy FabianPropstar |
 | Roundabout Technical Supervisor | Steve Beers |
 | Synthesizer Programmer | Bruce Samuels |
 | assistant dance captain | Justin Greer |
@@ -2160,7 +2167,6 @@ No guest appearances recorded.
 | music preparation | Emily Grishman Emily Grishman Music Preparation/kathari |
 | musical coordinator | "Red" Seymour Press |
 | production photographer | Joan Marcus |
-| properties coordinator | Kathy FabianPropstar |
 | synthesizer programmer | Bruce Samuels |
 | technical supervisor | Steve Beers |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

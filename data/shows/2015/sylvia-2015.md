@@ -223,6 +223,9 @@ people:
       name: "Tom Osteen"
       person_id: "105545"
   crew:
+    - role: "Production Properties Supervisor"
+      name: "Buist Bickley"
+      person_id: "13458"
     - role: "Production Stage Manager"
       name: "James FitzSimmons"
       person_id: "51515"
@@ -484,6 +487,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Jereme Kyle Lewis |
+| Production Properties Supervisor | Buist Bickley |
 | Production Stage Manager | James FitzSimmons |
 
 ## Orchestra
@@ -499,7 +503,6 @@ No orchestra credits recorded.
 | Playwright | AR Gurney |
 | Production Management | Hudson Theatrical Associates |
 | Production Photographer | Joan Marcus |
-| Production Properties Supervisor | Buist Bickley |
 | Technical Supervisor | Hudson Theatrical Associates |
 | playwright | AR Gurney |
 

@@ -507,6 +507,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Beau Lettieri"
       person_id: "pbp-beaulettieri"
+    - role: "Production Properties Supervisor"
+      name: "Buist Bickley"
+      person_id: "13458"
   orchestra:
     - instrument: "Trumpet 1"
       performer: "Liesl Whitaker"
@@ -1822,6 +1825,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Beau Lettieri, Danielle Teague-Daniels |
+| Production Properties Supervisor | Buist Bickley |
 | Production Stage Manager | Karen Moore |
 | Stage Manager | Matthew Kurtis Lutz |
 
@@ -1862,7 +1866,6 @@ No guest appearances recorded.
 | Music Preparation | Charlie Savage, JoAnn Kane Music Service, Nathan Serot, Russell Bartmus |
 | Production Management | Juniper Street Productions |
 | Production Photographer | Marc J. Franklin |
-| Production Properties Supervisor | Buist Bickley |
 | Reed 1 | Kristy Norter |
 | Reed 2 | Ansy Francois |
 | Reed 3 | Neil Johnson, Noelle Reuschman |

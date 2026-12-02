@@ -273,6 +273,9 @@ people:
     - role: "Props Supervisor"
       name: "Kathy FabianPropstar"
       person_id: "62716"
+    - role: "Associate Properties Supervisor"
+      name: "John Estep"
+      person_id: "pbp-johnestep"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -525,6 +528,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Properties Supervisor | John Estep |
 | Production Stage Manager | Charles Means |
 | Props Supervisor | Kathy FabianPropstar |
 | Stage Manager | Samantha Watson |
@@ -539,7 +543,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Properties Supervisor | John Estep |
 | Dialect Coach | Kate Wilson |
 | Playwright | Tom Stoppard |
 | Production Management | Aurora Productions |

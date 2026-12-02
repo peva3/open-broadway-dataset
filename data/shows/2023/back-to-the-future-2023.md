@@ -522,6 +522,9 @@ people:
     - role: "UK Props Supervisor"
       name: "Marcus Hall Props"
       person_id: "pbp-marcushallprops"
+    - role: "Production Properties"
+      name: "Dan Brown"
+      person_id: "pbp-danbrown"
     - role: "Assistant Stage Manager"
       name: "Joe Bowerman"
       person_id: "56246"
@@ -1476,6 +1479,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Brandon Allmon-Jackson, Elizabeth Rublein, Jamie Salinger, Jason DePinto, Jereme Kyle Lewis, Joe Bowerman, Rayne O'Bryant |
+| Production Properties | Dan Brown |
 | Production Stage Manager | Jason DePinto, Julia P Jones, Mary Macleod |
 | Stage Manager | Christopher Munnell, Mary Macleod, Rick Steiger |
 | UK Props Supervisor | Marcus Hall Props |
@@ -1523,7 +1527,6 @@ No guest appearances recorded.
 | People & Culture Partner | K+K Reset |
 | Production Management | Aurora Productions |
 | Production Photographer | Evan Zimmerman, Matthew Murphy |
-| Production Properties | Dan Brown |
 | Set Design | Tim Hatley |
 | Social Media | Marathon Digital |
 | UK Production Coordinator | Gaz Wall |

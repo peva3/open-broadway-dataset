@@ -370,6 +370,9 @@ people:
       name: "Roundabout Theatre Company"
       person_id: "96436"
   crew:
+    - role: "Properties Coordinator"
+      name: "Kathy FabianPropstar"
+      person_id: "62716"
     - role: "Production Stage Manager"
       name: "James FitzSimmons"
       person_id: "51515"
@@ -665,6 +668,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Production Stage Manager | James FitzSimmons |
+| Properties Coordinator | Kathy FabianPropstar |
 | Stage Manager | Bryce McDonald |
 
 ## Orchestra
@@ -678,7 +682,6 @@ No orchestra credits recorded.
 | Original Music | David Van+Tieghem |
 | Photographer | Joan Marcus |
 | Playwright | Robert Bolt |
-| Properties Coordinator | Kathy FabianPropstar |
 | Roundabout Technical Supervisor | Steve Beers |
 
 ## Box Office

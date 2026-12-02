@@ -252,6 +252,9 @@ people:
     - role: "Stage Manager"
       name: "Ashley-Rose Galligan"
       person_id: "pbp-ashleyrosegalligan"
+    - role: "Properties Supervisor"
+      name: "Jessica Zivny"
+      person_id: "pbp-jessicazivny"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -559,6 +562,7 @@ No music credits recorded.
 | --- | --- |
 | Production Manager | Celeste Lagrotteria |
 | Production Stage Manager | Richard A. Hodge |
+| Properties Supervisor | Jessica Zivny |
 | Stage Manager | Ashley-Rose Galligan |
 
 ## Orchestra
@@ -572,7 +576,6 @@ No orchestra credits recorded.
 | Artistic Advisor, Manhattan Theatre Club | Kwame Kwei Armah |
 | Playwright | Joshua Harmon |
 | Production Photography | Jeremy Daniel |
-| Properties Supervisor | Jessica Zivny |
 | Vocal Coach | Gigi Buffington |
 
 ## Box Office

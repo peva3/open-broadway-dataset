@@ -72,7 +72,7 @@ compiled dataset does not have.
 - [x] Variety opening-review cast as a last-resort cast source for 1927–1961 gaps (strict mode, 4 shows / 5 rows, per-file issue provenance)
 - [x] Best Plays yearbook directors for 1926–30 seasons (5 productions; cast rejected at 0.864 measured precision)
 - [x] Playbill Vault via the Wayback Machine ingested (328 archived pages; date+cast-overlap matching; 5 understudy rows on *Streamers*)
-- [x] Internet Archive Playbill scans measured (76 texts, 33 staff blocks, ~12 Broadway; all but one already credited, so nothing ingested)
+- [x] Internet Archive Playbill programmes enumerated (832 items, 498 readable, 60 parsed) and *A Connecticut Yankee* (1943) crew ingested from `Playbill194300000`
 - [x] Google Books snippets, Broadway.com, StageAgent and TheaterMania show pages probed; all rejected with measured hit rates (57 year-verified blurbs, marketing copy)
 - [ ] Optional: import production-history prose and dated facts (pauses, transfers)
 
@@ -106,7 +106,7 @@ compiled dataset does not have.
 - [x] Separate Playbill's main cast list from "Other Cast Replacements"
 - [ ] Replacement cast dates: Playbill notes carry dates, but they are not normalised yet
 - [ ] Orchestra rosters from Playbill music credits and pit reports
-- [ ] Crew and department credits beyond the Playbill production team
+- [x] Crew and department credits beyond the Playbill production team (*A Connecticut Yankee* 1943, from its printed programme)
 - [x] Flag every production where depth is still missing
 
 ## Phase 7 — Validation and QA 🔄
@@ -129,8 +129,8 @@ before the next starts. Status legend: ⬜ not started, 🔄 in progress, ✅ do
 
 | Milestone | Phase | Deliverable | Gate |
 | --- | --- | --- | --- |
-| M1 Schema and importer | 8 | ✅ Two full imports into the same DB returned identical counts: 7,360 productions, 91,070 people, 341,641 credits, 15,843 award lines, 52,874 weeks, 223 venues, 1,690 synopses | Re-import twice yields identical counts; venue, credit and award rows match the corpus |
-| M2 Entity resolution | 8 | ✅ 537 duplicate person ids merged into their canonical row; `person_aliases` keeps every retired id and `/api/people/<alias>` resolves it. Re-import is idempotent: people 91,070, credits 341,641 | Duplicate-name detector reports 0 remaining groups; alias lookups return the canonical person |
+| M1 Schema and importer | 8 | ✅ Two full imports into the same DB returned identical counts: 7,360 productions, 91,086 people, 341,780 credits, 15,843 award lines, 52,874 weeks, 223 venues, 1,690 synopses | Re-import twice yields identical counts; venue, credit and award rows match the corpus |
+| M2 Entity resolution | 8 | ✅ 538 duplicate person ids merged into their canonical row; `person_aliases` keeps every retired id and `/api/people/<alias>` resolves it. Re-import is idempotent: people 91,086, credits 341,780 | Duplicate-name detector reports 0 remaining groups; alias lookups return the canonical person |
 | M3 Read API and search | 8 | ✅ Folded `search_key` + `LIKE` search ranked by prefix match, Pydantic response models, generated `web/lib/api-types.ts`, and `export-web` JSON dump (7,360 productions, 91,066 people, 223 venues) | Contract tests pass; pagination, filters and 404 behaviour covered; `test_client_types` fails if the client is stale |
 | M4 Frontend shell | 9 | ✅ Next.js App Router, design tokens, layout, typed API client, error state | Type-check and production build pass |
 | M5 Show page | 9 | 🔄 Identity, credits, awards, stats and gaps render; charts and run timeline pending | Renders against the real API; keyboard and screen-reader smoke test |

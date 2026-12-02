@@ -528,6 +528,9 @@ people:
       name: "Roundabout Theatre Company"
       person_id: "96436"
   crew:
+    - role: "Properties Coordinator"
+      name: "Kathy FabianPropstar"
+      person_id: "62716"
     - role: "Production Stage Manager"
       name: "Tripp Phillips"
       person_id: "106182"
@@ -1067,6 +1070,7 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Stage Manager | John Bantay |
 | Production Stage Manager | Tripp Phillips |
+| Properties Coordinator | Kathy FabianPropstar |
 | Stage Manager | Jason Hindelang |
 
 ## Orchestra
@@ -1102,7 +1106,6 @@ No guest appearances recorded.
 | Original Book | John O'Hara |
 | Produced in Association with | Marc Platt |
 | Production Photographer | Joan Marcus |
-| Properties Coordinator | Kathy FabianPropstar |
 | Rehearsal Drummer | Larry Lelli |
 | Rehearsal Pianist | Paul Ford |
 | Roundabout Technical Supervisor | Steve Beers |

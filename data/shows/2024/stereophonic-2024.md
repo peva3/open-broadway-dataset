@@ -369,6 +369,12 @@ people:
     - role: "Stage Manager"
       name: "Andie Burns"
       person_id: "pbp-andieburns"
+    - role: "Production Properties"
+      name: "Ray Wetmore"
+      person_id: "pbp-raywetmore"
+    - role: "Production Properties"
+      name: "JR Goodman"
+      person_id: "pbp-jrgoodman"
     - role: "Original Props Supervision"
       name: "Matt Carlin"
       person_id: "pbp-mattcarlin"
@@ -1443,6 +1449,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Original Props Supervision | Matt Carlin, Sean Frank |
+| Production Properties | JR Goodman, Ray Wetmore |
 | Production Stage Manager | Cynthia Cahill, Erin Gioia Albrecht |
 | Stage Manager | Andie Burns |
 
@@ -1461,7 +1468,6 @@ No orchestra credits recorded.
 | Originating Theatre | Playwrights Horizons |
 | Playwright | David Adjmi |
 | Production Management | Juniper Street Productions |
-| Production Properties | JR Goodman, Ray Wetmore |
 | Social Media | Marathon Digital |
 | Vocal, Text & Dialect Coach | Gigi Buffington |
 

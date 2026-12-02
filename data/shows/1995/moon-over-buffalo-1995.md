@@ -279,6 +279,9 @@ people:
     - role: "stage manager"
       name: "Tom Capps"
       person_id: "105321"
+    - role: "Production Properties"
+      name: "Laura Koch"
+      person_id: "64949"
     - role: "Production Manager"
       name: "Peter Fulbright"
       person_id: "89162"
@@ -732,6 +735,7 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Production Manager | Robert W. Shuck |
 | Production Manager | Peter Fulbright |
+| Production Properties | Laura Koch |
 | Stage Manager | Tom Capps |
 | production manager | Peter Fulbright |
 | stage manager | Tom Capps |
@@ -745,7 +749,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Photographer | Joan Marcus |
-| Production Properties | Laura Koch |
 | Production Supervisor | Steven Beckler |
 | Promotions | Aperture Public Relations, Scott Walton |
 | Writer | Ken Ludwig |

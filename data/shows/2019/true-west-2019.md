@@ -200,6 +200,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Stephen Milosevich"
       person_id: "101349"
+    - role: "Production Properties Supervisor"
+      name: "Kathy FabianPropstar"
+      person_id: "62716"
     - role: "Production Stage Manager"
       name: "Stephen Milosevich"
       person_id: "101349"
@@ -452,6 +455,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Rachel A. Zucker, Stephen Milosevich |
+| Production Properties Supervisor | Kathy FabianPropstar |
 | Production Stage Manager | James Latus, Stephen Milosevich |
 
 ## Orchestra
@@ -469,7 +473,6 @@ No orchestra credits recorded.
 | Playwright | Sam Shepard |
 | Production Management | Aurora Productions |
 | Production Photographer | Joan Marcus |
-| Production Properties Supervisor | Kathy FabianPropstar |
 | playwright | Sam Shepard |
 | set design | Mimi Lien |
 

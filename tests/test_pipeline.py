@@ -3,6 +3,7 @@ from datetime import date
 import pytest
 import yaml
 
+from broadway_charts import playbill_scan
 from broadway_charts.grosses import BoxOffice, Week
 from broadway_charts.playbill_synopsis import Synopsis
 from broadway_charts.obd import Credit, GuestAppearance, Person, Show, Theatre, display_name
@@ -333,6 +334,31 @@ def test_playbill_synopsis_fills_the_plot_when_wikipedia_has_none():
     assert "*Synopsis from [Playbill]" in text
     assert "No Wikipedia article matched, so no summary or plot is recorded." not in text
     assert "- `playbill` — [Playbill production page](https://playbill.com/production/x)" in text
+
+def test_playbill_scan_staff_is_attributed_to_the_archive_item():
+    text = render_show(make_show(), PEOPLE, THEATRES, scan="Playbill194300000")
+    assert (
+        "- `playbill-scan` — [Playbill programme scan](https://archive.org/details/Playbill194300000)"
+        in text
+    )
+
+
+def test_playbill_scan_row_from_the_printed_programme_reaches_the_page():
+    page = playbill_scan.parse(
+        "General Manager ............. Louis A Lotito\n"
+        "Master Carpenter .............. Connie Evans\n",
+        "Playbill194300000",
+    )
+    show = make_show()
+    credits, new_people = playbill_scan.fill(show, page, dict(PEOPLE))
+    show.credits = tuple(credits)
+    data = dict(PEOPLE)
+    data.update({person.id: person for person in new_people})
+
+    rendered = render_show(show, data, THEATRES, scan="Playbill194300000")
+    assert "Connie Evans" in rendered
+    assert "Master Carpenter" in rendered
+
 
 def test_variety_fill_is_attributed_to_the_scanned_issue():
     show = make_show(credits=(Credit(person_id="7", role="Performer", character="Noah"),))

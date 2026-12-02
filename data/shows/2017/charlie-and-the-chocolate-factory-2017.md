@@ -642,6 +642,9 @@ people:
       name: "Caro Newling"
       person_id: "pbp-caronewling"
   crew:
+    - role: "production properties supervisor"
+      name: "Buist Bickley"
+      person_id: "13458"
     - role: "Production Stage Manager"
       name: "Michael J Passaro"
       person_id: "78797"
@@ -654,6 +657,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Julie Baldauff"
       person_id: "61136"
+    - role: "Production Properties Supervisor"
+      name: "Buist Bickley"
+      person_id: "13458"
     - role: "Assistant Stage Manager"
       name: "Hollace Jeffords"
       person_id: "pbp-hollacejeffords"
@@ -1270,8 +1276,10 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Derek Michael DiGregorio, Hollace Jeffords, Julie Baldauff |
+| Production Properties Supervisor | Buist Bickley |
 | Production Stage Manager | Michael J Passaro |
 | Stage Manager | Pat Sosnow |
+| production properties supervisor | Buist Bickley |
 
 ## Orchestra
 
@@ -1309,13 +1317,11 @@ No guest appearances recorded.
 | Music Technology | Phij Adams |
 | Production Management | Juniper Street Productions |
 | Production Photographer | Joan Marcus |
-| Production Properties Supervisor | Buist Bickley |
 | Puppetry | Basil Twist |
 | Songs from the Motion Picture by | Anthony Newley, Leslie Bricusse |
 | Special Effects Design Consultant | Jeremy Chernick |
 | author (source material) | Roald Dahl |
 | bookwriter | David Greig |
-| production properties supervisor | Buist Bickley |
 
 ## Box Office
 

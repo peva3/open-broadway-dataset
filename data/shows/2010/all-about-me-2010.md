@@ -267,6 +267,9 @@ people:
     - role: "production manager"
       name: "Neil Mazzella"
       person_id: "84144"
+    - role: "Properties Coordinator"
+      name: "Kathy FabianPropstar"
+      person_id: "62716"
     - role: "Production Stage Manager"
       name: "James W Gibbs"
       person_id: "52258"
@@ -512,6 +515,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Production Stage Manager | James W Gibbs |
+| Properties Coordinator | Kathy FabianPropstar |
 | Stage Manager | Francesca Russell |
 | production manager | Neil Mazzella |
 
@@ -540,7 +544,6 @@ No guest appearances recorded.
 | Music Copying | Kaye Houston Music |
 | Musical Direction | Rob Bowman |
 | Original Songs | Barry Humphries, Chad Beguelin, Glen Kelly, Matthew Sklar, Michael Feinstein, Nick Rowley, Wayne Barker |
-| Properties Coordinator | Kathy FabianPropstar |
 | Technical Supervision | Hudson Theatrical Associates, Neil A Mazzella |
 | Video Design | Christopher Cronin |
 | playwright | Barry Humphries |

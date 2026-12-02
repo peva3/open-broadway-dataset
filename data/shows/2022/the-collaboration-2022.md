@@ -198,6 +198,9 @@ people:
     - role: "Stage Manager"
       name: "Ana M Garcia"
       person_id: "4466"
+    - role: "Properties Supervisor"
+      name: "Jessica Zivny"
+      person_id: "pbp-jessicazivny"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -426,6 +429,7 @@ No music credits recorded.
 | --- | --- |
 | Production Manager | Celeste Lagrotteria |
 | Production Stage Manager | James Latus |
+| Properties Supervisor | Jessica Zivny |
 | Stage Manager | Ana M Garcia |
 
 ## Orchestra
@@ -443,7 +447,6 @@ No orchestra credits recorded.
 | Original Music | Ayanna Witter-Johnson |
 | Playwright | Anthony McCarten |
 | Production Photography | Jeremy Daniel, Matthew Murphy |
-| Properties Supervisor | Jessica Zivny |
 
 ## Box Office
 

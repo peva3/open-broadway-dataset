@@ -777,6 +777,9 @@ people:
     - role: "assistant stage manager"
       name: "Suzie Tucker"
       person_id: "102412"
+    - role: "Properties and Set Dressing"
+      name: "Christina Poddubiuk"
+      person_id: "pbp-christinapoddubiuk"
     - role: "Production Stage Manager"
       name: "Maureen F Gibson"
       person_id: "77067"
@@ -2442,6 +2445,7 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Stage Manager | Suzie Tucker |
 | Production Stage Manager | David Hyslop, Maureen F Gibson |
+| Properties and Set Dressing | Christina Poddubiuk |
 | Stage Manager | David Hyslop, James Mountcastle |
 | assistant stage manager | Suzie Tucker |
 | production stage manager | David Hyslop |
@@ -2490,7 +2494,6 @@ No guest appearances recorded.
 | Musical Coordinator | John Miller |
 | Photographer | Cylla von+Tiedemann |
 | Previous Developmental Production | The 5th Avenue Theatre, The Alley Theatre, Theatre Under the Stars |
-| Properties and Set Dressing | Christina Poddubiuk |
 | Special Effects Design | Gregory Meeh |
 | Special Effects Technical Assistant | Dominic McGill |
 | Technical Supervisor | Joseph Patria |

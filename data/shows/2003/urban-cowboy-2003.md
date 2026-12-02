@@ -536,6 +536,9 @@ people:
     - role: "assistant stage manager"
       name: "Neil Krasnow"
       person_id: "84137"
+    - role: "Properties"
+      name: "Mike Pilipski"
+      person_id: "pbp-mikepilipski"
     - role: "Stage Manager"
       name: "Heather Fields"
       person_id: "44855"
@@ -963,6 +966,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Neil Krasnow, Ron Kidd |
+| Properties | Mike Pilipski |
 | Stage Manager | Heather Fields |
 | assistant stage manager | Neil Krasnow |
 | stage manager | Heather Fields |
@@ -1000,7 +1004,6 @@ No guest appearances recorded.
 | Originally Presented at | The Coconut Grove Playhouse |
 | Production Photography | Paul Kolnik |
 | Production Supervisor | Jeffrey M Markowitz |
-| Properties | Mike Pilipski |
 | Technical Supervisor | Arthur P Siccardi |
 | bookwriter | Phillip Oesterman |
 | dance captain | Chad L Schiro |

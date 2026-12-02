@@ -280,6 +280,9 @@ people:
       name: "Roundabout Theatre Company"
       person_id: "96436"
   crew:
+    - role: "Properties Supervisor"
+      name: "Matthew Hodges"
+      person_id: "pbp-matthewhodges"
     - role: "Production Stage Manager"
       name: "Winnie Y Lok"
       person_id: "112024"
@@ -578,6 +581,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Production Stage Manager | Winnie Y Lok |
+| Properties Supervisor | Matthew Hodges |
 | Stage Manager | Carlos Maisonet |
 
 ## Orchestra
@@ -592,7 +596,6 @@ No orchestra credits recorded.
 | Playwright | Clifford Odets |
 | Production Management | Aurora Productions |
 | Production Photographer | Joan Marcus |
-| Properties Supervisor | Matthew Hodges |
 | Set Design | John Lee Beatty |
 | playwright | Clifford Odets |
 

@@ -223,6 +223,12 @@ people:
     - role: "Stage Manager"
       name: "Ashley-Rose Galligan"
       person_id: "pbp-ashleyrosegalligan"
+    - role: "Properties Supervisor"
+      name: "Jessica Zivny"
+      person_id: "pbp-jessicazivny"
+    - role: "Properties Supervisor"
+      name: "Carly Anders"
+      person_id: "pbp-carlyanders"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -494,6 +500,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Production Stage Manager | Richard A. Hodge |
+| Properties Supervisor | Carly Anders, Jessica Zivny |
 | Senior Production Manager | Celeste Lagrotteria |
 | Stage Manager | Ashley-Rose Galligan |
 
@@ -515,7 +522,6 @@ No orchestra credits recorded.
 | Presented in association with | Nottingham Playhouse |
 | Producing Partner | Ned Lustbader |
 | Production Photography | Matthew Murphy |
-| Properties Supervisor | Carly Anders, Jessica Zivny |
 
 ## Box Office
 

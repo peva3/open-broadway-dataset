@@ -261,6 +261,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Stephen Ravet"
       person_id: "101380"
+    - role: "Production Properties Supervisor"
+      name: "Matthew Hodges"
+      person_id: "pbp-matthewhodges"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -502,6 +505,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Stephen Ravet |
+| Production Properties Supervisor | Matthew Hodges |
 | Production Stage Manager | Barclay Stiff |
 
 ## Orchestra
@@ -518,7 +522,6 @@ No orchestra credits recorded.
 | Produced in association with | David Binder, Sharon Karmazin |
 | Production Management | Aurora Productions |
 | Production Photographer | Joan Marcus |
-| Production Properties Supervisor | Matthew Hodges |
 | Set Design | Lee Jellinek |
 | Vocal Consultant | Kate Wilson |
 | playwright | Scott McPherson |

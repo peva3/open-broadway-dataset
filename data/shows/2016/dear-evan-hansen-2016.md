@@ -744,6 +744,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Danielle Buccino"
       person_id: "pbp-daniellebuccino"
+    - role: "Production Properties Supervisor"
+      name: "Buist Bickley"
+      person_id: "13458"
     - role: "Assistant Stage Manager"
       name: "J E Nash"
       person_id: "49379"
@@ -2439,6 +2442,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Danielle Buccino, J E Nash, Melissa M Spengler |
+| Production Properties Supervisor | Buist Bickley |
 | Production Stage Manager | Judith Schoenfeld |
 | Stage Manager | Brendan M. Fay, Kelly Stillwell, Michael McGoff |
 | production stage manager | Judith Schoenfeld |
@@ -2475,7 +2479,6 @@ No guest appearances recorded.
 | Production B-Roll | HMS Media |
 | Production Management | Juniper Street Productions |
 | Production Photographer | Jenny Anderson, Matthew Murphy |
-| Production Properties Supervisor | Buist Bickley |
 | Social Media | Marathon Digital |
 | Vocal Coach | Matt Farnsworth Vocal Studio |
 | Vocal Consultant | Liz Caplan Vocal Studios, LLC |

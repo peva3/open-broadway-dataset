@@ -396,6 +396,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "Katherine Shea"
       person_id: "62381"
+    - role: "Production Properties Supervisor"
+      name: "Christopher M. Pantuso"
+      person_id: "pbp-christophermpantuso"
+    - role: "Head Properties Supervisor"
+      name: "Scott Monroe"
+      person_id: "pbp-scottmonroe"
     - role: "Stage Manager"
       name: "Katherine Shea"
       person_id: "62381"
@@ -944,6 +950,8 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Katherine Shea, Melanie T Morgan |
+| Head Properties Supervisor | Scott Monroe |
+| Production Properties Supervisor | Christopher M. Pantuso |
 | Production Stage Manager | Bess Marie Glorioso |
 | Stage Manager | Ana M Garcia, Katherine Shea |
 
@@ -971,7 +979,6 @@ No guest appearances recorded.
 | Concept | Barbara Anselmi |
 | Dance Captain | Farah Alvin |
 | General Management | Aaron Lustbader, Alan Wasser, Allan Williams, Foresight Theatrical, Mark Shacket |
-| Head Properties Supervisor | Scott Monroe |
 | Lyrics | Brian Hargrove |
 | Music | Barbara Anselmi |
 | Music Direction | Lawrence Yurman |
@@ -979,7 +986,6 @@ No guest appearances recorded.
 | Orchestra Coordinator | John Miller |
 | Originally Produced by | George Street Playhouse |
 | Production Photographer | Joan Marcus |
-| Production Properties Supervisor | Christopher M. Pantuso |
 | Technical Supervision | Juniper Street Productions |
 | additional lyrics | Will Randall |
 | book and lyrics | Brian Hargrove |

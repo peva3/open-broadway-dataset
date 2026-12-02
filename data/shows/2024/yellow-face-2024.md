@@ -201,6 +201,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Janet Takami"
       person_id: "52955"
+    - role: "Production Properties Supervisor"
+      name: "Samantha Shoffner"
+      person_id: "pbp-samanthashoffner"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -525,6 +528,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Janet Takami |
+| Production Properties Supervisor | Samantha Shoffner |
 | Production Stage Manager | Charles Means |
 
 ## Orchestra
@@ -543,7 +547,6 @@ No orchestra credits recorded.
 | President/CEO, Roundabout Theatre Company, in memoriam | Todd Haimes |
 | Production Management | Aurora Productions |
 | Production Photographer | Joan Marcus |
-| Production Properties Supervisor | Samantha Shoffner |
 | Production Videographer | DominiRican Productions, Super Awesome Friends |
 | Set Design | Arnulfo Maldonado |
 | Vocal Coach | Patrick Mulryan |

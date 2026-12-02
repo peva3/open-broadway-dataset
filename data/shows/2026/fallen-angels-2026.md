@@ -206,6 +206,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Dora Jane Trenbeath"
       person_id: "pbp-dorajanetrenbeath"
+    - role: "Production Properties Supervisor"
+      name: "Kathy FabianPropstar"
+      person_id: "62716"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -621,6 +624,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Dora Jane Trenbeath |
+| Production Properties Supervisor | Kathy FabianPropstar |
 | Production Stage Manager | Larry Smiglewski |
 
 ## Orchestra
@@ -639,7 +643,6 @@ No orchestra credits recorded.
 | President/CEO, Roundabout Theatre Company, in memoriam | Todd Haimes |
 | Production Management | Aurora Productions |
 | Production Photographer | Joan Marcus |
-| Production Properties Supervisor | Kathy FabianPropstar |
 | Production Videographers | Super Awesome Friends |
 | Social Media & Web Manager | Jenna Craig |
 | Voice Coach | Kate Wilson |

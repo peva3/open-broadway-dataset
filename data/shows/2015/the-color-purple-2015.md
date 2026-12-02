@@ -485,6 +485,9 @@ people:
       name: "Quincy Jones"
       person_id: "pbp-quincyjones"
   crew:
+    - role: "Production Properties Supervisor"
+      name: "Buist Bickley"
+      person_id: "13458"
     - role: "Production Stage Manager"
       name: "Matt DiCarlo"
       person_id: "pbp-mattdicarlo"
@@ -1347,6 +1350,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Phoenix Best |
+| Production Properties Supervisor | Buist Bickley |
 | Production Stage Manager | Matt DiCarlo |
 | Stage Manager | Sharika Niles |
 
@@ -1380,7 +1384,6 @@ No guest appearances recorded.
 | Music Copying | Emily Grishman, Emily Grishman Music Preparation, Katharine Edmonds |
 | Production Management | Juniper Street Productions |
 | Production Photographer | Matthew Murphy |
-| Production Properties Supervisor | Buist Bickley |
 | Reed 1 | Jack Bashkow |
 | Reed 2 | Greg Riley, Jay Brandford |
 | Set Design | John Doyle |

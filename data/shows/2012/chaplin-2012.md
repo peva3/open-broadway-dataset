@@ -556,6 +556,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Michael Rico Cohen"
       person_id: "pbp-michaelricocohen"
+    - role: "Properties Coordinator"
+      name: "Kathy FabianPropstar"
+      person_id: "62716"
   orchestra:
     - instrument: "Piano"
       performer: "Bryan Perri"
@@ -1251,6 +1254,7 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Stage Manager | Michael Rico Cohen |
 | Production Stage Manager | Kim Vernace |
+| Properties Coordinator | Kathy FabianPropstar |
 | Stage Manager | Megan Schneid |
 | assistant stage manager | Michael Cohen |
 | production stage manager | Kim Vernace |
@@ -1287,7 +1291,6 @@ No guest appearances recorded.
 | Originally Presented in 2006 | New York Musical Theatre Festival |
 | Produced by Special Arrangement with | Bubbles Incorporated, S.A., Roy Export, S.A.S. |
 | Production Photography | Joan Marcus |
-| Properties Coordinator | Kathy FabianPropstar |
 | Reed 1 | Charles Pillow |
 | Reed 2 | Alden Banta |
 | Technical Supervisor | Christopher C Smith, Full Stage Productions, LLC |

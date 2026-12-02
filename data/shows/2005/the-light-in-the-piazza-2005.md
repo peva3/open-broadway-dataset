@@ -439,6 +439,9 @@ people:
       name: "Ira Weitzman"
       person_id: "48377"
   crew:
+    - role: "properties"
+      name: "Christopher Schneider"
+      person_id: "18146"
     - role: "lct production manager"
       name: "Jeff Hamlin"
       person_id: "54180"
@@ -1692,6 +1695,7 @@ No guest appearances recorded.
 | Stage Manager | Thom Widmann |
 | assistant stage manager | Matthew Melchiorre |
 | lct production manager | Jeff Hamlin |
+| properties | Christopher Schneider |
 | stage manager | Thom Widmann |
 
 ## Orchestra
@@ -1745,7 +1749,6 @@ No guest appearances recorded.
 | poster art | James McMullan |
 | production assistant | Melanie T Morgan |
 | production photographer | Joan Marcus |
-| properties | Christopher Schneider |
 | rehearsal pianist | Adam Ben David |
 | source material (based on novella) | Elizabeth Spencer |
 

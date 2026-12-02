@@ -274,6 +274,9 @@ people:
     - role: "Stage Manager"
       name: "Monét Thibou"
       person_id: "pbp-monetthibou"
+    - role: "Properties Supervisor"
+      name: "Jessica Zivny"
+      person_id: "pbp-jessicazivny"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -645,6 +648,7 @@ No music credits recorded.
 | --- | --- |
 | Production Manager | Celeste Lagrotteria |
 | Production Stage Manager | Melanie J. Lisby |
+| Properties Supervisor | Jessica Zivny |
 | Stage Manager | Monét Thibou |
 
 ## Orchestra
@@ -663,7 +667,6 @@ No orchestra credits recorded.
 | Playwright | Jocelyn Bioh |
 | Production Managment | Sightline Productions |
 | Production Photography | Matthew Murphy |
-| Properties Supervisor | Jessica Zivny |
 | Video Design | Stefania Bulbarella |
 
 ## Box Office

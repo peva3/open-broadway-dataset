@@ -712,6 +712,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Àra Marx"
       person_id: "112673"
+    - role: "Production Properties Supervisor"
+      name: "Laura Koch"
+      person_id: "64949"
     - role: "Production Stage Manager"
       name: "Ira Mont"
       person_id: "48368"
@@ -1834,6 +1837,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Julia P Jones, Àra Marx |
+| Production Properties Supervisor | Laura Koch |
 | Production Stage Manager | Ira Mont, Steven Zweigbaum |
 | Stage Manager | Ira Mont, Àra Marx |
 | assistant stage manager | Àra Marx |
@@ -1895,7 +1899,6 @@ No guest appearances recorded.
 | Musical Coordinator | John Miller |
 | Photographer | Paul Kolnik |
 | Produced in Association with | The RFBV Group |
-| Production Properties Supervisor | Laura Koch |
 | Rehearsal Drummer | Perry Cavari |
 | Set Design | Robin Wagner |
 | Special Effects Design | Marc Brickman |

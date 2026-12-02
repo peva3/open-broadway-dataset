@@ -689,6 +689,9 @@ people:
       name: "The Shubert Organization"
       person_id: "103908"
   crew:
+    - role: "Properties Coordinator"
+      name: "Kathy FabianPropstar"
+      person_id: "62716"
     - role: "Production Stage Manager"
       name: "Bonnie L Becker"
       person_id: "12426"
@@ -1931,6 +1934,7 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Stage Manager | Scott Rowen |
 | Production Stage Manager | Bonnie L Becker |
+| Properties Coordinator | Kathy FabianPropstar |
 | Stage Manager | Charles Underhill |
 
 ## Orchestra
@@ -1968,7 +1972,6 @@ No guest appearances recorded.
 | Music Copying | Emily Grishman Music Preparation |
 | Music Supervision and Arrangements | David Chase |
 | Production Photographer | Joan Marcus |
-| Properties Coordinator | Kathy FabianPropstar |
 | Tech Production Services | James Kolpin, Mary Duffe, Peter Fulbright |
 | Technical Supervision | Hudson Theatrical Associates |
 | bookwriter | Joe DiPietro |

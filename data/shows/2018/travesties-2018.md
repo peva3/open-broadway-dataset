@@ -277,6 +277,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Katherine Shea"
       person_id: "62381"
+    - role: "US Production Properties Supervisor"
+      name: "Kate Lundell"
+      person_id: "62075"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -710,6 +713,7 @@ No music credits recorded.
 | Production Manager | Aurora Productions |
 | Production Stage Manager | Bess Marie Glorioso |
 | UK Production Manager | Simon Sturgess |
+| US Production Properties Supervisor | Kate Lundell |
 
 ## Orchestra
 
@@ -725,7 +729,6 @@ No orchestra credits recorded.
 | Produced in association with | Sonia Friedman Productions, The Menier Chocolate Factory |
 | Production Photographer | Joan Marcus |
 | Russian Dialect Coach | Iolanta O'Neill |
-| US Production Properties Supervisor | Kate Lundell |
 | movement | Polly Bennett |
 | playwright | Tom Stoppard |
 

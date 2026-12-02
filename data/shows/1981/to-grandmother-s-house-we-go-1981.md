@@ -294,7 +294,7 @@ awards:
     result: "nominated"
     recipient: "Eva Le Gallienne"
     recipient_type: "person"
-    person_id: "32623"
+    person_id: "32624"
     productions:
       - "To Grandmother's House We Go"
     production_ids:

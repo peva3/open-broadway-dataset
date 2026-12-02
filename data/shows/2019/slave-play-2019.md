@@ -297,6 +297,9 @@ people:
     - role: "Stage Manager"
       name: "Jhanaë K-C Bonnick"
       person_id: "pbp-jhanaekcbonnick"
+    - role: "Production Properties"
+      name: "Samantha Shoffner"
+      person_id: "pbp-samanthashoffner"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -831,6 +834,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Properties | Samantha Shoffner |
 | Production Stage Manager | Gwendolyn M Gilliam |
 | Stage Manager | Jhanaë K-C Bonnick |
 
@@ -851,7 +855,6 @@ No orchestra credits recorded.
 | Production Counsel | Nevin Law Group |
 | Production Management | Juniper Street Productions |
 | Production Photographer | Matthew Murphy |
-| Production Properties | Samantha Shoffner |
 | Social Media | Marathon Digital |
 | author | Jeremy O Harris |
 | dramaturgy | Amauta Marston Firmino |

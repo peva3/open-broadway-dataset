@@ -802,6 +802,9 @@ people:
     - role: "production stage manager"
       name: "Peter Hanson"
       person_id: "89208"
+    - role: "Properties Coordinator"
+      name: "Kathy FabianPropstar"
+      person_id: "62716"
     - role: "Production Stage Manager"
       name: "Peter Hanson"
       person_id: "89208"
@@ -1286,6 +1289,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Production Stage Manager | Peter Hanson |
+| Properties Coordinator | Kathy FabianPropstar |
 | Stage Manager | Jon Krause |
 | production stage manager | Peter Hanson |
 | stage manager | Jon Krause |
@@ -1323,7 +1327,6 @@ No guest appearances recorded.
 | Music Coordinator | Howard Joines |
 | Music Copying | Emily Grishman Music Preparation |
 | Photographer | Joan Marcus |
-| Properties Coordinator | Kathy FabianPropstar |
 | Rehearsal Drummer | Paul Pizzuti |
 | Rehearsal Pianist | Mat Eisenstein |
 | Roundabout Technical Supervisor | Steve Beers |

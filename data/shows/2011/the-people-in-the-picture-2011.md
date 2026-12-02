@@ -578,6 +578,9 @@ people:
     - role: "production stage manager"
       name: "Peter Wolf"
       person_id: "89484"
+    - role: "Production Properties Supervisor"
+      name: "Peter Sarafin"
+      person_id: "pbp-petersarafin"
     - role: "Production Stage Manager"
       name: "Peter Wolf"
       person_id: "89484"
@@ -1097,6 +1100,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Properties Supervisor | Peter Sarafin |
 | Production Stage Manager | Peter Wolf |
 | Stage Manager | Brian Bogin |
 | production manager | Aurora Productions |
@@ -1147,7 +1151,6 @@ No guest appearances recorded.
 | Photographer | Joan Marcus |
 | Produced in Association with | Al Parinello, Stefany Bergson, Tracy Aron |
 | Production Management | Aurora Productions |
-| Production Properties Supervisor | Peter Sarafin |
 | Rehearsal Drummer | Larry Lelli |
 | Rehearsal Pianist | Deborah Abramson |
 | Set Design | Riccardo Hernandez |

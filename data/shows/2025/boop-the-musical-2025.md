@@ -361,6 +361,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Kathleen Rose Gallardo"
       person_id: "pbp-kathleenrosegallardo"
+    - role: "Production Properties Supervisor"
+      name: "Kathy FabianPropstar"
+      person_id: "62716"
   orchestra:
     - instrument: "Keyboard"
       performer: "Rick Fox"
@@ -1204,6 +1207,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | John Carpentier, Kathleen Rose Gallardo |
+| Production Properties Supervisor | Kathy FabianPropstar |
 | Production Stage Manager | Bonnie L Becker |
 | Stage Manager | Katherine Wallace |
 
@@ -1255,7 +1259,6 @@ No guest appearances recorded.
 | Oscar | Aubie Merrylees |
 | Production Management | Juniper Street Productions |
 | Production Photographer | Evan Zimmerman, Matthew Murphy |
-| Production Properties Supervisor | Kathy FabianPropstar |
 | Pudgy | Phillip Huber |
 | Raymond | Erich Bergen |
 | Trisha | Angelica Hale |

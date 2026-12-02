@@ -67,6 +67,7 @@ def render_show(
     variety: tuple[str, str] | None = None,
     bestplays: str | None = None,
     vault: str | None = None,
+    scan: str | None = None,
 ) -> str:
     awards = awards or []
     theatre = theatres.get(show.theatre_id)
@@ -119,7 +120,7 @@ def render_show(
     lines.extend(_plot_section(wiki, synopsis))
     lines.extend(_gaps_section(gaps, flags))
     lines.extend(
-        _sources_section(show, wiki, box_office, awards, synopsis, variety, bestplays, vault)
+        _sources_section(show, wiki, box_office, awards, synopsis, variety, bestplays, vault, scan)
     )
     return "\n".join(lines).rstrip() + "\n"
 
@@ -721,6 +722,7 @@ def _sources_section(
     variety: tuple[str, str] | None = None,
     bestplays: str | None = None,
     vault: str | None = None,
+    scan: str | None = None,
 ) -> list[str]:
     lines = ["## Sources", ""]
     if show.discovered:
@@ -745,6 +747,11 @@ def _sources_section(
             f"- `bestplays` — [The Best Plays yearbook]"
             f"(https://archive.org/details/{bestplays}): director from the "
             "season's play list."
+        )
+    if scan:
+        lines.append(
+            f"- `playbill-scan` — [Playbill programme scan](https://archive.org/details/{scan}): "
+            "house and stage staff from the printed programme."
         )
     if vault:
         lines.append(

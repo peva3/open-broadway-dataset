@@ -294,45 +294,43 @@ carries one open licence.
   *Small Miracle*) print a couple of production credits, not a crew block. The
   surviving pages add nothing the corpus does not already have.
 
-### Playbill scans on Internet Archive — staff blocks exist, Broadway yield is nil
+### Playbill programmes on Internet Archive — house and stage staff
 
-- **What:** individual scanned Broadway Playbills on the Internet Archive carry a
-  front-of-house staff block the live Playbill pages never expose: company
-  manager, stage manager, assistant stage manager, press representative,
-  casting director, master carpenter, master of properties, wardrobe mistress
-  and orchestra personnel manager, each with a name.
-- **Proof:** `south-pacific-playbill-19540111` (55,228-byte `_djvu.txt`, file
-  name contains spaces and must be URL-quoted) prints the full block — Rube
-  Bernstein (company manager), Philip Mathias (stage manager), Jean Barrére
-  (general stage manager), Eddie Rissien (assistant stage manager), Michel Mok
-  and "Beggy" Phillips (press), John Fearnley (casting), Noel Hill (master
-  carpenter), Fred Walters (properties), Phoebe Lee (wardrobe mistress), Sol
-  Gusikoff (orchestra personnel manager).
-- **How measured:** `/tmp/probe_ia_playbills.py` over
-  `subject:("playbill") AND mediatype:texts` (492 items) — 32 texts downloaded,
-  2 with a staff block, both regional (`depottheatre-2026-tick-tick-boom-program`,
-  `001.70.1990.01-the-spiders`). `/tmp/probe_ia_playbills2.py` over the
-  Broadway-targeted queries (`title:("playbill") … (broadway OR "new york")` and
-  `subject:("theater programs") … (broadway OR "new york")`, 62 + 46 items) —
-  **76 texts tested, 33 with a staff block**, of which ~12 are real Broadway
-  Playbills (*Porgy and Bess* 1953, *Show Boat*, *Carnival* 1961, *Candide*
-  1957, *A Raisin in the Sun* 1960, *Sail Away* 1961, *Pacific Overtures* 1976,
-  *Waitress* 2018, *Camelot* 1982, *Diamond Lil* 1949, *The Entertainer* 1958,
-  a 1943 Martin Beck *A Connecticut Yankee*) and the rest are the Midwest
-  university program boxes and a 2026 regional *tick, tick… BOOM!*.
-- **Parser test:** `/tmp/proto_scan.py` splits dot-leader rows and keeps a pair
-  only when one cell is a staff role and the other is a 2–3 word capitalised
-  name. *Sail Away* 1961 yields six clean rows (Morton Gottlieb, Richard Seader,
-  Billy Matthews, Warren Crane, Al Johnson, Eli Randall); *Candide* 1957 yields
-  none because its block is set without usable leaders.
-- **Why nothing is ingested:** every Broadway scan above maps to a corpus
-  production that already carries crew credits (*Sail Away* 1961, *Candide*
-  1956, *Porgy and Bess* 1953, *A Raisin in the Sun* 1959, *Pacific Overtures*
-  1976, *Waitress* 2016, *Camelot* 1981, *Diamond Lil* 1949, *The Entertainer*
-  1958, *Show Boat* 1946/1994) except a 1943 *A Connecticut Yankee*, which would
-  add a single show's staff block. The Internet Archive simply holds too few
-  Broadway Playbill scans, and the ones it holds cluster in the years Playbill's
-  live data already covers.
+- **What:** the printed Playbill carries a back-page staff block the live
+  Playbill pages never expose — general manager, treasurer, superintendent,
+  master electrician, master carpenter, master of properties, stage managers,
+  press and casting. That is exactly the crew bucket the corpus is missing.
+- **Where:** every Internet Archive item in `subject:("playbill")` and
+  `subject:("theater programs")`, paged 100 at a time.
+- **Coverage measured:** **832 unique items** enumerated, **498 with a
+  downloadable `_djvu` text** (the rest are restricted, dark or have no OCR),
+  **201 print a staff term**, and **60 parse into at least one role/name row
+  (102 rows total)** with `src/broadway_charts/playbill_scan.py`.
+- **Matching:** a scan joins a production only through the committed manifest
+  `data/scans/manifest.json`, which pins the item identifier to a rendered
+  public id and opening year. Matching on the item title alone is not safe —
+  the same sweep produced 14 false pairs from generic Canadian CIHM titles
+  ("Comedy", "Company", "Joseph", "America") and one unverifiable Canadian
+  programme that mentions *The Amazing Dr. Clitterhouse* without a date.
+- **Parser:** OCR prints rows as `Role .......... Name` or
+  `Name .......... Role`, sometimes two to a line. A row survives only when one
+  cell is a known staff role and the other is a 2-3 word capitalised name;
+  three-or-more-cell lines are dropped because they fuse a role into a name
+  (`Company Manager Philip Mathias`) and cannot be split without guessing.
+- **Ingested:** one production, *A Connecticut Yankee* (1943, Martin Beck
+  Theatre) from `Playbill194300000`, nine rows — general manager, general stage
+  manager, master carpenter, master of properties, master electrician,
+  superintendent, associate press representative, advertising representative.
+  Every name is read from its own printed line, and the production had no crew
+  credit at all before this.
+- **Why only one:** of 498 readable scans, 60 parse, and nearly all are
+  regional or university houses. The roughly twelve real Broadway Playbills in
+  the set (*Porgy and Bess* 1953, *Show Boat*, *Candide* 1957, *A Raisin in the
+  Sun* 1960, *Sail Away* 1961, *Pacific Overtures* 1976, *Waitress* 2018,
+  *Camelot* 1982, *Diamond Lil* 1949, *The Entertainer* 1958) belong to
+  productions the corpus already credits with crew, so nothing can be added.
+- **Fetch:** `scripts/fetch_playbill_scans.py` re-downloads every manifest item
+  into `data/cache/playbill_scans/`; `broadway_charts generate` applies them.
 
 ## Evaluated and rejected
 
@@ -372,7 +370,7 @@ carries one open licence.
 | Variety reviews on the Internet Archive | Partly ingested. The `pub_variety` collection holds 3,114 issues (1905–1961) and 15/15 sampled issues were downloadable. Year-scoped full-text search works (`filter_map` accepts exactly one `year`; two values return HTTP 400). Loose extraction measured 0.61–0.70 precision, so only the **strict** mode is ingested: it needs a verbatim/one-edit title line, the printed house or a printed date within 60 days, and role/actor rows split by literal dot leaders, with every name token capitalised and at least two tokens. Strict mode measured **5/5 correct names on 14 sampled productions**, and on the 187 cast-gap productions opening 1927–1961 it found candidate issues for 70% of shows but usable rows for only **4 shows / 5 names**, which are now credited with a `variety` source line pointing at the scanned issue. The first attempt cached **loose** results (196 rows on 24 shows) and was discarded; only the strict rebuild is shipped. Creative credits are not attempted (4/9 correct, OCR truncations). |
 | Variety weekly Broadway grosses (pre-1985 box office) | Sampled 1954-11-17 and 1961-01-18 issues: zero occurrences of `Broadway Grosses` / `Legit Grosses`; the only gross figures are prose sentences ("drew a $12,000 gross on its second and final week"). There is no per-show weekly table to parse before Playbill's 1985 series, so the 5,935 pre-1985 box-office gaps cannot be closed from this source. |
 | Wikipedia search API for unmatched titles | `list=search` with `intitle:` on 12 randomly sampled unmatched productions produced no plausible article at all; top hits were albums, novels and a Manhattan neighbourhood. The 3,798 misses are shows Wikipedia does not cover, not titles the matcher failed to try. |
-| OBD seed role re-audit | All 3,004 seed role names were re-classified against the 7,178 seed ids. The seed contributes 3,306 crew shows, 447 orchestra shows and 3 understudy shows — all below the corpus totals (3,888 / 813 / 2,421), so no hidden credits remain unimported. |
+| OBD seed role re-audit | All 3,004 seed role names were re-classified against the 7,178 seed ids. The seed contributes 3,306 crew shows, 447 orchestra shows and 3 understudy shows — all below the corpus totals (3,889 / 813, 2,422), so no hidden credits remain unimported. |
 | NYPL Digital Collections and Repo API | `digitalcollections.nypl.org/api/v2/...` returns an Incapsula bot-challenge page and `api.repo.nypl.org/api/v2/items/search` returns **401** without an application token. Credential-blocked; no content was read. |
 | Chronicling America (Library of Congress) | The old `chroniclingamerica.loc.gov/search/pages/results/?format=json` endpoint is **404**; the working route is `loc.gov/collections/chronicling-america/?q=...&fo=json` plus the page's `text/plain` `fulltext_service`. The corpus holds no Broadway cast lists: `"cast of characters" "Broadway"` for 1930–1945 returns 203 hits, all small-town reprints, and the New York titles are ethnic and left-wing papers, not the theatre dailies. |
 | `yuxinlg/musical_database_ibdb` | Scraper code only; explicitly ships no data and requires the same IBDB access that is blocked. |
@@ -387,7 +385,7 @@ Measured on all 7,360 rendered productions after the Playbill award build.
 | cast | 7,068 | 292 | 4 of the 292 were filled from Variety opening reviews; 193 gaps have a matched Playbill page that contains no person list at all (verified by refetching *The Coast of Utopia*, *Decordoba and His Ballet* and *Marriage / I Forgot*); 103 have no Playbill index entry. The rest are undated, concert or variety bills. |
 | creative | 7,012 | 348 | 12 of the 348 were filled with a director from the Best Plays yearbooks; most remaining gaps are 1920s–40s productions whose programs printed no writing or design credits, plus concert and dance bills with no book or designers. |
 | producers | 7,096 | 264 | 126 of the gaps are pre-1950; the seed and Playbill both lack a producer line for them. |
-| crew | 3,888 | 3,472 | 2,985 of the 3,452 shows with an explicit empty list opened 1920–1949. Stage management, press and company management were not printed before the 1950s, so no public source holds them. |
+| crew | 3,889 | 3,471 | 2,985 of the 3,452 shows with an explicit empty list opened 1920–1949. Stage management, press and company management were not printed before the 1950s, so no public source holds them. |
 | understudies | 2,422 | 4,938 | 3,392 of 4,900 explicit gaps opened 1920–1949. Understudies were rarely credited before the 1950s, and Playbill's list is empty for shows that had no formal covers. One production (*Streamers*, 1976) gained five covers from an archived Vault page. |
 | orchestra | 813 | 6,547 | 3,377 of 6,472 explicit gaps opened 1920–1949. Pit players are named only when a production published a full roster; Playbill does this for 813 shows, and IBDB (blocked) is the only other compiled source. |
 | people | 7,296 | 64 | Productions with no credited person at all: announced-but-unopened, dance and one-off events. |

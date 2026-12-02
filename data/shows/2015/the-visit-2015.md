@@ -441,6 +441,9 @@ people:
       name: "Invisible Wall Productions"
       person_id: "pbp-invisiblewallproductions"
   crew:
+    - role: "Production Properties Supervisor"
+      name: "Buist Bickley"
+      person_id: "13458"
     - role: "Production Stage Manager"
       name: "Lori M Doyle"
       person_id: "68648"
@@ -1073,6 +1076,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Libby Unsworth |
+| Production Properties Supervisor | Buist Bickley |
 | Production Stage Manager | Lori M Doyle |
 | Stage Manager | Thomas J Gates |
 
@@ -1107,7 +1111,6 @@ No guest appearances recorded.
 | Music Direction | David Loud |
 | Produced in Association with | The Williamstown Theatre Festival |
 | Production Photographer | Joan Marcus |
-| Production Properties Supervisor | Buist Bickley |
 | Technical Supervision | Hudson Theatrical Associates |
 | Translations | Maurice Valency |
 | Vocal and Dance Arrangements | David Loud |

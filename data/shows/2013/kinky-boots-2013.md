@@ -944,12 +944,18 @@ people:
     - role: "assistant stage manager"
       name: "Johnny Milani"
       person_id: "58959"
+    - role: "properties supervisor"
+      name: "Kathy FabianPropstar"
+      person_id: "62716"
     - role: "stage manager"
       name: "Rachel A Wolff"
       person_id: "90822"
     - role: "production stage manager"
       name: "Rolt Smith"
       person_id: "95559"
+    - role: "Properties Coordinator"
+      name: "Kathy FabianPropstar"
+      person_id: "62716"
     - role: "Production Stage Manager"
       name: "Lois Griffing"
       person_id: "68329"
@@ -3776,9 +3782,11 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Stage Manager | Cody Renard Richard, Dawn Fenton, Derek Michael DiGregorio, Johnny Milani, Kenneth J McGee, Luke Anderson, Rachel Wolff |
 | Production Stage Manager | Glynn David Turner, Kristen Harris, Lois Griffing, Rolt Smith |
+| Properties Coordinator | Kathy FabianPropstar |
 | Stage Manager | Dawn Fenton, Derek Michael DiGregorio, Glynn David Turner, Johnny Milani, Mary McLeod, Rachel Wolff, Thomas Recktenwald |
 | assistant stage manager | Johnny Milani |
 | production stage manager | Rolt Smith |
+| properties supervisor | Kathy FabianPropstar |
 | stage manager | Rachel A Wolff |
 
 ## Orchestra
@@ -3826,7 +3834,6 @@ No guest appearances recorded.
 | Music Copying | Emily Grishman Music Preparation |
 | Music Supervision | Stephen Oremus |
 | Production Photographer | Matthew Murphy |
-| Properties Coordinator | Kathy FabianPropstar |
 | Synthesizer Programmer | Randy Cohen |
 | Technical Supervisor | Smitty/Theatersmith, Inc. |
 | assistant dance captain | Paul Canaan |
@@ -3838,7 +3845,6 @@ No guest appearances recorded.
 | music preparation | Katharine Edmonds Emily Grishman Music Preparation/emily G |
 | musical coordinator | Michael Keller |
 | production photographer | "ii" Matthew Murphy |
-| properties supervisor | Kathy FabianPropstar |
 | source material (based on miramax screenplay) | Tim Firth |
 | synthesizer programmer | Randy Cohen |
 | technical supervisor | Christopher C Smith |

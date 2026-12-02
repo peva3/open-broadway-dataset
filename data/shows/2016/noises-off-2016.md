@@ -272,9 +272,15 @@ people:
       name: "Roundabout Theatre Company"
       person_id: "96436"
   crew:
+    - role: "production properties supervisor"
+      name: "Kate Lundell"
+      person_id: "62075"
     - role: "production stage manager"
       name: "Linda Marvel"
       person_id: "67791"
+    - role: "Production Properties Supervisor"
+      name: "Kate Lundell"
+      person_id: "62075"
     - role: "Production Stage Manager"
       name: "Linda Marvel"
       person_id: "67791"
@@ -661,8 +667,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Properties Supervisor | Kate Lundell |
 | Production Stage Manager | Linda Marvel |
 | Stage Manager | Chris Zaccardi |
+| production properties supervisor | Kate Lundell |
 | production stage manager | Linda Marvel |
 
 ## Orchestra
@@ -678,13 +686,11 @@ No orchestra credits recorded.
 | Original Music | Todd Almond |
 | Playwright | Michael Frayn |
 | Production Management | Aurora Productions |
-| Production Properties Supervisor | Kate Lundell |
 | Set Design | Derek McLane |
 | comedy stunt coordinator | Lorenzo Pisoni |
 | dialect consultant | Elizabeth Smith |
 | original music | Todd Almond |
 | playwright | Michael Frayn |
-| production properties supervisor | Kate Lundell |
 
 ## Box Office
 

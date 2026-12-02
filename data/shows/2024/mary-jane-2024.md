@@ -199,6 +199,9 @@ people:
     - role: "Stage Manager"
       name: "Abbie Betts"
       person_id: "pbp-abbiebetts"
+    - role: "Properties Supervisor"
+      name: "Jessica Zivny"
+      person_id: "pbp-jessicazivny"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -586,6 +589,7 @@ No music credits recorded.
 | --- | --- |
 | Production Manager | Celeste Lagrotteria |
 | Production Stage Manager | Narda Alcorn |
+| Properties Supervisor | Jessica Zivny |
 | Stage Manager | Abbie Betts |
 
 ## Orchestra
@@ -599,7 +603,6 @@ No orchestra credits recorded.
 | Artistic Advisor, Manhattan Theatre Club | Kwame Kwei Armah |
 | Playwright | Amy Herzog |
 | Production Photography | Matthew Murphy |
-| Properties Supervisor | Jessica Zivny |
 | Set Design | Lee Jellinek |
 | Vocal Coach | Kate Wilson |
 | Website Design | AKA |

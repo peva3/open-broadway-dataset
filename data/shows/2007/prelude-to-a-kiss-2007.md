@@ -347,6 +347,9 @@ people:
     - role: "production stage manager"
       name: "Leslie C Lyter"
       person_id: "66664"
+    - role: "Properties Coordinator"
+      name: "Kathy FabianPropstar"
+      person_id: "62716"
     - role: "Production Stage Manager"
       name: "Leslie C Lyter"
       person_id: "66664"
@@ -623,6 +626,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Production Stage Manager | Leslie C Lyter |
+| Properties Coordinator | Kathy FabianPropstar |
 | Stage Manager | Jonathan Donahue |
 | production stage manager | Leslie C Lyter |
 | stage manager | Jonathan Donahue |
@@ -641,7 +645,6 @@ No orchestra credits recorded.
 | Original Music | John Gromada |
 | Playwright | Craig Lucas |
 | Production Photographer | Joan Marcus |
-| Properties Coordinator | Kathy FabianPropstar |
 | Roundabout Technical Supervisor | Steve Beers |
 | Set Design | Santo Loquasto |
 | playwright | Craig Lucas |

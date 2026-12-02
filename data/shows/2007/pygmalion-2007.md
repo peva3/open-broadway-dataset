@@ -366,6 +366,12 @@ people:
     - role: "stage manager"
       name: "David Sugarman"
       person_id: "22327"
+    - role: "properties coordinator"
+      name: "Kathy FabianPropstar"
+      person_id: "62716"
+    - role: "Properties Coordinator"
+      name: "Kathy FabianPropstar"
+      person_id: "62716"
     - role: "Production Stage Manager"
       name: "Arthur Gaffin"
       person_id: "7008"
@@ -639,8 +645,10 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Production Stage Manager | Arthur Gaffin |
+| Properties Coordinator | Kathy FabianPropstar |
 | Stage Manager | David Sugarman |
 | production stage manager | Arthur Gaffin |
+| properties coordinator | Kathy FabianPropstar |
 | stage manager | David Sugarman |
 
 ## Orchestra
@@ -656,7 +664,6 @@ No orchestra credits recorded.
 | Fight Coordinator | Thomas Schall |
 | Photographer | Joan Marcus |
 | Playwright | George Bernard Shaw |
-| Properties Coordinator | Kathy FabianPropstar |
 | Roundabout Technical Supervisor | Steve Beers |
 | Set Design | Jonathan Fensom |
 | Voice Coach | Kate Wilson |
@@ -664,7 +671,6 @@ No orchestra credits recorded.
 | fight coordinator | Tom Schall |
 | playwright | George Bernard Shaw |
 | production photographer | Joan Marcus |
-| properties coordinator | Kathy FabianPropstar |
 | roundabout technical supervisor | Steve Beers |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | voice coach | Kate Maré |

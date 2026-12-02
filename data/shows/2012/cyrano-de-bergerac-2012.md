@@ -402,6 +402,9 @@ people:
     - role: "Stage Manager"
       name: "Davin De Santis"
       person_id: "pbp-davindesantis"
+    - role: "Properties Supervisor"
+      name: "Matthew Hodges"
+      person_id: "pbp-matthewhodges"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -680,6 +683,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Production Stage Manager | Nevin Hedley |
+| Properties Supervisor | Matthew Hodges |
 | Stage Manager | Davin De Santis |
 
 ## Orchestra
@@ -697,7 +701,6 @@ No orchestra credits recorded.
 | Playwright | Edmond Rostand |
 | Production Management | Aurora Productions |
 | Production Photographer | Joan Marcus |
-| Properties Supervisor | Matthew Hodges |
 | Set Design | Soutra Gilmour |
 | Translation | Ranjit Bolt |
 | playwright | Edmond Rostand |

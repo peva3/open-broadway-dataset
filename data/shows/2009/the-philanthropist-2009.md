@@ -259,6 +259,9 @@ people:
     - role: "stage manager"
       name: "Jamie Greathouse"
       person_id: "52342"
+    - role: "Properties Coordinator"
+      name: "Denise J. Grillo"
+      person_id: "pbp-denisejgrillo"
     - role: "Production Manager"
       name: "Aurora Productions"
       person_id: "7773"
@@ -515,6 +518,7 @@ No music credits recorded.
 | --- | --- |
 | Production Manager | Aurora Productions |
 | Production Stage Manager | Arthur Gaffin |
+| Properties Coordinator | Denise J. Grillo |
 | Stage Manager | Jamie Greathouse |
 | production manager | Aurora Productions |
 | production stage manager | Arthur Gaffin |
@@ -532,7 +536,6 @@ No orchestra credits recorded.
 | Playwright | Christopher Hampton |
 | Produced in 2005 | The Donmar Warehouse |
 | Production Photographer | Joan Marcus |
-| Properties Coordinator | Denise J. Grillo |
 | Set Design | Tim Shortall |
 | dialect coach | Gillian Lane Plescia |
 | playwright | Christopher Hampton |

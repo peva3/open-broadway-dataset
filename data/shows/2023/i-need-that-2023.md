@@ -162,6 +162,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Ryan Patrick Kane"
       person_id: "pbp-ryanpatrickkane"
+    - role: "Production Properties Supervisor"
+      name: "Kathy FabianPropstar"
+      person_id: "62716"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -392,6 +395,7 @@ No music credits recorded.
 | --- | --- |
 | Assistant Stage Manager | Ryan Patrick Kane |
 | Production Manager | Aurora Productions |
+| Production Properties Supervisor | Kathy FabianPropstar |
 | Production Stage Manager | Jereme Kyle Lewis |
 
 ## Orchestra
@@ -410,7 +414,6 @@ No orchestra credits recorded.
 | Playwright | Theresa Rebeck |
 | President/CEO, Roundabout Theatre Company, in memorium | Todd Haimes |
 | Production Photographer | Joan Marcus |
-| Production Properties Supervisor | Kathy FabianPropstar |
 | Production Videographer | DominiRican Productions, Super Awesome Friends |
 | Set Design | Alexander Dodge |
 

@@ -238,6 +238,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Norman Anthony Small"
       person_id: "pbp-normananthonysmall"
+    - role: "Production Properties Supervisor"
+      name: "Kathy FabianPropstar"
+      person_id: "62716"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -591,6 +594,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Norman Anthony Small |
+| Production Properties Supervisor | Kathy FabianPropstar |
 | Production Stage Manager | Jill Cordle |
 
 ## Orchestra
@@ -605,7 +609,6 @@ No orchestra credits recorded.
 | Playwright | David Mamet |
 | President of Circle in the Square Theatre and Theatre School | Paul Libin |
 | Production Photographer | Richard Termine |
-| Production Properties Supervisor | Kathy FabianPropstar |
 | Technical Supervisor | Hudson Theatrical Associates |
 | playwright | David Mamet |
 

@@ -209,6 +209,9 @@ people:
     - role: "Stage Manager"
       name: "Denise Cardarelli"
       person_id: "pbp-denisecardarelli"
+    - role: "Properties Supervisor"
+      name: "Jessica Zivny"
+      person_id: "pbp-jessicazivny"
     - role: "Production Stage Manager"
       name: "Charles M. Turner III"
       person_id: "16671"
@@ -537,6 +540,7 @@ No music credits recorded.
 | --- | --- |
 | Production Manager | Celeste Lagrotteria |
 | Production Stage Manager | Charles M. Turner III, Kevin Bertolacci |
+| Properties Supervisor | Jessica Zivny |
 | Stage Manager | Denise Cardarelli |
 
 ## Orchestra
@@ -554,7 +558,6 @@ No orchestra credits recorded.
 | Playwright | Jonathan Spector |
 | Produced by special arrangement with | Seaview, Sonia Friedman Productions, Wagner Johnson Productions |
 | Production Photography | Jeremy Daniel |
-| Properties Supervisor | Jessica Zivny |
 | Vocal Coach | Gigi Buffington |
 
 ## Box Office

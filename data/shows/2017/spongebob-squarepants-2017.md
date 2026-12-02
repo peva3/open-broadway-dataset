@@ -448,6 +448,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Mary Macleod"
       person_id: "76042"
+    - role: "Production Properties Supervisor"
+      name: "Buist Bickley"
+      person_id: "13458"
     - role: "Stage Manager"
       name: "Lizzy Lee"
       person_id: "pbp-lizzylee"
@@ -1997,6 +2000,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | David Sugarman, Joe Bowerman, Lizzy Lee, Lou Castro, Mary Macleod |
+| Production Properties Supervisor | Buist Bickley |
 | Production Stage Manager | Julia P Jones |
 | Stage Manager | Lizzy Lee, Mary Macleod, Matthew Lacey |
 
@@ -2057,7 +2061,6 @@ No guest appearances recorded.
 | Plankton Dancer | Jon Rua, Oneika Phillips, Robert Taylor Jr., Vasthy Mompoint |
 | Production Management | Juniper Street Productions |
 | Production Photographer | Joan Marcus |
-| Production Properties Supervisor | Buist Bickley |
 | Sandy Cheeks | Lilli Cooper |
 | Sardine Corps | Jon Rua, Lauralyn Mcclelland, Oneika Phillips, Robert Taylor Jr., Vasthy Mompoint |
 | Security Guard | JC Schuster, Vasthy Mompoint |

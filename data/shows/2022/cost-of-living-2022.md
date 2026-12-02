@@ -178,6 +178,9 @@ people:
     - role: "Stage Manager"
       name: "Amanda Kosack"
       person_id: "pbp-amandakosack"
+    - role: "Properties Supervisor"
+      name: "Jessica Zivny"
+      person_id: "pbp-jessicazivny"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -548,6 +551,7 @@ No music credits recorded.
 | --- | --- |
 | Production Manager | Celeste Lagrotteria |
 | Production Stage Manager | David Lurie-Perret |
+| Properties Supervisor | Jessica Zivny |
 | Stage Manager | Amanda Kosack |
 
 ## Orchestra
@@ -565,7 +569,6 @@ No orchestra credits recorded.
 | Produced In Association With | The Williamstown Theatre Festival |
 | Production Photographer | Jeremy Daniel |
 | Production Photography | Julia Cervantes |
-| Properties Supervisor | Jessica Zivny |
 | Vocal Coach | Gigi Buffington |
 
 ## Box Office

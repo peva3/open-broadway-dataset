@@ -325,6 +325,9 @@ people:
     - role: "stage manager"
       name: "Stephen Ravet"
       person_id: "101380"
+    - role: "Properties Supervisor"
+      name: "Scott Laule"
+      person_id: "pbp-scottlaule"
     - role: "MTC Production Manager"
       name: "Joshua Helman"
       person_id: "60357"
@@ -712,6 +715,7 @@ No music credits recorded.
 | Assistant Production Manager | Steven Dalton |
 | MTC Production Manager | Bethany Weinstein Stewert, Joshua Helman |
 | Production Stage Manager | Diane DiVita |
+| Properties Supervisor | Scott Laule |
 | Stage Manager | Stephen Ravet |
 | production stage manager | Diane DiVita |
 | stage manager | Stephen Ravet |
@@ -728,7 +732,6 @@ No orchestra credits recorded.
 | Original Music | Fitz Patton |
 | Playwright | Lisa D'Amour |
 | Production Photographer | Joan Marcus |
-| Properties Supervisor | Scott Laule |
 | Vocal Coach | Eva Breneman |
 | playwright | Lisa D'Amour |
 

@@ -305,6 +305,12 @@ people:
       name: "Roundabout Theatre Company"
       person_id: "96436"
   crew:
+    - role: "properties supervisor"
+      name: "Buist Bickley"
+      person_id: "13458"
+    - role: "Properties Supervisor"
+      name: "Buist Bickley"
+      person_id: "13458"
     - role: "Production Stage Manager"
       name: "Peter Hanson"
       person_id: "89208"
@@ -639,7 +645,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Production Stage Manager | Jeffrey Rodriguez, Peter Hanson |
+| Properties Supervisor | Buist Bickley |
 | Stage Manager | Amanda Michaels, Jeffrey Rodriguez |
+| properties supervisor | Buist Bickley |
 
 ## Orchestra
 
@@ -653,12 +661,10 @@ No orchestra credits recorded.
 | Dialect Coach | Kate Wilson |
 | Movement Consultant | Jim Calder |
 | Playwright | Helen Edmundson |
-| Properties Supervisor | Buist Bickley |
 | Set Design | Beowulf Boritt |
 | Technical Supervision | Hudson Theatrical Associates |
 | dialect coach | Kate Wilson |
 | playwright | Helen Edmundson |
-| properties supervisor | Buist Bickley |
 | set design | Beowulf Boritt |
 | writer | Helen Edmundson |
 

@@ -296,6 +296,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Jereme Kyle Lewis"
       person_id: "pbp-jeremekylelewis"
+    - role: "Production Properties Supervisor"
+      name: "Kathy FabianPropstar"
+      person_id: "62716"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -622,6 +625,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Jereme Kyle Lewis |
+| Production Properties Supervisor | Kathy FabianPropstar |
 | Production Stage Manager | James FitzSimmons |
 
 ## Orchestra
@@ -639,7 +643,6 @@ No orchestra credits recorded.
 | Playwright | Theresa Rebeck |
 | Production Management | Aurora Productions |
 | Production Photographer | Joan Marcus |
-| Production Properties Supervisor | Kathy FabianPropstar |
 | Set Design | Beowulf Boritt |
 | playwright | Theresa Rebeck |
 

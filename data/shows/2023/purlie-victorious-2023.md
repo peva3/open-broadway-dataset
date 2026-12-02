@@ -300,6 +300,9 @@ people:
     - role: "Stage Manager"
       name: "Benjamin E.C. Pfister"
       person_id: "pbp-benjaminecpfister"
+    - role: "Production Properties Supervisor"
+      name: "Kathy FabianPropstar"
+      person_id: "62716"
     - role: "Stage Manager"
       name: "Giselle Raphaela"
       person_id: "pbp-giselleraphaela"
@@ -864,6 +867,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Properties Supervisor | Kathy FabianPropstar |
 | Production Stage Manager | Kamra A. Jacobs |
 | Stage Manager | Benjamin E.C. Pfister, Giselle Raphaela |
 
@@ -881,7 +885,6 @@ No orchestra credits recorded.
 | Original Music | Guy Davis |
 | Playwright | Ossie Davis |
 | Production Photographer | Marc J. Franklin |
-| Production Properties Supervisor | Kathy FabianPropstar |
 | Technical Supervisor | Hudson Theatrical Associates |
 
 ## Box Office

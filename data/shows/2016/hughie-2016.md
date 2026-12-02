@@ -170,6 +170,9 @@ people:
       name: "Falkenstein Simons LTD"
       person_id: "pbp-falkensteinsimonsltd"
   crew:
+    - role: "Production Properties Supervisor"
+      name: "Buist Bickley"
+      person_id: "13458"
     - role: "Production Stage Manager"
       name: "Peter Wolf"
       person_id: "89484"
@@ -425,6 +428,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Properties Supervisor | Buist Bickley |
 | Production Stage Manager | Peter Wolf |
 | Stage Manager | Lisa Buxbaum |
 
@@ -444,7 +448,6 @@ No guest appearances recorded.
 | Playwright | Eugene O'Neill |
 | Production Management | Aurora Productions |
 | Production Photographer | Marc Brenner |
-| Production Properties Supervisor | Buist Bickley |
 | Voice Coach for Mr. Whitaker | Kate Wilson |
 | playwright | Eugene O'Neill |
 

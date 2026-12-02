@@ -341,6 +341,9 @@ people:
     - role: "Stage Manager"
       name: "Morgan R Holbrook"
       person_id: "81807"
+    - role: "Properties Supervisor"
+      name: "Matthew Hodges"
+      person_id: "pbp-matthewhodges"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -597,6 +600,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Production Stage Manager | Jill Cordle |
+| Properties Supervisor | Matthew Hodges |
 | Stage Manager | Morgan R Holbrook |
 
 ## Orchestra
@@ -612,7 +616,6 @@ No orchestra credits recorded.
 | Produced in Association with | Darren Bagert, Martin Massman |
 | Production Management | Aurora Productions |
 | Production Photographer | Joan Marcus |
-| Properties Supervisor | Matthew Hodges |
 | Set Design | Andrew Lieberman |
 | playwright | Gretchen Damrosch |
 
