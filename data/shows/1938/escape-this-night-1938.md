@@ -383,6 +383,10 @@ people:
       role: "Staging"
       name: "Robert Steiner"
       person_id: "94843"
+    - department: "direction"
+      role: "Director"
+      name: "Robert Steiner"
+      person_id: "94843"
     - department: "design"
       role: "scenic designer"
       name: "Harry Horner"
@@ -397,6 +401,14 @@ people:
       person_id: "99427"
     - department: "design"
       role: "Costume Design"
+      name: "Helene Pons"
+      person_id: "45824"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Harry Horner"
+      person_id: "99427"
+    - department: "design"
+      role: "Costume Designer"
       name: "Helene Pons"
       person_id: "45824"
   producers:
@@ -562,6 +574,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Robert Steiner |
 | Staging | Robert Steiner |
 | director (staging) | Robert Steiner |
 
@@ -570,7 +583,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Helene Pons |
+| Costume Designer | Helene Pons |
 | Scenic Design | Harry Horner |
+| Scenic Designer | Harry Horner |
 | costume designer | Helene Pons |
 | scenic designer | Harry Horner |
 
@@ -626,3 +641,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/escape-this-night-12344): opening-night credits, orchestra and understudies.

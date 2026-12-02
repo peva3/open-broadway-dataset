@@ -562,6 +562,34 @@ people:
       start: null
       end: null
       note: null
+    - character: "Maria Marchese del Monte Nee Di Orsano"
+      performer: "Natalie Hall"
+      person_id: "83813"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Spokesman"
+      performer: "Robert Long"
+      person_id: "pbp-robertlong"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Lucille Osborn"
+      person_id: "ibdbp-lucilleosborn"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Mary Grace Van Noy"
+      person_id: "pbp-marygracevannoy"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -578,8 +606,36 @@ people:
       role: "Musical Director"
       name: "Al Goodman"
       person_id: "1586"
+    - department: "music"
+      role: "Composer"
+      name: "Rudolf Friml"
+      person_id: "96776"
+    - department: "music"
+      role: "Lyricist"
+      name: "Rowland Leigh"
+      person_id: "96455"
+    - department: "music"
+      role: "Lyricist"
+      name: "George Rosener"
+      person_id: "39329"
+    - department: "music"
+      role: "Lyricist"
+      name: "John Shubert"
+      person_id: "58555"
     - department: "writing"
       role: "bookwriter"
+      name: "John Shubert"
+      person_id: "58555"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Rowland Leigh"
+      person_id: "96455"
+    - department: "writing"
+      role: "Book Writer"
+      name: "George Rosener"
+      person_id: "39329"
+    - department: "writing"
+      role: "Book Writer"
       name: "John Shubert"
       person_id: "58555"
     - department: "direction"
@@ -614,6 +670,14 @@ people:
       role: "Costume Design"
       name: "Ernest Schrapps"
       person_id: "31577"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Watson Barratt"
+      person_id: "109569"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ernest Schrapps"
+      person_id: "31577"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -621,6 +685,9 @@ people:
     - role: "Producer"
       name: "Messrs Shubert"
       person_id: "78339"
+    - role: "Producer"
+      name: "Messrs. Shubert (Lee and J. J.)"
+      person_id: "ibdbp-messrsshubertleeandjj"
   crew: []
   orchestra: []
   replacements:
@@ -777,12 +844,15 @@ No pre-Broadway engagement recorded.
 | Ensemble | Ross Lockwood |
 | Ensemble | Ruth Reiter |
 | Ensemble | Sally Warren |
+| Ensemble | Lucille Osborn |
+| Ensemble | Mary Grace Van Noy |
 | Fillipo | Truman Gaige |
 | Giovanni | Harry Mestayer |
 | Isabella | Elizabeth Crandall |
 | Leonora | Isabel Lane |
 | Luigi | William Lilling |
 | Maria | Natalie Hall |
+| Maria Marchese del Monte Nee Di Orsano | Natalie Hall |
 | Pappio | Andrew Tombes |
 | Pidgy | Billy Rey |
 | Rudolfo | John Clarke |
@@ -792,6 +862,7 @@ No pre-Broadway engagement recorded.
 | Signora Barbara Bellanqua | Sheila Harling |
 | Signora Burranto | Marie Wilson |
 | Spokesman | "i" Robert Long |
+| Spokesman | Robert Long |
 | Venetian Hooligan | Nina Whitney |
 | Venetian Hooligan | Paul Haakon |
 | Widgy | Gracie Worth |
@@ -816,6 +887,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Rudolf Friml |
+| Lyricist | George Rosener, John Shubert, Rowland Leigh |
 | Musical Director | Al Goodman |
 | composer | Rudolf Friml |
 | musical director | Al Goodman |
@@ -834,7 +907,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Ernest Schrapps |
+| Costume Designer | Ernest Schrapps |
 | Scenic Design | Watson Barratt |
+| Scenic Designer | Watson Barratt |
 | costume designer | Ernest Schrapps |
 | scenic designer | Watson Barratt |
 
@@ -842,7 +917,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Messrs Shubert |
+| Producer | Messrs Shubert, Messrs. Shubert (Lee and J. J.) |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -936,3 +1011,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Music Hath Charms](https://en.wikipedia.org/wiki/Music_Hath_Charms) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/music-hath-charms-11198): opening-night credits, orchestra and understudies.

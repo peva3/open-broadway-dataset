@@ -178,10 +178,22 @@ people:
       role: "lyricist"
       name: "Cole Porter"
       person_id: "19271"
+    - department: "music"
+      role: "Composer"
+      name: "Cole Porter"
+      person_id: "19271"
+    - department: "music"
+      role: "Lyricist"
+      name: "Cole Porter"
+      person_id: "19271"
     - department: "writing"
       role: "bookwriter"
       name: "John Hastings Turner"
       person_id: "57672"
+    - department: "writing"
+      role: "Book Writer"
+      name: "J. H. Turner"
+      person_id: "ibdbp-jhturner"
     - department: "direction"
       role: "director (staging)"
       name: "Frank Collins"
@@ -206,6 +218,14 @@ people:
       role: "Choreographer"
       name: "Max Rivers"
       person_id: "77392"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Tilly Losch"
+      person_id: "104919"
+    - department: "direction"
+      role: "Director"
+      name: "Frank Collins"
+      person_id: "35312"
   producers:
     - role: "producer"
       name: "Arch Selwyn"
@@ -350,13 +370,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Cole Porter |
+| Lyricist | Cole Porter |
 | lyricist | Cole Porter |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
-| Choreographer | Jack Buchanan, Max Rivers, Tillie Losch |
+| Choreographer | Jack Buchanan, Max Rivers, Tillie Losch, Tilly Losch |
+| Director | Frank Collins |
 | Staging | Frank J Collins |
 | choreographer | Max Rivers |
 | director (staging) | Frank Collins |
@@ -424,3 +447,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Wake Up and Dream (musical)](https://en.wikipedia.org/wiki/Wake_Up_and_Dream_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/wake-up-and-dream-11022): opening-night credits, orchestra and understudies.

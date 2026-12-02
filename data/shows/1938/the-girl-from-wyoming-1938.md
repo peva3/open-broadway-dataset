@@ -195,6 +195,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Composer"
+      name: "J. Van Ostend Van Antwerp"
+      person_id: "ibdbp-jvanostendvanantwerp"
+    - department: "writing"
+      role: "Book Writer"
+      name: "J. Van Ostend Van Antwerp"
+      person_id: "ibdbp-jvanostendvanantwerp"
     - department: "direction"
       role: "director (staging)"
       name: "Robert Ross"
@@ -203,12 +211,20 @@ people:
       role: "Staging"
       name: "Robert Ross"
       person_id: "94755"
+    - department: "direction"
+      role: "Director"
+      name: "Robert Ross"
+      person_id: "94755"
     - department: "design"
       role: "scenic designer"
       name: "Eugene B Dunkel"
       person_id: "32307"
     - department: "design"
       role: "Scenic Design"
+      name: "Eugene B Dunkel"
+      person_id: "32307"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Eugene B Dunkel"
       person_id: "32307"
   producers:
@@ -347,12 +363,15 @@ No guest appearances recorded.
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Composer | J. Van Ostend Van Antwerp |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Robert Ross |
 | Staging | Robert Ross |
 | director (staging) | Robert Ross |
 
@@ -361,6 +380,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Eugene B Dunkel |
+| Scenic Designer | Eugene B Dunkel |
 | scenic designer | Eugene B Dunkel |
 
 ## Producing and Management
@@ -418,3 +438,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-girl-from-wyoming-479051): opening-night credits, orchestra and understudies.

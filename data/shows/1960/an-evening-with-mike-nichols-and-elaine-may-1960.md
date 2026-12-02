@@ -56,6 +56,10 @@ people:
       role: "Incidental Music"
       name: "Billy Goldenberg"
       person_id: "11523"
+    - department: "music"
+      role: "Incidental music by"
+      name: "William Goldenberg"
+      person_id: "110690"
     - department: "writing"
       role: "playwright"
       name: "Mike Nichols"
@@ -80,6 +84,10 @@ people:
       role: "Director"
       name: "Arthur Penn"
       person_id: "7233"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Gene Lasko"
+      person_id: "37974"
     - department: "design"
       role: "costume designer"
       name: "Hazel Roy"
@@ -94,6 +102,14 @@ people:
       person_id: "75486"
     - department: "design"
       role: "Costume Design"
+      name: "Hazel Roy"
+      person_id: "44804"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Marvin Reiss"
+      person_id: "75486"
+    - department: "design"
+      role: "Costume Designer"
       name: "Hazel Roy"
       person_id: "44804"
   producers:
@@ -140,6 +156,9 @@ people:
     - role: "Press Representative"
       name: "Harvey B Sabinson"
       person_id: "44551"
+    - role: "Press Representative"
+      name: "Harvey Sabinson"
+      person_id: "ibdbp-harveysabinson"
   orchestra:
     - instrument: "woodwinds"
       performer: "Howard Rittner"
@@ -168,6 +187,10 @@ people:
     - instrument: "Woodwinds"
       performer: "Howard Rittner"
       person_id: "47521"
+      chair: null
+    - instrument: "Piano"
+      performer: "William Goldenberg"
+      person_id: "110690"
       chair: null
   replacements: []
   guest_appearances: []
@@ -282,12 +305,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Billy Goldenberg |
+| Incidental music by | William Goldenberg |
 | composer (incidental music) | William Goldenberg |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | Gene Lasko |
 | Director | Arthur Penn |
 | assistant to the director | Gene Lasko |
 | director | Arthur Penn |
@@ -297,7 +322,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Hazel Roy |
+| Costume Designer | Hazel Roy |
 | Scenic Design | Marvin Reiss |
+| Scenic Designer | Marvin Reiss |
 | costume designer | Hazel Roy |
 | scenic designer | Marvin Reiss |
 
@@ -317,7 +344,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | General Manager | Roy A Somlyo |
-| Press Representative | Harvey B Sabinson |
+| Press Representative | Harvey B Sabinson, Harvey Sabinson |
 | Production Stage Manager | Joseph Brownstone |
 | Stage Manager | Harvey Medlinsky |
 | general manager | Roy A Somlyo |
@@ -330,7 +357,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Percussion | Jules Greenberg |
-| Piano | Billy Goldenberg |
+| Piano | Billy Goldenberg, William Goldenberg |
 | String Bass | Marvin Topolsky |
 | Woodwinds | Howard Rittner |
 | percussion | Jules Greenberg |
@@ -378,3 +405,4 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [An Evening with Mike Nichols and Elaine May](https://en.wikipedia.org/wiki/An_Evening_with_Mike_Nichols_and_Elaine_May) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/an-evening-with-mike-nichols-and-elaine-may-john-golden-theatre-vault-0000008447): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/an-evening-with-mike-nichols-and-elaine-may-2257): opening-night credits, orchestra and understudies.

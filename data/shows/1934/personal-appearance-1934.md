@@ -159,6 +159,14 @@ people:
       role: "Staging"
       name: "Brock Pemberton"
       person_id: "13045"
+    - department: "direction"
+      role: "Director"
+      name: "Antoinette Perry"
+      person_id: "pbp-antoinetteperry"
+    - department: "direction"
+      role: "Director"
+      name: "Brock Pemberton"
+      person_id: "13045"
     - department: "design"
       role: "scenic designer"
       name: "John Root"
@@ -305,6 +313,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Antoinette Perry, Brock Pemberton |
 | Staging | Antoinette Perry, Brock Pemberton |
 | director (staging) | Brock Pemberton |
 
@@ -367,3 +376,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Personal Appearance (play)](https://en.wikipedia.org/wiki/Personal_Appearance_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/personal-appearance-11923): opening-night credits, orchestra and understudies.

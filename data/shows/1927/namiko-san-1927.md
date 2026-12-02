@@ -151,6 +151,10 @@ people:
       role: "Conductor"
       name: "Aldo Franchetti"
       person_id: "2368"
+    - department: "music"
+      role: "Composer"
+      name: "Aldo Franchetti"
+      person_id: "2368"
     - department: "writing"
       role: "Writer"
       name: "Aldo Franchetti"
@@ -187,6 +191,18 @@ people:
       role: "Costume Design"
       name: "Robert R. Van Deventer"
       person_id: "pbp-robertrvandeventer"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Tamaki Miura"
+      person_id: "102972"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Robert R. Van Deventer"
+      person_id: "pbp-robertrvandeventer"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Kosai Studios"
+      person_id: "64108"
   producers:
     - role: "producer"
       name: "Florence M. P. Van Kirk"
@@ -314,6 +330,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Aldo Franchetti |
 | Conductor | Aldo Franchetti |
 | composer | Aldo Franchetti |
 | conductor | Aldo Franchetti |
@@ -330,7 +347,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Robert R. Van Deventer, Tamaki Miura |
+| Costume Designer | Robert R. Van Deventer, Tamaki Miura |
 | Scenic Design | Kosai Studios |
+| Scenic Designer | Kosai Studios |
 | costume designer | Tamaki Miura |
 | scenic designer | Kosai Studios |
 
@@ -392,3 +411,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/namiko-san-473323): opening-night credits, orchestra and understudies.

@@ -121,12 +121,20 @@ people:
       role: "Staging"
       name: "José Ruben"
       person_id: "60423"
+    - department: "direction"
+      role: "Director"
+      name: "José Ruben"
+      person_id: "60423"
     - department: "design"
       role: "scenic designer"
       name: "Donald Oenslager"
       person_id: "24343"
     - department: "design"
       role: "Scenic Design"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Donald Oenslager"
       person_id: "24343"
   producers:
@@ -255,6 +263,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | José Ruben |
 | Staging | José Ruben |
 | director (staging) | José Ruben |
 
@@ -263,6 +272,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Donald Oenslager |
+| Scenic Designer | Donald Oenslager |
 | scenic designer | Donald Oenslager |
 
 ## Producing and Management
@@ -318,3 +328,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/matrimony-pfd-12165): opening-night credits, orchestra and understudies.

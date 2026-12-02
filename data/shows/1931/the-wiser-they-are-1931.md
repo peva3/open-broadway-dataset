@@ -120,6 +120,10 @@ people:
       role: "Staging"
       name: "Jed Harris"
       person_id: "54127"
+    - department: "direction"
+      role: "Director"
+      name: "Jed Harris"
+      person_id: "54127"
   producers:
     - role: "Producer"
       name: "Jed Harris"
@@ -243,6 +247,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Jed Harris |
 | Staging | Jed Harris |
 | director (staging) | Jed Harris |
 
@@ -301,3 +306,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-wiser-they-are-11346): opening-night credits, orchestra and understudies.

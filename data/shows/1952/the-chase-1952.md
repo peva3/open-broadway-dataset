@@ -139,6 +139,14 @@ people:
       role: "Costume Design"
       name: "George Bockman"
       person_id: "38395"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Albert R Johnson"
+      person_id: "2202"
+    - department: "design"
+      role: "Costume Designer"
+      name: "George Bockman"
+      person_id: "38395"
   producers:
     - role: "producer"
       name: "José Ferrer"
@@ -335,7 +343,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | George Bockman |
+| Costume Designer | George Bockman |
 | Scenic Design | Albert R Johnson |
+| Scenic Designer | Albert R Johnson |
 | costume designer | George Bockman |
 | scenic designer | Albert R Johnson |
 
@@ -412,5 +422,6 @@ Flags: `no-understudies`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-chase-2061): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

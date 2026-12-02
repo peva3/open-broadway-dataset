@@ -465,6 +465,10 @@ people:
       role: "Choral Arrangement and Direction"
       name: "Leonard De Paur"
       person_id: "87"
+    - department: "music"
+      role: "Choral arrangement and direction by"
+      name: "Leonard De Paur"
+      person_id: "87"
     - department: "writing"
       role: "playwright"
       name: "Frank Wilson"
@@ -491,6 +495,10 @@ people:
       person_id: "71912"
     - department: "design"
       role: "Scenic Design"
+      name: "Manuel Easman"
+      person_id: "71912"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Manuel Easman"
       person_id: "71912"
   producers:
@@ -686,6 +694,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choral Arrangement and Direction | Leonard De Paur |
+| Choral arrangement and direction by | Leonard De Paur |
 
 ## Direction and Choreography
 
@@ -699,6 +708,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Manuel Easman |
+| Scenic Designer | Manuel Easman |
 | scenic designer | Manuel Easman |
 
 ## Producing and Management
@@ -757,3 +767,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/walk-together-chillun-12068): opening-night credits, orchestra and understudies.

@@ -782,16 +782,44 @@ people:
       role: "Music Orchestrations"
       name: "Joe Jordan"
       person_id: "56356"
+    - department: "music"
+      role: "Composer"
+      name: "Joe Jordan"
+      person_id: "56356"
+    - department: "music"
+      role: "Lyricist"
+      name: "Homer Tutt"
+      person_id: "47191"
+    - department: "music"
+      role: "Lyricist"
+      name: "Henry Creamer"
+      person_id: "46064"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Joe Jordan"
+      person_id: "56356"
     - department: "writing"
       role: "bookwriter"
       name: "Salem Whitney"
       person_id: "97844"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Salem Whitney"
+      person_id: "97844"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Homer Tutt"
+      person_id: "47191"
     - department: "direction"
       role: "director (staging)"
       name: "Henry Creamer"
       person_id: "46064"
     - department: "direction"
       role: "Staging"
+      name: "Henry Creamer"
+      person_id: "46064"
+    - department: "direction"
+      role: "Director"
       name: "Henry Creamer"
       person_id: "46064"
     - department: "design"
@@ -810,6 +838,14 @@ people:
       role: "Costume Design"
       name: "Brooks Costume Company"
       person_id: "13092"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Brooks Costume Company"
+      person_id: "13092"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Mallard H. Frane's Sons"
+      person_id: "pbp-mallardhfranessons"
   producers:
     - role: "producer"
       name: "Sam H Grisman"
@@ -1026,8 +1062,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Joe Jordan |
+| Lyricist | Henry Creamer, Homer Tutt |
 | Music Orchestrations | Joe Jordan |
 | Musical Director | Joe Jordan |
+| Orchestrator | Joe Jordan |
 | composer | Joe Jordan |
 | lyricist | Henry Creamer |
 | orchestrator | Joe Jordan |
@@ -1036,6 +1075,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Henry Creamer |
 | Staging | Henry Creamer |
 | director (staging) | Henry Creamer |
 
@@ -1044,7 +1084,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Brooks Costume Company |
+| Costume Designer | Brooks Costume Company |
 | Scenic Design | Mallard H. Frane's Sons |
+| Scenic Designer | Mallard H. Frane's Sons |
 | costume designer | Brooks Costume Company |
 | scenic designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -1104,3 +1146,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/deep-harlem-10821): opening-night credits, orchestra and understudies.

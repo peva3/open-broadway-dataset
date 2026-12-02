@@ -1497,7 +1497,7 @@ awards:
     result: "nominated"
     recipient: "Michael Curry"
     recipient_type: "person"
-    person_id: "78568"
+    person_id: "78569"
     productions:
       - "Beetlejuice"
     production_ids:

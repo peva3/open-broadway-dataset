@@ -221,10 +221,22 @@ people:
       role: "Composer"
       name: "Charig Myers"
       person_id: "15823"
+    - department: "music"
+      role: "Composer"
+      name: "Richard Myers"
+      person_id: "92998"
+    - department: "music"
+      role: "Lyricist"
+      name: "Leo Robin"
+      person_id: "66134"
     - department: "writing"
       role: "bookwriter"
       name: "J P McEvoy"
       person_id: "49670"
+    - department: "writing"
+      role: "Book Writer"
+      name: "JP McEvoy"
+      person_id: "49972"
     - department: "direction"
       role: "director"
       name: "Carl Hemmer"
@@ -367,7 +379,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Composer | Charig Myers |
+| Composer | Charig Myers, Richard Myers |
+| Lyricist | Leo Robin |
 | composer | Charig Myers |
 | lyricist | Leo Robin |
 
@@ -437,3 +450,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/allez-oop-10344): opening-night credits, orchestra and understudies.

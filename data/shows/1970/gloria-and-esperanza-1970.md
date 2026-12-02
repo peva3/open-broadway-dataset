@@ -286,6 +286,22 @@ people:
       role: "Lighting Design"
       name: "Keith Michael"
       person_id: "63003"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Daffi"
+      person_id: "pbp-daffi"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ella Luxembourg"
+      person_id: "pbp-ellaluxembourg"
+    - department: "design"
+      role: "Costume Designer"
+      name: "The Birdie Sisters"
+      person_id: "103687"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Keith Michael"
+      person_id: "63003"
   producers:
     - role: "producer"
       name: "La+Mama Experimental+Theatre+Club"
@@ -299,6 +315,9 @@ people:
     - role: "Producer"
       name: "La+Mama Experimental+Theatre+Club"
       person_id: "64444"
+    - role: "Producer"
+      name: "ANTA"
+      person_id: "ibdbp-anta"
   crew:
     - role: "Production Stage Manager"
       name: "Glen Nielson"
@@ -312,6 +331,9 @@ people:
     - role: "General Press Representative"
       name: "Stanley F. Kaminsky"
       person_id: "pbp-stanleyfkaminsky"
+    - role: "Costume Supervisor"
+      name: "Peter Harvey"
+      person_id: "89213"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -459,8 +481,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Ella Luxembourg, The Birdie Sisters |
+| Costume Designer | Ella Luxembourg, The Birdie Sisters |
 | Lighting Design | Keith Michael |
+| Lighting Designer | Keith Michael |
 | Scenic Design | Daffi |
+| Scenic Designer | Daffi |
 | costume designer | The Birdie Sisters |
 | lighting designer | Keith Michael |
 
@@ -469,13 +494,14 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Executive Producer | Alfred De Liagre, Jr. |
-| Producer | La+Mama Experimental+Theatre+Club, The American National Theatre and Academy |
+| Producer | ANTA, La+Mama Experimental+Theatre+Club, The American National Theatre and Academy |
 | producer | La+Mama Experimental+Theatre+Club |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Costume Supervisor | Peter Harvey |
 | General Press Representative | David Roggensack, Howard Atlee, Stanley F. Kaminsky |
 | Production Stage Manager | Glen Nielson |
 
@@ -519,3 +545,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/gloria-and-esperanza-3505): opening-night credits, orchestra and understudies.

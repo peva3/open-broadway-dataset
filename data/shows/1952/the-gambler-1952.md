@@ -98,6 +98,10 @@ people:
       role: "Incidental Music"
       name: "David Beekman"
       person_id: "21531"
+    - department: "music"
+      role: "Incidental music by"
+      name: "David Beekman"
+      person_id: "21531"
     - department: "writing"
       role: "playwright"
       name: "Ugo Betti"
@@ -122,6 +126,10 @@ people:
       role: "Staging"
       name: "Herman Shumlin"
       person_id: "46845"
+    - department: "direction"
+      role: "Director"
+      name: "Herman Shumlin"
+      person_id: "46845"
     - department: "design"
       role: "lighting designer"
       name: "Jo Mielziner"
@@ -142,6 +150,18 @@ people:
       role: "Costume Design"
       name: "Robert Mackintosh"
       person_id: "pbp-robertmackintosh"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Robert Mackintosh"
+      person_id: "pbp-robertmackintosh"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
   producers:
     - role: "producer"
       name: "Wayne Harris"
@@ -152,7 +172,19 @@ people:
     - role: "Producer"
       name: "Wayne Harris"
       person_id: "109604"
-  crew: []
+  crew:
+    - role: "General Manager"
+      name: "Joseph Moss"
+      person_id: "59869"
+    - role: "Stage Manager"
+      name: "Lucia Victor"
+      person_id: "69772"
+    - role: "Stage Manager"
+      name: "Edwin Gordon"
+      person_id: "28489"
+    - role: "Press Representative"
+      name: "Maurice Turet"
+      person_id: "77242"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -205,7 +237,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -277,12 +308,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | David Beekman |
+| Incidental music by | David Beekman |
 | composer (incidental music) | David Beekman |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Herman Shumlin |
 | Staging | Herman Shumlin |
 | director (staging) | Herman Shumlin |
 
@@ -291,8 +324,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Robert Mackintosh |
+| Costume Designer | Robert Mackintosh |
 | Lighting Design | Jo Mielziner |
+| Lighting Designer | Jo Mielziner |
 | Scenic Design | Jo Mielziner |
+| Scenic Designer | Jo Mielziner |
 | costume designer | "ii" Robert Mackintosh |
 | lighting designer | Jo Mielziner |
 
@@ -305,7 +341,11 @@ No guest appearances recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| General Manager | Joseph Moss |
+| Press Representative | Maurice Turet |
+| Stage Manager | Edwin Gordon, Lucia Victor |
 
 ## Orchestra
 
@@ -349,7 +389,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
@@ -360,4 +399,5 @@ Flags: `no-understudies`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-gambler-2340): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.

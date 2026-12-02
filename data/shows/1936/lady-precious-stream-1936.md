@@ -232,12 +232,20 @@ people:
       role: "Staging"
       name: "Dr. Hsiung"
       person_id: "pbp-drhsiung"
+    - department: "direction"
+      role: "Director"
+      name: "Dr. Hsiung"
+      person_id: "pbp-drhsiung"
     - department: "design"
       role: "costume designer"
       name: "Mei Lan Fang"
       person_id: "77989"
     - department: "design"
       role: "Costume Design"
+      name: "Mei Lan Fang"
+      person_id: "77989"
+    - department: "design"
+      role: "Costume Designer"
       name: "Mei Lan Fang"
       person_id: "77989"
   producers:
@@ -382,6 +390,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Dr. Hsiung |
 | Staging | Dr. Hsiung |
 | director (staging) | Hsiung |
 
@@ -390,6 +399,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Mei Lan Fang |
+| Costume Designer | Mei Lan Fang |
 | costume designer | Mei Lan Fang |
 
 ## Producing and Management
@@ -444,3 +454,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/lady-precious-stream-12065): opening-night credits, orchestra and understudies.

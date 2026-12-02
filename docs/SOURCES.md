@@ -405,9 +405,10 @@ carries one open licence.
   and the design/music team. The corpus already credits 284 rows for the show,
   mostly performers, so the page fills the non-cast buckets rather than
   duplicating the cast.
-- **Result:** three passes (newest-first, pre-1950, then a retry of every
-  deferred show) matched **5,915 of 6,525 saved pages** (91 %) and applied
-  **5,429 of them**, adding **60,036 credit lines** (389,985 → 450,021).
+- **Result:** four passes (newest-first, pre-1950, then two retries of the
+  transport-deferred shows) matched **5,965 of 6,575 saved pages** (91 %) and
+  applied **5,471 of them**, adding **60,189 credit lines** (389,985 →
+  450,174).
   Orchestra moved 813 → 918 shows, understudies 2,422 → 2,501, crew
   4,004 → 4,229, producers 7,096 → 7,118, creative 7,213 → 7,227 and cast
   7,068 → 7,078.
@@ -415,7 +416,10 @@ carries one open licence.
   all — only transport failures. Re-running the fetcher matched **358** of
   them, left 6 genuinely unmatched and 318 still deferred by refused
   connections; those pages alone added **8,462 lines** on top of the 57,803
-  the first two passes produced.
+  the first two passes produced. A second retry of those 318 matched **50**
+  more pages for **+153 lines**; the remaining **268** failed every transport
+  attempt again and are treated as unreachable, since 12 attempts per URL over
+  three separate runs never once got a response.
 - **Era split, measured rather than assumed.** The first pass ran newest-first
   and was stopped after the 1950s: 2,389 pages applied, **+33,508 lines**
   (20.7 per page), the bulk of them producers, pit rosters, understudies and
@@ -545,7 +549,7 @@ gaps. Details, access terms and a pilot plan are in
 
 | Lead | What it is | Access | Best fit |
 | --- | --- | --- | --- |
-| New York Theatre Critics' Reviews (Internet Archive) | 460 weekly issues, 1940-05-27 to 1957-12-31, reprinting opening reviews from nine New York papers. The 1949 issue examined prints a dotted cast table plus producer, director and theatre. | Free; collection `pub_national-theatre-critics-reviews`; about 49% of weeks in the run. | 73 missing casts and 73 missing producers in 1940–1957. |
+| New York Theatre Critics' Reviews (Internet Archive) | 460 weekly issues, 1940-05-27 to 1957-12-31, reprinting opening reviews from nine New York papers. Issues that review a play do carry a dotted `character .... actor` table plus `Play by`/`Directed by`/`presented by`, e.g. the 1949-02-14 issue for *Death of a Salesman*. **Measured pilot (2026-12-02):** of the 23 play/musical cast-gap productions opening 1940–1957, 16 have an issue within ±7 days; the title appears in 6, **one carries a parsable cast table** (*That's the Ticket*, 1948-09-20: `Piorabetie Frobisher .... Ruth Merman`), two resolved to the annual index pages, and the rest are dance bills, revues or simply not reviewed. Expected yield is therefore a handful of productions, not the 73 the lead was hoped to cover. | Free; collection `pub_national-theatre-critics-reviews`; about 49% of weeks in the run. | Low. Cast and producer rows for perhaps 2–5 of the 69 remaining 1940–1957 cast gaps, at the cost of an OCR-tolerant table parser whose person matching would need manual review to keep precision above 0.9. |
 | NYPL ProQuest Historical Newspapers | *New York Times* 1851–2013, *Tribune*/*Herald Tribune* 1841–1962, *Evening Post* 1921–1948, *Amsterdam News* 1922–1993, *Daily News* via Northeast Regional. | NYPL card; some titles remote; no bulk export. | 106 missing casts and 67 missing producers in 1927–1939; venues. |
 | NYPL Billy Rose clipping scrapbooks | 47 microfilm reels of clipped reviews, 1917/18–1972/73, arranged by production with an onsite card index. | Onsite or Scan & Deliver; call number `*ZAN-*T282`, record b16850897. | Exact reviews for 1927–1950. |
 | Brooklyn Newsstand / Brooklyn Daily Eagle | 44 titles, 2.4 million pages; *Eagle* 1841–1963 and *Brooklyn Life* 1890–1931. | Free; Newspapers.com portal; no bulk API. | Reviews and “Amusements” ads, 1927–1950. |
@@ -574,7 +578,7 @@ Measured on all 7,360 rendered productions after the Playbill award build.
 | cast | 7,078 | 282 | 4 of the 282 were filled from Variety opening reviews and 10 more from archived IBDB pages; 193 gaps have a matched Playbill page that contains no person list at all (verified by refetching *The Coast of Utopia*, *Decordoba and His Ballet* and *Marriage / I Forgot*); 103 have no Playbill index entry. The rest are undated, concert or variety bills. |
 | creative | 7,227 | 133 | Writers now render: the renderer previously kept only music, direction and design in `people.creative`, so playwright, bookwriter, librettist and adapter rows were stored but invisible. Adding a `writing` department (and Playbill page credits for pages that expose labelled rows) took the gap from 348 to 147; 13,335 writing rows are now written, and archived IBDB pages added 11 more shows. The rest are concert, dance and variety bills with no book or designers. |
 | producers | 7,118 | 242 | 121 of the 242 gaps are pre-1950; the seed and Playbill both lack a producer line for them, and archived IBDB pages added 22 more shows. |
-| crew | 4,229 | 3,131 | 2,891 of the 3,131 shows with an explicit empty list opened 1920–1949. Stage management, press and company management were not printed before the 1950s, so no public source holds them. House and business staff had been *stored* all along but classified as `production`, which the renderer drops unless the role contains `producer`; reclassifying general/company managers, press, publicity, casting and advertising as `crew` made **34,870 previously invisible credit rows** render and added 115 productions to the crew bucket. Archived IBDB pages then added 94 more shows, and classifying supervisory, coaching and programming staff (technical supervisor, production photographer, dance captain, dialect coach, music contractor, programmer) as crew rendered 6,229 more rows the renderer had been dropping. |
+| crew | 4,231 | 3,129 | 2,889 of the 3,129 shows with an explicit empty list opened 1920–1949. Stage management, press and company management were not printed before the 1950s, so no public source holds them. House and business staff had been *stored* all along but classified as `production`, which the renderer drops unless the role contains `producer`; reclassifying general/company managers, press, publicity, casting and advertising as `crew` made **34,870 previously invisible credit rows** render and added 115 productions to the crew bucket. Archived IBDB pages then added 96 more shows, and classifying supervisory, coaching and programming staff (technical supervisor, production photographer, dance captain, dialect coach, music contractor, programmer) as crew rendered 6,229 more rows the renderer had been dropping. |
 | understudies | 2,501 | 4,859 | 3,392 of 4,859 explicit gaps opened 1920–1949. Understudies were rarely credited before the 1950s, and Playbill's list is empty for shows that had no formal covers. One production (*Streamers*, 1976) gained five covers from an archived Vault page, and archived IBDB pages added 79 more shows. The scanned programmes were searched for `(Understudy)`/`(Standby)`/`(Swing)` notes: only 9 of the 83 Broadway ones carry any, and each resolves to a non-Broadway programme, a production already credited (*Show Boat* 1994), or an editorial article — 0 rows. |
 | orchestra | 918 | 6,442 | 3,330 of 6,442 explicit gaps opened 1920–1949. Pit players are named only when a production published a full roster; Playbill does this for 813 shows, archived IBDB pages added 105 more with full rosters; classifying `concert master`, `musician` and `music arrangement` rows recovered a further 20 shows, and IBDB is the only other compiled source. A strict instrument-roster test over the scans fires on 2 of 616 OCR texts, and the only corpus match is a false regional title hit — 0 rows. Historical newspaper archives that might print pit rosters are blocked: NYS Historic Newspapers, Elephind, HathiTrust (all Cloudflare 403), fultonhistory (406/browser-only), UT Austin (Anubis challenge). |
 | people | 7,315 | 45 | Productions with no credited person at all: announced-but-unopened, dance and one-off events. |
@@ -585,16 +589,16 @@ Measured on all 7,360 rendered productions after the Playbill award build.
 ### Proven ceilings — where a page exists it prints nothing
 
 Every show with an empty bucket was crossed against the archived IBDB pages
-already saved (5,915 matched pages). For each bucket, the second number is how
+already saved (5,965 matched pages). For each bucket, the second number is how
 many of the missing shows have a page on disk, and the third how many of those
 pages carry a row in that bucket:
 
 | Bucket | Missing | Page on disk | Page lists a row there |
 | --- | ---: | ---: | ---: |
 | cast | 282 | 139 | **0** |
-| understudies | 4,859 | 3,872 | **0** |
-| orchestra | 6,442 | 5,228 | **0** |
-| crew | 3,131 | 2,437 | **0** |
+| understudies | 4,859 | 3,921 | **0** |
+| orchestra | 6,442 | 5,275 | **0** |
+| crew | 3,129 | 2,477 | **0** |
 | producers | 247 | 90 | **0** |
 | creative | 136 | 85 | **0** |
 

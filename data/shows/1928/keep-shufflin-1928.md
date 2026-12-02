@@ -471,10 +471,38 @@ people:
       role: "Music Orchestrations"
       name: "Will Vodery"
       person_id: "110058"
+    - department: "music"
+      role: "Composer"
+      name: "Jimmy Johnson"
+      person_id: "55667"
+    - department: "music"
+      role: "Lyricist"
+      name: "Andy Razaf"
+      person_id: "4896"
+    - department: "music"
+      role: "Lyricist"
+      name: "Henry Creamer"
+      person_id: "46064"
+    - department: "music"
+      role: "Musical Director"
+      name: "Jimmy Johnson"
+      person_id: "55667"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Will Vodery"
+      person_id: "110058"
     - department: "writing"
       role: "bookwriter"
       name: "Flournoy Miller"
       person_id: "34377"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Flournoy Miller"
+      person_id: "34377"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Aubrey L. Lyles"
+      person_id: "ibdbp-aubreyllyles"
     - department: "direction"
       role: "choreographer"
       name: "Clarence Robinson"
@@ -507,6 +535,14 @@ people:
       role: "Costume Design"
       name: "Hilarie Mahieu &amp; Co."
       person_id: "pbp-hilariemahieuampco"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Hilarie Mahieu & Co."
+      person_id: "ibdbp-hilariemahieuco"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Karl O Amend"
+      person_id: "61923"
   producers:
     - role: "producer"
       name: "Inc. Con Conrad"
@@ -514,6 +550,9 @@ people:
     - role: "Producer"
       name: "Con Conrad"
       person_id: "19409"
+    - role: "Producer"
+      name: "Con Conrad, Inc."
+      person_id: "ibdbp-conconradinc"
   crew: []
   orchestra: []
   replacements: []
@@ -678,8 +717,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Jimmy Johnson |
+| Lyricist | Andy Razaf, Henry Creamer |
 | Music Orchestrations | Will Vodery |
-| Musical Director | James P Johnson |
+| Musical Director | James P Johnson, Jimmy Johnson |
+| Orchestrator | Will Vodery |
 | composer | "Fats" Thomas Waller |
 | lyricist | Andy Razaf |
 | musical director | Jimmy Johnson |
@@ -699,7 +741,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Hilarie Mahieu &amp; Co. |
+| Costume Designer | Hilarie Mahieu & Co. |
 | Scenic Design | Karl O Amend |
+| Scenic Designer | Karl O Amend |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Karl O Amend |
 
@@ -707,7 +751,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Con Conrad |
+| Producer | Con Conrad, Con Conrad, Inc. |
 | producer | Inc. Con Conrad |
 
 ## Stage Crew
@@ -764,3 +808,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/keep-shufflin-10593): opening-night credits, orchestra and understudies.

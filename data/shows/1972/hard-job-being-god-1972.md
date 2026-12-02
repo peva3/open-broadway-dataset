@@ -109,6 +109,14 @@ people:
       role: "Musical Director"
       name: "Roy Bittan"
       person_id: "96492"
+    - department: "music"
+      role: "Composer"
+      name: "Tom Martel"
+      person_id: "105501"
+    - department: "music"
+      role: "Lyricist"
+      name: "Tom Martel"
+      person_id: "105501"
     - department: "direction"
       role: "choreographer"
       name: "Lee Theodore"
@@ -143,6 +151,18 @@ people:
       person_id: "76335"
     - department: "design"
       role: "Lighting Design"
+      name: "Patrika Brown"
+      person_id: "87285"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ray Wilke"
+      person_id: "91649"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Mary Whitehead"
+      person_id: "76335"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Patrika Brown"
       person_id: "87285"
   producers:
@@ -309,6 +329,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Tom Martel |
+| Lyricist | Tom Martel |
 | Musical Director | Roy Bittan |
 | composer/lyricist | Tom Martel |
 | musical director | Roy Bittan |
@@ -326,8 +348,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Mary Whitehead |
+| Costume Designer | Mary Whitehead |
 | Lighting Design | Patrika Brown |
+| Lighting Designer | Patrika Brown |
 | Scenic Design | Ray Wilke |
+| Scenic Designer | Ray Wilke |
 | costume designer | Mary Whitehead |
 | lighting designer | Patrika Brown |
 | scenic designer | Ray Wilke |
@@ -399,3 +424,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/hard-job-being-god-3543): opening-night credits, orchestra and understudies.

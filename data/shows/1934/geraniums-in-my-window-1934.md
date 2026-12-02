@@ -159,12 +159,20 @@ people:
       role: "Staging"
       name: "Sidney Salkowitz"
       person_id: "100162"
+    - department: "direction"
+      role: "Director"
+      name: "Sidney Salkow"
+      person_id: "100161"
     - department: "design"
       role: "scenic designer"
       name: "Philip Gelb"
       person_id: "89721"
     - department: "design"
       role: "Scenic Design"
+      name: "Philip Gelb"
+      person_id: "89721"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Philip Gelb"
       person_id: "89721"
   producers:
@@ -177,7 +185,16 @@ people:
     - role: "Producer"
       name: "Laura D Wilck"
       person_id: "64885"
-  crew: []
+  crew:
+    - role: "Stage Manager"
+      name: "Milano Tilden"
+      person_id: "79688"
+    - role: "Assistant Stage Manager"
+      name: "Harry Edwards"
+      person_id: "43933"
+    - role: "Press Representative"
+      name: "James Davis"
+      person_id: "51398"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -225,7 +242,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -307,6 +323,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Sidney Salkow |
 | Staging | Sidney Salkowitz |
 | director (staging) | Sidney Salkowitz |
 
@@ -315,6 +332,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Philip Gelb |
+| Scenic Designer | Philip Gelb |
 | scenic designer | Philip Gelb |
 
 ## Producing and Management
@@ -326,7 +344,11 @@ No music credits recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | Harry Edwards |
+| Press Representative | James Davis |
+| Stage Manager | Milano Tilden |
 
 ## Orchestra
 
@@ -357,7 +379,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
@@ -369,3 +390,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/geraniums-in-my-window-11929): opening-night credits, orchestra and understudies.

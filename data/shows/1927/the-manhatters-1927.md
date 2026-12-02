@@ -168,6 +168,22 @@ people:
       role: "lyricist"
       name: "George S Oppenheimer"
       person_id: "39351"
+    - department: "music"
+      role: "Composer"
+      name: "Alfred Nathan"
+      person_id: "3019"
+    - department: "music"
+      role: "Lyricist"
+      name: "George S Oppenheimer"
+      person_id: "39351"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Aline Erlanger"
+      person_id: "pbp-alineerlanger"
+    - department: "writing"
+      role: "Book Writer"
+      name: "George S Oppenheimer"
+      person_id: "39351"
     - department: "direction"
       role: "director"
       name: "Dave Bennett"
@@ -306,6 +322,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Alfred Nathan |
+| Lyricist | George S Oppenheimer |
 | composer | Alfred Nathan |
 | lyricist | George S Oppenheimer |
 
@@ -376,3 +394,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-manhatters-10343): opening-night credits, orchestra and understudies.

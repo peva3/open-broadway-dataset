@@ -77,6 +77,10 @@ people:
       role: "Incidental Music"
       name: "Philip James"
       person_id: "89753"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Philip James"
+      person_id: "89753"
     - department: "writing"
       role: "playwright"
       name: "Randolph Carter"
@@ -107,6 +111,14 @@ people:
       person_id: "83728"
     - department: "design"
       role: "Costume Design"
+      name: "Herbert Callister"
+      person_id: "46547"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Nat Karson"
+      person_id: "83728"
+    - department: "design"
+      role: "Costume Designer"
       name: "Herbert Callister"
       person_id: "46547"
   producers:
@@ -227,6 +239,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Philip James |
+| Incidental music by | Philip James |
 | composer (incidental music) | Philip James |
 
 ## Direction and Choreography
@@ -241,7 +254,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Herbert Callister |
+| Costume Designer | Herbert Callister |
 | Scenic Design | Nat Karson |
+| Scenic Designer | Nat Karson |
 | costume designer | Herbert Callister |
 | scenic designer | Nat Karson |
 
@@ -297,3 +312,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/arms-for-venus-12208): opening-night credits, orchestra and understudies.

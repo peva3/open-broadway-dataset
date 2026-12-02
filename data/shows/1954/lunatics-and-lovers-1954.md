@@ -226,6 +226,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Judge Sullivan"
+      performer: "Len Doyle"
+      person_id: "65923"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -245,6 +251,10 @@ people:
       role: "Staging"
       name: "Sidney Kingsley"
       person_id: "100116"
+    - department: "direction"
+      role: "Director"
+      name: "Sidney Kingsley"
+      person_id: "100116"
     - department: "design"
       role: "lighting designer"
       name: "Frederick Fox"
@@ -257,6 +267,14 @@ people:
       role: "Lighting Design"
       name: "Frederick Fox"
       person_id: "36919"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Frederick Fox"
+      person_id: "36919"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Frederick Fox"
+      person_id: "36919"
   producers:
     - role: "producer"
       name: "M Kirshner"
@@ -264,6 +282,9 @@ people:
     - role: "Producer"
       name: "May Kirshner"
       person_id: "77696"
+    - role: "Producer"
+      name: "M Kirshner"
+      person_id: "70702"
   crew:
     - role: "stage manager"
       name: "Jerry Adler"
@@ -307,6 +328,9 @@ people:
     - role: "Stage Manager"
       name: "Rex Partington"
       person_id: "92330"
+    - role: "Assistant to Mr. Fox"
+      name: "Margery Quitzau"
+      person_id: "72793"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -434,6 +458,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Desiree | Donna Pearson | Understudy/Swing |
 | Joe Gonz | Maurice Brenner | Understudy/Swing |
 | Judge Sullivan | Fairfax Burgher | Understudy/Swing |
+| Judge Sullivan | Len Doyle | Understudy/Swing |
 | Judge Sullivan | Leonard Doyle | Understudy/Swing |
 | Marian Harrison; Sable Wellington | Lynn Merrill | Understudy/Swing |
 | Policeman; Will Harrison | Rex Partington | Understudy/Swing |
@@ -458,6 +483,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Sidney Kingsley |
 | Staging | Sidney Kingsley |
 | director (staging) | Sidney Kingsley |
 
@@ -466,20 +492,23 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Frederick Fox |
+| Lighting Designer | Frederick Fox |
 | Scenic Design | Frederick Fox |
+| Scenic Designer | Frederick Fox |
 | lighting designer | Frederick Fox |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
-| Producer | May Kirshner |
+| Producer | M Kirshner, May Kirshner |
 | producer | M Kirshner |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Assistant to Mr. Fox | Margery Quitzau |
 | General Manager | Philip Adler |
 | Press Assistant | Seymour Krawitz |
 | Press Representative | Frank Goodman, Peggy Phillips, Richard Maney |
@@ -534,3 +563,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/lunatics-and-lovers-2484): opening-night credits, orchestra and understudies.

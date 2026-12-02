@@ -264,10 +264,26 @@ people:
       role: "Vocal Arrangements"
       name: "H Clay Warnick"
       person_id: "42547"
+    - department: "music"
+      role: "Composer"
+      name: "Dr. Frank Black"
+      person_id: "pbp-drfrankblack"
+    - department: "music"
+      role: "Lyricist"
+      name: "Gladys Shelley"
+      person_id: "40869"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Clay Warnick"
+      person_id: "18917"
     - department: "writing"
       role: "bookwriter (additional)"
       name: "Joe Bigelow"
       person_id: "56236"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Gladys Shelley"
+      person_id: "40869"
     - department: "direction"
       role: "Director"
       name: "Martin Manulis"
@@ -286,6 +302,18 @@ people:
       person_id: "110069"
     - department: "design"
       role: "Lighting Design"
+      name: "Carlton Winckler"
+      person_id: "14572"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Albert A Ostrander"
+      person_id: "1992"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Willa Kim"
+      person_id: "110069"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Carlton Winckler"
       person_id: "14572"
   producers:
@@ -430,9 +458,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Dr. Frank Black |
+| Lyricist | Gladys Shelley |
 | Musical Director | Charles Sanford |
 | Orchestrator | Don Walker |
 | Vocal Arrangements | H Clay Warnick |
+| Vocal arrangements by | Clay Warnick |
 | composer (additional) | Manuel De Falla |
 | lyricist | Gladys Shelley |
 
@@ -448,8 +479,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Willa Kim |
+| Costume Designer | Willa Kim |
 | Lighting Design | Carlton Winckler |
+| Lighting Designer | Carlton Winckler |
 | Scenic Design | Albert A Ostrander |
+| Scenic Designer | Albert A Ostrander |
 
 ## Producing and Management
 
@@ -508,3 +542,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-duchess-misbehaves-1772): opening-night credits, orchestra and understudies.

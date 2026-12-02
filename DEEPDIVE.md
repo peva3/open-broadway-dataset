@@ -126,13 +126,17 @@ bucket counts further than their line count suggests — crew 4,038 → 4,135,
 understudies 2,484 → 2,501, orchestra 863 → 871, producers 7,105 → 7,113,
 creative 7,220 → 7,224, cast 7,075 → 7,078.
 
-Combined result: 5,557 matched pages of 6,161 saved, 5,111 applied,
-**389,985 → 435,330 credit lines**. The stratified control under-predicted the
-early era (it sampled five shows per decade and saw mostly cast duplication)
-and matched the modern era exactly (192 new rows per five 2010s shows). The
-lesson is that a cheap measurement of *new rows* and an expensive measurement of
-*new shows per bucket* can disagree, because bucket coverage only counts the
-shows that had nothing at all.
+Two further passes chased the shows that had only ever failed on transport:
+518 matched pages and 8,615 lines more. The final tally is 5,965 matched pages
+of 6,575 saved, 5,471 applied, **389,985 → 450,174 credit lines** (worktree
+corpus); 268 shows still refuse every connection after 12 attempts in each of
+three separate runs, so they are recorded as unreachable rather than pending.
+
+The stratified control under-predicted the early era (it sampled five shows per
+decade and saw mostly cast duplication) and matched the modern era exactly (192
+new rows per five 2010s shows). The lesson is that a cheap measurement of *new
+rows* and an expensive measurement of *new shows per bucket* can disagree,
+because bucket coverage only counts the shows that had nothing at all.
 
 ### 2026-12-01 — Markdown is canonical, not a database
 

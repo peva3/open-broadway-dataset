@@ -247,6 +247,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Agatha Reed"
+      performer: "Madeleine Carroll"
+      person_id: "ibdbp-madeleinecarroll"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -257,6 +264,10 @@ people:
       person_id: "33515"
     - department: "writing"
       role: "Playwright"
+      name: "Fay Kanin"
+      person_id: "33515"
+    - department: "writing"
+      role: "Writer"
       name: "Fay Kanin"
       person_id: "33515"
     - department: "direction"
@@ -287,6 +298,18 @@ people:
       role: "Costume Design"
       name: "Emeline C Roche"
       person_id: "30543"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Emeline Roche"
+      person_id: "30546"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Donald Oenslager"
+      person_id: "24343"
   producers:
     - role: "producer"
       name: "Michael Kanin"
@@ -343,6 +366,9 @@ people:
     - role: "Press Assistant"
       name: "Arthur Cantor"
       person_id: "6901"
+    - role: "Production Assistant"
+      name: "Roy A Somlyo"
+      person_id: "96474"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -475,6 +501,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Agatha Reed | Madeline Carroll |
+| Agatha Reed | Madeleine Carroll |
 | Amelia | Sally Hester |
 | Carol | Betty Lou Holland |
 | Clarisse | Gerrianne Raphael |
@@ -536,8 +563,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Emeline C Roche |
+| Costume Designer | Emeline Roche |
 | Lighting Design | Donald Oenslager |
+| Lighting Designer | Donald Oenslager |
 | Scenic Design | Donald Oenslager |
+| Scenic Designer | Donald Oenslager |
 | costume designer | Emeline Roche |
 | scenic designer | Donald Oenslager |
 
@@ -558,6 +588,7 @@ No music credits recorded.
 | General Manager | John H Potter |
 | Press Assistant | Arthur Cantor |
 | Press Representative | Walter Alford, William Fields |
+| Production Assistant | Roy A Somlyo |
 | Production Stage Manager | John Effrat |
 | Stage Manager | John Effrat, Tom Donovan |
 | assistant to mr. oenslager | Frederick Stover |
@@ -628,5 +659,6 @@ Flags: `no-understudies`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Goodbye, My Fancy](https://en.wikipedia.org/wiki/Goodbye%2C_My_Fancy) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/goodbye-my-fancy-2039): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

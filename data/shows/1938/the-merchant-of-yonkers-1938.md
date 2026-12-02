@@ -176,12 +176,20 @@ people:
       role: "Staging"
       name: "Max Reinhardt"
       person_id: "77388"
+    - department: "direction"
+      role: "Director"
+      name: "Max Reinhardt"
+      person_id: "77388"
     - department: "design"
       role: "scenic designer"
       name: "Boris Aronson"
       person_id: "12475"
     - department: "design"
       role: "Scenic Design"
+      name: "Boris Aronson"
+      person_id: "12475"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Boris Aronson"
       person_id: "12475"
   producers:
@@ -326,6 +334,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Max Reinhardt |
 | Staging | Max Reinhardt |
 | director (staging) | Max Reinhardt |
 
@@ -334,6 +343,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Boris Aronson |
+| Scenic Designer | Boris Aronson |
 | scenic designer | Boris Aronson |
 
 ## Producing and Management
@@ -391,3 +401,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Merchant of Yonkers](https://en.wikipedia.org/wiki/The_Merchant_of_Yonkers) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-merchant-of-yonkers-12400): opening-night credits, orchestra and understudies.

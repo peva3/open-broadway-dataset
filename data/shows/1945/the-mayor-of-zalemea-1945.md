@@ -147,6 +147,10 @@ people:
       role: "Writer"
       name: "Pedro Calderón de la Barca"
       person_id: "pbp-pedrocalderondelabarca"
+    - department: "writing"
+      role: "Writer"
+      name: "Calderón"
+      person_id: "ibdbp-calderon"
     - department: "direction"
       role: "Director"
       name: "James Light"
@@ -161,6 +165,9 @@ people:
     - role: "Producer"
       name: "Harry G. Alsberg"
       person_id: "pbp-harrygalsberg"
+    - role: "Producer"
+      name: "Henry G. Alsberg"
+      person_id: "ibdbp-henrygalsberg"
   crew:
     - role: "Company Manager"
       name: "M Eleanor Fitzgerald"
@@ -300,7 +307,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Harry G. Alsberg, Readers Theater Inc |
+| Producer | Harry G. Alsberg, Henry G. Alsberg, Readers Theater Inc |
 | producer | Readers Theater Inc |
 
 ## Stage Crew
@@ -352,3 +359,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-mayor-of-zalemea-1759): opening-night credits, orchestra and understudies.
